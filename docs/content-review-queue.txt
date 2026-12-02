@@ -1,6 +1,49 @@
 # City guides waiting for a source review, in priority order (docs/content-review-brief.md).
 # scripts/make-review-inputs.mjs --next=N takes the first N not yet in data/city-source-ledger.js.
 # Regions and single landmarks (Alaska, Grand Canyon, Taj Mahal...) need a different brief and are not listed.
+# Added 2026-12-02 (owner request): best-known destinations held back for thin content go first.
+Bali, Indonesia
+Marrakesh, Morocco
+Amalfi, Italy
+Lake Como, Italy
+Cinque Terre, Italy
+Dubrovnik, Croatia
+Chicago, United States
+Tulum, Mexico
+Bruges, Belgium
+Salzburg, Austria
+Interlaken, Switzerland
+Zermatt, Switzerland
+Tel Aviv, Israel
+Havana, Cuba
+Goa, India
+Zanzibar, Tanzania
+Ibiza, Spain
+Palma de Mallorca, Spain
+Playa del Carmen, Mexico
+Puerto Vallarta, Mexico
+Macau, China
+Doha, Qatar
+Medellin, Colombia
+Quebec City, Canada
+Savannah, United States
+Charleston, United States
+Sedona, United States
+Napa Valley, United States
+Palawan, Philippines
+Boracay, Philippines
+Brisbane, Australia
+Perth, Australia
+Gold Coast, Australia
+Muscat, Oman
+Bogota, Colombia
+Cebu, Philippines
+Wellington, New Zealand
+Bergen, Norway
+Antwerp, Belgium
+Ghent, Belgium
+Rotterdam, Netherlands
+Gothenburg, Sweden
 Nara, Japan
 Lima, Peru
 Santiago, Chile
@@ -56,7 +99,6 @@ Lhasa, China
 Santorini, Greece
 Mykonos, Greece
 Surfers Paradise, Australia
-Chicago, United States
 Washington, D.C., United States
 San Diego, United States
 Seattle, United States
@@ -67,40 +109,22 @@ Stockholm, Sweden
 Oslo, Norway
 Helsinki, Finland
 Brussels, Belgium
-Bruges, Belgium
 Valencia, Spain
 Warsaw, Poland
-Dubrovnik, Croatia
-Salzburg, Austria
 Geneva, Switzerland
 Chiang Mai, Thailand
 Ho Chi Minh City, Vietnam
-Doha, Qatar
-Muscat, Oman
-Tel Aviv, Israel
-Havana, Cuba
-Bogota, Colombia
-Medellin, Colombia
-Quebec City, Canada
 Ottawa, Canada
-Wellington, New Zealand
-Perth, Australia
-Brisbane, Australia
 Kobe, Japan
 Kanazawa, Japan
 Yokohama, Japan
-Macau, China
 Gdansk, Poland
 Dresden, Germany
 Frankfurt, Germany
-Rotterdam, Netherlands
-Antwerp, Belgium
-Ghent, Belgium
 San Sebastian, Spain
 Toledo, Spain
 Cordoba, Spain
 Sintra, Portugal
-Bergen, Norway
 Belfast, United Kingdom
 Cambridge, United Kingdom
 Glasgow, United Kingdom
