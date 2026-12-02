@@ -5,6 +5,332 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Cairns, Australia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-02",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Cairns Regional Council site (Esplanade Lagoon, Cairns Botanic Gardens), Queensland Parks (Mossman Gorge), Crystalbrook (Rocco, Whiskey & Wine) and VG Bakery refused automated reading with HTTP 403; Wild Yeast FNQ had a certificate error, Meldrum's Bakery's domain did not resolve, and the Tamarind page returned only an image. Rusty's Markets' hours come from a site last dated 2023 and Prawn Star's from a site dated 2021. Hours were not published on the pages read for Caffiend, Coffee Works, Reef Magic Cruises and BAR36, and no street number was given for Kuranda Koala Gardens or the Kuranda Scenic Railway station. Hartley's, Vivo, Three Wolves and the Daintree Discovery Centre showed current prices or hours but no dated 2026 content.",
+    "sourceUrls": [
+      "docs/content-research/cairns-2026-12-02.md",
+      "docs/content-research/cairns-2026-12-02.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Esplanade Lagoon",
+        "url": "https://www.cairns.qld.gov.au/experience-cairns/esplanade/lagoon",
+        "checkedOn": "2026-12-02",
+        "reason": "Cairns Regional Council site returned HTTP 403 to automated reading; not bypassed"
+      },
+      {
+        "name": "Cairns Botanic Gardens",
+        "url": "https://www.cairns.qld.gov.au/experience-cairns/botanic-gardens/visit",
+        "checkedOn": "2026-12-02",
+        "reason": "Cairns Regional Council site returned HTTP 403 to automated reading; not bypassed"
+      },
+      {
+        "name": "Great Barrier Reef",
+        "checkedOn": "2026-12-02",
+        "reason": "region, not a single place with an address; covered via named reef operators"
+      },
+      {
+        "name": "Daintree Rainforest",
+        "checkedOn": "2026-12-02",
+        "reason": "region, not a single place with an address; covered via Daintree Discovery Centre and Mossman Gorge Centre"
+      },
+      {
+        "name": "Mossman Gorge (Daintree National Park)",
+        "url": "https://parks.qld.gov.au/parks/daintree-mossman-gorge",
+        "checkedOn": "2026-12-02",
+        "reason": "Queensland Parks site returned HTTP 403; not bypassed"
+      },
+      {
+        "name": "Cairns ZOOM & Wildlife Dome",
+        "url": "https://www.cairnszoom.com.au/",
+        "checkedOn": "2026-12-02",
+        "reason": "closed: \"no longer in operation\", final day Sunday 8 October 2023"
+      },
+      {
+        "name": "Rocco (Crystalbrook Riley)",
+        "url": "https://www.crystalbrookcollection.com/riley/rocco",
+        "checkedOn": "2026-12-02",
+        "reason": "official site returned HTTP 403; not bypassed"
+      },
+      {
+        "name": "Whiskey & Wine (Crystalbrook Flynn)",
+        "url": "https://www.crystalbrookcollection.com/flynn/whiskey-and-wine",
+        "checkedOn": "2026-12-02",
+        "reason": "official site returned HTTP 403; not bypassed"
+      },
+      {
+        "name": "Tamarind (The Reef Hotel Casino)",
+        "url": "https://www.reefcasino.com.au/dining/tamarind",
+        "checkedOn": "2026-12-02",
+        "reason": "venue page returned an image file, no readable text"
+      },
+      {
+        "name": "Port Douglas Markets",
+        "url": "https://douglas.qld.gov.au/port-douglas-markets/",
+        "checkedOn": "2026-12-02",
+        "reason": "Douglas Shire Council page gives Sundays 8am-1:30pm but no market location"
+      },
+      {
+        "name": "Great Adventures",
+        "url": "https://www.greatadventures.com.au/",
+        "checkedOn": "2026-12-02",
+        "reason": "homepage gives no departure address or current dated content"
+      },
+      {
+        "name": "Quicksilver Cruises",
+        "url": "https://www.quicksilver-cruises.com/",
+        "checkedOn": "2026-12-02",
+        "reason": "homepage gives no departure address"
+      },
+      {
+        "name": "Green Island Resort",
+        "url": "https://www.greenislandresort.com.au/",
+        "checkedOn": "2026-12-02",
+        "reason": "no exact location beyond island name and no current operating evidence on page read"
+      },
+      {
+        "name": "Flames of the Forest",
+        "url": "https://www.flamesoftheforest.com.au/",
+        "checkedOn": "2026-12-02",
+        "reason": "homepage gives no location, nights of operation or dated content"
+      },
+      {
+        "name": "Wild Yeast FNQ",
+        "url": "https://www.wildyeastfnq.com.au/",
+        "checkedOn": "2026-12-02",
+        "reason": "certificate error (hostname does not match certificate)"
+      },
+      {
+        "name": "Meldrum's Bakery",
+        "url": "https://www.meldrumsbakery.com.au/",
+        "checkedOn": "2026-12-02",
+        "reason": "domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "VG Bakery (Cairns)",
+        "url": "https://vgbakery.com.au/cairns/",
+        "checkedOn": "2026-12-02",
+        "reason": "official site returned HTTP 403; not bypassed"
+      },
+      {
+        "name": "Blackbird Coffee",
+        "url": "https://www.blackbirdcoffee.com.au/",
+        "checkedOn": "2026-12-02",
+        "reason": "URL tried returned 404; no official page read"
+      },
+      {
+        "name": "Mocka's Pies",
+        "checkedOn": "2026-12-02",
+        "reason": "no official website found; only tourism and review listings"
+      },
+      {
+        "name": "Grant Street Kitchen",
+        "checkedOn": "2026-12-02",
+        "reason": "no official website found; only tourism listings"
+      },
+      {
+        "name": "Woodward St Bakery",
+        "checkedOn": "2026-12-02",
+        "reason": "no official website found; listings conflict on location"
+      },
+      {
+        "name": "The Chamber Room",
+        "checkedOn": "2026-12-02",
+        "reason": "no official website found; only listings"
+      },
+      {
+        "name": "Oak & Vine",
+        "checkedOn": "2026-12-02",
+        "reason": "no official venue page found; only booking and tourism listings"
+      },
+      {
+        "name": "Reef boat day / Daintree outing / Palm Cove recovery afternoon and all other descriptive entries",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Cairns Art Gallery": {
+        "url": "https://www.cairnsartgallery.com.au/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Exhibitions listed under \"Year 2026\", including Craig & Karl: Double Vision until 16 Jan 2027, Marine Dreams until 21 Feb 2027, Zhang Xu Zhan until 14 Mar 2027 and Coral Futures 4 Dec 2026 to 28 Feb 2027; \"Free entry | No bookings required.\" Christmas 2026 hours: all buildings close 25, 26, 28 Dec and 1 Jan."
+      },
+      "Cairns Museum": {
+        "url": "https://www.cairnsmuseum.org.au/c150",
+        "sourceType": "operator's own site (Cairns Historical Society)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "C150 program: exhibition \"Future Tense\" 14 Nov 2026 - 8 Mar 2027; \"In 2026, Cairns marks 150 years\". Admission adult $15, child $6, family $30."
+      },
+      "Cairns Aquarium": {
+        "url": "https://www.cairnsaquarium.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Online booking for general admission (from A$61), night and twilight sessions and turtle rehabilitation tours; brochure dated March 2026."
+      },
+      "Skyrail Rainforest Cableway": {
+        "url": "https://skyrail.com.au/visitor-information/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Homepage shows \"Skyrail Open – Normal Operations\", online booking in 15-minute time slots, footer \"Copyright 2026 © Skyrail Pty Ltd\". An upgrade notice for 19 Aug - 1 Nov has passed."
+      },
+      "Kuranda Scenic Railway": {
+        "url": "https://www.ksr.com.au/planning-and-pricing/departure-times",
+        "sourceType": "operator's own site (Queensland Rail)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Homepage: 2026-27 brochure, \"Seasons Greetings\" banner for December 2026, fares \"changing from 1 April 2027\". Departs Cairns 8:45am and 9:30am; \"arrive at the railway station at least 30 minutes prior to departure.\""
+      },
+      "Daintree Discovery Centre": {
+        "url": "https://www.discoverthedaintree.com/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Current ticket prices (adult $41, family $100) with audio tour and 7-day re-entry pass; \"CLOSED CHRISTMAS DAY\". No dated 2026 content seen."
+      },
+      "Mossman Gorge Centre": {
+        "url": "https://www.mossmangorge.com.au/contact-us",
+        "sourceType": "operator's own site (Voyages)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Online booking via Rezdy; footer \"Copyright 2026 Voyages Tourism Australia\"."
+      },
+      "Hartley's Crocodile Adventures": {
+        "url": "https://www.crocodileadventures.com/how-to-find-us/location/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Current ticket prices (adult $50, child $25, family $125), bought on arrival or online; daily croc shows, koala talks and cassowary feeding listed."
+      },
+      "Kuranda Koala Gardens": {
+        "url": "https://www.koalagardens.com/location",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Current prices (adult $24, family $60) and packages; footer \"© Kuranda Koala Gardens 2026\"."
+      },
+      "Reef Magic Cruises": {
+        "url": "https://www.reefmagic.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Bookings open; \"no fuel levy applied to bookings until further notice\"; footer © 2026."
+      },
+      "Sunlover Reef Cruises": {
+        "url": "https://www.sunlover.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Fitzroy Island special \"Until 31 March 2027\"; QTIC badge 2026-27; footer © 2026."
+      },
+      "Rusty's Markets": {
+        "url": "https://www.rustysmarkets.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Trading hours published; no 2026 content (footer \"© Copyright Rusty's Markets 2023\"). Frenchies Patisserie's 2026 site also lists its stall here Friday to Sunday."
+      },
+      "Cairns Night Markets": {
+        "url": "https://www.nightmarkets.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Event pages for 2026 (IRONMAN Cairns 11-14 June 2026, Ecofiesta 21 Jun 2026); open \"every day of the year, yes even Christmas Day.\""
+      },
+      "Ochre Restaurant": {
+        "url": "https://www.ochrerestaurant.com.au/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Lunch, dinner, gluten-free and Japanese menus dated November 2026; Christmas Menus 2026, closed Christmas Day."
+      },
+      "Salt House": {
+        "url": "https://www.salthouse.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "New Year's Eve event Thu 31 December 2026 with fireworks at 8.30pm and midnight; VIP daybed packages $650."
+      },
+      "Dundee's": {
+        "url": "https://www.dundees.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Online booking; bar \"Walk-ins welcome, or arrive early to catch golden hour on the boardwalk.\" Logo upload path dated 2026/06."
+      },
+      "Prawn Star": {
+        "url": "https://www.prawnstarcairns.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Hours and \"BOOK A TABLE\" link; no 2026 content (footer © 2021)."
+      },
+      "Nu Nu": {
+        "url": "https://www.nunu.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "New Year's Eve dinner on 31 December with bookings open; Christmas pudding orders shipping early December."
+      },
+      "Harrisons Restaurant": {
+        "url": "https://www.harrisonsrestaurant.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "\"Australian Good Food Guide, Two Hats\" 2026; Summer Set Menu 11 November - 19 December; \"Bookings are essential.\""
+      },
+      "Vivo": {
+        "url": "https://www.vivo.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Reservations page and current hours notice; no dated 2026 content seen."
+      },
+      "Beach Almond": {
+        "url": "https://www.beachalmond.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Banner \"Book Xmas NYE 2026\" linking to a 2026 Christmas and New Year's Eve menu."
+      },
+      "Perrotta's at the Gallery": {
+        "url": "https://www.perrottasatg.com/contact-us/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "\"Open from 6.30am Daily for breakfast, lunch and dinner\"; reservations link; closed Christmas Day. Image uploads dated 2026/02."
+      },
+      "Three Wolves": {
+        "url": "https://www.threewolves.com.au/bookings",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Bookings page live: groups up to 15 online; \"Masterclasses must be booked 7 days in advance.\" No dated 2026 content."
+      },
+      "Hemingway's Brewery Cairns Wharf": {
+        "url": "https://www.hemingwaysbrewery.com/cairns-wharf",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Christmas hours notice and \"Restaurant Guru 2026\" badge; current hours listed."
+      },
+      "BAR36 (The Reef Hotel Casino)": {
+        "url": "https://www.reefcasino.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Running in the Shadows shows at BAR36 on 4-6 December 2026; Rocketman show planned for New Year's Eve 2026."
+      },
+      "Caffiend": {
+        "url": "https://www.caffiend.com.au/menu/breakfast",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Current breakfast menu with prices (e.g. Davidson Plum Eggs Benedict, Okonomiyaki); breakfast served until midday."
+      },
+      "Coffee Works (Rusty's Markets)": {
+        "url": "https://www.coffeeworks.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Banner \"Order Cut off 2026\" and November 2026 \"Jingle Beans\" holiday collection."
+      },
+      "Frenchies Patisserie (Bungalow)": {
+        "url": "https://frenchiespatisserie.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Current product prices (croissants $3.00-$9.00, breads $9.00-$12.50); footer \"Frenchies Patisserie © 2026\"."
+      },
+      "Frenchies Patisserie (Rusty's Markets)": {
+        "url": "https://frenchiespatisserie.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Stall listed on the 2026 site with French pastries and baked treats."
+      }
+    }
+  },
   "Ayutthaya, Thailand": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-11-25",

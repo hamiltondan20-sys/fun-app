@@ -12372,4 +12372,114 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 21 distinct recommendations in this guide were checked against their operators' own websites on November 25, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Cairns, Australia: source review of 2026-12-02 (docs/content-research/cairns-2026-12-02.md).
+  {
+    const cityKey = "Cairns, Australia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Cairns Art Gallery","Skyrail Rainforest Cableway","Kuranda Scenic Railway","Mossman Gorge Centre"],
+      bestFirstTimers: ["Sunlover Reef Cruises","Cairns Aquarium","Cairns Art Gallery","Kuranda Scenic Railway"],
+      bestRestaurants: ["Ochre Restaurant","Nu Nu","Harrisons Restaurant","Salt House"],
+      bestBudget: ["Cairns Art Gallery","Rusty's Markets","Cairns Night Markets","Frenchies Patisserie (Bungalow)"],
+      bestLuxury: ["Harrisons Restaurant","Salt House","Skyrail Rainforest Cableway","Reef Magic Cruises"],
+      bestCouples: ["Beach Almond","Vivo","Salt House","Prawn Star"],
+      bestKids: ["Cairns Aquarium","Hartley's Crocodile Adventures","Kuranda Koala Gardens","Daintree Discovery Centre"],
+      bestSolo: ["Cairns Museum","Cairns Art Gallery","Caffiend","Three Wolves"],
+      bestUnique: ["Daintree Discovery Centre","Mossman Gorge Centre","Prawn Star","Coffee Works (Rusty's Markets)"],
+      bestBreakfast: ["Caffiend","Perrotta's at the Gallery","Nu Nu","Vivo"],
+      bestLunch: ["Ochre Restaurant","Dundee's","Prawn Star","Perrotta's at the Gallery"],
+      bestDinner: ["Ochre Restaurant","Harrisons Restaurant","Beach Almond","Dundee's"],
+      bestCocktails: ["Three Wolves","Salt House","Hemingway's Brewery Cairns Wharf","BAR36 (The Reef Hotel Casino)"],
+      bestBakeries: ["Frenchies Patisserie (Bungalow)","Frenchies Patisserie (Rusty's Markets)"],
+      bestCoffee: ["Caffiend","Coffee Works (Rusty's Markets)","Perrotta's at the Gallery","Frenchies Patisserie (Bungalow)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Cairns Art Gallery": "Cairns Art Gallery Abbott Street Shields Street Cairns",
+      "Skyrail Rainforest Cableway": "Skyrail Rainforest Cableway 6 Skyrail Drive Smithfield Cairns",
+      "Kuranda Scenic Railway": "Kuranda Scenic Railway Cairns Railway Station Bunda Street Cairns",
+      "Mossman Gorge Centre": "Mossman Gorge Centre 212r Mossman Gorge Road Mossman",
+      "Sunlover Reef Cruises": "Sunlover Reef Cruises Reef Fleet Terminal 1 Spence Street Cairns",
+      "Cairns Aquarium": "Cairns Aquarium 5 Florence Street Cairns",
+      "Ochre Restaurant": "Ochre Restaurant 1 Marlin Parade Cairns",
+      "Nu Nu": "Nu Nu 1 Veivers Road Palm Cove",
+      "Harrisons Restaurant": "Harrisons Restaurant Sheraton Grand Mirage Port Douglas Road Port Douglas",
+      "Salt House": "Salt House Marina Point Cairns",
+      "Rusty's Markets": "Rusty's Markets 57-89 Grafton Street Cairns",
+      "Cairns Night Markets": "Cairns Night Markets 54-60 Abbott Street Cairns",
+      "Frenchies Patisserie (Bungalow)": "Frenchies Patisserie 111 Newell Street Bungalow Cairns",
+      "Reef Magic Cruises": "Reef Magic Cruises Reef Fleet Terminal 1 Spence Street Cairns",
+      "Beach Almond": "Beach Almond 147 Williams Esplanade Palm Cove",
+      "Vivo": "Vivo 49 Williams Esplanade Palm Cove",
+      "Prawn Star": "Prawn Star Marlin Marina E Finger Cairns",
+      "Hartley's Crocodile Adventures": "Hartley's Crocodile Adventures Captain Cook Highway Wangetti",
+      "Kuranda Koala Gardens": "Kuranda Koala Gardens Rob Veivers Drive Kuranda",
+      "Daintree Discovery Centre": "Daintree Discovery Centre Cape Tribulation Road Tulip Oak Road Cow Bay",
+      "Cairns Museum": "Cairns Museum 105 Lake Street Cairns",
+      "Caffiend": "Caffiend 72 Grafton Street Cairns",
+      "Three Wolves": "Three Wolves 13A Spence Street Cairns",
+      "Coffee Works (Rusty's Markets)": "Coffee Works Rusty's Markets Sheridan Street Cairns",
+      "Perrotta's at the Gallery": "Perrotta's at the Gallery 38 Abbott Street Cairns",
+      "Dundee's": "Dundee's 1 Marlin Parade Cairns",
+      "Hemingway's Brewery Cairns Wharf": "Hemingway's Brewery Cairns Wharf 4 Wharf Street Cairns",
+      "BAR36 (The Reef Hotel Casino)": "BAR36 The Reef Hotel Casino 35-41 Wharf Street Cairns",
+      "Frenchies Patisserie (Rusty's Markets)": "Frenchies Patisserie Rusty's Markets 57-89 Grafton Street Cairns"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Cairns" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Galleries, reef and rainforest operators, markets and wildlife parks, with breakfast spots, dinners, bakeries and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Cairns Art Gallery","Sunlover Reef Cruises","Skyrail Rainforest Cableway","Kuranda Scenic Railway"];
+    cityGuide.tip = "Check closing days before you plan: Cairns Museum opens Monday to Saturday, Ochre Restaurant is closed on Sundays, Beach Almond is closed on Tuesdays, and Harrisons Restaurant opens Tuesday to Saturday only.";
+    data.destinationFacts[cityKey] = "Check closing days before you plan: Cairns Museum opens Monday to Saturday, Ochre Restaurant is closed on Sundays, Beach Almond is closed on Tuesdays, and Harrisons Restaurant opens Tuesday to Saturday only.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Galleries, reef and rainforest operators, markets and wildlife parks, with breakfast spots, dinners, bakeries and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Sundays and Tuesdays",
+        "copy": "Cairns Museum opens Monday to Saturday and Ochre Restaurant is closed on Sundays. Beach Almond is closed on Tuesdays, and Harrisons Restaurant opens Tuesday to Saturday only."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Time slots and early arrival",
+        "copy": "Skyrail Rainforest Cableway takes bookings in 15-minute time slots, and Kuranda Scenic Railway asks you to arrive at least 30 minutes before departure. Harrisons Restaurant says bookings are essential, and Three Wolves needs masterclasses booked 7 days ahead."
+      },
+      {
+        "label": "Walk-ins and free entry",
+        "value": "No booking needed",
+        "copy": "Cairns Art Gallery is free with no bookings required, and the bar at Dundee's welcomes walk-ins. Hartley's Crocodile Adventures sells tickets on arrival or online."
+      },
+      {
+        "label": "House rules",
+        "value": "Bags, bikes and footwear",
+        "copy": "At Cairns Art Gallery, large bags and backpacks must be checked at reception and bikes are not allowed inside. The Daintree Discovery Centre recommends closed-in footwear."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book reef and Kuranda trips first, then fit galleries, markets and dinners around the closing days.",
+      intro: [
+        "Cairns works well as a base. You can spend city days at Cairns Art Gallery and Cairns Museum, and take reef trips with Reef Magic Cruises or Sunlover Reef Cruises from the Reef Fleet Terminal at 1 Spence Street. Entry to the gallery is free with no bookings required, and its program includes Craig & Karl: Double Vision until 16 January 2027 and Marine Dreams: Collection in Focus until 21 February 2027, with Coral Futures running from 4 December 2026 to 28 February 2027. At the museum on Lake Street, Future Tense runs until 8 March 2027.",
+        "For a day inland, Kuranda Scenic Railway departs Cairns twice daily all year except Christmas Day and asks you to arrive at least 30 minutes before departure. Skyrail Rainforest Cableway runs from 8:30am to 5:00pm every day except Christmas Day from its Smithfield terminal at 6 Skyrail Drive, with bookings in 15-minute time slots. In Kuranda village, Kuranda Koala Gardens sits inside the Kuranda Heritage Markets and opens 9.30am to 4pm daily. Further north, Mossman Gorge Centre operates daily from 8am to 5pm, and the Daintree Discovery Centre at Cow Bay opens 9am to 5pm with last entry at 4pm.",
+        "Eating out centres on the marina and the beaches. Ochre Restaurant and Dundee's share 1 Marlin Parade: Ochre serves lunch, tapas and dinner Monday to Saturday and is closed on Sundays, while the bar at Dundee's welcomes walk-ins. Salt House at Marina Point opens daily from 11:30am. In Palm Cove, Nu Nu serves breakfast, lunch and dinner seven days a week, Vivo opens from 7am for breakfast, and Beach Almond is closed on Tuesdays. In Port Douglas, Harrisons Restaurant opens Tuesday to Saturday and says bookings are essential.",
+        "For a slower morning, Frenchies Patisserie runs a pastry stall at Rusty's Markets from 6am on Fridays, Saturdays and Sundays, alongside its Bungalow shop, which opens Monday to Friday. Caffiend at 72 Grafton Street serves breakfast until midday, and Perrotta's at the Gallery opens from 6:30am daily. Children can see crocodile shows and cassowary feeding at Hartley's Crocodile Adventures, open 8.30am to 5pm. After dark, Cairns Night Markets on Abbott Street opens every day of the year, and Three Wolves on Spence Street opens from 4pm to midnight daily."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair the free exhibitions at Cairns Art Gallery with Cairns Aquarium on Florence Street, which opens daily from 9:30am with last admission at 2:30pm."
+        ],
+        [
+          "A slower morning",
+          "Start at the Frenchies Patisserie stall in Rusty's Markets, open from 6am Friday to Sunday, then walk to Caffiend on Grafton Street for breakfast served until midday."
+        ],
+        [
+          "Before booking",
+          "Harrisons Restaurant opens Tuesday to Saturday and says bookings are essential, Beach Almond is closed on Tuesdays, and Ochre Restaurant is closed on Sundays."
+        ]
+      ],
+      trust: "All 29 distinct recommendations in this guide were checked against their operators' own websites on December 2, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

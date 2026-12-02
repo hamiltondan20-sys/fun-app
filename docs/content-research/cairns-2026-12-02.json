@@ -1,0 +1,595 @@
+{
+  "city": "Cairns, Australia",
+  "checkedOn": "2026-12-02",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Cairns Art Gallery",
+      "kind": "museum",
+      "url": "https://www.cairnsartgallery.com.au/visit",
+      "sourceType": "operator's own site",
+      "address": "Public Curators Building: \"Cnr Abbott & Shields Street, Cairns City\"",
+      "operatingEvidence": "Exhibitions listed under \"Year 2026\", including Craig & Karl: Double Vision until 16 Jan 2027, Marine Dreams until 21 Feb 2027, Zhang Xu Zhan until 14 Mar 2027 and Coral Futures 4 Dec 2026 to 28 Feb 2027; \"Free entry | No bookings required.\" Christmas 2026 hours: all buildings close 25, 26, 28 Dec and 1 Jan.",
+      "hours": "Public Curators Building Mon-Sat 10am-5pm, Sun 10am-2pm; Mulgrave & Court House Buildings Mon-Sat 10am-5pm, closed Sundays",
+      "confidence": "high"
+    },
+    {
+      "name": "Cairns Museum",
+      "kind": "museum",
+      "url": "https://www.cairnsmuseum.org.au/c150",
+      "sourceType": "operator's own site (Cairns Historical Society)",
+      "address": "\"105 Lake Street, Cairns. Entrance on Shields St.\"",
+      "operatingEvidence": "C150 program: exhibition \"Future Tense\" 14 Nov 2026 - 8 Mar 2027; \"In 2026, Cairns marks 150 years\". Admission adult $15, child $6, family $30.",
+      "hours": "Monday to Saturday, 10am-4pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Cairns Aquarium",
+      "kind": "landmark",
+      "url": "https://www.cairnsaquarium.com.au/",
+      "sourceType": "operator's own site",
+      "address": "\"5 Florence Street, Cairns City Cairns, Queensland 4870, Australia\"",
+      "operatingEvidence": "Online booking for general admission (from A$61), night and twilight sessions and turtle rehabilitation tours; brochure dated March 2026.",
+      "hours": "\"OPEN EVERYDAY 9:30AM – 3:30PM. LAST ADMISSION 2:30PM\", including public holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Skyrail Rainforest Cableway",
+      "kind": "scenic",
+      "url": "https://skyrail.com.au/visitor-information/",
+      "sourceType": "operator's own site",
+      "address": "Smithfield (Cairns) Terminal: \"6 Skyrail Drive, Smithfield\"",
+      "operatingEvidence": "Homepage shows \"Skyrail Open – Normal Operations\", online booking in 15-minute time slots, footer \"Copyright 2026 © Skyrail Pty Ltd\". An upgrade notice for 19 Aug - 1 Nov has passed.",
+      "hours": "\"open from 8:30am to 5:00pm every day, except Christmas day\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Kuranda Scenic Railway",
+      "kind": "scenic",
+      "url": "https://www.ksr.com.au/planning-and-pricing/departure-times",
+      "sourceType": "operator's own site (Queensland Rail)",
+      "address": "\"Cairns railway station, with its dedicated platform, is situated in the heart of Cairns\", parking at the adjacent Cairns Central Shopping Centre (ksr.com.au/stations/pages/cairns.aspx)",
+      "operatingEvidence": "Homepage: 2026-27 brochure, \"Seasons Greetings\" banner for December 2026, fares \"changing from 1 April 2027\". Departs Cairns 8:45am and 9:30am; \"arrive at the railway station at least 30 minutes prior to departure.\"",
+      "hours": "\"departs twice daily all year, except Christmas Day (25 December)\"; Cairns departures 8:45am and 9:30am",
+      "confidence": "high"
+    },
+    {
+      "name": "Daintree Discovery Centre",
+      "kind": "park",
+      "url": "https://www.discoverthedaintree.com/contact",
+      "sourceType": "operator's own site",
+      "address": "\"Cnr Cape Tribulation Rd & Tulip Oak Road, Cow Bay, Queensland, 4873\"",
+      "operatingEvidence": "Current ticket prices (adult $41, family $100) with audio tour and 7-day re-entry pass; \"CLOSED CHRISTMAS DAY\". No dated 2026 content seen.",
+      "hours": "\"Open every day (except Christmas Day) from 9:00 am to 5:00 pm\", last entry 4:00 pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mossman Gorge Centre",
+      "kind": "scenic",
+      "url": "https://www.mossmangorge.com.au/contact-us",
+      "sourceType": "operator's own site (Voyages)",
+      "address": "\"Mossman Gorge Cultural Centre 212r Mossman Gorge Road Mossman QLD 4873\"",
+      "operatingEvidence": "Online booking via Rezdy; footer \"Copyright 2026 Voyages Tourism Australia\".",
+      "hours": "\"Operating daily from 8.00am to 5.00pm (AEST) (excluding Christmas Day)\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hartley's Crocodile Adventures",
+      "kind": "landmark",
+      "url": "https://www.crocodileadventures.com/how-to-find-us/location/",
+      "sourceType": "operator's own site",
+      "address": "\"Lot 4019 Captain Cook Highway Wangetti 4877\"",
+      "operatingEvidence": "Current ticket prices (adult $50, child $25, family $125), bought on arrival or online; daily croc shows, koala talks and cassowary feeding listed.",
+      "hours": "\"8.30am – 5.00pm everyday\", except Christmas Day and Cairns Ironman day (highway closed)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kuranda Koala Gardens",
+      "kind": "landmark",
+      "url": "https://www.koalagardens.com/location",
+      "sourceType": "operator's own site",
+      "address": "\"inside the Kuranda Heritage Markets on Rob Veivers Drive, Kuranda Village\"",
+      "operatingEvidence": "Current prices (adult $24, family $60) and packages; footer \"© Kuranda Koala Gardens 2026\".",
+      "hours": "\"Open 9.30am – 4pm daily\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Reef Magic Cruises",
+      "kind": "scenic",
+      "url": "https://www.reefmagic.com.au/",
+      "sourceType": "operator's own site",
+      "address": "\"Reef Fleet Terminal, 1 Spence Street, Cairns, 4870\"",
+      "operatingEvidence": "Bookings open; \"no fuel levy applied to bookings until further notice\"; footer © 2026.",
+      "hours": "not published on page read (reservations line 7am-6pm, 7 days)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sunlover Reef Cruises",
+      "kind": "scenic",
+      "url": "https://www.sunlover.com.au/",
+      "sourceType": "operator's own site",
+      "address": "\"Every tour departs from the Reef Fleet Terminal, 1 Spence Street, Cairns\"",
+      "operatingEvidence": "Fitzroy Island special \"Until 31 March 2027\"; QTIC badge 2026-27; footer © 2026.",
+      "hours": "check-in \"anywhere from 7:00am to 8:45am depending on which tour you are on\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Rusty's Markets",
+      "kind": "market",
+      "url": "https://www.rustysmarkets.com.au/",
+      "sourceType": "operator's own site",
+      "address": "\"57-89 Grafton Street, Cairns, QLD Australia\"",
+      "operatingEvidence": "Trading hours published; no 2026 content (footer \"© Copyright Rusty's Markets 2023\"). Frenchies Patisserie's 2026 site also lists its stall here Friday to Sunday.",
+      "hours": "\"Friday – Saturday: 5am to 4pm\", \"Sunday: 5am to 3pm\" (site last dated 2023)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cairns Night Markets",
+      "kind": "market",
+      "url": "https://www.nightmarkets.com.au/",
+      "sourceType": "operator's own site",
+      "address": "\"54-60 Abbott Street, Cairns Qld, 4870\"",
+      "operatingEvidence": "Event pages for 2026 (IRONMAN Cairns 11-14 June 2026, Ecofiesta 21 Jun 2026); open \"every day of the year, yes even Christmas Day.\"",
+      "hours": "open daily; massage shops \"from 1pm till late\"; overall hours not shown on page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ochre Restaurant",
+      "kind": "meal",
+      "url": "https://www.ochrerestaurant.com.au/contact/",
+      "sourceType": "operator's own site",
+      "address": "\"6 / 1 Marlin Parade, Cairns, Queensland, 4870, Australia\"",
+      "operatingEvidence": "Lunch, dinner, gluten-free and Japanese menus dated November 2026; Christmas Menus 2026, closed Christmas Day.",
+      "hours": "Monday to Saturday, closed Sundays: lunch 11:30am-3pm, tapas 3pm-5:30pm, dinner 5:30pm-9:30pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Salt House",
+      "kind": "bar",
+      "url": "https://www.salthouse.com.au/",
+      "sourceType": "operator's own site",
+      "address": "\"Salt House, Marina Point, Cairns QLD 4870\"",
+      "operatingEvidence": "New Year's Eve event Thu 31 December 2026 with fireworks at 8.30pm and midnight; VIP daybed packages $650.",
+      "hours": "\"Monday - Sunday, 11:30am - late\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Dundee's",
+      "kind": "meal",
+      "url": "https://www.dundees.com.au/",
+      "sourceType": "operator's own site",
+      "address": "\"1 Marlin Parade, Cairns City\", Waterfront Dining Precinct",
+      "operatingEvidence": "Online booking; bar \"Walk-ins welcome, or arrive early to catch golden hour on the boardwalk.\" Logo upload path dated 2026/06.",
+      "hours": "Open 7 days: brunch 9:30-11:30am, lunch 11:30am-3pm, dinner from 4pm until late",
+      "confidence": "medium"
+    },
+    {
+      "name": "Prawn Star",
+      "kind": "meal",
+      "url": "https://www.prawnstarcairns.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Marlin Marina, E Finger, Berth 31 - Cairns, QLD\"",
+      "operatingEvidence": "Hours and \"BOOK A TABLE\" link; no 2026 content (footer © 2021).",
+      "hours": "\"OPEN EVERY DAY - 11AM TO 9PM\" (site footer dated 2021)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Nu Nu",
+      "kind": "meal",
+      "url": "https://www.nunu.com.au/",
+      "sourceType": "operator's own site",
+      "address": "\"1 Veivers Rd, Palm Cove QLD 4879\"",
+      "operatingEvidence": "New Year's Eve dinner on 31 December with bookings open; Christmas pudding orders shipping early December.",
+      "hours": "Seven days: breakfast 7am-11am, lunch 12pm-3pm, dinner 5pm-late",
+      "confidence": "high"
+    },
+    {
+      "name": "Harrisons Restaurant",
+      "kind": "meal",
+      "url": "https://www.harrisonsrestaurant.com.au/",
+      "sourceType": "operator's own site",
+      "address": "\"Level 1, Sheraton Grand Mirage Resort, Port Douglas Road, Port Douglas, QLD 4877\"",
+      "operatingEvidence": "\"Australian Good Food Guide, Two Hats\" 2026; Summer Set Menu 11 November - 19 December; \"Bookings are essential.\"",
+      "hours": "Tuesday to Saturday; social hour 3:30-5:30pm; dinner 5:30-8:30pm (last booking)",
+      "confidence": "high"
+    },
+    {
+      "name": "Vivo",
+      "kind": "meal",
+      "url": "https://www.vivo.com.au/",
+      "sourceType": "operator's own site",
+      "address": "\"49 Williams Esplanade, Palm Cove 4879, Tropical North Queensland\"",
+      "operatingEvidence": "Reservations page and current hours notice; no dated 2026 content seen.",
+      "hours": "\"open 7 days a week (closed Christmas Day)\", \"from 7.00 for breakfast\", lunch and dinner",
+      "confidence": "medium"
+    },
+    {
+      "name": "Beach Almond",
+      "kind": "meal",
+      "url": "https://www.beachalmond.com/",
+      "sourceType": "operator's own site",
+      "address": "\"147 Williams Esplanade, Palm Cove, 4879\"",
+      "operatingEvidence": "Banner \"Book Xmas NYE 2026\" linking to a 2026 Christmas and New Year's Eve menu.",
+      "hours": "Mon-Sat 5pm-10pm, Tuesday closed, Sunday 12pm-10pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Perrotta's at the Gallery",
+      "kind": "cafe",
+      "url": "https://www.perrottasatg.com/contact-us/",
+      "sourceType": "operator's own site",
+      "address": "\"38 Abbott St, Cairns, AU 4870\"",
+      "operatingEvidence": "\"Open from 6.30am Daily for breakfast, lunch and dinner\"; reservations link; closed Christmas Day. Image uploads dated 2026/02.",
+      "hours": "daily \"6:30 am til late\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Three Wolves",
+      "kind": "bar",
+      "url": "https://www.threewolves.com.au/bookings",
+      "sourceType": "operator's own site",
+      "address": "\"13A Spence St, Cairns\" \"(Enter via Bank Lane)\"",
+      "operatingEvidence": "Bookings page live: groups up to 15 online; \"Masterclasses must be booked 7 days in advance.\" No dated 2026 content.",
+      "hours": "Open every day, 4pm to 12am",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hemingway's Brewery Cairns Wharf",
+      "kind": "bar",
+      "url": "https://www.hemingwaysbrewery.com/cairns-wharf",
+      "sourceType": "operator's own site",
+      "address": "\"4 Wharf St, Cairns QLD 4870\"",
+      "operatingEvidence": "Christmas hours notice and \"Restaurant Guru 2026\" badge; current hours listed.",
+      "hours": "\"7 days 12pm to 10pm\"; kitchen 12pm-3pm and 4pm-9pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "BAR36 (The Reef Hotel Casino)",
+      "kind": "bar",
+      "url": "https://www.reefcasino.com.au/",
+      "sourceType": "operator's own site",
+      "address": "The Reef Hotel Casino, \"35-41 Wharf Street, Cairns City QLD 4870\"",
+      "operatingEvidence": "Running in the Shadows shows at BAR36 on 4-6 December 2026; Rocketman show planned for New Year's Eve 2026.",
+      "hours": "BAR36 hours not published; casino 9am-4am daily, closed Good Friday and Christmas Day",
+      "confidence": "medium"
+    },
+    {
+      "name": "Caffiend",
+      "kind": "cafe",
+      "url": "https://www.caffiend.com.au/menu/breakfast",
+      "sourceType": "operator's own site",
+      "address": "\"72 Grafton St Cairns QLD 4870\"",
+      "operatingEvidence": "Current breakfast menu with prices (e.g. Davidson Plum Eggs Benedict, Okonomiyaki); breakfast served until midday.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Coffee Works (Rusty's Markets)",
+      "kind": "cafe",
+      "url": "https://www.coffeeworks.com.au/",
+      "sourceType": "operator's own site",
+      "address": "Rusty's Market: \"Sheridan Street Cairns, Queensland 4870 Australia\"",
+      "operatingEvidence": "Banner \"Order Cut off 2026\" and November 2026 \"Jingle Beans\" holiday collection.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Frenchies Patisserie (Bungalow)",
+      "kind": "bakery",
+      "url": "https://frenchiespatisserie.com.au/",
+      "sourceType": "operator's own site",
+      "address": "\"Shop 4, 111 Newell Street, Bungalow QLD 4870\"",
+      "operatingEvidence": "Current product prices (croissants $3.00-$9.00, breads $9.00-$12.50); footer \"Frenchies Patisserie © 2026\".",
+      "hours": "\"Monday to Friday: 6.30am–1.30pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Frenchies Patisserie (Rusty's Markets)",
+      "kind": "bakery",
+      "url": "https://frenchiespatisserie.com.au/",
+      "sourceType": "operator's own site",
+      "address": "\"Rusty's Markets 57-89 Grafton St, Cairns QLD 4870\", \"Located next to Coffee Works\"",
+      "operatingEvidence": "Stall listed on the 2026 site with French pastries and baked treats.",
+      "hours": "Friday, Saturday and Sunday from 6am",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Esplanade Lagoon",
+      "reason": "Cairns Regional Council site returned HTTP 403 to automated reading; not bypassed",
+      "url": "https://www.cairns.qld.gov.au/experience-cairns/esplanade/lagoon"
+    },
+    {
+      "name": "Cairns Botanic Gardens",
+      "reason": "Cairns Regional Council site returned HTTP 403 to automated reading; not bypassed",
+      "url": "https://www.cairns.qld.gov.au/experience-cairns/botanic-gardens/visit"
+    },
+    {
+      "name": "Great Barrier Reef",
+      "reason": "region, not a single place with an address; covered via named reef operators",
+      "url": ""
+    },
+    {
+      "name": "Daintree Rainforest",
+      "reason": "region, not a single place with an address; covered via Daintree Discovery Centre and Mossman Gorge Centre",
+      "url": ""
+    },
+    {
+      "name": "Mossman Gorge (Daintree National Park)",
+      "reason": "Queensland Parks site returned HTTP 403; not bypassed",
+      "url": "https://parks.qld.gov.au/parks/daintree-mossman-gorge"
+    },
+    {
+      "name": "Cairns ZOOM & Wildlife Dome",
+      "reason": "closed: \"no longer in operation\", final day Sunday 8 October 2023",
+      "url": "https://www.cairnszoom.com.au/"
+    },
+    {
+      "name": "Rocco (Crystalbrook Riley)",
+      "reason": "official site returned HTTP 403; not bypassed",
+      "url": "https://www.crystalbrookcollection.com/riley/rocco"
+    },
+    {
+      "name": "Whiskey & Wine (Crystalbrook Flynn)",
+      "reason": "official site returned HTTP 403; not bypassed",
+      "url": "https://www.crystalbrookcollection.com/flynn/whiskey-and-wine"
+    },
+    {
+      "name": "Tamarind (The Reef Hotel Casino)",
+      "reason": "venue page returned an image file, no readable text",
+      "url": "https://www.reefcasino.com.au/dining/tamarind"
+    },
+    {
+      "name": "Port Douglas Markets",
+      "reason": "Douglas Shire Council page gives Sundays 8am-1:30pm but no market location",
+      "url": "https://douglas.qld.gov.au/port-douglas-markets/"
+    },
+    {
+      "name": "Great Adventures",
+      "reason": "homepage gives no departure address or current dated content",
+      "url": "https://www.greatadventures.com.au/"
+    },
+    {
+      "name": "Quicksilver Cruises",
+      "reason": "homepage gives no departure address",
+      "url": "https://www.quicksilver-cruises.com/"
+    },
+    {
+      "name": "Green Island Resort",
+      "reason": "no exact location beyond island name and no current operating evidence on page read",
+      "url": "https://www.greenislandresort.com.au/"
+    },
+    {
+      "name": "Flames of the Forest",
+      "reason": "homepage gives no location, nights of operation or dated content",
+      "url": "https://www.flamesoftheforest.com.au/"
+    },
+    {
+      "name": "Wild Yeast FNQ",
+      "reason": "certificate error (hostname does not match certificate)",
+      "url": "https://www.wildyeastfnq.com.au/"
+    },
+    {
+      "name": "Meldrum's Bakery",
+      "reason": "domain did not resolve (DNS failure)",
+      "url": "https://www.meldrumsbakery.com.au/"
+    },
+    {
+      "name": "VG Bakery (Cairns)",
+      "reason": "official site returned HTTP 403; not bypassed",
+      "url": "https://vgbakery.com.au/cairns/"
+    },
+    {
+      "name": "Blackbird Coffee",
+      "reason": "URL tried returned 404; no official page read",
+      "url": "https://www.blackbirdcoffee.com.au/"
+    },
+    {
+      "name": "Mocka's Pies",
+      "reason": "no official website found; only tourism and review listings",
+      "url": ""
+    },
+    {
+      "name": "Grant Street Kitchen",
+      "reason": "no official website found; only tourism listings",
+      "url": ""
+    },
+    {
+      "name": "Woodward St Bakery",
+      "reason": "no official website found; listings conflict on location",
+      "url": ""
+    },
+    {
+      "name": "The Chamber Room",
+      "reason": "no official website found; only listings",
+      "url": ""
+    },
+    {
+      "name": "Oak & Vine",
+      "reason": "no official venue page found; only booking and tourism listings",
+      "url": ""
+    },
+    {
+      "name": "Reef boat day / Daintree outing / Palm Cove recovery afternoon and all other descriptive entries",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Cairns Art Gallery",
+        "Skyrail Rainforest Cableway",
+        "Kuranda Scenic Railway",
+        "Mossman Gorge Centre"
+      ],
+      "bestFirstTimers": [
+        "Sunlover Reef Cruises",
+        "Cairns Aquarium",
+        "Cairns Art Gallery",
+        "Kuranda Scenic Railway"
+      ],
+      "bestRestaurants": [
+        "Ochre Restaurant",
+        "Nu Nu",
+        "Harrisons Restaurant",
+        "Salt House"
+      ],
+      "bestBudget": [
+        "Cairns Art Gallery",
+        "Rusty's Markets",
+        "Cairns Night Markets",
+        "Frenchies Patisserie (Bungalow)"
+      ],
+      "bestLuxury": [
+        "Harrisons Restaurant",
+        "Salt House",
+        "Skyrail Rainforest Cableway",
+        "Reef Magic Cruises"
+      ],
+      "bestCouples": [
+        "Beach Almond",
+        "Vivo",
+        "Salt House",
+        "Prawn Star"
+      ],
+      "bestKids": [
+        "Cairns Aquarium",
+        "Hartley's Crocodile Adventures",
+        "Kuranda Koala Gardens",
+        "Daintree Discovery Centre"
+      ],
+      "bestSolo": [
+        "Cairns Museum",
+        "Cairns Art Gallery",
+        "Caffiend",
+        "Three Wolves"
+      ],
+      "bestUnique": [
+        "Daintree Discovery Centre",
+        "Mossman Gorge Centre",
+        "Prawn Star",
+        "Coffee Works (Rusty's Markets)"
+      ],
+      "bestBreakfast": [
+        "Caffiend",
+        "Perrotta's at the Gallery",
+        "Nu Nu",
+        "Vivo"
+      ],
+      "bestLunch": [
+        "Ochre Restaurant",
+        "Dundee's",
+        "Prawn Star",
+        "Perrotta's at the Gallery"
+      ],
+      "bestDinner": [
+        "Ochre Restaurant",
+        "Harrisons Restaurant",
+        "Beach Almond",
+        "Dundee's"
+      ],
+      "bestCocktails": [
+        "Three Wolves",
+        "Salt House",
+        "Hemingway's Brewery Cairns Wharf",
+        "BAR36 (The Reef Hotel Casino)"
+      ],
+      "bestBakeries": [
+        "Frenchies Patisserie (Bungalow)",
+        "Frenchies Patisserie (Rusty's Markets)"
+      ],
+      "bestCoffee": [
+        "Caffiend",
+        "Coffee Works (Rusty's Markets)",
+        "Perrotta's at the Gallery",
+        "Frenchies Patisserie (Bungalow)"
+      ]
+    },
+    "queries": {
+      "Cairns Art Gallery": "Cairns Art Gallery Abbott Street Shields Street Cairns",
+      "Cairns Museum": "Cairns Museum 105 Lake Street Cairns",
+      "Cairns Aquarium": "Cairns Aquarium 5 Florence Street Cairns",
+      "Skyrail Rainforest Cableway": "Skyrail Rainforest Cableway 6 Skyrail Drive Smithfield Cairns",
+      "Kuranda Scenic Railway": "Kuranda Scenic Railway Cairns Railway Station Bunda Street Cairns",
+      "Daintree Discovery Centre": "Daintree Discovery Centre Cape Tribulation Road Tulip Oak Road Cow Bay",
+      "Mossman Gorge Centre": "Mossman Gorge Centre 212r Mossman Gorge Road Mossman",
+      "Hartley's Crocodile Adventures": "Hartley's Crocodile Adventures Captain Cook Highway Wangetti",
+      "Kuranda Koala Gardens": "Kuranda Koala Gardens Rob Veivers Drive Kuranda",
+      "Reef Magic Cruises": "Reef Magic Cruises Reef Fleet Terminal 1 Spence Street Cairns",
+      "Sunlover Reef Cruises": "Sunlover Reef Cruises Reef Fleet Terminal 1 Spence Street Cairns",
+      "Rusty's Markets": "Rusty's Markets 57-89 Grafton Street Cairns",
+      "Cairns Night Markets": "Cairns Night Markets 54-60 Abbott Street Cairns",
+      "Ochre Restaurant": "Ochre Restaurant 1 Marlin Parade Cairns",
+      "Salt House": "Salt House Marina Point Cairns",
+      "Dundee's": "Dundee's 1 Marlin Parade Cairns",
+      "Prawn Star": "Prawn Star Marlin Marina E Finger Cairns",
+      "Nu Nu": "Nu Nu 1 Veivers Road Palm Cove",
+      "Harrisons Restaurant": "Harrisons Restaurant Sheraton Grand Mirage Port Douglas Road Port Douglas",
+      "Vivo": "Vivo 49 Williams Esplanade Palm Cove",
+      "Beach Almond": "Beach Almond 147 Williams Esplanade Palm Cove",
+      "Perrotta's at the Gallery": "Perrotta's at the Gallery 38 Abbott Street Cairns",
+      "Three Wolves": "Three Wolves 13A Spence Street Cairns",
+      "Hemingway's Brewery Cairns Wharf": "Hemingway's Brewery Cairns Wharf 4 Wharf Street Cairns",
+      "BAR36 (The Reef Hotel Casino)": "BAR36 The Reef Hotel Casino 35-41 Wharf Street Cairns",
+      "Caffiend": "Caffiend 72 Grafton Street Cairns",
+      "Coffee Works (Rusty's Markets)": "Coffee Works Rusty's Markets Sheridan Street Cairns",
+      "Frenchies Patisserie (Bungalow)": "Frenchies Patisserie 111 Newell Street Bungalow Cairns",
+      "Frenchies Patisserie (Rusty's Markets)": "Frenchies Patisserie Rusty's Markets 57-89 Grafton Street Cairns"
+    },
+    "summary": "Galleries, reef and rainforest operators, markets and wildlife parks, with breakfast spots, dinners, bakeries and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Cairns Art Gallery",
+      "Sunlover Reef Cruises",
+      "Skyrail Rainforest Cableway",
+      "Kuranda Scenic Railway"
+    ],
+    "tip": "Check closing days before you plan: Cairns Museum opens Monday to Saturday, Ochre Restaurant is closed on Sundays, Beach Almond is closed on Tuesdays, and Harrisons Restaurant opens Tuesday to Saturday only.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Sundays and Tuesdays",
+        "copy": "Cairns Museum opens Monday to Saturday and Ochre Restaurant is closed on Sundays. Beach Almond is closed on Tuesdays, and Harrisons Restaurant opens Tuesday to Saturday only."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Time slots and early arrival",
+        "copy": "Skyrail Rainforest Cableway takes bookings in 15-minute time slots, and Kuranda Scenic Railway asks you to arrive at least 30 minutes before departure. Harrisons Restaurant says bookings are essential, and Three Wolves needs masterclasses booked 7 days ahead."
+      },
+      {
+        "label": "Walk-ins and free entry",
+        "value": "No booking needed",
+        "copy": "Cairns Art Gallery is free with no bookings required, and the bar at Dundee's welcomes walk-ins. Hartley's Crocodile Adventures sells tickets on arrival or online."
+      },
+      {
+        "label": "House rules",
+        "value": "Bags, bikes and footwear",
+        "copy": "At Cairns Art Gallery, large bags and backpacks must be checked at reception and bikes are not allowed inside. The Daintree Discovery Centre recommends closed-in footwear."
+      }
+    ],
+    "dek": "Book reef and Kuranda trips first, then fit galleries, markets and dinners around the closing days.",
+    "intro": [
+      "Cairns works well as a base. You can spend city days at Cairns Art Gallery and Cairns Museum, and take reef trips with Reef Magic Cruises or Sunlover Reef Cruises from the Reef Fleet Terminal at 1 Spence Street. Entry to the gallery is free with no bookings required, and its program includes Craig & Karl: Double Vision until 16 January 2027 and Marine Dreams: Collection in Focus until 21 February 2027, with Coral Futures running from 4 December 2026 to 28 February 2027. At the museum on Lake Street, Future Tense runs until 8 March 2027.",
+      "For a day inland, Kuranda Scenic Railway departs Cairns twice daily all year except Christmas Day and asks you to arrive at least 30 minutes before departure. Skyrail Rainforest Cableway runs from 8:30am to 5:00pm every day except Christmas Day from its Smithfield terminal at 6 Skyrail Drive, with bookings in 15-minute time slots. In Kuranda village, Kuranda Koala Gardens sits inside the Kuranda Heritage Markets and opens 9.30am to 4pm daily. Further north, Mossman Gorge Centre operates daily from 8am to 5pm, and the Daintree Discovery Centre at Cow Bay opens 9am to 5pm with last entry at 4pm.",
+      "Eating out centres on the marina and the beaches. Ochre Restaurant and Dundee's share 1 Marlin Parade: Ochre serves lunch, tapas and dinner Monday to Saturday and is closed on Sundays, while the bar at Dundee's welcomes walk-ins. Salt House at Marina Point opens daily from 11:30am. In Palm Cove, Nu Nu serves breakfast, lunch and dinner seven days a week, Vivo opens from 7am for breakfast, and Beach Almond is closed on Tuesdays. In Port Douglas, Harrisons Restaurant opens Tuesday to Saturday and says bookings are essential.",
+      "For a slower morning, Frenchies Patisserie runs a pastry stall at Rusty's Markets from 6am on Fridays, Saturdays and Sundays, alongside its Bungalow shop, which opens Monday to Friday. Caffiend at 72 Grafton Street serves breakfast until midday, and Perrotta's at the Gallery opens from 6:30am daily. Children can see crocodile shows and cassowary feeding at Hartley's Crocodile Adventures, open 8.30am to 5pm. After dark, Cairns Night Markets on Abbott Street opens every day of the year, and Three Wolves on Spence Street opens from 4pm to midnight daily."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair the free exhibitions at Cairns Art Gallery with Cairns Aquarium on Florence Street, which opens daily from 9:30am with last admission at 2:30pm."
+      ],
+      [
+        "A slower morning",
+        "Start at the Frenchies Patisserie stall in Rusty's Markets, open from 6am Friday to Sunday, then walk to Caffiend on Grafton Street for breakfast served until midday."
+      ],
+      [
+        "Before booking",
+        "Harrisons Restaurant opens Tuesday to Saturday and says bookings are essential, Beach Almond is closed on Tuesdays, and Ochre Restaurant is closed on Sundays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Cairns Regional Council site (Esplanade Lagoon, Cairns Botanic Gardens), Queensland Parks (Mossman Gorge), Crystalbrook (Rocco, Whiskey & Wine) and VG Bakery refused automated reading with HTTP 403; Wild Yeast FNQ had a certificate error, Meldrum's Bakery's domain did not resolve, and the Tamarind page returned only an image. Rusty's Markets' hours come from a site last dated 2023 and Prawn Star's from a site dated 2021. Hours were not published on the pages read for Caffiend, Coffee Works, Reef Magic Cruises and BAR36, and no street number was given for Kuranda Koala Gardens or the Kuranda Scenic Railway station. Hartley's, Vivo, Three Wolves and the Daintree Discovery Centre showed current prices or hours but no dated 2026 content.",
+  "injectionLikeText": []
+}
