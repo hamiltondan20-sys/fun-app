@@ -12482,4 +12482,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 29 distinct recommendations in this guide were checked against their operators' own websites on December 2, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Jeju, South Korea: source review of 2026-12-02 (docs/content-research/jeju-2026-12-02.md).
+  {
+    const cityKey = "Jeju, South Korea";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Hallasan National Park","Geomun Oreum","Jeju Stone Park","Hallim Park"],
+      bestFirstTimers: ["Hallasan National Park","Jeju National Museum","Haenyeo Museum","Jeju Folklore & Natural History Museum"],
+      bestRestaurants: ["Hinode (The Shilla Jeju)","La Seine (Lotte Hotel Jeju)","ARIA (Grand Josun Jeju)","The Parkview (The Shilla Jeju)"],
+      bestBudget: ["Hallasan Museum","Jeju Mokgwana","Jeju Museum of Art","Jeju Stone Park"],
+      bestLuxury: ["Bonte Museum","Hinode (The Shilla Jeju)","Osulloc Tea Museum","Ollae Bar (The Shilla Jeju)"],
+      bestCouples: ["Badang (The Shilla Jeju)","Ollae Bar (The Shilla Jeju)","Bonte Museum","Lounge & Bar (Grand Josun Jeju)"],
+      bestKids: ["ARTE MUSEUM Jeju","Hallim Park","Jeju Folklore & Natural History Museum","Jeju Stone Park"],
+      bestSolo: ["Jeju 4·3 Peace Memorial Hall","Jeju Museum of Art","Haenyeo Museum","Geomun Oreum"],
+      bestUnique: ["Geomun Oreum","Haenyeo Museum","Osulloc Tea Museum","Jeju 4·3 Peace Memorial Hall"],
+      bestBreakfast: ["The Parkview (The Shilla Jeju)","La Seine (Lotte Hotel Jeju)","ARIA (Grand Josun Jeju)","Delica Hans (Lotte Hotel Jeju)"],
+      bestLunch: ["The Parkview (The Shilla Jeju)","ARIA (Grand Josun Jeju)","Peninsula Lounge & Bar (Lotte Hotel Jeju)","La Seine (Lotte Hotel Jeju)"],
+      bestDinner: ["Hinode (The Shilla Jeju)","La Seine (Lotte Hotel Jeju)","ARIA (Grand Josun Jeju)","The Parkview (The Shilla Jeju)"],
+      bestCocktails: ["Ollae Bar (The Shilla Jeju)","Lounge & Bar (Grand Josun Jeju)","Peninsula Lounge & Bar (Lotte Hotel Jeju)","Badang (The Shilla Jeju)"],
+      bestBakeries: ["Pastry Boutique (The Shilla Jeju)","Delica Hans (Lotte Hotel Jeju)","Josun Deli (Grand Josun Jeju)"],
+      bestCoffee: ["Badang (The Shilla Jeju)","Josun Deli (Grand Josun Jeju)","Lounge & Bar (Grand Josun Jeju)","Delica Hans (Lotte Hotel Jeju)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Hallasan National Park": "Hallasan National Park 1100-ro 2070-61 Jeju",
+      "Geomun Oreum": "Jeju World Natural Heritage Center 569-36 Seongyo-ro Jocheon-eup Jeju",
+      "Jeju Stone Park": "Jeju Stone Park 2023 Namjo-ro Jocheon-eup Jeju",
+      "Hallim Park": "Hallim Park 300 Hallim-ro Hallim-eup Jeju",
+      "Jeju National Museum": "Jeju National Museum 17 Iljudong-ro Jeju",
+      "Haenyeo Museum": "Haenyeo Museum 26 Haenyeobangmulgwan-gil Gujwa-eup Jeju",
+      "Jeju Folklore & Natural History Museum": "Jeju Folklore and Natural History Museum 40 Samseong-ro Jeju",
+      "Hinode (The Shilla Jeju)": "Hinode The Shilla Jeju 75 Jungmungwangjang-ro 72-gil Seogwipo Jeju",
+      "La Seine (Lotte Hotel Jeju)": "La Seine Lotte Hotel Jeju 35 Jungmungwangwang-ro 72beon-gil Seogwipo Jeju",
+      "ARIA (Grand Josun Jeju)": "ARIA Grand Josun Jeju 60 Jungmungwangwang-ro 72beon-gil Seogwipo Jeju",
+      "The Parkview (The Shilla Jeju)": "The Parkview The Shilla Jeju 75 Jungmungwangjang-ro 72-gil Seogwipo Jeju",
+      "Hallasan Museum": "Hallasan Museum Odeung-dong San 180-3 Jeju",
+      "Jeju Mokgwana": "Jeju Mokgwana 25 Gwandeok-ro Jeju",
+      "Jeju Museum of Art": "Jeju Museum of Art 2894-78 1100-ro Jeju",
+      "Bonte Museum": "Bonte Museum 69 Sanroknam-ro 762beon-gil Andeok-myeon Seogwipo Jeju",
+      "Osulloc Tea Museum": "Osulloc Tea Museum 15 Sinhwayeoksa-ro Andeok-myeon Seogwipo Jeju",
+      "Ollae Bar (The Shilla Jeju)": "Ollae Bar The Shilla Jeju 75 Jungmungwangjang-ro 72-gil Seogwipo Jeju",
+      "Badang (The Shilla Jeju)": "Badang The Shilla Jeju 75 Jungmungwangjang-ro 72-gil Seogwipo Jeju",
+      "Lounge & Bar (Grand Josun Jeju)": "Lounge & Bar Grand Josun Jeju 60 Jungmungwangwang-ro 72beon-gil Seogwipo Jeju",
+      "ARTE MUSEUM Jeju": "ARTE MUSEUM Jeju 478 Eorimbi-ro Aewol-eup Jeju",
+      "Jeju 4·3 Peace Memorial Hall": "Jeju 4.3 Peace Memorial Hall 430 Myeongnim-ro Jeju",
+      "Delica Hans (Lotte Hotel Jeju)": "Delica Hans Lotte Hotel Jeju 35 Jungmungwangwang-ro 72beon-gil Seogwipo Jeju",
+      "Peninsula Lounge & Bar (Lotte Hotel Jeju)": "Peninsula Lounge Bar Lotte Hotel Jeju 35 Jungmungwangwang-ro 72beon-gil Seogwipo Jeju",
+      "Pastry Boutique (The Shilla Jeju)": "Pastry Boutique The Shilla Jeju 75 Jungmungwangjang-ro 72-gil Seogwipo Jeju",
+      "Josun Deli (Grand Josun Jeju)": "Josun Deli Grand Josun Jeju 60 Jungmungwangwang-ro 72beon-gil Seogwipo Jeju"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Jeju" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Hallasan trails, volcanic, folk and art museums, gardens and Jungmun hotel dining, bars and bakeries, each checked against its own or its public operator's website.";
+    cityGuide.highlights = ["Hallasan National Park","Jeju National Museum","Bonte Museum","Geomun Oreum"];
+    cityGuide.tip = "Most public museums here close on Mondays, including Jeju National Museum, the Jeju Folklore & Natural History Museum, Jeju Stone Park, the Haenyeo Museum and the Jeju Museum of Art, while the Jeju 4·3 Peace Memorial Hall closes on the first and third Mondays and Geomun Oreum on Tuesdays.";
+    data.destinationFacts[cityKey] = "Most public museums here close on Mondays, including Jeju National Museum, the Jeju Folklore & Natural History Museum, Jeju Stone Park, the Haenyeo Museum and the Jeju Museum of Art, while the Jeju 4·3 Peace Memorial Hall closes on the first and third Mondays and Geomun Oreum on Tuesdays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Hallasan trails, volcanic, folk and art museums, gardens and Jungmun hotel dining, bars and bakeries, each checked against its own or its public operator's website.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays for most museums",
+        "copy": "Jeju National Museum, the Jeju Folklore & Natural History Museum, Jeju Stone Park, the Haenyeo Museum, the Jeju Museum of Art and the Hallasan Museum close on Mondays, and the Jeju 4·3 Peace Memorial Hall on the first and third Mondays. Geomun Oreum closes on Tuesdays, while Bonte Museum, Hallim Park and Jeju Mokgwana publish no weekly closing day."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book Hallasan summit trails and Geomun Oreum",
+        "copy": "Hallasan's Seongpanak and Gwaneumsa trails are marked reservation-required. Geomun Oreum tours open for booking on the 1st of the previous month at 9:00 and close at 17:00 the day before, with 50 people per tour."
+      },
+      {
+        "label": "Restaurant bookings",
+        "value": "Shilla tables release three months ahead",
+        "copy": "Hinode and The Parkview at The Shilla Jeju open reservations on the 1st of the month three months ahead and cancel tables not claimed within 30 minutes. La Seine at Lotte Hotel Jeju requires advance booking for brunch and dinner, and its online booking closes two days before."
+      },
+      {
+        "label": "Dress and trail rules",
+        "value": "No slippers at dinner or on the trail",
+        "copy": "La Seine and Peninsula Lounge & Bar ask for business casual and refuse swimwear, pajamas, robes and room slippers. Geomun Oreum bars slippers and high heels, food other than emergency snacks, and pets."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book Hallasan and Geomun Oreum slots first, then build your museum days around Monday closures.",
+      intro: [
+        "Hallasan National Park anchors most trips to Jeju. Its official trail page marks the Seongpanak and Gwaneumsa trails as reservation-required, while Eorimok, Yeongsil and Donnaeko carry no such note. The park warns of heavy demand for New Year's Day sunrise hikes. The park's Hallasan Museum reopened on 24 November 2026 after renovation; entry is free and it closes on Mondays. For a shorter volcanic walk, Geomun Oreum runs guided tours from the Jeju World Natural Heritage Center; you book from the 1st of the previous month, and it closes on Tuesdays.",
+        "In Jeju City, the Jeju National Museum is showing a photography exhibition of work donated by the late Kim Young-gap until 1 March 2027, and the Jeju Folklore & Natural History Museum has its special exhibition Cinema Paradiso in Chilseongtong until 14 February 2027. The Jeju Museum of Art opens two exhibitions, Salon de Jeju and The Poet's Studio, on 8 December 2026, both running to 14 March 2027. All three close on Mondays, as do Jeju Stone Park and the Haenyeo Museum in Gujwa. Jeju Mokgwana, the restored government compound, opens every day, with adult admission at 1,500 won.",
+        "In the southwest, Bonte Museum in Andeok opens daily from 10:00 to 18:00 with last entry at 17:00, and its bonstar hall has shown Tadao Ando: Sea – Jeju Island and Naoshima since March 2026; adult tickets cost 30,000 won. Nearby, the Osulloc Tea Museum takes online bookings for an 80-minute premium tea course at 60,000 won per person. On the west coast, Hallim Park publishes no closing day, though its ticket office closes earlier in winter. ARTE MUSEUM Jeju in Aewol opens daily until 20:00, with last admission at 19:00.",
+        "For dinner, the Jungmun resort hotels publish their rules clearly. At The Shilla Jeju, Hinode serves dinner only and, like The Parkview buffet, releases tables on the 1st of the month three months ahead and cancels bookings not claimed within 30 minutes. Lotte Hotel Jeju's La Seine needs advance reservations for brunch and dinner and asks for business casual, with no swimwear or room slippers. For a drink, Ollae Bar at The Shilla opens from 18:00 to 23:00, and the lobby Lounge & Bar at Grand Josun Jeju has live sets on Friday, Saturday, Sunday and holiday evenings."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Book a Seongpanak or Gwaneumsa slot for Hallasan before you go, then spend a Jeju City day at the Jeju National Museum and the Jeju Folklore & Natural History Museum on any day but Monday."
+        ],
+        [
+          "A slower morning",
+          "Start with breakfast at The Parkview or Delica Hans in Jungmun, then drive to Bonte Museum, which opens daily at 10:00."
+        ],
+        [
+          "Before booking",
+          "Check closing days: Mondays for most public museums, the first and third Mondays for the Jeju 4·3 Peace Memorial Hall, and Tuesdays for Geomun Oreum."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 2, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

@@ -5,6 +5,673 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Jeju, South Korea": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-02",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and Hallasan trails and Geomun Oreum tours can close in severe weather. Seongsan Ilchulbong's only official hours are in a notice effective 27 October 2024 with no address, so it is left out; Manjanggul's reopening details are in an unreadable image and it was temporarily closed 1-4 December 2026. Sites that could not be read: Jeju Olle (no readable text), Lee Jung-seop Art Museum (web firewall), Aqua Planet Jeju (connection refused), Jeju Teddy Bear Museum (certificate error), Grand Hyatt Jeju and Blue Bottle (HTTP 403), Arario Museum (empty page), Jeju Glass Castle (DNS failure). Partly published: Osulloc Tea Museum gives no opening hours; Hallasan pages read give no trail entry cutoff times; Jeju National Museum's text says 09:00-18:00 while a banner image says 10:00-18:00; Hallim Park shows two conflicting seasonal ticket-closing tables. Hinode, The Parkview, Badang, Pastry Boutique and Josun Deli venue pages carry no dated text, so their operation rests on current booking details and hotel-wide 2026 offers. No official websites were found for Dongmun or Seogwipo Maeil Olle markets, and no standalone café or bakery with a readable official Jeju address was confirmed, so coffee and bakery picks are hotel venues.",
+    "sourceUrls": [
+      "docs/content-research/jeju-2026-12-02.md",
+      "docs/content-research/jeju-2026-12-02.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Seongsan Ilchulbong",
+        "url": "https://www.jeju.go.kr/wnhcenter/index.htm",
+        "checkedOn": "2026-12-02",
+        "reason": "Official operator page (Jeju World Natural Heritage Center) shows only a seasonal hours image from a notice effective 27 Oct 2024 and no address for the site; no current page with address found."
+      },
+      {
+        "name": "Jeju Olle trails",
+        "url": "https://www.jejuolle.org/",
+        "checkedOn": "2026-12-02",
+        "reason": "Official site returned no readable text (title only); no address or current notice could be read."
+      },
+      {
+        "name": "Manjanggul Cave",
+        "url": "https://www.jeju.go.kr/wnhcenter/news/notice.htm?act=view&seq=2043123",
+        "checkedOn": "2026-12-02",
+        "reason": "Official notices give no address for the cave (only the Heritage Center's); reopening details are in an unreadable image. Temporarily closed 1-4 Dec 2026 for handrail and walkway work."
+      },
+      {
+        "name": "Lee Jung-seop Art Museum",
+        "url": "https://culture.seogwipo.go.kr/jslee/index.htm",
+        "checkedOn": "2026-12-02",
+        "reason": "Blocked by the site's web firewall (\"contrary to the Web firewall security policies\"); not bypassed."
+      },
+      {
+        "name": "Aqua Planet Jeju",
+        "url": "https://www.aquaplanet.co.kr/jeju/index.do",
+        "checkedOn": "2026-12-02",
+        "reason": "Connection refused (ECONNREFUSED)."
+      },
+      {
+        "name": "Jeju Teddy Bear Museum",
+        "url": "https://www.teddybearmuseum.com/",
+        "checkedOn": "2026-12-02",
+        "reason": "Certificate error (self-signed certificate in chain); not bypassed."
+      },
+      {
+        "name": "Grand Hyatt Jeju",
+        "url": "https://www.hyatt.com/grand-hyatt/en-US/cjugh-grand-hyatt-jeju/dining",
+        "checkedOn": "2026-12-02",
+        "reason": "HTTP 403 on official dining page."
+      },
+      {
+        "name": "Blue Bottle Coffee (Jeju)",
+        "url": "https://bluebottlecoffee.com/kr/ko/cafes",
+        "checkedOn": "2026-12-02",
+        "reason": "Korean site DNS failure; global cafes page returned HTTP 403."
+      },
+      {
+        "name": "Arario Museum",
+        "url": "https://www.arariomuseum.org/",
+        "checkedOn": "2026-12-02",
+        "reason": "Official site returned no readable content."
+      },
+      {
+        "name": "Camellia Hill",
+        "url": "https://www.camelliahill.co.kr/",
+        "checkedOn": "2026-12-02",
+        "reason": "Address published but no hours and no current or dated operating evidence on pages read."
+      },
+      {
+        "name": "Snoopy Garden",
+        "url": "https://www.snoopygarden.com/",
+        "checkedOn": "2026-12-02",
+        "reason": "Address published but no hours or current notices (only a 2026 copyright line); info page 404."
+      },
+      {
+        "name": "Spirited Garden",
+        "url": "https://www.spiritedgarden.com/",
+        "checkedOn": "2026-12-02",
+        "reason": "Address published but no hours or current operating evidence on page read."
+      },
+      {
+        "name": "Cafe Del Moondo",
+        "url": "https://delmoondo.com/",
+        "checkedOn": "2026-12-02",
+        "reason": "Official site gives only the company office address in Jeju City and office hours, not the seaside cafe's address."
+      },
+      {
+        "name": "Anthracite Coffee (Jeju)",
+        "url": "https://anthracitecoffee.com/visit",
+        "checkedOn": "2026-12-02",
+        "reason": "Official store list shows Seoul stores only; no Jeju branch found."
+      },
+      {
+        "name": "PEAK. (Grand Josun Jeju)",
+        "url": "https://gjj.josunhotel.com/dining/peak.do",
+        "checkedOn": "2026-12-02",
+        "reason": "Seasonal rooftop bar; page states it was not operating Nov 2025-Apr 2026 and gives no 2026-27 winter schedule, so current operation unclear."
+      },
+      {
+        "name": "Gran J (Grand Josun Jeju)",
+        "url": "https://gjj.josunhotel.com/dining/granj.do",
+        "checkedOn": "2026-12-02",
+        "reason": "Private lounge for Hill Suite guests since 1 May 2026, not open to general visitors."
+      },
+      {
+        "name": "Jeju Museum of Contemporary Art",
+        "url": "https://www.jeju.go.kr/jmoa/jejumuseum/index.htm",
+        "checkedOn": "2026-12-02",
+        "reason": "Pages read only linked to it; no address, hours or exhibitions for it could be read."
+      },
+      {
+        "name": "Jeolmul Natural Recreation Forest",
+        "url": "https://www.jeju.go.kr/jeolmul/index.htm",
+        "checkedOn": "2026-12-02",
+        "reason": "Guessed official URL returned a program error page; no details read."
+      },
+      {
+        "name": "Jeju Glass Castle",
+        "url": "https://www.jejuglasscastle.com/",
+        "checkedOn": "2026-12-02",
+        "reason": "Domain did not resolve (DNS failure)."
+      },
+      {
+        "name": "Parnas Hotel Jeju",
+        "url": "https://www.parnashotel.com/jeju",
+        "checkedOn": "2026-12-02",
+        "reason": "Official URL tried returned HTTP 404."
+      },
+      {
+        "name": "Kensington Hotel Jeju",
+        "url": "https://www.kensington.co.kr/jeju",
+        "checkedOn": "2026-12-02",
+        "reason": "Official URL tried returned HTTP 404."
+      },
+      {
+        "name": "Jeju Dongmun Traditional Market",
+        "checkedOn": "2026-12-02",
+        "reason": "No official market website found; only tourism portals and listings, which are not accepted evidence."
+      },
+      {
+        "name": "Seogwipo Maeil Olle Market",
+        "checkedOn": "2026-12-02",
+        "reason": "No official market website found; only tourism portals and listings, which are not accepted evidence."
+      },
+      {
+        "name": "Sunrise Peak early",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place (timing suggestion for Seongsan Ilchulbong)"
+      },
+      {
+        "name": "Olle coastal walk",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Hallasan or forest day",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "black pork and seafood",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Jeju market or cafe",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Jeju City",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near Seogwipo",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in East Coast",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dessert stop in Jeju City",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost Jeju City walk",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public viewpoint near Seogwipo",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around East Coast",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through East Coast",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood market stop",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Seongsan Ilchulbong",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal in Jeju City",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored day around Sunrise Peak early",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening in Seogwipo",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Jeju Olle trails",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Jeju City evening",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long dinner in Seogwipo",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic morning near East Coast",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Jeju City",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Family-friendly Seongsan Ilchulbong",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Easy outing around Seogwipo",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near East Coast",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A hands-on stop near Jeju City",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic outing with room to move",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A treat everyone can agree on",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Early visit to Seongsan Ilchulbong",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Jeju City cafe or market",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Olle coastal walk",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or gallery at your own pace",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in East Coast",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of East Coast",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Jeju City",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Jeju City",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Seogwipo bakery or market",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Seongsan Ilchulbong",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local pastry to take on the road",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through East Coast",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed brunch near Jeju City",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual lunch near Jeju Olle trails",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local stop around East Coast",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market lunch in Jeju City",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quick meal between sights",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday table in Seogwipo",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower dinner in East Coast",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty near Jeju City",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Jeju City",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Seogwipo",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Hallasan",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A late drink after dinner",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A rooftop or waterfront evening",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Jeju City",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Seogwipo morning market",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Seongsan Ilchulbong",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A fresh bake near East Coast",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A pastry stop between neighborhoods",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Jeju City",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Seogwipo",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup near East Coast",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A coffee stop before the first sight",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood cafe break",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view with your morning coffee",
+        "checkedOn": "2026-12-02",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Hallasan National Park": {
+        "url": "https://www.jeju.go.kr/hallasan/index.htm",
+        "sourceType": "official public operator (Jeju Special Self-Governing Province, Hallasan National Park office)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Notices dated 2026-11-30 \"2027년 1월 탐방 예약안내\" (January 2027 bookings opened 1 Dec 2026 at 9:00) and 2026-11-27 on New Year sunrise night hikes. Trail page marks 성판악탐방로 and 관음사탐방로 \"(탐방예약 필수)\"; Eorimok, Yeongsil, Donnaeko carry no reservation note."
+      },
+      "Hallasan Museum": {
+        "url": "https://www.jeju.go.kr/hallasan/museum.htm",
+        "sourceType": "official public operator (Hallasan National Park office)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Notice of 2026-11-18 \"한라산박물관이 새단장으로 관람객을 맞이합니다\": reopening 2026. 11. 24.(화) after renovation. Admission free."
+      },
+      "Geomun Oreum": {
+        "url": "https://www.jeju.go.kr/wnhcenter/black/visit.htm",
+        "sourceType": "official public operator (Jeju World Natural Heritage Center, Jeju Province)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Current booking page: reservations open on the 1st of the previous month at 9:00 and close the day before at 17:00; 11 tours a day, max 50 per tour. Center notice list carries items dated to 2026-12-01."
+      },
+      "Jeju National Museum": {
+        "url": "https://jeju.museum.go.kr/",
+        "sourceType": "official public operator (National Museum of Korea)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Current exhibition \"찰나의 영원, 제주를 담다 - 고 김영갑 작가 기증 사진전\", 2026-06-16 to 2027-03-01; 2026 programmes listed to 2026-12-31."
+      },
+      "Jeju Folklore & Natural History Museum": {
+        "url": "https://www.jeju.go.kr/museum/index.htm",
+        "sourceType": "official public operator (Jeju Province)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Special exhibition No. 157 \"Cinema Paradiso in Chilseongtong\", 2026-10-13 to 2027-02-14; notices dated 2026-11-26."
+      },
+      "Jeju Stone Park": {
+        "url": "https://www.jeju.go.kr/jejustonepark/index.htm",
+        "sourceType": "official public operator (Jeju Province)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Notices dated 2026-11-30 (\"하늘연못 재개방 시범운영 알림\") and 2026-11-27 (30th Jeju Art Festival)."
+      },
+      "Jeju 4·3 Peace Memorial Hall": {
+        "url": "https://jeju43peace.or.kr/",
+        "sourceType": "official public operator (Jeju 4·3 Peace Foundation)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Press releases dated 2026-11-20 (young artists' archive exhibition and \"NO WAR\" opened at the Memorial Hall) and 2026-11-30; December 2026 closing days given as the 7th and 21st."
+      },
+      "Haenyeo Museum": {
+        "url": "https://www.jeju.go.kr/haenyeo/index.htm",
+        "sourceType": "official public operator (Jeju Province)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Special exhibition \"The 20th 숨비소리 바다의 기억을 담다\", 2026-06-24 to 2026-12-13; news items dated 2026-11-23."
+      },
+      "Jeju Museum of Art": {
+        "url": "https://www.jeju.go.kr/jmoa/show/current.htm",
+        "sourceType": "official public operator (Jeju Province)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Exhibitions 《살롱 드 제주》 and 《시인(詩人)의 화실(畫室)》, both 2026.12.08 to 2027.03.14; free-admission notice for the changeover 2026. 11. 16.~2026. 12. 7."
+      },
+      "Jeju Mokgwana": {
+        "url": "https://www.jeju.go.kr/mokkwana/index.htm",
+        "sourceType": "official public operator (Jeju Province)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Notices dated 2026-10-30 (traditional wedding) and 2026-10-28 (night-opening performance). Admission adult 1,500, youth 800, child 400."
+      },
+      "Bonte Museum": {
+        "url": "https://www.bontemuseum.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "bonstar hall exhibition \"Tadao Ando : Sea - Jeju Island and Naoshima\" from \"2026. 03. -\". Adult 30,000, youth 20,000, child 10,000 KRW."
+      },
+      "Osulloc Tea Museum": {
+        "url": "https://www.osulloc.com/kr/ko/store-introduction/2",
+        "sourceType": "operator's own site (Osulloc)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Online booking for the 80-minute \"오설록 프리미엄 티코스\" at 60,000 KRW per person, with date/time selection and cancellation-fee terms."
+      },
+      "Hallim Park": {
+        "url": "https://www.hallimpark.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "News dated 2026-03-06 (\"디지털 런케이션\" programme) and 2026-01-12; \"365일 계속되는 한림공원 꽃축제!\"."
+      },
+      "ARTE MUSEUM Jeju": {
+        "url": "https://www.artemuseum.com/JEJU",
+        "sourceType": "operator's own site (d'strict)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Seasonal event \"Meeeeerry Christmas!\" in Jeju Nov 28 (Sat) to Dec 27 (Sun) (year not printed; weekdays match 2026); ticket prices listed by birth year to 2023."
+      },
+      "Hinode (The Shilla Jeju)": {
+        "url": "https://www.shillahotels.com/en/theshilla/jeju/dining/restaurant/hinode.do",
+        "sourceType": "operator's own site (Hotel Shilla)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Live reservation rules: bookings open on the 1st of the month three months ahead; \"Reservations not claimed within 30 minutes of the reserved time will be automatically cancelled.\""
+      },
+      "The Parkview (The Shilla Jeju)": {
+        "url": "https://www.shillahotels.com/en/theshilla/jeju/dining/restaurant/theParkview.do",
+        "sourceType": "operator's own site (Hotel Shilla)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Current buffet prices (breakfast/lunch adults KRW 80,000; dinner KRW 150,000 weekdays, 170,000 weekends and 24/31 Dec) and booking rules."
+      },
+      "Ollae Bar (The Shilla Jeju)": {
+        "url": "https://www.shillahotels.com/en/theshilla/jeju/dining/loungeBar/ollaeBar.do",
+        "sourceType": "operator's own site (Hotel Shilla)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Dated hours notice: \"From August 1st, 2026, the closing time will change ... to 23:00\"; 39 seats."
+      },
+      "Badang (The Shilla Jeju)": {
+        "url": "https://www.shillahotels.com/en/theshilla/jeju/dining/loungeBar/badang.do",
+        "sourceType": "operator's own site (Hotel Shilla)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Lobby lounge \"where live music meets the beauty of the seasons\"; current hours and reservation line listed (no dated text)."
+      },
+      "Pastry Boutique (The Shilla Jeju)": {
+        "url": "https://www.shillahotels.com/en/theshilla/jeju/dining/bakery/pastryBoutique.do",
+        "sourceType": "operator's own site (Hotel Shilla)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Current venue page with hours and phone; photo uploaded July 2026 (no dated text)."
+      },
+      "La Seine (Lotte Hotel Jeju)": {
+        "url": "https://www.lottehotel.com/jeju-hotel/ko/dining/restaurant-la-seine",
+        "sourceType": "operator's own site (Lotte Hotel)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Promotions through 31 Dec 2026 and holiday buffet 24 Dec 2026 to 3 Jan 2027; brunch and dinner require advance reservation, online booking closes 2 days before."
+      },
+      "Peninsula Lounge & Bar (Lotte Hotel Jeju)": {
+        "url": "https://www.lottehotel.com/jeju-hotel/ko/dining/peninsula-lounge-bar",
+        "sourceType": "operator's own site (Lotte Hotel)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Promotion \"Taste of Jeju : 500 Burger\", 2026.07.01. ~ 2026.12.31."
+      },
+      "Delica Hans (Lotte Hotel Jeju)": {
+        "url": "https://www.lottehotel.com/jeju-hotel/ko/dining/bakery-delica-hans",
+        "sourceType": "operator's own site (Lotte Hotel)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Current page: bread out at 08:00 and 10:00, desserts 10:00-17:00; site notices dated 2026.11.02."
+      },
+      "ARIA (Grand Josun Jeju)": {
+        "url": "https://gjj.josunhotel.com/dining/aria.do",
+        "sourceType": "operator's own site (Josun Hotels & Resorts)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Current buffet prices (breakfast KRW 70,000, dinner 140,000 adult); hotel homepage lists 2026-dated offers such as \"CLASSY COMFORT: WINTER IN JEJU\" (2026.12.03-2027.02.28)."
+      },
+      "Lounge & Bar (Grand Josun Jeju)": {
+        "url": "https://gjj.josunhotel.com/dining/loungebar.do",
+        "sourceType": "operator's own site (Josun Hotels & Resorts)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Coffee by day, signature cocktails in the evening; live sets Fri, Sat, Sun and holidays 19:00-19:40 and 20:00-20:40. Hotel homepage carries 2026-dated offers."
+      },
+      "Josun Deli (Grand Josun Jeju)": {
+        "url": "https://gjj.josunhotel.com/dining/deli.do",
+        "sourceType": "operator's own site (Josun Hotels & Resorts)",
+        "checkedOn": "2026-12-02",
+        "operatingEvidence": "Cakes and pastries with Josun's Bibente coffee; hotel homepage lists 2026-dated offers. No dated text on the venue page itself."
+      }
+    }
+  },
   "Cairns, Australia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-02",
