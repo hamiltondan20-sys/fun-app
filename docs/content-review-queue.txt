@@ -44,6 +44,33 @@ Antwerp, Belgium
 Ghent, Belgium
 Rotterdam, Netherlands
 Gothenburg, Sweden
+# Added 2026-12-02 (owner request): major destinations new to the catalogue.
+Taipei, Taiwan
+Kuala Lumpur, Malaysia
+Siem Reap, Cambodia
+Kathmandu, Nepal
+Valletta, Malta
+Tallinn, Estonia
+Tbilisi, Georgia
+Kotor, Montenegro
+San Juan, Puerto Rico
+Punta Cana, Dominican Republic
+Luang Prabang, Laos
+Colombo, Sri Lanka
+Ljubljana, Slovenia
+Bled, Slovenia
+Hallstatt, Austria
+Riga, Latvia
+Vilnius, Lithuania
+Nassau, Bahamas
+Montego Bay, Jamaica
+Baku, Azerbaijan
+Sarajevo, Bosnia and Herzegovina
+Mostar, Bosnia and Herzegovina
+Bucharest, Romania
+Sofia, Bulgaria
+Belgrade, Serbia
+Windhoek, Namibia
 Nara, Japan
 Lima, Peru
 Santiago, Chile

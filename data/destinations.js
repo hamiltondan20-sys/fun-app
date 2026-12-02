@@ -2356,7 +2356,7 @@ window.HB_DATA.countrySuggestions = {
       Turkey: ["Istanbul, Turkey", "Ankara, Turkey", "Amasra, Turkey", "Ayder, Turkey", "Izmir, Turkey", "Antalya, Turkey", "Bodrum, Turkey", "Cappadocia, Turkey"],
       Netherlands: ["Amsterdam, Netherlands", "Rotterdam, Netherlands", "Utrecht, Netherlands", "The Hague, Netherlands"],
       Belgium: ["Brussels, Belgium", "Bruges, Belgium", "Ghent, Belgium", "Antwerp, Belgium"],
-      Austria: ["Vienna, Austria", "Salzburg, Austria", "Innsbruck, Austria"],
+      Austria: ["Vienna, Austria", "Salzburg, Austria", "Innsbruck, Austria", "Hallstatt, Austria"],
       Czechia: ["Prague, Czechia", "Cesky Krumlov, Czechia"],
       Hungary: ["Budapest, Hungary"],
       Croatia: ["Dubrovnik, Croatia", "Split, Croatia", "Zagreb, Croatia", "Hvar, Croatia"],
@@ -2369,7 +2369,32 @@ window.HB_DATA.countrySuggestions = {
       Israel: ["Jerusalem, Israel", "Tel Aviv, Israel"],
       Qatar: ["Doha, Qatar"],
       "Saudi Arabia": ["Riyadh, Saudi Arabia", "Jeddah, Saudi Arabia", "AlUla, Saudi Arabia"],
-      Oman: ["Muscat, Oman"]
+      Oman: ["Muscat, Oman"],
+      // Added 2026-12-02: major destinations missing from the catalogue. They stay held back
+      // until a source review (docs/content-review-queue.txt) gives them confirmed places.
+      Taiwan: ["Taipei, Taiwan"],
+      Malaysia: ["Kuala Lumpur, Malaysia"],
+      Estonia: ["Tallinn, Estonia"],
+      Latvia: ["Riga, Latvia"],
+      Lithuania: ["Vilnius, Lithuania"],
+      Montenegro: ["Kotor, Montenegro"],
+      Georgia: ["Tbilisi, Georgia"],
+      Azerbaijan: ["Baku, Azerbaijan"],
+      "Dominican Republic": ["Punta Cana, Dominican Republic"],
+      "Puerto Rico": ["San Juan, Puerto Rico"],
+      Bahamas: ["Nassau, Bahamas"],
+      Jamaica: ["Montego Bay, Jamaica"],
+      Laos: ["Luang Prabang, Laos"],
+      Cambodia: ["Siem Reap, Cambodia"],
+      Nepal: ["Kathmandu, Nepal"],
+      "Sri Lanka": ["Colombo, Sri Lanka"],
+      Malta: ["Valletta, Malta"],
+      Slovenia: ["Ljubljana, Slovenia", "Bled, Slovenia"],
+      "Bosnia and Herzegovina": ["Sarajevo, Bosnia and Herzegovina", "Mostar, Bosnia and Herzegovina"],
+      Romania: ["Bucharest, Romania"],
+      Bulgaria: ["Sofia, Bulgaria"],
+      Serbia: ["Belgrade, Serbia"],
+      Namibia: ["Windhoek, Namibia"]
     };
 
 window.HB_DATA.destinationAliases = {
