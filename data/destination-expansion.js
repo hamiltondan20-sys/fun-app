@@ -13429,4 +13429,108 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 3, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Tulum, Mexico: source review of 2026-12-03 (docs/content-research/tulum-2026-12-03.md).
+  {
+    const cityKey = "Tulum, Mexico";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Tulum Archaeological Zone","Parque del Jaguar (Parque Nacional Tulum)","Museo Regional de la Costa Oriental (MURECO)","Muyil Archaeological Zone"],
+      bestFirstTimers: ["Tulum Archaeological Zone","Museo Regional de la Costa Oriental (MURECO)","Parque del Jaguar (Parque Nacional Tulum)","Arca"],
+      bestRestaurants: ["Arca","Nü Tulum","Wild Tulum","Kapok (Ahau Tulum)"],
+      bestBudget: ["Museo Regional de la Costa Oriental (MURECO)","Parque del Jaguar (Parque Nacional Tulum)","Nimeño (La Veleta)","Mamazul Mezcalería"],
+      bestLuxury: ["Nomade Tulum","Bagatelle Tulum","TAGO Tulum","Arca"],
+      bestCouples: ["Kanan Tulum","Wild Tulum","Papaya Playa Project","Bhanu Sky Kitchen (Aluna Resort Tulum)"],
+      bestKids: ["Xel-Há Park","Ana y José","Museo Regional de la Costa Oriental (MURECO)"],
+      bestSolo: ["Muyil Archaeological Zone","Nimai Café","Mamazul Mezcalería","Museo Regional de la Costa Oriental (MURECO)"],
+      bestUnique: ["Muyil Archaeological Zone","Mamazul Mezcalería","Papaya Playa Project","Xel-Há Park"],
+      bestBreakfast: ["Mia Tulum","Kapok (Ahau Tulum)","Nimeño (La Veleta)","Casa Maria (Diamante K)"],
+      bestLunch: ["Mia Tulum","Bagatelle Tulum","Nimeño (La Veleta)","Nimai Café"],
+      bestDinner: ["Arca","Nü Tulum","Wild Tulum","Nomade Tulum"],
+      bestCocktails: ["Jungle Bar (Be Tulum)","Bhanu Sky Kitchen (Aluna Resort Tulum)","Mamazul Mezcalería","Kanan Tulum"],
+      bestBakeries: ["Nimeño (La Veleta)","Nimai Café"],
+      bestCoffee: ["Nimai Café","Nimeño (La Veleta)","Parallel 20° (Aluna Resort Tulum)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Tulum Archaeological Zone": "Zona Arqueológica de Tulum Carretera Federal 307 km 230 Tulum",
+      "Parque del Jaguar (Parque Nacional Tulum)": "Parque del Jaguar Carretera Federal 307 Tulum",
+      "Museo Regional de la Costa Oriental (MURECO)": "Museo Regional de la Costa Oriental Calle Yalku Parque del Jaguar Tulum",
+      "Muyil Archaeological Zone": "Zona Arqueológica de Muyil Carretera Federal 307 Tulum",
+      "Arca": "Arca Carretera Tulum-Boca Paila km 7.6 Tulum",
+      "Nü Tulum": "Nü Tulum Carretera Tulum-Boca Paila km 8.7 Tulum",
+      "Wild Tulum": "Wild Tulum Zona Hotelera km 10 Tulum",
+      "Kapok (Ahau Tulum)": "Ahau Tulum Carretera Tulum-Boca Paila km 7.5 Tulum",
+      "Nimeño (La Veleta)": "Nimeño Calle 14 Sur La Veleta Tulum",
+      "Mamazul Mezcalería": "Mamazul Andador Kambul Aldea Zama Tulum",
+      "Nomade Tulum": "Nomade Tulum Carretera Tulum-Boca Paila km 10.5 Tulum",
+      "Bagatelle Tulum": "Bagatelle Carretera Tulum-Boca Paila km 8 Tulum",
+      "TAGO Tulum": "TAGO Tulum Carretera Tulum-Boca Paila km 6 Tulum",
+      "Kanan Tulum": "Kanan Tulum Carretera Tulum-Boca Paila Tulum",
+      "Papaya Playa Project": "Papaya Playa Project Carretera Tulum-Boca Paila km 4.5 Tulum",
+      "Bhanu Sky Kitchen (Aluna Resort Tulum)": "Aluna Resort Av. Itzamná Aldea Zamá Tulum",
+      "Xel-Há Park": "Xel-Há Carretera Federal Chetumal Puerto Juárez km 240 Tulum",
+      "Ana y José": "Ana y José Carretera Tulum-Boca Paila km 7 Tulum",
+      "Nimai Café": "Nimai Café Calle 12 Sur La Veleta Tulum",
+      "Mia Tulum": "Mia Tulum Zona Hotelera km 7.5 Tulum",
+      "Casa Maria (Diamante K)": "Diamante K Carretera Boca Paila km 2.5 Tulum",
+      "Jungle Bar (Be Tulum)": "Be Tulum Carretera Tulum-Boca Paila km 10 Tulum",
+      "Parallel 20° (Aluna Resort Tulum)": "Aluna Resort Av. Itzamná Aldea Zamá Tulum"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Tulum" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Maya ruins, a regional museum, a national park and Muyil, with beach-road dinners, Aldea Zama bars and La Veleta bakeries checked against their own websites.";
+    cityGuide.highlights = ["Tulum Archaeological Zone","Museo Regional de la Costa Oriental (MURECO)","Parque del Jaguar (Parque Nacional Tulum)","Muyil Archaeological Zone"];
+    cityGuide.tip = "MURECO opens Tuesday to Sunday, Nü Tulum serves dinner Wednesday to Monday and Xel-Há Park lists Monday and Wednesday to Sunday as opening days, so plan Tuesday around the Tulum Archaeological Zone, where INAH lists the last entry at 15:30.";
+    data.destinationFacts[cityKey] = "MURECO opens Tuesday to Sunday, Nü Tulum serves dinner Wednesday to Monday and Xel-Há Park lists Monday and Wednesday to Sunday as opening days, so plan Tuesday around the Tulum Archaeological Zone, where INAH lists the last entry at 15:30.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Maya ruins, a regional museum, a national park and Muyil, with beach-road dinners, Aldea Zama bars and La Veleta bakeries checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check Tuesday plans",
+        "copy": "MURECO opens Tuesday to Sunday, 9:00 to 17:00, and Nü Tulum serves dinner Wednesday to Monday. Xel-Há Park lists Monday and Wednesday to Sunday as opening days, 8:30 a.m. to 6:00 p.m."
+      },
+      {
+        "label": "Tickets",
+        "value": "Ruins from MXN 80",
+        "copy": "INAH lists a unified Tulum Archaeological Zone rate of MXN 80 for Mexican nationals and MXN 265 for foreign visitors, and Sectur says Mexican visitors enter free on Sundays. MURECO entry is free, per INAH."
+      },
+      {
+        "label": "Walk-ins and booking",
+        "value": "Some tables held",
+        "copy": "Nü Tulum keeps some tables each evening for walk-ins, and Mamazul Mezcalería says you can walk in or book. Bagatelle Tulum holds reservations for 15 minutes, and Wild Tulum sends groups of more than 11 to its group booking system."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress, age, food",
+        "copy": "Bagatelle Tulum asks for casual chic dress with no sportswear or swimsuits, and Kanan Tulum is adults-only. INAH's page for the Tulum ruins lists no food, no pets and no smoking."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "See the ruins early, before the 15:30 last entry, then keep the beach road for dinner and check each venue's opening days before you go.",
+      intro: [
+        "This guide covers Tulum town, the beach road and the Aldea Zama and La Veleta neighbourhoods, plus day trips to Muyil and Xel-Há, each checked against its operator's own website. Start at the Tulum Archaeological Zone. INAH places its main entrance at km 230 of federal highway 307 and lists hours of 8:00 to 17:00, with last entry at 15:30. The unified ticket is MXN 80 for Mexican nationals and MXN 265 for foreign visitors, and a Sectur release from August 2026 says Mexican visitors enter free on Sundays.",
+        "The ruins sit inside the Parque del Jaguar, which also holds the Museo Regional de la Costa Oriental (MURECO). INAH lists the museum as open Tuesday to Sunday, 9:00 to 17:00, with free entry. CONANP's undated page for Parque Nacional Tulum gives daily hours of 7:00 to 19:00 and does not allow pets. INAH lists Muyil, 25 km south-west of Tulum, as open Monday to Sunday, 8:00 to 17:00. Xel-Há Park, at km 240, lists Monday and Wednesday to Sunday as opening days.",
+        "For dinner on the beach road, Arca says it opens seven days from 5:30 PM. Nü Tulum says it is recommended in the MICHELIN Guide for 2024, 2025 and 2026, serves dinner Wednesday to Monday from 6:00 to 10:30 pm, and holds some tables each evening for walk-ins. Wild Tulum lists 6:00 to 11:00 pm and sends groups of more than 11 to a group booking system. Bagatelle Tulum holds reservations for 15 minutes and asks for casual chic dress, with no sportswear or swimsuits.",
+        "Mornings are easy in town. Nimeño lists 8:00 to 18:00 Monday to Saturday and 8:00 to 16:00 on Sunday for its bakeries, and Nimai Café's site gives 7:15 am to 9:30 pm daily. Parallel 20° at Aluna in Aldea Zama opens at 7 a.m. For drinks, Be Tulum's Jungle Bar lists 9:00 am to 11:00 pm every day, Aluna's rooftop Bhanu Sky Kitchen runs from 5 p.m. to 1 a.m., and Mamazul Mezcalería in Aldea Zama offers guided mezcal tastings daily, whether you walk in or book."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Reach the Tulum Archaeological Zone well before its 15:30 last entry, then walk on to MURECO, which opens Tuesday to Sunday."
+        ],
+        [
+          "A slower morning",
+          "Start with sourdough at Nimeño in La Veleta or breakfast at Mia Tulum, which serves it from 8:00 to 11:00 AM."
+        ],
+        [
+          "Before booking",
+          "Nü Tulum serves dinner Wednesday to Monday and Xel-Há Park lists Monday and Wednesday to Sunday as opening days, so check your dates before you reserve."
+        ]
+      ],
+      trust: "All 23 distinct recommendations in this guide were checked against their operators' own websites on December 3, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

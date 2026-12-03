@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 510. Raw detail records: 511.
-- Source-verified (complete dated evidence format): 128.
+- Source-verified (complete dated evidence format): 129.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 310.
-- Published destinations: 200; country hubs: 20; sitemap URLs: 229.
+- Held back: 309.
+- Published destinations: 201; country hubs: 20; sitemap URLs: 230.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -494,7 +494,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Tromso, Norway | tromso | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Trujillo, Peru | trujillo | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Tulsa, United States | tulsa | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Tulum, Mexico | tulum | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
+| Tulum, Mexico | tulum | source-verified | source-checked | 23 | 45 | 15 | 15 | None |
 | Turin, Italy | turin | held-back | ready-for-content-draft | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
 | Turku, Finland | turku | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Ubud, Indonesia | ubud | source-verified | source-checked | 24 | 55 | 15 | 15 | None |

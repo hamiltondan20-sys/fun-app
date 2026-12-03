@@ -5,6 +5,764 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Tulum, Mexico": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-03",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several hours come from undated pages and are attributed in the text: CONANP's Parque Nacional Tulum page, Xel-Há's site footer, Nimai Café and Mamazul Mezcalería. Bagatelle Tulum's page gives two different closing times. Nomade Tulum, Papaya Playa Project, TAGO Tulum, Kanan Tulum and Casa Maria (Diamante K) publish no venue hours. Kanan's address is given as a road name plus map coordinates. Hartwood, Gitano, Casa Jaguar and Casa Banana could not be read (TLS errors or refused connections), and the Conrad Tulum (Autor) page returned 403; these are not evidence of closure. Azulik's pages publish no street address, so Kin Toh and SFER IK are left out. Several former restaurant domains now redirect to unrelated sites (Kitchen Table, Raw Love, Safari, Parque Dos Ojos). Few Tulum cafés and bakeries publish their own websites, so coffee and bakery coverage is thin and includes an airport branch.",
+    "sourceUrls": [
+      "docs/content-research/tulum-2026-12-03.md",
+      "docs/content-research/tulum-2026-12-03.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Tulum ruins",
+        "url": "https://www.inah.gob.mx/zonas/99-zona-arqueologica-de-tulum",
+        "checkedOn": "2026-12-03",
+        "reason": "Covered by its official name, Tulum Archaeological Zone (confirmed)."
+      },
+      {
+        "name": "Tulum beach",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place (no single operator)"
+      },
+      {
+        "name": "Cenotes",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Ruins at opening",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Cenote swim",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Beach sunset",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "a Yucatecan dinner",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Tulum market or cafe",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Tulum Pueblo",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near Beach Road",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in Aldea Zama",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dessert stop in Tulum Pueblo",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost Tulum Pueblo walk",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public viewpoint near Beach Road",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around Aldea Zama",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through Aldea Zama",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood market stop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Tulum ruins",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal in Tulum Pueblo",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored day around Ruins at opening",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening in Beach Road",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Cenotes",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Tulum Pueblo evening",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long dinner in Beach Road",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic morning near Aldea Zama",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Tulum Pueblo",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Family-friendly Tulum ruins",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Easy outing around Beach Road",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Aldea Zama",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A hands-on stop near Tulum Pueblo",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic outing with room to move",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A treat everyone can agree on",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Early visit to Tulum ruins",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Tulum Pueblo cafe or market",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Cenote swim",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or gallery at your own pace",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in Aldea Zama",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of Aldea Zama",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Tulum Pueblo",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Tulum Pueblo",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Beach Road bakery or market",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Tulum ruins",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local pastry to take on the road",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through Aldea Zama",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed brunch near Tulum Pueblo",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual lunch near Cenotes",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local stop around Aldea Zama",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market lunch in Tulum Pueblo",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quick meal between sights",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday table in Beach Road",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower dinner in Aldea Zama",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty near Tulum Pueblo",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Tulum Pueblo",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Beach Road",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Tulum beach",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A late drink after dinner",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A rooftop or waterfront evening",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Tulum Pueblo",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Beach Road morning market",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Tulum ruins",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A fresh bake near Aldea Zama",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A pastry stop between neighborhoods",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Tulum Pueblo",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Beach Road",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup near Aldea Zama",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A coffee stop before the first sight",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood cafe break",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view with your morning coffee",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Hartwood",
+        "url": "https://hartwoodtulum.com",
+        "checkedOn": "2026-12-03",
+        "reason": "Fetch failed with a TLS/SSL error (TLSV1_ALERT_INTERNAL_ERROR); not bypassed. Not evidence of closure."
+      },
+      {
+        "name": "Gitano Tulum",
+        "url": "https://www.gitanotulum.com",
+        "checkedOn": "2026-12-03",
+        "reason": "Fetch failed (socket closed, then connection refused); not bypassed. Not evidence of closure."
+      },
+      {
+        "name": "Casa Jaguar",
+        "url": "https://www.casajaguartulum.com",
+        "checkedOn": "2026-12-03",
+        "reason": "Fetch failed with an SSL error (WRONG_VERSION_NUMBER)."
+      },
+      {
+        "name": "Casa Banana",
+        "url": "https://www.casabananatulum.com",
+        "checkedOn": "2026-12-03",
+        "reason": "Fetch failed with an SSL error (WRONG_VERSION_NUMBER)."
+      },
+      {
+        "name": "Kitchen Table",
+        "url": "https://www.kitchentabletulum.com",
+        "checkedOn": "2026-12-03",
+        "reason": "Domain redirects to an unrelated gambling site; no official source."
+      },
+      {
+        "name": "Raw Love",
+        "url": "https://rawlovetulum.com",
+        "checkedOn": "2026-12-03",
+        "reason": "Domain redirects to an unrelated jewellery site; no official source."
+      },
+      {
+        "name": "Safari Tulum",
+        "url": "https://www.safaritulum.com",
+        "checkedOn": "2026-12-03",
+        "reason": "Domain now carries unrelated betting content; no official source."
+      },
+      {
+        "name": "Parque Dos Ojos",
+        "url": "https://www.parquedosojos.com",
+        "checkedOn": "2026-12-03",
+        "reason": "Domain is now a travel magazine, not the cenote operator; no address or hours."
+      },
+      {
+        "name": "Posada Margherita",
+        "url": "https://www.posadamargherita.com/restaurant",
+        "checkedOn": "2026-12-03",
+        "reason": "Address published but no current operating evidence (footer '© 2023', no hours or menu)."
+      },
+      {
+        "name": "Azulik Tulum / Kin Toh / SFER IK",
+        "url": "https://azulik.com/sfer-ik-tulum/",
+        "checkedOn": "2026-12-03",
+        "reason": "Operator pages read (azulik.com/kin-toh/, /sfer-ik-tulum/, /sfer-ik-uh-may/, /azulik-tulum/) publish no street address."
+      },
+      {
+        "name": "Rosa Negra Tulum",
+        "url": "https://www.rosanegra.com.mx/tulum",
+        "checkedOn": "2026-12-03",
+        "reason": "Page returned only a title; no readable address or hours. Group site gruporosanegra.com is a host placeholder."
+      },
+      {
+        "name": "Ki'bok Coffee",
+        "url": "https://kibokcoffeetulum.shop",
+        "checkedOn": "2026-12-03",
+        "reason": "Only site found is kibokcoffeetulum.shop; could not verify it is the operator's own (hours conflict with other listings)."
+      },
+      {
+        "name": "Taqueria Honorio",
+        "checkedOn": "2026-12-03",
+        "reason": "No verifiable official site (only an unverified .shop domain cited by a directory)."
+      },
+      {
+        "name": "Cenotes Casa Tortuga",
+        "url": "https://www.cenotescasatortuga.com",
+        "checkedOn": "2026-12-03",
+        "reason": "Address published (Km 239) but latest dated content is 2025 and online booking date field reads 'Proximamente'; no current operating evidence."
+      },
+      {
+        "name": "Holistika",
+        "url": "https://www.holistikatulum.com",
+        "checkedOn": "2026-12-03",
+        "reason": "Address published but footer '@2021-2025', no hours; art-walk page 404."
+      },
+      {
+        "name": "Our Habitas Tulum",
+        "url": "https://www.ourhabitas.com/tulum/",
+        "checkedOn": "2026-12-03",
+        "reason": "Page returned only a title; nothing readable."
+      },
+      {
+        "name": "Matcha Mama",
+        "url": "https://www.matchamama.com",
+        "checkedOn": "2026-12-03",
+        "reason": "Site gives no Tulum branch address or hours."
+      },
+      {
+        "name": "Burrito Amor",
+        "url": "https://www.burritoamor.com",
+        "checkedOn": "2026-12-03",
+        "reason": "Site returned empty content."
+      },
+      {
+        "name": "La Zebra",
+        "url": "https://www.lazebratulum.com",
+        "checkedOn": "2026-12-03",
+        "reason": "No address, hours or dated content on the readable page."
+      },
+      {
+        "name": "La Valise",
+        "url": "https://www.lavalisetulum.com",
+        "checkedOn": "2026-12-03",
+        "reason": "Address lacks a km marker ('Carretera Tulum-Boca Paila'); no hours or dated content."
+      },
+      {
+        "name": "Casa Malca",
+        "url": "https://www.casamalca.com",
+        "checkedOn": "2026-12-03",
+        "reason": "No street address in page text (map link only)."
+      },
+      {
+        "name": "Encantada",
+        "url": "https://www.encantada.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Address published but no restaurant details or dated content; only a booking link."
+      },
+      {
+        "name": "Zamas",
+        "url": "https://www.zamas.com",
+        "checkedOn": "2026-12-03",
+        "reason": "Page truncated after the address; restaurant page 404; no operating evidence."
+      },
+      {
+        "name": "Alquimia (formerly Akiin) Tulum",
+        "url": "https://www.alquimiatulum.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Address published but only a '© Copyright 2026' footer; no outlets, hours or booking evidence."
+      },
+      {
+        "name": "Mezzanine",
+        "url": "https://www.mezzaninetulum.com",
+        "checkedOn": "2026-12-03",
+        "reason": "No address or hours in readable content."
+      },
+      {
+        "name": "Cabañas La Luna",
+        "url": "https://www.cabanaslaluna.com",
+        "checkedOn": "2026-12-03",
+        "reason": "No exact address ('Tulum 77789, Mexico')."
+      },
+      {
+        "name": "Vagalume",
+        "url": "https://www.vagalumetulum.com",
+        "checkedOn": "2026-12-03",
+        "reason": "No street address in page text; events 'Loading lineup…'."
+      },
+      {
+        "name": "Coqui Coqui",
+        "url": "https://www.coquicoqui.com",
+        "checkedOn": "2026-12-03",
+        "reason": "No Tulum address or hours on the page."
+      },
+      {
+        "name": "Autor (Conrad Tulum Riviera Maya)",
+        "url": "https://www.hilton.com/en/hotels/cuntuci-conrad-tulum-riviera-maya/dining/",
+        "checkedOn": "2026-12-03",
+        "reason": "Hilton site returned HTTP 403."
+      },
+      {
+        "name": "Cetli",
+        "checkedOn": "2026-12-03",
+        "reason": "No official website found (Michelin listing only, not accepted as evidence)."
+      },
+      {
+        "name": "Mestixa",
+        "checkedOn": "2026-12-03",
+        "reason": "No official website found (domain does not resolve)."
+      },
+      {
+        "name": "Gran Cenote",
+        "checkedOn": "2026-12-03",
+        "reason": "No official operator website found."
+      },
+      {
+        "name": "Sian Ka'an Biosphere Reserve",
+        "checkedOn": "2026-12-03",
+        "reason": "No official CONANP visitor page found."
+      },
+      {
+        "name": "Gin Gin Tulum",
+        "url": "https://www.gingintulum.com",
+        "checkedOn": "2026-12-03",
+        "reason": "Domain does not resolve."
+      },
+      {
+        "name": "Ziggy's Beach Club",
+        "url": "https://www.ziggysbeachtulum.com",
+        "checkedOn": "2026-12-03",
+        "reason": "Domain does not resolve."
+      },
+      {
+        "name": "Sanará",
+        "url": "https://www.sanaratulum.com",
+        "checkedOn": "2026-12-03",
+        "reason": "Domain redirects to sanaracollective.com, which does not resolve."
+      },
+      {
+        "name": "Coco Tulum",
+        "url": "https://www.cocotulum.com",
+        "checkedOn": "2026-12-03",
+        "reason": "Redirects to a non-https URL; not read."
+      },
+      {
+        "name": "Le Pain Quotidien (Tulum Airport National)",
+        "url": "https://www.lepainquotidien.com/mx/en/locations/Tulum%20Airport%20National/Aeropuerto-Internacional-de-Tulum-Felipe-Carrillo-Puerto,-77796-Macario-G%C3%B3mez,-Terminal-Nacional",
+        "checkedOn": "2026-12-03",
+        "reason": "airport branch, outside Tulum town"
+      }
+    ],
+    "placeSources": {
+      "Tulum Archaeological Zone": {
+        "url": "https://www.inah.gob.mx/zonas/99-zona-arqueologica-de-tulum",
+        "sourceType": "official public operator (INAH)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "INAH page marked 'last updated 10 August 2026' lists hours and a unified rate of MXN 80 for Mexican nationals and MXN 265 for foreigners, including CONANP and/or Grupo Mundo Maya charges. A Sectur release (Comunicado 146/2026, 6 August 2026, https://www.gob.mx/sectur/articulos/supervisa-sectur-avances-del-plan-tulum-renace-en-el-parque-del-jaguar) states free Sunday access for Mexican visitors."
+      },
+      "Muyil Archaeological Zone": {
+        "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-muyil",
+        "sourceType": "official public operator (INAH)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "INAH page 'Última actualización: 12 Febrero 2026' lists hours and fees: MXN 80 for nationals and foreign residents, MXN 145 for foreigners."
+      },
+      "Museo Regional de la Costa Oriental (MURECO)": {
+        "url": "https://www.inah.gob.mx/museos/museo-regional-de-la-costa-oriental",
+        "sourceType": "official public operator (INAH)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "INAH page 'Última actualización: 21 de mayo de 2026' lists hours and entry 'sin costo'. INAH's lugares page lists 2026 temporary exhibitions 'De plumas, aves y ancestros' and 'Esperanza. Libertad y valentía a flote sobre el mar de lo incierto' without dates."
+      },
+      "Parque del Jaguar (Parque Nacional Tulum)": {
+        "url": "https://descubreanp.conanp.gob.mx/es/conanp/ANP?suri=169",
+        "sourceType": "official public operator (CONANP); current status from Sectur (gob.mx)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Sectur release of 6 August 2026 reports the park entrance as 'completamente gratuita' for Mexican visitors and describes ongoing visitor-service training. CONANP page lists a MXN 125 daily fee with discounts and exemptions, and bans pets and heavy vehicles."
+      },
+      "Xel-Há Park": {
+        "url": "https://www.xelha.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Operator site sells park and tour tickets, with a 25% discount for children aged 5 to 11 and free entry for ages 0 to 4. No dated 2026 content seen."
+      },
+      "Arca": {
+        "url": "https://www.arcatulum.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Site offers 'Reserve Now' reservations and states 'Open Seven Days'; footer '© 2026 ARCA TULUM'."
+      },
+      "Nü Tulum": {
+        "url": "https://www.nutulum.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Site says 'Officially recommended in the MICHELIN Guide for 2024, 2025, and 2026', takes online bookings and holds some tables each evening for walk-ins; groups over 20 email events."
+      },
+      "Wild Tulum": {
+        "url": "https://www.wildtulum.com/reservations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Reservations page takes dinner bookings; groups of more than 11 use a group booking system. A linked page advertises a New Year's Eve dinner on 'Thursday December 31, 2026' with full pre-payment."
+      },
+      "Nomade Tulum": {
+        "url": "https://www.nomadetulum.com/location",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Pages published 'Dec 2, 2026'; homepage names restaurants La Popular ('fresh seafood with a sea view'), Macondo and Kuu Ju (Japanese omakase), with BOOK NOW links and a weekly program."
+      },
+      "Jungle Bar (Be Tulum)": {
+        "url": "https://betulum.com/jungle-bar",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Page published Dec 3, 2026, gives Jungle Bar hours and a reservation link and phone; Be Tulum also lists Ocumare, Mare'zia beach club and 4FU3GOS."
+      },
+      "Kanan Tulum": {
+        "url": "https://www.kanantulum.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Adults-only hotel ('An adults-only sanctuary for the soul') with 2026 event listings; venues include Caracol Restaurant, a beach club, The 360° Rooftop and Karma, with a speakeasy level."
+      },
+      "Papaya Playa Project": {
+        "url": "https://www.pppfromdaytonight.mx/",
+        "sourceType": "operator's own site (papayaplayaproject.com redirects here)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Footer '© PAPAYA PLAYA PROJECT 2026'; booking widget; weekly program with Wednesday dinners at La Cava, Friday live beachfront performances, Sunday brunch and Sunset Rooftop Sessions."
+      },
+      "Kapok (Ahau Tulum)": {
+        "url": "https://www.ahautulum.com/dining",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Dining page describes Kapok's open-air beachside Mexican coastal cuisine with a seasonal menu; footer © 2026 and live booking widget."
+      },
+      "Mia Tulum": {
+        "url": "https://www.miatulum.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Site publishes meal-service hours and a reservations email; footer © 2026."
+      },
+      "Bagatelle Tulum": {
+        "url": "https://www.bagatelle.com/venues/tulum/booking",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Online reservations offered; 'We hold all reservations for up to 15 minutes'; 12+ guests need a card, 15+ must contact the restaurant; 'casual chic' dress, no sportswear or swimsuits."
+      },
+      "TAGO Tulum": {
+        "url": "https://www.tagotulum.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "2026 offer: 'Book between July 06 and August 31, 2026' for travel 'through October 30, 2026'; restaurant, beach club and bar listed."
+      },
+      "Ana y José": {
+        "url": "https://www.anayjose.com/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Blog posts dated October 23, November 1 and November 19, 2026; 'Kids ages 0–11 stay free when sharing a room with adults, on EP (room only)'."
+      },
+      "Parallel 20° (Aluna Resort Tulum)": {
+        "url": "https://www.alunatulumhotel.com/",
+        "sourceType": "operator's own site (kimptonalunatulum.com redirects here)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Direct-booking site ('Book direct') listing venues with hours; © 2026."
+      },
+      "Bhanu Sky Kitchen (Aluna Resort Tulum)": {
+        "url": "https://www.alunatulumhotel.com/",
+        "sourceType": "operator's own site (kimptonalunatulum.com redirects here)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Rooftop venue listed with hours on the hotel's direct-booking site; © 2026."
+      },
+      "Nimai Café": {
+        "url": "https://nimaicafe.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Hours notice and menu categories: Coatepec specialty coffee, matcha, bakery, brunch. No dated content seen."
+      },
+      "Nimeño (La Veleta)": {
+        "url": "https://www.nimeno.com/preguntas-frecuentes.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Site lists four branches (La Veleta, Calle 7, Aldea Zama, Cobá), sourdough from its Tulum Bread Lab, and priced menus; footer '© 2026 NIMEÑO'."
+      },
+      "Mamazul Mezcalería": {
+        "url": "https://www.mezcaleriamamazul.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "'Walk in, or book a seat'; guided tastings from MXN 100 and mezcal flights from MXN 500, 'Available daily'."
+      },
+      "Casa Maria (Diamante K)": {
+        "url": "https://www.diamantek.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Hotel site with live booking links and a 10% cash discount at Casa Maria restaurant, which serves breakfast; footer © 2026."
+      }
+    }
+  },
   "Dubrovnik, Croatia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-03",

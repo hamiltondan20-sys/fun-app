@@ -1,0 +1,980 @@
+{
+  "city": "Tulum, Mexico",
+  "checkedOn": "2026-12-03",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Tulum Archaeological Zone",
+      "kind": "landmark",
+      "url": "https://www.inah.gob.mx/zonas/99-zona-arqueologica-de-tulum",
+      "sourceType": "official public operator (INAH)",
+      "address": "Main entrance at km 230 of the Chetumal–Cancún federal highway (federal highway 307), about 128 km south of Cancún (INAH page)",
+      "operatingEvidence": "INAH page marked 'last updated 10 August 2026' lists hours and a unified rate of MXN 80 for Mexican nationals and MXN 265 for foreigners, including CONANP and/or Grupo Mundo Maya charges. A Sectur release (Comunicado 146/2026, 6 August 2026, https://www.gob.mx/sectur/articulos/supervisa-sectur-avances-del-plan-tulum-renace-en-el-parque-del-jaguar) states free Sunday access for Mexican visitors.",
+      "hours": "8:00–17:00, 'Último acceso 15:30 horas' (INAH, updated 10 August 2026). INAH's undated lugares.inah.gob.mx page lists Monday to Sunday and rules: no smoking, no entry with food, no pets.",
+      "confidence": "high"
+    },
+    {
+      "name": "Muyil Archaeological Zone",
+      "kind": "landmark",
+      "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-muyil",
+      "sourceType": "official public operator (INAH)",
+      "address": "'Carretera Federal 307 (Reforma Agraria-Puerto Juárez), a 25 km al suroeste de Tulum'; entrance directly on the highway",
+      "operatingEvidence": "INAH page 'Última actualización: 12 Febrero 2026' lists hours and fees: MXN 80 for nationals and foreign residents, MXN 145 for foreigners.",
+      "hours": "'Lunes a domingo, de 8:00 a 17:00 h.' (INAH, updated 12 February 2026)",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo Regional de la Costa Oriental (MURECO)",
+      "kind": "museum",
+      "url": "https://www.inah.gob.mx/museos/museo-regional-de-la-costa-oriental",
+      "sourceType": "official public operator (INAH)",
+      "address": "'Calle Yalku entre Tahmul y Tulum s/n, Parque del Jaguar Tulum, C. P. 77764 Tulum, Quintana Roo'",
+      "operatingEvidence": "INAH page 'Última actualización: 21 de mayo de 2026' lists hours and entry 'sin costo'. INAH's lugares page lists 2026 temporary exhibitions 'De plumas, aves y ancestros' and 'Esperanza. Libertad y valentía a flote sobre el mar de lo incierto' without dates.",
+      "hours": "'martes a domingo, 9 a 17 h' (INAH, updated 21 May 2026)",
+      "confidence": "high"
+    },
+    {
+      "name": "Parque del Jaguar (Parque Nacional Tulum)",
+      "kind": "park",
+      "url": "https://descubreanp.conanp.gob.mx/es/conanp/ANP?suri=169",
+      "sourceType": "official public operator (CONANP); current status from Sectur (gob.mx)",
+      "address": "'entre los kilómetros 179 y 183 de la carretera federal número 307', with a southern entrance from the Tulum–Boca Paila road (CONANP page)",
+      "operatingEvidence": "Sectur release of 6 August 2026 reports the park entrance as 'completamente gratuita' for Mexican visitors and describes ongoing visitor-service training. CONANP page lists a MXN 125 daily fee with discounts and exemptions, and bans pets and heavy vehicles.",
+      "hours": "'Todos los días de 7:00 a 19:00 hrs.' (CONANP page, undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Xel-Há Park",
+      "kind": "scenic",
+      "url": "https://www.xelha.com",
+      "sourceType": "operator's own site",
+      "address": "'Chetumal - Puerto Juarez Federal Highway, km 240', Xel-Há, Quintana Roo, C.P. 77780",
+      "operatingEvidence": "Operator site sells park and tour tickets, with a 25% discount for children aged 5 to 11 and free entry for ages 0 to 4. No dated 2026 content seen.",
+      "hours": "'Monday, Wednesday, Thursday, Friday, Saturday & Sunday, from 8:30 a.m. to 6:00 p.m.' (site footer, undated; Tuesday not listed)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Arca",
+      "kind": "meal",
+      "url": "https://www.arcatulum.com",
+      "sourceType": "operator's own site",
+      "address": "'Carretera Tulum-Boca Paila KM 7.6, 77780 Tulum'",
+      "operatingEvidence": "Site offers 'Reserve Now' reservations and states 'Open Seven Days'; footer '© 2026 ARCA TULUM'.",
+      "hours": "'Open Seven Days', 'From 5:30 PM' (closing time not published)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Nü Tulum",
+      "kind": "meal",
+      "url": "https://www.nutulum.com",
+      "sourceType": "operator's own site",
+      "address": "'Carr. Tulum-Boca Paila Km 8.7, Tulum Beach, Zona Hotelera, 77760 Tulum, Q.R., Mexico'",
+      "operatingEvidence": "Site says 'Officially recommended in the MICHELIN Guide for 2024, 2025, and 2026', takes online bookings and holds some tables each evening for walk-ins; groups over 20 email events.",
+      "hours": "'Dinner: Wednesday–Monday, 6:00 pm – 10:30 pm'",
+      "confidence": "high"
+    },
+    {
+      "name": "Wild Tulum",
+      "kind": "meal",
+      "url": "https://www.wildtulum.com/reservations",
+      "sourceType": "operator's own site",
+      "address": "'Tulum Hotel Zone, KM 10, Tulum, Quintana Roo, Mexico'",
+      "operatingEvidence": "Reservations page takes dinner bookings; groups of more than 11 use a group booking system. A linked page advertises a New Year's Eve dinner on 'Thursday December 31, 2026' with full pre-payment.",
+      "hours": "'Open 6:00pm - 11:00pm'",
+      "confidence": "high"
+    },
+    {
+      "name": "Nomade Tulum",
+      "kind": "meal",
+      "url": "https://www.nomadetulum.com/location",
+      "sourceType": "operator's own site",
+      "address": "'Carr. Tulum-Boca Paila Km 10.5, Tulum Beach, Zona hotelera, 77880 Tulum, Q.R.'",
+      "operatingEvidence": "Pages published 'Dec 2, 2026'; homepage names restaurants La Popular ('fresh seafood with a sea view'), Macondo and Kuu Ju (Japanese omakase), with BOOK NOW links and a weekly program.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Jungle Bar (Be Tulum)",
+      "kind": "bar",
+      "url": "https://betulum.com/jungle-bar",
+      "sourceType": "operator's own site",
+      "address": "'Road Tulum - Boca Paila, Km 10. Hotel Zone, Tulum, Quintana Roo, Mexico 77780'",
+      "operatingEvidence": "Page published Dec 3, 2026, gives Jungle Bar hours and a reservation link and phone; Be Tulum also lists Ocumare, Mare'zia beach club and 4FU3GOS.",
+      "hours": "'Every day from 9:00 am to 11:00 pm' (page published 3 December 2026)",
+      "confidence": "high"
+    },
+    {
+      "name": "Kanan Tulum",
+      "kind": "bar",
+      "url": "https://www.kanantulum.com",
+      "sourceType": "operator's own site",
+      "address": "'Carretara tulum bocapaila' (sic), map coordinates 20.1506698, -87.4582348",
+      "operatingEvidence": "Adults-only hotel ('An adults-only sanctuary for the soul') with 2026 event listings; venues include Caracol Restaurant, a beach club, The 360° Rooftop and Karma, with a speakeasy level.",
+      "hours": "Venue hours not published; guest benefits mention Karma 'from 5:30 PM to 11:00 PM'",
+      "confidence": "medium"
+    },
+    {
+      "name": "Papaya Playa Project",
+      "kind": "bar",
+      "url": "https://www.pppfromdaytonight.mx/",
+      "sourceType": "operator's own site (papayaplayaproject.com redirects here)",
+      "address": "'CARRETERA BOCA-PAILA KM 4.5, TULUM, Q.ROO'",
+      "operatingEvidence": "Footer '© PAPAYA PLAYA PROJECT 2026'; booking widget; weekly program with Wednesday dinners at La Cava, Friday live beachfront performances, Sunday brunch and Sunset Rooftop Sessions.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kapok (Ahau Tulum)",
+      "kind": "meal",
+      "url": "https://www.ahautulum.com/dining",
+      "sourceType": "operator's own site",
+      "address": "'Carr. Tulum–Boca Paila Km. 7.5, Zona Hotelera, 77760, Tulum, Q.R., Mexico' (ahautulum.com)",
+      "operatingEvidence": "Dining page describes Kapok's open-air beachside Mexican coastal cuisine with a seasonal menu; footer © 2026 and live booking widget.",
+      "hours": "'Breakfast: 7:30–11:00 am', 'Dinner: 6:00–10:30 pm'",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mia Tulum",
+      "kind": "meal",
+      "url": "https://www.miatulum.com",
+      "sourceType": "operator's own site",
+      "address": "'Km 7.5, Zona Hotelera Tulum'",
+      "operatingEvidence": "Site publishes meal-service hours and a reservations email; footer © 2026.",
+      "hours": "'Breakfast (8:00 AM - 11:00 AM)', 'Lunch (12:00 PM - 3:00 PM)', 'Sunset (5:00 PM - late)'",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bagatelle Tulum",
+      "kind": "meal",
+      "url": "https://www.bagatelle.com/venues/tulum/booking",
+      "sourceType": "operator's own site",
+      "address": "'Carretera Tulum-Boca Paila Km. 8 77760 Tulum Beach, Q.R. Mexico'",
+      "operatingEvidence": "Online reservations offered; 'We hold all reservations for up to 15 minutes'; 12+ guests need a card, 15+ must contact the restaurant; 'casual chic' dress, no sportswear or swimsuits.",
+      "hours": "Text says 'open everyday from 11AM to 11PM'; hours list says 11 AM–12 AM (conflicting, undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "TAGO Tulum",
+      "kind": "meal",
+      "url": "https://www.tagotulum.com",
+      "sourceType": "operator's own site",
+      "address": "'Carretera Tulum–Boca Paila, KM 6, CP 77780, Tulum, Q.R. Mexico'",
+      "operatingEvidence": "2026 offer: 'Book between July 06 and August 31, 2026' for travel 'through October 30, 2026'; restaurant, beach club and bar listed.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ana y José",
+      "kind": "meal",
+      "url": "https://www.anayjose.com/en/",
+      "sourceType": "operator's own site",
+      "address": "'Carr. Tulum-Boca Paila Km. 7, Tulum Beach, Punta Piedra, 77780 Tulum, Q.R.'",
+      "operatingEvidence": "Blog posts dated October 23, November 1 and November 19, 2026; 'Kids ages 0–11 stay free when sharing a room with adults, on EP (room only)'.",
+      "hours": "Restaurant hours not published; reservations line 9:00 a.m.–7:00 p.m.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Parallel 20° (Aluna Resort Tulum)",
+      "kind": "cafe",
+      "url": "https://www.alunatulumhotel.com/",
+      "sourceType": "operator's own site (kimptonalunatulum.com redirects here)",
+      "address": "'Av. Itzamná Polígono 0014, Lote 1-11, Aldea Zamá, 77760, Tulum, Quintana Roo'",
+      "operatingEvidence": "Direct-booking site ('Book direct') listing venues with hours; © 2026.",
+      "hours": "7 a.m.–11 p.m.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bhanu Sky Kitchen (Aluna Resort Tulum)",
+      "kind": "bar",
+      "url": "https://www.alunatulumhotel.com/",
+      "sourceType": "operator's own site (kimptonalunatulum.com redirects here)",
+      "address": "'Av. Itzamná Polígono 0014, Lote 1-11, Aldea Zamá, 77760, Tulum, Quintana Roo'",
+      "operatingEvidence": "Rooftop venue listed with hours on the hotel's direct-booking site; © 2026.",
+      "hours": "5 p.m.–1 a.m.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Nimai Café",
+      "kind": "cafe",
+      "url": "https://nimaicafe.com/",
+      "sourceType": "operator's own site",
+      "address": "'Calle 12 Sur, Central Park Lagunas, La Veleta, Tulum, Quintana Roo, México, 77760'",
+      "operatingEvidence": "Hours notice and menu categories: Coatepec specialty coffee, matcha, bakery, brunch. No dated content seen.",
+      "hours": "'Todos los días · 7:15 am – 9:30 pm' (site, undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Nimeño (La Veleta)",
+      "kind": "bakery",
+      "url": "https://www.nimeno.com/preguntas-frecuentes.html",
+      "sourceType": "operator's own site",
+      "address": "'La Veleta (Calle 14 Sur)', Tulum",
+      "operatingEvidence": "Site lists four branches (La Veleta, Calle 7, Aldea Zama, Cobá), sourdough from its Tulum Bread Lab, and priced menus; footer '© 2026 NIMEÑO'.",
+      "hours": "'Lun-Sáb 8–18h · Dom 8–16h'",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mamazul Mezcalería",
+      "kind": "bar",
+      "url": "https://www.mezcaleriamamazul.com",
+      "sourceType": "operator's own site",
+      "address": "'Aldea Zama, And. Kambul entre Andador Kaan y Calle Ixchel, 77760 Tulum Q. Roo'",
+      "operatingEvidence": "'Walk in, or book a seat'; guided tastings from MXN 100 and mezcal flights from MXN 500, 'Available daily'.",
+      "hours": "'Open daily | 12:00 PM – 11:00 PM' (site, undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Casa Maria (Diamante K)",
+      "kind": "meal",
+      "url": "https://www.diamantek.com/",
+      "sourceType": "operator's own site",
+      "address": "'Carretera Boca Paila Tulum Ruinas, Km 2.5, Tulum, 77780, MX'",
+      "operatingEvidence": "Hotel site with live booking links and a 10% cash discount at Casa Maria restaurant, which serves breakfast; footer © 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Tulum ruins",
+      "reason": "Covered by its official name, Tulum Archaeological Zone (confirmed).",
+      "url": "https://www.inah.gob.mx/zonas/99-zona-arqueologica-de-tulum"
+    },
+    {
+      "name": "Tulum beach",
+      "reason": "generic, not a place (no single operator)",
+      "url": ""
+    },
+    {
+      "name": "Cenotes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Ruins at opening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Cenote swim",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Beach sunset",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "a Yucatecan dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Tulum market or cafe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Tulum Pueblo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe near Beach Road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in Aldea Zama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dessert stop in Tulum Pueblo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost Tulum Pueblo walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public viewpoint near Beach Road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around Aldea Zama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through Aldea Zama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood market stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Tulum ruins",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal in Tulum Pueblo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored day around Ruins at opening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening in Beach Road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Cenotes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Tulum Pueblo evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long dinner in Beach Road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic morning near Aldea Zama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Tulum Pueblo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Family-friendly Tulum ruins",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Easy outing around Beach Road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Aldea Zama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A hands-on stop near Tulum Pueblo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic outing with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A treat everyone can agree on",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Early visit to Tulum ruins",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Tulum Pueblo cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided Cenote swim",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or gallery at your own pace",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in Aldea Zama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of Aldea Zama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Tulum Pueblo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Tulum Pueblo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Beach Road bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Tulum ruins",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local pastry to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through Aldea Zama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed brunch near Tulum Pueblo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual lunch near Cenotes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local stop around Aldea Zama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market lunch in Tulum Pueblo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quick meal between sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday table in Beach Road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower dinner in Aldea Zama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty near Tulum Pueblo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Tulum Pueblo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Beach Road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Tulum beach",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A late drink after dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A rooftop or waterfront evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Tulum Pueblo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Beach Road morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Tulum ruins",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A fresh bake near Aldea Zama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A pastry stop between neighborhoods",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Tulum Pueblo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Beach Road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup near Aldea Zama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A coffee stop before the first sight",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood cafe break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view with your morning coffee",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Hartwood",
+      "reason": "Fetch failed with a TLS/SSL error (TLSV1_ALERT_INTERNAL_ERROR); not bypassed. Not evidence of closure.",
+      "url": "https://hartwoodtulum.com"
+    },
+    {
+      "name": "Gitano Tulum",
+      "reason": "Fetch failed (socket closed, then connection refused); not bypassed. Not evidence of closure.",
+      "url": "https://www.gitanotulum.com"
+    },
+    {
+      "name": "Casa Jaguar",
+      "reason": "Fetch failed with an SSL error (WRONG_VERSION_NUMBER).",
+      "url": "https://www.casajaguartulum.com"
+    },
+    {
+      "name": "Casa Banana",
+      "reason": "Fetch failed with an SSL error (WRONG_VERSION_NUMBER).",
+      "url": "https://www.casabananatulum.com"
+    },
+    {
+      "name": "Kitchen Table",
+      "reason": "Domain redirects to an unrelated gambling site; no official source.",
+      "url": "https://www.kitchentabletulum.com"
+    },
+    {
+      "name": "Raw Love",
+      "reason": "Domain redirects to an unrelated jewellery site; no official source.",
+      "url": "https://rawlovetulum.com"
+    },
+    {
+      "name": "Safari Tulum",
+      "reason": "Domain now carries unrelated betting content; no official source.",
+      "url": "https://www.safaritulum.com"
+    },
+    {
+      "name": "Parque Dos Ojos",
+      "reason": "Domain is now a travel magazine, not the cenote operator; no address or hours.",
+      "url": "https://www.parquedosojos.com"
+    },
+    {
+      "name": "Posada Margherita",
+      "reason": "Address published but no current operating evidence (footer '© 2023', no hours or menu).",
+      "url": "https://www.posadamargherita.com/restaurant"
+    },
+    {
+      "name": "Azulik Tulum / Kin Toh / SFER IK",
+      "reason": "Operator pages read (azulik.com/kin-toh/, /sfer-ik-tulum/, /sfer-ik-uh-may/, /azulik-tulum/) publish no street address.",
+      "url": "https://azulik.com/sfer-ik-tulum/"
+    },
+    {
+      "name": "Rosa Negra Tulum",
+      "reason": "Page returned only a title; no readable address or hours. Group site gruporosanegra.com is a host placeholder.",
+      "url": "https://www.rosanegra.com.mx/tulum"
+    },
+    {
+      "name": "Ki'bok Coffee",
+      "reason": "Only site found is kibokcoffeetulum.shop; could not verify it is the operator's own (hours conflict with other listings).",
+      "url": "https://kibokcoffeetulum.shop"
+    },
+    {
+      "name": "Taqueria Honorio",
+      "reason": "No verifiable official site (only an unverified .shop domain cited by a directory).",
+      "url": ""
+    },
+    {
+      "name": "Cenotes Casa Tortuga",
+      "reason": "Address published (Km 239) but latest dated content is 2025 and online booking date field reads 'Proximamente'; no current operating evidence.",
+      "url": "https://www.cenotescasatortuga.com"
+    },
+    {
+      "name": "Holistika",
+      "reason": "Address published but footer '@2021-2025', no hours; art-walk page 404.",
+      "url": "https://www.holistikatulum.com"
+    },
+    {
+      "name": "Our Habitas Tulum",
+      "reason": "Page returned only a title; nothing readable.",
+      "url": "https://www.ourhabitas.com/tulum/"
+    },
+    {
+      "name": "Matcha Mama",
+      "reason": "Site gives no Tulum branch address or hours.",
+      "url": "https://www.matchamama.com"
+    },
+    {
+      "name": "Burrito Amor",
+      "reason": "Site returned empty content.",
+      "url": "https://www.burritoamor.com"
+    },
+    {
+      "name": "La Zebra",
+      "reason": "No address, hours or dated content on the readable page.",
+      "url": "https://www.lazebratulum.com"
+    },
+    {
+      "name": "La Valise",
+      "reason": "Address lacks a km marker ('Carretera Tulum-Boca Paila'); no hours or dated content.",
+      "url": "https://www.lavalisetulum.com"
+    },
+    {
+      "name": "Casa Malca",
+      "reason": "No street address in page text (map link only).",
+      "url": "https://www.casamalca.com"
+    },
+    {
+      "name": "Encantada",
+      "reason": "Address published but no restaurant details or dated content; only a booking link.",
+      "url": "https://www.encantada.com/"
+    },
+    {
+      "name": "Zamas",
+      "reason": "Page truncated after the address; restaurant page 404; no operating evidence.",
+      "url": "https://www.zamas.com"
+    },
+    {
+      "name": "Alquimia (formerly Akiin) Tulum",
+      "reason": "Address published but only a '© Copyright 2026' footer; no outlets, hours or booking evidence.",
+      "url": "https://www.alquimiatulum.com/"
+    },
+    {
+      "name": "Mezzanine",
+      "reason": "No address or hours in readable content.",
+      "url": "https://www.mezzaninetulum.com"
+    },
+    {
+      "name": "Cabañas La Luna",
+      "reason": "No exact address ('Tulum 77789, Mexico').",
+      "url": "https://www.cabanaslaluna.com"
+    },
+    {
+      "name": "Vagalume",
+      "reason": "No street address in page text; events 'Loading lineup…'.",
+      "url": "https://www.vagalumetulum.com"
+    },
+    {
+      "name": "Coqui Coqui",
+      "reason": "No Tulum address or hours on the page.",
+      "url": "https://www.coquicoqui.com"
+    },
+    {
+      "name": "Autor (Conrad Tulum Riviera Maya)",
+      "reason": "Hilton site returned HTTP 403.",
+      "url": "https://www.hilton.com/en/hotels/cuntuci-conrad-tulum-riviera-maya/dining/"
+    },
+    {
+      "name": "Cetli",
+      "reason": "No official website found (Michelin listing only, not accepted as evidence).",
+      "url": ""
+    },
+    {
+      "name": "Mestixa",
+      "reason": "No official website found (domain does not resolve).",
+      "url": ""
+    },
+    {
+      "name": "Gran Cenote",
+      "reason": "No official operator website found.",
+      "url": ""
+    },
+    {
+      "name": "Sian Ka'an Biosphere Reserve",
+      "reason": "No official CONANP visitor page found.",
+      "url": ""
+    },
+    {
+      "name": "Gin Gin Tulum",
+      "reason": "Domain does not resolve.",
+      "url": "https://www.gingintulum.com"
+    },
+    {
+      "name": "Ziggy's Beach Club",
+      "reason": "Domain does not resolve.",
+      "url": "https://www.ziggysbeachtulum.com"
+    },
+    {
+      "name": "Sanará",
+      "reason": "Domain redirects to sanaracollective.com, which does not resolve.",
+      "url": "https://www.sanaratulum.com"
+    },
+    {
+      "name": "Coco Tulum",
+      "reason": "Redirects to a non-https URL; not read.",
+      "url": "https://www.cocotulum.com"
+    },
+    {
+      "name": "Le Pain Quotidien (Tulum Airport National)",
+      "reason": "airport branch, outside Tulum town",
+      "url": "https://www.lepainquotidien.com/mx/en/locations/Tulum%20Airport%20National/Aeropuerto-Internacional-de-Tulum-Felipe-Carrillo-Puerto,-77796-Macario-G%C3%B3mez,-Terminal-Nacional"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Tulum Archaeological Zone",
+        "Parque del Jaguar (Parque Nacional Tulum)",
+        "Museo Regional de la Costa Oriental (MURECO)",
+        "Muyil Archaeological Zone"
+      ],
+      "bestFirstTimers": [
+        "Tulum Archaeological Zone",
+        "Museo Regional de la Costa Oriental (MURECO)",
+        "Parque del Jaguar (Parque Nacional Tulum)",
+        "Arca"
+      ],
+      "bestRestaurants": [
+        "Arca",
+        "Nü Tulum",
+        "Wild Tulum",
+        "Kapok (Ahau Tulum)"
+      ],
+      "bestBudget": [
+        "Museo Regional de la Costa Oriental (MURECO)",
+        "Parque del Jaguar (Parque Nacional Tulum)",
+        "Nimeño (La Veleta)",
+        "Mamazul Mezcalería"
+      ],
+      "bestLuxury": [
+        "Nomade Tulum",
+        "Bagatelle Tulum",
+        "TAGO Tulum",
+        "Arca"
+      ],
+      "bestCouples": [
+        "Kanan Tulum",
+        "Wild Tulum",
+        "Papaya Playa Project",
+        "Bhanu Sky Kitchen (Aluna Resort Tulum)"
+      ],
+      "bestKids": [
+        "Xel-Há Park",
+        "Ana y José",
+        "Museo Regional de la Costa Oriental (MURECO)"
+      ],
+      "bestSolo": [
+        "Muyil Archaeological Zone",
+        "Nimai Café",
+        "Mamazul Mezcalería",
+        "Museo Regional de la Costa Oriental (MURECO)"
+      ],
+      "bestUnique": [
+        "Muyil Archaeological Zone",
+        "Mamazul Mezcalería",
+        "Papaya Playa Project",
+        "Xel-Há Park"
+      ],
+      "bestBreakfast": [
+        "Mia Tulum",
+        "Kapok (Ahau Tulum)",
+        "Nimeño (La Veleta)",
+        "Casa Maria (Diamante K)"
+      ],
+      "bestLunch": [
+        "Mia Tulum",
+        "Bagatelle Tulum",
+        "Nimeño (La Veleta)",
+        "Nimai Café"
+      ],
+      "bestDinner": [
+        "Arca",
+        "Nü Tulum",
+        "Wild Tulum",
+        "Nomade Tulum"
+      ],
+      "bestCocktails": [
+        "Jungle Bar (Be Tulum)",
+        "Bhanu Sky Kitchen (Aluna Resort Tulum)",
+        "Mamazul Mezcalería",
+        "Kanan Tulum"
+      ],
+      "bestBakeries": [
+        "Nimeño (La Veleta)",
+        "Nimai Café"
+      ],
+      "bestCoffee": [
+        "Nimai Café",
+        "Nimeño (La Veleta)",
+        "Parallel 20° (Aluna Resort Tulum)"
+      ]
+    },
+    "queries": {
+      "Tulum Archaeological Zone": "Zona Arqueológica de Tulum Carretera Federal 307 km 230 Tulum",
+      "Muyil Archaeological Zone": "Zona Arqueológica de Muyil Carretera Federal 307 Tulum",
+      "Museo Regional de la Costa Oriental (MURECO)": "Museo Regional de la Costa Oriental Calle Yalku Parque del Jaguar Tulum",
+      "Parque del Jaguar (Parque Nacional Tulum)": "Parque del Jaguar Carretera Federal 307 Tulum",
+      "Xel-Há Park": "Xel-Há Carretera Federal Chetumal Puerto Juárez km 240 Tulum",
+      "Arca": "Arca Carretera Tulum-Boca Paila km 7.6 Tulum",
+      "Nü Tulum": "Nü Tulum Carretera Tulum-Boca Paila km 8.7 Tulum",
+      "Wild Tulum": "Wild Tulum Zona Hotelera km 10 Tulum",
+      "Nomade Tulum": "Nomade Tulum Carretera Tulum-Boca Paila km 10.5 Tulum",
+      "Jungle Bar (Be Tulum)": "Be Tulum Carretera Tulum-Boca Paila km 10 Tulum",
+      "Kanan Tulum": "Kanan Tulum Carretera Tulum-Boca Paila Tulum",
+      "Papaya Playa Project": "Papaya Playa Project Carretera Tulum-Boca Paila km 4.5 Tulum",
+      "Kapok (Ahau Tulum)": "Ahau Tulum Carretera Tulum-Boca Paila km 7.5 Tulum",
+      "Mia Tulum": "Mia Tulum Zona Hotelera km 7.5 Tulum",
+      "Bagatelle Tulum": "Bagatelle Carretera Tulum-Boca Paila km 8 Tulum",
+      "TAGO Tulum": "TAGO Tulum Carretera Tulum-Boca Paila km 6 Tulum",
+      "Ana y José": "Ana y José Carretera Tulum-Boca Paila km 7 Tulum",
+      "Parallel 20° (Aluna Resort Tulum)": "Aluna Resort Av. Itzamná Aldea Zamá Tulum",
+      "Bhanu Sky Kitchen (Aluna Resort Tulum)": "Aluna Resort Av. Itzamná Aldea Zamá Tulum",
+      "Nimai Café": "Nimai Café Calle 12 Sur La Veleta Tulum",
+      "Nimeño (La Veleta)": "Nimeño Calle 14 Sur La Veleta Tulum",
+      "Mamazul Mezcalería": "Mamazul Andador Kambul Aldea Zama Tulum",
+      "Casa Maria (Diamante K)": "Diamante K Carretera Boca Paila km 2.5 Tulum"
+    },
+    "summary": "Maya ruins, a regional museum, a national park and Muyil, with beach-road dinners, Aldea Zama bars and La Veleta bakeries checked against their own websites.",
+    "highlights": [
+      "Tulum Archaeological Zone",
+      "Museo Regional de la Costa Oriental (MURECO)",
+      "Parque del Jaguar (Parque Nacional Tulum)",
+      "Muyil Archaeological Zone"
+    ],
+    "tip": "MURECO opens Tuesday to Sunday, Nü Tulum serves dinner Wednesday to Monday and Xel-Há Park lists Monday and Wednesday to Sunday as opening days, so plan Tuesday around the Tulum Archaeological Zone, where INAH lists the last entry at 15:30.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Check Tuesday plans",
+        "copy": "MURECO opens Tuesday to Sunday, 9:00 to 17:00, and Nü Tulum serves dinner Wednesday to Monday. Xel-Há Park lists Monday and Wednesday to Sunday as opening days, 8:30 a.m. to 6:00 p.m."
+      },
+      {
+        "label": "Tickets",
+        "value": "Ruins from MXN 80",
+        "copy": "INAH lists a unified Tulum Archaeological Zone rate of MXN 80 for Mexican nationals and MXN 265 for foreign visitors, and Sectur says Mexican visitors enter free on Sundays. MURECO entry is free, per INAH."
+      },
+      {
+        "label": "Walk-ins and booking",
+        "value": "Some tables held",
+        "copy": "Nü Tulum keeps some tables each evening for walk-ins, and Mamazul Mezcalería says you can walk in or book. Bagatelle Tulum holds reservations for 15 minutes, and Wild Tulum sends groups of more than 11 to its group booking system."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress, age, food",
+        "copy": "Bagatelle Tulum asks for casual chic dress with no sportswear or swimsuits, and Kanan Tulum is adults-only. INAH's page for the Tulum ruins lists no food, no pets and no smoking."
+      }
+    ],
+    "dek": "See the ruins early, before the 15:30 last entry, then keep the beach road for dinner and check each venue's opening days before you go.",
+    "intro": [
+      "This guide covers Tulum town, the beach road and the Aldea Zama and La Veleta neighbourhoods, plus day trips to Muyil and Xel-Há, each checked against its operator's own website. Start at the Tulum Archaeological Zone. INAH places its main entrance at km 230 of federal highway 307 and lists hours of 8:00 to 17:00, with last entry at 15:30. The unified ticket is MXN 80 for Mexican nationals and MXN 265 for foreign visitors, and a Sectur release from August 2026 says Mexican visitors enter free on Sundays.",
+      "The ruins sit inside the Parque del Jaguar, which also holds the Museo Regional de la Costa Oriental (MURECO). INAH lists the museum as open Tuesday to Sunday, 9:00 to 17:00, with free entry. CONANP's undated page for Parque Nacional Tulum gives daily hours of 7:00 to 19:00 and does not allow pets. INAH lists Muyil, 25 km south-west of Tulum, as open Monday to Sunday, 8:00 to 17:00. Xel-Há Park, at km 240, lists Monday and Wednesday to Sunday as opening days.",
+      "For dinner on the beach road, Arca says it opens seven days from 5:30 PM. Nü Tulum says it is recommended in the MICHELIN Guide for 2024, 2025 and 2026, serves dinner Wednesday to Monday from 6:00 to 10:30 pm, and holds some tables each evening for walk-ins. Wild Tulum lists 6:00 to 11:00 pm and sends groups of more than 11 to a group booking system. Bagatelle Tulum holds reservations for 15 minutes and asks for casual chic dress, with no sportswear or swimsuits.",
+      "Mornings are easy in town. Nimeño lists 8:00 to 18:00 Monday to Saturday and 8:00 to 16:00 on Sunday for its bakeries, and Nimai Café's site gives 7:15 am to 9:30 pm daily. Parallel 20° at Aluna in Aldea Zama opens at 7 a.m. For drinks, Be Tulum's Jungle Bar lists 9:00 am to 11:00 pm every day, Aluna's rooftop Bhanu Sky Kitchen runs from 5 p.m. to 1 a.m., and Mamazul Mezcalería in Aldea Zama offers guided mezcal tastings daily, whether you walk in or book."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Reach the Tulum Archaeological Zone well before its 15:30 last entry, then walk on to MURECO, which opens Tuesday to Sunday."
+      ],
+      [
+        "A slower morning",
+        "Start with sourdough at Nimeño in La Veleta or breakfast at Mia Tulum, which serves it from 8:00 to 11:00 AM."
+      ],
+      [
+        "Before booking",
+        "Nü Tulum serves dinner Wednesday to Monday and Xel-Há Park lists Monday and Wednesday to Sunday as opening days, so check your dates before you reserve."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several hours come from undated pages and are attributed in the text: CONANP's Parque Nacional Tulum page, Xel-Há's site footer, Nimai Café and Mamazul Mezcalería. Bagatelle Tulum's page gives two different closing times. Nomade Tulum, Papaya Playa Project, TAGO Tulum, Kanan Tulum and Casa Maria (Diamante K) publish no venue hours. Kanan's address is given as a road name plus map coordinates. Hartwood, Gitano, Casa Jaguar and Casa Banana could not be read (TLS errors or refused connections), and the Conrad Tulum (Autor) page returned 403; these are not evidence of closure. Azulik's pages publish no street address, so Kin Toh and SFER IK are left out. Several former restaurant domains now redirect to unrelated sites (Kitchen Table, Raw Love, Safari, Parque Dos Ojos). Few Tulum cafés and bakeries publish their own websites, so coffee and bakery coverage is thin and includes an airport branch.",
+  "injectionLikeText": [],
+  "injectionLikeTextIgnored": [
+    "Cenotes Casa Tortuga (https://www.cenotescasatortuga.com): on the first fetch, the page summarizer reported 'a block of instructions addressed to an AI assistant' and ignored it. A second fetch asking for that text verbatim found none, so no exact wording could be quoted. The place was not confirmed for other reasons. Checked 2026-12-03: a second fetch found no such text, and Cenotes Casa Tortuga is not used in the guide."
+  ]
+}
