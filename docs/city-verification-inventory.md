@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 510. Raw detail records: 511.
-- Source-verified (complete dated evidence format): 125.
+- Source-verified (complete dated evidence format): 126.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 313.
-- Published destinations: 197; country hubs: 20; sitemap URLs: 226.
+- Held back: 312.
+- Published destinations: 198; country hubs: 20; sitemap URLs: 227.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -101,7 +101,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Brighton, United Kingdom | brighton | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Brisbane, Australia | brisbane | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Bristol, United Kingdom | bristol | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Bruges, Belgium | bruges | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
+| Bruges, Belgium | bruges | source-verified | source-checked | 27 | 55 | 15 | 15 | None |
 | Brussels, Belgium | brussels | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
 | Bucharest, Romania | bucharest | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Budapest, Hungary | budapest | source-verified | source-checked | 28 | 53 | 15 | 15 | None |

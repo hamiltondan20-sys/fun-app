@@ -13104,4 +13104,112 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 29 distinct recommendations in this guide were checked against their operators' own websites on December 3, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Bruges, Belgium: source review of 2026-12-03 (docs/content-research/bruges-2026-12-03.md).
+  {
+    const cityKey = "Bruges, Belgium";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Belfort","Basilica of the Holy Blood","Groeningemuseum","Sint-Janshospitaal"],
+      bestFirstTimers: ["Belfort","Historium","Basilica of the Holy Blood","Brouwerij De Halve Maan"],
+      bestRestaurants: ["De Vlaamsche Pot","Zet'Joe","Sans Cravate","Restaurant Breydel De Coninc"],
+      bestBudget: ["Sint-Salvatorskathedraal","Basilica of the Holy Blood","Kantcentrum","Chez Albert (Breidelstraat)"],
+      bestLuxury: ["Zet'Joe","Sans Cravate","Hotel de Orangerie","The Chocolate Line (Simon Stevinplein)"],
+      bestCouples: ["Hotel de Orangerie","Sans Cravate","Concertgebouw Brugge","Bourgogne des Flandres Brewery"],
+      bestKids: ["Choco-Story","Frietmuseum","Historium","Sint-Janshuismolen"],
+      bestSolo: ["Gruuthusemuseum","Kantcentrum","Bruges Beer Experience","Blackbird"],
+      bestUnique: ["Kantcentrum","Concertgebouw Brugge","Sint-Janshuismolen","Bourgogne des Flandres Brewery"],
+      bestBreakfast: ["Blackbird","Le Pain Quotidien (Simon Stevinplein)","Hotel de Orangerie"],
+      bestLunch: ["Bierbrasserie Cambrinus","Brouwerij De Halve Maan","Restaurant Breydel De Coninc","De Vlaamsche Pot"],
+      bestDinner: ["De Vlaamsche Pot","Zet'Joe","Sans Cravate","Bierbrasserie Cambrinus"],
+      bestCocktails: ["Hotel de Orangerie","De Garre","Bruges Beer Experience","Brouwerij De Halve Maan"],
+      bestBakeries: ["Maison La Confiance (Wollestraat)","Chez Albert (Breidelstraat)","The Chocolate Line (Simon Stevinplein)","Le Pain Quotidien (Simon Stevinplein)"],
+      bestCoffee: ["Blackbird","Le Pain Quotidien (Simon Stevinplein)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Belfort": "Belfort Markt 7 Brugge",
+      "Basilica of the Holy Blood": "Basilica of the Holy Blood Burg 13 Brugge",
+      "Groeningemuseum": "Groeningemuseum Dijver 12 Brugge",
+      "Sint-Janshospitaal": "Sint-Janshospitaal Mariastraat 38 Brugge",
+      "Historium": "Historium Markt 1 Brugge",
+      "Brouwerij De Halve Maan": "Brouwerij De Halve Maan Walplein 26 Brugge",
+      "De Vlaamsche Pot": "De Vlaamsche Pot Helmstraat 3 Brugge",
+      "Zet'Joe": "Zet'Joe Langestraat 11 Brugge",
+      "Sans Cravate": "Sans Cravate Langestraat 159 Brugge",
+      "Restaurant Breydel De Coninc": "Breydel De Coninc Breidelstraat 24 Brugge",
+      "Sint-Salvatorskathedraal": "Sint-Salvatorskathedraal Steenstraat Brugge",
+      "Kantcentrum": "Kantcentrum Balstraat 16 Brugge",
+      "Chez Albert (Breidelstraat)": "Chez Albert Breidelstraat 16 Brugge",
+      "Hotel de Orangerie": "Hotel de Orangerie Kartuizerinnenstraat 10 Brugge",
+      "The Chocolate Line (Simon Stevinplein)": "The Chocolate Line Simon Stevinplein 19 Brugge",
+      "Concertgebouw Brugge": "Concertgebouw 't Zand 34 Brugge",
+      "Bourgogne des Flandres Brewery": "Bourgogne des Flandres Wollestraat 26 Brugge",
+      "Choco-Story": "Choco-Story Wijnzakstraat 2 Brugge",
+      "Frietmuseum": "Frietmuseum Vlamingstraat 33 Brugge",
+      "Sint-Janshuismolen": "Sint-Janshuismolen Kruisvest Brugge",
+      "Gruuthusemuseum": "Gruuthusemuseum Dijver 17C Brugge",
+      "Bruges Beer Experience": "Bruges Beer Experience Breidelstraat 3 Brugge",
+      "Blackbird": "Blackbird Jan Van Eyckplein 7 Brugge",
+      "Le Pain Quotidien (Simon Stevinplein)": "Le Pain Quotidien Simon Stevinplein 15 Brugge",
+      "Bierbrasserie Cambrinus": "Bierbrasserie Cambrinus Philipstockstraat 19 Brugge",
+      "De Garre": "De Garre 1 Brugge",
+      "Maison La Confiance (Wollestraat)": "Maison La Confiance Wollestraat 31A Brugge"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Bruges" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "The Belfort, the Holy Blood basilica and the Musea Brugge museums, chocolate, lace and beer visits, plus breakfast spots, bakeries, dinners and bars checked against their own websites.";
+    cityGuide.highlights = ["Belfort","Basilica of the Holy Blood","Groeningemuseum","Sint-Janshospitaal"];
+    cityGuide.tip = "The Groeningemuseum and Sint-Janshospitaal are closed on Mondays and the Gruuthusemuseum on Wednesdays, so use those days for the Belfort, which lists no weekly closing day.";
+    data.destinationFacts[cityKey] = "The Groeningemuseum and Sint-Janshospitaal are closed on Mondays and the Gruuthusemuseum on Wednesdays, so use those days for the Belfort, which lists no weekly closing day.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "The Belfort, the Holy Blood basilica and the Musea Brugge museums, chocolate, lace and beer visits, plus breakfast spots, bakeries, dinners and bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays, Wednesdays, Sundays",
+        "copy": "The Groeningemuseum and Sint-Janshospitaal are closed on Mondays, the Gruuthusemuseum on Wednesdays and the Kantcentrum on Sundays. Zet'Joe is closed on Sundays and Mondays, Sans Cravate on Wednesdays, Thursdays and Sundays, and Restaurant Breydel De Coninc on Wednesdays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Time slot for the Belfort",
+        "copy": "The Belfort recommends booking online and reserving a time slot; last entry is one hour before closing and arriving late may cause your ticket to expire. Standard tickets are €15 at the Groeningemuseum, Gruuthusemuseum and Sint-Janshospitaal, free for under-13s."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Varies by restaurant",
+        "copy": "Bierbrasserie Cambrinus says walk-ins are always welcome, and the Brouwerij De Halve Maan brasserie asks you to book only for groups above 16. Restaurant Breydel De Coninc takes reservations by phone or its web form only and holds tables for a maximum of 15 minutes."
+      },
+      {
+        "label": "Rules",
+        "value": "Steps, ages and services",
+        "copy": "The Belfort climb has 366 steps and the Halve Maan tour 220, some of them steep, so wear suitable shoes. De Vlaamsche Pot seats guests aged 14 and over, and during services the Basilica of the Holy Blood is open only to those attending."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan your museum days around their different closing days, and book the Belfort time slot and your dinner tables before you arrive.",
+      intro: [
+        "Bruges keeps its main sights within walking distance, and every place here was checked on its own website. On the Markt, the Belfort (Markt 7) lists no weekly closing day; its page warns of 366 steps, recommends booking online with a time slot, and sets last entry one hour before closing. A short walk away on the Burg, the Basilica of the Holy Blood lists daily hours of 10:00 to 17:15, with free entry to the basilica and €5 for the museum and treasury. During services, access is limited to those attending.",
+        "Musea Brugge runs several of the city's museums, and their closing days differ. The Groeningemuseum (Dijver 12) and Sint-Janshospitaal (Mariastraat 38) are closed on Mondays, while the Gruuthusemuseum (Dijver 17C) is closed on Wednesdays. A banner on the Groeningemuseum page says the museum will close its doors for four years from 11 January, with the core collection then shown in BRUSK, so check that page before you travel. Standard tickets at all three are €15, free for under-13s, and a Musea Brugge Card gives you 72 hours.",
+        "For something more hands-on, Choco-Story (Wijnzakstraat 2) is open every day from 10:00 to 18:00 with last tickets at 17:00, and lists a closure from 4 to 8 January 2027. The Kantcentrum on Balstraat publishes 2026 prices of €8 for adults, opens Monday to Saturday with its lace workshop running in the afternoon, and is closed on Sundays. Brouwerij De Halve Maan on Walplein runs a 45-minute classic tour with one beer for €16 and warns of 220 steps, some of them steep.",
+        "Book ahead for dinner. De Vlaamsche Pot (Helmstraat 3-5) takes a card guarantee, keeps €35 if you do not show up and seats guests aged 14 and over, though walk-ins are welcome when a table is free. Zet'Joe on Langestraat is closed on Sundays and Mondays and serves its Brugge Die Scone menu per table, while Sans Cravate, further along Langestraat, is closed on Wednesdays, Thursdays and Sundays. For an easier evening, Bierbrasserie Cambrinus is open daily from 11:00 to 22:00. Blackbird on Jan Van Eyckplein recommends reserving breakfast at weekends."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start on the Markt at the Belfort, which lists no weekly closing day, then walk to the Basilica of the Holy Blood, open daily from 10:00 to 17:15."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Blackbird, open Wednesday to Saturday from 08:30, then see the lace workshop at the Kantcentrum, which opens Monday to Saturday."
+        ],
+        [
+          "Before booking",
+          "The Groeningemuseum and Sint-Janshospitaal are closed on Mondays and the Gruuthusemuseum on Wednesdays, and Sans Cravate is closed on Wednesdays, Thursdays and Sundays."
+        ]
+      ],
+      trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 3, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

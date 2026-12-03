@@ -1,0 +1,922 @@
+{
+  "city": "Bruges, Belgium",
+  "checkedOn": "2026-12-03",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Belfort",
+      "kind": "landmark",
+      "url": "https://www.museabrugge.be/en/visit/locations/belfort",
+      "sourceType": "official public operator (Musea Brugge, City of Bruges)",
+      "address": "Markt 7, 8000 Brugge",
+      "operatingEvidence": "2026 notices on the page: open 9 a.m. to 5 p.m. on Monday 4 May 2026 and a 2 March 2026 carillon notice; online booking 'recommended' with time slots, last entry one hour before closing, 366 steps.",
+      "hours": "Summer (1 April to 2 November) 9 a.m. to 8 p.m. daily; winter (3 November to 31 March) Monday to Friday 10 a.m. to 6 p.m., Saturday 9 a.m. to 8 p.m., Sunday 9 a.m. to 6 p.m.; closed 25 December and 1 January",
+      "confidence": "high"
+    },
+    {
+      "name": "Basilica of the Holy Blood",
+      "kind": "landmark",
+      "url": "https://www.holyblood.com/",
+      "sourceType": "operator's own site",
+      "address": "Burg 13 - 8000 Brugge",
+      "operatingEvidence": "Dated programme: English choral concert on 13 December 2026, Christmas Mass on 25 December 2026; closure notice 'Gesloten van maandag 11 januari tot en met zaterdag 16 januari 2027'. Basilica free; museum and treasury €5.",
+      "hours": "Every day 10:00 to 17:15; closed Monday 11 January to Saturday 16 January 2027",
+      "confidence": "high"
+    },
+    {
+      "name": "Groeningemuseum",
+      "kind": "museum",
+      "url": "https://www.museabrugge.be/en/visit/locations/groeningemuseum",
+      "sourceType": "official public operator (Musea Brugge, City of Bruges)",
+      "address": "Dijver 12, 8000 Brugge",
+      "operatingEvidence": "News dated 5 March 2026 and a September 2026 item; standard ticket €15. Banner: 'on 11 January, the museum will close its doors for four years' with the core collection then shown in BRUSK (year not stated).",
+      "hours": "Summer (1 April to 2 November) 10 a.m. to 6 p.m.; winter (3 November to 31 March) 9.30 a.m. to 5 p.m.; 'Closed on Mondays'",
+      "confidence": "high"
+    },
+    {
+      "name": "Gruuthusemuseum",
+      "kind": "museum",
+      "url": "https://www.museabrugge.be/en/visit/locations/gruuthusemuseum",
+      "sourceType": "official public operator (Musea Brugge, City of Bruges)",
+      "address": "Dijver 17C, 8000 Brugge",
+      "operatingEvidence": "Related news dated 5 March 2026 on new closing days; standard ticket €15, combined ticket with the O.L.V.-kerk Museum €19.",
+      "hours": "'Open from 9.30 a.m. to 5 p.m.'; 'Closed on Wednesdays'; 24 and 31 December until 4 p.m.; closed 25 December and 1 January",
+      "confidence": "high"
+    },
+    {
+      "name": "Sint-Janshospitaal",
+      "kind": "museum",
+      "url": "https://www.museabrugge.be/en/visit/locations/sint-janshospitaal",
+      "sourceType": "official public operator (Musea Brugge, City of Bruges)",
+      "address": "Mariastraat 38, 8000 Brugge",
+      "operatingEvidence": "Current location page with hours and tickets (standard €15, under 13 free) and the Closer to Memling Experience (ages 7+); no 2026-dated item on the page itself.",
+      "hours": "9.30 a.m. to 5 p.m.; 'Closed on Mondays'; closed 25 December and 1 January",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sint-Salvatorskathedraal",
+      "kind": "landmark",
+      "url": "https://www.sintsalvatorskathedraal.be/index.html",
+      "sourceType": "operator's own site",
+      "address": "Steenstraat, 8000 Brugge",
+      "operatingEvidence": "Published visiting and Mass times; 'Er is vrije toegang voor iedereen' (free entry for all). Only 2026 reference is the footer copyright.",
+      "hours": "Monday to Friday 10:00-13:00 and 14:00-17:30; Saturday 10:00-13:00 and 14:00-15:30; Sunday 14:00-17:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Historium",
+      "kind": "museum",
+      "url": "https://www.historium.be/en",
+      "sourceType": "operator's own site",
+      "address": "Markt 1, 8000 Bruges, Belgium",
+      "operatingEvidence": "Online ticket sales: 'Buy your tickets online now!' and tickets 'online or on-site at the Historium Ticket Desk'. No 2026-dated content.",
+      "hours": "not published on the pages read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Choco-Story",
+      "kind": "museum",
+      "url": "https://choco-story-brugge.be/en/",
+      "sourceType": "operator's own site",
+      "address": "Wijnzakstraat 2 (Sint-Jansplein), 8000 Bruges",
+      "operatingEvidence": "Closure notice: 'closed on 25/12, 01/01 and from 04th – 08th January 2027'; online tickets and workshops.",
+      "hours": "'open every day from 10am to 6pm (last tickets at 5pm)'; 24 and 31 December close at 4 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Frietmuseum",
+      "kind": "museum",
+      "url": "https://www.frietmuseum-brugge.be/",
+      "sourceType": "operator's own site",
+      "address": "Vlamingstraat 33, 8000 Brugge",
+      "operatingEvidence": "'Wij zijn 7 dagen op 7 open' and online ticket sales, including a combination ticket with Choco-Story. No 2026-dated content.",
+      "hours": "open seven days a week; times not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Brouwerij De Halve Maan",
+      "kind": "meal",
+      "url": "https://www.halvemaan.be/en/visit/restaurant",
+      "sourceType": "operator's own site",
+      "address": "Walplein, 26 - 8000 Brugge",
+      "operatingEvidence": "Brasserie hours and a seasonal list including 'Straffe Hendrik Wild 2026'; brewery tours bookable online (classic tour €16, about 45 minutes, '220 steps'; XL tour weekends only).",
+      "hours": "Restaurant: lunch 12:00-15:00 daily, dinner 18:00-21:00 Thursday to Saturday; bar 11:00-18:00 (Thursday to Saturday until 21:00)",
+      "confidence": "high"
+    },
+    {
+      "name": "Bourgogne des Flandres Brewery",
+      "kind": "landmark",
+      "url": "https://www.bourgognedesflandres.be/",
+      "sourceType": "operator's own site",
+      "address": "Wollestraat 26, 8000 Brugge",
+      "operatingEvidence": "Online booking with 'confirmation immédiate'; ticket listing runs from 21 November 2026 to 31 December 2027; Blending Experience Friday to Sunday at 17:00; under-12s free with an adult.",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bruges Beer Experience",
+      "kind": "museum",
+      "url": "https://www.mybeerexperience.com/",
+      "sourceType": "operator's own site",
+      "address": "Breidelstraat 3, 8000 Bruges, Belgium",
+      "operatingEvidence": "Published daily hours and online tickets; bar offers four beers for €12; 'Closed on Christmas and New Year's day'. Copyright dated 2024, so medium confidence.",
+      "hours": "Museum 10 am to 6 pm daily, last entry one hour before closing; bar and shop 10 am to 6:30 pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kantcentrum",
+      "kind": "museum",
+      "url": "https://www.kantcentrum.eu/nl/-info-contact",
+      "sourceType": "operator's own site",
+      "address": "Balstraat 16 8000 Brugge (België)",
+      "operatingEvidence": "'Prijzen 2026': €8 adults, €6 reduced; homepage lists 'Workshops 2026 - 2027'.",
+      "hours": "'Museum & shop open van 9.30u tot 17u' Monday to Saturday; lace workshop Monday to Saturday 14:00-17:00; closed every Sunday and listed public holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Concertgebouw Brugge",
+      "kind": "landmark",
+      "url": "https://www.concertgebouw.be/en",
+      "sourceType": "operator's own site",
+      "address": "'t Zand 34, 8000 Brugge, Belgium",
+      "operatingEvidence": "December 2026 programme (December Dance 26 festival, 2 to 13 December 2026); Concertgebouw Circuit tickets €12 (26 and under €6), visit about 60 minutes.",
+      "hours": "Circuit hours not published on the pages read (referred to ticket shop)",
+      "confidence": "high"
+    },
+    {
+      "name": "Sint-Janshuismolen",
+      "kind": "scenic",
+      "url": "https://www.museabrugge.be/en/visit/locations/sint-janshuismolen",
+      "sourceType": "official public operator (Musea Brugge, City of Bruges)",
+      "address": "Kruisvest -, 8000 Brugge",
+      "operatingEvidence": "Current location page with seasonal hours and tickets (€5, under 13 free); no 2026-dated item on the page.",
+      "hours": "1 April to 2 November 9.30 a.m.-12.30 p.m. and 1.30-5 p.m., closed Mondays; 3 November to 31 March closed, except 'From December, open every second Sunday of the month'",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zet'Joe",
+      "kind": "meal",
+      "url": "https://www.zetjoe.be/",
+      "sourceType": "operator's own site",
+      "address": "Langestraat 11, 8000 Brugge",
+      "operatingEvidence": "Page headed 'Kerst & oudjaar 2026' with menus; Brugge Die Scone menu €193 per person, served per table; online reservations.",
+      "hours": "'Gesloten op zondag en maandag'; annual leave 'gesloten van 4 januari t.e.m. 22 januari' (year not stated)",
+      "confidence": "high"
+    },
+    {
+      "name": "Sans Cravate",
+      "kind": "meal",
+      "url": "https://www.sanscravate.be/contact",
+      "sourceType": "operator's own site",
+      "address": "Langestraat 159 8000 Brugge",
+      "operatingEvidence": "Holiday takeaway ordering with pickup 'Thursday 24/12' and 31/12 (matches 2026 weekdays); online booking via Zenchef.",
+      "hours": "Monday, Tuesday, Friday, Saturday: lunch from 12:00 (last orders 13:30), dinner from 19:00 (last orders 20:30); closed Wednesday, Thursday and Sunday",
+      "confidence": "high"
+    },
+    {
+      "name": "De Vlaamsche Pot",
+      "kind": "meal",
+      "url": "https://www.devlaamschepot.be/en/contact",
+      "sourceType": "operator's own site",
+      "address": "Helmstraat 3-5, 8000 Brugge",
+      "operatingEvidence": "Zenchef booking with card guarantee (keeps 'de 35 euro' for no-shows); walk-ins welcome if a table is free; guests 14 and over; footer © 2026.",
+      "hours": "Wednesday-Friday from 17.30h; Saturday-Sunday from 12h",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bierbrasserie Cambrinus",
+      "kind": "meal",
+      "url": "https://www.bierbrasseriecambrinus.eu/",
+      "sourceType": "operator's own site",
+      "address": "Philipstockstraat 19, 8000 Brugge",
+      "operatingEvidence": "'Open 7 days a week for lunch and dinner'; Zenchef booking; 'Walk-ins are always welcome!'. Menu PDF labelled 2025.",
+      "hours": "Daily 11:00 to 22:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Restaurant Breydel De Coninc",
+      "kind": "meal",
+      "url": "https://www.restaurant-breydel.be/",
+      "sourceType": "operator's own site",
+      "address": "Breidelstraat 24, 8000 Brugge",
+      "operatingEvidence": "Reservations by phone or form only; tables held 'maximum 15 minutes'; footer © 2026.",
+      "hours": "12:00-14:30 and 18:00-21:30; 'Wij zijn gesloten op woensdag'",
+      "confidence": "medium"
+    },
+    {
+      "name": "De Garre",
+      "kind": "bar",
+      "url": "https://www.degarre.be/",
+      "sourceType": "operator's own site",
+      "address": "De Garre 1, 8000 Brugge",
+      "operatingEvidence": "Dated closure list: 08/12/26, 25/12/26, 31/12/26, 01/01/27 and '04/01/27 t.e.m. 26/01/27'.",
+      "hours": "Monday-Tuesday 12.00-19.00; Wednesday-Sunday 12.00-23.00",
+      "confidence": "high"
+    },
+    {
+      "name": "The Chocolate Line (Simon Stevinplein)",
+      "kind": "bakery",
+      "url": "https://www.thechocolateline.be/",
+      "sourceType": "operator's own site",
+      "address": "Simon Stevinplein 19 - 8000 Brugge",
+      "operatingEvidence": "Year-end hours dated 24/12/2026 to 03/01/2027; '25/12/2026: GESLOTEN'.",
+      "hours": "Tuesday to Saturday 9h30-18h30; Sunday and Monday 10h30-18h30",
+      "confidence": "high"
+    },
+    {
+      "name": "Chez Albert (Breidelstraat)",
+      "kind": "bakery",
+      "url": "https://www.chezalbert.be/locations",
+      "sourceType": "operator's own site",
+      "address": "Breidelstraat 16 8000 Brugge",
+      "operatingEvidence": "Branch hours published on the locations page; homepage shows customer reviews dated September to November 2026.",
+      "hours": "Published as Monday 9:00 AM-10:30 PM, Saturday-Sunday 9:00 AM-11:00 PM; weekday entries printed as '9:00 PM' (likely typo)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Maison La Confiance (Wollestraat)",
+      "kind": "bakery",
+      "url": "https://maisonlaconfiance.be/",
+      "sourceType": "operator's own site",
+      "address": "Wollestraat 31A, 8000 Brugge, België",
+      "operatingEvidence": "Artisan biscuit bakery 'Handmade in Brugge' with published hours; Sundays open only in school holidays, long weekends and 'in november & december'. No 2026-dated content.",
+      "hours": "Monday to Saturday 10:00-18:00; Sunday 10:00-17:00 (seasonal); closed Christmas and New Year",
+      "confidence": "medium"
+    },
+    {
+      "name": "Blackbird",
+      "kind": "cafe",
+      "url": "https://www.blackbird-bruges.com/",
+      "sourceType": "operator's own site",
+      "address": "Jan Van Eyckplein 7, 8000 Brugge",
+      "operatingEvidence": "'Reservation is recommended especially during the weekend'; booking form; footer '© Blackbird Coffee Club 2026'.",
+      "hours": "Wednesday to Saturday 08:30-16:00; Sunday 09:30-14:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Le Pain Quotidien (Simon Stevinplein)",
+      "kind": "cafe",
+      "url": "https://www.lepainquotidien.com/be/en/stores/brugge",
+      "sourceType": "operator's own site",
+      "address": "Simon Stevinplein 15, Brugge",
+      "operatingEvidence": "Holiday hours dated 24 December 2026 (07:30-16:00), 25 December 2026 (closed) and 1 January 2027 (09:00-18:00).",
+      "hours": "Every day 07:30 until 18:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Hotel de Orangerie",
+      "kind": "bar",
+      "url": "https://www.hotelorangerie.be/",
+      "sourceType": "operator's own site",
+      "address": "Kartuizerinnenstraat 10 8000 Brugge, België",
+      "operatingEvidence": "Live booking widget (dates 2026/11/18-19); bar listed; afternoon tea '(reservation required)'; breakfast by advance reservation, €40 for non-hotel guests.",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "A local market in Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal from Belgium",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cooking or tasting experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market in Your main base in Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-focused walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature dinner from Belgium",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tasting or cooking experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided market walk in Your main base in Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-cost local meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free neighborhood wandering",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A casual cafe stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private food walk or cooking class",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for a day trip",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly market walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A local market in Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Bruges market or cafe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided food walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class or tasting",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Belgium",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A local market in Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A local market in Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A local market in Bruges and A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Belgium near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A local market in Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Bruges",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Restaurant De Stove",
+      "reason": "fetch failed: SSL error (WRONG_VERSION_NUMBER); not bypassed",
+      "url": "https://www.restaurantdestove.be/"
+    },
+    {
+      "name": "Bistro Refter",
+      "reason": "fetch failed: self-signed certificate; not bypassed (Zet'Joe's page says it is open at Molenmeers 2)",
+      "url": "https://www.bistrorefter.com/"
+    },
+    {
+      "name": "Den Dyver",
+      "reason": "fetch failed: domain not found",
+      "url": "https://www.dendyver.be/"
+    },
+    {
+      "name": "Den Gouden Harynck",
+      "reason": "official site says the restaurant 'closed in January 2023' (private dining and guesthouse only)",
+      "url": "https://www.goudenharynck.be/"
+    },
+    {
+      "name": "Le Trappiste",
+      "reason": "domain is a parked page with no venue content",
+      "url": "https://www.letrappiste.be/"
+    },
+    {
+      "name": "'t Brugs Beertje",
+      "reason": "address published (Kemelstraat 5) but no hours or current operating evidence on official site",
+      "url": "https://www.brugsbeertje.be/en"
+    },
+    {
+      "name": "Groot Vlaenderen",
+      "reason": "fetch failed: SSL error (DECRYPTION_FAILED_OR_BAD_RECORD_MAC); not bypassed",
+      "url": "https://www.grootvlaenderen.be/"
+    },
+    {
+      "name": "Comptoir des Arts",
+      "reason": "fetch failed: domain not found",
+      "url": "https://www.comptoirdesarts.be/"
+    },
+    {
+      "name": "Chocolatier Dumon",
+      "reason": "official homepage lists only a Torhout address; no Bruges branch address published",
+      "url": "https://www.chocolatierdumon.be/"
+    },
+    {
+      "name": "Juliette's",
+      "reason": "www host failed with certificate name mismatch; non-www domain redirects to Maison La Confiance, confirmed under that name",
+      "url": "https://www.juliettes.be/"
+    },
+    {
+      "name": "Li O Lait",
+      "reason": "fetch failed: domain not found",
+      "url": "https://liolait.be/"
+    },
+    {
+      "name": "Vero Caffè",
+      "reason": "fetch failed: domain not found",
+      "url": "https://www.verocaffe.be/"
+    },
+    {
+      "name": "Dees Koffiebranders",
+      "reason": "fetch failed: domain not found; no other official site located",
+      "url": "https://www.deeskoffiebranders.be/"
+    },
+    {
+      "name": "Cafuné",
+      "reason": "fetch failed: domain not found",
+      "url": "https://www.cafune.be/"
+    },
+    {
+      "name": "That's Toast",
+      "reason": "fetch failed: domain not found",
+      "url": "https://www.thatstoast.be/"
+    },
+    {
+      "name": "Bar Ran",
+      "reason": "no official website located (guessed domain not found); only tourism-board and review listings",
+      "url": "https://www.barran.be/"
+    },
+    {
+      "name": "Books & Brunch",
+      "reason": "official page returned no readable content",
+      "url": "https://www.booksandbrunch.be/"
+    },
+    {
+      "name": "Onze-Lieve-Vrouwekerk",
+      "reason": "Musea Brugge location page not found (404) at tried URLs; not confirmed",
+      "url": "https://www.museabrugge.be/en/visit/locations/onze-lieve-vrouwekerk"
+    },
+    {
+      "name": "Begijnhof (Ten Wijngaarde)",
+      "reason": "operator site not reachable (domain not found); tourism-board pages not usable as evidence",
+      "url": "https://www.monasteriumdewijngaard.be/"
+    },
+    {
+      "name": "Hotel Dukes' Palace",
+      "reason": "official page gives no bar or restaurant hours and no 2026-dated content",
+      "url": "https://www.hoteldukespalace.com/"
+    },
+    {
+      "name": "The Pand Hotel",
+      "reason": "fetch failed: domain not found",
+      "url": "https://www.thepand.be/"
+    },
+    {
+      "name": "Wednesday market (Markt)",
+      "reason": "no official City of Bruges page with market details found; only tourism-board and third-party listings",
+      "url": "https://www.brugge.be/"
+    },
+    {
+      "name": "Minnewaterpark / Koningin Astridpark",
+      "reason": "no official city page found; only tourism-board and third-party listings",
+      "url": "https://www.brugge.be/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Belfort",
+        "Basilica of the Holy Blood",
+        "Groeningemuseum",
+        "Sint-Janshospitaal"
+      ],
+      "bestFirstTimers": [
+        "Belfort",
+        "Historium",
+        "Basilica of the Holy Blood",
+        "Brouwerij De Halve Maan"
+      ],
+      "bestRestaurants": [
+        "De Vlaamsche Pot",
+        "Zet'Joe",
+        "Sans Cravate",
+        "Restaurant Breydel De Coninc"
+      ],
+      "bestBudget": [
+        "Sint-Salvatorskathedraal",
+        "Basilica of the Holy Blood",
+        "Kantcentrum",
+        "Chez Albert (Breidelstraat)"
+      ],
+      "bestLuxury": [
+        "Zet'Joe",
+        "Sans Cravate",
+        "Hotel de Orangerie",
+        "The Chocolate Line (Simon Stevinplein)"
+      ],
+      "bestCouples": [
+        "Hotel de Orangerie",
+        "Sans Cravate",
+        "Concertgebouw Brugge",
+        "Bourgogne des Flandres Brewery"
+      ],
+      "bestKids": [
+        "Choco-Story",
+        "Frietmuseum",
+        "Historium",
+        "Sint-Janshuismolen"
+      ],
+      "bestSolo": [
+        "Gruuthusemuseum",
+        "Kantcentrum",
+        "Bruges Beer Experience",
+        "Blackbird"
+      ],
+      "bestUnique": [
+        "Kantcentrum",
+        "Concertgebouw Brugge",
+        "Sint-Janshuismolen",
+        "Bourgogne des Flandres Brewery"
+      ],
+      "bestBreakfast": [
+        "Blackbird",
+        "Le Pain Quotidien (Simon Stevinplein)",
+        "Hotel de Orangerie"
+      ],
+      "bestLunch": [
+        "Bierbrasserie Cambrinus",
+        "Brouwerij De Halve Maan",
+        "Restaurant Breydel De Coninc",
+        "De Vlaamsche Pot"
+      ],
+      "bestDinner": [
+        "De Vlaamsche Pot",
+        "Zet'Joe",
+        "Sans Cravate",
+        "Bierbrasserie Cambrinus"
+      ],
+      "bestCocktails": [
+        "Hotel de Orangerie",
+        "De Garre",
+        "Bruges Beer Experience",
+        "Brouwerij De Halve Maan"
+      ],
+      "bestBakeries": [
+        "Maison La Confiance (Wollestraat)",
+        "Chez Albert (Breidelstraat)",
+        "The Chocolate Line (Simon Stevinplein)",
+        "Le Pain Quotidien (Simon Stevinplein)"
+      ],
+      "bestCoffee": [
+        "Blackbird",
+        "Le Pain Quotidien (Simon Stevinplein)"
+      ]
+    },
+    "queries": {
+      "Belfort": "Belfort Markt 7 Brugge",
+      "Basilica of the Holy Blood": "Basilica of the Holy Blood Burg 13 Brugge",
+      "Groeningemuseum": "Groeningemuseum Dijver 12 Brugge",
+      "Gruuthusemuseum": "Gruuthusemuseum Dijver 17C Brugge",
+      "Sint-Janshospitaal": "Sint-Janshospitaal Mariastraat 38 Brugge",
+      "Sint-Salvatorskathedraal": "Sint-Salvatorskathedraal Steenstraat Brugge",
+      "Historium": "Historium Markt 1 Brugge",
+      "Choco-Story": "Choco-Story Wijnzakstraat 2 Brugge",
+      "Frietmuseum": "Frietmuseum Vlamingstraat 33 Brugge",
+      "Brouwerij De Halve Maan": "Brouwerij De Halve Maan Walplein 26 Brugge",
+      "Bourgogne des Flandres Brewery": "Bourgogne des Flandres Wollestraat 26 Brugge",
+      "Bruges Beer Experience": "Bruges Beer Experience Breidelstraat 3 Brugge",
+      "Kantcentrum": "Kantcentrum Balstraat 16 Brugge",
+      "Concertgebouw Brugge": "Concertgebouw 't Zand 34 Brugge",
+      "Sint-Janshuismolen": "Sint-Janshuismolen Kruisvest Brugge",
+      "Zet'Joe": "Zet'Joe Langestraat 11 Brugge",
+      "Sans Cravate": "Sans Cravate Langestraat 159 Brugge",
+      "De Vlaamsche Pot": "De Vlaamsche Pot Helmstraat 3 Brugge",
+      "Bierbrasserie Cambrinus": "Bierbrasserie Cambrinus Philipstockstraat 19 Brugge",
+      "Restaurant Breydel De Coninc": "Breydel De Coninc Breidelstraat 24 Brugge",
+      "De Garre": "De Garre 1 Brugge",
+      "The Chocolate Line (Simon Stevinplein)": "The Chocolate Line Simon Stevinplein 19 Brugge",
+      "Chez Albert (Breidelstraat)": "Chez Albert Breidelstraat 16 Brugge",
+      "Maison La Confiance (Wollestraat)": "Maison La Confiance Wollestraat 31A Brugge",
+      "Blackbird": "Blackbird Jan Van Eyckplein 7 Brugge",
+      "Le Pain Quotidien (Simon Stevinplein)": "Le Pain Quotidien Simon Stevinplein 15 Brugge",
+      "Hotel de Orangerie": "Hotel de Orangerie Kartuizerinnenstraat 10 Brugge"
+    },
+    "summary": "The Belfort, the Holy Blood basilica and the Musea Brugge museums, chocolate, lace and beer visits, plus breakfast spots, bakeries, dinners and bars checked against their own websites.",
+    "highlights": [
+      "Belfort",
+      "Basilica of the Holy Blood",
+      "Groeningemuseum",
+      "Sint-Janshospitaal"
+    ],
+    "tip": "The Groeningemuseum and Sint-Janshospitaal are closed on Mondays and the Gruuthusemuseum on Wednesdays, so use those days for the Belfort, which lists no weekly closing day.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays, Wednesdays, Sundays",
+        "copy": "The Groeningemuseum and Sint-Janshospitaal are closed on Mondays, the Gruuthusemuseum on Wednesdays and the Kantcentrum on Sundays. Zet'Joe is closed on Sundays and Mondays, Sans Cravate on Wednesdays, Thursdays and Sundays, and Restaurant Breydel De Coninc on Wednesdays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Time slot for the Belfort",
+        "copy": "The Belfort recommends booking online and reserving a time slot; last entry is one hour before closing and arriving late may cause your ticket to expire. Standard tickets are €15 at the Groeningemuseum, Gruuthusemuseum and Sint-Janshospitaal, free for under-13s."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Varies by restaurant",
+        "copy": "Bierbrasserie Cambrinus says walk-ins are always welcome, and the Brouwerij De Halve Maan brasserie asks you to book only for groups above 16. Restaurant Breydel De Coninc takes reservations by phone or its web form only and holds tables for a maximum of 15 minutes."
+      },
+      {
+        "label": "Rules",
+        "value": "Steps, ages and services",
+        "copy": "The Belfort climb has 366 steps and the Halve Maan tour 220, some of them steep, so wear suitable shoes. De Vlaamsche Pot seats guests aged 14 and over, and during services the Basilica of the Holy Blood is open only to those attending."
+      }
+    ],
+    "dek": "Plan your museum days around their different closing days, and book the Belfort time slot and your dinner tables before you arrive.",
+    "intro": [
+      "Bruges keeps its main sights within walking distance, and every place here was checked on its own website. On the Markt, the Belfort (Markt 7) lists no weekly closing day; its page warns of 366 steps, recommends booking online with a time slot, and sets last entry one hour before closing. A short walk away on the Burg, the Basilica of the Holy Blood lists daily hours of 10:00 to 17:15, with free entry to the basilica and €5 for the museum and treasury. During services, access is limited to those attending.",
+      "Musea Brugge runs several of the city's museums, and their closing days differ. The Groeningemuseum (Dijver 12) and Sint-Janshospitaal (Mariastraat 38) are closed on Mondays, while the Gruuthusemuseum (Dijver 17C) is closed on Wednesdays. A banner on the Groeningemuseum page says the museum will close its doors for four years from 11 January, with the core collection then shown in BRUSK, so check that page before you travel. Standard tickets at all three are €15, free for under-13s, and a Musea Brugge Card gives you 72 hours.",
+      "For something more hands-on, Choco-Story (Wijnzakstraat 2) is open every day from 10:00 to 18:00 with last tickets at 17:00, and lists a closure from 4 to 8 January 2027. The Kantcentrum on Balstraat publishes 2026 prices of €8 for adults, opens Monday to Saturday with its lace workshop running in the afternoon, and is closed on Sundays. Brouwerij De Halve Maan on Walplein runs a 45-minute classic tour with one beer for €16 and warns of 220 steps, some of them steep.",
+      "Book ahead for dinner. De Vlaamsche Pot (Helmstraat 3-5) takes a card guarantee, keeps €35 if you do not show up and seats guests aged 14 and over, though walk-ins are welcome when a table is free. Zet'Joe on Langestraat is closed on Sundays and Mondays and serves its Brugge Die Scone menu per table, while Sans Cravate, further along Langestraat, is closed on Wednesdays, Thursdays and Sundays. For an easier evening, Bierbrasserie Cambrinus is open daily from 11:00 to 22:00. Blackbird on Jan Van Eyckplein recommends reserving breakfast at weekends."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start on the Markt at the Belfort, which lists no weekly closing day, then walk to the Basilica of the Holy Blood, open daily from 10:00 to 17:15."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Blackbird, open Wednesday to Saturday from 08:30, then see the lace workshop at the Kantcentrum, which opens Monday to Saturday."
+      ],
+      [
+        "Before booking",
+        "The Groeningemuseum and Sint-Janshospitaal are closed on Mondays and the Gruuthusemuseum on Wednesdays, and Sans Cravate is closed on Wednesdays, Thursdays and Sundays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several sites could not be read: Restaurant De Stove, Bistro Refter and Groot Vlaenderen failed with certificate or SSL errors, and Den Dyver, Comptoir des Arts, Li O Lait, Vero Caffè, Dees Koffiebranders, Cafuné, That's Toast and The Pand Hotel returned no DNS record; Books & Brunch returned no readable content. Musea Brugge pages were rate-limited (HTTP 429) on some requests and read on retry; the Onze-Lieve-Vrouwekerk page was not found. Hours were not published on the pages read for Historium, Bourgogne des Flandres Brewery, Hotel de Orangerie and the Concertgebouw Circuit, and the Frietmuseum gives days but not times. The Groeningemuseum renovation banner gives 11 January without a year, a 5 March 2026 Musea Brugge notice announced new closing days whose text was not readable (the location pages' current days are used), and the Chez Albert Breidelstraat weekday hours appear to contain a typo. No dedicated cocktail bar could be confirmed, so the cocktails list uses a hotel bar and beer bars. Sint-Janshuismolen is closed in winter except every second Sunday from December.",
+  "injectionLikeText": []
+}
