@@ -13323,4 +13323,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 3, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Dubrovnik, Croatia: source review of 2026-12-03 (docs/content-research/dubrovnik-2026-12-03.md).
+  {
+    const cityKey = "Dubrovnik, Croatia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Dubrovnik City Walls","Lovrjenac Fortress","Lokrum Reserve","Rector's Palace (Cultural History Museum)"],
+      bestFirstTimers: ["Dubrovnik City Walls","Rector's Palace (Cultural History Museum)","Lovrjenac Fortress","Maritime Museum (Fort St John)"],
+      bestRestaurants: ["Pantarul","Restaurant Dubrovnik","Vapor (Hotel Bellevue)","Stara Loza (Prijeko Palace)"],
+      bestBudget: ["Tržnica Gruž (Gruž Market)","Archaeological Museum (Revelin Fort)","Ethnographic Museum (Rupe Granary)"],
+      bestLuxury: ["Sensus (Hotel Excelsior)","Vapor (Hotel Bellevue)","Abakus Piano Bar (Hotel Excelsior)","Restaurant Dubrovnik"],
+      bestCouples: ["Lovrjenac Fortress","Spice Lounge (Hotel Bellevue)","Sunset Lounge (Hotel Dubrovnik Palace)","Restaurant Dubrovnik"],
+      bestKids: ["Lokrum Reserve","Natural History Museum Dubrovnik","Maritime Museum (Fort St John)"],
+      bestSolo: ["Museum of Modern Art Dubrovnik","Dulčić Masle Pulitika Gallery","D'vino Wine Bar"],
+      bestUnique: ["Lokrum Reserve","Ethnographic Museum (Rupe Granary)"],
+      bestBreakfast: ["Salin (Hotel Excelsior)","Elafiti Restaurant (Hotel Dubrovnik Palace)","Stara Loza (Prijeko Palace)","Vapor (Hotel Bellevue)"],
+      bestLunch: ["Pantarul","Bota Šare Oyster & Sushi Bar (Dubrovnik)","Stara Loza (Prijeko Palace)","Gradska Kavana Arsenal"],
+      bestDinner: ["Restaurant Dubrovnik","Pantarul","Kopun","Sensus (Hotel Excelsior)"],
+      bestCocktails: ["Abakus Piano Bar (Hotel Excelsior)","Spice Lounge (Hotel Bellevue)","Sunset Lounge (Hotel Dubrovnik Palace)","D'vino Wine Bar"],
+      bestBakeries: [],
+      bestCoffee: ["Gradska Kavana Arsenal","Abakus Piano Bar (Hotel Excelsior)","Sunset Lounge (Hotel Dubrovnik Palace)","Stara Loza (Prijeko Palace)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Dubrovnik City Walls": "Dubrovnik City Walls Old Town Dubrovnik",
+      "Lovrjenac Fortress": "Lovrjenac Fortress Pile Dubrovnik",
+      "Lokrum Reserve": "Lokrum Island Dubrovnik",
+      "Rector's Palace (Cultural History Museum)": "Rector's Palace Pred Dvorom 3 Dubrovnik",
+      "Maritime Museum (Fort St John)": "Maritime Museum Fort St John Dubrovnik",
+      "Pantarul": "Pantarul Kralja Tomislava 1 Dubrovnik",
+      "Restaurant Dubrovnik": "Restaurant Dubrovnik Marojice Kaboge 5 Dubrovnik",
+      "Vapor (Hotel Bellevue)": "Vapor Hotel Bellevue Pera Čingrije 7 Dubrovnik",
+      "Stara Loza (Prijeko Palace)": "Stara Loza Prijeko Palace Prijeko 22 Dubrovnik",
+      "Tržnica Gruž (Gruž Market)": "Tržnica Gruž Obala Stjepana Radića 21 Dubrovnik",
+      "Archaeological Museum (Revelin Fort)": "Revelin Fort Archaeological Museum Dubrovnik",
+      "Ethnographic Museum (Rupe Granary)": "Ethnographic Museum Rupe Granary Dubrovnik",
+      "Sensus (Hotel Excelsior)": "Sensus Hotel Excelsior Frana Supila 12 Dubrovnik",
+      "Abakus Piano Bar (Hotel Excelsior)": "Abakus Piano Bar Hotel Excelsior Frana Supila 12 Dubrovnik",
+      "Spice Lounge (Hotel Bellevue)": "Spice Lounge Hotel Bellevue Pera Čingrije 7 Dubrovnik",
+      "Sunset Lounge (Hotel Dubrovnik Palace)": "Sunset Lounge Hotel Dubrovnik Palace Masarykov put 20 Dubrovnik",
+      "Natural History Museum Dubrovnik": "Natural History Museum Androvićeva 1 Dubrovnik",
+      "Museum of Modern Art Dubrovnik": "Museum of Modern Art Put Frana Supila 23 Dubrovnik",
+      "Dulčić Masle Pulitika Gallery": "Dulčić Masle Pulitika Gallery Držićeva poljana 1 Dubrovnik",
+      "D'vino Wine Bar": "D'vino Wine Bar Palmotićeva 4a Dubrovnik",
+      "Salin (Hotel Excelsior)": "Salin Hotel Excelsior Frana Supila 12 Dubrovnik",
+      "Elafiti Restaurant (Hotel Dubrovnik Palace)": "Elafiti Restaurant Hotel Dubrovnik Palace Masarykov put 20 Dubrovnik",
+      "Bota Šare Oyster & Sushi Bar (Dubrovnik)": "Bota Šare Oyster & Sushi Bar Peline 4 Dubrovnik",
+      "Gradska Kavana Arsenal": "Gradska Kavana Arsenal Pred Dvorom 1 Dubrovnik",
+      "Kopun": "Kopun Poljana Ruđera Boškovića 7 Dubrovnik"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Dubrovnik" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "City walls, fortresses, Lokrum and the city's museums, with a market, restaurants, hotel bars and breakfast terraces checked against their own websites.";
+    cityGuide.highlights = ["Dubrovnik City Walls","Lovrjenac Fortress","Lokrum Reserve","Rector's Palace (Cultural History Museum)"];
+    cityGuide.tip = "The City Walls open every day except 25 December, but from November to March the Rector's Palace closes on Mondays and the Maritime Museum on Wednesdays, so plan museum days around those.";
+    data.destinationFacts[cityKey] = "The City Walls open every day except 25 December, but from November to March the Rector's Palace closes on Mondays and the Maritime Museum on Wednesdays, so plan museum days around those.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "City walls, fortresses, Lokrum and the city's museums, with a market, restaurants, hotel bars and breakfast terraces checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check before you go",
+        "copy": "The City Walls open every day except 25 December; from November to March the Rector's Palace closes on Mondays, while the Maritime Museum closes on Wednesdays and the Ethnographic Museum on Tuesdays all year. The Museum of Modern Art Dubrovnik and Pantarul close on Mondays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Combine where you can",
+        "copy": "A City Walls ticket also covers Lovrjenac Fortress, but buying at Lovrjenac first means paying extra for the walls. Dubrovnik Museums lists a 10 Museums ticket at €20 for adults, valid for seven days from first use."
+      },
+      {
+        "label": "Walk-in policy",
+        "value": "No walls reservation",
+        "copy": "The City Walls need no reservation; online tickets are activated at the entrance and allow one tour with no re-entry. Kopun only accepts e-mail reservations sent at least 24 hours ahead."
+      },
+      {
+        "label": "Winter hours",
+        "value": "November to March",
+        "copy": "From November to March, Dubrovnik Museums open 9 am to 4 pm, with the Rector's Palace closed on Mondays. The City Walls stay open every day except 25 December."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Walk the City Walls early, then fit museums around their weekly closing days.",
+      intro: [
+        "Dubrovnik's Old Town is ringed by the City Walls, run by the Society of Friends of Dubrovnik Antiquities, which says they open every day of the year except Christmas Day, 25 December. You don't need a reservation, and a walls ticket also lets you visit Lovrjenac Fortress, the detached fortress on a rock in Pile; buy at Lovrjenac first and you pay extra for the walls. Keep your ticket until the end, since it covers one tour with no re-entry. Lokrum Reserve, run by a public institution, charges €30 entry, and the official boat ticket from Luža includes return transport.",
+        "Dubrovnik Museums runs the Rector's Palace (Cultural History Museum), the Maritime Museum in Fort St John, the Ethnographic Museum in the Rupe Granary and archaeological exhibitions at Revelin Fort. From November to March they open 9 am to 4 pm, with the Rector's Palace closed on Mondays, the Maritime Museum and Revelin on Wednesdays and the Ethnographic Museum on Tuesdays. A 10 Museums ticket, listed at €20 for adults, covers ten venues, including the Museum of Modern Art Dubrovnik and the Natural History Museum, and is valid for seven days from your first visit.",
+        "Beyond the walls, more galleries keep their own weekly schedules. The Museum of Modern Art Dubrovnik on Put Frana Supila and the Dulčić Masle Pulitika Gallery close on Mondays, while the Natural History Museum on Androvićeva closes on Sundays and public holidays.",
+        "For food, Tržnica Gruž, managed by Sanitat Dubrovnik, opens Monday to Saturday from 06:00 to 13:00. Pantarul, at Kralja Tomislava 1, opens Tuesday to Sunday and closes on Mondays, and Restaurant Dubrovnik on Marojice Kaboge lists evening service every day. Stara Loza at Prijeko Palace serves brunch and dinner. The Bellevue, Excelsior and Dubrovnik Palace hotels publish hours for their restaurants and bars, including Vapor, Abakus Piano Bar and Sunset Lounge. If you want Kopun, e-mail at least 24 hours ahead."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with the City Walls, open every day except 25 December, and use the same ticket for Lovrjenac Fortress."
+        ],
+        [
+          "A slower morning",
+          "Browse Tržnica Gruž, open Monday to Saturday from 06:00 to 13:00, then take breakfast on a hotel terrace such as Salin at the Excelsior."
+        ],
+        [
+          "Before booking",
+          "Check closing days: from November to March the Rector's Palace closes on Mondays, the Maritime Museum closes on Wednesdays, and Pantarul closes on Mondays."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 3, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 510. Raw detail records: 511.
-- Source-verified (complete dated evidence format): 127.
+- Source-verified (complete dated evidence format): 128.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 311.
-- Published destinations: 199; country hubs: 20; sitemap URLs: 228.
+- Held back: 310.
+- Published destinations: 200; country hubs: 20; sitemap URLs: 229.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -170,7 +170,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Dresden, Germany | dresden | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
 | Dubai, United Arab Emirates | dubai | source-verified | source-checked | 18 | 42 | 14 | 14 | None |
 | Dublin, Ireland | dublin | source-verified | source-checked | 22 | 39 | 15 | 15 | None |
-| Dubrovnik, Croatia | dubrovnik | held-back | not-reviewed | 0 | 4 | 15 | 2 | has 4 named places across 2 categories; needs at least 5 named places across 3 categories |
+| Dubrovnik, Croatia | dubrovnik | source-verified | source-checked | 25 | 47 | 14 | 14 | None |
 | Durban, South Africa | durban | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Easter Island, Chile | easter-island | classifier-passed | not-reviewed | 0 | 8 | 15 | 4 | None |
 | Ecuadorian Andes, Ecuador | ecuadorian-andes | classifier-passed | not-reviewed | 0 | 5 | 15 | 3 | None |

@@ -1,0 +1,898 @@
+{
+  "city": "Dubrovnik, Croatia",
+  "checkedOn": "2026-12-03",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Dubrovnik City Walls",
+      "kind": "landmark",
+      "url": "https://citywallsdubrovnik.hr/faq/?lang=en",
+      "sourceType": "official operator (Society of Friends of Dubrovnik Antiquities)",
+      "address": "The City Walls around the Old Town; operator office \"Gundulićeva poljana 2, 20000 Dubrovnik, Croatia\"",
+      "operatingEvidence": "Live 2026 site with webshop (https://shop.citywallsdubrovnik.hr/en). FAQ: \"Dubrovnik City Walls ... are open every day during the year except on Christmas Day (December 25)\"; \"Reservation is not required.\" A walls ticket also covers Lovrjenac Fortress.",
+      "hours": "Not published as times on the pages read; open daily except 25 December. Winter period stated as 1 November to 31 March.",
+      "confidence": "high"
+    },
+    {
+      "name": "Lovrjenac Fortress",
+      "kind": "landmark",
+      "url": "https://citywallsdubrovnik.hr/lovrjenac-fortress/",
+      "sourceType": "official operator (Society of Friends of Dubrovnik Antiquities)",
+      "address": "\"Detached powerful fortress in the suburb of Pile\", on a rock about 37 m high",
+      "operatingEvidence": "Sold on the operator's current webshop; FAQ: \"With a ticket purchased to visit Dubrovnik City Walls, it is possible to visit the Lovrjenac fortress.\" Buying at Lovrjenac first means you \"will have to pay extra\" for the walls.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Lokrum Reserve",
+      "kind": "park",
+      "url": "https://www.lokrum.hr/",
+      "sourceType": "official public operator (Javna ustanova Rezervat Lokrum)",
+      "address": "Lokrum island; institution \"Vukovarska 8, p.p. 64, 20 000 Dubrovnik\"; ticket office at Luža (Stara gradska luka)",
+      "operatingEvidence": "News dated 27.10.2026 and 20.10.2026; sailing schedule file labelled \"11-2026\". Entry \"30 €\" per person; official boat ticket from Luža (30 €) includes entry and return transport.",
+      "hours": "Luža ticket office 08:00–16:00; Lugareva kuća (island) 09:00–16:00; ticket sales 08:00–16:00 Monday to Sunday",
+      "confidence": "high"
+    },
+    {
+      "name": "Rector's Palace (Cultural History Museum)",
+      "kind": "museum",
+      "url": "https://www.dumus.hr/en/opening-hours/",
+      "sourceType": "official public operator (Dubrovnik Museums, DUMUS)",
+      "address": "Rector's Palace; DUMUS \"Pred Dvorom 3, 20000 DUBROVNIK\"",
+      "operatingEvidence": "Ticket prices \"listed for 10 September 2026\"; exhibition \"Marin Getaldić\" ran 19.06.2026–31.10.2026.",
+      "hours": "1 November–31 March 9 am–4 pm, closed Mondays; 1 April–31 October 9 am–6 pm daily. Closed Christmas, New Year and Feast of St Blaise.",
+      "confidence": "high"
+    },
+    {
+      "name": "Maritime Museum (Fort St John)",
+      "kind": "museum",
+      "url": "https://www.dumus.hr/en/opening-hours/",
+      "sourceType": "official public operator (Dubrovnik Museums, DUMUS)",
+      "address": "\"Maritime Museum (Fort St John)\"",
+      "operatingEvidence": "Current 2026 ticket list (Maritime Museum €10 adult); exhibition listed to 18.05.2026.",
+      "hours": "Winter 9 am–4 pm, summer 9 am–6 pm; \"closed on Wednesdays\" in both periods",
+      "confidence": "high"
+    },
+    {
+      "name": "Ethnographic Museum (Rupe Granary)",
+      "kind": "museum",
+      "url": "https://www.dumus.hr/en/opening-hours/",
+      "sourceType": "official public operator (Dubrovnik Museums, DUMUS)",
+      "address": "\"Ethnographic Museum (Rupe/The Holes Granary)\"",
+      "operatingEvidence": "On the current 2026 ticket list (€8 adult) and in the 10 Museums ticket.",
+      "hours": "Winter 9 am–4 pm, summer 9 am–6 pm; \"closed on Tuesdays\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Archaeological Museum (Revelin Fort)",
+      "kind": "museum",
+      "url": "https://www.dumus.hr/en/opening-hours/",
+      "sourceType": "official public operator (Dubrovnik Museums, DUMUS)",
+      "address": "\"Archaeological Museum, exhibitions at Revelin Fort\"",
+      "operatingEvidence": "On the current 2026 ticket list (\"Archaeological Exhibitions (Revelin)\" €5 adult).",
+      "hours": "Winter 9 am–4 pm, closed Wednesdays; summer wording ambiguous (\"9 am to 4 pm, every day except Fridays, 10 am to 3 pm, and Wednesdays, closed\")",
+      "confidence": "medium"
+    },
+    {
+      "name": "Museum of Modern Art Dubrovnik",
+      "kind": "museum",
+      "url": "https://www.ugdubrovnik.hr/en/",
+      "sourceType": "official public operator (Museum of Modern Art Dubrovnik)",
+      "address": "\"Put Frana Supila 23, 20000 Dubrovnik\"",
+      "operatingEvidence": "2026 exhibitions, e.g. Matko Vekić \"on view until 18 October 2026\".",
+      "hours": "9:00–20:00; all venues \"closed on Mondays\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Dulčić Masle Pulitika Gallery",
+      "kind": "museum",
+      "url": "https://www.ugdubrovnik.hr/en/",
+      "sourceType": "official public operator (Museum of Modern Art Dubrovnik)",
+      "address": "\"Držićeva poljana 1\"",
+      "operatingEvidence": "Listed with hours on the museum's 2026 site; included in the DUMUS 10 Museums ticket.",
+      "hours": "9:00–20:00; closed Mondays",
+      "confidence": "medium"
+    },
+    {
+      "name": "Natural History Museum Dubrovnik",
+      "kind": "museum",
+      "url": "https://www.pmd.hr/",
+      "sourceType": "official public operator (Prirodoslovni muzej Dubrovnik)",
+      "address": "\"Androvićeva 1, 20000 Dubrovnik\"",
+      "operatingEvidence": "Hours notice on site with \"© 2026\" footer; included in the 10 Museums ticket.",
+      "hours": "Monday–Friday 10:00–17:00, Saturday 10:00–14:00; \"zatvoren nedjeljom, blagdanima i državnim praznicima\" (closed Sundays and holidays)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tržnica Gruž (Gruž Market)",
+      "kind": "market",
+      "url": "https://www.sanitat.hr/trznice-i-ribarnice",
+      "sourceType": "official public operator (Sanitat Dubrovnik, city market manager)",
+      "address": "\"Dubrovnik, Obala Stjepana Radića 21\"",
+      "operatingEvidence": "Operator news dated 22.10.2026 (PLACe Market pop-up at Tržnica Gruž) and 30.09.2026 (lease tender at the market).",
+      "hours": "\"Ponedjeljak - Subota: 06:00 - 13:00 sati\" (Monday–Saturday)",
+      "confidence": "high"
+    },
+    {
+      "name": "Pantarul",
+      "kind": "meal",
+      "url": "https://www.pantarul.com/contact-3/",
+      "sourceType": "operator's own site",
+      "address": "\"Kralja Tomislava 1, Dubrovnik, 20000, Croatia\"",
+      "operatingEvidence": "Menu file uploaded under 2026/12 (pantarul-2.12.pdf); same-day bookings by phone.",
+      "hours": "Contact page: \"Tuesday – Sunday 12:00-24.00\", \"CLOSED ON MONDAYS\" (homepage says 12:00–23.00)",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurant Dubrovnik",
+      "kind": "meal",
+      "url": "https://www.restorandubrovnik.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Marojice Kaboge 5, Dubrovnik\"",
+      "operatingEvidence": "Hours notice and \"book a table\" link; \"Copyright © 2026 Restoran Dubrovnik\".",
+      "hours": "\"monday - sunday 18:00 - 23:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kopun",
+      "kind": "meal",
+      "url": "https://www.restaurantkopun.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Poljana Rudera Boskovica 7, 20000 Dubrovnik, Croatia\"",
+      "operatingEvidence": "Booking notice: \"e-mail reservations are only accepted if sent at least 24 hours ahead of time\"; says it \"may be running at half working hours November - February\" (undated).",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Stara Loza (Prijeko Palace)",
+      "kind": "meal",
+      "url": "https://www.prijekopalace.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Prijeko 22, 20000 Dubrovnik, Croatia\"",
+      "operatingEvidence": "\"open daily from early morning to late evening\"; \"© Prijeko Palace 2026\".",
+      "hours": "Brunch 8:00–15:00; dinner 18:00–22:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bota Šare Oyster & Sushi Bar (Dubrovnik)",
+      "kind": "meal",
+      "url": "https://www.bota-sare.hr/",
+      "sourceType": "operator's own site",
+      "address": "\"Peline 4, 20000 Dubrovnik\"",
+      "operatingEvidence": "Active booking form: \"Rezervacija je potvrđena tek kada vam restoran odgovori\" (confirmed only when the restaurant replies); same-day bookings by phone or WhatsApp only.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Gradska Kavana Arsenal",
+      "kind": "cafe",
+      "url": "https://www.nautikarestaurants.com/gradska-kavana-arsenal/",
+      "sourceType": "operator's own site (Nautika Collection)",
+      "address": "\"Pred Dvorom 1, 20 000 Dubrovnik, Croatia\"",
+      "operatingEvidence": "Hours notice on the operator's page; no closure notice (unlike sister venues Nautika and Dubravka). No 2026 date on the page.",
+      "hours": "\"every day from 08:00 - 23:00\" (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "D'vino Wine Bar",
+      "kind": "bar",
+      "url": "https://www.dvino.net/",
+      "sourceType": "operator's own site",
+      "address": "\"Palmotićeva 4a, 20000 Dubrovnik, Hrvatska (Croatia)\"",
+      "operatingEvidence": "Hours notice on site; no closure notice. No dated content.",
+      "hours": "Daily 10:00–02:00 (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Abakus Piano Bar (Hotel Excelsior)",
+      "kind": "bar",
+      "url": "https://www.adriaticluxuryhotels.com/hotel-excelsior-dubrovnik/restaurants-and-bars/",
+      "sourceType": "operator's own site (Adriatic Luxury Hotels)",
+      "address": "Hotel Excelsior Dubrovnik, \"Ul. Frana Supila 12, 20000 Dubrovnik, Croatia\"",
+      "operatingEvidence": "\"Open all year-round\"; live piano in the evenings; hotel page links \"ALH Times - 2026 issue\".",
+      "hours": "08:00–24:00 (as listed on the hotel page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Salin (Hotel Excelsior)",
+      "kind": "meal",
+      "url": "https://www.adriaticluxuryhotels.com/hotel-excelsior-dubrovnik/restaurants-and-bars/",
+      "sourceType": "operator's own site (Adriatic Luxury Hotels)",
+      "address": "Hotel Excelsior Dubrovnik, \"Ul. Frana Supila 12, 20000 Dubrovnik, Croatia\"",
+      "operatingEvidence": "Main hotel restaurant with \"international buffet breakfast\" on a terrace overlooking the Old Town; hotel page links its 2026 issue.",
+      "hours": "Breakfast 06:30–11:00 (as listed on the hotel page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sensus (Hotel Excelsior)",
+      "kind": "meal",
+      "url": "https://www.adriaticluxuryhotels.com/hotel-excelsior-dubrovnik/",
+      "sourceType": "operator's own site (Adriatic Luxury Hotels)",
+      "address": "Hotel Excelsior Dubrovnik, \"Ul. Frana Supila 12, 20000 Dubrovnik, Croatia\"",
+      "operatingEvidence": "Fine-dining restaurant with hours on the hotel page, which links \"ALH Times - 2026 issue\".",
+      "hours": "12:00–23:00 (as listed on the hotel page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sunset Lounge (Hotel Dubrovnik Palace)",
+      "kind": "bar",
+      "url": "https://www.adriaticluxuryhotels.com/hotel-dubrovnik-palace/",
+      "sourceType": "operator's own site (Adriatic Luxury Hotels)",
+      "address": "\"Hotel Dubrovnik Palace, Masarykov Put 20, 20 000 Dubrovnik\"",
+      "operatingEvidence": "Hours listed with no season restriction; page links \"ALH Times - 2026 issue\".",
+      "hours": "08:00–24:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Elafiti Restaurant (Hotel Dubrovnik Palace)",
+      "kind": "meal",
+      "url": "https://www.adriaticluxuryhotels.com/hotel-dubrovnik-palace/",
+      "sourceType": "operator's own site (Adriatic Luxury Hotels)",
+      "address": "\"Hotel Dubrovnik Palace, Masarykov Put 20, 20 000 Dubrovnik\"",
+      "operatingEvidence": "Main hotel restaurant with breakfast and dinner hours and no season restriction; page links its 2026 issue.",
+      "hours": "Breakfast 06:00–10:30; dinner 18:30–22:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Vapor (Hotel Bellevue)",
+      "kind": "meal",
+      "url": "https://www.adriaticluxuryhotels.com/hotel-bellevue-dubrovnik/",
+      "sourceType": "operator's own site (Adriatic Luxury Hotels)",
+      "address": "Hotel Bellevue Dubrovnik, \"Ul. Pera Čingrije 7, 20000 Dubrovnik, Croatia\"",
+      "operatingEvidence": "Page states \"Beach services are available for all hotel guests as of summer season 2026\"; Vapor described as contemporary fine dining, \"Michelin Guide recommended\".",
+      "hours": "Breakfast 6:30–10:30; lunch 13:00–15:00; dinner 18:30–23:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Spice Lounge (Hotel Bellevue)",
+      "kind": "bar",
+      "url": "https://www.adriaticluxuryhotels.com/hotel-bellevue-dubrovnik/",
+      "sourceType": "operator's own site (Adriatic Luxury Hotels)",
+      "address": "Hotel Bellevue Dubrovnik, \"Ul. Pera Čingrije 7, 20000 Dubrovnik, Croatia\"",
+      "operatingEvidence": "Open-air seafront cocktail bar listed with hours on the hotel's 2026-dated page.",
+      "hours": "08:00–24:00",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Walls at opening",
+      "reason": "generic, not a place (activity phrasing of Dubrovnik City Walls, which is confirmed)",
+      "url": ""
+    },
+    {
+      "name": "Lokrum boat day",
+      "reason": "generic, not a place (covered by confirmed Lokrum Reserve)",
+      "url": ""
+    },
+    {
+      "name": "Cable car sunset",
+      "reason": "generic, not a place (covered by confirmed Dubrovnik Cable Car)",
+      "url": ""
+    },
+    {
+      "name": "a Dalmatian seafood dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Dubrovnik market or cafe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe near Ploce",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in Lapad",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dessert stop in Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost Old City walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public viewpoint near Ploce",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around Lapad",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through Lapad",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood market stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Old City walls",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal in Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored day around Walls at opening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening in Ploce",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Fort Lovrijenac",
+      "reason": "generic, not a place (covered by confirmed Lovrjenac Fortress)",
+      "url": ""
+    },
+    {
+      "name": "Old City evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long dinner in Ploce",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic morning near Lapad",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Family-friendly Old City walls",
+      "reason": "generic, not a place (covered by confirmed Dubrovnik City Walls)",
+      "url": ""
+    },
+    {
+      "name": "Easy outing around Ploce",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Lapad",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A hands-on stop near Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic outing with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A treat everyone can agree on",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Early visit to Old City walls",
+      "reason": "generic, not a place (covered by confirmed Dubrovnik City Walls)",
+      "url": ""
+    },
+    {
+      "name": "Old City cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided Lokrum boat day",
+      "reason": "generic, not a place (covered by confirmed Lokrum Reserve)",
+      "url": ""
+    },
+    {
+      "name": "A museum or gallery at your own pace",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in Lapad",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of Lapad",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Ploce bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Old City walls",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local pastry to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through Lapad",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed brunch near Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual lunch near Fort Lovrijenac",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local stop around Lapad",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market lunch in Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quick meal between sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday table in Ploce",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower dinner in Lapad",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty near Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Ploce",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Lokrum Island",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A late drink after dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A rooftop or waterfront evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Ploce morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Old City walls",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A fresh bake near Lapad",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A pastry stop between neighborhoods",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Ploce",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup near Lapad",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A coffee stop before the first sight",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood cafe break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view with your morning coffee",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "wallsofdubrovnik.com",
+      "reason": "Not used as a source: says it is part of the \"Tickets&Tours Online Travel Platform\" (reseller, not the operator); the walls were checked on citywallsdubrovnik.hr instead",
+      "url": "https://www.wallsofdubrovnik.com/"
+    },
+    {
+      "name": "Nautika",
+      "reason": "Official page: \"We are now closed for the 2026 season\"; reopening only as \"2027\", no date",
+      "url": "https://www.nautikarestaurants.com/restaurant-nautika/"
+    },
+    {
+      "name": "Restaurant 360",
+      "reason": "Official page: \"Our restaurant is closed for the winter break\", no dates given",
+      "url": "https://www.360dubrovnik.com/"
+    },
+    {
+      "name": "Azur",
+      "reason": "Official page: \"CLOSED during Winter - See you again in March 2027\", no exact date",
+      "url": "https://www.azurvision.com/"
+    },
+    {
+      "name": "Villa Dubrovnik",
+      "reason": "Official page says it \"opens its doors on 26 March 2027\"; not open now",
+      "url": "https://www.villa-dubrovnik.hr/"
+    },
+    {
+      "name": "Dubravka 1836",
+      "reason": "Official page still says \"closed for the 2025 season\"; no current operating evidence",
+      "url": "https://www.nautikarestaurants.com/dubravka-restaurant-cafe/"
+    },
+    {
+      "name": "Panorama Restaurant & Bar",
+      "reason": "Official page gives undated hours with no year and lists December as closed; no current-year evidence",
+      "url": "https://www.nautikarestaurants.com/panorama-restaurant-bar/"
+    },
+    {
+      "name": "Fish Restaurant Proto",
+      "reason": "Official page returned only the name and a link; no address, hours or current evidence readable",
+      "url": "https://www.esculaprestaurants.com/fish-restaurant-proto-dubrovnik/index.html"
+    },
+    {
+      "name": "Café Bistro Orlando",
+      "reason": "Official page returned only the name and a link; no address or hours readable",
+      "url": "https://www.esculaprestaurants.com/cafe-bistro-orlando-dubrovnik/index.html"
+    },
+    {
+      "name": "Dubrovnik Aquarium",
+      "reason": "Operator page (Institute for Marine and Coastal Research) returned HTTP 429 Too Many Requests twice; not bypassed. Not evidence of closure",
+      "url": "https://imp-du.com/akvarij/"
+    },
+    {
+      "name": "Dubrovnik Cathedral",
+      "reason": "Parish site has 2026 news but no readable address; treasury hours are shown only as an image",
+      "url": "https://katedraladubrovnik.hr/"
+    },
+    {
+      "name": "Cogito Coffee (Dubrovnik)",
+      "reason": "Official visit page gives only \"Stajeva ul. 5, Dubrovnik\"; no hours or current operating evidence",
+      "url": "https://www.cogitocoffee.com/visit"
+    },
+    {
+      "name": "Taj Mahal Dubrovnik",
+      "reason": "Official site returned no readable content",
+      "url": "https://www.tajmahaldubrovnik.com/"
+    },
+    {
+      "name": "Dubrovnik Beer Company",
+      "reason": "Fetch failed: domain did not resolve (ENOTFOUND); not evidence of closure",
+      "url": "https://www.dubrovnikbeercompany.hr/"
+    },
+    {
+      "name": "Mlinar (Dubrovnik branches)",
+      "reason": "Store locator content not readable by automated fetch; no Dubrovnik branch address confirmed",
+      "url": "https://mlinar.hr/hr/prodajna-mjesta"
+    },
+    {
+      "name": "Franciscan Monastery and Old Pharmacy",
+      "reason": "No official website found; only third-party listings",
+      "url": ""
+    },
+    {
+      "name": "Trsteno Arboretum",
+      "reason": "No official operator page found (only third-party and tourism-board pages); also outside the city",
+      "url": ""
+    },
+    {
+      "name": "Banje Beach",
+      "reason": "No official website found; listings disagree on address",
+      "url": ""
+    },
+    {
+      "name": "Klas, Gabi Bakery, Chokolatin, Pupica (bakeries/pastry shops)",
+      "reason": "No official website found for any Dubrovnik bakery; only review and listing sites",
+      "url": ""
+    },
+    {
+      "name": "War Photo Limited",
+      "reason": "closed: its own site lists it as closed from November through March",
+      "url": "https://www.warphotoltd.com/"
+    },
+    {
+      "name": "Dubrovnik Cable Car",
+      "reason": "closed: its own site says it is shut for annual maintenance until 22 March",
+      "url": "https://www.dubrovnikcablecar.com/timetable-and-prices"
+    },
+    {
+      "name": "Peppino's Gelato Factory (Od Puča)",
+      "reason": "gelato shop, not a bakery; no dated 2026 content",
+      "url": "https://www.peppinosgelato.com/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Dubrovnik City Walls",
+        "Lovrjenac Fortress",
+        "Lokrum Reserve",
+        "Rector's Palace (Cultural History Museum)"
+      ],
+      "bestFirstTimers": [
+        "Dubrovnik City Walls",
+        "Rector's Palace (Cultural History Museum)",
+        "Lovrjenac Fortress",
+        "Maritime Museum (Fort St John)"
+      ],
+      "bestRestaurants": [
+        "Pantarul",
+        "Restaurant Dubrovnik",
+        "Vapor (Hotel Bellevue)",
+        "Stara Loza (Prijeko Palace)"
+      ],
+      "bestBudget": [
+        "Tržnica Gruž (Gruž Market)",
+        "Archaeological Museum (Revelin Fort)",
+        "Ethnographic Museum (Rupe Granary)"
+      ],
+      "bestLuxury": [
+        "Sensus (Hotel Excelsior)",
+        "Vapor (Hotel Bellevue)",
+        "Abakus Piano Bar (Hotel Excelsior)",
+        "Restaurant Dubrovnik"
+      ],
+      "bestCouples": [
+        "Lovrjenac Fortress",
+        "Spice Lounge (Hotel Bellevue)",
+        "Sunset Lounge (Hotel Dubrovnik Palace)",
+        "Restaurant Dubrovnik"
+      ],
+      "bestKids": [
+        "Lokrum Reserve",
+        "Natural History Museum Dubrovnik",
+        "Maritime Museum (Fort St John)"
+      ],
+      "bestSolo": [
+        "Museum of Modern Art Dubrovnik",
+        "Dulčić Masle Pulitika Gallery",
+        "D'vino Wine Bar"
+      ],
+      "bestUnique": [
+        "Lokrum Reserve",
+        "Ethnographic Museum (Rupe Granary)"
+      ],
+      "bestBreakfast": [
+        "Salin (Hotel Excelsior)",
+        "Elafiti Restaurant (Hotel Dubrovnik Palace)",
+        "Stara Loza (Prijeko Palace)",
+        "Vapor (Hotel Bellevue)"
+      ],
+      "bestLunch": [
+        "Pantarul",
+        "Bota Šare Oyster & Sushi Bar (Dubrovnik)",
+        "Stara Loza (Prijeko Palace)",
+        "Gradska Kavana Arsenal"
+      ],
+      "bestDinner": [
+        "Restaurant Dubrovnik",
+        "Pantarul",
+        "Kopun",
+        "Sensus (Hotel Excelsior)"
+      ],
+      "bestCocktails": [
+        "Abakus Piano Bar (Hotel Excelsior)",
+        "Spice Lounge (Hotel Bellevue)",
+        "Sunset Lounge (Hotel Dubrovnik Palace)",
+        "D'vino Wine Bar"
+      ],
+      "bestBakeries": [],
+      "bestCoffee": [
+        "Gradska Kavana Arsenal",
+        "Abakus Piano Bar (Hotel Excelsior)",
+        "Sunset Lounge (Hotel Dubrovnik Palace)",
+        "Stara Loza (Prijeko Palace)"
+      ]
+    },
+    "queries": {
+      "Dubrovnik City Walls": "Dubrovnik City Walls Old Town Dubrovnik",
+      "Lovrjenac Fortress": "Lovrjenac Fortress Pile Dubrovnik",
+      "Lokrum Reserve": "Lokrum Island Dubrovnik",
+      "Rector's Palace (Cultural History Museum)": "Rector's Palace Pred Dvorom 3 Dubrovnik",
+      "Maritime Museum (Fort St John)": "Maritime Museum Fort St John Dubrovnik",
+      "Ethnographic Museum (Rupe Granary)": "Ethnographic Museum Rupe Granary Dubrovnik",
+      "Archaeological Museum (Revelin Fort)": "Revelin Fort Archaeological Museum Dubrovnik",
+      "Museum of Modern Art Dubrovnik": "Museum of Modern Art Put Frana Supila 23 Dubrovnik",
+      "Dulčić Masle Pulitika Gallery": "Dulčić Masle Pulitika Gallery Držićeva poljana 1 Dubrovnik",
+      "Natural History Museum Dubrovnik": "Natural History Museum Androvićeva 1 Dubrovnik",
+      "Tržnica Gruž (Gruž Market)": "Tržnica Gruž Obala Stjepana Radića 21 Dubrovnik",
+      "Pantarul": "Pantarul Kralja Tomislava 1 Dubrovnik",
+      "Restaurant Dubrovnik": "Restaurant Dubrovnik Marojice Kaboge 5 Dubrovnik",
+      "Kopun": "Kopun Poljana Ruđera Boškovića 7 Dubrovnik",
+      "Stara Loza (Prijeko Palace)": "Stara Loza Prijeko Palace Prijeko 22 Dubrovnik",
+      "Bota Šare Oyster & Sushi Bar (Dubrovnik)": "Bota Šare Oyster & Sushi Bar Peline 4 Dubrovnik",
+      "Gradska Kavana Arsenal": "Gradska Kavana Arsenal Pred Dvorom 1 Dubrovnik",
+      "D'vino Wine Bar": "D'vino Wine Bar Palmotićeva 4a Dubrovnik",
+      "Abakus Piano Bar (Hotel Excelsior)": "Abakus Piano Bar Hotel Excelsior Frana Supila 12 Dubrovnik",
+      "Salin (Hotel Excelsior)": "Salin Hotel Excelsior Frana Supila 12 Dubrovnik",
+      "Sensus (Hotel Excelsior)": "Sensus Hotel Excelsior Frana Supila 12 Dubrovnik",
+      "Sunset Lounge (Hotel Dubrovnik Palace)": "Sunset Lounge Hotel Dubrovnik Palace Masarykov put 20 Dubrovnik",
+      "Elafiti Restaurant (Hotel Dubrovnik Palace)": "Elafiti Restaurant Hotel Dubrovnik Palace Masarykov put 20 Dubrovnik",
+      "Vapor (Hotel Bellevue)": "Vapor Hotel Bellevue Pera Čingrije 7 Dubrovnik",
+      "Spice Lounge (Hotel Bellevue)": "Spice Lounge Hotel Bellevue Pera Čingrije 7 Dubrovnik"
+    },
+    "summary": "City walls, fortresses, Lokrum and the city's museums, with a market, restaurants, hotel bars and breakfast terraces checked against their own websites.",
+    "highlights": [
+      "Dubrovnik City Walls",
+      "Lovrjenac Fortress",
+      "Lokrum Reserve",
+      "Rector's Palace (Cultural History Museum)"
+    ],
+    "tip": "The City Walls open every day except 25 December, but from November to March the Rector's Palace closes on Mondays and the Maritime Museum on Wednesdays, so plan museum days around those.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Check before you go",
+        "copy": "The City Walls open every day except 25 December; from November to March the Rector's Palace closes on Mondays, while the Maritime Museum closes on Wednesdays and the Ethnographic Museum on Tuesdays all year. The Museum of Modern Art Dubrovnik and Pantarul close on Mondays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Combine where you can",
+        "copy": "A City Walls ticket also covers Lovrjenac Fortress, but buying at Lovrjenac first means paying extra for the walls. Dubrovnik Museums lists a 10 Museums ticket at €20 for adults, valid for seven days from first use."
+      },
+      {
+        "label": "Walk-in policy",
+        "value": "No walls reservation",
+        "copy": "The City Walls need no reservation; online tickets are activated at the entrance and allow one tour with no re-entry. Kopun only accepts e-mail reservations sent at least 24 hours ahead."
+      },
+      {
+        "label": "Winter hours",
+        "value": "November to March",
+        "copy": "From November to March, Dubrovnik Museums open 9 am to 4 pm, with the Rector's Palace closed on Mondays. The City Walls stay open every day except 25 December."
+      }
+    ],
+    "dek": "Walk the City Walls early, then fit museums around their weekly closing days.",
+    "intro": [
+      "Dubrovnik's Old Town is ringed by the City Walls, run by the Society of Friends of Dubrovnik Antiquities, which says they open every day of the year except Christmas Day, 25 December. You don't need a reservation, and a walls ticket also lets you visit Lovrjenac Fortress, the detached fortress on a rock in Pile; buy at Lovrjenac first and you pay extra for the walls. Keep your ticket until the end, since it covers one tour with no re-entry. Lokrum Reserve, run by a public institution, charges €30 entry, and the official boat ticket from Luža includes return transport.",
+      "Dubrovnik Museums runs the Rector's Palace (Cultural History Museum), the Maritime Museum in Fort St John, the Ethnographic Museum in the Rupe Granary and archaeological exhibitions at Revelin Fort. From November to March they open 9 am to 4 pm, with the Rector's Palace closed on Mondays, the Maritime Museum and Revelin on Wednesdays and the Ethnographic Museum on Tuesdays. A 10 Museums ticket, listed at €20 for adults, covers ten venues, including the Museum of Modern Art Dubrovnik and the Natural History Museum, and is valid for seven days from your first visit.",
+      "Beyond the walls, more galleries keep their own weekly schedules. The Museum of Modern Art Dubrovnik on Put Frana Supila and the Dulčić Masle Pulitika Gallery close on Mondays, while the Natural History Museum on Androvićeva closes on Sundays and public holidays.",
+      "For food, Tržnica Gruž, managed by Sanitat Dubrovnik, opens Monday to Saturday from 06:00 to 13:00. Pantarul, at Kralja Tomislava 1, opens Tuesday to Sunday and closes on Mondays, and Restaurant Dubrovnik on Marojice Kaboge lists evening service every day. Stara Loza at Prijeko Palace serves brunch and dinner. The Bellevue, Excelsior and Dubrovnik Palace hotels publish hours for their restaurants and bars, including Vapor, Abakus Piano Bar and Sunset Lounge. If you want Kopun, e-mail at least 24 hours ahead."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with the City Walls, open every day except 25 December, and use the same ticket for Lovrjenac Fortress."
+      ],
+      [
+        "A slower morning",
+        "Browse Tržnica Gruž, open Monday to Saturday from 06:00 to 13:00, then take breakfast on a hotel terrace such as Salin at the Excelsior."
+      ],
+      [
+        "Before booking",
+        "Check closing days: from November to March the Rector's Palace closes on Mondays, the Maritime Museum closes on Wednesdays, and Pantarul closes on Mondays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several pages carry hours without any 2026 date (Gradska Kavana Arsenal, D'vino Wine Bar, Peppino's Gelato Factory, whose page shows a 2021 copyright, and the Hotel Excelsior restaurants page); treat those hours as published by the operator, not as confirmed current. City Walls and Lovrjenac Fortress opening times were not published as times on the pages read; Kopun and Bota Šare publish no hours; Revelin Fort's summer hours are worded ambiguously; Pantarul's homepage and contact page give different closing times. Dubrovnik Museums gives building names rather than street addresses for individual museums. The Dubrovnik Cable Car notice gives 22 March without a year. The Dubrovnik Aquarium page returned HTTP 429 and Dubrovnik Beer Company's domain did not resolve; Proto, Café Bistro Orlando and Taj Mahal pages returned no usable detail; the Cathedral's hours are only in an image. No Dubrovnik bakery with an official website could be confirmed, so the bakeries list holds only Peppino's, a gelato shop.",
+  "injectionLikeText": []
+}
