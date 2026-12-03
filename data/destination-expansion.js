@@ -13212,4 +13212,115 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 3, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Salzburg, Austria: source review of 2026-12-03 (docs/content-research/salzburg-2026-12-03.md).
+  {
+    const cityKey = "Salzburg, Austria";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Hohensalzburg Fortress","DomQuartier","Mozart's Birthplace","Hellbrunn Palace and Gardens"],
+      bestFirstTimers: ["Hohensalzburg Fortress","Mozart's Birthplace","Mirabell Gardens","Mönchsberg Lift"],
+      bestRestaurants: ["St. Peter Stiftskulinarium","Esszimmer","Zum Zirkelwirt","Gasthof Goldgasse"],
+      bestBudget: ["Schrannenmarkt","Mirabell Gardens","Mönchsberg Lift","Afro Café"],
+      bestLuxury: ["Esszimmer","Sacher Bar","Café Sacher Salzburg"],
+      bestCouples: ["M32","Salzburg Marionette Theatre","St. Peter Stiftskulinarium","Sacher Bar"],
+      bestKids: ["Haus der Natur","Salzburg Zoo","Salzburg Marionette Theatre","Hangar-7"],
+      bestSolo: ["Museum der Moderne Mönchsberg","Museum der Moderne Rupertinum","220 Grad (Nonntal)","Mozart Residence"],
+      bestUnique: ["Hangar-7","Salzburg Marionette Theatre","Mönchsberg Lift","Mozart Residence"],
+      bestBreakfast: ["Café Tomaselli","Café Bazar","Afro Café","Gasthof Goldgasse"],
+      bestLunch: ["Zum Zirkelwirt","Afro Café","Bärenwirt (Müllner Hauptstraße)","Sternbräu"],
+      bestDinner: ["St. Peter Stiftskulinarium","Esszimmer","Gasthof Goldgasse","Bärenwirt (Müllner Hauptstraße)"],
+      bestCocktails: ["Sacher Bar"],
+      bestBakeries: ["Café-Konditorei Fürst (Brodgasse)","Konditorei Schatz"],
+      bestCoffee: ["220 Grad (Nonntal)","Café Tomaselli","Café Bazar","Carpe Diem Lounge – Café (Hangar-7)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Hohensalzburg Fortress": "Hohensalzburg Fortress Mönchsberg 34 Salzburg",
+      "DomQuartier": "DomQuartier Residenzplatz 1 Salzburg",
+      "Mozart's Birthplace": "Mozart's Birthplace Getreidegasse 9 Salzburg",
+      "Hellbrunn Palace and Gardens": "Hellbrunn Palace Fürstenweg 37 Salzburg",
+      "Mirabell Gardens": "Mirabellgarten Mirabellplatz Salzburg",
+      "Mönchsberg Lift": "Mönchsbergaufzug Gstättengasse 13 Salzburg",
+      "St. Peter Stiftskulinarium": "St. Peter Stiftskulinarium St. Peter Bezirk 1 Salzburg",
+      "Esszimmer": "Esszimmer Müllner Hauptstraße 33 Salzburg",
+      "Zum Zirkelwirt": "Zum Zirkelwirt Pfeifergasse 14 Salzburg",
+      "Gasthof Goldgasse": "Gasthof Goldgasse Goldgasse 10 Salzburg",
+      "Schrannenmarkt": "Schrannenmarkt Andräkirche Mirabellplatz Salzburg",
+      "Afro Café": "Afro Café Bürgerspitalplatz 5 Salzburg",
+      "Sacher Bar": "Sacher Bar Hotel Sacher Schwarzstraße 5-7 Salzburg",
+      "Café Sacher Salzburg": "Café Sacher Schwarzstraße 5-7 Salzburg",
+      "M32": "M32 Mönchsberg 32 Salzburg",
+      "Salzburg Marionette Theatre": "Salzburger Marionettentheater Schwarzstraße 24 Salzburg",
+      "Haus der Natur": "Haus der Natur Museumsplatz 5 Salzburg",
+      "Salzburg Zoo": "Zoo Salzburg Hellbrunner Straße 60 Anif",
+      "Hangar-7": "Hangar-7 Wilhelm-Spazier-Straße 7A Salzburg",
+      "Museum der Moderne Mönchsberg": "Museum der Moderne Mönchsberg 32 Salzburg",
+      "Museum der Moderne Rupertinum": "Museum der Moderne Rupertinum Wiener-Philharmoniker-Gasse 9 Salzburg",
+      "220 Grad (Nonntal)": "220 Grad Nonntaler Hauptstraße 9A Salzburg",
+      "Mozart Residence": "Mozart Residence Makartplatz 8 Salzburg",
+      "Café Tomaselli": "Café Tomaselli Alter Markt 9 Salzburg",
+      "Café Bazar": "Café Bazar Schwarzstraße 3 Salzburg",
+      "Bärenwirt (Müllner Hauptstraße)": "Bärenwirt Müllner Hauptstraße 8 Salzburg",
+      "Sternbräu": "Sternbräu Griesgasse 23 Salzburg",
+      "Café-Konditorei Fürst (Brodgasse)": "Café Konditorei Fürst Brodgasse 13 Salzburg",
+      "Konditorei Schatz": "Konditorei Schatz Getreidegasse 3 Salzburg",
+      "Carpe Diem Lounge – Café (Hangar-7)": "Carpe Diem Lounge Hangar-7 Wilhelm-Spazier-Straße 7A Salzburg"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Salzburg" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "The fortress, Mozart museums, modern-art and family museums, with breakfast cafés, Konditoreien, dinners and bars checked against their own websites.";
+    cityGuide.highlights = ["Hohensalzburg Fortress","DomQuartier","Mozart's Birthplace","Museum der Moderne Mönchsberg"];
+    cityGuide.tip = "Plan around closing days: Museum der Moderne closes on Mondays except on holidays and during the Salzburg Easter, Whitsun and Summer Festivals, M32 is closed on Mondays, and DomQuartier closes on Tuesdays except in July and August and from December to 6 January.";
+    data.destinationFacts[cityKey] = "Plan around closing days: Museum der Moderne closes on Mondays except on holidays and during the Salzburg Easter, Whitsun and Summer Festivals, M32 is closed on Mondays, and DomQuartier closes on Tuesdays except in July and August and from December to 6 January.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "The fortress, Mozart museums, modern-art and family museums, with breakfast cafés, Konditoreien, dinners and bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays",
+        "copy": "Museum der Moderne closes on Mondays except on holidays and during the Salzburg Easter, Whitsun and Summer Festivals, and M32 is closed on Mondays. DomQuartier closes on Tuesdays except in July and August and from December to 6 January."
+      },
+      {
+        "label": "Tickets",
+        "value": "Buy from the operator",
+        "copy": "The International Mozarteum Foundation says Mozart museum tickets from third-party providers will not be accepted, and its combined ticket for Mozart's Birthplace and the Mozart Residence is valid for 48 hours. Hohensalzburg Fortress sells no online tickets while its funicular is under maintenance from 11 January to 14 March 2027, though its museums stay open."
+      },
+      {
+        "label": "Walk-ins and booking",
+        "value": "Book the busy tables",
+        "copy": "Zum Zirkelwirt shows table availability live online and also welcomes walk-ins, while Bärenwirt says a reservation is strongly recommended. Carpe Diem Lounge – Café at Hangar-7 takes table reservations for 9 am or 10:30 am daily."
+      },
+      {
+        "label": "House rules",
+        "value": "Dress, access, bar bookings",
+        "copy": "Sacher's FAQ says there is no formal dress code but asks guests to dress for the hotel's elegant atmosphere. Mozart's Birthplace is not barrier-free."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Pair one hilltop view or museum with a booked dinner each day, and check the Monday and Tuesday closures before you fix the order.",
+      intro: [
+        "Salzburg's old town keeps its main sights within walking distance, and every place here was checked on its own website on 3 December 2026. Hohensalzburg Fortress on the Mönchsberg says it is open 365 days a year, from 9:30 am to 5 pm between October and December, and from 9:30 am to 6 pm on Advent weekends. Below it, DomQuartier at Residenzplatz 1 closes on Tuesdays except in July and August and from December to 6 January. In its South Oratory you can see a Huda Takriti exhibition from 6 December 2026 until 3 May 2027.",
+        "Mozart's Birthplace at Getreidegasse 9 and the Mozart Residence at Makartplatz 8 both open daily from 9 am to 5:30 pm, with last admission 30 minutes before closing. The International Mozarteum Foundation sells a combined ticket valid for 48 hours and warns that tickets bought from third-party providers will not be accepted. Museum der Moderne has two sites, on the Mönchsberg and at the Rupertinum, open Tuesday to Sunday from 10 am to 6 pm. On the Mönchsberg, The Day Is Gone: 100 Years of the New Objectivity runs through 28 February 2027, and the Mönchsberg Lift runs up from Gstättengasse 13.",
+        "With children, Haus der Natur at Museumsplatz 5 opens daily from 9 am to 5 pm and is closed on 25 December. Salzburg Zoo in Anif opens every day, from 9 am to 4:30 pm in November, December, January and February. Hangar-7 by the airport displays its aircraft collection, so check its own page for holiday changes. At Hellbrunn, the operator's banner says the trick fountains and palace exhibition reopen on 25 March 2027, while the palace gardens list daily hours of 6:30 am to 9 pm.",
+        "For coffee and breakfast, Café Tomaselli on Alter Markt opens at 7 am Monday to Saturday and at 8 am on Sundays and holidays, and Café Bazar serves breakfast all day. Afro Café serves breakfast until 11:30 am, or until 2 pm at weekends and on holidays. For dinner, Esszimmer takes bookings Tuesday to Saturday and is closed from 24 to 28 December 2026, while Zum Zirkelwirt shows free tables live online and also welcomes walk-ins. Sacher's FAQ page lists Sacher Bar as open daily from 4 pm to midnight."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at Hohensalzburg Fortress, open 365 days a year, then walk down to DomQuartier and Mozart's Birthplace on Getreidegasse."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Café Tomaselli or Café Bazar, then ride the Mönchsberg Lift to Museum der Moderne, which closes on Mondays except on holidays and during the Salzburg Easter, Whitsun and Summer Festivals."
+        ],
+        [
+          "Before booking",
+          "Book Esszimmer for Tuesday to Saturday, remember that DomQuartier closes on Tuesdays except in July and August and from December to 6 January, and buy Mozart museum tickets only from the Mozarteum's own webshop or box office."
+        ]
+      ],
+      trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 3, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

@@ -5,6 +5,635 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Salzburg, Austria": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-03",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Stiegl-Brauwelt refused automated reading (HTTP 403), Stiftsbäckerei St. Peter's site had a certificate error, Balkan Grill Walter's domain did not resolve, Hotel Goldener Hirsch redirected to another host, and Augustiner Bräu Kloster Mülln published hours but no address on the pages read, so none of these were used. Hours were not published on the pages read for Café Bazar, Sternbräu, Bärenwirt, Café-Konditorei Fürst and the Salzburg Marionette Theatre. Sacher Bar hours come from an undated FAQ page, Schrannenmarkt and Mirabell Gardens hours from city pages with a 2025 footer, and Museum der Moderne hours from a page with a 2022 footer but current exhibition listings. Hellbrunn's page shows a 2026 season alongside a banner giving reopening on 25 March 2027. Café-Konditorei Fürst's Brodgasse 13 is published as the company address, not as a named branch. The Hotel Goldgasse homepage (hotelgoldgasse.at) contained unrelated online-casino text, so Gasthof Goldgasse was checked on gasthofgoldgasse.at instead. Mirabell Gardens has no street address of its own; the city's Schloss Mirabell address is used.",
+    "sourceUrls": [
+      "docs/content-research/salzburg-2026-12-03.md",
+      "docs/content-research/salzburg-2026-12-03.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Stiegl-Brauwelt",
+        "url": "https://www.stiegl.at/en/brauwelt/",
+        "checkedOn": "2026-12-03",
+        "reason": "Site refused automated reading (HTTP 403); not bypassed."
+      },
+      {
+        "name": "Salzburg Museum (Neue Residenz)",
+        "url": "https://www.salzburgmuseum.at/en/neue-residenz/",
+        "checkedOn": "2026-12-03",
+        "reason": "Official page: 'Currently closed for renovation' (under renovation since November 2023; courtyard to open in 2027)."
+      },
+      {
+        "name": "Spielzeug Museum (Toy Museum)",
+        "url": "https://salzburgmuseum.at/index.php?id=1864",
+        "checkedOn": "2026-12-03",
+        "reason": "Salzburg Museum pages read gave no street address and showed the house as 'Geschlossen'; address not confirmed on an official page read."
+      },
+      {
+        "name": "Stiftsbäckerei St. Peter",
+        "url": "https://www.stiftsbaeckerei.at/",
+        "checkedOn": "2026-12-03",
+        "reason": "Certificate error on the bakery's site (hostname not in certificate); not bypassed."
+      },
+      {
+        "name": "Augustiner Bräu Kloster Mülln",
+        "url": "https://www.augustinerbier.at/",
+        "checkedOn": "2026-12-03",
+        "reason": "Homepage publishes hours but no street address; contact/directions pages returned 404 and the terms PDF was not readable as text."
+      },
+      {
+        "name": "Untersbergbahn",
+        "url": "https://www.untersbergbahn.at/en/",
+        "checkedOn": "2026-12-03",
+        "reason": "Page says the cable car is 'currently closed for annual maintenance'; only a company address is published, not labelled as the valley station; outside the city (St. Leonhard)."
+      },
+      {
+        "name": "Balkan Grill Walter",
+        "url": "https://www.balkangrill.at/",
+        "checkedOn": "2026-12-03",
+        "reason": "Domain did not resolve (DNS not found); no official page read."
+      },
+      {
+        "name": "Café-Konditorei Fingerlos",
+        "url": "https://www.fingerlos.at/",
+        "checkedOn": "2026-12-03",
+        "reason": "fingerlos.at belongs to an unrelated business in Oberndorf; official café site not found."
+      },
+      {
+        "name": "Steinterrasse (Hotel Stein)",
+        "url": "https://www.hotelstein.at/en/",
+        "checkedOn": "2026-12-03",
+        "reason": "Hotel page gives the address (Giselakai 3-5) but no hours or current operating evidence for the rooftop bar; its own page returned 404."
+      },
+      {
+        "name": "Hotel Goldener Hirsch bar and restaurant",
+        "url": "https://www.goldenerhirsch.com/en/",
+        "checkedOn": "2026-12-03",
+        "reason": "Official domain redirects to a different host (marriott.com); redirect not followed, nothing read."
+      },
+      {
+        "name": "Salzburg Cathedral Excavations Museum",
+        "url": "https://www.salzburgmuseum.at/en/",
+        "checkedOn": "2026-12-03",
+        "reason": "Salzburg Museum page: 'Closed. Guided tours available upon request until 31 January 2027.'"
+      },
+      {
+        "name": "A scenic viewpoint near Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A guided nature or wildlife outing",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A landscape experience shaped by the weather",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy outdoor walk near Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local village or cultural stop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day outdoors",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional meal near Your main base in Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge, village, or trailhead dinner",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Austria",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A simple lunch between outdoor stops",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A warm drink after a day outside",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A meal with a view of the landscape",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short trail or viewpoint near Your main base in Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Low-cost time outdoors near A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A picnic or simple local meal",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public lookout or scenic drive",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure nature day",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private guide for A scenic viewpoint near Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A comfortable stay near Your main base in Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special landscape outing",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between outdoor highlights",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge or scenic stay near A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A guided nature or wildlife outing",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first outdoor stop near Your main base in Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly nature outing",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A wildlife or landscape experience",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early outdoor start near Your main base in Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk near A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet scenic break in A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal after the day's main outing",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon outdoors",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Austria",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A scenic viewpoint near Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A scenic viewpoint near Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A scenic viewpoint near Salzburg and A guided nature or wildlife outing",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Austria near A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A scenic viewpoint near Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Salzburg",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Restaurant Ikarus (Hangar-7)",
+        "url": "https://www.hangar-7.com/en/hangar-7/opening-hours/",
+        "checkedOn": "2026-12-03",
+        "reason": "closed: its own hours page says it reopens on 8 January 2027"
+      },
+      {
+        "name": "Mayday Bar (Hangar-7)",
+        "url": "https://www.hangar-7.com/en/hangar-7/opening-hours/",
+        "checkedOn": "2026-12-03",
+        "reason": "closed: its own hours page says it reopens on 8 January 2027"
+      }
+    ],
+    "placeSources": {
+      "Hohensalzburg Fortress": {
+        "url": "https://www.festung-hohensalzburg.at/en/your-visit/opening-hours",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Advent market listed on dated days in December 2026 and an 'Enchanting Christmas Tour' on 5, 12 and 19 December 2026; hours page says open '365 days a year' and lists funicular maintenance 11 January–14 March 2027, when 'No online tickets are available' but museums and indoor areas are open."
+      },
+      "Hellbrunn Palace and Gardens": {
+        "url": "https://www.hellbrunn.at/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Season listed as 'daily from 28. March until 1. Nov. 2026'; a banner says the trick fountains and palace exhibition are in winter break: 'Wir begrüßen Sie wieder ab dem 25.03.2027!' Palace gardens listed as open daily."
+      },
+      "Mozart's Birthplace": {
+        "url": "https://mozarteum.at/en/museums/mozarts-birthplace/",
+        "sourceType": "official public operator (International Mozarteum Foundation)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Holiday notices '24.12. closed from 1 p.m.' and '1. January 2027 opened from 12 p.m.'; tickets 'available online or at the box office'."
+      },
+      "Mozart Residence": {
+        "url": "https://mozarteum.at/en/museums/mozarts-residence",
+        "sourceType": "official public operator (International Mozarteum Foundation)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Exhibition 'Cosmos Magic Flute' 'Until January 3, 2027'; dated January 2027 early-closing notices; combined ticket 'valid for 48 hours'."
+      },
+      "DomQuartier": {
+        "url": "https://www.domquartier.at/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Huda Takriti exhibition '6 December 2026 until 3 May 2027 / South Oratory'; English guided tours '5. 12. 2026' and '12. 12. 2026'. Residenzgalerie marked '(currently closed)'."
+      },
+      "Museum der Moderne Mönchsberg": {
+        "url": "https://www.museumdermoderne.at/en/",
+        "sourceType": "official public operator (Museum der Moderne Salzburg)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Current exhibitions 'The Day Is Gone: 100 Years of the New Objectivity' through 28.02.2027 and 'Curiosity in Flux' through 28.03.2027 at Mönchsberg. Page footer reads '© 2022', so hours are from a page whose exhibition listings are current."
+      },
+      "Museum der Moderne Rupertinum": {
+        "url": "https://www.museumdermoderne.at/en/",
+        "sourceType": "official public operator (Museum der Moderne Salzburg)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Current exhibitions in the Rupertinum including 'Kokoschka's Backgrounds' and 'Irma Rafaela Toledo. Painting as Freedom Unfolding', both through 30.05.2027."
+      },
+      "Haus der Natur": {
+        "url": "https://www.hausdernatur.at/en/hours-and-prices.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Homepage footer '© 2026 Haus der Natur'; temporary exhibition 'Europasaurus - Jurassic Island Life' listed; hours and prices page with online ticket shop."
+      },
+      "Salzburg Zoo": {
+        "url": "https://www.salzburg-zoo.at/en/visit/opening-hours/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Homepage lists events dated in September, November and December 2026; open 'Every day from Mon till Sun', including Sundays and public holidays."
+      },
+      "Mirabell Gardens": {
+        "url": "https://www.stadt-salzburg.at/mirabellgarten/",
+        "sourceType": "official public operator (City of Salzburg)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "\"Der Mirabellgarten ist tagsüber ganzjährig frei zugänglich (Teilsperrungen im Winter).\" Timeline entry '2026 Sanierung und Umgestaltung des Rosengartens' and a press release dated 28.04.2026."
+      },
+      "Salzburg Marionette Theatre": {
+        "url": "https://www.marionetten.at/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Links to 'Repertoire Winter 2026/2027'; news of 'PUPPETS! – THE FESTIVAL' on 'October 23–25, 2026' and a tour from September 19 to October 3, 2026."
+      },
+      "Hangar-7": {
+        "url": "https://www.hangar-7.com/en/hangar-7/opening-hours/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Guest chef 'December 2026' listed; hours page notes event closure on 3 December 2026 from 18:00 and that 'Das Red Bull Hangar-7 Team ist von 20. Dezember 2026 bis einschließlich 4. Jänner 2027 ausgeflogen.'"
+      },
+      "Carpe Diem Lounge – Café (Hangar-7)": {
+        "url": "https://www.hangar-7.com/en/hangar-7/opening-hours/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Hours page: 'Sie haben die Möglichkeit täglich für 09:00 Uhr oder 10:30 Uhr einen Tisch im Carpe Diem Lounge - Café zu reservieren.'"
+      },
+      "Mönchsberg Lift": {
+        "url": "https://www.5schaetze.at/en/moenchsbergaufzug.html",
+        "sourceType": "official public operator (Salzburg AG Tourismus GmbH)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Page footer '2026 | Salzburg AG Tourismus GmbH' with daily operating hours and no closure notice."
+      },
+      "Schrannenmarkt": {
+        "url": "https://www.stadt-salzburg.at/orte/schranne/",
+        "sourceType": "official public operator (City of Salzburg)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "City page 'Schrannenmarkt am Mirabellplatz' with standing weekly hours and holiday rules (footer '© 2025 Magistrat der Stadt Salzburg'; no dated 2026 notice)."
+      },
+      "Café Tomaselli": {
+        "url": "https://www.tomaselli.at/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Current hours published; webshop voucher terms linked as 'AGB Webshop Gutscheinkauf 12.11.2026'. Tagline: 'A good day starts with breakfast at the Tomaselli.'"
+      },
+      "Café Bazar": {
+        "url": "https://www.cafe-bazar.at/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "'Das ganztägig servierte Frühstück' and a 'Wochenkarte' of 'täglich wechselnden Mittagsgerichte'. No dated notice on the page read."
+      },
+      "Café Sacher Salzburg": {
+        "url": "https://sacher.com/en/restaurants/cafe-sacher-salzburg",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Page states 'OPEN DAILY' and 'We recommend reserving a table in advance via our online reservation tool'; à la carte breakfast 8:30–11:00 am."
+      },
+      "Sacher Bar": {
+        "url": "https://www.sacher.com/en/salzburg/faqs-sacher-salzburg",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Sacher Salzburg FAQ lists the bar's daily hours and festival hours; 'There is no formal dress code.' FAQ page is undated."
+      },
+      "St. Peter Stiftskulinarium": {
+        "url": "https://www.stpeter.at/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Footer '© 2026 St. Peter Stiftskulinarium'; 'RESERVE NOW' booking link; 'Three toques in the Gault&Millau Guide 2027.'"
+      },
+      "Zum Zirkelwirt": {
+        "url": "https://www.zumzirkelwirt.at/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Lunch menu file 'Zirkelwirt_Mittagsmenue_23-11-26'; live online table availability and 'Wir freuen uns auch über spontane Gäste (Walk-ins)'."
+      },
+      "M32": {
+        "url": "https://www.m32.at/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Online booking link (Zenchef) and published hours; no closure notice."
+      },
+      "Sternbräu": {
+        "url": "https://www.sternbrau.at/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Dated 2026 posts: 'Wildwoche' '12. – 18. Oktober 2026' and a golf tournament 'Freitag, 31. Juli 2026'; 'Jetzt Tisch reservieren!'"
+      },
+      "220 Grad (Nonntal)": {
+        "url": "https://www.220grad.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Journal posts dated 26.11.2026 (Christmas coffee edition) and 03.12.2026; reservations taken 'für 9:00 und 9:30 Uhr'."
+      },
+      "Esszimmer": {
+        "url": "https://www.esszimmer.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Notice 'GESCHLOSSEN von 24.12. bis 28.12.2026' and 'KOCHKURSE 2027 in Planung…'; lunch reservations 12–13 h and dinner 18–19:30 h."
+      },
+      "Bärenwirt (Müllner Hauptstraße)": {
+        "url": "https://www.baerenwirt-salzburg.at/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Booking guidance: 'Eine Reservierung wird dringend empfohlen'; page metadata dated 2026-10-15."
+      },
+      "Gasthof Goldgasse": {
+        "url": "https://www.gasthofgoldgasse.at/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Published daily hours and a 'Reservieren' button; no dated 2026 notice."
+      },
+      "Afro Café": {
+        "url": "https://www.afrocoffee.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Offer 'Gültig vom 23.11. - 29.11.2026'; footer '© 2026 Afro Coffee'; 'Frühstück bis 11:30 Uhr', 'Am Wochenende und an Feiertagen bis 14:00 Uhr'."
+      },
+      "Café-Konditorei Fürst (Brodgasse)": {
+        "url": "https://www.original-mozartkugel.com/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Site lists its shops (Alter Markt, Mirabellplatz, Getreidegasse, Ritzerbogen, Residenzplatz, Elsbethen) and says the Mozartkugel is 'sold exclusively in our shops in Salzburg and in our online shop'. No dated notice."
+      },
+      "Konditorei Schatz": {
+        "url": "https://www.schatz-konditorei.at/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Current hours and closing days published; footer 'Copyright 2026 © Konditorei Schatz'."
+      }
+    }
+  },
   "Bruges, Belgium": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-03",

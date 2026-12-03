@@ -1,0 +1,902 @@
+{
+  "city": "Salzburg, Austria",
+  "checkedOn": "2026-12-03",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Hohensalzburg Fortress",
+      "kind": "landmark",
+      "url": "https://www.festung-hohensalzburg.at/en/your-visit/opening-hours",
+      "sourceType": "operator's own site",
+      "address": "Festung Hohensalzburg Mönchsberg 34 5020 Salzburg",
+      "operatingEvidence": "Advent market listed on dated days in December 2026 and an 'Enchanting Christmas Tour' on 5, 12 and 19 December 2026; hours page says open '365 days a year' and lists funicular maintenance 11 January–14 March 2027, when 'No online tickets are available' but museums and indoor areas are open.",
+      "hours": "\"January - April\": \"9:30 AM - 5:00 PM\"; \"May - September\": \"8:30 AM - 8:00 PM\"; \"October - December\": \"9:30 AM - 5:00 PM\"; \"Easter & Advent weekends\": \"9:30 AM - 6:00 PM\"; \"December 24 (inside the fortress)\": \"9:30 AM - 2:00 PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Hellbrunn Palace and Gardens",
+      "kind": "landmark",
+      "url": "https://www.hellbrunn.at/en/",
+      "sourceType": "operator's own site",
+      "address": "Fürstenweg 37, 5020 Salzburg",
+      "operatingEvidence": "Season listed as 'daily from 28. March until 1. Nov. 2026'; a banner says the trick fountains and palace exhibition are in winter break: 'Wir begrüßen Sie wieder ab dem 25.03.2027!' Palace gardens listed as open daily.",
+      "hours": "Palace gardens: daily 6:30 to 21:00 (no dates given). Palace and trick fountains: winter break, reopening 25 March 2027 per banner; 2026 season hours ran 28 March to 1 November 2026.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mozart's Birthplace",
+      "kind": "museum",
+      "url": "https://mozarteum.at/en/museums/mozarts-birthplace/",
+      "sourceType": "official public operator (International Mozarteum Foundation)",
+      "address": "Getreidegasse 9 A-5020 Salzburg",
+      "operatingEvidence": "Holiday notices '24.12. closed from 1 p.m.' and '1. January 2027 opened from 12 p.m.'; tickets 'available online or at the box office'.",
+      "hours": "\"daily from 9 a.m. - 5:30 p.m. | last admission 30 minutes before closure\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Mozart Residence",
+      "kind": "museum",
+      "url": "https://mozarteum.at/en/museums/mozarts-residence",
+      "sourceType": "official public operator (International Mozarteum Foundation)",
+      "address": "A-5020 Salzburg, Makartplatz 8",
+      "operatingEvidence": "Exhibition 'Cosmos Magic Flute' 'Until January 3, 2027'; dated January 2027 early-closing notices; combined ticket 'valid for 48 hours'.",
+      "hours": "\"daily from 9 a.m. - 5:30 p.m. | last admission 30 minutes before closure\"",
+      "confidence": "high"
+    },
+    {
+      "name": "DomQuartier",
+      "kind": "museum",
+      "url": "https://www.domquartier.at/en/",
+      "sourceType": "operator's own site",
+      "address": "Residenzplatz 1, 5020 Salzburg",
+      "operatingEvidence": "Huda Takriti exhibition '6 December 2026 until 3 May 2027 / South Oratory'; English guided tours '5. 12. 2026' and '12. 12. 2026'. Residenzgalerie marked '(currently closed)'.",
+      "hours": "\"Daily, except Tuesday from 10 a.m. to 5 p.m.\" (last admission 4 p.m.); July and August daily 10 a.m.–6 p.m.; December to 6 January daily 10 a.m.–5 p.m.; \"24 December closed\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum der Moderne Mönchsberg",
+      "kind": "museum",
+      "url": "https://www.museumdermoderne.at/en/",
+      "sourceType": "official public operator (Museum der Moderne Salzburg)",
+      "address": "Mönchsberg 32, 5020 Salzburg, Austria",
+      "operatingEvidence": "Current exhibitions 'The Day Is Gone: 100 Years of the New Objectivity' through 28.02.2027 and 'Curiosity in Flux' through 28.03.2027 at Mönchsberg. Page footer reads '© 2022', so hours are from a page whose exhibition listings are current.",
+      "hours": "Tuesday to Sunday \"10:00 am — 6:00 pm\"; Monday \"Closed *\" (\"* open on holidays and during the Salzburg Easter, Whitsun and Summer Festivals\")",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum der Moderne Rupertinum",
+      "kind": "museum",
+      "url": "https://www.museumdermoderne.at/en/",
+      "sourceType": "official public operator (Museum der Moderne Salzburg)",
+      "address": "Wiener-Philharmoniker-Gasse 9, 5020 Salzburg, Austria",
+      "operatingEvidence": "Current exhibitions in the Rupertinum including 'Kokoschka's Backgrounds' and 'Irma Rafaela Toledo. Painting as Freedom Unfolding', both through 30.05.2027.",
+      "hours": "Tuesday to Sunday \"10:00 am — 6:00 pm\"; Monday \"Closed *\" (same exceptions as Mönchsberg)",
+      "confidence": "high"
+    },
+    {
+      "name": "Haus der Natur",
+      "kind": "museum",
+      "url": "https://www.hausdernatur.at/en/hours-and-prices.html",
+      "sourceType": "operator's own site",
+      "address": "Museumsplatz 5, 5020 Salzburg, Österreich (homepage https://www.hausdernatur.at/en/)",
+      "operatingEvidence": "Homepage footer '© 2026 Haus der Natur'; temporary exhibition 'Europasaurus - Jurassic Island Life' listed; hours and prices page with online ticket shop.",
+      "hours": "\"Daily from 9 am to 5 pm\"; \"last entry 4.30 pm\"; \"December 24 open until 4 pm\"; \"Closed on December 25\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Salzburg Zoo",
+      "kind": "park",
+      "url": "https://www.salzburg-zoo.at/en/visit/opening-hours/",
+      "sourceType": "operator's own site",
+      "address": "Zoo Salzburg | Hellbrunner Straße 60 | 5081 Anif | Austria (https://www.salzburg-zoo.at/en/)",
+      "operatingEvidence": "Homepage lists events dated in September, November and December 2026; open 'Every day from Mon till Sun', including Sundays and public holidays.",
+      "hours": "November–February \"9am - 4.30pm\" (last admission 4pm); March and October \"9am - 5.30pm\"; April–September \"9am - 6pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Mirabell Gardens",
+      "kind": "park",
+      "url": "https://www.stadt-salzburg.at/mirabellgarten/",
+      "sourceType": "official public operator (City of Salzburg)",
+      "address": "Mirabellgarten at Schloss Mirabell; city contact \"Mirabellplatz 4, 5020 Salzburg\" (Schloss Mirabell); Stadtgärten \"Fürstenweg 41, 5020 Salzburg\"",
+      "operatingEvidence": "\"Der Mirabellgarten ist tagsüber ganzjährig frei zugänglich (Teilsperrungen im Winter).\" Timeline entry '2026 Sanierung und Umgestaltung des Rosengartens' and a press release dated 28.04.2026.",
+      "hours": "Per city page (footer © 2025): \"Sommer (April bis September): 5 bis 23 Uhr\"; \"Winter (Oktober bis April): 7 bis 22 Uhr\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Salzburg Marionette Theatre",
+      "kind": "landmark",
+      "url": "https://www.marionetten.at/en/",
+      "sourceType": "operator's own site",
+      "address": "Salzburger Marionettentheater, Schwarzstraße 24, 5020 Salzburg",
+      "operatingEvidence": "Links to 'Repertoire Winter 2026/2027'; news of 'PUPPETS! – THE FESTIVAL' on 'October 23–25, 2026' and a tour from September 19 to October 3, 2026.",
+      "hours": "not published (performance calendar on separate page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hangar-7",
+      "kind": "museum",
+      "url": "https://www.hangar-7.com/en/hangar-7/opening-hours/",
+      "sourceType": "operator's own site",
+      "address": "Wilhelm-Spazier-Straße 7A 5020 Salzburg Austria (https://www.hangar-7.com/en/)",
+      "operatingEvidence": "Guest chef 'December 2026' listed; hours page notes event closure on 3 December 2026 from 18:00 and that 'Das Red Bull Hangar-7 Team ist von 20. Dezember 2026 bis einschließlich 4. Jänner 2027 ausgeflogen.'",
+      "hours": "Aircraft Museum: Monday 9:00 AM - 8:00 PM; Tuesday, Wednesday, Friday, Saturday 9:00 AM - 10:00 PM; Thursday 9:00 AM - 6:00 PM; Sunday & public holidays 9:00 AM - 5:00 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Carpe Diem Lounge – Café (Hangar-7)",
+      "kind": "cafe",
+      "url": "https://www.hangar-7.com/en/hangar-7/opening-hours/",
+      "sourceType": "operator's own site",
+      "address": "Hangar-7, Wilhelm-Spazier-Straße 7A 5020 Salzburg Austria",
+      "operatingEvidence": "Hours page: 'Sie haben die Möglichkeit täglich für 09:00 Uhr oder 10:30 Uhr einen Tisch im Carpe Diem Lounge - Café zu reservieren.'",
+      "hours": "Daily including Sunday & public holidays \"9:00 AM - 5:00 PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Mönchsberg Lift",
+      "kind": "scenic",
+      "url": "https://www.5schaetze.at/en/moenchsbergaufzug.html",
+      "sourceType": "official public operator (Salzburg AG Tourismus GmbH)",
+      "address": "Valley station \"Gstättengasse 13\", Salzburg",
+      "operatingEvidence": "Page footer '2026 | Salzburg AG Tourismus GmbH' with daily operating hours and no closure notice.",
+      "hours": "\"Mo: 08.00 am - 07.00 pm\"; \"Tu - Su: 08.00 am - 09.00 pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Schrannenmarkt",
+      "kind": "market",
+      "url": "https://www.stadt-salzburg.at/orte/schranne/",
+      "sourceType": "official public operator (City of Salzburg)",
+      "address": "\"rund um die Andräkirche gegenüber dem Schloss Mirabell\" (Mirabellplatz)",
+      "operatingEvidence": "City page 'Schrannenmarkt am Mirabellplatz' with standing weekly hours and holiday rules (footer '© 2025 Magistrat der Stadt Salzburg'; no dated 2026 notice).",
+      "hours": "Per city page (footer © 2025): \"Donnerstag von 5 -13 Uhr\"; if Thursday is a public holiday (also 24 and 31 December), \"Mittwoch von 5 - 13 Uhr\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Tomaselli",
+      "kind": "cafe",
+      "url": "https://www.tomaselli.at/en/",
+      "sourceType": "operator's own site",
+      "address": "Alter Markt 9, 5020 Salzburg",
+      "operatingEvidence": "Current hours published; webshop voucher terms linked as 'AGB Webshop Gutscheinkauf 12.11.2026'. Tagline: 'A good day starts with breakfast at the Tomaselli.'",
+      "hours": "\"MON-SAT: 7 a.m. to 7 p.m.\"; \"SUN & HOLIDAYS: 8 a.m. to 7 p.m.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Café Bazar",
+      "kind": "cafe",
+      "url": "https://www.cafe-bazar.at/",
+      "sourceType": "operator's own site",
+      "address": "Schwarzstraße 3, 5020 Salzburg, Österreich",
+      "operatingEvidence": "'Das ganztägig servierte Frühstück' and a 'Wochenkarte' of 'täglich wechselnden Mittagsgerichte'. No dated notice on the page read.",
+      "hours": "not published on the page read (separate hours page returned 404)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Sacher Salzburg",
+      "kind": "cafe",
+      "url": "https://sacher.com/en/restaurants/cafe-sacher-salzburg",
+      "sourceType": "operator's own site",
+      "address": "Schwarzstraße 5/7, 5020 Salzburg, Austria",
+      "operatingEvidence": "Page states 'OPEN DAILY' and 'We recommend reserving a table in advance via our online reservation tool'; à la carte breakfast 8:30–11:00 am.",
+      "hours": "\"OPEN DAILY\" \"8:30 am to 10:00 pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Sacher Bar",
+      "kind": "bar",
+      "url": "https://www.sacher.com/en/salzburg/faqs-sacher-salzburg",
+      "sourceType": "operator's own site",
+      "address": "\"The Hotel Sacher Salzburg is located at the Schwarzstraße 5-7, A-5020 Salzburg, Austria\"",
+      "operatingEvidence": "Sacher Salzburg FAQ lists the bar's daily hours and festival hours; 'There is no formal dress code.' FAQ page is undated.",
+      "hours": "Per Sacher FAQ (undated): \"daily from 4:00 PM to midnight\"; Summer Festival \"Mon–Sun: 3:00 PM – 1:00 AM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "St. Peter Stiftskulinarium",
+      "kind": "meal",
+      "url": "https://www.stpeter.at/en/",
+      "sourceType": "operator's own site",
+      "address": "St. Peter Bezirk 1/4, 5020 Salzburg, Österreich (https://www.stpeter.at/en/getting-here/)",
+      "operatingEvidence": "Footer '© 2026 St. Peter Stiftskulinarium'; 'RESERVE NOW' booking link; 'Three toques in the Gault&Millau Guide 2027.'",
+      "hours": "\"Mon - Sun 12:30 - 11:00 p.m.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Zum Zirkelwirt",
+      "kind": "meal",
+      "url": "https://www.zumzirkelwirt.at/",
+      "sourceType": "operator's own site",
+      "address": "Pfeifergasse 14, 5020 Salzburg",
+      "operatingEvidence": "Lunch menu file 'Zirkelwirt_Mittagsmenue_23-11-26'; live online table availability and 'Wir freuen uns auch über spontane Gäste (Walk-ins)'.",
+      "hours": "\"montags bis samstags von 11:30 Uhr bis 23:00 Uhr und sonntags von 11:30 Uhr bis 22:00 Uhr\"; kitchen 11:30–22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "M32",
+      "kind": "meal",
+      "url": "https://www.m32.at/",
+      "sourceType": "operator's own site",
+      "address": "Restaurant M32 / Am Mönchsberg, 32 / 5020 Salzburg",
+      "operatingEvidence": "Online booking link (Zenchef) and published hours; no closure notice.",
+      "hours": "\"Tuesday – Sunday: 9:00 AM – 11:00 PM\"; warm kitchen \"9:00 AM - 9:30 PM\"; \"Monday: Closed\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Sternbräu",
+      "kind": "meal",
+      "url": "https://www.sternbrau.at/",
+      "sourceType": "operator's own site",
+      "address": "Griesgasse 23, A-5020 Salzburg",
+      "operatingEvidence": "Dated 2026 posts: 'Wildwoche' '12. – 18. Oktober 2026' and a golf tournament 'Freitag, 31. Juli 2026'; 'Jetzt Tisch reservieren!'",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "220 Grad (Nonntal)",
+      "kind": "cafe",
+      "url": "https://www.220grad.com/",
+      "sourceType": "operator's own site",
+      "address": "Nonntaler Hauptstraße 9A 5020 Salzburg",
+      "operatingEvidence": "Journal posts dated 26.11.2026 (Christmas coffee edition) and 03.12.2026; reservations taken 'für 9:00 und 9:30 Uhr'.",
+      "hours": "09:00 - 18:00 (shown beside the location with 'Wird überprüft...')",
+      "confidence": "high"
+    },
+    {
+      "name": "Esszimmer",
+      "kind": "meal",
+      "url": "https://www.esszimmer.com/",
+      "sourceType": "operator's own site",
+      "address": "Restaurant Esszimmer, 33 Müllner Hauptstraße, Salzburg, 5020, Austria",
+      "operatingEvidence": "Notice 'GESCHLOSSEN von 24.12. bis 28.12.2026' and 'KOCHKURSE 2027 in Planung…'; lunch reservations 12–13 h and dinner 18–19:30 h.",
+      "hours": "Tuesday to Saturday, \"12 Uhr bis 14 Uhr\" and \"18 Uhr bis 22 Uhr\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Bärenwirt (Müllner Hauptstraße)",
+      "kind": "meal",
+      "url": "https://www.baerenwirt-salzburg.at/",
+      "sourceType": "operator's own site",
+      "address": "Müllner Hauptstrasse 8",
+      "operatingEvidence": "Booking guidance: 'Eine Reservierung wird dringend empfohlen'; page metadata dated 2026-10-15.",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Gasthof Goldgasse",
+      "kind": "meal",
+      "url": "https://www.gasthofgoldgasse.at/",
+      "sourceType": "operator's own site",
+      "address": "Goldgasse 10, 5020 Salzburg, Österreich",
+      "operatingEvidence": "Published daily hours and a 'Reservieren' button; no dated 2026 notice.",
+      "hours": "\"Montag bis Sonntag von 7 – 23 Uhr (warme Küche bis 22 Uhr)\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Afro Café",
+      "kind": "cafe",
+      "url": "https://www.afrocoffee.com/",
+      "sourceType": "operator's own site",
+      "address": "AFRO CAFE SALZBURG, Bürgerspitalplatz 5, A - 5020 Salzburg",
+      "operatingEvidence": "Offer 'Gültig vom 23.11. - 29.11.2026'; footer '© 2026 Afro Coffee'; 'Frühstück bis 11:30 Uhr', 'Am Wochenende und an Feiertagen bis 14:00 Uhr'.",
+      "hours": "\"MO-SA von 09:00 bis 20:00 Uhr\"; \"Juli & August: MO-SO von 09:00 bis 20 Uhr\"; \"AFRO Lunch wochentags von 11:30 bis 14:00 Uhr\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Café-Konditorei Fürst (Brodgasse)",
+      "kind": "bakery",
+      "url": "https://www.original-mozartkugel.com/en/",
+      "sourceType": "operator's own site",
+      "address": "\"Brodgasse 13, 5020 Salzburg\" (published as the address of Cafe-Konditorei Fürst GmbH; the shop page gives no separate branch addresses)",
+      "operatingEvidence": "Site lists its shops (Alter Markt, Mirabellplatz, Getreidegasse, Ritzerbogen, Residenzplatz, Elsbethen) and says the Mozartkugel is 'sold exclusively in our shops in Salzburg and in our online shop'. No dated notice.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Konditorei Schatz",
+      "kind": "bakery",
+      "url": "https://www.schatz-konditorei.at/",
+      "sourceType": "operator's own site",
+      "address": "Getreidegasse 3, 5020 Salzburg (https://www.schatz-konditorei.at/impressum/)",
+      "operatingEvidence": "Current hours and closing days published; footer 'Copyright 2026 © Konditorei Schatz'.",
+      "hours": "\"Dienstag – Freitag: 09:00 – 18:00\"; \"Samstag: 08:00 – 17:00\"; \"Sonntag, Montag und Feiertag: GESCHLOSSEN\"",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Stiegl-Brauwelt",
+      "reason": "Site refused automated reading (HTTP 403); not bypassed.",
+      "url": "https://www.stiegl.at/en/brauwelt/"
+    },
+    {
+      "name": "Salzburg Museum (Neue Residenz)",
+      "reason": "Official page: 'Currently closed for renovation' (under renovation since November 2023; courtyard to open in 2027).",
+      "url": "https://www.salzburgmuseum.at/en/neue-residenz/"
+    },
+    {
+      "name": "Spielzeug Museum (Toy Museum)",
+      "reason": "Salzburg Museum pages read gave no street address and showed the house as 'Geschlossen'; address not confirmed on an official page read.",
+      "url": "https://salzburgmuseum.at/index.php?id=1864"
+    },
+    {
+      "name": "Stiftsbäckerei St. Peter",
+      "reason": "Certificate error on the bakery's site (hostname not in certificate); not bypassed.",
+      "url": "https://www.stiftsbaeckerei.at/"
+    },
+    {
+      "name": "Augustiner Bräu Kloster Mülln",
+      "reason": "Homepage publishes hours but no street address; contact/directions pages returned 404 and the terms PDF was not readable as text.",
+      "url": "https://www.augustinerbier.at/"
+    },
+    {
+      "name": "Untersbergbahn",
+      "reason": "Page says the cable car is 'currently closed for annual maintenance'; only a company address is published, not labelled as the valley station; outside the city (St. Leonhard).",
+      "url": "https://www.untersbergbahn.at/en/"
+    },
+    {
+      "name": "Balkan Grill Walter",
+      "reason": "Domain did not resolve (DNS not found); no official page read.",
+      "url": "https://www.balkangrill.at/"
+    },
+    {
+      "name": "Café-Konditorei Fingerlos",
+      "reason": "fingerlos.at belongs to an unrelated business in Oberndorf; official café site not found.",
+      "url": "https://www.fingerlos.at/"
+    },
+    {
+      "name": "Steinterrasse (Hotel Stein)",
+      "reason": "Hotel page gives the address (Giselakai 3-5) but no hours or current operating evidence for the rooftop bar; its own page returned 404.",
+      "url": "https://www.hotelstein.at/en/"
+    },
+    {
+      "name": "Hotel Goldener Hirsch bar and restaurant",
+      "reason": "Official domain redirects to a different host (marriott.com); redirect not followed, nothing read.",
+      "url": "https://www.goldenerhirsch.com/en/"
+    },
+    {
+      "name": "Salzburg Cathedral Excavations Museum",
+      "reason": "Salzburg Museum page: 'Closed. Guided tours available upon request until 31 January 2027.'",
+      "url": "https://www.salzburgmuseum.at/en/"
+    },
+    {
+      "name": "A scenic viewpoint near Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A landscape experience shaped by the weather",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy outdoor walk near Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local village or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional meal near Your main base in Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge, village, or trailhead dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Austria",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A simple lunch between outdoor stops",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A warm drink after a day outside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A meal with a view of the landscape",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short trail or viewpoint near Your main base in Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Low-cost time outdoors near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A picnic or simple local meal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public lookout or scenic drive",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure nature day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private guide for A scenic viewpoint near Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A comfortable stay near Your main base in Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between outdoor highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge or scenic stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first outdoor stop near Your main base in Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly nature outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A wildlife or landscape experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early outdoor start near Your main base in Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet scenic break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal after the day's main outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Austria",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A scenic viewpoint near Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A scenic viewpoint near Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A scenic viewpoint near Salzburg and A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Austria near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A scenic viewpoint near Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Salzburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Restaurant Ikarus (Hangar-7)",
+      "reason": "closed: its own hours page says it reopens on 8 January 2027",
+      "url": "https://www.hangar-7.com/en/hangar-7/opening-hours/"
+    },
+    {
+      "name": "Mayday Bar (Hangar-7)",
+      "reason": "closed: its own hours page says it reopens on 8 January 2027",
+      "url": "https://www.hangar-7.com/en/hangar-7/opening-hours/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Hohensalzburg Fortress",
+        "DomQuartier",
+        "Mozart's Birthplace",
+        "Hellbrunn Palace and Gardens"
+      ],
+      "bestFirstTimers": [
+        "Hohensalzburg Fortress",
+        "Mozart's Birthplace",
+        "Mirabell Gardens",
+        "Mönchsberg Lift"
+      ],
+      "bestRestaurants": [
+        "St. Peter Stiftskulinarium",
+        "Esszimmer",
+        "Zum Zirkelwirt",
+        "Gasthof Goldgasse"
+      ],
+      "bestBudget": [
+        "Schrannenmarkt",
+        "Mirabell Gardens",
+        "Mönchsberg Lift",
+        "Afro Café"
+      ],
+      "bestLuxury": [
+        "Esszimmer",
+        "Sacher Bar",
+        "Café Sacher Salzburg"
+      ],
+      "bestCouples": [
+        "M32",
+        "Salzburg Marionette Theatre",
+        "St. Peter Stiftskulinarium",
+        "Sacher Bar"
+      ],
+      "bestKids": [
+        "Haus der Natur",
+        "Salzburg Zoo",
+        "Salzburg Marionette Theatre",
+        "Hangar-7"
+      ],
+      "bestSolo": [
+        "Museum der Moderne Mönchsberg",
+        "Museum der Moderne Rupertinum",
+        "220 Grad (Nonntal)",
+        "Mozart Residence"
+      ],
+      "bestUnique": [
+        "Hangar-7",
+        "Salzburg Marionette Theatre",
+        "Mönchsberg Lift",
+        "Mozart Residence"
+      ],
+      "bestBreakfast": [
+        "Café Tomaselli",
+        "Café Bazar",
+        "Afro Café",
+        "Gasthof Goldgasse"
+      ],
+      "bestLunch": [
+        "Zum Zirkelwirt",
+        "Afro Café",
+        "Bärenwirt (Müllner Hauptstraße)",
+        "Sternbräu"
+      ],
+      "bestDinner": [
+        "St. Peter Stiftskulinarium",
+        "Esszimmer",
+        "Gasthof Goldgasse",
+        "Bärenwirt (Müllner Hauptstraße)"
+      ],
+      "bestCocktails": [
+        "Sacher Bar"
+      ],
+      "bestBakeries": [
+        "Café-Konditorei Fürst (Brodgasse)",
+        "Konditorei Schatz"
+      ],
+      "bestCoffee": [
+        "220 Grad (Nonntal)",
+        "Café Tomaselli",
+        "Café Bazar",
+        "Carpe Diem Lounge – Café (Hangar-7)"
+      ]
+    },
+    "queries": {
+      "Hohensalzburg Fortress": "Hohensalzburg Fortress Mönchsberg 34 Salzburg",
+      "Hellbrunn Palace and Gardens": "Hellbrunn Palace Fürstenweg 37 Salzburg",
+      "Mozart's Birthplace": "Mozart's Birthplace Getreidegasse 9 Salzburg",
+      "Mozart Residence": "Mozart Residence Makartplatz 8 Salzburg",
+      "DomQuartier": "DomQuartier Residenzplatz 1 Salzburg",
+      "Museum der Moderne Mönchsberg": "Museum der Moderne Mönchsberg 32 Salzburg",
+      "Museum der Moderne Rupertinum": "Museum der Moderne Rupertinum Wiener-Philharmoniker-Gasse 9 Salzburg",
+      "Haus der Natur": "Haus der Natur Museumsplatz 5 Salzburg",
+      "Salzburg Zoo": "Zoo Salzburg Hellbrunner Straße 60 Anif",
+      "Mirabell Gardens": "Mirabellgarten Mirabellplatz Salzburg",
+      "Salzburg Marionette Theatre": "Salzburger Marionettentheater Schwarzstraße 24 Salzburg",
+      "Hangar-7": "Hangar-7 Wilhelm-Spazier-Straße 7A Salzburg",
+      "Carpe Diem Lounge – Café (Hangar-7)": "Carpe Diem Lounge Hangar-7 Wilhelm-Spazier-Straße 7A Salzburg",
+      "Mönchsberg Lift": "Mönchsbergaufzug Gstättengasse 13 Salzburg",
+      "Schrannenmarkt": "Schrannenmarkt Andräkirche Mirabellplatz Salzburg",
+      "Café Tomaselli": "Café Tomaselli Alter Markt 9 Salzburg",
+      "Café Bazar": "Café Bazar Schwarzstraße 3 Salzburg",
+      "Café Sacher Salzburg": "Café Sacher Schwarzstraße 5-7 Salzburg",
+      "Sacher Bar": "Sacher Bar Hotel Sacher Schwarzstraße 5-7 Salzburg",
+      "St. Peter Stiftskulinarium": "St. Peter Stiftskulinarium St. Peter Bezirk 1 Salzburg",
+      "Zum Zirkelwirt": "Zum Zirkelwirt Pfeifergasse 14 Salzburg",
+      "M32": "M32 Mönchsberg 32 Salzburg",
+      "Sternbräu": "Sternbräu Griesgasse 23 Salzburg",
+      "220 Grad (Nonntal)": "220 Grad Nonntaler Hauptstraße 9A Salzburg",
+      "Esszimmer": "Esszimmer Müllner Hauptstraße 33 Salzburg",
+      "Bärenwirt (Müllner Hauptstraße)": "Bärenwirt Müllner Hauptstraße 8 Salzburg",
+      "Gasthof Goldgasse": "Gasthof Goldgasse Goldgasse 10 Salzburg",
+      "Afro Café": "Afro Café Bürgerspitalplatz 5 Salzburg",
+      "Café-Konditorei Fürst (Brodgasse)": "Café Konditorei Fürst Brodgasse 13 Salzburg",
+      "Konditorei Schatz": "Konditorei Schatz Getreidegasse 3 Salzburg"
+    },
+    "summary": "The fortress, Mozart museums, modern-art and family museums, with breakfast cafés, Konditoreien, dinners and bars checked against their own websites.",
+    "highlights": [
+      "Hohensalzburg Fortress",
+      "DomQuartier",
+      "Mozart's Birthplace",
+      "Museum der Moderne Mönchsberg"
+    ],
+    "tip": "Plan around closing days: Museum der Moderne closes on Mondays except on holidays and during the Salzburg Easter, Whitsun and Summer Festivals, M32 is closed on Mondays, and DomQuartier closes on Tuesdays except in July and August and from December to 6 January.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays",
+        "copy": "Museum der Moderne closes on Mondays except on holidays and during the Salzburg Easter, Whitsun and Summer Festivals, and M32 is closed on Mondays. DomQuartier closes on Tuesdays except in July and August and from December to 6 January."
+      },
+      {
+        "label": "Tickets",
+        "value": "Buy from the operator",
+        "copy": "The International Mozarteum Foundation says Mozart museum tickets from third-party providers will not be accepted, and its combined ticket for Mozart's Birthplace and the Mozart Residence is valid for 48 hours. Hohensalzburg Fortress sells no online tickets while its funicular is under maintenance from 11 January to 14 March 2027, though its museums stay open."
+      },
+      {
+        "label": "Walk-ins and booking",
+        "value": "Book the busy tables",
+        "copy": "Zum Zirkelwirt shows table availability live online and also welcomes walk-ins, while Bärenwirt says a reservation is strongly recommended. Carpe Diem Lounge – Café at Hangar-7 takes table reservations for 9 am or 10:30 am daily."
+      },
+      {
+        "label": "House rules",
+        "value": "Dress, access, bar bookings",
+        "copy": "Sacher's FAQ says there is no formal dress code but asks guests to dress for the hotel's elegant atmosphere. Mozart's Birthplace is not barrier-free."
+      }
+    ],
+    "dek": "Pair one hilltop view or museum with a booked dinner each day, and check the Monday and Tuesday closures before you fix the order.",
+    "intro": [
+      "Salzburg's old town keeps its main sights within walking distance, and every place here was checked on its own website on 3 December 2026. Hohensalzburg Fortress on the Mönchsberg says it is open 365 days a year, from 9:30 am to 5 pm between October and December, and from 9:30 am to 6 pm on Advent weekends. Below it, DomQuartier at Residenzplatz 1 closes on Tuesdays except in July and August and from December to 6 January. In its South Oratory you can see a Huda Takriti exhibition from 6 December 2026 until 3 May 2027.",
+      "Mozart's Birthplace at Getreidegasse 9 and the Mozart Residence at Makartplatz 8 both open daily from 9 am to 5:30 pm, with last admission 30 minutes before closing. The International Mozarteum Foundation sells a combined ticket valid for 48 hours and warns that tickets bought from third-party providers will not be accepted. Museum der Moderne has two sites, on the Mönchsberg and at the Rupertinum, open Tuesday to Sunday from 10 am to 6 pm. On the Mönchsberg, The Day Is Gone: 100 Years of the New Objectivity runs through 28 February 2027, and the Mönchsberg Lift runs up from Gstättengasse 13.",
+      "With children, Haus der Natur at Museumsplatz 5 opens daily from 9 am to 5 pm and is closed on 25 December. Salzburg Zoo in Anif opens every day, from 9 am to 4:30 pm in November, December, January and February. Hangar-7 by the airport displays its aircraft collection, so check its own page for holiday changes. At Hellbrunn, the operator's banner says the trick fountains and palace exhibition reopen on 25 March 2027, while the palace gardens list daily hours of 6:30 am to 9 pm.",
+      "For coffee and breakfast, Café Tomaselli on Alter Markt opens at 7 am Monday to Saturday and at 8 am on Sundays and holidays, and Café Bazar serves breakfast all day. Afro Café serves breakfast until 11:30 am, or until 2 pm at weekends and on holidays. For dinner, Esszimmer takes bookings Tuesday to Saturday and is closed from 24 to 28 December 2026, while Zum Zirkelwirt shows free tables live online and also welcomes walk-ins. Sacher's FAQ page lists Sacher Bar as open daily from 4 pm to midnight."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at Hohensalzburg Fortress, open 365 days a year, then walk down to DomQuartier and Mozart's Birthplace on Getreidegasse."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Café Tomaselli or Café Bazar, then ride the Mönchsberg Lift to Museum der Moderne, which closes on Mondays except on holidays and during the Salzburg Easter, Whitsun and Summer Festivals."
+      ],
+      [
+        "Before booking",
+        "Book Esszimmer for Tuesday to Saturday, remember that DomQuartier closes on Tuesdays except in July and August and from December to 6 January, and buy Mozart museum tickets only from the Mozarteum's own webshop or box office."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Stiegl-Brauwelt refused automated reading (HTTP 403), Stiftsbäckerei St. Peter's site had a certificate error, Balkan Grill Walter's domain did not resolve, Hotel Goldener Hirsch redirected to another host, and Augustiner Bräu Kloster Mülln published hours but no address on the pages read, so none of these were used. Hours were not published on the pages read for Café Bazar, Sternbräu, Bärenwirt, Café-Konditorei Fürst and the Salzburg Marionette Theatre. Sacher Bar hours come from an undated FAQ page, Schrannenmarkt and Mirabell Gardens hours from city pages with a 2025 footer, and Museum der Moderne hours from a page with a 2022 footer but current exhibition listings. Hellbrunn's page shows a 2026 season alongside a banner giving reopening on 25 March 2027. Café-Konditorei Fürst's Brodgasse 13 is published as the company address, not as a named branch. The Hotel Goldgasse homepage (hotelgoldgasse.at) contained unrelated online-casino text, so Gasthof Goldgasse was checked on gasthofgoldgasse.at instead. Mirabell Gardens has no street address of its own; the city's Schloss Mirabell address is used.",
+  "injectionLikeText": []
+}
