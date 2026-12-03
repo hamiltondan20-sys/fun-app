@@ -1,6 +1,6 @@
 # City guides waiting for a source review, in priority order (docs/content-review-brief.md).
 # scripts/make-review-inputs.mjs --next=N takes the first N not yet in data/city-source-ledger.js.
-# Regions and single landmarks (Alaska, Grand Canyon, Taj Mahal...) need a different brief and are not listed.
+# Regions, islands, parks and landmarks are at the end; content-review-brief.md has a section for them.
 # Added 2026-12-02 (owner request): best-known destinations held back for thin content go first.
 Bali, Indonesia
 Marrakesh, Morocco
@@ -163,3 +163,217 @@ Sorrento, Italy
 Merida, Mexico
 San Miguel de Allende, Mexico
 Arequipa, Peru
+# Added 2026-12-02 (owner request): every remaining 'coming soon' destination. Best-known first, then A-Z.
+Positano, Italy
+Taormina, Italy
+Koh Samui, Thailand
+Hakone, Japan
+Innsbruck, Austria
+Antalya, Turkey
+Bodrum, Turkey
+Corfu, Greece
+Rhodes, Greece
+Annecy, France
+Chamonix, France
+Avignon, France
+Cannes, France
+Saint-Tropez, France
+Heidelberg, Germany
+Cesky Krumlov, Czechia
+Sao Paulo, Brazil
+Salvador, Brazil
+Mendoza, Argentina
+Bariloche, Argentina
+Ushuaia, Argentina
+Los Cabos, Mexico
+Cozumel, Mexico
+Maui, United States
+Denver, United States
+Atlanta, United States
+Portland, United States
+Phoenix, United States
+Whistler, Canada
+Victoria, Canada
+Halifax, Canada
+Adelaide, Australia
+Hobart, Australia
+Byron Bay, Australia
+Canberra, Australia
+Christchurch, New Zealand
+Nagoya, Japan
+Nikko, Japan
+Guangzhou, China
+Shenzhen, China
+Suzhou, China
+Guilin, China
+Chongqing, China
+Tangier, Morocco
+Rabat, Morocco
+Essaouira, Morocco
+Alexandria, Egypt
+Hurghada, Egypt
+AlUla, Saudi Arabia
+Jeddah, Saudi Arabia
+Riyadh, Saudi Arabia
+Stellenbosch, South Africa
+Durban, South Africa
+Kigali, Rwanda
+Arusha, Tanzania
+Bukhara, Uzbekistan
+Tashkent, Uzbekistan
+Khiva, Uzbekistan
+Nha Trang, Vietnam
+Sapa, Vietnam
+Da Lat, Vietnam
+El Nido, Philippines
+Koh Phi Phi, Thailand
+Chiang Rai, Thailand
+Hua Hin, Thailand
+Pattaya, Thailand
+Aarhus, Denmark
+Agadir, Morocco
+Ahmedabad, India
+Aix-en-Provence, France
+Ajman, United Arab Emirates
+Akureyri, Iceland
+Al Ain, United Arab Emirates
+Alicante, Spain
+Amasra, Turkey
+Anchorage, United States
+Ankara, Turkey
+Ao Nang, Thailand
+Aqaba, Jordan
+Aveiro, Portugal
+Ayder, Turkey
+Bengaluru, India
+Bern, Switzerland
+Bohol, Philippines
+Braga, Portugal
+Brasilia, Brazil
+Brighton, United Kingdom
+Bristol, United Kingdom
+Calgary, Canada
+Cali, Colombia
+Cardiff, United Kingdom
+Cascais, Portugal
+Chennai, India
+Colmar, France
+Como, Italy
+Cordoba, Argentina
+Curitiba, Brazil
+Dar es Salaam, Tanzania
+Davao, Philippines
+Diani Beach, Kenya
+Dijon, France
+Edmonton, Canada
+Evora, Portugal
+Faro, Portugal
+Florianopolis, Brazil
+Fortaleza, Brazil
+Gili Air, Indonesia
+Girona, Spain
+Guadalajara, Mexico
+Guimaraes, Portugal
+Haiphong, Vietnam
+Hamilton, Bermuda
+Harare, Zimbabwe
+Hondarribia, Spain
+Hvar, Croatia
+Incheon, South Korea
+Inverness, United Kingdom
+Iquitos, Peru
+Isla Holbox, Mexico
+Izmir, Turkey
+Jackson Hole, United States
+Kelowna, Canada
+Kolkata, India
+Lagos, Portugal
+Lausanne, Switzerland
+Leipzig, Germany
+Lille, France
+Liverpool, United Kingdom
+Male, Maldives
+Malmo, Sweden
+Medora, United States
+Milos, Greece
+Montpellier, France
+Moshi, Tanzania
+Nadi, Fiji
+Naivasha, Kenya
+Nantes, France
+Naxos, Greece
+Nazare, Portugal
+Noosa, Australia
+Nuremberg, Germany
+Oklahoma City, United States
+Oulu, Finland
+Palm Springs, United States
+Paros, Greece
+Pittsburgh, United States
+Portsmouth, Dominica
+Pretoria, South Africa
+Puerto Escondido, Mexico
+Puerto Varas, Chile
+Puno, Peru
+Recife, Brazil
+Roseau, Dominica
+Rovaniemi, Finland
+Salta, Argentina
+Santa Marta, Colombia
+Sharjah, United Arab Emirates
+Siargao, Philippines
+Sitges, Spain
+Stavanger, Norway
+Stuttgart, Germany
+Surabaya, Indonesia
+Suva, Fiji
+The Hague, Netherlands
+Tofino, Canada
+Toulouse, France
+Tromso, Norway
+Trujillo, Peru
+Tulsa, United States
+Turku, Finland
+Uljin, South Korea
+Utrecht, Netherlands
+Varadero, Cuba
+Versailles, France
+Vik, Iceland
+Vitoria-Gasteiz, Spain
+Wanaka, New Zealand
+Wroclaw, Poland
+Zipolite, Mexico
+# Regions, islands, parks and landmarks (see 'Regions and landmarks' in docs/content-review-brief.md).
+Atacama Desert, Chile
+Baa Atoll, Maldives
+Baalbek and Byblos, Lebanon
+Capri and Neapolitan Islands, Italy
+Cappadocia, Turkey
+Coral Coast, Fiji
+Danxia, China
+Dead Sea, Jordan
+Denarau Island, Fiji
+Djenne and Timbuktu, Mali
+Galapagos Islands, Ecuador
+Great Barrier Reef, Australia
+Ha Long Bay, Vietnam
+Huanglong, China
+Kilimanjaro, Tanzania
+Komodo, Indonesia
+Kruger National Park, South Africa
+Maasai Mara, Kenya
+Madeira, Portugal
+Maldives
+Milford Sound, New Zealand
+Nepal Himalayas, Nepal
+Normandy, France
+Okinawa, Japan
+Pamukkale, Turkey
+Puglia, Italy
+Raja Ampat, Indonesia
+Sahara Desert, Morocco
+Serengeti, Tanzania
+Solovetsky Islands, Russia
+Stone Forest, China
+Terracotta Army, China
+Volcanoes National Park, Rwanda

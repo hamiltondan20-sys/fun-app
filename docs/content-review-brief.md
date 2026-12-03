@@ -17,6 +17,21 @@ recommendation lists. Each list is a category such as bestAttractions or bestCof
    Prefer places whose own site publishes dated 2026 content.
 3. **Target:** aim for 25–35 confirmed distinct places in total.
 
+## Regions and landmarks
+Some keys are not a single town: a region, island group, national park, desert or landmark (for example "Serengeti,
+Tanzania", "Ha Long Bay, Vietnam", "Terracotta Army, China"). docs/content-review-queue.txt lists them under
+"Regions, islands, parks and landmarks". For these:
+- **Scope:** places inside the region or park, plus the main gateway town most visitors stay in. Name that gateway
+  town in the intro. Don't include places in a different region.
+- **What counts:** the site itself and the public body or park authority that runs it; licensed operators such as
+  boat, balloon or safari companies; lodges, camps and hotels, with their restaurants and bars as meal, bar and cafe
+  entries; museums and visitor centres. The same evidence rules apply.
+- **Target:** 15–30 confirmed places. Leave a category empty rather than force it; a desert camp with no bakery is fine.
+- **Access:** where the official source states permits, park fees, timed entry, seasonal closures or a required guide,
+  put them in guide.toolkit and guide.tip.
+- **Safety:** if an official government or park source says an area is closed to visitors, list the key in notUsed
+  with that reason and confirm nothing from inside the closed area.
+
 ## Evidence rules (strict)
 - **Official sources only:** the place's own official website, or the public body that runs it (a city, a ministry, a
   national museum authority).
