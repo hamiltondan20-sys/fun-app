@@ -12588,4 +12588,98 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 2, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Bali, Indonesia: source review of 2026-12-03 (docs/content-research/bali-2026-12-03.md).
+  {
+    const cityKey = "Bali, Indonesia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Monkey Forest Ubud","Waterbom Bali","Potato Head Beach Club (Seminyak)","Single Fin"],
+      bestFirstTimers: ["Monkey Forest Ubud","Waterbom Bali","Potato Head Beach Club (Seminyak)","Hujan Locale"],
+      bestRestaurants: ["Mozaic (Ubud)","Hujan Locale","Merah Putih","Bebek Bengil (Ubud)"],
+      bestBudget: ["Monkey Forest Ubud","Clear Cafe Ubud","Monsieur Spoon (Ubud)","Expat. Roasters (Petitenget)"],
+      bestLuxury: ["Mozaic (Ubud)","Merah Putih","Single Fin"],
+      bestCouples: ["Mozaic (Ubud)","KU DE TA","Single Fin","Merah Putih"],
+      bestKids: ["Waterbom Bali","Monkey Forest Ubud","Potato Head Beach Club (Seminyak)","Monsieur Spoon (Ubud)"],
+      bestSolo: ["Monkey Forest Ubud","Expat. Roasters (Petitenget)","Clear Cafe Ubud","Single Fin"],
+      bestUnique: ["Monkey Forest Ubud","Single Fin","Bebek Bengil (Ubud)","KU DE TA"],
+      bestBreakfast: ["Sisterfields","Clear Cafe Ubud","Monsieur Spoon (Ubud)","Expat. Roasters (Petitenget)"],
+      bestLunch: ["Hujan Locale","Merah Putih","Bebek Bengil (Ubud)","Single Fin"],
+      bestDinner: ["Mozaic (Ubud)","Merah Putih","Hujan Locale","KU DE TA"],
+      bestCocktails: ["Potato Head Beach Club (Seminyak)","KU DE TA","Single Fin","Merah Putih"],
+      bestBakeries: ["Monsieur Spoon (Ubud)"],
+      bestCoffee: ["Expat. Roasters (Petitenget)","Clear Cafe Ubud","Sisterfields","Monsieur Spoon (Ubud)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Monkey Forest Ubud": "Monkey Forest Ubud Jalan Monkey Forest Ubud Bali",
+      "Waterbom Bali": "Waterbom Bali Jl. Kartika Plaza Kuta Bali",
+      "Potato Head Beach Club (Seminyak)": "Potato Head Beach Club Jalan Petitenget 51B Seminyak Bali",
+      "Single Fin": "Single Fin Jl. Labuan Sait Uluwatu Bali",
+      "Hujan Locale": "Hujan Locale Jl. Sri Wedari 5 Ubud Bali",
+      "Mozaic (Ubud)": "Mozaic Jl Raya Sanggingan Ubud Bali",
+      "Merah Putih": "Merah Putih Jl. Petitenget 100X Seminyak Bali",
+      "Bebek Bengil (Ubud)": "Bebek Bengil Jalan Hanoman Ubud Bali",
+      "Clear Cafe Ubud": "Clear Cafe Jl. Hanoman 8 Ubud Bali",
+      "Monsieur Spoon (Ubud)": "Monsieur Spoon Jl. Hanoman 10 Ubud Bali",
+      "Expat. Roasters (Petitenget)": "Expat. Roasters Jl. Petitenget 1A Seminyak Bali",
+      "KU DE TA": "KU DE TA Jalan Kayu Aya 9 Seminyak Bali",
+      "Sisterfields": "Sisterfields Jl. Kayu Cendana 7 Seminyak Bali"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Bali" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Ubud's monkey forest, a Kuta water park, and restaurants, cafes, a bakery and cliff and beach bars from Ubud to Uluwatu, checked against their own websites.";
+    cityGuide.highlights = ["Monkey Forest Ubud","Waterbom Bali","Single Fin","Potato Head Beach Club (Seminyak)"];
+    cityGuide.tip = "Reach Monkey Forest Ubud before its listed 5 PM last entrance, and leave food, drinks and plastic bags behind, since its guidelines prohibit them and lockers are provided in the lobby.";
+    data.destinationFacts[cityKey] = "Reach Monkey Forest Ubud before its listed 5 PM last entrance, and leave food, drinks and plastic bags behind, since its guidelines prohibit them and lockers are provided in the lobby.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Ubud's monkey forest, a Kuta water park, and restaurants, cafes, a bakery and cliff and beach bars from Ubud to Uluwatu, checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "No weekly closing day listed",
+        "copy": "None of the confirmed places publishes a weekly closing day: Mozaic lists its Dining Room daily, Hujan Locale and Merah Putih list Monday to Sunday, and Clear Cafe Ubud says it is open daily."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book dinners ahead",
+        "copy": "Monkey Forest Ubud lists adult entry at IDR 130.000 and child entry at IDR 100.000. Mozaic says reservations are recommended for its Dining Room."
+      },
+      {
+        "label": "Walk-ins and cover charges",
+        "value": "Potato Head sunset cover charge",
+        "copy": "Potato Head Beach Club charges IDR 200,000 to enter from 4:00pm to 6:30pm, redeemable for selected drinks, and is free to enter outside those hours."
+      },
+      {
+        "label": "Rules",
+        "value": "Monkeys, ages and heights",
+        "copy": "Monkey Forest Ubud prohibits food, drinks and plastic bags and asks you not to touch the monkeys. Mozaic admits children aged 6 and above, and some of Waterbom Bali's bigger slides require riders above 100 cm."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Base yourself in Ubud for the forest and long dinners, then plan one coastal sunset at Potato Head, KU DE TA or Single Fin, booking ahead where the venue recommends it.",
+      intro: [
+        "This Bali guide is built around Ubud, the inland town where many visitors stay, and the south-west coast from Seminyak down to Uluwatu. In Ubud, Monkey Forest Ubud on Jalan Monkey Forest lists opening hours of 9 AM to 6 PM on its website, with last entrance at 5 PM and adult tickets at IDR 130.000. Its guidelines ask you not to touch the monkeys and to bring no food, drinks or plastic bags into the forest; lockers are provided in the lobby. Nearby on Jalan Hanoman, Clear Cafe Ubud says it is open daily from 8:00 to 23:00.",
+        "For dinner in Ubud, Mozaic on Jl Raya Sanggingan lists its Dining Room daily from 6 pm to 10 pm, recommends reservations, and admits children aged 6 and above. Hujan Locale on Jl. Sri Wedari lists all-day dining from 12pm to 10pm, Monday to Sunday, and hosts keroncong nights every Tuesday and Friday. Bebek Bengil has an Ubud outlet on Jalan Hanoman, and on the same street Monsieur Spoon's Ubud branch lists 07.00 to 21.00 every day, which makes it an easy breakfast or pastry stop before a day out.",
+        "On the coast, Potato Head Beach Club on Jalan Petitenget lists 10am to midnight from Sunday to Thursday and 10am to 2am on Friday and Saturday. Between 4:00pm and 6:30pm there is an IDR 200,000 cover charge, redeemable for selected drinks; outside those hours entry is free, and the page says there is no dress code. KU DE TA on Jalan Kayu Aya lists daily hours from 8 AM until late. Merah Putih on Jl. Petitenget lists lunch from 12.00 to 15.00 and dinner from 17.30 to 22.30, Monday to Sunday.",
+        "Further south, Single Fin at Pantai Suluban in Uluwatu lists 8 AM to 10 PM on most days, staying open to 2 AM on Wednesday and Sunday. In Kuta, Waterbom Bali on Jl. Kartika Plaza lists daily hours of 9 AM to 6 PM, and some of its bigger slides require you to be above 100 cm tall. For a slower start on the coast, Sisterfields on Jl. Kayu Cendana in Kerobokan lists 7AM opening daily, and Expat. Roasters on Jl. Petitenget lists 6:30am opening every day."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at Monkey Forest Ubud before its listed 5 PM last entrance, then head to the coast for a sunset drink at Potato Head Beach Club or Single Fin."
+        ],
+        [
+          "A slower morning",
+          "Sisterfields in Kerobokan lists 7AM opening daily, and Expat. Roasters on Jl. Petitenget lists 6:30am opening every day."
+        ],
+        [
+          "Before booking",
+          "None of the confirmed places lists a weekly closing day, but Mozaic recommends reservations and Potato Head Beach Club charges a cover between 4:00pm and 6:30pm."
+        ]
+      ],
+      trust: "All 13 distinct recommendations in this guide were checked against their operators' own websites on December 3, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

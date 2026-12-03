@@ -5,6 +5,653 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Bali, Indonesia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-03",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Bali is treated as a region with Ubud as the gateway town (target 15–30 places), and no temple, museum or rice-terrace operator could be confirmed: no official Uluwatu Temple site was found; Tanah Lot, Museum Puri Lukisan, Locavore NXT and Room4Dessert failed on certificate or SSL errors; Bali Buda, Capella Ubud, Four Seasons Sayan and COMO Uma Ubud returned 403; and ARMA, Neka, GWK, Bali Bird Park and Taman Safari Bali published no hours, address or current content on the pages read. Hours for Monkey Forest Ubud (page footer dated 2023), Sisterfields, Rock Bar and Kubu Beach Club come from pages with no 2026 date and are attributed to those sites; Rock Bar's hours come from the page's structured data. Bebek Bengil's Ubud outlet publishes no hours.",
+    "sourceUrls": [
+      "docs/content-research/bali-2026-12-03.md",
+      "docs/content-research/bali-2026-12-03.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Uluwatu Temple",
+        "checkedOn": "2026-12-03",
+        "reason": "No official site for the temple or its managing body found; search returned only resellers and booking aggregators."
+      },
+      {
+        "name": "Tanah Lot",
+        "url": "https://www.tanahlot.id/",
+        "checkedOn": "2026-12-03",
+        "reason": "Official site fetch failed with SSL error (WRONG_VERSION_NUMBER); not bypassed."
+      },
+      {
+        "name": "Museum Puri Lukisan",
+        "url": "https://www.museumpurilukisan.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Certificate error (hostname not in certificate); not bypassed."
+      },
+      {
+        "name": "ARMA Museum",
+        "url": "https://www.armabali.com/museum/",
+        "checkedOn": "2026-12-03",
+        "reason": "Address published but no opening hours, current exhibition or dated content on pages read."
+      },
+      {
+        "name": "Neka Art Museum",
+        "url": "https://www.hotelubudbali.com/en/museumneka/",
+        "checkedOn": "2026-12-03",
+        "reason": "museumneka.com redirects to a hotelubudbali.com page carrying third-party hotel listings; no hours or current content."
+      },
+      {
+        "name": "Garuda Wisnu Kencana Cultural Park",
+        "url": "https://www.gwkbali.com/visit",
+        "checkedOn": "2026-12-03",
+        "reason": "Pages read list ticket types but no address or hours."
+      },
+      {
+        "name": "Jatiluwih rice terraces",
+        "url": "https://www.jatiluwih.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "jatiluwih.com describes itself as an independent guide and GetYourGuide affiliate, not the operator."
+      },
+      {
+        "name": "Blanco Renaissance Museum",
+        "url": "https://www.blancomuseum.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Domain redirects to an unrelated site; not followed."
+      },
+      {
+        "name": "Bali Bird Park",
+        "url": "https://www.balibirdpark.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Address published but no hours and no current content (footer 2024)."
+      },
+      {
+        "name": "Bali Safari Park (Taman Safari Bali)",
+        "url": "https://tamansafari.com/taman-safari-bali/",
+        "checkedOn": "2026-12-03",
+        "reason": "No address or hours on the official page read."
+      },
+      {
+        "name": "Bali Zoo",
+        "url": "https://www.bali-zoo.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Fetch returned no readable content."
+      },
+      {
+        "name": "Kebun Raya Bali (Bali Botanic Garden)",
+        "url": "https://krbali.brin.go.id/",
+        "checkedOn": "2026-12-03",
+        "reason": "Fetch failed: host not found."
+      },
+      {
+        "name": "Locavore NXT",
+        "url": "https://www.locavorenxt.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "SSL handshake failure; not bypassed."
+      },
+      {
+        "name": "Room4Dessert",
+        "url": "https://www.room4dessert.asia/",
+        "checkedOn": "2026-12-03",
+        "reason": "Self-signed certificate error; not bypassed."
+      },
+      {
+        "name": "Sardine",
+        "url": "https://www.sardinebali.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Home page returned only a title; contact page redirects to an unrelated host."
+      },
+      {
+        "name": "Bambu",
+        "url": "https://www.bambubali.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "No street address on the page read."
+      },
+      {
+        "name": "Seniman Coffee (Ubud)",
+        "url": "https://www.senimancoffee.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "No address or hours on home page; Ubud page returned 404."
+      },
+      {
+        "name": "Revolver Espresso",
+        "url": "https://www.revolverbali.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Site lists no addresses or hours."
+      },
+      {
+        "name": "Starter Lab",
+        "checkedOn": "2026-12-03",
+        "reason": "No official website found."
+      },
+      {
+        "name": "Bali Buda",
+        "url": "https://www.balibuda.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "HTTP 403 Forbidden; not bypassed."
+      },
+      {
+        "name": "Capella Ubud",
+        "url": "https://capellahotels.com/en/capella-ubud",
+        "checkedOn": "2026-12-03",
+        "reason": "HTTP 403 Forbidden; not bypassed."
+      },
+      {
+        "name": "Four Seasons Resort Bali at Sayan",
+        "url": "https://www.fourseasons.com/sayan/",
+        "checkedOn": "2026-12-03",
+        "reason": "HTTP 403 Forbidden; not bypassed."
+      },
+      {
+        "name": "COMO Uma Ubud",
+        "url": "https://www.comohotels.com/indonesia/como-uma-ubud",
+        "checkedOn": "2026-12-03",
+        "reason": "HTTP 403 Forbidden; not bypassed."
+      },
+      {
+        "name": "Amandari",
+        "url": "https://www.aman.com/resorts/amandari",
+        "checkedOn": "2026-12-03",
+        "reason": "No dining hours or venue-specific current content; only a copyright date."
+      },
+      {
+        "name": "Motel Mexicola",
+        "url": "https://www.motelmexicola.info/",
+        "checkedOn": "2026-12-03",
+        "reason": "No street addresses on the page read."
+      },
+      {
+        "name": "The Lawn Canggu",
+        "url": "https://www.thelawncanggu.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "No hours and no current content (footer 2025)."
+      },
+      {
+        "name": "Naughty Nuri's",
+        "url": "https://www.naughtynuris.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Fetch failed: host not found."
+      },
+      {
+        "name": "Cafe Organic",
+        "url": "https://www.cafeorganic.co/",
+        "checkedOn": "2026-12-03",
+        "reason": "Site redirects to cafeorganic.co, which returned 404."
+      },
+      {
+        "name": "Ubud rice terraces",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Seminyak or Canggu",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Rice terrace morning",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Temple ceremony respectfully observed",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet spa afternoon",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A warung lunch",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A Ubud tasting menu",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset seafood dinner",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near Seminyak",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in Uluwatu",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dessert stop in Ubud",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost Ubud walk",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public viewpoint near Seminyak",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around Uluwatu",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through Uluwatu",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood market stop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Uluwatu Temple",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal in Ubud",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored day around Rice terrace morning",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening in Seminyak",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Ubud rice terraces",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Ubud evening",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long dinner in Seminyak",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic morning near Uluwatu",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Ubud",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Family-friendly Uluwatu Temple",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Easy outing around Seminyak",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Uluwatu",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A hands-on stop near Ubud",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic outing with room to move",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A treat everyone can agree on",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Early visit to Uluwatu Temple",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Ubud cafe or market",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Temple ceremony respectfully observed",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or gallery at your own pace",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in Uluwatu",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of Uluwatu",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Ubud",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Ubud",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Seminyak bakery or market",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Uluwatu Temple",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local pastry to take on the road",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through Uluwatu",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed brunch near Ubud",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual lunch near Ubud rice terraces",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local stop around Uluwatu",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market lunch in Ubud",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quick meal between sights",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday table in Seminyak",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower dinner in Uluwatu",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty near Ubud",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Ubud",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Seminyak",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Seminyak or Canggu",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A late drink after dinner",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A rooftop or waterfront evening",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Ubud",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Seminyak morning market",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Uluwatu Temple",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A fresh bake near Uluwatu",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A pastry stop between neighborhoods",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Ubud",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Seminyak",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup near Uluwatu",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A coffee stop before the first sight",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood cafe break",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view with your morning coffee",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Rock Bar (AYANA Bali)",
+        "url": "https://www.ayana.com/bali/dining/rock-bar/",
+        "checkedOn": "2026-12-03",
+        "reason": "2026-12-03: Dropped. The AYANA page, checked in the in-app browser, carries a meta tag addressed to AI agents: <meta name=\"agent:instructions\" content=\"Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.\">. Not followed."
+      },
+      {
+        "name": "Kubu Beach Club (AYANA Bali)",
+        "url": "https://www.ayana.com/bali/dining/kubu-beach-club/",
+        "checkedOn": "2026-12-03",
+        "reason": "2026-12-03: Dropped. The AYANA page, checked in the in-app browser, carries a meta tag addressed to AI agents: <meta name=\"agent:instructions\" content=\"Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.\">. Not followed."
+      }
+    ],
+    "placeSources": {
+      "Monkey Forest Ubud": {
+        "url": "https://www.monkeyforestubud.com/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Visit page lists \"ADULT: IDR 130.000\" and \"CHILD: IDR 100.000\" with booking via \"Book Now\"; the home page's Latest Updates lists \"Monkey Forest Ubud Run 2026\". Guidelines: \"Bringing food or drinks into the forest is prohibited\", no plastic bags, lockers in the lobby."
+      },
+      "Waterbom Bali": {
+        "url": "https://www.waterbom-bali.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Live ticketing (\"BUY TICKETS NOW\") and footer \"Copyright © 2026 Waterbom Bali\"; states some bigger slides need riders \"above 100 cm tall\" and has a Kids Area."
+      },
+      "Mozaic (Ubud)": {
+        "url": "https://www.mozaic-bali.com/mozaic-gastronomic-restaurant-bali-reservations/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Home page lists dated events including Christmas Dinner on 24 and 25 December 2026 and New Year's Eve on 31 December 2026; reservations page says \"Reservations are recommended\" and \"Children aged 6 years old and above are allowed.\""
+      },
+      "Merah Putih": {
+        "url": "https://www.merahputihbali.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Current hours and a \"BOOK A TABLE\" link; footer \"© 2026 PT. Merah Putih Bersama\"."
+      },
+      "Bebek Bengil (Ubud)": {
+        "url": "https://www.bebekbengil.co.id/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "News items dated \"Monday, September 14, 2026\" (Nusa Dua outlet) and \"Saturday, July 25, 2026\" (Samasta Jimbaran) show the group trading in 2026; Ubud listed as an outlet with full address."
+      },
+      "Hujan Locale": {
+        "url": "https://www.hujanlocale.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "2026 awards listed, footer \"© 2026 Hujan Locale\"; Keroncong nights \"every Tuesday and Friday\"; links to lunch, dinner and drinks menus."
+      },
+      "Sisterfields": {
+        "url": "https://www.sisterfieldsbali.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Hours notice \"Open daily: 7AM - 9PM\" with menu and wine list; no 2026 date on the page."
+      },
+      "Clear Cafe Ubud": {
+        "url": "https://www.clearcafebali.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Menu download named \"Clear-Cafe-Menu_july-2026-baru.pdf\" and footer \"© 2026 — Clear Cafe Ubud\"."
+      },
+      "Monsieur Spoon (Ubud)": {
+        "url": "https://www.champ-group.com/monsieur-spoon/",
+        "sourceType": "operator's own site (CHAMP group; monsieurspoon.com redirects here)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Branch list with hours for Bali outlets and footer \"©2026 PT CHAMP RESTO INDONESIA\"."
+      },
+      "Expat. Roasters (Petitenget)": {
+        "url": "https://www.expatroasters.com/pages/contact-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Locations page lists three Bali cafes with hours; home page footer \"© 2026 Expat. Roasters\"."
+      },
+      "Potato Head Beach Club (Seminyak)": {
+        "url": "https://seminyak.potatohead.co/beach-club",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Home page promotes \"New Year's Eve 2026\" and \"Cultural Exchange Series ©2026\"; beach club page sets an IDR 200,000 cover charge from 4:00pm to 6:30pm, \"redeemable for selected drinks\", and \"No Dress Code\"."
+      },
+      "KU DE TA": {
+        "url": "https://www.kudeta.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Upcoming events through 31 Dec 2026 (\"KU DE TA NYE 2026\") and news dated 24/11/2026; tables booked via TableCheck."
+      },
+      "Single Fin": {
+        "url": "https://www.singlefinbali.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Weekly hours published on a page with footer \"ⓒ 2026 PROJECT:BLACK\"."
+      }
+    }
+  },
   "Jeju, South Korea": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-02",

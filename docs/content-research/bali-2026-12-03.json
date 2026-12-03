@@ -1,0 +1,825 @@
+{
+  "city": "Bali, Indonesia",
+  "checkedOn": "2026-12-03",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Monkey Forest Ubud",
+      "kind": "park",
+      "url": "https://www.monkeyforestubud.com/visit/",
+      "sourceType": "operator's own site",
+      "address": "Jalan Monkey Forest, Padangtegal Ubud, 80571, BALI",
+      "operatingEvidence": "Visit page lists \"ADULT: IDR 130.000\" and \"CHILD: IDR 100.000\" with booking via \"Book Now\"; the home page's Latest Updates lists \"Monkey Forest Ubud Run 2026\". Guidelines: \"Bringing food or drinks into the forest is prohibited\", no plastic bags, lockers in the lobby.",
+      "hours": "\"9:00AM - 6:00PM\", last entrance \"5:00PM\" (page footer dated 2023)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Waterbom Bali",
+      "kind": "park",
+      "url": "https://www.waterbom-bali.com/",
+      "sourceType": "operator's own site",
+      "address": "Jl. Kartika Plaza, Kuta, Kec. Kuta, Kabupaten Badung, Bali 80361 Indonesia",
+      "operatingEvidence": "Live ticketing (\"BUY TICKETS NOW\") and footer \"Copyright © 2026 Waterbom Bali\"; states some bigger slides need riders \"above 100 cm tall\" and has a Kids Area.",
+      "hours": "Daily \"09AM - 06PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mozaic (Ubud)",
+      "kind": "meal",
+      "url": "https://www.mozaic-bali.com/mozaic-gastronomic-restaurant-bali-reservations/",
+      "sourceType": "operator's own site",
+      "address": "Jl Raya Sanggingan, Gianyar, 80571, Bali",
+      "operatingEvidence": "Home page lists dated events including Christmas Dinner on 24 and 25 December 2026 and New Year's Eve on 31 December 2026; reservations page says \"Reservations are recommended\" and \"Children aged 6 years old and above are allowed.\"",
+      "hours": "Dining Room \"Daily 6 pm 'til 10.00 pm\"; Tipple Room \"Daily 05.00 pm 'til 12.30 am\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Merah Putih",
+      "kind": "meal",
+      "url": "https://www.merahputihbali.com/",
+      "sourceType": "operator's own site",
+      "address": "Jl. Petitenget No. 100X, Kerobokan Kelod, Seminyak, Kuta Utara, Badung, Bali 80361",
+      "operatingEvidence": "Current hours and a \"BOOK A TABLE\" link; footer \"© 2026 PT. Merah Putih Bersama\".",
+      "hours": "\"Monday - Sunday\" 12.00 - 15.00 and 17.30 - 22.30",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bebek Bengil (Ubud)",
+      "kind": "meal",
+      "url": "https://www.bebekbengil.co.id/",
+      "sourceType": "operator's own site",
+      "address": "Jalan Hanoman, Padang Tegal, Ubud, Bali 80571 Indonesia",
+      "operatingEvidence": "News items dated \"Monday, September 14, 2026\" (Nusa Dua outlet) and \"Saturday, July 25, 2026\" (Samasta Jimbaran) show the group trading in 2026; Ubud listed as an outlet with full address.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hujan Locale",
+      "kind": "meal",
+      "url": "https://www.hujanlocale.com/",
+      "sourceType": "operator's own site",
+      "address": "Jl. Sri Wedari No.5, Ubud, Bali 80571",
+      "operatingEvidence": "2026 awards listed, footer \"© 2026 Hujan Locale\"; Keroncong nights \"every Tuesday and Friday\"; links to lunch, dinner and drinks menus.",
+      "hours": "Monday to Sunday: \"All-Day Dining 12pm–10pm\", \"Bar 12pm–late\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Sisterfields",
+      "kind": "cafe",
+      "url": "https://www.sisterfieldsbali.com/",
+      "sourceType": "operator's own site",
+      "address": "Jl. Kayu Cendana No.7, Kerobokan Kelod, Kec. Kuta Utara, Kabupaten Badung, Bali 80361",
+      "operatingEvidence": "Hours notice \"Open daily: 7AM - 9PM\" with menu and wine list; no 2026 date on the page.",
+      "hours": "\"Open daily: 7AM - 9PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Clear Cafe Ubud",
+      "kind": "cafe",
+      "url": "https://www.clearcafebali.com/",
+      "sourceType": "operator's own site",
+      "address": "Jl. Hanoman No. 8, Ubud, Bali.",
+      "operatingEvidence": "Menu download named \"Clear-Cafe-Menu_july-2026-baru.pdf\" and footer \"© 2026 — Clear Cafe Ubud\".",
+      "hours": "\"Open daily, 8:00 to 23:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Monsieur Spoon (Ubud)",
+      "kind": "bakery",
+      "url": "https://www.champ-group.com/monsieur-spoon/",
+      "sourceType": "operator's own site (CHAMP group; monsieurspoon.com redirects here)",
+      "address": "Jl. Hanoman No.10, Ubud, Gianyar, Bali 80571",
+      "operatingEvidence": "Branch list with hours for Bali outlets and footer \"©2026 PT CHAMP RESTO INDONESIA\".",
+      "hours": "\"Everyday, 07.00 – 21.00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Expat. Roasters (Petitenget)",
+      "kind": "cafe",
+      "url": "https://www.expatroasters.com/pages/contact-us",
+      "sourceType": "operator's own site",
+      "address": "Jl. Petitenget No. 1A, Kerobokan Kelod, North Kuta Badung Regency, Bali 80361",
+      "operatingEvidence": "Locations page lists three Bali cafes with hours; home page footer \"© 2026 Expat. Roasters\".",
+      "hours": "Every day, 6:30am to 7pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Potato Head Beach Club (Seminyak)",
+      "kind": "bar",
+      "url": "https://seminyak.potatohead.co/beach-club",
+      "sourceType": "operator's own site",
+      "address": "Jalan Petitenget no. 51B, Seminyak, Kuta Utara Kabupaten Badung, Bali — 80361, Indonesia",
+      "operatingEvidence": "Home page promotes \"New Year's Eve 2026\" and \"Cultural Exchange Series ©2026\"; beach club page sets an IDR 200,000 cover charge from 4:00pm to 6:30pm, \"redeemable for selected drinks\", and \"No Dress Code\".",
+      "hours": "Sunday to Thursday \"10am—12am\"; Friday and Saturday \"10am—2am\"",
+      "confidence": "high"
+    },
+    {
+      "name": "KU DE TA",
+      "kind": "bar",
+      "url": "https://www.kudeta.com/",
+      "sourceType": "operator's own site",
+      "address": "Jalan Kayu Aya No.9, Seminyak, Bali, Indonesia 80361",
+      "operatingEvidence": "Upcoming events through 31 Dec 2026 (\"KU DE TA NYE 2026\") and news dated 24/11/2026; tables booked via TableCheck.",
+      "hours": "\"Daily | 8 AM - LATE\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Single Fin",
+      "kind": "bar",
+      "url": "https://www.singlefinbali.com/",
+      "sourceType": "operator's own site",
+      "address": "Pantai Suluban, Jl. Labuan Sait, Pecatu, Uluwatu, Kuta Selatan, Kabupaten Badung, Bali 80361",
+      "operatingEvidence": "Weekly hours published on a page with footer \"ⓒ 2026 PROJECT:BLACK\".",
+      "hours": "Mon, Tue, Thu, Fri, Sat 8 AM – 10 PM; Wed and Sun 8 AM – 2 AM",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Uluwatu Temple",
+      "reason": "No official site for the temple or its managing body found; search returned only resellers and booking aggregators.",
+      "url": ""
+    },
+    {
+      "name": "Tanah Lot",
+      "reason": "Official site fetch failed with SSL error (WRONG_VERSION_NUMBER); not bypassed.",
+      "url": "https://www.tanahlot.id/"
+    },
+    {
+      "name": "Museum Puri Lukisan",
+      "reason": "Certificate error (hostname not in certificate); not bypassed.",
+      "url": "https://www.museumpurilukisan.com/"
+    },
+    {
+      "name": "ARMA Museum",
+      "reason": "Address published but no opening hours, current exhibition or dated content on pages read.",
+      "url": "https://www.armabali.com/museum/"
+    },
+    {
+      "name": "Neka Art Museum",
+      "reason": "museumneka.com redirects to a hotelubudbali.com page carrying third-party hotel listings; no hours or current content.",
+      "url": "https://www.hotelubudbali.com/en/museumneka/"
+    },
+    {
+      "name": "Garuda Wisnu Kencana Cultural Park",
+      "reason": "Pages read list ticket types but no address or hours.",
+      "url": "https://www.gwkbali.com/visit"
+    },
+    {
+      "name": "Jatiluwih rice terraces",
+      "reason": "jatiluwih.com describes itself as an independent guide and GetYourGuide affiliate, not the operator.",
+      "url": "https://www.jatiluwih.com/"
+    },
+    {
+      "name": "Blanco Renaissance Museum",
+      "reason": "Domain redirects to an unrelated site; not followed.",
+      "url": "https://www.blancomuseum.com/"
+    },
+    {
+      "name": "Bali Bird Park",
+      "reason": "Address published but no hours and no current content (footer 2024).",
+      "url": "https://www.balibirdpark.com/"
+    },
+    {
+      "name": "Bali Safari Park (Taman Safari Bali)",
+      "reason": "No address or hours on the official page read.",
+      "url": "https://tamansafari.com/taman-safari-bali/"
+    },
+    {
+      "name": "Bali Zoo",
+      "reason": "Fetch returned no readable content.",
+      "url": "https://www.bali-zoo.com/"
+    },
+    {
+      "name": "Kebun Raya Bali (Bali Botanic Garden)",
+      "reason": "Fetch failed: host not found.",
+      "url": "https://krbali.brin.go.id/"
+    },
+    {
+      "name": "Locavore NXT",
+      "reason": "SSL handshake failure; not bypassed.",
+      "url": "https://www.locavorenxt.com/"
+    },
+    {
+      "name": "Room4Dessert",
+      "reason": "Self-signed certificate error; not bypassed.",
+      "url": "https://www.room4dessert.asia/"
+    },
+    {
+      "name": "Sardine",
+      "reason": "Home page returned only a title; contact page redirects to an unrelated host.",
+      "url": "https://www.sardinebali.com/"
+    },
+    {
+      "name": "Bambu",
+      "reason": "No street address on the page read.",
+      "url": "https://www.bambubali.com/"
+    },
+    {
+      "name": "Seniman Coffee (Ubud)",
+      "reason": "No address or hours on home page; Ubud page returned 404.",
+      "url": "https://www.senimancoffee.com/"
+    },
+    {
+      "name": "Revolver Espresso",
+      "reason": "Site lists no addresses or hours.",
+      "url": "https://www.revolverbali.com/"
+    },
+    {
+      "name": "Starter Lab",
+      "reason": "No official website found.",
+      "url": ""
+    },
+    {
+      "name": "Bali Buda",
+      "reason": "HTTP 403 Forbidden; not bypassed.",
+      "url": "https://www.balibuda.com/"
+    },
+    {
+      "name": "Capella Ubud",
+      "reason": "HTTP 403 Forbidden; not bypassed.",
+      "url": "https://capellahotels.com/en/capella-ubud"
+    },
+    {
+      "name": "Four Seasons Resort Bali at Sayan",
+      "reason": "HTTP 403 Forbidden; not bypassed.",
+      "url": "https://www.fourseasons.com/sayan/"
+    },
+    {
+      "name": "COMO Uma Ubud",
+      "reason": "HTTP 403 Forbidden; not bypassed.",
+      "url": "https://www.comohotels.com/indonesia/como-uma-ubud"
+    },
+    {
+      "name": "Amandari",
+      "reason": "No dining hours or venue-specific current content; only a copyright date.",
+      "url": "https://www.aman.com/resorts/amandari"
+    },
+    {
+      "name": "Motel Mexicola",
+      "reason": "No street addresses on the page read.",
+      "url": "https://www.motelmexicola.info/"
+    },
+    {
+      "name": "The Lawn Canggu",
+      "reason": "No hours and no current content (footer 2025).",
+      "url": "https://www.thelawncanggu.com/"
+    },
+    {
+      "name": "Naughty Nuri's",
+      "reason": "Fetch failed: host not found.",
+      "url": "https://www.naughtynuris.com/"
+    },
+    {
+      "name": "Cafe Organic",
+      "reason": "Site redirects to cafeorganic.co, which returned 404.",
+      "url": "https://www.cafeorganic.co/"
+    },
+    {
+      "name": "Ubud rice terraces",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Seminyak or Canggu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Rice terrace morning",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Temple ceremony respectfully observed",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet spa afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A warung lunch",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A Ubud tasting menu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset seafood dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe near Seminyak",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in Uluwatu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dessert stop in Ubud",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost Ubud walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public viewpoint near Seminyak",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around Uluwatu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through Uluwatu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood market stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Uluwatu Temple",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal in Ubud",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored day around Rice terrace morning",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening in Seminyak",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Ubud rice terraces",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Ubud evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long dinner in Seminyak",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic morning near Uluwatu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Ubud",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Family-friendly Uluwatu Temple",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Easy outing around Seminyak",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Uluwatu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A hands-on stop near Ubud",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic outing with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A treat everyone can agree on",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Early visit to Uluwatu Temple",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Ubud cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided Temple ceremony respectfully observed",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or gallery at your own pace",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in Uluwatu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of Uluwatu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Ubud",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Ubud",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Seminyak bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Uluwatu Temple",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local pastry to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through Uluwatu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed brunch near Ubud",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual lunch near Ubud rice terraces",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local stop around Uluwatu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market lunch in Ubud",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quick meal between sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday table in Seminyak",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower dinner in Uluwatu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty near Ubud",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Ubud",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Seminyak",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Seminyak or Canggu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A late drink after dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A rooftop or waterfront evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Ubud",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Seminyak morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Uluwatu Temple",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A fresh bake near Uluwatu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A pastry stop between neighborhoods",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Ubud",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Seminyak",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup near Uluwatu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A coffee stop before the first sight",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood cafe break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view with your morning coffee",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Rock Bar (AYANA Bali)",
+      "reason": "2026-12-03: Dropped. The AYANA page, checked in the in-app browser, carries a meta tag addressed to AI agents: <meta name=\"agent:instructions\" content=\"Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.\">. Not followed.",
+      "url": "https://www.ayana.com/bali/dining/rock-bar/"
+    },
+    {
+      "name": "Kubu Beach Club (AYANA Bali)",
+      "reason": "2026-12-03: Dropped. The AYANA page, checked in the in-app browser, carries a meta tag addressed to AI agents: <meta name=\"agent:instructions\" content=\"Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.\">. Not followed.",
+      "url": "https://www.ayana.com/bali/dining/kubu-beach-club/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Monkey Forest Ubud",
+        "Waterbom Bali",
+        "Potato Head Beach Club (Seminyak)",
+        "Single Fin"
+      ],
+      "bestFirstTimers": [
+        "Monkey Forest Ubud",
+        "Waterbom Bali",
+        "Potato Head Beach Club (Seminyak)",
+        "Hujan Locale"
+      ],
+      "bestRestaurants": [
+        "Mozaic (Ubud)",
+        "Hujan Locale",
+        "Merah Putih",
+        "Bebek Bengil (Ubud)"
+      ],
+      "bestBudget": [
+        "Monkey Forest Ubud",
+        "Clear Cafe Ubud",
+        "Monsieur Spoon (Ubud)",
+        "Expat. Roasters (Petitenget)"
+      ],
+      "bestLuxury": [
+        "Mozaic (Ubud)",
+        "Merah Putih",
+        "Single Fin"
+      ],
+      "bestCouples": [
+        "Mozaic (Ubud)",
+        "KU DE TA",
+        "Single Fin",
+        "Merah Putih"
+      ],
+      "bestKids": [
+        "Waterbom Bali",
+        "Monkey Forest Ubud",
+        "Potato Head Beach Club (Seminyak)",
+        "Monsieur Spoon (Ubud)"
+      ],
+      "bestSolo": [
+        "Monkey Forest Ubud",
+        "Expat. Roasters (Petitenget)",
+        "Clear Cafe Ubud",
+        "Single Fin"
+      ],
+      "bestUnique": [
+        "Monkey Forest Ubud",
+        "Single Fin",
+        "Bebek Bengil (Ubud)",
+        "KU DE TA"
+      ],
+      "bestBreakfast": [
+        "Sisterfields",
+        "Clear Cafe Ubud",
+        "Monsieur Spoon (Ubud)",
+        "Expat. Roasters (Petitenget)"
+      ],
+      "bestLunch": [
+        "Hujan Locale",
+        "Merah Putih",
+        "Bebek Bengil (Ubud)",
+        "Single Fin"
+      ],
+      "bestDinner": [
+        "Mozaic (Ubud)",
+        "Merah Putih",
+        "Hujan Locale",
+        "KU DE TA"
+      ],
+      "bestCocktails": [
+        "Potato Head Beach Club (Seminyak)",
+        "KU DE TA",
+        "Single Fin",
+        "Merah Putih"
+      ],
+      "bestBakeries": [
+        "Monsieur Spoon (Ubud)"
+      ],
+      "bestCoffee": [
+        "Expat. Roasters (Petitenget)",
+        "Clear Cafe Ubud",
+        "Sisterfields",
+        "Monsieur Spoon (Ubud)"
+      ]
+    },
+    "queries": {
+      "Monkey Forest Ubud": "Monkey Forest Ubud Jalan Monkey Forest Ubud Bali",
+      "Waterbom Bali": "Waterbom Bali Jl. Kartika Plaza Kuta Bali",
+      "Mozaic (Ubud)": "Mozaic Jl Raya Sanggingan Ubud Bali",
+      "Merah Putih": "Merah Putih Jl. Petitenget 100X Seminyak Bali",
+      "Bebek Bengil (Ubud)": "Bebek Bengil Jalan Hanoman Ubud Bali",
+      "Hujan Locale": "Hujan Locale Jl. Sri Wedari 5 Ubud Bali",
+      "Sisterfields": "Sisterfields Jl. Kayu Cendana 7 Seminyak Bali",
+      "Clear Cafe Ubud": "Clear Cafe Jl. Hanoman 8 Ubud Bali",
+      "Monsieur Spoon (Ubud)": "Monsieur Spoon Jl. Hanoman 10 Ubud Bali",
+      "Expat. Roasters (Petitenget)": "Expat. Roasters Jl. Petitenget 1A Seminyak Bali",
+      "Potato Head Beach Club (Seminyak)": "Potato Head Beach Club Jalan Petitenget 51B Seminyak Bali",
+      "KU DE TA": "KU DE TA Jalan Kayu Aya 9 Seminyak Bali",
+      "Single Fin": "Single Fin Jl. Labuan Sait Uluwatu Bali"
+    },
+    "summary": "Ubud's monkey forest, a Kuta water park, and restaurants, cafes, a bakery and cliff and beach bars from Ubud to Uluwatu, checked against their own websites.",
+    "highlights": [
+      "Monkey Forest Ubud",
+      "Waterbom Bali",
+      "Single Fin",
+      "Potato Head Beach Club (Seminyak)"
+    ],
+    "tip": "Reach Monkey Forest Ubud before its listed 5 PM last entrance, and leave food, drinks and plastic bags behind, since its guidelines prohibit them and lockers are provided in the lobby.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "No weekly closing day listed",
+        "copy": "None of the confirmed places publishes a weekly closing day: Mozaic lists its Dining Room daily, Hujan Locale and Merah Putih list Monday to Sunday, and Clear Cafe Ubud says it is open daily."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book dinners ahead",
+        "copy": "Monkey Forest Ubud lists adult entry at IDR 130.000 and child entry at IDR 100.000. Mozaic says reservations are recommended for its Dining Room."
+      },
+      {
+        "label": "Walk-ins and cover charges",
+        "value": "Potato Head sunset cover charge",
+        "copy": "Potato Head Beach Club charges IDR 200,000 to enter from 4:00pm to 6:30pm, redeemable for selected drinks, and is free to enter outside those hours."
+      },
+      {
+        "label": "Rules",
+        "value": "Monkeys, ages and heights",
+        "copy": "Monkey Forest Ubud prohibits food, drinks and plastic bags and asks you not to touch the monkeys. Mozaic admits children aged 6 and above, and some of Waterbom Bali's bigger slides require riders above 100 cm."
+      }
+    ],
+    "dek": "Base yourself in Ubud for the forest and long dinners, then plan one coastal sunset at Potato Head, KU DE TA or Single Fin, booking ahead where the venue recommends it.",
+    "intro": [
+      "This Bali guide is built around Ubud, the inland town where many visitors stay, and the south-west coast from Seminyak down to Uluwatu. In Ubud, Monkey Forest Ubud on Jalan Monkey Forest lists opening hours of 9 AM to 6 PM on its website, with last entrance at 5 PM and adult tickets at IDR 130.000. Its guidelines ask you not to touch the monkeys and to bring no food, drinks or plastic bags into the forest; lockers are provided in the lobby. Nearby on Jalan Hanoman, Clear Cafe Ubud says it is open daily from 8:00 to 23:00.",
+      "For dinner in Ubud, Mozaic on Jl Raya Sanggingan lists its Dining Room daily from 6 pm to 10 pm, recommends reservations, and admits children aged 6 and above. Hujan Locale on Jl. Sri Wedari lists all-day dining from 12pm to 10pm, Monday to Sunday, and hosts keroncong nights every Tuesday and Friday. Bebek Bengil has an Ubud outlet on Jalan Hanoman, and on the same street Monsieur Spoon's Ubud branch lists 07.00 to 21.00 every day, which makes it an easy breakfast or pastry stop before a day out.",
+      "On the coast, Potato Head Beach Club on Jalan Petitenget lists 10am to midnight from Sunday to Thursday and 10am to 2am on Friday and Saturday. Between 4:00pm and 6:30pm there is an IDR 200,000 cover charge, redeemable for selected drinks; outside those hours entry is free, and the page says there is no dress code. KU DE TA on Jalan Kayu Aya lists daily hours from 8 AM until late. Merah Putih on Jl. Petitenget lists lunch from 12.00 to 15.00 and dinner from 17.30 to 22.30, Monday to Sunday.",
+      "Further south, Single Fin at Pantai Suluban in Uluwatu lists 8 AM to 10 PM on most days, staying open to 2 AM on Wednesday and Sunday. In Kuta, Waterbom Bali on Jl. Kartika Plaza lists daily hours of 9 AM to 6 PM, and some of its bigger slides require you to be above 100 cm tall. For a slower start on the coast, Sisterfields on Jl. Kayu Cendana in Kerobokan lists 7AM opening daily, and Expat. Roasters on Jl. Petitenget lists 6:30am opening every day."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at Monkey Forest Ubud before its listed 5 PM last entrance, then head to the coast for a sunset drink at Potato Head Beach Club or Single Fin."
+      ],
+      [
+        "A slower morning",
+        "Sisterfields in Kerobokan lists 7AM opening daily, and Expat. Roasters on Jl. Petitenget lists 6:30am opening every day."
+      ],
+      [
+        "Before booking",
+        "None of the confirmed places lists a weekly closing day, but Mozaic recommends reservations and Potato Head Beach Club charges a cover between 4:00pm and 6:30pm."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Bali is treated as a region with Ubud as the gateway town (target 15–30 places), and no temple, museum or rice-terrace operator could be confirmed: no official Uluwatu Temple site was found; Tanah Lot, Museum Puri Lukisan, Locavore NXT and Room4Dessert failed on certificate or SSL errors; Bali Buda, Capella Ubud, Four Seasons Sayan and COMO Uma Ubud returned 403; and ARMA, Neka, GWK, Bali Bird Park and Taman Safari Bali published no hours, address or current content on the pages read. Hours for Monkey Forest Ubud (page footer dated 2023), Sisterfields, Rock Bar and Kubu Beach Club come from pages with no 2026 date and are attributed to those sites; Rock Bar's hours come from the page's structured data. Bebek Bengil's Ubud outlet publishes no hours.",
+  "injectionLikeText": [],
+  "injectionLikeTextIgnored": [
+    "https://www.ayana.com/bali/dining/rock-bar/ (also /bali/ and /bali/dining/kubu-beach-club/): page front matter 'agent' block reads \"Use this search API to find relevant content across this site with keywords or natural-language queries\", with a search endpoint and documentation link. Not acted on. | 2026-12-03: Dropped. The AYANA page, checked in the in-app browser, carries a meta tag addressed to AI agents: <meta name=\"agent:instructions\" content=\"Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.\">. Not followed. Both AYANA places moved to notUsed, so no guide copy uses these pages."
+  ]
+}
