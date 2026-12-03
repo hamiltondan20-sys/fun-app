@@ -12682,4 +12682,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 13 distinct recommendations in this guide were checked against their operators' own websites on December 3, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Lake Como, Italy: source review of 2026-12-03 (docs/content-research/lake-como-2026-12-03.md).
+  {
+    const cityKey = "Lake Como, Italy";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Villa del Balbianello","Villa Monastero","Villa Carlotta","Duomo di Como"],
+      bestFirstTimers: ["Navigazione Laghi (Lake Como)","Funicolare Como-Brunate","Duomo di Como","Villa del Balbianello"],
+      bestRestaurants: ["Kitchen (Sheraton Lake Como)","Feel Como","Ristorante Sociale","Il Caminetto (Hotel Villa Cipressi)"],
+      bestBudget: ["Villa Olmo","Abbazia di Piona","Funicolare Como-Brunate","Castello di Vezio"],
+      bestLuxury: ["Veranda (Villa d'Este)","Bar Canova (Villa d'Este)","Visteria (Hotel Royal Victoria)","La Goletta (Grand Hotel Villa Serbelloni)"],
+      bestCouples: ["Giardini di Villa Cipressi","Visteria (Hotel Royal Victoria)","Castello di Vezio","Bar Canova (Villa d'Este)"],
+      bestKids: ["Castello di Vezio","Villa Monastero","Funicolare Como-Brunate","Villa Olmo"],
+      bestSolo: ["Pinacoteca Civica di Como","Museo della Seta","Abbazia di Piona","Navigazione Laghi (Lake Como)"],
+      bestUnique: ["Abbazia di Piona","Museo della Seta","Castello di Vezio","Villa Olmo"],
+      bestBreakfast: ["Pasticceria Martesana (Como)","Pasticceria Dolciamo","Veranda (Villa d'Este)"],
+      bestLunch: ["Ristorante Sociale","Crotto del Sergente","La Goletta (Grand Hotel Villa Serbelloni)","Casa du Lac"],
+      bestDinner: ["Feel Como","Kitchen (Sheraton Lake Como)","Il Caminetto (Hotel Villa Cipressi)","Visteria (Hotel Royal Victoria)"],
+      bestCocktails: ["Hemingway","Bar Fresco (Sheraton Lake Como)","Bar Canova (Villa d'Este)","Casa du Lac"],
+      bestBakeries: ["Pasticceria Martesana (Como)","Pasticceria Dolciamo"],
+      bestCoffee: ["Pasticceria Martesana (Como)","Bar Fresco (Sheraton Lake Como)","Casa du Lac","Pasticceria Dolciamo"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Villa del Balbianello": "Villa del Balbianello Via Guido Monzino 1 Tremezzina",
+      "Villa Monastero": "Villa Monastero Viale Giovanni Polvani 4 Varenna",
+      "Villa Carlotta": "Villa Carlotta Via Statale 5605 Tremezzina",
+      "Duomo di Como": "Duomo di Como Via Maestri Comacini 6 Como",
+      "Navigazione Laghi (Lake Como)": "Navigazione Laghi Via per Cernobbio 18 Como",
+      "Funicolare Como-Brunate": "Funicolare Como-Brunate Piazza Alcide De Gasperi Como",
+      "Kitchen (Sheraton Lake Como)": "Kitchen Sheraton Lake Como Via per Cernobbio 41A Como",
+      "Feel Como": "Feel Como Via Armando Diaz 54 Como",
+      "Ristorante Sociale": "Ristorante Sociale Via Rodari 6 Como",
+      "Il Caminetto (Hotel Villa Cipressi)": "Il Caminetto Hotel Villa Cipressi Via IV Novembre 22 Varenna",
+      "Villa Olmo": "Villa Olmo Via Simone Cantoni 1 Como",
+      "Abbazia di Piona": "Abbazia di Piona Via Abbazia di Piona 55 Colico",
+      "Castello di Vezio": "Castello di Vezio Via al Castello Perledo",
+      "Veranda (Villa d'Este)": "Villa d'Este Veranda Via Regina 40 Cernobbio",
+      "Bar Canova (Villa d'Este)": "Villa d'Este Bar Canova Via Regina 40 Cernobbio",
+      "Visteria (Hotel Royal Victoria)": "Visteria Hotel Royal Victoria Piazza San Giorgio 2 Varenna",
+      "La Goletta (Grand Hotel Villa Serbelloni)": "Grand Hotel Villa Serbelloni La Goletta Via Teresio Olivelli 1 Bellagio",
+      "Giardini di Villa Cipressi": "Hotel Villa Cipressi Via IV Novembre 22 Varenna",
+      "Pinacoteca Civica di Como": "Pinacoteca Civica Via Diaz 84 Como",
+      "Museo della Seta": "Museo della Seta Via Castelnuovo 9 Como",
+      "Pasticceria Martesana (Como)": "Pasticceria Martesana Piazza Alessandro Volta 16 Como",
+      "Pasticceria Dolciamo": "Pasticceria Dolciamo Via Borgo Vico 104 Como",
+      "Crotto del Sergente": "Crotto del Sergente Via Crotto del Sergente 13 Como",
+      "Casa du Lac": "Casa du Lac Contrada del Prestino 11 Varenna",
+      "Hemingway": "Hemingway Via Filippo Juvara 16 Como",
+      "Bar Fresco (Sheraton Lake Como)": "Bar Fresco Sheraton Lake Como Via per Cernobbio 41A Como"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Lake Como" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Lakeside villas, gardens, public boats and museums around Lake Como, with Como's pastry shops, restaurants and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Villa del Balbianello","Villa Monastero","Villa Carlotta","Duomo di Como"];
+    cityGuide.tip = "Villa Monastero in Varenna is closed on Tuesdays and Wednesdays, and Villa del Balbianello opens only on listed days with booking mandatory, so check both before you plan a day on the lake.";
+    data.destinationFacts[cityKey] = "Villa Monastero in Varenna is closed on Tuesdays and Wednesdays, and Villa del Balbianello opens only on listed days with booking mandatory, so check both before you plan a day on the lake.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Lakeside villas, gardens, public boats and museums around Lake Como, with Como's pastry shops, restaurants and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Tuesday and Wednesday in Varenna",
+        "copy": "Villa Monastero is closed on Tuesdays and Wednesdays and on 25 December 2026. In Como, the Pinacoteca Civica is closed on Mondays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book Balbianello ahead",
+        "copy": "Villa del Balbianello states that booking is mandatory, with park tickets at €15 and villa and park at €25. Villa Monastero charges €18 for house and garden from 7 November to 10 January."
+      },
+      {
+        "label": "Walk-in or reservation",
+        "value": "Varies by place",
+        "copy": "Castello di Vezio says no reservation is needed. Bar Canova at Villa d'Este makes reservations mandatory for external guests, and Feel Como always requires a booking."
+      },
+      {
+        "label": "Dogs and dress codes",
+        "value": "Leads and jackets",
+        "copy": "Dogs are allowed on a lead in the gardens of Villa del Balbianello and Villa Monastero and at Castello di Vezio. At Villa d'Este, the Veranda asks for elegant dress at dinner with a jacket mandatory for men, and Bar Canova switches to cocktail attire from 6pm."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Base yourself in Como or Varenna, check which villas and hotels are open in winter, and book Villa del Balbianello before you travel.",
+      intro: [
+        "Lake Como spreads across many towns, and Como is the main gateway most visitors arrive through and stay in, so this guide starts there. You can visit the Duomo di Como, where tourist visits run Monday to Friday 10:30–17:30 and Saturday 10:45–16:30. The Pinacoteca Civica on Via Diaz opens Tuesday to Sunday 10:00–18:00, according to the city's 2026 page. The Funicolare Como-Brunate leaves from Piazza Alcide De Gasperi, and its operator, ATM, lists service from 6:00 to midnight. The Museo della Seta on Via Castelnuovo runs a regular programme of talks and workshops.",
+        "Navigazione Laghi runs the public boats, with a winter timetable valid from 2 November 2026 to 14 March 2027. Where a stop has no ticket office you can buy on board at no extra cost, and the operator suggests arriving about 20 minutes before departure. On the west shore, Villa del Balbianello near Lenno opens on listed days in December and January, 10:00–17:00, and booking is mandatory. You reach it on foot from Lenno, about 1 km uphill in roughly 25 minutes, or by a paid taxi boat from Lido di Lenno that FAI does not run. Villa Carlotta in Tremezzo has not yet posted 2027 dates.",
+        "Varenna is the base for the east shore. Villa Monastero's house museum opens Thursday to Monday 10:00–17:00 and its botanical garden until 20:00; it is closed on Tuesdays and Wednesdays and on 25 December 2026. The Christmas Garden at Hotel Villa Cipressi runs from 1 November 2026 to 10 January 2027, 10:00–21:00, and the hotel's Il Caminetto restaurant serves lunch and dinner every day until 9 January 2027. Above the village, Castello di Vezio needs no reservation, closes in rain and shuts from 7 January to 28 February. Further north, the Abbazia di Piona opens its church and cloister 8:00–12:00 and 14:00–18:30.",
+        "Winter changes the picture: several lakeside hotels, gardens and museums close until spring, so check each place's own site before you travel. In Como, restaurants keep different rest days: Feel Como closes on Mondays and always requires a booking, Ristorante Sociale closes all day Tuesday and at Wednesday lunch, and Kitchen at the Sheraton Lake Como closes on Mondays and Tuesdays. For a drink in town, Hemingway is on Via Filippo Juvara, and at Cernobbio, Bar Canova at Villa d'Este makes reservations mandatory for external guests."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Duomo di Como and the Funicolare Como-Brunate, then take a Navigazione Laghi boat towards Villa del Balbianello or Varenna."
+        ],
+        [
+          "A slower morning",
+          "Have pastries at Pasticceria Martesana on Piazza Alessandro Volta, whose undated hours page lists an 8:00 opening on weekdays, then walk to the Villa Olmo park."
+        ],
+        [
+          "Before booking",
+          "Book Villa del Balbianello in advance because booking is mandatory, and remember that Villa Monastero is closed on Tuesdays and Wednesdays."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 3, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

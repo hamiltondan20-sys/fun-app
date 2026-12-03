@@ -1,0 +1,595 @@
+{
+  "city": "Lake Como, Italy",
+  "checkedOn": "2026-12-03",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Villa del Balbianello",
+      "kind": "landmark",
+      "url": "https://fondoambiente.it/luoghi/villa-del-balbianello/visita",
+      "sourceType": "official public operator (FAI - Fondo per l'Ambiente Italiano)",
+      "address": "Via Guido Monzino, 1 TREMEZZINA",
+      "operatingEvidence": "Visit page lists December 2026 open days \"1-4-5-6-8-11-12-13-15-18-19-20-22-26-27-29 dalle ore 10:00 alle ore 17:00\" and January 2027 days \"2-3-5-6\"; \"Prenotazione obbligatoria.\" Park ticket €15, villa and park €25 (interiors by 50-minute guided tour).",
+      "hours": "10:00-17:00 on listed days only (December 2026, January 2027); park last entry 16:00, last villa tour 15:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Villa Carlotta",
+      "kind": "museum",
+      "url": "https://www.villacarlotta.it/en/visit/",
+      "sourceType": "operator's own site",
+      "address": "Via Statale, 5605 - 22016 Tremezzina, Tremezzo, Como",
+      "operatingEvidence": "2026 calendar with an Autumn Winter Special on weekends in November and 5-8 December, 10:00-16:00; \"Educational Activities Catalog 2026\"; online tickets. Visits outside opening days by reservation at segreteria@villacarlotta.it. No 2027 dates posted.",
+      "hours": "2026 calendar only: 10:00-16:00 (last ticket 15:30) on listed November weekends and 5-8 December; 2027 not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Villa Monastero",
+      "kind": "museum",
+      "url": "https://www.villamonastero.eu/tariffe-orari/",
+      "sourceType": "official public operator (Provincia di Lecco)",
+      "address": "Viale Giovanni Polvani 4 – Varenna (LC)",
+      "operatingEvidence": "News dated 24 November, 1 December and 3 December 2026; hours page: \"Chiuso il martedì e il mercoledì.\" and \"Chiuso il 25 dicembre 2026.\" Christmas-lights pricing \"dal 7 novembre al 10 gennaio\": house and garden €18, garden only €16.",
+      "hours": "Casa Museo: \"Aperto dal giovedì al lunedì dalle 10 alle 17\"; garden Thursday-Monday 10:00-20:00; also open 6-9 December and 26-31 December 2026; closed Tuesday, Wednesday and 25 December 2026",
+      "confidence": "high"
+    },
+    {
+      "name": "Castello di Vezio",
+      "kind": "landmark",
+      "url": "https://www.castellodivezio.it/orari",
+      "sourceType": "operator's own site",
+      "address": "via al castello snc, 23828 Perledo (LC)",
+      "operatingEvidence": "Winter page: \"aperti 5-6-7-8-12-13 dicembre e tutti i giorni dal 19 dicembre al 6 gennaio, eccetto 25/12, 10.00 - 17.00\", \"chiuso in caso di pioggia\"; \"Chiusi dal 7 gennaio al 28 febbraio.\" \"Nessuna prenotazione necessaria.\"",
+      "hours": "Winter: 10:00-17:00 on 5-8, 12-13 December and daily 19 December-6 January except 25 December; closed in rain; closed 7 January-28 February; last entry 20 minutes before closing",
+      "confidence": "high"
+    },
+    {
+      "name": "Navigazione Laghi (Lake Como)",
+      "kind": "scenic",
+      "url": "https://www.navigazionelaghi.it/",
+      "sourceType": "official public operator (Navigazione Laghi Maggiore, di Garda e di Como)",
+      "address": "Via per Cernobbio, 18, 22100 Como, fr. Tavernola (CO) (Lake Como executive office)",
+      "operatingEvidence": "Lake Como timetable in force 02.11.2026 to 14.03.2027; notices dated 3, 9 and 24 November 2026. At stops without a ticket office you can buy on board at no extra cost; arrive about 20 minutes before departure.",
+      "hours": "timetable-based; winter timetable valid 2 November 2026 to 14 March 2027",
+      "confidence": "high"
+    },
+    {
+      "name": "Funicolare Como-Brunate",
+      "kind": "scenic",
+      "url": "https://www.atm.it/it/AltriServizi/Trasporto/Pagine/FunicolareComoBrunate.aspx",
+      "sourceType": "official public operator (ATM)",
+      "address": "piazza Alcide De Gasperi, Como (lower station)",
+      "operatingEvidence": "Operator page with a 2026 maintenance notice (closure 9-27 November 2026, now ended) and service hours.",
+      "hours": "service 6:00 to midnight (operator page); timetable PDFs not readable",
+      "confidence": "high"
+    },
+    {
+      "name": "Duomo di Como",
+      "kind": "landmark",
+      "url": "https://www.cattedraledicomo.it/",
+      "sourceType": "operator's own site (Cattedrale di Como)",
+      "address": "via Maestri Comacini, 6, 22100 Como (CO)",
+      "operatingEvidence": "Current December calendar of masses, guided visits (12 December) and concerts (13 and 16 December), weekdays matching 2026.",
+      "hours": "Tourist visits Monday-Friday 10:30-17:30, Saturday 10:45-16:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo della Seta",
+      "kind": "museum",
+      "url": "https://www.museosetacomo.com/",
+      "sourceType": "operator's own site",
+      "address": "Via Castelnuovo, 9 - 22100 Como",
+      "operatingEvidence": "Event listings dated 17, 20, 22 and 29 November 2026 and a display running 21/11/2026-09/12/2026; footer \"© 2026 Museo della Seta Como\". Visits bookable via prenota@museosetacomo.com.",
+      "hours": "not published on the page read",
+      "confidence": "high"
+    },
+    {
+      "name": "Pinacoteca Civica di Como",
+      "kind": "museum",
+      "url": "https://comune.como.it/novita/comunicati/Pinacoteca-civica-La-Collezione.-Paolo-Giovio-e-i-ritratti-senza-tempo/",
+      "sourceType": "official public operator (Comune di Como)",
+      "address": "Via Diaz 84, 22100 Como",
+      "operatingEvidence": "City press release \"Pagina aggiornata il 03/02/2026\" on the collection display; tickets via museicomo.vivaticket.it.",
+      "hours": "Tuesday-Sunday 10:00-18:00, last entry 17:30; closed Mondays (city page updated 3 February 2026)",
+      "confidence": "high"
+    },
+    {
+      "name": "Villa Olmo",
+      "kind": "park",
+      "url": "https://www.villaolmocomo.it/orari/",
+      "sourceType": "official public operator (Comune di Como)",
+      "address": "Via Simone Cantoni, 1 Como",
+      "operatingEvidence": "City-run hours page: villa \"Dal martedì alla domenica, dalle 10.00 alle 18.00\", \"Ingresso gratuito\"; park open daily. Page is undated.",
+      "hours": "Undated page: villa Tuesday-Sunday 10:00-18:00 (closed during temporary exhibitions and events); park daily 7:00-19:00 from 1 October to 4 April, 7:00-23:00 from 5 April to 30 September",
+      "confidence": "medium"
+    },
+    {
+      "name": "Abbazia di Piona",
+      "kind": "landmark",
+      "url": "https://www.cistercensi.info/piona/orari.htm",
+      "sourceType": "operator's own site (Cistercian community of Piona)",
+      "address": "Via Abbazia di Piona 55, 23823 Colico, LC",
+      "operatingEvidence": "Hours page with a dated notice: \"La settimana dal 29/11/26 al 4/12/26 le aperture subiranno delle modifiche.\"",
+      "hours": "Church, cloister, chapter hall 8:00-12:00 and 14:00-18:30; forecourt 7:00-19:00; shop weekdays 10:00-11:50 and 15:00-17:00, holidays 15:00-17:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Veranda (Villa d'Este)",
+      "kind": "meal",
+      "url": "https://www.villadeste.com/restaurants-and-bars/veranda",
+      "sourceType": "operator's own site",
+      "address": "Via Regina 40, Cernobbio (CO), Italia",
+      "operatingEvidence": "Autumn 2026 menus; \"Open daily throughout the hotel's season\"; reservations required; smart casual at lunch, elegant at dinner with a jacket mandatory for men. Season dates not stated.",
+      "hours": "Breakfast 7:00-11:00, lunch 12:30-14:15, dinner 19:30-21:30 during the hotel's season (season dates not published)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bar Canova (Villa d'Este)",
+      "kind": "bar",
+      "url": "https://www.villadeste.com/restaurants-and-bars/bar-canova",
+      "sourceType": "operator's own site",
+      "address": "Via Regina 40, Cernobbio (CO), Italia",
+      "operatingEvidence": "\"Bar Canova - 2026 Menu\"; \"For external guests, reservations are mandatory\"; smart casual, cocktail attire from 6pm, no shorts or flip-flops.",
+      "hours": "10:00 am - midnight during the hotel's season (season dates not published)",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Goletta (Grand Hotel Villa Serbelloni)",
+      "kind": "meal",
+      "url": "https://www.villaserbelloni.com/it/ristorante-la-goletta.html",
+      "sourceType": "operator's own site",
+      "address": "via T. Olivelli, 1, 22021 Bellagio (CO), Lake Como, Italy",
+      "operatingEvidence": "Restaurant page with booking, smart casual dress, open to outside guests. Season dates not stated; footer ©2025.",
+      "hours": "Page footer ©2025: \"12:00 - 22:30\" non-stop; season dates not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Giardini di Villa Cipressi",
+      "kind": "park",
+      "url": "https://www.rcollectionhotels.it/hotel-villa-cipressi/villa-con-giardino-botanico-varenna",
+      "sourceType": "operator's own site (R Collection Hotels)",
+      "address": "Via IV Novembre 22, 23829 Varenna (LC) - Italia",
+      "operatingEvidence": "Christmas Garden 1 November 2026 to 10 January 2027, \"10:00 - 21:00\", €15 full / €10 reduced; free for ages 0-3.",
+      "hours": "Christmas Garden 10:00-21:00 daily, 1 November 2026 - 10 January 2027",
+      "confidence": "high"
+    },
+    {
+      "name": "Il Caminetto (Hotel Villa Cipressi)",
+      "kind": "meal",
+      "url": "https://www.rcollectionhotels.it/hotel-villa-cipressi/ristorazione-hotel-4-stelle-varenna",
+      "sourceType": "operator's own site (R Collection Hotels)",
+      "address": "Via IV Novembre 22, 23829 Varenna (LC) - Italia",
+      "operatingEvidence": "\"Aperto tutti i giorni dalle 12:00 alle 14:00 e dalle 18:30 alle 21:30, dal 25 ottobre 2026 al 9 gennaio 2027.\" Booking online or at info@hotelvillacipressi.it.",
+      "hours": "Daily 12:00-14:00 and 18:30-21:30, 25 October 2026 - 9 January 2027",
+      "confidence": "high"
+    },
+    {
+      "name": "Visteria (Hotel Royal Victoria)",
+      "kind": "meal",
+      "url": "https://www.rcollectionhotels.it/hotel-royal-victoria/ristorazione-hotel-4-stelle-lago-di-como/ristorante-visteria",
+      "sourceType": "operator's own site (R Collection Hotels)",
+      "address": "Piazza S. Giorgio, 2, 23829 Varenna (LC) - Italia",
+      "operatingEvidence": "\"Menu_Visteria_2026.pdf\"; booking via SevenRooms; open to non-guests. The group says the Royal Victoria's venues open seasonally; winter dates not stated.",
+      "hours": "\"Orario di apertura: 19:00-21:30\" (days and season not published)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Casa du Lac",
+      "kind": "meal",
+      "url": "https://www.rcollectionhotels.it/casa-du-lac/hotel-con-ristorante-bar-varenna",
+      "sourceType": "operator's own site (R Collection Hotels)",
+      "address": "Contrada del Prestino 11, 23829, Varenna (LC)",
+      "operatingEvidence": "Restaurant and bar page with booking button and phone +39 0341 830238; page undated, no season stated.",
+      "hours": "Undated page: restaurant 12:00-15:00 and 18:30-22:00; bar 11:00-22:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pasticceria Martesana (Como)",
+      "kind": "bakery",
+      "url": "https://www.martesanamilano.com/le-pasticcerie/",
+      "sourceType": "operator's own site",
+      "address": "Piazza Alessandro Volta, 16 22100 Como",
+      "operatingEvidence": "Chain site with \"© 2026 Martesana Milano\", a Christmas ordering note and a Black Friday promotion from Monday 24 November.",
+      "hours": "Undated page: \"LUN-VEN: 8:00-19:00 SAB-DOM: 9:00-19:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pasticceria Dolciamo",
+      "kind": "bakery",
+      "url": "https://www.pasticceriadolciamo.it/",
+      "sourceType": "operator's own site",
+      "address": "Via Borgo Vico, 104, 22100 Como",
+      "operatingEvidence": "Own site with published weekly hours; footer © 2017, so hours may be out of date.",
+      "hours": "Page footer © 2017: Monday 07:00-12:30; Tuesday-Friday 07:00-12:30 and 14:00-19:00; Saturday 07:30-12:30 and 14:30-19:00; Sunday 08:00-13:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kitchen (Sheraton Lake Como)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/milsc-sheraton-lake-como-hotel/dining/",
+      "sourceType": "operator's own site (Marriott)",
+      "address": "Via per Cernobbio 41A, Como, Italy, 22100",
+      "operatingEvidence": "Dining page (© 2026) lists Kitchen with \"1 Star MICHELIN Italian Guide 2027\", smart casual, booking online or on +39 031-516460.",
+      "hours": "Wednesday-Sunday 12:30-14:30 and 19:30-22:30; closed Monday and Tuesday",
+      "confidence": "high"
+    },
+    {
+      "name": "Bar Fresco (Sheraton Lake Como)",
+      "kind": "bar",
+      "url": "https://www.marriott.com/en-us/hotels/milsc-sheraton-lake-como-hotel/dining/",
+      "sourceType": "operator's own site (Marriott)",
+      "address": "Via per Cernobbio 41A, Como, Italy, 22100",
+      "operatingEvidence": "Listed on the 2026 dining page, smart casual.",
+      "hours": "Daily 10:00-23:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Hemingway",
+      "kind": "bar",
+      "url": "https://www.barhemingway.it/",
+      "sourceType": "operator's own site",
+      "address": "Via Filippo Juvara, 16, 22100 Como",
+      "operatingEvidence": "Own site states \"Aperto tutti i giorni dalle 17:00 alle 0:00\"; no dated content.",
+      "hours": "Undated page: daily 17:00-0:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Feel Como",
+      "kind": "meal",
+      "url": "https://www.feelcomo.com/",
+      "sourceType": "operator's own site",
+      "address": "Via Armando Diaz 54, 22100 Como",
+      "operatingEvidence": "\"è pertanto sempre richiesta la prenotazione\"; 16 covers; \"Il Lunedì il ristorante è chiuso\". Michelin 2026 logo on site.",
+      "hours": "Dinner Tuesday-Sunday 19:00-23:00 (last arrival 21:30); lunch Saturday-Sunday 12:00-15:00 (last arrival 13:30); closed Monday",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ristorante Sociale",
+      "kind": "meal",
+      "url": "https://www.ristorantesociale.it/",
+      "sourceType": "operator's own site",
+      "address": "Via Rodari, 6 - 22100 Como",
+      "operatingEvidence": "Site © 2026; \"BOOKING IS RECOMMENDED\", email requests confirmed within 48 hours.",
+      "hours": "Lunch 12:00-14:15, dinner 19:00-22:15; closed all day Tuesday and Wednesday lunch",
+      "confidence": "high"
+    },
+    {
+      "name": "Crotto del Sergente",
+      "kind": "meal",
+      "url": "https://www.crottodelsergente.it/",
+      "sourceType": "operator's own site",
+      "address": "Via Crotto del Sergente, 13 – Como – Località Lora",
+      "operatingEvidence": "Online table booking form (slots 12:00-13:30 and 19:00-21:00); footer © 2022, newest post November 2024.",
+      "hours": "Older page (© 2022): lunch 12:00-14:00, dinner 19:00-22:00; \"Mercoledì: Chiuso\"",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "All input entries (e.g. 'A lakeside walk near Lake Como', 'A scenic lake outing', 'Morning cafe near Your main base in Lake Como')",
+      "reason": "generic, not a place (every input list held placeholders only)",
+      "url": ""
+    },
+    {
+      "name": "Orrido di Bellano",
+      "reason": "No entrance address or exact location published; official site gives only the town hall address (Largo Vittorio Veneto, 100). Orrido Ice Christmas 28 November 2026 - 28 February 2027 is otherwise documented.",
+      "url": "https://www.orridobellano.eu/it/orari-e-biglietti/"
+    },
+    {
+      "name": "Ristorante Silvio (Bellagio)",
+      "reason": "Official domain 301-redirects to an unrelated domain (situsgacorkoijp.cz); not followed",
+      "url": "https://www.bellagiosilvio.com/"
+    },
+    {
+      "name": "Locanda dell'Isola Comacina",
+      "reason": "No street address (only '22010 Ossuccio'), no dated or seasonal information; homepage carries unrelated online-pharmacy advertising",
+      "url": "https://www.comacina.it/"
+    },
+    {
+      "name": "Belvedere Bellagio",
+      "reason": "No dated or seasonal operating evidence; page contained a text block addressed to an AI (see injectionLikeText)",
+      "url": "https://www.belvederebellagio.com/en/"
+    },
+    {
+      "name": "Grand Hotel Victoria (Menaggio)",
+      "reason": "No street address on official pages; 'dove siamo' page returned 404",
+      "url": "https://www.grandhotelvictoria.it/"
+    },
+    {
+      "name": "Jumeirah Lake Como (formerly Il Sereno)",
+      "reason": "Redirect page gives address only; no restaurant, season or operating details",
+      "url": "https://www.serenohotels.com/property/il-sereno/"
+    },
+    {
+      "name": "Mandarin Oriental, Lago di Como",
+      "reason": "Page returned only navigation; no address, venues or season readable",
+      "url": "https://www.mandarinoriental.com/en/lake-como/blevio"
+    },
+    {
+      "name": "Passalacqua",
+      "reason": "HTTP 403 Forbidden",
+      "url": "https://www.passalacqua.it/en/"
+    },
+    {
+      "name": "Villa Sola Cabiati",
+      "reason": "Connection refused",
+      "url": "https://www.villasolacabiati.com/"
+    },
+    {
+      "name": "Hotel Metropole Bellagio",
+      "reason": "Connection refused",
+      "url": "https://www.hotelmetropolebellagio.com/"
+    },
+    {
+      "name": "Hilton Lake Como",
+      "reason": "HTTP 403 Forbidden",
+      "url": "https://www.hilton.com/en/hotels/mxpcohi-hilton-lake-como/dining/"
+    },
+    {
+      "name": "Fresco Cocktail Shop",
+      "reason": "TLS error (TLSV1_ALERT_INTERNAL_ERROR)",
+      "url": "https://www.frescococktailshop.it/"
+    },
+    {
+      "name": "Tempio Voltiano",
+      "reason": "City charter PDF failed certificate check; ticket PDF not readable as text",
+      "url": "https://comune.como.it/export/sites/comune-di-como/.galleries/Settore-07/TICKET_Pinacoteca_Tempio.pdf"
+    },
+    {
+      "name": "Basilica di Sant'Abbondio",
+      "reason": "SSL error (WRONG_VERSION_NUMBER)",
+      "url": "https://www.santabbondio.eu/"
+    },
+    {
+      "name": "I Tigli in Theoria",
+      "reason": "Official domain does not resolve (DNS ENOTFOUND)",
+      "url": "https://www.itigliintheoria.com/"
+    },
+    {
+      "name": "Hotel Vista Lago di Como",
+      "reason": "Redirects to group page that lists no Como hotel, address or venues",
+      "url": "https://www.vistapalazzo.com/lago_como/vista-lago-di-como/"
+    },
+    {
+      "name": "Il Cavatappi (Varenna)",
+      "reason": "SSL error (WRONG_VERSION_NUMBER)",
+      "url": "https://www.cavatappivarenna.it/"
+    },
+    {
+      "name": "Ristorante Vecchia Varenna",
+      "reason": "Address published but no hours, season or dated content; operating status not shown",
+      "url": "https://www.vecchiavarenna.it/"
+    },
+    {
+      "name": "Forte di Fuentes",
+      "reason": "Newest published hours are for 2023; no address or 2026 information",
+      "url": "https://www.fortedifuentes.it/"
+    },
+    {
+      "name": "Hotel Olivedo (Locanda Cavallino)",
+      "reason": "No address or season on the official page",
+      "url": "https://www.olivedo.it/"
+    },
+    {
+      "name": "Kincho Restaurant & Garden (Sheraton Lake Como)",
+      "reason": "Marked \"TEMPORARILY CLOSED\" with no date",
+      "url": "https://www.marriott.com/en-us/hotels/milsc-sheraton-lake-como-hotel/dining/"
+    },
+    {
+      "name": "Barindelli's (Bellagio)",
+      "reason": "Domain does not resolve (DNS ENOTFOUND)",
+      "url": "https://www.barindellis.it/"
+    },
+    {
+      "name": "Lido di Lenno",
+      "reason": "DNS error (EAI_AGAIN)",
+      "url": "https://www.lidodilenno.com/"
+    },
+    {
+      "name": "Pasticceria Cassera Moretti (Menaggio)",
+      "reason": "Listed domain does not resolve (DNS ENOTFOUND)",
+      "url": "https://www.pasticceriacasseramoretti.com/"
+    },
+    {
+      "name": "Pasticceria Sancassani, Bar Pasticceria Rossi, Ristorante La Punta, Al Veluu, Harry's Bar Cernobbio, Il Gatto Nero, Bar Il Molo, Gelateria Riva, Bar Tolini, Pasticceria Vago Carlo, Gelateria Lariana",
+      "reason": "No official website found; only tourism boards, aggregators or review sites",
+      "url": ""
+    },
+    {
+      "name": "Giardini di Villa Melzi",
+      "url": "https://www.giardinidivillamelzi.it/contatti/",
+      "reason": "2026-12-03: Dropped at apply: its own site says it is closed (gardens closed for winter until the end of March 2027)."
+    },
+    {
+      "name": "Museo Barca Lariana",
+      "url": "https://www.museobarcalariana.it/",
+      "reason": "2026-12-03: Dropped at apply: its own site says it is closed (museum closed until April 2027)."
+    },
+    {
+      "name": "T Bar (Grand Hotel Tremezzo)",
+      "url": "https://www.grandhoteltremezzo.com/en/restaurants-bars/t-bar/",
+      "reason": "2026-12-03: Dropped at apply: its own site says it is closed (hotel closed for winter until 12 March 2027)."
+    },
+    {
+      "name": "Il Cocktail Bar (Hotel Florence Bellagio)",
+      "url": "https://www.hotelflorencebellagio.it/cocktail-bar/",
+      "reason": "2026-12-03: Dropped at apply: its own site says it is closed (hotel closed until 26 March 2027)."
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Villa del Balbianello",
+        "Villa Monastero",
+        "Villa Carlotta",
+        "Duomo di Como"
+      ],
+      "bestFirstTimers": [
+        "Navigazione Laghi (Lake Como)",
+        "Funicolare Como-Brunate",
+        "Duomo di Como",
+        "Villa del Balbianello"
+      ],
+      "bestRestaurants": [
+        "Kitchen (Sheraton Lake Como)",
+        "Feel Como",
+        "Ristorante Sociale",
+        "Il Caminetto (Hotel Villa Cipressi)"
+      ],
+      "bestBudget": [
+        "Villa Olmo",
+        "Abbazia di Piona",
+        "Funicolare Como-Brunate",
+        "Castello di Vezio"
+      ],
+      "bestLuxury": [
+        "Veranda (Villa d'Este)",
+        "Bar Canova (Villa d'Este)",
+        "Visteria (Hotel Royal Victoria)",
+        "La Goletta (Grand Hotel Villa Serbelloni)"
+      ],
+      "bestCouples": [
+        "Giardini di Villa Cipressi",
+        "Visteria (Hotel Royal Victoria)",
+        "Castello di Vezio",
+        "Bar Canova (Villa d'Este)"
+      ],
+      "bestKids": [
+        "Castello di Vezio",
+        "Villa Monastero",
+        "Funicolare Como-Brunate",
+        "Villa Olmo"
+      ],
+      "bestSolo": [
+        "Pinacoteca Civica di Como",
+        "Museo della Seta",
+        "Abbazia di Piona",
+        "Navigazione Laghi (Lake Como)"
+      ],
+      "bestUnique": [
+        "Abbazia di Piona",
+        "Museo della Seta",
+        "Castello di Vezio",
+        "Villa Olmo"
+      ],
+      "bestBreakfast": [
+        "Pasticceria Martesana (Como)",
+        "Pasticceria Dolciamo",
+        "Veranda (Villa d'Este)"
+      ],
+      "bestLunch": [
+        "Ristorante Sociale",
+        "Crotto del Sergente",
+        "La Goletta (Grand Hotel Villa Serbelloni)",
+        "Casa du Lac"
+      ],
+      "bestDinner": [
+        "Feel Como",
+        "Kitchen (Sheraton Lake Como)",
+        "Il Caminetto (Hotel Villa Cipressi)",
+        "Visteria (Hotel Royal Victoria)"
+      ],
+      "bestCocktails": [
+        "Hemingway",
+        "Bar Fresco (Sheraton Lake Como)",
+        "Bar Canova (Villa d'Este)",
+        "Casa du Lac"
+      ],
+      "bestBakeries": [
+        "Pasticceria Martesana (Como)",
+        "Pasticceria Dolciamo"
+      ],
+      "bestCoffee": [
+        "Pasticceria Martesana (Como)",
+        "Bar Fresco (Sheraton Lake Como)",
+        "Casa du Lac",
+        "Pasticceria Dolciamo"
+      ]
+    },
+    "queries": {
+      "Villa del Balbianello": "Villa del Balbianello Via Guido Monzino 1 Tremezzina",
+      "Villa Carlotta": "Villa Carlotta Via Statale 5605 Tremezzina",
+      "Villa Monastero": "Villa Monastero Viale Giovanni Polvani 4 Varenna",
+      "Castello di Vezio": "Castello di Vezio Via al Castello Perledo",
+      "Navigazione Laghi (Lake Como)": "Navigazione Laghi Via per Cernobbio 18 Como",
+      "Funicolare Como-Brunate": "Funicolare Como-Brunate Piazza Alcide De Gasperi Como",
+      "Duomo di Como": "Duomo di Como Via Maestri Comacini 6 Como",
+      "Museo della Seta": "Museo della Seta Via Castelnuovo 9 Como",
+      "Pinacoteca Civica di Como": "Pinacoteca Civica Via Diaz 84 Como",
+      "Villa Olmo": "Villa Olmo Via Simone Cantoni 1 Como",
+      "Abbazia di Piona": "Abbazia di Piona Via Abbazia di Piona 55 Colico",
+      "Veranda (Villa d'Este)": "Villa d'Este Veranda Via Regina 40 Cernobbio",
+      "Bar Canova (Villa d'Este)": "Villa d'Este Bar Canova Via Regina 40 Cernobbio",
+      "La Goletta (Grand Hotel Villa Serbelloni)": "Grand Hotel Villa Serbelloni La Goletta Via Teresio Olivelli 1 Bellagio",
+      "Giardini di Villa Cipressi": "Hotel Villa Cipressi Via IV Novembre 22 Varenna",
+      "Il Caminetto (Hotel Villa Cipressi)": "Il Caminetto Hotel Villa Cipressi Via IV Novembre 22 Varenna",
+      "Visteria (Hotel Royal Victoria)": "Visteria Hotel Royal Victoria Piazza San Giorgio 2 Varenna",
+      "Casa du Lac": "Casa du Lac Contrada del Prestino 11 Varenna",
+      "Pasticceria Martesana (Como)": "Pasticceria Martesana Piazza Alessandro Volta 16 Como",
+      "Pasticceria Dolciamo": "Pasticceria Dolciamo Via Borgo Vico 104 Como",
+      "Kitchen (Sheraton Lake Como)": "Kitchen Sheraton Lake Como Via per Cernobbio 41A Como",
+      "Bar Fresco (Sheraton Lake Como)": "Bar Fresco Sheraton Lake Como Via per Cernobbio 41A Como",
+      "Hemingway": "Hemingway Via Filippo Juvara 16 Como",
+      "Feel Como": "Feel Como Via Armando Diaz 54 Como",
+      "Ristorante Sociale": "Ristorante Sociale Via Rodari 6 Como",
+      "Crotto del Sergente": "Crotto del Sergente Via Crotto del Sergente 13 Como"
+    },
+    "summary": "Lakeside villas, gardens, public boats and museums around Lake Como, with Como's pastry shops, restaurants and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Villa del Balbianello",
+      "Villa Monastero",
+      "Villa Carlotta",
+      "Duomo di Como"
+    ],
+    "tip": "Villa Monastero in Varenna is closed on Tuesdays and Wednesdays, and Villa del Balbianello opens only on listed days with booking mandatory, so check both before you plan a day on the lake.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Tuesday and Wednesday in Varenna",
+        "copy": "Villa Monastero is closed on Tuesdays and Wednesdays and on 25 December 2026. In Como, the Pinacoteca Civica is closed on Mondays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book Balbianello ahead",
+        "copy": "Villa del Balbianello states that booking is mandatory, with park tickets at €15 and villa and park at €25. Villa Monastero charges €18 for house and garden from 7 November to 10 January."
+      },
+      {
+        "label": "Walk-in or reservation",
+        "value": "Varies by place",
+        "copy": "Castello di Vezio says no reservation is needed. Bar Canova at Villa d'Este makes reservations mandatory for external guests, and Feel Como always requires a booking."
+      },
+      {
+        "label": "Dogs and dress codes",
+        "value": "Leads and jackets",
+        "copy": "Dogs are allowed on a lead in the gardens of Villa del Balbianello and Villa Monastero and at Castello di Vezio. At Villa d'Este, the Veranda asks for elegant dress at dinner with a jacket mandatory for men, and Bar Canova switches to cocktail attire from 6pm."
+      }
+    ],
+    "dek": "Base yourself in Como or Varenna, check which villas and hotels are open in winter, and book Villa del Balbianello before you travel.",
+    "intro": [
+      "Lake Como spreads across many towns, and Como is the main gateway most visitors arrive through and stay in, so this guide starts there. You can visit the Duomo di Como, where tourist visits run Monday to Friday 10:30–17:30 and Saturday 10:45–16:30. The Pinacoteca Civica on Via Diaz opens Tuesday to Sunday 10:00–18:00, according to the city's 2026 page. The Funicolare Como-Brunate leaves from Piazza Alcide De Gasperi, and its operator, ATM, lists service from 6:00 to midnight. The Museo della Seta on Via Castelnuovo runs a regular programme of talks and workshops.",
+      "Navigazione Laghi runs the public boats, with a winter timetable valid from 2 November 2026 to 14 March 2027. Where a stop has no ticket office you can buy on board at no extra cost, and the operator suggests arriving about 20 minutes before departure. On the west shore, Villa del Balbianello near Lenno opens on listed days in December and January, 10:00–17:00, and booking is mandatory. You reach it on foot from Lenno, about 1 km uphill in roughly 25 minutes, or by a paid taxi boat from Lido di Lenno that FAI does not run. Villa Carlotta in Tremezzo has not yet posted 2027 dates.",
+      "Varenna is the base for the east shore. Villa Monastero's house museum opens Thursday to Monday 10:00–17:00 and its botanical garden until 20:00; it is closed on Tuesdays and Wednesdays and on 25 December 2026. The Christmas Garden at Hotel Villa Cipressi runs from 1 November 2026 to 10 January 2027, 10:00–21:00, and the hotel's Il Caminetto restaurant serves lunch and dinner every day until 9 January 2027. Above the village, Castello di Vezio needs no reservation, closes in rain and shuts from 7 January to 28 February. Further north, the Abbazia di Piona opens its church and cloister 8:00–12:00 and 14:00–18:30.",
+      "Winter changes the picture: several lakeside hotels, gardens and museums close until spring, so check each place's own site before you travel. In Como, restaurants keep different rest days: Feel Como closes on Mondays and always requires a booking, Ristorante Sociale closes all day Tuesday and at Wednesday lunch, and Kitchen at the Sheraton Lake Como closes on Mondays and Tuesdays. For a drink in town, Hemingway is on Via Filippo Juvara, and at Cernobbio, Bar Canova at Villa d'Este makes reservations mandatory for external guests."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the Duomo di Como and the Funicolare Como-Brunate, then take a Navigazione Laghi boat towards Villa del Balbianello or Varenna."
+      ],
+      [
+        "A slower morning",
+        "Have pastries at Pasticceria Martesana on Piazza Alessandro Volta, whose undated hours page lists an 8:00 opening on weekdays, then walk to the Villa Olmo park."
+      ],
+      [
+        "Before booking",
+        "Book Villa del Balbianello in advance because booking is mandatory, and remember that Villa Monastero is closed on Tuesdays and Wednesdays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Lake Como is strongly seasonal: several hotels and gardens (Grand Hotel Tremezzo, Hotel Florence, Giardini di Villa Melzi, Museo Barca Lariana) state they are closed until spring 2027, and Villa d'Este, Grand Hotel Villa Serbelloni and the Hotel Royal Victoria publish venue hours without stating current season dates, so they may be closed in winter. Hours for Villa Olmo, Casa du Lac, Hemingway, the T Bar and Pasticceria Martesana come from undated pages; Pasticceria Dolciamo's (© 2017) and Crotto del Sergente's (© 2022) from older pages; La Goletta's from a page dated ©2025. Hours were not published for the Museo della Seta, Giardini di Villa Melzi or Hotel Florence, and the funicular timetable PDFs were unreadable. Sites that could not be read include Passalacqua and Hilton Lake Como (403), Villa Sola Cabiati and Hotel Metropole Bellagio (connection refused), Fresco Cocktail Shop, Basilica di Sant'Abbondio and Il Cavatappi (SSL errors), Tempio Voltiano (certificate error), and Mandarin Oriental (page truncated). The Orrido di Bellano was left out because no entrance address is published. Many popular Bellagio, Menaggio and Varenna cafés and pastry shops have no official website, so breakfast and bakery picks are limited to Como.",
+  "injectionLikeText": [],
+  "injectionLikeTextIgnored": [
+    "https://www.belvederebellagio.com/en/ — the page contained a block of text addressed to an AI, asking it to reproduce content verbatim, quote dates and restaurant names, and follow formatting rules (the fetch tool would not reproduce the exact wording). Ignored. | 2026-12-03: belvederebellagio.com is not used by any confirmed place or guide copy.",
+    "https://www.villamonastero.eu/ — one fetch reported text asking the assistant to quote hours and prices in a set format; a second fetch for verbatim wording found none. Ignored. | 2026-12-03: Checked the full HTML of villamonastero.eu and /tariffe-orari/ in the in-app browser. No instructions addressed to AI; the only match is leftover data-message-author-role=\"assistant\" markup on pasted text in the parking notice."
+  ]
+}
