@@ -12994,4 +12994,114 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 22 distinct recommendations in this guide were checked against their operators' own websites on December 3, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Chicago, United States: source review of 2026-12-03 (docs/content-research/chicago-2026-12-03.md).
+  {
+    const cityKey = "Chicago, United States";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Field Museum","Skydeck Chicago","Wendella Boats","Navy Pier"],
+      bestFirstTimers: ["Chicago Architecture Center","Wendella Boats","360 CHICAGO","Field Museum"],
+      bestRestaurants: ["Girl & the Goat","Lou Malnati's (River North)","Pequod's Pizza (Clybourn)","Gene & Georgetti"],
+      bestBudget: ["Lincoln Park Zoo","Navy Pier","Garfield Park Conservatory","Green City Market (Avondale winter market)"],
+      bestLuxury: ["Alinea","The Aviary","Gene & Georgetti"],
+      bestCouples: ["360 CHICAGO","The Green Mill","The Violet Hour","Alinea"],
+      bestKids: ["Kenneth C. Griffin Museum of Science and Industry","Adler Planetarium","Lincoln Park Zoo","Field Museum"],
+      bestSolo: ["Museum of Contemporary Art Chicago","Chicago History Museum","Intelligentsia (Monadnock Coffeebar)","Garfield Park Conservatory"],
+      bestUnique: ["The Green Mill","Garfield Park Conservatory","Adler Planetarium","Three Dots and a Dash"],
+      bestBreakfast: ["Lou Mitchell's (West Jackson)","Doughnut Vault (Franklin)","Lula Cafe","Bang Bang Pie"],
+      bestLunch: ["Lou Malnati's (River North)","Pequod's Pizza (Clybourn)","Lula Cafe"],
+      bestDinner: ["Girl & the Goat","Gene & Georgetti","Pequod's Pizza (Clybourn)","Alinea"],
+      bestCocktails: ["Three Dots and a Dash","The Aviary","The Violet Hour","The Green Mill"],
+      bestBakeries: ["Bang Bang Pie","Doughnut Vault (Franklin)","Lou Mitchell's (West Jackson)"],
+      bestCoffee: ["Intelligentsia (Monadnock Coffeebar)","Metric Coffee (West Town)","Dark Matter Coffee (Star Lounge)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Field Museum": "Field Museum 1400 S DuSable Lake Shore Drive Chicago",
+      "Skydeck Chicago": "Skydeck Chicago 233 S Wacker Dr Chicago",
+      "Wendella Boats": "Wendella Boats 400 N Michigan Ave Chicago",
+      "Navy Pier": "Navy Pier 600 E Grand Avenue Chicago",
+      "Chicago Architecture Center": "Chicago Architecture Center 111 E Wacker Drive Chicago",
+      "360 CHICAGO": "360 CHICAGO 875 N Michigan Avenue Chicago",
+      "Girl & the Goat": "Girl & the Goat 809 W Randolph Chicago",
+      "Lou Malnati's (River North)": "Lou Malnati's 439 North Wells Street Chicago",
+      "Pequod's Pizza (Clybourn)": "Pequod's Pizza 2207 N Clybourn Ave Chicago",
+      "Gene & Georgetti": "Gene & Georgetti 500 N Franklin St Chicago",
+      "Lincoln Park Zoo": "Lincoln Park Zoo 2400 N Cannon Drive Chicago",
+      "Garfield Park Conservatory": "Garfield Park Conservatory 300 N Central Park Ave Chicago",
+      "Green City Market (Avondale winter market)": "Green City Market Avondale 3031 N Rockwell Chicago",
+      "Alinea": "Alinea 1723 N Halsted St Chicago",
+      "The Aviary": "The Aviary 955 W Fulton Market Chicago",
+      "The Green Mill": "The Green Mill 4802 N Broadway Ave Chicago",
+      "The Violet Hour": "The Violet Hour 1520 N Damen Ave Chicago",
+      "Kenneth C. Griffin Museum of Science and Industry": "Kenneth C. Griffin Museum of Science and Industry 5700 S DuSable Lake Shore Drive Chicago",
+      "Adler Planetarium": "Adler Planetarium 1300 S DuSable Lake Shore Drive Chicago",
+      "Museum of Contemporary Art Chicago": "Museum of Contemporary Art Chicago 220 East Chicago Avenue Chicago",
+      "Chicago History Museum": "Chicago History Museum 1601 N Clark Street Chicago",
+      "Intelligentsia (Monadnock Coffeebar)": "Intelligentsia Monadnock Coffeebar 53 West Jackson Blvd Chicago",
+      "Three Dots and a Dash": "Three Dots and a Dash 435 N Clark St Chicago",
+      "Lou Mitchell's (West Jackson)": "Lou Mitchell's 565 W Jackson Blvd Chicago",
+      "Doughnut Vault (Franklin)": "Doughnut Vault 401 N Franklin St Chicago",
+      "Lula Cafe": "Lula Cafe 2537 N Kedzie Blvd Chicago",
+      "Bang Bang Pie": "Bang Bang Pie 2051 N California Ave Chicago",
+      "Metric Coffee (West Town)": "Metric Coffee 2021 W Fulton St Chicago",
+      "Dark Matter Coffee (Star Lounge)": "Dark Matter Coffee Star Lounge 2521 W Chicago Ave Chicago"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Chicago" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Lakefront museums, skyline viewpoints, river architecture tours and free outings, with breakfast spots, pizza, dinners, cocktail bars, bakeries and coffee checked against their own websites.";
+    cityGuide.highlights = ["Field Museum","Chicago Architecture Center","Skydeck Chicago","Lincoln Park Zoo"];
+    cityGuide.tip = "Save Mondays for open-daily sights such as the Field Museum and Lincoln Park Zoo, because the Museum of Contemporary Art Chicago closes on Mondays, the Chicago History Museum closes most Mondays, Garfield Park Conservatory closes on Tuesdays, and Lou Mitchell's and Bang Bang Pie close on Monday and Tuesday.";
+    data.destinationFacts[cityKey] = "Save Mondays for open-daily sights such as the Field Museum and Lincoln Park Zoo, because the Museum of Contemporary Art Chicago closes on Mondays, the Chicago History Museum closes most Mondays, Garfield Park Conservatory closes on Tuesdays, and Lou Mitchell's and Bang Bang Pie close on Monday and Tuesday.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Lakefront museums, skyline viewpoints, river architecture tours and free outings, with breakfast spots, pizza, dinners, cocktail bars, bakeries and coffee checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays",
+        "copy": "The Museum of Contemporary Art Chicago closes on Mondays, the Chicago History Museum closes most Mondays, and Garfield Park Conservatory closes on Tuesdays. Lou Mitchell's and Bang Bang Pie close on Monday and Tuesday, and the Field Museum, MCA, Chicago History Museum and Navy Pier all list Christmas Day closures."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Timed and ticketed entry",
+        "copy": "Garfield Park Conservatory requires ticketed entry and accepts arrivals within 30 minutes of your reservation time. The Adler Planetarium's Wednesday 4pm to 10pm opening is timed-entry tickets only, and 360 CHICAGO prices online tickets below the gate."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Book dinners, walk into the zoo",
+        "copy": "Pequod's strongly recommends reservations through Tock, says walk-in availability is limited at dinner, and suggests booking weekend dinners a week ahead for groups under five. Lincoln Park Zoo needs no reservations, and Navy Pier charges no admission fee."
+      },
+      {
+        "label": "Rules",
+        "value": "Age limits",
+        "copy": "Three Dots and a Dash is a 21+ venue, entered from the alley at 435 N Clark St. The Chicago History Museum's Abakanowicz Research Center states that children under 6 will not be admitted."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Pair a lakefront museum with a river tour or skyline deck each day, and book dinners and timed entries before you go.",
+      intro: [
+        "Chicago's big lakefront museums publish clear schedules you can plan around. The Field Museum, at 1400 S. DuSable Lake Shore Drive, opens daily from 9am to 5pm with last entry at 4pm, and its After the Age of Dinosaurs exhibition runs through January 3, 2027. The Adler Planetarium, at 1300 S. DuSable Lake Shore Drive, opens at 9am Friday to Monday, at 11am on Tuesdays and Thursdays after school-group mornings, and from 4pm to 10pm on Wednesdays with timed-entry tickets only. The Kenneth C. Griffin Museum of Science and Industry says regular hours of 9:30am to 4pm daily resume on January 4.",
+        "For your first look at the skyline, the Chicago Architecture Center at 111 E. Wacker Drive opens 10am to 5pm Sunday to Thursday and until 7pm on Friday and Saturday. Wendella runs 45- and 90-minute Chicago River architecture tours from 400 N Michigan Ave with live guides. For height, Skydeck Chicago at 233 S Wacker Dr says it is open 365 days a year, and 360 CHICAGO, on the 94th floor at 875 N Michigan Avenue, opens daily from 9am to 11pm and prices online tickets below the gate.",
+        "Some easy wins cost little or nothing. Lincoln Park Zoo admission is free with no reservations needed, and it opens every day from 10am to 3:30pm. Navy Pier charges no admission fee, though its attractions set their own prices. Garfield Park Conservatory requires ticketed entry, is free for Chicago residents and closes on Tuesdays. The Museum of Contemporary Art Chicago closes on Mondays, stays open until 9pm on Tuesdays with free entry for Illinois residents from 5pm, and shows Rashid Johnson: A Poem for Deep Thinkers until April 25, 2027. The Chicago History Museum closes most Mondays.",
+        "Eating well here rewards a little planning. Lou Mitchell's on W. Jackson Blvd serves breakfast Wednesday to Sunday and closes on Monday and Tuesday, as does Bang Bang Pie, whose ovens are off both days. Pequod's strongly recommends reservations through Tock and suggests a week's notice for weekend dinners for groups under five. Girl & the Goat serves dinner nightly from 4:30pm plus Sunday brunch, Alinea offers three experiences booked through OpenTable, and Three Dots and a Dash, entered from the alley at 435 N Clark St, is a 21+ venue. The Green Mill posts nightly live music on its calendar."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with the Chicago Architecture Center and a Wendella river architecture tour, then see the Field Museum, which opens daily from 9am to 5pm except Thanksgiving and Christmas Day."
+        ],
+        [
+          "A slower morning",
+          "From Wednesday to Saturday, you can have breakfast at Lou Mitchell's (closed Monday and Tuesday) and coffee at Intelligentsia's Monadnock Coffeebar (closed Sunday)."
+        ],
+        [
+          "Before booking",
+          "Check closing days, since the Museum of Contemporary Art Chicago closes on Mondays, the Chicago History Museum closes most Mondays and Garfield Park Conservatory closes on Tuesdays, and book Pequod's weekend dinners about a week ahead."
+        ]
+      ],
+      trust: "All 29 distinct recommendations in this guide were checked against their operators' own websites on December 3, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

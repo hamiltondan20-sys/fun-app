@@ -1,0 +1,816 @@
+{
+  "about": "Research for the Budget decision on researched days (draft, 2026-10-19): cheaper meals near each fine-dining stop, each checked on the venue's own site or the public body that runs it. Not used by the planner.",
+  "cities": {
+    "paris": {
+      "city": "paris",
+      "checkedOn": "2026-10-19",
+      "injectionLikeText": [],
+      "slots": [
+        {
+          "replaces": "Le Jules Verne (Eiffel Tower 2nd floor), dinner ~19:30",
+          "options": [
+            {
+              "rank": "recommended",
+              "name": "Les Cocottes (Les Cocottes Saint Dominique)",
+              "address": "135 Rue Saint-Dominique, 75007 Paris",
+              "kind": "meal",
+              "urls": [
+                "https://www.lescocottes.paris/",
+                "https://lescocottes.paris/book-a-table/",
+                "https://lescocottes.paris/wp-content/uploads/2025/10/cocottes_menu_a3_Q-1.pdf"
+              ],
+              "sourceType": "official website",
+              "operatingEvidence": "Site footer '© 2025 Les Cocottes Saint Dominique, Tous droits réservés'; current menu PDF uploaded 2025/10; images uploaded 2025/08; active 'Réserver' page. No 2026-dated content seen.",
+              "hoursQuote": "\"Du lundi au Dimanche : 12h à 22h30\" (book-a-table page); homepage: \"Ouvert 7 jours sur 7\". CAVEAT: site footer also shows template-like English text \"Tuesday - thursday 4pm - 11pm\" / \"Friday & saturday 12pm till late\" alongside placeholder contact details (New York address, +123 phone), so the footer appears to be leftover template; the French hours are taken as authoritative.",
+              "weekly": {
+                "mon": "12:00-22:30",
+                "tue": "12:00-22:30",
+                "wed": "12:00-22:30",
+                "thu": "12:00-22:30",
+                "fri": "12:00-22:30",
+                "sat": "12:00-22:30",
+                "sun": "12:00-22:30"
+              },
+              "priceEvidence": "Homepage: \"Le Semainier\" weekly rotating dish 22€; \"Le Menu des Cocottes\" 45€ (starter, main, cheese, dessert) \"Formule disponible tous les jours au déjeuner et au dîner\"; lunch formules 32€/38€ (Mon-Fri lunch only). A-la-carte main prices are in the PDF menu, which could not be read as text.",
+              "booking": "Online 'Réserver' button (lescocottes.paris/book-a-table/); homepage notes '*reservations recommended'. No deposit/cancellation policy stated; booking provider not identified.",
+              "verdict": "CONFIRMED",
+              "walkEstimate": "Estimate: ~700 m, about 9-10 min from the Eiffel Tower base (via Avenue Rapp / rue Saint-Dominique)."
+            },
+            {
+              "rank": "backup",
+              "name": "Brasserie Thoumieux",
+              "address": "79 Rue Saint-Dominique, 75007 Paris",
+              "kind": "meal",
+              "urls": [
+                "https://www.thoumieux.fr/",
+                "https://www.thoumieux.fr/menu-french"
+              ],
+              "sourceType": "official website (online booking via Zenchef linked from it)",
+              "operatingEvidence": "Footer copyright 2026; active Zenchef 'Réserver une table' booking link; valet note 'tous les jours à partir de mi-Septembre'. 'Depuis 1923'.",
+              "hoursQuote": "\"Tous les jours 12h - 14h30 et 18h-23h.\" Thursday-Saturday second-service bookings only via the website.",
+              "weekly": {
+                "mon": "12:00-14:30,18:00-23:00",
+                "tue": "12:00-14:30,18:00-23:00",
+                "wed": "12:00-14:30,18:00-23:00",
+                "thu": "12:00-14:30,18:00-23:00",
+                "fri": "12:00-14:30,18:00-23:00",
+                "sat": "12:00-14:30,18:00-23:00",
+                "sun": "12:00-14:30,18:00-23:00"
+              },
+              "priceEvidence": "NOT DEMONSTRATED: the menu pages (/menu-french, /menu-english) render via script and returned no prices to the fetch. A classic brasserie and certainly far below Jules Verne, but there is no price quote from the official site.",
+              "booking": "Online via Zenchef ('Réserver une table'), phone 01 47 05 79 00, or email reservations.thoumieux@beaumarly.com; groups over 8 must contact the sales team; Thu-Sat second service bookable online only.",
+              "verdict": "CONFIRMED",
+              "walkEstimate": "Estimate: ~1.4-1.5 km, about 17-20 min from the tower base; about 10 min from the east (Avenue Bosquet) side of the Champ de Mars. Slightly beyond the 15-min target."
+            }
+          ]
+        },
+        {
+          "replaces": "Frenchie (5 rue du Nil, 75002), set dinner ~19:00",
+          "options": [
+            {
+              "rank": "recommended",
+              "name": "Bouillon Julien",
+              "address": "16 rue du Faubourg Saint-Denis, 75010 Paris, France",
+              "kind": "meal",
+              "urls": [
+                "https://www.bouillon-julien.com/",
+                "https://www.bouillon-julien.com/contact",
+                "https://www.bouillon-julien.com/menu"
+              ],
+              "sourceType": "official website",
+              "operatingEvidence": "Live site with current priced 'La carte' page, active 'Réserver' booking button, and online booking/prepayment offered for 24, 25 and 31 December (year not stated). No explicit 2026 date seen.",
+              "hoursQuote": "\"de 11:45 à Minuit tous les jours\" / \"Ouvert tous les jours de 11h45 à Minuit non-stop.\"",
+              "weekly": {
+                "mon": "11:45-24:00",
+                "tue": "11:45-24:00",
+                "wed": "11:45-24:00",
+                "thu": "11:45-24:00",
+                "fri": "11:45-24:00",
+                "sat": "11:45-24:00",
+                "sun": "11:45-24:00"
+              },
+              "priceEvidence": "Menu page: starters from €3,80 (\"Potage parmentier, croûtons et ciboulette\") to €9,90 (\"6 escargots au beurre persillé\"); mains up to €14,20 (\"Brandade de truite de mer...\") (one main listed at €4,50, possibly a typo); desserts €3,60-€6,90. Header: prices \"à partir de 3,30 euros\". No set menu.",
+              "booking": "Reservations via the site's 'Réserver' button only (not by email or contact form); walk-ins welcome: \"N'hésitez pas, venez sans réserver.\"",
+              "verdict": "CONFIRMED",
+              "walkEstimate": "Estimate: ~800 m, about 10 min from rue du Nil (via rue d'Aboukir / Porte Saint-Denis)."
+            },
+            {
+              "rank": "backup",
+              "name": "Bouillon Chartier Grands Boulevards",
+              "address": "7 rue du Faubourg Montmartre / 75009 Paris",
+              "kind": "meal",
+              "urls": [
+                "https://www.bouillon-chartier.com/",
+                "https://www.bouillon-chartier.com/grands-boulevards/",
+                "https://www.bouillon-chartier.com/chartier_medias/2025/10/Francais.pdf"
+              ],
+              "sourceType": "official website",
+              "operatingEvidence": "Current menu PDF in /2025/10/ media folder; live branch page. News items on the site date from late 2023 to early 2024 (stale); no 2026 date seen.",
+              "hoursQuote": "\"Ouvert 365 j/an – 7/7 j\", \"De 11h30 à minuit\"; continuous service.",
+              "weekly": {
+                "mon": "11:30-24:00",
+                "tue": "11:30-24:00",
+                "wed": "11:30-24:00",
+                "thu": "11:30-24:00",
+                "fri": "11:30-24:00",
+                "sat": "11:30-24:00",
+                "sun": "11:30-24:00"
+              },
+              "priceEvidence": "\"Des entrées à partir de 1€\", \"des plats à 7€\", desserts \"dès 2€\"; a meal for \"moins de 20€\". Oct 2025 menu PDF shows roughly: starters 1-7.50, mains 7-13.80, desserts 2-4.90 (partly garbled PDF text).",
+              "booking": "No reservations: \"Service continu sans réservation\". Expect a queue at peak dinner time.",
+              "verdict": "CONFIRMED",
+              "walkEstimate": "Estimate: ~900 m-1 km, about 12-13 min from rue du Nil (via rue Montmartre / bd Poissonnière)."
+            }
+          ]
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Pizzeria Popolare (Big Mamma), 111 Rue Réaumur 75002",
+          "reason": "Official site (circolopopolare.com) confirms address, hours (Mon-Wed 11h45-14h15/18h-22h15, Thu-Fri to 22h45, Sat to 22h45, Sun 12h-16h15/18h-22h15) and booking, but no prices visible: menu.bigmammagroup.com is script-rendered. Usable third alternative for slot 2 (~3 min walk from rue du Nil, estimate)."
+        },
+        {
+          "name": "Café Constant / Maison Constant (7e)",
+          "reason": "maisonconstant.com and cafeconstant.com failed with TLS certificate errors; not read. A fetch failure does not mean it is closed."
+        },
+        {
+          "name": "La Fontaine de Mars (7e)",
+          "reason": "fontainedemars.com redirects to an unrelated domain (macbsstlouis.com); no official page verified."
+        },
+        {
+          "name": "Bouillon Champ-de-Mars (70 bis av. de Suffren, 15e)",
+          "reason": "Good budget candidate, but no official website could be found; only third-party sources. Not verified."
+        },
+        {
+          "name": "Le Café du Commerce (51 rue du Commerce, 15e)",
+          "reason": "Official site connection refused / HTTP 503; not read."
+        },
+        {
+          "name": "Le Petit Cler (29 rue Cler)",
+          "reason": "lepetitcler.com is a parked domain; no official site found."
+        },
+        {
+          "name": "Café de Mars, Firmin Le Barbier, Au Bon Accueil, Chez Ribe, Café Roussillon, Gusto Italia",
+          "reason": "Official site unreachable, empty, domain for sale, or not found; not verified."
+        },
+        {
+          "name": "Le Suffren (lesuffren.com)",
+          "reason": "That domain belongs to a Clermont-Ferrand brasserie, not the Paris 15e one."
+        }
+      ]
+    },
+    "london": {
+      "city": "london",
+      "checkedOn": "2026-10-19",
+      "injectionLikeText": [],
+      "slots": [
+        {
+          "replaces": "Core by Clare Smyth (92 Kensington Park Road, Notting Hill) - dinner ~19:00",
+          "options": [
+            {
+              "rank": "recommended",
+              "name": "Franco Manca Westbourne Grove",
+              "address": "111 Westbourne Grove, London, W2 4UW",
+              "kind": "meal",
+              "urls": [
+                "https://www.francomanca.co.uk/restaurants/",
+                "https://www.francomanca.co.uk/restaurants/westbourne-grove/",
+                "https://www.francomanca.co.uk/menu/",
+                "https://www.francomanca.co.uk/wp-content/uploads/2026/09/FM-MENU-SEPT-26-WC0926P-1.pdf"
+              ],
+              "sourceType": "official website (chain branch page + menu page)",
+              "operatingEvidence": "Listed on the official restaurants index and has a live branch page with hours, phone 0203 026 6305, SevenRooms booking link, and a Sept 2026 menu PDF (FM-MENU-SEPT-26). The 'We are closed' banner is only a live open/closed status from when the page was read. No closure notice.",
+              "hoursQuote": "Mon-Thu: 12:00 pm - 10:00 pm; Fri-Sat: 12:00 pm - 11:00 pm; Sun: 12:00 pm - 10:00 pm",
+              "weekly": {
+                "mon": "12:00-22:00",
+                "tue": "12:00-22:00",
+                "wed": "12:00-22:00",
+                "thu": "12:00-22:00",
+                "fri": "12:00-23:00",
+                "sat": "12:00-23:00",
+                "sun": "12:00-22:00"
+              },
+              "priceEvidence": "Branch page: Lunch deal '£12.50' (pizza and soft drink) or '£15' two courses with a drink, Mon-Fri 12-4pm only. Menu page: wine 'priced from just £21.30 a bottle'; kids 'Choose a pizza, drink and gelato £8.25'; 'upgrade to buffalo mozzarella for £3.95'. Individual dinner pizza prices were not readable: the menu PDF is image-based. Still a budget sourdough-pizza chain, far cheaper than a tasting menu.",
+              "booking": "Bookable via SevenRooms 'Book' link on branch page; page says 'book in advance' for groups; walk-in policy not stated. Also takeaway/delivery.",
+              "verdict": "CONFIRMED",
+              "walkEstimate": "~12-15 min walk from 92 Kensington Park Road (own estimate); ~5 min from the Westbourne Grove/Ledbury Rd area"
+            },
+            {
+              "rank": "backup",
+              "name": "Granger & Co. Notting Hill",
+              "address": "175 Westbourne Grove, London W11 2SB",
+              "kind": "meal",
+              "urls": [
+                "https://grangerandco.com/",
+                "https://grangerandco.com/locations/notting-hill",
+                "https://grangerandco.com/our-menus"
+              ],
+              "sourceType": "official website (location page)",
+              "operatingEvidence": "Has a live location page with hours, a SevenRooms booking link and a Deliveroo takeaway link. Home page says restaurants are 'open all day, every day'. No closure notice.",
+              "hoursQuote": "Monday to Saturday: 7am - 10.30pm (last orders); Sunday and bank holidays: 8am - 9.30pm (last orders). Dinner 'from 5pm'.",
+              "weekly": {
+                "mon": "07:00-22:30",
+                "tue": "07:00-22:30",
+                "wed": "07:00-22:30",
+                "thu": "07:00-22:30",
+                "fri": "07:00-22:30",
+                "sat": "07:00-22:30",
+                "sun": "08:00-21:30"
+              },
+              "priceEvidence": "No prices on the HTML pages read (the menus page shows no dish prices). 'Cheaper' rests on its being a casual all-day cafe-restaurant, not on published prices.",
+              "booking": "Bookings 'from 5pm' via SevenRooms; walk-ins welcome ('Just turn up and we'll happily find you a table'); parties of 6+ asked to get in touch.",
+              "verdict": "CONFIRMED",
+              "walkEstimate": "~8-10 min walk from 92 Kensington Park Road (own estimate). Times in 'weekly' are last orders."
+            }
+          ]
+        },
+        {
+          "replaces": "Rules (34-35 Maiden Lane, Covent Garden) - dinner ~18:30",
+          "options": [
+            {
+              "rank": "recommended",
+              "name": "Homeslice Neal's Yard",
+              "address": "13 Neal's Yard, London, WC2H 9DP",
+              "kind": "meal",
+              "urls": [
+                "https://www.homeslicepizza.co.uk/",
+                "https://www.homeslicepizza.co.uk/neals-yard",
+                "https://www.homeslicepizza.co.uk/_files/ugd/0f6bc7_8f70b7d987034f3eb02d40d5d4c53e1a.pdf"
+              ],
+              "sourceType": "official website (location page + menu PDF linked from homepage)",
+              "operatingEvidence": "Listed in the official site's navigation as 'NEAL'S YARD - WALK IN ONLY'. Has a live location page with hours and a current menu PDF. No closure notice.",
+              "hoursQuote": "Monday to Sunday: 12 pm - 10 pm",
+              "weekly": {
+                "mon": "12:00-22:00",
+                "tue": "12:00-22:00",
+                "wed": "12:00-22:00",
+                "thu": "12:00-22:00",
+                "fri": "12:00-22:00",
+                "sat": "12:00-22:00",
+                "sun": "12:00-22:00"
+              },
+              "priceEvidence": "Official menu PDF: by the slice 'MARGHERITA' £6, 'MUSHROOM' £6.5, 'SALAMI' £6.5; whole 20-inch (shareable) 'MARGHERITA' £29, 'SALAMI, ROCKET & PARMESAN' £34, 'PICKLED CHILLIES & CRISPY BROAD BEANS' £38. The PDF text is partly encoded, so names were matched to prices from its bookmark entries.",
+              "booking": "Walk-in only: 'In Neal's Yard, we work on a walk in basis.' (bookings only at the City branch). No gluten-free options.",
+              "verdict": "CONFIRMED",
+              "walkEstimate": "~7-9 min walk from Maiden Lane / Covent Garden piazza; ~12 min from Trafalgar Square (own estimate)"
+            },
+            {
+              "rank": "backup",
+              "name": "Franco Manca Covent Garden",
+              "address": "36-39 Maiden Lane, London, WC2E 7LJ",
+              "kind": "meal",
+              "urls": [
+                "https://www.francomanca.co.uk/restaurants/",
+                "https://www.francomanca.co.uk/restaurants/covent-garden/",
+                "https://www.francomanca.co.uk/menu/"
+              ],
+              "sourceType": "official website (chain branch page + menu page)",
+              "operatingEvidence": "Listed on the official restaurants index and has a live branch page with hours, phone 0207 240 8309 and a SevenRooms booking link. The 'We are closed' banner is only a live status from when the page was read. No closure notice.",
+              "hoursQuote": "Mon: 12:00 pm - 10:00 pm; Tue-Wed: 11:30 am - 10:00 pm; Thu: 11:30 am - 10:30 pm; Fri-Sat: 11:30 am - 11:00 pm; Sun: 11:30 am - 10:00 pm",
+              "weekly": {
+                "mon": "12:00-22:00",
+                "tue": "11:30-22:00",
+                "wed": "11:30-22:00",
+                "thu": "11:30-22:30",
+                "fri": "11:30-23:00",
+                "sat": "11:30-23:00",
+                "sun": "11:30-22:00"
+              },
+              "priceEvidence": "Branch page: '£12.50 Lunch Deal' (lunch only). Menu page: wine 'priced from just £21.30 a bottle'; kids 'Choose a pizza, drink and gelato £8.25'. Individual pizza prices were not readable: the menu PDF is image-based.",
+              "booking": "Bookable via SevenRooms 'Book' link; 'book in advance' advised for groups; walk-in policy not stated.",
+              "verdict": "CONFIRMED",
+              "walkEstimate": "~1 min walk (same street as Rules); ~6-8 min from Trafalgar Square (own estimate)"
+            }
+          ]
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Honest Burgers Portobello",
+          "reason": "Official site returned HTTP 403 to automated reading; not bypassed (not evidence of closure)."
+        },
+        {
+          "name": "Farmacy (Westbourne Grove)",
+          "reason": "farmacylondon.com now presents as a biodynamic farm/events/shop with no restaurant address, hours or menu; restaurant operation not verifiable."
+        },
+        {
+          "name": "Hereford Road",
+          "reason": "Official site states: 'After 17 wonderful years Hereford Road is now closed.'"
+        },
+        {
+          "name": "Taqueria (Westbourne Grove)",
+          "reason": "Official site returned HTTP 526; could not verify (not evidence of closure)."
+        },
+        {
+          "name": "The Cow (89 Westbourne Park Road, W2 5QH)",
+          "reason": "Verified operating (Saloon Bar Kitchen 'MON-SUN 12-9PM'; Dining Room 'MON-FRI 5-10PM', 'SAT 12-10PM', 'SUN 12-9PM'; SevenRooms, card required, £50/person late-cancel fee). Not chosen: menu PDFs weren't readable for prices, and it's a seafood pub, not clearly a budget option."
+        },
+        {
+          "name": "Bancone Covent Garden (39 William IV Street, WC2N 4DD)",
+          "reason": "Verified operating with hours ('Monday - Wednesday: 11:30 - 10', 'Thursday - Saturday: 11:30 - 10:30', 'Sunday: 11:30 - 9:30'), SevenRooms booking. Not chosen: the menu PDF (dated 07-10-26) wasn't readable for prices. A good third choice near Trafalgar Square."
+        },
+        {
+          "name": "Dishoom Covent Garden / Flat Iron Covent Garden",
+          "reason": "Excluded per brief (already used elsewhere in trip)."
+        }
+      ]
+    },
+    "berlin": {
+      "city": "berlin",
+      "checkedOn": "2026-10-19",
+      "injectionLikeText": [],
+      "slots": [
+        {
+          "replaces": "Restaurant Tim Raue (Rudi-Dutschke-Strasse 26) dinner ~19:30",
+          "options": [
+            {
+              "rank": "recommended",
+              "name": "Jolesch (Austrian restaurant)",
+              "address": "Muskauer Str. 1, 10997 Berlin",
+              "kind": "meal",
+              "urls": [
+                "https://www.jolesch.de/",
+                "https://jolesch.de/restaurant/",
+                "https://jolesch.de/wp-content/uploads/2026/09/Jolesch-Menu-September-2026.pdf"
+              ],
+              "sourceType": "official website + official menu PDF",
+              "operatingEvidence": "Homepage links a current menu titled 'Jolesch Menu September 2026'; no closure notice on homepage or /restaurant/.",
+              "hoursQuote": "\"Täglich geöffnet vom 17 bis 22 Uhr\"",
+              "weekly": {
+                "mon": "17:00-22:00",
+                "tue": "17:00-22:00",
+                "wed": "17:00-22:00",
+                "thu": "17:00-22:00",
+                "fri": "17:00-22:00",
+                "sat": "17:00-22:00",
+                "sun": "17:00-22:00"
+              },
+              "priceEvidence": "Menu PDF (Sept 2026): Schnitzel \"Wiener Art\" vom Havelländer Apfelschwein 22,50; Käsespätzle 21,00; Portobello Schnitzel 21,50; Wiener Saftgulasch 27,50; Wiener Schnitzel vom Kalb 28,00; Langos 8,00; Apfelstrudel 10,50. Mains roughly EUR 21-33 a la carte - moderate, far below a fine-dining tasting menu.",
+              "booking": "No online booking or policy stated; site gives phone +49 30 612 35 81 and mail@jolesch.de. Advise phoning ahead.",
+              "verdict": "CONFIRMED",
+              "walkEstimate": "Estimate: ~500 m / 6-7 min from Markthalle Neun (Eisenbahnstrasse); ~2 km / 25 min from Kochstrasse, so use it on the Markthalle Neun side."
+            },
+            {
+              "rank": "backup",
+              "name": "Henne (Alt-Berliner Wirtshaus, roast chicken)",
+              "address": "Leuschnerdamm 25, 10999 Berlin",
+              "kind": "meal",
+              "urls": [
+                "https://www.henne-berlin.de/",
+                "https://www.henne-berlin.de/anfahrt.html",
+                "https://www.henne-berlin.de/reservieren.html",
+                "https://www.henne-berlin.de/speisekarte.html"
+              ],
+              "sourceType": "official website",
+              "operatingEvidence": "Live site with online reservation form ('Online-Reservierungen werden zeitnah bestätigt'); no closure notice. Menu PDF is labelled 2024 (speisekarte_de_2024.pdf), so content is not freshly dated.",
+              "hoursQuote": "\"Di.-So. ab 17:00 Uhr\"; \"Mo. geschlossen\"",
+              "weekly": {
+                "mon": "closed",
+                "tue": "17:00-unknown",
+                "wed": "17:00-unknown",
+                "thu": "17:00-unknown",
+                "fri": "17:00-unknown",
+                "sat": "17:00-unknown",
+                "sun": "17:00-unknown"
+              },
+              "priceEvidence": "Not demonstrable: menu PDF (assets/speisekarte_de_2024.pdf) is image-only and no prices are in the HTML. Casual tavern (half chicken concept), but no published price could be read.",
+              "booking": "Online reservation form on site, confirmed promptly; not all seats bookable online; phone 030 614 77 30.",
+              "verdict": "CONFIRMED (hours) - price NOT VERIFIED",
+              "walkEstimate": "Estimate: ~1.2-1.4 km / 15-17 min from Markthalle Neun; ~1.7 km / 20 min from Kochstrasse."
+            }
+          ]
+        },
+        {
+          "replaces": "Nobelhart & Schmutzig (Friedrichstrasse 218) dinner ~19:30",
+          "options": [
+            {
+              "rank": "recommended",
+              "name": "Augustiner am Gendarmenmarkt",
+              "address": "Charlottenstraße 55, 10117 Berlin, Mitte",
+              "kind": "meal",
+              "urls": [
+                "https://www.augustiner-braeu-berlin.de/",
+                "https://augustiner-braeu-berlin.de/speisekarte/",
+                "https://bookings.zenchef.com/results?rid=386507"
+              ],
+              "sourceType": "official website (+ Zenchef booking link from it, not opened)",
+              "operatingEvidence": "Speisekarte page links 'Mittagskarte KW 43' PDF for 19.-23. Oktober 2026 (this week); states open 365 days, no Ruhetage.",
+              "hoursQuote": "\"täglich ab 11 Uhr an 365 Tagen im Jahr (keine Ruhetage)\"; footer: \"Öffnungszeiten: täglich ab 12 Uhr\"; \"Küche: täglich ab 12 Uhr / durchgehend warm\". Closing time not published.",
+              "weekly": {
+                "mon": "12:00-unknown",
+                "tue": "12:00-unknown",
+                "wed": "12:00-unknown",
+                "thu": "12:00-unknown",
+                "fri": "12:00-unknown",
+                "sat": "12:00-unknown",
+                "sun": "12:00-unknown"
+              },
+              "priceEvidence": "Speisekarte page: Ofenfrischer Schweinebraten 15,90 EUR; Großes Schnitzel vom Schwein \"Wiener Art\" 22,50 EUR; Augustiner Weißwürste (2 Stück) 10,50 EUR; Rindersaftgulasch 24,50 EUR; Hinterhaxe 24,50 EUR.",
+              "booking": "Online via Zenchef, or phone +49 (0)30 20 45 40 20 / info@augustiner-braeu-berlin.de; site says 'Reservieren Sie gern vorab!'",
+              "verdict": "CONFIRMED",
+              "walkEstimate": "Estimate: ~1.1 km / 13-15 min north from Friedrichstrasse 218 via Friedrichstr./Charlottenstr.; ~10-12 min from U Kochstrasse; ~1.4 km / 17 min from the Jewish Museum."
+            },
+            {
+              "rank": "backup",
+              "name": "BRLO Brwhouse",
+              "address": "Schöneberger Straße 16, 10963 Berlin (U-Bahnhof Gleisdreieck)",
+              "kind": "meal",
+              "urls": [
+                "https://brlo.de/gastronomien/brlo-brwhouse",
+                "https://cdn.prod.website-files.com/60f5860d9d28a74704631bf3/6aa7aee12125ef805b66e533_BRLO_BRWHOUSE_Men%C3%BCkarten__Drinks_2026_September_Booklet_DE__EN.pdf"
+              ],
+              "sourceType": "official website + official menu PDF",
+              "operatingEvidence": "Location page lists current hours and SevenRooms booking; linked menu booklet is dated 2026 September (autumn salad etc.).",
+              "hoursQuote": "Monday closed; Tuesday-Friday 17:00-00:00; Saturday 12:00-00:00; Sunday 12:00-22:00 (SUNDAY ROAST); Kitchen Tue-Sun until 22:00",
+              "weekly": {
+                "mon": "closed",
+                "tue": "17:00-00:00",
+                "wed": "17:00-00:00",
+                "thu": "17:00-00:00",
+                "fri": "17:00-00:00",
+                "sat": "12:00-00:00",
+                "sun": "12:00-22:00"
+              },
+              "priceEvidence": "Menu booklet Sept 2026: Blumenkohl & Vadouvan 18.00; Wilder Brokkoli & Schafskäse 18.00; Burrata & Karotte 20.00; Kürbis & Cranberry 19.00; smoked meat 150 g 16.50; sides 4.00-5.00; 'Alle Preise in Euro inklusive Mehrwertsteuer.'",
+              "booking": "Tables up to 19 via SevenRooms; walk-ins welcome (some tables and bar seats kept free); groups 20+ via inquiry form; email not for reservations. Sunday is a separate Sunday Roast menu with its own reservations.",
+              "verdict": "CONFIRMED",
+              "walkEstimate": "Estimate: ~1.4-1.6 km / 17-20 min from Friedrichstrasse 218 or the Jewish Museum (slightly over the 15-min target); 1 U-Bahn stop alternative via Gleisdreieck."
+            }
+          ]
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Sale e Tabacchi (Rudi-Dutschke-Straße 25)",
+          "reason": "Official site confirms Mon-Sat 12:00-01:00 (kitchen to 23:00), no regular Sunday hours, but publishes no menu or prices, so 'cheaper' cannot be demonstrated. Closest to Kochstrasse if price proof is not essential."
+        },
+        {
+          "name": "Max & Moritz (Oranienstrasse 162)",
+          "reason": "Official site confirms 'Täglich ab 18:00 Uhr', closed 24.12./31.12.2026, reservation requested; but 2026 menu PDFs are image-only so prices could not be read. ~18 min from Kochstrasse/Markthalle Neun."
+        },
+        {
+          "name": "Weltrestaurant Markthalle (Pücklerstrasse)",
+          "reason": "Official site shows no address/hours; only menu is a lunch card dated 29.01.2018 - stale, cannot confirm current operation."
+        },
+        {
+          "name": "Stadtklause (stadtklause.de)",
+          "reason": "Domain now hosts an unrelated blog (incl. betting/casino content); not an official restaurant site."
+        },
+        {
+          "name": "Curry 36 Mehringdamm",
+          "reason": "Hours confirmed ('Täglich von 9:00 Uhr bis 5:00 Uhr') but no prices on site and it is a snack stand rather than a dinner venue."
+        },
+        {
+          "name": "Block House Friedrichstraße 100",
+          "reason": "About 2 km from Friedrichstrasse 218 (at Bhf Friedrichstrasse) - outside walking radius; prices only in PDF."
+        },
+        {
+          "name": "Burgermeister (Kotti)",
+          "reason": "Homepage gave no addresses, hours or prices; fast food."
+        },
+        {
+          "name": "Zur Kleinen Markthalle",
+          "reason": "Official site fetch failed (SSL error); not evidence of closure, just unverifiable."
+        },
+        {
+          "name": "Hasir Kreuzberg",
+          "reason": "Official site fetch failed (certificate mismatch); unverifiable."
+        },
+        {
+          "name": "Kreuzberger Himmel (Yorckstraße 89)",
+          "reason": "Hours confirmed (Tue-Sun 16-23, Mon closed) but ~2 km from the stops and prices only in PDF not read."
+        },
+        {
+          "name": "Rotisserie Weingrün (Gertraudenstraße 10-12)",
+          "reason": "~1.5+ km from Kochstrasse, no Sunday hours stated, few prices (Flammlachs 25 EUR) - not clearly cheaper/casual."
+        }
+      ]
+    },
+    "hongkong": {
+      "city": "hongkong",
+      "checkedOn": "2026-10-19",
+      "injectionLikeText": [],
+      "notes": "No candidate's official website published per-dish HTML prices. Menu PDFs found (Yung Kee, Ding Dim 1968) were compressed or image-only and could not be read with WebFetch. 'Cheaper' therefore rests on format (counter-service burgers, dim sum and noodle shops versus Michelin fine dining) and is NOT demonstrated by quoted prices. Where a single time range is published with no days, the weekly grid repeats it for every day; that is an interpretation, not a quote.",
+      "slots": [
+        {
+          "replaces": "Lung King Heen (Four Seasons, 8 Finance Street) - dinner ~19:30",
+          "options": [
+            {
+              "rank": "recommended",
+              "name": "Tim Ho Wan (Central)",
+              "address": "Hok 12A & 12B, Level 1, MTR Hongkong Station Central",
+              "kind": "meal",
+              "urls": [
+                "https://www.timhowan.com/stores/hong-kong",
+                "https://www.timhowan.com/our-menu"
+              ],
+              "sourceType": "official brand website (store list)",
+              "operatingEvidence": "Listed as a current branch on the official Hong Kong store page (14 HK branches, phone \"+852 2332 3078\"). The home page also has a news item about a new Lee Garden Two branch, so the list looks maintained.",
+              "hoursQuote": "\"9:00 AM - 9:00 pM\" (no days stated; read as daily)",
+              "weekly": {
+                "mon": "09:00-21:00",
+                "tue": "09:00-21:00",
+                "wed": "09:00-21:00",
+                "thu": "09:00-21:00",
+                "fri": "09:00-21:00",
+                "sat": "09:00-21:00",
+                "sun": "09:00-21:00"
+              },
+              "priceEvidence": "None published. The official menu page ('Signature Products': baked BBQ pork buns, shrimp dumplings, congee) lists no prices. 'Cheaper' rests on format (casual dim sum chain), not on a quoted price.",
+              "booking": "The official site gives no reservation information. Assume walk-in or queue.",
+              "verdict": "CONFIRMED",
+              "walkEstimate": "About 8-10 min from Central Pier via the IFC footbridges to Hong Kong Station (estimate). With a 19:30 arrival and 21:00 closing, there is about 1.5 h, so don't arrive late."
+            },
+            {
+              "rank": "backup",
+              "name": "Shake Shack (ifc mall)",
+              "address": "Shop 4018, Podium Level 4, ifc mall, 8 Finance Street",
+              "kind": "meal",
+              "urls": [
+                "https://www.shakeshack.com.hk/en-HK/locations/",
+                "https://www.shakeshack.com.hk/en-HK/menu/"
+              ],
+              "sourceType": "official brand website (locations page)",
+              "operatingEvidence": "Listed as a current Hong Kong location on the official locations page, with specific hours.",
+              "hoursQuote": "\"Monday to Sunday 10:30AM - 10:30PM\"",
+              "weekly": {
+                "mon": "10:30-22:30",
+                "tue": "10:30-22:30",
+                "wed": "10:30-22:30",
+                "thu": "10:30-22:30",
+                "fri": "10:30-22:30",
+                "sat": "10:30-22:30",
+                "sun": "10:30-22:30"
+              },
+              "priceEvidence": "None published. The menu page lists burgers (ShackBurger, SmokeShack, etc.) without prices, and the order site (order.shakeshack.com.hk) rendered no prices. 'Cheaper' rests on format (counter-service burgers).",
+              "booking": "No reservations mentioned. Counter service. Online ordering via order.shakeshack.com.hk.",
+              "verdict": "CONFIRMED",
+              "walkEstimate": "About 6-8 min from Central Pier via the elevated walkway into ifc mall (estimate). Same building as the original venue's address."
+            }
+          ]
+        },
+        {
+          "replaces": "Duddell's (1 Duddell Street, Central) - lunch ~12:30",
+          "options": [
+            {
+              "rank": "recommended",
+              "name": "Mak's Noodle (Main Branch)",
+              "address": "G/F, 77 Wellington Street, Central",
+              "kind": "meal",
+              "urls": [
+                "https://www.maksnoodle.com/en/分店資料",
+                "https://www.maksnoodle.com/en/絕頂美味"
+              ],
+              "sourceType": "official brand website (branch information page)",
+              "operatingEvidence": "Listed as \"Main Branch\" on the official branch page, phone \"+852 2854 3810\". Site footer \"© 2025 Mak's Noodle Limited\".",
+              "hoursQuote": "\"11:30am-09:00pm\" (no days stated; read as daily)",
+              "weekly": {
+                "mon": "11:30-21:00",
+                "tue": "11:30-21:00",
+                "wed": "11:30-21:00",
+                "thu": "11:30-21:00",
+                "fri": "11:30-21:00",
+                "sat": "11:30-21:00",
+                "sun": "11:30-21:00"
+              },
+              "priceEvidence": "None published. The signature dish page lists wonton noodles, beef brisket noodles etc. without prices. 'Cheaper' rests on format (small wonton-noodle shop).",
+              "booking": "The official site gives no reservation information. Assume walk-in.",
+              "verdict": "CONFIRMED",
+              "walkEstimate": "About 7-9 min from Duddell Street, uphill via Ice House St / Queen's Road Central to Wellington St (estimate). About 5 min from Tai Kwun."
+            },
+            {
+              "rank": "backup",
+              "name": "Ding Dim 1968 (Central)",
+              "address": "香港 中環 雲咸街 59 號 ｜ 59 Wyndham St., Central , HK.",
+              "kind": "meal",
+              "urls": [
+                "https://www.dingdim.com/",
+                "https://www.dingdim.com/map.html",
+                "https://www.dingdim.com/reservation.html"
+              ],
+              "sourceType": "official restaurant website",
+              "operatingEvidence": "The official site shows the Central branch with a current order hotline, pickup and pre-order pages, and \"Open Daily\" / \"全年無休\".",
+              "hoursQuote": "\"Open Daily : 11:00 am\"; last order \"SUN to WED : 9:15 pm* (Closes 10:00pm)\", \"THUR, FRI & SAT : 11:15 pm* (Closes 12:00pm)\" ('12:00pm' read as midnight)",
+              "weekly": {
+                "mon": "11:00-22:00",
+                "tue": "11:00-22:00",
+                "wed": "11:00-22:00",
+                "thu": "11:00-24:00",
+                "fri": "11:00-24:00",
+                "sat": "11:00-24:00",
+                "sun": "11:00-22:00"
+              },
+              "priceEvidence": "None readable. The official full menu PDF (/uploads/2/8/4/2/28426995/menu_web_.pdf) is an image with no extractable text. 'Cheaper' rests on format (casual dim sum shop).",
+              "booking": "Reservations via the site's reservation page or phone. Policy quote: \"We cannot guarantee a table if you are late, the table will be released for walk-in customers\"; changes: \"(852) 2326 1968 or send us an email\". Walk-ins accepted.",
+              "verdict": "CONFIRMED",
+              "walkEstimate": "About 4-6 min from Duddell Street via Wyndham St (estimate). About 3-5 min from Tai Kwun."
+            }
+          ]
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Tsui Wah Restaurant",
+          "reason": "tsuiwahrestaurant.com 301-redirects to an unrelated store (lavalofficial.com/collections/bags); no usable official evidence."
+        },
+        {
+          "name": "Yung Kee Restaurant (32-40 Wellington St)",
+          "reason": "Official site is live (\"Opening Hours : 11am to 10:30pm\" in English; the Chinese page adds Sunday/PH 12:00-16:00, which conflicts). Mid-to-upscale banquet Cantonese rather than casual. Menu PDFs could not be read and the set-lunch PDF returned 404, so no price evidence."
+        },
+        {
+          "name": "Lan Fong Yuen",
+          "reason": "lanfongyuen.com refused connection (ECONNREFUSED). Not verified; this is not evidence of closure."
+        },
+        {
+          "name": "Tsim Chai Kee",
+          "reason": "Guessed domain tsimchaikee.com did not resolve; no official site found. Not verified."
+        },
+        {
+          "name": "Kau Kee",
+          "reason": "Guessed domain kaukee.com did not resolve; no official site found. Also slightly far (Sheung Wan)."
+        },
+        {
+          "name": "Social Place",
+          "reason": "socialplace.hk TLS certificate mismatch (parked-domain cert); not used."
+        },
+        {
+          "name": "Crystal Jade (IFC)",
+          "reason": "Home page content truncated and /locations returned 404; branch and hours not verified."
+        },
+        {
+          "name": "Pret A Manger HK",
+          "reason": "pret.com.hk TLS certificate mismatch; not verified."
+        },
+        {
+          "name": "Tai Hing",
+          "reason": "Group corporate site has no branch addresses, hours or prices on the fetched page."
+        },
+        {
+          "name": "Maxim's Palace City Hall",
+          "reason": "Excluded by brief (already used)."
+        }
+      ]
+    },
+    "singapore": {
+      "city": "singapore",
+      "checkedOn": "2026-10-19",
+      "injectionLikeText": [],
+      "slots": [
+        {
+          "replaces": "Candlenut (17A Dempsey Road) - lunch ~12:30 after Singapore Botanic Gardens",
+          "options": [
+            {
+              "rank": "recommended",
+              "name": "Park Side (casual all-day cafe by PS.Cafe)",
+              "address": "Park Side, Singapore Botanic Gardens, 1 Cluny Rd, Singapore 259569 (NParks: \"Nassim Entrance\"; operator: at the Nassim Gate Visitor Centre)",
+              "kind": "meal",
+              "urls": [
+                "https://www.parkside.sg/",
+                "https://www.parkside.sg/findus",
+                "https://www.parkside.sg/contact",
+                "https://www.parkside.sg/menu",
+                "https://www.parkside.sg/s/S-261001-Parkside-Menu-Booklet-Web.pdf (redirects to the site's Squarespace-hosted file static1.squarespace.com/.../[S]+261001+Parkside+Menu+Booklet+Web.pdf)",
+                "https://sbg.nparks.gov.sg/visit/dine---shopping/"
+              ],
+              "sourceType": "operator official website + NParks (Gardens' managing body) dining listing",
+              "operatingEvidence": "Listed on NParks' current Singapore Botanic Gardens 'Dine & Shopping' page (\"Park Side is a playful, casual all-day café by PS.Cafe\", location \"Nassim Entrance\", tel 6708 9288). Operator site live, with a menu booklet file dated 261001 (1 Oct 2026).",
+              "hoursQuote": "\"Mon - Thurs: 8am to 9pm (last order: 8pm)\"; \"Fri - Sun: 8am to 9pm (last order: 8pm)\" (parkside.sg/findus). No closing days listed. Menu: Brunch \"served daily, till 4pm\"; Big plates/pastas/pizza \"served daily, 11am onwards\".",
+              "weekly": {
+                "mon": "08:00-21:00",
+                "tue": "08:00-21:00",
+                "wed": "08:00-21:00",
+                "thu": "08:00-21:00",
+                "fri": "08:00-21:00",
+                "sat": "08:00-21:00",
+                "sun": "08:00-21:00"
+              },
+              "priceEvidence": "Official menu booklet (SGD): \"Park Side Burger 28\", \"Garden Burger 24\", \"Botanical Bowl ... 24\", \"Woodland Pesto 24\", \"Margherita 24\", \"Mama & Egg Sando 26\", \"Salted Egg Chicken Scramble 22\", \"\"Rojak\" salad 22\"; coffee \"latte 6\". Footnote: \"Prices are subject to prevailing goods and services taxes.\" (No service-charge line seen.) Mains roughly SGD 22-28 before GST.",
+              "booking": "Walk-in: FAQ says \"We accept walk-ins only at the moment. Tables are available on a first-come, first-served basis.\" Contact page: \"We do not accept reservations via email or form currently.\" Note: site header still links a Chope 'RESERVATIONS' page, which conflicts with the FAQ; plan as walk-in.",
+              "verdict": "CONFIRMED",
+              "walkEstimate": "Estimate: ~8-12 min walk inside the Gardens from Tanglin Gate (Holland/Napier Rd) to the Nassim Gate Visitor Centre; ~15-20 min from Dempsey Road. Operator says 12-15 min from Botanic Gardens MRT/Bukit Timah Gate."
+            },
+            {
+              "rank": "backup",
+              "name": "Sprouts Food Place (food court)",
+              "address": "\"Raffles Building (Nassim Entrance)\", Singapore Botanic Gardens, 1 Cluny Road, Singapore 259569",
+              "kind": "meal",
+              "urls": [
+                "https://sbg.nparks.gov.sg/visit/dine---shopping/"
+              ],
+              "sourceType": "NParks (government body managing Singapore Botanic Gardens) official dining listing; no operator website listed",
+              "operatingEvidence": "Listed on NParks' current SBG 'Dine & Shopping' page with hours and \"*Halal options available\".",
+              "hoursQuote": "\"Daily 7am to 9.30pm\" \"(Various stalls operating hours apply)\"",
+              "weekly": {
+                "mon": "07:00-21:30",
+                "tue": "07:00-21:30",
+                "wed": "07:00-21:30",
+                "thu": "07:00-21:30",
+                "fri": "07:00-21:30",
+                "sat": "07:00-21:30",
+                "sun": "07:00-21:30"
+              },
+              "priceEvidence": "None published by the official source (NParks lists no prices). It is a multi-stall food place, which is likely cheaper than a cafe, but that is not demonstrated officially.",
+              "booking": "No booking information published (food-court style; assume walk-in).",
+              "verdict": "CONFIRMED",
+              "walkEstimate": "Estimate: ~8-12 min from Tanglin Gate (same Nassim Entrance area as Park Side); ~15-20 min from Dempsey Road."
+            }
+          ]
+        },
+        {
+          "replaces": "National Kitchen by Violet Oon (National Gallery Singapore, 1 St Andrew's Road) - lunch ~12:30",
+          "options": [
+            {
+              "rank": "recommended",
+              "name": "Market Street Hawker Centre",
+              "address": "\"86, Market Street, CapitaSpring Building, S(048947)\" (NEA list); NEA dataset: \"CapitaSpring, 86 Market Street, Singapore 048947\"",
+              "kind": "meal",
+              "urls": [
+                "https://www.nea.gov.sg/our-services/hawker-management/overview",
+                "https://www.nea.gov.sg/docs/default-source/hawker-centres-documents/list-of-hcs_-17-august-2026.pdf",
+                "https://data.gov.sg/api/action/datastore_search?resource_id=d_bda4baa634dd1cc7a6c7cad5f19e2d68&q=Market%20Street",
+                "https://api-production.data.gov.sg/v2/public/api/datasets/d_bda4baa634dd1cc7a6c7cad5f19e2d68/metadata"
+              ],
+              "sourceType": "NEA official list of hawker centres (PDF dated 17 Aug 2026; managed & maintained by NEA) + NEA 'Dates of Hawker Centres Closure' dataset on data.gov.sg (managing agency \"National Environment Agency\", updated 2026-10-19)",
+              "operatingEvidence": "On NEA's 17 Aug 2026 hawker-centre list (managed by NEA). NEA closure dataset: status \"Existing\", 56 cooked-food stalls, \"Located next to Raffles Place MRT Station, Market Street Hawker Centre is housed on the second and third levels of\" CapitaSpring. Cleaning closures: Q4 26/12/2026-27/12/2026 (Q3 was 26/9/2026); no other works listed.",
+              "hoursQuote": "No opening hours published by NEA (individual stall hours vary). Scheduled cleaning closure: \"26/12/2026\" to \"27/12/2026\".",
+              "weekly": {
+                "mon": "unknown",
+                "tue": "unknown",
+                "wed": "unknown",
+                "thu": "unknown",
+                "fri": "unknown",
+                "sat": "unknown",
+                "sun": "unknown"
+              },
+              "priceEvidence": "NEA sources publish no prices for this centre. NEA describes it as a hawker centre with 56 cooked food stalls (hawker format is inherently low-cost, but no official price figure). NEA notes it is busy at weekday lunchtimes.",
+              "booking": "No booking (hawker centre; nothing published). Expect weekday-lunch crowds per NEA description.",
+              "verdict": "CONFIRMED-NO-HOURS",
+              "walkEstimate": "Estimate: ~11-14 min walk from National Gallery via Parliament/Cavenagh Bridge and Raffles Place (~0.7 km straight line, ~1 km on foot); slightly over the 10-min target."
+            },
+            {
+              "rank": "backup",
+              "name": "Hong Lim Market & Food Centre",
+              "address": "\"Blk 531A, Upper Cross Street, S(051531)\" (NEA list); NEA dataset: \"Blk 531A, Upper Cross Street, Singapore 051531\"",
+              "kind": "meal",
+              "urls": [
+                "https://www.nea.gov.sg/docs/default-source/hawker-centres-documents/list-of-hcs_-17-august-2026.pdf",
+                "https://data.gov.sg/api/action/datastore_search?resource_id=d_bda4baa634dd1cc7a6c7cad5f19e2d68&q=Market%20Street",
+                "https://api-production.data.gov.sg/v2/public/api/datasets/d_bda4baa634dd1cc7a6c7cad5f19e2d68/metadata"
+              ],
+              "sourceType": "NEA official list of hawker centres (common property managed by Jalan Besar Town Council) + NEA closure dataset on data.gov.sg",
+              "operatingEvidence": "On NEA's 17 Aug 2026 list. NEA dataset: status \"Existing\", 103 cooked-food stalls and 40 market stalls; \"Also known as Hong Lim Food Centre, the hawker centre is famous for dishes such as Bak Ku Teh, Crayfish Hor Fun, Curry\"... Last cleaning 5/10/2026-7/10/2026 (already past); no other works listed.",
+              "hoursQuote": "No opening hours published by NEA (stall hours vary). Q4 2026 cleaning closure 5/10/2026-7/10/2026 (past).",
+              "weekly": {
+                "mon": "unknown",
+                "tue": "unknown",
+                "wed": "unknown",
+                "thu": "unknown",
+                "fri": "unknown",
+                "sat": "unknown",
+                "sun": "unknown"
+              },
+              "priceEvidence": "No prices published by NEA for this centre. NEA notes long lunchtime queues.",
+              "booking": "No booking (hawker centre; nothing published).",
+              "verdict": "CONFIRMED-NO-HOURS",
+              "walkEstimate": "Estimate: ~13-16 min walk from National Gallery (via Coleman Bridge / North Bridge Road / Upper Cross Street; ~0.9 km straight line)."
+            }
+          ]
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Maxwell Food Centre",
+          "reason": "Excluded by brief (already used)."
+        },
+        {
+          "name": "Huber's Butchery & Bistro, 22 Dempsey Road",
+          "reason": "Operator site confirms address (\"22 Dempsey Road Singapore 249679\"), bistro hours (Tue-Fri 11am-10pm, Sat/Sun/PH 9.30am-10pm, closed Mondays) and \"No reservations. Walk-in only.\", but menus are not readable as text, so no price evidence to show it is cheaper. Closest to Candlenut if price proof is not needed."
+        },
+        {
+          "name": "Fusion Spoon (B1, Botany Centre, Tanglin Entrance, Botanic Gardens)",
+          "reason": "Closest to Tanglin Gate; NParks lists it (\"Weekdays 9am to 9pm\", \"Weekends & Public Holidays 7.30am to 9.30pm\", Halal certified), but the operator site (fusionspoon.com) is a catering site with no outlet hours/prices. Usable fallback, not chosen because there is no price evidence."
+        },
+        {
+          "name": "Tembusu (Ginger Garden, Botanic Gardens)",
+          "reason": "NParks lists daily 8am-9pm; operator day-menu PDF only partly readable (drinks/desserts priced, mains not extractable); further from Tanglin Gate. Not chosen."
+        },
+        {
+          "name": "Adam Food Centre (2 Adam Road) / Holland Village Market & Food Centre (1 Lorong Mambong) / Blk 7 Empress Road",
+          "reason": "On NEA list, but each is roughly 20+ min on foot from Dempsey Road / Tanglin Gate (estimate), outside the ~15-min radius."
+        },
+        {
+          "name": "Lau Pa Sat, 18 Raffles Quay",
+          "reason": "Official site confirms \"18 Raffles Quay, Singapore 048582 (24 hours)\" and \"over 80 stalls\", no prices; not on NEA list; ~16-18 min walk from National Gallery (estimate), further than Market Street HC. Possible alternate."
+        },
+        {
+          "name": "National Gallery Singapore dining listing",
+          "reason": "Guessed dining URL returned HTTP 404; not pursued further (fetch failure, not evidence of anything)."
+        },
+        {
+          "name": "CapitaSpring building site (capitaspring.com.sg / capitaland.com pages)",
+          "reason": "SSL error / 404 on fetch; Market Street HC verified via NEA instead."
+        }
+      ]
+    }
+  }
+}

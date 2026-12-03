@@ -5,6 +5,662 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Chicago, United States": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-03",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Art Institute of Chicago, Millennium Park (City of Chicago page) and Shedd Aquarium refused automated reading (HTTP 403), Ann Sather had a certificate error, and Floriole, Lost Larson and Loaf Lounge returned nothing readable, so none of them are included; this is not evidence of closure. The Second City's theatre address was not found on the pages read. Several places are only partly published: the Chicago Architecture Center's river cruise page returned 404, so its dock and season were not confirmed; Wendella, Alinea, The Aviary, Dark Matter Coffee (Star Lounge) and Gene & Georgetti showed no weekly hours; The Violet Hour's hours come from a page with a 2022 footer and Lula Cafe's from a page with no 2026 date, so neither is stated as current. Skydeck lists seasonal winter hours only.",
+    "sourceUrls": [
+      "docs/content-research/chicago-2026-12-03.md",
+      "docs/content-research/chicago-2026-12-03.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Art Institute of Chicago",
+        "url": "https://www.artic.edu/visit",
+        "checkedOn": "2026-12-03",
+        "reason": "Official site refused automated reading (HTTP 403); not bypassed. Not evidence of closure."
+      },
+      {
+        "name": "Millennium Park",
+        "url": "https://www.chicago.gov/city/en/depts/dca/supp_info/millennium_park.html",
+        "checkedOn": "2026-12-03",
+        "reason": "City of Chicago page refused automated reading (HTTP 403); not bypassed. Not evidence of closure."
+      },
+      {
+        "name": "Shedd Aquarium",
+        "url": "https://www.sheddaquarium.org/visit",
+        "checkedOn": "2026-12-03",
+        "reason": "Official site refused automated reading (HTTP 403); not bypassed."
+      },
+      {
+        "name": "The Second City",
+        "url": "https://www.secondcity.com/chicago",
+        "checkedOn": "2026-12-03",
+        "reason": "Official site shows current shows but no theatre street address on pages read (only corporate HQ); venue pages returned 404."
+      },
+      {
+        "name": "Floriole",
+        "url": "https://www.floriole.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Official site returned nothing readable (title only)."
+      },
+      {
+        "name": "Lost Larson",
+        "url": "https://www.lostlarson.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Official site returned nothing readable (title only)."
+      },
+      {
+        "name": "Loaf Lounge",
+        "url": "https://www.loaflounge.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Official site returned nothing readable (empty page)."
+      },
+      {
+        "name": "Hendrickx Bakery",
+        "url": "https://www.hendrickxbakery.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Address and hours published (100 E Walton Street) but no current-operation evidence; newest dated item is from 2021."
+      },
+      {
+        "name": "Au Cheval",
+        "url": "https://www.aucheval.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Official domain redirects to a domain-for-sale page; no official page to read."
+      },
+      {
+        "name": "Revival Food Hall",
+        "url": "https://www.revivalfoodhall.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Official domain redirects to a different food hall (From Here On); Revival not mentioned."
+      },
+      {
+        "name": "From Here On (Old Post Office)",
+        "url": "https://www.fromhereonchicago.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Address and hours published (433 W. Van Buren St.) but no dated 2026 content, booking or current notice found."
+      },
+      {
+        "name": "Kumiko",
+        "url": "https://www.kumikochicago.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "kumikochicago.com did not resolve (DNS failure); kumiko.bar is a domain sale listing. No official page read."
+      },
+      {
+        "name": "Ann Sather",
+        "url": "https://www.annsather.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Official site certificate error; not bypassed."
+      },
+      {
+        "name": "Portillo's (River North)",
+        "url": "https://www.portillos.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Branch and locations pages returned 404; homepage gives no branch address."
+      },
+      {
+        "name": "Gibsons Bar & Steakhouse (Rush Street)",
+        "url": "https://www.gibsonssteakhouse.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Branch page returned 404; homepage gives no street address."
+      },
+      {
+        "name": "Garrett Popcorn Shops",
+        "url": "https://www.garrettpopcorn.com/pages/locations",
+        "checkedOn": "2026-12-03",
+        "reason": "Locations page returned 404."
+      },
+      {
+        "name": "Architecture river cruise",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Architecture cruise",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lakefront bike ride",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Jazz or comedy night",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "a neighborhood pizza or steak stop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Chicago market or cafe",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in The Loop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near River North",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in Wicker Park",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dessert stop in The Loop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost The Loop walk",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public viewpoint near River North",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around Wicker Park",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through Wicker Park",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood market stop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Architecture river cruise",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal in The Loop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored day around Architecture cruise",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening in River North",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Millennium Park",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "The Loop evening",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long dinner in River North",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic morning near Wicker Park",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through The Loop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Family-friendly Architecture river cruise",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Easy outing around River North",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Wicker Park",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A hands-on stop near The Loop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic outing with room to move",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A treat everyone can agree on",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Early visit to Architecture river cruise",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "The Loop cafe or market",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Lakefront bike ride",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or gallery at your own pace",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in Wicker Park",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of Wicker Park",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond The Loop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near The Loop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "River North bakery or market",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Architecture river cruise",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local pastry to take on the road",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through Wicker Park",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed brunch near The Loop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual lunch near Millennium Park",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local stop around Wicker Park",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market lunch in The Loop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quick meal between sights",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday table in River North",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower dinner in Wicker Park",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty near The Loop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near The Loop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around River North",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Art Institute of Chicago",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A late drink after dinner",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A rooftop or waterfront evening",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near The Loop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "River North morning market",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Architecture river cruise",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A fresh bake near Wicker Park",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A pastry stop between neighborhoods",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near The Loop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in River North",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup near Wicker Park",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A coffee stop before the first sight",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood cafe break",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view with your morning coffee",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Field Museum": {
+        "url": "https://www.fieldmuseum.org/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Visit page lists current exhibitions: 'After the Age of Dinosaurs' 'Through January 3, 2027' and 'Amerika Samoa' 'Through March 5, 2028'; footer '© 2026 Field Museum'."
+      },
+      "Kenneth C. Griffin Museum of Science and Industry": {
+        "url": "https://www.griffinmsi.org/hours",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Hours page lists December 2026 dates, e.g. 'Friday, Dec. 25, 2026 (Christmas Day): CLOSED', and 'Regular hours resume Jan. 4: daily from 9:30 a.m. to 4 p.m.' Visit page sells timed-entry and CityPASS reservations."
+      },
+      "Adler Planetarium": {
+        "url": "https://www.adlerplanetarium.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Visit page publishes a weekly schedule and online ticketing; footer '© 2026 Adler Planetarium'."
+      },
+      "Lincoln Park Zoo": {
+        "url": "https://www.lpzoo.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Dated 2026 news on the page, e.g. 'October 1, 2026': New Arrival: Black-and-white Colobus Monkey Infant. 'Lincoln Park Zoo admission is free. No reservations needed.'"
+      },
+      "Skydeck Chicago": {
+        "url": "https://theskydeck.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Homepage sells tickets and states 'Open 365 Days A Year'; footer '© 2026 Skydeck'."
+      },
+      "360 CHICAGO": {
+        "url": "https://360chicago.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Current ticket prices published (General Admission from $27 adults online, gate from $35); page dateModified 2026-11-25."
+      },
+      "Chicago Architecture Center": {
+        "url": "https://www.architecture.org/tours",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Tours page lists bookable tours including the 'CAC River Cruise aboard First Lady'; footer '© Copyright 2026'. Cruise dock and season dates not readable (cruise page returned 404)."
+      },
+      "Wendella Boats": {
+        "url": "https://www.wendellaboats.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Current notice: Winter River Fireworks Cruise on 'Saturdays through December' on heated vessels; tours listed: 90-Minute and 45-Minute Chicago River Architecture Tours and Lake & River Architecture Tour, with live guides."
+      },
+      "Garfield Park Conservatory": {
+        "url": "https://www.garfieldconservatory.org/visit/",
+        "sourceType": "operator's own site (Garfield Park Conservatory Alliance)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Live reservation system: 'Ticketed entry is required to visit the Conservatory and Gardens'; published admission (non-resident adults $10, Chicago residents free). No dated 2026 events on page."
+      },
+      "Museum of Contemporary Art Chicago": {
+        "url": "https://mcachicago.org/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Current exhibitions: 'Rashid Johnson: A Poem for Deep Thinkers' Nov 7, 2026 – Apr 25, 2027; 'Slow Dance' Sep 12, 2026 – Mar 14, 2027; 'Kenzi Shiokava' Jun 27, 2026 – Jan 31, 2027."
+      },
+      "Chicago History Museum": {
+        "url": "https://www.chicagohistory.org/visit-us/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Online ticket sales and a list of upcoming Illinois resident free days (December 16, then January and February dates); no dated 2026 exhibitions on page."
+      },
+      "Navy Pier": {
+        "url": "https://navypier.org/hours-and-admission/",
+        "sourceType": "operator's own site (Navy Pier, Inc.)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Hours page lists 'Sept 8 – Dec 31, 2026' hours and 2026 holiday hours; 'There is no admission fee to enter Navy Pier.'"
+      },
+      "Green City Market (Avondale winter market)": {
+        "url": "https://greencitymarket.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "'GCM Avondale operates select Saturdays from 8AM - 1PM at 3031 N Rockwell'; dates listed including Saturday, December 19, 2026 and Saturday, January 9, 2027."
+      },
+      "Lou Mitchell's (West Jackson)": {
+        "url": "https://www.loumitchells.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "2026 notice: 'CLOSED FOR THANKSGIVING' Thursday, November 26, 2026; current breakfast menu with prices, bakery items 'baked fresh daily'."
+      },
+      "Lou Malnati's (River North)": {
+        "url": "https://www.loumalnatis.com/chicago-river-north",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Branch page with live online ordering and OpenTable reservations; footer '© 2026 Lou Malnati's Pizzeria'."
+      },
+      "Pequod's Pizza (Clybourn)": {
+        "url": "https://pequodspizza.com/chicago/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Page cites 2026 recognitions (Food & Wine's 2026 '50 States of Award-Winning Pizza') and takes reservations via Tock: 'Reservations are strongly recommended.'"
+      },
+      "Girl & the Goat": {
+        "url": "https://www.girlandthegoat.com/chicago",
+        "sourceType": "operator's own site (Boka Restaurant Group)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Live OpenTable reservations, separate chef's counter and Sunday brunch booking; footer '© 2026 Boka Restaurant Group'."
+      },
+      "Alinea": {
+        "url": "https://www.alinearestaurant.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "'Celebrate New Year's Eve at Alinea! Now Booking!' with OpenTable link preset to 2026-12-31; three experiences: The Kitchen Table, The Gallery, The Salon."
+      },
+      "The Aviary": {
+        "url": "https://www.theaviary.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "'Now booking New Year's Eve' for The Aviary and The Office; live 'Reserve Now' and 'Book A Table' links."
+      },
+      "Three Dots and a Dash": {
+        "url": "https://www.threedotschicago.com/",
+        "sourceType": "operator's own site (Lettuce Entertain You)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Footer '©2026 Three Dots & A Dash'; holiday gift card promotion 'Now through December 30!'; OpenTable reservations; '21+ venue'."
+      },
+      "The Green Mill": {
+        "url": "https://www.greenmilljazz.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Live music calendar from Thursday, December 3, 2026 through February 6, 2027, e.g. Sundays 'Soul Message (8pm–midnight)'; closed December 24 and 25."
+      },
+      "The Violet Hour": {
+        "url": "https://www.theviolethour.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Live OpenTable reservation link; site footer dated '© 2022', no 2026 content."
+      },
+      "Intelligentsia (Monadnock Coffeebar)": {
+        "url": "https://www.intelligentsia.com/pages/locations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Current locations page with branch hours and phone; footer '© Intelligentsia 2026'."
+      },
+      "Metric Coffee (West Town)": {
+        "url": "https://www.metriccoffee.com/pages/cafe",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Cafe page with current hours; menu file dated March 2026; footer '© 2026 Metric Coffee'."
+      },
+      "Dark Matter Coffee (Star Lounge)": {
+        "url": "https://www.darkmattercoffee.com/pages/locations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Locations page lists Star Lounge; current December limited blends ('FOR THE KIDS!', Christmas blend); footer '© 2026 Dark Matter Coffee'."
+      },
+      "Bang Bang Pie": {
+        "url": "https://www.bangbangpie.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "'PLACE A HOLIDAY ORDER' links to its order site; holiday-hours image named 'Holiday-2026BangBang-Holiday-Hours'."
+      },
+      "Doughnut Vault (Franklin)": {
+        "url": "https://www.doughnutvault.com/",
+        "sourceType": "operator's own site (Hogsalt)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Current hours notice 'Open Daily: 7:30am – 1:00pm'; footer '©2026 Hogsalt'."
+      },
+      "Lula Cafe": {
+        "url": "https://www.lulacafe.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Live OpenTable reservation form; undated holiday closure notice 'WE WILL BE CLOSED 11/24-11/27'. No 2026 date on page."
+      },
+      "Gene & Georgetti": {
+        "url": "https://www.geneandgeorgetti.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Live reservation links (Tablz and OpenTable); footer dated '© 2025', no 2026 content."
+      }
+    }
+  },
   "Amalfi, Italy": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-03",
