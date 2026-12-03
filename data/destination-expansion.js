@@ -12891,4 +12891,107 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 21 distinct recommendations in this guide were checked against their operators' own websites on December 3, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Amalfi, Italy: source review of 2026-12-03 (docs/content-research/amalfi-2026-12-03.md).
+  {
+    const cityKey = "Amalfi, Italy";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Museo della Carta","Travelmar","Da Teresa","Pasticceria Pansa"],
+      bestFirstTimers: ["Museo della Carta","Pasticceria Pansa","Travelmar","La Caravella"],
+      bestRestaurants: ["Sensi","La Caravella","Da Ciccio Cielo Mare Terra","Lo Smeraldino"],
+      bestBudget: ["Il Teatro","Pasticceria Savoia","Taverna Buonvicino","Museo della Carta"],
+      bestLuxury: ["Glicine (Hotel Santa Caterina)","Senzafine (Hotel Santa Caterina)","La Caravella","Sensi"],
+      bestCouples: ["Da Teresa","Azur Lounge Bar (Hotel Miramalfi)","La Veranda (Hotel Luna Convento)","Senzafine (Hotel Santa Caterina)"],
+      bestKids: ["Museo della Carta","Il Teatro","Pasticceria Pansa","Pasticceria Savoia"],
+      bestSolo: ["Museo della Carta","Pasticceria Pansa","Bar Protontini (Hotel Aurora)","Taverna Buonvicino"],
+      bestUnique: ["Museo della Carta","Da Teresa","La Caravella","Taverna Buonvicino"],
+      bestBreakfast: ["Pasticceria Pansa","Pasticceria Savoia","La Veranda (Hotel Luna Convento)"],
+      bestLunch: ["Marina Grande","Lido Azzurro","Taverna Buonvicino","La Caravella"],
+      bestDinner: ["Donna Emma (Hotel Miramalfi)","Da Ciccio Cielo Mare Terra","La Bussola sul Mare (Hotel La Bussola)","Terrazza 17 (Hotel Marina Riviera)"],
+      bestCocktails: ["Azur Lounge Bar (Hotel Miramalfi)","Mario's Lounge Bar (Hotel Miramalfi)","Bar Protontini (Hotel Aurora)"],
+      bestBakeries: ["Pasticceria Pansa","Pasticceria Savoia"],
+      bestCoffee: ["Pasticceria Pansa","Pasticceria Savoia"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Museo della Carta": "Museo della Carta Via delle Cartiere 23 Amalfi",
+      "Travelmar": "Travelmar Via Largo Duchi Piccolomini 8 Amalfi",
+      "Da Teresa": "Ristorante Da Teresa Spiaggia di Santa Croce 1 Amalfi",
+      "Pasticceria Pansa": "Pasticceria Pansa Piazza Duomo 40 Amalfi",
+      "La Caravella": "La Caravella Via Matteo Camera 12 Amalfi",
+      "Sensi": "Sensi Via Pietro Comite 4 Amalfi",
+      "Da Ciccio Cielo Mare Terra": "Da Ciccio Cielo Mare Terra Via Giovanni Augustariccio 21 Amalfi",
+      "Lo Smeraldino": "Lo Smeraldino Piazzale dei Protontini 1 Amalfi",
+      "Il Teatro": "Il Teatro Via Ercolano Marini 19 Amalfi",
+      "Pasticceria Savoia": "Pasticceria Savoia Via Matteo Camera 2 Amalfi",
+      "Taverna Buonvicino": "Taverna Buonvicino Largo Santa Maria Maggiore 1 Amalfi",
+      "Glicine (Hotel Santa Caterina)": "Glicine Hotel Santa Caterina S.S. Amalfitana 9 Amalfi",
+      "Senzafine (Hotel Santa Caterina)": "Senzafine Hotel Santa Caterina S.S. Amalfitana 9 Amalfi",
+      "Azur Lounge Bar (Hotel Miramalfi)": "Azur Lounge Bar Hotel Miramalfi Via Salvatore Quasimodo 3 Amalfi",
+      "La Veranda (Hotel Luna Convento)": "La Veranda Hotel Luna Convento Via Pantaleone Comite 33 Amalfi",
+      "Bar Protontini (Hotel Aurora)": "Bar Protontini Hotel Aurora Piazzale dei Protontini 7 Amalfi",
+      "Marina Grande": "Ristorante Marina Grande Viale della Regione 4 Amalfi",
+      "Lido Azzurro": "Lido Azzurro Via Lungomare dei Cavalieri 5 Amalfi",
+      "Donna Emma (Hotel Miramalfi)": "Donna Emma Hotel Miramalfi Via Salvatore Quasimodo 3 Amalfi",
+      "La Bussola sul Mare (Hotel La Bussola)": "La Bussola sul Mare Lungomare dei Cavalieri 16 Amalfi",
+      "Terrazza 17 (Hotel Marina Riviera)": "Terrazza 17 Hotel Marina Riviera Via Pantaleone Comite 19 Amalfi",
+      "Mario's Lounge Bar (Hotel Miramalfi)": "Mario's Lounge Bar Hotel Miramalfi Via Salvatore Quasimodo 3 Amalfi"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Amalfi" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "A paper museum, lemon-grove tours and ferry links, with pastry shops, breakfast terraces, seafood dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Museo della Carta","Travelmar","Pasticceria Pansa","Da Teresa"];
+    cityGuide.tip = "Plan around closing days: the Museo della Carta closes on Mondays until 23 December 2026, Sensi and Da Ciccio Cielo Mare Terra close on Tuesdays, and Il Teatro closes on Wednesdays.";
+    data.destinationFacts[cityKey] = "Plan around closing days: the Museo della Carta closes on Mondays until 23 December 2026, Sensi and Da Ciccio Cielo Mare Terra close on Tuesdays, and Il Teatro closes on Wednesdays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "A paper museum, lemon-grove tours and ferry links, with pastry shops, breakfast terraces, seafood dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays, Tuesdays, Wednesdays",
+        "copy": "The Museo della Carta closes on Mondays until 23 December 2026, then opens only on Saturdays and Sundays from the week after Epiphany to the end of February 2027. Sensi and Da Ciccio Cielo Mare Terra close on Tuesdays, and Il Teatro closes on Wednesdays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book ahead",
+        "copy": "Museo della Carta tickets are sold at the bookshop or online at least 48 hours in advance, including entries with a guided tour and Handmade Paper Experience. Senzafine at Hotel Santa Caterina states that booking is required, and La Veranda at Hotel Luna Convento advises booking at least 24 hours ahead."
+      },
+      {
+        "label": "Seasonal openings",
+        "value": "Check the months",
+        "copy": "Lo Smeraldino's own site gives March to December, while Travelmar states its ferry service runs all year. Many other terraces and beach restaurants in Amalfi list spring-to-autumn seasons, so check each venue's months before you go."
+      },
+      {
+        "label": "Rules and arrivals",
+        "value": "Book and arrive on time",
+        "copy": "Senzafine and Glicine at Hotel Santa Caterina serve dinner only, and Senzafine requires a reservation. Donna Emma at Hotel Miramalfi says bookings have to be confirmed by the hotel."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Check each venue's season before you plan, because several of Amalfi's terraces and beach restaurants publish spring-to-autumn openings while the paper museum and pastry shops keep going into winter.",
+      intro: [
+        "Amalfi's paper-making past is the sight you can visit in every season. The Museo della Carta on Via delle Cartiere publishes its schedule: Tuesday to Sunday from 10:00 to 17:00 (last entry 16:30) until 23 December 2026, then daily from 27 December 2026 to 6 January 2027. From the week after Epiphany to the end of February 2027 it opens only on Saturdays and Sundays, from 10:00 to 15:00. You can buy tickets at the bookshop or online at least 48 hours ahead, including entries with a guided tour and a Handmade Paper Experience.",
+        "For trips along the coast, Travelmar states that its ferry service is available all year. Da Teresa, on Santa Croce beach, runs a free shuttle boat from Pontile Il Faro; its site says the beach service and bar open from 09:00 and the restaurant from 12:00. Several of Amalfi's hotel terraces and beach restaurants publish spring-to-autumn seasons, so check the months on each venue's own site before you plan a meal there.",
+        "For dinner, Sensi on Via Pietro Comite lists bistro lunches from 12:00 to 14:30 and tasting dinners from 19:00 to 22:30 and closes on Tuesdays. Da Ciccio Cielo Mare Terra publishes a summer 2026 menu and also closes on Tuesdays, while Il Teatro, a wood-oven pizzeria on Via Ercolano Marini, closes on Wednesdays. At Hotel Santa Caterina, Glicine and Senzafine serve dinner only, and Senzafine requires a reservation. Lo Smeraldino's site says it opens from March to December and closes on Wednesdays except in July and August.",
+        "Pasticceria Pansa on Piazza Duomo, which dates itself to 1830, states it opens every day from 7:30 to 22:30. Pasticceria Savoia on Via Matteo Camera says on its site that it opens Tuesday to Sunday from 7:30 to 21:00. In the evening, Hotel Miramalfi's Azur Lounge Bar lists daily opening from 12:30 pm to midnight alongside summer 2026 menus, and Hotel Aurora's Bar Protontini serves drinks from 14:00 to 22:00. If you want a view table at La Veranda in Hotel Luna Convento, which lists a sunset aperitivo from 18:00 to 19:30, book at least 24 hours ahead."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Museo della Carta on Via delle Cartiere, then walk down to Pasticceria Pansa on Piazza Duomo, which lists daily opening from 7:30 to 22:30."
+        ],
+        [
+          "A slower morning",
+          "Take breakfast at La Veranda in Hotel Luna Convento, which lists breakfast from 07:30 to 10:30, or pick up pastries at Pasticceria Savoia on Via Matteo Camera."
+        ],
+        [
+          "Before booking",
+          "Check closing days first: the Museo della Carta closes on Mondays until 23 December 2026, Sensi and Da Ciccio Cielo Mare Terra close on Tuesdays, and Il Teatro closes on Wednesdays."
+        ]
+      ],
+      trust: "All 22 distinct recommendations in this guide were checked against their operators' own websites on December 3, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

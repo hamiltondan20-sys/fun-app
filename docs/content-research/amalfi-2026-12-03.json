@@ -1,0 +1,874 @@
+{
+  "city": "Amalfi, Italy",
+  "checkedOn": "2026-12-03",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Museo della Carta",
+      "kind": "museum",
+      "url": "https://www.amalfipapermuseum.com/",
+      "sourceType": "operator's own site",
+      "address": "Via delle Cartiere, 23, 84011 Amalfi (Sa), Italy",
+      "operatingEvidence": "Publishes a dated schedule for 3 November to 23 December 2026, 27 December 2026 to 6 January 2027 and January to February 2027, plus online tickets bought \"at least 48 hours in advance\" and entries with guided tour and Handmade Paper Experience.",
+      "hours": "3 November-23 December 2026: Tuesday-Sunday 10:00-17:00, last entry 16:30 (closed Mondays). 27 December 2026-6 January 2027: daily 10:00-17:00. Week after Epiphany to end of February 2027: Saturdays and Sundays only, 10:00-15:00 (last entry 14:00). 1 March-2 November 2027: daily 10:00-19:00 (last entry 18:20). Holiday closure 24-26 December is printed with the year 2025 on the page.",
+      "confidence": "high"
+    },
+    {
+      "name": "Pasticceria Pansa",
+      "kind": "bakery",
+      "url": "https://www.pasticceriapansa.it/",
+      "sourceType": "operator's own site",
+      "address": "Pasticceria Caffetteria Pansa, Piazza Duomo, 40, 84011 Amalfi (SA)",
+      "operatingEvidence": "News items dated 16 September, 28 September and 16 November 2026 (\"Natale al Sol Levante\"); site states the shop has been part of Amalfi's history \"dal 1830\".",
+      "hours": "\"Aperto tutti i giorni alle 7:30 alle 22:30\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Pasticceria Savoia",
+      "kind": "bakery",
+      "url": "https://www.savoiapasticceria.it/",
+      "sourceType": "operator's own site",
+      "address": "Via Matteo Camera, 2, 84011 Amalfi (SA)",
+      "operatingEvidence": "Site publishes opening hours and a current product range (panettoni, delizia al limone, coda d'aragosta, gelateria); no dated 2026 content, so hours are as stated on the site.",
+      "hours": "\"aperta dal martedì alla domenica dalle ore 7.30 alle ore 21\" (closed Mondays)",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Caravella",
+      "kind": "meal",
+      "url": "https://www.ristorantelacaravella.it/prenota",
+      "sourceType": "operator's own site",
+      "address": "Via Matteo Camera, 12, 84011 Amalfi (SA)",
+      "operatingEvidence": "Online table booking (\"Prenota il tuo tavolo\") with eight tasting menus listed, including a \"60th Anniversary Limited Edition\"; Wine Gallery visits \"Su prenotazione\" at least one day ahead.",
+      "hours": "Restaurant hours not published. Wine-Gallery: \"aperta dalle 12.00 alle 15.00 e dalle 19:00 alle 22:00 tutti i giorni, tranne il martedì\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Glicine (Hotel Santa Caterina)",
+      "kind": "meal",
+      "url": "https://www.hotelsantacaterina.it/it/ristorante-glicine",
+      "sourceType": "operator's own site (Hotel Santa Caterina)",
+      "address": "S.S. Amalfitana, 9, 84011 Amalfi (SA), Italy",
+      "operatingEvidence": "One-Michelin-star restaurant per the hotel; downloadable April 2026 menu and wine list, and a \"Prenota un tavolo\" link.",
+      "hours": "\"aperto solo a cena\"; times and season not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Senzafine (Hotel Santa Caterina)",
+      "kind": "meal",
+      "url": "https://www.hotelsantacaterina.it/ristoranti-e-bar/senzafine/",
+      "sourceType": "operator's own site (Hotel Santa Caterina)",
+      "address": "S.S. Amalfitana, 9, 84011 Amalfi (SA), Italy",
+      "operatingEvidence": "Menu file dated April 2026 and wine list dated July 2026; \"Prenotazione obbligatoria\" with a table-booking link.",
+      "hours": "\"APERTO SOLO A CENA\"; times and season not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Donna Emma (Hotel Miramalfi)",
+      "kind": "meal",
+      "url": "https://www.miramalfi.com/dining/donna-emma/",
+      "sourceType": "operator's own site (Hotel Miramalfi)",
+      "address": "Via Salvatore Quasimodo, 3, 84011 Amalfi (SA)",
+      "operatingEvidence": "Dinner menu titled Summer 2026 and SevenRooms reservations; \"Booking has to be confirmed by the hotel.\" A 2026 breakfast menu is also published.",
+      "hours": "\"open for dinner from 7.30 pm until 10.30 pm\"; season not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Azur Lounge Bar (Hotel Miramalfi)",
+      "kind": "bar",
+      "url": "https://www.miramalfi.com/dining/azur-lounge-bar/",
+      "sourceType": "operator's own site (Hotel Miramalfi)",
+      "address": "Via Salvatore Quasimodo, 3, 84011 Amalfi (SA)",
+      "operatingEvidence": "Menus labelled Summer 2026, SevenRooms reservations and a bar menu offering \"an excellent cocktail or a glass of champagne\".",
+      "hours": "\"open daily from 12:30 pm. to 12:00 am\" (dinner until 10:30 pm); season not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Mario's Lounge Bar (Hotel Miramalfi)",
+      "kind": "bar",
+      "url": "https://www.miramalfi.com/dining/marios-lounge-bar/",
+      "sourceType": "operator's own site (Hotel Miramalfi)",
+      "address": "Via Salvatore Quasimodo, 3, 84011 Amalfi (SA)",
+      "operatingEvidence": "Cocktail list dated March 2026; \"AMALFI IS THE SECRET INGREDIENT OF OUR SIGNATURE COCKTAILS\" and lemonade made with Amalfi lemons.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Sensi",
+      "kind": "meal",
+      "url": "https://www.sensiamalfi.it/",
+      "sourceType": "operator's own site",
+      "address": "Via Pietro Comite, 4, 84011 Amalfi (SA)",
+      "operatingEvidence": "News dated 23 March 2026 (\"Il 1 aprile riapriamo le porte del nostro ristorante\"), 28 August 2026 and 28 October 2026 (Gambero Rosso \"Due Forchette\"); online booking page.",
+      "hours": "\"Pranzo Bistrot: 12:00 - 14:30\", \"Cena Degustazione: 19:00 - 22:30\", \"Chiuso il martedì\"",
+      "confidence": "high"
+    },
+    {
+      "name": "La Veranda (Hotel Luna Convento)",
+      "kind": "meal",
+      "url": "https://www.lunahotel.it/restaurant",
+      "sourceType": "operator's own site (Hotel Luna Convento)",
+      "address": "Via P. Comite, 33, 84011 Amalfi (SA)",
+      "operatingEvidence": "Restaurant page with online booking and the advice to book \"con almeno 24 ore di anticipo\"; site footer \"© 2026 Hotel Luna Convento\". The hotel says it grew from a monastery founded by San Francesco d'Assisi in 1222.",
+      "hours": "\"La Veranda è aperta ogni giorno\": colazione 07:30-10:30, pranzo 12:30-14:30, aperitivo al tramonto 18:00-19:30, cena 19:30-22:30; season not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lido Azzurro",
+      "kind": "meal",
+      "url": "https://www.ristorantelidoazzurro.it/",
+      "sourceType": "operator's own site",
+      "address": "Via Lungomare dei Cavalieri, 5, 84011 Amalfi (SA)",
+      "operatingEvidence": "\"Chiama per prenotare\" booking line (+39 089 871384) and footer \"© 2026 Ristorante Lido Azzurro\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Marina Grande",
+      "kind": "meal",
+      "url": "https://www.ristorantemarinagrande.com/Contatti.php",
+      "sourceType": "operator's own site",
+      "address": "Viale della Regione, 4, 84011 Amalfi (SA)",
+      "operatingEvidence": "Phone reservation service \"attivo dalle ore 10:00 alle ore 22:00\" plus restaurant and beach booking pages; site says it began as a bathing establishment in 1918, with restaurant service from the late 1950s.",
+      "hours": "\"aperto a pranzo e a cena\"; times, closing days and season not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Terrazza 17 (Hotel Marina Riviera)",
+      "kind": "meal",
+      "url": "https://www.marinariviera.it/",
+      "sourceType": "operator's own site (Hotel Marina Riviera)",
+      "address": "Via Pantaleone Comite, 19, 84011 Amalfi (SA)",
+      "operatingEvidence": "Terrace restaurant serving local dishes with a CoverManager table-reservation link; no dated content.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bar Protontini (Hotel Aurora)",
+      "kind": "bar",
+      "url": "https://www.aurora-hotel.it/",
+      "sourceType": "operator's own site (Hotel Aurora)",
+      "address": "Piazzale dei Protontini, 7, 84011 Amalfi, SA (Italia)",
+      "operatingEvidence": "Published bar and breakfast hours; footer \"© 2026 Hotel Aurora | Amalfi\".",
+      "hours": "Bar: \"dalle 14:00 alle 22:00\"; breakfast buffet \"dalle 7:30 alle 10:00\"; season not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Taverna Buonvicino",
+      "kind": "meal",
+      "url": "https://www.tavernabuonvicino.it/",
+      "sourceType": "operator's own site",
+      "address": "Largo S. Maria Maggiore, 1-3, 84011 Amalfi",
+      "operatingEvidence": "Publishes daily lunch and dinner hours and a phone booking button; no dated content.",
+      "hours": "\"Siamo aperti tutti i giorni, a pranzo, dalle 12:30 alle 14:30 e, a cena, dalle 18:30 alle 22:30\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Travelmar",
+      "kind": "scenic",
+      "url": "https://www.travelmar.it/",
+      "sourceType": "operator's own site (Tra.vel.Mar S.r.l.)",
+      "address": "Via Largo Duchi Piccolomini, 8, 84011 Amalfi (SA), Italy (company office)",
+      "operatingEvidence": "Ferry operator stating \"Raggiungi Amalfi da tutte le località della Costiera con i traghetti della Travelmar\" and \"Servizio disponibile tutto l'anno\"; timetable pages linked but timetable content not readable.",
+      "hours": "not published in readable form (\"Servizio disponibile tutto l'anno\")",
+      "confidence": "medium"
+    },
+    {
+      "name": "Da Teresa",
+      "kind": "meal",
+      "url": "https://www.ristorantedateresa.eu/",
+      "sourceType": "operator's own site",
+      "address": "Spiaggia di Santa Croce, 1 - 84011 Amalfi (SA)",
+      "operatingEvidence": "Booking request form (\"PRENOTA ORA\"), free shuttle boat \"DAL PONTILE IL FARO\" and published daily start times; no dated content.",
+      "hours": "\"Il ristorante è aperto dalle ore 12:00\"; \"Il servizio spiaggia e il bar vi aspettano dalle 09:00 del mattino\"; season not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lo Smeraldino",
+      "kind": "meal",
+      "url": "https://www.ristorantelosmeraldino.it/contatti.php?lang=it-IT",
+      "sourceType": "operator's own site",
+      "address": "Piazzale dei Protontini, 1 - 84011 Amalfi (SA)",
+      "operatingEvidence": "Contact page with a booking/request form and published hours and season; no dated content.",
+      "hours": "\"Orario di apertura: 11:45 - 15:00 / 18:45 - 23:15\"; \"Periodo di apertura: Marzo / Dicembre\"; \"Chiuso il mercoledì - Aperto tutti i giorni Luglio e Agosto\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Bussola sul Mare (Hotel La Bussola)",
+      "kind": "meal",
+      "url": "https://www.labussolahotel.it/ristorante-la-bussola-sul-mare/",
+      "sourceType": "operator's own site (Hotel La Bussola)",
+      "address": "Lungomare dei Cavalieri, 16, 84011 Amalfi",
+      "operatingEvidence": "\"Prenota un tavolo\" TheFork booking widget; AIC gluten-free friendly with vegan and lactose-free options; cooking classes on request for groups of at least 5.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Da Ciccio Cielo Mare Terra",
+      "kind": "meal",
+      "url": "https://www.ristorantedaciccio.com/la-carta-d-estate-2026/",
+      "sourceType": "operator's own site",
+      "address": "Via G. Augustariccio, 21, 84011 Amalfi (SA), Italy",
+      "operatingEvidence": "\"Estate 2026\" menu with prices (e.g. \"Spaghetti al cartoccio dal 1965\" €32) and online booking via the restaurant's Prenota link.",
+      "hours": "Monday, Wednesday, Thursday, Friday 19:30-22:30; Saturday and Sunday 12:30-15:00 and 19:30-22:30; \"Chiuso il Martedì\"; season not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Il Teatro",
+      "kind": "meal",
+      "url": "https://www.ilteatroamalfi.it/",
+      "sourceType": "operator's own site",
+      "address": "Via Ercolano Marini, 19/21, 84011 Amalfi SA",
+      "operatingEvidence": "\"Pizzeria con forno a legna ad Amalfi\" with a \"prenota un tavolo\" booking page, published hours and footer \"Copyright © 2026\".",
+      "hours": "\"Siamo aperti dal giovedi al martedi dalle 11:30–15, 18:30–22\"; \"Chiusi il mercoledi\"; season not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Duomo di Amalfi / Chiostro del Paradiso / Museo Diocesano",
+      "reason": "Museum site failed with a certificate error (\"unable to verify the first certificate\"); the Archdiocese site (diocesiamalficava.it) has 2026 news on the Sant'Andrea feast but publishes no address, hours or tickets for the cathedral complex.",
+      "url": "https://www.museodiocesanoamalfi.it/"
+    },
+    {
+      "name": "Arsenale della Repubblica (Museo della Bussola e del Ducato Marinaro)",
+      "reason": "Museum site failed with a certificate hostname mismatch; the Comune's pass regulation PDF is image-only and unreadable.",
+      "url": "https://www.museoarsenaleamalfi.it/"
+    },
+    {
+      "name": "Riserva Naturale Valle delle Ferriere",
+      "reason": "No official reserve or Carabinieri page with current access information found; only old partner flyers, which are not evidence.",
+      "url": ""
+    },
+    {
+      "name": "Trattoria Da Gemma",
+      "reason": "Official site shows address (via Fra Gerardo Sasso, 11) but no hours, booking, menu or dated content (copyright 2022); no current operating evidence.",
+      "url": "https://www.trattoriadagemma.com/"
+    },
+    {
+      "name": "Torre Saracena",
+      "reason": "Official site gives address but no hours, booking system, menu or dated content; no current operating evidence.",
+      "url": "https://www.torresaracena.net/"
+    },
+    {
+      "name": "Cooperativa Sant'Andrea (boats)",
+      "reason": "Site redirects to santandrea.srl; only timetable-related material is a flyer \"valida fino al 31.10.2025\"; no 2026 timetable or current evidence readable.",
+      "url": "https://www.santandrea.srl/"
+    },
+    {
+      "name": "Anantara Convento di Amalfi Grand Hotel",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.anantara.com/en/convento-di-amalfi"
+    },
+    {
+      "name": "Ristorante Eolo",
+      "reason": "Official site fetch failed repeatedly (connection reset).",
+      "url": "https://www.eoloamalfi.it/"
+    },
+    {
+      "name": "Il Tarì",
+      "reason": "ristoranteiltari.it is a restaurant in Bologna, not Amalfi; no official Amalfi site found.",
+      "url": "https://www.ristoranteiltari.it/info_contatti.html"
+    },
+    {
+      "name": "Hotel Residence",
+      "reason": "Official site failed with a certificate hostname mismatch (its restaurant Sensi was confirmed on its own site).",
+      "url": "https://www.hotelresidence.it/"
+    },
+    {
+      "name": "Da Bruno alla Carcara",
+      "reason": "Guessed official domain did not resolve (DNS not found); no official site confirmed.",
+      "url": "https://www.dabrunoallacarcara.it/"
+    },
+    {
+      "name": "Antiche Cartiere Amatruda",
+      "reason": "Official site gives address (Via delle Cartiere, 100) but no hours or visits and only an undated summer-closure notice; no current operating evidence.",
+      "url": "https://www.amatruda.it/"
+    },
+    {
+      "name": "Antichi Sapori d'Amalfi",
+      "reason": "Page returned only its title (address Via Supportico Gaetano Afeltra, 4); no readable hours or operating evidence.",
+      "url": "https://www.antichisaporidamalfi.it/"
+    },
+    {
+      "name": "Stella Maris",
+      "reason": "Official site gives address but no hours, booking, menu or dated content.",
+      "url": "https://www.stella-maris.it/"
+    },
+    {
+      "name": "Bar La Terrazza (Hotel Santa Caterina)",
+      "reason": "Only 2025-dated menus and no hours or season; not confirmed as current.",
+      "url": "https://www.hotelsantacaterina.it/ristoranti-e-bar/bar-la-terrazza/"
+    },
+    {
+      "name": "Hotel Amalfi",
+      "reason": "Site lists only a breakfast room with no hours or dated content; nothing to confirm as a meal or bar entry.",
+      "url": "https://www.hamalfi.it/"
+    },
+    {
+      "name": "Alilauro (tours from Amalfi)",
+      "reason": "Pages returned only a title; no readable departures, pier or dates.",
+      "url": "https://www.alilauro.it/en/"
+    },
+    {
+      "name": "Bar Francese",
+      "reason": "No official website found; only directories and review sites.",
+      "url": ""
+    },
+    {
+      "name": "Gran Caffè Amalfi",
+      "reason": "No official website found; only directories and review sites.",
+      "url": ""
+    },
+    {
+      "name": "La Piazzetta",
+      "reason": "No official website found; only directories and booking platforms.",
+      "url": ""
+    },
+    {
+      "name": "Pasticceria Caffetteria Leone",
+      "reason": "No official website found; only directories.",
+      "url": ""
+    },
+    {
+      "name": "Amalfi beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A water-based outing near Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic viewpoint or nature day from Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A park, trail, or landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower morning outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Italy",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Amalfi beach or shoreline day and A water-based outing near Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Amalfi beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A water-based outing near Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Italy",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Amalfi beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Amalfi beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Amalfi beach or shoreline day and A water-based outing near Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Italy near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Amalfi beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Amalfi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Al Mare (Hotel Santa Caterina)",
+      "url": "https://www.hotelsantacaterina.it/it/ristorante-al-mare",
+      "reason": "2026-12-03: Dropped at apply: its own site gives a season that excludes December (opens April to October), so it is closed now."
+    },
+    {
+      "name": "Amalfi Lemon Experience",
+      "url": "https://www.amalfilemonexperience.it/",
+      "reason": "2026-12-03: Dropped at apply: its own site gives a season that excludes December (experiences run March to October), so it is closed now."
+    },
+    {
+      "name": "Lounge Bar Sea Waves (Hotel La Bussola)",
+      "url": "https://www.labussolahotel.it/lounge-bar-sea-waves/",
+      "reason": "2026-12-03: Dropped at apply: its own site gives a season that excludes December (opens May to October), so it is closed now."
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Museo della Carta",
+        "Travelmar",
+        "Da Teresa",
+        "Pasticceria Pansa"
+      ],
+      "bestFirstTimers": [
+        "Museo della Carta",
+        "Pasticceria Pansa",
+        "Travelmar",
+        "La Caravella"
+      ],
+      "bestRestaurants": [
+        "Sensi",
+        "La Caravella",
+        "Da Ciccio Cielo Mare Terra",
+        "Lo Smeraldino"
+      ],
+      "bestBudget": [
+        "Il Teatro",
+        "Pasticceria Savoia",
+        "Taverna Buonvicino",
+        "Museo della Carta"
+      ],
+      "bestLuxury": [
+        "Glicine (Hotel Santa Caterina)",
+        "Senzafine (Hotel Santa Caterina)",
+        "La Caravella",
+        "Sensi"
+      ],
+      "bestCouples": [
+        "Da Teresa",
+        "Azur Lounge Bar (Hotel Miramalfi)",
+        "La Veranda (Hotel Luna Convento)",
+        "Senzafine (Hotel Santa Caterina)"
+      ],
+      "bestKids": [
+        "Museo della Carta",
+        "Il Teatro",
+        "Pasticceria Pansa",
+        "Pasticceria Savoia"
+      ],
+      "bestSolo": [
+        "Museo della Carta",
+        "Pasticceria Pansa",
+        "Bar Protontini (Hotel Aurora)",
+        "Taverna Buonvicino"
+      ],
+      "bestUnique": [
+        "Museo della Carta",
+        "Da Teresa",
+        "La Caravella",
+        "Taverna Buonvicino"
+      ],
+      "bestBreakfast": [
+        "Pasticceria Pansa",
+        "Pasticceria Savoia",
+        "La Veranda (Hotel Luna Convento)"
+      ],
+      "bestLunch": [
+        "Marina Grande",
+        "Lido Azzurro",
+        "Taverna Buonvicino",
+        "La Caravella"
+      ],
+      "bestDinner": [
+        "Donna Emma (Hotel Miramalfi)",
+        "Da Ciccio Cielo Mare Terra",
+        "La Bussola sul Mare (Hotel La Bussola)",
+        "Terrazza 17 (Hotel Marina Riviera)"
+      ],
+      "bestCocktails": [
+        "Azur Lounge Bar (Hotel Miramalfi)",
+        "Mario's Lounge Bar (Hotel Miramalfi)",
+        "Bar Protontini (Hotel Aurora)"
+      ],
+      "bestBakeries": [
+        "Pasticceria Pansa",
+        "Pasticceria Savoia"
+      ],
+      "bestCoffee": [
+        "Pasticceria Pansa",
+        "Pasticceria Savoia"
+      ]
+    },
+    "queries": {
+      "Museo della Carta": "Museo della Carta Via delle Cartiere 23 Amalfi",
+      "Pasticceria Pansa": "Pasticceria Pansa Piazza Duomo 40 Amalfi",
+      "Pasticceria Savoia": "Pasticceria Savoia Via Matteo Camera 2 Amalfi",
+      "La Caravella": "La Caravella Via Matteo Camera 12 Amalfi",
+      "Glicine (Hotel Santa Caterina)": "Glicine Hotel Santa Caterina S.S. Amalfitana 9 Amalfi",
+      "Senzafine (Hotel Santa Caterina)": "Senzafine Hotel Santa Caterina S.S. Amalfitana 9 Amalfi",
+      "Donna Emma (Hotel Miramalfi)": "Donna Emma Hotel Miramalfi Via Salvatore Quasimodo 3 Amalfi",
+      "Azur Lounge Bar (Hotel Miramalfi)": "Azur Lounge Bar Hotel Miramalfi Via Salvatore Quasimodo 3 Amalfi",
+      "Mario's Lounge Bar (Hotel Miramalfi)": "Mario's Lounge Bar Hotel Miramalfi Via Salvatore Quasimodo 3 Amalfi",
+      "Sensi": "Sensi Via Pietro Comite 4 Amalfi",
+      "La Veranda (Hotel Luna Convento)": "La Veranda Hotel Luna Convento Via Pantaleone Comite 33 Amalfi",
+      "Lido Azzurro": "Lido Azzurro Via Lungomare dei Cavalieri 5 Amalfi",
+      "Marina Grande": "Ristorante Marina Grande Viale della Regione 4 Amalfi",
+      "Terrazza 17 (Hotel Marina Riviera)": "Terrazza 17 Hotel Marina Riviera Via Pantaleone Comite 19 Amalfi",
+      "Bar Protontini (Hotel Aurora)": "Bar Protontini Hotel Aurora Piazzale dei Protontini 7 Amalfi",
+      "Taverna Buonvicino": "Taverna Buonvicino Largo Santa Maria Maggiore 1 Amalfi",
+      "Travelmar": "Travelmar Via Largo Duchi Piccolomini 8 Amalfi",
+      "Da Teresa": "Ristorante Da Teresa Spiaggia di Santa Croce 1 Amalfi",
+      "Lo Smeraldino": "Lo Smeraldino Piazzale dei Protontini 1 Amalfi",
+      "La Bussola sul Mare (Hotel La Bussola)": "La Bussola sul Mare Lungomare dei Cavalieri 16 Amalfi",
+      "Da Ciccio Cielo Mare Terra": "Da Ciccio Cielo Mare Terra Via Giovanni Augustariccio 21 Amalfi",
+      "Il Teatro": "Il Teatro Via Ercolano Marini 19 Amalfi"
+    },
+    "summary": "A paper museum, lemon-grove tours and ferry links, with pastry shops, breakfast terraces, seafood dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Museo della Carta",
+      "Travelmar",
+      "Pasticceria Pansa",
+      "Da Teresa"
+    ],
+    "tip": "Plan around closing days: the Museo della Carta closes on Mondays until 23 December 2026, Sensi and Da Ciccio Cielo Mare Terra close on Tuesdays, and Il Teatro closes on Wednesdays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays, Tuesdays, Wednesdays",
+        "copy": "The Museo della Carta closes on Mondays until 23 December 2026, then opens only on Saturdays and Sundays from the week after Epiphany to the end of February 2027. Sensi and Da Ciccio Cielo Mare Terra close on Tuesdays, and Il Teatro closes on Wednesdays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book ahead",
+        "copy": "Museo della Carta tickets are sold at the bookshop or online at least 48 hours in advance, including entries with a guided tour and Handmade Paper Experience. Senzafine at Hotel Santa Caterina states that booking is required, and La Veranda at Hotel Luna Convento advises booking at least 24 hours ahead."
+      },
+      {
+        "label": "Seasonal openings",
+        "value": "Check the months",
+        "copy": "Lo Smeraldino's own site gives March to December, while Travelmar states its ferry service runs all year. Many other terraces and beach restaurants in Amalfi list spring-to-autumn seasons, so check each venue's months before you go."
+      },
+      {
+        "label": "Rules and arrivals",
+        "value": "Book and arrive on time",
+        "copy": "Senzafine and Glicine at Hotel Santa Caterina serve dinner only, and Senzafine requires a reservation. Donna Emma at Hotel Miramalfi says bookings have to be confirmed by the hotel."
+      }
+    ],
+    "dek": "Check each venue's season before you plan, because several of Amalfi's terraces and beach restaurants publish spring-to-autumn openings while the paper museum and pastry shops keep going into winter.",
+    "intro": [
+      "Amalfi's paper-making past is the sight you can visit in every season. The Museo della Carta on Via delle Cartiere publishes its schedule: Tuesday to Sunday from 10:00 to 17:00 (last entry 16:30) until 23 December 2026, then daily from 27 December 2026 to 6 January 2027. From the week after Epiphany to the end of February 2027 it opens only on Saturdays and Sundays, from 10:00 to 15:00. You can buy tickets at the bookshop or online at least 48 hours ahead, including entries with a guided tour and a Handmade Paper Experience.",
+      "For trips along the coast, Travelmar states that its ferry service is available all year. Da Teresa, on Santa Croce beach, runs a free shuttle boat from Pontile Il Faro; its site says the beach service and bar open from 09:00 and the restaurant from 12:00. Several of Amalfi's hotel terraces and beach restaurants publish spring-to-autumn seasons, so check the months on each venue's own site before you plan a meal there.",
+      "For dinner, Sensi on Via Pietro Comite lists bistro lunches from 12:00 to 14:30 and tasting dinners from 19:00 to 22:30 and closes on Tuesdays. Da Ciccio Cielo Mare Terra publishes a summer 2026 menu and also closes on Tuesdays, while Il Teatro, a wood-oven pizzeria on Via Ercolano Marini, closes on Wednesdays. At Hotel Santa Caterina, Glicine and Senzafine serve dinner only, and Senzafine requires a reservation. Lo Smeraldino's site says it opens from March to December and closes on Wednesdays except in July and August.",
+      "Pasticceria Pansa on Piazza Duomo, which dates itself to 1830, states it opens every day from 7:30 to 22:30. Pasticceria Savoia on Via Matteo Camera says on its site that it opens Tuesday to Sunday from 7:30 to 21:00. In the evening, Hotel Miramalfi's Azur Lounge Bar lists daily opening from 12:30 pm to midnight alongside summer 2026 menus, and Hotel Aurora's Bar Protontini serves drinks from 14:00 to 22:00. If you want a view table at La Veranda in Hotel Luna Convento, which lists a sunset aperitivo from 18:00 to 19:30, book at least 24 hours ahead."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the Museo della Carta on Via delle Cartiere, then walk down to Pasticceria Pansa on Piazza Duomo, which lists daily opening from 7:30 to 22:30."
+      ],
+      [
+        "A slower morning",
+        "Take breakfast at La Veranda in Hotel Luna Convento, which lists breakfast from 07:30 to 10:30, or pick up pastries at Pasticceria Savoia on Via Matteo Camera."
+      ],
+      [
+        "Before booking",
+        "Check closing days first: the Museo della Carta closes on Mondays until 23 December 2026, Sensi and Da Ciccio Cielo Mare Terra close on Tuesdays, and Il Teatro closes on Wednesdays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and several Amalfi venues publish spring-to-autumn seasons, so many restaurants and bars listed here may be closed in December even where their sites give no season. Hours for Pasticceria Savoia, Taverna Buonvicino, Da Teresa, Lo Smeraldino and Lounge Bar Sea Waves come from undated pages and are reported as their sites state them. Many entries publish no hours at all (La Caravella restaurant, Mario's Lounge Bar, Lido Azzurro, Marina Grande, Terrazza 17, La Bussola sul Mare), and Travelmar's timetable pages could not be read. The Museo della Carta page prints its 24-26 December holiday closure with the year 2025, which conflicts with the surrounding 2026 dates. The Duomo, Chiostro del Paradiso and Museo Diocesano site and the Arsenale museum site failed with certificate errors, Anantara Convento di Amalfi returned HTTP 403, Ristorante Eolo's site reset the connection, and the Comune's Arsenale regulation PDF was image-only, so none of these were confirmed.",
+  "injectionLikeText": []
+}

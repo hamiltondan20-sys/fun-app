@@ -5,6 +5,653 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Amalfi, Italy": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-03",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and several Amalfi venues publish spring-to-autumn seasons, so many restaurants and bars listed here may be closed in December even where their sites give no season. Hours for Pasticceria Savoia, Taverna Buonvicino, Da Teresa, Lo Smeraldino and Lounge Bar Sea Waves come from undated pages and are reported as their sites state them. Many entries publish no hours at all (La Caravella restaurant, Mario's Lounge Bar, Lido Azzurro, Marina Grande, Terrazza 17, La Bussola sul Mare), and Travelmar's timetable pages could not be read. The Museo della Carta page prints its 24-26 December holiday closure with the year 2025, which conflicts with the surrounding 2026 dates. The Duomo, Chiostro del Paradiso and Museo Diocesano site and the Arsenale museum site failed with certificate errors, Anantara Convento di Amalfi returned HTTP 403, Ristorante Eolo's site reset the connection, and the Comune's Arsenale regulation PDF was image-only, so none of these were confirmed.",
+    "sourceUrls": [
+      "docs/content-research/amalfi-2026-12-03.md",
+      "docs/content-research/amalfi-2026-12-03.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Duomo di Amalfi / Chiostro del Paradiso / Museo Diocesano",
+        "url": "https://www.museodiocesanoamalfi.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Museum site failed with a certificate error (\"unable to verify the first certificate\"); the Archdiocese site (diocesiamalficava.it) has 2026 news on the Sant'Andrea feast but publishes no address, hours or tickets for the cathedral complex."
+      },
+      {
+        "name": "Arsenale della Repubblica (Museo della Bussola e del Ducato Marinaro)",
+        "url": "https://www.museoarsenaleamalfi.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Museum site failed with a certificate hostname mismatch; the Comune's pass regulation PDF is image-only and unreadable."
+      },
+      {
+        "name": "Riserva Naturale Valle delle Ferriere",
+        "checkedOn": "2026-12-03",
+        "reason": "No official reserve or Carabinieri page with current access information found; only old partner flyers, which are not evidence."
+      },
+      {
+        "name": "Trattoria Da Gemma",
+        "url": "https://www.trattoriadagemma.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Official site shows address (via Fra Gerardo Sasso, 11) but no hours, booking, menu or dated content (copyright 2022); no current operating evidence."
+      },
+      {
+        "name": "Torre Saracena",
+        "url": "https://www.torresaracena.net/",
+        "checkedOn": "2026-12-03",
+        "reason": "Official site gives address but no hours, booking system, menu or dated content; no current operating evidence."
+      },
+      {
+        "name": "Cooperativa Sant'Andrea (boats)",
+        "url": "https://www.santandrea.srl/",
+        "checkedOn": "2026-12-03",
+        "reason": "Site redirects to santandrea.srl; only timetable-related material is a flyer \"valida fino al 31.10.2025\"; no 2026 timetable or current evidence readable."
+      },
+      {
+        "name": "Anantara Convento di Amalfi Grand Hotel",
+        "url": "https://www.anantara.com/en/convento-di-amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "Official site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Ristorante Eolo",
+        "url": "https://www.eoloamalfi.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Official site fetch failed repeatedly (connection reset)."
+      },
+      {
+        "name": "Il Tarì",
+        "url": "https://www.ristoranteiltari.it/info_contatti.html",
+        "checkedOn": "2026-12-03",
+        "reason": "ristoranteiltari.it is a restaurant in Bologna, not Amalfi; no official Amalfi site found."
+      },
+      {
+        "name": "Hotel Residence",
+        "url": "https://www.hotelresidence.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Official site failed with a certificate hostname mismatch (its restaurant Sensi was confirmed on its own site)."
+      },
+      {
+        "name": "Da Bruno alla Carcara",
+        "url": "https://www.dabrunoallacarcara.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Guessed official domain did not resolve (DNS not found); no official site confirmed."
+      },
+      {
+        "name": "Antiche Cartiere Amatruda",
+        "url": "https://www.amatruda.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Official site gives address (Via delle Cartiere, 100) but no hours or visits and only an undated summer-closure notice; no current operating evidence."
+      },
+      {
+        "name": "Antichi Sapori d'Amalfi",
+        "url": "https://www.antichisaporidamalfi.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Page returned only its title (address Via Supportico Gaetano Afeltra, 4); no readable hours or operating evidence."
+      },
+      {
+        "name": "Stella Maris",
+        "url": "https://www.stella-maris.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Official site gives address but no hours, booking, menu or dated content."
+      },
+      {
+        "name": "Bar La Terrazza (Hotel Santa Caterina)",
+        "url": "https://www.hotelsantacaterina.it/ristoranti-e-bar/bar-la-terrazza/",
+        "checkedOn": "2026-12-03",
+        "reason": "Only 2025-dated menus and no hours or season; not confirmed as current."
+      },
+      {
+        "name": "Hotel Amalfi",
+        "url": "https://www.hamalfi.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Site lists only a breakfast room with no hours or dated content; nothing to confirm as a meal or bar entry."
+      },
+      {
+        "name": "Alilauro (tours from Amalfi)",
+        "url": "https://www.alilauro.it/en/",
+        "checkedOn": "2026-12-03",
+        "reason": "Pages returned only a title; no readable departures, pier or dates."
+      },
+      {
+        "name": "Bar Francese",
+        "checkedOn": "2026-12-03",
+        "reason": "No official website found; only directories and review sites."
+      },
+      {
+        "name": "Gran Caffè Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "No official website found; only directories and review sites."
+      },
+      {
+        "name": "La Piazzetta",
+        "checkedOn": "2026-12-03",
+        "reason": "No official website found; only directories and booking platforms."
+      },
+      {
+        "name": "Pasticceria Caffetteria Leone",
+        "checkedOn": "2026-12-03",
+        "reason": "No official website found; only directories."
+      },
+      {
+        "name": "Amalfi beach or shoreline day",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic viewpoint or nature day from Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A park, trail, or landscape outing",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower morning outdoors",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Italy",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Amalfi beach or shoreline day and A water-based outing near Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Amalfi beach or shoreline day",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Italy",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Amalfi beach or shoreline day",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Amalfi beach or shoreline day",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Amalfi beach or shoreline day and A water-based outing near Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Italy near A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Amalfi beach or shoreline day",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Amalfi",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Al Mare (Hotel Santa Caterina)",
+        "url": "https://www.hotelsantacaterina.it/it/ristorante-al-mare",
+        "checkedOn": "2026-12-03",
+        "reason": "2026-12-03: Dropped at apply: its own site gives a season that excludes December (opens April to October), so it is closed now."
+      },
+      {
+        "name": "Amalfi Lemon Experience",
+        "url": "https://www.amalfilemonexperience.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "2026-12-03: Dropped at apply: its own site gives a season that excludes December (experiences run March to October), so it is closed now."
+      },
+      {
+        "name": "Lounge Bar Sea Waves (Hotel La Bussola)",
+        "url": "https://www.labussolahotel.it/lounge-bar-sea-waves/",
+        "checkedOn": "2026-12-03",
+        "reason": "2026-12-03: Dropped at apply: its own site gives a season that excludes December (opens May to October), so it is closed now."
+      }
+    ],
+    "placeSources": {
+      "Museo della Carta": {
+        "url": "https://www.amalfipapermuseum.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Publishes a dated schedule for 3 November to 23 December 2026, 27 December 2026 to 6 January 2027 and January to February 2027, plus online tickets bought \"at least 48 hours in advance\" and entries with guided tour and Handmade Paper Experience."
+      },
+      "Pasticceria Pansa": {
+        "url": "https://www.pasticceriapansa.it/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "News items dated 16 September, 28 September and 16 November 2026 (\"Natale al Sol Levante\"); site states the shop has been part of Amalfi's history \"dal 1830\"."
+      },
+      "Pasticceria Savoia": {
+        "url": "https://www.savoiapasticceria.it/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Site publishes opening hours and a current product range (panettoni, delizia al limone, coda d'aragosta, gelateria); no dated 2026 content, so hours are as stated on the site."
+      },
+      "La Caravella": {
+        "url": "https://www.ristorantelacaravella.it/prenota",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Online table booking (\"Prenota il tuo tavolo\") with eight tasting menus listed, including a \"60th Anniversary Limited Edition\"; Wine Gallery visits \"Su prenotazione\" at least one day ahead."
+      },
+      "Glicine (Hotel Santa Caterina)": {
+        "url": "https://www.hotelsantacaterina.it/it/ristorante-glicine",
+        "sourceType": "operator's own site (Hotel Santa Caterina)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "One-Michelin-star restaurant per the hotel; downloadable April 2026 menu and wine list, and a \"Prenota un tavolo\" link."
+      },
+      "Senzafine (Hotel Santa Caterina)": {
+        "url": "https://www.hotelsantacaterina.it/ristoranti-e-bar/senzafine/",
+        "sourceType": "operator's own site (Hotel Santa Caterina)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Menu file dated April 2026 and wine list dated July 2026; \"Prenotazione obbligatoria\" with a table-booking link."
+      },
+      "Donna Emma (Hotel Miramalfi)": {
+        "url": "https://www.miramalfi.com/dining/donna-emma/",
+        "sourceType": "operator's own site (Hotel Miramalfi)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Dinner menu titled Summer 2026 and SevenRooms reservations; \"Booking has to be confirmed by the hotel.\" A 2026 breakfast menu is also published."
+      },
+      "Azur Lounge Bar (Hotel Miramalfi)": {
+        "url": "https://www.miramalfi.com/dining/azur-lounge-bar/",
+        "sourceType": "operator's own site (Hotel Miramalfi)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Menus labelled Summer 2026, SevenRooms reservations and a bar menu offering \"an excellent cocktail or a glass of champagne\"."
+      },
+      "Mario's Lounge Bar (Hotel Miramalfi)": {
+        "url": "https://www.miramalfi.com/dining/marios-lounge-bar/",
+        "sourceType": "operator's own site (Hotel Miramalfi)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Cocktail list dated March 2026; \"AMALFI IS THE SECRET INGREDIENT OF OUR SIGNATURE COCKTAILS\" and lemonade made with Amalfi lemons."
+      },
+      "Sensi": {
+        "url": "https://www.sensiamalfi.it/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "News dated 23 March 2026 (\"Il 1 aprile riapriamo le porte del nostro ristorante\"), 28 August 2026 and 28 October 2026 (Gambero Rosso \"Due Forchette\"); online booking page."
+      },
+      "La Veranda (Hotel Luna Convento)": {
+        "url": "https://www.lunahotel.it/restaurant",
+        "sourceType": "operator's own site (Hotel Luna Convento)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Restaurant page with online booking and the advice to book \"con almeno 24 ore di anticipo\"; site footer \"© 2026 Hotel Luna Convento\". The hotel says it grew from a monastery founded by San Francesco d'Assisi in 1222."
+      },
+      "Lido Azzurro": {
+        "url": "https://www.ristorantelidoazzurro.it/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "\"Chiama per prenotare\" booking line (+39 089 871384) and footer \"© 2026 Ristorante Lido Azzurro\"."
+      },
+      "Marina Grande": {
+        "url": "https://www.ristorantemarinagrande.com/Contatti.php",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Phone reservation service \"attivo dalle ore 10:00 alle ore 22:00\" plus restaurant and beach booking pages; site says it began as a bathing establishment in 1918, with restaurant service from the late 1950s."
+      },
+      "Terrazza 17 (Hotel Marina Riviera)": {
+        "url": "https://www.marinariviera.it/",
+        "sourceType": "operator's own site (Hotel Marina Riviera)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Terrace restaurant serving local dishes with a CoverManager table-reservation link; no dated content."
+      },
+      "Bar Protontini (Hotel Aurora)": {
+        "url": "https://www.aurora-hotel.it/",
+        "sourceType": "operator's own site (Hotel Aurora)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Published bar and breakfast hours; footer \"© 2026 Hotel Aurora | Amalfi\"."
+      },
+      "Taverna Buonvicino": {
+        "url": "https://www.tavernabuonvicino.it/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Publishes daily lunch and dinner hours and a phone booking button; no dated content."
+      },
+      "Travelmar": {
+        "url": "https://www.travelmar.it/",
+        "sourceType": "operator's own site (Tra.vel.Mar S.r.l.)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Ferry operator stating \"Raggiungi Amalfi da tutte le località della Costiera con i traghetti della Travelmar\" and \"Servizio disponibile tutto l'anno\"; timetable pages linked but timetable content not readable."
+      },
+      "Da Teresa": {
+        "url": "https://www.ristorantedateresa.eu/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Booking request form (\"PRENOTA ORA\"), free shuttle boat \"DAL PONTILE IL FARO\" and published daily start times; no dated content."
+      },
+      "Lo Smeraldino": {
+        "url": "https://www.ristorantelosmeraldino.it/contatti.php?lang=it-IT",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Contact page with a booking/request form and published hours and season; no dated content."
+      },
+      "La Bussola sul Mare (Hotel La Bussola)": {
+        "url": "https://www.labussolahotel.it/ristorante-la-bussola-sul-mare/",
+        "sourceType": "operator's own site (Hotel La Bussola)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "\"Prenota un tavolo\" TheFork booking widget; AIC gluten-free friendly with vegan and lactose-free options; cooking classes on request for groups of at least 5."
+      },
+      "Da Ciccio Cielo Mare Terra": {
+        "url": "https://www.ristorantedaciccio.com/la-carta-d-estate-2026/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "\"Estate 2026\" menu with prices (e.g. \"Spaghetti al cartoccio dal 1965\" €32) and online booking via the restaurant's Prenota link."
+      },
+      "Il Teatro": {
+        "url": "https://www.ilteatroamalfi.it/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "\"Pizzeria con forno a legna ad Amalfi\" with a \"prenota un tavolo\" booking page, published hours and footer \"Copyright © 2026\"."
+      }
+    }
+  },
   "Cinque Terre, Italy": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-03",
