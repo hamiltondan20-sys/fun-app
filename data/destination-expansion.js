@@ -12789,4 +12789,106 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 3, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Cinque Terre, Italy: source review of 2026-12-03 (docs/content-research/cinque-terre-2026-12-03.md).
+  {
+    const cityKey = "Cinque Terre, Italy";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Via dell'Amore","Parco Nazionale delle Cinque Terre","Convento dei Frati Cappuccini","Museo del Castello San Giorgio"],
+      bestFirstTimers: ["Parco Nazionale delle Cinque Terre","Via dell'Amore","Cinque Terre dal Mare","Torre Aurora"],
+      bestRestaurants: ["Gianni Franzi","L'Osteria della Corte","L'Ancora della Tortuga","La Pia Centenaria"],
+      bestBudget: ["La Pia Centenaria","Cantina Cinque Terre","CAMeC"],
+      bestLuxury: ["Hotel Porto Roca","La Torretta Lodge","Cantina Sassarini","Arbaspàa"],
+      bestCouples: ["Torre Aurora","Hotel Marina Piccola","Via dell'Amore","Cantina Sassarini"],
+      bestKids: ["Cinque Terre dal Mare","Museo del Castello San Giorgio","CAMeC","Parco Nazionale delle Cinque Terre"],
+      bestSolo: ["Museo Civico Amedeo Lia","Arbaspàa","Convento dei Frati Cappuccini","Parco Nazionale delle Cinque Terre"],
+      bestUnique: ["Cantina Sassarini","Cantina Cinque Terre","Arbaspàa","Convento dei Frati Cappuccini"],
+      bestBreakfast: ["Hotel Ca' d'Andrean","Hotel Villa Argentina","Hotel Porto Roca"],
+      bestLunch: ["Torre Aurora","L'Osteria della Corte","La Pia Centenaria","Gianni Franzi"],
+      bestDinner: ["L'Ancora della Tortuga","L'Osteria della Corte","Gianni Franzi","La Pia Centenaria"],
+      bestCocktails: ["Terminus Café (Hotel Firenze e Continentale)","Torre Aurora"],
+      bestBakeries: [],
+      bestCoffee: []
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Via dell'Amore": "Via dell'Amore Riomaggiore station entrance Riomaggiore",
+      "Parco Nazionale delle Cinque Terre": "Parco Nazionale delle Cinque Terre Via Discovolo Stazione Manarola Riomaggiore",
+      "Convento dei Frati Cappuccini": "Convento dei Frati Cappuccini Salita Cappuccini 20 Monterosso al Mare",
+      "Museo del Castello San Giorgio": "Museo del Castello San Giorgio Via XXVII Marzo 36 La Spezia",
+      "Cinque Terre dal Mare": "Cinque Terre dal Mare Via San Giacomo Riomaggiore",
+      "Torre Aurora": "Torre Aurora Via Bastione 5 Monterosso al Mare",
+      "Gianni Franzi": "Gianni Franzi Piazza Guglielmo Marconi 1 Vernazza",
+      "L'Osteria della Corte": "L'Osteria della Corte Via Napoli 86 La Spezia",
+      "L'Ancora della Tortuga": "L'Ancora della Tortuga Salita Frati Cappuccini 4 Monterosso al Mare",
+      "La Pia Centenaria": "La Pia Centenaria Via Magenta 12 La Spezia",
+      "Cantina Cinque Terre": "Cantina Cinque Terre Località Groppo Riomaggiore",
+      "CAMeC": "CAMeC Piazza Cesare Battisti 1 La Spezia",
+      "Hotel Porto Roca": "Hotel Porto Roca Via Corone 1 Monterosso al Mare",
+      "La Torretta Lodge": "La Torretta Lodge Vico Volto 20 Manarola",
+      "Cantina Sassarini": "Cantina Sassarini Località Pian del Corso 1 Monterosso al Mare",
+      "Arbaspàa": "Arbaspàa Via Discovolo 252 Manarola",
+      "Hotel Marina Piccola": "Hotel Marina Piccola Via Birolli 120 Manarola",
+      "Museo Civico Amedeo Lia": "Museo Civico Amedeo Lia Via del Prione 234 La Spezia",
+      "Hotel Ca' d'Andrean": "Hotel Ca' d'Andrean Via Discovolo 101 Manarola",
+      "Hotel Villa Argentina": "Hotel Villa Argentina Via De Gasperi 170 Riomaggiore",
+      "Terminus Café (Hotel Firenze e Continentale)": "Hotel Firenze e Continentale Via Paleocapa 7 La Spezia"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Cinque Terre" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Trails, the Via dell'Amore, boat and kayak trips, wineries and La Spezia's civic museums, with village restaurants, hotels and bars checked against their own websites.";
+    cityGuide.highlights = ["Via dell'Amore","Parco Nazionale delle Cinque Terre","Convento dei Frati Cappuccini","Museo Civico Amedeo Lia"];
+    cityGuide.tip = "Book your Via dell'Amore half-hour slot in advance, and remember that Museo Civico Amedeo Lia and CAMeC in La Spezia close on Mondays.";
+    data.destinationFacts[cityKey] = "Book your Via dell'Amore half-hour slot in advance, and remember that Museo Civico Amedeo Lia and CAMeC in La Spezia close on Mondays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Trails, the Via dell'Amore, boat and kayak trips, wineries and La Spezia's civic museums, with village restaurants, hotels and bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays in La Spezia",
+        "copy": "Museo Civico Amedeo Lia and CAMeC close on Mondays, and L'Osteria della Corte is also closed on Monday."
+      },
+      {
+        "label": "Winter hours",
+        "value": "Shorter days",
+        "copy": "From 25 October 2026 to 27 March 2027, Via dell'Amore reservations run from 9:00 to 17:30, and the Museo del Castello San Giorgio keeps winter hours of 9:30 to 12:30 and 14:00 to 17:00."
+      },
+      {
+        "label": "Tickets",
+        "value": "Cinque Terre Card",
+        "copy": "The park's Trekking Card covers the Sentiero Verde Azzurro between Monterosso, Vernazza and Corniglia plus the Via dell'Amore, and the Treno Card adds regional trains between La Spezia and Levanto. From 2 November to 31 December 2026, an adult one-day Treno Card costs €17.30."
+      },
+      {
+        "label": "Booking rules",
+        "value": "Slots, IDs and ages",
+        "copy": "The Via dell'Amore needs a booked half-hour slot and a named card with valid ID, and Cantina Sassarini runs tastings by advance booking only. Hotel Porto Roca takes guests aged 14 and over, and Cinque Terre dal Mare requires an adult with anyone under 18."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Stay in La Spezia or a village, buy your Cinque Terre Card before you walk, and check winter hours before you plan meals.",
+      intro: [
+        "The Cinque Terre is the coast of Monterosso al Mare, Vernazza, Corniglia, Manarola and Riomaggiore, protected by the Parco Nazionale delle Cinque Terre, and this guide treats La Spezia as the gateway town where you can stay and pick up regional trains along the line. The park sells the Cinque Terre Card online and at its Infopoints in the stations from La Spezia to Levanto. The Trekking Card covers the Sentiero Verde Azzurro between Monterosso, Vernazza and Corniglia and the Via dell'Amore, while the Treno Card adds unlimited second-class regional trains on the La Spezia–Cinque Terre–Levanto line.",
+        "The Via dell'Amore between Riomaggiore and Manarola runs by reservation only. You choose a half-hour slot, with a maximum of 200 people every 30 minutes, and your ticket is a named Cinque Terre Card that needs a valid ID. The entrance is at Riomaggiore, on the left as you leave the station, and in high season the route runs one way towards Manarola. From 25 October 2026 to 27 March 2027, reservations run from 9:00 to 17:30. Also in Riomaggiore, Cinque Terre dal Mare rents kayaks from 9:00 to 19:00 and runs guided sunset kayak tours; anyone under 18 needs an accompanying adult.",
+        "In Vernazza, Gianni Franzi's restaurant is on Piazza Guglielmo Marconi. Above Manarola, Cantina Cinque Terre in Località Groppo runs a wine shop with tastings, and Cantina Sassarini in the hills above Monterosso offers tastings by advance booking only, paid in full. In Monterosso, Torre Aurora serves aperitivi on its terraces from 12:30, and L'Ancora della Tortuga takes table bookings by phone. Some village restaurants close for part of the winter, so check each one's own site before you plan meals.",
+        "In La Spezia, Museo Civico Amedeo Lia on Via del Prione opens Tuesday to Sunday from 10:00 to 18:00 and closes on Mondays. CAMeC on Piazza Cesare Battisti also closes on Mondays and gives Cinque Terre Card holders free entry. The Museo del Castello San Giorgio on Via XXVII Marzo has kept winter hours since 1 November, from 9:30 to 12:30 and 14:00 to 17:00. A €14 ticket valid for 72 hours covers the Lia, the Museo del Sigillo, Castello San Giorgio, the Museo Etnografico-Diocesano and CAMeC. For an evening drink, the Terminus Café at Hotel Firenze e Continentale opens daily from 18:00 to non-guests as well."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Buy a Cinque Terre Trekking or Treno Card online or at a park Infopoint, then walk the Via dell'Amore in the half-hour slot you booked."
+        ],
+        [
+          "A slower morning",
+          "Hotel Ca' d'Andrean in Manarola serves breakfast among its lemon trees during the warm season."
+        ],
+        [
+          "Before booking",
+          "Book your Via dell'Amore slot ahead, check village restaurants for winter closures, and remember that the Lia and CAMeC museums in La Spezia close on Mondays."
+        ]
+      ],
+      trust: "All 21 distinct recommendations in this guide were checked against their operators' own websites on December 3, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

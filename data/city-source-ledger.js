@@ -5,6 +5,717 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Cinque Terre, Italy": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-03",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and ticket details do not guarantee availability, and many village restaurants and hotels are seasonal. Several confirmations rest on booking engines or hours notices rather than dated 2026 text (Ristorante Miky, Gianni Franzi, Hotel Porto Roca, La Torretta Lodge, Hotel Marina Piccola, L'Osteria della Corte, La Pia Centenaria), and most hotels and some restaurants publish no hours. Ristorante Belforte shows two conflicting sets of hours. The ferry operator's site returned HTTP 403, the Comune di Vernazza and Comune di Riomaggiore sites could not be reached, and Trattoria dal Billy, Buranco, Hotel La Colonnina, Hotel Marina and Cecio failed on connection or certificate errors, so their castles, ferries and restaurants are not covered. No official sites were found for most village cafés, bakeries and gelaterie, so the bakery and coffee lists are empty. The park posted trail and weather notices in November 2026; check its site for current trail status before you walk.",
+    "sourceUrls": [
+      "docs/content-research/cinque-terre-2026-12-03.md",
+      "docs/content-research/cinque-terre-2026-12-03.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Consorzio Marittimo Turistico 5 Terre Golfo dei Poeti (ferries)",
+        "url": "https://www.navigazionegolfodeipoeti.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Site returned HTTP 403; not bypassed"
+      },
+      {
+        "name": "Nessun Dorma (Manarola)",
+        "url": "https://www.nessundormacinqueterre.com/about-us",
+        "checkedOn": "2026-12-03",
+        "reason": "Home page content truncated; about-us page gives no address, hours or 2026 content; FAQ page 404"
+      },
+      {
+        "name": "Trattoria dal Billy (Manarola)",
+        "url": "https://www.trattoriabilly.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Connection refused (ECONNREFUSED); not bypassed"
+      },
+      {
+        "name": "Buranco (Monterosso)",
+        "url": "https://www.buranco.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Certificate error (unable to verify the first certificate); not bypassed"
+      },
+      {
+        "name": "Dau Cila (Riomaggiore)",
+        "url": "https://www.ristorantedaucila.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Address published (Via S. Giacomo, 65) but no hours, booking or 2026 operating evidence"
+      },
+      {
+        "name": "Hotel Villa Steno (Monterosso)",
+        "url": "https://www.villasteno.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Home page has no address, booking or dated content"
+      },
+      {
+        "name": "Hotel Pasquale (Monterosso)",
+        "url": "https://www.hotelpasquale.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Home page is a language splash with no address or operating evidence"
+      },
+      {
+        "name": "La Mala (Vernazza)",
+        "url": "https://www.lamala.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Rooms only; no restaurant, bar or breakfast described and no 2026 content, so no category to fill"
+      },
+      {
+        "name": "Albergo degli Amici (Monterosso)",
+        "url": "https://www.hotelamici.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Booking engine only; no restaurant, bar or breakfast described and no 2026 content"
+      },
+      {
+        "name": "Il Ciliegio (Monterosso)",
+        "url": "https://www.ristoranteilciliegio.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Site is a \"Sito in costruzione\" placeholder with no location"
+      },
+      {
+        "name": "Hotel La Colonnina (Monterosso)",
+        "url": "https://www.lacolonninacinqueterre.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Connection refused (ECONNREFUSED); not bypassed"
+      },
+      {
+        "name": "Hotel Marina (Monterosso)",
+        "url": "https://www.hotelmarina5terre.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Certificate error (certificate for another host); not bypassed"
+      },
+      {
+        "name": "Santuario di Soviore (Monterosso)",
+        "url": "https://www.soviore.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "No readable official site: domains unresolved or certificate error for another host"
+      },
+      {
+        "name": "Ristorante Ciak (Monterosso)",
+        "url": "https://www.ristoranteciak.net/",
+        "checkedOn": "2026-12-03",
+        "reason": "Address and hours published but only dated (c) 2014; no 2026 operating evidence"
+      },
+      {
+        "name": "Hotel Suisse Bellevue (Monterosso)",
+        "url": "https://www.hotelsuissebellevue.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Booking form but no 2026 content and an outdated COVID page"
+      },
+      {
+        "name": "Hotel Palme (Monterosso)",
+        "url": "https://www.hotelpalme.eu/",
+        "checkedOn": "2026-12-03",
+        "reason": "No 2026 content, placeholder prices, booking by email only"
+      },
+      {
+        "name": "Ristorante Luca (Vernazza)",
+        "url": "https://www.ristorantelucavernazza.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Only dated notice is out of date (\"Riapriremo il 01 Marzo 2025\"); no current operating evidence"
+      },
+      {
+        "name": "Santuario di Nostra Signora di Reggio (Vernazza)",
+        "url": "https://www.parconazionale5terre.it/pun_dettaglio.php?id_pun=1940",
+        "checkedOn": "2026-12-03",
+        "reason": "Park page gives only \"Comune: Vernazza (SP)\", no exact address or location"
+      },
+      {
+        "name": "Castello Doria (Vernazza)",
+        "url": "https://www.comune.vernazza.sp.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Comune di Vernazza site failed (read ECONNRESET); not bypassed"
+      },
+      {
+        "name": "Castello di Riomaggiore",
+        "url": "https://www.comune.riomaggiore.sp.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Comune di Riomaggiore site refused connection (ECONNREFUSED); not bypassed"
+      },
+      {
+        "name": "Santuario di Montenero (Riomaggiore)",
+        "url": "https://www.parconazionale5terre.it/Esantuari.php",
+        "checkedOn": "2026-12-03",
+        "reason": "Park page gives no address or hours; no parish site found"
+      },
+      {
+        "name": "Gelateria Vernazza",
+        "url": "https://www.gelateriavernazza.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Only \"Via Roma\" with no street number, no hours; newest content from 2022"
+      },
+      {
+        "name": "Cecio (Corniglia)",
+        "url": "https://www.cecio5terre.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Certificate error (certificate for another host); not bypassed"
+      },
+      {
+        "name": "5 Terre Diving (Riomaggiore)",
+        "url": "https://www.5terrediving.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Address published (Via S. Giacomo snc) but no dated content, hours or season"
+      },
+      {
+        "name": "Hotel Il Saraceno (Volastra)",
+        "url": "https://www.thesaraceno.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Only evidence is a copyright year; booking form placeholders show \"201x\""
+      },
+      {
+        "name": "Ripa del Sole (Riomaggiore)",
+        "url": "https://www.ripadelsole.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Site shows only the domain name, nothing readable"
+      },
+      {
+        "name": "Osteria All'Inferno (La Spezia)",
+        "url": "https://www.osteriainferno.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "Address and hours published but no 2026 content, booking or menu"
+      },
+      {
+        "name": "Accanto (La Spezia)",
+        "url": "https://www.osteriadellacorte.com/",
+        "checkedOn": "2026-12-03",
+        "reason": "Listed on Osteria della Corte's site with address only; no hours or operating evidence"
+      },
+      {
+        "name": "Museo Tecnico Navale (La Spezia)",
+        "url": "https://www.marina.difesa.it/cosa-facciamo/storia/musei/museotecnav/Pagine/default.aspx",
+        "checkedOn": "2026-12-03",
+        "reason": "Marina Militare page had no readable body text"
+      },
+      {
+        "name": "NH La Spezia bar",
+        "url": "https://www.nh-hotels.com/it/hotel/nh-la-spezia/ristoranti",
+        "checkedOn": "2026-12-03",
+        "reason": "HTTP 403; not bypassed"
+      },
+      {
+        "name": "Mercato di Piazza Cavour (La Spezia)",
+        "url": "https://www.comune.laspezia.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "No market page found on the Comune della Spezia site"
+      },
+      {
+        "name": "Il Pirata delle Cinque Terre, La Posada, Pasticceria Laura, Il Massimo della Focaccia, Alberto Gelateria, Bar Crastan and other village cafes and bakeries",
+        "checkedOn": "2026-12-03",
+        "reason": "No official site found; only directories, aggregators or unresolved domains"
+      },
+      {
+        "name": "Cinque Terre beach or shoreline day",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic viewpoint or nature day from Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A park, trail, or landscape outing",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower morning outdoors",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Italy",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Cinque Terre beach or shoreline day and A water-based outing near Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Cinque Terre beach or shoreline day",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Italy",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Cinque Terre beach or shoreline day",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Cinque Terre beach or shoreline day",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Cinque Terre beach or shoreline day and A water-based outing near Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Italy near A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Cinque Terre beach or shoreline day",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Cinque Terre",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-03",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Ristorante Miky",
+        "url": "https://www.ristorantemiky.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "2026-12-03: Dropped at apply: its own site says it is closed (\"Chiuso da Novembre a marzo\")."
+      },
+      {
+        "name": "Ristorante Belforte",
+        "url": "https://www.ristorantebelforte.it/",
+        "checkedOn": "2026-12-03",
+        "reason": "2026-12-03: Dropped at apply: its own site says it is closed (closed for holidays, reopening March 2027)."
+      },
+      {
+        "name": "Ristorante Gambero Rosso",
+        "url": "https://www.ristorantegamberorosso.net/",
+        "checkedOn": "2026-12-03",
+        "reason": "2026-12-03: Dropped at apply: its own site says it is closed (closed for holidays, reopening March 2027)."
+      }
+    ],
+    "placeSources": {
+      "Parco Nazionale delle Cinque Terre": {
+        "url": "https://www.parconazionale5terre.it/pagina.php?id=148",
+        "sourceType": "official public operator (Parco Nazionale delle Cinque Terre)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Home page posts 2026 notices, including a 17.11.2026 \"AVVISO sentieri\" on trail 586 and weather alerts to 21.11.2026. The Treno Card page lists prices \"From 2 November to 31 December 2026\" (adult 1 day EUR 17.30). Trekking Card page (id=149) covers the Sentiero Verde Azzurro Monterosso-Vernazza-Corniglia and the Via dell'Amore; cards sold at Infopoints in stations from La Spezia to Levanto or at card.parconazionale5terre.it."
+      },
+      "Via dell'Amore": {
+        "url": "https://www.viadellamore.info/en/method-of-use",
+        "sourceType": "official public operator (Comune di Riomaggiore)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "\"Access to the Via dell'Amore is by reservation, choosing a 1/2-hour time slot, for a maximum of 200 people every 30 minutes.\" Publishes 2026-27 schedule; nominative card with name on the back and valid ID."
+      },
+      "Cantina Cinque Terre": {
+        "url": "https://cantina5terre.com/",
+        "sourceType": "operator's own site (cooperative winery)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Online shop selling \"Cinque Terre D.O.C. 2025\"; shop and tasting hours published. An old 2021 package offer is still on the page."
+      },
+      "Gianni Franzi": {
+        "url": "https://www.giannifranzi.it/",
+        "sourceType": "operator's own site (restaurant and hotel)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Booking engine (\"prenota\", \"Booking Engine R2\") and current contacts; no 2026-dated content."
+      },
+      "Hotel Porto Roca": {
+        "url": "https://www.portoroca.it/",
+        "sourceType": "operator's own site (hotel with La Terrazza restaurant)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Live \"Book Now\" booking engine; direct booking includes buffet breakfast; restaurant La Terrazza listed. Guests must be 14 or older."
+      },
+      "L'Ancora della Tortuga": {
+        "url": "https://www.ristorantetortuga.it/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "\"PRENOTA UN TAVOLO\" with bookings by phone only (+39 0187 800065); \"(c) 2026\" footer."
+      },
+      "Torre Aurora": {
+        "url": "https://torreauroracinqueterre.it/prenota-ora/",
+        "sourceType": "operator's own site (Mare Cucina & Cocktails)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Active booking page asking for \"data, orario, numero di persone\"; \"(c) 2026. BUCCI SRL\"."
+      },
+      "Convento dei Frati Cappuccini": {
+        "url": "https://www.conventomonterosso.it/",
+        "sourceType": "official religious operator (Provincia dei Frati Minori Cappuccini di Genova)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Dated 2026 posts, including the 25 September Festa di San Francesco and online talks on 11 and 25 November 2026."
+      },
+      "Cantina Sassarini": {
+        "url": "https://www.cantinasassarini.com/degusta-in-cantina",
+        "sourceType": "operator's own site (winery)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Home page lists \"AIS Guida Vitae 2026\" awards and a live shop; tastings \"SOLO SU PRENOTAZIONE ANTICIPATA\" with full prepayment and free cancellation up to 48 hours before."
+      },
+      "Hotel Ca' d'Andrean": {
+        "url": "https://www.cadandrean.com/",
+        "sourceType": "operator's own site (hotel)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Direct booking (\"Solo prenotando da questo sito troverai la migliore tariffa\"), \"(c) 2026\" footer; breakfast \"nella buona stagione\" among the lemon trees."
+      },
+      "Hotel Marina Piccola": {
+        "url": "https://www.hotelmarinapiccola.com/",
+        "sourceType": "operator's own site (hotel)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "\"PRENOTA ORA\" booking calendar (Octorate) and 2026 media uploads."
+      },
+      "La Torretta Lodge": {
+        "url": "https://www.torrettas.com/",
+        "sourceType": "operator's own site (boutique lodge)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "\"BOOK NOW\" booking engine (WuBook) and current contacts; no 2026-dated text."
+      },
+      "Arbaspàa": {
+        "url": "https://www.arbaspaa.com/b/contacts",
+        "sourceType": "operator's own site (tour, wine and boat agency)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "FareHarbor tour booking, 2026-titled articles, and \"Riomaggiore Wine Tour: Every Tuesday, Wednesday, Saturday, Sunday - all year long\"."
+      },
+      "Cinque Terre dal Mare": {
+        "url": "https://cinqueterredalmare.com/it/noleggio-barche-e-canoe/",
+        "sourceType": "operator's own site (boat and kayak operator)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Current price list (double kayak \"1 hour EUR 20\", guided sunset kayak tour EUR 70) with \"PRENOTA ORA\"; \"Copyright (c) 2026\". Under-18s need an accompanying adult."
+      },
+      "Hotel Villa Argentina": {
+        "url": "https://www.villargentina.com/",
+        "sourceType": "operator's own site (hotel)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Vertical Booking engine and a post dated 2026-05-13; breakfast \"on request\"."
+      },
+      "Museo Civico Amedeo Lia": {
+        "url": "https://museilaspezia.it/orari-museo-lia/",
+        "sourceType": "official public operator (Comune della Spezia civic museums)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Current hours and ticket page; museilaspezia.it lists 2026 programme for the museum's 30th anniversary. 72-hour cumulative ticket EUR 14."
+      },
+      "CAMeC": {
+        "url": "https://camec.sp.it/visita/biglietti-orari-e-modalita-di-accesso-al-camec/",
+        "sourceType": "official public operator (Comune della Spezia civic museums)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Current tickets and hours page; Cinque Terre Card holders get free admission; museilaspezia.it lists a CAMeC collection show from 1 December 2026 to 17 January 2027 (in Brussels)."
+      },
+      "Museo del Castello San Giorgio": {
+        "url": "https://museilaspezia.it/orari-museo-del-castello-san-giorgio/",
+        "sourceType": "official public operator (Comune della Spezia civic museums)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "2026 events (\"Notti al Castello 2026\", \"Paleofestival 2026\") and a 2026/2027 school programme; winter hours from 1 November."
+      },
+      "Terminus Café (Hotel Firenze e Continentale)": {
+        "url": "https://www.hotelfirenzecontinentale.it/hotel-con-cocktail-bar-la-spezia",
+        "sourceType": "operator's own site (hotel cocktail bar)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Live hotel booking engine with 2026 dates; bar \"Aperto tutti i giorni per i clienti e gli ospiti esterni dalle ore 18.00\"."
+      },
+      "L'Osteria della Corte": {
+        "url": "https://www.osteriadellacorte.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Current priced menus including an \"Inverno\" tasting menu (EUR 60); booking by phone, WhatsApp or email."
+      },
+      "La Pia Centenaria": {
+        "url": "https://www.lapia.it/",
+        "sourceType": "operator's own site (farinata and pizza since 1887)",
+        "checkedOn": "2026-12-03",
+        "operatingEvidence": "Links to a current digital menu; takeaway \"Anche da asporto\"; 2026 media uploads."
+      }
+    }
+  },
   "Lake Como, Italy": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-03",

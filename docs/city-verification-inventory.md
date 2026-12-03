@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 510. Raw detail records: 511.
-- Source-verified (complete dated evidence format): 122.
+- Source-verified (complete dated evidence format): 123.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 316.
-- Published destinations: 194; country hubs: 20; sitemap URLs: 223.
+- Held back: 315.
+- Published destinations: 195; country hubs: 20; sitemap URLs: 224.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -137,7 +137,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Chichen Itza, Mexico | chichen-itza | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |
 | Chongqing, China | chongqing | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Christchurch, New Zealand | christchurch | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Cinque Terre, Italy | cinque-terre | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Cinque Terre, Italy | cinque-terre | source-verified | source-checked | 21 | 38 | 13 | 13 | None |
 | Coimbra, Portugal | coimbra | source-verified | source-checked | 24 | 35 | 15 | 15 | None |
 | Colmar, France | colmar | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Cologne, Germany | cologne | source-verified | source-checked | 27 | 46 | 15 | 15 | None |
