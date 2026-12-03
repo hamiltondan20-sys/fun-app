@@ -3,7 +3,6 @@
 # Regions, islands, parks and landmarks are at the end; content-review-brief.md has a section for them.
 # Added 2026-12-02 (owner request): best-known destinations held back for thin content go first.
 Bali, Indonesia
-Marrakesh, Morocco
 Amalfi, Italy
 Lake Como, Italy
 Cinque Terre, Italy
