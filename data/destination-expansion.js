@@ -14902,4 +14902,112 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Quebec City, Canada: source review of 2026-12-05 (docs/content-research/quebec-city-2026-12-05.md).
+  {
+    const cityKey = "Quebec City, Canada";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Citadelle de Québec","Fairmont Le Château Frontenac","Musée national des beaux-arts du Québec","Musée de la civilisation"],
+      bestFirstTimers: ["Citadelle de Québec","Fortifications of Québec National Historic Site","Fairmont Le Château Frontenac","Observatoire de la Capitale"],
+      bestRestaurants: ["Laurie Raphaël","Le Saint-Amour","Légende","Aux Anciens Canadiens"],
+      bestBudget: ["Grand Marché de Québec","Plains of Abraham Museum","Paillard (Rue Saint-Jean)","Le Cochon Dingue (Champlain)"],
+      bestLuxury: ["Champlain (Fairmont Le Château Frontenac)","Laurie Raphaël","Bar 1608 (Fairmont Le Château Frontenac)","Le Saint-Amour"],
+      bestCouples: ["Le Saint-Amour","Bar Artefact (Auberge Saint-Antoine)","Observatoire de la Capitale","Le Continental"],
+      bestKids: ["Plains of Abraham Museum","Musée de la civilisation","Le Cochon Dingue (Champlain)","Grand Marché de Québec"],
+      bestSolo: ["Morrin Centre","Monastère des Augustines","Carrera Café (Petit-Champlain)","Musée national des beaux-arts du Québec"],
+      bestUnique: ["Monastère des Augustines","Morrin Centre","Le Clocher Penché","Observatoire de la Capitale"],
+      bestBreakfast: ["Place Dufferin (Fairmont Le Château Frontenac)","Le Cochon Dingue (Champlain)","La Maison Smith (Plains of Abraham)","Chez Boulay"],
+      bestLunch: ["Aux Anciens Canadiens","Chez Boulay","Bistro Le Sam (Fairmont Le Château Frontenac)","Grand Marché de Québec"],
+      bestDinner: ["Laurie Raphaël","Le Saint-Amour","Légende","Le Continental"],
+      bestCocktails: ["Bar 1608 (Fairmont Le Château Frontenac)","Bar Artefact (Auberge Saint-Antoine)"],
+      bestBakeries: ["Paillard (Rue Saint-Jean)","Paillard (Petit Champlain)"],
+      bestCoffee: ["Carrera Café (Petit-Champlain)","La Maison Smith (Plains of Abraham)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Citadelle de Québec": "Citadelle de Québec 1 Côte de la Citadelle Quebec City",
+      "Fairmont Le Château Frontenac": "Fairmont Le Château Frontenac 1 rue des Carrières Quebec City",
+      "Musée national des beaux-arts du Québec": "Musée national des beaux-arts du Québec 179 Grande Allée Ouest Quebec City",
+      "Musée de la civilisation": "Musée de la civilisation 85 rue Dalhousie Quebec City",
+      "Fortifications of Québec National Historic Site": "Fortifications of Québec National Historic Site 2 rue D'Auteuil Quebec City",
+      "Observatoire de la Capitale": "Observatoire de la Capitale 1037 rue De La Chevrotière Quebec City",
+      "Laurie Raphaël": "Laurie Raphaël 117 rue Dalhousie Quebec City",
+      "Le Saint-Amour": "Le Saint-Amour 48 rue Sainte-Ursule Quebec City",
+      "Légende": "Restaurant Légende 255 rue Saint-Paul Quebec City",
+      "Aux Anciens Canadiens": "Aux Anciens Canadiens 34 rue Saint-Louis Quebec City",
+      "Grand Marché de Québec": "Grand Marché de Québec 220 boulevard Wilfrid-Hamel Quebec City",
+      "Plains of Abraham Museum": "Plains of Abraham Museum 835 avenue Wilfrid-Laurier Quebec City",
+      "Paillard (Rue Saint-Jean)": "Paillard 1097 rue Saint-Jean Quebec City",
+      "Le Cochon Dingue (Champlain)": "Le Cochon Dingue 46 boulevard Champlain Quebec City",
+      "Champlain (Fairmont Le Château Frontenac)": "Restaurant Champlain Château Frontenac 1 rue des Carrières Quebec City",
+      "Bar 1608 (Fairmont Le Château Frontenac)": "Bar 1608 Château Frontenac 1 rue des Carrières Quebec City",
+      "Bar Artefact (Auberge Saint-Antoine)": "Bar Artefact Auberge Saint-Antoine 8 rue Saint-Antoine Quebec City",
+      "Le Continental": "Le Continental 26 rue Saint-Louis Quebec City",
+      "Morrin Centre": "Morrin Centre 44 Chaussée des Écossais Quebec City",
+      "Monastère des Augustines": "Monastère des Augustines 77 rue des Remparts Quebec City",
+      "Carrera Café (Petit-Champlain)": "Carrera Café 72 boulevard Champlain Quebec City",
+      "Le Clocher Penché": "Le Clocher Penché 203 rue Saint-Joseph Est Quebec City",
+      "Place Dufferin (Fairmont Le Château Frontenac)": "Place Dufferin Château Frontenac 1 rue des Carrières Quebec City",
+      "La Maison Smith (Plains of Abraham)": "La Maison Smith Central Pavilion Edwin-Bélanger Bandstand Plains of Abraham Quebec City",
+      "Chez Boulay": "Chez Boulay 1110 rue Saint-Jean Quebec City",
+      "Bistro Le Sam (Fairmont Le Château Frontenac)": "Bistro Le Sam Château Frontenac 1 rue des Carrières Quebec City",
+      "Paillard (Petit Champlain)": "Paillard 58 rue Sous-le-Fort Quebec City"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Quebec City" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Fortress, museums, a viewpoint and the Plains of Abraham, with breakfast spots, dinners, cafés, a bakery and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Citadelle de Québec","Fairmont Le Château Frontenac","Musée national des beaux-arts du Québec","Musée de la civilisation"];
+    cityGuide.tip = "Plan museum days around Mondays: the Musée national des beaux-arts du Québec and the Musée de la civilisation are closed on Mondays (the Musée de la civilisation opens on the holiday Mondays of December 21 and 28 and January 4), and the Citadelle de Québec, the Musée de la civilisation and the Plains of Abraham Museum close on December 25 and January 1.";
+    data.destinationFacts[cityKey] = "Plan museum days around Mondays: the Musée national des beaux-arts du Québec and the Musée de la civilisation are closed on Mondays (the Musée de la civilisation opens on the holiday Mondays of December 21 and 28 and January 4), and the Citadelle de Québec, the Musée de la civilisation and the Plains of Abraham Museum close on December 25 and January 1.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Fortress, museums, a viewpoint and the Plains of Abraham, with breakfast spots, dinners, cafés, a bakery and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays at two museums",
+        "copy": "The Musée national des beaux-arts du Québec is closed on Mondays, and the Musée de la civilisation is closed on Mondays until June 23, 2027 except the holiday Mondays of December 21 and 28 and January 4. The Citadelle de Québec, the Musée de la civilisation and the Plains of Abraham Museum close on December 25 and January 1."
+      },
+      {
+        "label": "Tickets",
+        "value": "Guided tours and online savings",
+        "copy": "The Citadelle de Québec is visited only on a guided tour, with adult admission at $22. The Musée national des beaux-arts du Québec says you save $5 by buying online, and since December 4, 2026 the Plains of Abraham Museum is free for anyone under 25."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve before you go",
+        "copy": "Fairmont Le Château Frontenac says you need a reservation at the hotel, one of its restaurants or the Moment Spa to access its common areas. Le Clocher Penché will not complete or confirm reservations made by email or Messenger."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags, dogs and children",
+        "copy": "At the Musée national des beaux-arts du Québec, backpacks and large bags go to a free cloakroom and bags may be searched. On the Plains of Abraham dogs must be leashed to no more than 3 metres, and at the Plains of Abraham Museum children 12 and under must be with an adult."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Stay in Old Quebec, book dinners ahead, and keep Mondays for sights that stay open, such as the Citadelle de Québec and the Plains of Abraham Museum.",
+      intro: [
+        "Old Quebec's upper town puts several main stops within a short walk. The Citadelle de Québec, at 1 Côte de la Citadelle, is visited only on a guided tour; its autumn-winter schedule runs from 10:00 to 17:30 between September 1, 2026 and May 21, 2027, and it closes on December 25 and January 1. The Fortifications of Québec National Historic Site, run by Parks Canada at 2 D'Auteuil Street, opens to visitors in summer only. At Fairmont Le Château Frontenac you need a hotel, restaurant or spa reservation to enter the common areas.",
+        "For museums, plan around Mondays. The Musée national des beaux-arts du Québec, entered at 179 Grande Allée West, opens Tuesday to Sunday from 10 a.m. to 5 p.m., stays open until 9 p.m. on the first Wednesday of the month and is closed on Mondays; its exhibition Hyperrealism: This Is Not a Body runs until March 7, 2027. In the lower town, the Musée de la civilisation at 85 rue Dalhousie is closed on Mondays until June 23, 2027, apart from December 21 and 28 and January 4, and closes on December 25 and January 1; Pleasures runs until April 18, 2027.",
+        "The Plains of Abraham Museum at 835 Wilfrid-Laurier Avenue is the park's reception centre, open daily from 9 a.m. to 5 p.m. and closed on December 25 and January 1; since December 4, 2026 entry is free for anyone under 25. The park's page places La Maison Smith café at the central pavilion beside the Edwin-Bélanger Bandstand, opening at 7 a.m. on a schedule that may change with the seasons. For a view, the Observatoire de la Capitale is on the 31st floor of Édifice Marie-Guyart, open daily from 10 a.m. to 5 p.m.",
+        "Several dinner rooms keep short weeks, so book ahead. Laurie Raphaël at 117 rue Dalhousie lists dinner from 5:30 to 9 p.m., Thursday to Sunday, and Le Saint-Amour at 48 rue Sainte-Ursule opens Wednesday to Saturday from 5:30 to 11:30 p.m.; both cite the Michelin Guide in 2026. Chez Boulay on rue Saint-Jean serves weekend brunch from 10 a.m. to 2 p.m., Aux Anciens Canadiens at 34 rue Saint-Louis opens daily from noon to 9 p.m., and Bar Artefact at Auberge Saint-Antoine pours signature cocktails daily from noon to 10 p.m."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with the guided-only tour of the Citadelle de Québec, walk to Fairmont Le Château Frontenac, then head down to the Musée de la civilisation on any day but Monday, apart from its holiday Mondays of December 21 and 28 and January 4."
+        ],
+        [
+          "A slower morning",
+          "La Maison Smith at the Plains of Abraham central pavilion opens at 7 a.m., and the Plains of Abraham Museum on Wilfrid-Laurier Avenue opens daily at 9 a.m."
+        ],
+        [
+          "Before booking",
+          "The Musée national des beaux-arts du Québec and the Musée de la civilisation are closed on Mondays (the latter opens December 21 and 28 and January 4), the Citadelle de Québec, the Musée de la civilisation and the Plains of Abraham Museum close on December 25 and January 1, and Laurie Raphaël serves dinner Thursday to Sunday only."
+        ]
+      ],
+      trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

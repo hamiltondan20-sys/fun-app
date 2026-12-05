@@ -1,0 +1,919 @@
+{
+  "city": "Quebec City, Canada",
+  "checkedOn": "2026-12-05",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Citadelle de Québec",
+      "kind": "landmark",
+      "url": "https://www.lacitadelle.qc.ca/horaires-admissions",
+      "sourceType": "operator's own site",
+      "address": "1, Côte de la Citadelle, Quebec City (Quebec) G1R 3R2, Canada",
+      "operatingEvidence": "Hours and admissions page gives 2026-2027 dates: \"16 MAI AU 31 AOÛT 2026\" and \"1er SEPTEMBRE 2026 AU 21 MAI 2027\"; \"la visite de la Citadelle se fait exclusivement en visite guidée\". Adult admission 22$; online ticketing linked.",
+      "hours": "Automne-hiver: 10h00 à 17h30, 1er septembre 2026 au 21 mai 2027 (printemps-été 9h00 à 17h30, 16 mai au 31 août 2026). \"Elle est généralement ouverte, sauf à Noël et au jour de l'An.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Musée national des beaux-arts du Québec",
+      "kind": "museum",
+      "url": "https://www.mnbaq.org/en/informations-pratiques",
+      "sourceType": "official public operator (national museum of Québec)",
+      "address": "179 Grande Allée W, Québec City, QC G1R 2H1 (main entrance)",
+      "operatingEvidence": "Current special exhibition \"Hyperrealism: This Is Not a Body\" runs \"From February 26, 2026 until March 7, 2027\"; \"Save $5 by purchasing your ticket online!\"",
+      "hours": "\"Tuesday to Sunday | 10 a.m.–5 p.m.\"; closed Mondays; \"First Wednesday of the month | 10 a.m.–9 p.m.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Musée de la civilisation",
+      "kind": "museum",
+      "url": "https://mcq.org/en/visit/schedule-and-rates/",
+      "sourceType": "official public operator (Musée de la civilisation, Québec state museum)",
+      "address": "85, rue Dalhousie, Québec (Québec) G1K 8R2 (from https://mcq.org/en/visit/location-and-access/)",
+      "operatingEvidence": "Exhibitions \"Pleasures\" (\"Until April 18, 2027\") and \"The Machine: Journey into Futures Past\" (\"Until September 4, 2028\"); schedule page runs to June 23, 2027; footer \"Musée de la civilisation 2026\".",
+      "hours": "Closed Mondays until June 23, 2027, Tuesday to Sunday 10 a.m. to 5 p.m.; \"Holiday season: open Mondays, December 21 and 28, and January 4; closed December 25 and January 1.\" Open daily 10 a.m. to 5 p.m. from June 24 to September 6, 2027.",
+      "confidence": "high"
+    },
+    {
+      "name": "Fairmont Le Château Frontenac",
+      "kind": "landmark",
+      "url": "https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac.html",
+      "sourceType": "operator's own site",
+      "address": "1 rue des Carrières, G1R 5J5 QUEBEC CITY Canada",
+      "operatingEvidence": "Offers with \"Booking Dates: From October 15, 2026 to March 30, 2027\"; FAQ: to access the common areas \"you must have a reservation at the hotel, at one of the restaurants or at the Moment Spa.\"",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Bar 1608 (Fairmont Le Château Frontenac)",
+      "kind": "bar",
+      "url": "https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac/dining.html",
+      "sourceType": "operator's own site",
+      "address": "1 rue des Carrières, G1R 5J5 QUEBEC CITY Canada (hotel address)",
+      "operatingEvidence": "Dining page: \"Bar 1608 pairs exceptional cocktails, premium products, and expert craftsmanship\"; same page carries 2026-2027 booking offers.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Champlain (Fairmont Le Château Frontenac)",
+      "kind": "meal",
+      "url": "https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac/dining.html",
+      "sourceType": "operator's own site",
+      "address": "1 rue des Carrières, G1R 5J5 QUEBEC CITY Canada (hotel address)",
+      "operatingEvidence": "\"une expérience gastronomique recommandée par le Guide MICHELIN\"; \"BOOK A TABLE\" button on the current dining page.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Place Dufferin (Fairmont Le Château Frontenac)",
+      "kind": "meal",
+      "url": "https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac/dining.html",
+      "sourceType": "operator's own site",
+      "address": "1 rue des Carrières, G1R 5J5 QUEBEC CITY Canada (hotel address)",
+      "operatingEvidence": "\"offers sumptuous buffets and an à la carte menu for breakfast\"; \"BOOK A TABLE\" button on the current dining page.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bistro Le Sam (Fairmont Le Château Frontenac)",
+      "kind": "meal",
+      "url": "https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac/dining.html",
+      "sourceType": "operator's own site",
+      "address": "1 rue des Carrières, G1R 5J5 QUEBEC CITY Canada (hotel address)",
+      "operatingEvidence": "\"Le SAM, Fairmont Le Château Frontenac's signature bistro, offers reimagined culinary classics\"; booking button on the current dining page.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Monastère des Augustines",
+      "kind": "museum",
+      "url": "https://www.monastere.ca/en/museum",
+      "sourceType": "operator's own site",
+      "address": "77 des Remparts Street, Quebec City QC Canada G1R 0C3 (from https://www.monastere.ca/en)",
+      "operatingEvidence": "Home page Zen Holidays package \"valid from December 13, 2026, to February 4, 2027\"; museum page lists rates (general $17) and weekly guided tours.",
+      "hours": "\"Le Musée du Monastère is open daily from 10 a.m. to 5 p.m.\" (museum page, undated)",
+      "confidence": "high"
+    },
+    {
+      "name": "Observatoire de la Capitale",
+      "kind": "scenic",
+      "url": "https://observatoire-capitale.com/acces-et-coordonnees/",
+      "sourceType": "official public operator (Observatoire de la Capitale, Québec government building)",
+      "address": "Édifice Marie-Guyart, 1037, rue De La Chevrotière, 31e étage, Québec (Québec) G1R 5E9",
+      "operatingEvidence": "English home page lists current rates (\"14.75 $ /adult\") and items dated \"1 October 2026\"; \"© 2026 Observatoire de la Capitale\".",
+      "hours": "Monday to Sunday, 10 a.m. to 5 p.m. (\"Lundi 10 h à 17 h\" through dimanche)",
+      "confidence": "high"
+    },
+    {
+      "name": "Grand Marché de Québec",
+      "kind": "market",
+      "url": "https://www.legrandmarchedequebec.com/",
+      "sourceType": "operator's own site",
+      "address": "220, boulevard Wilfrid-Hamel, Québec (Québec) G1L 5A7",
+      "operatingEvidence": "\"Inscriptions en cours - saison 2026\"; Grand Marché de Noël \"Du 21 nov 2026 au 24 déc 2026\"; \"© Le Grand Marché de Québec • 2026\".",
+      "hours": "\"Ouvert à l'année, 7 jours\": Monday to Friday \"de 9h à 18h\"; Saturday and Sunday \"de 9h à 17h\"; holidays \"de 9h à 17h\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Le Continental",
+      "kind": "meal",
+      "url": "https://www.restaurantlecontinental.com/en/",
+      "sourceType": "operator's own site",
+      "address": "26 rue St-Louis, Vieux-Québec, G1R 3Y9",
+      "operatingEvidence": "Live site with a \"Reserve a table\" link and posted weekly hours; no 2026 date seen (footer \"Copyright © 2025\").",
+      "hours": "\"16.00 - 22.30\" Monday to Sunday (page footer dated 2025)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Laurie Raphaël",
+      "kind": "meal",
+      "url": "https://www.laurieraphael.com/contact",
+      "sourceType": "operator's own site",
+      "address": "117 rue Dalhousie, Québec, Qc, G1K 9C8",
+      "operatingEvidence": "Home page: \"En 2026, nous avons l'honneur de voir cette distinction renouvelée par le Guide Michelin\"; online booking widget; holiday hours notice.",
+      "hours": "17h30 to 21h, Thursday to Sunday (Monday to Wednesday show no hours; layout partly jumbled). \"Nos heures d'ouverture seront modifiées durant le temps des Fêtes.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Chez Boulay",
+      "kind": "meal",
+      "url": "https://www.chezboulay.com/en/contact/",
+      "sourceType": "operator's own site",
+      "address": "1110, RUE SAINT-JEAN, QUÉBEC (QUÉBEC) G1R 1S4",
+      "operatingEvidence": "Live online reservation link (Libro) and posted weekly hours; 2026 Michelin Selected badge image on the home page.",
+      "hours": "Dinner \"Tuesday to Saturday\" \"5 PM to 9:45 PM\"; lunch \"Thursday and Friday\" \"11:30 AM to 1:30 PM\"; brunch \"Saturday and Sunday\" \"10 AM to 2 PM\"; Monday not listed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Paillard (Rue Saint-Jean)",
+      "kind": "bakery",
+      "url": "https://www.paillard.ca/",
+      "sourceType": "operator's own site",
+      "address": "1097 rue Saint-Jean, Québec, QC G1R1S3 Canada",
+      "operatingEvidence": "Branch listed under \"Adresses\"; bakery articles dated \"03/11/2026\" and \"03/09/2026\".",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Paillard (Petit Champlain)",
+      "kind": "bakery",
+      "url": "https://www.paillard.ca/",
+      "sourceType": "operator's own site",
+      "address": "58 rue Sous-Le-Fort, Québec, G1K 4G8 Canada",
+      "operatingEvidence": "Branch listed under \"Adresses\" on the current site, which carries articles dated 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Aux Anciens Canadiens",
+      "kind": "meal",
+      "url": "https://auxancienscanadiens.qc.ca/nous-joindre/",
+      "sourceType": "operator's own site",
+      "address": "34, rue Saint-Louis (Québec)",
+      "operatingEvidence": "Home page: \"Open every day from noon to 9 p.m.\", menu \"blends traditional Quebec cuisine with new Canadian cuisine\", \"Book\" link; \"© 2026 – Aux Anciens Canadiens\".",
+      "hours": "\"Ouvert tous les jours de midi à 21h.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Légende",
+      "kind": "meal",
+      "url": "https://www.restaurantlegende.com/",
+      "sourceType": "operator's own site",
+      "address": "255, rue Saint-Paul, Québec",
+      "operatingEvidence": "\"Réserver\" / \"Book now\" online booking; footer \"Restaurant Légende © 2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Le Saint-Amour",
+      "kind": "meal",
+      "url": "https://www.saint-amour.com/",
+      "sourceType": "operator's own site",
+      "address": "48, rue Sainte-Ursule, Vieux-Québec, Québec, QC G1R 4E2",
+      "operatingEvidence": "Recommended by the Guide Michelin \"au printemps 2026\"; \"RÉSERVER UNE TABLE\" booking; \"Copyright 2026\".",
+      "hours": "\"mercredi au samedi : 17h30 à 23h30\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Morrin Centre",
+      "kind": "museum",
+      "url": "https://www.morrin.org/en/",
+      "sourceType": "operator's own site",
+      "address": "44 Chaussée des Écossais, Québec, QC G1R 4H3",
+      "operatingEvidence": "Events dated 5, 7 and 8 December 2026; tour booking page linked.",
+      "hours": "\"Discovery tours are offered daily from 10 a.m. to 4:30 p.m.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Bar Artefact (Auberge Saint-Antoine)",
+      "kind": "bar",
+      "url": "https://www.saint-antoine.com/en/",
+      "sourceType": "operator's own site",
+      "address": "8 Rue Saint-Antoine, Quebec City, G1K 4C9, Canada",
+      "operatingEvidence": "Bar listed with \"Signature Cocktails\" and hours; site banner on an expansion with a new spa and rooftop restaurant expected \"by mid-2027\" (no closure).",
+      "hours": "\"Open daily from noon to 10 p.m.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Fortifications of Québec National Historic Site",
+      "kind": "landmark",
+      "url": "https://parks.canada.ca/lhn-nhs/qc/fortifications",
+      "sourceType": "official public operator (Parks Canada)",
+      "address": "2 D'Auteuil Street Québec QC G1R 5C2",
+      "operatingEvidence": "\"2026 Season : June 19 to September 7\"; \"Date modified : 2026-06-22\".",
+      "hours": "Seasonal: 2026 season June 19 to September 7; daily hours on a separate schedule page not read",
+      "confidence": "high"
+    },
+    {
+      "name": "Le Clocher Penché",
+      "kind": "meal",
+      "url": "https://www.clocherpenche.ca/",
+      "sourceType": "operator's own site",
+      "address": "203, Saint-Joseph Est, Québec, QC G1K 3B1",
+      "operatingEvidence": "Regular schedule posted with a booking notice: \"Aucune réservation via courriel ou messenger ne sera complétée ou confirmée.\" No 2026 date seen.",
+      "hours": "\"Mardi au samedi à partir de 17h30\" (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Le Cochon Dingue (Champlain)",
+      "kind": "meal",
+      "url": "https://www.cochondingue.com/restaurants/champlain",
+      "sourceType": "operator's own site",
+      "address": "46, boulevard Champlain, Québec, Québec G1K 4H5",
+      "operatingEvidence": "Main site promotion \"Jusqu'au 31 décembre 2026\"; menu of \"copieux déjeuners\"; dine-in, takeout and delivery.",
+      "hours": "\"Dimanche 08:00 à 21:00\" through \"Samedi 08:00 à 21:00\" (other unlabeled blocks also shown)",
+      "confidence": "high"
+    },
+    {
+      "name": "Carrera Café (Petit-Champlain)",
+      "kind": "cafe",
+      "url": "https://carreracafe.ca/en/blogs/journal-du-pilote/ou-boire-un-cafe-a-quebec-les-adresses-incontournables-du-vieux-quebec",
+      "sourceType": "operator's own site",
+      "address": "72 Bd Champlain Québec, Qc G1K 4H4 Canada",
+      "operatingEvidence": "Café's own post dated \"April 20, 2026\" gives the address and hours.",
+      "hours": "\"Mon-Sun: 08:00 - 20:00\" (as of the April 2026 post)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Plains of Abraham Museum",
+      "kind": "museum",
+      "url": "https://www.plainsofabraham.ca/locations-historical-monuments/plains-of-abraham-museum",
+      "sourceType": "official public operator (National Battlefields Commission)",
+      "address": "835, Wilfrid-Laurier Avenue, Québec (Québec) G1R 2L3",
+      "operatingEvidence": "2026 holiday schedule (closed December 25, 2026 and January 1, 2027); \"Starting December 4, 2026\" admission free for children and youth under 25; Holidays at the Museum December 26, 2026 to January 3, 2027.",
+      "hours": "\"Daily from 9:00 a.m. to 5:00 p.m.\"; December 24, 2026 9 a.m.-12 p.m.; closed December 25, 2026 and January 1, 2027; December 26, 2026 and January 2, 2027 10:30 a.m.-5 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "La Maison Smith (Plains of Abraham)",
+      "kind": "cafe",
+      "url": "https://www.plainsofabraham.ca/locations-historical-monuments/maison-smith-cafe",
+      "sourceType": "official public operator (National Battlefields Commission, park page for the café)",
+      "address": "\"Located at the central pavilion, next to the Edwin-Bélanger Bandstand\", Plains of Abraham",
+      "operatingEvidence": "Park operator's current page (\"© Plains of Abraham . 2026\") lists the café and its weekly schedule.",
+      "hours": "Monday to Wednesday 7 a.m. to 7 p.m.; Thursday and Saturday 7 a.m. to 10 p.m.; Friday and Sunday 7 a.m. to 8 p.m.; \"subject to change with the seasons\"",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Parliament Building (Assemblée nationale)",
+      "reason": "Official site returned HTTP 500 server error page; not read.",
+      "url": "https://www.assnat.qc.ca/en/visiter/index.html"
+    },
+    {
+      "name": "Parc de la Chute-Montmorency",
+      "reason": "Sépaq site returned HTTP 403 Forbidden; not bypassed.",
+      "url": "https://www.sepaq.com/en/destinations/parc-de-la-chute-montmorency"
+    },
+    {
+      "name": "Aquarium du Québec",
+      "reason": "Sépaq site returned HTTP 403 Forbidden; not bypassed.",
+      "url": "https://www.sepaq.com/en/destinations/aquarium-quebec"
+    },
+    {
+      "name": "Le Lapin Sauté",
+      "reason": "Official site returned HTTP 403 Forbidden; not bypassed.",
+      "url": "https://www.lapinsaute.com/en/"
+    },
+    {
+      "name": "Basilica-Cathedral Notre-Dame de Québec",
+      "reason": "Pages read publish weekly hours but no street address; museum, crypt and Jubilee garden marked \"FERMÉ\".",
+      "url": "https://www.notre-dame-de-quebec.org/"
+    },
+    {
+      "name": "Funiculaire du Vieux-Québec",
+      "reason": "Official home page shows no address, hours or fares; only a 2026 copyright.",
+      "url": "https://www.funiculaire-quebec.com/"
+    },
+    {
+      "name": "Plains of Abraham (Battlefields Park)",
+      "reason": "Park pages give no street address (\"accessible for free all year round\"); covered through the Plains of Abraham Museum.",
+      "url": "https://www.plainsofabraham.ca/plan-your-visit"
+    },
+    {
+      "name": "Village Vacances Valcartier / Hôtel de Glace",
+      "reason": "Outside the city (\"20 minutes north of Québec City\"); no street address or winter 2026-2027 dates on the page read.",
+      "url": "https://www.valcartier.com/en/"
+    },
+    {
+      "name": "Ciel! Bistro-Bar tournant",
+      "reason": "Official page returned only its title; nothing readable.",
+      "url": "https://www.cielbistrobar.com/"
+    },
+    {
+      "name": "Hôtel Clarendon (L'Emprise)",
+      "reason": "Hotel page gives an address but does not mention the bar and shows no dated operating evidence.",
+      "url": "https://www.hotelclarendon.com/"
+    },
+    {
+      "name": "Hôtel Monsieur Jean (Le Bijou)",
+      "reason": "Fetch failed: connection refused.",
+      "url": "https://www.hotelmonsieurjean.com/"
+    },
+    {
+      "name": "Nektar (café)",
+      "reason": "Fetch failed: connection refused.",
+      "url": "https://www.lenektar.com/"
+    },
+    {
+      "name": "Café Saint-Henri (Saint-Roch)",
+      "reason": "Official URL not found; tried domain did not resolve.",
+      "url": "https://www.cafesthenri.com/"
+    },
+    {
+      "name": "La Maison Smith (other branches)",
+      "reason": "Tried domain redirects to a domain-for-sale page; only the Plains of Abraham café is confirmed, via the park operator.",
+      "url": "https://www.maisonsmith.com/"
+    },
+    {
+      "name": "Buffet de l'Antiquaire",
+      "reason": "Official URL not found; tried domain did not resolve.",
+      "url": "https://www.buffetdelantiquaire.com/"
+    },
+    {
+      "name": "Café Krieghoff",
+      "reason": "Official URL not found; tried domain did not resolve.",
+      "url": "https://www.cafe-krieghoff.qc.ca/"
+    },
+    {
+      "name": "Le Pape-Georges",
+      "reason": "Official URL not found; tried domain did not resolve.",
+      "url": "https://www.lepapegeorges.com/"
+    },
+    {
+      "name": "Maelstrøm Saint-Roch",
+      "reason": "Official URL not found; tried domain did not resolve.",
+      "url": "https://www.cafemaelstrom.com/"
+    },
+    {
+      "name": "Apotek café",
+      "reason": "Official URL not found; tried domain did not resolve.",
+      "url": "https://www.apotekcafe.com/"
+    },
+    {
+      "name": "Érico chocolatier",
+      "reason": "Tried domain belongs to an unrelated company; official site not found.",
+      "url": "https://www.erico.com/"
+    },
+    {
+      "name": "Pâtisserie Chouquette",
+      "reason": "Tried domain is an unrelated software product; official site not found.",
+      "url": "https://www.chouquette.ca/"
+    },
+    {
+      "name": "La Voie Maltée",
+      "reason": "Official site lists no Quebec City branch addresses.",
+      "url": "https://www.lavoiemaltee.com/"
+    },
+    {
+      "name": "Quebec City historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood walk through Petit Champlain",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A second museum or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Quebec City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Old Quebec",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in Petit Champlain",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects Canada",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe near Plains of Abraham",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Quebec City historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free walking route through Old Quebec",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near Petit Champlain",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in Plains of Abraham",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around Quebec City historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time when available",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Quebec City historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Old Quebec",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near Petit Champlain",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Petit Champlain",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in Plains of Abraham",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Old Quebec",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Quebec City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at Quebec City historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near Petit Champlain",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to Plains of Abraham",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Old Quebec",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to Quebec City historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Old Quebec cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through Petit Champlain",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in Plains of Abraham",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of Plains of Abraham",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Quebec City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Canada",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Old Quebec",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Quebec City historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Old Quebec",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Petit Champlain bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Quebec City historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through Plains of Abraham",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Old Quebec",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around Petit Champlain",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Quebec City historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in Plains of Abraham",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Old Quebec",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Canada near Petit Champlain",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to Plains of Abraham",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Old Quebec",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Petit Champlain",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Plains of Abraham",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Old Quebec",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Petit Champlain morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Quebec City historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Old Quebec",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Petit Champlain",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in Plains of Abraham",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Citadelle de Québec",
+        "Fairmont Le Château Frontenac",
+        "Musée national des beaux-arts du Québec",
+        "Musée de la civilisation"
+      ],
+      "bestFirstTimers": [
+        "Citadelle de Québec",
+        "Fortifications of Québec National Historic Site",
+        "Fairmont Le Château Frontenac",
+        "Observatoire de la Capitale"
+      ],
+      "bestRestaurants": [
+        "Laurie Raphaël",
+        "Le Saint-Amour",
+        "Légende",
+        "Aux Anciens Canadiens"
+      ],
+      "bestBudget": [
+        "Grand Marché de Québec",
+        "Plains of Abraham Museum",
+        "Paillard (Rue Saint-Jean)",
+        "Le Cochon Dingue (Champlain)"
+      ],
+      "bestLuxury": [
+        "Champlain (Fairmont Le Château Frontenac)",
+        "Laurie Raphaël",
+        "Bar 1608 (Fairmont Le Château Frontenac)",
+        "Le Saint-Amour"
+      ],
+      "bestCouples": [
+        "Le Saint-Amour",
+        "Bar Artefact (Auberge Saint-Antoine)",
+        "Observatoire de la Capitale",
+        "Le Continental"
+      ],
+      "bestKids": [
+        "Plains of Abraham Museum",
+        "Musée de la civilisation",
+        "Le Cochon Dingue (Champlain)",
+        "Grand Marché de Québec"
+      ],
+      "bestSolo": [
+        "Morrin Centre",
+        "Monastère des Augustines",
+        "Carrera Café (Petit-Champlain)",
+        "Musée national des beaux-arts du Québec"
+      ],
+      "bestUnique": [
+        "Monastère des Augustines",
+        "Morrin Centre",
+        "Le Clocher Penché",
+        "Observatoire de la Capitale"
+      ],
+      "bestBreakfast": [
+        "Place Dufferin (Fairmont Le Château Frontenac)",
+        "Le Cochon Dingue (Champlain)",
+        "La Maison Smith (Plains of Abraham)",
+        "Chez Boulay"
+      ],
+      "bestLunch": [
+        "Aux Anciens Canadiens",
+        "Chez Boulay",
+        "Bistro Le Sam (Fairmont Le Château Frontenac)",
+        "Grand Marché de Québec"
+      ],
+      "bestDinner": [
+        "Laurie Raphaël",
+        "Le Saint-Amour",
+        "Légende",
+        "Le Continental"
+      ],
+      "bestCocktails": [
+        "Bar 1608 (Fairmont Le Château Frontenac)",
+        "Bar Artefact (Auberge Saint-Antoine)"
+      ],
+      "bestBakeries": [
+        "Paillard (Rue Saint-Jean)",
+        "Paillard (Petit Champlain)"
+      ],
+      "bestCoffee": [
+        "Carrera Café (Petit-Champlain)",
+        "La Maison Smith (Plains of Abraham)"
+      ]
+    },
+    "queries": {
+      "Citadelle de Québec": "Citadelle de Québec 1 Côte de la Citadelle Quebec City",
+      "Musée national des beaux-arts du Québec": "Musée national des beaux-arts du Québec 179 Grande Allée Ouest Quebec City",
+      "Musée de la civilisation": "Musée de la civilisation 85 rue Dalhousie Quebec City",
+      "Fairmont Le Château Frontenac": "Fairmont Le Château Frontenac 1 rue des Carrières Quebec City",
+      "Bar 1608 (Fairmont Le Château Frontenac)": "Bar 1608 Château Frontenac 1 rue des Carrières Quebec City",
+      "Champlain (Fairmont Le Château Frontenac)": "Restaurant Champlain Château Frontenac 1 rue des Carrières Quebec City",
+      "Place Dufferin (Fairmont Le Château Frontenac)": "Place Dufferin Château Frontenac 1 rue des Carrières Quebec City",
+      "Bistro Le Sam (Fairmont Le Château Frontenac)": "Bistro Le Sam Château Frontenac 1 rue des Carrières Quebec City",
+      "Monastère des Augustines": "Monastère des Augustines 77 rue des Remparts Quebec City",
+      "Observatoire de la Capitale": "Observatoire de la Capitale 1037 rue De La Chevrotière Quebec City",
+      "Grand Marché de Québec": "Grand Marché de Québec 220 boulevard Wilfrid-Hamel Quebec City",
+      "Le Continental": "Le Continental 26 rue Saint-Louis Quebec City",
+      "Laurie Raphaël": "Laurie Raphaël 117 rue Dalhousie Quebec City",
+      "Chez Boulay": "Chez Boulay 1110 rue Saint-Jean Quebec City",
+      "Paillard (Rue Saint-Jean)": "Paillard 1097 rue Saint-Jean Quebec City",
+      "Paillard (Petit Champlain)": "Paillard 58 rue Sous-le-Fort Quebec City",
+      "Aux Anciens Canadiens": "Aux Anciens Canadiens 34 rue Saint-Louis Quebec City",
+      "Légende": "Restaurant Légende 255 rue Saint-Paul Quebec City",
+      "Le Saint-Amour": "Le Saint-Amour 48 rue Sainte-Ursule Quebec City",
+      "Morrin Centre": "Morrin Centre 44 Chaussée des Écossais Quebec City",
+      "Bar Artefact (Auberge Saint-Antoine)": "Bar Artefact Auberge Saint-Antoine 8 rue Saint-Antoine Quebec City",
+      "Fortifications of Québec National Historic Site": "Fortifications of Québec National Historic Site 2 rue D'Auteuil Quebec City",
+      "Le Clocher Penché": "Le Clocher Penché 203 rue Saint-Joseph Est Quebec City",
+      "Le Cochon Dingue (Champlain)": "Le Cochon Dingue 46 boulevard Champlain Quebec City",
+      "Carrera Café (Petit-Champlain)": "Carrera Café 72 boulevard Champlain Quebec City",
+      "Plains of Abraham Museum": "Plains of Abraham Museum 835 avenue Wilfrid-Laurier Quebec City",
+      "La Maison Smith (Plains of Abraham)": "La Maison Smith Central Pavilion Edwin-Bélanger Bandstand Plains of Abraham Quebec City"
+    },
+    "summary": "Fortress, museums, a viewpoint and the Plains of Abraham, with breakfast spots, dinners, cafés, a bakery and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Citadelle de Québec",
+      "Fairmont Le Château Frontenac",
+      "Musée national des beaux-arts du Québec",
+      "Musée de la civilisation"
+    ],
+    "tip": "Plan museum days around Mondays: the Musée national des beaux-arts du Québec and the Musée de la civilisation are closed on Mondays (the Musée de la civilisation opens on the holiday Mondays of December 21 and 28 and January 4), and the Citadelle de Québec, the Musée de la civilisation and the Plains of Abraham Museum close on December 25 and January 1.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays at two museums",
+        "copy": "The Musée national des beaux-arts du Québec is closed on Mondays, and the Musée de la civilisation is closed on Mondays until June 23, 2027 except the holiday Mondays of December 21 and 28 and January 4. The Citadelle de Québec, the Musée de la civilisation and the Plains of Abraham Museum close on December 25 and January 1."
+      },
+      {
+        "label": "Tickets",
+        "value": "Guided tours and online savings",
+        "copy": "The Citadelle de Québec is visited only on a guided tour, with adult admission at $22. The Musée national des beaux-arts du Québec says you save $5 by buying online, and since December 4, 2026 the Plains of Abraham Museum is free for anyone under 25."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve before you go",
+        "copy": "Fairmont Le Château Frontenac says you need a reservation at the hotel, one of its restaurants or the Moment Spa to access its common areas. Le Clocher Penché will not complete or confirm reservations made by email or Messenger."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags, dogs and children",
+        "copy": "At the Musée national des beaux-arts du Québec, backpacks and large bags go to a free cloakroom and bags may be searched. On the Plains of Abraham dogs must be leashed to no more than 3 metres, and at the Plains of Abraham Museum children 12 and under must be with an adult."
+      }
+    ],
+    "dek": "Stay in Old Quebec, book dinners ahead, and keep Mondays for sights that stay open, such as the Citadelle de Québec and the Plains of Abraham Museum.",
+    "intro": [
+      "Old Quebec's upper town puts several main stops within a short walk. The Citadelle de Québec, at 1 Côte de la Citadelle, is visited only on a guided tour; its autumn-winter schedule runs from 10:00 to 17:30 between September 1, 2026 and May 21, 2027, and it closes on December 25 and January 1. The Fortifications of Québec National Historic Site, run by Parks Canada at 2 D'Auteuil Street, opens to visitors in summer only. At Fairmont Le Château Frontenac you need a hotel, restaurant or spa reservation to enter the common areas.",
+      "For museums, plan around Mondays. The Musée national des beaux-arts du Québec, entered at 179 Grande Allée West, opens Tuesday to Sunday from 10 a.m. to 5 p.m., stays open until 9 p.m. on the first Wednesday of the month and is closed on Mondays; its exhibition Hyperrealism: This Is Not a Body runs until March 7, 2027. In the lower town, the Musée de la civilisation at 85 rue Dalhousie is closed on Mondays until June 23, 2027, apart from December 21 and 28 and January 4, and closes on December 25 and January 1; Pleasures runs until April 18, 2027.",
+      "The Plains of Abraham Museum at 835 Wilfrid-Laurier Avenue is the park's reception centre, open daily from 9 a.m. to 5 p.m. and closed on December 25 and January 1; since December 4, 2026 entry is free for anyone under 25. The park's page places La Maison Smith café at the central pavilion beside the Edwin-Bélanger Bandstand, opening at 7 a.m. on a schedule that may change with the seasons. For a view, the Observatoire de la Capitale is on the 31st floor of Édifice Marie-Guyart, open daily from 10 a.m. to 5 p.m.",
+      "Several dinner rooms keep short weeks, so book ahead. Laurie Raphaël at 117 rue Dalhousie lists dinner from 5:30 to 9 p.m., Thursday to Sunday, and Le Saint-Amour at 48 rue Sainte-Ursule opens Wednesday to Saturday from 5:30 to 11:30 p.m.; both cite the Michelin Guide in 2026. Chez Boulay on rue Saint-Jean serves weekend brunch from 10 a.m. to 2 p.m., Aux Anciens Canadiens at 34 rue Saint-Louis opens daily from noon to 9 p.m., and Bar Artefact at Auberge Saint-Antoine pours signature cocktails daily from noon to 10 p.m."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with the guided-only tour of the Citadelle de Québec, walk to Fairmont Le Château Frontenac, then head down to the Musée de la civilisation on any day but Monday, apart from its holiday Mondays of December 21 and 28 and January 4."
+      ],
+      [
+        "A slower morning",
+        "La Maison Smith at the Plains of Abraham central pavilion opens at 7 a.m., and the Plains of Abraham Museum on Wilfrid-Laurier Avenue opens daily at 9 a.m."
+      ],
+      [
+        "Before booking",
+        "The Musée national des beaux-arts du Québec and the Musée de la civilisation are closed on Mondays (the latter opens December 21 and 28 and January 4), the Citadelle de Québec, the Musée de la civilisation and the Plains of Abraham Museum close on December 25 and January 1, and Laurie Raphaël serves dinner Thursday to Sunday only."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Parliament Building (server error), Sépaq sites for Montmorency Falls and the Aquarium du Québec (403), Le Lapin Sauté (403), Hôtel Monsieur Jean and Nektar (connection refused) and Ciel! (empty page) could not be read; several other candidates had no findable official site. The Notre-Dame de Québec basilica site gave hours but no street address. Hours were not published on the pages read for the Château Frontenac restaurants and bar, Paillard and Légende. Le Continental's hours come from a page footer dated 2025, Le Clocher Penché's and the Monastère des Augustines museum's from undated pages, and Carrera Café's from an April 2026 post. Laurie Raphaël's closing days are inferred from a partly jumbled schedule, and the Musée de la civilisation's holiday Monday openings were published without a year. La Maison Smith is confirmed only through the park operator's page, not the café's own site.",
+  "injectionLikeText": []
+}

@@ -5,6 +5,676 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Quebec City, Canada": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-05",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Parliament Building (server error), Sépaq sites for Montmorency Falls and the Aquarium du Québec (403), Le Lapin Sauté (403), Hôtel Monsieur Jean and Nektar (connection refused) and Ciel! (empty page) could not be read; several other candidates had no findable official site. The Notre-Dame de Québec basilica site gave hours but no street address. Hours were not published on the pages read for the Château Frontenac restaurants and bar, Paillard and Légende. Le Continental's hours come from a page footer dated 2025, Le Clocher Penché's and the Monastère des Augustines museum's from undated pages, and Carrera Café's from an April 2026 post. Laurie Raphaël's closing days are inferred from a partly jumbled schedule, and the Musée de la civilisation's holiday Monday openings were published without a year. La Maison Smith is confirmed only through the park operator's page, not the café's own site.",
+    "sourceUrls": [
+      "docs/content-research/quebec-city-2026-12-05.md",
+      "docs/content-research/quebec-city-2026-12-05.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Parliament Building (Assemblée nationale)",
+        "url": "https://www.assnat.qc.ca/en/visiter/index.html",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 500 server error page; not read."
+      },
+      {
+        "name": "Parc de la Chute-Montmorency",
+        "url": "https://www.sepaq.com/en/destinations/parc-de-la-chute-montmorency",
+        "checkedOn": "2026-12-05",
+        "reason": "Sépaq site returned HTTP 403 Forbidden; not bypassed."
+      },
+      {
+        "name": "Aquarium du Québec",
+        "url": "https://www.sepaq.com/en/destinations/aquarium-quebec",
+        "checkedOn": "2026-12-05",
+        "reason": "Sépaq site returned HTTP 403 Forbidden; not bypassed."
+      },
+      {
+        "name": "Le Lapin Sauté",
+        "url": "https://www.lapinsaute.com/en/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 403 Forbidden; not bypassed."
+      },
+      {
+        "name": "Basilica-Cathedral Notre-Dame de Québec",
+        "url": "https://www.notre-dame-de-quebec.org/",
+        "checkedOn": "2026-12-05",
+        "reason": "Pages read publish weekly hours but no street address; museum, crypt and Jubilee garden marked \"FERMÉ\"."
+      },
+      {
+        "name": "Funiculaire du Vieux-Québec",
+        "url": "https://www.funiculaire-quebec.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official home page shows no address, hours or fares; only a 2026 copyright."
+      },
+      {
+        "name": "Plains of Abraham (Battlefields Park)",
+        "url": "https://www.plainsofabraham.ca/plan-your-visit",
+        "checkedOn": "2026-12-05",
+        "reason": "Park pages give no street address (\"accessible for free all year round\"); covered through the Plains of Abraham Museum."
+      },
+      {
+        "name": "Village Vacances Valcartier / Hôtel de Glace",
+        "url": "https://www.valcartier.com/en/",
+        "checkedOn": "2026-12-05",
+        "reason": "Outside the city (\"20 minutes north of Québec City\"); no street address or winter 2026-2027 dates on the page read."
+      },
+      {
+        "name": "Ciel! Bistro-Bar tournant",
+        "url": "https://www.cielbistrobar.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official page returned only its title; nothing readable."
+      },
+      {
+        "name": "Hôtel Clarendon (L'Emprise)",
+        "url": "https://www.hotelclarendon.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Hotel page gives an address but does not mention the bar and shows no dated operating evidence."
+      },
+      {
+        "name": "Hôtel Monsieur Jean (Le Bijou)",
+        "url": "https://www.hotelmonsieurjean.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Fetch failed: connection refused."
+      },
+      {
+        "name": "Nektar (café)",
+        "url": "https://www.lenektar.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Fetch failed: connection refused."
+      },
+      {
+        "name": "Café Saint-Henri (Saint-Roch)",
+        "url": "https://www.cafesthenri.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official URL not found; tried domain did not resolve."
+      },
+      {
+        "name": "La Maison Smith (other branches)",
+        "url": "https://www.maisonsmith.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Tried domain redirects to a domain-for-sale page; only the Plains of Abraham café is confirmed, via the park operator."
+      },
+      {
+        "name": "Buffet de l'Antiquaire",
+        "url": "https://www.buffetdelantiquaire.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official URL not found; tried domain did not resolve."
+      },
+      {
+        "name": "Café Krieghoff",
+        "url": "https://www.cafe-krieghoff.qc.ca/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official URL not found; tried domain did not resolve."
+      },
+      {
+        "name": "Le Pape-Georges",
+        "url": "https://www.lepapegeorges.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official URL not found; tried domain did not resolve."
+      },
+      {
+        "name": "Maelstrøm Saint-Roch",
+        "url": "https://www.cafemaelstrom.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official URL not found; tried domain did not resolve."
+      },
+      {
+        "name": "Apotek café",
+        "url": "https://www.apotekcafe.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official URL not found; tried domain did not resolve."
+      },
+      {
+        "name": "Érico chocolatier",
+        "url": "https://www.erico.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Tried domain belongs to an unrelated company; official site not found."
+      },
+      {
+        "name": "Pâtisserie Chouquette",
+        "url": "https://www.chouquette.ca/",
+        "checkedOn": "2026-12-05",
+        "reason": "Tried domain is an unrelated software product; official site not found."
+      },
+      {
+        "name": "La Voie Maltée",
+        "url": "https://www.lavoiemaltee.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site lists no Quebec City branch addresses."
+      },
+      {
+        "name": "Quebec City historic center or old town",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood walk through Petit Champlain",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A second museum or cultural stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Quebec City",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Old Quebec",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in Petit Champlain",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Canada",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near Plains of Abraham",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Quebec City historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free walking route through Old Quebec",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near Petit Champlain",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in Plains of Abraham",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around Quebec City historic center or old town",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time when available",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Quebec City historic center or old town",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Old Quebec",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near Petit Champlain",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Petit Champlain",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in Plains of Abraham",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Old Quebec",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Quebec City",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at Quebec City historic center or old town",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near Petit Champlain",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to Plains of Abraham",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Old Quebec",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to Quebec City historic center or old town",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Old Quebec cafe or market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through Petit Champlain",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in Plains of Abraham",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of Plains of Abraham",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Quebec City",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Canada",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Old Quebec",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Quebec City historic center or old town",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Old Quebec",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Petit Champlain bakery or market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Quebec City historic center or old town",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through Plains of Abraham",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Old Quebec",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around Petit Champlain",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Quebec City historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in Plains of Abraham",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Old Quebec",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Canada near Petit Champlain",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to Plains of Abraham",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Old Quebec",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Petit Champlain",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Plains of Abraham",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Old Quebec",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Petit Champlain morning market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Quebec City historic center or old town",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Old Quebec",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Petit Champlain",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in Plains of Abraham",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Citadelle de Québec": {
+        "url": "https://www.lacitadelle.qc.ca/horaires-admissions",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hours and admissions page gives 2026-2027 dates: \"16 MAI AU 31 AOÛT 2026\" and \"1er SEPTEMBRE 2026 AU 21 MAI 2027\"; \"la visite de la Citadelle se fait exclusivement en visite guidée\". Adult admission 22$; online ticketing linked."
+      },
+      "Musée national des beaux-arts du Québec": {
+        "url": "https://www.mnbaq.org/en/informations-pratiques",
+        "sourceType": "official public operator (national museum of Québec)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current special exhibition \"Hyperrealism: This Is Not a Body\" runs \"From February 26, 2026 until March 7, 2027\"; \"Save $5 by purchasing your ticket online!\""
+      },
+      "Musée de la civilisation": {
+        "url": "https://mcq.org/en/visit/schedule-and-rates/",
+        "sourceType": "official public operator (Musée de la civilisation, Québec state museum)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Exhibitions \"Pleasures\" (\"Until April 18, 2027\") and \"The Machine: Journey into Futures Past\" (\"Until September 4, 2028\"); schedule page runs to June 23, 2027; footer \"Musée de la civilisation 2026\"."
+      },
+      "Fairmont Le Château Frontenac": {
+        "url": "https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Offers with \"Booking Dates: From October 15, 2026 to March 30, 2027\"; FAQ: to access the common areas \"you must have a reservation at the hotel, at one of the restaurants or at the Moment Spa.\""
+      },
+      "Bar 1608 (Fairmont Le Château Frontenac)": {
+        "url": "https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac/dining.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Dining page: \"Bar 1608 pairs exceptional cocktails, premium products, and expert craftsmanship\"; same page carries 2026-2027 booking offers."
+      },
+      "Champlain (Fairmont Le Château Frontenac)": {
+        "url": "https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac/dining.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"une expérience gastronomique recommandée par le Guide MICHELIN\"; \"BOOK A TABLE\" button on the current dining page."
+      },
+      "Place Dufferin (Fairmont Le Château Frontenac)": {
+        "url": "https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac/dining.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"offers sumptuous buffets and an à la carte menu for breakfast\"; \"BOOK A TABLE\" button on the current dining page."
+      },
+      "Bistro Le Sam (Fairmont Le Château Frontenac)": {
+        "url": "https://www.fairmont.com/en/hotels/quebec-city/fairmont-le-chateau-frontenac/dining.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Le SAM, Fairmont Le Château Frontenac's signature bistro, offers reimagined culinary classics\"; booking button on the current dining page."
+      },
+      "Monastère des Augustines": {
+        "url": "https://www.monastere.ca/en/museum",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Home page Zen Holidays package \"valid from December 13, 2026, to February 4, 2027\"; museum page lists rates (general $17) and weekly guided tours."
+      },
+      "Observatoire de la Capitale": {
+        "url": "https://observatoire-capitale.com/acces-et-coordonnees/",
+        "sourceType": "official public operator (Observatoire de la Capitale, Québec government building)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "English home page lists current rates (\"14.75 $ /adult\") and items dated \"1 October 2026\"; \"© 2026 Observatoire de la Capitale\"."
+      },
+      "Grand Marché de Québec": {
+        "url": "https://www.legrandmarchedequebec.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Inscriptions en cours - saison 2026\"; Grand Marché de Noël \"Du 21 nov 2026 au 24 déc 2026\"; \"© Le Grand Marché de Québec • 2026\"."
+      },
+      "Le Continental": {
+        "url": "https://www.restaurantlecontinental.com/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Live site with a \"Reserve a table\" link and posted weekly hours; no 2026 date seen (footer \"Copyright © 2025\")."
+      },
+      "Laurie Raphaël": {
+        "url": "https://www.laurieraphael.com/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Home page: \"En 2026, nous avons l'honneur de voir cette distinction renouvelée par le Guide Michelin\"; online booking widget; holiday hours notice."
+      },
+      "Chez Boulay": {
+        "url": "https://www.chezboulay.com/en/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Live online reservation link (Libro) and posted weekly hours; 2026 Michelin Selected badge image on the home page."
+      },
+      "Paillard (Rue Saint-Jean)": {
+        "url": "https://www.paillard.ca/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Branch listed under \"Adresses\"; bakery articles dated \"03/11/2026\" and \"03/09/2026\"."
+      },
+      "Paillard (Petit Champlain)": {
+        "url": "https://www.paillard.ca/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Branch listed under \"Adresses\" on the current site, which carries articles dated 2026."
+      },
+      "Aux Anciens Canadiens": {
+        "url": "https://auxancienscanadiens.qc.ca/nous-joindre/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Home page: \"Open every day from noon to 9 p.m.\", menu \"blends traditional Quebec cuisine with new Canadian cuisine\", \"Book\" link; \"© 2026 – Aux Anciens Canadiens\"."
+      },
+      "Légende": {
+        "url": "https://www.restaurantlegende.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Réserver\" / \"Book now\" online booking; footer \"Restaurant Légende © 2026\"."
+      },
+      "Le Saint-Amour": {
+        "url": "https://www.saint-amour.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Recommended by the Guide Michelin \"au printemps 2026\"; \"RÉSERVER UNE TABLE\" booking; \"Copyright 2026\"."
+      },
+      "Morrin Centre": {
+        "url": "https://www.morrin.org/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Events dated 5, 7 and 8 December 2026; tour booking page linked."
+      },
+      "Bar Artefact (Auberge Saint-Antoine)": {
+        "url": "https://www.saint-antoine.com/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Bar listed with \"Signature Cocktails\" and hours; site banner on an expansion with a new spa and rooftop restaurant expected \"by mid-2027\" (no closure)."
+      },
+      "Fortifications of Québec National Historic Site": {
+        "url": "https://parks.canada.ca/lhn-nhs/qc/fortifications",
+        "sourceType": "official public operator (Parks Canada)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"2026 Season : June 19 to September 7\"; \"Date modified : 2026-06-22\"."
+      },
+      "Le Clocher Penché": {
+        "url": "https://www.clocherpenche.ca/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Regular schedule posted with a booking notice: \"Aucune réservation via courriel ou messenger ne sera complétée ou confirmée.\" No 2026 date seen."
+      },
+      "Le Cochon Dingue (Champlain)": {
+        "url": "https://www.cochondingue.com/restaurants/champlain",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Main site promotion \"Jusqu'au 31 décembre 2026\"; menu of \"copieux déjeuners\"; dine-in, takeout and delivery."
+      },
+      "Carrera Café (Petit-Champlain)": {
+        "url": "https://carreracafe.ca/en/blogs/journal-du-pilote/ou-boire-un-cafe-a-quebec-les-adresses-incontournables-du-vieux-quebec",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Café's own post dated \"April 20, 2026\" gives the address and hours."
+      },
+      "Plains of Abraham Museum": {
+        "url": "https://www.plainsofabraham.ca/locations-historical-monuments/plains-of-abraham-museum",
+        "sourceType": "official public operator (National Battlefields Commission)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "2026 holiday schedule (closed December 25, 2026 and January 1, 2027); \"Starting December 4, 2026\" admission free for children and youth under 25; Holidays at the Museum December 26, 2026 to January 3, 2027."
+      },
+      "La Maison Smith (Plains of Abraham)": {
+        "url": "https://www.plainsofabraham.ca/locations-historical-monuments/maison-smith-cafe",
+        "sourceType": "official public operator (National Battlefields Commission, park page for the café)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Park operator's current page (\"© Plains of Abraham . 2026\") lists the café and its weekly schedule."
+      }
+    }
+  },
   "Macau, China": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-05",
