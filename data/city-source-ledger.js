@@ -5,6 +5,646 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Charleston, United States": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-05",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Gibbes Museum of Art, The Charleston Museum, Middleton Place and the International African American Museum refused automated reading (HTTP 403); The Gin Joint and Hannibal's Kitchen could not be read because the fetch safety check was rate-limited; Sugar Bakeshop had a certificate error; Rodney Scott's BBQ returned an empty page; several bakery and cafe domains did not resolve. None of these failures is evidence of closure. Peninsula Grill is temporarily closed for renovation. Some pages were published only partially: Magnolias gives service days but no times; Millers All Day, Baba's on Cannon, Xiao Bao Biscuit and Kudu Coffee & Craft Beer publish hours on pages without a 2026 date, so those hours are attributed to their websites; Second State Coffee gives one set of hours for all its cafes; the Historic Charleston Foundation FAQs give slightly different Monday times and last-tour times from the main hours; the Charleston City Market gives two different day-market closing times; and the Children's Museum of the Lowcountry lists two ZIP codes.",
+    "sourceUrls": [
+      "docs/content-research/charleston-2026-12-05.md",
+      "docs/content-research/charleston-2026-12-05.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Gibbes Museum of Art",
+        "url": "https://www.gibbesmuseum.org/visit/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site refused automated reading (HTTP 403); not evidence of closure."
+      },
+      {
+        "name": "The Charleston Museum",
+        "url": "https://www.charlestonmuseum.org/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site refused automated reading (HTTP 403); not evidence of closure."
+      },
+      {
+        "name": "Middleton Place",
+        "url": "https://www.middletonplace.org/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site refused automated reading (HTTP 403); not evidence of closure."
+      },
+      {
+        "name": "International African American Museum",
+        "url": "https://iaamuseum.org/visit/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site refused automated reading (HTTP 403); not evidence of closure."
+      },
+      {
+        "name": "Peninsula Grill",
+        "url": "https://peninsulagrill.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site: \"Peninsula Grill is temporarily closed for renovation.\" No reopening date."
+      },
+      {
+        "name": "The Gin Joint",
+        "url": "https://www.theginjoint.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Fetch safety check rate-limited twice; site not read. Not evidence of closure."
+      },
+      {
+        "name": "Hannibal's Kitchen",
+        "url": "https://www.hannibalkitchen.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Fetch safety check rate-limited; site not read. Not evidence of closure."
+      },
+      {
+        "name": "The Cocktail Club",
+        "url": "https://www.thecocktailclubcharleston.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Address shown (479 King Street) but no hours, booking or 2026 content readable; operating evidence insufficient."
+      },
+      {
+        "name": "The Rooftop Bar at The Vendue",
+        "url": "https://www.thevendue.com/dine/",
+        "checkedOn": "2026-12-05",
+        "reason": "Address shown (19 Vendue Range) but no hours, booking or dated content readable for the bar; operating evidence insufficient."
+      },
+      {
+        "name": "Rodney Scott's BBQ (King Street)",
+        "url": "https://rodneyscottsbbq.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned an empty page; nothing readable."
+      },
+      {
+        "name": "Sugar Bakeshop",
+        "url": "https://www.sugarbake.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate error on official domain; not bypassed."
+      },
+      {
+        "name": "Brown's Court Bakery",
+        "url": "https://brownscourtbakery.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official domain did not resolve (DNS failure); not evidence of closure."
+      },
+      {
+        "name": "Harbinger Cafe",
+        "url": "https://www.harbingercafe.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain tried did not resolve (DNS failure); official site not confirmed."
+      },
+      {
+        "name": "Saint Germain French Pastry",
+        "url": "https://www.saintgermaincharleston.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain tried did not resolve (DNS failure); official site not confirmed."
+      },
+      {
+        "name": "Normandy Farm Bakery",
+        "url": "https://www.normandyfarmbakery.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain tried shows a domain-expiry page; official site not identified. Not evidence of closure."
+      },
+      {
+        "name": "Bertha's Kitchen",
+        "url": "https://www.berthaskitchen.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain tried redirects to a domain-sale page; official site not identified. Not evidence of closure."
+      },
+      {
+        "name": "Black Tap Coffee",
+        "url": "https://www.blacktapcoffee.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Fetch failed (socket closed); nothing readable."
+      },
+      {
+        "name": "Waterfront Park",
+        "url": "https://www.charleston-sc.gov/",
+        "checkedOn": "2026-12-05",
+        "reason": "City of Charleston facility pages tried showed other facilities; official park page not located."
+      },
+      {
+        "name": "Charleston historic center or old town",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in Charleston",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-first neighborhood walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local lunch",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market in Your main base in Charleston",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-focused walk through A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature dinner from United States",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tasting or cooking experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided market walk in Your main base in Charleston",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-cost local meal in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free neighborhood wandering",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A casual cafe stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Charleston",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private food walk or cooking class",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for a day trip",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Charleston",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Charleston",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Charleston",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly market walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food hall everyone can browse",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short neighborhood walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure afternoon",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to Charleston historic center or old town",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Charleston market or cafe",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided food walk through A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class or tasting",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Charleston",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in United States",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Charleston",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Charleston historic center or old town",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Charleston",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Charleston historic center or old town",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Charleston",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Charleston historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Charleston",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United States near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Charleston",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Charleston",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Charleston historic center or old town",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Charleston",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Fort Sumter Visitor Center at Liberty Square": {
+        "url": "https://www.nps.gov/fosu/planyourvisit/hours.htm",
+        "sourceType": "official public operator (National Park Service)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "NPS hours page \"Last updated: July 31, 2026\". \"Fort Sumter Tours provides the only National Park Service authorized access to Fort Sumter\", departing from Liberty Square and Patriots Point; NPS recommends buying tickets before your visit."
+      },
+      "Fort Moultrie": {
+        "url": "https://www.nps.gov/fosu/planyourvisit/hours.htm",
+        "sourceType": "official public operator (National Park Service)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Same NPS hours page, \"Last updated: July 31, 2026\", lists Fort Moultrie grounds hours; park home page \"Last updated: October 1, 2026\"."
+      },
+      "South Carolina Aquarium": {
+        "url": "https://scaquarium.org/tickets",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Home page lists December 2026 events, including the Isle of Palms beach sweep described as \"the final beach sweep of 2026!\"; tickets page: \"Choose your visit date and entry time.\""
+      },
+      "Magnolia Plantation & Gardens": {
+        "url": "https://www.magnoliaplantation.com/magnolia-daily",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Daily schedule page publishes current hours for grounds, Peacock Cafe, gift shop and wildlife center; online ticket links; only 2026 reference is the footer \"© Copyright 2026\"."
+      },
+      "Nathaniel Russell House": {
+        "url": "https://www.historiccharleston.org/house-museums/nathaniel-russell-house/",
+        "sourceType": "operator's own site (Historic Charleston Foundation)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Museum News items dated August 17, 2026; tickets \"do not expire with receipt\". Large backpacks/bags and strollers not allowed on tour; \"A water bottle with a closed top is acceptable.\""
+      },
+      "Aiken-Rhett House": {
+        "url": "https://www.historiccharleston.org/house-museums/aiken-rhett-house",
+        "sourceType": "operator's own site (Historic Charleston Foundation)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Posts dated February, April and July 2026; self-paced audio tour of about 45 minutes; \"CLOSURE NOTICE: House will be closed January 25-29, 2027 for cleaning and maintenance.\""
+      },
+      "Old Exchange & Provost Dungeon": {
+        "url": "https://www.oldexchange.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current announcements such as \"SC250 Revolutionary Passport: Available Now!\" (images uploaded in 2026); \"Admission may be purchased on site.\" Adults $16."
+      },
+      "Patriots Point Naval & Maritime Museum": {
+        "url": "https://www.patriotspoint.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "News dated December 2, 2026 and November 2026; USS Yorktown is the \"centerpiece\", with USS Laffey and the Medal of Honor Museum."
+      },
+      "Charleston City Market": {
+        "url": "https://www.thecharlestoncitymarket.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "News item dated \"12/03/26\" and event listing for \"Saturday, December 12, 2026\"; \"more than 300 vendors\"."
+      },
+      "Children's Museum of the Lowcountry": {
+        "url": "https://www.explorecml.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Events listed for \"05 December 2026\"; \"Museum Admission: $15\"; \"Advance Admission: $13\"."
+      },
+      "FIG": {
+        "url": "https://www.eatatfig.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Menus dated \"12.2.26\", \"12.1.26\" and \"11.27.2026\"; online \"Book a table\"."
+      },
+      "Husk": {
+        "url": "https://huskcharleston.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Menus \"Husk-Menu-SUPPER-12.3.26\" and \"Husk-Menu-Brunch-11.29.26\"; reservations link."
+      },
+      "Leon's Oyster Shop": {
+        "url": "https://leonsoystershop.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Menus dated 10.15.26 and 11.22.26. \"We accept reservations for parties of 6-12\"; walk-ins welcome but none over 8."
+      },
+      "Magnolias": {
+        "url": "https://www.magnoliascharleston.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Resy reservation link; site pages under 2026 paths (\"menus-2026/\")."
+      },
+      "Slightly North of Broad": {
+        "url": "https://www.snobcharleston.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current holiday hours notice (Thanksgiving, Christmas Eve, \"Christmas Day: closed\", New Year's Eve); \"Reserve today\" via Resy."
+      },
+      "Halls Chophouse (Charleston)": {
+        "url": "https://hallschophousecharleston.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current holiday hours notice and Resy booking. \"Our recommended attire is business casual\"; baseball caps not allowed in the dining rooms."
+      },
+      "Poogan's Porch": {
+        "url": "https://www.poogansporch.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"South Best of 2026\" badge, holiday hours listed, \"RESERVE A TABLE\" link."
+      },
+      "167 Raw (Charleston)": {
+        "url": "https://www.167rawoysterbar.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "New Year's Eve party booking link for 2026-12-31. \"FIRST COME FIRST SERVE. NO RESERVATIONS\""
+      },
+      "Xiao Bao Biscuit": {
+        "url": "https://www.xiaobaobiscuit.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Published opening hours and booking notice: \"NO RESERVATIONS. JUST COME.\" with one large-party booking per night; no dated 2026 content."
+      },
+      "Millers All Day (Downtown)": {
+        "url": "https://www.millersallday.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hours published and banner \"James Island Location Now Open!\"; footer still reads \"© 2022\", no 2026 date."
+      },
+      "Baba's on Cannon": {
+        "url": "https://babascharleston.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hours published for three Baba's branches; no dated 2026 content."
+      },
+      "Callie's Hot Little Biscuit (Upper King)": {
+        "url": "https://calliesbiscuits.com/pages/hlb-upper-king",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Location page with current menus and hours; footer \"© 2026 Callie's Hot Little Biscuit.\""
+      },
+      "Citrus Club at The Dewberry": {
+        "url": "https://thedewberrycharleston.com/dine/citrus-club/",
+        "sourceType": "operator's own site (The Dewberry Charleston)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hotel home page lists offers for stays December 23–29, 2026; Citrus Club: \"Seating is first come, first served. Lunch reservations are available from 12 PM – 2 PM.\""
+      },
+      "Prohibition": {
+        "url": "https://www.prohibitioncharleston.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Menus dated 6.8.26 and 7.13.26; Thanksgiving closure noted on the November music calendar. \"Reservations are limited, walk-ins are preferred.\""
+      },
+      "Second State Coffee (Downtown)": {
+        "url": "https://secondstatecoffee.com/pages/cafes_charleston",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Cafe list with current holiday-closure notice; \"Winter Seasonals Drop 12/7\" and footer \"© 2026 Second State Coffee\"."
+      },
+      "Kudu Coffee & Craft Beer": {
+        "url": "https://kuducharleston.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Published daily hours; footer reads \"© 2025\", no 2026 date."
+      }
+    }
+  },
   "Boracay, Philippines": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-05",

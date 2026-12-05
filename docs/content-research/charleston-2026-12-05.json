@@ -1,0 +1,888 @@
+{
+  "city": "Charleston, United States",
+  "checkedOn": "2026-12-05",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Fort Sumter Visitor Center at Liberty Square",
+      "kind": "landmark",
+      "url": "https://www.nps.gov/fosu/planyourvisit/hours.htm",
+      "sourceType": "official public operator (National Park Service)",
+      "address": "340 Concord Street, Charleston, SC 29401",
+      "operatingEvidence": "NPS hours page \"Last updated: July 31, 2026\". \"Fort Sumter Tours provides the only National Park Service authorized access to Fort Sumter\", departing from Liberty Square and Patriots Point; NPS recommends buying tickets before your visit.",
+      "hours": "\"open daily from 9:00 am to 4:30 pm.\" All park sites \"closed on New Year's, Thanksgiving, and Christmas Days.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Fort Moultrie",
+      "kind": "landmark",
+      "url": "https://www.nps.gov/fosu/planyourvisit/hours.htm",
+      "sourceType": "official public operator (National Park Service)",
+      "address": "Fort Moultrie / Park Headquarters: \"1214 Middle Street, Sullivan's Island, SC 29482\"",
+      "operatingEvidence": "Same NPS hours page, \"Last updated: July 31, 2026\", lists Fort Moultrie grounds hours; park home page \"Last updated: October 1, 2026\".",
+      "hours": "\"Fort Moultrie grounds, parking, and restrooms: open daily from 9:00 am - 4:30 pm.\" Closed New Year's, Thanksgiving and Christmas Days.",
+      "confidence": "medium"
+    },
+    {
+      "name": "South Carolina Aquarium",
+      "kind": "museum",
+      "url": "https://scaquarium.org/tickets",
+      "sourceType": "operator's own site",
+      "address": "100 Aquarium Wharf, Charleston, SC 29401",
+      "operatingEvidence": "Home page lists December 2026 events, including the Isle of Palms beach sweep described as \"the final beach sweep of 2026!\"; tickets page: \"Choose your visit date and entry time.\"",
+      "hours": "\"Open daily 9 a.m.–5 p.m.; last entry time is 3:30 p.m.\" \"Closed Thanksgiving Day and December 25; open 9 a.m.–1 p.m. December 24\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Magnolia Plantation & Gardens",
+      "kind": "park",
+      "url": "https://www.magnoliaplantation.com/magnolia-daily",
+      "sourceType": "operator's own site",
+      "address": "3550 Ashley River Road (On Route 61), Charleston, South Carolina 29414",
+      "operatingEvidence": "Daily schedule page publishes current hours for grounds, Peacock Cafe, gift shop and wildlife center; online ticket links; only 2026 reference is the footer \"© Copyright 2026\".",
+      "hours": "\"Hours of Operation: 9am to 4pm\"; \"Closed Thanksgiving and Christmas\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Nathaniel Russell House",
+      "kind": "museum",
+      "url": "https://www.historiccharleston.org/house-museums/nathaniel-russell-house/",
+      "sourceType": "operator's own site (Historic Charleston Foundation)",
+      "address": "\"51 Meeting Street, Charleston, SC\"",
+      "operatingEvidence": "Museum News items dated August 17, 2026; tickets \"do not expire with receipt\". Large backpacks/bags and strollers not allowed on tour; \"A water bottle with a closed top is acceptable.\"",
+      "hours": "Monday \"1 - 5 pm\", Tuesday–Sunday \"10 am - 5 pm\", \"Last admission at 4 pm\"; closed \"Thanksgiving Day, Christmas Eve and Christmas Day\" (FAQ gives slightly different Monday times).",
+      "confidence": "high"
+    },
+    {
+      "name": "Aiken-Rhett House",
+      "kind": "museum",
+      "url": "https://www.historiccharleston.org/house-museums/aiken-rhett-house",
+      "sourceType": "operator's own site (Historic Charleston Foundation)",
+      "address": "\"48 Elizabeth St, Charleston, SC\"",
+      "operatingEvidence": "Posts dated February, April and July 2026; self-paced audio tour of about 45 minutes; \"CLOSURE NOTICE: House will be closed January 25-29, 2027 for cleaning and maintenance.\"",
+      "hours": "\"Monday: 1–5 pm* / Tuesday–Sunday: 10 am — 5 pm*\", \"*Last admission at 4 pm\"; closed Thanksgiving Day, Christmas Eve and Christmas Day.",
+      "confidence": "high"
+    },
+    {
+      "name": "Old Exchange & Provost Dungeon",
+      "kind": "museum",
+      "url": "https://www.oldexchange.org/",
+      "sourceType": "operator's own site",
+      "address": "122 East Bay Street Charleston, SC 29401",
+      "operatingEvidence": "Current announcements such as \"SC250 Revolutionary Passport: Available Now!\" (images uploaded in 2026); \"Admission may be purchased on site.\" Adults $16.",
+      "hours": "\"Monday - Saturday 9 AM - 5 PM\", \"Sunday 11 AM - 5 PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Patriots Point Naval & Maritime Museum",
+      "kind": "museum",
+      "url": "https://www.patriotspoint.org/",
+      "sourceType": "operator's own site",
+      "address": "40 Patriots Point Road, Mount Pleasant, South Carolina 29464",
+      "operatingEvidence": "News dated December 2, 2026 and November 2026; USS Yorktown is the \"centerpiece\", with USS Laffey and the Medal of Honor Museum.",
+      "hours": "\"Museum Open Daily 10 am - 5 pm\"; \"Ticket Window Closes at 4 PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Charleston City Market",
+      "kind": "market",
+      "url": "https://www.thecharlestoncitymarket.com/",
+      "sourceType": "operator's own site",
+      "address": "188 Meeting Street, Charleston, SC 29401",
+      "operatingEvidence": "News item dated \"12/03/26\" and event listing for \"Saturday, December 12, 2026\"; \"more than 300 vendors\".",
+      "hours": "Day Market \"Open daily 9:30-5:30 pm\" (home page also says 9:30-5:00 pm); Night Market \"Fri & Saturday Night 6:30-10:30 pm\"; \"Open every day except December 25\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Children's Museum of the Lowcountry",
+      "kind": "museum",
+      "url": "https://www.explorecml.org/",
+      "sourceType": "operator's own site",
+      "address": "25 Ann Street, Charleston, SC (page gives both 29405 and 29403 ZIP codes)",
+      "operatingEvidence": "Events listed for \"05 December 2026\"; \"Museum Admission: $15\"; \"Advance Admission: $13\".",
+      "hours": "Monday–Saturday 10 am - 5 pm (9-10 am members only); Sunday 12 noon - 5 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "FIG",
+      "kind": "meal",
+      "url": "https://www.eatatfig.com/",
+      "sourceType": "operator's own site",
+      "address": "232 Meeting Street, Charleston, SC 29401",
+      "operatingEvidence": "Menus dated \"12.2.26\", \"12.1.26\" and \"11.27.2026\"; online \"Book a table\".",
+      "hours": "\"Tuesday through Saturday\" \"5PM — 10:30PM\"; \"Closed Sundays and Mondays\"; closed Thanksgiving Day, Christmas Eve and Christmas Day",
+      "confidence": "high"
+    },
+    {
+      "name": "Husk",
+      "kind": "meal",
+      "url": "https://huskcharleston.com/",
+      "sourceType": "operator's own site",
+      "address": "76 Queen St, Charleston, SC",
+      "operatingEvidence": "Menus \"Husk-Menu-SUPPER-12.3.26\" and \"Husk-Menu-Brunch-11.29.26\"; reservations link.",
+      "hours": "\"Dinner: 5pm - 10pm\"; \"Brunch: 10am-2pm Sat-Sun\"; \"Bar & Patio: 4pm-10pm Sun-Thu\", \"4pm-11pm Fri-Sat\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Leon's Oyster Shop",
+      "kind": "meal",
+      "url": "https://leonsoystershop.com/",
+      "sourceType": "operator's own site",
+      "address": "698 King St (\"Corner of King & I\"), Charleston",
+      "operatingEvidence": "Menus dated 10.15.26 and 11.22.26. \"We accept reservations for parties of 6-12\"; walk-ins welcome but none over 8.",
+      "hours": "\"7 Days\" \"11am-10pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Magnolias",
+      "kind": "meal",
+      "url": "https://www.magnoliascharleston.com/",
+      "sourceType": "operator's own site",
+      "address": "185 East Bay Street, Charleston",
+      "operatingEvidence": "Resy reservation link; site pages under 2026 paths (\"menus-2026/\").",
+      "hours": "\"lunch Monday through Saturday, brunch on Sundays, and dinner nightly\" (times not published)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Slightly North of Broad",
+      "kind": "meal",
+      "url": "https://www.snobcharleston.com/",
+      "sourceType": "operator's own site",
+      "address": "192 East Bay Street, Charleston, SC 29401",
+      "operatingEvidence": "Current holiday hours notice (Thanksgiving, Christmas Eve, \"Christmas Day: closed\", New Year's Eve); \"Reserve today\" via Resy.",
+      "hours": "Mon–Sat \"11:00 AM - 10:00 PM\"; Sun \"10:30 AM - 10:00 PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Halls Chophouse (Charleston)",
+      "kind": "meal",
+      "url": "https://hallschophousecharleston.com/",
+      "sourceType": "operator's own site",
+      "address": "434 King Street, Charleston, SC 29403",
+      "operatingEvidence": "Current holiday hours notice and Resy booking. \"Our recommended attire is business casual\"; baseball caps not allowed in the dining rooms.",
+      "hours": "Dinner Mon–Thu 4:00 pm - 11:00 pm, Fri 4:00 pm - 12:00 am, Sat 4:30 pm - 12:00 am, Sun 4:30 pm - 11:00 pm; Saturday lunch 11:00 am - 2:30 pm; Sunday brunch 10:00 am - 2:00 pm; \"CHRISTMAS DAY closed\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Poogan's Porch",
+      "kind": "meal",
+      "url": "https://www.poogansporch.com/",
+      "sourceType": "operator's own site",
+      "address": "72 Queen Street, Charleston, South Carolina 29401",
+      "operatingEvidence": "\"South Best of 2026\" badge, holiday hours listed, \"RESERVE A TABLE\" link.",
+      "hours": "\"Brunch served daily from 9am - 3pm\"; \"Dinner served nightly from 4:30pm - 9:30pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "167 Raw (Charleston)",
+      "kind": "meal",
+      "url": "https://www.167rawoysterbar.com/",
+      "sourceType": "operator's own site",
+      "address": "193 King Street, Charleston, SC 29401",
+      "operatingEvidence": "New Year's Eve party booking link for 2026-12-31. \"FIRST COME FIRST SERVE. NO RESERVATIONS\"",
+      "hours": "\"Mon - Sat: 11AM - 11PM\"; \"Closed Sundays\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Xiao Bao Biscuit",
+      "kind": "meal",
+      "url": "https://www.xiaobaobiscuit.com/",
+      "sourceType": "operator's own site",
+      "address": "224 Rutledge Ave, corner of Spring St, Charleston",
+      "operatingEvidence": "Published opening hours and booking notice: \"NO RESERVATIONS. JUST COME.\" with one large-party booking per night; no dated 2026 content.",
+      "hours": "\"Open 6 DAYS A WEEK, 11am - 10PM, Closed sundays.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Millers All Day (Downtown)",
+      "kind": "meal",
+      "url": "https://www.millersallday.com/",
+      "sourceType": "operator's own site",
+      "address": "120 King St., Charleston, SC 29401",
+      "operatingEvidence": "Hours published and banner \"James Island Location Now Open!\"; footer still reads \"© 2022\", no 2026 date.",
+      "hours": "\"Monday - Friday\" \"8am - 3pm\"; \"Saturday - Sunday\" \"8am - 4pm\" (per website; page undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Baba's on Cannon",
+      "kind": "cafe",
+      "url": "https://babascharleston.com/",
+      "sourceType": "operator's own site",
+      "address": "11 Cannon Street, Charleston, SC 29403",
+      "operatingEvidence": "Hours published for three Baba's branches; no dated 2026 content.",
+      "hours": "\"7a-8p tues-thurs, 7a-10p fri-sat, 7a-6p sun (closed mon)\" (per website; page undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Callie's Hot Little Biscuit (Upper King)",
+      "kind": "bakery",
+      "url": "https://calliesbiscuits.com/pages/hlb-upper-king",
+      "sourceType": "operator's own site",
+      "address": "476 1/2 King St Charleston, SC 29401",
+      "operatingEvidence": "Location page with current menus and hours; footer \"© 2026 Callie's Hot Little Biscuit.\"",
+      "hours": "\"Open daily, 8AM - 2PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Citrus Club at The Dewberry",
+      "kind": "bar",
+      "url": "https://thedewberrycharleston.com/dine/citrus-club/",
+      "sourceType": "operator's own site (The Dewberry Charleston)",
+      "address": "The Dewberry, 334 Meeting Street, Charleston, SC 29403, \"8th floor terrace\"",
+      "operatingEvidence": "Hotel home page lists offers for stays December 23–29, 2026; Citrus Club: \"Seating is first come, first served. Lunch reservations are available from 12 PM – 2 PM.\"",
+      "hours": "\"Sunday – WEDNESDAY | 12 PM – 8 PM\"; \"Thursday – Saturday | 12 pm – 10 pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Prohibition",
+      "kind": "bar",
+      "url": "https://www.prohibitioncharleston.com/",
+      "sourceType": "operator's own site",
+      "address": "547 King St, Charleston, SC 29403",
+      "operatingEvidence": "Menus dated 6.8.26 and 7.13.26; Thanksgiving closure noted on the November music calendar. \"Reservations are limited, walk-ins are preferred.\"",
+      "hours": "\"Mon - wed 4pm - Close\"; \"thurs - Sunday 11am - close\"; closed on Christmas Day per December calendar",
+      "confidence": "high"
+    },
+    {
+      "name": "Second State Coffee (Downtown)",
+      "kind": "cafe",
+      "url": "https://secondstatecoffee.com/pages/cafes_charleston",
+      "sourceType": "operator's own site",
+      "address": "70.5 Beaufain St Charleston, SC 29401",
+      "operatingEvidence": "Cafe list with current holiday-closure notice; \"Winter Seasonals Drop 12/7\" and footer \"© 2026 Second State Coffee\".",
+      "hours": "\"Open 7 am - 5 pm Weekdays 8 am - 5pm Weekends\" (stated for all cafes); \"Holiday Closures: Thanksgiving Day, Christmas Eve, Christmas Day\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kudu Coffee & Craft Beer",
+      "kind": "cafe",
+      "url": "https://kuducharleston.com/",
+      "sourceType": "operator's own site",
+      "address": "4 Vanderhorst St Charleston, SC 29403",
+      "operatingEvidence": "Published daily hours; footer reads \"© 2025\", no 2026 date.",
+      "hours": "\"Mon - Sun\" \"7:00 am – 8:00 pm\" (per website; page not dated 2026)",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Gibbes Museum of Art",
+      "reason": "Official site refused automated reading (HTTP 403); not evidence of closure.",
+      "url": "https://www.gibbesmuseum.org/visit/"
+    },
+    {
+      "name": "The Charleston Museum",
+      "reason": "Official site refused automated reading (HTTP 403); not evidence of closure.",
+      "url": "https://www.charlestonmuseum.org/"
+    },
+    {
+      "name": "Middleton Place",
+      "reason": "Official site refused automated reading (HTTP 403); not evidence of closure.",
+      "url": "https://www.middletonplace.org/"
+    },
+    {
+      "name": "International African American Museum",
+      "reason": "Official site refused automated reading (HTTP 403); not evidence of closure.",
+      "url": "https://iaamuseum.org/visit/"
+    },
+    {
+      "name": "Peninsula Grill",
+      "reason": "Official site: \"Peninsula Grill is temporarily closed for renovation.\" No reopening date.",
+      "url": "https://peninsulagrill.com/"
+    },
+    {
+      "name": "The Gin Joint",
+      "reason": "Fetch safety check rate-limited twice; site not read. Not evidence of closure.",
+      "url": "https://www.theginjoint.com/"
+    },
+    {
+      "name": "Hannibal's Kitchen",
+      "reason": "Fetch safety check rate-limited; site not read. Not evidence of closure.",
+      "url": "https://www.hannibalkitchen.com/"
+    },
+    {
+      "name": "The Cocktail Club",
+      "reason": "Address shown (479 King Street) but no hours, booking or 2026 content readable; operating evidence insufficient.",
+      "url": "https://www.thecocktailclubcharleston.com/"
+    },
+    {
+      "name": "The Rooftop Bar at The Vendue",
+      "reason": "Address shown (19 Vendue Range) but no hours, booking or dated content readable for the bar; operating evidence insufficient.",
+      "url": "https://www.thevendue.com/dine/"
+    },
+    {
+      "name": "Rodney Scott's BBQ (King Street)",
+      "reason": "Official site returned an empty page; nothing readable.",
+      "url": "https://rodneyscottsbbq.com/"
+    },
+    {
+      "name": "Sugar Bakeshop",
+      "reason": "Certificate error on official domain; not bypassed.",
+      "url": "https://www.sugarbake.com/"
+    },
+    {
+      "name": "Brown's Court Bakery",
+      "reason": "Official domain did not resolve (DNS failure); not evidence of closure.",
+      "url": "https://brownscourtbakery.com/"
+    },
+    {
+      "name": "Harbinger Cafe",
+      "reason": "Domain tried did not resolve (DNS failure); official site not confirmed.",
+      "url": "https://www.harbingercafe.com/"
+    },
+    {
+      "name": "Saint Germain French Pastry",
+      "reason": "Domain tried did not resolve (DNS failure); official site not confirmed.",
+      "url": "https://www.saintgermaincharleston.com/"
+    },
+    {
+      "name": "Normandy Farm Bakery",
+      "reason": "Domain tried shows a domain-expiry page; official site not identified. Not evidence of closure.",
+      "url": "https://www.normandyfarmbakery.com/"
+    },
+    {
+      "name": "Bertha's Kitchen",
+      "reason": "Domain tried redirects to a domain-sale page; official site not identified. Not evidence of closure.",
+      "url": "https://www.berthaskitchen.com/"
+    },
+    {
+      "name": "Black Tap Coffee",
+      "reason": "Fetch failed (socket closed); nothing readable.",
+      "url": "https://www.blacktapcoffee.com/"
+    },
+    {
+      "name": "Waterfront Park",
+      "reason": "City of Charleston facility pages tried showed other facilities; official park page not located.",
+      "url": "https://www.charleston-sc.gov/"
+    },
+    {
+      "name": "Charleston historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in Charleston",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-first neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local lunch",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market in Your main base in Charleston",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-focused walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature dinner from United States",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tasting or cooking experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided market walk in Your main base in Charleston",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-cost local meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free neighborhood wandering",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A casual cafe stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Charleston",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private food walk or cooking class",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for a day trip",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Charleston",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Charleston",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Charleston",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly market walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to Charleston historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Charleston market or cafe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided food walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class or tasting",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Charleston",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in United States",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Charleston",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Charleston historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Charleston",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Charleston historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Charleston",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Charleston historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Charleston",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from United States near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Charleston",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Charleston",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Charleston historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Charleston",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Fort Sumter Visitor Center at Liberty Square",
+        "Nathaniel Russell House",
+        "Patriots Point Naval & Maritime Museum",
+        "Charleston City Market"
+      ],
+      "bestFirstTimers": [
+        "Fort Sumter Visitor Center at Liberty Square",
+        "Aiken-Rhett House",
+        "Old Exchange & Provost Dungeon",
+        "Charleston City Market"
+      ],
+      "bestRestaurants": [
+        "Husk",
+        "FIG",
+        "Slightly North of Broad",
+        "Leon's Oyster Shop"
+      ],
+      "bestBudget": [
+        "Charleston City Market",
+        "Callie's Hot Little Biscuit (Upper King)",
+        "Xiao Bao Biscuit",
+        "Fort Moultrie"
+      ],
+      "bestLuxury": [
+        "Halls Chophouse (Charleston)",
+        "FIG",
+        "Husk",
+        "Citrus Club at The Dewberry"
+      ],
+      "bestCouples": [
+        "Magnolia Plantation & Gardens",
+        "Citrus Club at The Dewberry",
+        "Magnolias",
+        "Poogan's Porch"
+      ],
+      "bestKids": [
+        "South Carolina Aquarium",
+        "Children's Museum of the Lowcountry",
+        "Patriots Point Naval & Maritime Museum",
+        "Fort Moultrie"
+      ],
+      "bestSolo": [
+        "Old Exchange & Provost Dungeon",
+        "167 Raw (Charleston)",
+        "Baba's on Cannon",
+        "Kudu Coffee & Craft Beer"
+      ],
+      "bestUnique": [
+        "Fort Moultrie",
+        "Aiken-Rhett House",
+        "Magnolia Plantation & Gardens",
+        "Prohibition"
+      ],
+      "bestBreakfast": [
+        "Millers All Day (Downtown)",
+        "Poogan's Porch",
+        "Callie's Hot Little Biscuit (Upper King)",
+        "Baba's on Cannon"
+      ],
+      "bestLunch": [
+        "Leon's Oyster Shop",
+        "167 Raw (Charleston)",
+        "Slightly North of Broad",
+        "Magnolias"
+      ],
+      "bestDinner": [
+        "FIG",
+        "Husk",
+        "Xiao Bao Biscuit",
+        "Halls Chophouse (Charleston)"
+      ],
+      "bestCocktails": [
+        "Citrus Club at The Dewberry",
+        "Prohibition",
+        "Husk"
+      ],
+      "bestBakeries": [
+        "Callie's Hot Little Biscuit (Upper King)"
+      ],
+      "bestCoffee": [
+        "Second State Coffee (Downtown)",
+        "Kudu Coffee & Craft Beer"
+      ]
+    },
+    "queries": {
+      "Fort Sumter Visitor Center at Liberty Square": "Fort Sumter Visitor Center Liberty Square 340 Concord Street Charleston",
+      "Fort Moultrie": "Fort Moultrie 1214 Middle Street Sullivan's Island",
+      "South Carolina Aquarium": "South Carolina Aquarium 100 Aquarium Wharf Charleston",
+      "Magnolia Plantation & Gardens": "Magnolia Plantation & Gardens 3550 Ashley River Road Charleston",
+      "Nathaniel Russell House": "Nathaniel Russell House 51 Meeting Street Charleston",
+      "Aiken-Rhett House": "Aiken-Rhett House 48 Elizabeth Street Charleston",
+      "Old Exchange & Provost Dungeon": "Old Exchange & Provost Dungeon 122 East Bay Street Charleston",
+      "Patriots Point Naval & Maritime Museum": "Patriots Point Naval & Maritime Museum 40 Patriots Point Road Mount Pleasant",
+      "Charleston City Market": "Charleston City Market 188 Meeting Street Charleston",
+      "Children's Museum of the Lowcountry": "Children's Museum of the Lowcountry 25 Ann Street Charleston",
+      "FIG": "FIG 232 Meeting Street Charleston",
+      "Husk": "Husk 76 Queen Street Charleston",
+      "Leon's Oyster Shop": "Leon's Oyster Shop 698 King Street Charleston",
+      "Magnolias": "Magnolias 185 East Bay Street Charleston",
+      "Slightly North of Broad": "Slightly North of Broad 192 East Bay Street Charleston",
+      "Halls Chophouse (Charleston)": "Halls Chophouse 434 King Street Charleston",
+      "Poogan's Porch": "Poogan's Porch 72 Queen Street Charleston",
+      "167 Raw (Charleston)": "167 Raw 193 King Street Charleston",
+      "Xiao Bao Biscuit": "Xiao Bao Biscuit 224 Rutledge Avenue Charleston",
+      "Millers All Day (Downtown)": "Millers All Day 120 King Street Charleston",
+      "Baba's on Cannon": "Baba's on Cannon 11 Cannon Street Charleston",
+      "Callie's Hot Little Biscuit (Upper King)": "Callie's Hot Little Biscuit 476 1/2 King Street Charleston",
+      "Citrus Club at The Dewberry": "Citrus Club The Dewberry 334 Meeting Street Charleston",
+      "Prohibition": "Prohibition 547 King Street Charleston",
+      "Second State Coffee (Downtown)": "Second State Coffee 70.5 Beaufain Street Charleston",
+      "Kudu Coffee & Craft Beer": "Kudu Coffee & Craft Beer 4 Vanderhorst Street Charleston"
+    },
+    "summary": "Forts, house museums, a naval museum and an aquarium, with breakfast spots, dinners, cocktail bars and coffee checked against their own websites.",
+    "highlights": [
+      "Fort Sumter Visitor Center at Liberty Square",
+      "Nathaniel Russell House",
+      "Patriots Point Naval & Maritime Museum",
+      "South Carolina Aquarium"
+    ],
+    "tip": "Buy Fort Sumter ferry tickets from Fort Sumter Tours before you go, and plan dinners around closing days: FIG is closed Sundays and Mondays, and Xiao Bao Biscuit and 167 Raw are closed Sundays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Sundays and Mondays",
+        "copy": "FIG is closed Sundays and Mondays, Xiao Bao Biscuit and 167 Raw are closed Sundays, and Baba's on Cannon is closed Mondays. The South Carolina Aquarium and Magnolia Plantation & Gardens both close on Thanksgiving and Christmas Day."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Fort Sumter ferry and timed aquarium entry",
+        "copy": "The National Park Service says Fort Sumter Tours provides the only authorized access to Fort Sumter and recommends buying tickets before your visit. At the South Carolina Aquarium you choose a visit date and entry time, and last entry is 3:30 p.m."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "No reservations at several tables",
+        "copy": "167 Raw and Xiao Bao Biscuit take no reservations, and Citrus Club at The Dewberry seats first come, first served outside its 12–2 PM lunch bookings. Leon's Oyster Shop takes reservations only for parties of 6 to 12."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress code and bag limits",
+        "copy": "Halls Chophouse recommends business casual and does not allow baseball caps in its dining rooms. At the Nathaniel Russell House and Aiken-Rhett House, large bags and strollers stay at the front desk and only a closed water bottle is allowed."
+      }
+    ],
+    "dek": "Buy Fort Sumter ferry tickets ahead, book a timed aquarium slot, and plan dinners around Sunday and Monday closures.",
+    "intro": [
+      "Charleston rewards you for planning around opening hours and ferry times. Fort Sumter can only be reached by boat: the National Park Service says Fort Sumter Tours provides the only authorized access, with departures from the Fort Sumter Visitor Center at Liberty Square and from Patriots Point, and it recommends buying tickets before your visit. The Liberty Square visitor center on Concord Street opens daily from 9:00 am to 4:30 pm, as do the Fort Moultrie grounds on Sullivan's Island. All park sites close on New Year's Day, Thanksgiving and Christmas Day.",
+      "Historic Charleston Foundation runs two house museums: the Nathaniel Russell House on Meeting Street and the Aiken-Rhett House on Elizabeth Street. Both list Monday hours of 1–5 pm and Tuesday to Sunday hours of 10 am–5 pm, with last admission at 4 pm, and both close on Thanksgiving Day, Christmas Eve and Christmas Day. Large bags and strollers must stay at the front desk. The Aiken-Rhett House will also close from January 25 to 29, 2027 for maintenance. Nearby, the Old Exchange & Provost Dungeon on East Bay Street opens every day and sells admission on site.",
+      "Across the harbor in Mount Pleasant, Patriots Point Naval & Maritime Museum, built around the USS Yorktown, opens daily from 10 am to 5 pm, and its ticket window closes at 4 PM. Back downtown, the South Carolina Aquarium opens daily from 9 a.m. to 5 p.m. with last entry at 3:30 p.m., and you pick an entry time when you buy. With younger children, the Children's Museum of the Lowcountry on Ann Street charges less for advance admission than at the door. Magnolia Plantation & Gardens on Ashley River Road opens from 9am to 4pm.",
+      "For dinner, FIG on Meeting Street serves Tuesday to Saturday and is closed Sundays and Mondays, while Xiao Bao Biscuit on Rutledge Avenue and 167 Raw on King Street close on Sundays and take no reservations. Leon's Oyster Shop books only parties of 6 to 12, and Halls Chophouse recommends business casual. For drinks, Citrus Club sits on The Dewberry's 8th-floor terrace and seats first come, first served, and Prohibition on King Street says walk-ins are preferred. Mornings are easy: Callie's Hot Little Biscuit on Upper King opens daily from 8AM."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the Fort Sumter Visitor Center at Liberty Square, open daily 9:00 am to 4:30 pm, then walk to the Nathaniel Russell House on Meeting Street."
+      ],
+      [
+        "A slower morning",
+        "Callie's Hot Little Biscuit on Upper King opens daily at 8AM, and Second State Coffee says its cafes, including Beaufain Street, open at 7 am on weekdays."
+      ],
+      [
+        "Before booking",
+        "Check closing days: FIG is closed Sundays and Mondays, Xiao Bao Biscuit and 167 Raw are closed Sundays, and Baba's on Cannon is closed Mondays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Gibbes Museum of Art, The Charleston Museum, Middleton Place and the International African American Museum refused automated reading (HTTP 403); The Gin Joint and Hannibal's Kitchen could not be read because the fetch safety check was rate-limited; Sugar Bakeshop had a certificate error; Rodney Scott's BBQ returned an empty page; several bakery and cafe domains did not resolve. None of these failures is evidence of closure. Peninsula Grill is temporarily closed for renovation. Some pages were published only partially: Magnolias gives service days but no times; Millers All Day, Baba's on Cannon, Xiao Bao Biscuit and Kudu Coffee & Craft Beer publish hours on pages without a 2026 date, so those hours are attributed to their websites; Second State Coffee gives one set of hours for all its cafes; the Historic Charleston Foundation FAQs give slightly different Monday times and last-tour times from the main hours; the Charleston City Market gives two different day-market closing times; and the Children's Museum of the Lowcountry lists two ZIP codes.",
+  "injectionLikeText": []
+}

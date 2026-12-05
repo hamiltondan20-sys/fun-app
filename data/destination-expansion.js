@@ -15534,4 +15534,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Charleston, United States: source review of 2026-12-05 (docs/content-research/charleston-2026-12-05.md).
+  {
+    const cityKey = "Charleston, United States";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Fort Sumter Visitor Center at Liberty Square","Nathaniel Russell House","Patriots Point Naval & Maritime Museum","Charleston City Market"],
+      bestFirstTimers: ["Fort Sumter Visitor Center at Liberty Square","Aiken-Rhett House","Old Exchange & Provost Dungeon","Charleston City Market"],
+      bestRestaurants: ["Husk","FIG","Slightly North of Broad","Leon's Oyster Shop"],
+      bestBudget: ["Charleston City Market","Callie's Hot Little Biscuit (Upper King)","Xiao Bao Biscuit","Fort Moultrie"],
+      bestLuxury: ["Halls Chophouse (Charleston)","FIG","Husk","Citrus Club at The Dewberry"],
+      bestCouples: ["Magnolia Plantation & Gardens","Citrus Club at The Dewberry","Magnolias","Poogan's Porch"],
+      bestKids: ["South Carolina Aquarium","Children's Museum of the Lowcountry","Patriots Point Naval & Maritime Museum","Fort Moultrie"],
+      bestSolo: ["Old Exchange & Provost Dungeon","167 Raw (Charleston)","Baba's on Cannon","Kudu Coffee & Craft Beer"],
+      bestUnique: ["Fort Moultrie","Aiken-Rhett House","Magnolia Plantation & Gardens","Prohibition"],
+      bestBreakfast: ["Millers All Day (Downtown)","Poogan's Porch","Callie's Hot Little Biscuit (Upper King)","Baba's on Cannon"],
+      bestLunch: ["Leon's Oyster Shop","167 Raw (Charleston)","Slightly North of Broad","Magnolias"],
+      bestDinner: ["FIG","Husk","Xiao Bao Biscuit","Halls Chophouse (Charleston)"],
+      bestCocktails: ["Citrus Club at The Dewberry","Prohibition","Husk"],
+      bestBakeries: ["Callie's Hot Little Biscuit (Upper King)"],
+      bestCoffee: ["Second State Coffee (Downtown)","Kudu Coffee & Craft Beer"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Fort Sumter Visitor Center at Liberty Square": "Fort Sumter Visitor Center Liberty Square 340 Concord Street Charleston",
+      "Nathaniel Russell House": "Nathaniel Russell House 51 Meeting Street Charleston",
+      "Patriots Point Naval & Maritime Museum": "Patriots Point Naval & Maritime Museum 40 Patriots Point Road Mount Pleasant",
+      "Charleston City Market": "Charleston City Market 188 Meeting Street Charleston",
+      "Aiken-Rhett House": "Aiken-Rhett House 48 Elizabeth Street Charleston",
+      "Old Exchange & Provost Dungeon": "Old Exchange & Provost Dungeon 122 East Bay Street Charleston",
+      "Husk": "Husk 76 Queen Street Charleston",
+      "FIG": "FIG 232 Meeting Street Charleston",
+      "Slightly North of Broad": "Slightly North of Broad 192 East Bay Street Charleston",
+      "Leon's Oyster Shop": "Leon's Oyster Shop 698 King Street Charleston",
+      "Callie's Hot Little Biscuit (Upper King)": "Callie's Hot Little Biscuit 476 1/2 King Street Charleston",
+      "Xiao Bao Biscuit": "Xiao Bao Biscuit 224 Rutledge Avenue Charleston",
+      "Fort Moultrie": "Fort Moultrie 1214 Middle Street Sullivan's Island",
+      "Halls Chophouse (Charleston)": "Halls Chophouse 434 King Street Charleston",
+      "Citrus Club at The Dewberry": "Citrus Club The Dewberry 334 Meeting Street Charleston",
+      "Magnolia Plantation & Gardens": "Magnolia Plantation & Gardens 3550 Ashley River Road Charleston",
+      "Magnolias": "Magnolias 185 East Bay Street Charleston",
+      "Poogan's Porch": "Poogan's Porch 72 Queen Street Charleston",
+      "South Carolina Aquarium": "South Carolina Aquarium 100 Aquarium Wharf Charleston",
+      "Children's Museum of the Lowcountry": "Children's Museum of the Lowcountry 25 Ann Street Charleston",
+      "167 Raw (Charleston)": "167 Raw 193 King Street Charleston",
+      "Baba's on Cannon": "Baba's on Cannon 11 Cannon Street Charleston",
+      "Kudu Coffee & Craft Beer": "Kudu Coffee & Craft Beer 4 Vanderhorst Street Charleston",
+      "Prohibition": "Prohibition 547 King Street Charleston",
+      "Millers All Day (Downtown)": "Millers All Day 120 King Street Charleston",
+      "Second State Coffee (Downtown)": "Second State Coffee 70.5 Beaufain Street Charleston"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Charleston" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Forts, house museums, a naval museum and an aquarium, with breakfast spots, dinners, cocktail bars and coffee checked against their own websites.";
+    cityGuide.highlights = ["Fort Sumter Visitor Center at Liberty Square","Nathaniel Russell House","Patriots Point Naval & Maritime Museum","South Carolina Aquarium"];
+    cityGuide.tip = "Buy Fort Sumter ferry tickets from Fort Sumter Tours before you go, and plan dinners around closing days: FIG is closed Sundays and Mondays, and Xiao Bao Biscuit and 167 Raw are closed Sundays.";
+    data.destinationFacts[cityKey] = "Buy Fort Sumter ferry tickets from Fort Sumter Tours before you go, and plan dinners around closing days: FIG is closed Sundays and Mondays, and Xiao Bao Biscuit and 167 Raw are closed Sundays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Forts, house museums, a naval museum and an aquarium, with breakfast spots, dinners, cocktail bars and coffee checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Sundays and Mondays",
+        "copy": "FIG is closed Sundays and Mondays, Xiao Bao Biscuit and 167 Raw are closed Sundays, and Baba's on Cannon is closed Mondays. The South Carolina Aquarium and Magnolia Plantation & Gardens both close on Thanksgiving and Christmas Day."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Fort Sumter ferry and timed aquarium entry",
+        "copy": "The National Park Service says Fort Sumter Tours provides the only authorized access to Fort Sumter and recommends buying tickets before your visit. At the South Carolina Aquarium you choose a visit date and entry time, and last entry is 3:30 p.m."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "No reservations at several tables",
+        "copy": "167 Raw and Xiao Bao Biscuit take no reservations, and Citrus Club at The Dewberry seats first come, first served outside its 12–2 PM lunch bookings. Leon's Oyster Shop takes reservations only for parties of 6 to 12."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress code and bag limits",
+        "copy": "Halls Chophouse recommends business casual and does not allow baseball caps in its dining rooms. At the Nathaniel Russell House and Aiken-Rhett House, large bags and strollers stay at the front desk and only a closed water bottle is allowed."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Buy Fort Sumter ferry tickets ahead, book a timed aquarium slot, and plan dinners around Sunday and Monday closures.",
+      intro: [
+        "Charleston rewards you for planning around opening hours and ferry times. Fort Sumter can only be reached by boat: the National Park Service says Fort Sumter Tours provides the only authorized access, with departures from the Fort Sumter Visitor Center at Liberty Square and from Patriots Point, and it recommends buying tickets before your visit. The Liberty Square visitor center on Concord Street opens daily from 9:00 am to 4:30 pm, as do the Fort Moultrie grounds on Sullivan's Island. All park sites close on New Year's Day, Thanksgiving and Christmas Day.",
+        "Historic Charleston Foundation runs two house museums: the Nathaniel Russell House on Meeting Street and the Aiken-Rhett House on Elizabeth Street. Both list Monday hours of 1–5 pm and Tuesday to Sunday hours of 10 am–5 pm, with last admission at 4 pm, and both close on Thanksgiving Day, Christmas Eve and Christmas Day. Large bags and strollers must stay at the front desk. The Aiken-Rhett House will also close from January 25 to 29, 2027 for maintenance. Nearby, the Old Exchange & Provost Dungeon on East Bay Street opens every day and sells admission on site.",
+        "Across the harbor in Mount Pleasant, Patriots Point Naval & Maritime Museum, built around the USS Yorktown, opens daily from 10 am to 5 pm, and its ticket window closes at 4 PM. Back downtown, the South Carolina Aquarium opens daily from 9 a.m. to 5 p.m. with last entry at 3:30 p.m., and you pick an entry time when you buy. With younger children, the Children's Museum of the Lowcountry on Ann Street charges less for advance admission than at the door. Magnolia Plantation & Gardens on Ashley River Road opens from 9am to 4pm.",
+        "For dinner, FIG on Meeting Street serves Tuesday to Saturday and is closed Sundays and Mondays, while Xiao Bao Biscuit on Rutledge Avenue and 167 Raw on King Street close on Sundays and take no reservations. Leon's Oyster Shop books only parties of 6 to 12, and Halls Chophouse recommends business casual. For drinks, Citrus Club sits on The Dewberry's 8th-floor terrace and seats first come, first served, and Prohibition on King Street says walk-ins are preferred. Mornings are easy: Callie's Hot Little Biscuit on Upper King opens daily from 8AM."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Fort Sumter Visitor Center at Liberty Square, open daily 9:00 am to 4:30 pm, then walk to the Nathaniel Russell House on Meeting Street."
+        ],
+        [
+          "A slower morning",
+          "Callie's Hot Little Biscuit on Upper King opens daily at 8AM, and Second State Coffee says its cafes, including Beaufain Street, open at 7 am on weekdays."
+        ],
+        [
+          "Before booking",
+          "Check closing days: FIG is closed Sundays and Mondays, Xiao Bao Biscuit and 167 Raw are closed Sundays, and Baba's on Cannon is closed Mondays."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
