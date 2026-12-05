@@ -5,6 +5,686 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Savannah, United States": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-05",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The SCAD Museum of Art site refused automated reading (403), and the Elizabeth on 37th, Perch (Alida Hotel) and The Pie Society pages returned nothing readable; Back in the Day Bakery's site returned 404, and no official site was found for Auspicious Baking Company. Leopold's Ice Cream, Forsyth Park and the Cathedral Basilica were left out because no street location was readable on their official pages. Hours were not readable for Telfair Academy, the Jepson Center, the Owens-Thomas House, the Juliette Gordon Low Birthplace or Fort Pulaski. Top Deck Bar and Foxy Loxy Cafe publish conflicting hours on the same page, The Sentient Bean's address comes from its online-ordering links, and Davenport House hours come from a page copyrighted 2021. Several sites, including Mrs. Wilkes' Dining Room, Mercer-Williams House, Clary's Cafe and B. Matthew's Eatery, carry no dated content.",
+    "sourceUrls": [
+      "docs/content-research/savannah-2026-12-05.md",
+      "docs/content-research/savannah-2026-12-05.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "SCAD Museum of Art",
+        "url": "https://www.scadmoa.org/",
+        "checkedOn": "2026-12-05",
+        "reason": "official site refused automated reading (HTTP 403); not bypassed"
+      },
+      {
+        "name": "Leopold's Ice Cream",
+        "url": "https://www.leopoldsicecream.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "official homepage names branches (Broughton Street etc.) and hours but gives no street address; locations pages returned 404"
+      },
+      {
+        "name": "Back in the Day Bakery",
+        "url": "https://www.backinthedaybakery.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "official site returned HTTP 404; no official evidence of operation"
+      },
+      {
+        "name": "Forsyth Park",
+        "url": "https://www.savannahga.gov/4103/Forsyth-Park",
+        "checkedOn": "2026-12-05",
+        "reason": "City of Savannah park page gives no street location or hours, only the city's mailing address"
+      },
+      {
+        "name": "Elizabeth on 37th",
+        "url": "https://www.elizabethon37th.net/",
+        "checkedOn": "2026-12-05",
+        "reason": "official site returned nothing readable"
+      },
+      {
+        "name": "Perch (Alida Hotel)",
+        "url": "https://www.alidahotel.com/dining/perch",
+        "checkedOn": "2026-12-05",
+        "reason": "official page returned nothing readable"
+      },
+      {
+        "name": "The Pie Society",
+        "url": "https://www.thepiesociety.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "official site returned nothing readable"
+      },
+      {
+        "name": "Auspicious Baking Company",
+        "checkedOn": "2026-12-05",
+        "reason": "no official website found (guessed domain did not resolve); directory listings are not evidence"
+      },
+      {
+        "name": "Wicked Cakes",
+        "checkedOn": "2026-12-05",
+        "reason": "guessed official domain did not resolve; no official site found"
+      },
+      {
+        "name": "PERC Coffee (Savannah)",
+        "url": "https://perccoffee.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "homepage lists location names but no Savannah street address or hours"
+      },
+      {
+        "name": "Byrd Cookie Company",
+        "url": "https://www.byrdcookiecompany.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "homepage gives no current Savannah store address or hours"
+      },
+      {
+        "name": "Savannah's Candy Kitchen",
+        "url": "https://www.savannahcandy.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "readable homepage content gave no store address or hours"
+      },
+      {
+        "name": "Savannah Bee Company",
+        "url": "https://www.savannahbee.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "readable homepage content gave no store address or hours"
+      },
+      {
+        "name": "Cathedral Basilica of St. John the Baptist",
+        "url": "https://www.savannahcathedral.org/",
+        "checkedOn": "2026-12-05",
+        "reason": "homepage has 2026 notices but no street address in readable content; visiting-hours page returned 404"
+      },
+      {
+        "name": "Plant Riverside District",
+        "url": "https://www.plantriverside.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "address published (400 W River St) but no specific venues or dated operating details; left out to stay within target"
+      },
+      {
+        "name": "The Pirates' House",
+        "url": "https://www.thepirateshouse.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "only evidence is \"Open at 11am Daily\" with a 2018 copyright; insufficient current evidence"
+      },
+      {
+        "name": "A neighborhood walk in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Savannah waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects United States",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in Savannah and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Savannah cafe or market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in United States",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in Savannah and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United States near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Savannah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Telfair Academy": {
+        "url": "https://www.telfair.org/visit/",
+        "sourceType": "operator's own site (Telfair Museums)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current visitor notice: \"Telfair Academy Closing Early Saturday, December 5\" at 12pm; visit page sells tickets that \"include unlimited visits to all three sites\", valid one week."
+      },
+      "Jepson Center": {
+        "url": "https://www.telfair.org/visit/",
+        "sourceType": "operator's own site (Telfair Museums)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Listed as one of three sites on the current Telfair ticket, which is \"valid for one week\" from purchase."
+      },
+      "Owens-Thomas House & Slave Quarters": {
+        "url": "https://www.telfair.org/visit/",
+        "sourceType": "operator's own site (Telfair Museums)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Listed as one of three sites on the current Telfair ticket: \"Tickets include unlimited visits to all three sites.\""
+      },
+      "Andrew Low House": {
+        "url": "https://www.andrewlowhouse.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "2026 copyright, ticketed \"Ghost of Christmas Past 2026\" event and 2026 images."
+      },
+      "Davenport House Museum": {
+        "url": "https://www.davenporthousemuseum.org/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Visit page lists guided tour times, admission and online ticket booking; tours \"limited to 15 people\", about 70 minutes. Page copyright is 2021."
+      },
+      "Ships of the Sea Maritime Museum": {
+        "url": "https://www.shipsofthesea.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage promotes \"A Very Maritime Holiday\" and links \"Celestial Seafarers 2026\"."
+      },
+      "Juliette Gordon Low Birthplace": {
+        "url": "https://www.juliettegordonlowbirthplace.org/",
+        "sourceType": "operator's own site (Girl Scouts)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Buy Tickets\" links to live booking for guided and self-guided tours; footer copyright 2016-2024."
+      },
+      "Mercer-Williams House": {
+        "url": "https://www.mercerhouse.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Publishes a daily tour schedule: tours \"about every 20 to 40 minutes\". No dated content."
+      },
+      "First African Baptist Church": {
+        "url": "https://www.firstafricanbc.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"2026 tour times\": Monday through Saturday at 1:00 pm; footer \"Copyright 2017-26\"."
+      },
+      "American Prohibition Museum": {
+        "url": "https://www.americanprohibitionmuseum.com/",
+        "sourceType": "operator's own site (Historic Tours of America)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Live ticket options (Museum Ticket Only from $17.57, guided tours, VIP); footer \"(c)2026 Historic Tours of America\"; open \"364 days a year\", closed St. Patrick's Day."
+      },
+      "Savannah History Museum": {
+        "url": "https://www.chsgeorgia.org/",
+        "sourceType": "official operator (Coastal Heritage Society)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Calendar lists \"SHM: Guided Programming\" on December 5, 2026, 10:30am-2:00pm."
+      },
+      "Georgia State Railroad Museum": {
+        "url": "https://www.chsgeorgia.org/",
+        "sourceType": "official operator (Coastal Heritage Society)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Listed with hours on the 2026 Coastal Heritage Society site, which promotes the Savannah Santa Train 2026."
+      },
+      "Old Fort Jackson": {
+        "url": "https://www.chsgeorgia.org/",
+        "sourceType": "official operator (Coastal Heritage Society)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Calendar lists \"OFJ: Daily Programming and Cannon Firings\" on December 5 and 6, 2026, 11:00am-2:00pm."
+      },
+      "Pin Point Heritage Museum": {
+        "url": "https://www.chsgeorgia.org/",
+        "sourceType": "official operator (Coastal Heritage Society)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Calendar lists \"PPHM Open\" on December 5, 2026, 9:00am-4:00pm; \"Open Thursday - Saturday\"."
+      },
+      "Wormsloe State Historic Site": {
+        "url": "https://gastateparks.org/Wormsloe",
+        "sourceType": "official public operator (Georgia State Parks, GA DNR)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Page carries 2026 notices (\"America's 250th\" celebrations through 2026, Cyber Week 2026) and current admission prices."
+      },
+      "Fort Pulaski National Monument": {
+        "url": "https://www.nps.gov/fopu/planyourvisit/fees.htm",
+        "sourceType": "official public operator (National Park Service)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Fees page (last updated December 18, 2025) lists the $10 Standard Pass and 2026 national fee-free days."
+      },
+      "Bonaventure Cemetery": {
+        "url": "https://www.savannahga.gov/864/Bonaventure-Cemetery",
+        "sourceType": "official public operator (City of Savannah, Department of Cemeteries)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "City page states it is \"open to the public daily from 8:00 a.m. to 5:00 p.m.\" No dated content."
+      },
+      "Mrs. Wilkes' Dining Room": {
+        "url": "https://www.mrswilkes.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Publishes hours, holiday closures and an annual winter break \"usually reopening February 15\"; \"A line gathers each morning\". No dated content."
+      },
+      "The Olde Pink House": {
+        "url": "https://www.theoldepinkhouserestaurant.com/menus",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Menus page with dinner, lunch, Arches and dessert menus (image files named May 2026) and OpenTable booking."
+      },
+      "Husk Savannah": {
+        "url": "https://husksavannah.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current menus dated in file names 12.2.26 (dinner), 12.01.26 (drinks), 11.29.26 (brunch); Resy booking."
+      },
+      "The Grey": {
+        "url": "https://www.thegreyrestaurant.com/dinner/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Dinner menu published, noting menus change often; booking via Resy or phone. No 2026 dates; homepage carries 2020 image paths."
+      },
+      "Vic's on the River": {
+        "url": "https://www.vicsontheriver.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Publishes daily restaurant and coffee bar hours and reservations; footer \"Copyright (c) 2026\"."
+      },
+      "Collins Quarter (Bull Street)": {
+        "url": "https://downtown.thecollinsquarter.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Publishes brunch and dinner hours, food and drink menus, and OpenTable dinner booking; brunch is \"first come, first served\"."
+      },
+      "Collins Quarter at Forsyth": {
+        "url": "https://forsythpark.thecollinsquarter.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Publishes hours and linked menus; \"Cannot request brunch reservation, regardless of the party size.\""
+      },
+      "B. Matthew's Eatery": {
+        "url": "https://www.bmatthewseatery.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Publishes breakfast, brunch and dinner hours; brunch \"Served all week long!\" No dated content."
+      },
+      "Clary's Cafe": {
+        "url": "https://www.claryscafe.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Publishes daily hours and \"we serve breakfast all day!\" No dated content."
+      },
+      "Starland Yard": {
+        "url": "https://www.starlandyard.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Lists weekly hours, three built-in restaurants (Pizzeria Vittoria, T-REX BBQ, Uncle June's), rotating food trucks and a bar; copyright 2025."
+      },
+      "Artillery": {
+        "url": "https://www.artillerybar.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Publishes current weekly hours and phone; no dated content."
+      },
+      "Alley Cat Lounge": {
+        "url": "https://www.alleycatsavannah.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Publishes weekly hours and a first-come, first-served policy; copyright 2025."
+      },
+      "Top Deck Bar": {
+        "url": "https://www.topdeckbar.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Rooftop bar with seating \"first come, first served\" and no reservations; footer \"(c) 2026 TOP DECK BAR\"."
+      },
+      "Lulu's Chocolate Bar": {
+        "url": "https://www.luluschocolatebar.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Dessert and martini bar publishing weekly hours, happy hour and a New Year's Eve event; no year stated."
+      },
+      "Savannah Coffee Roasters": {
+        "url": "https://savannahcoffee.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Publishes cafe hours; footer \"(c) 2026 Savannah Coffee Roasters\"."
+      },
+      "Gallery Espresso": {
+        "url": "https://www.galleryespresso.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current art show, Adrienne Berkland's \"Horse Girl Adjacent\", \"On Display through January 2\"; footer \"(c) Copyright 2026\"."
+      },
+      "The Sentient Bean": {
+        "url": "https://www.sentientbean.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Open 7am-7pm\" with online ordering; footer \"Copyright Sentient Bean 2026\"."
+      },
+      "Foxy Loxy Cafe": {
+        "url": "https://www.foxyloxycafe.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Coffee from The Coffee Fox Roasting Co., bakery items \"fresh daily\", tacos and kolaches; no dated content."
+      }
+    }
+  },
   "Puerto Vallarta, Mexico": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-04",

@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 139.
+- Source-verified (complete dated evidence format): 140.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 298.
-- Published destinations: 211; country hubs: 20; sitemap URLs: 240.
+- Held back: 297.
+- Published destinations: 212; country hubs: 20; sitemap URLs: 241.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -439,7 +439,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Sapporo, Japan | sapporo | source-verified | source-checked | 29 | 42 | 15 | 14 | None |
 | Sarajevo, Bosnia and Herzegovina | sarajevo | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Sardinia, Italy | sardinia | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |
-| Savannah, United States | savannah | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Savannah, United States | savannah | source-verified | source-checked | 35 | 58 | 15 | 15 | None |
 | Scottish Highlands, United Kingdom | scottish-highlands | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |
 | Seattle, United States | seattle | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Sedona, United States | sedona | held-back | ready-for-content-draft | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |

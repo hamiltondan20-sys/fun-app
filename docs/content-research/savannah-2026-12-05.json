@@ -1,0 +1,981 @@
+{
+  "city": "Savannah, United States",
+  "checkedOn": "2026-12-05",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Telfair Academy",
+      "kind": "museum",
+      "url": "https://www.telfair.org/visit/",
+      "sourceType": "operator's own site (Telfair Museums)",
+      "address": "121 Barnard St., Savannah, GA 31401",
+      "operatingEvidence": "Current visitor notice: \"Telfair Academy Closing Early Saturday, December 5\" at 12pm; visit page sells tickets that \"include unlimited visits to all three sites\", valid one week.",
+      "hours": "not published on the pages read (hours page returned 404)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Jepson Center",
+      "kind": "museum",
+      "url": "https://www.telfair.org/visit/",
+      "sourceType": "operator's own site (Telfair Museums)",
+      "address": "207 W. York St., Savannah, GA 31401 (Jepson Center & Telfair Children's Art Museum)",
+      "operatingEvidence": "Listed as one of three sites on the current Telfair ticket, which is \"valid for one week\" from purchase.",
+      "hours": "not published on the pages read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Owens-Thomas House & Slave Quarters",
+      "kind": "museum",
+      "url": "https://www.telfair.org/visit/",
+      "sourceType": "operator's own site (Telfair Museums)",
+      "address": "124 Abercorn St., Savannah, GA 31401",
+      "operatingEvidence": "Listed as one of three sites on the current Telfair ticket: \"Tickets include unlimited visits to all three sites.\"",
+      "hours": "not published on the pages read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Andrew Low House",
+      "kind": "museum",
+      "url": "https://www.andrewlowhouse.com/",
+      "sourceType": "operator's own site",
+      "address": "329 Abercorn Street at Lafayette Square, Savannah, GA 31401",
+      "operatingEvidence": "2026 copyright, ticketed \"Ghost of Christmas Past 2026\" event and 2026 images.",
+      "hours": "Monday to Saturday 10:00 a.m. to 4:00 p.m.; Sunday 12:00 p.m. to 4:00 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "Davenport House Museum",
+      "kind": "museum",
+      "url": "https://www.davenporthousemuseum.org/visit",
+      "sourceType": "operator's own site",
+      "address": "323 E. Broughton Street, Savannah, GA 31401 (entrance at the Historic Kennedy Pharmacy)",
+      "operatingEvidence": "Visit page lists guided tour times, admission and online ticket booking; tours \"limited to 15 people\", about 70 minutes. Page copyright is 2021.",
+      "hours": "Mon-Fri 11 a.m.-3:30 p.m.; Sat 10 a.m.-4 p.m.; Sun closed (from a page copyrighted 2021)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ships of the Sea Maritime Museum",
+      "kind": "museum",
+      "url": "https://www.shipsofthesea.org/",
+      "sourceType": "operator's own site",
+      "address": "41 Martin Luther King Jr. Blvd, Savannah, GA 31401",
+      "operatingEvidence": "Homepage promotes \"A Very Maritime Holiday\" and links \"Celestial Seafarers 2026\".",
+      "hours": "\"Monday - Sunday, 10-5\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Juliette Gordon Low Birthplace",
+      "kind": "museum",
+      "url": "https://www.juliettegordonlowbirthplace.org/",
+      "sourceType": "operator's own site (Girl Scouts)",
+      "address": "10 East Oglethorpe Ave, Savannah, GA 31401",
+      "operatingEvidence": "\"Buy Tickets\" links to live booking for guided and self-guided tours; footer copyright 2016-2024.",
+      "hours": "not published on the page read (hours page returned 404)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mercer-Williams House",
+      "kind": "museum",
+      "url": "https://www.mercerhouse.com/",
+      "sourceType": "operator's own site",
+      "address": "429 Bull Street, Savannah, GA (entrance behind the main house at 430 Whitaker Street)",
+      "operatingEvidence": "Publishes a daily tour schedule: tours \"about every 20 to 40 minutes\". No dated content.",
+      "hours": "Mon-Sat 10:00 am-5:00 pm (first tour 10:30, last 4:10); Sun 11:30 am-5:00 pm (first tour noon, last 4:00)",
+      "confidence": "medium"
+    },
+    {
+      "name": "First African Baptist Church",
+      "kind": "landmark",
+      "url": "https://www.firstafricanbc.com/",
+      "sourceType": "operator's own site",
+      "address": "23 Montgomery Street, Savannah, GA 31401",
+      "operatingEvidence": "\"2026 tour times\": Monday through Saturday at 1:00 pm; footer \"Copyright 2017-26\".",
+      "hours": "History tours Monday-Saturday at 1:00 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "American Prohibition Museum",
+      "kind": "museum",
+      "url": "https://www.americanprohibitionmuseum.com/",
+      "sourceType": "operator's own site (Historic Tours of America)",
+      "address": "209 W. St. Julian Street, Savannah, GA 31401",
+      "operatingEvidence": "Live ticket options (Museum Ticket Only from $17.57, guided tours, VIP); footer \"(c)2026 Historic Tours of America\"; open \"364 days a year\", closed St. Patrick's Day.",
+      "hours": "not listed on the homepage; open 364 days a year, closed on St. Patrick's Day",
+      "confidence": "high"
+    },
+    {
+      "name": "Savannah History Museum",
+      "kind": "museum",
+      "url": "https://www.chsgeorgia.org/",
+      "sourceType": "official operator (Coastal Heritage Society)",
+      "address": "303 Martin Luther King, Jr. Blvd",
+      "operatingEvidence": "Calendar lists \"SHM: Guided Programming\" on December 5, 2026, 10:30am-2:00pm.",
+      "hours": "9:00am to 4:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Georgia State Railroad Museum",
+      "kind": "museum",
+      "url": "https://www.chsgeorgia.org/",
+      "sourceType": "official operator (Coastal Heritage Society)",
+      "address": "655 Louisville Road",
+      "operatingEvidence": "Listed with hours on the 2026 Coastal Heritage Society site, which promotes the Savannah Santa Train 2026.",
+      "hours": "9:00am to 4:00pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Old Fort Jackson",
+      "kind": "landmark",
+      "url": "https://www.chsgeorgia.org/",
+      "sourceType": "official operator (Coastal Heritage Society)",
+      "address": "1 Fort Jackson Road",
+      "operatingEvidence": "Calendar lists \"OFJ: Daily Programming and Cannon Firings\" on December 5 and 6, 2026, 11:00am-2:00pm.",
+      "hours": "9:00am to 4:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Pin Point Heritage Museum",
+      "kind": "museum",
+      "url": "https://www.chsgeorgia.org/",
+      "sourceType": "official operator (Coastal Heritage Society)",
+      "address": "9924 Pin Point Avenue",
+      "operatingEvidence": "Calendar lists \"PPHM Open\" on December 5, 2026, 9:00am-4:00pm; \"Open Thursday - Saturday\".",
+      "hours": "Thursday-Saturday 9:00am to 4:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Wormsloe State Historic Site",
+      "kind": "landmark",
+      "url": "https://gastateparks.org/Wormsloe",
+      "sourceType": "official public operator (Georgia State Parks, GA DNR)",
+      "address": "7601 Skidaway Road, Savannah, GA 31406",
+      "operatingEvidence": "Page carries 2026 notices (\"America's 250th\" celebrations through 2026, Cyber Week 2026) and current admission prices.",
+      "hours": "Monday-Sunday 9 a.m.-4:45 p.m.; closed Thanksgiving and Christmas Day",
+      "confidence": "high"
+    },
+    {
+      "name": "Fort Pulaski National Monument",
+      "kind": "landmark",
+      "url": "https://www.nps.gov/fopu/planyourvisit/fees.htm",
+      "sourceType": "official public operator (National Park Service)",
+      "address": "41 Cockspur Island Road, Savannah, GA 31410",
+      "operatingEvidence": "Fees page (last updated December 18, 2025) lists the $10 Standard Pass and 2026 national fee-free days.",
+      "hours": "not published on the pages read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bonaventure Cemetery",
+      "kind": "park",
+      "url": "https://www.savannahga.gov/864/Bonaventure-Cemetery",
+      "sourceType": "official public operator (City of Savannah, Department of Cemeteries)",
+      "address": "330 Bonaventure Rd., Savannah, GA 31404",
+      "operatingEvidence": "City page states it is \"open to the public daily from 8:00 a.m. to 5:00 p.m.\" No dated content.",
+      "hours": "Daily 8:00 a.m. to 5:00 p.m.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mrs. Wilkes' Dining Room",
+      "kind": "meal",
+      "url": "https://www.mrswilkes.com/",
+      "sourceType": "operator's own site",
+      "address": "107 West Jones Street, Savannah, GA 31401",
+      "operatingEvidence": "Publishes hours, holiday closures and an annual winter break \"usually reopening February 15\"; \"A line gathers each morning\". No dated content.",
+      "hours": "Monday-Friday 11 AM-2 PM; closed listed holidays and January 1 to mid-February",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Olde Pink House",
+      "kind": "meal",
+      "url": "https://www.theoldepinkhouserestaurant.com/menus",
+      "sourceType": "operator's own site",
+      "address": "23 Abercorn Street, Savannah, Georgia",
+      "operatingEvidence": "Menus page with dinner, lunch, Arches and dessert menus (image files named May 2026) and OpenTable booking.",
+      "hours": "Lunch Tue-Sat 11:00-2:30; dinner Sun-Thu 5:00-10:30, Fri-Sat 5:00-11:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Husk Savannah",
+      "kind": "meal",
+      "url": "https://husksavannah.com/",
+      "sourceType": "operator's own site",
+      "address": "12 W. Oglethorpe Ave., Savannah, GA 31401",
+      "operatingEvidence": "Current menus dated in file names 12.2.26 (dinner), 12.01.26 (drinks), 11.29.26 (brunch); Resy booking.",
+      "hours": "Dinner daily 5pm-10pm; brunch Sat-Sun 10am-2pm; happy hour Mon-Fri 5pm-7pm",
+      "confidence": "high"
+    },
+    {
+      "name": "The Grey",
+      "kind": "meal",
+      "url": "https://www.thegreyrestaurant.com/dinner/",
+      "sourceType": "operator's own site",
+      "address": "109 Martin Luther King Jr Blvd, Savannah, GA",
+      "operatingEvidence": "Dinner menu published, noting menus change often; booking via Resy or phone. No 2026 dates; homepage carries 2020 image paths.",
+      "hours": "Tue-Sat 5pm-10pm; Sunday brunch 11am-3pm; Sunday dinner 5pm-9pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Vic's on the River",
+      "kind": "meal",
+      "url": "https://www.vicsontheriver.com/",
+      "sourceType": "operator's own site",
+      "address": "26 E Bay Street, Savannah, GA 31401",
+      "operatingEvidence": "Publishes daily restaurant and coffee bar hours and reservations; footer \"Copyright (c) 2026\".",
+      "hours": "Restaurant daily 11:00 am-10:00 pm; coffee bar daily 9:00 am-10:00 pm; closed Thanksgiving and Christmas",
+      "confidence": "medium"
+    },
+    {
+      "name": "Collins Quarter (Bull Street)",
+      "kind": "meal",
+      "url": "https://downtown.thecollinsquarter.com/",
+      "sourceType": "operator's own site",
+      "address": "151 Bull St, Savannah, GA 31401",
+      "operatingEvidence": "Publishes brunch and dinner hours, food and drink menus, and OpenTable dinner booking; brunch is \"first come, first served\".",
+      "hours": "Brunch daily 8 am-3 pm; dinner Wed and Sun 4-9 pm, Thu-Sat 4-10 pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Collins Quarter at Forsyth",
+      "kind": "meal",
+      "url": "https://forsythpark.thecollinsquarter.com/",
+      "sourceType": "operator's own site",
+      "address": "621 Drayton St., Savannah, GA 31401",
+      "operatingEvidence": "Publishes hours and linked menus; \"Cannot request brunch reservation, regardless of the party size.\"",
+      "hours": "Tue-Thu 9:00 am-3:00 pm; Fri-Mon 8:00 am-3:00 pm (food), 4:00 pm (beverage)",
+      "confidence": "medium"
+    },
+    {
+      "name": "B. Matthew's Eatery",
+      "kind": "meal",
+      "url": "https://www.bmatthewseatery.com/",
+      "sourceType": "operator's own site",
+      "address": "325 E Bay St, Savannah, GA 31401",
+      "operatingEvidence": "Publishes breakfast, brunch and dinner hours; brunch \"Served all week long!\" No dated content.",
+      "hours": "Breakfast, brunch & lunch daily 8am-3pm; dinner Tue-Thu 5pm-9pm, Fri-Sat 5pm-10pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Clary's Cafe",
+      "kind": "meal",
+      "url": "https://www.claryscafe.com/",
+      "sourceType": "operator's own site",
+      "address": "404 Abercorn St., Savannah, GA",
+      "operatingEvidence": "Publishes daily hours and \"we serve breakfast all day!\" No dated content.",
+      "hours": "8am to 2pm daily",
+      "confidence": "medium"
+    },
+    {
+      "name": "Starland Yard",
+      "kind": "market",
+      "url": "https://www.starlandyard.com/",
+      "sourceType": "operator's own site",
+      "address": "2411 De Soto Avenue, Savannah, GA",
+      "operatingEvidence": "Lists weekly hours, three built-in restaurants (Pizzeria Vittoria, T-REX BBQ, Uncle June's), rotating food trucks and a bar; copyright 2025.",
+      "hours": "Mon-Thu 5-10 pm; Fri-Sat 12-10 pm; Sun 12-9 pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Artillery",
+      "kind": "bar",
+      "url": "https://www.artillerybar.com/",
+      "sourceType": "operator's own site",
+      "address": "307 Bull Street, Savannah, GA 31401",
+      "operatingEvidence": "Publishes current weekly hours and phone; no dated content.",
+      "hours": "Mon-Thu 4:00 PM-11:00 PM; Fri-Sat 4:00 PM-12:00 AM; Sunday not listed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Alley Cat Lounge",
+      "kind": "bar",
+      "url": "https://www.alleycatsavannah.com/",
+      "sourceType": "operator's own site",
+      "address": "207 W Broughton Lane, Savannah, GA",
+      "operatingEvidence": "Publishes weekly hours and a first-come, first-served policy; copyright 2025.",
+      "hours": "Mon-Thu 4pm-1am; Fri-Sat 4pm-2am; Sunday closed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Top Deck Bar",
+      "kind": "bar",
+      "url": "https://www.topdeckbar.com/",
+      "sourceType": "operator's own site",
+      "address": "126 W. Bay Street (through the Cotton Sail Hotel lobby); River Street elevator at 125 W. River Street",
+      "operatingEvidence": "Rooftop bar with seating \"first come, first served\" and no reservations; footer \"(c) 2026 TOP DECK BAR\".",
+      "hours": "Inconsistent on page: header \"Open Daily 11am To 11pm\"; hours section Mon-Wed 4pm-10pm, Thu-Sun 11am-11pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lulu's Chocolate Bar",
+      "kind": "bar",
+      "url": "https://www.luluschocolatebar.com/",
+      "sourceType": "operator's own site",
+      "address": "42 Martin Luther King Junior Boulevard, Savannah, GA 31401",
+      "operatingEvidence": "Dessert and martini bar publishing weekly hours, happy hour and a New Year's Eve event; no year stated.",
+      "hours": "Downtown: Sun 2pm-11:30pm; Mon-Thu 6pm-11:30pm; Fri-Sat 2pm-12:30am",
+      "confidence": "medium"
+    },
+    {
+      "name": "Savannah Coffee Roasters",
+      "kind": "cafe",
+      "url": "https://savannahcoffee.com/",
+      "sourceType": "operator's own site",
+      "address": "215 W. Liberty St., Savannah, GA 31401",
+      "operatingEvidence": "Publishes cafe hours; footer \"(c) 2026 Savannah Coffee Roasters\".",
+      "hours": "Mon-Sat 7 AM-5 PM; Sun 7 AM-4 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Gallery Espresso",
+      "kind": "cafe",
+      "url": "https://www.galleryespresso.com/",
+      "sourceType": "operator's own site",
+      "address": "234 Bull Street, Savannah, GA 31401",
+      "operatingEvidence": "Current art show, Adrienne Berkland's \"Horse Girl Adjacent\", \"On Display through January 2\"; footer \"(c) Copyright 2026\".",
+      "hours": "Mon-Thu 7:30am-8:00pm; Fri-Sun 7:30am-9:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "The Sentient Bean",
+      "kind": "cafe",
+      "url": "https://www.sentientbean.com/",
+      "sourceType": "operator's own site",
+      "address": "13 E Park Ave, Savannah (from the site's online-ordering links)",
+      "operatingEvidence": "\"Open 7am-7pm\" with online ordering; footer \"Copyright Sentient Bean 2026\".",
+      "hours": "\"Open 7am-7pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Foxy Loxy Cafe",
+      "kind": "bakery",
+      "url": "https://www.foxyloxycafe.com/",
+      "sourceType": "operator's own site",
+      "address": "1919 Bull Street, Savannah, GA 31401",
+      "operatingEvidence": "Coffee from The Coffee Fox Roasting Co., bakery items \"fresh daily\", tacos and kolaches; no dated content.",
+      "hours": "Inconsistent on page: Mon-Sat 7am-11pm or 8am-9pm; Sun 8am-6pm",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "SCAD Museum of Art",
+      "reason": "official site refused automated reading (HTTP 403); not bypassed",
+      "url": "https://www.scadmoa.org/"
+    },
+    {
+      "name": "Leopold's Ice Cream",
+      "reason": "official homepage names branches (Broughton Street etc.) and hours but gives no street address; locations pages returned 404",
+      "url": "https://www.leopoldsicecream.com/"
+    },
+    {
+      "name": "Back in the Day Bakery",
+      "reason": "official site returned HTTP 404; no official evidence of operation",
+      "url": "https://www.backinthedaybakery.com/"
+    },
+    {
+      "name": "Forsyth Park",
+      "reason": "City of Savannah park page gives no street location or hours, only the city's mailing address",
+      "url": "https://www.savannahga.gov/4103/Forsyth-Park"
+    },
+    {
+      "name": "Elizabeth on 37th",
+      "reason": "official site returned nothing readable",
+      "url": "https://www.elizabethon37th.net/"
+    },
+    {
+      "name": "Perch (Alida Hotel)",
+      "reason": "official page returned nothing readable",
+      "url": "https://www.alidahotel.com/dining/perch"
+    },
+    {
+      "name": "The Pie Society",
+      "reason": "official site returned nothing readable",
+      "url": "https://www.thepiesociety.com/"
+    },
+    {
+      "name": "Auspicious Baking Company",
+      "reason": "no official website found (guessed domain did not resolve); directory listings are not evidence",
+      "url": ""
+    },
+    {
+      "name": "Wicked Cakes",
+      "reason": "guessed official domain did not resolve; no official site found",
+      "url": ""
+    },
+    {
+      "name": "PERC Coffee (Savannah)",
+      "reason": "homepage lists location names but no Savannah street address or hours",
+      "url": "https://perccoffee.com/"
+    },
+    {
+      "name": "Byrd Cookie Company",
+      "reason": "homepage gives no current Savannah store address or hours",
+      "url": "https://www.byrdcookiecompany.com/"
+    },
+    {
+      "name": "Savannah's Candy Kitchen",
+      "reason": "readable homepage content gave no store address or hours",
+      "url": "https://www.savannahcandy.com/"
+    },
+    {
+      "name": "Savannah Bee Company",
+      "reason": "readable homepage content gave no store address or hours",
+      "url": "https://www.savannahbee.com/"
+    },
+    {
+      "name": "Cathedral Basilica of St. John the Baptist",
+      "reason": "homepage has 2026 notices but no street address in readable content; visiting-hours page returned 404",
+      "url": "https://www.savannahcathedral.org/"
+    },
+    {
+      "name": "Plant Riverside District",
+      "reason": "address published (400 W River St) but no specific venues or dated operating details; left out to stay within target",
+      "url": "https://www.plantriverside.com/"
+    },
+    {
+      "name": "The Pirates' House",
+      "reason": "only evidence is \"Open at 11am Daily\" with a 2018 copyright; insufficient current evidence",
+      "url": "https://www.thepirateshouse.com/"
+    },
+    {
+      "name": "A neighborhood walk in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Savannah waterfront, park, or main viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or cultural stop in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects United States",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between A neighborhood walk in Savannah and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost walk through Your main base in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public park or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around A neighborhood walk in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for A neighborhood walk in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local driver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at A neighborhood walk in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A neighborhood walk in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Savannah cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in United States",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A neighborhood walk in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A neighborhood walk in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A neighborhood walk in Savannah and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from United States near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A neighborhood walk in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Savannah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Telfair Academy",
+        "Wormsloe State Historic Site",
+        "Bonaventure Cemetery",
+        "Mercer-Williams House"
+      ],
+      "bestFirstTimers": [
+        "Owens-Thomas House & Slave Quarters",
+        "American Prohibition Museum",
+        "Davenport House Museum",
+        "Savannah History Museum"
+      ],
+      "bestRestaurants": [
+        "The Olde Pink House",
+        "Husk Savannah",
+        "The Grey",
+        "Mrs. Wilkes' Dining Room"
+      ],
+      "bestBudget": [
+        "Bonaventure Cemetery",
+        "Starland Yard",
+        "Clary's Cafe",
+        "Gallery Espresso"
+      ],
+      "bestLuxury": [
+        "Husk Savannah",
+        "The Olde Pink House",
+        "The Grey",
+        "Vic's on the River"
+      ],
+      "bestCouples": [
+        "Top Deck Bar",
+        "Lulu's Chocolate Bar",
+        "Wormsloe State Historic Site",
+        "The Olde Pink House"
+      ],
+      "bestKids": [
+        "Georgia State Railroad Museum",
+        "Old Fort Jackson",
+        "Jepson Center",
+        "Fort Pulaski National Monument"
+      ],
+      "bestSolo": [
+        "Gallery Espresso",
+        "Ships of the Sea Maritime Museum",
+        "The Sentient Bean",
+        "Andrew Low House"
+      ],
+      "bestUnique": [
+        "Pin Point Heritage Museum",
+        "First African Baptist Church",
+        "American Prohibition Museum",
+        "Juliette Gordon Low Birthplace"
+      ],
+      "bestBreakfast": [
+        "Clary's Cafe",
+        "Collins Quarter at Forsyth",
+        "B. Matthew's Eatery",
+        "Collins Quarter (Bull Street)"
+      ],
+      "bestLunch": [
+        "Mrs. Wilkes' Dining Room",
+        "The Olde Pink House",
+        "Vic's on the River",
+        "Foxy Loxy Cafe"
+      ],
+      "bestDinner": [
+        "Husk Savannah",
+        "The Grey",
+        "Vic's on the River",
+        "Collins Quarter (Bull Street)"
+      ],
+      "bestCocktails": [
+        "Artillery",
+        "Alley Cat Lounge",
+        "Top Deck Bar",
+        "American Prohibition Museum"
+      ],
+      "bestBakeries": [
+        "Foxy Loxy Cafe",
+        "Lulu's Chocolate Bar"
+      ],
+      "bestCoffee": [
+        "Savannah Coffee Roasters",
+        "Gallery Espresso",
+        "The Sentient Bean",
+        "Foxy Loxy Cafe"
+      ]
+    },
+    "queries": {
+      "Telfair Academy": "Telfair Academy 121 Barnard St Savannah",
+      "Jepson Center": "Jepson Center 207 W York St Savannah",
+      "Owens-Thomas House & Slave Quarters": "Owens-Thomas House 124 Abercorn St Savannah",
+      "Andrew Low House": "Andrew Low House 329 Abercorn St Savannah",
+      "Davenport House Museum": "Davenport House Museum 323 E Broughton St Savannah",
+      "Ships of the Sea Maritime Museum": "Ships of the Sea Maritime Museum 41 Martin Luther King Jr Blvd Savannah",
+      "Juliette Gordon Low Birthplace": "Juliette Gordon Low Birthplace 10 E Oglethorpe Ave Savannah",
+      "Mercer-Williams House": "Mercer-Williams House 429 Bull St Savannah",
+      "First African Baptist Church": "First African Baptist Church 23 Montgomery St Savannah",
+      "American Prohibition Museum": "American Prohibition Museum 209 W St Julian St Savannah",
+      "Savannah History Museum": "Savannah History Museum 303 Martin Luther King Jr Blvd Savannah",
+      "Georgia State Railroad Museum": "Georgia State Railroad Museum 655 Louisville Rd Savannah",
+      "Old Fort Jackson": "Old Fort Jackson 1 Fort Jackson Rd Savannah",
+      "Pin Point Heritage Museum": "Pin Point Heritage Museum 9924 Pin Point Ave Savannah",
+      "Wormsloe State Historic Site": "Wormsloe State Historic Site 7601 Skidaway Rd Savannah",
+      "Fort Pulaski National Monument": "Fort Pulaski National Monument 41 Cockspur Island Rd Savannah",
+      "Bonaventure Cemetery": "Bonaventure Cemetery 330 Bonaventure Rd Savannah",
+      "Mrs. Wilkes' Dining Room": "Mrs. Wilkes' Dining Room 107 W Jones St Savannah",
+      "The Olde Pink House": "The Olde Pink House 23 Abercorn St Savannah",
+      "Husk Savannah": "Husk Savannah 12 W Oglethorpe Ave Savannah",
+      "The Grey": "The Grey 109 Martin Luther King Jr Blvd Savannah",
+      "Vic's on the River": "Vic's on the River 26 E Bay St Savannah",
+      "Collins Quarter (Bull Street)": "Collins Quarter 151 Bull St Savannah",
+      "Collins Quarter at Forsyth": "Collins Quarter at Forsyth 621 Drayton St Savannah",
+      "B. Matthew's Eatery": "B. Matthew's Eatery 325 E Bay St Savannah",
+      "Clary's Cafe": "Clary's Cafe 404 Abercorn St Savannah",
+      "Starland Yard": "Starland Yard 2411 De Soto Ave Savannah",
+      "Artillery": "Artillery 307 Bull St Savannah",
+      "Alley Cat Lounge": "Alley Cat Lounge 207 W Broughton Ln Savannah",
+      "Top Deck Bar": "Top Deck Bar 126 W Bay St Savannah",
+      "Lulu's Chocolate Bar": "Lulu's Chocolate Bar 42 Martin Luther King Jr Blvd Savannah",
+      "Savannah Coffee Roasters": "Savannah Coffee Roasters 215 W Liberty St Savannah",
+      "Gallery Espresso": "Gallery Espresso 234 Bull St Savannah",
+      "The Sentient Bean": "The Sentient Bean 13 E Park Ave Savannah",
+      "Foxy Loxy Cafe": "Foxy Loxy Cafe 1919 Bull St Savannah"
+    },
+    "summary": "House museums, art museums, forts and historic sites, with breakfast spots, Southern dinners, cocktail bars and coffee checked against their own websites.",
+    "highlights": [
+      "Telfair Academy",
+      "Owens-Thomas House & Slave Quarters",
+      "Wormsloe State Historic Site",
+      "Bonaventure Cemetery"
+    ],
+    "tip": "Plan around closing days: Pin Point Heritage Museum opens Thursday to Saturday only, Wormsloe State Historic Site closes on Thanksgiving and Christmas Day, and the American Prohibition Museum closes on St. Patrick's Day.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Check before you go",
+        "copy": "Pin Point Heritage Museum opens Thursday to Saturday only, Wormsloe State Historic Site closes on Thanksgiving and Christmas Day, and the American Prohibition Museum closes on St. Patrick's Day."
+      },
+      {
+        "label": "Tickets",
+        "value": "One Telfair ticket, three sites",
+        "copy": "A Telfair Museums ticket covers Telfair Academy, the Jepson Center and the Owens-Thomas House & Slave Quarters and is valid for one week from purchase. Davenport House Museum tours are limited to 15 people, and its site recommends booking a set time."
+      },
+      {
+        "label": "Walk-ins and queues",
+        "value": "Some places take no bookings",
+        "copy": "Mrs. Wilkes' Dining Room says a line gathers each morning before its 11 AM opening and takes cash or checks only. Collins Quarter (Bull Street) takes no brunch reservations, and Top Deck Bar seats first come, first served."
+      },
+      {
+        "label": "Rules",
+        "value": "Age and payment",
+        "copy": "At the American Prohibition Museum's speakeasy, alcohol is served only to guests 21 and over, and after-hours entry needs photo ID. Fort Pulaski National Monument sells its $10 Standard Pass only at the entrance station, by card only."
+      }
+    ],
+    "dek": "Pair a Telfair ticket with one out-of-town site such as Wormsloe or Fort Pulaski, and check closing days before you set the week.",
+    "intro": [
+      "Savannah's museums cluster around its squares. One Telfair Museums ticket covers Telfair Academy on Barnard Street, the Jepson Center on West York Street and the Owens-Thomas House & Slave Quarters on Abercorn Street, and it is valid for one week from purchase, so you can spread visits out. A few blocks away, the Andrew Low House on Lafayette Square lists Monday to Saturday hours of 10 a.m. to 4 p.m. and Sunday hours from noon. The Davenport House Museum on East Broughton Street runs guided tours of about 70 minutes, limited to 15 people, and its site recommends booking a time.",
+      "For wider history, the Coastal Heritage Society runs the Savannah History Museum on Martin Luther King Jr. Blvd, the Georgia State Railroad Museum on Louisville Road and Old Fort Jackson, each listing 9am to 4pm hours, plus the Pin Point Heritage Museum, which opens Thursday to Saturday only. Wormsloe State Historic Site on Skidaway Road opens daily from 9 a.m. to 4:45 p.m., closes on Thanksgiving and Christmas Day, and charges adults $12 plus tax. Fort Pulaski National Monument's fees page, last updated in December 2025, lists a $10 Standard Pass valid for seven days. The city says Bonaventure Cemetery is open daily from 8:00 a.m. to 5:00 p.m.",
+      "Meals here reward a little planning. Mrs. Wilkes' Dining Room on West Jones Street serves weekday lunch from 11 AM, takes cash or checks only, and its site lists a winter break from January 1, usually reopening February 15. The Olde Pink House on Abercorn Street serves lunch Tuesday to Saturday and dinner nightly, with OpenTable booking. Husk Savannah on West Oglethorpe Avenue serves dinner daily and brunch at weekends through Resy, and The Grey on Martin Luther King Jr. Blvd says its menus change often. Collins Quarter (Bull Street) seats brunch first come, first served.",
+      "Evenings can start at the American Prohibition Museum on West St. Julian Street, which ends in its Congress Street Up speakeasy; guests of all ages may enter, mocktails are available, alcohol is served only to those 21 and over, and the museum closes on St. Patrick's Day. Artillery on Bull Street and Alley Cat Lounge on West Broughton Lane, which closes on Sundays, are close by, and Top Deck Bar on the Cotton Sail Hotel roof takes no reservations. For morning coffee, Savannah Coffee Roasters on West Liberty Street opens at 7 AM and Gallery Espresso on Bull Street at 7:30am."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with the Telfair Museums ticket, which covers Telfair Academy, the Jepson Center and the Owens-Thomas House & Slave Quarters for one week."
+      ],
+      [
+        "A slower morning",
+        "Gallery Espresso on Bull Street opens at 7:30am, and Clary's Cafe on Abercorn Street says it serves breakfast all day."
+      ],
+      [
+        "Before booking",
+        "Check closing days: Pin Point Heritage Museum opens Thursday to Saturday only, Wormsloe State Historic Site closes on Thanksgiving and Christmas Day, and the American Prohibition Museum closes on St. Patrick's Day."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The SCAD Museum of Art site refused automated reading (403), and the Elizabeth on 37th, Perch (Alida Hotel) and The Pie Society pages returned nothing readable; Back in the Day Bakery's site returned 404, and no official site was found for Auspicious Baking Company. Leopold's Ice Cream, Forsyth Park and the Cathedral Basilica were left out because no street location was readable on their official pages. Hours were not readable for Telfair Academy, the Jepson Center, the Owens-Thomas House, the Juliette Gordon Low Birthplace or Fort Pulaski. Top Deck Bar and Foxy Loxy Cafe publish conflicting hours on the same page, The Sentient Bean's address comes from its online-ordering links, and Davenport House hours come from a page copyrighted 2021. Several sites, including Mrs. Wilkes' Dining Room, Mercer-Williams House, Clary's Cafe and B. Matthew's Eatery, carry no dated content.",
+  "injectionLikeText": []
+}

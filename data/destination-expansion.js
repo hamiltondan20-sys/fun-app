@@ -14569,4 +14569,120 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Savannah, United States: source review of 2026-12-05 (docs/content-research/savannah-2026-12-05.md).
+  {
+    const cityKey = "Savannah, United States";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Telfair Academy","Wormsloe State Historic Site","Bonaventure Cemetery","Mercer-Williams House"],
+      bestFirstTimers: ["Owens-Thomas House & Slave Quarters","American Prohibition Museum","Davenport House Museum","Savannah History Museum"],
+      bestRestaurants: ["The Olde Pink House","Husk Savannah","The Grey","Mrs. Wilkes' Dining Room"],
+      bestBudget: ["Bonaventure Cemetery","Starland Yard","Clary's Cafe","Gallery Espresso"],
+      bestLuxury: ["Husk Savannah","The Olde Pink House","The Grey","Vic's on the River"],
+      bestCouples: ["Top Deck Bar","Lulu's Chocolate Bar","Wormsloe State Historic Site","The Olde Pink House"],
+      bestKids: ["Georgia State Railroad Museum","Old Fort Jackson","Jepson Center","Fort Pulaski National Monument"],
+      bestSolo: ["Gallery Espresso","Ships of the Sea Maritime Museum","The Sentient Bean","Andrew Low House"],
+      bestUnique: ["Pin Point Heritage Museum","First African Baptist Church","American Prohibition Museum","Juliette Gordon Low Birthplace"],
+      bestBreakfast: ["Clary's Cafe","Collins Quarter at Forsyth","B. Matthew's Eatery","Collins Quarter (Bull Street)"],
+      bestLunch: ["Mrs. Wilkes' Dining Room","The Olde Pink House","Vic's on the River","Foxy Loxy Cafe"],
+      bestDinner: ["Husk Savannah","The Grey","Vic's on the River","Collins Quarter (Bull Street)"],
+      bestCocktails: ["Artillery","Alley Cat Lounge","Top Deck Bar","American Prohibition Museum"],
+      bestBakeries: ["Foxy Loxy Cafe","Lulu's Chocolate Bar"],
+      bestCoffee: ["Savannah Coffee Roasters","Gallery Espresso","The Sentient Bean","Foxy Loxy Cafe"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Telfair Academy": "Telfair Academy 121 Barnard St Savannah",
+      "Wormsloe State Historic Site": "Wormsloe State Historic Site 7601 Skidaway Rd Savannah",
+      "Bonaventure Cemetery": "Bonaventure Cemetery 330 Bonaventure Rd Savannah",
+      "Mercer-Williams House": "Mercer-Williams House 429 Bull St Savannah",
+      "Owens-Thomas House & Slave Quarters": "Owens-Thomas House 124 Abercorn St Savannah",
+      "American Prohibition Museum": "American Prohibition Museum 209 W St Julian St Savannah",
+      "Davenport House Museum": "Davenport House Museum 323 E Broughton St Savannah",
+      "Savannah History Museum": "Savannah History Museum 303 Martin Luther King Jr Blvd Savannah",
+      "The Olde Pink House": "The Olde Pink House 23 Abercorn St Savannah",
+      "Husk Savannah": "Husk Savannah 12 W Oglethorpe Ave Savannah",
+      "The Grey": "The Grey 109 Martin Luther King Jr Blvd Savannah",
+      "Mrs. Wilkes' Dining Room": "Mrs. Wilkes' Dining Room 107 W Jones St Savannah",
+      "Starland Yard": "Starland Yard 2411 De Soto Ave Savannah",
+      "Clary's Cafe": "Clary's Cafe 404 Abercorn St Savannah",
+      "Gallery Espresso": "Gallery Espresso 234 Bull St Savannah",
+      "Vic's on the River": "Vic's on the River 26 E Bay St Savannah",
+      "Top Deck Bar": "Top Deck Bar 126 W Bay St Savannah",
+      "Lulu's Chocolate Bar": "Lulu's Chocolate Bar 42 Martin Luther King Jr Blvd Savannah",
+      "Georgia State Railroad Museum": "Georgia State Railroad Museum 655 Louisville Rd Savannah",
+      "Old Fort Jackson": "Old Fort Jackson 1 Fort Jackson Rd Savannah",
+      "Jepson Center": "Jepson Center 207 W York St Savannah",
+      "Fort Pulaski National Monument": "Fort Pulaski National Monument 41 Cockspur Island Rd Savannah",
+      "Ships of the Sea Maritime Museum": "Ships of the Sea Maritime Museum 41 Martin Luther King Jr Blvd Savannah",
+      "The Sentient Bean": "The Sentient Bean 13 E Park Ave Savannah",
+      "Andrew Low House": "Andrew Low House 329 Abercorn St Savannah",
+      "Pin Point Heritage Museum": "Pin Point Heritage Museum 9924 Pin Point Ave Savannah",
+      "First African Baptist Church": "First African Baptist Church 23 Montgomery St Savannah",
+      "Juliette Gordon Low Birthplace": "Juliette Gordon Low Birthplace 10 E Oglethorpe Ave Savannah",
+      "Collins Quarter at Forsyth": "Collins Quarter at Forsyth 621 Drayton St Savannah",
+      "B. Matthew's Eatery": "B. Matthew's Eatery 325 E Bay St Savannah",
+      "Collins Quarter (Bull Street)": "Collins Quarter 151 Bull St Savannah",
+      "Foxy Loxy Cafe": "Foxy Loxy Cafe 1919 Bull St Savannah",
+      "Artillery": "Artillery 307 Bull St Savannah",
+      "Alley Cat Lounge": "Alley Cat Lounge 207 W Broughton Ln Savannah",
+      "Savannah Coffee Roasters": "Savannah Coffee Roasters 215 W Liberty St Savannah"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Savannah" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "House museums, art museums, forts and historic sites, with breakfast spots, Southern dinners, cocktail bars and coffee checked against their own websites.";
+    cityGuide.highlights = ["Telfair Academy","Owens-Thomas House & Slave Quarters","Wormsloe State Historic Site","Bonaventure Cemetery"];
+    cityGuide.tip = "Plan around closing days: Pin Point Heritage Museum opens Thursday to Saturday only, Wormsloe State Historic Site closes on Thanksgiving and Christmas Day, and the American Prohibition Museum closes on St. Patrick's Day.";
+    data.destinationFacts[cityKey] = "Plan around closing days: Pin Point Heritage Museum opens Thursday to Saturday only, Wormsloe State Historic Site closes on Thanksgiving and Christmas Day, and the American Prohibition Museum closes on St. Patrick's Day.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "House museums, art museums, forts and historic sites, with breakfast spots, Southern dinners, cocktail bars and coffee checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check before you go",
+        "copy": "Pin Point Heritage Museum opens Thursday to Saturday only, Wormsloe State Historic Site closes on Thanksgiving and Christmas Day, and the American Prohibition Museum closes on St. Patrick's Day."
+      },
+      {
+        "label": "Tickets",
+        "value": "One Telfair ticket, three sites",
+        "copy": "A Telfair Museums ticket covers Telfair Academy, the Jepson Center and the Owens-Thomas House & Slave Quarters and is valid for one week from purchase. Davenport House Museum tours are limited to 15 people, and its site recommends booking a set time."
+      },
+      {
+        "label": "Walk-ins and queues",
+        "value": "Some places take no bookings",
+        "copy": "Mrs. Wilkes' Dining Room says a line gathers each morning before its 11 AM opening and takes cash or checks only. Collins Quarter (Bull Street) takes no brunch reservations, and Top Deck Bar seats first come, first served."
+      },
+      {
+        "label": "Rules",
+        "value": "Age and payment",
+        "copy": "At the American Prohibition Museum's speakeasy, alcohol is served only to guests 21 and over, and after-hours entry needs photo ID. Fort Pulaski National Monument sells its $10 Standard Pass only at the entrance station, by card only."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Pair a Telfair ticket with one out-of-town site such as Wormsloe or Fort Pulaski, and check closing days before you set the week.",
+      intro: [
+        "Savannah's museums cluster around its squares. One Telfair Museums ticket covers Telfair Academy on Barnard Street, the Jepson Center on West York Street and the Owens-Thomas House & Slave Quarters on Abercorn Street, and it is valid for one week from purchase, so you can spread visits out. A few blocks away, the Andrew Low House on Lafayette Square lists Monday to Saturday hours of 10 a.m. to 4 p.m. and Sunday hours from noon. The Davenport House Museum on East Broughton Street runs guided tours of about 70 minutes, limited to 15 people, and its site recommends booking a time.",
+        "For wider history, the Coastal Heritage Society runs the Savannah History Museum on Martin Luther King Jr. Blvd, the Georgia State Railroad Museum on Louisville Road and Old Fort Jackson, each listing 9am to 4pm hours, plus the Pin Point Heritage Museum, which opens Thursday to Saturday only. Wormsloe State Historic Site on Skidaway Road opens daily from 9 a.m. to 4:45 p.m., closes on Thanksgiving and Christmas Day, and charges adults $12 plus tax. Fort Pulaski National Monument's fees page, last updated in December 2025, lists a $10 Standard Pass valid for seven days. The city says Bonaventure Cemetery is open daily from 8:00 a.m. to 5:00 p.m.",
+        "Meals here reward a little planning. Mrs. Wilkes' Dining Room on West Jones Street serves weekday lunch from 11 AM, takes cash or checks only, and its site lists a winter break from January 1, usually reopening February 15. The Olde Pink House on Abercorn Street serves lunch Tuesday to Saturday and dinner nightly, with OpenTable booking. Husk Savannah on West Oglethorpe Avenue serves dinner daily and brunch at weekends through Resy, and The Grey on Martin Luther King Jr. Blvd says its menus change often. Collins Quarter (Bull Street) seats brunch first come, first served.",
+        "Evenings can start at the American Prohibition Museum on West St. Julian Street, which ends in its Congress Street Up speakeasy; guests of all ages may enter, mocktails are available, alcohol is served only to those 21 and over, and the museum closes on St. Patrick's Day. Artillery on Bull Street and Alley Cat Lounge on West Broughton Lane, which closes on Sundays, are close by, and Top Deck Bar on the Cotton Sail Hotel roof takes no reservations. For morning coffee, Savannah Coffee Roasters on West Liberty Street opens at 7 AM and Gallery Espresso on Bull Street at 7:30am."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with the Telfair Museums ticket, which covers Telfair Academy, the Jepson Center and the Owens-Thomas House & Slave Quarters for one week."
+        ],
+        [
+          "A slower morning",
+          "Gallery Espresso on Bull Street opens at 7:30am, and Clary's Cafe on Abercorn Street says it serves breakfast all day."
+        ],
+        [
+          "Before booking",
+          "Check closing days: Pin Point Heritage Museum opens Thursday to Saturday only, Wormsloe State Historic Site closes on Thanksgiving and Christmas Day, and the American Prohibition Museum closes on St. Patrick's Day."
+        ]
+      ],
+      trust: "All 35 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
