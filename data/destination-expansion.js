@@ -13640,4 +13640,112 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Tel Aviv, Israel: source review of 2026-12-04 (docs/content-research/tel-aviv-2026-12-04.md).
+  {
+    const cityKey = "Tel Aviv, Israel";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Tel Aviv Museum of Art","Eretz Israel Museum (MUZA)","Ilana Goor Museum","Yarkon Park (Ganei Yehoshua)"],
+      bestFirstTimers: ["Tel Aviv Museum of Art","Sarona Market","Nahum Gutman Museum","Ilana Goor Museum"],
+      bestRestaurants: ["Taizu","Shila","Alena (The Norman)","ARC (The Jaffa)"],
+      bestBudget: ["Yarkon Park (Ganei Yehoshua)","Sarona Market","Miznon (Sarona)","Eretz Israel Museum (MUZA)"],
+      bestLuxury: ["Alena (The Norman)","ARC (The Jaffa)","The Library Bar (The Norman)","Golda's (The Jaffa)"],
+      bestCouples: ["Shila","Cafe Noir","The Restaurant at Hotel Montefiore","Israeli Opera"],
+      bestKids: ["Luna Park Tel Aviv","Steinhardt Museum of Natural History","Yarkon Park (Ganei Yehoshua)","Eretz Israel Museum (MUZA)"],
+      bestSolo: ["Rubin Museum","Nahum Gutman Museum","Nahat (Reines 20)","Cafelix (Shlomo HaMelech 12)"],
+      bestUnique: ["Suzanne Dellal Centre","Cameri Theatre","Ilana Goor Museum","Steinhardt Museum of Natural History"],
+      bestBreakfast: ["Cafe Xoho","Benedict (Sarona Market)"],
+      bestLunch: ["Sarona Market","Miznon (Sarona)","Cafe Noir","Golda's (The Jaffa)"],
+      bestDinner: ["Taizu","Shila","Golda's (The Jaffa)","The Restaurant at Hotel Montefiore"],
+      bestCocktails: ["Jewel Chef Bar","The Library Bar (The Norman)"],
+      bestBakeries: ["Babka (Dizengoff 145)"],
+      bestCoffee: ["Nahat (Reines 20)","Cafelix (Shlomo HaMelech 12)","Cafe Xoho"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Tel Aviv Museum of Art": "Tel Aviv Museum of Art 27 Shaul HaMelech Blvd Tel Aviv",
+      "Eretz Israel Museum (MUZA)": "Eretz Israel Museum 2 Haim Levanon St Tel Aviv",
+      "Ilana Goor Museum": "Ilana Goor Museum 4 Mazal Dagim St Jaffa Tel Aviv",
+      "Yarkon Park (Ganei Yehoshua)": "Ganei Yehoshua Yarkon Park 80 Rokach Blvd Tel Aviv",
+      "Sarona Market": "Sarona Market 3 Kalman Magen St Tel Aviv",
+      "Nahum Gutman Museum": "Nahum Gutman Museum 21 Shimon Rokach St Tel Aviv",
+      "Taizu": "Taizu 23 Menachem Begin Rd Tel Aviv",
+      "Shila": "Shila 9 Montefiore St Tel Aviv",
+      "Alena (The Norman)": "Alena The Norman 23 Nachmani St Tel Aviv",
+      "ARC (The Jaffa)": "ARC The Jaffa 2 Louis Pasteur St Tel Aviv",
+      "Miznon (Sarona)": "Miznon Sarona 3 Kalman Magen St Tel Aviv",
+      "The Library Bar (The Norman)": "The Library Bar The Norman 23 Nachmani St Tel Aviv",
+      "Golda's (The Jaffa)": "Golda's The Jaffa 2 Louis Pasteur St Tel Aviv",
+      "Cafe Noir": "Cafe Noir 43 Ahad HaAm St Tel Aviv",
+      "The Restaurant at Hotel Montefiore": "Hotel Montefiore 36 Montefiore St Tel Aviv",
+      "Israeli Opera": "Israeli Opera 19 Shaul HaMelech Blvd Tel Aviv",
+      "Luna Park Tel Aviv": "Luna Park Rokach Blvd Tel Aviv",
+      "Steinhardt Museum of Natural History": "Steinhardt Museum of Natural History 12 Klausner St Tel Aviv",
+      "Rubin Museum": "Rubin Museum 14 Bialik St Tel Aviv",
+      "Nahat (Reines 20)": "Nahat 20 Reines St Tel Aviv",
+      "Cafelix (Shlomo HaMelech 12)": "Cafelix 12 Shlomo HaMelech St Tel Aviv",
+      "Suzanne Dellal Centre": "Suzanne Dellal Centre 5 Yehieli St Tel Aviv",
+      "Cameri Theatre": "Cameri Theatre 19 Shaul HaMelech Blvd Tel Aviv",
+      "Cafe Xoho": "Cafe Xoho 73 Ben Yehuda St Tel Aviv",
+      "Benedict (Sarona Market)": "Benedict Sarona Market 3 Kalman Magen St Tel Aviv",
+      "Jewel Chef Bar": "Jewel Chef Bar 84 Hayarkon St Tel Aviv",
+      "Babka (Dizengoff 145)": "Babka 145 Dizengoff St Tel Aviv"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Tel Aviv" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, markets, theatres and parks, with breakfast cafés, dinner tables and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Tel Aviv Museum of Art","Eretz Israel Museum (MUZA)","Sarona Market","Ilana Goor Museum"];
+    cityGuide.tip = "The Tel Aviv Museum of Art, the Eretz Israel Museum (MUZA) and the Nahum Gutman Museum are all closed on Sundays, so plan that day around Yarkon Park or the Ilana Goor Museum, which lists Sunday hours of 10:00 to 16:00.";
+    data.destinationFacts[cityKey] = "The Tel Aviv Museum of Art, the Eretz Israel Museum (MUZA) and the Nahum Gutman Museum are all closed on Sundays, so plan that day around Yarkon Park or the Ilana Goor Museum, which lists Sunday hours of 10:00 to 16:00.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, markets, theatres and parks, with breakfast cafés, dinner tables and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Sunday museum closures",
+        "copy": "The Tel Aviv Museum of Art, the Eretz Israel Museum (MUZA) and the Nahum Gutman Museum are closed on Sundays. Cafe Xoho and Babka (Dizengoff 145) list Saturday as closed."
+      },
+      {
+        "label": "Tickets",
+        "value": "Online only at Steinhardt",
+        "copy": "The Steinhardt Museum of Natural History sells tickets online only. At the Tel Aviv Museum of Art, last entry is one hour before closing and the Eyal Ofer Pavilion exhibition is free."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinner ahead",
+        "copy": "Taizu and Shila take table bookings through Ontopo, and Taizu also by phone on 03-5225005. At The Jaffa hotel, Golda's lists Friday dinner as for hotel guests only."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags and children",
+        "copy": "The Tel Aviv Museum of Art allows handbags up to A4 size in the galleries, asks for backpacks to be worn on the front and offers free lockers. At MUZA, children under 13 must come with an adult, at most three per adult, and Luna Park admits children under 100 cm free."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan your museum days around the Sunday closures and book dinner tables ahead.",
+      intro: [
+        "Tel Aviv's main museums share a Sunday closure: the Tel Aviv Museum of Art on Shaul HaMelech Boulevard, the Eretz Israel Museum (MUZA) in Ramat Aviv and the Nahum Gutman Museum in Neve Tzedek are all closed that day. The Tel Aviv Museum of Art stays open until 21:00 on Tuesdays and Thursdays, last entry is one hour before closing, and the Eyal Ofer Pavilion exhibition is free. MUZA opens until 20:00 on Thursdays, and its park and grounds are free to enter, while exhibitions are ticketed.",
+        "At MUZA, Local Testimony 2026 runs from 4 December 2026 to 6 February 2027, with special opening hours, and Judgment Day, 2018–2022 continues until 30 April 2027. In Old Jaffa, the Ilana Goor Museum on Mazal Dagim Street lists 10:00 to 16:00 from Sunday to Thursday and on Saturday, and 10:00 to 14:00 on Friday. The Rubin Museum on Bialik Street lists a late opening until 20:00 on Tuesdays, and at the Steinhardt Museum of Natural History on Klausner Street you can buy tickets online only.",
+        "For a slower morning, Cafe Xoho on Ben Yehuda Street says it serves breakfast all day and lists 08:00 to 16:00 from Sunday to Thursday, 08:00 to 15:00 on Friday, and a Saturday closure. Sarona Market on Kalman Magen Street gathers counters including Benedict and Miznon. For dinner, Taizu on Menachem Begin Road takes bookings through Ontopo or by phone, Shila on Montefiore Street lists 18:00 to midnight daily, and at The Jaffa hotel, Golda's serves kosher Italian dairy dishes, with Friday dinner listed for hotel guests only.",
+        "Evenings can start at the Library Bar in The Norman on Nachmani Street, which the hotel describes as open all day, or at the Jewel Chef Bar on Hayarkon Street, which lists 17:00 to 23:00 from Sunday to Wednesday, until midnight on Thursday, and a 17:00 to 19:00 happy hour. For performances, the Israeli Opera and the Cameri Theatre both give Shaul HaMelech Boulevard 19 as their address, and the Suzanne Dellal Centre in Neve Tzedek stages dance. With children, Luna Park publishes a 2026 entry price of 149 NIS, with free entry under 100 cm."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Plan the Tel Aviv Museum of Art, MUZA and the Nahum Gutman Museum for any day except Sunday, when all three are closed, and add Sarona Market for lunch."
+        ],
+        [
+          "A slower morning",
+          "Cafe Xoho on Ben Yehuda Street serves breakfast all day from 08:00, Sunday to Friday, and is closed on Saturday."
+        ],
+        [
+          "Before booking",
+          "Reserve Taizu or Shila through Ontopo, buy Steinhardt Museum tickets online, and note that Golda's Friday dinner is for guests of The Jaffa only."
+        ]
+      ],
+      trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

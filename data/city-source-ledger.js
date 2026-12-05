@@ -5,6 +5,760 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Tel Aviv, Israel": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-04",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and Luna Park posts weather closures at short notice. Several sites could not be read (HTTP 403, DNS, TLS or connection errors), including ANU, Independence Hall, Tel Aviv Port, HaTachana, Old Jaffa, Jaffa Port, the municipal beaches page, Lehamim, Roladin, Claro, OCD, Dallal and Imperial; these are not evidence of closure. Hours for Rubin Museum, Shila, Cafe Noir, Babka (Dizengoff 145) and Cafelix come from undated or 2025-dated pages, and Babka lists two different Friday times. Cafelix notes renovation work at Shlomo HaMelech 12. No hours were published for Sarona Market, Steinhardt, Taizu, Alena, ARC, the Hotel Montefiore restaurant, Benedict, Miznon or Nahat; Benedict and Miznon branches are confirmed through their own branch lists plus Sarona Market's vendor list. MUZA's planetarium is marked temporarily closed.",
+    "sourceUrls": [
+      "docs/content-research/tel-aviv-2026-12-04.md",
+      "docs/content-research/tel-aviv-2026-12-04.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "ANU - Museum of the Jewish People",
+        "url": "https://www.anumuseum.org.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site refused automated reading (HTTP 403); not checked."
+      },
+      {
+        "name": "Independence Hall",
+        "url": "https://www.ihi.org.il/en/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site connection refused; not checked. Not evidence of closure."
+      },
+      {
+        "name": "Yitzhak Rabin Center",
+        "url": "https://www.rabincenter.org.il/en/",
+        "checkedOn": "2026-12-04",
+        "reason": "No current operating evidence: page refers to the 29th anniversary of the assassination and shows no 2026 content."
+      },
+      {
+        "name": "Tel Aviv Port (Namal)",
+        "url": "https://www.namal.co.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "HaTachana",
+        "url": "https://www.hatachana.co.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Jaffa Port",
+        "url": "https://www.jaffaport.co.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site did not resolve (DNS failure)."
+      },
+      {
+        "name": "Old Jaffa (Old Jaffa Development Company)",
+        "url": "https://www.oldjaffa.co.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Tel Aviv beaches (municipality)",
+        "url": "https://www.tel-aviv.gov.il/en/abouttheCity/Pages/Beaches.aspx",
+        "checkedOn": "2026-12-04",
+        "reason": "Municipal page returned HTTP 472; not checked."
+      },
+      {
+        "name": "Manta Ray",
+        "url": "https://www.mantaray.co.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site announces the restaurant is closing on 17 December 2026; no address on the page."
+      },
+      {
+        "name": "Imperial Craft Cocktail Bar",
+        "url": "https://www.imperialcocktailbar.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site did not resolve (DNS failure)."
+      },
+      {
+        "name": "Bellboy",
+        "url": "https://bellboytlv.com/home",
+        "checkedOn": "2026-12-04",
+        "reason": "bellboybar.com returned 404, bellboytlv.com returned 404/DNS failure."
+      },
+      {
+        "name": "223 Bar",
+        "url": "https://www.223.co.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site connection refused."
+      },
+      {
+        "name": "Cocktail Lab",
+        "url": "https://www.cocktail.co.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site gives only \"Yarkon Street\" with no street number; no exact address."
+      },
+      {
+        "name": "Kuli Alma",
+        "url": "https://www.kulialma.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Address shown (Mikveh Israel 10) but no hours, dated content or other operating evidence."
+      },
+      {
+        "name": "Lehamim Bakery",
+        "url": "https://www.lehamim.co.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Lechem Erez",
+        "url": "https://www.lechemerez.co.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site did not resolve (DNS failure)."
+      },
+      {
+        "name": "Roladin",
+        "url": "https://www.roladin.co.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Anita Gelato",
+        "url": "https://www.anita-gelato.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Dallal",
+        "url": "https://www.dallal.info/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site TLS error (WRONG_VERSION_NUMBER); not bypassed."
+      },
+      {
+        "name": "Claro",
+        "url": "https://www.claro-tlv.co.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site did not resolve (DNS failure)."
+      },
+      {
+        "name": "OCD",
+        "url": "https://www.ocd-restaurant.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site did not resolve (DNS failure)."
+      },
+      {
+        "name": "Port Said",
+        "url": "https://www.port-said.co.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "Guessed official domain did not resolve; no official site found."
+      },
+      {
+        "name": "Dr Shakshuka",
+        "url": "https://www.shakshuka.co.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "Guessed official domain did not resolve; no official site found."
+      },
+      {
+        "name": "Puaa",
+        "url": "https://www.puaa.co.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site returned HTTP 522."
+      },
+      {
+        "name": "Brasserie M&R",
+        "url": "https://www.brasserie.co.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "Certificate error (hostname mismatch); not bypassed."
+      },
+      {
+        "name": "Coffee Bar",
+        "url": "https://www.coffeebar.co.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "No current operating evidence beyond an undated hours list; images dated 2019-2023."
+      },
+      {
+        "name": "Brown Hotels (Brown TLV, Brown Beach House)",
+        "url": "https://www.brownhotels.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "The Setai Tel Aviv",
+        "url": "https://www.thesetaihotels.com/telaviv/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Herbert Samuel",
+        "url": "https://www.herbertsamuel.co.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site places it at the Ritz-Carlton Herzliya, outside Tel Aviv."
+      },
+      {
+        "name": "Habima National Theatre",
+        "url": "https://www.habima.co.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "2026 performances listed but no street address on the pages read; English contact page 404."
+      },
+      {
+        "name": "Palmach Museum",
+        "url": "https://www.palmach.org.il/en/",
+        "checkedOn": "2026-12-04",
+        "reason": "No address, hours or current content on page read (footer © 2018)."
+      },
+      {
+        "name": "Bauhaus Center",
+        "url": "https://www.bauhaus-center.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Notice says activity changed \"In light of the security situation\" and guided tours are cancelled until further notice; no 2026 content."
+      },
+      {
+        "name": "Azrieli Observatory",
+        "url": "https://www.azrieli.com/observatory",
+        "checkedOn": "2026-12-04",
+        "reason": "azrieli.com page shows only a notice that the site closed for purchases on 22/12/23; no observatory details."
+      },
+      {
+        "name": "Liebling Haus (White City Center)",
+        "url": "https://www.whitecitycenter.co.il/en/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site did not resolve (DNS failure)."
+      },
+      {
+        "name": "HaKosem",
+        "url": "https://www.hakosem.co.il/",
+        "checkedOn": "2026-12-04",
+        "reason": "hakosem.co.il is an unrelated Raanana business; no Tel Aviv falafel site found."
+      },
+      {
+        "name": "Miznon (Ibn Gabirol)",
+        "url": "https://www.miznon.com/locations",
+        "checkedOn": "2026-12-04",
+        "reason": "Address listed but no hours or dated content; Sarona branch used instead (cross-checked on Sarona Market's site)."
+      },
+      {
+        "name": "Tel Aviv beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Tel Aviv",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in Tel Aviv",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-first neighborhood walk",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local lunch",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Neve Tzedek",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in Rothschild",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Israel",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Tel Aviv beach or shoreline day and A water-based outing near Tel Aviv",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Neve Tzedek",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in Rothschild",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in Jaffa",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Neve Tzedek",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near Rothschild",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Tel Aviv beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Rothschild",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Tel Aviv",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in Jaffa",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Neve Tzedek",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Tel Aviv",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Neve Tzedek",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Rothschild",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Neve Tzedek",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through Rothschild",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near Jaffa",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of Jaffa",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Tel Aviv",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Israel",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Neve Tzedek",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Tel Aviv beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Neve Tzedek",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Rothschild bakery or market",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Tel Aviv beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through Jaffa",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Neve Tzedek",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around Rothschild",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Tel Aviv beach or shoreline day and A water-based outing near Tel Aviv",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in Jaffa",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Neve Tzedek",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Israel near Rothschild",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to Jaffa",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Neve Tzedek",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Rothschild",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Jaffa",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Neve Tzedek",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Rothschild morning market",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Tel Aviv beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Neve Tzedek",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Rothschild",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in Jaffa",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Tel Aviv Museum of Art": {
+        "url": "https://www.tamuseum.org.il/en/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Homepage lists 2026 events such as \"7/12/26 Monday: Pop Night at the Museum\" and \"24/12/26 Thursday: Hanukkah at the Museum\"; the visit page gives holiday closures into 2027."
+      },
+      "Eretz Israel Museum (MUZA)": {
+        "url": "https://www.eretzmuseum.org.il/en/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Homepage lists current exhibitions including \"Local Testimony 2026: 04.12.26-06.02.27\" and \"Judgment Day, 2018-2022: 23.06.26-30.04.27\". Planetarium marked \"Temporarily closed\"."
+      },
+      "Ilana Goor Museum": {
+        "url": "https://www.ilanagoormuseum.org/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Ticketed 2026 events: Idit Shner Trio on \"10.12.26\" and Noam David Trio on \"24.12.26\", plus a guided Friday tour on \"25.12.26\"."
+      },
+      "Nahum Gutman Museum": {
+        "url": "https://www.gutmanmuseum.co.il/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Lists exhibition tours dated \"15 דצמ 2026\" and a children's tour on \"19 דצמ 2026\" for current exhibitions."
+      },
+      "Rubin Museum": {
+        "url": "https://www.rubinmuseum.org.il/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Weekly hours notice published; no dated 2026 content seen."
+      },
+      "Steinhardt Museum of Natural History": {
+        "url": "https://smnh.tau.ac.il/en/",
+        "sourceType": "official public operator (Tel Aviv University)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Online ticket sales active (\"Tickets can be purchased online only\"); exhibitions listed include Pollination Unveiled and Coral Song."
+      },
+      "Sarona Market": {
+        "url": "https://www.saronamarket.co.il/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Festival dated \"11.11-13.11.26\" and 2026 uploads; vendor list includes Benedict and Miznon."
+      },
+      "Yarkon Park (Ganei Yehoshua)": {
+        "url": "https://www.park.co.il/",
+        "sourceType": "official public operator (Ganei Yehoshua park company)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Articles dated 31 August 2026 and upcoming events 06.12.26-26.12.26, including \"Winter Birdwatching for Adults\" (18.12.26); page \"last updated 04/12/2026\"."
+      },
+      "Luna Park Tel Aviv": {
+        "url": "https://www.lunapark.co.il/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Price list titled \"מחירים 2026\" with entry at 149 NIS; footer \"© 2026\". A weather-closure notice for Saturday 5.12 is posted."
+      },
+      "Suzanne Dellal Centre": {
+        "url": "https://www.suzannedellal.org.il/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Performances listed for 5 December 2026, including Yasmeen Godder Company and Eyal Dadon Dance Company."
+      },
+      "Israeli Opera": {
+        "url": "https://www.israel-opera.co.il/eng/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Bar Avni concert on \"Sunday December 13 2026\" and further dates in 2027."
+      },
+      "Cameri Theatre": {
+        "url": "https://www.cameri.co.il/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Schedule lists shows such as \"זינגר\" on Tuesday 15.12 and a winter sale; weekdays match 2026."
+      },
+      "Alena (The Norman)": {
+        "url": "https://www.thenorman.com/",
+        "sourceType": "operator's own site (The Norman hotel)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Listed among the hotel's restaurants with a European and Mediterranean menu; hotel booking engine live and 2026 uploads (October 2026)."
+      },
+      "The Library Bar (The Norman)": {
+        "url": "https://www.thenorman.com/",
+        "sourceType": "operator's own site (The Norman hotel)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "\"Situated on the ground floor, The Library Bar, open all day.\""
+      },
+      "Golda's (The Jaffa)": {
+        "url": "https://www.thejaffahotel.com/",
+        "sourceType": "operator's own site (The Jaffa hotel)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Kosher Italian dairy restaurant with a live \"Book a Table\" link on Ontopo; latest dated content on the page is 2025."
+      },
+      "ARC (The Jaffa)": {
+        "url": "https://www.thejaffahotel.com/",
+        "sourceType": "operator's own site (The Jaffa hotel)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Chef Amos Hayon's restaurant with a live \"Book a Table\" link on Ontopo."
+      },
+      "Taizu": {
+        "url": "https://www.taizu.co.il/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Table booking via Ontopo (\"להזמנת שולחן\") and by phone \"להזמנות 03-5225005\"."
+      },
+      "Shila": {
+        "url": "https://www.shila-rest.co.il/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Booking link to Ontopo and valet notice: \"Valet בעלות של 88 ₪, החל מהשעה 18:00\". Latest uploads 2025."
+      },
+      "Cafe Noir": {
+        "url": "https://www.cafenoir.co.il/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Table reservations through Tabit and delivery link; restaurant opened in 1997. No dated 2026 content."
+      },
+      "The Restaurant at Hotel Montefiore": {
+        "url": "https://www.hotelmontefiore.co.il/",
+        "sourceType": "operator's own site (Hotel Montefiore)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "French-Asian restaurant with balcony; \"Book a Table\" via Tabit. Latest uploads 2024."
+      },
+      "Benedict (Sarona Market)": {
+        "url": "https://www.benedict.co.il/",
+        "sourceType": "operator's own site, cross-checked on Sarona Market's own vendor list",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Branch listed on Benedict's site (\"© 2026\") and \"בנדיקט\" on Sarona Market's 2026 vendor list."
+      },
+      "Miznon (Sarona)": {
+        "url": "https://www.miznon.com/locations",
+        "sourceType": "operator's own site, cross-checked on Sarona Market's own vendor list",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Listed on Miznon's locations page (footer 2025) and as \"מזנון\" on Sarona Market's 2026 vendor list."
+      },
+      "Jewel Chef Bar": {
+        "url": "https://jeweltlv.com/jewel-cocktail-bar/",
+        "sourceType": "operator's own site (Jewel Hotel)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Online booking and reservation-change links; happy hour Sunday-Thursday 17:00-19:00 with 30% off food; page uploads September 2026."
+      },
+      "Cafe Xoho": {
+        "url": "https://www.cafexoho.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "\"We believe in breakfast all day\"; menus linked; images dated 2026-11-10."
+      },
+      "Babka (Dizengoff 145)": {
+        "url": "https://www.babka.co.il/bakery",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Branch hours notice published; no dated 2026 content."
+      },
+      "Nahat (Reines 20)": {
+        "url": "https://www.nahatcoffee.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Site notice says coffee and products can be bought at the Reines and Station branches; 2026 upload folders."
+      },
+      "Cafelix (Shlomo HaMelech 12)": {
+        "url": "https://www.cafelix.co.il/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Branch described as café and espresso bar with hours; a post warns of renovation noise at this address. Latest dated content 2025."
+      }
+    }
+  },
   "Zermatt, Switzerland": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-04",

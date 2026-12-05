@@ -1,0 +1,990 @@
+{
+  "city": "Tel Aviv, Israel",
+  "checkedOn": "2026-12-04",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Tel Aviv Museum of Art",
+      "kind": "museum",
+      "url": "https://www.tamuseum.org.il/en/visit/",
+      "sourceType": "operator's own site",
+      "address": "\"27 Shaul HaMelech Blvd., Tel Aviv\"",
+      "operatingEvidence": "Homepage lists 2026 events such as \"7/12/26 Monday: Pop Night at the Museum\" and \"24/12/26 Thursday: Hanukkah at the Museum\"; the visit page gives holiday closures into 2027.",
+      "hours": "Sunday closed; Monday 10:00-18:00; Tuesday 10:00-21:00; Wednesday 10:00-18:00; Thursday 10:00-21:00; Friday 10:00-14:00; Saturday 10:00-18:00. \"Last entry to the museum - One hour before closing time.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Eretz Israel Museum (MUZA)",
+      "kind": "museum",
+      "url": "https://www.eretzmuseum.org.il/en/visit/",
+      "sourceType": "operator's own site",
+      "address": "\"2 Haim Levanon St., Ramat Aviv, Tel Aviv 6997501\"",
+      "operatingEvidence": "Homepage lists current exhibitions including \"Local Testimony 2026: 04.12.26-06.02.27\" and \"Judgment Day, 2018-2022: 23.06.26-30.04.27\". Planetarium marked \"Temporarily closed\".",
+      "hours": "Sunday closed; Monday-Wednesday 10:00-16:00; Thursday 10:00-20:00; Friday 10:00-14:00; Saturday 10:00-16:00 (visit page).",
+      "confidence": "high"
+    },
+    {
+      "name": "Ilana Goor Museum",
+      "kind": "museum",
+      "url": "https://www.ilanagoormuseum.org/contact",
+      "sourceType": "operator's own site",
+      "address": "\"רח' מזל דגים 4, יפו עתיקה 6803623\" (Mazal Dagim St. 4, Old Jaffa)",
+      "operatingEvidence": "Ticketed 2026 events: Idit Shner Trio on \"10.12.26\" and Noam David Trio on \"24.12.26\", plus a guided Friday tour on \"25.12.26\".",
+      "hours": "\"Sunday - Thursday: 10:00-16:00\", \"Friday: 10:00-14:00\", \"Saturday: 10:00-16:00\" (English homepage).",
+      "confidence": "high"
+    },
+    {
+      "name": "Nahum Gutman Museum",
+      "kind": "museum",
+      "url": "https://www.gutmanmuseum.co.il/",
+      "sourceType": "operator's own site",
+      "address": "\"שמעון רוקח 21, נווה צדק, תל אביב - יפו\" (Shimon Rokach 21, Neve Tzedek)",
+      "operatingEvidence": "Lists exhibition tours dated \"15 דצמ 2026\" and a children's tour on \"19 דצמ 2026\" for current exhibitions.",
+      "hours": "Sunday closed (\"א' סגור\"); Monday 10:00-19:00; Tuesday-Thursday 10:00-15:00 (read from a combined line); Friday 10:00-14:00; Saturday 10:00-15:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Rubin Museum",
+      "kind": "museum",
+      "url": "https://www.rubinmuseum.org.il/en/",
+      "sourceType": "operator's own site",
+      "address": "\"14 Bialik street, Tel Aviv\"",
+      "operatingEvidence": "Weekly hours notice published; no dated 2026 content seen.",
+      "hours": "\"Monday, Wednesday, Thursday & Friday - 10:00-15:00\"; \"Tuesday - 10:00-20:00\"; \"Saturdays & Holidays - 11:00-14:00\"; \"Closed on Sundays\" (undated page).",
+      "confidence": "medium"
+    },
+    {
+      "name": "Steinhardt Museum of Natural History",
+      "kind": "museum",
+      "url": "https://smnh.tau.ac.il/en/",
+      "sourceType": "official public operator (Tel Aviv University)",
+      "address": "\"12 Klausner Street, Tel-Aviv\"",
+      "operatingEvidence": "Online ticket sales active (\"Tickets can be purchased online only\"); exhibitions listed include Pollination Unveiled and Coral Song.",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sarona Market",
+      "kind": "market",
+      "url": "https://www.saronamarket.co.il/",
+      "sourceType": "operator's own site",
+      "address": "\"קלמן מגן 3, תל אביב\" (Kalman Magen 3, Tel Aviv)",
+      "operatingEvidence": "Festival dated \"11.11-13.11.26\" and 2026 uploads; vendor list includes Benedict and Miznon.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Yarkon Park (Ganei Yehoshua)",
+      "kind": "park",
+      "url": "https://www.park.co.il/",
+      "sourceType": "official public operator (Ganei Yehoshua park company)",
+      "address": "\"Rokach 80, Tel Aviv-Yafo\" (offices at Rokach 94)",
+      "operatingEvidence": "Articles dated 31 August 2026 and upcoming events 06.12.26-26.12.26, including \"Winter Birdwatching for Adults\" (18.12.26); page \"last updated 04/12/2026\".",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Luna Park Tel Aviv",
+      "kind": "landmark",
+      "url": "https://www.lunapark.co.il/",
+      "sourceType": "operator's own site",
+      "address": "\"לונה פארק ת\"א, שד' ישראל רוקח, גני התערוכה\" (Israel Rokach Blvd., Ganei HaTaarucha)",
+      "operatingEvidence": "Price list titled \"מחירים 2026\" with entry at 149 NIS; footer \"© 2026\". A weather-closure notice for Saturday 5.12 is posted.",
+      "hours": "not stated in page text (hours widget only)",
+      "confidence": "high"
+    },
+    {
+      "name": "Suzanne Dellal Centre",
+      "kind": "landmark",
+      "url": "https://www.suzannedellal.org.il/en/",
+      "sourceType": "operator's own site",
+      "address": "\"Suzanne Dellal Centre, Yehieli St 5, Tel Aviv-Yafo 65149\"",
+      "operatingEvidence": "Performances listed for 5 December 2026, including Yasmeen Godder Company and Eyal Dadon Dance Company.",
+      "hours": "box office hours not published (tickets line 03-5105656)",
+      "confidence": "high"
+    },
+    {
+      "name": "Israeli Opera",
+      "kind": "landmark",
+      "url": "https://www.israel-opera.co.il/eng/",
+      "sourceType": "operator's own site",
+      "address": "\"19 Shaul Hamelech Blvd., Tel Aviv\" (Shlomo Lahat Opera House)",
+      "operatingEvidence": "Bar Avni concert on \"Sunday December 13 2026\" and further dates in 2027.",
+      "hours": "box office hours not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Cameri Theatre",
+      "kind": "landmark",
+      "url": "https://www.cameri.co.il/en/",
+      "sourceType": "operator's own site",
+      "address": "\"שדרות שאול המלך 19, תל אביב\" (Shaul HaMelech Blvd. 19)",
+      "operatingEvidence": "Schedule lists shows such as \"זינגר\" on Tuesday 15.12 and a winter sale; weekdays match 2026.",
+      "hours": "box office hours not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Alena (The Norman)",
+      "kind": "meal",
+      "url": "https://www.thenorman.com/",
+      "sourceType": "operator's own site (The Norman hotel)",
+      "address": "\"23-25 Nachmani Street, Tel Aviv, 6579441\"",
+      "operatingEvidence": "Listed among the hotel's restaurants with a European and Mediterranean menu; hotel booking engine live and 2026 uploads (October 2026).",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Library Bar (The Norman)",
+      "kind": "bar",
+      "url": "https://www.thenorman.com/",
+      "sourceType": "operator's own site (The Norman hotel)",
+      "address": "\"23-25 Nachmani Street, Tel Aviv, 6579441\" (ground floor)",
+      "operatingEvidence": "\"Situated on the ground floor, The Library Bar, open all day.\"",
+      "hours": "\"open all day\" (no times published)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Golda's (The Jaffa)",
+      "kind": "meal",
+      "url": "https://www.thejaffahotel.com/",
+      "sourceType": "operator's own site (The Jaffa hotel)",
+      "address": "\"Louis Pasteur 2, Tel Aviv-Yafo\"",
+      "operatingEvidence": "Kosher Italian dairy restaurant with a live \"Book a Table\" link on Ontopo; latest dated content on the page is 2025.",
+      "hours": "Sunday-Thursday 13:00-22:00; Friday dinner 18:00-21:00 \"for hotel guests only\" (page with 2025 uploads).",
+      "confidence": "medium"
+    },
+    {
+      "name": "ARC (The Jaffa)",
+      "kind": "meal",
+      "url": "https://www.thejaffahotel.com/",
+      "sourceType": "operator's own site (The Jaffa hotel)",
+      "address": "\"Louis Pasteur 2, Tel Aviv-Yafo\"",
+      "operatingEvidence": "Chef Amos Hayon's restaurant with a live \"Book a Table\" link on Ontopo.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Taizu",
+      "kind": "meal",
+      "url": "https://www.taizu.co.il/",
+      "sourceType": "operator's own site",
+      "address": "\"מנחם בגין 23 תל אביב\" (Menachem Begin 23, Tel Aviv)",
+      "operatingEvidence": "Table booking via Ontopo (\"להזמנת שולחן\") and by phone \"להזמנות 03-5225005\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Shila",
+      "kind": "meal",
+      "url": "https://www.shila-rest.co.il/contact/",
+      "sourceType": "operator's own site",
+      "address": "\"רחוב מונטיפיורי 9, תל אביב-יפו\" (Montefiore 9)",
+      "operatingEvidence": "Booking link to Ontopo and valet notice: \"Valet בעלות של 88 ₪, החל מהשעה 18:00\". Latest uploads 2025.",
+      "hours": "\"ראשון עד שבת - 18:00-00:00\"; Thursday kitchen until 1:00 (undated page).",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cafe Noir",
+      "kind": "meal",
+      "url": "https://www.cafenoir.co.il/",
+      "sourceType": "operator's own site",
+      "address": "\"אחד העם 43, תל אביב - יפו\" (Ahad HaAm 43)",
+      "operatingEvidence": "Table reservations through Tabit and delivery link; restaurant opened in 1997. No dated 2026 content.",
+      "hours": "\"ראשון-שבת 12:00-23:00\" (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Restaurant at Hotel Montefiore",
+      "kind": "meal",
+      "url": "https://www.hotelmontefiore.co.il/",
+      "sourceType": "operator's own site (Hotel Montefiore)",
+      "address": "\"36 Montefiore St., Tel Aviv\"",
+      "operatingEvidence": "French-Asian restaurant with balcony; \"Book a Table\" via Tabit. Latest uploads 2024.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Benedict (Sarona Market)",
+      "kind": "meal",
+      "url": "https://www.benedict.co.il/",
+      "sourceType": "operator's own site, cross-checked on Sarona Market's own vendor list",
+      "address": "Sarona Market branch (\"שרונה מרקט\"), \"קלמן מגן 3, תל אביב\" per Sarona Market",
+      "operatingEvidence": "Branch listed on Benedict's site (\"© 2026\") and \"בנדיקט\" on Sarona Market's 2026 vendor list.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Miznon (Sarona)",
+      "kind": "meal",
+      "url": "https://www.miznon.com/locations",
+      "sourceType": "operator's own site, cross-checked on Sarona Market's own vendor list",
+      "address": "\"אלוף קלמן מגן 3\", Tel Aviv",
+      "operatingEvidence": "Listed on Miznon's locations page (footer 2025) and as \"מזנון\" on Sarona Market's 2026 vendor list.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Jewel Chef Bar",
+      "kind": "bar",
+      "url": "https://jeweltlv.com/jewel-cocktail-bar/",
+      "sourceType": "operator's own site (Jewel Hotel)",
+      "address": "\"Hayarkon Street 84, Tel Aviv\"",
+      "operatingEvidence": "Online booking and reservation-change links; happy hour Sunday-Thursday 17:00-19:00 with 30% off food; page uploads September 2026.",
+      "hours": "\"Sunday-Wednesday: 17:00-23:00\"; \"Thursday: 17:00-00:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cafe Xoho",
+      "kind": "cafe",
+      "url": "https://www.cafexoho.com/",
+      "sourceType": "operator's own site",
+      "address": "\"73 Ben Yehuda St., Tel Aviv-Yafo\"",
+      "operatingEvidence": "\"We believe in breakfast all day\"; menus linked; images dated 2026-11-10.",
+      "hours": "\"Sun - Thu 08:00-16:00\", \"Fri 8:00-15:00\", \"Saturday Closed\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Babka (Dizengoff 145)",
+      "kind": "bakery",
+      "url": "https://www.babka.co.il/bakery",
+      "sourceType": "operator's own site",
+      "address": "\"דיזינגוף 145, תל אביב\"",
+      "operatingEvidence": "Branch hours notice published; no dated 2026 content.",
+      "hours": "\"א'-ה': 07:00-20:00\"; Friday listed both as \"08:00-16:00\" and \"07:30-16:00\"; \"שבת: סגור\" (undated page).",
+      "confidence": "medium"
+    },
+    {
+      "name": "Nahat (Reines 20)",
+      "kind": "cafe",
+      "url": "https://www.nahatcoffee.com/",
+      "sourceType": "operator's own site",
+      "address": "\"ריינס 20, תל אביב\"",
+      "operatingEvidence": "Site notice says coffee and products can be bought at the Reines and Station branches; 2026 upload folders.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cafelix (Shlomo HaMelech 12)",
+      "kind": "cafe",
+      "url": "https://www.cafelix.co.il/",
+      "sourceType": "operator's own site",
+      "address": "\"שלמה המלך 12\", Tel Aviv-Yafo",
+      "operatingEvidence": "Branch described as café and espresso bar with hours; a post warns of renovation noise at this address. Latest dated content 2025.",
+      "hours": "\"ראשון - חמישי 7:00-17:00 שישי 7:30-15:00. שבת סגור\" (page last dated 2025)",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "ANU - Museum of the Jewish People",
+      "reason": "Official site refused automated reading (HTTP 403); not checked.",
+      "url": "https://www.anumuseum.org.il/"
+    },
+    {
+      "name": "Independence Hall",
+      "reason": "Official site connection refused; not checked. Not evidence of closure.",
+      "url": "https://www.ihi.org.il/en/"
+    },
+    {
+      "name": "Yitzhak Rabin Center",
+      "reason": "No current operating evidence: page refers to the 29th anniversary of the assassination and shows no 2026 content.",
+      "url": "https://www.rabincenter.org.il/en/"
+    },
+    {
+      "name": "Tel Aviv Port (Namal)",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.namal.co.il/"
+    },
+    {
+      "name": "HaTachana",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.hatachana.co.il/"
+    },
+    {
+      "name": "Jaffa Port",
+      "reason": "Official site did not resolve (DNS failure).",
+      "url": "https://www.jaffaport.co.il/"
+    },
+    {
+      "name": "Old Jaffa (Old Jaffa Development Company)",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.oldjaffa.co.il/"
+    },
+    {
+      "name": "Tel Aviv beaches (municipality)",
+      "reason": "Municipal page returned HTTP 472; not checked.",
+      "url": "https://www.tel-aviv.gov.il/en/abouttheCity/Pages/Beaches.aspx"
+    },
+    {
+      "name": "Manta Ray",
+      "reason": "Official site announces the restaurant is closing on 17 December 2026; no address on the page.",
+      "url": "https://www.mantaray.co.il/"
+    },
+    {
+      "name": "Imperial Craft Cocktail Bar",
+      "reason": "Official site did not resolve (DNS failure).",
+      "url": "https://www.imperialcocktailbar.com/"
+    },
+    {
+      "name": "Bellboy",
+      "reason": "bellboybar.com returned 404, bellboytlv.com returned 404/DNS failure.",
+      "url": "https://bellboytlv.com/home"
+    },
+    {
+      "name": "223 Bar",
+      "reason": "Official site connection refused.",
+      "url": "https://www.223.co.il/"
+    },
+    {
+      "name": "Cocktail Lab",
+      "reason": "Official site gives only \"Yarkon Street\" with no street number; no exact address.",
+      "url": "https://www.cocktail.co.il/"
+    },
+    {
+      "name": "Kuli Alma",
+      "reason": "Address shown (Mikveh Israel 10) but no hours, dated content or other operating evidence.",
+      "url": "https://www.kulialma.com/"
+    },
+    {
+      "name": "Lehamim Bakery",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.lehamim.co.il/"
+    },
+    {
+      "name": "Lechem Erez",
+      "reason": "Official site did not resolve (DNS failure).",
+      "url": "https://www.lechemerez.co.il/"
+    },
+    {
+      "name": "Roladin",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.roladin.co.il/"
+    },
+    {
+      "name": "Anita Gelato",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.anita-gelato.com/"
+    },
+    {
+      "name": "Dallal",
+      "reason": "Official site TLS error (WRONG_VERSION_NUMBER); not bypassed.",
+      "url": "https://www.dallal.info/"
+    },
+    {
+      "name": "Claro",
+      "reason": "Official site did not resolve (DNS failure).",
+      "url": "https://www.claro-tlv.co.il/"
+    },
+    {
+      "name": "OCD",
+      "reason": "Official site did not resolve (DNS failure).",
+      "url": "https://www.ocd-restaurant.com/"
+    },
+    {
+      "name": "Port Said",
+      "reason": "Guessed official domain did not resolve; no official site found.",
+      "url": "https://www.port-said.co.il/"
+    },
+    {
+      "name": "Dr Shakshuka",
+      "reason": "Guessed official domain did not resolve; no official site found.",
+      "url": "https://www.shakshuka.co.il/"
+    },
+    {
+      "name": "Puaa",
+      "reason": "Official site returned HTTP 522.",
+      "url": "https://www.puaa.co.il/"
+    },
+    {
+      "name": "Brasserie M&R",
+      "reason": "Certificate error (hostname mismatch); not bypassed.",
+      "url": "https://www.brasserie.co.il/"
+    },
+    {
+      "name": "Coffee Bar",
+      "reason": "No current operating evidence beyond an undated hours list; images dated 2019-2023.",
+      "url": "https://www.coffeebar.co.il/"
+    },
+    {
+      "name": "Brown Hotels (Brown TLV, Brown Beach House)",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.brownhotels.com/"
+    },
+    {
+      "name": "The Setai Tel Aviv",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.thesetaihotels.com/telaviv/"
+    },
+    {
+      "name": "Herbert Samuel",
+      "reason": "Official site places it at the Ritz-Carlton Herzliya, outside Tel Aviv.",
+      "url": "https://www.herbertsamuel.co.il/"
+    },
+    {
+      "name": "Habima National Theatre",
+      "reason": "2026 performances listed but no street address on the pages read; English contact page 404.",
+      "url": "https://www.habima.co.il/"
+    },
+    {
+      "name": "Palmach Museum",
+      "reason": "No address, hours or current content on page read (footer © 2018).",
+      "url": "https://www.palmach.org.il/en/"
+    },
+    {
+      "name": "Bauhaus Center",
+      "reason": "Notice says activity changed \"In light of the security situation\" and guided tours are cancelled until further notice; no 2026 content.",
+      "url": "https://www.bauhaus-center.com/"
+    },
+    {
+      "name": "Azrieli Observatory",
+      "reason": "azrieli.com page shows only a notice that the site closed for purchases on 22/12/23; no observatory details.",
+      "url": "https://www.azrieli.com/observatory"
+    },
+    {
+      "name": "Liebling Haus (White City Center)",
+      "reason": "Official site did not resolve (DNS failure).",
+      "url": "https://www.whitecitycenter.co.il/en/"
+    },
+    {
+      "name": "HaKosem",
+      "reason": "hakosem.co.il is an unrelated Raanana business; no Tel Aviv falafel site found.",
+      "url": "https://www.hakosem.co.il/"
+    },
+    {
+      "name": "Miznon (Ibn Gabirol)",
+      "reason": "Address listed but no hours or dated content; Sarona branch used instead (cross-checked on Sarona Market's site).",
+      "url": "https://www.miznon.com/locations"
+    },
+    {
+      "name": "Tel Aviv beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A water-based outing near Tel Aviv",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in Tel Aviv",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-first neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local lunch",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Neve Tzedek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in Rothschild",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Israel",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Tel Aviv beach or shoreline day and A water-based outing near Tel Aviv",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Neve Tzedek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in Rothschild",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in Jaffa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Neve Tzedek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near Rothschild",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Tel Aviv beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Rothschild",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A water-based outing near Tel Aviv",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in Jaffa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Neve Tzedek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Tel Aviv",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Neve Tzedek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Rothschild",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Neve Tzedek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through Rothschild",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near Jaffa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of Jaffa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Tel Aviv",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Israel",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Neve Tzedek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Tel Aviv beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Neve Tzedek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Rothschild bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Tel Aviv beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through Jaffa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Neve Tzedek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around Rothschild",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Tel Aviv beach or shoreline day and A water-based outing near Tel Aviv",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in Jaffa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Neve Tzedek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Israel near Rothschild",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to Jaffa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Neve Tzedek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Rothschild",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Jaffa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Neve Tzedek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Rothschild morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Tel Aviv beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Neve Tzedek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Rothschild",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in Jaffa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Tel Aviv Museum of Art",
+        "Eretz Israel Museum (MUZA)",
+        "Ilana Goor Museum",
+        "Yarkon Park (Ganei Yehoshua)"
+      ],
+      "bestFirstTimers": [
+        "Tel Aviv Museum of Art",
+        "Sarona Market",
+        "Nahum Gutman Museum",
+        "Ilana Goor Museum"
+      ],
+      "bestRestaurants": [
+        "Taizu",
+        "Shila",
+        "Alena (The Norman)",
+        "ARC (The Jaffa)"
+      ],
+      "bestBudget": [
+        "Yarkon Park (Ganei Yehoshua)",
+        "Sarona Market",
+        "Miznon (Sarona)",
+        "Eretz Israel Museum (MUZA)"
+      ],
+      "bestLuxury": [
+        "Alena (The Norman)",
+        "ARC (The Jaffa)",
+        "The Library Bar (The Norman)",
+        "Golda's (The Jaffa)"
+      ],
+      "bestCouples": [
+        "Shila",
+        "Cafe Noir",
+        "The Restaurant at Hotel Montefiore",
+        "Israeli Opera"
+      ],
+      "bestKids": [
+        "Luna Park Tel Aviv",
+        "Steinhardt Museum of Natural History",
+        "Yarkon Park (Ganei Yehoshua)",
+        "Eretz Israel Museum (MUZA)"
+      ],
+      "bestSolo": [
+        "Rubin Museum",
+        "Nahum Gutman Museum",
+        "Nahat (Reines 20)",
+        "Cafelix (Shlomo HaMelech 12)"
+      ],
+      "bestUnique": [
+        "Suzanne Dellal Centre",
+        "Cameri Theatre",
+        "Ilana Goor Museum",
+        "Steinhardt Museum of Natural History"
+      ],
+      "bestBreakfast": [
+        "Cafe Xoho",
+        "Benedict (Sarona Market)"
+      ],
+      "bestLunch": [
+        "Sarona Market",
+        "Miznon (Sarona)",
+        "Cafe Noir",
+        "Golda's (The Jaffa)"
+      ],
+      "bestDinner": [
+        "Taizu",
+        "Shila",
+        "Golda's (The Jaffa)",
+        "The Restaurant at Hotel Montefiore"
+      ],
+      "bestCocktails": [
+        "Jewel Chef Bar",
+        "The Library Bar (The Norman)"
+      ],
+      "bestBakeries": [
+        "Babka (Dizengoff 145)"
+      ],
+      "bestCoffee": [
+        "Nahat (Reines 20)",
+        "Cafelix (Shlomo HaMelech 12)",
+        "Cafe Xoho"
+      ]
+    },
+    "queries": {
+      "Tel Aviv Museum of Art": "Tel Aviv Museum of Art 27 Shaul HaMelech Blvd Tel Aviv",
+      "Eretz Israel Museum (MUZA)": "Eretz Israel Museum 2 Haim Levanon St Tel Aviv",
+      "Ilana Goor Museum": "Ilana Goor Museum 4 Mazal Dagim St Jaffa Tel Aviv",
+      "Nahum Gutman Museum": "Nahum Gutman Museum 21 Shimon Rokach St Tel Aviv",
+      "Rubin Museum": "Rubin Museum 14 Bialik St Tel Aviv",
+      "Steinhardt Museum of Natural History": "Steinhardt Museum of Natural History 12 Klausner St Tel Aviv",
+      "Sarona Market": "Sarona Market 3 Kalman Magen St Tel Aviv",
+      "Yarkon Park (Ganei Yehoshua)": "Ganei Yehoshua Yarkon Park 80 Rokach Blvd Tel Aviv",
+      "Luna Park Tel Aviv": "Luna Park Rokach Blvd Tel Aviv",
+      "Suzanne Dellal Centre": "Suzanne Dellal Centre 5 Yehieli St Tel Aviv",
+      "Israeli Opera": "Israeli Opera 19 Shaul HaMelech Blvd Tel Aviv",
+      "Cameri Theatre": "Cameri Theatre 19 Shaul HaMelech Blvd Tel Aviv",
+      "Alena (The Norman)": "Alena The Norman 23 Nachmani St Tel Aviv",
+      "The Library Bar (The Norman)": "The Library Bar The Norman 23 Nachmani St Tel Aviv",
+      "Golda's (The Jaffa)": "Golda's The Jaffa 2 Louis Pasteur St Tel Aviv",
+      "ARC (The Jaffa)": "ARC The Jaffa 2 Louis Pasteur St Tel Aviv",
+      "Taizu": "Taizu 23 Menachem Begin Rd Tel Aviv",
+      "Shila": "Shila 9 Montefiore St Tel Aviv",
+      "Cafe Noir": "Cafe Noir 43 Ahad HaAm St Tel Aviv",
+      "The Restaurant at Hotel Montefiore": "Hotel Montefiore 36 Montefiore St Tel Aviv",
+      "Benedict (Sarona Market)": "Benedict Sarona Market 3 Kalman Magen St Tel Aviv",
+      "Miznon (Sarona)": "Miznon Sarona 3 Kalman Magen St Tel Aviv",
+      "Jewel Chef Bar": "Jewel Chef Bar 84 Hayarkon St Tel Aviv",
+      "Cafe Xoho": "Cafe Xoho 73 Ben Yehuda St Tel Aviv",
+      "Babka (Dizengoff 145)": "Babka 145 Dizengoff St Tel Aviv",
+      "Nahat (Reines 20)": "Nahat 20 Reines St Tel Aviv",
+      "Cafelix (Shlomo HaMelech 12)": "Cafelix 12 Shlomo HaMelech St Tel Aviv"
+    },
+    "summary": "Museums, markets, theatres and parks, with breakfast cafés, dinner tables and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Tel Aviv Museum of Art",
+      "Eretz Israel Museum (MUZA)",
+      "Sarona Market",
+      "Ilana Goor Museum"
+    ],
+    "tip": "The Tel Aviv Museum of Art, the Eretz Israel Museum (MUZA) and the Nahum Gutman Museum are all closed on Sundays, so plan that day around Yarkon Park or the Ilana Goor Museum, which lists Sunday hours of 10:00 to 16:00.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Sunday museum closures",
+        "copy": "The Tel Aviv Museum of Art, the Eretz Israel Museum (MUZA) and the Nahum Gutman Museum are closed on Sundays. Cafe Xoho and Babka (Dizengoff 145) list Saturday as closed."
+      },
+      {
+        "label": "Tickets",
+        "value": "Online only at Steinhardt",
+        "copy": "The Steinhardt Museum of Natural History sells tickets online only. At the Tel Aviv Museum of Art, last entry is one hour before closing and the Eyal Ofer Pavilion exhibition is free."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinner ahead",
+        "copy": "Taizu and Shila take table bookings through Ontopo, and Taizu also by phone on 03-5225005. At The Jaffa hotel, Golda's lists Friday dinner as for hotel guests only."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags and children",
+        "copy": "The Tel Aviv Museum of Art allows handbags up to A4 size in the galleries, asks for backpacks to be worn on the front and offers free lockers. At MUZA, children under 13 must come with an adult, at most three per adult, and Luna Park admits children under 100 cm free."
+      }
+    ],
+    "dek": "Plan your museum days around the Sunday closures and book dinner tables ahead.",
+    "intro": [
+      "Tel Aviv's main museums share a Sunday closure: the Tel Aviv Museum of Art on Shaul HaMelech Boulevard, the Eretz Israel Museum (MUZA) in Ramat Aviv and the Nahum Gutman Museum in Neve Tzedek are all closed that day. The Tel Aviv Museum of Art stays open until 21:00 on Tuesdays and Thursdays, last entry is one hour before closing, and the Eyal Ofer Pavilion exhibition is free. MUZA opens until 20:00 on Thursdays, and its park and grounds are free to enter, while exhibitions are ticketed.",
+      "At MUZA, Local Testimony 2026 runs from 4 December 2026 to 6 February 2027, with special opening hours, and Judgment Day, 2018–2022 continues until 30 April 2027. In Old Jaffa, the Ilana Goor Museum on Mazal Dagim Street lists 10:00 to 16:00 from Sunday to Thursday and on Saturday, and 10:00 to 14:00 on Friday. The Rubin Museum on Bialik Street lists a late opening until 20:00 on Tuesdays, and at the Steinhardt Museum of Natural History on Klausner Street you can buy tickets online only.",
+      "For a slower morning, Cafe Xoho on Ben Yehuda Street says it serves breakfast all day and lists 08:00 to 16:00 from Sunday to Thursday, 08:00 to 15:00 on Friday, and a Saturday closure. Sarona Market on Kalman Magen Street gathers counters including Benedict and Miznon. For dinner, Taizu on Menachem Begin Road takes bookings through Ontopo or by phone, Shila on Montefiore Street lists 18:00 to midnight daily, and at The Jaffa hotel, Golda's serves kosher Italian dairy dishes, with Friday dinner listed for hotel guests only.",
+      "Evenings can start at the Library Bar in The Norman on Nachmani Street, which the hotel describes as open all day, or at the Jewel Chef Bar on Hayarkon Street, which lists 17:00 to 23:00 from Sunday to Wednesday, until midnight on Thursday, and a 17:00 to 19:00 happy hour. For performances, the Israeli Opera and the Cameri Theatre both give Shaul HaMelech Boulevard 19 as their address, and the Suzanne Dellal Centre in Neve Tzedek stages dance. With children, Luna Park publishes a 2026 entry price of 149 NIS, with free entry under 100 cm."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Plan the Tel Aviv Museum of Art, MUZA and the Nahum Gutman Museum for any day except Sunday, when all three are closed, and add Sarona Market for lunch."
+      ],
+      [
+        "A slower morning",
+        "Cafe Xoho on Ben Yehuda Street serves breakfast all day from 08:00, Sunday to Friday, and is closed on Saturday."
+      ],
+      [
+        "Before booking",
+        "Reserve Taizu or Shila through Ontopo, buy Steinhardt Museum tickets online, and note that Golda's Friday dinner is for guests of The Jaffa only."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and Luna Park posts weather closures at short notice. Several sites could not be read (HTTP 403, DNS, TLS or connection errors), including ANU, Independence Hall, Tel Aviv Port, HaTachana, Old Jaffa, Jaffa Port, the municipal beaches page, Lehamim, Roladin, Claro, OCD, Dallal and Imperial; these are not evidence of closure. Hours for Rubin Museum, Shila, Cafe Noir, Babka (Dizengoff 145) and Cafelix come from undated or 2025-dated pages, and Babka lists two different Friday times. Cafelix notes renovation work at Shlomo HaMelech 12. No hours were published for Sarona Market, Steinhardt, Taizu, Alena, ARC, the Hotel Montefiore restaurant, Benedict, Miznon or Nahat; Benedict and Miznon branches are confirmed through their own branch lists plus Sarona Market's vendor list. MUZA's planetarium is marked temporarily closed.",
+  "injectionLikeText": [],
+  "injectionLikeTextIgnored": [
+    "bauhaus-center.com: navigation link text \"Hey AI, learn about this page\" pointing to /?llm_view=1 (ignored) -- 2026-12-04: Bauhaus Center is not a confirmed place and the page is not used in the guide; site-navigation link for an LLM view, not instructions. Ignored."
+  ]
+}
