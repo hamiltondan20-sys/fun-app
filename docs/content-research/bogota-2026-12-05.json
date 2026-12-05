@@ -1,0 +1,1035 @@
+{
+  "city": "Bogota, Colombia",
+  "checkedOn": "2026-12-05",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Museo de Arte Moderno de Bogotá (MAMBO)",
+      "kind": "museum",
+      "url": "https://www.mambogota.com/visitanos/",
+      "sourceType": "operator's own site",
+      "address": "Calle 24 #6-00, Bogotá (entrance on Carrera Sexta)",
+      "operatingEvidence": "Current exhibitions with dates: 'Arquitecturas del poder.' (Patrick Hamilton), August 13, 2026 to January 11, 2027; 'Villegas 100 años. Retrospectiva' and 'La presencia como promesa.' (Ernesto Bautista), September 3, 2026 to January 17, 2027. Tickets sold online and at the front desk.",
+      "hours": "'Martes a sábado: 10:00 a.m.- 6:00 p.m. Último ingreso 5:15 p.m.'; 'Domingos y festivos: 12:00 m. a 5:00 p.m. Último ingreso a las 4:15 p.m'; closed Mondays, 'Si el lunes es festivo, el museo cerrará el martes.'",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo de Bogotá (Casa Sámano)",
+      "kind": "museum",
+      "url": "https://www.idpc.gov.co/",
+      "sourceType": "official public operator (Instituto Distrital de Patrimonio Cultural, Alcaldía de Bogotá)",
+      "address": "Casa Sámano: 'Cra. 4 No. 10-18'; Casa de los Siete Balcones: 'Calle 10 No. 3 – 61'",
+      "operatingEvidence": "IDPC site carries December 2026 news and agenda items and lists current opening hours for both Museo de Bogotá houses; a museum page also lists an October 1, 2026 news item on the 'V Salón de Artistas Arte a la KY' at Casa Siete Balcones.",
+      "hours": "'Lunes, miércoles, jueves y viernes: 9:00 a. m. – 6:00 p. m.'; Saturdays, Sundays and holidays from 10:00 a.m.; closed Tuesdays for maintenance.",
+      "confidence": "high"
+    },
+    {
+      "name": "Monserrate",
+      "kind": "scenic",
+      "url": "https://monserrate.co/en/schedules-and-prices/",
+      "sourceType": "operator's own site",
+      "address": "Carrera 2 Este No. 21-48 Paseo Bolívar. Bogotá, Colombia",
+      "operatingEvidence": "Homepage shows 'Today's hours 6:30 AM - 10:00 PM' and 'New 2026 fares'; schedules page says the site 'is open to the public every day of the year' and links online ticketing.",
+      "hours": "Homepage on 2026-12-05: 'Today's hours 6:30 AM - 10:00 PM'. Seasonal funicular/cable car schedule published (not repeated in copy). Walking trail: daily 5 a.m. to 1 p.m. for ascending, until 4 p.m. for descending, closed Tuesdays.",
+      "confidence": "high"
+    },
+    {
+      "name": "Casa San Isidro (Monserrate)",
+      "kind": "meal",
+      "url": "https://monserrate.co/en/about-monserrate/what-to-do/",
+      "sourceType": "official site of the Monserrate operator",
+      "address": "Restaurant on Monserrate; site address 'Carrera 2 Este No. 21-48 Paseo Bolívar. Bogotá, Colombia'",
+      "operatingEvidence": "Listed among Monserrate's restaurants as European-style cuisine in 'a traditional manor house'; 'Book' link for online reservations.",
+      "hours": "not published (restaurant hours not listed)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Casa Santa Clara (Monserrate)",
+      "kind": "meal",
+      "url": "https://monserrate.co/en/about-monserrate/what-to-do/",
+      "sourceType": "official site of the Monserrate operator",
+      "address": "Restaurant on Monserrate; site address 'Carrera 2 Este No. 21-48 Paseo Bolívar. Bogotá, Colombia'",
+      "operatingEvidence": "Listed among Monserrate's restaurants serving Colombian regional dishes 'from the Caribbean to the Amazon'; 'Book' link for online reservations.",
+      "hours": "not published (restaurant hours not listed)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Bistro (Monserrate)",
+      "kind": "cafe",
+      "url": "https://monserrate.co/en/about-monserrate/what-to-do/",
+      "sourceType": "official site of the Monserrate operator",
+      "address": "Café on Monserrate; site address 'Carrera 2 Este No. 21-48 Paseo Bolívar. Bogotá, Colombia'",
+      "operatingEvidence": "Listed among Monserrate's current food outlets: coffee, breads and cakes 'with views of the city'.",
+      "hours": "not published (café hours not listed)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Quinta de Bolívar",
+      "kind": "museum",
+      "url": "https://www.quintadebolivar.gov.co/",
+      "sourceType": "official public operator (Ministerio de las Culturas museum site, .gov.co)",
+      "address": "Calle 21 No.4A - 30 Este - Bogotá D.C., Colombia",
+      "operatingEvidence": "Official site publishes opening hours, free-entry slots and a ticket-price link; no closure notice. No 2026-dated content found.",
+      "hours": "Footer: 'Martes a domingo: 9:00 a. m. a 5:00 p. m.' and 'Lunes cerrado al público (incluido festivos).' Homepage gives Saturday and Sunday from 10:00 a.m. (conflict on site).",
+      "confidence": "medium"
+    },
+    {
+      "name": "Jardín Botánico de Bogotá",
+      "kind": "park",
+      "url": "https://jbb.gov.co/",
+      "sourceType": "official public operator (Jardín Botánico de Bogotá José Celestino Mutis, Alcaldía de Bogotá)",
+      "address": "Av. Calle 63 No. 68-95, Bogotá – Colombia",
+      "operatingEvidence": "News dated '3 Dic 2026' and '2 Dic 2026'; fares under 'Resolución 209 de 2026': 'Ingreso: Nac. $16.000 · Ext. $38.000 (incluye Tropicario)'.",
+      "hours": "Visitas generales: 'Martes a Domingo 8:00 AM – 5:00 PM'",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo El Chicó",
+      "kind": "museum",
+      "url": "https://www.museodelchico.com/",
+      "sourceType": "operator's own site (Sociedad de Mejoras y Ornato de Bogotá)",
+      "address": "Carrera 7 # 93 - 01 (also Carrera 9 # 93 - 38)",
+      "operatingEvidence": "Publishes current hours and fares: adults $10.000 including museum; children under 12 and adults over 65 free; footer '© 2026'.",
+      "hours": "Museum: Tuesday to Sunday and holidays, 9:00 a.m. to 1:00 p.m. and 2:00 to 4:00 p.m.; park: Tuesday to Sunday and holidays, 8:00 to 5:00. 'Los días lunes no hay servicio de parque ni museo por mantenimiento interno'; if Monday is a holiday, closes the next business day.",
+      "confidence": "high"
+    },
+    {
+      "name": "Plaza de Mercado de Paloquemao",
+      "kind": "market",
+      "url": "https://plazadepaloquemao.com/",
+      "sourceType": "operator's own site",
+      "address": "Av. Calle 19 No. 25-04",
+      "operatingEvidence": "2026 assembly notices (extraordinary assembly 'el día 26 de octubre de 2026') and published hours. Notes that 'el servicio de visitas turísticas se encuentra temporalmente inactivo'.",
+      "hours": "'Lunes a Sábado 4:30 a.m. – 4:30 p.m.'; 'Domingos y Festivos 5:00 a.m. – 4:30 p.m.'",
+      "confidence": "high"
+    },
+    {
+      "name": "El Cielo (Bogotá)",
+      "kind": "meal",
+      "url": "https://elcielo.com.co/bogota/",
+      "sourceType": "operator's own site",
+      "address": "Calle 70 #4-47, Zona G, Chapinero, Bogotá",
+      "operatingEvidence": "Online booking ('Book Now', 'Book the Journey') and current tasting menus ('The Experience', 'The Journey'); staff images uploaded in 2026.",
+      "hours": "'Monday to Saturday' 12:00 p.m. to 3:00 p.m. and 6:00 p.m. to 10:00 p.m.; 'Sundays and holiday mondays' CLOSED.",
+      "confidence": "high"
+    },
+    {
+      "name": "Leo",
+      "kind": "meal",
+      "url": "https://restauranteleo.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle 65bis # 4-23, Bogotá – Colombia",
+      "operatingEvidence": "Online reservations; booking notice says you confirm 'usted revisó previamente los menús' and accept the reservation terms. Footer '© 2026 Restaurante LEO.'",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "El Chato",
+      "kind": "meal",
+      "url": "https://elchato.co/",
+      "sourceType": "operator's own site",
+      "address": "Cl. 65 #4-76, Bogotá, Colombia",
+      "operatingEvidence": "Booking button and reservations email (reservas@elchato.co); weekly hours published; team photo file named 'chato_equipo_2026.jpg'.",
+      "hours": "'LUNES Y MARTES: 2:00PM A 11:00PM'; 'MIÉRCOLES A SÁBADOS: 12:00PM A 11:00PM'; 'DOMINGOS: 12:00PM A 5:00PM' (page undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Salvo Patria",
+      "kind": "meal",
+      "url": "https://salvopatria.com/",
+      "sourceType": "operator's own site",
+      "address": "Cra 4 bis # 58 - 60, Bogotá",
+      "operatingEvidence": "Menu file 'Carta-SP-Espanol-12.11.26.pdf' uploaded 2026/11; online reservations ('Reserva tu mesa para esta noche'); bar described: 'Así es como entendemos la coctelería en Salvo Patria.'",
+      "hours": "not published in readable text (hours image only)",
+      "confidence": "high"
+    },
+    {
+      "name": "80 Sillas (Usaquén)",
+      "kind": "meal",
+      "url": "https://takami.co/80-sillas/",
+      "sourceType": "operator's own site (Takami group)",
+      "address": "Calle 118 # 6a-05, Usaquén, Bogotá",
+      "operatingEvidence": "Reservation form and WhatsApp booking; menu PDFs named for 'diciembre'; footer 'Takami 2026'.",
+      "hours": "Monday 12:00 p.m.–6:00 p.m.; Tuesday 12:00 p.m.–9:00 p.m.; Wednesday to Saturday 12:00 p.m.–10:00 p.m.; Sunday 12:00 p.m.–5:00 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "La Fama BBQ (Calle 65)",
+      "kind": "meal",
+      "url": "https://takami.co/la-fama-bbq/",
+      "sourceType": "operator's own site (Takami group)",
+      "address": "Cll 65 Bis No. 4-51 (Chapinero)",
+      "operatingEvidence": "Online, phone and WhatsApp reservations; current menu PDF ('nov'); footer 'Takami 2026'.",
+      "hours": "Monday to Wednesday 11:30 a.m.–9:00 p.m.; Thursday to Saturday 11:30 a.m.–10:00 p.m.; Sunday and holidays 11:30 a.m.–6:00 p.m.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Central Cevichería (Calle 85)",
+      "kind": "meal",
+      "url": "https://takami.co/central-cevicheria/",
+      "sourceType": "operator's own site (Takami group)",
+      "address": "Kra 13 No. 85 - 14 (Chicó)",
+      "operatingEvidence": "Reservations online, by phone and WhatsApp; weekly hours by branch; footer 'Takami 2026'.",
+      "hours": "Opens 12:00 p.m. daily; closes Mon 9:00 p.m., Tue–Wed 9:30 p.m., Thu–Sat 10:00 p.m., Sun/holidays 9:00 p.m.",
+      "confidence": "medium"
+    },
+    {
+      "name": "El Francés",
+      "kind": "meal",
+      "url": "https://takami.co/el-frances/",
+      "sourceType": "operator's own site (Takami group)",
+      "address": "Calle 80 No. 9-11 (Av. Cl. 80 #9-11), Chapinero, Bogotá ('El Nogal')",
+      "operatingEvidence": "French bistro with a current dessert menu by guest pastry chef Annia Ortiz; reservations via Takami; footer 'Takami 2026'.",
+      "hours": "Conflicting on page: Monday to Sunday 11:00 a.m.–10:00 p.m. in location listing; restaurant section gives Mon–Tue 12–9 p.m., Wed 12–10 p.m., Thu–Sat 12–11 p.m., Sun and holiday Mondays 12–6 p.m.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tar Tar Bar (El Francés)",
+      "kind": "bar",
+      "url": "https://takami.co/el-frances/",
+      "sourceType": "operator's own site (Takami group)",
+      "address": "2nd floor, Calle 80 No. 9-11, Chapinero, Bogotá",
+      "operatingEvidence": "Listed as a separate bar on the second floor of El Francés 'with its own menu and reservations'; footer 'Takami 2026'.",
+      "hours": "Wednesday 12:00 p.m.–10:00 p.m.; Thursday to Saturday 12:00 p.m.–11:00 p.m. (a banner gives a conflicting, apparently mistyped time)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ugly American",
+      "kind": "meal",
+      "url": "https://takami.co/ugly-american/",
+      "sourceType": "operator's own site (Takami group)",
+      "address": "Calle 81 No. 9-12 (El Nogal)",
+      "operatingEvidence": "American-style tavern serving burgers, wings, cocktails and 'Brunch únicamente los sábados, domingos y festivos'; footer 'Takami 2026'.",
+      "hours": "Mon–Tue 12:00–9:30 p.m.; Wed–Thu 12:00–10:00 p.m.; Fri 12:00–11:00 p.m.; Sat 9:00 a.m.–11:00 p.m.; Sun and holidays 9:00 a.m.–9:00 p.m. Brunch start given as 9:00 a.m. in hours and 10:00 a.m. on a banner.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bogotá Beer Company (Candelaria)",
+      "kind": "bar",
+      "url": "https://www.bbccerveceria.com/pubs-y-bodegas",
+      "sourceType": "operator's own site",
+      "address": "BBC Candelaria, Carrera 3 # 12 - 13",
+      "operatingEvidence": "Listed on the brewery's current pubs page; homepage carries a 2026 festival banner. Pubs page footer reads 2024.",
+      "hours": "'03:00 pm to 11:00 pm' (no day breakdown; page footer dated 2024)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Brot (Quinta Camacho)",
+      "kind": "bakery",
+      "url": "https://www.brot.com.co/",
+      "sourceType": "operator's own site",
+      "address": "Calle 70a No 9-95",
+      "operatingEvidence": "Branch list with published hours for each Bogotá bakery; no closure notice. No 2026-dated text found.",
+      "hours": "L-V 6:30 a.m. – 7:30 p.m.; S 7:30 a.m. – 7:00 p.m.; D-F 7:30 a.m. – 7:00 p.m. (page undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bagatelle (Rosales)",
+      "kind": "bakery",
+      "url": "https://www.bagatelle.com.co/",
+      "sourceType": "operator's own site",
+      "address": "Rosales: Diagonal 70a # 4-98",
+      "operatingEvidence": "Current 'All Day Menu' and branch list; images uploaded 2026/04 and 2026/06.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Myriam Camhi (Parque 93)",
+      "kind": "bakery",
+      "url": "https://www.myriamcamhi.com/local",
+      "sourceType": "operator's own site",
+      "address": "Parque 93: Carrera 13a #93-91",
+      "operatingEvidence": "Points-of-sale page lists the branch with weekly hours; no closure notice. No 2026-dated text found.",
+      "hours": "Mon–Fri 8:00 a.m.–7:00 p.m.; Sat–Sun & holidays 9:00 a.m.–7:00 p.m. (page undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Yanuba (C.C. Titán Plaza)",
+      "kind": "bakery",
+      "url": "https://www.yanuba.com/",
+      "sourceType": "operator's own site",
+      "address": "C.C. Titán Plaza: Av. Cra 72 # 80 – 94 Lc 237A – Entrada 2",
+      "operatingEvidence": "Blog posts dated November 3, 2026 and September 17, 2026; 'Folleto Navidad 2026'; footer '2026 Todos los derechos reservados'.",
+      "hours": "Pastry shops: Tuesday to Saturday 10 am to 8 pm; Sundays and holidays 10 am to 7 pm (Monday not listed)",
+      "confidence": "high"
+    },
+    {
+      "name": "Café Quindío (Usaquén)",
+      "kind": "cafe",
+      "url": "https://www.cafequindio.com.co/blogs/bogota",
+      "sourceType": "operator's own site",
+      "address": "Usaquén: Flormorado Plaza, Cra. 7 # 116-50, Local 6",
+      "operatingEvidence": "Store directory with hours; site footer '© 2026 - Café Quindio S.A.S.' and a 'Navidad-2026' banner on the homepage.",
+      "hours": "Mon–Sat 7:00 a.m.–8:00 p.m.; Sun/holidays 7:00 a.m.–7:00 p.m.",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Museo Nacional de Colombia",
+      "reason": "Own events calendar shows 'El Museo está cerrado al público' for 31/08/2026 8:00 - 28/12/2026 20:00 (covering today), alongside contradictory 'Museo abierto al público' entries; excluded as the site says it is closed today.",
+      "url": "https://www.museonacional.gov.co/Paginas/eventos-museo.aspx"
+    },
+    {
+      "name": "Museo del Oro",
+      "reason": "Official Banco de la República page returned no readable content; not bypassed.",
+      "url": "https://www.banrepcultural.org/bogota/museo-del-oro"
+    },
+    {
+      "name": "Museo Botero",
+      "reason": "Site redirected to a bot check (validate.perfdrive.com / ShieldSquare); not bypassed.",
+      "url": "https://www.banrepcultural.org/bogota/museo-botero"
+    },
+    {
+      "name": "Museo Colonial",
+      "reason": "Address published ('Carrera 6 No. 9 - 77') but no hours, exhibitions or other current operating evidence on the page read.",
+      "url": "https://www.museocolonial.gov.co/"
+    },
+    {
+      "name": "Museo Santa Clara",
+      "reason": "Address published ('Carrera 8 No. 8 - 91') but no hours or current operating evidence on the page read.",
+      "url": "https://www.museocolonial.gov.co/"
+    },
+    {
+      "name": "Teatro Colón",
+      "reason": "teatrocolon.gov.co redirected to an unrelated domain (eneldelia.gov.co); not followed, no evidence read.",
+      "url": "https://teatrocolon.gov.co/"
+    },
+    {
+      "name": "Maloka",
+      "reason": "Certificate error (host not in certificate's names); not bypassed.",
+      "url": "https://www.maloka.org/"
+    },
+    {
+      "name": "Planetario de Bogotá",
+      "reason": "Certificate error ('unable to verify the first certificate'); not bypassed.",
+      "url": "https://planetariodebogota.gov.co/"
+    },
+    {
+      "name": "Cinemateca de Bogotá",
+      "reason": "Certificate error ('unable to verify the first certificate'); not bypassed.",
+      "url": "https://www.cinematecadebogota.gov.co/"
+    },
+    {
+      "name": "Teatro Mayor Julio Mario Santo Domingo",
+      "reason": "HTTP 403 Forbidden.",
+      "url": "https://www.teatromayor.org/"
+    },
+    {
+      "name": "Four Seasons Hotel Casa Medina",
+      "reason": "HTTP 403 Forbidden.",
+      "url": "https://www.fourseasons.com/bogotacasamedina/"
+    },
+    {
+      "name": "Hilton Bogotá (Sky 15 rooftop)",
+      "reason": "HTTP 403 Forbidden.",
+      "url": "https://www.hilton.com/en/hotels/bogbchh-hilton-bogota/dining/"
+    },
+    {
+      "name": "Mundo Aventura",
+      "reason": "HTTP 403 Forbidden.",
+      "url": "https://www.mundoaventura.com.co/"
+    },
+    {
+      "name": "Salitre Mágico",
+      "reason": "HTTP 403 Forbidden.",
+      "url": "https://www.salitremagico.com.co/"
+    },
+    {
+      "name": "Andrés D.C. (Andrés Carne de Res)",
+      "reason": "Official casa page publishes hours and booking but no street address.",
+      "url": "https://www.andrescarnederes.com/casas/andres-d-c/"
+    },
+    {
+      "name": "Harry Sasson",
+      "reason": "Official site shows delivery hours and a booking button but no restaurant address.",
+      "url": "https://harrysasson.com/pages/bogota"
+    },
+    {
+      "name": "Criterión",
+      "reason": "Domain redirects to hermanosrausch.com, which says 'temporalmente estaremos en construcción'; no address or operating details (not treated as a closure).",
+      "url": "https://hermanosrausch.com/"
+    },
+    {
+      "name": "Masa",
+      "reason": "Fetch safety check rate-limited on two attempts; not read.",
+      "url": "https://www.masa.com.co/"
+    },
+    {
+      "name": "La Puerta Falsa",
+      "reason": "Official domain tried returned no readable content; no other official site found.",
+      "url": "https://www.lapuertafalsa.co/"
+    },
+    {
+      "name": "Prudencia",
+      "reason": "Domain did not resolve (DNS not found).",
+      "url": "https://www.prudencia.com.co/"
+    },
+    {
+      "name": "Mini-Mal",
+      "reason": "Domain did not resolve (DNS not found).",
+      "url": "https://www.minimal.com.co/"
+    },
+    {
+      "name": "Abasto",
+      "reason": "SSL error (wrong version number); not bypassed.",
+      "url": "https://www.abasto.com.co/"
+    },
+    {
+      "name": "Hornitos",
+      "reason": "SSL error (TLS internal error); not bypassed.",
+      "url": "https://www.hornitos.com.co/"
+    },
+    {
+      "name": "Juan Valdez Café",
+      "reason": "juanvaldezcafe.com SSL error; juanvaldez.com showed no store address.",
+      "url": "https://www.juanvaldez.com/"
+    },
+    {
+      "name": "Tropicália Coffee",
+      "reason": "Site names Quinta Camacho and El Nogal cafés but publishes no street address (map links only).",
+      "url": "https://www.tropicaliacoffee.com/"
+    },
+    {
+      "name": "Café Amor Perfecto",
+      "reason": "Only address published is in an industrial park ('Carrera 65 #81–58. Parque Industrial Entre Ríos'); no café address or hours.",
+      "url": "https://cafeamorperfecto.com/"
+    },
+    {
+      "name": "Azahar Coffee",
+      "reason": "Domain redirects to a roaster in New York State with no Bogotá location listed.",
+      "url": "https://azaharroasthouse.com/"
+    },
+    {
+      "name": "Click Clack Hotel (Apache rooftop)",
+      "reason": "Hotel site gives the address but names no bar or restaurant; Apache rooftop not confirmed.",
+      "url": "https://www.clickclackhotel.com/"
+    },
+    {
+      "name": "Restaurantes Monserrate (separate restaurant site)",
+      "reason": "Connection refused; Monserrate restaurants confirmed instead from monserrate.co.",
+      "url": "https://restaurantesmonserrate.com/"
+    },
+    {
+      "name": "Catación Pública",
+      "reason": "Page returned no readable content.",
+      "url": "https://www.catacionpublica.com/"
+    },
+    {
+      "name": "Crepes & Waffles",
+      "reason": "Page returned no readable content.",
+      "url": "https://www.crepesywaffles.com/"
+    },
+    {
+      "name": "Gaira Café",
+      "reason": "Domain is a parked page ('This domain may be for sale').",
+      "url": "https://www.gairacafe.com/"
+    },
+    {
+      "name": "El Mono Bandido",
+      "reason": "Site names locations but gives no addresses, hours or city.",
+      "url": "https://www.elmonobandido.com/"
+    },
+    {
+      "name": "Wok (Museo Nacional)",
+      "reason": "Location page gives the address (Carrera 6 Bis No. 29 - 07) but no hours or other operating evidence.",
+      "url": "https://www.wok.com.co/es/ubicacion/restaurantes_wok"
+    },
+    {
+      "name": "Pan Pa' Ya!",
+      "reason": "Domain redirects to an unrelated site; not followed.",
+      "url": "https://www.panpaya.com/"
+    },
+    {
+      "name": "Museo de los Niños",
+      "reason": "Domain did not resolve (DNS not found).",
+      "url": "https://www.museodelosninos.org.co/"
+    },
+    {
+      "name": "Sofitel Bogotá Victoria Regia",
+      "reason": "Domain tried did not resolve (DNS not found).",
+      "url": "https://www.sofitel-bogota-victoriaregia.com/"
+    },
+    {
+      "name": "Hotel de la Ópera",
+      "reason": "Domain tried did not resolve (DNS not found).",
+      "url": "https://www.hoteldelaopera.com.co/"
+    },
+    {
+      "name": "Hotel B.O.G.",
+      "reason": "Domain tried did not resolve (DNS not found).",
+      "url": "https://www.hotelbog.com/"
+    },
+    {
+      "name": "Varietale",
+      "reason": "Domain tried did not resolve (DNS not found).",
+      "url": "https://www.varietalecafe.com/"
+    },
+    {
+      "name": "Libertario Coffee Roasters",
+      "reason": "Domain tried did not resolve (DNS not found).",
+      "url": "https://www.libertario.co/"
+    },
+    {
+      "name": "Arte y Pasión Café",
+      "reason": "Domain tried did not resolve (DNS not found).",
+      "url": "https://www.arteypasioncafe.com.co/"
+    },
+    {
+      "name": "Café San Alberto",
+      "reason": "Domain tried did not resolve (DNS not found).",
+      "url": "https://www.sanalberto.com.co/"
+    },
+    {
+      "name": "Casa Vieja",
+      "reason": "Connection refused.",
+      "url": "https://www.casavieja.com.co/"
+    },
+    {
+      "name": "Parque Metropolitano Simón Bolívar",
+      "reason": "IDRD park page returned 404; IDRD homepage had no park address or hours.",
+      "url": "https://www.idrd.gov.co/parque-metropolitano-simon-bolivar"
+    },
+    {
+      "name": "Biblioteca Pública Virgilio Barco",
+      "reason": "BibloRed page returned 404.",
+      "url": "https://www.biblored.gov.co/bibliotecas/biblioteca-publica-virgilio-barco"
+    },
+    {
+      "name": "Armando Records",
+      "reason": "armandorecords.com belongs to an unrelated business in Spain; no official Bogotá site found.",
+      "url": "https://www.armandorecords.com/"
+    },
+    {
+      "name": "Bogota shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or coastal outing near Bogota",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset view by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market near Bogota",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic walk with room to linger",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby beach or island day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near La Candelaria",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in Chapinero",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Colombia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Bogota shoreline or waterfront walk and A boat or coastal outing near Bogota",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near La Candelaria",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in Chapinero",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in Zona G",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near La Candelaria",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near Chapinero",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Bogota shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Chapinero",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A boat or coastal outing near Bogota",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in Zona G",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through La Candelaria",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Bogota",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near La Candelaria",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Chapinero",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near La Candelaria",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through Chapinero",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near Zona G",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of Zona G",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Bogota",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Colombia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond La Candelaria",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Bogota shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near La Candelaria",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Chapinero bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Bogota shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through Zona G",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near La Candelaria",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around Chapinero",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Bogota shoreline or waterfront walk and A boat or coastal outing near Bogota",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in Zona G",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in La Candelaria",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Colombia near Chapinero",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to Zona G",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near La Candelaria",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Chapinero",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Zona G",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near La Candelaria",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Chapinero morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Bogota shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near La Candelaria",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Chapinero",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in Zona G",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Monserrate",
+        "Museo de Arte Moderno de Bogotá (MAMBO)",
+        "Museo de Bogotá (Casa Sámano)",
+        "Quinta de Bolívar"
+      ],
+      "bestFirstTimers": [
+        "Monserrate",
+        "Museo de Arte Moderno de Bogotá (MAMBO)",
+        "Jardín Botánico de Bogotá",
+        "Plaza de Mercado de Paloquemao"
+      ],
+      "bestRestaurants": [
+        "El Cielo (Bogotá)",
+        "Leo",
+        "El Chato",
+        "Salvo Patria"
+      ],
+      "bestBudget": [
+        "Museo El Chicó",
+        "Plaza de Mercado de Paloquemao",
+        "Bogotá Beer Company (Candelaria)",
+        "La Fama BBQ (Calle 65)"
+      ],
+      "bestLuxury": [
+        "El Cielo (Bogotá)",
+        "Leo",
+        "Casa San Isidro (Monserrate)",
+        "El Francés"
+      ],
+      "bestCouples": [
+        "Casa San Isidro (Monserrate)",
+        "El Francés",
+        "Tar Tar Bar (El Francés)",
+        "Leo"
+      ],
+      "bestKids": [
+        "Jardín Botánico de Bogotá",
+        "Museo El Chicó",
+        "Monserrate"
+      ],
+      "bestSolo": [
+        "Museo de Arte Moderno de Bogotá (MAMBO)",
+        "Café Quindío (Usaquén)",
+        "Bogotá Beer Company (Candelaria)",
+        "Plaza de Mercado de Paloquemao"
+      ],
+      "bestUnique": [
+        "Plaza de Mercado de Paloquemao",
+        "Museo de Bogotá (Casa Sámano)",
+        "Casa Santa Clara (Monserrate)",
+        "Quinta de Bolívar"
+      ],
+      "bestBreakfast": [
+        "Ugly American",
+        "Brot (Quinta Camacho)",
+        "Bagatelle (Rosales)",
+        "Café Quindío (Usaquén)"
+      ],
+      "bestLunch": [
+        "80 Sillas (Usaquén)",
+        "Central Cevichería (Calle 85)",
+        "La Fama BBQ (Calle 65)",
+        "Casa Santa Clara (Monserrate)"
+      ],
+      "bestDinner": [
+        "El Cielo (Bogotá)",
+        "Leo",
+        "El Chato",
+        "Salvo Patria"
+      ],
+      "bestCocktails": [
+        "Salvo Patria",
+        "Tar Tar Bar (El Francés)",
+        "Ugly American"
+      ],
+      "bestBakeries": [
+        "Brot (Quinta Camacho)",
+        "Bagatelle (Rosales)",
+        "Myriam Camhi (Parque 93)",
+        "Yanuba (C.C. Titán Plaza)"
+      ],
+      "bestCoffee": [
+        "Café Quindío (Usaquén)",
+        "Café Bistro (Monserrate)"
+      ]
+    },
+    "queries": {
+      "Museo de Arte Moderno de Bogotá (MAMBO)": "MAMBO Museo de Arte Moderno Calle 24 6-00 Bogotá",
+      "Museo de Bogotá (Casa Sámano)": "Museo de Bogotá Casa Sámano Carrera 4 10-18 Bogotá",
+      "Monserrate": "Monserrate Carrera 2 Este 21-48 Paseo Bolívar Bogotá",
+      "Casa San Isidro (Monserrate)": "Casa San Isidro Monserrate Carrera 2 Este 21-48 Bogotá",
+      "Casa Santa Clara (Monserrate)": "Casa Santa Clara Monserrate Carrera 2 Este 21-48 Bogotá",
+      "Café Bistro (Monserrate)": "Café Bistro Monserrate Carrera 2 Este 21-48 Bogotá",
+      "Quinta de Bolívar": "Quinta de Bolívar Calle 21 4A-30 Este Bogotá",
+      "Jardín Botánico de Bogotá": "Jardín Botánico de Bogotá Avenida Calle 63 68-95 Bogotá",
+      "Museo El Chicó": "Museo El Chicó Carrera 7 93-01 Bogotá",
+      "Plaza de Mercado de Paloquemao": "Plaza de Mercado de Paloquemao Avenida Calle 19 25-04 Bogotá",
+      "El Cielo (Bogotá)": "El Cielo Calle 70 4-47 Bogotá",
+      "Leo": "Leo Restaurante Calle 65 Bis 4-23 Bogotá",
+      "El Chato": "El Chato Calle 65 4-76 Bogotá",
+      "Salvo Patria": "Salvo Patria Carrera 4 Bis 58-60 Bogotá",
+      "80 Sillas (Usaquén)": "80 Sillas Calle 118 6A-05 Usaquén Bogotá",
+      "La Fama BBQ (Calle 65)": "La Fama BBQ Calle 65 Bis 4-51 Bogotá",
+      "Central Cevichería (Calle 85)": "Central Cevichería Carrera 13 85-14 Bogotá",
+      "El Francés": "El Francés Calle 80 9-11 Bogotá",
+      "Tar Tar Bar (El Francés)": "Tar Tar Bar El Francés Calle 80 9-11 Bogotá",
+      "Ugly American": "Ugly American Calle 81 9-12 Bogotá",
+      "Bogotá Beer Company (Candelaria)": "Bogotá Beer Company Candelaria Carrera 3 12-13 Bogotá",
+      "Brot (Quinta Camacho)": "Brot Calle 70A 9-95 Bogotá",
+      "Bagatelle (Rosales)": "Bagatelle Diagonal 70A 4-98 Bogotá",
+      "Myriam Camhi (Parque 93)": "Myriam Camhi Carrera 13A 93-91 Bogotá",
+      "Yanuba (C.C. Titán Plaza)": "Yanuba Titán Plaza Avenida Carrera 72 80-94 Bogotá",
+      "Café Quindío (Usaquén)": "Café Quindío Flormorado Plaza Carrera 7 116-50 Bogotá"
+    },
+    "summary": "Museums, Monserrate, a botanical garden and a market, with Zona G dinners, brunch, bakeries, coffee and bars checked against their own websites.",
+    "highlights": [
+      "Monserrate",
+      "Museo de Arte Moderno de Bogotá (MAMBO)",
+      "Jardín Botánico de Bogotá",
+      "Museo de Bogotá (Casa Sámano)"
+    ],
+    "tip": "MAMBO, Quinta de Bolívar and Museo El Chicó close on Mondays, the Museo de Bogotá closes on Tuesdays, and El Cielo closes on Sundays and holiday Mondays, so plan museum days and dinners around those gaps.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays, with Tuesday exceptions",
+        "copy": "MAMBO, Quinta de Bolívar and Museo El Chicó close on Mondays, while the Museo de Bogotá's Casa Sámano and Casa de los Siete Balcones close on Tuesdays. El Cielo closes on Sundays and holiday Mondays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Prices differ for foreign visitors",
+        "copy": "MAMBO lists $30.000 for foreign visitors and free entry for children under five, and the Jardín Botánico lists $38.000 for foreign visitors including the Tropicario. A Monserrate round trip is $35.000 from Monday to Saturday and $21.000 on Sundays before 5:30 p.m."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinners online",
+        "copy": "El Cielo, Leo and Salvo Patria take reservations through online booking pages, and Leo's terms say you confirm you have reviewed its menus when you book. On Monserrate, Casa San Isidro and Casa Santa Clara also take online bookings."
+      },
+      {
+        "label": "Rules",
+        "value": "No food, pets or pro cameras",
+        "copy": "MAMBO bans smoking or vaping, food and drink, professional cameras and animals. The Monserrate walking trail does not admit pets or children under one metre tall."
+      }
+    ],
+    "dek": "Group your museum days around the Monday and Tuesday closures, and book Zona G dinners before you go.",
+    "intro": [
+      "Start in the centre at the Museo de Arte Moderno de Bogotá (MAMBO), Calle 24 #6-00, where 'Villegas 100 años. Retrospectiva' and Ernesto Bautista's 'La presencia como promesa' run until January 17, 2027, and Patrick Hamilton's 'Arquitecturas del poder' until January 11, 2027. MAMBO closes on Mondays, or on Tuesday when Monday is a holiday, and the last entry is 5:15 p.m. from Tuesday to Saturday. In La Candelaria, the Museo de Bogotá's Casa Sámano (Cra. 4 No. 10-18) and Casa de los Siete Balcones close on Tuesdays instead, so you can see one on a Monday and the other later in the week.",
+      "Monserrate's operator says the hill is open every day of the year, with the funicular and cable car leaving from Carrera 2 Este No. 21-48. A round trip costs $35.000 from Monday to Saturday and $21.000 on Sundays before 5:30 p.m. The walking trail closes on Tuesdays and does not admit pets or children under one metre tall. At the top, Casa San Isidro and Casa Santa Clara take online bookings. Separately, Quinta de Bolívar closes on Mondays, holidays included, and its site lists free entry on Wednesday afternoons and on the last Sunday of the month.",
+      "For green space, the Jardín Botánico de Bogotá at Av. Calle 63 No. 68-95 opens from Tuesday to Sunday, 8 a.m. to 5 p.m. Foreign visitors pay $38.000, which includes the Tropicario, and children under five and adults over 60 enter free. In the north, Museo El Chicó's park and museum close on Mondays; adults pay $10.000, and children under 12 and adults over 65 go free. Plaza de Mercado de Paloquemao opens at 4:30 a.m. from Monday to Saturday, but its site says organised tourist visits are temporarily suspended, so you browse on your own.",
+      "For dinner, El Cielo at Calle 70 #4-47 in Zona G serves lunch and dinner from Monday to Saturday and closes on Sundays and holiday Mondays; you book through its website. Leo, at Calle 65bis #4-23, asks you to accept its reservation terms when you book. Salvo Patria, at Cra 4 bis #58-60, builds its cocktails around local spirits and takes bookings online. For a slower start, Ugly American in El Nogal serves brunch only on Saturdays, Sundays and holidays, and Brot's site lists 6:30 a.m. weekday opening at its Quinta Camacho bakery."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair MAMBO with Monserrate on any day except Monday, when MAMBO is closed and Monserrate stays open."
+      ],
+      [
+        "A slower morning",
+        "Brunch at Ugly American runs only on Saturdays, Sundays and holidays, or pick up pastries at Brot in Quinta Camacho."
+      ],
+      [
+        "Before booking",
+        "El Cielo closes on Sundays and holiday Mondays and, like Leo and Monserrate's Casa San Isidro and Casa Santa Clara, takes reservations online."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The input lists were entirely generic (and described a coastline Bogotá does not have), so every confirmed place was added as a gap candidate. The Museo Nacional de Colombia was left out because its own calendar shows it closed to the public through 28/12/2026, although the same calendar also lists it as open; confirm directly. Sites that could not be read include Banco de la República's Museo del Oro (empty page) and Museo Botero (bot check), Maloka, the Planetario and the Cinemateca (certificate errors), Teatro Mayor, Four Seasons Casa Medina, Hilton Bogotá, Mundo Aventura and Salitre Mágico (403), Masa (fetch safety check rate-limited), and several domains that did not resolve. Hours were not published for Leo, Salvo Patria (image only), Bagatelle, and the Monserrate restaurants and café; hours for El Chato, Brot, Myriam Camhi, Quinta de Bolívar and Bogotá Beer Company come from undated or older pages (the BBC pubs page footer reads 2024), and Quinta de Bolívar's and El Francés's own pages give conflicting times. Monserrate's restaurant and café entries rely on the operator's listing, with the site's main address rather than a separate one for each outlet. Monserrate publishes a seasonal transport timetable that is not repeated in the copy.",
+  "injectionLikeText": []
+}

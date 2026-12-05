@@ -5,6 +5,820 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Bogota, Colombia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-05",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The input lists were entirely generic (and described a coastline Bogotá does not have), so every confirmed place was added as a gap candidate. The Museo Nacional de Colombia was left out because its own calendar shows it closed to the public through 28/12/2026, although the same calendar also lists it as open; confirm directly. Sites that could not be read include Banco de la República's Museo del Oro (empty page) and Museo Botero (bot check), Maloka, the Planetario and the Cinemateca (certificate errors), Teatro Mayor, Four Seasons Casa Medina, Hilton Bogotá, Mundo Aventura and Salitre Mágico (403), Masa (fetch safety check rate-limited), and several domains that did not resolve. Hours were not published for Leo, Salvo Patria (image only), Bagatelle, and the Monserrate restaurants and café; hours for El Chato, Brot, Myriam Camhi, Quinta de Bolívar and Bogotá Beer Company come from undated or older pages (the BBC pubs page footer reads 2024), and Quinta de Bolívar's and El Francés's own pages give conflicting times. Monserrate's restaurant and café entries rely on the operator's listing, with the site's main address rather than a separate one for each outlet. Monserrate publishes a seasonal transport timetable that is not repeated in the copy.",
+    "sourceUrls": [
+      "docs/content-research/bogota-2026-12-05.md",
+      "docs/content-research/bogota-2026-12-05.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Museo Nacional de Colombia",
+        "url": "https://www.museonacional.gov.co/Paginas/eventos-museo.aspx",
+        "checkedOn": "2026-12-05",
+        "reason": "Own events calendar shows 'El Museo está cerrado al público' for 31/08/2026 8:00 - 28/12/2026 20:00 (covering today), alongside contradictory 'Museo abierto al público' entries; excluded as the site says it is closed today."
+      },
+      {
+        "name": "Museo del Oro",
+        "url": "https://www.banrepcultural.org/bogota/museo-del-oro",
+        "checkedOn": "2026-12-05",
+        "reason": "Official Banco de la República page returned no readable content; not bypassed."
+      },
+      {
+        "name": "Museo Botero",
+        "url": "https://www.banrepcultural.org/bogota/museo-botero",
+        "checkedOn": "2026-12-05",
+        "reason": "Site redirected to a bot check (validate.perfdrive.com / ShieldSquare); not bypassed."
+      },
+      {
+        "name": "Museo Colonial",
+        "url": "https://www.museocolonial.gov.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Address published ('Carrera 6 No. 9 - 77') but no hours, exhibitions or other current operating evidence on the page read."
+      },
+      {
+        "name": "Museo Santa Clara",
+        "url": "https://www.museocolonial.gov.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Address published ('Carrera 8 No. 8 - 91') but no hours or current operating evidence on the page read."
+      },
+      {
+        "name": "Teatro Colón",
+        "url": "https://teatrocolon.gov.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "teatrocolon.gov.co redirected to an unrelated domain (eneldelia.gov.co); not followed, no evidence read."
+      },
+      {
+        "name": "Maloka",
+        "url": "https://www.maloka.org/",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate error (host not in certificate's names); not bypassed."
+      },
+      {
+        "name": "Planetario de Bogotá",
+        "url": "https://planetariodebogota.gov.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate error ('unable to verify the first certificate'); not bypassed."
+      },
+      {
+        "name": "Cinemateca de Bogotá",
+        "url": "https://www.cinematecadebogota.gov.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate error ('unable to verify the first certificate'); not bypassed."
+      },
+      {
+        "name": "Teatro Mayor Julio Mario Santo Domingo",
+        "url": "https://www.teatromayor.org/",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 403 Forbidden."
+      },
+      {
+        "name": "Four Seasons Hotel Casa Medina",
+        "url": "https://www.fourseasons.com/bogotacasamedina/",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 403 Forbidden."
+      },
+      {
+        "name": "Hilton Bogotá (Sky 15 rooftop)",
+        "url": "https://www.hilton.com/en/hotels/bogbchh-hilton-bogota/dining/",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 403 Forbidden."
+      },
+      {
+        "name": "Mundo Aventura",
+        "url": "https://www.mundoaventura.com.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 403 Forbidden."
+      },
+      {
+        "name": "Salitre Mágico",
+        "url": "https://www.salitremagico.com.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 403 Forbidden."
+      },
+      {
+        "name": "Andrés D.C. (Andrés Carne de Res)",
+        "url": "https://www.andrescarnederes.com/casas/andres-d-c/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official casa page publishes hours and booking but no street address."
+      },
+      {
+        "name": "Harry Sasson",
+        "url": "https://harrysasson.com/pages/bogota",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site shows delivery hours and a booking button but no restaurant address."
+      },
+      {
+        "name": "Criterión",
+        "url": "https://hermanosrausch.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain redirects to hermanosrausch.com, which says 'temporalmente estaremos en construcción'; no address or operating details (not treated as a closure)."
+      },
+      {
+        "name": "Masa",
+        "url": "https://www.masa.com.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Fetch safety check rate-limited on two attempts; not read."
+      },
+      {
+        "name": "La Puerta Falsa",
+        "url": "https://www.lapuertafalsa.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official domain tried returned no readable content; no other official site found."
+      },
+      {
+        "name": "Prudencia",
+        "url": "https://www.prudencia.com.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain did not resolve (DNS not found)."
+      },
+      {
+        "name": "Mini-Mal",
+        "url": "https://www.minimal.com.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain did not resolve (DNS not found)."
+      },
+      {
+        "name": "Abasto",
+        "url": "https://www.abasto.com.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "SSL error (wrong version number); not bypassed."
+      },
+      {
+        "name": "Hornitos",
+        "url": "https://www.hornitos.com.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "SSL error (TLS internal error); not bypassed."
+      },
+      {
+        "name": "Juan Valdez Café",
+        "url": "https://www.juanvaldez.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "juanvaldezcafe.com SSL error; juanvaldez.com showed no store address."
+      },
+      {
+        "name": "Tropicália Coffee",
+        "url": "https://www.tropicaliacoffee.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Site names Quinta Camacho and El Nogal cafés but publishes no street address (map links only)."
+      },
+      {
+        "name": "Café Amor Perfecto",
+        "url": "https://cafeamorperfecto.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Only address published is in an industrial park ('Carrera 65 #81–58. Parque Industrial Entre Ríos'); no café address or hours."
+      },
+      {
+        "name": "Azahar Coffee",
+        "url": "https://azaharroasthouse.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain redirects to a roaster in New York State with no Bogotá location listed."
+      },
+      {
+        "name": "Click Clack Hotel (Apache rooftop)",
+        "url": "https://www.clickclackhotel.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Hotel site gives the address but names no bar or restaurant; Apache rooftop not confirmed."
+      },
+      {
+        "name": "Restaurantes Monserrate (separate restaurant site)",
+        "url": "https://restaurantesmonserrate.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Connection refused; Monserrate restaurants confirmed instead from monserrate.co."
+      },
+      {
+        "name": "Catación Pública",
+        "url": "https://www.catacionpublica.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Page returned no readable content."
+      },
+      {
+        "name": "Crepes & Waffles",
+        "url": "https://www.crepesywaffles.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Page returned no readable content."
+      },
+      {
+        "name": "Gaira Café",
+        "url": "https://www.gairacafe.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain is a parked page ('This domain may be for sale')."
+      },
+      {
+        "name": "El Mono Bandido",
+        "url": "https://www.elmonobandido.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Site names locations but gives no addresses, hours or city."
+      },
+      {
+        "name": "Wok (Museo Nacional)",
+        "url": "https://www.wok.com.co/es/ubicacion/restaurantes_wok",
+        "checkedOn": "2026-12-05",
+        "reason": "Location page gives the address (Carrera 6 Bis No. 29 - 07) but no hours or other operating evidence."
+      },
+      {
+        "name": "Pan Pa' Ya!",
+        "url": "https://www.panpaya.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain redirects to an unrelated site; not followed."
+      },
+      {
+        "name": "Museo de los Niños",
+        "url": "https://www.museodelosninos.org.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain did not resolve (DNS not found)."
+      },
+      {
+        "name": "Sofitel Bogotá Victoria Regia",
+        "url": "https://www.sofitel-bogota-victoriaregia.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain tried did not resolve (DNS not found)."
+      },
+      {
+        "name": "Hotel de la Ópera",
+        "url": "https://www.hoteldelaopera.com.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain tried did not resolve (DNS not found)."
+      },
+      {
+        "name": "Hotel B.O.G.",
+        "url": "https://www.hotelbog.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain tried did not resolve (DNS not found)."
+      },
+      {
+        "name": "Varietale",
+        "url": "https://www.varietalecafe.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain tried did not resolve (DNS not found)."
+      },
+      {
+        "name": "Libertario Coffee Roasters",
+        "url": "https://www.libertario.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain tried did not resolve (DNS not found)."
+      },
+      {
+        "name": "Arte y Pasión Café",
+        "url": "https://www.arteypasioncafe.com.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain tried did not resolve (DNS not found)."
+      },
+      {
+        "name": "Café San Alberto",
+        "url": "https://www.sanalberto.com.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain tried did not resolve (DNS not found)."
+      },
+      {
+        "name": "Casa Vieja",
+        "url": "https://www.casavieja.com.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Connection refused."
+      },
+      {
+        "name": "Parque Metropolitano Simón Bolívar",
+        "url": "https://www.idrd.gov.co/parque-metropolitano-simon-bolivar",
+        "checkedOn": "2026-12-05",
+        "reason": "IDRD park page returned 404; IDRD homepage had no park address or hours."
+      },
+      {
+        "name": "Biblioteca Pública Virgilio Barco",
+        "url": "https://www.biblored.gov.co/bibliotecas/biblioteca-publica-virgilio-barco",
+        "checkedOn": "2026-12-05",
+        "reason": "BibloRed page returned 404."
+      },
+      {
+        "name": "Armando Records",
+        "url": "https://www.armandorecords.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "armandorecords.com belongs to an unrelated business in Spain; no official Bogotá site found."
+      },
+      {
+        "name": "Bogota shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or coastal outing near Bogota",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market near Bogota",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic walk with room to linger",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby beach or island day",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near La Candelaria",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in Chapinero",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Colombia",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Bogota shoreline or waterfront walk and A boat or coastal outing near Bogota",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near La Candelaria",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in Chapinero",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in Zona G",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near La Candelaria",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near Chapinero",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Bogota shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Chapinero",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A boat or coastal outing near Bogota",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in Zona G",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through La Candelaria",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Bogota",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near La Candelaria",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Chapinero",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near La Candelaria",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through Chapinero",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near Zona G",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of Zona G",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Bogota",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Colombia",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond La Candelaria",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Bogota shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near La Candelaria",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Chapinero bakery or market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Bogota shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through Zona G",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near La Candelaria",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around Chapinero",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Bogota shoreline or waterfront walk and A boat or coastal outing near Bogota",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in Zona G",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in La Candelaria",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Colombia near Chapinero",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to Zona G",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near La Candelaria",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Chapinero",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Zona G",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near La Candelaria",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Chapinero morning market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Bogota shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near La Candelaria",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Chapinero",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in Zona G",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Museo de Arte Moderno de Bogotá (MAMBO)": {
+        "url": "https://www.mambogota.com/visitanos/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current exhibitions with dates: 'Arquitecturas del poder.' (Patrick Hamilton), August 13, 2026 to January 11, 2027; 'Villegas 100 años. Retrospectiva' and 'La presencia como promesa.' (Ernesto Bautista), September 3, 2026 to January 17, 2027. Tickets sold online and at the front desk."
+      },
+      "Museo de Bogotá (Casa Sámano)": {
+        "url": "https://www.idpc.gov.co/",
+        "sourceType": "official public operator (Instituto Distrital de Patrimonio Cultural, Alcaldía de Bogotá)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "IDPC site carries December 2026 news and agenda items and lists current opening hours for both Museo de Bogotá houses; a museum page also lists an October 1, 2026 news item on the 'V Salón de Artistas Arte a la KY' at Casa Siete Balcones."
+      },
+      "Monserrate": {
+        "url": "https://monserrate.co/en/schedules-and-prices/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage shows 'Today's hours 6:30 AM - 10:00 PM' and 'New 2026 fares'; schedules page says the site 'is open to the public every day of the year' and links online ticketing."
+      },
+      "Casa San Isidro (Monserrate)": {
+        "url": "https://monserrate.co/en/about-monserrate/what-to-do/",
+        "sourceType": "official site of the Monserrate operator",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Listed among Monserrate's restaurants as European-style cuisine in 'a traditional manor house'; 'Book' link for online reservations."
+      },
+      "Casa Santa Clara (Monserrate)": {
+        "url": "https://monserrate.co/en/about-monserrate/what-to-do/",
+        "sourceType": "official site of the Monserrate operator",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Listed among Monserrate's restaurants serving Colombian regional dishes 'from the Caribbean to the Amazon'; 'Book' link for online reservations."
+      },
+      "Café Bistro (Monserrate)": {
+        "url": "https://monserrate.co/en/about-monserrate/what-to-do/",
+        "sourceType": "official site of the Monserrate operator",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Listed among Monserrate's current food outlets: coffee, breads and cakes 'with views of the city'."
+      },
+      "Quinta de Bolívar": {
+        "url": "https://www.quintadebolivar.gov.co/",
+        "sourceType": "official public operator (Ministerio de las Culturas museum site, .gov.co)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Official site publishes opening hours, free-entry slots and a ticket-price link; no closure notice. No 2026-dated content found."
+      },
+      "Jardín Botánico de Bogotá": {
+        "url": "https://jbb.gov.co/",
+        "sourceType": "official public operator (Jardín Botánico de Bogotá José Celestino Mutis, Alcaldía de Bogotá)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "News dated '3 Dic 2026' and '2 Dic 2026'; fares under 'Resolución 209 de 2026': 'Ingreso: Nac. $16.000 · Ext. $38.000 (incluye Tropicario)'."
+      },
+      "Museo El Chicó": {
+        "url": "https://www.museodelchico.com/",
+        "sourceType": "operator's own site (Sociedad de Mejoras y Ornato de Bogotá)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Publishes current hours and fares: adults $10.000 including museum; children under 12 and adults over 65 free; footer '© 2026'."
+      },
+      "Plaza de Mercado de Paloquemao": {
+        "url": "https://plazadepaloquemao.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "2026 assembly notices (extraordinary assembly 'el día 26 de octubre de 2026') and published hours. Notes that 'el servicio de visitas turísticas se encuentra temporalmente inactivo'."
+      },
+      "El Cielo (Bogotá)": {
+        "url": "https://elcielo.com.co/bogota/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online booking ('Book Now', 'Book the Journey') and current tasting menus ('The Experience', 'The Journey'); staff images uploaded in 2026."
+      },
+      "Leo": {
+        "url": "https://restauranteleo.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online reservations; booking notice says you confirm 'usted revisó previamente los menús' and accept the reservation terms. Footer '© 2026 Restaurante LEO.'"
+      },
+      "El Chato": {
+        "url": "https://elchato.co/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Booking button and reservations email (reservas@elchato.co); weekly hours published; team photo file named 'chato_equipo_2026.jpg'."
+      },
+      "Salvo Patria": {
+        "url": "https://salvopatria.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Menu file 'Carta-SP-Espanol-12.11.26.pdf' uploaded 2026/11; online reservations ('Reserva tu mesa para esta noche'); bar described: 'Así es como entendemos la coctelería en Salvo Patria.'"
+      },
+      "80 Sillas (Usaquén)": {
+        "url": "https://takami.co/80-sillas/",
+        "sourceType": "operator's own site (Takami group)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Reservation form and WhatsApp booking; menu PDFs named for 'diciembre'; footer 'Takami 2026'."
+      },
+      "La Fama BBQ (Calle 65)": {
+        "url": "https://takami.co/la-fama-bbq/",
+        "sourceType": "operator's own site (Takami group)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online, phone and WhatsApp reservations; current menu PDF ('nov'); footer 'Takami 2026'."
+      },
+      "Central Cevichería (Calle 85)": {
+        "url": "https://takami.co/central-cevicheria/",
+        "sourceType": "operator's own site (Takami group)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Reservations online, by phone and WhatsApp; weekly hours by branch; footer 'Takami 2026'."
+      },
+      "El Francés": {
+        "url": "https://takami.co/el-frances/",
+        "sourceType": "operator's own site (Takami group)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "French bistro with a current dessert menu by guest pastry chef Annia Ortiz; reservations via Takami; footer 'Takami 2026'."
+      },
+      "Tar Tar Bar (El Francés)": {
+        "url": "https://takami.co/el-frances/",
+        "sourceType": "operator's own site (Takami group)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Listed as a separate bar on the second floor of El Francés 'with its own menu and reservations'; footer 'Takami 2026'."
+      },
+      "Ugly American": {
+        "url": "https://takami.co/ugly-american/",
+        "sourceType": "operator's own site (Takami group)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "American-style tavern serving burgers, wings, cocktails and 'Brunch únicamente los sábados, domingos y festivos'; footer 'Takami 2026'."
+      },
+      "Bogotá Beer Company (Candelaria)": {
+        "url": "https://www.bbccerveceria.com/pubs-y-bodegas",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Listed on the brewery's current pubs page; homepage carries a 2026 festival banner. Pubs page footer reads 2024."
+      },
+      "Brot (Quinta Camacho)": {
+        "url": "https://www.brot.com.co/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Branch list with published hours for each Bogotá bakery; no closure notice. No 2026-dated text found."
+      },
+      "Bagatelle (Rosales)": {
+        "url": "https://www.bagatelle.com.co/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current 'All Day Menu' and branch list; images uploaded 2026/04 and 2026/06."
+      },
+      "Myriam Camhi (Parque 93)": {
+        "url": "https://www.myriamcamhi.com/local",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Points-of-sale page lists the branch with weekly hours; no closure notice. No 2026-dated text found."
+      },
+      "Yanuba (C.C. Titán Plaza)": {
+        "url": "https://www.yanuba.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Blog posts dated November 3, 2026 and September 17, 2026; 'Folleto Navidad 2026'; footer '2026 Todos los derechos reservados'."
+      },
+      "Café Quindío (Usaquén)": {
+        "url": "https://www.cafequindio.com.co/blogs/bogota",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Store directory with hours; site footer '© 2026 - Café Quindio S.A.S.' and a 'Navidad-2026' banner on the homepage."
+      }
+    }
+  },
   "Muscat, Oman": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-05",

@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 151.
+- Source-verified (complete dated evidence format): 152.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 286.
-- Published destinations: 223; country hubs: 20; sitemap URLs: 252.
+- Held back: 285.
+- Published destinations: 224; country hubs: 20; sitemap URLs: 253.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -88,7 +88,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Bilbao, Spain | bilbao | source-verified | source-checked | 25 | 54 | 15 | 15 | None |
 | Bled, Slovenia | bled | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Bodrum, Turkey | bodrum | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Bogota, Colombia | bogota | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Bogota, Colombia | bogota | source-verified | source-checked | 26 | 48 | 15 | 15 | None |
 | Bohol, Philippines | bohol | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Bologna, Italy | bologna | source-verified | source-checked | 27 | 44 | 15 | 15 | None |
 | Bonneville Salt Flats, United States | bonneville-salt-flats | classifier-passed | not-reviewed | 0 | 5 | 15 | 3 | None |

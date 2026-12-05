@@ -15845,4 +15845,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 16 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Bogota, Colombia: source review of 2026-12-05 (docs/content-research/bogota-2026-12-05.md).
+  {
+    const cityKey = "Bogota, Colombia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Monserrate","Museo de Arte Moderno de Bogotá (MAMBO)","Museo de Bogotá (Casa Sámano)","Quinta de Bolívar"],
+      bestFirstTimers: ["Monserrate","Museo de Arte Moderno de Bogotá (MAMBO)","Jardín Botánico de Bogotá","Plaza de Mercado de Paloquemao"],
+      bestRestaurants: ["El Cielo (Bogotá)","Leo","El Chato","Salvo Patria"],
+      bestBudget: ["Museo El Chicó","Plaza de Mercado de Paloquemao","Bogotá Beer Company (Candelaria)","La Fama BBQ (Calle 65)"],
+      bestLuxury: ["El Cielo (Bogotá)","Leo","Casa San Isidro (Monserrate)","El Francés"],
+      bestCouples: ["Casa San Isidro (Monserrate)","El Francés","Tar Tar Bar (El Francés)","Leo"],
+      bestKids: ["Jardín Botánico de Bogotá","Museo El Chicó","Monserrate"],
+      bestSolo: ["Museo de Arte Moderno de Bogotá (MAMBO)","Café Quindío (Usaquén)","Bogotá Beer Company (Candelaria)","Plaza de Mercado de Paloquemao"],
+      bestUnique: ["Plaza de Mercado de Paloquemao","Museo de Bogotá (Casa Sámano)","Casa Santa Clara (Monserrate)","Quinta de Bolívar"],
+      bestBreakfast: ["Ugly American","Brot (Quinta Camacho)","Bagatelle (Rosales)","Café Quindío (Usaquén)"],
+      bestLunch: ["80 Sillas (Usaquén)","Central Cevichería (Calle 85)","La Fama BBQ (Calle 65)","Casa Santa Clara (Monserrate)"],
+      bestDinner: ["El Cielo (Bogotá)","Leo","El Chato","Salvo Patria"],
+      bestCocktails: ["Salvo Patria","Tar Tar Bar (El Francés)","Ugly American"],
+      bestBakeries: ["Brot (Quinta Camacho)","Bagatelle (Rosales)","Myriam Camhi (Parque 93)","Yanuba (C.C. Titán Plaza)"],
+      bestCoffee: ["Café Quindío (Usaquén)","Café Bistro (Monserrate)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Monserrate": "Monserrate Carrera 2 Este 21-48 Paseo Bolívar Bogotá",
+      "Museo de Arte Moderno de Bogotá (MAMBO)": "MAMBO Museo de Arte Moderno Calle 24 6-00 Bogotá",
+      "Museo de Bogotá (Casa Sámano)": "Museo de Bogotá Casa Sámano Carrera 4 10-18 Bogotá",
+      "Quinta de Bolívar": "Quinta de Bolívar Calle 21 4A-30 Este Bogotá",
+      "Jardín Botánico de Bogotá": "Jardín Botánico de Bogotá Avenida Calle 63 68-95 Bogotá",
+      "Plaza de Mercado de Paloquemao": "Plaza de Mercado de Paloquemao Avenida Calle 19 25-04 Bogotá",
+      "El Cielo (Bogotá)": "El Cielo Calle 70 4-47 Bogotá",
+      "Leo": "Leo Restaurante Calle 65 Bis 4-23 Bogotá",
+      "El Chato": "El Chato Calle 65 4-76 Bogotá",
+      "Salvo Patria": "Salvo Patria Carrera 4 Bis 58-60 Bogotá",
+      "Museo El Chicó": "Museo El Chicó Carrera 7 93-01 Bogotá",
+      "Bogotá Beer Company (Candelaria)": "Bogotá Beer Company Candelaria Carrera 3 12-13 Bogotá",
+      "La Fama BBQ (Calle 65)": "La Fama BBQ Calle 65 Bis 4-51 Bogotá",
+      "Casa San Isidro (Monserrate)": "Casa San Isidro Monserrate Carrera 2 Este 21-48 Bogotá",
+      "El Francés": "El Francés Calle 80 9-11 Bogotá",
+      "Tar Tar Bar (El Francés)": "Tar Tar Bar El Francés Calle 80 9-11 Bogotá",
+      "Café Quindío (Usaquén)": "Café Quindío Flormorado Plaza Carrera 7 116-50 Bogotá",
+      "Casa Santa Clara (Monserrate)": "Casa Santa Clara Monserrate Carrera 2 Este 21-48 Bogotá",
+      "Ugly American": "Ugly American Calle 81 9-12 Bogotá",
+      "Brot (Quinta Camacho)": "Brot Calle 70A 9-95 Bogotá",
+      "Bagatelle (Rosales)": "Bagatelle Diagonal 70A 4-98 Bogotá",
+      "80 Sillas (Usaquén)": "80 Sillas Calle 118 6A-05 Usaquén Bogotá",
+      "Central Cevichería (Calle 85)": "Central Cevichería Carrera 13 85-14 Bogotá",
+      "Myriam Camhi (Parque 93)": "Myriam Camhi Carrera 13A 93-91 Bogotá",
+      "Yanuba (C.C. Titán Plaza)": "Yanuba Titán Plaza Avenida Carrera 72 80-94 Bogotá",
+      "Café Bistro (Monserrate)": "Café Bistro Monserrate Carrera 2 Este 21-48 Bogotá"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Bogota" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, Monserrate, a botanical garden and a market, with Zona G dinners, brunch, bakeries, coffee and bars checked against their own websites.";
+    cityGuide.highlights = ["Monserrate","Museo de Arte Moderno de Bogotá (MAMBO)","Jardín Botánico de Bogotá","Museo de Bogotá (Casa Sámano)"];
+    cityGuide.tip = "MAMBO, Quinta de Bolívar and Museo El Chicó close on Mondays, the Museo de Bogotá closes on Tuesdays, and El Cielo closes on Sundays and holiday Mondays, so plan museum days and dinners around those gaps.";
+    data.destinationFacts[cityKey] = "MAMBO, Quinta de Bolívar and Museo El Chicó close on Mondays, the Museo de Bogotá closes on Tuesdays, and El Cielo closes on Sundays and holiday Mondays, so plan museum days and dinners around those gaps.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, Monserrate, a botanical garden and a market, with Zona G dinners, brunch, bakeries, coffee and bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays, with Tuesday exceptions",
+        "copy": "MAMBO, Quinta de Bolívar and Museo El Chicó close on Mondays, while the Museo de Bogotá's Casa Sámano and Casa de los Siete Balcones close on Tuesdays. El Cielo closes on Sundays and holiday Mondays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Prices differ for foreign visitors",
+        "copy": "MAMBO lists $30.000 for foreign visitors and free entry for children under five, and the Jardín Botánico lists $38.000 for foreign visitors including the Tropicario. A Monserrate round trip is $35.000 from Monday to Saturday and $21.000 on Sundays before 5:30 p.m."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinners online",
+        "copy": "El Cielo, Leo and Salvo Patria take reservations through online booking pages, and Leo's terms say you confirm you have reviewed its menus when you book. On Monserrate, Casa San Isidro and Casa Santa Clara also take online bookings."
+      },
+      {
+        "label": "Rules",
+        "value": "No food, pets or pro cameras",
+        "copy": "MAMBO bans smoking or vaping, food and drink, professional cameras and animals. The Monserrate walking trail does not admit pets or children under one metre tall."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Group your museum days around the Monday and Tuesday closures, and book Zona G dinners before you go.",
+      intro: [
+        "Start in the centre at the Museo de Arte Moderno de Bogotá (MAMBO), Calle 24 #6-00, where 'Villegas 100 años. Retrospectiva' and Ernesto Bautista's 'La presencia como promesa' run until January 17, 2027, and Patrick Hamilton's 'Arquitecturas del poder' until January 11, 2027. MAMBO closes on Mondays, or on Tuesday when Monday is a holiday, and the last entry is 5:15 p.m. from Tuesday to Saturday. In La Candelaria, the Museo de Bogotá's Casa Sámano (Cra. 4 No. 10-18) and Casa de los Siete Balcones close on Tuesdays instead, so you can see one on a Monday and the other later in the week.",
+        "Monserrate's operator says the hill is open every day of the year, with the funicular and cable car leaving from Carrera 2 Este No. 21-48. A round trip costs $35.000 from Monday to Saturday and $21.000 on Sundays before 5:30 p.m. The walking trail closes on Tuesdays and does not admit pets or children under one metre tall. At the top, Casa San Isidro and Casa Santa Clara take online bookings. Separately, Quinta de Bolívar closes on Mondays, holidays included, and its site lists free entry on Wednesday afternoons and on the last Sunday of the month.",
+        "For green space, the Jardín Botánico de Bogotá at Av. Calle 63 No. 68-95 opens from Tuesday to Sunday, 8 a.m. to 5 p.m. Foreign visitors pay $38.000, which includes the Tropicario, and children under five and adults over 60 enter free. In the north, Museo El Chicó's park and museum close on Mondays; adults pay $10.000, and children under 12 and adults over 65 go free. Plaza de Mercado de Paloquemao opens at 4:30 a.m. from Monday to Saturday, but its site says organised tourist visits are temporarily suspended, so you browse on your own.",
+        "For dinner, El Cielo at Calle 70 #4-47 in Zona G serves lunch and dinner from Monday to Saturday and closes on Sundays and holiday Mondays; you book through its website. Leo, at Calle 65bis #4-23, asks you to accept its reservation terms when you book. Salvo Patria, at Cra 4 bis #58-60, builds its cocktails around local spirits and takes bookings online. For a slower start, Ugly American in El Nogal serves brunch only on Saturdays, Sundays and holidays, and Brot's site lists 6:30 a.m. weekday opening at its Quinta Camacho bakery."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair MAMBO with Monserrate on any day except Monday, when MAMBO is closed and Monserrate stays open."
+        ],
+        [
+          "A slower morning",
+          "Brunch at Ugly American runs only on Saturdays, Sundays and holidays, or pick up pastries at Brot in Quinta Camacho."
+        ],
+        [
+          "Before booking",
+          "El Cielo closes on Sundays and holiday Mondays and, like Leo and Monserrate's Casa San Isidro and Casa Santa Clara, takes reservations online."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
