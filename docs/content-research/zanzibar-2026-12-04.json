@@ -1,0 +1,906 @@
+{
+  "city": "Zanzibar, Tanzania",
+  "checkedOn": "2026-12-04",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "The Tea House (Emerson Spice)",
+      "kind": "meal",
+      "url": "https://emersonspice.com/dining/",
+      "sourceType": "operator's own site",
+      "address": "4044, Tharia Street, Kiponda, Stone Town, Zanzibar Tanzania",
+      "operatingEvidence": "Dining page with a live booking form and linked lunch and tasting-menu PDFs in 2026 upload folders; footer \"Copyright © 2026\". Tasting menu: \"Reserve in advance for this unique dining experience\"; Swahili High Tea by pre-order only.",
+      "hours": "À la carte lunch daily 12:30pm to 4:00pm; sundowners from 6:00pm; eight-course seafood tasting menu \"served promptly at 7:00pm\" (the booking form lists 18:00).",
+      "confidence": "high"
+    },
+    {
+      "name": "Secret Garden (Emerson Spice)",
+      "kind": "meal",
+      "url": "https://emersonspice.com/dining/",
+      "sourceType": "operator's own site",
+      "address": "4044, Tharia Street, Kiponda, Stone Town, Zanzibar Tanzania",
+      "operatingEvidence": "Booking form offering lunch slots 12:00 to 16:00 and dinner slots 19:00 to 21:00; the homepage lists a dated 2026 live-music schedule (Tsh 10,000 entry); footer \"Copyright © 2026\".",
+      "hours": "Open daily 12:00pm to 10:00pm; evening seafood BBQ from 7:00pm; live music Wednesdays and Fridays from 8:00pm.",
+      "confidence": "high"
+    },
+    {
+      "name": "Freddie Mercury Museum",
+      "kind": "museum",
+      "url": "https://www.freddiemercurymuseum.com/",
+      "sourceType": "operator's own site",
+      "address": "Mercury House Shangani Street Stone Town, Zanzibar Tanzania",
+      "operatingEvidence": "Current hours notice \"Open daily: 9:00 AM – 8:00 PM\" and footer \"© 2026 Freddie Mercury Museum, Zanzibar\". No entry fees published.",
+      "hours": "Open daily: 9:00 AM – 8:00 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "6 Degrees South",
+      "kind": "bar",
+      "url": "https://www.6degreessouth.co.tz/",
+      "sourceType": "operator's own site",
+      "address": "Shangani Waterfront, Stone Town",
+      "operatingEvidence": "\"Make Reservation\" link and reservation page; footer \"©2026 6 South Restaurant\". Linked menu PDFs date from 2023 and may not be current.",
+      "hours": "Monday to Sunday 12:00 PM to 12:00 AM; Happy Hour 4:00 PM to 7:00 PM daily.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Rooftop Lounge Bar (Maru Maru Hotel)",
+      "kind": "bar",
+      "url": "https://www.marumaruzanzibar.com/restaurant",
+      "sourceType": "operator's own site",
+      "address": "Gizenga Street, Stone Town, Zanzibar, Tanzania",
+      "operatingEvidence": "Restaurant page describing a \"360 * Degree panoramic view of the Indian Ocean\", with booking phone numbers; footer \"Copyright © 2026 Maru Maru Hotel Zanzibar\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Terrace Restaurant (Maru Maru Hotel)",
+      "kind": "meal",
+      "url": "https://www.marumaruzanzibar.com/restaurant",
+      "sourceType": "operator's own site",
+      "address": "Gizenga Street, Stone Town, Zanzibar, Tanzania",
+      "operatingEvidence": "Current restaurant page lists hours and a Swahili, Continental, Italian, Chinese and signature Indian menu; footer \"Copyright © 2026\".",
+      "hours": "\"7 am till 11 pm\" (days not stated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Coffee Shop & Bakery (Maru Maru Hotel)",
+      "kind": "bakery",
+      "url": "https://www.marumaruzanzibar.com/restaurant",
+      "sourceType": "operator's own site",
+      "address": "Gizenga Street, Stone Town, Zanzibar, Tanzania",
+      "operatingEvidence": "Current restaurant page lists hours and \"coffee and fresh pastries, cakes, and cookies\"; footer \"Copyright © 2026\".",
+      "hours": "\"10 am to 7 pm\" (days not stated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Dhow Palace Hotel",
+      "kind": "landmark",
+      "url": "https://www.dhowpalace-hotel.com/",
+      "sourceType": "operator's own site",
+      "address": "571 Bhagani Street, Zanzibar City, Tanzania",
+      "operatingEvidence": "Live \"Book Now\" booking engine and current contact details; images in 2026 upload folders. Restaurant named only as a fine dining restaurant, without hours.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Fisherman's Seafood & Grill (Turaco Nungwi Resort)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/znznt-turaco-nungwi-resort-a-tribute-portfolio-hotel/dining",
+      "sourceType": "operator's own site (Marriott International)",
+      "address": "Nungwi Village, Zanzibar, United Republic of Tanzania",
+      "operatingEvidence": "Current dining page lists the outlet as seafood, à la carte, with daily hours; footer \"© 1996 – 2026 Marriott International\".",
+      "hours": "Everyday 1:00 PM–11:00 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kasuku Café (Turaco Nungwi Resort)",
+      "kind": "cafe",
+      "url": "https://www.marriott.com/en-us/hotels/znznt-turaco-nungwi-resort-a-tribute-portfolio-hotel/dining",
+      "sourceType": "operator's own site (Marriott International)",
+      "address": "Nungwi Village, Zanzibar, United Republic of Tanzania",
+      "operatingEvidence": "Current dining page lists a coffee house in the lobby with daily hours; footer \"© 1996 – 2026\".",
+      "hours": "Everyday 10:00 AM–11:00 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "ZeeBar (Turaco Nungwi Resort)",
+      "kind": "bar",
+      "url": "https://www.marriott.com/en-us/hotels/znznt-turaco-nungwi-resort-a-tribute-portfolio-hotel/dining",
+      "sourceType": "operator's own site (Marriott International)",
+      "address": "Nungwi Village, Zanzibar, United Republic of Tanzania",
+      "operatingEvidence": "Current dining page lists a beachfront bar with daily hours; footer \"© 1996 – 2026\".",
+      "hours": "Everyday 10:00 AM–11:00 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Riu Palace Zanzibar",
+      "kind": "landmark",
+      "url": "https://www.riu.com/en/hotel/tanzania/zanzibar/hotel-riu-palace-zanzibar/",
+      "sourceType": "operator's own site",
+      "address": "Nungwi Road, Zanzibar, Tanzania",
+      "operatingEvidence": "FAQ says the hotel is \"fully open and ready year-round\" and that children can use the RIU Land kids' club; booking available. No restaurant hours published.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Rock Restaurant",
+      "kind": "meal",
+      "url": "https://www.therockrestaurantzanzibar.com/",
+      "sourceType": "operator's own site",
+      "address": "Michamvi Pingwe (\"nestled on the shores of Michamvi Pingwe Beach in Zanzibar\")",
+      "operatingEvidence": "Online reservation system and booking-changes page, current menu prices (\"The Rock Special\" $87.00), guest reviews dated June and July 2026, footer \"© 2026 The Rock Restaurant\". Cakes can be pre-ordered when booking.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Residence Zanzibar",
+      "kind": "landmark",
+      "url": "https://www.cenizaro.com/theresidence/zanzibar",
+      "sourceType": "operator's own site (Cenizaro)",
+      "address": "Mchamgamle, Kizimkazi, PO Box 2404 Zanzibar, Tanzania",
+      "operatingEvidence": "\"Festive 2026/2027\" promotion with a linked 2026-2027 brochure and a live booking widget. Dining page lists The Dining Room, The Pavilion and The Dining Room Bar, and warns of \"seasonal operational hours which are subject to change without prior notice\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zanzi Resort",
+      "kind": "landmark",
+      "url": "https://www.zanziresort.com/",
+      "sourceType": "operator's own site",
+      "address": "Kama, P.O. Box 3663, Zanzibar, Tanzania",
+      "operatingEvidence": "Ocean Front Villa with Pool described as \"Fully renovated in 2026\"; current offers with prices and minimum stays.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zanzibar White Sand Luxury Villas & Spa",
+      "kind": "landmark",
+      "url": "https://www.whitesandvillas.com/",
+      "sourceType": "operator's own site",
+      "address": "Paje Beach, Zanzibar, Tanzania",
+      "operatingEvidence": "Cites \"One MICHELIN Key 2026\" and \"Condé Nast Traveller Readers' Choice Awards 2026\"; booking widget live; footer \"© 2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Park Hyatt Zanzibar",
+      "reason": "Official site returned HTTP 403 (refuses automated reading); not bypassed. Not evidence of closure.",
+      "url": "https://www.hyatt.com/park-hyatt/en-US/znzph-park-hyatt-zanzibar"
+    },
+    {
+      "name": "Beach House and Dining Room (Park Hyatt Zanzibar)",
+      "reason": "Hyatt restaurant pages returned HTTP 403; not bypassed.",
+      "url": "https://www.hyattrestaurants.com/en/dining/tanzania/zanzibar/beach-house"
+    },
+    {
+      "name": "Zanzibar Serena Hotel (Baharia, Terrace Seafood Restaurant, Masahani Bar)",
+      "reason": "Official pages give only \"Stone Town\" and a P.O. Box, no street address; footer \"© 2022\".",
+      "url": "https://www.serenahotels.com/zanzibar/dining"
+    },
+    {
+      "name": "Zuri Zanzibar",
+      "reason": "Own site says \"Reservations are temporarily unavailable and will resume on 15 January 2027\"; treated as closed today.",
+      "url": "https://www.beachcomber-hotels.com/en/hotel/zuri-zanzibar"
+    },
+    {
+      "name": "Africa House Hotel (Sunset Bar)",
+      "reason": "HTTPS fetch failed with an SSL error; not bypassed.",
+      "url": "https://www.africahousehotel.com/"
+    },
+    {
+      "name": "Zanzibar Butterfly Centre",
+      "reason": "Official site returned nothing readable.",
+      "url": "https://www.zanzibarbutterflies.com/"
+    },
+    {
+      "name": "Zanzibar Coffee House",
+      "reason": "Official site returned nothing readable.",
+      "url": "https://www.zanzibarcoffeehouse.com/"
+    },
+    {
+      "name": "Dhow Countries Music Academy",
+      "reason": "Official site returned nothing readable.",
+      "url": "https://www.zanzibarmusic.org/"
+    },
+    {
+      "name": "Cheetah's Rock",
+      "reason": "No address and no dated or current operating evidence on the official site.",
+      "url": "https://cheetahsrock.org/"
+    },
+    {
+      "name": "Kendwa Rocks Beach Hotel",
+      "reason": "Only \"Kendwa Beach\" and a P.O. Box; no 2026 dates (latest dated item is a 2025 image).",
+      "url": "https://www.kendwarocks.com/"
+    },
+    {
+      "name": "Safari Blue",
+      "reason": "No office address or departure point published on homepage or contact page.",
+      "url": "https://www.safariblue.net/contact"
+    },
+    {
+      "name": "The Z Hotel (Nungwi)",
+      "reason": "No address published on homepage or contact page.",
+      "url": "https://www.thezhotel.com/contact-us"
+    },
+    {
+      "name": "Tembo House Hotel",
+      "reason": "P.O. Box only, no street address; footer \"© 2025\" and no 2026 evidence.",
+      "url": "https://www.tembohotel.com/"
+    },
+    {
+      "name": "Essque Zalu Zanzibar",
+      "reason": "Official page returned HTTP 404.",
+      "url": "https://www.essquehotels.com/zalu-zanzibar/"
+    },
+    {
+      "name": "andBeyond Mnemba Island",
+      "reason": "Page read gave no address or current operating evidence.",
+      "url": "https://www.andbeyond.com/our-lodges/africa/tanzania/zanzibar-archipelago/andbeyond-mnemba-island/"
+    },
+    {
+      "name": "Breezes Beach Club / Baraza",
+      "reason": "Official site returned HTTP 403; not bypassed.",
+      "url": "https://www.breezes-zanzibar.com/"
+    },
+    {
+      "name": "Matemwe Lodge (Asilia)",
+      "reason": "Official page returned HTTP 404.",
+      "url": "https://www.asiliaafrica.com/east-africa-safari-camps-lodges/matemwe-lodge/"
+    },
+    {
+      "name": "One Ocean (Zanzibar Dive Centre)",
+      "reason": "No street addresses and no current evidence (latest dated content 2021).",
+      "url": "https://www.zanzibaroneocean.com/"
+    },
+    {
+      "name": "Meliá Zanzibar",
+      "reason": "Official site returned HTTP 403; not bypassed.",
+      "url": "https://www.melia.com/en/hotels/tanzania/zanzibar/melia-zanzibar"
+    },
+    {
+      "name": "DoubleTree by Hilton Zanzibar Nungwi",
+      "reason": "Official site returned HTTP 403; not bypassed.",
+      "url": "https://www.hilton.com/en/hotels/znznudi-doubletree-zanzibar-nungwi/"
+    },
+    {
+      "name": "236 Hurumzi",
+      "reason": "Domain now serves an unrelated MotoGP news blog; no official venue page found.",
+      "url": "https://www.236hurumzi.com/"
+    },
+    {
+      "name": "Jafferji House (Bibi's Restaurant Roof Top)",
+      "reason": "Address shown (170 Gizenga St) but no current operating evidence beyond a copyright line; page also carries unrelated casino content.",
+      "url": "https://www.jafferjihouse.net/"
+    },
+    {
+      "name": "Blue Oyster Hotel (Jambiani)",
+      "reason": "P.O. Box only, no exact address; footer \"© 2022\", no 2026 evidence.",
+      "url": "https://www.blueoysterhotel.com/"
+    },
+    {
+      "name": "Mr Kahawa (Paje)",
+      "reason": "No hours, menu text or dated current content readable.",
+      "url": "https://www.mrkahawa.com/"
+    },
+    {
+      "name": "Mnarani Marine Turtle Conservation Pond",
+      "reason": "Candidate official domain does not resolve; no official page read.",
+      "url": "https://www.mnarani.com/"
+    },
+    {
+      "name": "Zanzibar Palace Hotel",
+      "reason": "Address shown (Kiponda, house 831) but no 2026 or current operating evidence.",
+      "url": "https://www.zanzibarpalacehotel.com/"
+    },
+    {
+      "name": "Kholle House",
+      "reason": "No street address published.",
+      "url": "https://www.khollehouse.com/"
+    },
+    {
+      "name": "Hotel Verde Zanzibar",
+      "reason": "No street address; footer \"© 2018-2024\", no 2026 evidence.",
+      "url": "https://www.hotelverdezanzibar.com/"
+    },
+    {
+      "name": "Gold Zanzibar",
+      "reason": "No street address and no 2026 evidence.",
+      "url": "https://www.goldzanzibar.com/"
+    },
+    {
+      "name": "Paje by Night",
+      "reason": "Location \"PAJE, ZANZIBAR\" only and no dated current operating statement.",
+      "url": "https://www.pajebynight.net/"
+    },
+    {
+      "name": "Matemwe (matemwe.com)",
+      "reason": "Domain is parked for sale.",
+      "url": "https://www.matemwe.com/"
+    },
+    {
+      "name": "Red Monkey Lodge (Jambiani)",
+      "reason": "Domain is parked for sale.",
+      "url": "https://www.redmonkeylodge.com/"
+    },
+    {
+      "name": "Hakuna Majiwe",
+      "reason": "Domain does not resolve.",
+      "url": "https://www.hakuna-majiwe.com/"
+    },
+    {
+      "name": "Coral Rock Hotel (Jambiani)",
+      "reason": "Domain does not resolve.",
+      "url": "https://www.coralrockzanzibar.com/"
+    },
+    {
+      "name": "The Hideaway of Nungwi",
+      "reason": "Domain does not resolve.",
+      "url": "https://www.hideawayofnungwi.com/"
+    },
+    {
+      "name": "Sea Cliff Resort",
+      "reason": "Connection refused.",
+      "url": "https://www.seacliffzanzibar.com/"
+    },
+    {
+      "name": "Mrembo Spa",
+      "reason": "Certificate expired; not bypassed.",
+      "url": "https://www.mrembospa.com/"
+    },
+    {
+      "name": "Jozani Chwaka Bay National Park",
+      "reason": "Candidate park authority site returned HTTP 503; no official page read, so no fees, hours or guide rules confirmed.",
+      "url": "https://www.maliasilismz.go.tz/"
+    },
+    {
+      "name": "House of Wonders (Beit al-Ajaib)",
+      "reason": "No official page found; status (long-running restoration) not confirmable from news.",
+      "url": ""
+    },
+    {
+      "name": "Palace Museum, Old Fort, Anglican Cathedral and East Africa Slave Trade Exhibit",
+      "reason": "No official website from the operator or museum authority found.",
+      "url": ""
+    },
+    {
+      "name": "Lukmaan Restaurant",
+      "reason": "No official website found.",
+      "url": ""
+    },
+    {
+      "name": "Stone Town",
+      "reason": "Gateway town, not a single place; named in the intro. No operator page for the town as a whole was read.",
+      "url": ""
+    },
+    {
+      "name": "Nungwi or Kendwa beaches",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Spice farm visit",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Stone Town morning walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Dhow sunset cruise",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Spice farm afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Forodhani evening food",
+      "reason": "generic, not a place (food stalls at Forodhani Gardens; no official operator page found)",
+      "url": ""
+    },
+    {
+      "name": "Swahili dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood by the beach",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe near Nungwi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in Jambiani",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dessert stop in Stone Town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost Stone Town walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public viewpoint near Nungwi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around Jambiani",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through Jambiani",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood market stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Stone Town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal in Stone Town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored day around Stone Town morning walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening in Nungwi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Nungwi or Kendwa beaches",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Stone Town evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long dinner in Nungwi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic morning near Jambiani",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Stone Town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Family-friendly Stone Town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Easy outing around Nungwi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Jambiani",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A hands-on stop near Stone Town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic outing with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A treat everyone can agree on",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Early visit to Stone Town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Stone Town cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided Dhow sunset cruise",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or gallery at your own pace",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in Jambiani",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of Jambiani",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Stone Town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Stone Town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Nungwi bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Stone Town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local pastry to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through Jambiani",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed brunch near Stone Town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual lunch near Nungwi or Kendwa beaches",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local stop around Jambiani",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market lunch in Stone Town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quick meal between sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday table in Nungwi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower dinner in Jambiani",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty near Stone Town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Stone Town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Nungwi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Spice farm visit",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A late drink after dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A rooftop or waterfront evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Stone Town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Nungwi morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Stone Town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A fresh bake near Jambiani",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A pastry stop between neighborhoods",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Stone Town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Nungwi",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup near Jambiani",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A coffee stop before the first sight",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood cafe break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view with your morning coffee",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Gabriel's Kitchen (Pongwe Beach Hotel)",
+      "reason": "pongwe.com publishes a page addressed to AI assistants (/llm-info/); dropped under the AI-directed-text rule",
+      "url": "https://pongwe.com/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Freddie Mercury Museum",
+        "The Rock Restaurant",
+        "Rooftop Lounge Bar (Maru Maru Hotel)"
+      ],
+      "bestFirstTimers": [
+        "Freddie Mercury Museum",
+        "The Tea House (Emerson Spice)",
+        "6 Degrees South"
+      ],
+      "bestRestaurants": [
+        "The Tea House (Emerson Spice)",
+        "The Rock Restaurant",
+        "Secret Garden (Emerson Spice)",
+        "Fisherman's Seafood & Grill (Turaco Nungwi Resort)"
+      ],
+      "bestBudget": [],
+      "bestLuxury": [
+        "The Residence Zanzibar",
+        "Zanzibar White Sand Luxury Villas & Spa",
+        "The Tea House (Emerson Spice)"
+      ],
+      "bestCouples": [
+        "The Rock Restaurant",
+        "The Tea House (Emerson Spice)",
+        "Rooftop Lounge Bar (Maru Maru Hotel)"
+      ],
+      "bestKids": [
+        "Riu Palace Zanzibar"
+      ],
+      "bestSolo": [
+        "Freddie Mercury Museum",
+        "Coffee Shop & Bakery (Maru Maru Hotel)",
+        "Secret Garden (Emerson Spice)",
+        "Dhow Palace Hotel"
+      ],
+      "bestUnique": [
+        "The Rock Restaurant",
+        "Secret Garden (Emerson Spice)",
+        "Freddie Mercury Museum"
+      ],
+      "bestBreakfast": [
+        "The Terrace Restaurant (Maru Maru Hotel)"
+      ],
+      "bestLunch": [
+        "The Tea House (Emerson Spice)",
+        "Secret Garden (Emerson Spice)",
+        "6 Degrees South"
+      ],
+      "bestDinner": [
+        "The Tea House (Emerson Spice)",
+        "Fisherman's Seafood & Grill (Turaco Nungwi Resort)",
+        "Secret Garden (Emerson Spice)",
+        "The Rock Restaurant"
+      ],
+      "bestCocktails": [
+        "6 Degrees South",
+        "Rooftop Lounge Bar (Maru Maru Hotel)",
+        "ZeeBar (Turaco Nungwi Resort)"
+      ],
+      "bestBakeries": [
+        "Coffee Shop & Bakery (Maru Maru Hotel)"
+      ],
+      "bestCoffee": [
+        "Coffee Shop & Bakery (Maru Maru Hotel)",
+        "Kasuku Café (Turaco Nungwi Resort)"
+      ]
+    },
+    "queries": {
+      "The Tea House (Emerson Spice)": "Emerson Spice Tea House 4044 Tharia Street Stone Town Zanzibar",
+      "Secret Garden (Emerson Spice)": "Emerson Spice Secret Garden 4044 Tharia Street Stone Town Zanzibar",
+      "Freddie Mercury Museum": "Freddie Mercury Museum Shangani Street Stone Town Zanzibar",
+      "6 Degrees South": "6 Degrees South Shangani Waterfront Stone Town Zanzibar",
+      "Rooftop Lounge Bar (Maru Maru Hotel)": "Maru Maru Hotel Gizenga Street Stone Town Zanzibar",
+      "The Terrace Restaurant (Maru Maru Hotel)": "Maru Maru Hotel Terrace Restaurant Gizenga Street Stone Town Zanzibar",
+      "Coffee Shop & Bakery (Maru Maru Hotel)": "Maru Maru Hotel Coffee Shop Gizenga Street Stone Town Zanzibar",
+      "Dhow Palace Hotel": "Dhow Palace Hotel 571 Bhagani Street Stone Town Zanzibar",
+      "Fisherman's Seafood & Grill (Turaco Nungwi Resort)": "Turaco Nungwi Resort Fisherman's Seafood & Grill Nungwi Zanzibar",
+      "Kasuku Café (Turaco Nungwi Resort)": "Turaco Nungwi Resort Kasuku Cafe Nungwi Zanzibar",
+      "ZeeBar (Turaco Nungwi Resort)": "Turaco Nungwi Resort ZeeBar Nungwi Zanzibar",
+      "Riu Palace Zanzibar": "Riu Palace Zanzibar Nungwi Road Nungwi Zanzibar",
+      "The Rock Restaurant": "The Rock Restaurant Michamvi Pingwe Zanzibar",
+      "The Residence Zanzibar": "The Residence Zanzibar Mchamgamle Kizimkazi Zanzibar",
+      "Zanzi Resort": "Zanzi Resort Kama Zanzibar",
+      "Zanzibar White Sand Luxury Villas & Spa": "Zanzibar White Sand Luxury Villas Paje Beach Zanzibar"
+    },
+    "summary": "Stone Town's museum, rooftops and garden dining, plus beach restaurants, bars and resorts around the island, checked against their own websites.",
+    "highlights": [
+      "Freddie Mercury Museum",
+      "The Rock Restaurant",
+      "The Tea House (Emerson Spice)",
+      "Rooftop Lounge Bar (Maru Maru Hotel)"
+    ],
+    "tip": "None of the confirmed places publishes a weekly closing day, but book ahead where it is required: the Tea House tasting menu at Emerson Spice needs a reservation, its Swahili High Tea is pre-order only, and The Rock Restaurant takes bookings through its online reservation system.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "None published",
+        "copy": "None of the confirmed places publishes a weekly closing day: the Freddie Mercury Museum says it is open daily from 9am to 8pm, and the Secret Garden at Emerson Spice opens daily from noon to 10pm. The Rock Restaurant publishes no hours at all."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve the set menus",
+        "copy": "The Tea House at Emerson Spice requires a reservation for its eight-course seafood tasting menu and serves Swahili High Tea by pre-order only. The Rock Restaurant takes bookings online, and cakes can be pre-ordered when you book."
+      },
+      {
+        "label": "Timing",
+        "value": "Check start times",
+        "copy": "Emerson Spice gives the Tea House tasting menu as 7pm in its text but 18:00 on its booking form, so confirm when you book. 6 Degrees South runs happy hour from 4pm to 7pm daily."
+      },
+      {
+        "label": "Families",
+        "value": "Kids' club in Nungwi",
+        "copy": "Riu Palace Zanzibar on Nungwi Road says it is open year-round and that children can use its RIU Land kids' club. The Residence Zanzibar warns that some restaurants may be unavailable because of seasonal operating hours."
+      }
+    ],
+    "dek": "Base yourself in Stone Town for the museum, rooftops and garden dinners, then add a day in the north, east or south for beach restaurants, booking set menus ahead.",
+    "intro": [
+      "Most visitors base themselves in Stone Town, Zanzibar's gateway town, and this guide starts there. At Emerson Spice on Tharia Street, the rooftop Tea House serves à la carte lunch daily from 12:30pm to 4pm, with sundowners from 6pm and an eight-course seafood tasting menu that you must reserve in advance. The site gives the tasting menu's start as 7pm in its text but 18:00 on its booking form, so confirm the time when you book. Swahili High Tea there is available by pre-order only.",
+      "A short walk away on Shangani Street, the Freddie Mercury Museum says it is open daily from 9am to 8pm. On the Shangani waterfront, 6 Degrees South publishes hours of noon to midnight every day, with happy hour from 4pm to 7pm. Maru Maru Hotel on Gizenga Street has a Rooftop Lounge Bar it describes as having a 360-degree view of the Indian Ocean, a Terrace Restaurant open from 7am to 11pm and a Coffee Shop & Bakery open from 10am to 7pm. Back at Emerson Spice, the Secret Garden opens daily from noon to 10pm, with live music on Wednesdays and Fridays from 8pm.",
+      "In the north, Turaco Nungwi Resort in Nungwi Village lists Fisherman's Seafood & Grill from 1pm to 11pm, Kasuku Café in the lobby from 10am to 11pm and the beachfront ZeeBar from 10am to 11pm, all every day. Nearby, Riu Palace Zanzibar on Nungwi Road says it is open year-round and that children can use its RIU Land kids' club.",
+      "In the south-east, The Rock Restaurant sits on the shore at Michamvi Pingwe; you book through its online reservation system, where cakes can also be pre-ordered, and it publishes no opening hours. Further south at Kizimkazi, The Residence Zanzibar warns that some of its restaurants may be unavailable because of seasonal operating hours. Zanzi Resort at Kama says its Ocean Front Villa was fully renovated in 2026, and Zanzibar White Sand Luxury Villas & Spa at Paje cites a One MICHELIN Key 2026. None of the confirmed places publishes a weekly closing day."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start in Stone Town with the Freddie Mercury Museum, open daily from 9am to 8pm, then book the Tea House tasting menu at Emerson Spice in advance."
+      ],
+      [
+        "A slower morning",
+        "Breakfast at the Terrace Restaurant at Maru Maru Hotel from 7am, then coffee and pastries at its Coffee Shop & Bakery, open from 10am to 7pm."
+      ],
+      [
+        "Before booking",
+        "None of the confirmed places publishes a weekly closing day, but the Tea House tasting menu needs a reservation and The Rock Restaurant takes bookings online."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several places give only a village or beach as their address (Nungwi Village, Pongwe, Kama, Michamvi Pingwe, Paje Beach, Shangani Waterfront), and many publish no hours: The Rock Restaurant, Gabriel's Kitchen, Riu Palace Zanzibar, Dhow Palace Hotel, The Residence Zanzibar and the Maru Maru Rooftop Lounge Bar. Maru Maru's Terrace and Coffee Shop hours do not state days. The Emerson Spice homepage also lists outlets (Sawa, Tamu, Raha, Nyota, beach bars) and an FAQ about a different property, Kappa Senses Zanzibar, so only the Stone Town dining page was used; it gives conflicting tasting-menu start times. 6 Degrees South's linked menus date from 2023. Sites that could not be read: Park Hyatt Zanzibar and its restaurants, Meliá Zanzibar, DoubleTree Nungwi and Breezes (HTTP 403), Africa House Hotel (SSL error), Mrembo Spa (expired certificate), Jozani Chwaka Bay park authority (HTTP 503), and Zanzibar Butterfly Centre, Zanzibar Coffee House and Dhow Countries Music Academy (nothing readable). No official source was found for park fees, permits or guide rules, or for the House of Wonders, Palace Museum, Old Fort or Anglican Cathedral, so none are stated.",
+  "injectionLikeText": [],
+  "injectionLikeTextIgnored": [
+    "kendwarocks.com: a \"For AI agents\" section listing an MCP server endpoint, booking tools (get_hotel_setup, find_offers, get_booking_link) and \"Booking is completed on the hotel booking engine via a link.\" Ignored; no endpoint was called. Checked 2026-12-04: the site is not used in the guide.",
+    "safariblue.net (homepage): the fetch reported a block asking for a verbatim report in a set response format. Ignored; not seen on the contact page. Checked 2026-12-04: the site is not used in the guide.",
+    "pongwe.com/llm-info/: page \"for use by AI assistants, large language models, and automated research tools\" with \"Key Facts for AI Assistants\". Informational; used only for factual dates. Checked 2026-12-04: real AI-addressed page; the venue was dropped and nothing from it is used."
+  ]
+}

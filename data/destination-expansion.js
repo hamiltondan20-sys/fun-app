@@ -14058,4 +14058,100 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Zanzibar, Tanzania: source review of 2026-12-04 (docs/content-research/zanzibar-2026-12-04.md).
+  {
+    const cityKey = "Zanzibar, Tanzania";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Freddie Mercury Museum","The Rock Restaurant","Rooftop Lounge Bar (Maru Maru Hotel)"],
+      bestFirstTimers: ["Freddie Mercury Museum","The Tea House (Emerson Spice)","6 Degrees South"],
+      bestRestaurants: ["The Tea House (Emerson Spice)","The Rock Restaurant","Secret Garden (Emerson Spice)","Fisherman's Seafood & Grill (Turaco Nungwi Resort)"],
+      bestBudget: [],
+      bestLuxury: ["The Residence Zanzibar","Zanzibar White Sand Luxury Villas & Spa","The Tea House (Emerson Spice)"],
+      bestCouples: ["The Rock Restaurant","The Tea House (Emerson Spice)","Rooftop Lounge Bar (Maru Maru Hotel)"],
+      bestKids: ["Riu Palace Zanzibar"],
+      bestSolo: ["Freddie Mercury Museum","Coffee Shop & Bakery (Maru Maru Hotel)","Secret Garden (Emerson Spice)","Dhow Palace Hotel"],
+      bestUnique: ["The Rock Restaurant","Secret Garden (Emerson Spice)","Freddie Mercury Museum"],
+      bestBreakfast: ["The Terrace Restaurant (Maru Maru Hotel)"],
+      bestLunch: ["The Tea House (Emerson Spice)","Secret Garden (Emerson Spice)","6 Degrees South"],
+      bestDinner: ["The Tea House (Emerson Spice)","Fisherman's Seafood & Grill (Turaco Nungwi Resort)","Secret Garden (Emerson Spice)","The Rock Restaurant"],
+      bestCocktails: ["6 Degrees South","Rooftop Lounge Bar (Maru Maru Hotel)","ZeeBar (Turaco Nungwi Resort)"],
+      bestBakeries: ["Coffee Shop & Bakery (Maru Maru Hotel)"],
+      bestCoffee: ["Coffee Shop & Bakery (Maru Maru Hotel)","Kasuku Café (Turaco Nungwi Resort)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Freddie Mercury Museum": "Freddie Mercury Museum Shangani Street Stone Town Zanzibar",
+      "The Rock Restaurant": "The Rock Restaurant Michamvi Pingwe Zanzibar",
+      "Rooftop Lounge Bar (Maru Maru Hotel)": "Maru Maru Hotel Gizenga Street Stone Town Zanzibar",
+      "The Tea House (Emerson Spice)": "Emerson Spice Tea House 4044 Tharia Street Stone Town Zanzibar",
+      "6 Degrees South": "6 Degrees South Shangani Waterfront Stone Town Zanzibar",
+      "Secret Garden (Emerson Spice)": "Emerson Spice Secret Garden 4044 Tharia Street Stone Town Zanzibar",
+      "Fisherman's Seafood & Grill (Turaco Nungwi Resort)": "Turaco Nungwi Resort Fisherman's Seafood & Grill Nungwi Zanzibar",
+      "The Residence Zanzibar": "The Residence Zanzibar Mchamgamle Kizimkazi Zanzibar",
+      "Zanzibar White Sand Luxury Villas & Spa": "Zanzibar White Sand Luxury Villas Paje Beach Zanzibar",
+      "Riu Palace Zanzibar": "Riu Palace Zanzibar Nungwi Road Nungwi Zanzibar",
+      "Coffee Shop & Bakery (Maru Maru Hotel)": "Maru Maru Hotel Coffee Shop Gizenga Street Stone Town Zanzibar",
+      "Dhow Palace Hotel": "Dhow Palace Hotel 571 Bhagani Street Stone Town Zanzibar",
+      "The Terrace Restaurant (Maru Maru Hotel)": "Maru Maru Hotel Terrace Restaurant Gizenga Street Stone Town Zanzibar",
+      "ZeeBar (Turaco Nungwi Resort)": "Turaco Nungwi Resort ZeeBar Nungwi Zanzibar",
+      "Kasuku Café (Turaco Nungwi Resort)": "Turaco Nungwi Resort Kasuku Cafe Nungwi Zanzibar"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Zanzibar" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Stone Town's museum, rooftops and garden dining, plus beach restaurants, bars and resorts around the island, checked against their own websites.";
+    cityGuide.highlights = ["Freddie Mercury Museum","The Rock Restaurant","The Tea House (Emerson Spice)","Rooftop Lounge Bar (Maru Maru Hotel)"];
+    cityGuide.tip = "None of the confirmed places publishes a weekly closing day, but book ahead where it is required: the Tea House tasting menu at Emerson Spice needs a reservation, its Swahili High Tea is pre-order only, and The Rock Restaurant takes bookings through its online reservation system.";
+    data.destinationFacts[cityKey] = "None of the confirmed places publishes a weekly closing day, but book ahead where it is required: the Tea House tasting menu at Emerson Spice needs a reservation, its Swahili High Tea is pre-order only, and The Rock Restaurant takes bookings through its online reservation system.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Stone Town's museum, rooftops and garden dining, plus beach restaurants, bars and resorts around the island, checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "None published",
+        "copy": "None of the confirmed places publishes a weekly closing day: the Freddie Mercury Museum says it is open daily from 9am to 8pm, and the Secret Garden at Emerson Spice opens daily from noon to 10pm. The Rock Restaurant publishes no hours at all."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve the set menus",
+        "copy": "The Tea House at Emerson Spice requires a reservation for its eight-course seafood tasting menu and serves Swahili High Tea by pre-order only. The Rock Restaurant takes bookings online, and cakes can be pre-ordered when you book."
+      },
+      {
+        "label": "Timing",
+        "value": "Check start times",
+        "copy": "Emerson Spice gives the Tea House tasting menu as 7pm in its text but 18:00 on its booking form, so confirm when you book. 6 Degrees South runs happy hour from 4pm to 7pm daily."
+      },
+      {
+        "label": "Families",
+        "value": "Kids' club in Nungwi",
+        "copy": "Riu Palace Zanzibar on Nungwi Road says it is open year-round and that children can use its RIU Land kids' club. The Residence Zanzibar warns that some restaurants may be unavailable because of seasonal operating hours."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Base yourself in Stone Town for the museum, rooftops and garden dinners, then add a day in the north, east or south for beach restaurants, booking set menus ahead.",
+      intro: [
+        "Most visitors base themselves in Stone Town, Zanzibar's gateway town, and this guide starts there. At Emerson Spice on Tharia Street, the rooftop Tea House serves à la carte lunch daily from 12:30pm to 4pm, with sundowners from 6pm and an eight-course seafood tasting menu that you must reserve in advance. The site gives the tasting menu's start as 7pm in its text but 18:00 on its booking form, so confirm the time when you book. Swahili High Tea there is available by pre-order only.",
+        "A short walk away on Shangani Street, the Freddie Mercury Museum says it is open daily from 9am to 8pm. On the Shangani waterfront, 6 Degrees South publishes hours of noon to midnight every day, with happy hour from 4pm to 7pm. Maru Maru Hotel on Gizenga Street has a Rooftop Lounge Bar it describes as having a 360-degree view of the Indian Ocean, a Terrace Restaurant open from 7am to 11pm and a Coffee Shop & Bakery open from 10am to 7pm. Back at Emerson Spice, the Secret Garden opens daily from noon to 10pm, with live music on Wednesdays and Fridays from 8pm.",
+        "In the north, Turaco Nungwi Resort in Nungwi Village lists Fisherman's Seafood & Grill from 1pm to 11pm, Kasuku Café in the lobby from 10am to 11pm and the beachfront ZeeBar from 10am to 11pm, all every day. Nearby, Riu Palace Zanzibar on Nungwi Road says it is open year-round and that children can use its RIU Land kids' club.",
+        "In the south-east, The Rock Restaurant sits on the shore at Michamvi Pingwe; you book through its online reservation system, where cakes can also be pre-ordered, and it publishes no opening hours. Further south at Kizimkazi, The Residence Zanzibar warns that some of its restaurants may be unavailable because of seasonal operating hours. Zanzi Resort at Kama says its Ocean Front Villa was fully renovated in 2026, and Zanzibar White Sand Luxury Villas & Spa at Paje cites a One MICHELIN Key 2026. None of the confirmed places publishes a weekly closing day."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start in Stone Town with the Freddie Mercury Museum, open daily from 9am to 8pm, then book the Tea House tasting menu at Emerson Spice in advance."
+        ],
+        [
+          "A slower morning",
+          "Breakfast at the Terrace Restaurant at Maru Maru Hotel from 7am, then coffee and pastries at its Coffee Shop & Bakery, open from 10am to 7pm."
+        ],
+        [
+          "Before booking",
+          "None of the confirmed places publishes a weekly closing day, but the Tea House tasting menu needs a reservation and The Rock Restaurant takes bookings online."
+        ]
+      ],
+      trust: "All 15 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

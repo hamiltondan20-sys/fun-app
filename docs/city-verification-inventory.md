@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 134.
+- Source-verified (complete dated evidence format): 135.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 303.
-- Published destinations: 206; country hubs: 20; sitemap URLs: 235.
+- Held back: 302.
+- Published destinations: 207; country hubs: 20; sitemap URLs: 236.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -531,7 +531,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Yokohama, Japan | yokohama | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | York, United Kingdom | york | source-verified | source-checked | 26 | 54 | 15 | 15 | None |
 | Zagreb, Croatia | zagreb | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Zanzibar, Tanzania | zanzibar | held-back | not-reviewed | 0 | 3 | 15 | 3 | has 3 named places across 3 categories; needs at least 5 named places across 3 categories |
+| Zanzibar, Tanzania | zanzibar | source-verified | source-checked | 15 | 25 | 14 | 12 | None |
 | Zermatt, Switzerland | zermatt | source-verified | source-checked | 27 | 46 | 15 | 15 | None |
 | Zipolite, Mexico | zipolite | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Zurich, Switzerland | zurich | source-verified | source-checked | 29 | 50 | 15 | 15 | None |
