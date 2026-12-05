@@ -14357,4 +14357,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 20 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Playa del Carmen, Mexico: source review of 2026-12-04 (docs/content-research/playa-del-carmen-2026-12-04.md).
+  {
+    const cityKey = "Playa del Carmen, Mexico";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Xcaret Park","Río Secreto","Xplor Park","Museo Frida Kahlo (Playa del Carmen)"],
+      bestFirstTimers: ["Xcaret Park","Museo Frida Kahlo (Playa del Carmen)","Winjet Fast Ferry (Terminal Marítima Navega)","Porfirio's (Quinta Avenida)"],
+      bestRestaurants: ["Porfirio's (Quinta Avenida)","Alux Restaurant","La Cueva del Chango","Harry's Playa del Carmen"],
+      bestBudget: ["Ah Cacao (5ta Avenida con Calle 30)","The Wolf Specialty Coffee (Plaza 300)","La Cueva del Chango","Restaurante Tropical"],
+      bestLuxury: ["Tauro Steakhouse (Fairmont Mayakoba)","Cielo Rooftop Bar (Fairmont Mayakoba)","El Camaleón Golf Course (Mayakoba)","Coral Restaurant + Bar (Viceroy Riviera Maya)"],
+      bestCouples: ["Alux Restaurant","Cielo Rooftop Bar (Fairmont Mayakoba)","Ilios (Quinta Avenida)","Itzi Bar (Mahekal Beach Resort)"],
+      bestKids: ["Xcaret Park","Xplor Park","Xenses Park","Río Secreto"],
+      bestSolo: ["Skydive Playa","Museo Frida Kahlo (Playa del Carmen)","Café Kaawa","Winjet Fast Ferry (Terminal Marítima Navega)"],
+      bestUnique: ["Alux Restaurant","Río Secreto","Skydive Playa","Coco Bongo Playa del Carmen"],
+      bestBreakfast: ["La Cueva del Chango","Restaurante Tropical","The Wolf Specialty Coffee (Plaza 300)","La Laguna (Fairmont Mayakoba)"],
+      bestLunch: ["La Cueva del Chango","Restaurante Tropical","Fuego Restaurant & Cantina (Mahekal Beach Resort)","Porfirio's (Quinta Avenida)"],
+      bestDinner: ["Alux Restaurant","Harry's Playa del Carmen","Tauro Steakhouse (Fairmont Mayakoba)","Ilios (Quinta Avenida)"],
+      bestCocktails: ["Cielo Rooftop Bar (Fairmont Mayakoba)","Itzi Bar (Mahekal Beach Resort)","Harry's Playa del Carmen","Coco Bongo Playa del Carmen"],
+      bestBakeries: ["Lali Pasteles Café (Calle 8)","The Wolf Specialty Coffee (Plaza 300)"],
+      bestCoffee: ["The Wolf Specialty Coffee (Plaza 300)","Café Kaawa","Ah Cacao (5ta Avenida con Calle 30)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Xcaret Park": "Xcaret Carretera Chetumal - Puerto Juárez km 282 Playa del Carmen",
+      "Río Secreto": "Río Secreto Carretera Federal Chetumal - Puerto Juárez Km 283.5 Playa del Carmen",
+      "Xplor Park": "Xplor Carretera Chetumal - Puerto Juárez km 282 Playa del Carmen",
+      "Museo Frida Kahlo (Playa del Carmen)": "Museo Frida Kahlo Calle 8 5ta Avenida Playa del Carmen",
+      "Winjet Fast Ferry (Terminal Marítima Navega)": "Winjet Terminal Marítima Navega 1 Sur y 5ta Avenida Playa del Carmen",
+      "Porfirio's (Quinta Avenida)": "Porfirio's Quinta Avenida Calle 12 Playa del Carmen",
+      "Alux Restaurant": "Alux Restaurant Av Benito Juárez Mz 217 Playa del Carmen",
+      "La Cueva del Chango": "La Cueva del Chango Calle 38 Norte Playa del Carmen",
+      "Harry's Playa del Carmen": "Harry's Calle Corazón 5ta Avenida Playa del Carmen",
+      "Ah Cacao (5ta Avenida con Calle 30)": "Ah Cacao 5ta Avenida Calle 30 Playa del Carmen",
+      "The Wolf Specialty Coffee (Plaza 300)": "The Wolf Specialty Coffee Plaza 300 Calle Diagonal 85 Sur Playa del Carmen",
+      "Restaurante Tropical": "Restaurante Tropical 5ta Avenida Norte entre calle 8 y 10 Playa del Carmen",
+      "Tauro Steakhouse (Fairmont Mayakoba)": "Tauro Fairmont Mayakoba Carretera Federal Cancún Playa del Carmen Km 298",
+      "Cielo Rooftop Bar (Fairmont Mayakoba)": "Cielo Fairmont Mayakoba Carretera Federal Cancún Playa del Carmen Km 298",
+      "El Camaleón Golf Course (Mayakoba)": "El Camaleón Golf Mayakoba Carretera Chetumal-Puerto Juárez Km 298 Playa del Carmen",
+      "Coral Restaurant + Bar (Viceroy Riviera Maya)": "Coral Viceroy Riviera Maya Playa Xcalacoco Frac 7 Playa del Carmen",
+      "Ilios (Quinta Avenida)": "Ilios 5ta Avenida Calle Corazón Playa del Carmen",
+      "Itzi Bar (Mahekal Beach Resort)": "Itzi Bar Mahekal Beach Resort Calle 38 Playa del Carmen",
+      "Xenses Park": "Xenses Carretera Chetumal - Puerto Juárez km 282 Playa del Carmen",
+      "Skydive Playa": "Skydive Playa 15 Avenida Sur 131 Playa del Carmen",
+      "Café Kaawa": "Café Kaawa Av. 5a Bis Norte Nicte Ha Playa del Carmen",
+      "Coco Bongo Playa del Carmen": "Coco Bongo Calle 12 Norte Avenida 10 Playa del Carmen",
+      "La Laguna (Fairmont Mayakoba)": "La Laguna Fairmont Mayakoba Carretera Federal Cancún Playa del Carmen Km 298",
+      "Fuego Restaurant & Cantina (Mahekal Beach Resort)": "Fuego Mahekal Beach Resort Calle 38 Playa del Carmen",
+      "Lali Pasteles Café (Calle 8)": "Lali Pasteles Café Calle 8 Avenida 10 Playa del Carmen"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Playa del Carmen" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Eco-parks, an underground river, a museum, the Cozumel ferry and Mayakoba resort dining, with breakfast spots, dinners, cocktail bars, a cake café and coffee checked against their own websites.";
+    cityGuide.highlights = ["Xcaret Park","Río Secreto","Museo Frida Kahlo (Playa del Carmen)","Xplor Park"];
+    cityGuide.tip = "Xplor Park and the Museo Frida Kahlo list Monday-to-Saturday hours only, La Cueva del Chango closes at 2:00 p.m. on Sunday and Cielo opens Thursday to Sunday, so keep Sunday for Xcaret Park, which lists daily hours.";
+    data.destinationFacts[cityKey] = "Xplor Park and the Museo Frida Kahlo list Monday-to-Saturday hours only, La Cueva del Chango closes at 2:00 p.m. on Sunday and Cielo opens Thursday to Sunday, so keep Sunday for Xcaret Park, which lists daily hours.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Eco-parks, an underground river, a museum, the Cozumel ferry and Mayakoba resort dining, with breakfast spots, dinners, cocktail bars, a cake café and coffee checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check Sundays",
+        "copy": "Xplor Park and the Museo Frida Kahlo list Monday-to-Saturday hours only, and La Cueva del Chango closes at 2:00 p.m. on Sunday. Cielo Rooftop Bar at Fairmont Mayakoba opens Thursday to Sunday, 6:00 p.m. to 1:00 a.m."
+      },
+      {
+        "label": "Tickets",
+        "value": "Buy parks early",
+        "copy": "Xcaret Park offers up to 15% off for early online purchase, and Xplor Park coupons are valid for a year with schedule changes allowed up to 24 hours before. Río Secreto charges a 10% fee on cancellations made five or more days ahead and refunds nothing four days or less before."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinners",
+        "copy": "Alux Restaurant strongly recommends reservations for its VIP vaults and peak evenings. At Fairmont Mayakoba, Tauro and La Laguna confirm dinner reservations only within one month of your arrival date."
+      },
+      {
+        "label": "Rules",
+        "value": "Age and dress",
+        "copy": "Coco Bongo admits only over-18s with valid official ID and asks for casual elegant dress, and Cielo is for adults over 18 in business casual. El Camaleón requires collared, sleeved shirts and no spikes, and Río Secreto's minimum age is four."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book the highway parks and Mayakoba dinners ahead, and plan Sunday around the places that list daily hours.",
+      intro: [
+        "Playa del Carmen's big park days sit just south of town on the Chetumal–Puerto Juárez highway. Xcaret Park, at km 282, lists park hours of 8:30 a.m. to 10:00 p.m., Monday to Sunday, lets children aged 0 to 4 in free on park tickets, and offers up to 15% off for early online purchase. Xplor Park shares the km 282 address; its website lists Monday-to-Saturday hours of 9:00 a.m. to 5:00 p.m. and a minimum age of 5. Río Secreto, at km 283.5, sets a minimum age of four, says there is no stair-free route, and charges a 10% fee on cancellations made five or more days ahead.",
+        "In town, the Museo Frida Kahlo's website gives its address as Calle 8 between 5ta Avenida and the sea and lists hours of Monday to Saturday, 10 a.m. to 8 p.m. For a day on Cozumel, Winjet ferries leave Terminal Marítima Navega at 1 Sur y 5ta Avenida; its current schedule shows departures from Playa del Carmen between 08:00 and 22:00, subject to change, and children up to 5 travel free. Skydive Playa, on 15 Avenida Sur, takes deposits online for tandem jumps with a 40-second freefall. Coco Bongo Playa del Carmen, at Calle 12 and Avenida 10, admits only over-18s with official ID.",
+        "Meals spread along Quinta Avenida and its side streets. La Cueva del Chango on Calle 38 Norte serves breakfast, lunch and dinner, from 8:00 a.m. to 10:30 p.m. Monday to Saturday and 8:00 a.m. to 2:00 p.m. on Sunday. Porfirio's, at Quinta Avenida and Calle 12, opens daily from 1:00 p.m. to 1:00 a.m., with mariachi sets at 8:30, 9:30 and 10:30 p.m. Alux Restaurant, on Avenida Benito Juárez, opens every evening from 5:30 to 11:00 p.m. and recommends booking its VIP vaults. For coffee, The Wolf Specialty Coffee at Plaza 300 serves breakfast from 7:30 a.m. to 2:00 p.m., with croissants and muffins on the menu.",
+        "North of town, Mayakoba at km 298 has its own dining. At Fairmont Mayakoba, Cielo Rooftop Bar opens Thursday to Sunday, 6:00 p.m. to 1:00 a.m., for adults over 18 in business casual, and La Laguna serves a breakfast buffet from 7:00 to 11:00 a.m.; dinner reservations there are confirmed only within one month of your arrival. El Camaleón golf course asks for collared, sleeved shirts and no spikes, and it is closed January 7–18, 2027, for LAAC 2027. Viceroy Riviera Maya, an adults-only resort at Playa Xcalacoco, runs Coral Restaurant + Bar."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with Xcaret Park, which lists daily hours of 8:30 a.m. to 10:00 p.m., then see the Museo Frida Kahlo on Calle 8, whose website lists Monday-to-Saturday hours."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at La Cueva del Chango from 8:00 a.m. (it closes at 2:00 p.m. on Sunday) or at The Wolf Specialty Coffee, whose breakfast menu runs from 7:30 a.m. to 2:00 p.m."
+        ],
+        [
+          "Before booking",
+          "Xplor Park and the Museo Frida Kahlo list Monday-to-Saturday hours only, Cielo opens Thursday to Sunday, and Río Secreto charges a 10% fee on cancellations made five or more days ahead."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

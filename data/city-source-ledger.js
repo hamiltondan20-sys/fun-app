@@ -5,6 +5,738 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Playa del Carmen, Mexico": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-04",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Some hours come from older or undated pages and are attributed as such: Xplor Park (footer dated 2021), Harry's Playa del Carmen (2025), Café Kaawa (2025), and the undated Museo Frida Kahlo, Ilios and Restaurante Tropical pages. Hours were not published for Río Secreto, Skydive Playa, Xenses Park (only group park hours), Lali Pasteles Café, Coral Restaurant + Bar, Fuego and Itzi Bar; Coco Bongo's published hours are for reservation assistance, not the venue. La Cueva del Chango publishes its street (Calle 38 Norte) but no number. Sites that could not be read include Banyan Tree Mayakoba and Thompson Playa del Carmen (403), Los Aguachiles and El Diez (certificate/SSL errors), Hotel Deseo, Hotel Básico and Fusion (connection refused), Delphinus and Ultramar's terminal pages (404) and the Solidaridad municipal site (DNS error), so no public beach or park is included.",
+    "sourceUrls": [
+      "docs/content-research/playa-del-carmen-2026-12-04.md",
+      "docs/content-research/playa-del-carmen-2026-12-04.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Mamita's Beach Club",
+        "url": "https://www.mamitasbeachclub.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site shows only \"Sitio en construcción\"; no address or operating information."
+      },
+      {
+        "name": "Señor Frog's Playa del Carmen",
+        "url": "https://www.senorfrogs.com/what-to-do-in-playa-del-carmen-5th-av/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official location page gives only \"Quinta Avenida\", no exact address."
+      },
+      {
+        "name": "Los Aguachiles",
+        "url": "https://losaguachiles.mx/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: certificate has expired. Not evidence of closure."
+      },
+      {
+        "name": "Delphinus (Riviera Maya)",
+        "url": "https://www.delphinus.com/en/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: HTTP 404."
+      },
+      {
+        "name": "Ultramar ferry (Playa del Carmen terminal)",
+        "url": "https://www.ultramarferry.com/en/",
+        "checkedOn": "2026-12-04",
+        "reason": "Homepage read but no terminal address published in readable text; terminal and schedule pages returned 404."
+      },
+      {
+        "name": "Xcaret Xailing ferry to Cozumel",
+        "url": "https://www.xcaret.com/en/ferry-to-cozumel/",
+        "checkedOn": "2026-12-04",
+        "reason": "Pages read show no Playa del Carmen terminal address or schedule."
+      },
+      {
+        "name": "Hotel Xcaret México / Ha' restaurant",
+        "url": "https://www.hotelxcaret.com/en/hotel-xcaret-mexico/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official pages read give no street address for the hotel or restaurant."
+      },
+      {
+        "name": "Mahekal Beach Resort (hotel itself)",
+        "url": "https://www.mahekalbeachresort.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Hotel not listed as a place; its restaurant and bar are confirmed separately."
+      },
+      {
+        "name": "Fairmont Mayakoba (hotel itself)",
+        "url": "https://www.fairmont.com/mayakoba-riviera-maya/",
+        "checkedOn": "2026-12-04",
+        "reason": "Hotel not listed as a place; its restaurants and bar are confirmed separately."
+      },
+      {
+        "name": "Banyan Tree Mayakoba",
+        "url": "https://www.banyantree.com/mexico/mayakoba",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: HTTP 403 Forbidden."
+      },
+      {
+        "name": "Thompson Playa del Carmen",
+        "url": "https://www.hyatt.com/thompson-hotels/en-US/cunth-thompson-playa-del-carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: HTTP 403 Forbidden."
+      },
+      {
+        "name": "Rosewood Mayakoba (Zapote Bar, La Ceiba)",
+        "url": "https://www.rosewoodhotels.com/en/mayakoba",
+        "checkedOn": "2026-12-04",
+        "reason": "Rosewood page read contained no Mayakoba details (address, venues or hours)."
+      },
+      {
+        "name": "Belleville (Playa del Carmen)",
+        "url": "https://bellevillemx.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Address published (\"Carretera Federal y C. 1 Sur\") but no current operating evidence: no hours or menu, footer \"© 2025\"."
+      },
+      {
+        "name": "Chez Céline",
+        "url": "https://www.chezceline.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "chezceline.com is a \"Coming Soon\" page with no address; no official site confirmed."
+      },
+      {
+        "name": "Diablito Cha Cha Cha",
+        "url": "https://www.diablitochachacha.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Domain now shows unrelated online-casino content; no official venue page found."
+      },
+      {
+        "name": "Babe's Noodles & Bar",
+        "url": "https://www.babesnoodlesandbar.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Domain now shows unrelated online-casino content; no official venue page found."
+      },
+      {
+        "name": "Aldea Corazón",
+        "url": "https://www.aldeacorazon.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site reads \"Sitio Web en Desarrollo\"; no address or hours."
+      },
+      {
+        "name": "El Diez (Quinta Avenida)",
+        "url": "https://eldiez.mx/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: SSL error (WRONG_VERSION_NUMBER)."
+      },
+      {
+        "name": "Hotel Deseo",
+        "url": "https://www.hoteldeseo.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: connection refused."
+      },
+      {
+        "name": "Hotel Básico",
+        "url": "https://www.hotelbasico.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: connection refused."
+      },
+      {
+        "name": "Fusion beach bar",
+        "url": "https://www.fusionmexico.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: connection refused."
+      },
+      {
+        "name": "Mandala Beach",
+        "url": "https://www.mandalabeach.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site lists only a Cancún venue, no Playa del Carmen location."
+      },
+      {
+        "name": "Punta Venado",
+        "url": "https://www.puntavenado.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site returned no readable content."
+      },
+      {
+        "name": "Como Como Osteria",
+        "url": "https://www.comocomo.mx/",
+        "checkedOn": "2026-12-04",
+        "reason": "Site returned no readable content."
+      },
+      {
+        "name": "Cielito Querido Café",
+        "url": "https://www.cielitoquerido.com.mx/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: certificate could not be verified."
+      },
+      {
+        "name": "La Esperanza (pastelería)",
+        "url": "https://www.laesperanza.com.mx/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: certificate hostname mismatch."
+      },
+      {
+        "name": "El Globo (pastelería)",
+        "url": "https://www.elglobo.com.mx/pages/sucursales",
+        "checkedOn": "2026-12-04",
+        "reason": "Branch page read lists no Playa del Carmen branch."
+      },
+      {
+        "name": "Bisquets Obregón",
+        "url": "https://www.bisquetsobregon.com/sucursales",
+        "checkedOn": "2026-12-04",
+        "reason": "Branch list did not load (\"Cargando...\"); no Playa del Carmen branch readable."
+      },
+      {
+        "name": "Punta del Cielo",
+        "url": "https://www.puntadelcielo.com.mx/sucursales",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site lists no Playa del Carmen branch."
+      },
+      {
+        "name": "Parque Fundadores / Punta Esmeralda (Municipio de Solidaridad)",
+        "url": "https://www.solidaridad.gob.mx/",
+        "checkedOn": "2026-12-04",
+        "reason": "Municipal site fetch failed (DNS error EAI_AGAIN); no other official source read."
+      },
+      {
+        "name": "Grupo Anderson's (other Playa venues)",
+        "url": "https://www.andersons.com.mx/",
+        "checkedOn": "2026-12-04",
+        "reason": "Group site fetch failed (DNS error EAI_AGAIN)."
+      },
+      {
+        "name": "La Bodeguita del Medio (Playa del Carmen)",
+        "checkedOn": "2026-12-04",
+        "reason": "No official website found; only directory and review listings."
+      },
+      {
+        "name": "Aéreo Café Bar",
+        "checkedOn": "2026-12-04",
+        "reason": "No official website found; only directory and booking listings."
+      },
+      {
+        "name": "Yaxche, Ula Gula, Hotel Lunata, Cenote Chaak Tun, Don Sirloin, Choux Choux Café, Fred's House",
+        "checkedOn": "2026-12-04",
+        "reason": "Candidate domains did not resolve (DNS not found) and no official site was confirmed; not evidence of closure."
+      },
+      {
+        "name": "Xenses alternate domains (xenses.com, xenses.travel)",
+        "checkedOn": "2026-12-04",
+        "reason": "Domains did not resolve; Xenses confirmed instead on xcaret.com."
+      },
+      {
+        "name": "Playa del Carmen beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Playa del Carmen shoreline or waterfront walk",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or coastal outing near Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Mexico",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Playa del Carmen beach or shoreline day and A water-based outing near Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Playa del Carmen beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Mexico",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Playa del Carmen beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Playa del Carmen beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Playa del Carmen beach or shoreline day and A water-based outing near Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Mexico near A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Playa del Carmen beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Playa del Carmen",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Xcaret Park": {
+        "url": "https://www.xcaret.com/en/xcaret-park/",
+        "sourceType": "operator's own site (Experiencias Xcaret)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Online ticket sales with \"Up to 15% discount online for early purchase\"; footer \"©Copyright 2026 Experiencias Xcaret Parques\". Children \"from 0 to 4 years of age enter FREE\" on park tickets."
+      },
+      "Xplor Park": {
+        "url": "https://www.xplor.travel/en/",
+        "sourceType": "operator's own site (Experiencias Xcaret)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Live ticket sales with early-purchase discounts (10% off 7–20 days ahead, 15% off 21+ days ahead); coupon \"valid for 1 year\", schedule changes 24 hours before the visit. Minimum age 5. Page footer is dated 2021."
+      },
+      "Xenses Park": {
+        "url": "https://www.xcaret.com/en/xenses-park/",
+        "sourceType": "operator's own site (Experiencias Xcaret)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Ticket sales and package bundles (\"Up to 15% discount online for early purchase\"); footer \"©Copyright 2026\". Children 0–4 free on park tickets."
+      },
+      "Río Secreto": {
+        "url": "https://riosecreto.com/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Live reservation calendar showing \"Full spaces for this date\" on sold-out days; \"Cancellations made 5 or more days prior to the tour date will be subject to an administrative fee of 10%\". Minimum age \"Four years old\"; no stair-free route."
+      },
+      "Museo Frida Kahlo (Playa del Carmen)": {
+        "url": "https://www.museofridakahlo.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Website publishes an hours notice, \"Monday thru Saturday 10AM - 8PM\"; no dated 2026 content or ticket prices were readable."
+      },
+      "Skydive Playa": {
+        "url": "https://www.skydive.com.mx/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "\"BOOK NOW\" links to a deposit page with per-person prices; footer \"© 2026 Skydive Playa\". Tandem jump includes a 40-second freefall."
+      },
+      "El Camaleón Golf Course (Mayakoba)": {
+        "url": "https://www.mayakoba.com/golf",
+        "sourceType": "operator's own site (Mayakoba)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Tee-time booking form with Prime Time ($375 USD, 7:00–10:20 am) and Twilight ($280 USD, 1:00–4:00 pm) packages; course closed \"January 7–18, 2027\" for LAAC 2027. Dress code: collared shirts with sleeves, no spikes."
+      },
+      "Winjet Fast Ferry (Terminal Marítima Navega)": {
+        "url": "https://www.winjet.mx/muelles",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Homepage (https://www.winjet.mx/) shows a schedule dated 04-12-2026 with Playa del Carmen to Cozumel departures at 08, 09, 10, 12, 14, 16, 18, 20 and 22 h, \"Sujeto a cambios sin previo aviso\"; children 0–5 travel free."
+      },
+      "Fuego Restaurant & Cantina (Mahekal Beach Resort)": {
+        "url": "https://www.mahekalbeachresort.com/",
+        "sourceType": "operator's own site (Mahekal Beach Resort)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Seafood and Mexican dishes \"cooked over zapote wood fire\", with reservations through OpenTable; the resort lists a yoga session for December 13–20, 2026."
+      },
+      "Itzi Bar (Mahekal Beach Resort)": {
+        "url": "https://www.mahekalbeachresort.com/",
+        "sourceType": "operator's own site (Mahekal Beach Resort)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Listed as the resort's poolside bar \"known for sunset views\"; the resort is taking direct bookings and lists December 2026 activities."
+      },
+      "Cielo Rooftop Bar (Fairmont Mayakoba)": {
+        "url": "https://www.fairmont.com/mayakoba-riviera-maya/dining/cielo/",
+        "sourceType": "operator's own site (Fairmont)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "OpenTable \"Book a Table\" link; the page lists 2026 hotel offers. Cielo is \"available for adults over 18 years old\"; dress code business casual."
+      },
+      "Tauro Steakhouse (Fairmont Mayakoba)": {
+        "url": "https://www.fairmont.com/en/hotels/riviera-maya/fairmont-mayakoba/dining/tauro.restaurant.html",
+        "sourceType": "operator's own site (Fairmont)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Dinner reservations recommended; \"dinner reservations are confirmed only within one month prior to the guest's arrival date\". Resort casual dress; children 5 and under dine free with parents."
+      },
+      "La Laguna (Fairmont Mayakoba)": {
+        "url": "https://www.fairmont.com/en/hotels/riviera-maya/fairmont-mayakoba/dining/la-laguna.restaurant.html",
+        "sourceType": "operator's own site (Fairmont)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Breakfast buffet of traditional and modern Mexican dishes and à la carte dinner, with reservation contacts; 2026 resort offers listed on the Fairmont site."
+      },
+      "Coral Restaurant + Bar (Viceroy Riviera Maya)": {
+        "url": "https://www.viceroyhotelsandresorts.com/riviera-maya",
+        "sourceType": "operator's own site (Viceroy Hotels & Resorts)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Named among the resort's restaurants, with \"tropical cocktails and small bites by the resort pool\" at Coral Bar; booking links for December 2026 and footer \"Copyright 2026\". Resort is \"Adults-Only\"."
+      },
+      "Alux Restaurant": {
+        "url": "https://www.aluxrestaurant.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Bookings via OpenTable, phone or WhatsApp; \"Reservations are strongly recommended for VIP vaults and peak evenings.\" Footer \"Copyright © 2026\"."
+      },
+      "La Cueva del Chango": {
+        "url": "https://www.lacuevadelchango.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Current menus for \"Desayunos, comidas y cenas con recetas típicas mexicanas\" and a reservations link; footer \"© 2026 La Cueva del Chango\"."
+      },
+      "Ah Cacao (5ta Avenida con Calle 30)": {
+        "url": "https://www.ahcacao.com/stores",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Branch list with hours; the brand offers \"chocolate y café naturalmente deliciosos\"; footer \"Derechos reservados © 2005-2026\"."
+      },
+      "Harry's Playa del Carmen": {
+        "url": "https://harrys.com.mx/restaurante-playa-del-carmen/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "\"RESERVAR\" booking form on the page; the brand homepage shows a 2026 Diners' Choice badge image. Branch page footer reads \"HARRY'S ® 2025\"."
+      },
+      "Coco Bongo Playa del Carmen": {
+        "url": "https://www.cocobongo.com/show/playa-del-carmen",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Ticket and table booking with a date selector from Friday 4 December; footer \"© 2026\". Brand site: \"Solo mayores de 18 años, con identificación oficial vigente\" and \"Código de vestimenta casual elegante\"."
+      },
+      "Porfirio's (Quinta Avenida)": {
+        "url": "https://porfirios.com.mx/en/locaciones/restaurante-mexicano-en-playa-del-carmen/",
+        "sourceType": "operator's own site (Grupo Anderson's)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "OpenTable booking button and blog posts dated November 2026; live mariachi daily at 8:30, 9:30 and 10:30 PM."
+      },
+      "Ilios (Quinta Avenida)": {
+        "url": "https://iliosrestaurante.com.mx/best-greek-restaurant-in-quinta-avenida/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "\"BOOK NOW\" reservation section and phone booking (984 877 2370); page carries a 2026 Diners' Choice badge image but no dated text."
+      },
+      "Restaurante Tropical": {
+        "url": "https://www.tropical-playa.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Breakfast and lunch/dinner menus linked and \"Reserva una Mesa, llámanos\" (984 873 2111); no dated content."
+      },
+      "The Wolf Specialty Coffee (Plaza 300)": {
+        "url": "https://www.thewolfspecialtycoffee.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Full priced menu: espresso drinks, brew bar (V60, AeroPress, Chemex), breakfasts and baked goods (\"croissants, carrot cake, cookies, and muffins\"); footer \"Copyright © 2026\"."
+      },
+      "Café Kaawa": {
+        "url": "https://cafekaawa.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Roaster and cafeteria offering \"desayunos y café de especialidad\" and beans for sale, with an hours notice; footer \"Copyright © Café Kaawa 2025\"."
+      },
+      "Lali Pasteles Café (Calle 8)": {
+        "url": "https://www.lalipasteles.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Online cake order form; cakes include a vegan avocado cake and custom and wedding cakes. No dated content."
+      }
+    }
+  },
   "Palma de Mallorca, Spain": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-04",

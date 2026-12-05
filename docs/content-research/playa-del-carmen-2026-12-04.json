@@ -1,0 +1,965 @@
+{
+  "city": "Playa del Carmen, Mexico",
+  "checkedOn": "2026-12-04",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Xcaret Park",
+      "kind": "park",
+      "url": "https://www.xcaret.com/en/xcaret-park/",
+      "sourceType": "operator's own site (Experiencias Xcaret)",
+      "address": "Carretera Chetumal - Puerto Juárez km 282 Int. B Colonia Rancho Xcaret, Playa del Carmen, Quintana Roo, CP 77580",
+      "operatingEvidence": "Online ticket sales with \"Up to 15% discount online for early purchase\"; footer \"©Copyright 2026 Experiencias Xcaret Parques\". Children \"from 0 to 4 years of age enter FREE\" on park tickets.",
+      "hours": "\"Park hours: Monday to Sunday from 8:30 a.m. to 10:00 p.m.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Xplor Park",
+      "kind": "park",
+      "url": "https://www.xplor.travel/en/",
+      "sourceType": "operator's own site (Experiencias Xcaret)",
+      "address": "Carretera Chetumal - Puerto Juárez km 282 Int. B Colonia Rancho Xcaret, Playa del Carmen Quintana Roo. México CP 77710",
+      "operatingEvidence": "Live ticket sales with early-purchase discounts (10% off 7–20 days ahead, 15% off 21+ days ahead); coupon \"valid for 1 year\", schedule changes 24 hours before the visit. Minimum age 5. Page footer is dated 2021.",
+      "hours": "\"Monday to Saturday from 9:00 a.m. to 5:00 p.m.\" (page footer dated 2021)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Xenses Park",
+      "kind": "park",
+      "url": "https://www.xcaret.com/en/xenses-park/",
+      "sourceType": "operator's own site (Experiencias Xcaret)",
+      "address": "Carretera Chetumal - Puerto Juárez km 282 Int. B Colonia Rancho Xcaret, Playa del Carmen, Quintana Roo, CP 77580",
+      "operatingEvidence": "Ticket sales and package bundles (\"Up to 15% discount online for early purchase\"); footer \"©Copyright 2026\". Children 0–4 free on park tickets.",
+      "hours": "not published separately for Xenses (the page footer repeats the group's 8:30 a.m.–10:00 p.m. park hours)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Río Secreto",
+      "kind": "scenic",
+      "url": "https://riosecreto.com/en/",
+      "sourceType": "operator's own site",
+      "address": "\"Carretera Federal Libre Chetumal – Puerto Juárez Km 283.5 Ejido Sur, 77712 México\" (given in the site's privacy notice)",
+      "operatingEvidence": "Live reservation calendar showing \"Full spaces for this date\" on sold-out days; \"Cancellations made 5 or more days prior to the tour date will be subject to an administrative fee of 10%\". Minimum age \"Four years old\"; no stair-free route.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Museo Frida Kahlo (Playa del Carmen)",
+      "kind": "museum",
+      "url": "https://www.museofridakahlo.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Calle 8 entre 5ta Avenida y el Mar. Colonia Centro, Playa del Carmen. CP 77710\"",
+      "operatingEvidence": "Website publishes an hours notice, \"Monday thru Saturday 10AM - 8PM\"; no dated 2026 content or ticket prices were readable.",
+      "hours": "\"Monday thru Saturday 10AM - 8PM\" (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Skydive Playa",
+      "kind": "scenic",
+      "url": "https://www.skydive.com.mx/",
+      "sourceType": "operator's own site",
+      "address": "\"15 Avenida Sur 131, Centro, 77710, Playa del Camen, Q.R.\" (spelling as published)",
+      "operatingEvidence": "\"BOOK NOW\" links to a deposit page with per-person prices; footer \"© 2026 Skydive Playa\". Tandem jump includes a 40-second freefall.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "El Camaleón Golf Course (Mayakoba)",
+      "kind": "landmark",
+      "url": "https://www.mayakoba.com/golf",
+      "sourceType": "operator's own site (Mayakoba)",
+      "address": "\"Chetumal-Puerto Juárez Km 298, Solidaridad, 77710 Playa del Carmen, Quintana Roo, Mexico\"",
+      "operatingEvidence": "Tee-time booking form with Prime Time ($375 USD, 7:00–10:20 am) and Twilight ($280 USD, 1:00–4:00 pm) packages; course closed \"January 7–18, 2027\" for LAAC 2027. Dress code: collared shirts with sleeves, no spikes.",
+      "hours": "tee times 7:00–16:00; course hours not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Winjet Fast Ferry (Terminal Marítima Navega)",
+      "kind": "scenic",
+      "url": "https://www.winjet.mx/muelles",
+      "sourceType": "operator's own site",
+      "address": "\"Terminal Marítima Navega\", \"1 Sur y 5ta Avenida\", Playa del Carmen",
+      "operatingEvidence": "Homepage (https://www.winjet.mx/) shows a schedule dated 04-12-2026 with Playa del Carmen to Cozumel departures at 08, 09, 10, 12, 14, 16, 18, 20 and 22 h, \"Sujeto a cambios sin previo aviso\"; children 0–5 travel free.",
+      "hours": "Playa del Carmen–Cozumel departures 08:00–22:00 (schedule dated 04-12-2026)",
+      "confidence": "high"
+    },
+    {
+      "name": "Fuego Restaurant & Cantina (Mahekal Beach Resort)",
+      "kind": "meal",
+      "url": "https://www.mahekalbeachresort.com/",
+      "sourceType": "operator's own site (Mahekal Beach Resort)",
+      "address": "\"Calle 38, entre Avenida 5A Y Zona Federal Marítima, Playa del Carmen, Quintana Roo, 77710, México\"",
+      "operatingEvidence": "Seafood and Mexican dishes \"cooked over zapote wood fire\", with reservations through OpenTable; the resort lists a yoga session for December 13–20, 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Itzi Bar (Mahekal Beach Resort)",
+      "kind": "bar",
+      "url": "https://www.mahekalbeachresort.com/",
+      "sourceType": "operator's own site (Mahekal Beach Resort)",
+      "address": "\"Calle 38, entre Avenida 5A Y Zona Federal Marítima, Playa del Carmen, Quintana Roo, 77710, México\"",
+      "operatingEvidence": "Listed as the resort's poolside bar \"known for sunset views\"; the resort is taking direct bookings and lists December 2026 activities.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cielo Rooftop Bar (Fairmont Mayakoba)",
+      "kind": "bar",
+      "url": "https://www.fairmont.com/mayakoba-riviera-maya/dining/cielo/",
+      "sourceType": "operator's own site (Fairmont)",
+      "address": "\"Carretera Federal Cancún, Playa del Carmen Km 298, 77710, Riviera Maya, Mexico\", on the rooftop of the Maykana Beach Club",
+      "operatingEvidence": "OpenTable \"Book a Table\" link; the page lists 2026 hotel offers. Cielo is \"available for adults over 18 years old\"; dress code business casual.",
+      "hours": "Thursday to Sunday, drinks only, 6:00 p.m. to 1:00 a.m.; hours and days \"may vary and are subject to availability\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Tauro Steakhouse (Fairmont Mayakoba)",
+      "kind": "meal",
+      "url": "https://www.fairmont.com/en/hotels/riviera-maya/fairmont-mayakoba/dining/tauro.restaurant.html",
+      "sourceType": "operator's own site (Fairmont)",
+      "address": "\"Carretera Federal Cancún, Playa del Carmen Km 298, 77710, Riviera Maya, Mexico\"",
+      "operatingEvidence": "Dinner reservations recommended; \"dinner reservations are confirmed only within one month prior to the guest's arrival date\". Resort casual dress; children 5 and under dine free with parents.",
+      "hours": "dinner 6:00 p.m. to 11:00 p.m.; days may vary",
+      "confidence": "high"
+    },
+    {
+      "name": "La Laguna (Fairmont Mayakoba)",
+      "kind": "meal",
+      "url": "https://www.fairmont.com/en/hotels/riviera-maya/fairmont-mayakoba/dining/la-laguna.restaurant.html",
+      "sourceType": "operator's own site (Fairmont)",
+      "address": "\"Carretera Federal Cancún, Playa del Carmen Km 298, Riviera Maya, Mexico\" (inside Fairmont Mayakoba)",
+      "operatingEvidence": "Breakfast buffet of traditional and modern Mexican dishes and à la carte dinner, with reservation contacts; 2026 resort offers listed on the Fairmont site.",
+      "hours": "breakfast buffet 7:00 a.m. to 11:00 a.m.; dinner 6:00 p.m. to 11:00 p.m.; days may vary",
+      "confidence": "high"
+    },
+    {
+      "name": "Coral Restaurant + Bar (Viceroy Riviera Maya)",
+      "kind": "meal",
+      "url": "https://www.viceroyhotelsandresorts.com/riviera-maya",
+      "sourceType": "operator's own site (Viceroy Hotels & Resorts)",
+      "address": "\"Playa Xcalacoco Frac 7, Playa del Carmen, ROO, 77710, MX\"",
+      "operatingEvidence": "Named among the resort's restaurants, with \"tropical cocktails and small bites by the resort pool\" at Coral Bar; booking links for December 2026 and footer \"Copyright 2026\". Resort is \"Adults-Only\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Alux Restaurant",
+      "kind": "meal",
+      "url": "https://www.aluxrestaurant.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Av Benito Juárez Mz 217 Lt2, Ejidal, 77710\", Playa del Carmen, Quintana Roo",
+      "operatingEvidence": "Bookings via OpenTable, phone or WhatsApp; \"Reservations are strongly recommended for VIP vaults and peak evenings.\" Footer \"Copyright © 2026\".",
+      "hours": "every evening, 5:30 PM to 11:00 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Cueva del Chango",
+      "kind": "meal",
+      "url": "https://www.lacuevadelchango.com/",
+      "sourceType": "operator's own site",
+      "address": "\"La Cueva del Chango está ubicada en la calle 38 Norte\", \"a unos pasos de la playa y de la 5a Avenida\" (no street number published)",
+      "operatingEvidence": "Current menus for \"Desayunos, comidas y cenas con recetas típicas mexicanas\" and a reservations link; footer \"© 2026 La Cueva del Chango\".",
+      "hours": "\"Abierto de lunes a sábado de 8:00am a 10:30pm y domingos de 8:00am a 2:00pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ah Cacao (5ta Avenida con Calle 30)",
+      "kind": "cafe",
+      "url": "https://www.ahcacao.com/stores",
+      "sourceType": "operator's own site",
+      "address": "\"5ta Avenida con Calle 30, Playa del Carmen\"",
+      "operatingEvidence": "Branch list with hours; the brand offers \"chocolate y café naturalmente deliciosos\"; footer \"Derechos reservados © 2005-2026\".",
+      "hours": "\"7:20 AM - 10:45 PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Harry's Playa del Carmen",
+      "kind": "meal",
+      "url": "https://harrys.com.mx/restaurante-playa-del-carmen/",
+      "sourceType": "operator's own site",
+      "address": "\"Calle Corazón Lt 8B, Nivel 1, Sobre la 5ta Av. Entre las calles 12 NTE y 14 NTE, Playa del Carmen, Q. Roo., C.P. 77710\"",
+      "operatingEvidence": "\"RESERVAR\" booking form on the page; the brand homepage shows a 2026 Diners' Choice badge image. Branch page footer reads \"HARRY'S ® 2025\".",
+      "hours": "\"Lunes a Miércoles 5:00 pm – 1:00 am\", \"Jueves a Domingo 1:00 pm - 1:00 am\"; Harry's Bar \"Jueves, Viernes y Sábado 9 pm – 1 am\" (page footer dated 2025)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Coco Bongo Playa del Carmen",
+      "kind": "bar",
+      "url": "https://www.cocobongo.com/show/playa-del-carmen",
+      "sourceType": "operator's own site",
+      "address": "\"Calle 12 Norte, Esq. con Av. 10 Norte, Col. Centro; C. P. 77710 Playa del Carmen, QR Mexico\"",
+      "operatingEvidence": "Ticket and table booking with a date selector from Friday 4 December; footer \"© 2026\". Brand site: \"Solo mayores de 18 años, con identificación oficial vigente\" and \"Código de vestimenta casual elegante\".",
+      "hours": "venue hours not published (\"Lunes a Domingo de 9:00 a.m. a 10:00 p.m.\" is reservation assistance)",
+      "confidence": "high"
+    },
+    {
+      "name": "Porfirio's (Quinta Avenida)",
+      "kind": "meal",
+      "url": "https://porfirios.com.mx/en/locaciones/restaurante-mexicano-en-playa-del-carmen/",
+      "sourceType": "operator's own site (Grupo Anderson's)",
+      "address": "\"Quinta Avenida & Calle 12, Downtown, Playa del Carmen, Q.R.\"",
+      "operatingEvidence": "OpenTable booking button and blog posts dated November 2026; live mariachi daily at 8:30, 9:30 and 10:30 PM.",
+      "hours": "\"Monday to Sunday 1:00 pm – 1:00 am\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Ilios (Quinta Avenida)",
+      "kind": "meal",
+      "url": "https://iliosrestaurante.com.mx/best-greek-restaurant-in-quinta-avenida/",
+      "sourceType": "operator's own site",
+      "address": "\"5ta Avenida, Calle Corazón, Centro, 77710 Playa del Carmen, Quintana Roo\"",
+      "operatingEvidence": "\"BOOK NOW\" reservation section and phone booking (984 877 2370); page carries a 2026 Diners' Choice badge image but no dated text.",
+      "hours": "\"Open from 5:00 pm to 2:00 am\" (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Restaurante Tropical",
+      "kind": "meal",
+      "url": "https://www.tropical-playa.com/",
+      "sourceType": "operator's own site",
+      "address": "\"5ta Avenida Norte entre calle 8 y 10 Playa del Carmen\"",
+      "operatingEvidence": "Breakfast and lunch/dinner menus linked and \"Reserva una Mesa, llámanos\" (984 873 2111); no dated content.",
+      "hours": "\"Lun-Dom\" 7:00–24:00 (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Wolf Specialty Coffee (Plaza 300)",
+      "kind": "cafe",
+      "url": "https://www.thewolfspecialtycoffee.com/",
+      "sourceType": "operator's own site",
+      "address": "Plaza 300, Calle Diagonal 85 Sur, Solidaridad, Playa del Carmen, Q.R.",
+      "operatingEvidence": "Full priced menu: espresso drinks, brew bar (V60, AeroPress, Chemex), breakfasts and baked goods (\"croissants, carrot cake, cookies, and muffins\"); footer \"Copyright © 2026\".",
+      "hours": "Monday to Saturday 7:00 a.m. to 8:00 p.m.; Sunday 8:00 a.m. to 8:00 p.m.; breakfast menu 7:30 a.m. to 2:00 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "Café Kaawa",
+      "kind": "cafe",
+      "url": "https://cafekaawa.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Av. 5a Bis Norte Mza. 55 Lote 16 Col. Nicte Ha, CP. 77710, Playa del Carmen, Q.Roo, México\"",
+      "operatingEvidence": "Roaster and cafeteria offering \"desayunos y café de especialidad\" and beans for sale, with an hours notice; footer \"Copyright © Café Kaawa 2025\".",
+      "hours": "\"Lunes – Viernes 8:00 am – 6:00 pm\" (page footer dated 2025)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lali Pasteles Café (Calle 8)",
+      "kind": "bakery",
+      "url": "https://www.lalipasteles.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Calle 8 entre avenida 15 y avenida 10, Centro, 77710 Playa del Carmen, Q.R.\"",
+      "operatingEvidence": "Online cake order form; cakes include a vegan avocado cake and custom and wedding cakes. No dated content.",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Mamita's Beach Club",
+      "reason": "Official site shows only \"Sitio en construcción\"; no address or operating information.",
+      "url": "https://www.mamitasbeachclub.com/"
+    },
+    {
+      "name": "Señor Frog's Playa del Carmen",
+      "reason": "Official location page gives only \"Quinta Avenida\", no exact address.",
+      "url": "https://www.senorfrogs.com/what-to-do-in-playa-del-carmen-5th-av/"
+    },
+    {
+      "name": "Los Aguachiles",
+      "reason": "Fetch failed: certificate has expired. Not evidence of closure.",
+      "url": "https://losaguachiles.mx/"
+    },
+    {
+      "name": "Delphinus (Riviera Maya)",
+      "reason": "Fetch failed: HTTP 404.",
+      "url": "https://www.delphinus.com/en/"
+    },
+    {
+      "name": "Ultramar ferry (Playa del Carmen terminal)",
+      "reason": "Homepage read but no terminal address published in readable text; terminal and schedule pages returned 404.",
+      "url": "https://www.ultramarferry.com/en/"
+    },
+    {
+      "name": "Xcaret Xailing ferry to Cozumel",
+      "reason": "Pages read show no Playa del Carmen terminal address or schedule.",
+      "url": "https://www.xcaret.com/en/ferry-to-cozumel/"
+    },
+    {
+      "name": "Hotel Xcaret México / Ha' restaurant",
+      "reason": "Official pages read give no street address for the hotel or restaurant.",
+      "url": "https://www.hotelxcaret.com/en/hotel-xcaret-mexico/"
+    },
+    {
+      "name": "Mahekal Beach Resort (hotel itself)",
+      "reason": "Hotel not listed as a place; its restaurant and bar are confirmed separately.",
+      "url": "https://www.mahekalbeachresort.com/"
+    },
+    {
+      "name": "Fairmont Mayakoba (hotel itself)",
+      "reason": "Hotel not listed as a place; its restaurants and bar are confirmed separately.",
+      "url": "https://www.fairmont.com/mayakoba-riviera-maya/"
+    },
+    {
+      "name": "Banyan Tree Mayakoba",
+      "reason": "Fetch failed: HTTP 403 Forbidden.",
+      "url": "https://www.banyantree.com/mexico/mayakoba"
+    },
+    {
+      "name": "Thompson Playa del Carmen",
+      "reason": "Fetch failed: HTTP 403 Forbidden.",
+      "url": "https://www.hyatt.com/thompson-hotels/en-US/cunth-thompson-playa-del-carmen"
+    },
+    {
+      "name": "Rosewood Mayakoba (Zapote Bar, La Ceiba)",
+      "reason": "Rosewood page read contained no Mayakoba details (address, venues or hours).",
+      "url": "https://www.rosewoodhotels.com/en/mayakoba"
+    },
+    {
+      "name": "Belleville (Playa del Carmen)",
+      "reason": "Address published (\"Carretera Federal y C. 1 Sur\") but no current operating evidence: no hours or menu, footer \"© 2025\".",
+      "url": "https://bellevillemx.com/"
+    },
+    {
+      "name": "Chez Céline",
+      "reason": "chezceline.com is a \"Coming Soon\" page with no address; no official site confirmed.",
+      "url": "https://www.chezceline.com/"
+    },
+    {
+      "name": "Diablito Cha Cha Cha",
+      "reason": "Domain now shows unrelated online-casino content; no official venue page found.",
+      "url": "https://www.diablitochachacha.com/"
+    },
+    {
+      "name": "Babe's Noodles & Bar",
+      "reason": "Domain now shows unrelated online-casino content; no official venue page found.",
+      "url": "https://www.babesnoodlesandbar.com/"
+    },
+    {
+      "name": "Aldea Corazón",
+      "reason": "Official site reads \"Sitio Web en Desarrollo\"; no address or hours.",
+      "url": "https://www.aldeacorazon.com/"
+    },
+    {
+      "name": "El Diez (Quinta Avenida)",
+      "reason": "Fetch failed: SSL error (WRONG_VERSION_NUMBER).",
+      "url": "https://eldiez.mx/"
+    },
+    {
+      "name": "Hotel Deseo",
+      "reason": "Fetch failed: connection refused.",
+      "url": "https://www.hoteldeseo.com/"
+    },
+    {
+      "name": "Hotel Básico",
+      "reason": "Fetch failed: connection refused.",
+      "url": "https://www.hotelbasico.com/"
+    },
+    {
+      "name": "Fusion beach bar",
+      "reason": "Fetch failed: connection refused.",
+      "url": "https://www.fusionmexico.com/"
+    },
+    {
+      "name": "Mandala Beach",
+      "reason": "Official site lists only a Cancún venue, no Playa del Carmen location.",
+      "url": "https://www.mandalabeach.com/"
+    },
+    {
+      "name": "Punta Venado",
+      "reason": "Official site returned no readable content.",
+      "url": "https://www.puntavenado.com/"
+    },
+    {
+      "name": "Como Como Osteria",
+      "reason": "Site returned no readable content.",
+      "url": "https://www.comocomo.mx/"
+    },
+    {
+      "name": "Cielito Querido Café",
+      "reason": "Fetch failed: certificate could not be verified.",
+      "url": "https://www.cielitoquerido.com.mx/"
+    },
+    {
+      "name": "La Esperanza (pastelería)",
+      "reason": "Fetch failed: certificate hostname mismatch.",
+      "url": "https://www.laesperanza.com.mx/"
+    },
+    {
+      "name": "El Globo (pastelería)",
+      "reason": "Branch page read lists no Playa del Carmen branch.",
+      "url": "https://www.elglobo.com.mx/pages/sucursales"
+    },
+    {
+      "name": "Bisquets Obregón",
+      "reason": "Branch list did not load (\"Cargando...\"); no Playa del Carmen branch readable.",
+      "url": "https://www.bisquetsobregon.com/sucursales"
+    },
+    {
+      "name": "Punta del Cielo",
+      "reason": "Official site lists no Playa del Carmen branch.",
+      "url": "https://www.puntadelcielo.com.mx/sucursales"
+    },
+    {
+      "name": "Parque Fundadores / Punta Esmeralda (Municipio de Solidaridad)",
+      "reason": "Municipal site fetch failed (DNS error EAI_AGAIN); no other official source read.",
+      "url": "https://www.solidaridad.gob.mx/"
+    },
+    {
+      "name": "Grupo Anderson's (other Playa venues)",
+      "reason": "Group site fetch failed (DNS error EAI_AGAIN).",
+      "url": "https://www.andersons.com.mx/"
+    },
+    {
+      "name": "La Bodeguita del Medio (Playa del Carmen)",
+      "reason": "No official website found; only directory and review listings.",
+      "url": ""
+    },
+    {
+      "name": "Aéreo Café Bar",
+      "reason": "No official website found; only directory and booking listings.",
+      "url": ""
+    },
+    {
+      "name": "Yaxche, Ula Gula, Hotel Lunata, Cenote Chaak Tun, Don Sirloin, Choux Choux Café, Fred's House",
+      "reason": "Candidate domains did not resolve (DNS not found) and no official site was confirmed; not evidence of closure.",
+      "url": ""
+    },
+    {
+      "name": "Xenses alternate domains (xenses.com, xenses.travel)",
+      "reason": "Domains did not resolve; Xenses confirmed instead on xcaret.com.",
+      "url": ""
+    },
+    {
+      "name": "Playa del Carmen beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A water-based outing near Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Playa del Carmen shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or coastal outing near Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset view by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Mexico",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Playa del Carmen beach or shoreline day and A water-based outing near Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Playa del Carmen beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A water-based outing near Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Mexico",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Playa del Carmen beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Playa del Carmen beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Playa del Carmen beach or shoreline day and A water-based outing near Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Mexico near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Playa del Carmen beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Playa del Carmen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Xcaret Park",
+        "Río Secreto",
+        "Xplor Park",
+        "Museo Frida Kahlo (Playa del Carmen)"
+      ],
+      "bestFirstTimers": [
+        "Xcaret Park",
+        "Museo Frida Kahlo (Playa del Carmen)",
+        "Winjet Fast Ferry (Terminal Marítima Navega)",
+        "Porfirio's (Quinta Avenida)"
+      ],
+      "bestRestaurants": [
+        "Porfirio's (Quinta Avenida)",
+        "Alux Restaurant",
+        "La Cueva del Chango",
+        "Harry's Playa del Carmen"
+      ],
+      "bestBudget": [
+        "Ah Cacao (5ta Avenida con Calle 30)",
+        "The Wolf Specialty Coffee (Plaza 300)",
+        "La Cueva del Chango",
+        "Restaurante Tropical"
+      ],
+      "bestLuxury": [
+        "Tauro Steakhouse (Fairmont Mayakoba)",
+        "Cielo Rooftop Bar (Fairmont Mayakoba)",
+        "El Camaleón Golf Course (Mayakoba)",
+        "Coral Restaurant + Bar (Viceroy Riviera Maya)"
+      ],
+      "bestCouples": [
+        "Alux Restaurant",
+        "Cielo Rooftop Bar (Fairmont Mayakoba)",
+        "Ilios (Quinta Avenida)",
+        "Itzi Bar (Mahekal Beach Resort)"
+      ],
+      "bestKids": [
+        "Xcaret Park",
+        "Xplor Park",
+        "Xenses Park",
+        "Río Secreto"
+      ],
+      "bestSolo": [
+        "Skydive Playa",
+        "Museo Frida Kahlo (Playa del Carmen)",
+        "Café Kaawa",
+        "Winjet Fast Ferry (Terminal Marítima Navega)"
+      ],
+      "bestUnique": [
+        "Alux Restaurant",
+        "Río Secreto",
+        "Skydive Playa",
+        "Coco Bongo Playa del Carmen"
+      ],
+      "bestBreakfast": [
+        "La Cueva del Chango",
+        "Restaurante Tropical",
+        "The Wolf Specialty Coffee (Plaza 300)",
+        "La Laguna (Fairmont Mayakoba)"
+      ],
+      "bestLunch": [
+        "La Cueva del Chango",
+        "Restaurante Tropical",
+        "Fuego Restaurant & Cantina (Mahekal Beach Resort)",
+        "Porfirio's (Quinta Avenida)"
+      ],
+      "bestDinner": [
+        "Alux Restaurant",
+        "Harry's Playa del Carmen",
+        "Tauro Steakhouse (Fairmont Mayakoba)",
+        "Ilios (Quinta Avenida)"
+      ],
+      "bestCocktails": [
+        "Cielo Rooftop Bar (Fairmont Mayakoba)",
+        "Itzi Bar (Mahekal Beach Resort)",
+        "Harry's Playa del Carmen",
+        "Coco Bongo Playa del Carmen"
+      ],
+      "bestBakeries": [
+        "Lali Pasteles Café (Calle 8)",
+        "The Wolf Specialty Coffee (Plaza 300)"
+      ],
+      "bestCoffee": [
+        "The Wolf Specialty Coffee (Plaza 300)",
+        "Café Kaawa",
+        "Ah Cacao (5ta Avenida con Calle 30)"
+      ]
+    },
+    "queries": {
+      "Xcaret Park": "Xcaret Carretera Chetumal - Puerto Juárez km 282 Playa del Carmen",
+      "Xplor Park": "Xplor Carretera Chetumal - Puerto Juárez km 282 Playa del Carmen",
+      "Xenses Park": "Xenses Carretera Chetumal - Puerto Juárez km 282 Playa del Carmen",
+      "Río Secreto": "Río Secreto Carretera Federal Chetumal - Puerto Juárez Km 283.5 Playa del Carmen",
+      "Museo Frida Kahlo (Playa del Carmen)": "Museo Frida Kahlo Calle 8 5ta Avenida Playa del Carmen",
+      "Skydive Playa": "Skydive Playa 15 Avenida Sur 131 Playa del Carmen",
+      "El Camaleón Golf Course (Mayakoba)": "El Camaleón Golf Mayakoba Carretera Chetumal-Puerto Juárez Km 298 Playa del Carmen",
+      "Winjet Fast Ferry (Terminal Marítima Navega)": "Winjet Terminal Marítima Navega 1 Sur y 5ta Avenida Playa del Carmen",
+      "Fuego Restaurant & Cantina (Mahekal Beach Resort)": "Fuego Mahekal Beach Resort Calle 38 Playa del Carmen",
+      "Itzi Bar (Mahekal Beach Resort)": "Itzi Bar Mahekal Beach Resort Calle 38 Playa del Carmen",
+      "Cielo Rooftop Bar (Fairmont Mayakoba)": "Cielo Fairmont Mayakoba Carretera Federal Cancún Playa del Carmen Km 298",
+      "Tauro Steakhouse (Fairmont Mayakoba)": "Tauro Fairmont Mayakoba Carretera Federal Cancún Playa del Carmen Km 298",
+      "La Laguna (Fairmont Mayakoba)": "La Laguna Fairmont Mayakoba Carretera Federal Cancún Playa del Carmen Km 298",
+      "Coral Restaurant + Bar (Viceroy Riviera Maya)": "Coral Viceroy Riviera Maya Playa Xcalacoco Frac 7 Playa del Carmen",
+      "Alux Restaurant": "Alux Restaurant Av Benito Juárez Mz 217 Playa del Carmen",
+      "La Cueva del Chango": "La Cueva del Chango Calle 38 Norte Playa del Carmen",
+      "Ah Cacao (5ta Avenida con Calle 30)": "Ah Cacao 5ta Avenida Calle 30 Playa del Carmen",
+      "Harry's Playa del Carmen": "Harry's Calle Corazón 5ta Avenida Playa del Carmen",
+      "Coco Bongo Playa del Carmen": "Coco Bongo Calle 12 Norte Avenida 10 Playa del Carmen",
+      "Porfirio's (Quinta Avenida)": "Porfirio's Quinta Avenida Calle 12 Playa del Carmen",
+      "Ilios (Quinta Avenida)": "Ilios 5ta Avenida Calle Corazón Playa del Carmen",
+      "Restaurante Tropical": "Restaurante Tropical 5ta Avenida Norte entre calle 8 y 10 Playa del Carmen",
+      "The Wolf Specialty Coffee (Plaza 300)": "The Wolf Specialty Coffee Plaza 300 Calle Diagonal 85 Sur Playa del Carmen",
+      "Café Kaawa": "Café Kaawa Av. 5a Bis Norte Nicte Ha Playa del Carmen",
+      "Lali Pasteles Café (Calle 8)": "Lali Pasteles Café Calle 8 Avenida 10 Playa del Carmen"
+    },
+    "summary": "Eco-parks, an underground river, a museum, the Cozumel ferry and Mayakoba resort dining, with breakfast spots, dinners, cocktail bars, a cake café and coffee checked against their own websites.",
+    "highlights": [
+      "Xcaret Park",
+      "Río Secreto",
+      "Museo Frida Kahlo (Playa del Carmen)",
+      "Xplor Park"
+    ],
+    "tip": "Xplor Park and the Museo Frida Kahlo list Monday-to-Saturday hours only, La Cueva del Chango closes at 2:00 p.m. on Sunday and Cielo opens Thursday to Sunday, so keep Sunday for Xcaret Park, which lists daily hours.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Check Sundays",
+        "copy": "Xplor Park and the Museo Frida Kahlo list Monday-to-Saturday hours only, and La Cueva del Chango closes at 2:00 p.m. on Sunday. Cielo Rooftop Bar at Fairmont Mayakoba opens Thursday to Sunday, 6:00 p.m. to 1:00 a.m."
+      },
+      {
+        "label": "Tickets",
+        "value": "Buy parks early",
+        "copy": "Xcaret Park offers up to 15% off for early online purchase, and Xplor Park coupons are valid for a year with schedule changes allowed up to 24 hours before. Río Secreto charges a 10% fee on cancellations made five or more days ahead and refunds nothing four days or less before."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinners",
+        "copy": "Alux Restaurant strongly recommends reservations for its VIP vaults and peak evenings. At Fairmont Mayakoba, Tauro and La Laguna confirm dinner reservations only within one month of your arrival date."
+      },
+      {
+        "label": "Rules",
+        "value": "Age and dress",
+        "copy": "Coco Bongo admits only over-18s with valid official ID and asks for casual elegant dress, and Cielo is for adults over 18 in business casual. El Camaleón requires collared, sleeved shirts and no spikes, and Río Secreto's minimum age is four."
+      }
+    ],
+    "dek": "Book the highway parks and Mayakoba dinners ahead, and plan Sunday around the places that list daily hours.",
+    "intro": [
+      "Playa del Carmen's big park days sit just south of town on the Chetumal–Puerto Juárez highway. Xcaret Park, at km 282, lists park hours of 8:30 a.m. to 10:00 p.m., Monday to Sunday, lets children aged 0 to 4 in free on park tickets, and offers up to 15% off for early online purchase. Xplor Park shares the km 282 address; its website lists Monday-to-Saturday hours of 9:00 a.m. to 5:00 p.m. and a minimum age of 5. Río Secreto, at km 283.5, sets a minimum age of four, says there is no stair-free route, and charges a 10% fee on cancellations made five or more days ahead.",
+      "In town, the Museo Frida Kahlo's website gives its address as Calle 8 between 5ta Avenida and the sea and lists hours of Monday to Saturday, 10 a.m. to 8 p.m. For a day on Cozumel, Winjet ferries leave Terminal Marítima Navega at 1 Sur y 5ta Avenida; its current schedule shows departures from Playa del Carmen between 08:00 and 22:00, subject to change, and children up to 5 travel free. Skydive Playa, on 15 Avenida Sur, takes deposits online for tandem jumps with a 40-second freefall. Coco Bongo Playa del Carmen, at Calle 12 and Avenida 10, admits only over-18s with official ID.",
+      "Meals spread along Quinta Avenida and its side streets. La Cueva del Chango on Calle 38 Norte serves breakfast, lunch and dinner, from 8:00 a.m. to 10:30 p.m. Monday to Saturday and 8:00 a.m. to 2:00 p.m. on Sunday. Porfirio's, at Quinta Avenida and Calle 12, opens daily from 1:00 p.m. to 1:00 a.m., with mariachi sets at 8:30, 9:30 and 10:30 p.m. Alux Restaurant, on Avenida Benito Juárez, opens every evening from 5:30 to 11:00 p.m. and recommends booking its VIP vaults. For coffee, The Wolf Specialty Coffee at Plaza 300 serves breakfast from 7:30 a.m. to 2:00 p.m., with croissants and muffins on the menu.",
+      "North of town, Mayakoba at km 298 has its own dining. At Fairmont Mayakoba, Cielo Rooftop Bar opens Thursday to Sunday, 6:00 p.m. to 1:00 a.m., for adults over 18 in business casual, and La Laguna serves a breakfast buffet from 7:00 to 11:00 a.m.; dinner reservations there are confirmed only within one month of your arrival. El Camaleón golf course asks for collared, sleeved shirts and no spikes, and it is closed January 7–18, 2027, for LAAC 2027. Viceroy Riviera Maya, an adults-only resort at Playa Xcalacoco, runs Coral Restaurant + Bar."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with Xcaret Park, which lists daily hours of 8:30 a.m. to 10:00 p.m., then see the Museo Frida Kahlo on Calle 8, whose website lists Monday-to-Saturday hours."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at La Cueva del Chango from 8:00 a.m. (it closes at 2:00 p.m. on Sunday) or at The Wolf Specialty Coffee, whose breakfast menu runs from 7:30 a.m. to 2:00 p.m."
+      ],
+      [
+        "Before booking",
+        "Xplor Park and the Museo Frida Kahlo list Monday-to-Saturday hours only, Cielo opens Thursday to Sunday, and Río Secreto charges a 10% fee on cancellations made five or more days ahead."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Some hours come from older or undated pages and are attributed as such: Xplor Park (footer dated 2021), Harry's Playa del Carmen (2025), Café Kaawa (2025), and the undated Museo Frida Kahlo, Ilios and Restaurante Tropical pages. Hours were not published for Río Secreto, Skydive Playa, Xenses Park (only group park hours), Lali Pasteles Café, Coral Restaurant + Bar, Fuego and Itzi Bar; Coco Bongo's published hours are for reservation assistance, not the venue. La Cueva del Chango publishes its street (Calle 38 Norte) but no number. Sites that could not be read include Banyan Tree Mayakoba and Thompson Playa del Carmen (403), Los Aguachiles and El Diez (certificate/SSL errors), Hotel Deseo, Hotel Básico and Fusion (connection refused), Delphinus and Ultramar's terminal pages (404) and the Solidaridad municipal site (DNS error), so no public beach or park is included.",
+  "injectionLikeText": []
+}
