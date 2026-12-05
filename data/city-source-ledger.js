@@ -5,6 +5,691 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Muscat, Oman": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-05",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and ticket details do not guarantee availability. Only 16 places could be confirmed, below the 25-35 target, because many major Muscat sites refused automated reading or failed: Royal Opera House Muscat and Al Angham (certificate error), Bait Muzna Gallery (expired certificate), The Chedi, Shangri-La, InterContinental, Grand Hyatt, Park Inn by Radisson, Grand Millennium and Ghalya's Museum (HTTP 403), Al Bustan Palace (refused by marriott.com), Ubhar (server error), Kargeen Caffe (connection failure), Muscat Municipality's site (no readable content, so Bait Al Baranda, Qurum Natural Park and the Oman Botanic Garden were not checked), and Mandarin Oriental and Kempinski (no venue details readable). The Sultan Qaboos Grand Mosque was left out because its official site gives no exact address. No market or park could be confirmed. Several places are published only partially: Bait Al Zubair Museum, Zafran Café, Amoun, Dates & Co. Café and The Watchtower publish no opening hours; the National Museum, Peridot, Tarini, Anzo and Brezza give conflicting hours on their own pages; Bait Al Luban's hours come from a site whose latest dated item is from 2015, and Sidab Sea Tours' trip times come from a site with a 2025 footer.",
+    "sourceUrls": [
+      "docs/content-research/muscat-2026-12-05.md",
+      "docs/content-research/muscat-2026-12-05.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Muscat beach or shoreline day",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Muscat",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic viewpoint or nature day from Muscat",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A park, trail, or landscape outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower morning outdoors",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Mutrah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in Old Muscat",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Oman",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Muscat beach or shoreline day and A water-based outing near Muscat",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Mutrah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in Old Muscat",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in Qurum",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Mutrah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near Old Muscat",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Muscat beach or shoreline day",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Old Muscat",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Muscat",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in Qurum",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Mutrah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Muscat",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Mutrah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Old Muscat",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Mutrah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through Old Muscat",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near Qurum",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of Qurum",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Muscat",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Oman",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Mutrah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Muscat beach or shoreline day",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Mutrah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Old Muscat bakery or market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Muscat beach or shoreline day",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through Qurum",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Mutrah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around Old Muscat",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Muscat beach or shoreline day and A water-based outing near Muscat",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in Qurum",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Mutrah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Oman near Old Muscat",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to Qurum",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Mutrah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Old Muscat",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Qurum",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Mutrah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Old Muscat morning market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Muscat beach or shoreline day",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Mutrah",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Old Muscat",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in Qurum",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Royal Opera House Muscat",
+        "url": "https://www.rohmuscat.org.om/en",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate error (\"unable to verify the first certificate\") on www.rohmuscat.org.om and rohmuscat.org.om; not bypassed."
+      },
+      {
+        "name": "Al Angham (Royal Opera House Muscat)",
+        "url": "https://www.rohmuscat.org.om/en/opera-galleria/DiningDetail?i=1",
+        "checkedOn": "2026-12-05",
+        "reason": "Its official page is on rohmuscat.org.om, which failed with a certificate error; not bypassed."
+      },
+      {
+        "name": "Sultan Qaboos Grand Mosque",
+        "url": "https://www.sultanqaboosgrandmosque.com",
+        "checkedOn": "2026-12-05",
+        "reason": "Official Diwan of Royal Court site gives only \"Wilayat (district) Bawshar\", no exact address or location; site footer dated 2022 (visiting hours 8:30-11:00 except Friday not current-dated)."
+      },
+      {
+        "name": "Oman Botanic Garden",
+        "url": "https://www.mm.gov.om",
+        "checkedOn": "2026-12-05",
+        "reason": "Not open to the public on the review date (news reports a public opening on 10 December 2026); no official page could be read (mm.gov.om returned no content)."
+      },
+      {
+        "name": "Natural History Museum (Muscat)",
+        "url": "https://www.mm.gov.om",
+        "checkedOn": "2026-12-05",
+        "reason": "News reports a temporary closure from 1 January 2026 for a new museum; no official page read, so not confirmed either way."
+      },
+      {
+        "name": "Bait Al Baranda",
+        "url": "https://www.mm.gov.om",
+        "checkedOn": "2026-12-05",
+        "reason": "Operator (Muscat Municipality) site returned only its title, no readable content."
+      },
+      {
+        "name": "Qurum Natural Park",
+        "url": "https://www.mm.gov.om",
+        "checkedOn": "2026-12-05",
+        "reason": "Operator (Muscat Municipality) site returned only its title, no readable content."
+      },
+      {
+        "name": "The Chedi Muscat",
+        "url": "https://www.ghmhotels.com/en/muscat/",
+        "checkedOn": "2026-12-05",
+        "reason": "chedimuscat.com redirects to ghmhotels.com, which returned HTTP 403."
+      },
+      {
+        "name": "Shangri-La Barr Al Jissah",
+        "url": "https://www.shangri-la.com/muscat/barraljissahresort/dining/",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 403 Forbidden."
+      },
+      {
+        "name": "InterContinental Muscat",
+        "url": "https://www.ihg.com/intercontinental/hotels/gb/en/muscat/mscha/hoteldetail/dining",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 403 Forbidden."
+      },
+      {
+        "name": "Grand Hyatt Muscat (incl. Mokha Cafe)",
+        "url": "https://www.hyatt.com/grand-hyatt/en-US/muscat-grand-hyatt-muscat/dining",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 403 Forbidden on hyatt.com and hyattrestaurants.com."
+      },
+      {
+        "name": "Al Bustan Palace, a Ritz-Carlton Hotel",
+        "url": "https://www.marriott.com/en-us/hotels/mctrz-al-bustan-palace-a-ritz-carlton-hotel/dining/",
+        "checkedOn": "2026-12-05",
+        "reason": "marriott.com returned HTTP 404 with Retry-After (automated reading refused)."
+      },
+      {
+        "name": "Central Muscat (Park Inn by Radisson Muscat)",
+        "url": "https://www.radissonhotels.com/en-us/hotels/park-inn-radisson-muscat/dining/central-muscat",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 403 Forbidden."
+      },
+      {
+        "name": "Grand Millennium Muscat",
+        "url": "https://www.millenniumhotels.com/en/muscat/grand-millennium-muscat/",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 403 Forbidden."
+      },
+      {
+        "name": "Mandarin Oriental, Muscat (restaurants)",
+        "url": "https://www.mandarinoriental.com/en/muscat/shatti-al-qurum/dine",
+        "checkedOn": "2026-12-05",
+        "reason": "Dining page returned only navigation text (first attempt rate-limited); no venue, address or hours readable."
+      },
+      {
+        "name": "The Kempinski Hotel Muscat",
+        "url": "https://www.kempinski.com/en/the-kempinski-hotel-muscat",
+        "checkedOn": "2026-12-05",
+        "reason": "Page returned no address, restaurants or hours."
+      },
+      {
+        "name": "Ubhar",
+        "url": "https://ubharoman.com/ubhar/",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 500 Internal Server Error."
+      },
+      {
+        "name": "Kargeen Caffe",
+        "url": "https://www.kargeencaffe.com",
+        "checkedOn": "2026-12-05",
+        "reason": "kargeen.com does not resolve; kargeencaffe.com failed twice (\"Socket is closed\")."
+      },
+      {
+        "name": "Ghalya's Museum of Modern Art",
+        "url": "https://www.ghalyasmuseum.com",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 403 Forbidden."
+      },
+      {
+        "name": "Bait Muzna Gallery",
+        "url": "https://www.baitmuznagallery.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate has expired; not bypassed."
+      },
+      {
+        "name": "Oman Aquarium",
+        "url": "https://www.omanaquarium.om",
+        "checkedOn": "2026-12-05",
+        "reason": "Own site gives only a plus code (\"J4WX+C83, Seeb\"), no opening hours, and its latest dated events are from 2024; no current operating evidence."
+      },
+      {
+        "name": "Mall of Muscat",
+        "url": "https://www.mallofmuscat.com",
+        "checkedOn": "2026-12-05",
+        "reason": "No opening hours or current content (page copyright 2024)."
+      },
+      {
+        "name": "Oman Avenues Mall",
+        "url": "https://www.omanavenuesmall.om/",
+        "checkedOn": "2026-12-05",
+        "reason": "Own site publishes hours but no address."
+      },
+      {
+        "name": "Starbucks (Qurum Drive Thru)",
+        "url": "https://locations.alshaya.com/starbucks/om/muscat/qurum-drive-thru",
+        "checkedOn": "2026-12-05",
+        "reason": "Operator's locator gives only \"Qurum Drive Thru, Muscat, Oman\", not an exact address."
+      },
+      {
+        "name": "% Arabica (Muscat Al Qurum)",
+        "url": "https://arabica.com/location/arabica-muscat-al-qurum/",
+        "checkedOn": "2026-12-05",
+        "reason": "Location page returned HTTP 404; Muscat Hills page redirected to an unrelated news page."
+      },
+      {
+        "name": "Copper Roastery",
+        "url": "https://copperroastery.com/pages/copper-roastery",
+        "checkedOn": "2026-12-05",
+        "reason": "Address published (An Nama Street, Wadi Kabir) but no café, visitor hours or walk-in information; online shop only."
+      },
+      {
+        "name": "Marina Bandar Al Rowdha",
+        "url": "https://www.marinaoman.net",
+        "checkedOn": "2026-12-05",
+        "reason": "Site redirects to a non-https address; not used."
+      },
+      {
+        "name": "Oman Dive Center",
+        "url": "https://www.omandivecenter.com",
+        "checkedOn": "2026-12-05",
+        "reason": "TLS error (TLSV1_ALERT_INTERNAL_ERROR)."
+      },
+      {
+        "name": "Oman Sail (Al Mouj Marina)",
+        "url": "https://omansail.om/programs/community-sailing-programme",
+        "checkedOn": "2026-12-05",
+        "reason": "Own site describes programmes for schools and members but no public visitor activity, booking or hours."
+      },
+      {
+        "name": "Snow Oman",
+        "url": "https://www.snowoman.com",
+        "checkedOn": "2026-12-05",
+        "reason": "No response from site within 30 seconds."
+      },
+      {
+        "name": "Global Scuba Oman",
+        "url": "https://www.globalscubaoman.com",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain does not resolve."
+      },
+      {
+        "name": "Oman Oil & Gas Exhibition Centre (PDO)",
+        "url": "https://www.pdo.co.om/en/about/oil-gas-exhibition-centre/Pages/default.aspx",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 404 on the official page tried."
+      },
+      {
+        "name": "Amouage visitor centre",
+        "url": "https://www.amouage.com/pages/visitor-centre",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 404 on the official page tried."
+      },
+      {
+        "name": "Al Mirani Fort",
+        "checkedOn": "2026-12-05",
+        "reason": "No operator or ministry page found; only tourism-board and reseller listings."
+      },
+      {
+        "name": "Muttrah Souq",
+        "checkedOn": "2026-12-05",
+        "reason": "No operator website found."
+      },
+      {
+        "name": "Muttrah Fish Market",
+        "checkedOn": "2026-12-05",
+        "reason": "No operator website found."
+      }
+    ],
+    "placeSources": {
+      "National Museum (Oman)": {
+        "url": "https://www.nm.gov.om/en/faq",
+        "sourceType": "official public operator (National Museum, Sultanate of Oman)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage carries a news item dated 24 February 2026 on a media briefing about the museum's achievements and upcoming projects; FAQ says it is closed \"on the first and second days of Eid al-Fitr and Eid al-Adha\" and otherwise open all year."
+      },
+      "Chado Tea Lounge (National Museum)": {
+        "url": "https://www.nm.gov.om/en/faq",
+        "sourceType": "official public operator (National Museum, Sultanate of Oman)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Museum FAQ on its current site (2026 news on homepage): \"The café provides snacks and hot beverages only.\""
+      },
+      "Bait Al Zubair Museum": {
+        "url": "https://www.baitalzubair.com/Booking/museum-r",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Ticket page lists current prices: foreigners \"3.200 OMR only inclusive of 5% VAT\", Omani and GCC nationals \"1.100 OMR\", children \"Free of charge\". Latest listed events are from January 2025."
+      },
+      "Zafran Café (Bait Al Zubair)": {
+        "url": "https://www.baitalzubair.com/Museum/Museum%20Section/zafran-caf%C3%A9",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Listed as a museum section: \"A quiet and relaxing space to enjoy drinking coffee and eating popular Omani, and international cuisine\", suggested for breakfast or lunch."
+      },
+      "Bait Al Luban": {
+        "url": "https://baitalluban.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Live reservations channel (\"For making a reservation kindly email us on info@baitalluban.com\", WhatsApp +968 9457 9457) and an Omani menu including shuwa, \"roasted in anunderground firepit for over six hours\". No dated 2026 content; latest dated item 2015."
+      },
+      "La Cabra (Al Qurum)": {
+        "url": "https://lacabra.com/pages/muscat",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Branch page (footer \"© 2026, La Cabra\") describes the bakery using \"local spices and ingredients\" and lists current opening hours."
+      },
+      "La Cabra (Shatti)": {
+        "url": "https://lacabra.com/pages/shatti-muscat",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Branch page (footer \"© 2026, La Cabra\") lists current daily hours."
+      },
+      "Peridot (Jumeirah Muscat Bay)": {
+        "url": "https://www.jumeirah.com/en/stay/oman/jumeirah-muscat-bay/dining/peridot",
+        "sourceType": "operator's own site (Jumeirah)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current page (footer \"© Jumeirah 2026\") with \"RESERVE A TABLE\" booking and reservations via jmurestaurants@jumeirah.com; \"Dress Code: Smart casual\"."
+      },
+      "Zuka (Jumeirah Muscat Bay)": {
+        "url": "https://www.jumeirah.com/en/stay/oman/jumeirah-muscat-bay/dining/zuka",
+        "sourceType": "operator's own site (Jumeirah)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current page (footer \"© Jumeirah 2026\") with \"RESERVE A TABLE\"; beachfront Mediterranean restaurant with fresh seafood and mixed drinks; \"Dress Code: Casual Chic\"."
+      },
+      "Brezza Restaurant & Rooftop Bar (Jumeirah Muscat Bay)": {
+        "url": "https://www.jumeirah.com/en/stay/oman/jumeirah-muscat-bay/dining/brezza",
+        "sourceType": "operator's own site (Jumeirah)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current page (footer \"© Jumeirah 2026\"): reservations by jmurestaurants@jumeirah.com or +968 2 493 1000, \"alcoholic beverages are served\", smart casual dress; FAQ says closed on Sundays."
+      },
+      "Tarini (Jumeirah Muscat Bay)": {
+        "url": "https://www.jumeirah.com/en/stay/oman/jumeirah-muscat-bay/dining/tarini",
+        "sourceType": "operator's own site (Jumeirah)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current page (footer \"© Jumeirah 2026\"): terrace for teas, coffees and pastries; \"We do not accept reservations at Tarini\"; \"Dress Code: Smart casual\"."
+      },
+      "Anzo (Jumeirah Muscat Bay)": {
+        "url": "https://www.jumeirah.com/en/stay/oman/jumeirah-muscat-bay/dining/anzo",
+        "sourceType": "operator's own site (Jumeirah)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current page (footer \"© Jumeirah 2026\"): signature cocktails and Asian-inspired bites; reservations not required per FAQ; smart casual."
+      },
+      "Amoun (Mövenpick Ghala Muscat)": {
+        "url": "https://movenpick.accor.com/en/hotels/muscat/B4W2/restaurants/R001.html",
+        "sourceType": "operator's own site (Mövenpick / Accor)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Restaurant page links a live menu and lists booking by +968 2271 9999, email and WhatsApp; described as \"our all-day dining restaurant\". No dated 2026 visitor text."
+      },
+      "Dates & Co. Café (Mövenpick Ghala Muscat)": {
+        "url": "https://movenpick.accor.com/language-master/middle-east/oman/muscat/hotel-and-apartments-ghala-muscat/restaurants/date-and-co.html",
+        "sourceType": "operator's own site (Mövenpick / Accor)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Venue page describes \"date-inspired pastries and desserts\" and coffee, with hotel contact +968 22719999. No dated 2026 visitor text."
+      },
+      "The Watchtower (Mövenpick Ghala Muscat)": {
+        "url": "https://movenpick.accor.com/en/hotels/muscat/B4W2/restaurants/B001.html",
+        "sourceType": "operator's own site (Mövenpick / Accor)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Bar page: \"Unwind and mingle with a cocktail at the Watchtower Bar\", hookah on the terrace, says it regularly runs promotions; contact by phone, email and WhatsApp. No dated 2026 visitor text."
+      },
+      "Sidab Sea Tours": {
+        "url": "https://www.sidabseatours.com/dolphin-watching.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Bookable trips with current prices: dolphin watching \"OMR 18.000 Per adults / OMR 10.000 child under 12 years\"; Dimaniyat trip \"OMR 46.000 per adults\" including \"Dimaniyat permits\"; reservations team said to work around the clock. Footer \"All copyright 2025\"."
+      }
+    }
+  },
   "Gold Coast, Australia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-05",

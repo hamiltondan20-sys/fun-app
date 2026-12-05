@@ -1,0 +1,869 @@
+{
+  "city": "Muscat, Oman",
+  "checkedOn": "2026-12-05",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "National Museum (Oman)",
+      "kind": "museum",
+      "url": "https://www.nm.gov.om/en/faq",
+      "sourceType": "official public operator (National Museum, Sultanate of Oman)",
+      "address": "\"Wilayat of Muscat, Hillat an-Ni`am, as-Sa`idyyah School Street, opposite Qasr al-Alam Palace\"",
+      "operatingEvidence": "Homepage carries a news item dated 24 February 2026 on a media briefing about the museum's achievements and upcoming projects; FAQ says it is closed \"on the first and second days of Eid al-Fitr and Eid al-Adha\" and otherwise open all year.",
+      "hours": "Pages conflict: homepage \"Saturday – Friday: 10:00 am – 6:00 pm\" (ticket desk closes 5:30 pm); FAQ \"Saturday – Thursday: 10am – 5pm (Ticket desk closes at 4:30pm)\", \"Fridays: 2pm – 6pm\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Chado Tea Lounge (National Museum)",
+      "kind": "cafe",
+      "url": "https://www.nm.gov.om/en/faq",
+      "sourceType": "official public operator (National Museum, Sultanate of Oman)",
+      "address": "Inside the National Museum, \"as-Sa`idyyah School Street, opposite Qasr al-Alam Palace\", Muscat",
+      "operatingEvidence": "Museum FAQ on its current site (2026 news on homepage): \"The café provides snacks and hot beverages only.\"",
+      "hours": "not published separately (museum hours apply; see National Museum)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bait Al Zubair Museum",
+      "kind": "museum",
+      "url": "https://www.baitalzubair.com/Booking/museum-r",
+      "sourceType": "operator's own site",
+      "address": "\"Al Saidiya St., Muscat, Sultanate of Oman\"",
+      "operatingEvidence": "Ticket page lists current prices: foreigners \"3.200 OMR only inclusive of 5% VAT\", Omani and GCC nationals \"1.100 OMR\", children \"Free of charge\". Latest listed events are from January 2025.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zafran Café (Bait Al Zubair)",
+      "kind": "cafe",
+      "url": "https://www.baitalzubair.com/Museum/Museum%20Section/zafran-caf%C3%A9",
+      "sourceType": "operator's own site",
+      "address": "Within Bait Al Zubair, \"Al Saidiya St. Muscat, Sultanate Oman\"",
+      "operatingEvidence": "Listed as a museum section: \"A quiet and relaxing space to enjoy drinking coffee and eating popular Omani, and international cuisine\", suggested for breakfast or lunch.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bait Al Luban",
+      "kind": "meal",
+      "url": "https://baitalluban.com",
+      "sourceType": "operator's own site",
+      "address": "\"Al Mina street, Muttrah Corniche, Muscat, Oman\"",
+      "operatingEvidence": "Live reservations channel (\"For making a reservation kindly email us on info@baitalluban.com\", WhatsApp +968 9457 9457) and an Omani menu including shuwa, \"roasted in anunderground firepit for over six hours\". No dated 2026 content; latest dated item 2015.",
+      "hours": "\"12:00 noon to 11:00PM\" (from a site whose latest dated item is 2015)",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Cabra (Al Qurum)",
+      "kind": "bakery",
+      "url": "https://lacabra.com/pages/muscat",
+      "sourceType": "operator's own site",
+      "address": "\"La Cabra Al Qurum, Al Qurum Complex, 113 Muscat, Oman\"",
+      "operatingEvidence": "Branch page (footer \"© 2026, La Cabra\") describes the bakery using \"local spices and ingredients\" and lists current opening hours.",
+      "hours": "\"Monday - Saturday 7AM - 9PM\", \"Sunday 7AM - 9PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "La Cabra (Shatti)",
+      "kind": "cafe",
+      "url": "https://lacabra.com/pages/shatti-muscat",
+      "sourceType": "operator's own site",
+      "address": "\"La Cabra Shatti, Mandarin Oriental Hotel Shop no. 004, Way 2827, Shatti al Qurum, 113 Muscat, Oman\"",
+      "operatingEvidence": "Branch page (footer \"© 2026, La Cabra\") lists current daily hours.",
+      "hours": "Daily from 8 AM; closes 10 PM Saturday to Wednesday, 11 PM Thursday and Friday",
+      "confidence": "high"
+    },
+    {
+      "name": "Peridot (Jumeirah Muscat Bay)",
+      "kind": "meal",
+      "url": "https://www.jumeirah.com/en/stay/oman/jumeirah-muscat-bay/dining/peridot",
+      "sourceType": "operator's own site (Jumeirah)",
+      "address": "\"located on the first floor, Jumeirah Muscat Bay\"; hotel address \"Saraya Bandar Jissah, PO BOX 605, PC 115, Qantab, Muscat Sultanate of Oman\"",
+      "operatingEvidence": "Current page (footer \"© Jumeirah 2026\") with \"RESERVE A TABLE\" booking and reservations via jmurestaurants@jumeirah.com; \"Dress Code: Smart casual\".",
+      "hours": "Page conflicts: opening times say daily breakfast 07:00–11:00, lunch 12:30–15:30, dinner 18:30–21:30; FAQ says breakfast 07:00–10:30, lunch 13:00–15:30, dinner 19:00–22:00, Friday brunch 13:00–16:30.",
+      "confidence": "high"
+    },
+    {
+      "name": "Zuka (Jumeirah Muscat Bay)",
+      "kind": "meal",
+      "url": "https://www.jumeirah.com/en/stay/oman/jumeirah-muscat-bay/dining/zuka",
+      "sourceType": "operator's own site (Jumeirah)",
+      "address": "At Jumeirah Muscat Bay, \"Saraya Bandar Jissah, PO BOX 605, PC 115, Qantab, Muscat Sultanate of Oman\"",
+      "operatingEvidence": "Current page (footer \"© Jumeirah 2026\") with \"RESERVE A TABLE\"; beachfront Mediterranean restaurant with fresh seafood and mixed drinks; \"Dress Code: Casual Chic\".",
+      "hours": "Open daily: \"Lunch: 12:00 to 16:30\", \"Dinner: 18:30 to 22:30\", \"Bar: 10:00 to 23:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Brezza Restaurant & Rooftop Bar (Jumeirah Muscat Bay)",
+      "kind": "bar",
+      "url": "https://www.jumeirah.com/en/stay/oman/jumeirah-muscat-bay/dining/brezza",
+      "sourceType": "operator's own site (Jumeirah)",
+      "address": "6th floor, Jumeirah Muscat Bay, \"Saraya Bandar Jissah, PO BOX 605, PC 115, Qantab, Muscat Sultanate of Oman\"",
+      "operatingEvidence": "Current page (footer \"© Jumeirah 2026\"): reservations by jmurestaurants@jumeirah.com or +968 2 493 1000, \"alcoholic beverages are served\", smart casual dress; FAQ says closed on Sundays.",
+      "hours": "Monday to Saturday; dinner 18:30–22:30 and rooftop 18:00–23:00 (FAQ: dinner 19:00–22:30, closed Sundays)",
+      "confidence": "high"
+    },
+    {
+      "name": "Tarini (Jumeirah Muscat Bay)",
+      "kind": "cafe",
+      "url": "https://www.jumeirah.com/en/stay/oman/jumeirah-muscat-bay/dining/tarini",
+      "sourceType": "operator's own site (Jumeirah)",
+      "address": "\"located on the fifth floor\" of Jumeirah Muscat Bay, \"Saraya Bandar Jissah, PO BOX 605, PC 115, Qantab, Muscat Sultanate of Oman\"",
+      "operatingEvidence": "Current page (footer \"© Jumeirah 2026\"): terrace for teas, coffees and pastries; \"We do not accept reservations at Tarini\"; \"Dress Code: Smart casual\".",
+      "hours": "Page conflicts: daily 09:00–21:00 (à la carte from 12:00; afternoon tea 15:00–18:00 Thursday to Saturday) vs FAQ daily 09:00–22:00, afternoon tea 15:00–19:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Anzo (Jumeirah Muscat Bay)",
+      "kind": "bar",
+      "url": "https://www.jumeirah.com/en/stay/oman/jumeirah-muscat-bay/dining/anzo",
+      "sourceType": "operator's own site (Jumeirah)",
+      "address": "\"5th floor, Lobby Lounge\", Jumeirah Muscat Bay, \"Saraya Bandar Jissah, PO BOX 605, PC 115, Qantab, Muscat Sultanate of Oman\"",
+      "operatingEvidence": "Current page (footer \"© Jumeirah 2026\"): signature cocktails and Asian-inspired bites; reservations not required per FAQ; smart casual.",
+      "hours": "Page conflicts: Wednesday to Sunday 18:00–24:00 vs FAQ \"Daily, 16:00 to 01:00\".",
+      "confidence": "medium"
+    },
+    {
+      "name": "Amoun (Mövenpick Ghala Muscat)",
+      "kind": "meal",
+      "url": "https://movenpick.accor.com/en/hotels/muscat/B4W2/restaurants/R001.html",
+      "sourceType": "operator's own site (Mövenpick / Accor)",
+      "address": "\"Al Maaridh Street, Ghala Heights Complex, Adjacent to Sultan Qaboos St, 111, Muscat, Oman\"",
+      "operatingEvidence": "Restaurant page links a live menu and lists booking by +968 2271 9999, email and WhatsApp; described as \"our all-day dining restaurant\". No dated 2026 visitor text.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Dates & Co. Café (Mövenpick Ghala Muscat)",
+      "kind": "bakery",
+      "url": "https://movenpick.accor.com/language-master/middle-east/oman/muscat/hotel-and-apartments-ghala-muscat/restaurants/date-and-co.html",
+      "sourceType": "operator's own site (Mövenpick / Accor)",
+      "address": "\"Al Maaridh Street, Ghala Heights Complex, Adjacent to Sultan Qaboos St, 111, Muscat, Oman\"",
+      "operatingEvidence": "Venue page describes \"date-inspired pastries and desserts\" and coffee, with hotel contact +968 22719999. No dated 2026 visitor text.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Watchtower (Mövenpick Ghala Muscat)",
+      "kind": "bar",
+      "url": "https://movenpick.accor.com/en/hotels/muscat/B4W2/restaurants/B001.html",
+      "sourceType": "operator's own site (Mövenpick / Accor)",
+      "address": "\"Al Maaridh Street, Ghala Heights Complex, Adjacent to Sultan Qaboos St, 111, Muscat, Oman\"",
+      "operatingEvidence": "Bar page: \"Unwind and mingle with a cocktail at the Watchtower Bar\", hookah on the terrace, says it regularly runs promotions; contact by phone, email and WhatsApp. No dated 2026 visitor text.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sidab Sea Tours",
+      "kind": "scenic",
+      "url": "https://www.sidabseatours.com/dolphin-watching.html",
+      "sourceType": "operator's own site",
+      "address": "\"Marina bandar al rowdha main building next to reception desk\", Muscat (P.O. Box 131, PC 114, Muttrah)",
+      "operatingEvidence": "Bookable trips with current prices: dolphin watching \"OMR 18.000 Per adults / OMR 10.000 child under 12 years\"; Dimaniyat trip \"OMR 46.000 per adults\" including \"Dimaniyat permits\"; reservations team said to work around the clock. Footer \"All copyright 2025\".",
+      "hours": "Dolphin trips \"First trip 07:45 hrs (Duration 2 hours)\" and 09:45; Dimaniyat \"08:30 hrs to 14:30 hrs\" (site footer dated 2025)",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Muscat beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A water-based outing near Muscat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic viewpoint or nature day from Muscat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A park, trail, or landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower morning outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Mutrah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in Old Muscat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Oman",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Muscat beach or shoreline day and A water-based outing near Muscat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Mutrah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in Old Muscat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in Qurum",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Mutrah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near Old Muscat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Muscat beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Old Muscat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A water-based outing near Muscat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in Qurum",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Mutrah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Muscat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Mutrah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Old Muscat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Mutrah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through Old Muscat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near Qurum",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of Qurum",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Muscat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Oman",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Mutrah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Muscat beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Mutrah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Old Muscat bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Muscat beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through Qurum",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Mutrah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around Old Muscat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Muscat beach or shoreline day and A water-based outing near Muscat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in Qurum",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Mutrah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Oman near Old Muscat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to Qurum",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Mutrah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Old Muscat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Qurum",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Mutrah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Old Muscat morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Muscat beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Mutrah",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Old Muscat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in Qurum",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Royal Opera House Muscat",
+      "reason": "Certificate error (\"unable to verify the first certificate\") on www.rohmuscat.org.om and rohmuscat.org.om; not bypassed.",
+      "url": "https://www.rohmuscat.org.om/en"
+    },
+    {
+      "name": "Al Angham (Royal Opera House Muscat)",
+      "reason": "Its official page is on rohmuscat.org.om, which failed with a certificate error; not bypassed.",
+      "url": "https://www.rohmuscat.org.om/en/opera-galleria/DiningDetail?i=1"
+    },
+    {
+      "name": "Sultan Qaboos Grand Mosque",
+      "reason": "Official Diwan of Royal Court site gives only \"Wilayat (district) Bawshar\", no exact address or location; site footer dated 2022 (visiting hours 8:30-11:00 except Friday not current-dated).",
+      "url": "https://www.sultanqaboosgrandmosque.com"
+    },
+    {
+      "name": "Oman Botanic Garden",
+      "reason": "Not open to the public on the review date (news reports a public opening on 10 December 2026); no official page could be read (mm.gov.om returned no content).",
+      "url": "https://www.mm.gov.om"
+    },
+    {
+      "name": "Natural History Museum (Muscat)",
+      "reason": "News reports a temporary closure from 1 January 2026 for a new museum; no official page read, so not confirmed either way.",
+      "url": "https://www.mm.gov.om"
+    },
+    {
+      "name": "Bait Al Baranda",
+      "reason": "Operator (Muscat Municipality) site returned only its title, no readable content.",
+      "url": "https://www.mm.gov.om"
+    },
+    {
+      "name": "Qurum Natural Park",
+      "reason": "Operator (Muscat Municipality) site returned only its title, no readable content.",
+      "url": "https://www.mm.gov.om"
+    },
+    {
+      "name": "The Chedi Muscat",
+      "reason": "chedimuscat.com redirects to ghmhotels.com, which returned HTTP 403.",
+      "url": "https://www.ghmhotels.com/en/muscat/"
+    },
+    {
+      "name": "Shangri-La Barr Al Jissah",
+      "reason": "HTTP 403 Forbidden.",
+      "url": "https://www.shangri-la.com/muscat/barraljissahresort/dining/"
+    },
+    {
+      "name": "InterContinental Muscat",
+      "reason": "HTTP 403 Forbidden.",
+      "url": "https://www.ihg.com/intercontinental/hotels/gb/en/muscat/mscha/hoteldetail/dining"
+    },
+    {
+      "name": "Grand Hyatt Muscat (incl. Mokha Cafe)",
+      "reason": "HTTP 403 Forbidden on hyatt.com and hyattrestaurants.com.",
+      "url": "https://www.hyatt.com/grand-hyatt/en-US/muscat-grand-hyatt-muscat/dining"
+    },
+    {
+      "name": "Al Bustan Palace, a Ritz-Carlton Hotel",
+      "reason": "marriott.com returned HTTP 404 with Retry-After (automated reading refused).",
+      "url": "https://www.marriott.com/en-us/hotels/mctrz-al-bustan-palace-a-ritz-carlton-hotel/dining/"
+    },
+    {
+      "name": "Central Muscat (Park Inn by Radisson Muscat)",
+      "reason": "HTTP 403 Forbidden.",
+      "url": "https://www.radissonhotels.com/en-us/hotels/park-inn-radisson-muscat/dining/central-muscat"
+    },
+    {
+      "name": "Grand Millennium Muscat",
+      "reason": "HTTP 403 Forbidden.",
+      "url": "https://www.millenniumhotels.com/en/muscat/grand-millennium-muscat/"
+    },
+    {
+      "name": "Mandarin Oriental, Muscat (restaurants)",
+      "reason": "Dining page returned only navigation text (first attempt rate-limited); no venue, address or hours readable.",
+      "url": "https://www.mandarinoriental.com/en/muscat/shatti-al-qurum/dine"
+    },
+    {
+      "name": "The Kempinski Hotel Muscat",
+      "reason": "Page returned no address, restaurants or hours.",
+      "url": "https://www.kempinski.com/en/the-kempinski-hotel-muscat"
+    },
+    {
+      "name": "Ubhar",
+      "reason": "HTTP 500 Internal Server Error.",
+      "url": "https://ubharoman.com/ubhar/"
+    },
+    {
+      "name": "Kargeen Caffe",
+      "reason": "kargeen.com does not resolve; kargeencaffe.com failed twice (\"Socket is closed\").",
+      "url": "https://www.kargeencaffe.com"
+    },
+    {
+      "name": "Ghalya's Museum of Modern Art",
+      "reason": "HTTP 403 Forbidden.",
+      "url": "https://www.ghalyasmuseum.com"
+    },
+    {
+      "name": "Bait Muzna Gallery",
+      "reason": "Certificate has expired; not bypassed.",
+      "url": "https://www.baitmuznagallery.com/"
+    },
+    {
+      "name": "Oman Aquarium",
+      "reason": "Own site gives only a plus code (\"J4WX+C83, Seeb\"), no opening hours, and its latest dated events are from 2024; no current operating evidence.",
+      "url": "https://www.omanaquarium.om"
+    },
+    {
+      "name": "Mall of Muscat",
+      "reason": "No opening hours or current content (page copyright 2024).",
+      "url": "https://www.mallofmuscat.com"
+    },
+    {
+      "name": "Oman Avenues Mall",
+      "reason": "Own site publishes hours but no address.",
+      "url": "https://www.omanavenuesmall.om/"
+    },
+    {
+      "name": "Starbucks (Qurum Drive Thru)",
+      "reason": "Operator's locator gives only \"Qurum Drive Thru, Muscat, Oman\", not an exact address.",
+      "url": "https://locations.alshaya.com/starbucks/om/muscat/qurum-drive-thru"
+    },
+    {
+      "name": "% Arabica (Muscat Al Qurum)",
+      "reason": "Location page returned HTTP 404; Muscat Hills page redirected to an unrelated news page.",
+      "url": "https://arabica.com/location/arabica-muscat-al-qurum/"
+    },
+    {
+      "name": "Copper Roastery",
+      "reason": "Address published (An Nama Street, Wadi Kabir) but no café, visitor hours or walk-in information; online shop only.",
+      "url": "https://copperroastery.com/pages/copper-roastery"
+    },
+    {
+      "name": "Marina Bandar Al Rowdha",
+      "reason": "Site redirects to a non-https address; not used.",
+      "url": "https://www.marinaoman.net"
+    },
+    {
+      "name": "Oman Dive Center",
+      "reason": "TLS error (TLSV1_ALERT_INTERNAL_ERROR).",
+      "url": "https://www.omandivecenter.com"
+    },
+    {
+      "name": "Oman Sail (Al Mouj Marina)",
+      "reason": "Own site describes programmes for schools and members but no public visitor activity, booking or hours.",
+      "url": "https://omansail.om/programs/community-sailing-programme"
+    },
+    {
+      "name": "Snow Oman",
+      "reason": "No response from site within 30 seconds.",
+      "url": "https://www.snowoman.com"
+    },
+    {
+      "name": "Global Scuba Oman",
+      "reason": "Domain does not resolve.",
+      "url": "https://www.globalscubaoman.com"
+    },
+    {
+      "name": "Oman Oil & Gas Exhibition Centre (PDO)",
+      "reason": "HTTP 404 on the official page tried.",
+      "url": "https://www.pdo.co.om/en/about/oil-gas-exhibition-centre/Pages/default.aspx"
+    },
+    {
+      "name": "Amouage visitor centre",
+      "reason": "HTTP 404 on the official page tried.",
+      "url": "https://www.amouage.com/pages/visitor-centre"
+    },
+    {
+      "name": "Al Mirani Fort",
+      "reason": "No operator or ministry page found; only tourism-board and reseller listings.",
+      "url": ""
+    },
+    {
+      "name": "Muttrah Souq",
+      "reason": "No operator website found.",
+      "url": ""
+    },
+    {
+      "name": "Muttrah Fish Market",
+      "reason": "No operator website found.",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "National Museum (Oman)",
+        "Bait Al Zubair Museum",
+        "Sidab Sea Tours"
+      ],
+      "bestFirstTimers": [
+        "National Museum (Oman)",
+        "Bait Al Zubair Museum",
+        "Bait Al Luban",
+        "Sidab Sea Tours"
+      ],
+      "bestRestaurants": [
+        "Bait Al Luban",
+        "Peridot (Jumeirah Muscat Bay)",
+        "Zuka (Jumeirah Muscat Bay)",
+        "Brezza Restaurant & Rooftop Bar (Jumeirah Muscat Bay)"
+      ],
+      "bestBudget": [
+        "Bait Al Zubair Museum",
+        "La Cabra (Al Qurum)",
+        "Zafran Café (Bait Al Zubair)"
+      ],
+      "bestLuxury": [
+        "Brezza Restaurant & Rooftop Bar (Jumeirah Muscat Bay)",
+        "Peridot (Jumeirah Muscat Bay)",
+        "Anzo (Jumeirah Muscat Bay)",
+        "Tarini (Jumeirah Muscat Bay)"
+      ],
+      "bestCouples": [
+        "Brezza Restaurant & Rooftop Bar (Jumeirah Muscat Bay)",
+        "Zuka (Jumeirah Muscat Bay)",
+        "Anzo (Jumeirah Muscat Bay)",
+        "Bait Al Luban"
+      ],
+      "bestKids": [
+        "Sidab Sea Tours",
+        "National Museum (Oman)",
+        "Peridot (Jumeirah Muscat Bay)"
+      ],
+      "bestSolo": [
+        "La Cabra (Shatti)",
+        "Chado Tea Lounge (National Museum)",
+        "Bait Al Zubair Museum",
+        "Tarini (Jumeirah Muscat Bay)"
+      ],
+      "bestUnique": [
+        "Sidab Sea Tours",
+        "Bait Al Luban",
+        "Dates & Co. Café (Mövenpick Ghala Muscat)"
+      ],
+      "bestBreakfast": [
+        "Peridot (Jumeirah Muscat Bay)",
+        "La Cabra (Al Qurum)",
+        "La Cabra (Shatti)",
+        "Zafran Café (Bait Al Zubair)"
+      ],
+      "bestLunch": [
+        "Zuka (Jumeirah Muscat Bay)",
+        "Bait Al Luban",
+        "Amoun (Mövenpick Ghala Muscat)",
+        "Zafran Café (Bait Al Zubair)"
+      ],
+      "bestDinner": [
+        "Brezza Restaurant & Rooftop Bar (Jumeirah Muscat Bay)",
+        "Bait Al Luban",
+        "Peridot (Jumeirah Muscat Bay)",
+        "Zuka (Jumeirah Muscat Bay)"
+      ],
+      "bestCocktails": [
+        "Brezza Restaurant & Rooftop Bar (Jumeirah Muscat Bay)",
+        "Anzo (Jumeirah Muscat Bay)",
+        "Zuka (Jumeirah Muscat Bay)",
+        "The Watchtower (Mövenpick Ghala Muscat)"
+      ],
+      "bestBakeries": [
+        "La Cabra (Al Qurum)",
+        "Dates & Co. Café (Mövenpick Ghala Muscat)",
+        "Tarini (Jumeirah Muscat Bay)"
+      ],
+      "bestCoffee": [
+        "La Cabra (Shatti)",
+        "La Cabra (Al Qurum)",
+        "Chado Tea Lounge (National Museum)",
+        "Tarini (Jumeirah Muscat Bay)"
+      ]
+    },
+    "queries": {
+      "National Museum (Oman)": "National Museum As Sa'idyyah School Street Muscat",
+      "Chado Tea Lounge (National Museum)": "Chado Tea Lounge National Museum As Sa'idyyah School Street Muscat",
+      "Bait Al Zubair Museum": "Bait Al Zubair Museum Al Saidiya Street Muscat",
+      "Zafran Café (Bait Al Zubair)": "Zafran Cafe Bait Al Zubair Al Saidiya Street Muscat",
+      "Bait Al Luban": "Bait Al Luban Al Mina Street Muttrah Corniche Muscat",
+      "La Cabra (Al Qurum)": "La Cabra Al Qurum Complex Muscat",
+      "La Cabra (Shatti)": "La Cabra Way 2827 Shatti Al Qurum Muscat",
+      "Peridot (Jumeirah Muscat Bay)": "Peridot Jumeirah Muscat Bay Saraya Bandar Jissah Qantab Muscat",
+      "Zuka (Jumeirah Muscat Bay)": "Zuka Jumeirah Muscat Bay Saraya Bandar Jissah Qantab Muscat",
+      "Brezza Restaurant & Rooftop Bar (Jumeirah Muscat Bay)": "Brezza Jumeirah Muscat Bay Saraya Bandar Jissah Qantab Muscat",
+      "Tarini (Jumeirah Muscat Bay)": "Tarini Jumeirah Muscat Bay Saraya Bandar Jissah Qantab Muscat",
+      "Anzo (Jumeirah Muscat Bay)": "Anzo Jumeirah Muscat Bay Saraya Bandar Jissah Qantab Muscat",
+      "Amoun (Mövenpick Ghala Muscat)": "Amoun Movenpick Al Maaridh Street Ghala Muscat",
+      "Dates & Co. Café (Mövenpick Ghala Muscat)": "Dates & Co Movenpick Al Maaridh Street Ghala Muscat",
+      "The Watchtower (Mövenpick Ghala Muscat)": "The Watchtower Movenpick Al Maaridh Street Ghala Muscat",
+      "Sidab Sea Tours": "Sidab Sea Tours Marina Bandar Al Rowdha Muscat"
+    },
+    "summary": "Old Muscat museums, an Omani restaurant on the Muttrah Corniche, dolphin and island boat trips, coffee and bakery stops, and hotel dinners and cocktail bars, checked against their own websites.",
+    "highlights": [
+      "National Museum (Oman)",
+      "Bait Al Zubair Museum",
+      "Sidab Sea Tours",
+      "Bait Al Luban"
+    ],
+    "tip": "The National Museum is closed on the first and second days of Eid al-Fitr and Eid al-Adha, and Brezza at Jumeirah Muscat Bay is closed on Sundays, so plan around both.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Eid and Sundays",
+        "copy": "The National Museum's FAQ says it is closed on the first and second days of Eid al-Fitr and Eid al-Adha and open the rest of the year. Brezza at Jumeirah Muscat Bay is closed on Sundays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Museum prices",
+        "copy": "Bait Al Zubair Museum lists entry at 3.200 OMR for foreign visitors and 1.100 OMR for Omani and GCC nationals, with children free. At the National Museum, Omani citizens, residents and AGCC citizens over 60 enter free."
+      },
+      {
+        "label": "Booking",
+        "value": "Book or walk in",
+        "copy": "Brezza and Peridot take reservations by email or phone, and Bait Al Luban asks you to book by email. Tarini does not accept reservations, and Anzo says reservations are not required."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress and age",
+        "copy": "Peridot, Brezza, Tarini and Anzo ask for smart casual dress, and Zuka for casual chic. Sidab Sea Tours' Dimaniyat Islands trip does not take children under 3 and needs at least six passengers, according to its website (footer dated 2025)."
+      }
+    ],
+    "dek": "Book Brezza ahead, arrive at Tarini without a reservation, and check museum hours on the day, as the National Museum's own pages disagree.",
+    "intro": [
+      "This guide covers Old Muscat, the Muttrah Corniche and the coast south-east of the centre, using only places whose own websites could be read. In Old Muscat, the National Museum stands on As Sa'idyyah School Street, opposite Al Alam Palace. Its FAQ says it is closed only on the first and second days of Eid al-Fitr and Eid al-Adha, but its pages give two different sets of daily hours, so check before you go. Entry is free for Omani citizens, residents and AGCC citizens over 60, and the Chado Tea Lounge inside serves snacks and hot drinks only.",
+      "Bait Al Zubair Museum, also on Al Saidiya Street, lists tickets at 3.200 OMR for foreign visitors and 1.100 OMR for Omani and GCC nationals, with children free; its website does not publish opening hours. Zafran Café, part of the museum, describes itself as a quiet space for coffee and Omani and international dishes, suited to breakfast or lunch. On the Muttrah Corniche, Bait Al Luban on Al Mina Street serves Omani dishes such as shuwa, which its menu describes as meat roasted in an underground firepit for over six hours, and you book by email.",
+      "For time on the water, Sidab Sea Tours operates from Marina Bandar Al Rowdha. Its website, whose footer is dated 2025, lists two-hour dolphin-watching trips at 07:45 and 09:45 and says sightings are not guaranteed. Its Dimaniyat Islands snorkelling day includes permits and a picnic lunch, needs at least six passengers and does not take children under 3. For coffee, La Cabra (Shatti) on Way 2827 opens at 8 AM every day, and its Al Qurum branch is a bakery that uses local spices and ingredients.",
+      "For a longer evening, Jumeirah Muscat Bay at Bandar Jissah has several venues in one hotel. Brezza, on the sixth floor, is an Italian and Mediterranean restaurant with a rooftop bar; it is closed on Sundays and asks for smart casual dress. Zuka serves Mediterranean food and seafood by the beach, with lunch and dinner daily, while Anzo serves cocktails in the fifth-floor lobby lounge and says reservations are not required. Tarini, a terrace for tea, coffee and pastries, does not take reservations. In Ghala, the Mövenpick adds Amoun, Dates & Co. Café and The Watchtower bar."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the National Museum in Old Muscat, which is closed only on the first and second days of Eid al-Fitr and Eid al-Adha, then visit Bait Al Zubair Museum on Al Saidiya Street."
+      ],
+      [
+        "A slower morning",
+        "La Cabra (Shatti) opens at 8 AM every day, and Peridot at Jumeirah Muscat Bay lists breakfast from 07:00."
+      ],
+      [
+        "Before booking",
+        "Brezza is closed on Sundays and takes reservations by email or phone, while Tarini does not accept reservations."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and ticket details do not guarantee availability. Only 16 places could be confirmed, below the 25-35 target, because many major Muscat sites refused automated reading or failed: Royal Opera House Muscat and Al Angham (certificate error), Bait Muzna Gallery (expired certificate), The Chedi, Shangri-La, InterContinental, Grand Hyatt, Park Inn by Radisson, Grand Millennium and Ghalya's Museum (HTTP 403), Al Bustan Palace (refused by marriott.com), Ubhar (server error), Kargeen Caffe (connection failure), Muscat Municipality's site (no readable content, so Bait Al Baranda, Qurum Natural Park and the Oman Botanic Garden were not checked), and Mandarin Oriental and Kempinski (no venue details readable). The Sultan Qaboos Grand Mosque was left out because its official site gives no exact address. No market or park could be confirmed. Several places are published only partially: Bait Al Zubair Museum, Zafran Café, Amoun, Dates & Co. Café and The Watchtower publish no opening hours; the National Museum, Peridot, Tarini, Anzo and Brezza give conflicting hours on their own pages; Bait Al Luban's hours come from a site whose latest dated item is from 2015, and Sidab Sea Tours' trip times come from a site with a 2025 footer.",
+  "injectionLikeText": []
+}

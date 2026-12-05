@@ -15748,4 +15748,101 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Muscat, Oman: source review of 2026-12-05 (docs/content-research/muscat-2026-12-05.md).
+  {
+    const cityKey = "Muscat, Oman";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["National Museum (Oman)","Bait Al Zubair Museum","Sidab Sea Tours"],
+      bestFirstTimers: ["National Museum (Oman)","Bait Al Zubair Museum","Bait Al Luban","Sidab Sea Tours"],
+      bestRestaurants: ["Bait Al Luban","Peridot (Jumeirah Muscat Bay)","Zuka (Jumeirah Muscat Bay)","Brezza Restaurant & Rooftop Bar (Jumeirah Muscat Bay)"],
+      bestBudget: ["Bait Al Zubair Museum","La Cabra (Al Qurum)","Zafran Café (Bait Al Zubair)"],
+      bestLuxury: ["Brezza Restaurant & Rooftop Bar (Jumeirah Muscat Bay)","Peridot (Jumeirah Muscat Bay)","Anzo (Jumeirah Muscat Bay)","Tarini (Jumeirah Muscat Bay)"],
+      bestCouples: ["Brezza Restaurant & Rooftop Bar (Jumeirah Muscat Bay)","Zuka (Jumeirah Muscat Bay)","Anzo (Jumeirah Muscat Bay)","Bait Al Luban"],
+      bestKids: ["Sidab Sea Tours","National Museum (Oman)","Peridot (Jumeirah Muscat Bay)"],
+      bestSolo: ["La Cabra (Shatti)","Chado Tea Lounge (National Museum)","Bait Al Zubair Museum","Tarini (Jumeirah Muscat Bay)"],
+      bestUnique: ["Sidab Sea Tours","Bait Al Luban","Dates & Co. Café (Mövenpick Ghala Muscat)"],
+      bestBreakfast: ["Peridot (Jumeirah Muscat Bay)","La Cabra (Al Qurum)","La Cabra (Shatti)","Zafran Café (Bait Al Zubair)"],
+      bestLunch: ["Zuka (Jumeirah Muscat Bay)","Bait Al Luban","Amoun (Mövenpick Ghala Muscat)","Zafran Café (Bait Al Zubair)"],
+      bestDinner: ["Brezza Restaurant & Rooftop Bar (Jumeirah Muscat Bay)","Bait Al Luban","Peridot (Jumeirah Muscat Bay)","Zuka (Jumeirah Muscat Bay)"],
+      bestCocktails: ["Brezza Restaurant & Rooftop Bar (Jumeirah Muscat Bay)","Anzo (Jumeirah Muscat Bay)","Zuka (Jumeirah Muscat Bay)","The Watchtower (Mövenpick Ghala Muscat)"],
+      bestBakeries: ["La Cabra (Al Qurum)","Dates & Co. Café (Mövenpick Ghala Muscat)","Tarini (Jumeirah Muscat Bay)"],
+      bestCoffee: ["La Cabra (Shatti)","La Cabra (Al Qurum)","Chado Tea Lounge (National Museum)","Tarini (Jumeirah Muscat Bay)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "National Museum (Oman)": "National Museum As Sa'idyyah School Street Muscat",
+      "Bait Al Zubair Museum": "Bait Al Zubair Museum Al Saidiya Street Muscat",
+      "Sidab Sea Tours": "Sidab Sea Tours Marina Bandar Al Rowdha Muscat",
+      "Bait Al Luban": "Bait Al Luban Al Mina Street Muttrah Corniche Muscat",
+      "Peridot (Jumeirah Muscat Bay)": "Peridot Jumeirah Muscat Bay Saraya Bandar Jissah Qantab Muscat",
+      "Zuka (Jumeirah Muscat Bay)": "Zuka Jumeirah Muscat Bay Saraya Bandar Jissah Qantab Muscat",
+      "Brezza Restaurant & Rooftop Bar (Jumeirah Muscat Bay)": "Brezza Jumeirah Muscat Bay Saraya Bandar Jissah Qantab Muscat",
+      "La Cabra (Al Qurum)": "La Cabra Al Qurum Complex Muscat",
+      "Zafran Café (Bait Al Zubair)": "Zafran Cafe Bait Al Zubair Al Saidiya Street Muscat",
+      "Anzo (Jumeirah Muscat Bay)": "Anzo Jumeirah Muscat Bay Saraya Bandar Jissah Qantab Muscat",
+      "Tarini (Jumeirah Muscat Bay)": "Tarini Jumeirah Muscat Bay Saraya Bandar Jissah Qantab Muscat",
+      "La Cabra (Shatti)": "La Cabra Way 2827 Shatti Al Qurum Muscat",
+      "Chado Tea Lounge (National Museum)": "Chado Tea Lounge National Museum As Sa'idyyah School Street Muscat",
+      "Dates & Co. Café (Mövenpick Ghala Muscat)": "Dates & Co Movenpick Al Maaridh Street Ghala Muscat",
+      "Amoun (Mövenpick Ghala Muscat)": "Amoun Movenpick Al Maaridh Street Ghala Muscat",
+      "The Watchtower (Mövenpick Ghala Muscat)": "The Watchtower Movenpick Al Maaridh Street Ghala Muscat"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Muscat" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Old Muscat museums, an Omani restaurant on the Muttrah Corniche, dolphin and island boat trips, coffee and bakery stops, and hotel dinners and cocktail bars, checked against their own websites.";
+    cityGuide.highlights = ["National Museum (Oman)","Bait Al Zubair Museum","Sidab Sea Tours","Bait Al Luban"];
+    cityGuide.tip = "The National Museum is closed on the first and second days of Eid al-Fitr and Eid al-Adha, and Brezza at Jumeirah Muscat Bay is closed on Sundays, so plan around both.";
+    data.destinationFacts[cityKey] = "The National Museum is closed on the first and second days of Eid al-Fitr and Eid al-Adha, and Brezza at Jumeirah Muscat Bay is closed on Sundays, so plan around both.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Old Muscat museums, an Omani restaurant on the Muttrah Corniche, dolphin and island boat trips, coffee and bakery stops, and hotel dinners and cocktail bars, checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Eid and Sundays",
+        "copy": "The National Museum's FAQ says it is closed on the first and second days of Eid al-Fitr and Eid al-Adha and open the rest of the year. Brezza at Jumeirah Muscat Bay is closed on Sundays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Museum prices",
+        "copy": "Bait Al Zubair Museum lists entry at 3.200 OMR for foreign visitors and 1.100 OMR for Omani and GCC nationals, with children free. At the National Museum, Omani citizens, residents and AGCC citizens over 60 enter free."
+      },
+      {
+        "label": "Booking",
+        "value": "Book or walk in",
+        "copy": "Brezza and Peridot take reservations by email or phone, and Bait Al Luban asks you to book by email. Tarini does not accept reservations, and Anzo says reservations are not required."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress and age",
+        "copy": "Peridot, Brezza, Tarini and Anzo ask for smart casual dress, and Zuka for casual chic. Sidab Sea Tours' Dimaniyat Islands trip does not take children under 3 and needs at least six passengers, according to its website (footer dated 2025)."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book Brezza ahead, arrive at Tarini without a reservation, and check museum hours on the day, as the National Museum's own pages disagree.",
+      intro: [
+        "This guide covers Old Muscat, the Muttrah Corniche and the coast south-east of the centre, using only places whose own websites could be read. In Old Muscat, the National Museum stands on As Sa'idyyah School Street, opposite Al Alam Palace. Its FAQ says it is closed only on the first and second days of Eid al-Fitr and Eid al-Adha, but its pages give two different sets of daily hours, so check before you go. Entry is free for Omani citizens, residents and AGCC citizens over 60, and the Chado Tea Lounge inside serves snacks and hot drinks only.",
+        "Bait Al Zubair Museum, also on Al Saidiya Street, lists tickets at 3.200 OMR for foreign visitors and 1.100 OMR for Omani and GCC nationals, with children free; its website does not publish opening hours. Zafran Café, part of the museum, describes itself as a quiet space for coffee and Omani and international dishes, suited to breakfast or lunch. On the Muttrah Corniche, Bait Al Luban on Al Mina Street serves Omani dishes such as shuwa, which its menu describes as meat roasted in an underground firepit for over six hours, and you book by email.",
+        "For time on the water, Sidab Sea Tours operates from Marina Bandar Al Rowdha. Its website, whose footer is dated 2025, lists two-hour dolphin-watching trips at 07:45 and 09:45 and says sightings are not guaranteed. Its Dimaniyat Islands snorkelling day includes permits and a picnic lunch, needs at least six passengers and does not take children under 3. For coffee, La Cabra (Shatti) on Way 2827 opens at 8 AM every day, and its Al Qurum branch is a bakery that uses local spices and ingredients.",
+        "For a longer evening, Jumeirah Muscat Bay at Bandar Jissah has several venues in one hotel. Brezza, on the sixth floor, is an Italian and Mediterranean restaurant with a rooftop bar; it is closed on Sundays and asks for smart casual dress. Zuka serves Mediterranean food and seafood by the beach, with lunch and dinner daily, while Anzo serves cocktails in the fifth-floor lobby lounge and says reservations are not required. Tarini, a terrace for tea, coffee and pastries, does not take reservations. In Ghala, the Mövenpick adds Amoun, Dates & Co. Café and The Watchtower bar."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the National Museum in Old Muscat, which is closed only on the first and second days of Eid al-Fitr and Eid al-Adha, then visit Bait Al Zubair Museum on Al Saidiya Street."
+        ],
+        [
+          "A slower morning",
+          "La Cabra (Shatti) opens at 8 AM every day, and Peridot at Jumeirah Muscat Bay lists breakfast from 07:00."
+        ],
+        [
+          "Before booking",
+          "Brezza is closed on Sundays and takes reservations by email or phone, while Tarini does not accept reservations."
+        ]
+      ],
+      trust: "All 16 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

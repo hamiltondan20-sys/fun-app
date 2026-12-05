@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 150.
+- Source-verified (complete dated evidence format): 151.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 287.
-- Published destinations: 222; country hubs: 20; sitemap URLs: 251.
+- Held back: 286.
+- Published destinations: 223; country hubs: 20; sitemap URLs: 252.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -333,7 +333,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Mount Kailash, China | mount-kailash | classifier-passed | not-reviewed | 0 | 5 | 15 | 3 | None |
 | Mumbai, India | mumbai | source-verified | source-checked | 25 | 50 | 15 | 15 | None |
 | Munich, Germany | munich | source-verified | source-checked | 15 | 25 | 15 | 15 | None |
-| Muscat, Oman | muscat | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Muscat, Oman | muscat | source-verified | source-checked | 16 | 48 | 15 | 15 | None |
 | Mykonos, Greece | mykonos | classifier-passed | not-reviewed | 0 | 5 | 15 | 3 | None |
 | Nadi, Fiji | nadi | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Nagoya, Japan | nagoya | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
