@@ -13853,4 +13853,103 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 24 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Goa, India: source review of 2026-12-04 (docs/content-research/goa-2026-12-04.md).
+  {
+    const cityKey = "Goa, India";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Museum of Christian Art","Goa State Museum","Museum of Goa","Goa Science Centre & Planetarium"],
+      bestFirstTimers: ["Goa State Museum","Museum of Christian Art","Caravela Cafe & Bistro (Panjim)","The Fisherman's Wharf (Panjim)"],
+      bestRestaurants: ["Martin's Corner","Deck 88 (Astor Goa)","The Fisherman's Wharf (Panjim)","Britto's"],
+      bestBudget: ["Goa State Museum","Goa Science Centre & Planetarium","Museum of Goa"],
+      bestLuxury: ["Marbela Beach (Meso and beach club)","Deck 88 (Astor Goa)","Ciaran's (Palolem)"],
+      bestCouples: ["Marbela Beach (Meso and beach club)","Ciaran's (Palolem)","Martin's Corner"],
+      bestKids: ["Goa Science Centre & Planetarium","Museum of Goa","Tropical Spice Plantation"],
+      bestSolo: ["Artjuna (Anjuna)","Caravela Cafe & Bistro (Panjim)","Museum of Christian Art","Goa State Museum"],
+      bestUnique: ["Tropical Spice Plantation","Museum of Christian Art","Museum of Goa"],
+      bestBreakfast: ["Artjuna (Anjuna)","Navtara (Panaji)","Deck 88 (Astor Goa)","Caravela Cafe & Bistro (Panjim)"],
+      bestLunch: ["Martin's Corner","The Fisherman's Wharf (Anjuna-Vagator)","Navtara (Panaji)","Bhakti Kutir (Palolem)"],
+      bestDinner: ["The Fisherman's Wharf (Panjim)","Martin's Corner","Britto's","Bhakti Kutir (Palolem)"],
+      bestCocktails: ["Ciaran's (Palolem)","Marbela Beach (Meso and beach club)","Britto's"],
+      bestBakeries: ["Astor Baking Company","Artjuna (Anjuna)"],
+      bestCoffee: ["Caravela Cafe & Bistro (Panjim)","Artjuna (Panjim)","Artjuna (Anjuna)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Museum of Christian Art": "Museum of Christian Art Convent of Santa Monica Holy Hill Old Goa",
+      "Goa State Museum": "Goa State Museum Adil Shah Palace Panaji Goa",
+      "Museum of Goa": "Museum of Goa Plot 79 Pilerne Industrial Estate Goa",
+      "Goa Science Centre & Planetarium": "Goa Science Centre Marine Highway Miramar Panaji Goa",
+      "Caravela Cafe & Bistro (Panjim)": "Caravela Cafe & Bistro 27 31st January Road Panaji Goa",
+      "The Fisherman's Wharf (Panjim)": "The Fisherman's Wharf 18th June Road Campal Panaji Goa",
+      "Martin's Corner": "Martin's Corner Binwaddo Betalbatim Goa",
+      "Deck 88 (Astor Goa)": "Deck 88 Astor Goa 22/7 Bammon Vaddo Candolim Goa",
+      "Britto's": "Britto's Calangute-Baga Road Saunta Vaddo Baga Goa",
+      "Marbela Beach (Meso and beach club)": "Marbela Beach 782 Gawdewada Morjim-Ashvem Road Morjim Goa",
+      "Ciaran's (Palolem)": "Ciarans 9/233/A1 Ward IX Palolem Canacona Goa",
+      "Tropical Spice Plantation": "Tropical Spice Plantation Arla Bazar Keri Ponda Goa",
+      "Artjuna (Anjuna)": "Artjuna 972 Market Road Monteiro Vaddo Anjuna Goa",
+      "Navtara (Panaji)": "Navtara Municipal Market Area Panaji Goa",
+      "The Fisherman's Wharf (Anjuna-Vagator)": "The Fisherman's Wharf H. No. 628 Anjuna Bardez Goa",
+      "Bhakti Kutir (Palolem)": "Bhakti Kutir 296 Colomb Palolem Canacona Goa",
+      "Astor Baking Company": "Astor Baking Company Astor Goa 22/7 Bammon Vaddo Candolim Goa",
+      "Artjuna (Panjim)": "Artjuna Satt Adhar House 18th June Road Panaji Goa"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Goa" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, a spice plantation and coastal restaurants, cafés, a bakery and beach bars from Panaji to Palolem, checked against their own websites.";
+    cityGuide.highlights = ["Museum of Christian Art","Goa State Museum","Museum of Goa","Goa Science Centre & Planetarium"];
+    cityGuide.tip = "Goa State Museum lists hours Monday to Friday only and Museum of Goa lists hours Tuesday to Sunday, so plan a Tuesday to Friday if you want to see both.";
+    data.destinationFacts[cityKey] = "Goa State Museum lists hours Monday to Friday only and Museum of Goa lists hours Tuesday to Sunday, so plan a Tuesday to Friday if you want to see both.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, a spice plantation and coastal restaurants, cafés, a bakery and beach bars from Panaji to Palolem, checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check each museum's week",
+        "copy": "Goa State Museum lists hours Monday to Friday only and Museum of Goa lists hours Tuesday to Sunday. Goa Science Centre & Planetarium opens every day except Holi and Diwali, and the Museum of Christian Art says it is open daily."
+      },
+      {
+        "label": "Tickets",
+        "value": "Book a MoCA slot",
+        "copy": "The Museum of Christian Art admits a maximum of 10 visitors at a time: book a slot online and pay at the counter (Rs 100 adults, Rs 50 students). Museum of Goa charges Rs 300 for adults, with a Rs 150 student ticket on Wednesdays, and Goa State Museum is free."
+      },
+      {
+        "label": "Reservations",
+        "value": "Book dinner, walk in for lunch",
+        "copy": "Martin's Corner recommends table reservations, Deck 88's Chef's Table needs at least 24 hours' notice, and Britto's and Marbela's Meso take online bookings. Bhakti Kutir in Palolem welcomes walk-ins but asks large groups to contact it first."
+      },
+      {
+        "label": "Rules",
+        "value": "Travel light at museums",
+        "copy": "At the Museum of Christian Art, large bags, backpacks, umbrellas and water bottles must be left at the counter, and food, drinks, smoking and selfie sticks are not allowed. Goa Science Centre & Planetarium gives last entry at 5.30pm."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan your museum days around their different weekly schedules first, then book dinners on the stretch of coast where you're staying.",
+      intro: [
+        "Goa's capital, Panaji, is a practical base. The Goa State Museum in the Adil Shah Palace has free entry and lists hours Monday to Friday, 9.45am–1.15pm and 2pm–5.30pm. On the Marine Highway at Miramar, the Goa Science Centre & Planetarium opens every day except Holi and Diwali, from 9.30am to 6pm with last entry at 5.30pm, and lists planetarium shows at 11am, 1pm, 3pm and 5pm. For coffee on 31st January Road, Caravela Cafe & Bistro lists 8am–7.30pm daily, and The Fisherman's Wharf on 18th June Road in Campal lists noon to 11pm on its branch page.",
+        "Inland, the Museum of Christian Art occupies the Convent of Santa Monica on Holy Hill in Old Goa. It says it is open daily from 10am to 5pm, with the ticket counter closing at 4.30pm, and admits a maximum of 10 visitors at a time, so book a slot online and pay at the counter. You'll need to leave large bags, backpacks, umbrellas and water bottles at the desk. North of Panaji in Pilerne, the Museum of Goa lists Tuesday–Sunday hours of 10am–6pm; its displays Histories of Goa and Goa Nostalgia are included in the ticket.",
+        "Along the north coast, Artjuna on Market Road in Anjuna lists 7am–10.30pm and says it serves all-day breakfast, lunch and dinner every day of the year, with its own bakery. In Candolim, Astor Goa's Deck 88 takes breakfast bookings from 7.30am to noon and lunch and dinner bookings from 12.30pm to 10.30pm, and its Chef's Table needs 24 hours' notice. Britto's in Baga is open daily from 8.30am to 12.30am throughout the year. At Morjim, Marbela Beach lists its Meso restaurant 11am–11pm and its beach club 11am–10pm daily, and is hosting a New Year's Eve masquerade party on 31 December 2026.",
+        "In the south, Martin's Corner at Betalbatim recommends booking a table; its website, last copyrighted 2020, lists 11.30am–4pm and 6.30pm–11.30pm. At Palolem, the beach shack at Ciaran's has live acoustic music every evening and sunset cocktails, and Bhakti Kutir's restaurant welcomes walk-ins. Inland at Keri in Ponda taluka, the Tropical Spice Plantation's website, last copyrighted 2025, lists 9am–4pm every day of the week."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start in Panaji with the free Goa State Museum, which lists hours Monday to Friday only, then the Goa Science Centre & Planetarium, open every day except Holi and Diwali."
+        ],
+        [
+          "A slower morning",
+          "Artjuna in Anjuna opens at 7am for all-day breakfast, and Astor Baking Company in Candolim lists its daily bakes from 7.30am."
+        ],
+        [
+          "Before booking",
+          "Reserve a Museum of Christian Art slot online because it admits 10 visitors at a time, and book Martin's Corner, which recommends table reservations."
+        ]
+      ],
+      trust: "All 18 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

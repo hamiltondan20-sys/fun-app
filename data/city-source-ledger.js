@@ -5,6 +5,883 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Goa, India": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-04",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Goa is treated as a city guide (the review queue lists it with cities, not regions), covering Panaji, Old Goa, the north coast, Betalbatim, Palolem and Ponda. Only 18 places could be confirmed, below the 25–35 target, because many Goa operators publish no website or only social media pages, and several sites could not be read: Taj, Radisson, Ginger and Panjim Inn pages refused automated reading (403); Goa Chitra, Bomra's, Padaria Prazeres, Palacio do Deao, Art Resort and Bawri had SSL or certificate errors; Mum's Kitchen, Thalassa, Tito's, Cafe Bodega, Cavatina and others failed DNS or connection. None of these failures is evidence of closure. No official page with hours was found for the Basilica of Bom Jesus, Fort Aguada, Reis Magos Fort or the ASI museum in Old Goa, so they are left out. Hours for Martin's Corner (page copyrighted 2020), Tropical Spice Plantation (2025) and The Fisherman's Wharf (Panjim, undated) come from older or undated pages. Astor Baking Company's page shows two different sets of hours; Ciaran's and Bhakti Kutir publish no restaurant hours; Navtara gives its Panaji branch only as \"Municipal Market Area\"; Goa State Museum and Museum of Goa list weekly hours but do not explicitly state their closed days. The bestBakeries list has only two entries.",
+    "sourceUrls": [
+      "docs/content-research/goa-2026-12-04.md",
+      "docs/content-research/goa-2026-12-04.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Goa beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Goa",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Goa historic center or old town",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Panaji",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in Candolim",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from India",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Goa beach or shoreline day and A water-based outing near Goa",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Panaji",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in Candolim",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in Palolem",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Panaji",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near Candolim",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Goa beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Candolim",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Goa",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in Palolem",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Panaji",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Goa",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Panaji",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Candolim",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Panaji",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through Candolim",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near Palolem",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of Palolem",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Goa",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in India",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Panaji",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Goa beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Panaji",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Candolim bakery or market",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Goa beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through Palolem",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Panaji",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around Candolim",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Goa beach or shoreline day and A water-based outing near Goa",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in Palolem",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Panaji",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from India near Candolim",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to Palolem",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Panaji",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Candolim",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Palolem",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Panaji",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Candolim morning market",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Goa beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Panaji",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Candolim",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in Palolem",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Goa Chitra Museum",
+        "url": "https://www.goachitra.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: SSL error (WRONG_VERSION_NUMBER) on https; not bypassed. Not evidence of closure."
+      },
+      {
+        "name": "Mum's Kitchen",
+        "url": "https://www.mumskitchengoa.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: DNS lookup error; not evidence of closure."
+      },
+      {
+        "name": "Thalassa",
+        "url": "https://www.thalassagoa.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: connection refused; not evidence of closure."
+      },
+      {
+        "name": "Alfama (Taj Cidade de Goa)",
+        "url": "https://www.tajhotels.com/en-in/hotels/taj-cidade-de-goa-heritage/restaurants/alfama",
+        "checkedOn": "2026-12-04",
+        "reason": "Site refused automated reading (403); not bypassed."
+      },
+      {
+        "name": "Panjim Inn",
+        "url": "https://www.panjiminn.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Site refused automated reading (403); not bypassed."
+      },
+      {
+        "name": "Frangipani (Radisson Hotel Goa Candolim)",
+        "url": "https://www.radissonhotels.com/en-us/hotels/radisson-goa-candolim/dining/frangipani",
+        "checkedOn": "2026-12-04",
+        "reason": "Site refused automated reading (403); not bypassed."
+      },
+      {
+        "name": "SAL - Local Cuisine (Park Inn by Radisson Goa Candolim)",
+        "url": "https://www.radissonhotels.com/en-us/hotels/park-inn-resort-goa-candolim/dining/sal-local-cuisine",
+        "checkedOn": "2026-12-04",
+        "reason": "Site refused automated reading (403); not bypassed."
+      },
+      {
+        "name": "Qmin (Ginger Goa Candolim)",
+        "url": "https://www.gingerhotels.com/ginger-goa-candolim/dining",
+        "checkedOn": "2026-12-04",
+        "reason": "Site refused automated reading (403); not bypassed."
+      },
+      {
+        "name": "The Black Sheep Bistro",
+        "url": "https://www.blacksheepbistro.in/",
+        "checkedOn": "2026-12-04",
+        "reason": "Page returned nothing readable beyond the domain name."
+      },
+      {
+        "name": "Sunaparanta Goa Centre for the Arts",
+        "url": "https://sunaparanta.org/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: DNS error on sunaparantagoa.org and empty page on sunaparanta.org; not evidence of closure."
+      },
+      {
+        "name": "Bomra's",
+        "url": "https://www.bomras.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Certificate error (unable to verify the first certificate); not bypassed."
+      },
+      {
+        "name": "Padaria Prazeres",
+        "url": "https://padariaprazeres.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Certificate error (hostname does not match certificate); not bypassed."
+      },
+      {
+        "name": "Palacio do Deao",
+        "url": "https://www.palaciododeao.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Certificate error (hostname does not match certificate); not bypassed."
+      },
+      {
+        "name": "Art Resort Goa",
+        "url": "https://www.art-resort-goa.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Certificate error (hostname does not match certificate); not bypassed."
+      },
+      {
+        "name": "Bawri",
+        "url": "https://www.bawri.in/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: SSL error; not bypassed."
+      },
+      {
+        "name": "Souza Lobo",
+        "url": "https://www.souzalobo.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Address shown only as \"Calangute beach, Goa 403 516\"; no hours and no current operating evidence (latest content 2022)."
+      },
+      {
+        "name": "Gunpowder",
+        "url": "https://www.gunpowder.co.in/",
+        "checkedOn": "2026-12-04",
+        "reason": "Homepage shows no address, hours or booking; contact URL returned an image file."
+      },
+      {
+        "name": "Big Foot (Ancestral Goa), Loutolim",
+        "url": "https://bigfootgoa.com/book-tickets/",
+        "checkedOn": "2026-12-04",
+        "reason": "Address published but no hours, prices or current operating evidence beyond a copyright line and a contact form."
+      },
+      {
+        "name": "Splashdown Waterpark",
+        "url": "https://www.splashdowngoa.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Address published but no hours or tariffs on the page read; latest date ©2019."
+      },
+      {
+        "name": "Bean Me Up",
+        "url": "https://www.beanmeup.in/",
+        "checkedOn": "2026-12-04",
+        "reason": "Address published but no hours or current operating evidence."
+      },
+      {
+        "name": "Mojigao",
+        "url": "https://www.mojigao.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Address published but no hours or dated content (copyright 2025)."
+      },
+      {
+        "name": "Basilica of Bom Jesus",
+        "url": "https://stfrancisxavierofficial.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "No operator-run site with hours found; stfrancisxavierofficial.com gives the address but names no operator and lists no visiting or mass times; bomjesus.org redirects to an unrelated site."
+      },
+      {
+        "name": "Archaeological Museum, Old Goa (ASI)",
+        "url": "https://asi.nic.in/",
+        "checkedOn": "2026-12-04",
+        "reason": "ASI homepage read did not include a page for this museum; only third-party listings found."
+      },
+      {
+        "name": "Viva Panjim",
+        "url": "https://www.panjimrestaurants.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Listed domain is parked for sale; no official site found."
+      },
+      {
+        "name": "Nilaya Hermitage",
+        "url": "https://www.nilaya.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Domain redirects to a for-sale page."
+      },
+      {
+        "name": "Fort Tiracol",
+        "url": "https://www.forttiracol.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Site shows only a maintenance notice."
+      },
+      {
+        "name": "Kala Academy",
+        "url": "https://www.kalaacademy.org/",
+        "checkedOn": "2026-12-04",
+        "reason": "No working official site found (kalaacademy.org DNS failure; kalaacademygoa.org redirects to an unrelated site)."
+      },
+      {
+        "name": "Mario Gallery",
+        "url": "https://www.mariodemiranda.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official store site lists no gallery street addresses or opening hours."
+      },
+      {
+        "name": "The Leela Goa",
+        "url": "https://www.theleela.com/the-leela-goa/",
+        "checkedOn": "2026-12-04",
+        "reason": "URL returned the group homepage with no Goa address or outlet details."
+      },
+      {
+        "name": "The LaLiT Golf & Spa Resort Goa",
+        "url": "https://www.thelalit.com/the-lalit-goa/",
+        "checkedOn": "2026-12-04",
+        "reason": "Address published (Raj Baga, Canacona) but no restaurant or bar names or hours on the page read."
+      },
+      {
+        "name": "Ahilya by the Sea",
+        "url": "https://www.ahilyabythesea.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Address and booking engine published, but no dining details to support a meal, bar or cafe entry."
+      },
+      {
+        "name": "Fiesta (Baga)",
+        "url": "https://www.fiestagoa.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Site read is for Fiesta Beach Resort rooms; no restaurant hours and no 2026 content (footer © 2020)."
+      },
+      {
+        "name": "Caravela Cafe & Bistro (Candolim)",
+        "url": "https://caravelacafe.com/contact",
+        "checkedOn": "2026-12-04",
+        "reason": "Contact page gives two conflicting Candolim addresses and hours."
+      },
+      {
+        "name": "Theobroma (Goa outlets)",
+        "url": "https://theobroma.in/pages/theobroma-store-in-goa",
+        "checkedOn": "2026-12-04",
+        "reason": "Store page lists no Goa addresses or hours."
+      },
+      {
+        "name": "Vivenda dos Palhacos",
+        "url": "https://www.vivendagoa.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "No exact address published (only \"Majorda, South Goa\")."
+      },
+      {
+        "name": "Siolim House",
+        "url": "https://www.siolimhouse.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Page read gives no address, dining or booking details."
+      },
+      {
+        "name": "Wildernest",
+        "url": "https://www.wildernest-goa.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Homepage gives no address or visit details."
+      },
+      {
+        "name": "Dudhsagar Plantation",
+        "url": "https://www.dudhsagarplantation.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Address published but no hours and no content newer than December 2023."
+      },
+      {
+        "name": "SinQ venues (Soro, Soho, Shiori)",
+        "url": "https://www.sinq.in/",
+        "checkedOn": "2026-12-04",
+        "reason": "Group page lists venues by town only, no street addresses or hours."
+      },
+      {
+        "name": "GTDC river cruises",
+        "url": "https://goa-tourism.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "GTDC homepage has no cruise jetty, timings or fares."
+      },
+      {
+        "name": "Goa Forest Department sanctuaries",
+        "url": "https://forest.goa.gov.in/",
+        "checkedOn": "2026-12-04",
+        "reason": "Homepage gives no timings or fees for Bhagwan Mahavir, Salim Ali or Dudhsagar."
+      },
+      {
+        "name": "Sahakari Spice Farm",
+        "url": "https://www.sahakarifarms.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Domain redirects to a domain-sale page."
+      },
+      {
+        "name": "Savoi Plantation",
+        "url": "https://www.savoiplantations.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: DNS error."
+      },
+      {
+        "name": "Pousada Tauma",
+        "url": "https://www.pousada-tauma.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: DNS error."
+      },
+      {
+        "name": "Hotel Mandovi",
+        "url": "https://www.hotelmandovigoa.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: socket hang up."
+      },
+      {
+        "name": "Hotel Fidalgo",
+        "url": "https://www.hotelfidalgo-goa.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Domain redirects to an unrelated site."
+      },
+      {
+        "name": "Kokni Kanteen",
+        "url": "https://www.koknikanteen.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Domain shows unrelated game content, not the restaurant."
+      },
+      {
+        "name": "Go With The Flow",
+        "url": "https://www.gowiththeflowgoa.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Domain redirects to an unrelated site."
+      },
+      {
+        "name": "Curlies",
+        "url": "https://www.curliesgoa.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Page returned nothing readable."
+      },
+      {
+        "name": "Antares",
+        "url": "https://antaresgoa.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Site returned 404."
+      },
+      {
+        "name": "Bar Outrigger",
+        "url": "https://www.baroutrigger.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "baroutrigger.com returned 404; baroutrigger.in DNS failure; no official page read."
+      },
+      {
+        "name": "Tito's / Cafe Mambo",
+        "url": "https://www.titosgoa.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: DNS error."
+      },
+      {
+        "name": "Shri Mangueshi Temple",
+        "url": "https://www.shrimangesh.org/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: DNS error on guessed official domain."
+      },
+      {
+        "name": "Cafe Bodega",
+        "url": "https://www.cafebodega.in/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: DNS error."
+      },
+      {
+        "name": "Bombay Coffee Roasters",
+        "url": "https://www.bombaycoffeeroasters.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: DNS error."
+      },
+      {
+        "name": "Infantaria",
+        "url": "https://www.infantaria.in/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: DNS error."
+      },
+      {
+        "name": "Cafe Chocolatti",
+        "url": "https://www.cafechocolatti.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: DNS error."
+      },
+      {
+        "name": "Cavatina",
+        "url": "https://www.cavatina.in/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: DNS error."
+      },
+      {
+        "name": "Hospedaria Venite",
+        "url": "https://www.hospedariavenite.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: DNS error; no official site found."
+      },
+      {
+        "name": "Joseph Bar",
+        "checkedOn": "2026-12-04",
+        "reason": "No official website found (social media only, which is not accepted)."
+      },
+      {
+        "name": "Houses of Goa Museum",
+        "url": "https://www.housesofgoamuseum.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "No official website found; guessed domain DNS failure."
+      },
+      {
+        "name": "Reis Magos Fort",
+        "checkedOn": "2026-12-04",
+        "reason": "No official operator page found; only tourism-board and third-party listings."
+      },
+      {
+        "name": "Fort Aguada",
+        "checkedOn": "2026-12-04",
+        "reason": "No official operator page found (ASI/DGLL); only third-party listings."
+      },
+      {
+        "name": "Palolem Beach Resort",
+        "url": "https://www.palolembeachresort.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: DNS error on guessed domain."
+      },
+      {
+        "name": "Dropadi",
+        "url": "https://www.dropadi.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: DNS error on guessed domain."
+      },
+      {
+        "name": "La Plage",
+        "url": "https://www.laplagegoa.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: DNS error on guessed domain."
+      }
+    ],
+    "placeSources": {
+      "Goa State Museum": {
+        "url": "https://museum.goa.gov.in/",
+        "sourceType": "official public operator (Directorate of Museums, Government of Goa)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Page footer reads \"Last Updated November 20, 2026\"; lists \"Free Entry\" and an announcement of \"The Centenary Celebrations of the artist Mario de Miranda.\""
+      },
+      "Goa Science Centre & Planetarium": {
+        "url": "https://gscgoa.org/plan-a-visit/opening-hours/",
+        "sourceType": "official public operator (National Council of Science Museums, Ministry of Culture)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Current ticket-rate page (copyright 2026) lists Science Centre entry Rs 50 and Planetarium Rs 50; opening-hours page lists daily planetarium shows at 11:00, 13:00, 15:00 and 17:00 and 3D shows."
+      },
+      "Museum of Christian Art": {
+        "url": "https://www.museumofchristianart.com/book-tickets",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Online slot booking (10:00 to 16:30) with \"Museum admission: Rs. 100 per adult, Rs 50 per student\"; \"We restrict the number of visitors to the Museum to a maximum of 10 persons at a time.\""
+      },
+      "Museum of Goa": {
+        "url": "https://www.museumofgoa.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Lists exhibitions \"Histories of Goa\" and \"Goa Nostalgia\" from 31 October 2026 to 31 October 2036, \"Included in MOG Ticket\", plus a December 2026 Children's Art Studio; tickets Adults Rs 300, Wednesday student ticket Rs 150."
+      },
+      "Tropical Spice Plantation": {
+        "url": "https://www.tropicalspiceplantation.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Publishes an hours notice for every day of the week and a \"Request for quotes\" contact route; page copyright 2025, no 2026-dated content."
+      },
+      "Artjuna (Anjuna)": {
+        "url": "https://www.artjuna.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Says it is \"open for all day breakfast, lunch and dinner, every day, all year round\" and lists an \"ARTJUNA BAKERY\" section and \"homemade baked goods\"; outlet images uploaded March 2026."
+      },
+      "Artjuna (Panjim)": {
+        "url": "https://www.artjuna.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Listed among current outlets with published timing on the brand's outlet list (which also marks a Hyderabad outlet \"Opening soon\")."
+      },
+      "Caravela Cafe & Bistro (Panjim)": {
+        "url": "https://caravelacafe.com/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Contact page (copyright 2026) publishes branch hours for Panjim, Candolim, Margao and Varca."
+      },
+      "Navtara (Panaji)": {
+        "url": "https://navtara.in/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Contact page (copyright 2026) lists ten Goa branches with hours and a \"Book a table\" link: \"Reserve your spot now.\""
+      },
+      "Deck 88 (Astor Goa)": {
+        "url": "https://www.astorgoa.com/dining/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Dining page (copyright 2026) takes reservations and recommends booking Deck 88 and the Chef's Table in advance; the Chef's Table needs at least 24 hours' notice."
+      },
+      "Astor Baking Company": {
+        "url": "https://www.astorgoa.com/dining/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Listed on the hotel's current dining page as \"BAKED FRESH DAILY\"."
+      },
+      "Britto's": {
+        "url": "https://brittosgoa.com/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Online reservation form (\"Make an Online Reservation\"); footer \"Copyright © 2026, Brittos Bar and Restaurant\"; \"(Open throughout the year)\"."
+      },
+      "Martin's Corner": {
+        "url": "https://www.martinscornergoa.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Hours notice and \"Table Reservations Recommended\" with a Book Now link; page copyright 2020, no 2026-dated content."
+      },
+      "The Fisherman's Wharf (Panjim)": {
+        "url": "https://www.thefishermanswharf.in/panjim-goa",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Branch page publishes weekly hours; no dated content (images dated July 2023)."
+      },
+      "The Fisherman's Wharf (Anjuna-Vagator)": {
+        "url": "https://www.thefishermanswharf.in/anjuna-goa",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Branch page publishes weekly hours and includes an image dated 10 January 2026."
+      },
+      "Marbela Beach (Meso and beach club)": {
+        "url": "https://www.marbelabeach.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Online table booking for Meso; New Year's Eve \"Masquerade Party\" on 31 December 2026 with presale sign-up; weekly \"Noon to Moon\" (Saturdays) and \"White Sunday\" events, 12 PM to 10 PM."
+      },
+      "Ciaran's (Palolem)": {
+        "url": "https://www.ciarans.com/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Homepage (\"© 2026 Ciarans\", images dated July–August 2026) describes The Beach Shack with \"Live acoustic music every evening\" and sunset cocktails, and a WhatsApp booking route noting \"Limited dates.\""
+      },
+      "Bhakti Kutir (Palolem)": {
+        "url": "https://www.bhaktikutir.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Live booking engine (\"Book Now\") and restaurant note: \"Walk-ins are welcome; please contact us for large group bookings or special dietary needs.\" No 2026-dated content."
+      }
+    }
+  },
   "Interlaken, Switzerland": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-04",
