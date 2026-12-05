@@ -5,6 +5,245 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Palawan, Philippines": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-05",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and dining details do not guarantee availability, and island transfers depend on weather. The Underground River's two pages give different tour hours (8:30–3:30 on the homepage, 8:00 a.m.–4:00 p.m. in the 9 January 2026 notice), and a February 2026 advisory about a new guest-handling procedure at Sabang Wharf shows its instructions only as images that could not be read. Hours were not published for Lagen, Pangulasian, Amanpulo, Busuanga Bay Lodge, Cauayan Island Resort, El Nido Boutique Artcafe or the Kawayan Bar. Amanpulo's Beach Club, Lagoon Club and Picnic Grove are open seasonally without a stated season, so they were left out. Several sites could not be read or used: elnido.gov.ph and madmonkeyhostels.com (HTTP 403), huma-island.com and artcafeelnido.com (did not resolve), humaisland.com (empty), lio.ph (parked domain) and thenestelnido.com (redirects to Facebook). No official source was found for Coron's wreck dives, Kayangan Lake or El Nido's lagoon tours, and no bakery or dedicated coffee shop could be confirmed, so those categories are empty.",
+    "sourceUrls": [
+      "docs/content-research/palawan-2026-12-05.md",
+      "docs/content-research/palawan-2026-12-05.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "El Nido lagoons",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coron wrecks",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place (no single operator site)"
+      },
+      {
+        "name": "Lagoon boat day / Island snorkel route / Underground River outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place (the Underground River itself is confirmed as Puerto Princesa Subterranean River National Park)"
+      },
+      {
+        "name": "All other input entries (e.g. \"fresh seafood by the water\", \"A cafe near Coron\", \"Local bakery near El Nido\", \"Sunset drinks near El Nido\")",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Miniloc, El Nido",
+        "url": "https://ayalalandhospitality.com/en/el-nido",
+        "checkedOn": "2026-12-05",
+        "reason": "official site: \"The resort is closed temporarily for essential repairs\", no reopening date"
+      },
+      {
+        "name": "Beach Club (Amanpulo)",
+        "url": "https://www.aman.com/resorts/amanpulo/dining",
+        "checkedOn": "2026-12-05",
+        "reason": "official page says \"Open seasonally\" without stating the season; cannot confirm it is open now"
+      },
+      {
+        "name": "The Lagoon Club (Amanpulo)",
+        "url": "https://www.aman.com/resorts/amanpulo/dining",
+        "checkedOn": "2026-12-05",
+        "reason": "official page says \"open seasonally\" without stating the season"
+      },
+      {
+        "name": "The Picnic Grove (Amanpulo)",
+        "url": "https://www.aman.com/resorts/amanpulo/dining",
+        "checkedOn": "2026-12-05",
+        "reason": "official page says \"open seasonally\" without stating the season"
+      },
+      {
+        "name": "Sheridan Beach Resort & Spa",
+        "url": "https://www.sheridanbeachresort.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "own site stale (\"Packages and Promos 2020\", © 2015); the Sabang property now appears as Four Points by Sheraton Palawan, which is confirmed instead"
+      },
+      {
+        "name": "Two Seasons Coron (Sulu Restaurant, Bahura Bar)",
+        "url": "https://www.twoseasonsresorts.com/coron",
+        "checkedOn": "2026-12-05",
+        "reason": "address given (Malaroyroy Peninsula, Bulalacao Island, Coron) but no current operating evidence beyond a 2026 copyright line; no hours, menu or booking notice"
+      },
+      {
+        "name": "Discovery Coron (formerly Club Paradise Palawan)",
+        "url": "https://www.clubparadisepalawan.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "homepage gives no address beyond \"Coron, Palawan\" and no dated, menu or hours content"
+      },
+      {
+        "name": "Huma Island Resort",
+        "url": "https://www.humaisland.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "www.huma-island.com does not resolve (ENOTFOUND); www.humaisland.com returned an empty page"
+      },
+      {
+        "name": "Mad Monkey El Nido",
+        "url": "https://madmonkeyhostels.com/el-nido/",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 403 on automated fetch; not bypassed"
+      },
+      {
+        "name": "Happiness Beach Bar El Nido",
+        "url": "https://www.happinessphilippines.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "official site lists no address, hours or menu for El Nido"
+      },
+      {
+        "name": "The Nest El Nido / The Nesting Table",
+        "url": "https://www.thenestelnido.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "official domain redirects to a Facebook page (social media not accepted)"
+      },
+      {
+        "name": "Lio Tourism Estate (Shops@Lio, Kalye Artisano)",
+        "url": "https://www.lio.ph/",
+        "checkedOn": "2026-12-05",
+        "reason": "lio.ph redirects to a parked domain; no official page read"
+      },
+      {
+        "name": "El Nido Art Café (artcafeelnido.com)",
+        "url": "https://www.artcafeelnido.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "domain does not resolve (ENOTFOUND)"
+      },
+      {
+        "name": "El Nido municipal tourism / eco-tourism fee",
+        "url": "https://elnido.gov.ph/",
+        "checkedOn": "2026-12-05",
+        "reason": "elnido.gov.ph returned HTTP 403; not bypassed"
+      },
+      {
+        "name": "Municipality of Coron (Kayangan Lake, environmental fees)",
+        "url": "https://coron.gov.ph/",
+        "checkedOn": "2026-12-05",
+        "reason": "official municipal homepage has no tourism, fee or address details; tourism site visitcoron.ph is a tourism board, not accepted"
+      },
+      {
+        "name": "Palawan Provincial Government visitor sites (Palawan Museum etc.)",
+        "url": "https://www.palawan.gov.ph/",
+        "checkedOn": "2026-12-05",
+        "reason": "palawan.gov.ph lists no visitor sites, addresses or hours"
+      },
+      {
+        "name": "Ka Lui, Kinabuch's Grill & Bar (Puerto Princesa)",
+        "checkedOn": "2026-12-05",
+        "reason": "no official website found; only review sites and blogs"
+      },
+      {
+        "name": "Hue Hotels and Resorts Puerto Princesa",
+        "url": "https://www.huehotels.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "huehotels.com redirects to an unrelated Vietnam hotels site"
+      }
+    ],
+    "placeSources": {
+      "Puerto Princesa Subterranean River National Park": {
+        "url": "https://undergroundriver.puertoprincesa.ph/notice-to-the-public/notice-to-the-public/",
+        "sourceType": "official public operator (City Government of Puerto Princesa / Protected Area Management Board)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Notice dated January 9, 2026: \"All persons are required to secure a Visitor Entry Permit at the Underground River Booking Office before going to the Park\", with a \"NO PERMIT, NO ENTRY POLICY\" and a \"900 visitors a day carrying capacity\". The homepage lists the jungle trek from Sabang as \"Temporary closed for renovation\" with no reopening date."
+      },
+      "Lagen, El Nido": {
+        "url": "https://ayalalandhospitality.com/en/el-nido/hotels/lagen",
+        "sourceType": "operator's own site (El Nido Resorts, Ayala Land Hospitality)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Page shows \"Two MICHELIN Keys 2026\" and a \"2026 Hotel Design – Asia Pacific Award\", with live booking. Guests arrive at Lio Airport and take a \"30-minute boat transfer\"."
+      },
+      "Pangulasian, El Nido": {
+        "url": "https://ayalalandhospitality.com/en/el-nido/hotels/pangulasian-el-nido",
+        "sourceType": "operator's own site (El Nido Resorts, Ayala Land Hospitality)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Page shows \"One MICHELIN Key 2026\" and Destinasian Readers' Choice Awards 2026; land and boat transfers from Lio Airport are included in every stay. 42 villas, diving and a marine sanctuary."
+      },
+      "Amanpulo": {
+        "url": "https://www.aman.com/resorts/amanpulo",
+        "sourceType": "operator's own site (Aman)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "What's On lists \"Kitesurfing season beginning on 1 December 2026\" and a current \"Extend Your Stay\" offer. Guests fly from Clark on a 12-seat turboprop, about 90 minutes each way, to the resort's private airstrip."
+      },
+      "Clubhouse Restaurant (Amanpulo)": {
+        "url": "https://www.aman.com/resorts/amanpulo/dining",
+        "sourceType": "operator's own site (Aman)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current dining page: Filipino and international, \"blending Filipino specialities with Southeast Asian favourites\"; poolside dining \"is available throughout the day\". Reservations by phone."
+      },
+      "Kawayan Bar (Amanpulo)": {
+        "url": "https://www.aman.com/resorts/amanpulo/dining",
+        "sourceType": "operator's own site (Aman)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current dining page: \"floating bamboo bar, purpose built for all-day lounging between bouts of swimming and snorkelling\"; \"Incremental charges will apply.\""
+      },
+      "Seda Lio": {
+        "url": "https://ayalalandhospitality.com/en/seda/hotels/seda-lio-palawan",
+        "sourceType": "operator's own site (Seda Hotels, Ayala Land Hospitality)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current offers include festive dining and a New Year's countdown to 2027; TripAdvisor Travelers' Choice 2026 badge. 153 rooms, children's playground and playroom, sea turtle conservation with the El Nido Marine Turtle Conservation Network."
+      },
+      "Misto Restaurant (Seda Lio)": {
+        "url": "https://ayalalandhospitality.com/en/seda/hotels/seda-lio-palawan/dining",
+        "sourceType": "operator's own site (Seda Hotels, Ayala Land Hospitality)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current dining page lists Misto, international cuisine, with views of Lio's beaches; \"Reserve A Table\" booking and reservation lines open 10:00 AM to 10:00 PM."
+      },
+      "Pool Bar (Seda Lio)": {
+        "url": "https://ayalalandhospitality.com/en/seda/hotels/seda-lio-palawan/dining",
+        "sourceType": "operator's own site (Seda Hotels, Ayala Land Hospitality)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current dining page lists the Pool Bar, promoted for sunset gatherings and casual evenings, with table reservations."
+      },
+      "Four Points by Sheraton Palawan Puerto Princesa": {
+        "url": "https://www.marriott.com/en-us/hotels/ppsfp-four-points-palawan-puerto-princesa/dining/",
+        "sourceType": "operator's own site (Marriott)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current Marriott page (© 1996–2026) lists daily restaurant and bar hours, room service and a complimentary buffet breakfast for hotel guests \"daily from 6:00 to 10:00 AM\"."
+      },
+      "Evolution (Four Points Palawan)": {
+        "url": "https://www.marriott.com/en-us/hotels/ppsfp-four-points-palawan-puerto-princesa/dining/",
+        "sourceType": "operator's own site (Marriott)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "All-day restaurant, international with a local-inspired menu; buffet breakfast with \"bakery, noodle, and egg stations\"; casual dress code; table bookings on +63 48-5509000. Breakfast is open to non-guests for a fee."
+      },
+      "Pool Bar (Four Points Palawan)": {
+        "url": "https://www.marriott.com/en-us/hotels/ppsfp-four-points-palawan-puerto-princesa/dining/",
+        "sourceType": "operator's own site (Marriott)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Located in the middle of the hotel's pool\", serving snacks, finger food and drinks."
+      },
+      "Busuanga Bay Lodge": {
+        "url": "https://www.busuangabaylodge.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Live \"Book Now\" booking link, front desk and reservations contacts; 38 rooms and 3 private two-bedroom villas. No 2026-dated item on the homepage."
+      },
+      "Pavilion (Busuanga Bay Lodge)": {
+        "url": "https://www.busuangabaylodge.com/dining/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current dining page: all-day clubhouse restaurant serving breakfast, lunch and dinner, with ingredients from the resort's farm and local farmers; in-room dining 6:00 am to 9:30 pm."
+      },
+      "Cauayan Island Resort": {
+        "url": "https://www.cauayanresort.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Live online booking with December 2026 dates and per-villa \"from\" rates (Lagoon Villa from PHP 43,000 a night); 2026 award badge. Dining experience \"Hapag: A Table of Stories\"."
+      },
+      "El Nido Boutique Artcafe": {
+        "url": "https://www.elnidoboutiqueandartcafe.com/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage publishes current menus for breakfast, lunch and dinner, cocktails and wine (menu images uploaded in 2026), farm-to-table ingredients from its own farm, plus a travel centre for kayak reservations and island activities."
+      }
+    }
+  },
   "Medellin, Colombia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-05",

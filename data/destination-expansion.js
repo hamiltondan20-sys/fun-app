@@ -15116,4 +15116,101 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Palawan, Philippines: source review of 2026-12-05 (docs/content-research/palawan-2026-12-05.md).
+  {
+    const cityKey = "Palawan, Philippines";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Puerto Princesa Subterranean River National Park","Lagen, El Nido","Pangulasian, El Nido","Cauayan Island Resort"],
+      bestFirstTimers: ["Puerto Princesa Subterranean River National Park","Seda Lio","Four Points by Sheraton Palawan Puerto Princesa"],
+      bestRestaurants: ["Evolution (Four Points Palawan)","Misto Restaurant (Seda Lio)","Pavilion (Busuanga Bay Lodge)","El Nido Boutique Artcafe"],
+      bestBudget: ["Puerto Princesa Subterranean River National Park","El Nido Boutique Artcafe"],
+      bestLuxury: ["Amanpulo","Lagen, El Nido","Pangulasian, El Nido","Cauayan Island Resort"],
+      bestCouples: ["Pangulasian, El Nido","Cauayan Island Resort","Kawayan Bar (Amanpulo)","Lagen, El Nido"],
+      bestKids: ["Seda Lio","Puerto Princesa Subterranean River National Park"],
+      bestSolo: ["El Nido Boutique Artcafe","Puerto Princesa Subterranean River National Park","Busuanga Bay Lodge"],
+      bestUnique: ["Amanpulo","Kawayan Bar (Amanpulo)","Puerto Princesa Subterranean River National Park"],
+      bestBreakfast: ["Evolution (Four Points Palawan)","Misto Restaurant (Seda Lio)","Pavilion (Busuanga Bay Lodge)","El Nido Boutique Artcafe"],
+      bestLunch: ["Pavilion (Busuanga Bay Lodge)","Clubhouse Restaurant (Amanpulo)","El Nido Boutique Artcafe","Evolution (Four Points Palawan)"],
+      bestDinner: ["Misto Restaurant (Seda Lio)","Evolution (Four Points Palawan)","Pavilion (Busuanga Bay Lodge)","El Nido Boutique Artcafe"],
+      bestCocktails: ["Pool Bar (Seda Lio)","Pool Bar (Four Points Palawan)","Kawayan Bar (Amanpulo)","El Nido Boutique Artcafe"],
+      bestBakeries: [],
+      bestCoffee: []
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Puerto Princesa Subterranean River National Park": "Underground River Booking Office Mendoza Park Brgy. Model Puerto Princesa City Palawan",
+      "Lagen, El Nido": "Lagen Island El Nido Palawan",
+      "Pangulasian, El Nido": "Pangulasian Island Bacuit Bay El Nido Palawan",
+      "Cauayan Island Resort": "Cauayan Island Resort Brgy. Buena Suerte El Nido Palawan",
+      "Seda Lio": "Seda Lio Lio Tourism Estate El Nido Palawan",
+      "Four Points by Sheraton Palawan Puerto Princesa": "Four Points by Sheraton Palawan Sabang Beach Puerto Princesa City",
+      "Evolution (Four Points Palawan)": "Evolution Four Points by Sheraton Palawan Sabang Beach Puerto Princesa City",
+      "Misto Restaurant (Seda Lio)": "Misto Seda Lio Lio Tourism Estate El Nido Palawan",
+      "Pavilion (Busuanga Bay Lodge)": "Busuanga Bay Lodge Sitio Lawi Barangay Concepcion Busuanga Palawan",
+      "El Nido Boutique Artcafe": "El Nido Boutique Artcafe Sirena St Buena Suerte El Nido Palawan",
+      "Amanpulo": "Amanpulo Pamalican Island Cuyo Palawan",
+      "Kawayan Bar (Amanpulo)": "Amanpulo Pamalican Island Cuyo Palawan",
+      "Busuanga Bay Lodge": "Busuanga Bay Lodge Sitio Lawi Barangay Concepcion Busuanga Palawan",
+      "Clubhouse Restaurant (Amanpulo)": "Amanpulo Clubhouse Pamalican Island Cuyo Palawan",
+      "Pool Bar (Seda Lio)": "Seda Lio Lio Tourism Estate El Nido Palawan",
+      "Pool Bar (Four Points Palawan)": "Four Points by Sheraton Palawan Sabang Beach Puerto Princesa City"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Palawan" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "The Underground River, island resorts around El Nido, Coron's Busuanga and Cuyo, with resort restaurants, pool bars and a town cafe checked against their own websites.";
+    cityGuide.highlights = ["Puerto Princesa Subterranean River National Park","Lagen, El Nido","Pangulasian, El Nido","Amanpulo"];
+    cityGuide.tip = "Get your Visitor Entry Permit at the Underground River Booking Office in Puerto Princesa before heading to Sabang, because the park runs a no-permit, no-entry policy with a cap of 900 visitors a day.";
+    data.destinationFacts[cityKey] = "Get your Visitor Entry Permit at the Underground River Booking Office in Puerto Princesa before heading to Sabang, because the park runs a no-permit, no-entry policy with a cap of 900 visitors a day.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "The Underground River, island resorts around El Nido, Coron's Busuanga and Cuyo, with resort restaurants, pool bars and a town cafe checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Opening days",
+        "value": "Daily, weather permitting",
+        "copy": "The Puerto Princesa Subterranean River National Park says its cave boat tours run daily except during extreme weather. Evolution at Four Points by Sheraton Palawan lists the same hours every day of the week."
+      },
+      {
+        "label": "Permits and booking",
+        "value": "Permit first",
+        "copy": "The Underground River requires a Visitor Entry Permit from the Underground River Booking Office at Mendoza Park, Brgy. Model, Puerto Princesa City, and the park does not guarantee permits to visitors who go straight to the park or stay overnight in Sabang. Tours are capped at 900 visitors a day."
+      },
+      {
+        "label": "Transfers",
+        "value": "Plan the boat or flight",
+        "copy": "Lagen is a 30-minute boat transfer from Lio Airport, and Pangulasian includes land and boat transfers in every stay. Amanpulo is reached by a flight of about 90 minutes from Clark to its private airstrip."
+      },
+      {
+        "label": "What's not open",
+        "value": "Check before you go",
+        "copy": "El Nido Resorts says Miniloc is closed temporarily for essential repairs, and the Underground River's jungle trek from Sabang is marked temporarily closed for renovation, with no reopening date given."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book your Underground River permit first, then build the rest of the trip around boat and flight transfers to the islands.",
+      intro: [
+        "Palawan is a long island province, and most visitors start in Puerto Princesa, the gateway city. That's where you'll find the Underground River Booking Office, at Mendoza Park in Brgy. Model, where the Puerto Princesa Subterranean River National Park issues the Visitor Entry Permit you need before going to the park. A notice dated 9 January 2026 sets a no-permit, no-entry policy and a cap of 900 visitors a day. It also warns that permits aren't guaranteed if you go straight to the park or stay overnight in Sabang, so get yours in the city first.",
+        "The park's homepage says cave boat tours run daily except in extreme weather and gives a schedule of 8:30 to 3:30, while the January 2026 notice gives tours from 8:00 a.m. to 4:00 p.m. The jungle trek from Sabang to the river entrance is marked temporarily closed for renovation. If you want to stay near the river, Four Points by Sheraton Palawan is on Sabang Beach. Its Evolution restaurant serves breakfast from 6:00 to 10:00 AM and then 11:00 AM to 10:00 PM every day, and its Pool Bar sits in the middle of the pool from 11:00 AM to 9:00 PM.",
+        "In the north, El Nido's island resorts are reached through Lio Airport. Lagen, El Nido is a 30-minute boat ride away and holds Two MICHELIN Keys 2026. Pangulasian, El Nido in Bacuit Bay holds One MICHELIN Key 2026 and includes transfers in every stay. Its sister resort Miniloc is closed temporarily for repairs. Cauayan Island Resort is also in Bacuit Bay. On land, Seda Lio sits in Lio Tourism Estate, five minutes from the airport, with Misto open 6:00 AM to 10:00 PM and a Pool Bar to 11:00 PM. In El Nido town, El Nido Boutique Artcafe on Sirena Street serves breakfast, lunch, dinner and cocktails.",
+        "For Coron's side of Palawan, Busuanga Bay Lodge is in Sitio Lawi, Barangay Concepcion, on Busuanga Island. Its Pavilion serves breakfast from 6:00 to 10:00 am, lunch from 11:00 am to 4:00 pm and dinner from 6:00 to 9:30 pm, using produce from the resort's farm. Further south in the Cuyo islands, Amanpulo is on Pamalican Island, about 90 minutes by private flight from Clark. Its Clubhouse Restaurant serves poolside through the day, the Kawayan Bar floats offshore for swimming and snorkelling days, and the resort lists a kitesurfing season that starts in December."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Base yourself in Puerto Princesa, get your Underground River permit at the booking office in Mendoza Park, and go on a day when tours run, which the park says is daily except in extreme weather."
+        ],
+        [
+          "A slower morning",
+          "Start with breakfast at Evolution at Four Points by Sheraton Palawan, served from 6:00 to 10:00 AM every day, before heading to Sabang Wharf."
+        ],
+        [
+          "Before booking",
+          "Check transfers and closures: Lagen is a 30-minute boat ride from Lio Airport, Amanpulo needs a flight from Clark, and Miniloc is closed temporarily for repairs."
+        ]
+      ],
+      trust: "All 16 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

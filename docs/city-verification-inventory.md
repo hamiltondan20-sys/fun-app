@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 144.
+- Source-verified (complete dated evidence format): 145.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 293.
-- Published destinations: 216; country hubs: 20; sitemap URLs: 245.
+- Held back: 292.
+- Published destinations: 217; country hubs: 20; sitemap URLs: 246.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -370,7 +370,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Ottawa, Canada | ottawa | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Oulu, Finland | oulu | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Oxford, United Kingdom | oxford | source-verified | source-checked | 31 | 56 | 15 | 15 | None |
-| Palawan, Philippines | palawan | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
+| Palawan, Philippines | palawan | source-verified | source-checked | 16 | 38 | 13 | 13 | None |
 | Palermo, Italy | palermo | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |
 | Palm Springs, United States | palm-springs | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Palma de Mallorca, Spain | palma-de-mallorca | source-verified | source-checked | 20 | 48 | 15 | 15 | None |
