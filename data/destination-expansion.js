@@ -13532,4 +13532,112 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 23 distinct recommendations in this guide were checked against their operators' own websites on December 3, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Zermatt, Switzerland: source review of 2026-12-04 (docs/content-research/zermatt-2026-12-04.md).
+  {
+    const cityKey = "Zermatt, Switzerland";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Gornergrat Bahn","Matterhorn Glacier Paradise","Wolli Park (Sunnegga)","Air Zermatt (Heliport Zermatt)"],
+      bestFirstTimers: ["Gornergrat Bahn","Matterhorn Glacier Paradise","Chez Vrony","Bäckerei Fuchs (Bahnhofstrasse 28)"],
+      bestRestaurants: ["Chez Vrony","Findlerhof","Whymper Stube (Hotel Monte Rosa)","Alpine Gourmet Prato Borni (Grand Hotel Zermatterhof)"],
+      bestBudget: ["Grampi's","Bäckerei Fuchs (Bahnhofstrasse 28)","Petit Royal Café","Papperla Pub"],
+      bestLuxury: ["Riffelalp Resort","Mont Cervin Palace","The Omnia Lounge Bar","Alpine Gourmet Prato Borni (Grand Hotel Zermatterhof)"],
+      bestCouples: ["Elsie's Bar","Ferdinand (Cervo Mountain Resort)","Riffelhaus 1853","The Omnia Lounge Bar"],
+      bestKids: ["Wolli Park (Sunnegga)","Matterhorn Glacier Paradise","Gornergrat Bahn","Madre Nostra (Cervo Mountain Resort)"],
+      bestSolo: ["Burning Deer","Petit Royal Café","Gornergrat Bahn","Papperla Pub"],
+      bestUnique: ["Matterhorn Glacier Paradise","Restaurant Matterhorn Glacier Paradise","Air Zermatt (Heliport Zermatt)","Riffelhaus 1853"],
+      bestBreakfast: ["Bazaar (Cervo Mountain Resort)","Petit Royal Café","Burning Deer","Bäckerei Fuchs (Bahnhofstrasse 28)"],
+      bestLunch: ["Chez Vrony","Findlerhof","Restaurant Zum See","Stafelalp"],
+      bestDinner: ["Whymper Stube (Hotel Monte Rosa)","Ferdinand (Cervo Mountain Resort)","Alpine Gourmet Prato Borni (Grand Hotel Zermatterhof)","Madre Nostra (Cervo Mountain Resort)"],
+      bestCocktails: ["How do You do? Bar Lounge Cafe (Grand Hotel Zermatterhof)","Backstage Hotel Vernissage","The Omnia Lounge Bar","Brown Cow Pub (Hotel Post)"],
+      bestBakeries: ["Bäckerei Fuchs (Bahnhofstrasse 28)","Petit Royal Café"],
+      bestCoffee: ["Burning Deer","Petit Royal Café","How do You do? Bar Lounge Cafe (Grand Hotel Zermatterhof)","Bäckerei Fuchs (Bahnhofstrasse 28)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Gornergrat Bahn": "Gornergrat Bahn Bahnhofplatz Zermatt",
+      "Matterhorn Glacier Paradise": "Matterhorn Glacier Paradise Klein Matterhorn Zermatt",
+      "Wolli Park (Sunnegga)": "Wolli Park Sunnegga Zermatt",
+      "Air Zermatt (Heliport Zermatt)": "Air Zermatt Heliport Spissstrasse 107 Zermatt",
+      "Chez Vrony": "Chez Vrony Findeln Zermatt",
+      "Bäckerei Fuchs (Bahnhofstrasse 28)": "Bäckerei Fuchs Bahnhofstrasse 28 Zermatt",
+      "Findlerhof": "Restaurant Findlerhof Findeln Zermatt",
+      "Whymper Stube (Hotel Monte Rosa)": "Whymper Stube Bahnhofstrasse 80 Zermatt",
+      "Alpine Gourmet Prato Borni (Grand Hotel Zermatterhof)": "Prato Borni Grand Hotel Zermatterhof Bahnhofstrasse 55 Zermatt",
+      "Grampi's": "Grampi's Bahnhofstrasse 70 Zermatt",
+      "Petit Royal Café": "Petit Royal Café Bahnhofstrasse 7b Zermatt",
+      "Papperla Pub": "Papperla Pub Steinmattstrasse 36 Zermatt",
+      "Riffelalp Resort": "Riffelalp Resort Riffelalp Zermatt",
+      "Mont Cervin Palace": "Mont Cervin Palace Bahnhofstrasse 31 Zermatt",
+      "The Omnia Lounge Bar": "The Omnia Triftweg 40 Zermatt",
+      "Elsie's Bar": "Elsie's Bar Kirchplatz 16 Zermatt",
+      "Ferdinand (Cervo Mountain Resort)": "Ferdinand Cervo Mountain Resort Zermatt",
+      "Riffelhaus 1853": "Riffelhaus 1853 Riffelberg Zermatt",
+      "Madre Nostra (Cervo Mountain Resort)": "Madre Nostra Cervo Mountain Resort Zermatt",
+      "Burning Deer": "Burning Deer Bahnhofplatz 2 Zermatt",
+      "Restaurant Matterhorn Glacier Paradise": "Restaurant Matterhorn Glacier Paradise Klein Matterhorn Zermatt",
+      "Bazaar (Cervo Mountain Resort)": "Bazaar Cervo Mountain Resort Zermatt",
+      "Restaurant Zum See": "Restaurant Zum See Zum See Zermatt",
+      "Stafelalp": "Stafelalp Zermatt",
+      "How do You do? Bar Lounge Cafe (Grand Hotel Zermatterhof)": "How do You do Bar Grand Hotel Zermatterhof Bahnhofstrasse 55 Zermatt",
+      "Backstage Hotel Vernissage": "Backstage Hotel Vernissage Hofmattstrasse 4 Zermatt",
+      "Brown Cow Pub (Hotel Post)": "Brown Cow Pub Hotel Post Bahnhofstrasse 41 Zermatt"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Zermatt" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Mountain railways, glacier sights, mountain restaurants, village bakeries, cafés and bars in Zermatt, each checked against its own website.";
+    cityGuide.highlights = ["Gornergrat Bahn","Matterhorn Glacier Paradise","Chez Vrony","Riffelalp Resort"];
+    cityGuide.tip = "Plan meals around winter opening dates and closing days: Chez Vrony and Findlerhof open on 5 December 2026 and Stafelalp on 12 December 2026, while Alpine Gourmet Prato Borni is closed on Tuesdays and Wednesdays and Ferdinand serves dinner Wednesday to Sunday only.";
+    data.destinationFacts[cityKey] = "Plan meals around winter opening dates and closing days: Chez Vrony and Findlerhof open on 5 December 2026 and Stafelalp on 12 December 2026, while Alpine Gourmet Prato Borni is closed on Tuesdays and Wednesdays and Ferdinand serves dinner Wednesday to Sunday only.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Mountain railways, glacier sights, mountain restaurants, village bakeries, cafés and bars in Zermatt, each checked against its own website.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Prato Borni closed Tuesday and Wednesday",
+        "copy": "Alpine Gourmet Prato Borni at the Grand Hotel Zermatterhof opens Thursday to Monday, 19:00-22:00, and is closed on Tuesdays and Wednesdays. Ferdinand at Cervo Mountain Resort serves dinner Wednesday to Sunday only."
+      },
+      {
+        "label": "Winter openings",
+        "value": "From 5 December 2026",
+        "copy": "Chez Vrony and Findlerhof open for winter on 5 December 2026, Mont Cervin Palace on 10 December 2026, Riffelalp Resort on 11 December 2026 and Stafelalp on 12 December 2026. Stafelalp says it does not open in bad weather."
+      },
+      {
+        "label": "Tickets",
+        "value": "Gornergrat return CHF 102",
+        "copy": "Gornergrat Bahn lists a Zermatt-Gornergrat return at CHF 102 for November 2026 to April 2027, with Priority Boarding for CHF 10 extra. Online tickets carry a QR code you scan to board, skipping the ticket counter."
+      },
+      {
+        "label": "Booking rules",
+        "value": "Chez Vrony no-show fee CHF 50",
+        "copy": "Chez Vrony takes online bookings up to three months ahead and phone bookings on the day from 08:30, and charges CHF 50 for no-shows. Alpine Gourmet Prato Borni takes table reservations online only."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Build your days around the mountain railways and winter opening dates, and book mountain lunches and dinners ahead, keeping a backup for days when bad weather closes high restaurants.",
+      intro: [
+        "Zermatt's headline sights are reached by mountain railway and lift. The Gornergrat Bahn leaves from Bahnhofplatz, directly opposite the railway station, and this winter its trains run every 24 minutes from 08:24. A return from Zermatt to Gornergrat is listed at CHF 102 for November 2026 to April 2027, and you can add Priority Boarding for CHF 10. Higher still, Matterhorn Glacier Paradise sits at 3,883 metres on the Klein Matterhorn, about 45 minutes from Zermatt via the Matterhorn Express and the Matterhorn Glacier Ride I. Its Glacier Palace, about 15 metres beneath the ice, is open all year.",
+        "With children, head up the funicular to Sunnegga at 2,288 metres, where the Wolli beginners' park has five magic carpets and play equipment. Zermatt Bergbahnen says children up to 9 can get a Wolli Card for free travel on its mountain railways. For a different angle on the Matterhorn, Air Zermatt at Spissstrasse 107 sells scenic flights online from CHF 230 per person. Back in the village, Bäckerei Fuchs runs cafés at Bahnhofstrasse 28 and Getwingstrasse 24 and makes its Matterhörnli pralines by hand, while Petit Royal Café on Bahnhofstrasse opens daily from 08:00 to 18:00.",
+        "Lunch on the slopes means booking ahead and checking dates. Chez Vrony in Findeln opens daily from 11:30 to 16:00 between 5 December 2026 and 11 April 2027, takes online bookings up to three months ahead and charges CHF 50 for no-shows. Findlerhof, also in Findeln, opens the same day, from 11:45 to 16:00. Restaurant Zum See, about a 40-minute walk from the village, serves lunch from 12:00 to 17:00 from 4 December 2026, and Stafelalp, below the Matterhorn's north face, opens on 12 December 2026 but stays closed in bad weather.",
+        "In the evening, Whymper Stube at Hotel Monte Rosa serves cheese fondue and raclette daily from 12:00 to 21:30, with the hotel welcoming guests again from 10 December 2026. Alpine Gourmet Prato Borni at the Grand Hotel Zermatterhof opens Thursday to Monday, is closed on Tuesdays and Wednesdays, and takes reservations online only. Ferdinand at Cervo Mountain Resort serves dinner Wednesday to Sunday. For drinks, The Omnia's lounge bar on Triftweg opens daily from 10:00 to 23:00 and Elsie's Bar on Kirchplatz from 16:00 to midnight, and Cervo announces that Burning Deer, by the station, opens on 8 December 2026."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Ride the Gornergrat Bahn from opposite Zermatt station, then go up to Matterhorn Glacier Paradise, whose Glacier Palace is open all year."
+        ],
+        [
+          "A slower morning",
+          "Start with breakfast at Bazaar in Cervo Mountain Resort from 07:00 or coffee at Petit Royal Café from 08:00, then walk out to lunch at Restaurant Zum See."
+        ],
+        [
+          "Before booking",
+          "Alpine Gourmet Prato Borni is closed on Tuesdays and Wednesdays and Ferdinand serves dinner Wednesday to Sunday only, while Chez Vrony and Findlerhof open for winter on 5 December 2026."
+        ]
+      ],
+      trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

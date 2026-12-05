@@ -1,0 +1,883 @@
+{
+  "city": "Zermatt, Switzerland",
+  "checkedOn": "2026-12-04",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Gornergrat Bahn",
+      "kind": "scenic",
+      "url": "https://www.gornergrat.ch/en/service-providers/station-zermatt-gornergrat-bahn",
+      "sourceType": "operator's own site (Gornergrat Bahn)",
+      "address": "\"Bahnhofplatz, 3920 Zermatt\"; valley station \"directly opposite the railway station in Zermatt\"",
+      "operatingEvidence": "Timetable page (https://www.gornergrat.ch/en/timetable) lists 28 Nov - 12 Dec 2026 and 23 Dec 2026 - 29 Mar 2027 service \"every 24 minutes from 08:24\"; prices page lists a Zermatt-Gornergrat return of CHF 102 for November 2026 to April 2027, Priority Boarding CHF 10 extra.",
+      "hours": "Winter 2026/27: first train 08:24, then every 24 minutes; last trains not published on the page read",
+      "confidence": "high"
+    },
+    {
+      "name": "Matterhorn Glacier Paradise",
+      "kind": "scenic",
+      "url": "https://www.matterhornparadise.ch/en/experience/peaks/matterhorn-glacier-paradise/glacier-palace",
+      "sourceType": "operator's own site (Zermatt Bergbahnen)",
+      "address": "Klein Matterhorn, about 3,883 m; reached via \"the Matterhorn Express from Zermatt to the Trockener Steg mountain station, then the Matterhorn Glacier Ride I\"",
+      "operatingEvidence": "Glacier Palace, about 15 m beneath the ice, with ice sculptures, an ice slide and a crevasse, listed as open all year round; ski passes on matterhornparadise.ch valid 1 November 2026 to 2 May 2027.",
+      "hours": "not published (open all year; recommended visit 30-45 minutes)",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurant Matterhorn Glacier Paradise",
+      "kind": "meal",
+      "url": "https://www.matterhornparadise.ch/en/experience/culinary-delights/restaurant-matterhorn-glacier-paradise",
+      "sourceType": "operator's own site (Zermatt Bergbahnen)",
+      "address": "Klein Matterhorn, Zermatt, 3,883 m (\"a lofty setting on the Klein Matterhorn with the highest mountain station in Europe\")",
+      "operatingEvidence": "Page states \"365 days a year open\"; 60 seats, wheelchair access, international dishes and Swiss specialities.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Wolli Park (Sunnegga)",
+      "kind": "park",
+      "url": "https://www.matterhornparadise.ch/en/experience/fun-adventure/wolli-park",
+      "sourceType": "operator's own site (Zermatt Bergbahnen)",
+      "address": "Sunnegga, 2,288 m, reached by funicular from the Sunnegga-Rothorn valley station in Zermatt; Leisee shuttle from Sunnegga",
+      "operatingEvidence": "Winter beginners' park with \"five magic carpets\"; covered by the Beginner Ski Pass. Outlets page (https://www.matterhornparadise.ch/en/information/operating-hours/outlets) lists Sunnegga Talstation hours from 05.12.2026.",
+      "hours": "Park hours not published; Sunnegga valley station outlet 08:15-16:30 from 5 December 2026, 08:15-17:15 from 19 December 2026",
+      "confidence": "medium"
+    },
+    {
+      "name": "Chez Vrony",
+      "kind": "meal",
+      "url": "https://www.chezvrony.ch/",
+      "sourceType": "operator's own site",
+      "address": "\"Restaurant Chez Vrony, Findeln, 3920 Zermatt\"",
+      "operatingEvidence": "Winter season 5 December 2026 to 11 April 2027; online booking up to 3 months ahead, phone booking on the day from 08:30, CHF 50 no-show fee.",
+      "hours": "\"täglich 11.30 bis 16.00 Uhr\" during the season",
+      "confidence": "high"
+    },
+    {
+      "name": "Findlerhof",
+      "kind": "meal",
+      "url": "https://www.findlerhof.ch/",
+      "sourceType": "operator's own site",
+      "address": "\"RESTAURANT FINDLERHOF ZERMATT • FINDELN 2051 m\"",
+      "operatingEvidence": "\"The winter season lasts from Saturday 5 December 2026 until Saturday 10 April 2027\"; online reservation link.",
+      "hours": "\"open daily from 11:45 a.m. until 4 p.m.\"; kitchen 11:45-15:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurant Zum See",
+      "kind": "meal",
+      "url": "https://www.zumsee.ch/",
+      "sourceType": "operator's own site",
+      "address": "\"Zum See, 3920 Zermatt\", about a 40-minute walk from the village centre",
+      "operatingEvidence": "Winter season 4 December 2026 to 11 April 2027; summer 2027 reopening uncertain because of a planned renovation (\"Wegen eines geplanten Umbaus...\").",
+      "hours": "Lunch daily 12:00-17:00 in season",
+      "confidence": "high"
+    },
+    {
+      "name": "Stafelalp",
+      "kind": "meal",
+      "url": "https://www.matthiol.ch/stafelalp-zermatt",
+      "sourceType": "operator's own site (Matthiol; stafelalp.ch redirects here)",
+      "address": "At 2,200 m \"unter der Nordwand des Matterhorns\"; operator address Matthiol, Moosstrasse 40, CH-3920 Zermatt",
+      "operatingEvidence": "\"Wintersaison 2026/27 12. Dezember 2026 - 11. April 2027, ausser bei schlechtem Wetter\"; reservations by phone and online.",
+      "hours": "\"Der Betrieb ist ab 09.00 Uhr offen\"; mountain kitchen 11:00-16:00 (page also shows a conflicting 07h-14h block)",
+      "confidence": "high"
+    },
+    {
+      "name": "Riffelhaus 1853",
+      "kind": "meal",
+      "url": "https://www.riffelhaus.ch/",
+      "sourceType": "operator's own site",
+      "address": "\"Riffelberg 2,500m\", 3920 Zermatt",
+      "operatingEvidence": "Lists a Gsottus Sunday offer dated 13 December 2026 and winter offers; restaurant linked.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Riffelalp Resort",
+      "kind": "landmark",
+      "url": "https://www.riffelalp.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Hotel Riffelalp Resort, 3920 Zermatt\" (railway 600 m down to Zermatt per page)",
+      "operatingEvidence": "Winter opening \"11th December 2026 to 4th April 2027\"; restaurants Alexandre, Al Bosco and Walliserkeller (winter only).",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Whymper Stube (Hotel Monte Rosa)",
+      "kind": "meal",
+      "url": "https://www.monterosazermatt.ch/restaurants-bars/whymper-stube/",
+      "sourceType": "operator's own site (Hotel Monte Rosa; whymper-stube.ch redirects here)",
+      "address": "\"Bahnhofstrasse 80, CH-3920 Zermatt\"",
+      "operatingEvidence": "Cheese fondue and raclette from local products; table booking button. Hotel homepage: \"Wir freuen uns, Sie ab dem 10. Dezember 2026 wieder begrüssen zu dürfen.\"",
+      "hours": "\"Täglich 12:00 Uhr - 21:30 Uhr\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mont Cervin Palace",
+      "kind": "landmark",
+      "url": "https://www.montcervinpalace.ch/",
+      "sourceType": "operator's own site",
+      "address": "\"Bahnhofstrasse 31, CH-3920 Zermatt\"",
+      "operatingEvidence": "Winter season \"10. Dezember 2026 - 11. April 2027\"; venues Grill Le Cervin, Joseph's Restaurant & Bar, Ristorante Capri, Capri Bar, Salon Davidoff.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Alpine Gourmet Prato Borni (Grand Hotel Zermatterhof)",
+      "kind": "meal",
+      "url": "https://www.zermatterhof.ch/restaurants-and-bars/alpine-gourmet-prato-borni/",
+      "sourceType": "operator's own site (Grand Hotel Zermatterhof, run by the Burgergemeinde Zermatt since 1920)",
+      "address": "Bahnhofstrasse 55, 3920 Zermatt",
+      "operatingEvidence": "Current page: \"Tischreservation nur online möglich!\"; hotel homepage carries a suite offer for 20 March to 12 April 2027.",
+      "hours": "\"Donnerstag bis Montag, 19:00-22:00\"; \"Dienstag und Mittwoch geschlossen\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "How do You do? Bar Lounge Cafe (Grand Hotel Zermatterhof)",
+      "kind": "bar",
+      "url": "https://www.zermatterhof.ch/restaurants-and-bars/how-do-you-do-bar-lounge-cafe/?lang=en",
+      "sourceType": "operator's own site (Grand Hotel Zermatterhof)",
+      "address": "Bahnhofstrasse 55, 3920 Zermatt",
+      "operatingEvidence": "Lunch snacks, afternoon coffee and cake, evening cocktails including the ZERMATTINI; footer \"© 2026 Grand Hotel Zermatterhof\".",
+      "hours": "\"Open Daily, 12:00-19:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Omnia Lounge Bar",
+      "kind": "bar",
+      "url": "https://the-omnia.com/en/dine/lounge-bar",
+      "sourceType": "operator's own site (The Omnia)",
+      "address": "\"THE OMNIA, Triftweg 40 3920 Zermatt, Switzerland\"",
+      "operatingEvidence": "Links to \"Barkarte-Winter-2026\" and \"Weinkarte-Winter-2026\"; whisky selection; homepage notes the kitchen has been led by Markian Barmettler since May 2026.",
+      "hours": "\"Daily 10 am – 11 pm\"; kitchen 10 am – 10 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Backstage Hotel Vernissage",
+      "kind": "bar",
+      "url": "https://www.backstagehotel.ch/",
+      "sourceType": "operator's own site",
+      "address": "\"Backstage Hotel Vernissage, Hofmattstrasse 4, CH-3920 Zermatt\"",
+      "operatingEvidence": "Lists After Seven, Diner's Club, Vernissage Bar (\"floating spiral staircase\") and Vernissage Club; links a \"SILVESTER 2026\" event.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Elsie's Bar",
+      "kind": "bar",
+      "url": "https://www.elsiesbar.ch/",
+      "sourceType": "operator's own site",
+      "address": "\"Kirchplatz 16, 3920 Zermatt, Switzerland\"",
+      "operatingEvidence": "Winter 2026/27 chef's table dates on Mondays and Tuesdays from 21 December 2026 to 30 March 2027; gourmet dining Wednesday to Sunday.",
+      "hours": "From 13 November, daily 16:00-24:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Brown Cow Pub (Hotel Post)",
+      "kind": "bar",
+      "url": "https://www.hotelpost.ch/",
+      "sourceType": "operator's own site (Unique Hotel Post Zermatt)",
+      "address": "\"Bahnhofstrasse 41 | CH-3920 Zermatt\"",
+      "operatingEvidence": "\"drei Restaurants und unserem Brown Cow Pub\"; news item dated 05.03.2026 (\"UNIQUE+ LOCAL MEMBERSHIP\").",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bazaar (Cervo Mountain Resort)",
+      "kind": "meal",
+      "url": "https://www.cervo.swiss/opening-hours",
+      "sourceType": "operator's own site (Cervo Mountain Resort)",
+      "address": "Cervo Mountain Resort, Zermatt; homepage gives coordinates 46°01'18.7\"N 7°45'15.9\"E",
+      "operatingEvidence": "\"Winter 2026/2027: 27 november 2026 – 11 april 2027\"; homepage lists Bazaar as \"open\".",
+      "hours": "Daily: breakfast 07:00-11:30, brunch 10:30-14:00, lunch 12:00-18:00, dinner 18:00-21:30",
+      "confidence": "medium"
+    },
+    {
+      "name": "Madre Nostra (Cervo Mountain Resort)",
+      "kind": "meal",
+      "url": "https://www.cervo.swiss/opening-hours",
+      "sourceType": "operator's own site (Cervo Mountain Resort)",
+      "address": "Cervo Mountain Resort, Zermatt; coordinates 46°01'18.7\"N 7°45'15.9\"E",
+      "operatingEvidence": "Winter 2026/2027 season 27 November 2026 - 11 April 2027; listed as \"open\" on homepage.",
+      "hours": "Daily: lunch 11:30-16:00, snack 16:00-18:00, dinner 18:00-21:30",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ferdinand (Cervo Mountain Resort)",
+      "kind": "meal",
+      "url": "https://www.cervo.swiss/opening-hours",
+      "sourceType": "operator's own site (Cervo Mountain Resort)",
+      "address": "Cervo Mountain Resort, Zermatt; coordinates 46°01'18.7\"N 7°45'15.9\"E",
+      "operatingEvidence": "Winter 2026/2027 season 27 November 2026 - 11 April 2027; listed as \"open\" on homepage.",
+      "hours": "Wednesday to Sunday, 18:30-22:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Papperla Pub",
+      "kind": "bar",
+      "url": "https://www.julen.ch/de/papperla-pub/",
+      "sourceType": "operator's own site (Tradition Julen; papperlapub.ch redirects here)",
+      "address": "\"Steinmattstrasse 36 | 3920 Zermatt | Schweiz\"",
+      "operatingEvidence": "Current opening-hours notice on the pub page; no dated content.",
+      "hours": "Daily 15:00-00:00, Friday and Saturday 15:00-02:00; kitchen 16:00-22:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Grampi's",
+      "kind": "meal",
+      "url": "https://www.grampis.ch/",
+      "sourceType": "operator's own site",
+      "address": "Bahnhofstrasse 70, Zermatt, \"oberhalb von gee's brasserie\"",
+      "operatingEvidence": "\"täglich geöffnet: 18:00 - 02:00\"; menus labelled Winter2025_26 and no dated 2026 text, so medium confidence.",
+      "hours": "\"täglich geöffnet: 18:00 - 02:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bäckerei Fuchs (Bahnhofstrasse 28)",
+      "kind": "bakery",
+      "url": "https://www.fuchs-zermatt.ch/",
+      "sourceType": "operator's own site",
+      "address": "Bahnhofstrasse 28 (Café & Geschäft), 3920 Zermatt; other branches Getwingstrasse 24 (Café & Geschäft), Bahnhofstrasse 72, Kirchstrasse 46",
+      "operatingEvidence": "Current product range incl. Bergführerbrot and hand-made Matterhörnli pralines; footer \"© 2026 - Bäckerei Fuchs Zermatt\".",
+      "hours": "not published (opening-hours page returned 404)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Petit Royal Café",
+      "kind": "cafe",
+      "url": "https://www.petitroyal.ch/",
+      "sourceType": "operator's own site",
+      "address": "\"Petit Royal Café, Bahnhofstrasse 7b, 3920 Zermatt\"",
+      "operatingEvidence": "Current hours notice; \"erlesene Kaffeespezialitäten\" with house-made pastries and chocolates. No dated content.",
+      "hours": "\"Monday – Sunday ... 08:00 – 18:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Burning Deer",
+      "kind": "cafe",
+      "url": "https://www.burningdeer.ch/",
+      "sourceType": "operator's own site (linked from Cervo Mountain Resort)",
+      "address": "Bahnhofplatz 2, 3920 Zermatt",
+      "operatingEvidence": "\"artisanal coffee, supply and trading post\" with bagels and evening cocktails; Cervo's homepage banner announces \"BURNING DEER OPENING - 8.12.2026\".",
+      "hours": "\"from 08:00 – 20:00\", \"Open all day\" (opening 8 December 2026 per Cervo)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Air Zermatt (Heliport Zermatt)",
+      "kind": "scenic",
+      "url": "https://www.air-zermatt.ch/kontakt",
+      "sourceType": "operator's own site",
+      "address": "\"Air Zermatt AG, Spissstrasse 107, CH-3920 Zermatt\"",
+      "operatingEvidence": "Homepage sells Rundflug Matterhorn Standard (CHF 230) and Special (CHF 330) via its online booking system; no dated content.",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Matterhorn Museum - Zermatlantis",
+      "reason": "matterhornmuseum.ch redirects to zermatt.swiss, run by Zermatt Tourismus (tourism board, not accepted); no address or hours on the page read",
+      "url": "https://zermatt.swiss/entdecken-erleben/tradition-kultur/museum/"
+    },
+    {
+      "name": "Gorner Gorge (Gornerschlucht)",
+      "reason": "fetch failed: DNS not found for gornerschlucht.ch; not evidence of closure",
+      "url": "https://www.gornerschlucht.ch/"
+    },
+    {
+      "name": "Forest Fun Park",
+      "reason": "certificate error on zermatt-fun.ch (cert issued for another host); not bypassed",
+      "url": "https://zermatt-fun.ch/"
+    },
+    {
+      "name": "Snowboat",
+      "reason": "snowboat.ch shows unrelated online-casino content; no venue information",
+      "url": "https://www.snowboat.ch/"
+    },
+    {
+      "name": "Adler Hitta",
+      "reason": "fetch failed: DNS not found for adlerhitta.ch",
+      "url": "https://www.adlerhitta.ch/"
+    },
+    {
+      "name": "Restaurant Schäferstube (Julen)",
+      "reason": "no exact address on official page (only 'im Dorfkern von Zermatt')",
+      "url": "https://www.julen.ch/de/restaurant-schaeferstube/"
+    },
+    {
+      "name": "Hennu Stall",
+      "reason": "address shown (Aroleidwald) but no hours or current operating evidence on page read",
+      "url": "https://www.hennustall.ch/"
+    },
+    {
+      "name": "Kulmhotel Gornergrat",
+      "reason": "address shown (Gornergrat 3100m) but no dated content, season dates or hours on page read",
+      "url": "https://www.gornergrat-kulm.ch/"
+    },
+    {
+      "name": "The Alpinist (Hotel Monte Rosa)",
+      "reason": "opens 11 December 2026 per hotel homepage; not yet operating",
+      "url": "https://www.monterosazermatt.ch/"
+    },
+    {
+      "name": "Edward's Bar-Café (Hotel Monte Rosa)",
+      "reason": "no address, hours or dated content on the page read",
+      "url": "https://www.monterosazermatt.ch/restaurants-bars/"
+    },
+    {
+      "name": "Grapes & Juniper (Cervo Mountain Resort)",
+      "reason": "listed as 'Closed' on Cervo homepage",
+      "url": "https://www.cervo.swiss/"
+    },
+    {
+      "name": "Après Ski (Cervo Mountain Resort)",
+      "reason": "listed open but not on the opening-hours page; omitted to avoid overlap",
+      "url": "https://www.cervo.swiss/"
+    },
+    {
+      "name": "Bäckerei Biner",
+      "reason": "no official website found",
+      "url": ""
+    },
+    {
+      "name": "Parish Church of St Mauritius",
+      "reason": "only tourism-board pages found; no official parish page read",
+      "url": ""
+    },
+    {
+      "name": "Sport und Freizeitarena Zermatt (ice rink)",
+      "reason": "no official municipal page found; only tourism and directory listings",
+      "url": ""
+    },
+    {
+      "name": "A scenic viewpoint near Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A landscape experience shaped by the weather",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy outdoor walk near Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local village or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional meal near Your main base in Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge, village, or trailhead dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Switzerland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A simple lunch between outdoor stops",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A warm drink after a day outside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A meal with a view of the landscape",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short trail or viewpoint near Your main base in Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Low-cost time outdoors near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A picnic or simple local meal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public lookout or scenic drive",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure nature day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private guide for A scenic viewpoint near Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A comfortable stay near Your main base in Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between outdoor highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge or scenic stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first outdoor stop near Your main base in Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly nature outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A wildlife or landscape experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early outdoor start near Your main base in Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet scenic break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal after the day's main outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Switzerland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A scenic viewpoint near Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A scenic viewpoint near Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A scenic viewpoint near Zermatt and A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Switzerland near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A scenic viewpoint near Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Zermatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Gornergrat Bahn",
+        "Matterhorn Glacier Paradise",
+        "Wolli Park (Sunnegga)",
+        "Air Zermatt (Heliport Zermatt)"
+      ],
+      "bestFirstTimers": [
+        "Gornergrat Bahn",
+        "Matterhorn Glacier Paradise",
+        "Chez Vrony",
+        "Bäckerei Fuchs (Bahnhofstrasse 28)"
+      ],
+      "bestRestaurants": [
+        "Chez Vrony",
+        "Findlerhof",
+        "Whymper Stube (Hotel Monte Rosa)",
+        "Alpine Gourmet Prato Borni (Grand Hotel Zermatterhof)"
+      ],
+      "bestBudget": [
+        "Grampi's",
+        "Bäckerei Fuchs (Bahnhofstrasse 28)",
+        "Petit Royal Café",
+        "Papperla Pub"
+      ],
+      "bestLuxury": [
+        "Riffelalp Resort",
+        "Mont Cervin Palace",
+        "The Omnia Lounge Bar",
+        "Alpine Gourmet Prato Borni (Grand Hotel Zermatterhof)"
+      ],
+      "bestCouples": [
+        "Elsie's Bar",
+        "Ferdinand (Cervo Mountain Resort)",
+        "Riffelhaus 1853",
+        "The Omnia Lounge Bar"
+      ],
+      "bestKids": [
+        "Wolli Park (Sunnegga)",
+        "Matterhorn Glacier Paradise",
+        "Gornergrat Bahn",
+        "Madre Nostra (Cervo Mountain Resort)"
+      ],
+      "bestSolo": [
+        "Burning Deer",
+        "Petit Royal Café",
+        "Gornergrat Bahn",
+        "Papperla Pub"
+      ],
+      "bestUnique": [
+        "Matterhorn Glacier Paradise",
+        "Restaurant Matterhorn Glacier Paradise",
+        "Air Zermatt (Heliport Zermatt)",
+        "Riffelhaus 1853"
+      ],
+      "bestBreakfast": [
+        "Bazaar (Cervo Mountain Resort)",
+        "Petit Royal Café",
+        "Burning Deer",
+        "Bäckerei Fuchs (Bahnhofstrasse 28)"
+      ],
+      "bestLunch": [
+        "Chez Vrony",
+        "Findlerhof",
+        "Restaurant Zum See",
+        "Stafelalp"
+      ],
+      "bestDinner": [
+        "Whymper Stube (Hotel Monte Rosa)",
+        "Ferdinand (Cervo Mountain Resort)",
+        "Alpine Gourmet Prato Borni (Grand Hotel Zermatterhof)",
+        "Madre Nostra (Cervo Mountain Resort)"
+      ],
+      "bestCocktails": [
+        "How do You do? Bar Lounge Cafe (Grand Hotel Zermatterhof)",
+        "Backstage Hotel Vernissage",
+        "The Omnia Lounge Bar",
+        "Brown Cow Pub (Hotel Post)"
+      ],
+      "bestBakeries": [
+        "Bäckerei Fuchs (Bahnhofstrasse 28)",
+        "Petit Royal Café"
+      ],
+      "bestCoffee": [
+        "Burning Deer",
+        "Petit Royal Café",
+        "How do You do? Bar Lounge Cafe (Grand Hotel Zermatterhof)",
+        "Bäckerei Fuchs (Bahnhofstrasse 28)"
+      ]
+    },
+    "queries": {
+      "Gornergrat Bahn": "Gornergrat Bahn Bahnhofplatz Zermatt",
+      "Matterhorn Glacier Paradise": "Matterhorn Glacier Paradise Klein Matterhorn Zermatt",
+      "Restaurant Matterhorn Glacier Paradise": "Restaurant Matterhorn Glacier Paradise Klein Matterhorn Zermatt",
+      "Wolli Park (Sunnegga)": "Wolli Park Sunnegga Zermatt",
+      "Chez Vrony": "Chez Vrony Findeln Zermatt",
+      "Findlerhof": "Restaurant Findlerhof Findeln Zermatt",
+      "Restaurant Zum See": "Restaurant Zum See Zum See Zermatt",
+      "Stafelalp": "Stafelalp Zermatt",
+      "Riffelhaus 1853": "Riffelhaus 1853 Riffelberg Zermatt",
+      "Riffelalp Resort": "Riffelalp Resort Riffelalp Zermatt",
+      "Whymper Stube (Hotel Monte Rosa)": "Whymper Stube Bahnhofstrasse 80 Zermatt",
+      "Mont Cervin Palace": "Mont Cervin Palace Bahnhofstrasse 31 Zermatt",
+      "Alpine Gourmet Prato Borni (Grand Hotel Zermatterhof)": "Prato Borni Grand Hotel Zermatterhof Bahnhofstrasse 55 Zermatt",
+      "How do You do? Bar Lounge Cafe (Grand Hotel Zermatterhof)": "How do You do Bar Grand Hotel Zermatterhof Bahnhofstrasse 55 Zermatt",
+      "The Omnia Lounge Bar": "The Omnia Triftweg 40 Zermatt",
+      "Backstage Hotel Vernissage": "Backstage Hotel Vernissage Hofmattstrasse 4 Zermatt",
+      "Elsie's Bar": "Elsie's Bar Kirchplatz 16 Zermatt",
+      "Brown Cow Pub (Hotel Post)": "Brown Cow Pub Hotel Post Bahnhofstrasse 41 Zermatt",
+      "Bazaar (Cervo Mountain Resort)": "Bazaar Cervo Mountain Resort Zermatt",
+      "Madre Nostra (Cervo Mountain Resort)": "Madre Nostra Cervo Mountain Resort Zermatt",
+      "Ferdinand (Cervo Mountain Resort)": "Ferdinand Cervo Mountain Resort Zermatt",
+      "Papperla Pub": "Papperla Pub Steinmattstrasse 36 Zermatt",
+      "Grampi's": "Grampi's Bahnhofstrasse 70 Zermatt",
+      "Bäckerei Fuchs (Bahnhofstrasse 28)": "Bäckerei Fuchs Bahnhofstrasse 28 Zermatt",
+      "Petit Royal Café": "Petit Royal Café Bahnhofstrasse 7b Zermatt",
+      "Burning Deer": "Burning Deer Bahnhofplatz 2 Zermatt",
+      "Air Zermatt (Heliport Zermatt)": "Air Zermatt Heliport Spissstrasse 107 Zermatt"
+    },
+    "summary": "Mountain railways, glacier sights, mountain restaurants, village bakeries, cafés and bars in Zermatt, each checked against its own website.",
+    "highlights": [
+      "Gornergrat Bahn",
+      "Matterhorn Glacier Paradise",
+      "Chez Vrony",
+      "Riffelalp Resort"
+    ],
+    "tip": "Plan meals around winter opening dates and closing days: Chez Vrony and Findlerhof open on 5 December 2026 and Stafelalp on 12 December 2026, while Alpine Gourmet Prato Borni is closed on Tuesdays and Wednesdays and Ferdinand serves dinner Wednesday to Sunday only.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Prato Borni closed Tuesday and Wednesday",
+        "copy": "Alpine Gourmet Prato Borni at the Grand Hotel Zermatterhof opens Thursday to Monday, 19:00-22:00, and is closed on Tuesdays and Wednesdays. Ferdinand at Cervo Mountain Resort serves dinner Wednesday to Sunday only."
+      },
+      {
+        "label": "Winter openings",
+        "value": "From 5 December 2026",
+        "copy": "Chez Vrony and Findlerhof open for winter on 5 December 2026, Mont Cervin Palace on 10 December 2026, Riffelalp Resort on 11 December 2026 and Stafelalp on 12 December 2026. Stafelalp says it does not open in bad weather."
+      },
+      {
+        "label": "Tickets",
+        "value": "Gornergrat return CHF 102",
+        "copy": "Gornergrat Bahn lists a Zermatt-Gornergrat return at CHF 102 for November 2026 to April 2027, with Priority Boarding for CHF 10 extra. Online tickets carry a QR code you scan to board, skipping the ticket counter."
+      },
+      {
+        "label": "Booking rules",
+        "value": "Chez Vrony no-show fee CHF 50",
+        "copy": "Chez Vrony takes online bookings up to three months ahead and phone bookings on the day from 08:30, and charges CHF 50 for no-shows. Alpine Gourmet Prato Borni takes table reservations online only."
+      }
+    ],
+    "dek": "Build your days around the mountain railways and winter opening dates, and book mountain lunches and dinners ahead, keeping a backup for days when bad weather closes high restaurants.",
+    "intro": [
+      "Zermatt's headline sights are reached by mountain railway and lift. The Gornergrat Bahn leaves from Bahnhofplatz, directly opposite the railway station, and this winter its trains run every 24 minutes from 08:24. A return from Zermatt to Gornergrat is listed at CHF 102 for November 2026 to April 2027, and you can add Priority Boarding for CHF 10. Higher still, Matterhorn Glacier Paradise sits at 3,883 metres on the Klein Matterhorn, about 45 minutes from Zermatt via the Matterhorn Express and the Matterhorn Glacier Ride I. Its Glacier Palace, about 15 metres beneath the ice, is open all year.",
+      "With children, head up the funicular to Sunnegga at 2,288 metres, where the Wolli beginners' park has five magic carpets and play equipment. Zermatt Bergbahnen says children up to 9 can get a Wolli Card for free travel on its mountain railways. For a different angle on the Matterhorn, Air Zermatt at Spissstrasse 107 sells scenic flights online from CHF 230 per person. Back in the village, Bäckerei Fuchs runs cafés at Bahnhofstrasse 28 and Getwingstrasse 24 and makes its Matterhörnli pralines by hand, while Petit Royal Café on Bahnhofstrasse opens daily from 08:00 to 18:00.",
+      "Lunch on the slopes means booking ahead and checking dates. Chez Vrony in Findeln opens daily from 11:30 to 16:00 between 5 December 2026 and 11 April 2027, takes online bookings up to three months ahead and charges CHF 50 for no-shows. Findlerhof, also in Findeln, opens the same day, from 11:45 to 16:00. Restaurant Zum See, about a 40-minute walk from the village, serves lunch from 12:00 to 17:00 from 4 December 2026, and Stafelalp, below the Matterhorn's north face, opens on 12 December 2026 but stays closed in bad weather.",
+      "In the evening, Whymper Stube at Hotel Monte Rosa serves cheese fondue and raclette daily from 12:00 to 21:30, with the hotel welcoming guests again from 10 December 2026. Alpine Gourmet Prato Borni at the Grand Hotel Zermatterhof opens Thursday to Monday, is closed on Tuesdays and Wednesdays, and takes reservations online only. Ferdinand at Cervo Mountain Resort serves dinner Wednesday to Sunday. For drinks, The Omnia's lounge bar on Triftweg opens daily from 10:00 to 23:00 and Elsie's Bar on Kirchplatz from 16:00 to midnight, and Cervo announces that Burning Deer, by the station, opens on 8 December 2026."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Ride the Gornergrat Bahn from opposite Zermatt station, then go up to Matterhorn Glacier Paradise, whose Glacier Palace is open all year."
+      ],
+      [
+        "A slower morning",
+        "Start with breakfast at Bazaar in Cervo Mountain Resort from 07:00 or coffee at Petit Royal Café from 08:00, then walk out to lunch at Restaurant Zum See."
+      ],
+      [
+        "Before booking",
+        "Alpine Gourmet Prato Borni is closed on Tuesdays and Wednesdays and Ferdinand serves dinner Wednesday to Sunday only, while Chez Vrony and Findlerhof open for winter on 5 December 2026."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and season details do not guarantee availability, and several mountain restaurants and hotels open for winter between 4 and 12 December 2026 and may close in bad weather. Sites that could not be read: gornerschlucht.ch and adlerhitta.ch (DNS not found), zermatt-fun.ch (certificate error), snowboat.ch (unrelated content); the Matterhorn Museum's own domain redirects to the tourism board, which is not accepted as evidence. Published only partially: hours not published for Matterhorn Glacier Paradise and its restaurant, Wolli Park, Riffelhaus 1853, Riffelalp Resort, Mont Cervin Palace, Backstage Hotel Vernissage, Brown Cow Pub, Bäckerei Fuchs (opening-hours page returned 404) and Air Zermatt; Cervo Mountain Resort gives map coordinates rather than a street address; Grampi's, Papperla Pub and Petit Royal Café show current hours but no dated content; Burning Deer's opening date comes from Cervo's site rather than its own page; Gornergrat last-train times were not on the page read.",
+  "injectionLikeText": []
+}
