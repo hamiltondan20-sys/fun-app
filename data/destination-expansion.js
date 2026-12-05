@@ -15010,4 +15010,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Medellin, Colombia: source review of 2026-12-05 (docs/content-research/medellin-2026-12-05.md).
+  {
+    const cityKey = "Medellin, Colombia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Museo de Antioquia","Parque Arví","Museo Casa de la Memoria","Museo de Arte Moderno de Medellín (MAMM)"],
+      bestFirstTimers: ["Museo de Antioquia","Parque Explora","Jardín Botánico de Medellín","Hacienda Origen (Junín)"],
+      bestRestaurants: ["Carmen","Elcielo Medellín","Idílico","Ocio"],
+      bestBudget: ["Jardín Botánico de Medellín","Museo Casa de la Memoria","Museo Universitario Universidad de Antioquia (MUUA)","Repostería Astor (Junín)"],
+      bestLuxury: ["Elcielo Medellín","Carmen","Idílico"],
+      bestCouples: ["Idílico","Carmen","Parque Arví","El Café de Otraparte"],
+      bestKids: ["Parque Explora","Jardín Botánico de Medellín","Parque Arví"],
+      bestSolo: ["Museo de Arte Moderno de Medellín (MAMM)","Pergamino (Ciudad del Río)","Museo Universitario Universidad de Antioquia (MUUA)","Museo Cementerio San Pedro"],
+      bestUnique: ["Museo Cementerio San Pedro","Museo Pedro Nel Gómez","Teatro Pablo Tobón Uribe","El Café de Otraparte"],
+      bestBreakfast: ["Hacienda Origen (La Strada)","Al Alma (Provenza)","Al Alma (Laureles)","El Café de Otraparte"],
+      bestLunch: ["Hacienda Origen (Manila)","Hacienda Origen (Junín)","Carmen","Ocio"],
+      bestDinner: ["Elcielo Medellín","Carmen","Idílico","Ocio"],
+      bestCocktails: ["Carmen","Ocio"],
+      bestBakeries: ["Repostería Astor (Junín)","Repostería Astor (El Poblado)"],
+      bestCoffee: ["Pergamino (Calle 10B)","Pergamino (Laureles)","Al Alma (Provenza)","El Café de Otraparte"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Museo de Antioquia": "Museo de Antioquia Carrera 52 52-43 Medellin",
+      "Parque Arví": "Parque Arvi Vereda Piedras Blancas Santa Elena Medellin",
+      "Museo Casa de la Memoria": "Museo Casa de la Memoria Calle 51 36-66 Medellin",
+      "Museo de Arte Moderno de Medellín (MAMM)": "Museo de Arte Moderno de Medellin Carrera 44 19A-100 Medellin",
+      "Parque Explora": "Parque Explora Carrera 53 73-75 Medellin",
+      "Jardín Botánico de Medellín": "Jardin Botanico de Medellin Calle 73 51D-14 Medellin",
+      "Hacienda Origen (Junín)": "Hacienda Origen Carrera 49 52-98 Medellin",
+      "Carmen": "Carmen Carrera 36 10A-27 Medellin",
+      "Elcielo Medellín": "Elcielo Calle 7D 43C-36 Medellin",
+      "Idílico": "Idilico Calle 12 43D-21 Medellin",
+      "Ocio": "Ocio Transversal 7A 30-224 Medellin",
+      "Museo Universitario Universidad de Antioquia (MUUA)": "Museo Universitario Universidad de Antioquia Calle 67 53-108 Medellin",
+      "Repostería Astor (Junín)": "Reposteria Astor Carrera 49 52-84 Medellin",
+      "El Café de Otraparte": "El Cafe de Otraparte Calle 27 Sur 43A-61 Envigado",
+      "Pergamino (Ciudad del Río)": "Pergamino Calle 20 43G-158 Medellin",
+      "Museo Cementerio San Pedro": "Museo Cementerio San Pedro Carrera 51 68-68 Medellin",
+      "Museo Pedro Nel Gómez": "Museo Pedro Nel Gomez Carrera 51B 85-24 Medellin",
+      "Teatro Pablo Tobón Uribe": "Teatro Pablo Tobon Uribe Carrera 40 51-24 Medellin",
+      "Hacienda Origen (La Strada)": "Hacienda Origen La Strada Carrera 43A 1 Sur 150 Medellin",
+      "Al Alma (Provenza)": "Al Alma Calle 8 35-37 Medellin",
+      "Al Alma (Laureles)": "Al Alma Avenida 74B 39B-143 Medellin",
+      "Hacienda Origen (Manila)": "Hacienda Origen Carrera 43E 11-27 Medellin",
+      "Repostería Astor (El Poblado)": "Reposteria Astor Carrera 43A 25A-106 Medellin",
+      "Pergamino (Calle 10B)": "Pergamino Calle 10B 36-38 Medellin",
+      "Pergamino (Laureles)": "Pergamino Circular 73 34-65 Medellin"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Medellin" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, parks and a science centre, with breakfast spots, coffee bars, bakeries, dinners and cocktail tables checked against their own websites.";
+    cityGuide.highlights = ["Museo de Antioquia","Parque Explora","Museo Casa de la Memoria","Parque Arví"];
+    cityGuide.tip = "Plan around closing days: Parque Explora closes on Mondays (or the Tuesday after a Monday holiday), Parque Arví's tourist services close on Tuesdays, and Carmen does not serve on Sundays or Monday holidays.";
+    data.destinationFacts[cityKey] = "Plan around closing days: Parque Explora closes on Mondays (or the Tuesday after a Monday holiday), Parque Arví's tourist services close on Tuesdays, and Carmen does not serve on Sundays or Monday holidays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, parks and a science centre, with breakfast spots, coffee bars, bakeries, dinners and cocktail tables checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays, Tuesdays, Sundays",
+        "copy": "Parque Explora closes on Mondays (or the Tuesday after a Monday holiday) and Parque Arví's tourist services close on Tuesdays. Carmen does not serve on Sundays or Monday holidays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Explora online 24 hours ahead",
+        "copy": "Parque Explora sells tickets online at least 24 hours before your visit, or at the box office without a reservation, and takes cash and cards except Diners Club. Museo Casa de la Memoria states free entry."
+      },
+      {
+        "label": "Dinner booking",
+        "value": "Online reservations",
+        "copy": "Idílico takes reservations only through the RESERVAS section of its website. Elcielo Medellín books through Precompro, and Carmen through its online link, by phone or by email."
+      },
+      {
+        "label": "Groups and holidays",
+        "value": "Book a week ahead",
+        "copy": "Museo Pedro Nel Gómez charges $130.000 for guided visits for groups of 2 to 30 people and asks for a week's notice. Museo de Antioquia closes on 1 January, 1 May and 24, 25 and 31 December."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Group the downtown and Aranjuez museums into one day, and reserve dinners at Carmen, Idílico or Elcielo Medellín online before you arrive.",
+      intro: [
+        "Medellín's main museum is downtown, and you can pair it with a bakery stop nearby. Museo de Antioquia, at Carrera 52 No. 52-43, opens Monday to Saturday from 9:40 a.m. to 5:30 p.m. and on Sundays and holidays from 10:00 a.m. to 5:00 p.m. It closes on 1 January, 1 May and 24, 25 and 31 December. Its temporary rooms show Fabulario inhóspito, curated by Víctor Muñoz. Repostería Astor's Junín shop on Carrera 49 opens Monday to Saturday and closes on Sundays and holidays, and Hacienda Origen's Junín branch serves daily.",
+        "North of the centre, Parque Explora sits near Universidad station on Metro Line A. Explora, at Cra. 53 #73-75, opens Tuesday to Friday from 8:30 a.m. to 5:30 p.m. and on weekends and holidays from 10:00 a.m. to 6:30 p.m., closing on Mondays, or the Tuesday after a Monday holiday. Buy tickets online at least 24 hours ahead or at the box office. The City of Medellín says entry to the Jardín Botánico, at Calle 73 # 51 D 14, is free year-round, though special events may charge. Museo Pedro Nel Gómez, at Carrera 51B Nro. 85-24, lists Monday to Saturday hours from 9:00 a.m. to 5:00 p.m.",
+        "For longer-running exhibitions, the Museo de Arte Moderno de Medellín in Ciudad del Río has four shows from 10 September 2026 to 28 March 2027, including Pedro Gómez-Egaña's Los años de la piedra and Gala Porras-Kim's El movimiento de un registro fluvial. Museo Casa de la Memoria, on Calle 51 at Parque Bicentenario, states free entry, opens Tuesday to Friday from 9:00 a.m. to 6:00 p.m. and on weekends and holidays from 10:00 a.m. to 4:00 p.m., and shows Sybir until 30 April 2027. The Universidad de Antioquia's museum offers free entry to Camilo 60&100pre until 6 March 2027.",
+        "Above the city, Parque Arví's tourist services run Wednesday to Monday from 9:30 a.m. to 5:30 p.m. and close on Tuesdays; its headquarters sits by the Cable Arví arrival plaza. For dinner in El Poblado, Carmen serves lunch and dinner but not on Sundays or Monday holidays, and its bar director suggests the La Chicha cocktail. Idílico in Manila takes bookings only through its website, and Elcielo Medellín serves lunch and dinner every day. Hacienda Origen serves its antioqueño breakfast only on Saturdays, Sundays and holidays at La Strada."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at Museo de Antioquia downtown, then head north to Parque Explora and the free Jardín Botánico."
+        ],
+        [
+          "A slower morning",
+          "Al Alma's Provenza and Laureles cafés open at 7:00 a.m. every day, and Hacienda Origen serves its antioqueño breakfast at La Strada on Saturdays, Sundays and holidays."
+        ],
+        [
+          "Before booking",
+          "Parque Explora closes on Mondays (or the Tuesday after a Monday holiday), Parque Arví's tourist services close on Tuesdays, and Carmen does not serve on Sundays or Monday holidays."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

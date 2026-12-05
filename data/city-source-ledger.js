@@ -5,6 +5,664 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Medellin, Colombia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-05",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Sites that could not be read: The Charlee (HTTP 403), Donde Darío (HTTP 403), Mercado del Río (SSL error), Fundación EPM for Parque de los Deseos (certificate mismatch), Salón Málaga (HTTP 503) and Biblioteca Pública Piloto (no readable content). Published only partially: Jardín Botánico and Museo Cementerio San Pedro publish no hours; MUUA's hours were not shown and its address is the university's general address; MAMM's own site shows only the day's hours, so weekly hours come from the City of Medellín's page; Museo Pedro Nel Gómez's own site and the city page differ on Sunday opening; Ocio publishes two conflicting schedules and two addresses; Elcielo Medellín publishes no prices; Repostería Astor's shop page carries a 2025 copyright. Pergamino and Hacienda Origen abbreviate days (L-S, D-F) without explaining them. El Café de Otraparte is in Envigado, next to Medellín. Planetario de Medellín, Mamba Negra and several others were left out because no address or current evidence was published.",
+    "sourceUrls": [
+      "docs/content-research/medellin-2026-12-05.md",
+      "docs/content-research/medellin-2026-12-05.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Medellin shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or coastal outing near Medellin",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market near Medellin",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic walk with room to linger",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby beach or island day",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near El Poblado",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in Laureles",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Colombia",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Medellin shoreline or waterfront walk and A boat or coastal outing near Medellin",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near El Poblado",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in Laureles",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in Comuna 13",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near El Poblado",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near Laureles",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Medellin shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Laureles",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A boat or coastal outing near Medellin",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in Comuna 13",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through El Poblado",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Medellin",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near El Poblado",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Laureles",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near El Poblado",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through Laureles",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near Comuna 13",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of Comuna 13",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Medellin",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Colombia",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond El Poblado",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Medellin shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near El Poblado",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Laureles bakery or market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Medellin shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through Comuna 13",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near El Poblado",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around Laureles",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Medellin shoreline or waterfront walk and A boat or coastal outing near Medellin",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in Comuna 13",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in El Poblado",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Colombia near Laureles",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to Comuna 13",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near El Poblado",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Laureles",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Comuna 13",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near El Poblado",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Laureles morning market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Medellin shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near El Poblado",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Laureles",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in Comuna 13",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "The Charlee Hotel (Envy rooftop)",
+        "url": "https://www.thecharlee.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 403; not read"
+      },
+      {
+        "name": "Mercado del Río",
+        "url": "https://www.mercadodelrio.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "TLS/SSL error (WRONG_VERSION_NUMBER) on official site; not read"
+      },
+      {
+        "name": "Donde Darío",
+        "url": "https://www.dondedariomuydesiempre.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 403; not read"
+      },
+      {
+        "name": "Parque de los Deseos / Museo del Agua EPM (Fundación EPM)",
+        "url": "https://www.fundacionepm.org.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate hostname mismatch on official site; not read"
+      },
+      {
+        "name": "Biblioteca Pública Piloto",
+        "url": "https://www.bibliotecapiloto.gov.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Page returned only 'Cargando...'; nothing readable"
+      },
+      {
+        "name": "Salón Málaga",
+        "url": "https://www.salonmalaga.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Site returned HTTP 503; not read"
+      },
+      {
+        "name": "Planetario de Medellín",
+        "url": "https://www.planetariomedellin.org/visitanos",
+        "checkedOn": "2026-12-05",
+        "reason": "No street address published on the pages read (only 'today' hours)"
+      },
+      {
+        "name": "Museo El Castillo",
+        "url": "https://www.museoelcastillo.org/",
+        "checkedOn": "2026-12-05",
+        "reason": "Address published but no hours or current-operation evidence; hours page 404"
+      },
+      {
+        "name": "Mamba Negra",
+        "url": "https://www.mambanegra.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "No address or hours on official site; booking page empty"
+      },
+      {
+        "name": "Mondongo's (El Poblado / Laureles)",
+        "url": "https://www.mondongos.com.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Addresses published but hours only in an image and no current content (footer © 2024)"
+      },
+      {
+        "name": "Hatoviejo (Palmas)",
+        "url": "https://www.hatoviejo.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Branch addresses published but no hours or dated current content"
+      },
+      {
+        "name": "Café Velvet",
+        "url": "https://www.cafevelvet.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site lists only a roastery in Itagüí; no Medellín café address"
+      },
+      {
+        "name": "Zoológico Santa Fe",
+        "url": "https://www.zoologicosantafe.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain redirects to an unrelated site (heybecca.com); no official page found"
+      },
+      {
+        "name": "Parque Norte",
+        "url": "https://www.parquenorte.gov.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Address published but no hours or explicit current operating notice"
+      },
+      {
+        "name": "Click Clack Hotel Medellín",
+        "url": "https://www.clickclackhotel.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Address published but no restaurant/bar names, hours or current venue details"
+      },
+      {
+        "name": "Diez Hotel (La Terraza 360 Rooftop)",
+        "url": "https://www.diezhotel.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "No address or hours on pages read"
+      },
+      {
+        "name": "Casa Museo Otraparte",
+        "url": "https://www.otraparte.org/casa-museo/",
+        "checkedOn": "2026-12-05",
+        "reason": "Museum page publishes no address or hours (only its café page does)"
+      },
+      {
+        "name": "Café Quindío (Vía Primavera)",
+        "url": "https://www.cafequindio.com.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Store list not readable; no Medellín address found"
+      },
+      {
+        "name": "El Rancherito",
+        "url": "https://www.elrancherito.com.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "No branch addresses or hours published on homepage"
+      },
+      {
+        "name": "Asados Doña Rosa",
+        "url": "https://www.asadosdonarosa.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Main location is in Rionegro, outside Medellín"
+      },
+      {
+        "name": "Alambique",
+        "url": "https://www.alambique.com.co/",
+        "checkedOn": "2026-12-05",
+        "reason": "Guessed domain did not resolve; no official site found"
+      },
+      {
+        "name": "Repostería La Viña",
+        "url": "https://www.reposterialavina.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Guessed domain did not resolve; no official site found"
+      }
+    ],
+    "placeSources": {
+      "Museo de Antioquia": {
+        "url": "https://www.museodeantioquia.co/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The exhibition \"Fabulario inhóspito\", curated by Víctor Muñoz, opened \"el 28 de noviembre de 2026\" in the Salas temporales and La Esquina; online ticket sales via \"Compra tus entradas\"."
+      },
+      "Museo de Arte Moderno de Medellín (MAMM)": {
+        "url": "https://www.elmamm.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Four exhibitions run from 10 September 2026 to 28 March 2027, including Pedro Gómez-Egaña's \"Los años de la piedra\" and Gala Porras-Kim's \"El movimiento de un registro fluvial\"; December 2026 events listed."
+      },
+      "Parque Arví": {
+        "url": "https://www.parquearvi.org/",
+        "sourceType": "official public operator (Corporación Parque Arví)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "News items dated March to June 2026, including Holy Week activities (\"Tradición, naturaleza y cultura para vivir la Semana Santa en el Parque Arví\", 27 March 2026); link to Metro Line L (Cable Arví)."
+      },
+      "Museo Casa de la Memoria": {
+        "url": "https://museocasadelamemoria.gov.co/",
+        "sourceType": "official public operator (Museo Casa de la Memoria, City of Medellín)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Exhibition \"Sybir: historias de supervivencia\" runs 25 October 2026 to 30 April 2027; \"Entrada gratuita.\""
+      },
+      "Parque Explora": {
+        "url": "https://www.parqueexplora.org/visitanos",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Published 2026 special schedules (e.g. end-of-year season \"December 14, 2026, to January 11, 2027\"); tickets sold online \"at least 24 hours before the visit\" or at the box office."
+      },
+      "Museo Pedro Nel Gómez": {
+        "url": "https://www.museopedronelgomez.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Post dated 5 March 2026, \"EXPERIENCIA DE APROXIMACIÓN Barrios Vecinos\"; guided visits $130.000 for groups of 2–30 booked a week ahead."
+      },
+      "Teatro Pablo Tobón Uribe": {
+        "url": "https://www.teatropablotobon.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Programme for December 2026, e.g. \"Luces de Navidad\" (Monday 7 December, entrada libre con boleta) and \"El Gran Taller De Santa\" (Wednesday 9 December)."
+      },
+      "Museo Cementerio San Pedro": {
+        "url": "https://cementeriosanpedro.org.co/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Gallery shows the activity \"Conmemoración mi hijo en el cielo 2026\"; guided visits section linked."
+      },
+      "Museo Universitario Universidad de Antioquia (MUUA)": {
+        "url": "https://www.udea.edu.co/wps/portal/udea/web/inicio/cultura/museo-universitario",
+        "sourceType": "official public operator (Universidad de Antioquia)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Exhibition \"Camilo 60&100pre\" with \"entrada libre hasta el 6 de marzo de 2027\"; a notice mentions special December hours."
+      },
+      "Jardín Botánico de Medellín": {
+        "url": "https://www.botanicomedellin.org/",
+        "sourceType": "operator's own site; entry details from the City of Medellín (medellin.gov.co subsidised-entry page)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The City of Medellín's page, updated \"Viernes 04 de Diciembre del 2026\", says entry is free for the general public year-round (special events may charge) and that the garden \"está abierto durante toda la semana\"."
+      },
+      "Carmen": {
+        "url": "https://www.carmenmedellin.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Bookings via \"Reserva aquí\" (Meitre), phone +57 316 625 4896 or reservas@carmenmedellin.com; menu \"un viaje a través de Colombia\"; the bar director recommends the \"La Chicha\" cocktail."
+      },
+      "Elcielo Medellín": {
+        "url": "https://elcielo.com.co/medellin",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online booking through Precompro; tasting menus \"The Experience\", \"The Journey\" and \"Taste Me\"; Christmas Eve and New Year's Eve dinners announced."
+      },
+      "Idílico": {
+        "url": "https://www.restauranteidilico.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Las reservas se deben realizar únicamente a través de la sección de “RESERVAS”\"; footer \"© 2026 Restaurante Idílico\"; open \"a lo largo de estos 7 años\"."
+      },
+      "Ocio": {
+        "url": "https://restauranteocio.com.co/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Reserva ahora\" booking links (CoverManager); \"una carta seleccionada de vinos y cocteles\"."
+      },
+      "Hacienda Origen (Junín)": {
+        "url": "https://www.haciendaorigen.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Per-branch \"Reservar\" online booking buttons; breakfast menu PDF uploaded March 2026."
+      },
+      "Hacienda Origen (La Strada)": {
+        "url": "https://www.haciendaorigen.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online booking; the desayuno antioqueño is served only on Saturdays, Sundays and holidays at this branch, with a menu PDF uploaded March 2026."
+      },
+      "Hacienda Origen (Manila)": {
+        "url": "https://www.haciendaorigen.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Per-branch online booking button and published hours."
+      },
+      "Pergamino (Calle 10B)": {
+        "url": "https://co.pergamino.co/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Store list with hours; coffee blog posts dated August–September 2026; \"Calendario de Adviento 2026\" listed (sold out)."
+      },
+      "Pergamino (Laureles)": {
+        "url": "https://co.pergamino.co/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Store list with hours; blog posts dated 2026."
+      },
+      "Pergamino (Ciudad del Río)": {
+        "url": "https://co.pergamino.co/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Store list with hours; blog posts dated 2026."
+      },
+      "Al Alma (Provenza)": {
+        "url": "https://www.alalmacafe.com/sedes",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Branch list with hours; \"© 2026 Por Al Alma Experiencias\"; images dated 2026."
+      },
+      "Al Alma (Laureles)": {
+        "url": "https://www.alalmacafe.com/sedes",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Branch list with hours; \"© 2026 Por Al Alma Experiencias\"."
+      },
+      "Repostería Astor (Junín)": {
+        "url": "https://www.elastor.com.co/sedes/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Shop list with hours; the homepage carries a 2026 Christmas banner (BANNER-NAVIDAD_2026)."
+      },
+      "Repostería Astor (El Poblado)": {
+        "url": "https://www.elastor.com.co/sedes/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Shop list with hours; 2026 Christmas banner on the homepage."
+      },
+      "El Café de Otraparte": {
+        "url": "https://www.otraparte.org/cafe/",
+        "sourceType": "operator's own site (Corporación Otraparte)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "2026 versions of the product and breakfast menus; \"© 2002 – 2026\"."
+      }
+    }
+  },
   "Quebec City, Canada": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-05",

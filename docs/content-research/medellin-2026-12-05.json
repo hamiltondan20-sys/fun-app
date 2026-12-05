@@ -1,0 +1,897 @@
+{
+  "city": "Medellin, Colombia",
+  "checkedOn": "2026-12-05",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Museo de Antioquia",
+      "kind": "museum",
+      "url": "https://www.museodeantioquia.co/",
+      "sourceType": "operator's own site",
+      "address": "Carrera 52 No. 52-43",
+      "operatingEvidence": "The exhibition \"Fabulario inhóspito\", curated by Víctor Muñoz, opened \"el 28 de noviembre de 2026\" in the Salas temporales and La Esquina; online ticket sales via \"Compra tus entradas\".",
+      "hours": "\"Lunes a sábado: 9:40 a. m. a 5:30 p. m.\"; \"Domingos y festivos: 10:00 a. m. a 5:00 p. m.\"; closed \"1 de enero, 1 de mayo, 24, 25 y 31 de diciembre.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo de Arte Moderno de Medellín (MAMM)",
+      "kind": "museum",
+      "url": "https://www.elmamm.org/",
+      "sourceType": "operator's own site",
+      "address": "Ciudad Del Río, Carrera 44 N° 19A-100, Medellín",
+      "operatingEvidence": "Four exhibitions run from 10 September 2026 to 28 March 2027, including Pedro Gómez-Egaña's \"Los años de la piedra\" and Gala Porras-Kim's \"El movimiento de un registro fluvial\"; December 2026 events listed.",
+      "hours": "Own site shows only \"Abierto hoy de 11:00 a.m. a 6:00 p.m.\" (Saturday). The City of Medellín's subsidised-entry page (updated 4 December 2026) lists Tuesday to Friday 11:00 a.m.–7:00 p.m. and Saturday, Sunday and holidays 11:00 a.m.–6:00 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "Parque Arví",
+      "kind": "park",
+      "url": "https://www.parquearvi.org/",
+      "sourceType": "official public operator (Corporación Parque Arví)",
+      "address": "\"Centro Ambiental y Cultural Ignacio Vélez Escobar - Parque Arví\", \"corregimiento de Santa Elena, vereda Piedras Blancas, sector El Tambo\", near \"la plazoleta de llegada del Cable Arví\"",
+      "operatingEvidence": "News items dated March to June 2026, including Holy Week activities (\"Tradición, naturaleza y cultura para vivir la Semana Santa en el Parque Arví\", 27 March 2026); link to Metro Line L (Cable Arví).",
+      "hours": "Tourist services: \"Miércoles a lunes, de 9:30 a.m. a 5:30 p.m. Cerrado los martes por mantenimiento.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo Casa de la Memoria",
+      "kind": "museum",
+      "url": "https://museocasadelamemoria.gov.co/",
+      "sourceType": "official public operator (Museo Casa de la Memoria, City of Medellín)",
+      "address": "Calle 51 #36 – 66, Parque Bicentenario Medellín, Colombia",
+      "operatingEvidence": "Exhibition \"Sybir: historias de supervivencia\" runs 25 October 2026 to 30 April 2027; \"Entrada gratuita.\"",
+      "hours": "\"Martes a viernes: 9:00 a.m. a 6:00 p. m.\"; \"Sábados, domingos y festivos: 10:00 a.m. a 4:00 p.m.\" (Monday not listed)",
+      "confidence": "high"
+    },
+    {
+      "name": "Parque Explora",
+      "kind": "museum",
+      "url": "https://www.parqueexplora.org/visitanos",
+      "sourceType": "operator's own site",
+      "address": "Cra. 53 #73-75, Aranjuez, Medellín",
+      "operatingEvidence": "Published 2026 special schedules (e.g. end-of-year season \"December 14, 2026, to January 11, 2027\"); tickets sold online \"at least 24 hours before the visit\" or at the box office.",
+      "hours": "\"Abrimos de martes a viernes de 8:30 de la mañana a 5:30 de la tarde\"; \"Fines de semana y festivos abrimos de 10 de la mañana a 6:30 de la tarde\"; \"Los lunes o martes después de lunes festivo cerramos por mantenimiento.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo Pedro Nel Gómez",
+      "kind": "museum",
+      "url": "https://www.museopedronelgomez.org/",
+      "sourceType": "operator's own site",
+      "address": "Carrera 51B Nro. 85 - 24, barrio Aranjuez, Medellín",
+      "operatingEvidence": "Post dated 5 March 2026, \"EXPERIENCIA DE APROXIMACIÓN Barrios Vecinos\"; guided visits $130.000 for groups of 2–30 booked a week ahead.",
+      "hours": "\"Abierto de lunes a sábado de 9:00 a.m. a 5:00 p.m.\" (the City of Medellín's page also lists Sundays and holidays 10:00 a.m.–4:00 p.m.)",
+      "confidence": "high"
+    },
+    {
+      "name": "Teatro Pablo Tobón Uribe",
+      "kind": "landmark",
+      "url": "https://www.teatropablotobon.com/",
+      "sourceType": "operator's own site",
+      "address": "Carrera 40 #51 - 24 Medellín, Colombia",
+      "operatingEvidence": "Programme for December 2026, e.g. \"Luces de Navidad\" (Monday 7 December, entrada libre con boleta) and \"El Gran Taller De Santa\" (Wednesday 9 December).",
+      "hours": "Office: \"Lunes a viernes 9:00 a. m. - 1:00 p. m. y de 2:00 p. m. - 6:00 p. m.\"; box office hours not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo Cementerio San Pedro",
+      "kind": "museum",
+      "url": "https://cementeriosanpedro.org.co/",
+      "sourceType": "operator's own site",
+      "address": "Carrera 51 Nº 68 - 68, Medellín, Antioquia",
+      "operatingEvidence": "Gallery shows the activity \"Conmemoración mi hijo en el cielo 2026\"; guided visits section linked.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Museo Universitario Universidad de Antioquia (MUUA)",
+      "kind": "museum",
+      "url": "https://www.udea.edu.co/wps/portal/udea/web/inicio/cultura/museo-universitario",
+      "sourceType": "official public operator (Universidad de Antioquia)",
+      "address": "University address: \"Cll. 67 # 53 - 108 | Medellín - Col\"",
+      "operatingEvidence": "Exhibition \"Camilo 60&100pre\" with \"entrada libre hasta el 6 de marzo de 2027\"; a notice mentions special December hours.",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Jardín Botánico de Medellín",
+      "kind": "park",
+      "url": "https://www.botanicomedellin.org/",
+      "sourceType": "operator's own site; entry details from the City of Medellín (medellin.gov.co subsidised-entry page)",
+      "address": "Calle 73 # 51 D 14. Medellín - Colombia",
+      "operatingEvidence": "The City of Medellín's page, updated \"Viernes 04 de Diciembre del 2026\", says entry is free for the general public year-round (special events may charge) and that the garden \"está abierto durante toda la semana\".",
+      "hours": "not published on the garden's own site; city page says open all week, no times",
+      "confidence": "medium"
+    },
+    {
+      "name": "Carmen",
+      "kind": "meal",
+      "url": "https://www.carmenmedellin.com/",
+      "sourceType": "operator's own site",
+      "address": "Cra 36 # 10 A - 27, El Poblado, Medellín",
+      "operatingEvidence": "Bookings via \"Reserva aquí\" (Meitre), phone +57 316 625 4896 or reservas@carmenmedellin.com; menu \"un viaje a través de Colombia\"; the bar director recommends the \"La Chicha\" cocktail.",
+      "hours": "Monday dinner 6:30–10:00 pm; Tuesday–Thursday and Saturday lunch 12:00–2:30 pm and dinner 6:30–10:00 pm; Friday lunch 12:00–2:30 pm, dinner 6:30–10:30 pm; \"Domingos y Lunes festivos no prestamos servicio.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Elcielo Medellín",
+      "kind": "meal",
+      "url": "https://elcielo.com.co/medellin",
+      "sourceType": "operator's own site",
+      "address": "Calle 7d #43c-36, Elcielo Hotel, Astorga, El Poblado, Medellín",
+      "operatingEvidence": "Online booking through Precompro; tasting menus \"The Experience\", \"The Journey\" and \"Taste Me\"; Christmas Eve and New Year's Eve dinners announced.",
+      "hours": "Monday to Sunday and holidays: lunch 12:00–3:00 p.m., dinner 6:00–11:00 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "Idílico",
+      "kind": "meal",
+      "url": "https://www.restauranteidilico.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle 12 # 43d – 21 Barrio Manila – El Poblado",
+      "operatingEvidence": "\"Las reservas se deben realizar únicamente a través de la sección de “RESERVAS”\"; footer \"© 2026 Restaurante Idílico\"; open \"a lo largo de estos 7 años\".",
+      "hours": "\"Lunes a Sábado\" 12:00–2:30 p.m. and 7:00–10:00 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "Ocio",
+      "kind": "meal",
+      "url": "https://restauranteocio.com.co/visit",
+      "sourceType": "operator's own site",
+      "address": "Transversal 7A No. 30-224, casa 130 – Poblado – Medellín (the visit page also lists Carrera 33 No. 7-21, Poblado)",
+      "operatingEvidence": "\"Reserva ahora\" booking links (CoverManager); \"una carta seleccionada de vinos y cocteles\".",
+      "hours": "Two schedules published: Tuesday–Saturday 12:00–3:00 pm and 6:00–10:30 pm, or Tuesday–Wednesday 12:00–9:30 pm and Thursday–Saturday 12:00–10:00 pm; both show Sunday and Monday closed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hacienda Origen (Junín)",
+      "kind": "meal",
+      "url": "https://www.haciendaorigen.com/",
+      "sourceType": "operator's own site",
+      "address": "Cra 49 # 52 98, Centro de Medellín",
+      "operatingEvidence": "Per-branch \"Reservar\" online booking buttons; breakfast menu PDF uploaded March 2026.",
+      "hours": "\"L-S\" 11:00am–7:00pm; \"D-F\" 11:00am–6:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Hacienda Origen (La Strada)",
+      "kind": "meal",
+      "url": "https://www.haciendaorigen.com/",
+      "sourceType": "operator's own site",
+      "address": "Cra 43 A # 1 SUR 150, La Strada, 225",
+      "operatingEvidence": "Online booking; the desayuno antioqueño is served only on Saturdays, Sundays and holidays at this branch, with a menu PDF uploaded March 2026.",
+      "hours": "\"L-S\" 11:00am–9:00pm; \"D-F\" 11:00am–6:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Hacienda Origen (Manila)",
+      "kind": "meal",
+      "url": "https://www.haciendaorigen.com/",
+      "sourceType": "operator's own site",
+      "address": "Carrera 43E # 11 - 27, Barrio Manila",
+      "operatingEvidence": "Per-branch online booking button and published hours.",
+      "hours": "\"L-S\" 9:00am–9:00pm; \"D-F\" 9:00am–6:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Pergamino (Calle 10B)",
+      "kind": "cafe",
+      "url": "https://co.pergamino.co/",
+      "sourceType": "operator's own site",
+      "address": "Cl. 10b #36-38, El Poblado, Medellín",
+      "operatingEvidence": "Store list with hours; coffee blog posts dated August–September 2026; \"Calendario de Adviento 2026\" listed (sold out).",
+      "hours": "\"L-S\" 7:30 am–8 pm; \"D-F\" 9 am–7 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Pergamino (Laureles)",
+      "kind": "cafe",
+      "url": "https://co.pergamino.co/",
+      "sourceType": "operator's own site",
+      "address": "Cq 73 #34-65, Estadio, Laureles, Medellín",
+      "operatingEvidence": "Store list with hours; blog posts dated 2026.",
+      "hours": "\"L-S\" 7:30 am–8 pm; \"D-F\" 8:30 am–7 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Pergamino (Ciudad del Río)",
+      "kind": "cafe",
+      "url": "https://co.pergamino.co/",
+      "sourceType": "operator's own site",
+      "address": "Calle 20 #43g-158, Local 3, Edificio Distrito Vera, Medellín",
+      "operatingEvidence": "Store list with hours; blog posts dated 2026.",
+      "hours": "\"L-V\" 7 am–8 pm; \"S-D-F\" 8 am–7 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Al Alma (Provenza)",
+      "kind": "cafe",
+      "url": "https://www.alalmacafe.com/sedes",
+      "sourceType": "operator's own site",
+      "address": "Cl. 8 #35-37, El Poblado",
+      "operatingEvidence": "Branch list with hours; \"© 2026 Por Al Alma Experiencias\"; images dated 2026.",
+      "hours": "Monday–Sunday 7:00 AM–2:30 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Al Alma (Laureles)",
+      "kind": "cafe",
+      "url": "https://www.alalmacafe.com/sedes",
+      "sourceType": "operator's own site",
+      "address": "Av. 74B #39B-143, Laureles",
+      "operatingEvidence": "Branch list with hours; \"© 2026 Por Al Alma Experiencias\".",
+      "hours": "Monday–Sunday 7:00 AM–2:30 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Repostería Astor (Junín)",
+      "kind": "bakery",
+      "url": "https://www.elastor.com.co/sedes/",
+      "sourceType": "operator's own site",
+      "address": "Carrera 49 # 52 - 84, Medellín, Antioquia",
+      "operatingEvidence": "Shop list with hours; the homepage carries a 2026 Christmas banner (BANNER-NAVIDAD_2026).",
+      "hours": "Monday to Saturday 8:00 am–6:00 pm; closed Sundays and holidays",
+      "confidence": "medium"
+    },
+    {
+      "name": "Repostería Astor (El Poblado)",
+      "kind": "bakery",
+      "url": "https://www.elastor.com.co/sedes/",
+      "sourceType": "operator's own site",
+      "address": "Carrera 43A # 25A - 106, Medellín, Antioquia",
+      "operatingEvidence": "Shop list with hours; 2026 Christmas banner on the homepage.",
+      "hours": "Monday to Saturday 7:00 am–6:00 pm; closed Sundays and holidays",
+      "confidence": "medium"
+    },
+    {
+      "name": "El Café de Otraparte",
+      "kind": "cafe",
+      "url": "https://www.otraparte.org/cafe/",
+      "sourceType": "operator's own site (Corporación Otraparte)",
+      "address": "Calle 27 Sur # 43A – 61, Envigado, Antioquia",
+      "operatingEvidence": "2026 versions of the product and breakfast menus; \"© 2002 – 2026\".",
+      "hours": "Sunday–Wednesday and holidays 9:00 a. m.–9:00 p. m.; Thursday–Saturday 9:00 a. m.–10:00 p. m.",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Medellin shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or coastal outing near Medellin",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset view by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market near Medellin",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic walk with room to linger",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby beach or island day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near El Poblado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in Laureles",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Colombia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Medellin shoreline or waterfront walk and A boat or coastal outing near Medellin",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near El Poblado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in Laureles",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in Comuna 13",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near El Poblado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near Laureles",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Medellin shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Laureles",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A boat or coastal outing near Medellin",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in Comuna 13",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through El Poblado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Medellin",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near El Poblado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Laureles",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near El Poblado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through Laureles",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near Comuna 13",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of Comuna 13",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Medellin",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Colombia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond El Poblado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Medellin shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near El Poblado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Laureles bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Medellin shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through Comuna 13",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near El Poblado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around Laureles",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Medellin shoreline or waterfront walk and A boat or coastal outing near Medellin",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in Comuna 13",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in El Poblado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Colombia near Laureles",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to Comuna 13",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near El Poblado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Laureles",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Comuna 13",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near El Poblado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Laureles morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Medellin shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near El Poblado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Laureles",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in Comuna 13",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "The Charlee Hotel (Envy rooftop)",
+      "reason": "Official site returned HTTP 403; not read",
+      "url": "https://www.thecharlee.com/"
+    },
+    {
+      "name": "Mercado del Río",
+      "reason": "TLS/SSL error (WRONG_VERSION_NUMBER) on official site; not read",
+      "url": "https://www.mercadodelrio.com/"
+    },
+    {
+      "name": "Donde Darío",
+      "reason": "Official site returned HTTP 403; not read",
+      "url": "https://www.dondedariomuydesiempre.com/"
+    },
+    {
+      "name": "Parque de los Deseos / Museo del Agua EPM (Fundación EPM)",
+      "reason": "Certificate hostname mismatch on official site; not read",
+      "url": "https://www.fundacionepm.org.co/"
+    },
+    {
+      "name": "Biblioteca Pública Piloto",
+      "reason": "Page returned only 'Cargando...'; nothing readable",
+      "url": "https://www.bibliotecapiloto.gov.co/"
+    },
+    {
+      "name": "Salón Málaga",
+      "reason": "Site returned HTTP 503; not read",
+      "url": "https://www.salonmalaga.com/"
+    },
+    {
+      "name": "Planetario de Medellín",
+      "reason": "No street address published on the pages read (only 'today' hours)",
+      "url": "https://www.planetariomedellin.org/visitanos"
+    },
+    {
+      "name": "Museo El Castillo",
+      "reason": "Address published but no hours or current-operation evidence; hours page 404",
+      "url": "https://www.museoelcastillo.org/"
+    },
+    {
+      "name": "Mamba Negra",
+      "reason": "No address or hours on official site; booking page empty",
+      "url": "https://www.mambanegra.co/"
+    },
+    {
+      "name": "Mondongo's (El Poblado / Laureles)",
+      "reason": "Addresses published but hours only in an image and no current content (footer © 2024)",
+      "url": "https://www.mondongos.com.co/"
+    },
+    {
+      "name": "Hatoviejo (Palmas)",
+      "reason": "Branch addresses published but no hours or dated current content",
+      "url": "https://www.hatoviejo.com/"
+    },
+    {
+      "name": "Café Velvet",
+      "reason": "Official site lists only a roastery in Itagüí; no Medellín café address",
+      "url": "https://www.cafevelvet.co/"
+    },
+    {
+      "name": "Zoológico Santa Fe",
+      "reason": "Domain redirects to an unrelated site (heybecca.com); no official page found",
+      "url": "https://www.zoologicosantafe.com/"
+    },
+    {
+      "name": "Parque Norte",
+      "reason": "Address published but no hours or explicit current operating notice",
+      "url": "https://www.parquenorte.gov.co/"
+    },
+    {
+      "name": "Click Clack Hotel Medellín",
+      "reason": "Address published but no restaurant/bar names, hours or current venue details",
+      "url": "https://www.clickclackhotel.com/"
+    },
+    {
+      "name": "Diez Hotel (La Terraza 360 Rooftop)",
+      "reason": "No address or hours on pages read",
+      "url": "https://www.diezhotel.com/"
+    },
+    {
+      "name": "Casa Museo Otraparte",
+      "reason": "Museum page publishes no address or hours (only its café page does)",
+      "url": "https://www.otraparte.org/casa-museo/"
+    },
+    {
+      "name": "Café Quindío (Vía Primavera)",
+      "reason": "Store list not readable; no Medellín address found",
+      "url": "https://www.cafequindio.com.co/"
+    },
+    {
+      "name": "El Rancherito",
+      "reason": "No branch addresses or hours published on homepage",
+      "url": "https://www.elrancherito.com.co/"
+    },
+    {
+      "name": "Asados Doña Rosa",
+      "reason": "Main location is in Rionegro, outside Medellín",
+      "url": "https://www.asadosdonarosa.com/"
+    },
+    {
+      "name": "Alambique",
+      "reason": "Guessed domain did not resolve; no official site found",
+      "url": "https://www.alambique.com.co/"
+    },
+    {
+      "name": "Repostería La Viña",
+      "reason": "Guessed domain did not resolve; no official site found",
+      "url": "https://www.reposterialavina.com/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Museo de Antioquia",
+        "Parque Arví",
+        "Museo Casa de la Memoria",
+        "Museo de Arte Moderno de Medellín (MAMM)"
+      ],
+      "bestFirstTimers": [
+        "Museo de Antioquia",
+        "Parque Explora",
+        "Jardín Botánico de Medellín",
+        "Hacienda Origen (Junín)"
+      ],
+      "bestRestaurants": [
+        "Carmen",
+        "Elcielo Medellín",
+        "Idílico",
+        "Ocio"
+      ],
+      "bestBudget": [
+        "Jardín Botánico de Medellín",
+        "Museo Casa de la Memoria",
+        "Museo Universitario Universidad de Antioquia (MUUA)",
+        "Repostería Astor (Junín)"
+      ],
+      "bestLuxury": [
+        "Elcielo Medellín",
+        "Carmen",
+        "Idílico"
+      ],
+      "bestCouples": [
+        "Idílico",
+        "Carmen",
+        "Parque Arví",
+        "El Café de Otraparte"
+      ],
+      "bestKids": [
+        "Parque Explora",
+        "Jardín Botánico de Medellín",
+        "Parque Arví"
+      ],
+      "bestSolo": [
+        "Museo de Arte Moderno de Medellín (MAMM)",
+        "Pergamino (Ciudad del Río)",
+        "Museo Universitario Universidad de Antioquia (MUUA)",
+        "Museo Cementerio San Pedro"
+      ],
+      "bestUnique": [
+        "Museo Cementerio San Pedro",
+        "Museo Pedro Nel Gómez",
+        "Teatro Pablo Tobón Uribe",
+        "El Café de Otraparte"
+      ],
+      "bestBreakfast": [
+        "Hacienda Origen (La Strada)",
+        "Al Alma (Provenza)",
+        "Al Alma (Laureles)",
+        "El Café de Otraparte"
+      ],
+      "bestLunch": [
+        "Hacienda Origen (Manila)",
+        "Hacienda Origen (Junín)",
+        "Carmen",
+        "Ocio"
+      ],
+      "bestDinner": [
+        "Elcielo Medellín",
+        "Carmen",
+        "Idílico",
+        "Ocio"
+      ],
+      "bestCocktails": [
+        "Carmen",
+        "Ocio"
+      ],
+      "bestBakeries": [
+        "Repostería Astor (Junín)",
+        "Repostería Astor (El Poblado)"
+      ],
+      "bestCoffee": [
+        "Pergamino (Calle 10B)",
+        "Pergamino (Laureles)",
+        "Al Alma (Provenza)",
+        "El Café de Otraparte"
+      ]
+    },
+    "queries": {
+      "Museo de Antioquia": "Museo de Antioquia Carrera 52 52-43 Medellin",
+      "Museo de Arte Moderno de Medellín (MAMM)": "Museo de Arte Moderno de Medellin Carrera 44 19A-100 Medellin",
+      "Parque Arví": "Parque Arvi Vereda Piedras Blancas Santa Elena Medellin",
+      "Museo Casa de la Memoria": "Museo Casa de la Memoria Calle 51 36-66 Medellin",
+      "Parque Explora": "Parque Explora Carrera 53 73-75 Medellin",
+      "Museo Pedro Nel Gómez": "Museo Pedro Nel Gomez Carrera 51B 85-24 Medellin",
+      "Teatro Pablo Tobón Uribe": "Teatro Pablo Tobon Uribe Carrera 40 51-24 Medellin",
+      "Museo Cementerio San Pedro": "Museo Cementerio San Pedro Carrera 51 68-68 Medellin",
+      "Museo Universitario Universidad de Antioquia (MUUA)": "Museo Universitario Universidad de Antioquia Calle 67 53-108 Medellin",
+      "Jardín Botánico de Medellín": "Jardin Botanico de Medellin Calle 73 51D-14 Medellin",
+      "Carmen": "Carmen Carrera 36 10A-27 Medellin",
+      "Elcielo Medellín": "Elcielo Calle 7D 43C-36 Medellin",
+      "Idílico": "Idilico Calle 12 43D-21 Medellin",
+      "Ocio": "Ocio Transversal 7A 30-224 Medellin",
+      "Hacienda Origen (Junín)": "Hacienda Origen Carrera 49 52-98 Medellin",
+      "Hacienda Origen (La Strada)": "Hacienda Origen La Strada Carrera 43A 1 Sur 150 Medellin",
+      "Hacienda Origen (Manila)": "Hacienda Origen Carrera 43E 11-27 Medellin",
+      "Pergamino (Calle 10B)": "Pergamino Calle 10B 36-38 Medellin",
+      "Pergamino (Laureles)": "Pergamino Circular 73 34-65 Medellin",
+      "Pergamino (Ciudad del Río)": "Pergamino Calle 20 43G-158 Medellin",
+      "Al Alma (Provenza)": "Al Alma Calle 8 35-37 Medellin",
+      "Al Alma (Laureles)": "Al Alma Avenida 74B 39B-143 Medellin",
+      "Repostería Astor (Junín)": "Reposteria Astor Carrera 49 52-84 Medellin",
+      "Repostería Astor (El Poblado)": "Reposteria Astor Carrera 43A 25A-106 Medellin",
+      "El Café de Otraparte": "El Cafe de Otraparte Calle 27 Sur 43A-61 Envigado"
+    },
+    "summary": "Museums, parks and a science centre, with breakfast spots, coffee bars, bakeries, dinners and cocktail tables checked against their own websites.",
+    "highlights": [
+      "Museo de Antioquia",
+      "Parque Explora",
+      "Museo Casa de la Memoria",
+      "Parque Arví"
+    ],
+    "tip": "Plan around closing days: Parque Explora closes on Mondays (or the Tuesday after a Monday holiday), Parque Arví's tourist services close on Tuesdays, and Carmen does not serve on Sundays or Monday holidays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays, Tuesdays, Sundays",
+        "copy": "Parque Explora closes on Mondays (or the Tuesday after a Monday holiday) and Parque Arví's tourist services close on Tuesdays. Carmen does not serve on Sundays or Monday holidays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Explora online 24 hours ahead",
+        "copy": "Parque Explora sells tickets online at least 24 hours before your visit, or at the box office without a reservation, and takes cash and cards except Diners Club. Museo Casa de la Memoria states free entry."
+      },
+      {
+        "label": "Dinner booking",
+        "value": "Online reservations",
+        "copy": "Idílico takes reservations only through the RESERVAS section of its website. Elcielo Medellín books through Precompro, and Carmen through its online link, by phone or by email."
+      },
+      {
+        "label": "Groups and holidays",
+        "value": "Book a week ahead",
+        "copy": "Museo Pedro Nel Gómez charges $130.000 for guided visits for groups of 2 to 30 people and asks for a week's notice. Museo de Antioquia closes on 1 January, 1 May and 24, 25 and 31 December."
+      }
+    ],
+    "dek": "Group the downtown and Aranjuez museums into one day, and reserve dinners at Carmen, Idílico or Elcielo Medellín online before you arrive.",
+    "intro": [
+      "Medellín's main museum is downtown, and you can pair it with a bakery stop nearby. Museo de Antioquia, at Carrera 52 No. 52-43, opens Monday to Saturday from 9:40 a.m. to 5:30 p.m. and on Sundays and holidays from 10:00 a.m. to 5:00 p.m. It closes on 1 January, 1 May and 24, 25 and 31 December. Its temporary rooms show Fabulario inhóspito, curated by Víctor Muñoz. Repostería Astor's Junín shop on Carrera 49 opens Monday to Saturday and closes on Sundays and holidays, and Hacienda Origen's Junín branch serves daily.",
+      "North of the centre, Parque Explora sits near Universidad station on Metro Line A. Explora, at Cra. 53 #73-75, opens Tuesday to Friday from 8:30 a.m. to 5:30 p.m. and on weekends and holidays from 10:00 a.m. to 6:30 p.m., closing on Mondays, or the Tuesday after a Monday holiday. Buy tickets online at least 24 hours ahead or at the box office. The City of Medellín says entry to the Jardín Botánico, at Calle 73 # 51 D 14, is free year-round, though special events may charge. Museo Pedro Nel Gómez, at Carrera 51B Nro. 85-24, lists Monday to Saturday hours from 9:00 a.m. to 5:00 p.m.",
+      "For longer-running exhibitions, the Museo de Arte Moderno de Medellín in Ciudad del Río has four shows from 10 September 2026 to 28 March 2027, including Pedro Gómez-Egaña's Los años de la piedra and Gala Porras-Kim's El movimiento de un registro fluvial. Museo Casa de la Memoria, on Calle 51 at Parque Bicentenario, states free entry, opens Tuesday to Friday from 9:00 a.m. to 6:00 p.m. and on weekends and holidays from 10:00 a.m. to 4:00 p.m., and shows Sybir until 30 April 2027. The Universidad de Antioquia's museum offers free entry to Camilo 60&100pre until 6 March 2027.",
+      "Above the city, Parque Arví's tourist services run Wednesday to Monday from 9:30 a.m. to 5:30 p.m. and close on Tuesdays; its headquarters sits by the Cable Arví arrival plaza. For dinner in El Poblado, Carmen serves lunch and dinner but not on Sundays or Monday holidays, and its bar director suggests the La Chicha cocktail. Idílico in Manila takes bookings only through its website, and Elcielo Medellín serves lunch and dinner every day. Hacienda Origen serves its antioqueño breakfast only on Saturdays, Sundays and holidays at La Strada."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at Museo de Antioquia downtown, then head north to Parque Explora and the free Jardín Botánico."
+      ],
+      [
+        "A slower morning",
+        "Al Alma's Provenza and Laureles cafés open at 7:00 a.m. every day, and Hacienda Origen serves its antioqueño breakfast at La Strada on Saturdays, Sundays and holidays."
+      ],
+      [
+        "Before booking",
+        "Parque Explora closes on Mondays (or the Tuesday after a Monday holiday), Parque Arví's tourist services close on Tuesdays, and Carmen does not serve on Sundays or Monday holidays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Sites that could not be read: The Charlee (HTTP 403), Donde Darío (HTTP 403), Mercado del Río (SSL error), Fundación EPM for Parque de los Deseos (certificate mismatch), Salón Málaga (HTTP 503) and Biblioteca Pública Piloto (no readable content). Published only partially: Jardín Botánico and Museo Cementerio San Pedro publish no hours; MUUA's hours were not shown and its address is the university's general address; MAMM's own site shows only the day's hours, so weekly hours come from the City of Medellín's page; Museo Pedro Nel Gómez's own site and the city page differ on Sunday opening; Ocio publishes two conflicting schedules and two addresses; Elcielo Medellín publishes no prices; Repostería Astor's shop page carries a 2025 copyright. Pergamino and Hacienda Origen abbreviate days (L-S, D-F) without explaining them. El Café de Otraparte is in Envigado, next to Medellín. Planetario de Medellín, Mamba Negra and several others were left out because no address or current evidence was published.",
+  "injectionLikeText": []
+}
