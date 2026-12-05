@@ -14685,4 +14685,112 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 35 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Doha, Qatar: source review of 2026-12-05 (docs/content-research/doha-2026-12-05.md).
+  {
+    const cityKey = "Doha, Qatar";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Museum of Islamic Art","National Museum of Qatar","Mathaf: Arab Museum of Modern Art","3-2-1 Qatar Olympic and Sports Museum"],
+      bestFirstTimers: ["Museum of Islamic Art","National Museum of Qatar","MIA Park","Jiwan"],
+      bestRestaurants: ["IDAM by Alain Ducasse","Jiwan","Hakkasan Doha","COYA (W Doha)"],
+      bestBudget: ["MIA Park","Mathaf: Arab Museum of Modern Art","MIA Café","Qatar National Library"],
+      bestLuxury: ["IDAM by Alain Ducasse","Hakkasan Doha","Morimoto Doha","Astor Grill (The St. Regis Doha)"],
+      bestCouples: ["IDAM by Alain Ducasse","Vintage (The St. Regis Doha)","COYA (W Doha)","MIA Park"],
+      bestKids: ["3-2-1 Qatar Olympic and Sports Museum","National Museum of Qatar","MIA Park","Qatar National Library"],
+      bestSolo: ["Qatar National Library","Mathaf: Arab Museum of Modern Art","MIA Café","W Café (W Doha)"],
+      bestUnique: ["3-2-1 Qatar Olympic and Sports Museum","Desert Rose Café","Smoke & Mirrors (Mondrian Doha)","Dinara Kasko (National Museum of Qatar)"],
+      bestBreakfast: ["Vine (The St. Regis Doha)","EL&N Deli & Bakery (Msheireb)","Desert Rose Café","Sarab Lounge (The St. Regis Doha)"],
+      bestLunch: ["Jiwan","IDAM by Alain Ducasse","Spice Market (W Doha)","MIA Café"],
+      bestDinner: ["Astor Grill (The St. Regis Doha)","RIVAAJ (The St. Regis Doha)","Hakkasan Doha","Morimoto Doha"],
+      bestCocktails: ["Vintage (The St. Regis Doha)","Wahm (W Doha)","Smoke & Mirrors (Mondrian Doha)","The Barn (The St. Regis Doha)"],
+      bestBakeries: ["EL&N Deli & Bakery (Msheireb)","FAUCHON (The St. Regis Doha)","Dinara Kasko (National Museum of Qatar)","Sarab Lounge (The St. Regis Doha)"],
+      bestCoffee: ["W Café (W Doha)","Ellamia Doha","MIA Café","EL&N Deli & Bakery (Msheireb)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Museum of Islamic Art": "Museum of Islamic Art Al Corniche Street Doha",
+      "National Museum of Qatar": "National Museum of Qatar Museum Park Street Doha",
+      "Mathaf: Arab Museum of Modern Art": "Mathaf Arab Museum of Modern Art Education City Doha",
+      "3-2-1 Qatar Olympic and Sports Museum": "3-2-1 Qatar Olympic and Sports Museum Khalifa International Stadium Doha",
+      "MIA Park": "MIA Park Al Corniche Street Doha",
+      "Jiwan": "Jiwan National Museum of Qatar Museum Park Street Doha",
+      "IDAM by Alain Ducasse": "IDAM Museum of Islamic Art Al Corniche Street Doha",
+      "Hakkasan Doha": "Hakkasan The St. Regis Doha West Bay Doha",
+      "COYA (W Doha)": "COYA W Doha Street 831 West Bay Doha",
+      "MIA Café": "MIA Cafe Museum of Islamic Art Al Corniche Street Doha",
+      "Qatar National Library": "Qatar National Library Education City Doha",
+      "Morimoto Doha": "Morimoto Mondrian Doha West Bay Lagoon Doha",
+      "Astor Grill (The St. Regis Doha)": "Astor Grill The St. Regis Doha West Bay Doha",
+      "Vintage (The St. Regis Doha)": "Vintage The St. Regis Doha West Bay Doha",
+      "W Café (W Doha)": "W Cafe W Doha Street 831 West Bay Doha",
+      "Desert Rose Café": "Desert Rose Cafe National Museum of Qatar Museum Park Street Doha",
+      "Smoke & Mirrors (Mondrian Doha)": "Smoke and Mirrors Mondrian Doha West Bay Lagoon Doha",
+      "Dinara Kasko (National Museum of Qatar)": "Dinara Kasko National Museum of Qatar Museum Park Street Doha",
+      "Vine (The St. Regis Doha)": "Vine The St. Regis Doha West Bay Doha",
+      "EL&N Deli & Bakery (Msheireb)": "EL&N Wadi Msheireb Street Doha",
+      "Sarab Lounge (The St. Regis Doha)": "Sarab Lounge The St. Regis Doha West Bay Doha",
+      "Spice Market (W Doha)": "Spice Market W Doha Street 831 West Bay Doha",
+      "RIVAAJ (The St. Regis Doha)": "RIVAAJ The St. Regis Doha West Bay Doha",
+      "Wahm (W Doha)": "Wahm W Doha Street 831 West Bay Doha",
+      "The Barn (The St. Regis Doha)": "The Barn The St. Regis Doha West Bay Doha",
+      "FAUCHON (The St. Regis Doha)": "FAUCHON The St. Regis Doha West Bay Doha",
+      "Ellamia Doha": "Ellamia Mondrian Doha West Bay Lagoon Doha"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Doha" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, a waterfront park and a public library, with breakfast spots, museum restaurants, hotel dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Museum of Islamic Art","National Museum of Qatar","Mathaf: Arab Museum of Modern Art","MIA Park"];
+    cityGuide.tip = "Plan museum days around the closing days: the Museum of Islamic Art closes on Wednesdays, the National Museum of Qatar and the 3-2-1 Qatar Olympic and Sports Museum close on Tuesdays, and Mathaf closes on Mondays.";
+    data.destinationFacts[cityKey] = "Plan museum days around the closing days: the Museum of Islamic Art closes on Wednesdays, the National Museum of Qatar and the 3-2-1 Qatar Olympic and Sports Museum close on Tuesdays, and Mathaf closes on Mondays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, a waterfront park and a public library, with breakfast spots, museum restaurants, hotel dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mon, Tue or Wed, by museum",
+        "copy": "The Museum of Islamic Art closes on Wednesdays, the National Museum of Qatar and the 3-2-1 Qatar Olympic and Sports Museum on Tuesdays, and Mathaf on Mondays. All four open at 1:30pm on Fridays and stay open to 9pm on Thursdays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Book online, even when free",
+        "copy": "Mathaf says entry and all special exhibitions are free, but tickets are required. The Museum of Islamic Art and the National Museum of Qatar send you to online ticket booking, and the National Museum's last entry is 45 minutes before closing."
+      },
+      {
+        "label": "Restaurant booking",
+        "value": "Reserve museum tables",
+        "copy": "IDAM on the Museum of Islamic Art's top floor takes reservations online, serves lunch and dinner Sunday to Thursday, and is closed on Friday and Saturday. Jiwan at the National Museum of Qatar takes reservations through its own site and is closed on Tuesdays."
+      },
+      {
+        "label": "Dress code",
+        "value": "Smart casual at hotel venues",
+        "copy": "COYA at W Doha is smart casual and bars shorts, flip-flops, sportswear and hats. At The St. Regis Doha, Vine, Hakkasan and The Barn list a smart-casual dress code."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan your museum days around their different closing days, then book your dinner tables ahead in West Bay.",
+      intro: [
+        "Doha's museums anchor this guide. The Museum of Islamic Art sits off Al Corniche Street, and its own site lists it as closed on Wednesdays, open 9am to 7pm on most other days, until 9pm on Thursday and from 1:30pm on Friday. MIA Park outside is listed as open 24 hours, and the museum's home page lists a weekend bazaar in the park every Friday and Saturday. Inside, the MIA Library display Discover the World Behind Kalila wa Dimna runs until 30 December 2026, and the atrium MIA Café keeps the museum's hours.",
+        "The National Museum of Qatar on Museum Park Street closes on Tuesdays, takes last entry 45 minutes before closing, and notes that some galleries may be closed for enhancement. Its current exhibitions include Giuseppe Penone: The Inner Flow of Life until 13 February 2027 and Boats Floating Afar: The Maritime Trade of Ancient Chinese Ceramics until 15 February 2027. In Education City, Mathaf: Arab Museum of Modern Art closes on Mondays; entry is free but you need a ticket, and Seething Sea runs until 30 April 2027. The 3-2-1 Qatar Olympic and Sports Museum at Khalifa International Stadium closes on Tuesdays.",
+        "The museum restaurants keep their own schedules. IDAM, Alain Ducasse's MICHELIN-starred restaurant on the Museum of Islamic Art's top floor, serves lunch and dinner Sunday to Thursday, is closed on Friday and Saturday, and stays open on the museum's Wednesday closing day. Jiwan, on the National Museum's fourth floor, serves dishes family-style and is closed on Tuesdays; you reserve through its own site. Desert Rose Café on the museum's ground floor serves Qatari dishes, and Dinara Kasko there is listed as closed in July and August. In Msheireb, EL&N Deli & Bakery on Wadi Msheireb Street lists daily hours from 9am.",
+        "For evenings, the West Bay hotels hold most of the bars checked here. At The St. Regis Doha, Vine serves breakfast from 6am, Astor Grill serves lunch and dinner daily, Hakkasan serves Cantonese food, and Vintage opens daily from 5pm to 2am. At W Doha, COYA bars shorts, flip-flops, sportswear and hats, Wahm opens from 7pm (5pm on Fridays), and W Café runs from 8am to 9pm. Mondrian Doha on West Bay Lagoon lists Morimoto Doha, the Smoke & Mirrors bar and Ellamia café, though it publishes no hours for them."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Museum of Islamic Art (closed Wednesdays) and the National Museum of Qatar (closed Tuesdays), then book lunch at Jiwan or IDAM."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Vine in The St. Regis Doha from 6am or at EL&N Deli & Bakery in Msheireb, then walk MIA Park, which is listed as open 24 hours."
+        ],
+        [
+          "Before booking",
+          "Mathaf (closed Mondays) is free but needs a ticket, IDAM is closed on Friday and Saturday, and COYA at W Doha bars shorts, flip-flops, sportswear and hats."
+        ]
+      ],
+      trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 140.
+- Source-verified (complete dated evidence format): 141.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 297.
-- Published destinations: 212; country hubs: 20; sitemap URLs: 241.
+- Held back: 296.
+- Published destinations: 213; country hubs: 20; sitemap URLs: 242.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -166,7 +166,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Diani Beach, Kenya | diani-beach | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Dijon, France | dijon | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Djenne and Timbuktu, Mali | djenne | held-back | not-reviewed | 0 | 3 | 15 | 3 | has 3 named places across 3 categories; needs at least 5 named places across 3 categories |
-| Doha, Qatar | doha | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Doha, Qatar | doha | source-verified | source-checked | 27 | 47 | 15 | 15 | None |
 | Dresden, Germany | dresden | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
 | Dubai, United Arab Emirates | dubai | source-verified | source-checked | 18 | 42 | 14 | 14 | None |
 | Dublin, Ireland | dublin | source-verified | source-checked | 22 | 39 | 15 | 15 | None |

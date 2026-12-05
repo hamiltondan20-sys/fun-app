@@ -1,0 +1,945 @@
+{
+  "city": "Doha, Qatar",
+  "checkedOn": "2026-12-05",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Museum of Islamic Art",
+      "kind": "museum",
+      "url": "https://mia.org.qa/en/visit",
+      "sourceType": "official public operator (Qatar Museums)",
+      "address": "Off Al Corniche St Doha, Qatar",
+      "operatingEvidence": "Visit page publishes weekly hours and a \"Reserve Tickets\" link; home page lists the library display \"Discover the World Behind Kalila wa Dimna\" until 30 December 2026.",
+      "hours": "Sun, Mon, Tue, Sat 9am-7pm; Thu 9am-9pm; Fri 1:30pm-7pm; closed Wednesdays",
+      "confidence": "high"
+    },
+    {
+      "name": "MIA Park",
+      "kind": "park",
+      "url": "https://mia.org.qa/en/visit",
+      "sourceType": "official public operator (Qatar Museums)",
+      "address": "Museum of Islamic Art, Off Al Corniche St Doha, Qatar",
+      "operatingEvidence": "MIA visit page states \"MIA Park is open 24 hours\"; MIA home page lists the MIA Park weekend Bazaar \"every Friday and Saturday\".",
+      "hours": "\"open 24 hours\"",
+      "confidence": "high"
+    },
+    {
+      "name": "National Museum of Qatar",
+      "kind": "museum",
+      "url": "https://nmoq.org.qa/en/visit/",
+      "sourceType": "official public operator (Qatar Museums)",
+      "address": "Museum Park Street, Doha (entrance from the roundabout at Mathaf and Museum Park Streets)",
+      "operatingEvidence": "Current exhibitions \"Giuseppe Penone: The Inner Flow of Life\" until 13 February 2027 and \"Boats Floating Afar: The Maritime Trade of Ancient Chinese Ceramics\" until 15 February 2027; notes \"some galleries may be closed for enhancement\".",
+      "hours": "Sun, Mon, Wed, Sat 9am-7pm; Thu 9am-9pm; Fri 1:30pm-7pm; closed Tuesdays; last entry 45 minutes before closing",
+      "confidence": "high"
+    },
+    {
+      "name": "Mathaf: Arab Museum of Modern Art",
+      "kind": "museum",
+      "url": "https://www.mathaf.org.qa/en/visit/",
+      "sourceType": "official public operator (Qatar Museums)",
+      "address": "Mathaf: Arab Museum of Modern Art, Education City, Doha, Qatar",
+      "operatingEvidence": "Current exhibitions \"What Lingers in the Artist Mind\" until 1 February 2027 and \"Seething Sea\" until 30 April 2027; \"Entry to Mathaf and all special exhibitions is free to all, but tickets are required.\" Car park in front closed for renovations.",
+      "hours": "Sun, Tue, Wed, Sat 9am-7pm; Thu 9am-9pm; Fri 1:30pm-7pm; closed Mondays",
+      "confidence": "medium"
+    },
+    {
+      "name": "3-2-1 Qatar Olympic and Sports Museum",
+      "kind": "museum",
+      "url": "https://www.321qosm.org.qa/en/visit/",
+      "sourceType": "official public operator (Qatar Museums)",
+      "address": "3-2-1 Qatar Olympic and Sports Museum, Khalifa International Stadium, Doha, Qatar",
+      "operatingEvidence": "Visit page publishes current weekly hours for the museum, 3-2-1 Café and Gift Shop and a \"Book Tickets\" link; hours also listed on qm.org.qa/en/visit/.",
+      "hours": "Sun, Mon, Wed, Sat 9am-7pm; Thu 9am-9pm; Fri 1:30pm-7pm; closed Tuesdays",
+      "confidence": "high"
+    },
+    {
+      "name": "Qatar National Library",
+      "kind": "landmark",
+      "url": "https://www.qnl.qa/en/library-hours",
+      "sourceType": "official public operator (Qatar National Library)",
+      "address": "\"We're located in Education City\" (Metro Green Line, QNL station)",
+      "operatingEvidence": "News items dated 30 November, 1 December and 3 December 2026 on qnl.qa/en/visit; \"Mulhamoon Exhibition 2026\" listed.",
+      "hours": "Sat-Thu 8:00 AM-8:00 PM; Fri 4:00-8:00 PM; Children's Library closes 6:30 PM except Fri and Sat (8:00 PM)",
+      "confidence": "medium"
+    },
+    {
+      "name": "IDAM by Alain Ducasse",
+      "kind": "meal",
+      "url": "https://mia.org.qa/en/visit/idam-restaurant/",
+      "sourceType": "official public operator (Qatar Museums)",
+      "address": "Top floor of the Museum of Islamic Art, \"Off Al Corniche St Doha, Qatar\"",
+      "operatingEvidence": "Page publishes current hours and a \"Make a Reservation\" link; describes \"contemporary Mediterranean cuisine with a twist of eclectic Arabian flavours\", MICHELIN-starred.",
+      "hours": "Sun-Thu 12:30pm-2pm and 7pm-9pm; Fri and Sat closed; open on the museum's closure day (Wednesday)",
+      "confidence": "high"
+    },
+    {
+      "name": "MIA Café",
+      "kind": "cafe",
+      "url": "https://mia.org.qa/en/visit/cafe/",
+      "sourceType": "official public operator (Qatar Museums)",
+      "address": "\"Located in the atrium of the Museum of Islamic Art\", Off Al Corniche St, Doha",
+      "operatingEvidence": "Page publishes current weekly hours; offers \"coffee, food and more\".",
+      "hours": "Sun-Tue and Sat 9am-7pm; Wed closed; Thu 9am-9pm; Fri 1:30pm-7pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Jiwan",
+      "kind": "meal",
+      "url": "https://nmoq.org.qa/en/visit/jiwan",
+      "sourceType": "official public operator (Qatar Museums)",
+      "address": "Fourth floor, National Museum of Qatar, Museum Park Street, Doha",
+      "operatingEvidence": "Page publishes current hours and a \"Make a Reservation\" link to jiwan.qa; dishes \"served family-style for the whole table\".",
+      "hours": "Sat, Sun, Mon, Wed, Thu 12:30pm-9pm; Fri 1:30pm-9pm; Tue closed",
+      "confidence": "high"
+    },
+    {
+      "name": "Desert Rose Café",
+      "kind": "cafe",
+      "url": "https://nmoq.org.qa/en/visit/desert-rose-cafe",
+      "sourceType": "official public operator (Qatar Museums)",
+      "address": "Ground floor, National Museum of Qatar, Museum Park Street, Doha",
+      "operatingEvidence": "Page publishes current café hours; menu presents \"Qatar's culinary heritage\" under Chef Noof Al Marri.",
+      "hours": "Sat-Thu 8am-6pm; Fri 1:30pm-9pm (as published; museum itself closed Tuesdays)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Dinara Kasko (National Museum of Qatar)",
+      "kind": "bakery",
+      "url": "https://qm.org.qa/en/visit/",
+      "sourceType": "official public operator (Qatar Museums)",
+      "address": "National Museum of Qatar, Museum Park Street, Doha (on-site venue)",
+      "operatingEvidence": "Listed among current NMoQ on-site venues on the Qatar Museums visit page, which follow the museum's schedule; noted as \"closed in July and August\".",
+      "hours": "Follows NMoQ hours (closed Tuesdays); closed in July and August; own hours not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "EL&N Deli & Bakery (Msheireb)",
+      "kind": "bakery",
+      "url": "https://elnlondon.com/pages/qatar",
+      "sourceType": "operator's own site",
+      "address": "Wadi Msheireb St, Doha, Qatar",
+      "operatingEvidence": "Operator's Qatar page lists the Msheireb branch with daily hours and phone +974 5592 4433; footer \"© 2026, EL&N London\".",
+      "hours": "\"9am - 12am\" Monday to Sunday",
+      "confidence": "medium"
+    },
+    {
+      "name": "Vine (The St. Regis Doha)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/",
+      "sourceType": "operator's own site (Marriott International)",
+      "address": "The St. Regis Doha, West Bay, Doha, Qatar, 14435",
+      "operatingEvidence": "Hotel dining page lists current hours; breakfast with \"breads, pastries, cheeses, and Arabic dishes\" and a Friday brunch; dress code smart casual.",
+      "hours": "Mon-Thu, Sat-Sun 6:00-11:30 AM and 6:00-10:30 PM; Fri 6:00-11:30 AM, 12:30-4:00 PM, 7:00-10:30 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Astor Grill (The St. Regis Doha)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/",
+      "sourceType": "operator's own site (Marriott International)",
+      "address": "The St. Regis Doha, West Bay, Doha, Qatar, 14435",
+      "operatingEvidence": "Hotel dining page lists current hours; grilled meats, seafood and vegetarian options.",
+      "hours": "Daily 12:00-3:30 PM and 6:00-11:30 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sarab Lounge (The St. Regis Doha)",
+      "kind": "cafe",
+      "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/",
+      "sourceType": "operator's own site (Marriott International)",
+      "address": "The St. Regis Doha, West Bay, Doha, Qatar, 14435",
+      "operatingEvidence": "Hotel dining page lists current hours; light breakfasts, bakery items, coffee, tea and afternoon tea.",
+      "hours": "Daily 7:00 AM-12:00 AM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hakkasan Doha",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/",
+      "sourceType": "operator's own site (Marriott International)",
+      "address": "The St. Regis Doha, West Bay, Doha, Qatar, 14435",
+      "operatingEvidence": "Hotel dining page lists current hours; Cantonese fine dining, smart casual.",
+      "hours": "Mon-Thu, Sun 6:00 PM-12:00 AM; Fri-Sat 12:00 PM-12:00 AM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Vintage (The St. Regis Doha)",
+      "kind": "bar",
+      "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/",
+      "sourceType": "operator's own site (Marriott International)",
+      "address": "The St. Regis Doha, West Bay, Doha, Qatar, 14435",
+      "operatingEvidence": "Hotel dining page lists current hours; lounge modelled on private gentlemen's clubs.",
+      "hours": "Daily 5:00 PM-2:00 AM",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Barn (The St. Regis Doha)",
+      "kind": "bar",
+      "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/",
+      "sourceType": "operator's own site (Marriott International)",
+      "address": "The St. Regis Doha, West Bay, Doha, Qatar, 14435",
+      "operatingEvidence": "Hotel dining page lists current hours; food, cocktails and music, smart casual.",
+      "hours": "Mon closed; Tue-Sun 7:00 PM-2:00 AM",
+      "confidence": "medium"
+    },
+    {
+      "name": "RIVAAJ (The St. Regis Doha)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/",
+      "sourceType": "operator's own site (Marriott International)",
+      "address": "The St. Regis Doha, West Bay, Doha, Qatar, 14435",
+      "operatingEvidence": "Hotel dining page lists current hours; regional Indian cuisine, described as Michelin-selected.",
+      "hours": "Daily 4:00-11:30 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "FAUCHON (The St. Regis Doha)",
+      "kind": "bakery",
+      "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/",
+      "sourceType": "operator's own site (Marriott International)",
+      "address": "The St. Regis Doha, West Bay, Doha, Qatar, 14435",
+      "operatingEvidence": "Hotel dining page lists pastries and tea house with current hours; page says it is open for retail only.",
+      "hours": "Daily 12:00-9:00 PM (retail only)",
+      "confidence": "medium"
+    },
+    {
+      "name": "COYA (W Doha)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/dohwh-w-doha/dining/",
+      "sourceType": "operator's own site (Marriott International)",
+      "address": "W Doha, West Bay, Zone 61, Street 831, Building 262, Doha, Qatar",
+      "operatingEvidence": "Hotel dining page lists current hours; Latin American, smart casual, \"no shorts, flip-flops, sportswear, and hats\".",
+      "hours": "Daily 12:00-4:00 PM and 6:00 PM-12:00 AM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Wahm (W Doha)",
+      "kind": "bar",
+      "url": "https://www.marriott.com/en-us/hotels/dohwh-w-doha/dining/",
+      "sourceType": "operator's own site (Marriott International)",
+      "address": "W Doha, West Bay, Zone 61, Street 831, Building 262, Doha, Qatar",
+      "operatingEvidence": "Hotel dining page lists the bar with current hours; smart casual.",
+      "hours": "Mon-Thu, Sat-Sun 7:00 PM-2:00 AM; Fri 5:00 PM-2:00 AM",
+      "confidence": "medium"
+    },
+    {
+      "name": "W Café (W Doha)",
+      "kind": "cafe",
+      "url": "https://www.marriott.com/en-us/hotels/dohwh-w-doha/dining/",
+      "sourceType": "operator's own site (Marriott International)",
+      "address": "W Doha, West Bay, Zone 61, Street 831, Building 262, Doha, Qatar",
+      "operatingEvidence": "Hotel dining page lists the coffee house with current hours.",
+      "hours": "Daily 8:00 AM-9:00 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Spice Market (W Doha)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/dohwh-w-doha/dining/",
+      "sourceType": "operator's own site (Marriott International)",
+      "address": "W Doha, West Bay, Zone 61, Street 831, Building 262, Doha, Qatar",
+      "operatingEvidence": "Hotel dining page lists the Asian restaurant with current hours; smart casual.",
+      "hours": "Daily 12:00 PM-12:00 AM; Fri closed 4:00-6:00 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Morimoto Doha",
+      "kind": "meal",
+      "url": "https://www.mondrianhotels.com/doha/",
+      "sourceType": "operator's own site (Ennismore / Mondrian)",
+      "address": "Mondrian Doha, West Bay Lagoon Doha",
+      "operatingEvidence": "Hotel site lists the Japanese restaurant with a Sunday \"Sushi & Steak Night\" 6-11pm; Green Key certification \"for 2026\", footer \"© Ennismore 2026\".",
+      "hours": "not published (event times only)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Smoke & Mirrors (Mondrian Doha)",
+      "kind": "bar",
+      "url": "https://www.mondrianhotels.com/doha/",
+      "sourceType": "operator's own site (Ennismore / Mondrian)",
+      "address": "Mondrian Doha, West Bay Lagoon Doha",
+      "operatingEvidence": "Hotel site lists the bar \"serving drinks and cigars\"; page carries 2026-dated content (Green Key for 2026, sale through April 19, 2027).",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ellamia Doha",
+      "kind": "cafe",
+      "url": "https://www.mondrianhotels.com/doha/",
+      "sourceType": "operator's own site (Ennismore / Mondrian)",
+      "address": "Mondrian Doha, West Bay Lagoon Doha",
+      "operatingEvidence": "Hotel site lists the café serving \"coffee, pastries, salads, and poke bowls\"; page carries 2026-dated content.",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Doha harbor or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterside meal in Doha",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset view by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Doha historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near West Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in Msheireb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Qatar",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Doha harbor or waterfront walk and A waterside meal in Doha",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near West Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in Msheireb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in The Pearl",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near West Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near Msheireb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Doha harbor or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Msheireb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A waterside meal in Doha",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in The Pearl",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through West Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Doha",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near West Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Msheireb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near West Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through Msheireb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near The Pearl",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of The Pearl",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Doha",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Qatar",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond West Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Doha harbor or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near West Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Msheireb bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Doha harbor or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through The Pearl",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near West Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around Msheireb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Doha harbor or waterfront walk and A waterside meal in Doha",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in The Pearl",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in West Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Qatar near Msheireb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to The Pearl",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near West Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Msheireb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near The Pearl",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near West Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Msheireb morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Doha harbor or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near West Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Msheireb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in The Pearl",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Souq Waqif",
+      "reason": "Official site (souqwaqif.qa) gives only \"Souq Waqif, Doha, Qatar\", no hours and no current dated content (copyright 2024); no operating evidence.",
+      "url": "https://souqwaqif.qa"
+    },
+    {
+      "name": "Katara Cultural Village",
+      "reason": "Official site returned nothing readable (title and logo only) on two pages.",
+      "url": "https://www.katara.net/en"
+    },
+    {
+      "name": "Msheireb Museums",
+      "reason": "Current events (2026) and hours published, but no exact address: only \"located in Msheireb Downtown Doha\".",
+      "url": "https://www.msheirebmuseums.com/en/visit"
+    },
+    {
+      "name": "The Pearl-Qatar",
+      "reason": "No address or hours on official site; latest content dated 2022.",
+      "url": "https://www.thepearlqatar.com/"
+    },
+    {
+      "name": "Old Doha Port / Mina District",
+      "reason": "No official operator site found; mdd.gov.qa did not resolve (DNS error).",
+      "url": "https://www.mdd.gov.qa/"
+    },
+    {
+      "name": "Fire Station (Doha)",
+      "reason": "Certificate error (self-signed certificate); not bypassed.",
+      "url": "https://www.firestation.org.qa/en/visit/"
+    },
+    {
+      "name": "M7 (Msheireb)",
+      "reason": "Certificate error (self-signed certificate); not bypassed.",
+      "url": "https://www.m7.org.qa/en/visit/"
+    },
+    {
+      "name": "Liwan Design Studios and Laboratories",
+      "reason": "Certificate error (self-signed certificate); not bypassed.",
+      "url": "https://www.liwan.org.qa/en/visit/"
+    },
+    {
+      "name": "Art Mill Museum",
+      "reason": "Visit page domain did not resolve (DNS error).",
+      "url": "https://www.artmill.org.qa/en/visit/"
+    },
+    {
+      "name": "Four Seasons Hotel Doha (incl. Nobu Doha)",
+      "reason": "Four Seasons dining page returned 403 Forbidden; Nobu Doha's own page shows no address or hours and no 2026 content.",
+      "url": "https://www.fourseasons.com/doha/dining/"
+    },
+    {
+      "name": "Park Hyatt Doha",
+      "reason": "Dining page returned 403 Forbidden.",
+      "url": "https://www.hyatt.com/park-hyatt/en-US/dohph-park-hyatt-doha/dining"
+    },
+    {
+      "name": "Souq Waqif Boutique Hotels by Tivoli",
+      "reason": "Returned 403 Forbidden.",
+      "url": "https://www.tivolihotels.com/en/souq-waqif-boutique-hotels"
+    },
+    {
+      "name": "InterContinental Doha",
+      "reason": "Returned 403 Forbidden.",
+      "url": "https://www.ihg.com/intercontinental/hotels/us/en/doha/dohha/hoteldetail/dining"
+    },
+    {
+      "name": "Hilton Doha",
+      "reason": "Returned 403 Forbidden.",
+      "url": "https://www.hilton.com/en/hotels/dohwahi-hilton-doha/dining/"
+    },
+    {
+      "name": "Anantara Banana Island Resort Doha",
+      "reason": "Returned 403 Forbidden.",
+      "url": "https://www.anantara.com/en/banana-island-doha/restaurants"
+    },
+    {
+      "name": "The Ritz-Carlton, Doha",
+      "reason": "Dining page returned 404 with Retry-After (rate-limited); not readable.",
+      "url": "https://www.marriott.com/en-us/hotels/dohrz-the-ritz-carlton-doha/dining/"
+    },
+    {
+      "name": "Sharq Village & Spa",
+      "reason": "Dining page returned 404 with Retry-After (rate-limited); not readable.",
+      "url": "https://www.marriott.com/en-us/hotels/dohsr-sharq-village-and-spa-a-ritz-carlton-hotel/dining/"
+    },
+    {
+      "name": "Mandarin Oriental, Doha (incl. The Mandarin Cake Shop)",
+      "reason": "Pages returned navigation only (truncated); no address, venues or hours readable.",
+      "url": "https://www.mandarinoriental.com/en/doha/msheireb/dine"
+    },
+    {
+      "name": "Marsa Malaz Kempinski, The Pearl",
+      "reason": "No address published on the restaurants page and no venue hours; Amwage, I-Club and The Stage marked \"closed until further notice\".",
+      "url": "https://www.kempinski.com/en/marsa-malaz-kempinski-the-pearl-doha/restaurants-bars"
+    },
+    {
+      "name": "Parisa Souq Waqif",
+      "reason": "Official branch page shows no address, hours or booking information; content dated 2022.",
+      "url": "https://parisarestaurants.com/souq-waqif/"
+    },
+    {
+      "name": "OPA Doha (The St. Regis Doha)",
+      "reason": "Hotel dining page lists it as \"Temporarily closed\" with no date.",
+      "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/"
+    },
+    {
+      "name": "Education City Mosque (Minaretein)",
+      "reason": "Address published, but no hours or current operating evidence beyond a 2026 copyright footer.",
+      "url": "https://www.qf.org.qa/community/education-city-mosque"
+    },
+    {
+      "name": "Oxygen Park",
+      "reason": "Address published, but no hours or current operating evidence beyond a 2026 copyright footer.",
+      "url": "https://www.qf.org.qa/community/oxygen-park"
+    },
+    {
+      "name": "Aspire Park",
+      "reason": "Official page returned a 404 error page.",
+      "url": "https://www.aspirezone.qa/en/aspire-park"
+    },
+    {
+      "name": "Flat White Specialty Coffee",
+      "reason": "No official website found; only third-party listings.",
+      "url": ""
+    },
+    {
+      "name": "% Arabica (Doha)",
+      "reason": "Official store locator lists no Doha store details.",
+      "url": "https://arabica.com/en/location/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Museum of Islamic Art",
+        "National Museum of Qatar",
+        "Mathaf: Arab Museum of Modern Art",
+        "3-2-1 Qatar Olympic and Sports Museum"
+      ],
+      "bestFirstTimers": [
+        "Museum of Islamic Art",
+        "National Museum of Qatar",
+        "MIA Park",
+        "Jiwan"
+      ],
+      "bestRestaurants": [
+        "IDAM by Alain Ducasse",
+        "Jiwan",
+        "Hakkasan Doha",
+        "COYA (W Doha)"
+      ],
+      "bestBudget": [
+        "MIA Park",
+        "Mathaf: Arab Museum of Modern Art",
+        "MIA Café",
+        "Qatar National Library"
+      ],
+      "bestLuxury": [
+        "IDAM by Alain Ducasse",
+        "Hakkasan Doha",
+        "Morimoto Doha",
+        "Astor Grill (The St. Regis Doha)"
+      ],
+      "bestCouples": [
+        "IDAM by Alain Ducasse",
+        "Vintage (The St. Regis Doha)",
+        "COYA (W Doha)",
+        "MIA Park"
+      ],
+      "bestKids": [
+        "3-2-1 Qatar Olympic and Sports Museum",
+        "National Museum of Qatar",
+        "MIA Park",
+        "Qatar National Library"
+      ],
+      "bestSolo": [
+        "Qatar National Library",
+        "Mathaf: Arab Museum of Modern Art",
+        "MIA Café",
+        "W Café (W Doha)"
+      ],
+      "bestUnique": [
+        "3-2-1 Qatar Olympic and Sports Museum",
+        "Desert Rose Café",
+        "Smoke & Mirrors (Mondrian Doha)",
+        "Dinara Kasko (National Museum of Qatar)"
+      ],
+      "bestBreakfast": [
+        "Vine (The St. Regis Doha)",
+        "EL&N Deli & Bakery (Msheireb)",
+        "Desert Rose Café",
+        "Sarab Lounge (The St. Regis Doha)"
+      ],
+      "bestLunch": [
+        "Jiwan",
+        "IDAM by Alain Ducasse",
+        "Spice Market (W Doha)",
+        "MIA Café"
+      ],
+      "bestDinner": [
+        "Astor Grill (The St. Regis Doha)",
+        "RIVAAJ (The St. Regis Doha)",
+        "Hakkasan Doha",
+        "Morimoto Doha"
+      ],
+      "bestCocktails": [
+        "Vintage (The St. Regis Doha)",
+        "Wahm (W Doha)",
+        "Smoke & Mirrors (Mondrian Doha)",
+        "The Barn (The St. Regis Doha)"
+      ],
+      "bestBakeries": [
+        "EL&N Deli & Bakery (Msheireb)",
+        "FAUCHON (The St. Regis Doha)",
+        "Dinara Kasko (National Museum of Qatar)",
+        "Sarab Lounge (The St. Regis Doha)"
+      ],
+      "bestCoffee": [
+        "W Café (W Doha)",
+        "Ellamia Doha",
+        "MIA Café",
+        "EL&N Deli & Bakery (Msheireb)"
+      ]
+    },
+    "queries": {
+      "Museum of Islamic Art": "Museum of Islamic Art Al Corniche Street Doha",
+      "MIA Park": "MIA Park Al Corniche Street Doha",
+      "National Museum of Qatar": "National Museum of Qatar Museum Park Street Doha",
+      "Mathaf: Arab Museum of Modern Art": "Mathaf Arab Museum of Modern Art Education City Doha",
+      "3-2-1 Qatar Olympic and Sports Museum": "3-2-1 Qatar Olympic and Sports Museum Khalifa International Stadium Doha",
+      "Qatar National Library": "Qatar National Library Education City Doha",
+      "IDAM by Alain Ducasse": "IDAM Museum of Islamic Art Al Corniche Street Doha",
+      "MIA Café": "MIA Cafe Museum of Islamic Art Al Corniche Street Doha",
+      "Jiwan": "Jiwan National Museum of Qatar Museum Park Street Doha",
+      "Desert Rose Café": "Desert Rose Cafe National Museum of Qatar Museum Park Street Doha",
+      "Dinara Kasko (National Museum of Qatar)": "Dinara Kasko National Museum of Qatar Museum Park Street Doha",
+      "EL&N Deli & Bakery (Msheireb)": "EL&N Wadi Msheireb Street Doha",
+      "Vine (The St. Regis Doha)": "Vine The St. Regis Doha West Bay Doha",
+      "Astor Grill (The St. Regis Doha)": "Astor Grill The St. Regis Doha West Bay Doha",
+      "Sarab Lounge (The St. Regis Doha)": "Sarab Lounge The St. Regis Doha West Bay Doha",
+      "Hakkasan Doha": "Hakkasan The St. Regis Doha West Bay Doha",
+      "Vintage (The St. Regis Doha)": "Vintage The St. Regis Doha West Bay Doha",
+      "The Barn (The St. Regis Doha)": "The Barn The St. Regis Doha West Bay Doha",
+      "RIVAAJ (The St. Regis Doha)": "RIVAAJ The St. Regis Doha West Bay Doha",
+      "FAUCHON (The St. Regis Doha)": "FAUCHON The St. Regis Doha West Bay Doha",
+      "COYA (W Doha)": "COYA W Doha Street 831 West Bay Doha",
+      "Wahm (W Doha)": "Wahm W Doha Street 831 West Bay Doha",
+      "W Café (W Doha)": "W Cafe W Doha Street 831 West Bay Doha",
+      "Spice Market (W Doha)": "Spice Market W Doha Street 831 West Bay Doha",
+      "Morimoto Doha": "Morimoto Mondrian Doha West Bay Lagoon Doha",
+      "Smoke & Mirrors (Mondrian Doha)": "Smoke and Mirrors Mondrian Doha West Bay Lagoon Doha",
+      "Ellamia Doha": "Ellamia Mondrian Doha West Bay Lagoon Doha"
+    },
+    "summary": "Museums, a waterfront park and a public library, with breakfast spots, museum restaurants, hotel dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Museum of Islamic Art",
+      "National Museum of Qatar",
+      "Mathaf: Arab Museum of Modern Art",
+      "MIA Park"
+    ],
+    "tip": "Plan museum days around the closing days: the Museum of Islamic Art closes on Wednesdays, the National Museum of Qatar and the 3-2-1 Qatar Olympic and Sports Museum close on Tuesdays, and Mathaf closes on Mondays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mon, Tue or Wed, by museum",
+        "copy": "The Museum of Islamic Art closes on Wednesdays, the National Museum of Qatar and the 3-2-1 Qatar Olympic and Sports Museum on Tuesdays, and Mathaf on Mondays. All four open at 1:30pm on Fridays and stay open to 9pm on Thursdays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Book online, even when free",
+        "copy": "Mathaf says entry and all special exhibitions are free, but tickets are required. The Museum of Islamic Art and the National Museum of Qatar send you to online ticket booking, and the National Museum's last entry is 45 minutes before closing."
+      },
+      {
+        "label": "Restaurant booking",
+        "value": "Reserve museum tables",
+        "copy": "IDAM on the Museum of Islamic Art's top floor takes reservations online, serves lunch and dinner Sunday to Thursday, and is closed on Friday and Saturday. Jiwan at the National Museum of Qatar takes reservations through its own site and is closed on Tuesdays."
+      },
+      {
+        "label": "Dress code",
+        "value": "Smart casual at hotel venues",
+        "copy": "COYA at W Doha is smart casual and bars shorts, flip-flops, sportswear and hats. At The St. Regis Doha, Vine, Hakkasan and The Barn list a smart-casual dress code."
+      }
+    ],
+    "dek": "Plan your museum days around their different closing days, then book your dinner tables ahead in West Bay.",
+    "intro": [
+      "Doha's museums anchor this guide. The Museum of Islamic Art sits off Al Corniche Street, and its own site lists it as closed on Wednesdays, open 9am to 7pm on most other days, until 9pm on Thursday and from 1:30pm on Friday. MIA Park outside is listed as open 24 hours, and the museum's home page lists a weekend bazaar in the park every Friday and Saturday. Inside, the MIA Library display Discover the World Behind Kalila wa Dimna runs until 30 December 2026, and the atrium MIA Café keeps the museum's hours.",
+      "The National Museum of Qatar on Museum Park Street closes on Tuesdays, takes last entry 45 minutes before closing, and notes that some galleries may be closed for enhancement. Its current exhibitions include Giuseppe Penone: The Inner Flow of Life until 13 February 2027 and Boats Floating Afar: The Maritime Trade of Ancient Chinese Ceramics until 15 February 2027. In Education City, Mathaf: Arab Museum of Modern Art closes on Mondays; entry is free but you need a ticket, and Seething Sea runs until 30 April 2027. The 3-2-1 Qatar Olympic and Sports Museum at Khalifa International Stadium closes on Tuesdays.",
+      "The museum restaurants keep their own schedules. IDAM, Alain Ducasse's MICHELIN-starred restaurant on the Museum of Islamic Art's top floor, serves lunch and dinner Sunday to Thursday, is closed on Friday and Saturday, and stays open on the museum's Wednesday closing day. Jiwan, on the National Museum's fourth floor, serves dishes family-style and is closed on Tuesdays; you reserve through its own site. Desert Rose Café on the museum's ground floor serves Qatari dishes, and Dinara Kasko there is listed as closed in July and August. In Msheireb, EL&N Deli & Bakery on Wadi Msheireb Street lists daily hours from 9am.",
+      "For evenings, the West Bay hotels hold most of the bars checked here. At The St. Regis Doha, Vine serves breakfast from 6am, Astor Grill serves lunch and dinner daily, Hakkasan serves Cantonese food, and Vintage opens daily from 5pm to 2am. At W Doha, COYA bars shorts, flip-flops, sportswear and hats, Wahm opens from 7pm (5pm on Fridays), and W Café runs from 8am to 9pm. Mondrian Doha on West Bay Lagoon lists Morimoto Doha, the Smoke & Mirrors bar and Ellamia café, though it publishes no hours for them."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the Museum of Islamic Art (closed Wednesdays) and the National Museum of Qatar (closed Tuesdays), then book lunch at Jiwan or IDAM."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Vine in The St. Regis Doha from 6am or at EL&N Deli & Bakery in Msheireb, then walk MIA Park, which is listed as open 24 hours."
+      ],
+      [
+        "Before booking",
+        "Mathaf (closed Mondays) is free but needs a ticket, IDAM is closed on Friday and Saturday, and COYA at W Doha bars shorts, flip-flops, sportswear and hats."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and all hours quoted are from pages read on 2026-12-05. Several official sites could not be read: Four Seasons, Park Hyatt, Tivoli Souq Waqif, InterContinental, Hilton and Anantara returned 403; Fire Station, M7 and Liwan had certificate errors; Katara returned no readable content; Marriott pages for The Ritz-Carlton Doha and Sharq Village were rate-limited; Mandarin Oriental pages were truncated. Souq Waqif and Msheireb Museums are left out for lack of operating evidence or an exact address, not because they are closed. Mondrian Doha publishes no venue hours, Dinara Kasko's own hours are not published, Qatar National Library and Mathaf give only Education City as their location, and The St. Regis Doha's address is published as West Bay only. The National Museum of Qatar is closed on Thursday 10 December for a private event.",
+  "injectionLikeText": []
+}

@@ -5,6 +5,699 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Doha, Qatar": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-05",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and all hours quoted are from pages read on 2026-12-05. Several official sites could not be read: Four Seasons, Park Hyatt, Tivoli Souq Waqif, InterContinental, Hilton and Anantara returned 403; Fire Station, M7 and Liwan had certificate errors; Katara returned no readable content; Marriott pages for The Ritz-Carlton Doha and Sharq Village were rate-limited; Mandarin Oriental pages were truncated. Souq Waqif and Msheireb Museums are left out for lack of operating evidence or an exact address, not because they are closed. Mondrian Doha publishes no venue hours, Dinara Kasko's own hours are not published, Qatar National Library and Mathaf give only Education City as their location, and The St. Regis Doha's address is published as West Bay only. The National Museum of Qatar is closed on Thursday 10 December for a private event.",
+    "sourceUrls": [
+      "docs/content-research/doha-2026-12-05.md",
+      "docs/content-research/doha-2026-12-05.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Doha harbor or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterside meal in Doha",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Doha historic center or old town",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near West Bay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in Msheireb",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Qatar",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Doha harbor or waterfront walk and A waterside meal in Doha",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near West Bay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in Msheireb",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in The Pearl",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near West Bay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near Msheireb",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Doha harbor or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Msheireb",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A waterside meal in Doha",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in The Pearl",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through West Bay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Doha",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near West Bay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Msheireb",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near West Bay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through Msheireb",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near The Pearl",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of The Pearl",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Doha",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Qatar",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond West Bay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Doha harbor or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near West Bay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Msheireb bakery or market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Doha harbor or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through The Pearl",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near West Bay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around Msheireb",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Doha harbor or waterfront walk and A waterside meal in Doha",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in The Pearl",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in West Bay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Qatar near Msheireb",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to The Pearl",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near West Bay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Msheireb",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near The Pearl",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near West Bay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Msheireb morning market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Doha harbor or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near West Bay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Msheireb",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in The Pearl",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Souq Waqif",
+        "url": "https://souqwaqif.qa",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site (souqwaqif.qa) gives only \"Souq Waqif, Doha, Qatar\", no hours and no current dated content (copyright 2024); no operating evidence."
+      },
+      {
+        "name": "Katara Cultural Village",
+        "url": "https://www.katara.net/en",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned nothing readable (title and logo only) on two pages."
+      },
+      {
+        "name": "Msheireb Museums",
+        "url": "https://www.msheirebmuseums.com/en/visit",
+        "checkedOn": "2026-12-05",
+        "reason": "Current events (2026) and hours published, but no exact address: only \"located in Msheireb Downtown Doha\"."
+      },
+      {
+        "name": "The Pearl-Qatar",
+        "url": "https://www.thepearlqatar.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "No address or hours on official site; latest content dated 2022."
+      },
+      {
+        "name": "Old Doha Port / Mina District",
+        "url": "https://www.mdd.gov.qa/",
+        "checkedOn": "2026-12-05",
+        "reason": "No official operator site found; mdd.gov.qa did not resolve (DNS error)."
+      },
+      {
+        "name": "Fire Station (Doha)",
+        "url": "https://www.firestation.org.qa/en/visit/",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate error (self-signed certificate); not bypassed."
+      },
+      {
+        "name": "M7 (Msheireb)",
+        "url": "https://www.m7.org.qa/en/visit/",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate error (self-signed certificate); not bypassed."
+      },
+      {
+        "name": "Liwan Design Studios and Laboratories",
+        "url": "https://www.liwan.org.qa/en/visit/",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate error (self-signed certificate); not bypassed."
+      },
+      {
+        "name": "Art Mill Museum",
+        "url": "https://www.artmill.org.qa/en/visit/",
+        "checkedOn": "2026-12-05",
+        "reason": "Visit page domain did not resolve (DNS error)."
+      },
+      {
+        "name": "Four Seasons Hotel Doha (incl. Nobu Doha)",
+        "url": "https://www.fourseasons.com/doha/dining/",
+        "checkedOn": "2026-12-05",
+        "reason": "Four Seasons dining page returned 403 Forbidden; Nobu Doha's own page shows no address or hours and no 2026 content."
+      },
+      {
+        "name": "Park Hyatt Doha",
+        "url": "https://www.hyatt.com/park-hyatt/en-US/dohph-park-hyatt-doha/dining",
+        "checkedOn": "2026-12-05",
+        "reason": "Dining page returned 403 Forbidden."
+      },
+      {
+        "name": "Souq Waqif Boutique Hotels by Tivoli",
+        "url": "https://www.tivolihotels.com/en/souq-waqif-boutique-hotels",
+        "checkedOn": "2026-12-05",
+        "reason": "Returned 403 Forbidden."
+      },
+      {
+        "name": "InterContinental Doha",
+        "url": "https://www.ihg.com/intercontinental/hotels/us/en/doha/dohha/hoteldetail/dining",
+        "checkedOn": "2026-12-05",
+        "reason": "Returned 403 Forbidden."
+      },
+      {
+        "name": "Hilton Doha",
+        "url": "https://www.hilton.com/en/hotels/dohwahi-hilton-doha/dining/",
+        "checkedOn": "2026-12-05",
+        "reason": "Returned 403 Forbidden."
+      },
+      {
+        "name": "Anantara Banana Island Resort Doha",
+        "url": "https://www.anantara.com/en/banana-island-doha/restaurants",
+        "checkedOn": "2026-12-05",
+        "reason": "Returned 403 Forbidden."
+      },
+      {
+        "name": "The Ritz-Carlton, Doha",
+        "url": "https://www.marriott.com/en-us/hotels/dohrz-the-ritz-carlton-doha/dining/",
+        "checkedOn": "2026-12-05",
+        "reason": "Dining page returned 404 with Retry-After (rate-limited); not readable."
+      },
+      {
+        "name": "Sharq Village & Spa",
+        "url": "https://www.marriott.com/en-us/hotels/dohsr-sharq-village-and-spa-a-ritz-carlton-hotel/dining/",
+        "checkedOn": "2026-12-05",
+        "reason": "Dining page returned 404 with Retry-After (rate-limited); not readable."
+      },
+      {
+        "name": "Mandarin Oriental, Doha (incl. The Mandarin Cake Shop)",
+        "url": "https://www.mandarinoriental.com/en/doha/msheireb/dine",
+        "checkedOn": "2026-12-05",
+        "reason": "Pages returned navigation only (truncated); no address, venues or hours readable."
+      },
+      {
+        "name": "Marsa Malaz Kempinski, The Pearl",
+        "url": "https://www.kempinski.com/en/marsa-malaz-kempinski-the-pearl-doha/restaurants-bars",
+        "checkedOn": "2026-12-05",
+        "reason": "No address published on the restaurants page and no venue hours; Amwage, I-Club and The Stage marked \"closed until further notice\"."
+      },
+      {
+        "name": "Parisa Souq Waqif",
+        "url": "https://parisarestaurants.com/souq-waqif/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official branch page shows no address, hours or booking information; content dated 2022."
+      },
+      {
+        "name": "OPA Doha (The St. Regis Doha)",
+        "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/",
+        "checkedOn": "2026-12-05",
+        "reason": "Hotel dining page lists it as \"Temporarily closed\" with no date."
+      },
+      {
+        "name": "Education City Mosque (Minaretein)",
+        "url": "https://www.qf.org.qa/community/education-city-mosque",
+        "checkedOn": "2026-12-05",
+        "reason": "Address published, but no hours or current operating evidence beyond a 2026 copyright footer."
+      },
+      {
+        "name": "Oxygen Park",
+        "url": "https://www.qf.org.qa/community/oxygen-park",
+        "checkedOn": "2026-12-05",
+        "reason": "Address published, but no hours or current operating evidence beyond a 2026 copyright footer."
+      },
+      {
+        "name": "Aspire Park",
+        "url": "https://www.aspirezone.qa/en/aspire-park",
+        "checkedOn": "2026-12-05",
+        "reason": "Official page returned a 404 error page."
+      },
+      {
+        "name": "Flat White Specialty Coffee",
+        "checkedOn": "2026-12-05",
+        "reason": "No official website found; only third-party listings."
+      },
+      {
+        "name": "% Arabica (Doha)",
+        "url": "https://arabica.com/en/location/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official store locator lists no Doha store details."
+      }
+    ],
+    "placeSources": {
+      "Museum of Islamic Art": {
+        "url": "https://mia.org.qa/en/visit",
+        "sourceType": "official public operator (Qatar Museums)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Visit page publishes weekly hours and a \"Reserve Tickets\" link; home page lists the library display \"Discover the World Behind Kalila wa Dimna\" until 30 December 2026."
+      },
+      "MIA Park": {
+        "url": "https://mia.org.qa/en/visit",
+        "sourceType": "official public operator (Qatar Museums)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "MIA visit page states \"MIA Park is open 24 hours\"; MIA home page lists the MIA Park weekend Bazaar \"every Friday and Saturday\"."
+      },
+      "National Museum of Qatar": {
+        "url": "https://nmoq.org.qa/en/visit/",
+        "sourceType": "official public operator (Qatar Museums)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current exhibitions \"Giuseppe Penone: The Inner Flow of Life\" until 13 February 2027 and \"Boats Floating Afar: The Maritime Trade of Ancient Chinese Ceramics\" until 15 February 2027; notes \"some galleries may be closed for enhancement\"."
+      },
+      "Mathaf: Arab Museum of Modern Art": {
+        "url": "https://www.mathaf.org.qa/en/visit/",
+        "sourceType": "official public operator (Qatar Museums)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current exhibitions \"What Lingers in the Artist Mind\" until 1 February 2027 and \"Seething Sea\" until 30 April 2027; \"Entry to Mathaf and all special exhibitions is free to all, but tickets are required.\" Car park in front closed for renovations."
+      },
+      "3-2-1 Qatar Olympic and Sports Museum": {
+        "url": "https://www.321qosm.org.qa/en/visit/",
+        "sourceType": "official public operator (Qatar Museums)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Visit page publishes current weekly hours for the museum, 3-2-1 Café and Gift Shop and a \"Book Tickets\" link; hours also listed on qm.org.qa/en/visit/."
+      },
+      "Qatar National Library": {
+        "url": "https://www.qnl.qa/en/library-hours",
+        "sourceType": "official public operator (Qatar National Library)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "News items dated 30 November, 1 December and 3 December 2026 on qnl.qa/en/visit; \"Mulhamoon Exhibition 2026\" listed."
+      },
+      "IDAM by Alain Ducasse": {
+        "url": "https://mia.org.qa/en/visit/idam-restaurant/",
+        "sourceType": "official public operator (Qatar Museums)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Page publishes current hours and a \"Make a Reservation\" link; describes \"contemporary Mediterranean cuisine with a twist of eclectic Arabian flavours\", MICHELIN-starred."
+      },
+      "MIA Café": {
+        "url": "https://mia.org.qa/en/visit/cafe/",
+        "sourceType": "official public operator (Qatar Museums)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Page publishes current weekly hours; offers \"coffee, food and more\"."
+      },
+      "Jiwan": {
+        "url": "https://nmoq.org.qa/en/visit/jiwan",
+        "sourceType": "official public operator (Qatar Museums)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Page publishes current hours and a \"Make a Reservation\" link to jiwan.qa; dishes \"served family-style for the whole table\"."
+      },
+      "Desert Rose Café": {
+        "url": "https://nmoq.org.qa/en/visit/desert-rose-cafe",
+        "sourceType": "official public operator (Qatar Museums)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Page publishes current café hours; menu presents \"Qatar's culinary heritage\" under Chef Noof Al Marri."
+      },
+      "Dinara Kasko (National Museum of Qatar)": {
+        "url": "https://qm.org.qa/en/visit/",
+        "sourceType": "official public operator (Qatar Museums)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Listed among current NMoQ on-site venues on the Qatar Museums visit page, which follow the museum's schedule; noted as \"closed in July and August\"."
+      },
+      "EL&N Deli & Bakery (Msheireb)": {
+        "url": "https://elnlondon.com/pages/qatar",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Operator's Qatar page lists the Msheireb branch with daily hours and phone +974 5592 4433; footer \"© 2026, EL&N London\"."
+      },
+      "Vine (The St. Regis Doha)": {
+        "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hotel dining page lists current hours; breakfast with \"breads, pastries, cheeses, and Arabic dishes\" and a Friday brunch; dress code smart casual."
+      },
+      "Astor Grill (The St. Regis Doha)": {
+        "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hotel dining page lists current hours; grilled meats, seafood and vegetarian options."
+      },
+      "Sarab Lounge (The St. Regis Doha)": {
+        "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hotel dining page lists current hours; light breakfasts, bakery items, coffee, tea and afternoon tea."
+      },
+      "Hakkasan Doha": {
+        "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hotel dining page lists current hours; Cantonese fine dining, smart casual."
+      },
+      "Vintage (The St. Regis Doha)": {
+        "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hotel dining page lists current hours; lounge modelled on private gentlemen's clubs."
+      },
+      "The Barn (The St. Regis Doha)": {
+        "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hotel dining page lists current hours; food, cocktails and music, smart casual."
+      },
+      "RIVAAJ (The St. Regis Doha)": {
+        "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hotel dining page lists current hours; regional Indian cuisine, described as Michelin-selected."
+      },
+      "FAUCHON (The St. Regis Doha)": {
+        "url": "https://www.marriott.com/en-us/hotels/dohxr-the-st-regis-doha/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hotel dining page lists pastries and tea house with current hours; page says it is open for retail only."
+      },
+      "COYA (W Doha)": {
+        "url": "https://www.marriott.com/en-us/hotels/dohwh-w-doha/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hotel dining page lists current hours; Latin American, smart casual, \"no shorts, flip-flops, sportswear, and hats\"."
+      },
+      "Wahm (W Doha)": {
+        "url": "https://www.marriott.com/en-us/hotels/dohwh-w-doha/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hotel dining page lists the bar with current hours; smart casual."
+      },
+      "W Café (W Doha)": {
+        "url": "https://www.marriott.com/en-us/hotels/dohwh-w-doha/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hotel dining page lists the coffee house with current hours."
+      },
+      "Spice Market (W Doha)": {
+        "url": "https://www.marriott.com/en-us/hotels/dohwh-w-doha/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hotel dining page lists the Asian restaurant with current hours; smart casual."
+      },
+      "Morimoto Doha": {
+        "url": "https://www.mondrianhotels.com/doha/",
+        "sourceType": "operator's own site (Ennismore / Mondrian)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hotel site lists the Japanese restaurant with a Sunday \"Sushi & Steak Night\" 6-11pm; Green Key certification \"for 2026\", footer \"© Ennismore 2026\"."
+      },
+      "Smoke & Mirrors (Mondrian Doha)": {
+        "url": "https://www.mondrianhotels.com/doha/",
+        "sourceType": "operator's own site (Ennismore / Mondrian)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hotel site lists the bar \"serving drinks and cigars\"; page carries 2026-dated content (Green Key for 2026, sale through April 19, 2027)."
+      },
+      "Ellamia Doha": {
+        "url": "https://www.mondrianhotels.com/doha/",
+        "sourceType": "operator's own site (Ennismore / Mondrian)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hotel site lists the café serving \"coffee, pastries, salads, and poke bowls\"; page carries 2026-dated content."
+      }
+    }
+  },
   "Savannah, United States": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-05",
