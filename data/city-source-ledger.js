@@ -5,6 +5,796 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Ibiza, Spain": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-04",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several pages are undated, so their hours are attributed rather than stated as current: the cathedral (diocese page, footer 2022), Madina Yabisa and Museu Puget (city pages) and El Náutico Ibiza. Madina Yabisa's page gives no hours for October to December. Hours were not published for La Brasa, Le Relais, the temporary Mercat Vell site, the ses Salines visitor centre or Cova de Can Marçà (weekly). Las Dalias' café hours conflict on its own page. Sites that could not be read: Ca n'Alfredo, Parador de Ibiza, Roto, Ibiza Corso (SSL or certificate errors); Baleària, Hostal La Marina, Club Náutico Ibiza (403); CBbC (522); Museu Etnogràfic (500); Passion Café and Hotel Ocean Drive (connection refused); Teatro Pereyra (certificate mismatch); Kaixo, Hostal La Torre and Can Pilot (no readable text). Many seasonal venues are closed for winter, and only 21 places could be confirmed, below the 25 target.",
+    "sourceUrls": [
+      "docs/content-research/ibiza-2026-12-04.md",
+      "docs/content-research/ibiza-2026-12-04.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Museu Arqueològic d'Eivissa i Formentera (Dalt Vila museum)",
+        "url": "https://maef.eu/museo-dalt-vila/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official page says \"El Museu de Dalt Vila está cerrado temporalmente por reformas\"."
+      },
+      {
+        "name": "Museu d'Art Contemporani d'Eivissa (MACE)",
+        "url": "https://mace.eivissa.es",
+        "checkedOn": "2026-12-04",
+        "reason": "Address published (Ronda Narcís Puget s/n) but no opening hours; last listed MACE exhibition ended 15 November 2026, so current operation not shown."
+      },
+      {
+        "name": "Casa Broner",
+        "url": "https://mace.eivissa.es/casa-broner",
+        "checkedOn": "2026-12-04",
+        "reason": "Official page: \"TANCAT TEMPORALMENT PER OBRES DE REPACIÓ DEL SOSTRE\", no reopening date."
+      },
+      {
+        "name": "Museu Diocesà",
+        "url": "https://www.obispadodeibiza.es/museo-diocesano-santa-maria-de-ibiza-y-formentera/",
+        "checkedOn": "2026-12-04",
+        "reason": "Address and hours published but no dated or current content (footer 2021/2022); current operation not shown."
+      },
+      {
+        "name": "Baluard de Sant Pere",
+        "url": "https://www.eivissa.es/w/baluards-de-sant-pere-i-de-sant-jaume",
+        "checkedOn": "2026-12-04",
+        "reason": "City page gives location only as northeast of the walled enclosure; no address or exact location; undated."
+      },
+      {
+        "name": "Croissant Show",
+        "url": "https://croissant.show/",
+        "checkedOn": "2026-12-04",
+        "reason": "Own site says closed for annual break from 16 November to 20 December 2026."
+      },
+      {
+        "name": "La Cava (Vara de Rey)",
+        "url": "https://www.lacavaibiza.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Own site: \"La Cava: CERRADO TEMPORALMENTE\", no reopening date."
+      },
+      {
+        "name": "El Olivo (Dalt Vila)",
+        "url": "https://www.elolivoibiza.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Own site: \"Cierre 11 Octubre 2026\", no reopening date."
+      },
+      {
+        "name": "Montesol Rooftop",
+        "url": "https://www.experimentalgroup.com/ibiza/montesol-experimental/montesol-rooftop-cocktail-bar",
+        "checkedOn": "2026-12-04",
+        "reason": "Own site: \"The rooftop is closed until April 16th 2027.\""
+      },
+      {
+        "name": "UP at The Standard",
+        "url": "https://www.standardhotels.com/ibiza/features/up-ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "Own site: \"CLOSED FOR WINTER - Back in April\"."
+      },
+      {
+        "name": "Ca n'Alfredo",
+        "url": "https://www.canalfredo.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: SSL error (TLSV1_ALERT_INTERNAL_ERROR); not bypassed."
+      },
+      {
+        "name": "Bar 1805",
+        "url": "https://www.bar1805ibiza.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "bar1805ibiza.com redirects (301) to an unrelated site (rvc.be); no official page found."
+      },
+      {
+        "name": "Parador de Ibiza",
+        "url": "https://www.paradores.es/en/parador-de-ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: certificate error (unable to verify the first certificate)."
+      },
+      {
+        "name": "Baleària (Ibiza–Formentera ferry)",
+        "url": "https://www.balearia.com/en/routes/ibiza-formentera",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch refused: HTTP 403."
+      },
+      {
+        "name": "Trasmapi (Ibiza–Formentera ferry)",
+        "url": "https://www.trasmapi.com/horarios",
+        "checkedOn": "2026-12-04",
+        "reason": "No Ibiza terminal address published; timetable page did not load results."
+      },
+      {
+        "name": "Roto Ibiza",
+        "url": "https://www.rotoibiza.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: SSL handshake failure."
+      },
+      {
+        "name": "Passion Café",
+        "url": "https://passion-ibiza.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: connection refused."
+      },
+      {
+        "name": "Hotel Mirador de Dalt Vila / Can Font",
+        "url": "https://www.hotelmiradoribiza.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Homepage gives no street address or current season status; directions page returned 404."
+      },
+      {
+        "name": "Ibiza Gran Hotel",
+        "url": "https://www.ibizagranhotel.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Hotel page shows no opening status or dated content (Brula and Casino de Ibiza confirmed separately)."
+      },
+      {
+        "name": "CBbC Ebusus",
+        "url": "https://www.cbbcibiza.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: HTTP 522."
+      },
+      {
+        "name": "Kaixo",
+        "url": "https://www.kaixoibiza.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site returned no readable content."
+      },
+      {
+        "name": "The Amorous Project (Ibiza)",
+        "url": "https://www.theamorousproject.com/ibiza/",
+        "checkedOn": "2026-12-04",
+        "reason": "Site has 2026 posts but publishes no Ibiza address (contact page lists Athens only)."
+      },
+      {
+        "name": "Daruma Ramen",
+        "url": "https://www.darumaramen.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "darumaramen.com is an unrelated restaurant in Austin, Texas; no official Ibiza site found."
+      },
+      {
+        "name": "Teatro Pereyra",
+        "url": "https://www.teatropereyra.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: certificate hostname mismatch."
+      },
+      {
+        "name": "Can Terra",
+        "url": "https://www.canterraibiza.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Site gives address only (Calle Madrid 24); no hours, booking or dated content."
+      },
+      {
+        "name": "La Oliva",
+        "url": "https://www.laolivaibiza.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "No street address published; menu file dated 2024; no current content."
+      },
+      {
+        "name": "Mercat Nou",
+        "url": "https://www.eivissa.es/mercats",
+        "checkedOn": "2026-12-04",
+        "reason": "City pages give no market address or hours (Forn Can Bufí stall confirmed separately)."
+      },
+      {
+        "name": "Can Ventosa",
+        "url": "https://culturaentradesonline.eivissa.es/par-public/rest/evento/listado",
+        "checkedOn": "2026-12-04",
+        "reason": "City ticket page gives no venue address; listed events end within two weeks."
+      },
+      {
+        "name": "Museu Etnogràfic d'Eivissa",
+        "url": "https://www.museuetnograficdeivissa.es/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site returned HTTP 500; Consell d'Eivissa page found dates from 2023."
+      },
+      {
+        "name": "Filin (Marina Ibiza)",
+        "url": "https://marinaibiza.com/lifestyle/filin/",
+        "checkedOn": "2026-12-04",
+        "reason": "Marina Ibiza page gives no hours or current status; no own official site found."
+      },
+      {
+        "name": "Cappuccino (Marina Ibiza)",
+        "url": "https://marinaibiza.com/lifestyle/capuccino/",
+        "checkedOn": "2026-12-04",
+        "reason": "Marina Ibiza page gives no hours or current status; group sites list no Ibiza location."
+      },
+      {
+        "name": "Lío Ibiza",
+        "url": "https://marinaibiza.com/lifestyle/lio/",
+        "checkedOn": "2026-12-04",
+        "reason": "Marina Ibiza page gives no hours or season status."
+      },
+      {
+        "name": "One Cup Coffee (Ibiza)",
+        "url": "https://onecupcoffee.es/pages/coffee-shop-ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "Ibiza page publishes no address or hours."
+      },
+      {
+        "name": "Es Rebost de Can Prats",
+        "url": "https://www.esrebostdecanprats.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Hours published but latest dated content is from 2023; current operation not shown."
+      },
+      {
+        "name": "Can Curreu",
+        "url": "https://www.cancurreu.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "No address or hours published."
+      },
+      {
+        "name": "Aguas de Ibiza",
+        "url": "https://www.aguasdeibiza.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "No December status; offers valid only for stays from March 27 to October 25."
+      },
+      {
+        "name": "Hostal La Torre",
+        "url": "https://www.hostallatorre.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site returned no readable content."
+      },
+      {
+        "name": "Hotel Torre del Mar",
+        "url": "https://www.hoteltorredelmar.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "No current status or dated content."
+      },
+      {
+        "name": "Hostal La Marina",
+        "url": "https://www.hostal-lamarina.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch refused: HTTP 403."
+      },
+      {
+        "name": "Ibiza Corso Hotel",
+        "url": "https://www.ibizacorso.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: SSL error."
+      },
+      {
+        "name": "Hotel Ocean Drive",
+        "url": "https://www.oceandrive.es/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed: connection refused."
+      },
+      {
+        "name": "Club Náutico Ibiza",
+        "url": "https://www.clubnauticoibiza.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch refused: HTTP 403."
+      },
+      {
+        "name": "Can Pilot",
+        "url": "https://www.canpilot.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Site shows only an image, no readable text."
+      },
+      {
+        "name": "Massa Coffee",
+        "checkedOn": "2026-12-04",
+        "reason": "No official website found."
+      },
+      {
+        "name": "Paradise Lost",
+        "checkedOn": "2026-12-04",
+        "reason": "No official website found."
+      },
+      {
+        "name": "Es Mercat",
+        "checkedOn": "2026-12-04",
+        "reason": "No official website found."
+      },
+      {
+        "name": "Kome Kanalla",
+        "checkedOn": "2026-12-04",
+        "reason": "No official website found."
+      },
+      {
+        "name": "The Monk Coffee Roasters",
+        "checkedOn": "2026-12-04",
+        "reason": "No official website found."
+      },
+      {
+        "name": "Ronda Specialty Coffee",
+        "checkedOn": "2026-12-04",
+        "reason": "No official website found."
+      },
+      {
+        "name": "Ibiza beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Ibiza shoreline or waterfront walk",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or coastal outing near Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Spain",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Ibiza beach or shoreline day and A water-based outing near Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Ibiza beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Spain",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Ibiza beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Ibiza beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Ibiza beach or shoreline day and A water-based outing near Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Spain near A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Ibiza beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Ibiza",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Necròpolis i Museu Monogràfic Puig des Molins": {
+        "url": "https://maef.eu/museo-puig-des-molins/horarios-y-tarifas/",
+        "sourceType": "official public operator (Museu Arqueològic d'Eivissa i Formentera, MAEF)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Hours page says \"Actualmente la entrada es gratuita\"; the MAEF news page lists a Christmas concert dated 4 December 2026 and a \"Programa escolar 2026 – 2027\"."
+      },
+      "Catedral de Santa Maria d'Eivissa": {
+        "url": "https://www.obispadodeibiza.es/catedral-de-santa-maria/",
+        "sourceType": "official operator (Diocese of Ibiza and Formentera)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Diocese publishes visiting hours and year-round Mass times (Thursdays 10:00; Sundays and holidays 10:30). The pages are undated (footer © 2022), so hours are attributed to that page rather than stated as current."
+      },
+      "Centre d'Interpretació Madina Yabisa": {
+        "url": "https://www.eivissa.es/-/centre-d-interpretaci%C3%B3-madina-yabisa",
+        "sourceType": "official public operator (Ajuntament d'Eivissa)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "City page publishes hours, prices (€2 general; €1.50 students and groups; free for under-12s, over-65s and residents) and contact madinayabisa@eivissa.es; page is undated."
+      },
+      "Museu Puget": {
+        "url": "https://mace.eivissa.es/museu-puget",
+        "sourceType": "official public operator (Ajuntament d'Eivissa, MACE network)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "MACE site lists the exhibition \"Hans Grass I en la mar, els somnis\" at Museu Puget, 3 July to 31 December 2026."
+      },
+      "Parc Natural de ses Salines": {
+        "url": "https://www.caib.es/sites/espaisnaturalsprotegits/es/parc_natural_de_ses_salines_deivissa_i_formentera/",
+        "sourceType": "official public operator (Govern de les Illes Balears)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Park authority states \"El Parque es abierto todos el días del año las 24 horas del día\" and publishes current rules (dogs leashed, no camping, Cap des Falcó closed 1 March to 31 July)."
+      },
+      "Jara at The Standard": {
+        "url": "https://www.standardhotels.com/ibiza/features/jara-ibiza",
+        "sourceType": "operator's own site (The Standard, Ibiza)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Menus labelled \"MENU Jara WINTER 2026-27\" and \"Drinks Menu invierno 2627\"; page says \"Open year-round\" with online table booking."
+      },
+      "Café Montesol": {
+        "url": "https://www.experimentalgroup.com/ibiza/montesol-experimental/cafe-montesol",
+        "sourceType": "operator's own site (Experimental Group, Montesol Experimental)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Soft drinks menu dated November 2026; Christmas Eve (24 December) and New Year's Eve dinners listed; \"open all day long\" with online booking."
+      },
+      "El Náutico Ibiza": {
+        "url": "https://www.elnauticoibiza.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Page says it opens \"desde las 9:00 todos los dias\" all year, with online booking via CoverManager and a weekend Kids Corner; no 2026 date on the page."
+      },
+      "Pacha Restaurant Ibiza": {
+        "url": "https://www.pacha.com/restaurant/off-season",
+        "sourceType": "operator's own site (Pacha Ibiza)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Off-season page lists Friday and Saturday dinner from October to December 2026 and a New Year's Eve opening on 31 December 2026 (€230 per person including club entry); online booking."
+      },
+      "Pacha Ibiza": {
+        "url": "https://www.pacha.com/contact-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Homepage lists December 2026 events, including New Year's Eve on 31 December 2026; Pachacha off-season space runs Fridays and Saturdays 10:30pm–5am."
+      },
+      "Brula Ibiza": {
+        "url": "https://brulaibiza.com/",
+        "sourceType": "operator's own site (Ibiza Gran Hotel)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Page shows \"Michelin Star 2026\" and \"2 Soles Repsol\", with online reservations."
+      },
+      "Casino de Ibiza": {
+        "url": "https://www.casinoibiza.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Footer \"2026(c) CASINO DE IBIZA\"; snacks and cocktail menus in 2026 upload folders; admission rules published (over-18s, valid ID, no beachwear, shorts or flip-flops)."
+      },
+      "Forn Can Bufí (Canarias)": {
+        "url": "https://www.forncanbufi.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Shop list with hours and footer \"Copyright © 2026 Forn Can Bufí\"; flaó featured as \"El postre más emblemático de Ibiza\"."
+      },
+      "Forn Can Bufí (Mercat Nou)": {
+        "url": "https://www.forncanbufi.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Listed among current shops with hours on a page with a 2026 copyright footer."
+      },
+      "Restaurante Jardín La Brasa": {
+        "url": "https://www.labrasaibiza.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Online booking with \"Disponibilidad en tiempo real\"; footer \"© 2026 Restaurante Jardín La Brasa – Ibiza\"."
+      },
+      "Las Dalias": {
+        "url": "https://lasdalias.es/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Christmas market announced \"Del 5 de diciembre al 3 de enero\", plus December 2026 yoga and garden events."
+      },
+      "Cova de Can Marçà": {
+        "url": "https://www.covadecanmarsa.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Page says \"Open year-round\", \"Guided tours every 45 minutes\" lasting about 40 minutes, \"Walk-ins welcome\"; footer © 2026."
+      },
+      "Aquarium Cap Blanc": {
+        "url": "https://www.aquariumcapblanc.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Seasonal timetable and prices published (adults €7, children 4–12 €5, tickets at the door, no reservations); footer © 2026."
+      },
+      "Mercat Vell (temporary site, Plaça Sota Vila)": {
+        "url": "https://www.eivissa.es/mercats",
+        "sourceType": "official public operator (Ajuntament d'Eivissa, Departament Mercats)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "City markets page says the Mercat Vell is being fully renovated and its vendors have moved to a temporary site at Plaça Sota Vila."
+      },
+      "Le Relais (Hotel Royal Plaza)": {
+        "url": "https://www.royalplaza.es/",
+        "sourceType": "operator's own site (Hotel Royal Plaza)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Hotel says \"Abierto todo el año\" with direct-booking offers; restaurants Le Relais and Belvedere (6th floor, by the rooftop pool) listed."
+      },
+      "Oleoteca Ses Escoles": {
+        "url": "https://www.sesescoles.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Publishes winter and summer hours, online reservations, olive mill visits and an olive oil shop; footer \"© 2026 Oleoteca Ses Escoles\"."
+      }
+    }
+  },
   "Zanzibar, Tanzania": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-04",

@@ -14154,4 +14154,106 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 15 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Ibiza, Spain: source review of 2026-12-04 (docs/content-research/ibiza-2026-12-04.md).
+  {
+    const cityKey = "Ibiza, Spain";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Necròpolis i Museu Monogràfic Puig des Molins","Catedral de Santa Maria d'Eivissa","Centre d'Interpretació Madina Yabisa","Parc Natural de ses Salines"],
+      bestFirstTimers: ["Necròpolis i Museu Monogràfic Puig des Molins","Catedral de Santa Maria d'Eivissa","Centre d'Interpretació Madina Yabisa","Café Montesol"],
+      bestRestaurants: ["Brula Ibiza","Jara at The Standard","El Náutico Ibiza","Oleoteca Ses Escoles"],
+      bestBudget: ["Necròpolis i Museu Monogràfic Puig des Molins","Forn Can Bufí (Mercat Nou)","Mercat Vell (temporary site, Plaça Sota Vila)","Parc Natural de ses Salines"],
+      bestLuxury: ["Brula Ibiza","Casino de Ibiza","Pacha Restaurant Ibiza"],
+      bestCouples: ["Brula Ibiza","Pacha Restaurant Ibiza","Restaurante Jardín La Brasa","Le Relais (Hotel Royal Plaza)"],
+      bestKids: ["Aquarium Cap Blanc","Cova de Can Marçà","El Náutico Ibiza","Necròpolis i Museu Monogràfic Puig des Molins"],
+      bestSolo: ["Museu Puget","Las Dalias","Jara at The Standard","Café Montesol"],
+      bestUnique: ["Las Dalias","Cova de Can Marçà","Pacha Ibiza","Centre d'Interpretació Madina Yabisa"],
+      bestBreakfast: ["Café Montesol","Jara at The Standard","Forn Can Bufí (Canarias)","El Náutico Ibiza"],
+      bestLunch: ["Oleoteca Ses Escoles","Café Montesol","Jara at The Standard","El Náutico Ibiza"],
+      bestDinner: ["Brula Ibiza","Pacha Restaurant Ibiza","Restaurante Jardín La Brasa","Le Relais (Hotel Royal Plaza)"],
+      bestCocktails: ["Jara at The Standard","Casino de Ibiza","Pacha Ibiza"],
+      bestBakeries: ["Forn Can Bufí (Canarias)","Forn Can Bufí (Mercat Nou)"],
+      bestCoffee: ["Café Montesol","Jara at The Standard"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Necròpolis i Museu Monogràfic Puig des Molins": "Museu Monogràfic Puig des Molins Via Romana 31 Ibiza",
+      "Catedral de Santa Maria d'Eivissa": "Catedral de Santa Maria Plaça de la Catedral Ibiza",
+      "Centre d'Interpretació Madina Yabisa": "Centre d'Interpretació Madina Yabisa Edifici La Cúria Dalt Vila Ibiza",
+      "Parc Natural de ses Salines": "Centre d'Interpretació Parc Natural de ses Salines Sant Francesc de s'Estany Sant Josep Ibiza",
+      "Café Montesol": "Café Montesol Passeig de Vara de Rey 2 Ibiza",
+      "Brula Ibiza": "Brula Ibiza Gran Hotel Passeig Joan Carles I 17 Ibiza",
+      "Jara at The Standard": "Jara The Standard Carrer de Bartomeu Vicent Ramon 9 Ibiza",
+      "El Náutico Ibiza": "El Náutico Ibiza Avinguda de Santa Eulària Ibiza",
+      "Oleoteca Ses Escoles": "Oleoteca Ses Escoles Carretera de Sant Joan km 9.8 Santa Eulària des Riu Ibiza",
+      "Forn Can Bufí (Mercat Nou)": "Forn Can Bufí Mercat Nou Ibiza",
+      "Mercat Vell (temporary site, Plaça Sota Vila)": "Mercat Vell temporary market Plaça Sota Vila Ibiza",
+      "Casino de Ibiza": "Casino de Ibiza Passeig Joan Carles I 17 Ibiza",
+      "Pacha Restaurant Ibiza": "Pacha Restaurant Avinguda 8 d'Agost Ibiza",
+      "Restaurante Jardín La Brasa": "La Brasa Carrer de Pere Sala 3 Ibiza",
+      "Le Relais (Hotel Royal Plaza)": "Hotel Royal Plaza Carrer de Pere Francès 27 Ibiza",
+      "Aquarium Cap Blanc": "Aquarium Cap Blanc Carretera de Cala Gració Sant Antoni de Portmany Ibiza",
+      "Cova de Can Marçà": "Cova de Can Marçà Port de Sant Miquel Ibiza",
+      "Museu Puget": "Museu Puget Carrer Sant Ciriac Ibiza",
+      "Las Dalias": "Las Dalias Carretera de Sant Carles km 12 Santa Eulària des Riu Ibiza",
+      "Pacha Ibiza": "Pacha Ibiza Avinguda 8 d'Agost Ibiza",
+      "Forn Can Bufí (Canarias)": "Forn Can Bufí Carrer de Canàries 34 Ibiza"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Ibiza" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Dalt Vila's cathedral and museums, Puig des Molins, a natural park and island caves, with breakfast cafés, dinners, bakeries and late-night venues in and around Ibiza Town checked against their own websites.";
+    cityGuide.highlights = ["Necròpolis i Museu Monogràfic Puig des Molins","Catedral de Santa Maria d'Eivissa","Centre d'Interpretació Madina Yabisa","Parc Natural de ses Salines"];
+    cityGuide.tip = "Plan Dalt Vila and Puig des Molins for a Tuesday to Saturday: Puig des Molins and Madina Yabisa are closed on Mondays and public holidays, and the cathedral's own page lists visits from Tuesday to Saturday only.";
+    data.destinationFacts[cityKey] = "Plan Dalt Vila and Puig des Molins for a Tuesday to Saturday: Puig des Molins and Madina Yabisa are closed on Mondays and public holidays, and the cathedral's own page lists visits from Tuesday to Saturday only.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Dalt Vila's cathedral and museums, Puig des Molins, a natural park and island caves, with breakfast cafés, dinners, bakeries and late-night venues in and around Ibiza Town checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays",
+        "copy": "Puig des Molins and Madina Yabisa are closed on Mondays and public holidays, and the cathedral lists visits from Tuesday to Saturday. Brula opens Tuesday to Saturday, and the Casino de Ibiza gaming room is closed on Sundays and Mondays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Free or low-cost",
+        "copy": "Puig des Molins says entry is currently free, and Madina Yabisa lists €2 general entry with free entry for under-12s, over-65s and residents. Aquarium Cap Blanc sells tickets at the door (€7 adults, €5 ages 4–12) and takes no reservations."
+      },
+      {
+        "label": "Booking and walk-ins",
+        "value": "Book dinners",
+        "copy": "Brula, Restaurante Jardín La Brasa, El Náutico Ibiza and Pacha Restaurant Ibiza all take online reservations. Cova de Can Marçà welcomes walk-ins, with guided tours every 45 minutes."
+      },
+      {
+        "label": "Rules",
+        "value": "18+ and dress codes",
+        "copy": "Pacha Ibiza and the Casino de Ibiza admit over-18s only, and Pacha refuses entry in beachwear or flip-flops. The casino asks for a valid ID document and bars beachwear, shorts and flip-flops, though Bermuda shorts are allowed."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Base yourself in Ibiza Town, keep Mondays for cafés and bakeries rather than museums, and book dinners ahead, as several venues open only on set nights in winter.",
+      intro: [
+        "This guide centres on Ibiza Town (Eivissa), with a few island-wide additions. In Dalt Vila, the Centre d'Interpretació Madina Yabisa sits in the Cúria building opposite the cathedral; the city's undated page lists it as closed on Mondays and public holidays, with general entry at €2 and free entry for under-12s, over-65s and residents. The diocese's undated cathedral page lists visits from Tuesday to Saturday, and Mass on Thursdays at 10:00 and on Sundays and holidays at 10:30. Museu Puget occupies a noble house on Carrer Sant Ciriac.",
+        "Below the walls, the Necròpolis i Museu Monogràfic Puig des Molins at Via Romana 31 is run by the Museu Arqueològic d'Eivissa i Formentera, whose page says entry is currently free. It opens Tuesday to Thursday from 09:00 to 15:00, Friday from 09:00 to 15:00 and 17:00 to 20:00, Saturday from 09:00 to 14:00 and Sunday from 10:00 to 14:00, and is closed on Mondays and public holidays. The museum's Dalt Vila building is closed for renovation, so build your archaeology visit around Puig des Molins.",
+        "For meals in town, Jara at The Standard says it is open year-round, every day from 8am to 1am, with happy hour from 6pm to 8pm. Café Montesol on Vara de Rey serves breakfast from 8am to 4pm and its Robata dinner menu from 4pm to 11pm. Brula at the Ibiza Gran Hotel, which shows a Michelin star for 2026, opens Tuesday to Saturday from 20:00. Pacha Restaurant Ibiza serves dinner on Fridays and Saturdays from October to December, and the Pacha club next door admits over-18s only.",
+        "Beyond town, Las Dalias near Sant Carles runs its Christmas market from 5 December to 3 January, on Saturdays from 10:00 to 17:00 and Sundays from 11:00 to 17:00. Aquarium Cap Blanc near Sant Antoni opens on Saturdays from 10:00 to 13:00 between November and Easter, weather permitting, with tickets sold at the door. Cova de Can Marçà at Port de Sant Miquel says it is open year-round, with guided tours of about 40 minutes every 45 minutes. The Parc Natural de ses Salines is open every day, around the clock."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair Madina Yabisa and the cathedral in Dalt Vila with Puig des Molins on a Tuesday to Saturday, as both museums are closed on Mondays and public holidays."
+        ],
+        [
+          "A slower morning",
+          "Take breakfast at Café Montesol or Jara at The Standard, both serving from 8am, then pick up flaó at Forn Can Bufí on Carrer de Canàries."
+        ],
+        [
+          "Before booking",
+          "Reserve Brula for a Tuesday to Saturday or Pacha Restaurant Ibiza for a Friday or Saturday, and carry ID if the Casino de Ibiza is on your plan."
+        ]
+      ],
+      trust: "All 21 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
