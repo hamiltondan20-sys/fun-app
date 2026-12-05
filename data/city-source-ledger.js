@@ -5,6 +5,718 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Puerto Vallarta, Mexico": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-04",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several confirmed places show no dated 2026 notice and are confirmed only from published hours or booking pages (Café des Artistes, La Bodeguita del Medio, Dolce Vita, Blue Chairs Beach Club, Los Muertos Brewing, Gaby's); their hours are as listed on those undated pages, not verified as current. Trio's page gives conflicting hours and its latest dated items are from 2024. The Museo Naval page lists \"17:00 a 21:30 hrs\" without saying whether these are regular hours, and gives no closing days or admission. No hours were published for The Iguana, Hotel Mousai, Emiliano, La Ribera or Cupula Bistro, and Velas Vallarta gives two different addresses. The municipal site (Malecón, Isla Río Cuale, municipal market) and the Vallarta zoo had certificate errors, and El Arrayán refused automated reading (403); these were not bypassed and are not evidence of closure. Museo del Cuale is marked temporarily closed by INAH. Teatro Vallarta and The River Cafe publish no street address, and no standalone bakery or specialty coffee shop with a readable official site was found, so the bakery and coffee lists rely on restaurant and hotel cafés.",
+    "sourceUrls": [
+      "docs/content-research/puerto-vallarta-2026-12-04.md",
+      "docs/content-research/puerto-vallarta-2026-12-04.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Museo del Cuale",
+        "url": "https://lugares.inah.gob.mx/en/node/4274",
+        "checkedOn": "2026-12-04",
+        "reason": "Official INAH page marks it \"Temporarily closed\" with no reopening date."
+      },
+      {
+        "name": "El Arrayán",
+        "url": "https://www.elarrayan.com.mx/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site returned HTTP 403 Forbidden; not bypassed."
+      },
+      {
+        "name": "Zoológico de Vallarta",
+        "url": "https://www.zoologicodevallarta.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Certificate error (unable to verify the first certificate); not bypassed."
+      },
+      {
+        "name": "Malecón, Isla Río Cuale and Mercado Municipal Río Cuale (municipal)",
+        "url": "https://www.puertovallarta.gob.mx/",
+        "checkedOn": "2026-12-04",
+        "reason": "Municipal site returned a certificate error; not bypassed, so no official page could be read."
+      },
+      {
+        "name": "Teatro Vallarta",
+        "url": "https://www.teatrovallarta.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official ticketing site lists December 2026 shows but no street address; contact page 404."
+      },
+      {
+        "name": "The River Cafe",
+        "url": "https://www.rivercafe.com.mx/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site gives only \"Río Cuale Island\" and a map link, no street address; contact page 404."
+      },
+      {
+        "name": "El Barracuda",
+        "url": "https://www.elbarracuda.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site gives only \"Playa Camarones, centro de la ciudad\", no exact address, and no current dated content."
+      },
+      {
+        "name": "Hacienda San Angel",
+        "url": "https://www.haciendasanangel.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Address published, but no current operating evidence: latest dated content is 2025."
+      },
+      {
+        "name": "The Pancake House",
+        "url": "https://www.thepancakehouse.com.mx/",
+        "checkedOn": "2026-12-04",
+        "reason": "Readable page is an archived copy (\"© 2021\") with no current operating evidence."
+      },
+      {
+        "name": "Bravos",
+        "url": "https://www.bravospv.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Page shows only \"Copyright © 2018\"; no current operating evidence."
+      },
+      {
+        "name": "Hotel Playa Los Arcos (Mi Pueblito, El Agave)",
+        "url": "https://www.playalosarcos.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Only \"© 2024\" and no hours or current content."
+      },
+      {
+        "name": "Garza Blanca Preserve (Blanca Blue, Bocados)",
+        "url": "https://www.garzablancaresort.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site gives no street address for the Puerto Vallarta property."
+      },
+      {
+        "name": "Tintoque",
+        "url": "https://www.tintoque.mx/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site home and contact pages give no address or hours."
+      },
+      {
+        "name": "Xocodiva",
+        "url": "https://www.xocodiva.mx/locations",
+        "checkedOn": "2026-12-04",
+        "reason": "Location details not readable on home or locations page (truncated); no address confirmed."
+      },
+      {
+        "name": "Coco's Kitchen",
+        "url": "https://www.cocoskitchenpv.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Domain shows \"This domain may be for sale\"; no official site found."
+      },
+      {
+        "name": "Joe Jack's Fish Shack",
+        "url": "https://www.joejacksfishshack.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed (domain did not resolve); official site not found."
+      },
+      {
+        "name": "Pipi's",
+        "url": "https://www.pipis.com.mx/",
+        "checkedOn": "2026-12-04",
+        "reason": "Domain shows \"Domain registration has expired.\""
+      },
+      {
+        "name": "Mariscos 8 Tostadas",
+        "url": "https://www.8tostadas.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Domain redirects to a domain-sale page."
+      },
+      {
+        "name": "Coco Tropical",
+        "url": "https://www.cocotropical.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Domain redirects to a domain-sale page."
+      },
+      {
+        "name": "Mantamar Beach Club",
+        "url": "https://www.mantamar.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Domain belongs to an unrelated Portuguese apartment business; official site not found."
+      },
+      {
+        "name": "Planeta Vegetariano",
+        "url": "https://www.planetavegetariano.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed (HTTP 530); not bypassed."
+      },
+      {
+        "name": "Mariscos Tino's",
+        "url": "https://www.mariscostinos.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site returned no readable content."
+      },
+      {
+        "name": "Pie in the Sky",
+        "url": "https://www.pieinthesky.com.mx/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site returned no readable content."
+      },
+      {
+        "name": "Ocean Grill Vallarta",
+        "url": "https://www.oceangrillvallarta.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site returned no readable content."
+      },
+      {
+        "name": "Sonora al Sur",
+        "url": "https://www.sonoraalsur.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Site returned no readable content."
+      },
+      {
+        "name": "Fajita Republic",
+        "url": "https://www.fajitarepublic.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Page returned only an ad-tracking tag; nothing readable."
+      },
+      {
+        "name": "Nonna",
+        "url": "https://www.nonnapv.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed (domain did not resolve); official site not found."
+      },
+      {
+        "name": "La Langosta Feliz",
+        "url": "https://www.lalangostafeliz.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed (domain did not resolve); official site not found."
+      },
+      {
+        "name": "La Cappella",
+        "url": "https://www.lacappellapv.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed (domain did not resolve); official site not found."
+      },
+      {
+        "name": "Mr. Flamingo",
+        "url": "https://www.mrflamingo.com.mx/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed (domain did not resolve); official site not found."
+      },
+      {
+        "name": "Aquaventuras Park",
+        "url": "https://www.aquaventuraspark.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetch failed (domain did not resolve); official site not found."
+      },
+      {
+        "name": "Puerto Vallarta beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Puerto Vallarta",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Puerto Vallarta shoreline or waterfront walk",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or coastal outing near Puerto Vallarta",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Malecon",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in Zona Romantica",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Mexico",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Puerto Vallarta beach or shoreline day and A water-based outing near Puerto Vallarta",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Malecon",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in Zona Romantica",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in Marina Vallarta",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Malecon",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near Zona Romantica",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Puerto Vallarta beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Zona Romantica",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Puerto Vallarta",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in Marina Vallarta",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Malecon",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Puerto Vallarta",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Malecon",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Zona Romantica",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Malecon",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through Zona Romantica",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near Marina Vallarta",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of Marina Vallarta",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Puerto Vallarta",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Mexico",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Malecon",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Puerto Vallarta beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Malecon",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Zona Romantica bakery or market",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Puerto Vallarta beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through Marina Vallarta",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Malecon",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around Zona Romantica",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Puerto Vallarta beach or shoreline day and A water-based outing near Puerto Vallarta",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in Marina Vallarta",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Malecon",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Mexico near Zona Romantica",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to Marina Vallarta",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Malecon",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Zona Romantica",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Marina Vallarta",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Malecon",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Zona Romantica morning market",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Puerto Vallarta beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Malecon",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Zona Romantica",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in Marina Vallarta",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Museo Naval México Vallarta": {
+        "url": "https://www.gob.mx/semar/acciones-y-programas/museo-naval-mexico-vallarta-420266",
+        "sourceType": "official public operator (Secretaría de Marina, gob.mx)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "SEMAR page dated \"25 de febrero de 2026\" describes \"más de 154 piezas en exhibición\" across 14 rooms, including Sala I \"Expediciones y descubrimientos de la mar del sur\" and rooms on the Batalla del 21 de Abril de 1914 and the Buque Escuela Velero Cuauhtémoc."
+      },
+      "Vallarta Botanical Garden": {
+        "url": "https://www.vbgardens.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Publishes current hours, admission (adults 300 MXN, children 6-10 150 MXN, 5 and under free) with online booking, and announces the \"Peacock Gala 2027\" on February 20, 2027."
+      },
+      "Vallarta Adventures (Marina Vallarta office)": {
+        "url": "https://www.vallarta-adventures.com/en/contact-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Home page sells bookable tours with prices and age limits, e.g. \"Hidden Beach Marietas Islands\" (minimum age 10, 5 hrs) and \"Las Caletas Beach & Adventure Park\" (all ages)."
+      },
+      "Vallarta Food Tours": {
+        "url": "https://www.vallartafoodtours.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Lists bookable tours with a tour calendar and prices (e.g. Original Downtown Tour, 3 hours, $59.99) and states \"Children are welcome on all of our tours except our cocktail drink tours.\""
+      },
+      "Blue Chairs Beach Club": {
+        "url": "https://www.bluechairs.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Site publishes daily hours for the beach club, rooftop bar, nightly drag shows and spa; describes itself as an \"Adults Only Hotel\". No dated notice found."
+      },
+      "La Palapa": {
+        "url": "https://www.lapalapapv.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Advertises a Christmas Eve dinner on \"Thursday, Dec 24\" and a New Year's Eve Beach Bash on \"Thursday, Dec 31\" (2026 weekdays); \"Reservations are strongly recommended for dinner, weekends, holidays, and special occasions.\""
+      },
+      "Fredy's Tucan (Zona Romántica)": {
+        "url": "https://www.fredystucan.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Breakfast, lunch and drinks menus uploaded as 2026 versions in February 2026; menus include Panadería/Repostería and Cafetería. \"No se aceptan reservaciones en días festivos.\" Zona Romántica branch is cash only."
+      },
+      "Káiser Maximilian": {
+        "url": "https://www.kaisermaximilian.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "\"Restaurante y Café\" with menu files labeled February 2026, OpenTable booking, and an Espresso Maximilian corner for specialty coffee, homemade desserts and ice cream."
+      },
+      "Daiquiri Dick's": {
+        "url": "https://www.daiquiridicks.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "\"NOW ACCEPTING RESERVATIONS FOR CHRISTMAS & NEW YEAR'S EVE!\" with Christmas Menu 2026 and a breakfast/lunch menu dated June 2026; OpenTable booking; wheelchair ramps at main and beach-side entrances."
+      },
+      "Gaby's": {
+        "url": "https://www.gabysrestaurant.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Site lists weekly hours, reservations by phone/email and Mexican cooking classes with Chef Julio Cesar Castillon; 2026 appears only in image paths."
+      },
+      "Dolce Vita (Malecón)": {
+        "url": "https://www.dolcevita.com.mx/contact-us/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Contact page publishes branch hours and the site links an online reservations page; no dated content found."
+      },
+      "Barcelona Tapas": {
+        "url": "https://www.barcelonatapas.net/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "\"© 2026\" footer and a \"posadas-2026\" page; flamenco show Mondays and Thursdays at 8:00 pm; \"Sangría 2x1\" by the glass daily; online reservations."
+      },
+      "Archie's Wok": {
+        "url": "https://www.archieswok.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Site shows review dates from February 2026 and states no reservations: \"atendemos a nuestros comensales por orden de llegada.\""
+      },
+      "Trio": {
+        "url": "https://www.triopv.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "\"© 2026\" footer and OpenTable reservation widget; most recent dated items are from 2024 (June 2024 reopening, Restaurant Week 2024)."
+      },
+      "La Leche": {
+        "url": "https://www.lalecherestaurant.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Site publishes daily hours and WhatsApp/email reservations; an image uploaded June 2026 suggests a Father's Day promotion."
+      },
+      "Café des Artistes": {
+        "url": "https://www.cafedesartistes.com/contacto",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Contact and reservations page with hours and house rules: \"Aceptamos niños mayores de 8 años.\" and \"Código de vestir Casual Elegante. No camisetas sin mangas.\" Home page announces a new look; no 2026 date seen."
+      },
+      "Le Kliff": {
+        "url": "https://www.lekliff.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Links April 2026 menus and 2026 promotions (Love Terrace, January 2026; Sunset Love, February 2026); reservations by phone, WhatsApp or email."
+      },
+      "The Iguana Restaurant & Tequila Bar (Casa Kimberly)": {
+        "url": "https://www.casakimberly.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Hotel site notes Casa Kimberly was awarded One MICHELIN Key in 2026 and offers online booking; describes The Iguana as \"Fine dining under the stars\" at an \"adults-only luxury boutique hotel.\""
+      },
+      "Hotel Mousai Puerto Vallarta": {
+        "url": "https://www.hotelmousai.com/puerto-vallarta/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "\"Copyright © 2026\", Travelers' Choice 2026 and MICHELIN Guide 2026 mentions, live booking; rooftop restaurants and cocktails; \"Hotel Mousai is an adults-only property\", booking \"From 18 years old.\""
+      },
+      "Emiliano (Casa Velas)": {
+        "url": "https://hotelcasavelas.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Hotel site cites Travelers' Choice Awards 2026 and a current Black Friday/Cyber Monday offer; lists Emiliano, Aqua Bar and Táu Beach Club. \"Casa Velas welcomes guests aged 18 years or older only.\""
+      },
+      "La Ribera (Velas Vallarta)": {
+        "url": "https://www.velasvallarta.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Blog posts dated November 2026, including Festival Gourmet International 2026 (12 Nov); La Ribera is \"A fine ocean-view restaurant with gourmet international cuisine served buffet or à la carte.\""
+      },
+      "Unfiltered (Marriott Puerto Vallarta Resort & Spa)": {
+        "url": "https://www.marriott.com/en-us/hotels/pvrmx-marriott-puerto-vallarta-resort-and-spa/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Hotel dining page (\"© 1996 – 2026\") lists Unfiltered as a coffee house with daily hours; breakfast available for a fee."
+      },
+      "La Bodeguita del Medio (Puerto Vallarta)": {
+        "url": "https://www.labodeguitadelmedio.com.mx/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Operator site lists the Puerto Vallarta branch (\"Segunda Bodeguita\") with phone +52 (322) 223.1585 and hours; no dated notice found."
+      },
+      "Los Muertos Brewing (Zona Romántica)": {
+        "url": "https://www.losmuertosbrewing.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Site lists hours, daily happy hour 4-6 PM with beers at 45 pesos, children allowed, and no reservations; advertises holiday gift cards. No dated notice found."
+      },
+      "Cupula Bistro (Casa Cupula)": {
+        "url": "https://www.casacupula.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Current offer for stays from March 1 to 31, 2027; describes \"Fresh, creative food and scintillating cocktails served in-room, pool side, or at our celebrated Cupula Bistro.\""
+      }
+    }
+  },
   "Playa del Carmen, Mexico": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-04",

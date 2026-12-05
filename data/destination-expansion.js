@@ -14463,4 +14463,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Puerto Vallarta, Mexico: source review of 2026-12-04 (docs/content-research/puerto-vallarta-2026-12-04.md).
+  {
+    const cityKey = "Puerto Vallarta, Mexico";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Vallarta Botanical Garden","Museo Naval México Vallarta","Vallarta Adventures (Marina Vallarta office)","Blue Chairs Beach Club"],
+      bestFirstTimers: ["Museo Naval México Vallarta","Vallarta Food Tours","Vallarta Adventures (Marina Vallarta office)","La Palapa"],
+      bestRestaurants: ["Café des Artistes","Le Kliff","Trio","La Palapa"],
+      bestBudget: ["Los Muertos Brewing (Zona Romántica)","Fredy's Tucan (Zona Romántica)","Archie's Wok","Dolce Vita (Malecón)"],
+      bestLuxury: ["Hotel Mousai Puerto Vallarta","The Iguana Restaurant & Tequila Bar (Casa Kimberly)","Emiliano (Casa Velas)","La Ribera (Velas Vallarta)"],
+      bestCouples: ["Le Kliff","Café des Artistes","The Iguana Restaurant & Tequila Bar (Casa Kimberly)","Cupula Bistro (Casa Cupula)"],
+      bestKids: ["Vallarta Botanical Garden","Vallarta Adventures (Marina Vallarta office)","Vallarta Food Tours","Los Muertos Brewing (Zona Romántica)"],
+      bestSolo: ["Vallarta Food Tours","Museo Naval México Vallarta","Unfiltered (Marriott Puerto Vallarta Resort & Spa)","Barcelona Tapas"],
+      bestUnique: ["Barcelona Tapas","La Bodeguita del Medio (Puerto Vallarta)","Blue Chairs Beach Club","Vallarta Botanical Garden"],
+      bestBreakfast: ["Fredy's Tucan (Zona Romántica)","La Palapa","Káiser Maximilian","Daiquiri Dick's"],
+      bestLunch: ["Daiquiri Dick's","Gaby's","La Palapa","Dolce Vita (Malecón)"],
+      bestDinner: ["Archie's Wok","Trio","La Leche","Café des Artistes"],
+      bestCocktails: ["La Bodeguita del Medio (Puerto Vallarta)","Blue Chairs Beach Club","The Iguana Restaurant & Tequila Bar (Casa Kimberly)","Hotel Mousai Puerto Vallarta"],
+      bestBakeries: ["Fredy's Tucan (Zona Romántica)","Káiser Maximilian"],
+      bestCoffee: ["Unfiltered (Marriott Puerto Vallarta Resort & Spa)","Káiser Maximilian","Fredy's Tucan (Zona Romántica)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Vallarta Botanical Garden": "Vallarta Botanical Garden Carretera a Barra de Navidad Km 24 Puerto Vallarta",
+      "Museo Naval México Vallarta": "Museo Naval México Vallarta Calle Zaragoza 4 Puerto Vallarta",
+      "Vallarta Adventures (Marina Vallarta office)": "Vallarta Adventures Calle Mástil 13 Marina Vallarta Puerto Vallarta",
+      "Blue Chairs Beach Club": "Blue Chairs Beach Club Malecón 4 Zona Romántica Puerto Vallarta",
+      "Vallarta Food Tours": "Vallarta Food Tours Av México 1193-A Puerto Vallarta",
+      "La Palapa": "La Palapa Púlpito 105-3 Puerto Vallarta",
+      "Café des Artistes": "Café des Artistes Guadalupe Sánchez 740 Puerto Vallarta",
+      "Le Kliff": "Le Kliff Carretera Barra de Navidad Km 17.5 Puerto Vallarta",
+      "Trio": "Trio Guerrero 264 Puerto Vallarta",
+      "Los Muertos Brewing (Zona Romántica)": "Los Muertos Brewing Lázaro Cárdenas 302 Puerto Vallarta",
+      "Fredy's Tucan (Zona Romántica)": "Fredy's Tucan Basilio Badillo 245 Puerto Vallarta",
+      "Archie's Wok": "Archie's Wok Francisca Rodríguez 130 Puerto Vallarta",
+      "Dolce Vita (Malecón)": "Dolce Vita Paseo Díaz Ordaz 674 Puerto Vallarta",
+      "Hotel Mousai Puerto Vallarta": "Hotel Mousai Carretera a Barra de Navidad Km 7.5 Puerto Vallarta",
+      "The Iguana Restaurant & Tequila Bar (Casa Kimberly)": "Casa Kimberly Calle Zaragoza 445 Puerto Vallarta",
+      "Emiliano (Casa Velas)": "Casa Velas Calle Pelícanos 311 Marina Vallarta Puerto Vallarta",
+      "La Ribera (Velas Vallarta)": "Velas Vallarta Av. Paseo de la Marina Norte 585 Puerto Vallarta",
+      "Cupula Bistro (Casa Cupula)": "Casa Cupula Callejón de la Igualdad 129 Puerto Vallarta",
+      "Unfiltered (Marriott Puerto Vallarta Resort & Spa)": "Marriott Puerto Vallarta Resort & Spa Paseo La Marina Norte 435 Puerto Vallarta",
+      "Barcelona Tapas": "Barcelona Tapas Matamoros 906 Puerto Vallarta",
+      "La Bodeguita del Medio (Puerto Vallarta)": "La Bodeguita del Medio Malecón 858 Puerto Vallarta",
+      "Káiser Maximilian": "Káiser Maximilian Olas Altas 380-B Puerto Vallarta",
+      "Daiquiri Dick's": "Daiquiri Dick's Olas Altas 314 Puerto Vallarta",
+      "Gaby's": "Gaby's Calle Mina 252 Puerto Vallarta",
+      "La Leche": "La Leche Blvd. Francisco Medina Ascencio Km 2.5 Puerto Vallarta"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Puerto Vallarta" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "A naval museum, a botanical garden, boat and food tours and beach clubs, with breakfast spots, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Museo Naval México Vallarta","Vallarta Botanical Garden","Vallarta Adventures (Marina Vallarta office)","Blue Chairs Beach Club"];
+    cityGuide.tip = "Gaby's is closed on Sundays, Archie's Wok lists hours for Monday to Saturday only, and the Vallarta Botanical Garden closes on December 25 and January 1 and on Mondays from April through November.";
+    data.destinationFacts[cityKey] = "Gaby's is closed on Sundays, Archie's Wok lists hours for Monday to Saturday only, and the Vallarta Botanical Garden closes on December 25 and January 1 and on Mondays from April through November.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "A naval museum, a botanical garden, boat and food tours and beach clubs, with breakfast spots, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Sundays, holidays, some Mondays",
+        "copy": "Gaby's is closed on Sundays and Archie's Wok lists hours for Monday to Saturday only. The Vallarta Botanical Garden opens daily from December through March, but closes on December 25 and January 1 and on Mondays from April through November."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinners and holidays",
+        "copy": "La Palapa strongly recommends reservations for dinner, weekends, holidays and special occasions. Fredy's Tucan takes phone reservations Monday to Friday only and none on holidays."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "No reservations at some spots",
+        "copy": "Archie's Wok seats guests in order of arrival, and Los Muertos Brewing does not take reservations. Fredy's Tucan's Zona Romántica branch is cash only."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress codes and age limits",
+        "copy": "Café des Artistes accepts children over 8 and asks for smart-casual dress with no sleeveless shirts. Hotel Mousai and Casa Velas are adults-only (18+), and Vallarta Adventures sets a minimum age of 10 for its Hidden Beach Marietas Islands tour."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book dinners where the restaurant asks you to, and check closing days before you head south to the botanical garden or Le Kliff.",
+      intro: [
+        "This Puerto Vallarta guide sticks to places whose own websites could be read, from the Zona Romántica beachfront to Marina Vallarta. The Museo Naval México Vallarta, run by Mexico's navy, sits at Calle Zaragoza 4 in the centre, and its page describes more than 154 pieces across rooms on Pacific exploration, the battle of 21 April 1914 and the training ship Cuauhtémoc. South of town, the Vallarta Botanical Garden at Km 24 of the coastal highway opens daily from 9 am to 6 pm from December through March, and charges 300 pesos for adults and 150 for children aged 6 to 10.",
+        "For time on the water, Vallarta Adventures has its office at Calle Mástil 13 in Marina Vallarta; its site lists a Hidden Beach Marietas Islands trip with a minimum age of 10 and an all-ages day at Las Caletas. On land, Vallarta Food Tours, based at Av México 1193-A, welcomes children on every tour except its cocktail tours. Back in Zona Romántica, Blue Chairs Beach Club at Malecón 4 lists its beach club as open daily from 8 am to 7 pm, with a rooftop bar from 3 pm and drag shows nightly from 8 pm.",
+        "You can start the day along Basilio Badillo and Olas Altas. Fredy's Tucan at Basilio Badillo 245 serves from 8:00 am to 2:45 pm, takes cash only at that branch and accepts phone reservations Monday to Friday, never on holidays. Káiser Maximilian at Olas Altas 380-B lists 8 am to 11 pm daily, with an espresso and dessert corner. La Palapa on Los Muertos Beach serves breakfast from 8:30 am and dinner with live music nightly, and strongly recommends booking for dinner, weekends and holidays.",
+        "For dinner, Café des Artistes at Guadalupe Sánchez 740 lists service from 5 pm to midnight daily, accepts children over 8 and asks for smart-casual dress with no sleeveless shirts. Le Kliff sits on a cliff at Km 17.5 south of town, open 5 pm to 11 pm with a casual dress code. Archie's Wok on Francisca Rodríguez seats guests first come, first served, Monday to Saturday from 2 pm, and Gaby's on Calle Mina is closed on Sundays. For drinks, La Bodeguita del Medio on the Malecón lists 11 am to 4 am, and Barcelona Tapas stages flamenco on Mondays and Thursdays at 8 pm."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Museo Naval México Vallarta on Calle Zaragoza, then head south to Blue Chairs Beach Club on Los Muertos Beach."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Fredy's Tucan or Káiser Maximilian, then take the coastal highway to the Vallarta Botanical Garden, open daily from 9 am from December through March."
+        ],
+        [
+          "Before booking",
+          "Gaby's is closed on Sundays, Archie's Wok lists hours for Monday to Saturday only and takes no reservations, and the Vallarta Botanical Garden closes on December 25 and January 1 and on Mondays from April through November."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

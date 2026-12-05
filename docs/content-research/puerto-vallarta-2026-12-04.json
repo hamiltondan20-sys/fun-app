@@ -1,0 +1,945 @@
+{
+  "city": "Puerto Vallarta, Mexico",
+  "checkedOn": "2026-12-04",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Museo Naval México Vallarta",
+      "kind": "museum",
+      "url": "https://www.gob.mx/semar/acciones-y-programas/museo-naval-mexico-vallarta-420266",
+      "sourceType": "official public operator (Secretaría de Marina, gob.mx)",
+      "address": "Calle Zaragoza #4 Colonia Centro, Puerto Vallarta, Jalisco.",
+      "operatingEvidence": "SEMAR page dated \"25 de febrero de 2026\" describes \"más de 154 piezas en exhibición\" across 14 rooms, including Sala I \"Expediciones y descubrimientos de la mar del sur\" and rooms on the Batalla del 21 de Abril de 1914 and the Buque Escuela Velero Cuauhtémoc.",
+      "hours": "Page lists \"17:00 a 21:30 hrs\" without saying whether these are regular hours; no closing days or admission stated.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Vallarta Botanical Garden",
+      "kind": "park",
+      "url": "https://www.vbgardens.org/",
+      "sourceType": "operator's own site",
+      "address": "Carretera Puerto Vallarta, Carr. Costera a Barra de Navidad, Km 24, 48425 Jal. (15 miles / 24 km south of Puerto Vallarta on Highway 200)",
+      "operatingEvidence": "Publishes current hours, admission (adults 300 MXN, children 6-10 150 MXN, 5 and under free) with online booking, and announces the \"Peacock Gala 2027\" on February 20, 2027.",
+      "hours": "December through March: daily 9 am-6 pm. April through November: Tuesday-Sunday 9 am-6 pm, closed Mondays. Closed December 25 and January 1.",
+      "confidence": "high"
+    },
+    {
+      "name": "Vallarta Adventures (Marina Vallarta office)",
+      "kind": "scenic",
+      "url": "https://www.vallarta-adventures.com/en/contact-us",
+      "sourceType": "operator's own site",
+      "address": "Calle Mástil 13, Marina Golf Bldg., Marina Vallarta, 48354, Puerto Vallarta, Jalisco, MX",
+      "operatingEvidence": "Home page sells bookable tours with prices and age limits, e.g. \"Hidden Beach Marietas Islands\" (minimum age 10, 5 hrs) and \"Las Caletas Beach & Adventure Park\" (all ages).",
+      "hours": "Office: \"Monday through Saturday, 7 AM to 8 PM CST, and Sunday, 7 AM to 7 PM CST.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Vallarta Food Tours",
+      "kind": "meal",
+      "url": "https://www.vallartafoodtours.com/",
+      "sourceType": "operator's own site",
+      "address": "Av México 1193-A, 5 de Diciembre, 48350 Puerto Vallarta, Jalisco, Mexico",
+      "operatingEvidence": "Lists bookable tours with a tour calendar and prices (e.g. Original Downtown Tour, 3 hours, $59.99) and states \"Children are welcome on all of our tours except our cocktail drink tours.\"",
+      "hours": "not published (tour calendar only)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Blue Chairs Beach Club",
+      "kind": "bar",
+      "url": "https://www.bluechairs.com/",
+      "sourceType": "operator's own site",
+      "address": "Malecón 4, Zona Romántica, Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+      "operatingEvidence": "Site publishes daily hours for the beach club, rooftop bar, nightly drag shows and spa; describes itself as an \"Adults Only Hotel\". No dated notice found.",
+      "hours": "Beach Club: \"Open daily: 8:00 am to 7:00pm\"; Rooftop Bar \"03:00 pm – 11:00 pm\"; drag shows nightly 8-10 pm.",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Palapa",
+      "kind": "meal",
+      "url": "https://www.lapalapapv.com/",
+      "sourceType": "operator's own site",
+      "address": "Púlpito 105-3, Col. Emiliano Zapata, Puerto Vallarta, Jalisco, Mexico (Los Muertos Beach)",
+      "operatingEvidence": "Advertises a Christmas Eve dinner on \"Thursday, Dec 24\" and a New Year's Eve Beach Bash on \"Thursday, Dec 31\" (2026 weekdays); \"Reservations are strongly recommended for dinner, weekends, holidays, and special occasions.\"",
+      "hours": "Daily 8:30 am-11:00 pm; breakfast 8:30 am-12 pm, lunch 12-4 pm, dinner 5:30-11 pm; live music nightly 8-11 pm; beach club 8:30 am-4 pm.",
+      "confidence": "high"
+    },
+    {
+      "name": "Fredy's Tucan (Zona Romántica)",
+      "kind": "meal",
+      "url": "https://www.fredystucan.com/",
+      "sourceType": "operator's own site",
+      "address": "Basilio Badillo 245, Col. Emiliano Zapata, Zona Centro (Puerto Vallarta)",
+      "operatingEvidence": "Breakfast, lunch and drinks menus uploaded as 2026 versions in February 2026; menus include Panadería/Repostería and Cafetería. \"No se aceptan reservaciones en días festivos.\" Zona Romántica branch is cash only.",
+      "hours": "Service 8:00 AM-2:45 PM (not given per branch); no weekly closing day named.",
+      "confidence": "high"
+    },
+    {
+      "name": "Káiser Maximilian",
+      "kind": "cafe",
+      "url": "https://www.kaisermaximilian.com/",
+      "sourceType": "operator's own site",
+      "address": "Olas Altas 380-B, Zona Romantica; Puerto Vallarta, Jal.",
+      "operatingEvidence": "\"Restaurante y Café\" with menu files labeled February 2026, OpenTable booking, and an Espresso Maximilian corner for specialty coffee, homemade desserts and ice cream.",
+      "hours": "\"Lunes a Domingo 8:00am - 11:00pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Daiquiri Dick's",
+      "kind": "meal",
+      "url": "https://www.daiquiridicks.com/",
+      "sourceType": "operator's own site",
+      "address": "Olas Altas 314, Emiliano Zapata, Los Muertos Beach, Puerto Vallarta, Jalisco, Mexico, 48380",
+      "operatingEvidence": "\"NOW ACCEPTING RESERVATIONS FOR CHRISTMAS & NEW YEAR'S EVE!\" with Christmas Menu 2026 and a breakfast/lunch menu dated June 2026; OpenTable booking; wheelchair ramps at main and beach-side entrances.",
+      "hours": "Open daily 9am-11pm.",
+      "confidence": "high"
+    },
+    {
+      "name": "Gaby's",
+      "kind": "meal",
+      "url": "https://www.gabysrestaurant.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle Mina 252, Proyecto escola, Centro de Puerto Vallarta",
+      "operatingEvidence": "Site lists weekly hours, reservations by phone/email and Mexican cooking classes with Chef Julio Cesar Castillon; 2026 appears only in image paths.",
+      "hours": "Monday to Saturday 1:00 PM-10:00 PM; Sunday closed.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Dolce Vita (Malecón)",
+      "kind": "meal",
+      "url": "https://www.dolcevita.com.mx/contact-us/",
+      "sourceType": "operator's own site",
+      "address": "Paseo Díaz Ordaz #674, Centro, Puerto Vallarta, Jal. Mex.",
+      "operatingEvidence": "Contact page publishes branch hours and the site links an online reservations page; no dated content found.",
+      "hours": "\"Lun.- Sab. 11:30 am – 12:00 am\"; Dom. 4:00 pm-11:00 pm.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Barcelona Tapas",
+      "kind": "meal",
+      "url": "https://www.barcelonatapas.net/",
+      "sourceType": "operator's own site",
+      "address": "Matamoros 906, Centro, 48300 Puerto Vallarta, Jal.",
+      "operatingEvidence": "\"© 2026\" footer and a \"posadas-2026\" page; flamenco show Mondays and Thursdays at 8:00 pm; \"Sangría 2x1\" by the glass daily; online reservations.",
+      "hours": "\"Abierto todos los días\", 12:00 pm-11:30 pm.",
+      "confidence": "high"
+    },
+    {
+      "name": "Archie's Wok",
+      "kind": "meal",
+      "url": "https://www.archieswok.com/",
+      "sourceType": "operator's own site",
+      "address": "Francisca Rodríguez 130, Zona Romántica, Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+      "operatingEvidence": "Site shows review dates from February 2026 and states no reservations: \"atendemos a nuestros comensales por orden de llegada.\"",
+      "hours": "\"Lunes a Sabádo de 2:00 PM – 10:00 PM\" (Sunday not listed).",
+      "confidence": "medium"
+    },
+    {
+      "name": "Trio",
+      "kind": "meal",
+      "url": "https://www.triopv.com/",
+      "sourceType": "operator's own site",
+      "address": "Guerrero 264, Centro Puerto Vallarta",
+      "operatingEvidence": "\"© 2026\" footer and OpenTable reservation widget; most recent dated items are from 2024 (June 2024 reopening, Restaurant Week 2024).",
+      "hours": "Conflicting on the page: \"Cocina abierta de 5:00 pm a 10:30 pm\" Tuesday-Sunday, and separately \"Lunes - Domingo\" 6:00 pm-12:00 am.",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Leche",
+      "kind": "meal",
+      "url": "https://www.lalecherestaurant.com/",
+      "sourceType": "operator's own site",
+      "address": "Zona Hotelera Norte, Blvd. Francisco Medina Ascencio Km 2.5, Puerto Vallarta, Jalisco, México, C.P. 48333",
+      "operatingEvidence": "Site publishes daily hours and WhatsApp/email reservations; an image uploaded June 2026 suggests a Father's Day promotion.",
+      "hours": "\"LUNES – DOMINGO\" 6:00 P.M.-11:00 P.M.; open bar 6:00 P.M.-2:00 A.M.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café des Artistes",
+      "kind": "meal",
+      "url": "https://www.cafedesartistes.com/contacto",
+      "sourceType": "operator's own site",
+      "address": "Guadalupe Sánchez 740, Centro, Puerto Vallarta.",
+      "operatingEvidence": "Contact and reservations page with hours and house rules: \"Aceptamos niños mayores de 8 años.\" and \"Código de vestir Casual Elegante. No camisetas sin mangas.\" Home page announces a new look; no 2026 date seen.",
+      "hours": "\"De Lunes a Domingo : 5:00pm - 12:00am\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Le Kliff",
+      "kind": "meal",
+      "url": "https://www.lekliff.com/",
+      "sourceType": "operator's own site",
+      "address": "Carretera Barra de Navidad KM 17.5 (about 25 minutes south of Puerto Vallarta)",
+      "operatingEvidence": "Links April 2026 menus and 2026 promotions (Love Terrace, January 2026; Sunset Love, February 2026); reservations by phone, WhatsApp or email.",
+      "hours": "\"Horario de atención: 17:00 hs a 23:00 hs\"; \"Código de vestimenta: Casual\".",
+      "confidence": "high"
+    },
+    {
+      "name": "The Iguana Restaurant & Tequila Bar (Casa Kimberly)",
+      "kind": "bar",
+      "url": "https://www.casakimberly.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle Zaragoza 445, Puerto Vallarta 48300, Mexico",
+      "operatingEvidence": "Hotel site notes Casa Kimberly was awarded One MICHELIN Key in 2026 and offers online booking; describes The Iguana as \"Fine dining under the stars\" at an \"adults-only luxury boutique hotel.\"",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hotel Mousai Puerto Vallarta",
+      "kind": "bar",
+      "url": "https://www.hotelmousai.com/puerto-vallarta/",
+      "sourceType": "operator's own site",
+      "address": "Carretera a Barra de Navidad Km. 7.5, Puerto Vallarta, JAL., 48390, Mexico",
+      "operatingEvidence": "\"Copyright © 2026\", Travelers' Choice 2026 and MICHELIN Guide 2026 mentions, live booking; rooftop restaurants and cocktails; \"Hotel Mousai is an adults-only property\", booking \"From 18 years old.\"",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Emiliano (Casa Velas)",
+      "kind": "meal",
+      "url": "https://hotelcasavelas.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle Pelícanos 311, Marina Vallarta, Puerto Vallarta, Jalisco 48335",
+      "operatingEvidence": "Hotel site cites Travelers' Choice Awards 2026 and a current Black Friday/Cyber Monday offer; lists Emiliano, Aqua Bar and Táu Beach Club. \"Casa Velas welcomes guests aged 18 years or older only.\"",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Ribera (Velas Vallarta)",
+      "kind": "meal",
+      "url": "https://www.velasvallarta.com/",
+      "sourceType": "operator's own site",
+      "address": "Av. Paseo de la Marina Norte 585, Marina Vallarta, Puerto Vallarta, Jalisco 48335, Mexico (the site's FAQ gives \"Av. Costera S/N, LH2, Fracc. Marina Vallarta, 48354\")",
+      "operatingEvidence": "Blog posts dated November 2026, including Festival Gourmet International 2026 (12 Nov); La Ribera is \"A fine ocean-view restaurant with gourmet international cuisine served buffet or à la carte.\"",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Unfiltered (Marriott Puerto Vallarta Resort & Spa)",
+      "kind": "cafe",
+      "url": "https://www.marriott.com/en-us/hotels/pvrmx-marriott-puerto-vallarta-resort-and-spa/dining/",
+      "sourceType": "operator's own site (Marriott International)",
+      "address": "Paseo La Marina Norte 435, Marina Vallarta, Puerto Vallarta, Jalisco, Mexico, 48335",
+      "operatingEvidence": "Hotel dining page (\"© 1996 – 2026\") lists Unfiltered as a coffee house with daily hours; breakfast available for a fee.",
+      "hours": "Everyday 7:00 AM-11:00 PM.",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Bodeguita del Medio (Puerto Vallarta)",
+      "kind": "bar",
+      "url": "https://www.labodeguitadelmedio.com.mx/",
+      "sourceType": "operator's own site",
+      "address": "Malecón 858, Puerto Vallarta, Jalisco",
+      "operatingEvidence": "Operator site lists the Puerto Vallarta branch (\"Segunda Bodeguita\") with phone +52 (322) 223.1585 and hours; no dated notice found.",
+      "hours": "\"De 11:00 am a 4:00 am.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Los Muertos Brewing (Zona Romántica)",
+      "kind": "bar",
+      "url": "https://www.losmuertosbrewing.com/",
+      "sourceType": "operator's own site",
+      "address": "Lázaro Cárdenas 302, Zona Romántica, Emiliano Zapata, 48380 Puerto Vallarta, Jal.",
+      "operatingEvidence": "Site lists hours, daily happy hour 4-6 PM with beers at 45 pesos, children allowed, and no reservations; advertises holiday gift cards. No dated notice found.",
+      "hours": "Mon-Sun 11 AM-12 AM.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cupula Bistro (Casa Cupula)",
+      "kind": "meal",
+      "url": "https://www.casacupula.com/",
+      "sourceType": "operator's own site",
+      "address": "Callejon de la Igualdad, Mexico 129, Puerto Vallarta, Jal, 48399",
+      "operatingEvidence": "Current offer for stays from March 1 to 31, 2027; describes \"Fresh, creative food and scintillating cocktails served in-room, pool side, or at our celebrated Cupula Bistro.\"",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Museo del Cuale",
+      "reason": "Official INAH page marks it \"Temporarily closed\" with no reopening date.",
+      "url": "https://lugares.inah.gob.mx/en/node/4274"
+    },
+    {
+      "name": "El Arrayán",
+      "reason": "Official site returned HTTP 403 Forbidden; not bypassed.",
+      "url": "https://www.elarrayan.com.mx/"
+    },
+    {
+      "name": "Zoológico de Vallarta",
+      "reason": "Certificate error (unable to verify the first certificate); not bypassed.",
+      "url": "https://www.zoologicodevallarta.com/"
+    },
+    {
+      "name": "Malecón, Isla Río Cuale and Mercado Municipal Río Cuale (municipal)",
+      "reason": "Municipal site returned a certificate error; not bypassed, so no official page could be read.",
+      "url": "https://www.puertovallarta.gob.mx/"
+    },
+    {
+      "name": "Teatro Vallarta",
+      "reason": "Official ticketing site lists December 2026 shows but no street address; contact page 404.",
+      "url": "https://www.teatrovallarta.com/"
+    },
+    {
+      "name": "The River Cafe",
+      "reason": "Official site gives only \"Río Cuale Island\" and a map link, no street address; contact page 404.",
+      "url": "https://www.rivercafe.com.mx/"
+    },
+    {
+      "name": "El Barracuda",
+      "reason": "Official site gives only \"Playa Camarones, centro de la ciudad\", no exact address, and no current dated content.",
+      "url": "https://www.elbarracuda.com/"
+    },
+    {
+      "name": "Hacienda San Angel",
+      "reason": "Address published, but no current operating evidence: latest dated content is 2025.",
+      "url": "https://www.haciendasanangel.com/"
+    },
+    {
+      "name": "The Pancake House",
+      "reason": "Readable page is an archived copy (\"© 2021\") with no current operating evidence.",
+      "url": "https://www.thepancakehouse.com.mx/"
+    },
+    {
+      "name": "Bravos",
+      "reason": "Page shows only \"Copyright © 2018\"; no current operating evidence.",
+      "url": "https://www.bravospv.com/"
+    },
+    {
+      "name": "Hotel Playa Los Arcos (Mi Pueblito, El Agave)",
+      "reason": "Only \"© 2024\" and no hours or current content.",
+      "url": "https://www.playalosarcos.com/"
+    },
+    {
+      "name": "Garza Blanca Preserve (Blanca Blue, Bocados)",
+      "reason": "Official site gives no street address for the Puerto Vallarta property.",
+      "url": "https://www.garzablancaresort.com/"
+    },
+    {
+      "name": "Tintoque",
+      "reason": "Official site home and contact pages give no address or hours.",
+      "url": "https://www.tintoque.mx/"
+    },
+    {
+      "name": "Xocodiva",
+      "reason": "Location details not readable on home or locations page (truncated); no address confirmed.",
+      "url": "https://www.xocodiva.mx/locations"
+    },
+    {
+      "name": "Coco's Kitchen",
+      "reason": "Domain shows \"This domain may be for sale\"; no official site found.",
+      "url": "https://www.cocoskitchenpv.com/"
+    },
+    {
+      "name": "Joe Jack's Fish Shack",
+      "reason": "Fetch failed (domain did not resolve); official site not found.",
+      "url": "https://www.joejacksfishshack.com/"
+    },
+    {
+      "name": "Pipi's",
+      "reason": "Domain shows \"Domain registration has expired.\"",
+      "url": "https://www.pipis.com.mx/"
+    },
+    {
+      "name": "Mariscos 8 Tostadas",
+      "reason": "Domain redirects to a domain-sale page.",
+      "url": "https://www.8tostadas.com/"
+    },
+    {
+      "name": "Coco Tropical",
+      "reason": "Domain redirects to a domain-sale page.",
+      "url": "https://www.cocotropical.com/"
+    },
+    {
+      "name": "Mantamar Beach Club",
+      "reason": "Domain belongs to an unrelated Portuguese apartment business; official site not found.",
+      "url": "https://www.mantamar.com/"
+    },
+    {
+      "name": "Planeta Vegetariano",
+      "reason": "Fetch failed (HTTP 530); not bypassed.",
+      "url": "https://www.planetavegetariano.com/"
+    },
+    {
+      "name": "Mariscos Tino's",
+      "reason": "Official site returned no readable content.",
+      "url": "https://www.mariscostinos.com/"
+    },
+    {
+      "name": "Pie in the Sky",
+      "reason": "Official site returned no readable content.",
+      "url": "https://www.pieinthesky.com.mx/"
+    },
+    {
+      "name": "Ocean Grill Vallarta",
+      "reason": "Official site returned no readable content.",
+      "url": "https://www.oceangrillvallarta.com/"
+    },
+    {
+      "name": "Sonora al Sur",
+      "reason": "Site returned no readable content.",
+      "url": "https://www.sonoraalsur.com/"
+    },
+    {
+      "name": "Fajita Republic",
+      "reason": "Page returned only an ad-tracking tag; nothing readable.",
+      "url": "https://www.fajitarepublic.com/"
+    },
+    {
+      "name": "Nonna",
+      "reason": "Fetch failed (domain did not resolve); official site not found.",
+      "url": "https://www.nonnapv.com/"
+    },
+    {
+      "name": "La Langosta Feliz",
+      "reason": "Fetch failed (domain did not resolve); official site not found.",
+      "url": "https://www.lalangostafeliz.com/"
+    },
+    {
+      "name": "La Cappella",
+      "reason": "Fetch failed (domain did not resolve); official site not found.",
+      "url": "https://www.lacappellapv.com/"
+    },
+    {
+      "name": "Mr. Flamingo",
+      "reason": "Fetch failed (domain did not resolve); official site not found.",
+      "url": "https://www.mrflamingo.com.mx/"
+    },
+    {
+      "name": "Aquaventuras Park",
+      "reason": "Fetch failed (domain did not resolve); official site not found.",
+      "url": "https://www.aquaventuraspark.com/"
+    },
+    {
+      "name": "Puerto Vallarta beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A water-based outing near Puerto Vallarta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Puerto Vallarta shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or coastal outing near Puerto Vallarta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset view by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in Zona Romantica",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Mexico",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Puerto Vallarta beach or shoreline day and A water-based outing near Puerto Vallarta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in Zona Romantica",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in Marina Vallarta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near Zona Romantica",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Puerto Vallarta beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Zona Romantica",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A water-based outing near Puerto Vallarta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in Marina Vallarta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Puerto Vallarta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Zona Romantica",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through Zona Romantica",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near Marina Vallarta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of Marina Vallarta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Puerto Vallarta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Mexico",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Puerto Vallarta beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Zona Romantica bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Puerto Vallarta beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through Marina Vallarta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around Zona Romantica",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Puerto Vallarta beach or shoreline day and A water-based outing near Puerto Vallarta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in Marina Vallarta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Mexico near Zona Romantica",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to Marina Vallarta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Zona Romantica",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Marina Vallarta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Zona Romantica morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Puerto Vallarta beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Zona Romantica",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in Marina Vallarta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Vallarta Botanical Garden",
+        "Museo Naval México Vallarta",
+        "Vallarta Adventures (Marina Vallarta office)",
+        "Blue Chairs Beach Club"
+      ],
+      "bestFirstTimers": [
+        "Museo Naval México Vallarta",
+        "Vallarta Food Tours",
+        "Vallarta Adventures (Marina Vallarta office)",
+        "La Palapa"
+      ],
+      "bestRestaurants": [
+        "Café des Artistes",
+        "Le Kliff",
+        "Trio",
+        "La Palapa"
+      ],
+      "bestBudget": [
+        "Los Muertos Brewing (Zona Romántica)",
+        "Fredy's Tucan (Zona Romántica)",
+        "Archie's Wok",
+        "Dolce Vita (Malecón)"
+      ],
+      "bestLuxury": [
+        "Hotel Mousai Puerto Vallarta",
+        "The Iguana Restaurant & Tequila Bar (Casa Kimberly)",
+        "Emiliano (Casa Velas)",
+        "La Ribera (Velas Vallarta)"
+      ],
+      "bestCouples": [
+        "Le Kliff",
+        "Café des Artistes",
+        "The Iguana Restaurant & Tequila Bar (Casa Kimberly)",
+        "Cupula Bistro (Casa Cupula)"
+      ],
+      "bestKids": [
+        "Vallarta Botanical Garden",
+        "Vallarta Adventures (Marina Vallarta office)",
+        "Vallarta Food Tours",
+        "Los Muertos Brewing (Zona Romántica)"
+      ],
+      "bestSolo": [
+        "Vallarta Food Tours",
+        "Museo Naval México Vallarta",
+        "Unfiltered (Marriott Puerto Vallarta Resort & Spa)",
+        "Barcelona Tapas"
+      ],
+      "bestUnique": [
+        "Barcelona Tapas",
+        "La Bodeguita del Medio (Puerto Vallarta)",
+        "Blue Chairs Beach Club",
+        "Vallarta Botanical Garden"
+      ],
+      "bestBreakfast": [
+        "Fredy's Tucan (Zona Romántica)",
+        "La Palapa",
+        "Káiser Maximilian",
+        "Daiquiri Dick's"
+      ],
+      "bestLunch": [
+        "Daiquiri Dick's",
+        "Gaby's",
+        "La Palapa",
+        "Dolce Vita (Malecón)"
+      ],
+      "bestDinner": [
+        "Archie's Wok",
+        "Trio",
+        "La Leche",
+        "Café des Artistes"
+      ],
+      "bestCocktails": [
+        "La Bodeguita del Medio (Puerto Vallarta)",
+        "Blue Chairs Beach Club",
+        "The Iguana Restaurant & Tequila Bar (Casa Kimberly)",
+        "Hotel Mousai Puerto Vallarta"
+      ],
+      "bestBakeries": [
+        "Fredy's Tucan (Zona Romántica)",
+        "Káiser Maximilian"
+      ],
+      "bestCoffee": [
+        "Unfiltered (Marriott Puerto Vallarta Resort & Spa)",
+        "Káiser Maximilian",
+        "Fredy's Tucan (Zona Romántica)"
+      ]
+    },
+    "queries": {
+      "Museo Naval México Vallarta": "Museo Naval México Vallarta Calle Zaragoza 4 Puerto Vallarta",
+      "Vallarta Botanical Garden": "Vallarta Botanical Garden Carretera a Barra de Navidad Km 24 Puerto Vallarta",
+      "Vallarta Adventures (Marina Vallarta office)": "Vallarta Adventures Calle Mástil 13 Marina Vallarta Puerto Vallarta",
+      "Vallarta Food Tours": "Vallarta Food Tours Av México 1193-A Puerto Vallarta",
+      "Blue Chairs Beach Club": "Blue Chairs Beach Club Malecón 4 Zona Romántica Puerto Vallarta",
+      "La Palapa": "La Palapa Púlpito 105-3 Puerto Vallarta",
+      "Fredy's Tucan (Zona Romántica)": "Fredy's Tucan Basilio Badillo 245 Puerto Vallarta",
+      "Káiser Maximilian": "Káiser Maximilian Olas Altas 380-B Puerto Vallarta",
+      "Daiquiri Dick's": "Daiquiri Dick's Olas Altas 314 Puerto Vallarta",
+      "Gaby's": "Gaby's Calle Mina 252 Puerto Vallarta",
+      "Dolce Vita (Malecón)": "Dolce Vita Paseo Díaz Ordaz 674 Puerto Vallarta",
+      "Barcelona Tapas": "Barcelona Tapas Matamoros 906 Puerto Vallarta",
+      "Archie's Wok": "Archie's Wok Francisca Rodríguez 130 Puerto Vallarta",
+      "Trio": "Trio Guerrero 264 Puerto Vallarta",
+      "La Leche": "La Leche Blvd. Francisco Medina Ascencio Km 2.5 Puerto Vallarta",
+      "Café des Artistes": "Café des Artistes Guadalupe Sánchez 740 Puerto Vallarta",
+      "Le Kliff": "Le Kliff Carretera Barra de Navidad Km 17.5 Puerto Vallarta",
+      "The Iguana Restaurant & Tequila Bar (Casa Kimberly)": "Casa Kimberly Calle Zaragoza 445 Puerto Vallarta",
+      "Hotel Mousai Puerto Vallarta": "Hotel Mousai Carretera a Barra de Navidad Km 7.5 Puerto Vallarta",
+      "Emiliano (Casa Velas)": "Casa Velas Calle Pelícanos 311 Marina Vallarta Puerto Vallarta",
+      "La Ribera (Velas Vallarta)": "Velas Vallarta Av. Paseo de la Marina Norte 585 Puerto Vallarta",
+      "Unfiltered (Marriott Puerto Vallarta Resort & Spa)": "Marriott Puerto Vallarta Resort & Spa Paseo La Marina Norte 435 Puerto Vallarta",
+      "La Bodeguita del Medio (Puerto Vallarta)": "La Bodeguita del Medio Malecón 858 Puerto Vallarta",
+      "Los Muertos Brewing (Zona Romántica)": "Los Muertos Brewing Lázaro Cárdenas 302 Puerto Vallarta",
+      "Cupula Bistro (Casa Cupula)": "Casa Cupula Callejón de la Igualdad 129 Puerto Vallarta"
+    },
+    "summary": "A naval museum, a botanical garden, boat and food tours and beach clubs, with breakfast spots, dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Museo Naval México Vallarta",
+      "Vallarta Botanical Garden",
+      "Vallarta Adventures (Marina Vallarta office)",
+      "Blue Chairs Beach Club"
+    ],
+    "tip": "Gaby's is closed on Sundays, Archie's Wok lists hours for Monday to Saturday only, and the Vallarta Botanical Garden closes on December 25 and January 1 and on Mondays from April through November.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Sundays, holidays, some Mondays",
+        "copy": "Gaby's is closed on Sundays and Archie's Wok lists hours for Monday to Saturday only. The Vallarta Botanical Garden opens daily from December through March, but closes on December 25 and January 1 and on Mondays from April through November."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinners and holidays",
+        "copy": "La Palapa strongly recommends reservations for dinner, weekends, holidays and special occasions. Fredy's Tucan takes phone reservations Monday to Friday only and none on holidays."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "No reservations at some spots",
+        "copy": "Archie's Wok seats guests in order of arrival, and Los Muertos Brewing does not take reservations. Fredy's Tucan's Zona Romántica branch is cash only."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress codes and age limits",
+        "copy": "Café des Artistes accepts children over 8 and asks for smart-casual dress with no sleeveless shirts. Hotel Mousai and Casa Velas are adults-only (18+), and Vallarta Adventures sets a minimum age of 10 for its Hidden Beach Marietas Islands tour."
+      }
+    ],
+    "dek": "Book dinners where the restaurant asks you to, and check closing days before you head south to the botanical garden or Le Kliff.",
+    "intro": [
+      "This Puerto Vallarta guide sticks to places whose own websites could be read, from the Zona Romántica beachfront to Marina Vallarta. The Museo Naval México Vallarta, run by Mexico's navy, sits at Calle Zaragoza 4 in the centre, and its page describes more than 154 pieces across rooms on Pacific exploration, the battle of 21 April 1914 and the training ship Cuauhtémoc. South of town, the Vallarta Botanical Garden at Km 24 of the coastal highway opens daily from 9 am to 6 pm from December through March, and charges 300 pesos for adults and 150 for children aged 6 to 10.",
+      "For time on the water, Vallarta Adventures has its office at Calle Mástil 13 in Marina Vallarta; its site lists a Hidden Beach Marietas Islands trip with a minimum age of 10 and an all-ages day at Las Caletas. On land, Vallarta Food Tours, based at Av México 1193-A, welcomes children on every tour except its cocktail tours. Back in Zona Romántica, Blue Chairs Beach Club at Malecón 4 lists its beach club as open daily from 8 am to 7 pm, with a rooftop bar from 3 pm and drag shows nightly from 8 pm.",
+      "You can start the day along Basilio Badillo and Olas Altas. Fredy's Tucan at Basilio Badillo 245 serves from 8:00 am to 2:45 pm, takes cash only at that branch and accepts phone reservations Monday to Friday, never on holidays. Káiser Maximilian at Olas Altas 380-B lists 8 am to 11 pm daily, with an espresso and dessert corner. La Palapa on Los Muertos Beach serves breakfast from 8:30 am and dinner with live music nightly, and strongly recommends booking for dinner, weekends and holidays.",
+      "For dinner, Café des Artistes at Guadalupe Sánchez 740 lists service from 5 pm to midnight daily, accepts children over 8 and asks for smart-casual dress with no sleeveless shirts. Le Kliff sits on a cliff at Km 17.5 south of town, open 5 pm to 11 pm with a casual dress code. Archie's Wok on Francisca Rodríguez seats guests first come, first served, Monday to Saturday from 2 pm, and Gaby's on Calle Mina is closed on Sundays. For drinks, La Bodeguita del Medio on the Malecón lists 11 am to 4 am, and Barcelona Tapas stages flamenco on Mondays and Thursdays at 8 pm."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the Museo Naval México Vallarta on Calle Zaragoza, then head south to Blue Chairs Beach Club on Los Muertos Beach."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Fredy's Tucan or Káiser Maximilian, then take the coastal highway to the Vallarta Botanical Garden, open daily from 9 am from December through March."
+      ],
+      [
+        "Before booking",
+        "Gaby's is closed on Sundays, Archie's Wok lists hours for Monday to Saturday only and takes no reservations, and the Vallarta Botanical Garden closes on December 25 and January 1 and on Mondays from April through November."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several confirmed places show no dated 2026 notice and are confirmed only from published hours or booking pages (Café des Artistes, La Bodeguita del Medio, Dolce Vita, Blue Chairs Beach Club, Los Muertos Brewing, Gaby's); their hours are as listed on those undated pages, not verified as current. Trio's page gives conflicting hours and its latest dated items are from 2024. The Museo Naval page lists \"17:00 a 21:30 hrs\" without saying whether these are regular hours, and gives no closing days or admission. No hours were published for The Iguana, Hotel Mousai, Emiliano, La Ribera or Cupula Bistro, and Velas Vallarta gives two different addresses. The municipal site (Malecón, Isla Río Cuale, municipal market) and the Vallarta zoo had certificate errors, and El Arrayán refused automated reading (403); these were not bypassed and are not evidence of closure. Museo del Cuale is marked temporarily closed by INAH. Teatro Vallarta and The River Cafe publish no street address, and no standalone bakery or specialty coffee shop with a readable official site was found, so the bakery and coffee lists rely on restaurant and hotel cafés.",
+  "injectionLikeText": []
+}
