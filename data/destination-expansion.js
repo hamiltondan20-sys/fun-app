@@ -15641,4 +15641,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Gold Coast, Australia: source review of 2026-12-05 (docs/content-research/gold-coast-2026-12-05.md).
+  {
+    const cityKey = "Gold Coast, Australia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["SkyPoint Observation Deck","HOTA Gallery","Currumbin Wildlife Sanctuary","Jellurgal Cultural Centre"],
+      bestFirstTimers: ["SkyPoint Observation Deck","Aquaduck Gold Coast","Miami Marketta","Currumbin Wildlife Sanctuary"],
+      bestRestaurants: ["Rick Shores","Restaurant Labart","Little Truffle","Mamasan"],
+      bestBudget: ["Gold Coast Regional Botanic Gardens","Miami Marketta","Carrara Markets","The Collective Palm Beach"],
+      bestLuxury: ["Restaurant Labart","Little Truffle","Rick Shores","Palette (HOTA)"],
+      bestCouples: ["Rick Shores","The Island Rooftop","Etsu Izakaya","Restaurant Labart"],
+      bestKids: ["Dreamworld","Currumbin Wildlife Sanctuary","Aquaduck Gold Coast","Gold Coast Regional Botanic Gardens"],
+      bestSolo: ["HOTA Gallery","Dust Temple","Paddock Bakery","Jellurgal Cultural Centre"],
+      bestUnique: ["Jellurgal Cultural Centre","Aquaduck Gold Coast","Dust Temple","Carrara Markets"],
+      bestBreakfast: ["Paddock Bakery","Bam Bam Bakehouse","Custard Canteen","Dust Temple"],
+      bestLunch: ["The Collective Palm Beach","Rick Shores","Palette (HOTA)","Goldie's (The Island Gold Coast)"],
+      bestDinner: ["Restaurant Labart","Etsu Izakaya","Little Truffle","Mamasan"],
+      bestCocktails: ["The Island Rooftop","The Exhibitionist Bar (HOTA)","Justin Lane","Burleigh Brewing Taphouse"],
+      bestBakeries: ["Paddock Bakery","Bam Bam Bakehouse","Custard Canteen"],
+      bestCoffee: ["Quest Coffee (Burleigh Cafe)","Dust Temple","Paddock Bakery","Bam Bam Bakehouse"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "SkyPoint Observation Deck": "SkyPoint Observation Deck Clifford St Surfers Paradise Blvd Surfers Paradise Gold Coast",
+      "HOTA Gallery": "HOTA Gallery 135 Bundall Rd Surfers Paradise Gold Coast",
+      "Currumbin Wildlife Sanctuary": "Currumbin Wildlife Sanctuary 28 Tomewin St Currumbin Gold Coast",
+      "Jellurgal Cultural Centre": "Jellurgal Cultural Centre 1711 Gold Coast Highway Burleigh Heads Gold Coast",
+      "Aquaduck Gold Coast": "Aquaduck Cavill Ave Ferny Ave Surfers Paradise Gold Coast",
+      "Miami Marketta": "Miami Marketta 23 Hillcrest Parade Miami Gold Coast",
+      "Rick Shores": "Rick Shores 43 Goodwin Terrace Burleigh Heads Gold Coast",
+      "Restaurant Labart": "Restaurant Labart 8 West Street Burleigh Heads Gold Coast",
+      "Little Truffle": "Little Truffle 2444 Gold Coast Highway Mermaid Beach Gold Coast",
+      "Mamasan": "Mamasan 3 Oracle Blvd Broadbeach Gold Coast",
+      "Gold Coast Regional Botanic Gardens": "Gold Coast Regional Botanic Gardens 230 Ashmore Road Benowa Gold Coast",
+      "Carrara Markets": "Carrara Markets Gooding Drive Manchester Road Carrara Gold Coast",
+      "The Collective Palm Beach": "The Collective 1128 Gold Coast Highway Palm Beach Gold Coast",
+      "Palette (HOTA)": "Palette HOTA 135 Bundall Rd Surfers Paradise Gold Coast",
+      "The Island Rooftop": "The Island Rooftop 3128 Surfers Paradise Blvd Surfers Paradise Gold Coast",
+      "Etsu Izakaya": "Etsu Izakaya 2440 Gold Coast Highway Mermaid Beach Gold Coast",
+      "Dreamworld": "Dreamworld Dreamworld Parkway Coomera Gold Coast",
+      "Dust Temple": "Dust Temple 54 Currumbin Creek Rd Currumbin Waters Gold Coast",
+      "Paddock Bakery": "Paddock Bakery 20 Hibiscus Haven Burleigh Heads Gold Coast",
+      "Bam Bam Bakehouse": "Bam Bam Bakehouse 2519 Gold Coast Hwy Mermaid Beach Gold Coast",
+      "Custard Canteen": "Custard Canteen 1525 Gold Coast Highway Palm Beach Gold Coast",
+      "Goldie's (The Island Gold Coast)": "Goldie's The Island 3128 Surfers Paradise Blvd Surfers Paradise Gold Coast",
+      "The Exhibitionist Bar (HOTA)": "The Exhibitionist Bar HOTA 135 Bundall Rd Surfers Paradise Gold Coast",
+      "Justin Lane": "Justin Lane 1708 Gold Coast Highway Burleigh Heads Gold Coast",
+      "Burleigh Brewing Taphouse": "Burleigh Brewing 2 Ern Harley Dr Burleigh Heads Gold Coast",
+      "Quest Coffee (Burleigh Cafe)": "Quest Coffee 20 James Street Burleigh Heads Gold Coast"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Gold Coast" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Lookouts, galleries, wildlife and markets, with bakeries, coffee stops, dinners and bars checked against their own websites.";
+    cityGuide.highlights = ["SkyPoint Observation Deck","HOTA Gallery","Currumbin Wildlife Sanctuary","Jellurgal Cultural Centre"];
+    cityGuide.tip = "Restaurant Labart serves dinner Wednesday to Saturday, Palette at HOTA is closed Sunday to Tuesday and Little Truffle is closed Sundays, so put your special dinners between Wednesday and Saturday.";
+    data.destinationFacts[cityKey] = "Restaurant Labart serves dinner Wednesday to Saturday, Palette at HOTA is closed Sunday to Tuesday and Little Truffle is closed Sundays, so put your special dinners between Wednesday and Saturday.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Lookouts, galleries, wildlife and markets, with bakeries, coffee stops, dinners and bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Plan dinners Wednesday to Saturday",
+        "copy": "Palette at HOTA is closed Sunday to Tuesday, Little Truffle is closed Sundays and Restaurant Labart serves dinner Wednesday to Saturday. Currumbin Wildlife Sanctuary closes on 25 April and 25 December, and Etsu Izakaya closes on Christmas Day, Boxing Day and New Year's Day."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book the in-demand extras early",
+        "copy": "Restaurant Labart opens bookings 60 days in advance. Currumbin Wildlife Sanctuary says its encounters and experiences sell out, so book those ahead and show your QR code at the main entrance."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Some places take no bookings",
+        "copy": "Paddock Bakery is walk-in only, and Miami Marketta is free to enter with no bookings needed. Justin Lane welcomes walk-ins but recommends bookings, and Burleigh Brewing's taphouse says bookings are not required."
+      },
+      {
+        "label": "Rules",
+        "value": "Table limits and dog rules",
+        "copy": "At Little Truffle, Friday and Saturday reservations arriving between 5.30pm and 6.30pm get a two-hour table. At the Gold Coast Regional Botanic Gardens, dogs must stay on leash outside the signed off-leash area and are not allowed at the central lake or playgrounds."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book dinners for Wednesday to Saturday, when Restaurant Labart, Palette and Little Truffle are all serving, and keep Sunday for Carrara Markets and the beach.",
+      intro: [
+        "This guide runs along the Gold Coast from Surfers Paradise down to Currumbin. SkyPoint Observation Deck sits on the corner of Clifford St and Surfers Paradise Blvd; its visit page gives standard hours of 7:30 AM until 9:00 PM, with last entry at 8:30 PM, closes on Christmas Day and lists early closures on event days, so check that page before you go. Aquaduck tours leave from the corner of Cavill Ave and Ferny Ave in Surfers Paradise throughout the day, with extra late-afternoon departures only in peak periods.",
+        "At HOTA, Home of the Arts on Bundall Road, the gallery lists Brickman Wonders of the World until Sunday 2 May, alongside the Josephine Ulrick and Win Schubert Photography Award 2026 until Sunday 7 March and Energies 26 until Sunday 11 April. The Gallery Studio opens daily from 10am to 4pm. Palette, the precinct restaurant, is closed Sunday to Tuesday and serves lunch and dinner Wednesday to Saturday, while The Exhibitionist Bar stays open until 10pm Wednesday to Saturday. Parking is free for the first four hours if you register your car at the meter on arrival.",
+        "Further south, Currumbin Wildlife Sanctuary opens 9am to 4pm daily, with last admission at 3.30pm, and closes on 25 April and 25 December; it says encounters and experiences sell out, so book those ahead. In Burleigh Heads, Jellurgal Cultural Centre runs guided walks and cultural tours that you book through its own site. The Gold Coast Regional Botanic Gardens in Benowa are free and open from 5am to 7pm all year. For a full family day inland, Dreamworld is at Coomera; its homepage shows each day's opening hours.",
+        "For food, Paddock Bakery in Burleigh is walk-in only and opens 6am to 3pm daily, with the grill closing at 2pm, and Bam Bam Bakehouse in Mermaid Beach opens daily from 6am and closes on Christmas Day only. Restaurant Labart serves dinner Wednesday to Saturday, with lunch on Friday and Saturday, and opens bookings 60 days ahead. Little Truffle is closed Sundays, and Etsu Izakaya closes on Christmas Day, Boxing Day and New Year's Day. Miami Marketta's night market opens Wednesday to Saturday from 5pm, with free entry and no bookings needed."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at SkyPoint Observation Deck in Surfers Paradise, then take an Aquaduck tour from the corner of Cavill Ave and Ferny Ave."
+        ],
+        [
+          "A slower morning",
+          "Walk in to Paddock Bakery in Burleigh from 6am, then spend a free morning in the Gold Coast Regional Botanic Gardens, which open at 5am."
+        ],
+        [
+          "Before booking",
+          "Plan special dinners between Wednesday and Saturday, since Palette at HOTA is closed Sunday to Tuesday, Little Truffle is closed Sundays and Restaurant Labart serves dinner Wednesday to Saturday."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

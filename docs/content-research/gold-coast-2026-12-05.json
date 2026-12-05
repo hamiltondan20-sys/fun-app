@@ -1,0 +1,908 @@
+{
+  "city": "Gold Coast, Australia",
+  "checkedOn": "2026-12-05",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "SkyPoint Observation Deck",
+      "kind": "scenic",
+      "url": "https://www.skypoint.com.au/visit",
+      "sourceType": "operator's own site (Coast Entertainment Operations)",
+      "address": "Corner of Clifford St & Surfers Paradise Blvd, Surfers Paradise, Gold Coast",
+      "operatingEvidence": "Homepage shows \"OPEN TODAY\" 7:30am - 9:00pm with a \"BUY NOW\" ticket link; visit page lists day-by-day hours through 1 January and \"Closures Due To Events\".",
+      "hours": "Standard: \"7:30 AM until 9:00 PM (last entry 8:30 PM)\"; Dec 25 \"Closed\"; event-day early closures listed on the visit page.",
+      "confidence": "high"
+    },
+    {
+      "name": "HOTA Gallery",
+      "kind": "museum",
+      "url": "https://hota.com.au/gallery",
+      "sourceType": "operator's own site (HOTA, Home of the Arts)",
+      "address": "135 Bundall Rd, Surfers Paradise, QLD 4217",
+      "operatingEvidence": "Current exhibitions listed: \"Brickman® Wonders of the World\" (homepage: \"Sat 5 Dec - Sun 2 May\"), \"Josephine Ulrick and Win Schubert Photography Award 2026\" (Sat 28 Nov - Sun 7 Mar), \"Energies 26\" (Tue 24 Nov - Sun 11 Apr). Years are not stated beside the dates.",
+      "hours": "Main gallery hours not published on pages read; Gallery Studio \"open daily, 10:00am to 4:00pm\" (getting-here page).",
+      "confidence": "high"
+    },
+    {
+      "name": "Palette (HOTA)",
+      "kind": "meal",
+      "url": "https://hota.com.au/visit/getting-here",
+      "sourceType": "official precinct operator's site (HOTA)",
+      "address": "135 Bundall Road, Surfers Paradise, Queensland, 4217",
+      "operatingEvidence": "HOTA's current visitor page publishes Palette's service hours (hours notice).",
+      "hours": "Closed Sunday to Tuesday; Wednesday to Saturday lunch 11:30am to 2:30pm and dinner from 5:00pm.",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Exhibitionist Bar (HOTA)",
+      "kind": "bar",
+      "url": "https://hota.com.au/visit/getting-here",
+      "sourceType": "official precinct operator's site (HOTA)",
+      "address": "135 Bundall Road, Surfers Paradise, Queensland, 4217",
+      "operatingEvidence": "HOTA's current visitor page publishes the bar's opening hours (hours notice).",
+      "hours": "Sunday to Tuesday 10:00am to 4:00pm; Wednesday to Saturday 10:00am to 10:00pm.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Currumbin Wildlife Sanctuary",
+      "kind": "landmark",
+      "url": "https://currumbinsanctuary.com.au/visit/tickets/",
+      "sourceType": "operator's own site (Currumbin Wildlife Sanctuary)",
+      "address": "28 Tomewin St, Currumbin, QLD 4223",
+      "operatingEvidence": "Online ticketing live (\"Pre-book and save time and money at the gate!\"); current events listed, e.g. \"Wild Christmas\" \"1 to 24 Dec | Daily from 9am\". Ticket page says \"Encounters and experiences sell out, so book those ahead too.\"",
+      "hours": "\"9AM – 4PM\" daily, \"Last admission 3.30pm\"; \"Closed Apr 25 & Dec 25\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Jellurgal Cultural Centre",
+      "kind": "museum",
+      "url": "https://www.jellurgal.com.au/",
+      "sourceType": "operator's own site",
+      "address": "1711 Gold Coast Highway, Burleigh Heads 4220",
+      "operatingEvidence": "Tours listed with \"BOOK NOW\" link (\"Jellurgal Walkabout (2hr)\", \"Cruise with Culture (2.5hr)\"); badge \"2026 Best of Queensland Experiences silver stamp\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Aquaduck Gold Coast",
+      "kind": "scenic",
+      "url": "https://www.aquaduck.com.au/",
+      "sourceType": "operator's own site",
+      "address": "Corner of Cavill Ave & Ferny Ave, Surfers Paradise QLD 4217 (departure point)",
+      "operatingEvidence": "Daily tour schedule and \"BOOK NOW\" links; customer reviews on the page dated \"3 December 2026\" and \"30 November 2026\".",
+      "hours": "Gold Coast departures 9:15am to 4:45pm (12 departures); extra 5:30pm and 6:00pm tours in peak periods only.",
+      "confidence": "high"
+    },
+    {
+      "name": "Dreamworld",
+      "kind": "landmark",
+      "url": "https://www.dreamworld.com.au/",
+      "sourceType": "operator's own site",
+      "address": "Dreamworld Parkway, COOMERA QLD 4209 (contact page)",
+      "operatingEvidence": "Homepage shows \"OPEN TODAY 10:00am - 5:00pm\" and dated events: \"Christmas at Dreamworld Night Market\" \"5th December · 11th-12th December · 18th-19th December 2026\".",
+      "hours": "Only today's hours shown: \"OPEN TODAY 10:00am - 5:00pm\" (seen 5 December 2026); no weekly schedule read.",
+      "confidence": "high"
+    },
+    {
+      "name": "Gold Coast Regional Botanic Gardens",
+      "kind": "park",
+      "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Parks-gardens-reserves/Park-Finder/Gold-Coast-Regional-Botanic-Gardens-Rosser-Park",
+      "sourceType": "official public operator (City of Gold Coast)",
+      "address": "230 Ashmore Road, Benowa 4217",
+      "operatingEvidence": "Council park page (\"© 2026 City of Gold Coast\") states \"Entry is free\" and open \"all year round\"; no alerts listed.",
+      "hours": "\"all year round, from 5am to 7pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Miami Marketta",
+      "kind": "market",
+      "url": "https://www.miamimarketta.com/",
+      "sourceType": "operator's own site",
+      "address": "23 Hillcrest Parade, Miami QLD 4220",
+      "operatingEvidence": "\"From Wednesday to Saturday from 5pm, we open our doors for free – no bookings needed\"; upcoming trading-hours calendars reference DEC 2026.",
+      "hours": "Wednesday to Saturday from 5pm.",
+      "confidence": "high"
+    },
+    {
+      "name": "Carrara Markets",
+      "kind": "market",
+      "url": "https://www.carraramarkets.com.au/",
+      "sourceType": "operator's own site",
+      "address": "Cnr Gooding Drive & Manchester Road, Carrara, Gold Coast QLD 4211",
+      "operatingEvidence": "\"Open every weekend\"; footer \"@ Carrara Markets 2026\".",
+      "hours": "\"Open Every SATURDAY & SUNDAY 8am to 3pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Collective Palm Beach",
+      "kind": "meal",
+      "url": "https://www.thecollectivepalmbeach.com.au/",
+      "sourceType": "operator's own site",
+      "address": "1128 Gold Coast Highway, Palm Beach",
+      "operatingEvidence": "Kitchens listed (Onda, Fat Tomato, Umami, Luckies Diner, Scoop Dogg); New Year's Eve event booking link dated 2026-12-31.",
+      "hours": "\"Lunch & Dinner from 12pm Mon-Sun.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Rick Shores",
+      "kind": "meal",
+      "url": "https://www.friendsof.com.au/venues/rick-shores",
+      "sourceType": "operator's own group site (Friends Of; rickshores.com.au redirects here)",
+      "address": "3/43 Goodwin Terrace, Burleigh Heads",
+      "operatingEvidence": "\"Masquerade by the Sea\" on Thursday 31 December: \"Raise a glass to the last night of 2026\"; SevenRooms \"Book a Table\" link; current menu PDFs.",
+      "hours": "Mon to Sat 11:00am to 9:00pm; Sun 11:00am to 8:00pm.",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurant Labart",
+      "kind": "meal",
+      "url": "https://www.restaurantlabart.com/",
+      "sourceType": "operator's own site",
+      "address": "8 West Street, Burleigh Heads, QLD 4220",
+      "operatingEvidence": "Reservations page live: \"Bookings open 60 days in advance.\" Menu \"changes often\". No dated 2026 text.",
+      "hours": "\"Dinner from 5pm: Wednesday to Saturday\"; \"Lunch from 12pm: Friday and Saturday\".",
+      "confidence": "medium"
+    },
+    {
+      "name": "Little Truffle",
+      "kind": "meal",
+      "url": "https://www.littletruffle.com.au/",
+      "sourceType": "operator's own site",
+      "address": "2444 Gold Coast Highway, Mermaid Beach",
+      "operatingEvidence": "\"Book online\" link and booking note: \"Friday and Saturdays, all reservations arriving at 5.30pm – 6.30pm will be allocated a 2 hour dining time.\" No dated 2026 text.",
+      "hours": "\"Dinner Monday – Saturday 5.30pm till late.\" \"Lunch Friday & Saturday 12pm till 3pm.\" \"We are closed on Sundays.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mamasan",
+      "kind": "meal",
+      "url": "https://www.mamasan.com.au/",
+      "sourceType": "operator's own site",
+      "address": "3 ORACLE BLVD, BROADBEACH QLD 4218",
+      "operatingEvidence": "\"Festive Package – Christmas 2026\"; menu files \"Banquet-Menus-2026-Q4.pdf\" and \"MAMASAN-Drinks-Menu-NOV26-.pdf\"; reservation links.",
+      "hours": "\"open 7 days\" \"12pm — Late\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Etsu Izakaya",
+      "kind": "meal",
+      "url": "https://www.etsu.com.au/",
+      "sourceType": "operator's own site",
+      "address": "2440 Gold Coast Highway, Mermaid Beach",
+      "operatingEvidence": "\"Reserve a Table\" link and hours notice; \"Closed on Christmas Day, Boxing Day and New Year's Day.\" No dated 2026 text.",
+      "hours": "\"Monday - Sunday\" \"4:30PM to late\"; closed Christmas Day, Boxing Day and New Year's Day.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Goldie's (The Island Gold Coast)",
+      "kind": "meal",
+      "url": "https://www.theislandgoldcoast.com.au/menus",
+      "sourceType": "operator's own site (The Island Gold Coast)",
+      "address": "3128 Surfers Paradise Blvd, Surfers Paradise, Queensland, 4217",
+      "operatingEvidence": "Menus page lists service times; SevenRooms table booking; footer \"COPYRIGHT © 2026\".",
+      "hours": "\"Lunch & Dinner: Monday to Thursday 11:30am – 3:00pm & 5:00pm – 9:00pm, Friday to Sunday 11:30am – 9:30pm.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Island Rooftop",
+      "kind": "bar",
+      "url": "https://www.theislandgoldcoast.com.au/menus",
+      "sourceType": "operator's own site (The Island Gold Coast)",
+      "address": "3128 Surfers Paradise Blvd, Surfers Paradise, Queensland, 4217",
+      "operatingEvidence": "SevenRooms table booking for the Rooftop; footer \"COPYRIGHT © 2026\".",
+      "hours": "Menus page: \"Thursday 5pm – 9pm, Friday to Sunday 11:30am – 9:30pm\"; homepage footer differs (\"Thur: 4pm – late; Fri, Sat & Sun: 11am – late\").",
+      "confidence": "medium"
+    },
+    {
+      "name": "Justin Lane",
+      "kind": "bar",
+      "url": "https://justinlane.com.au/home/",
+      "sourceType": "operator's own site",
+      "address": "1708 – 1710 Gold Coast Highway Burleigh Heads QLD, 4220",
+      "operatingEvidence": "\"Walk-Ins Welcome, Bookings Recommended\"; weekly rooftop \"#pizzaparty\" DJ listing. No dated 2026 text.",
+      "hours": "\"Open 7 days:\" \"Monday – Sunday: 12pm – Late\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Burleigh Brewing Taphouse",
+      "kind": "bar",
+      "url": "https://www.burleighbrewing.com.au/",
+      "sourceType": "operator's own site",
+      "address": "2 Ern Harley Dr, Burleigh Heads, QLD",
+      "operatingEvidence": "Taphouse hours with \"Bookings not required.\"; \"Our 2026 Partners\" section.",
+      "hours": "\"Friday: 3 to 9 pm\", \"Saturday: 12 to 9 pm\", \"Sunday: 12 to 6 pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Paddock Bakery",
+      "kind": "bakery",
+      "url": "https://www.paddockbakery.com/find-us",
+      "sourceType": "operator's own site",
+      "address": "20 Hibiscus Haven, Burleigh, QLD 4220",
+      "operatingEvidence": "Find-us page hours notice; reservations page: \"we are a walk-in only Establishment\". No dated 2026 text.",
+      "hours": "\"Open 7 days | 6:00am - 3:00pm\"; \"Grill closes at 2pm.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bam Bam Bakehouse",
+      "kind": "bakery",
+      "url": "https://www.bambambakehouse.com/",
+      "sourceType": "operator's own site",
+      "address": "2519 Gold Coast Hwy, Mermaid Beach 4218",
+      "operatingEvidence": "\"CLOSED CHRISTMAS DAY ONLY - OPEN 7 DAYS 6:00am-2:30pm\"; Christmas Pastry Box on sale; \"© 2026 Bam Bam Bakehouse\".",
+      "hours": "\"OPEN 7 DAYS 6:00am-2:30pm\"; closed Christmas Day only.",
+      "confidence": "high"
+    },
+    {
+      "name": "Custard Canteen",
+      "kind": "bakery",
+      "url": "https://www.custardcanteen.com/",
+      "sourceType": "operator's own site",
+      "address": "1525 Gold Coast Hway, Palm Beach",
+      "operatingEvidence": "Hours notice \"We're open 7 days\"; \"© 2026, Custard Canteen\".",
+      "hours": "\"open 7 days from 5:30am - 2:30pm (Kitchen from 6am)\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Dust Temple",
+      "kind": "cafe",
+      "url": "https://dusttemple.com.au/",
+      "sourceType": "operator's own site",
+      "address": "54 Currumbin Creek Rd, Currumbin Waters QLD 4223",
+      "operatingEvidence": "\"Lately at Dust\" section dated \"16 Aug '26\"; café hours published; \"a full menu on weekends\".",
+      "hours": "\"Mon-Fri 7:30am-12:30pm Sat-Sun 7:30am-1pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Quest Coffee (Burleigh Cafe)",
+      "kind": "cafe",
+      "url": "https://www.questcoffee.com.au/",
+      "sourceType": "operator's own site",
+      "address": "20 James Street, Burleigh Heads, QLD 4220",
+      "operatingEvidence": "Cafe listed as a current location; \"© Copyright 2026 Quest Coffee Roasters\". Only a copyright date, so operating evidence is thin.",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Burleigh Head National Park",
+      "reason": "Official Queensland parks page returned HTTP 403; not bypassed.",
+      "url": "https://parks.qld.gov.au/parks/burleigh-head"
+    },
+    {
+      "name": "Sea World",
+      "reason": "Official site returned HTTP 403; not bypassed.",
+      "url": "https://seaworld.com.au/"
+    },
+    {
+      "name": "Warner Bros. Movie World",
+      "reason": "Official site returned HTTP 403; not bypassed.",
+      "url": "https://www.movieworld.com.au/"
+    },
+    {
+      "name": "Stingray Lounge (QT Gold Coast)",
+      "reason": "Official page returned HTTP 403; not bypassed.",
+      "url": "https://www.qthotels.com/gold-coast/eat-drink/stingray-lounge/"
+    },
+    {
+      "name": "Elk Espresso",
+      "reason": "Certificate error (host not in certificate altnames); not bypassed.",
+      "url": "https://www.elkespresso.com.au/"
+    },
+    {
+      "name": "Cambus Wallace",
+      "reason": "Certificate error (host not in certificate altnames); not bypassed.",
+      "url": "https://www.cambuswallace.com.au/"
+    },
+    {
+      "name": "Commune",
+      "reason": "DNS lookup failed twice (EAI_AGAIN); nothing readable. Not evidence of closure.",
+      "url": "https://www.commune.com.au/"
+    },
+    {
+      "name": "Black Coffee Lyrics",
+      "reason": "DNS lookup failed twice (EAI_AGAIN); nothing readable. Not evidence of closure.",
+      "url": "https://www.blackcoffeelyrics.com.au/"
+    },
+    {
+      "name": "Glass Dining and Lounge Bar",
+      "reason": "Domain not found (ENOTFOUND); no official page read.",
+      "url": "https://www.glassdining.com.au/"
+    },
+    {
+      "name": "Kiyomi (The Star Gold Coast)",
+      "reason": "kiyomi.com.au not found; The Star Gold Coast eat-and-drink page returned only a navigation header with no venue details.",
+      "url": "https://www.star.com.au/goldcoast/eat-and-drink"
+    },
+    {
+      "name": "Burleigh Pavilion",
+      "reason": "Official site shows no street address or opening hours in text (only a map link); cannot meet address rule.",
+      "url": "https://burleighpavilion.com/"
+    },
+    {
+      "name": "Social Eating House",
+      "reason": "Official homepage gives hours and booking links but no street address.",
+      "url": "https://www.socialeatinghouse.com.au/"
+    },
+    {
+      "name": "Hellenika",
+      "reason": "hellenika.com.au redirects to the St Albans group page, which lists only a Brisbane (Fortitude Valley) venue and no Gold Coast address.",
+      "url": "https://www.st-albans.com.au/venues/hellenika"
+    },
+    {
+      "name": "Whales in Paradise",
+      "reason": "Official site states no departure address or season dates (only an office address); not confirmed.",
+      "url": "https://www.whalesinparadise.com.au/"
+    },
+    {
+      "name": "The Fish House",
+      "reason": "Official site says \"The Fish House is now CLOSED\" and is \"looking for new premises\".",
+      "url": "https://www.thefishhouse.com.au/"
+    },
+    {
+      "name": "Peter's Fish Market",
+      "reason": "The domain tried shows a Sydney Fish Market (Pyrmont NSW) address, not a Gold Coast branch.",
+      "url": "https://www.petersfishmarket.com.au/"
+    },
+    {
+      "name": "Next Door Espresso",
+      "reason": ".com.au returned an empty page; .com redirects to a domain-sale listing. No official page read.",
+      "url": "https://www.nextdoorespresso.com.au/"
+    },
+    {
+      "name": "Good Day Specialty Coffee / Estate No. 6",
+      "reason": "Domain tried not found (ENOTFOUND); no official page read.",
+      "url": "https://www.goodday.coffee/"
+    },
+    {
+      "name": "Burleigh Social",
+      "reason": "Domain tried not found (ENOTFOUND); no official page read.",
+      "url": "https://www.burleighsocial.com.au/"
+    },
+    {
+      "name": "Well Bread & Pastry",
+      "reason": "Domain tried not found (ENOTFOUND); no official page read.",
+      "url": "https://www.wellbreadandpastry.com.au/"
+    },
+    {
+      "name": "HOTA Cafe",
+      "reason": "Hours on HOTA's page include an apparent typo (Saturday \"9:00am - 3:30am\"); left out in favour of other HOTA venues.",
+      "url": "https://hota.com.au/visit/getting-here"
+    },
+    {
+      "name": "Gold Coast shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or coastal outing near Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset view by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market near Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic walk with room to linger",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby beach or island day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Australia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Gold Coast shoreline or waterfront walk and A boat or coastal outing near Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Gold Coast shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A boat or coastal outing near Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Australia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Gold Coast shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Gold Coast shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Gold Coast shoreline or waterfront walk and A boat or coastal outing near Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Australia near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Gold Coast shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Gold Coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "SkyPoint Observation Deck",
+        "HOTA Gallery",
+        "Currumbin Wildlife Sanctuary",
+        "Jellurgal Cultural Centre"
+      ],
+      "bestFirstTimers": [
+        "SkyPoint Observation Deck",
+        "Aquaduck Gold Coast",
+        "Miami Marketta",
+        "Currumbin Wildlife Sanctuary"
+      ],
+      "bestRestaurants": [
+        "Rick Shores",
+        "Restaurant Labart",
+        "Little Truffle",
+        "Mamasan"
+      ],
+      "bestBudget": [
+        "Gold Coast Regional Botanic Gardens",
+        "Miami Marketta",
+        "Carrara Markets",
+        "The Collective Palm Beach"
+      ],
+      "bestLuxury": [
+        "Restaurant Labart",
+        "Little Truffle",
+        "Rick Shores",
+        "Palette (HOTA)"
+      ],
+      "bestCouples": [
+        "Rick Shores",
+        "The Island Rooftop",
+        "Etsu Izakaya",
+        "Restaurant Labart"
+      ],
+      "bestKids": [
+        "Dreamworld",
+        "Currumbin Wildlife Sanctuary",
+        "Aquaduck Gold Coast",
+        "Gold Coast Regional Botanic Gardens"
+      ],
+      "bestSolo": [
+        "HOTA Gallery",
+        "Dust Temple",
+        "Paddock Bakery",
+        "Jellurgal Cultural Centre"
+      ],
+      "bestUnique": [
+        "Jellurgal Cultural Centre",
+        "Aquaduck Gold Coast",
+        "Dust Temple",
+        "Carrara Markets"
+      ],
+      "bestBreakfast": [
+        "Paddock Bakery",
+        "Bam Bam Bakehouse",
+        "Custard Canteen",
+        "Dust Temple"
+      ],
+      "bestLunch": [
+        "The Collective Palm Beach",
+        "Rick Shores",
+        "Palette (HOTA)",
+        "Goldie's (The Island Gold Coast)"
+      ],
+      "bestDinner": [
+        "Restaurant Labart",
+        "Etsu Izakaya",
+        "Little Truffle",
+        "Mamasan"
+      ],
+      "bestCocktails": [
+        "The Island Rooftop",
+        "The Exhibitionist Bar (HOTA)",
+        "Justin Lane",
+        "Burleigh Brewing Taphouse"
+      ],
+      "bestBakeries": [
+        "Paddock Bakery",
+        "Bam Bam Bakehouse",
+        "Custard Canteen"
+      ],
+      "bestCoffee": [
+        "Quest Coffee (Burleigh Cafe)",
+        "Dust Temple",
+        "Paddock Bakery",
+        "Bam Bam Bakehouse"
+      ]
+    },
+    "queries": {
+      "SkyPoint Observation Deck": "SkyPoint Observation Deck Clifford St Surfers Paradise Blvd Surfers Paradise Gold Coast",
+      "HOTA Gallery": "HOTA Gallery 135 Bundall Rd Surfers Paradise Gold Coast",
+      "Palette (HOTA)": "Palette HOTA 135 Bundall Rd Surfers Paradise Gold Coast",
+      "The Exhibitionist Bar (HOTA)": "The Exhibitionist Bar HOTA 135 Bundall Rd Surfers Paradise Gold Coast",
+      "Currumbin Wildlife Sanctuary": "Currumbin Wildlife Sanctuary 28 Tomewin St Currumbin Gold Coast",
+      "Jellurgal Cultural Centre": "Jellurgal Cultural Centre 1711 Gold Coast Highway Burleigh Heads Gold Coast",
+      "Aquaduck Gold Coast": "Aquaduck Cavill Ave Ferny Ave Surfers Paradise Gold Coast",
+      "Dreamworld": "Dreamworld Dreamworld Parkway Coomera Gold Coast",
+      "Gold Coast Regional Botanic Gardens": "Gold Coast Regional Botanic Gardens 230 Ashmore Road Benowa Gold Coast",
+      "Miami Marketta": "Miami Marketta 23 Hillcrest Parade Miami Gold Coast",
+      "Carrara Markets": "Carrara Markets Gooding Drive Manchester Road Carrara Gold Coast",
+      "The Collective Palm Beach": "The Collective 1128 Gold Coast Highway Palm Beach Gold Coast",
+      "Rick Shores": "Rick Shores 43 Goodwin Terrace Burleigh Heads Gold Coast",
+      "Restaurant Labart": "Restaurant Labart 8 West Street Burleigh Heads Gold Coast",
+      "Little Truffle": "Little Truffle 2444 Gold Coast Highway Mermaid Beach Gold Coast",
+      "Mamasan": "Mamasan 3 Oracle Blvd Broadbeach Gold Coast",
+      "Etsu Izakaya": "Etsu Izakaya 2440 Gold Coast Highway Mermaid Beach Gold Coast",
+      "Goldie's (The Island Gold Coast)": "Goldie's The Island 3128 Surfers Paradise Blvd Surfers Paradise Gold Coast",
+      "The Island Rooftop": "The Island Rooftop 3128 Surfers Paradise Blvd Surfers Paradise Gold Coast",
+      "Justin Lane": "Justin Lane 1708 Gold Coast Highway Burleigh Heads Gold Coast",
+      "Burleigh Brewing Taphouse": "Burleigh Brewing 2 Ern Harley Dr Burleigh Heads Gold Coast",
+      "Paddock Bakery": "Paddock Bakery 20 Hibiscus Haven Burleigh Heads Gold Coast",
+      "Bam Bam Bakehouse": "Bam Bam Bakehouse 2519 Gold Coast Hwy Mermaid Beach Gold Coast",
+      "Custard Canteen": "Custard Canteen 1525 Gold Coast Highway Palm Beach Gold Coast",
+      "Dust Temple": "Dust Temple 54 Currumbin Creek Rd Currumbin Waters Gold Coast",
+      "Quest Coffee (Burleigh Cafe)": "Quest Coffee 20 James Street Burleigh Heads Gold Coast"
+    },
+    "summary": "Lookouts, galleries, wildlife and markets, with bakeries, coffee stops, dinners and bars checked against their own websites.",
+    "highlights": [
+      "SkyPoint Observation Deck",
+      "HOTA Gallery",
+      "Currumbin Wildlife Sanctuary",
+      "Jellurgal Cultural Centre"
+    ],
+    "tip": "Restaurant Labart serves dinner Wednesday to Saturday, Palette at HOTA is closed Sunday to Tuesday and Little Truffle is closed Sundays, so put your special dinners between Wednesday and Saturday.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Plan dinners Wednesday to Saturday",
+        "copy": "Palette at HOTA is closed Sunday to Tuesday, Little Truffle is closed Sundays and Restaurant Labart serves dinner Wednesday to Saturday. Currumbin Wildlife Sanctuary closes on 25 April and 25 December, and Etsu Izakaya closes on Christmas Day, Boxing Day and New Year's Day."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book the in-demand extras early",
+        "copy": "Restaurant Labart opens bookings 60 days in advance. Currumbin Wildlife Sanctuary says its encounters and experiences sell out, so book those ahead and show your QR code at the main entrance."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Some places take no bookings",
+        "copy": "Paddock Bakery is walk-in only, and Miami Marketta is free to enter with no bookings needed. Justin Lane welcomes walk-ins but recommends bookings, and Burleigh Brewing's taphouse says bookings are not required."
+      },
+      {
+        "label": "Rules",
+        "value": "Table limits and dog rules",
+        "copy": "At Little Truffle, Friday and Saturday reservations arriving between 5.30pm and 6.30pm get a two-hour table. At the Gold Coast Regional Botanic Gardens, dogs must stay on leash outside the signed off-leash area and are not allowed at the central lake or playgrounds."
+      }
+    ],
+    "dek": "Book dinners for Wednesday to Saturday, when Restaurant Labart, Palette and Little Truffle are all serving, and keep Sunday for Carrara Markets and the beach.",
+    "intro": [
+      "This guide runs along the Gold Coast from Surfers Paradise down to Currumbin. SkyPoint Observation Deck sits on the corner of Clifford St and Surfers Paradise Blvd; its visit page gives standard hours of 7:30 AM until 9:00 PM, with last entry at 8:30 PM, closes on Christmas Day and lists early closures on event days, so check that page before you go. Aquaduck tours leave from the corner of Cavill Ave and Ferny Ave in Surfers Paradise throughout the day, with extra late-afternoon departures only in peak periods.",
+      "At HOTA, Home of the Arts on Bundall Road, the gallery lists Brickman Wonders of the World until Sunday 2 May, alongside the Josephine Ulrick and Win Schubert Photography Award 2026 until Sunday 7 March and Energies 26 until Sunday 11 April. The Gallery Studio opens daily from 10am to 4pm. Palette, the precinct restaurant, is closed Sunday to Tuesday and serves lunch and dinner Wednesday to Saturday, while The Exhibitionist Bar stays open until 10pm Wednesday to Saturday. Parking is free for the first four hours if you register your car at the meter on arrival.",
+      "Further south, Currumbin Wildlife Sanctuary opens 9am to 4pm daily, with last admission at 3.30pm, and closes on 25 April and 25 December; it says encounters and experiences sell out, so book those ahead. In Burleigh Heads, Jellurgal Cultural Centre runs guided walks and cultural tours that you book through its own site. The Gold Coast Regional Botanic Gardens in Benowa are free and open from 5am to 7pm all year. For a full family day inland, Dreamworld is at Coomera; its homepage shows each day's opening hours.",
+      "For food, Paddock Bakery in Burleigh is walk-in only and opens 6am to 3pm daily, with the grill closing at 2pm, and Bam Bam Bakehouse in Mermaid Beach opens daily from 6am and closes on Christmas Day only. Restaurant Labart serves dinner Wednesday to Saturday, with lunch on Friday and Saturday, and opens bookings 60 days ahead. Little Truffle is closed Sundays, and Etsu Izakaya closes on Christmas Day, Boxing Day and New Year's Day. Miami Marketta's night market opens Wednesday to Saturday from 5pm, with free entry and no bookings needed."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at SkyPoint Observation Deck in Surfers Paradise, then take an Aquaduck tour from the corner of Cavill Ave and Ferny Ave."
+      ],
+      [
+        "A slower morning",
+        "Walk in to Paddock Bakery in Burleigh from 6am, then spend a free morning in the Gold Coast Regional Botanic Gardens, which open at 5am."
+      ],
+      [
+        "Before booking",
+        "Plan special dinners between Wednesday and Saturday, since Palette at HOTA is closed Sunday to Tuesday, Little Truffle is closed Sundays and Restaurant Labart serves dinner Wednesday to Saturday."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The input lists held only generic suggestions, so every confirmed place was added as a gap candidate. Sites that could not be read: Sea World, Warner Bros. Movie World, QT Gold Coast and the Queensland parks page for Burleigh Head National Park (HTTP 403); Elk Espresso and Cambus Wallace (certificate errors); Commune and Black Coffee Lyrics (DNS failures); and several domains that were not found. Partial publication: HOTA's main gallery hours and its exhibition years were not shown on the pages read; Dreamworld showed only the current day's hours; Jellurgal Cultural Centre and Quest Coffee publish no hours; The Island Rooftop's hours differ between its homepage and menus page; Etsu Izakaya says it opens daily including public holidays but also lists three holiday closures. Restaurant Labart, Little Truffle, Etsu Izakaya, Justin Lane and Paddock Bakery carry no dated 2026 text, so their hours come from undated pages on their current sites.",
+  "injectionLikeText": []
+}

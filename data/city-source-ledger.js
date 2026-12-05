@@ -5,6 +5,664 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Gold Coast, Australia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-05",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The input lists held only generic suggestions, so every confirmed place was added as a gap candidate. Sites that could not be read: Sea World, Warner Bros. Movie World, QT Gold Coast and the Queensland parks page for Burleigh Head National Park (HTTP 403); Elk Espresso and Cambus Wallace (certificate errors); Commune and Black Coffee Lyrics (DNS failures); and several domains that were not found. Partial publication: HOTA's main gallery hours and its exhibition years were not shown on the pages read; Dreamworld showed only the current day's hours; Jellurgal Cultural Centre and Quest Coffee publish no hours; The Island Rooftop's hours differ between its homepage and menus page; Etsu Izakaya says it opens daily including public holidays but also lists three holiday closures. Restaurant Labart, Little Truffle, Etsu Izakaya, Justin Lane and Paddock Bakery carry no dated 2026 text, so their hours come from undated pages on their current sites.",
+    "sourceUrls": [
+      "docs/content-research/gold-coast-2026-12-05.md",
+      "docs/content-research/gold-coast-2026-12-05.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Burleigh Head National Park",
+        "url": "https://parks.qld.gov.au/parks/burleigh-head",
+        "checkedOn": "2026-12-05",
+        "reason": "Official Queensland parks page returned HTTP 403; not bypassed."
+      },
+      {
+        "name": "Sea World",
+        "url": "https://seaworld.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 403; not bypassed."
+      },
+      {
+        "name": "Warner Bros. Movie World",
+        "url": "https://www.movieworld.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 403; not bypassed."
+      },
+      {
+        "name": "Stingray Lounge (QT Gold Coast)",
+        "url": "https://www.qthotels.com/gold-coast/eat-drink/stingray-lounge/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official page returned HTTP 403; not bypassed."
+      },
+      {
+        "name": "Elk Espresso",
+        "url": "https://www.elkespresso.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate error (host not in certificate altnames); not bypassed."
+      },
+      {
+        "name": "Cambus Wallace",
+        "url": "https://www.cambuswallace.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate error (host not in certificate altnames); not bypassed."
+      },
+      {
+        "name": "Commune",
+        "url": "https://www.commune.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "DNS lookup failed twice (EAI_AGAIN); nothing readable. Not evidence of closure."
+      },
+      {
+        "name": "Black Coffee Lyrics",
+        "url": "https://www.blackcoffeelyrics.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "DNS lookup failed twice (EAI_AGAIN); nothing readable. Not evidence of closure."
+      },
+      {
+        "name": "Glass Dining and Lounge Bar",
+        "url": "https://www.glassdining.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain not found (ENOTFOUND); no official page read."
+      },
+      {
+        "name": "Kiyomi (The Star Gold Coast)",
+        "url": "https://www.star.com.au/goldcoast/eat-and-drink",
+        "checkedOn": "2026-12-05",
+        "reason": "kiyomi.com.au not found; The Star Gold Coast eat-and-drink page returned only a navigation header with no venue details."
+      },
+      {
+        "name": "Burleigh Pavilion",
+        "url": "https://burleighpavilion.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site shows no street address or opening hours in text (only a map link); cannot meet address rule."
+      },
+      {
+        "name": "Social Eating House",
+        "url": "https://www.socialeatinghouse.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official homepage gives hours and booking links but no street address."
+      },
+      {
+        "name": "Hellenika",
+        "url": "https://www.st-albans.com.au/venues/hellenika",
+        "checkedOn": "2026-12-05",
+        "reason": "hellenika.com.au redirects to the St Albans group page, which lists only a Brisbane (Fortitude Valley) venue and no Gold Coast address."
+      },
+      {
+        "name": "Whales in Paradise",
+        "url": "https://www.whalesinparadise.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site states no departure address or season dates (only an office address); not confirmed."
+      },
+      {
+        "name": "The Fish House",
+        "url": "https://www.thefishhouse.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site says \"The Fish House is now CLOSED\" and is \"looking for new premises\"."
+      },
+      {
+        "name": "Peter's Fish Market",
+        "url": "https://www.petersfishmarket.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "The domain tried shows a Sydney Fish Market (Pyrmont NSW) address, not a Gold Coast branch."
+      },
+      {
+        "name": "Next Door Espresso",
+        "url": "https://www.nextdoorespresso.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": ".com.au returned an empty page; .com redirects to a domain-sale listing. No official page read."
+      },
+      {
+        "name": "Good Day Specialty Coffee / Estate No. 6",
+        "url": "https://www.goodday.coffee/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain tried not found (ENOTFOUND); no official page read."
+      },
+      {
+        "name": "Burleigh Social",
+        "url": "https://www.burleighsocial.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain tried not found (ENOTFOUND); no official page read."
+      },
+      {
+        "name": "Well Bread & Pastry",
+        "url": "https://www.wellbreadandpastry.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain tried not found (ENOTFOUND); no official page read."
+      },
+      {
+        "name": "HOTA Cafe",
+        "url": "https://hota.com.au/visit/getting-here",
+        "checkedOn": "2026-12-05",
+        "reason": "Hours on HOTA's page include an apparent typo (Saturday \"9:00am - 3:30am\"); left out in favour of other HOTA venues."
+      },
+      {
+        "name": "Gold Coast shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or coastal outing near Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market near Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic walk with room to linger",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby beach or island day",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Australia",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Gold Coast shoreline or waterfront walk and A boat or coastal outing near Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Gold Coast shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A boat or coastal outing near Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Australia",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Gold Coast shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Gold Coast shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Gold Coast shoreline or waterfront walk and A boat or coastal outing near Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Australia near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Gold Coast shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Gold Coast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "SkyPoint Observation Deck": {
+        "url": "https://www.skypoint.com.au/visit",
+        "sourceType": "operator's own site (Coast Entertainment Operations)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage shows \"OPEN TODAY\" 7:30am - 9:00pm with a \"BUY NOW\" ticket link; visit page lists day-by-day hours through 1 January and \"Closures Due To Events\"."
+      },
+      "HOTA Gallery": {
+        "url": "https://hota.com.au/gallery",
+        "sourceType": "operator's own site (HOTA, Home of the Arts)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current exhibitions listed: \"Brickman® Wonders of the World\" (homepage: \"Sat 5 Dec - Sun 2 May\"), \"Josephine Ulrick and Win Schubert Photography Award 2026\" (Sat 28 Nov - Sun 7 Mar), \"Energies 26\" (Tue 24 Nov - Sun 11 Apr). Years are not stated beside the dates."
+      },
+      "Palette (HOTA)": {
+        "url": "https://hota.com.au/visit/getting-here",
+        "sourceType": "official precinct operator's site (HOTA)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "HOTA's current visitor page publishes Palette's service hours (hours notice)."
+      },
+      "The Exhibitionist Bar (HOTA)": {
+        "url": "https://hota.com.au/visit/getting-here",
+        "sourceType": "official precinct operator's site (HOTA)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "HOTA's current visitor page publishes the bar's opening hours (hours notice)."
+      },
+      "Currumbin Wildlife Sanctuary": {
+        "url": "https://currumbinsanctuary.com.au/visit/tickets/",
+        "sourceType": "operator's own site (Currumbin Wildlife Sanctuary)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online ticketing live (\"Pre-book and save time and money at the gate!\"); current events listed, e.g. \"Wild Christmas\" \"1 to 24 Dec | Daily from 9am\". Ticket page says \"Encounters and experiences sell out, so book those ahead too.\""
+      },
+      "Jellurgal Cultural Centre": {
+        "url": "https://www.jellurgal.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Tours listed with \"BOOK NOW\" link (\"Jellurgal Walkabout (2hr)\", \"Cruise with Culture (2.5hr)\"); badge \"2026 Best of Queensland Experiences silver stamp\"."
+      },
+      "Aquaduck Gold Coast": {
+        "url": "https://www.aquaduck.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Daily tour schedule and \"BOOK NOW\" links; customer reviews on the page dated \"3 December 2026\" and \"30 November 2026\"."
+      },
+      "Dreamworld": {
+        "url": "https://www.dreamworld.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage shows \"OPEN TODAY 10:00am - 5:00pm\" and dated events: \"Christmas at Dreamworld Night Market\" \"5th December · 11th-12th December · 18th-19th December 2026\"."
+      },
+      "Gold Coast Regional Botanic Gardens": {
+        "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Parks-gardens-reserves/Park-Finder/Gold-Coast-Regional-Botanic-Gardens-Rosser-Park",
+        "sourceType": "official public operator (City of Gold Coast)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Council park page (\"© 2026 City of Gold Coast\") states \"Entry is free\" and open \"all year round\"; no alerts listed."
+      },
+      "Miami Marketta": {
+        "url": "https://www.miamimarketta.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"From Wednesday to Saturday from 5pm, we open our doors for free – no bookings needed\"; upcoming trading-hours calendars reference DEC 2026."
+      },
+      "Carrara Markets": {
+        "url": "https://www.carraramarkets.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Open every weekend\"; footer \"@ Carrara Markets 2026\"."
+      },
+      "The Collective Palm Beach": {
+        "url": "https://www.thecollectivepalmbeach.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Kitchens listed (Onda, Fat Tomato, Umami, Luckies Diner, Scoop Dogg); New Year's Eve event booking link dated 2026-12-31."
+      },
+      "Rick Shores": {
+        "url": "https://www.friendsof.com.au/venues/rick-shores",
+        "sourceType": "operator's own group site (Friends Of; rickshores.com.au redirects here)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Masquerade by the Sea\" on Thursday 31 December: \"Raise a glass to the last night of 2026\"; SevenRooms \"Book a Table\" link; current menu PDFs."
+      },
+      "Restaurant Labart": {
+        "url": "https://www.restaurantlabart.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Reservations page live: \"Bookings open 60 days in advance.\" Menu \"changes often\". No dated 2026 text."
+      },
+      "Little Truffle": {
+        "url": "https://www.littletruffle.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Book online\" link and booking note: \"Friday and Saturdays, all reservations arriving at 5.30pm – 6.30pm will be allocated a 2 hour dining time.\" No dated 2026 text."
+      },
+      "Mamasan": {
+        "url": "https://www.mamasan.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Festive Package – Christmas 2026\"; menu files \"Banquet-Menus-2026-Q4.pdf\" and \"MAMASAN-Drinks-Menu-NOV26-.pdf\"; reservation links."
+      },
+      "Etsu Izakaya": {
+        "url": "https://www.etsu.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Reserve a Table\" link and hours notice; \"Closed on Christmas Day, Boxing Day and New Year's Day.\" No dated 2026 text."
+      },
+      "Goldie's (The Island Gold Coast)": {
+        "url": "https://www.theislandgoldcoast.com.au/menus",
+        "sourceType": "operator's own site (The Island Gold Coast)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Menus page lists service times; SevenRooms table booking; footer \"COPYRIGHT © 2026\"."
+      },
+      "The Island Rooftop": {
+        "url": "https://www.theislandgoldcoast.com.au/menus",
+        "sourceType": "operator's own site (The Island Gold Coast)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "SevenRooms table booking for the Rooftop; footer \"COPYRIGHT © 2026\"."
+      },
+      "Justin Lane": {
+        "url": "https://justinlane.com.au/home/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Walk-Ins Welcome, Bookings Recommended\"; weekly rooftop \"#pizzaparty\" DJ listing. No dated 2026 text."
+      },
+      "Burleigh Brewing Taphouse": {
+        "url": "https://www.burleighbrewing.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Taphouse hours with \"Bookings not required.\"; \"Our 2026 Partners\" section."
+      },
+      "Paddock Bakery": {
+        "url": "https://www.paddockbakery.com/find-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Find-us page hours notice; reservations page: \"we are a walk-in only Establishment\". No dated 2026 text."
+      },
+      "Bam Bam Bakehouse": {
+        "url": "https://www.bambambakehouse.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"CLOSED CHRISTMAS DAY ONLY - OPEN 7 DAYS 6:00am-2:30pm\"; Christmas Pastry Box on sale; \"© 2026 Bam Bam Bakehouse\"."
+      },
+      "Custard Canteen": {
+        "url": "https://www.custardcanteen.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hours notice \"We're open 7 days\"; \"© 2026, Custard Canteen\"."
+      },
+      "Dust Temple": {
+        "url": "https://dusttemple.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Lately at Dust\" section dated \"16 Aug '26\"; café hours published; \"a full menu on weekends\"."
+      },
+      "Quest Coffee (Burleigh Cafe)": {
+        "url": "https://www.questcoffee.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Cafe listed as a current location; \"© Copyright 2026 Quest Coffee Roasters\". Only a copyright date, so operating evidence is thin."
+      }
+    }
+  },
   "Charleston, United States": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-05",
