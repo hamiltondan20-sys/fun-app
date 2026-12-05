@@ -5,6 +5,604 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Perth, Australia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-05",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Rottnest Island's official site and Optus Stadium's tour page refused automated reading (HTTP 403); Fleur, Gordon Street Garage and Perth City Farm sites did not resolve; Chu Bakery's site showed no readable content; Fraser's Restaurant pages gave no address or hours; Hylin showed no hours. Several places were confirmed on current booking pages but with only a copyright-year date (State Buildings venues, Mary Street Bakery, Bread in Common, Fremantle Markets), and Lalla Rookh (footer dated 2015), Caversham Wildlife Park (footer dated 2025), Mechanics Institute, Balthazar and Perth Zoo published hours on pages with no 2026 date. Scitech's regular weekly hours, Kings Park opening times and street numbers for the Perth Cultural Centre venues were not published on the pages read.",
+    "sourceUrls": [
+      "docs/content-research/perth-2026-12-05.md",
+      "docs/content-research/perth-2026-12-05.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Rottnest Island (Rottnest Island Authority)",
+        "url": "https://www.rottnestisland.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 403 Forbidden to automated reading; not bypassed. Not evidence of closure."
+      },
+      {
+        "name": "Optus Stadium tours",
+        "url": "https://optusstadium.com.au/tours",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 403 Forbidden to automated reading; not bypassed."
+      },
+      {
+        "name": "Fraser's Restaurant (Kings Park)",
+        "url": "https://www.frasersrestaurant.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Pages read (home, reservations, Christmas 2026) give no street address or regular hours; contact page fetch failed (socket hang up)."
+      },
+      {
+        "name": "Hylin (West Leederville)",
+        "url": "https://www.hylincafe.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Page gives an address but no opening hours, working booking details or dated content; operating status not shown."
+      },
+      {
+        "name": "Chu Bakery",
+        "url": "https://www.chubakery.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Home page returned only a title; locations page returned HTTP 404; no address or hours readable."
+      },
+      {
+        "name": "Fleur",
+        "url": "https://www.fleurperth.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain did not resolve (ENOTFOUND); no official page could be read."
+      },
+      {
+        "name": "Gordon Street Garage",
+        "url": "https://www.gordonstreetgarage.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain did not resolve (ENOTFOUND); no official page could be read."
+      },
+      {
+        "name": "Perth City Farm",
+        "url": "https://www.cityfarmperth.org.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain did not resolve (ENOTFOUND); no official page could be read."
+      },
+      {
+        "name": "Edicole (State Buildings)",
+        "url": "https://statebuildings.com/venues/edicole",
+        "checkedOn": "2026-12-05",
+        "reason": "Confirmed operating but it is a gift shop, outside the guide's 15 categories."
+      },
+      {
+        "name": "Perth shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or coastal outing near Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market near Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic walk with room to linger",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby beach or island day",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Australia",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Perth shoreline or waterfront walk and A boat or coastal outing near Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Perth shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A boat or coastal outing near Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Australia",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Perth shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Perth shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Perth shoreline or waterfront walk and A boat or coastal outing near Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Australia near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Perth shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Perth",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Kings Park and Botanic Garden": {
+        "url": "https://www.bgpa.wa.gov.au/kings-park",
+        "sourceType": "official public operator (Botanic Gardens and Parks Authority)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "News dated 9 November 2026 (Flowers in Focus 2026 winners) and a December 2026 events list; free guided walks run daily at 10am and 1pm from outside Aspects of Kings Park. Entry is free."
+      },
+      "WA Museum Boola Bardip": {
+        "url": "https://visit.museum.wa.gov.au/boolabardip",
+        "sourceType": "official public operator (Western Australian Museum)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Special exhibition Dinosaurs Uncovered, \"a world premiere exhibition\", runs Saturday 21 November 2026 to Monday 26 April 2027. General admission $15; juniors 15 and under free."
+      },
+      "WA Maritime Museum": {
+        "url": "https://visit.museum.wa.gov.au/maritime",
+        "sourceType": "official public operator (Western Australian Museum)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Under a Western Sky runs 5 September 2026 to 31 January 2027; Treasures of the Viking Age: The Galloway Hoard runs 18 December 2026 to 19 July 2027. External cladding works run April 2026 to February 2027 but the museum and café stay open."
+      },
+      "Art Gallery of Western Australia": {
+        "url": "https://artgallery.wa.gov.au/plan-your-visit/",
+        "sourceType": "official public operator (State art gallery)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current exhibitions include Tim Burns – The Kinetic Moment (17 October 2026 to 28 February 2027) and No night is long enough for us to dream twice (3 October 2026 to 31 January 2027). \"the Gallery is free to visit\" with a voluntary donation."
+      },
+      "Fremantle Prison": {
+        "url": "https://fremantleprison.com.au/visit-us/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online tour booking and a 2026 Planning Your Trip Guide; footer \"© 2026 Fremantle Prison\". The Prison Cafe is \"Currently closed for renovations\"."
+      },
+      "Fremantle Markets": {
+        "url": "https://www.fremantlemarkets.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current trading days and Christmas programme (carols with the Australian Girls Choir) listed; footer \"Copyright © 2026\"."
+      },
+      "The Perth Mint": {
+        "url": "https://www.perthmint.com/visit/visitor-information/",
+        "sourceType": "operator's own site (The Perth Mint)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Site \"Current as at ... 05-Dec-2026\"; restoration works under way: the self-guided Discover The Perth Mint runs every 30 minutes from 9:30am to 3:30pm, while the Gold Tour is \"unavailable during restoration works\"."
+      },
+      "AQWA": {
+        "url": "https://www.aqwa.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "December events listed (Storytime Beneath the Sea on 9 December; Dine Beneath the Sea bookings 17 to 19 December); standard entry adult $37; footer \"Copyright 2026\"."
+      },
+      "Scitech": {
+        "url": "https://scitech.org.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "2026 Members Christmas Party and workshop bookings listed; notice \"Scitech is closing at 1pm on Friday 11 December\"."
+      },
+      "The Bell Tower": {
+        "url": "https://www.thebelltower.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "General entry including the Level 6 Observation Deck and bell chiming experiences offered; footer \"Copyright © 2023 - 2026\"."
+      },
+      "Perth Zoo": {
+        "url": "https://perthzoo.wa.gov.au/visitor-information/getting-here-and-opening-hours",
+        "sourceType": "official public operator (State Government zoo)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online ticket sales and a Santa photo booking on the current site; banner \"We are open 9am – 5pm every day of the year\". No 2026-dated item found."
+      },
+      "Caversham Wildlife Park": {
+        "url": "https://www.cavershamwildlife.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online ticket sales live; footer dated 2025, no 2026-dated content."
+      },
+      "Walyalup Fremantle Arts Centre": {
+        "url": "https://wfac.org.au/",
+        "sourceType": "operator's own site (WFAC)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Free exhibitions Legal Ghost: Brameld & Staples (31 Oct 2026 – 17 Jan 2027) and Net of Time (14 Nov 2026 – 26 Jan 2027)."
+      },
+      "Rottnest Express (B Shed)": {
+        "url": "https://www.rottnestexpress.com.au/ferry-information/our-locations-parking/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online bookings; Red Rider Passes \"back for 2027\"; notice \"B Shed is currently undergoing renovations, affecting road and parking access\"."
+      },
+      "Wildflower": {
+        "url": "https://statebuildings.com/wildflower/",
+        "sourceType": "operator's own site (State Buildings)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online booking and published service times; menu follows the six Noongar seasons; footer \"© 2026 STATE BUILDINGS\"."
+      },
+      "Long Chim": {
+        "url": "https://statebuildings.com/venues/long-chim",
+        "sourceType": "operator's own site (State Buildings)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online booking and Happy Hour 4PM–6PM listed; footer \"© 2026 STATE BUILDINGS\"."
+      },
+      "Post": {
+        "url": "https://statebuildings.com/venues/post",
+        "sourceType": "operator's own site (State Buildings)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "All-day Italian osteria with online booking and daily service times; footer \"© 2026 STATE BUILDINGS\"."
+      },
+      "Petition": {
+        "url": "https://statebuildings.com/venues/petition",
+        "sourceType": "operator's own site (State Buildings)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"An always-open neighbourhood restaurant\" with online booking; footer \"© 2026 STATE BUILDINGS\"."
+      },
+      "Wine Merchant": {
+        "url": "https://statebuildings.com/venues/wine-merchant",
+        "sourceType": "operator's own site (State Buildings)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Wine bar with shareable plates and online booking; footer \"© 2026 STATE BUILDINGS\"."
+      },
+      "Beer Corner": {
+        "url": "https://statebuildings.com/venues/beercorner",
+        "sourceType": "operator's own site (State Buildings)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Beer bar with 20 rotating taps, daily happy hour 5PM–7PM and online booking; footer \"© 2026 STATE BUILDINGS\"."
+      },
+      "Cape Arid Rooms": {
+        "url": "https://statebuildings.com/venues/cape-arid-rooms",
+        "sourceType": "operator's own site (State Buildings)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"home for the celebrated COMO The Treasury afternoon tea\" with online booking; footer \"© 2026 STATE BUILDINGS\"."
+      },
+      "Mary Street Bakery (Highgate)": {
+        "url": "https://www.marystreetbakery.com.au/stores",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Five current stores listed with hours; footer \"All Rights Reserved © Mary Street Bakery, 2026\"."
+      },
+      "Lalla Rookh": {
+        "url": "https://lallarookh.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Live \"BOOK A TABLE\" booking link; \"bookings recommended\" and \"walk-ins available\". Page footer dated 2015; no 2026 content."
+      },
+      "Little Creatures Fremantle": {
+        "url": "https://littlecreatures.com.au/venues/fremantle",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Cherub Hall menu labelled \"Oct26\" and allergen matrix \"Revised 30.11.26\"; brewery tours run every day except Wednesday."
+      },
+      "Mechanics Institute": {
+        "url": "https://www.mechanicsinstitutebar.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Weekly trading hours published; no dated 2026 content found."
+      },
+      "La Veen Coffee (Maison)": {
+        "url": "https://laveencoffee.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Ten current CBD cafés listed; \"Open early, everyday except Christmas Day\"; footer \"© 2026 La Veen Coffee\"."
+      },
+      "Bread in Common": {
+        "url": "https://www.breadincommon.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Live \"BOOK NOW\" bookings link and weekly hours; footer \"© 2026 Bread in Common\"."
+      },
+      "Balthazar": {
+        "url": "https://www.balthazar.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Live SevenRooms reservation link and published service times; no dated 2026 content found."
+      }
+    }
+  },
   "Palawan, Philippines": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-05",

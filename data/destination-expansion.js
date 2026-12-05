@@ -15213,4 +15213,113 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 16 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Perth, Australia: source review of 2026-12-05 (docs/content-research/perth-2026-12-05.md).
+  {
+    const cityKey = "Perth, Australia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Kings Park and Botanic Garden","WA Museum Boola Bardip","Art Gallery of Western Australia","Fremantle Prison"],
+      bestFirstTimers: ["Kings Park and Botanic Garden","Art Gallery of Western Australia","The Bell Tower","Fremantle Markets"],
+      bestRestaurants: ["Wildflower","Long Chim","Post","Balthazar"],
+      bestBudget: ["Kings Park and Botanic Garden","Art Gallery of Western Australia","Walyalup Fremantle Arts Centre","Fremantle Markets"],
+      bestLuxury: ["Wildflower","Cape Arid Rooms","Balthazar","Rottnest Express (B Shed)"],
+      bestCouples: ["Wildflower","The Bell Tower","Wine Merchant","Balthazar"],
+      bestKids: ["Perth Zoo","AQWA","Scitech","Caversham Wildlife Park"],
+      bestSolo: ["WA Maritime Museum","Walyalup Fremantle Arts Centre","Petition","La Veen Coffee (Maison)"],
+      bestUnique: ["The Perth Mint","Fremantle Prison","Rottnest Express (B Shed)","WA Maritime Museum"],
+      bestBreakfast: ["Post","Petition","Mary Street Bakery (Highgate)","La Veen Coffee (Maison)"],
+      bestLunch: ["Wildflower","Long Chim","Little Creatures Fremantle","Bread in Common"],
+      bestDinner: ["Wildflower","Long Chim","Bread in Common","Balthazar"],
+      bestCocktails: ["Lalla Rookh","Mechanics Institute","Wine Merchant","Beer Corner"],
+      bestBakeries: ["Mary Street Bakery (Highgate)"],
+      bestCoffee: ["La Veen Coffee (Maison)","Petition","Mary Street Bakery (Highgate)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Kings Park and Botanic Garden": "Kings Park and Botanic Garden Fraser Avenue Kings Park Perth",
+      "WA Museum Boola Bardip": "WA Museum Boola Bardip Perth Cultural Centre Perth",
+      "Art Gallery of Western Australia": "Art Gallery of Western Australia Perth Cultural Centre Perth",
+      "Fremantle Prison": "Fremantle Prison 1 The Terrace Fremantle",
+      "The Bell Tower": "The Bell Tower Barrack Square Riverside Drive Perth",
+      "Fremantle Markets": "Fremantle Markets 74 South Terrace Fremantle",
+      "Wildflower": "Wildflower COMO The Treasury 1 Cathedral Avenue Perth",
+      "Long Chim": "Long Chim State Buildings St Georges Terrace Barrack Street Perth",
+      "Post": "Post Postal Hall 1 Cathedral Avenue Perth",
+      "Balthazar": "Balthazar 6 The Esplanade Perth",
+      "Walyalup Fremantle Arts Centre": "Walyalup Fremantle Arts Centre 1 Finnerty Street Fremantle",
+      "Cape Arid Rooms": "Cape Arid Rooms COMO The Treasury 1 Cathedral Avenue Perth",
+      "Rottnest Express (B Shed)": "Rottnest Express B Shed 1 Peter Hughes Drive Fremantle",
+      "Wine Merchant": "Wine Merchant State Buildings St Georges Terrace Barrack Street Perth",
+      "Perth Zoo": "Perth Zoo 20 Labouchere Road South Perth",
+      "AQWA": "AQWA 91 Southside Drive Hillarys Perth",
+      "Scitech": "Scitech City West Centre Railway Street Sutherland Street West Perth",
+      "Caversham Wildlife Park": "Caversham Wildlife Park 233B Drumpellier Drive Whiteman Perth",
+      "WA Maritime Museum": "WA Maritime Museum Victoria Quay Road Fremantle",
+      "Petition": "Petition State Buildings St Georges Terrace Barrack Street Perth",
+      "La Veen Coffee (Maison)": "La Veen Coffee Maison 10 Adelaide Terrace East Perth",
+      "The Perth Mint": "The Perth Mint 310 Hay Street East Perth",
+      "Mary Street Bakery (Highgate)": "Mary Street Bakery 507 Beaufort Street Highgate Perth",
+      "Little Creatures Fremantle": "Little Creatures 40 Mews Road Fremantle",
+      "Bread in Common": "Bread in Common 43 Pakenham Street Fremantle",
+      "Lalla Rookh": "Lalla Rookh 77 St Georges Terrace Perth",
+      "Mechanics Institute": "Mechanics Institute 222 William Street Northbridge Perth",
+      "Beer Corner": "Beer Corner State Buildings St Georges Terrace Barrack Street Perth"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Perth" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Galleries, museums, Kings Park, Fremantle sights and family attractions, with breakfast spots, dinners, bars, a bakery and coffee checked against their own websites.";
+    cityGuide.highlights = ["Kings Park and Botanic Garden","WA Museum Boola Bardip","Art Gallery of Western Australia","Fremantle Prison"];
+    cityGuide.tip = "Check closing days before you plan: the Art Gallery of Western Australia, WA Museum Boola Bardip and Fremantle Prison close on Good Friday and Christmas Day, while Perth Zoo says it opens every day of the year.";
+    data.destinationFacts[cityKey] = "Check closing days before you plan: the Art Gallery of Western Australia, WA Museum Boola Bardip and Fremantle Prison close on Good Friday and Christmas Day, while Perth Zoo says it opens every day of the year.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Galleries, museums, Kings Park, Fremantle sights and family attractions, with breakfast spots, dinners, bars, a bakery and coffee checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Good Friday and Christmas Day",
+        "copy": "The Art Gallery of Western Australia, WA Museum Boola Bardip and Fremantle Prison close on Good Friday and Christmas Day, and the WA Maritime Museum also closes on Boxing Day and New Year's Day. Perth Zoo says it opens every day of the year, and Long Chim is closed every Sunday and Monday."
+      },
+      {
+        "label": "Tickets",
+        "value": "Free galleries, $15 museums",
+        "copy": "The Art Gallery of Western Australia, Kings Park and Walyalup Fremantle Arts Centre are free, while WA Museum Boola Bardip and the WA Maritime Museum charge $15 general admission with juniors 15 and under free. The Perth Mint Gold Tour is unavailable during restoration works, but the self-guided Discover The Perth Mint runs every 30 minutes from 9:30am to 3:30pm."
+      },
+      {
+        "label": "Arrival and queues",
+        "value": "Arrive early for ferries",
+        "copy": "Rottnest Express asks you to arrive 30–40 minutes before your ferry at B Shed, where renovations affect road and parking access. The Bell Tower's last entry is 3.45pm, and it may close earlier for private events."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags and dress code",
+        "copy": "The Art Gallery of Western Australia requires all backpacks and large bags to go in its free cloakroom and allows no food or drink in the galleries. Wildflower requests smart attire and asks you to avoid activewear, beachwear, thongs and caps."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Pair a free morning at the Art Gallery and Kings Park with a separate Fremantle day, and book dinner around restaurants that close early in the week.",
+      intro: [
+        "Your Perth visit can start in the Perth Cultural Centre, where two state institutions sit side by side in the same precinct. The Art Gallery of Western Australia is free to visit, opens 10am–5pm daily and closes on Good Friday and Christmas Day; Tim Burns – The Kinetic Moment runs until 28 February 2027. WA Museum Boola Bardip opens 9:30am–5pm, charges $15 general admission with juniors 15 and under free, and is showing Dinosaurs Uncovered, which it calls a world premiere exhibition, until 26 April 2027. At the gallery, you must leave large bags and all backpacks in the free cloakroom.",
+        "Kings Park and Botanic Garden on Fraser Avenue is free and open daily, with free guided walks at 10am and 1pm leaving from outside Aspects of Kings Park. By the river, The Bell Tower at Barrack Square opens 10am–4pm daily with last entry at 3.45pm, though it may close earlier for private events. The Perth Mint at 310 Hay Street, East Perth, is undergoing restoration works, so its Gold Tour is unavailable; the self-guided Discover The Perth Mint runs every 30 minutes instead. With children, Perth Zoo in South Perth says it is open 9am–5pm every day of the year, and AQWA at Hillarys opens 9am–4pm.",
+        "Fremantle deserves its own day. Fremantle Prison at 1 The Terrace opens 9am–5pm seven days and closes on Good Friday and Christmas Day, though its café is closed for renovations. Fremantle Markets on South Terrace trade Friday, Saturday, Sunday and public holiday Mondays. The WA Maritime Museum shows Under a Western Sky until 31 January 2027 and Treasures of the Viking Age: The Galloway Hoard from 18 December 2026 to 19 July 2027, with entry by donation on the second Tuesday of each month. Rottnest Express ferries leave from B Shed, where renovations affect road and parking access.",
+        "For food, the State Buildings on St Georges Terrace group several venues: Post serves breakfast daily from 6:30am, Petition opens from 7am on weekdays, and Wildflower, on Level 4 of COMO The Treasury, serves dinner Tuesday to Saturday and requests smart attire. Long Chim in the basement opens Tuesday to Saturday from noon. For drinks, Lalla Rookh's website recommends bookings but says walk-ins are available, and Little Creatures in Fremantle runs brewery tours every day except Wednesday. Mary Street Bakery's Highgate store opens 7am–3pm daily, and Bread in Common in Fremantle opens from noon."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with the free Art Gallery of Western Australia and Kings Park and Botanic Garden, then add WA Museum Boola Bardip for Dinosaurs Uncovered, which runs until 26 April 2027."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Post from 6:30am or coffee at La Veen Coffee (Maison) from 7am, then join a free guided walk in Kings Park at 10am."
+        ],
+        [
+          "Before booking",
+          "Remember that the Art Gallery of Western Australia, WA Museum Boola Bardip and Fremantle Prison close on Good Friday and Christmas Day, and that Long Chim is closed every Sunday and Monday."
+        ]
+      ],
+      trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

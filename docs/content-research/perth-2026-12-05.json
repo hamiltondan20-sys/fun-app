@@ -1,0 +1,867 @@
+{
+  "city": "Perth, Australia",
+  "checkedOn": "2026-12-05",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Kings Park and Botanic Garden",
+      "kind": "park",
+      "url": "https://www.bgpa.wa.gov.au/kings-park",
+      "sourceType": "official public operator (Botanic Gardens and Parks Authority)",
+      "address": "Fraser Avenue, Kings Park WA 6005",
+      "operatingEvidence": "News dated 9 November 2026 (Flowers in Focus 2026 winners) and a December 2026 events list; free guided walks run daily at 10am and 1pm from outside Aspects of Kings Park. Entry is free.",
+      "hours": "\"open daily\" (no times published)",
+      "confidence": "high"
+    },
+    {
+      "name": "WA Museum Boola Bardip",
+      "kind": "museum",
+      "url": "https://visit.museum.wa.gov.au/boolabardip",
+      "sourceType": "official public operator (Western Australian Museum)",
+      "address": "Perth Cultural Centre, Perth / Boorloo, WA, 6000",
+      "operatingEvidence": "Special exhibition Dinosaurs Uncovered, \"a world premiere exhibition\", runs Saturday 21 November 2026 to Monday 26 April 2027. General admission $15; juniors 15 and under free.",
+      "hours": "9:30am to 5pm; closed Good Friday and Christmas Day; Anzac Day 1pm to 5pm",
+      "confidence": "high"
+    },
+    {
+      "name": "WA Maritime Museum",
+      "kind": "museum",
+      "url": "https://visit.museum.wa.gov.au/maritime",
+      "sourceType": "official public operator (Western Australian Museum)",
+      "address": "Victoria Quay Road, Walyalup / Fremantle, WA, 6160",
+      "operatingEvidence": "Under a Western Sky runs 5 September 2026 to 31 January 2027; Treasures of the Viking Age: The Galloway Hoard runs 18 December 2026 to 19 July 2027. External cladding works run April 2026 to February 2027 but the museum and café stay open.",
+      "hours": "\"Open daily 9.30am – 5pm\"; closed Good Friday, Christmas Day, Boxing Day and New Year's Day; Anzac Day 1pm to 5pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Art Gallery of Western Australia",
+      "kind": "museum",
+      "url": "https://artgallery.wa.gov.au/plan-your-visit/",
+      "sourceType": "official public operator (State art gallery)",
+      "address": "Perth Cultural Centre, Perth, WA 6000",
+      "operatingEvidence": "Current exhibitions include Tim Burns – The Kinetic Moment (17 October 2026 to 28 February 2027) and No night is long enough for us to dream twice (3 October 2026 to 31 January 2027). \"the Gallery is free to visit\" with a voluntary donation.",
+      "hours": "10am-5pm daily; closed Good Friday and Christmas Day",
+      "confidence": "high"
+    },
+    {
+      "name": "Fremantle Prison",
+      "kind": "landmark",
+      "url": "https://fremantleprison.com.au/visit-us/",
+      "sourceType": "operator's own site",
+      "address": "1 The Terrace, Fremantle WA 6160",
+      "operatingEvidence": "Online tour booking and a 2026 Planning Your Trip Guide; footer \"© 2026 Fremantle Prison\". The Prison Cafe is \"Currently closed for renovations\".",
+      "hours": "\"9am - 5pm, 7 days a week\" (later on Wednesday and Friday evenings); \"Closed Good Friday & Xmas day\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Fremantle Markets",
+      "kind": "market",
+      "url": "https://www.fremantlemarkets.com.au/",
+      "sourceType": "operator's own site",
+      "address": "74 South Terrace, Fremantle WA",
+      "operatingEvidence": "Current trading days and Christmas programme (carols with the Australian Girls Choir) listed; footer \"Copyright © 2026\".",
+      "hours": "\"Open Friday, Saturday, Sunday & Public Holiday Mondays\"; The Yard 8am - 6pm, The Hall 9am - 6pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Perth Mint",
+      "kind": "landmark",
+      "url": "https://www.perthmint.com/visit/visitor-information/",
+      "sourceType": "operator's own site (The Perth Mint)",
+      "address": "310 Hay Street, East Perth WA 6004",
+      "operatingEvidence": "Site \"Current as at ... 05-Dec-2026\"; restoration works under way: the self-guided Discover The Perth Mint runs every 30 minutes from 9:30am to 3:30pm, while the Gold Tour is \"unavailable during restoration works\".",
+      "hours": "Shop Monday to Sunday 9am-5pm; closed Christmas Day, Boxing Day, New Year's Day, Good Friday and Anzac Day",
+      "confidence": "high"
+    },
+    {
+      "name": "AQWA",
+      "kind": "landmark",
+      "url": "https://www.aqwa.com.au/",
+      "sourceType": "operator's own site",
+      "address": "91 Southside Drive, Hillarys 6025",
+      "operatingEvidence": "December events listed (Storytime Beneath the Sea on 9 December; Dine Beneath the Sea bookings 17 to 19 December); standard entry adult $37; footer \"Copyright 2026\".",
+      "hours": "9am to 4pm, seven days a week",
+      "confidence": "high"
+    },
+    {
+      "name": "Scitech",
+      "kind": "museum",
+      "url": "https://scitech.org.au/",
+      "sourceType": "operator's own site",
+      "address": "City West Centre, corner of Railway Street and Sutherland Street, West Perth, WA 6005",
+      "operatingEvidence": "2026 Members Christmas Party and workshop bookings listed; notice \"Scitech is closing at 1pm on Friday 11 December\".",
+      "hours": "Daily hours shown as 9:30am to 4pm for the day viewed; regular weekly hours not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Bell Tower",
+      "kind": "landmark",
+      "url": "https://www.thebelltower.com.au/",
+      "sourceType": "operator's own site",
+      "address": "Barrack Square, Riverside Drive, Perth, Western Australia",
+      "operatingEvidence": "General entry including the Level 6 Observation Deck and bell chiming experiences offered; footer \"Copyright © 2023 - 2026\".",
+      "hours": "\"Open 7 days 10am – 4pm. Last entry 3.45pm\"; \"May close earlier due to private events\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Perth Zoo",
+      "kind": "park",
+      "url": "https://perthzoo.wa.gov.au/visitor-information/getting-here-and-opening-hours",
+      "sourceType": "official public operator (State Government zoo)",
+      "address": "20 Labouchere Road, South Perth WA 6151",
+      "operatingEvidence": "Online ticket sales and a Santa photo booking on the current site; banner \"We are open 9am – 5pm every day of the year\". No 2026-dated item found.",
+      "hours": "9am to 5pm every day of the year, including Christmas Day and Good Friday (zoo's own page, undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Caversham Wildlife Park",
+      "kind": "park",
+      "url": "https://www.cavershamwildlife.com.au/",
+      "sourceType": "operator's own site",
+      "address": "233B Drumpellier Drive, Whiteman WA, 6068 (The Village, inside Whiteman Park)",
+      "operatingEvidence": "Online ticket sales live; footer dated 2025, no 2026-dated content.",
+      "hours": "\"Open 9.00am to 4.30pm daily\" except Christmas Day; last entry 3.30pm (page footer dated 2025)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Walyalup Fremantle Arts Centre",
+      "kind": "museum",
+      "url": "https://wfac.org.au/",
+      "sourceType": "operator's own site (WFAC)",
+      "address": "1 Finnerty Street, Fremantle WA",
+      "operatingEvidence": "Free exhibitions Legal Ghost: Brameld & Staples (31 Oct 2026 – 17 Jan 2027) and Net of Time (14 Nov 2026 – 26 Jan 2027).",
+      "hours": "\"Open 7 Days a Week | Free Admission\"; galleries 10am – 5pm daily; Plated Café 8am – 3pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Rottnest Express (B Shed)",
+      "kind": "scenic",
+      "url": "https://www.rottnestexpress.com.au/ferry-information/our-locations-parking/",
+      "sourceType": "operator's own site",
+      "address": "B Shed, 1 Peter Hughes Dr, Fremantle (also Northport, 1 Emma Pl, Rous Head Rd, North Fremantle; and Pier 4, Barrack Street Jetty, Elizabeth Quay, Perth)",
+      "operatingEvidence": "Online bookings; Red Rider Passes \"back for 2027\"; notice \"B Shed is currently undergoing renovations, affecting road and parking access\".",
+      "hours": "B Shed terminal 7:00am to 4:00pm daily; Northport and Barrack Street Jetty 7:30am to 4:15pm daily",
+      "confidence": "high"
+    },
+    {
+      "name": "Wildflower",
+      "kind": "meal",
+      "url": "https://statebuildings.com/wildflower/",
+      "sourceType": "operator's own site (State Buildings)",
+      "address": "Level 4, COMO The Treasury, 1 Cathedral Ave, Perth, WA 6000",
+      "operatingEvidence": "Online booking and published service times; menu follows the six Noongar seasons; footer \"© 2026 STATE BUILDINGS\".",
+      "hours": "Lunch Wednesday to Friday 12PM to 2:30PM; dinner Tuesday to Saturday 5:30PM to late",
+      "confidence": "medium"
+    },
+    {
+      "name": "Long Chim",
+      "kind": "meal",
+      "url": "https://statebuildings.com/venues/long-chim",
+      "sourceType": "operator's own site (State Buildings)",
+      "address": "Basement Level, Cnr St. Georges Terrace & Barrack Street, Perth, 6000 WA",
+      "operatingEvidence": "Online booking and Happy Hour 4PM–6PM listed; footer \"© 2026 STATE BUILDINGS\".",
+      "hours": "\"Tuesday to Saturday: 12PM—Late\"; closed Sunday and Monday",
+      "confidence": "medium"
+    },
+    {
+      "name": "Post",
+      "kind": "meal",
+      "url": "https://statebuildings.com/venues/post",
+      "sourceType": "operator's own site (State Buildings)",
+      "address": "Ground Floor, Postal Hall, 1 Cathedral Avenue, Perth, WA 6000",
+      "operatingEvidence": "All-day Italian osteria with online booking and daily service times; footer \"© 2026 STATE BUILDINGS\".",
+      "hours": "Open daily: breakfast 6:30AM–11:00AM, lunch 12:00PM–2:30PM, dinner 5:30PM–9:30PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Petition",
+      "kind": "meal",
+      "url": "https://statebuildings.com/venues/petition",
+      "sourceType": "operator's own site (State Buildings)",
+      "address": "Ground Floor, Cnr St Georges Terrace & Barrack Street, Perth, WA 6000",
+      "operatingEvidence": "\"An always-open neighbourhood restaurant\" with online booking; footer \"© 2026 STATE BUILDINGS\".",
+      "hours": "Monday to Friday 7AM to 9PM; Saturday and Sunday 8AM to 9PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Wine Merchant",
+      "kind": "bar",
+      "url": "https://statebuildings.com/venues/wine-merchant",
+      "sourceType": "operator's own site (State Buildings)",
+      "address": "Ground Floor, Postal Hall, corner of St Georges Terrace and Barrack Street, Perth, WA 6000",
+      "operatingEvidence": "Wine bar with shareable plates and online booking; footer \"© 2026 STATE BUILDINGS\".",
+      "hours": "Monday to Friday 12PM to late; Saturday 3PM to late; Sunday closed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Beer Corner",
+      "kind": "bar",
+      "url": "https://statebuildings.com/venues/beercorner",
+      "sourceType": "operator's own site (State Buildings)",
+      "address": "Ground Floor, Cnr St Georges Terrace & Barrack Street, Perth, WA 6000",
+      "operatingEvidence": "Beer bar with 20 rotating taps, daily happy hour 5PM–7PM and online booking; footer \"© 2026 STATE BUILDINGS\".",
+      "hours": "\"Monday to Sunday: 12PM—Late\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cape Arid Rooms",
+      "kind": "cafe",
+      "url": "https://statebuildings.com/venues/cape-arid-rooms",
+      "sourceType": "operator's own site (State Buildings)",
+      "address": "Ground Floor, COMO The Treasury, 1 Cathedral Ave, Perth, WA 6000",
+      "operatingEvidence": "\"home for the celebrated COMO The Treasury afternoon tea\" with online booking; footer \"© 2026 STATE BUILDINGS\".",
+      "hours": "Thursday to Sunday 12PM—5PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mary Street Bakery (Highgate)",
+      "kind": "bakery",
+      "url": "https://www.marystreetbakery.com.au/stores",
+      "sourceType": "operator's own site",
+      "address": "507 Beaufort Street, Highgate",
+      "operatingEvidence": "Five current stores listed with hours; footer \"All Rights Reserved © Mary Street Bakery, 2026\".",
+      "hours": "\"Open 7am - 3pm daily\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lalla Rookh",
+      "kind": "bar",
+      "url": "https://lallarookh.com.au/",
+      "sourceType": "operator's own site",
+      "address": "Lower Ground, 77 St. Georges Terrace, Perth, Western Australia 6000",
+      "operatingEvidence": "Live \"BOOK A TABLE\" booking link; \"bookings recommended\" and \"walk-ins available\". Page footer dated 2015; no 2026 content.",
+      "hours": "Monday to Friday 11.30 - late; Saturday 5pm - late; Sunday CLOSED (page footer dated 2015)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Little Creatures Fremantle",
+      "kind": "bar",
+      "url": "https://littlecreatures.com.au/venues/fremantle",
+      "sourceType": "operator's own site",
+      "address": "40 - 42 Mews Road, Fremantle (licence notice: 42 Mews Rd, Fremantle WA 6160)",
+      "operatingEvidence": "Cherub Hall menu labelled \"Oct26\" and allergen matrix \"Revised 30.11.26\"; brewery tours run every day except Wednesday.",
+      "hours": "Monday to Sunday \"11am til Late\"; Christmas Day closed",
+      "confidence": "high"
+    },
+    {
+      "name": "Mechanics Institute",
+      "kind": "bar",
+      "url": "https://www.mechanicsinstitutebar.com.au/",
+      "sourceType": "operator's own site",
+      "address": "REAR, 222 William St, Northbridge WA 6000",
+      "operatingEvidence": "Weekly trading hours published; no dated 2026 content found.",
+      "hours": "Tuesday to Thursday 4pm to late; Friday to Sunday 3pm to 12am; Monday not listed (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Veen Coffee (Maison)",
+      "kind": "cafe",
+      "url": "https://laveencoffee.com.au/",
+      "sourceType": "operator's own site",
+      "address": "10 Adelaide Tce, East Perth",
+      "operatingEvidence": "Ten current CBD cafés listed; \"Open early, everyday except Christmas Day\"; footer \"© 2026 La Veen Coffee\".",
+      "hours": "Maison: 7am to 2pm, seven days a week; closed Christmas Day",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bread in Common",
+      "kind": "meal",
+      "url": "https://www.breadincommon.com.au/",
+      "sourceType": "operator's own site",
+      "address": "43 Pakenham Street, Fremantle WA 6160",
+      "operatingEvidence": "Live \"BOOK NOW\" bookings link and weekly hours; footer \"© 2026 Bread in Common\".",
+      "hours": "Sun - Thurs 12pm - 10pm; Fri - Sat 12pm - 11pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Balthazar",
+      "kind": "meal",
+      "url": "https://www.balthazar.com.au/",
+      "sourceType": "operator's own site",
+      "address": "6 The Esplanade, Perth, Western Australia",
+      "operatingEvidence": "Live SevenRooms reservation link and published service times; no dated 2026 content found.",
+      "hours": "Monday to Thursday 12–2:45pm and 6–9:45pm; Friday and Saturday 12–2:45pm and 6–10:15pm; Sunday closed (undated page)",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Rottnest Island (Rottnest Island Authority)",
+      "reason": "Official site returned HTTP 403 Forbidden to automated reading; not bypassed. Not evidence of closure.",
+      "url": "https://www.rottnestisland.com/"
+    },
+    {
+      "name": "Optus Stadium tours",
+      "reason": "Official site returned HTTP 403 Forbidden to automated reading; not bypassed.",
+      "url": "https://optusstadium.com.au/tours"
+    },
+    {
+      "name": "Fraser's Restaurant (Kings Park)",
+      "reason": "Pages read (home, reservations, Christmas 2026) give no street address or regular hours; contact page fetch failed (socket hang up).",
+      "url": "https://www.frasersrestaurant.com.au/"
+    },
+    {
+      "name": "Hylin (West Leederville)",
+      "reason": "Page gives an address but no opening hours, working booking details or dated content; operating status not shown.",
+      "url": "https://www.hylincafe.com/"
+    },
+    {
+      "name": "Chu Bakery",
+      "reason": "Home page returned only a title; locations page returned HTTP 404; no address or hours readable.",
+      "url": "https://www.chubakery.com.au/"
+    },
+    {
+      "name": "Fleur",
+      "reason": "Domain did not resolve (ENOTFOUND); no official page could be read.",
+      "url": "https://www.fleurperth.com.au/"
+    },
+    {
+      "name": "Gordon Street Garage",
+      "reason": "Domain did not resolve (ENOTFOUND); no official page could be read.",
+      "url": "https://www.gordonstreetgarage.com.au/"
+    },
+    {
+      "name": "Perth City Farm",
+      "reason": "Domain did not resolve (ENOTFOUND); no official page could be read.",
+      "url": "https://www.cityfarmperth.org.au/"
+    },
+    {
+      "name": "Edicole (State Buildings)",
+      "reason": "Confirmed operating but it is a gift shop, outside the guide's 15 categories.",
+      "url": "https://statebuildings.com/venues/edicole"
+    },
+    {
+      "name": "Perth shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or coastal outing near Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset view by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market near Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic walk with room to linger",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby beach or island day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Australia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Perth shoreline or waterfront walk and A boat or coastal outing near Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Perth shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A boat or coastal outing near Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Australia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Perth shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Perth shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Perth shoreline or waterfront walk and A boat or coastal outing near Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Australia near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Perth shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Perth",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Kings Park and Botanic Garden",
+        "WA Museum Boola Bardip",
+        "Art Gallery of Western Australia",
+        "Fremantle Prison"
+      ],
+      "bestFirstTimers": [
+        "Kings Park and Botanic Garden",
+        "Art Gallery of Western Australia",
+        "The Bell Tower",
+        "Fremantle Markets"
+      ],
+      "bestRestaurants": [
+        "Wildflower",
+        "Long Chim",
+        "Post",
+        "Balthazar"
+      ],
+      "bestBudget": [
+        "Kings Park and Botanic Garden",
+        "Art Gallery of Western Australia",
+        "Walyalup Fremantle Arts Centre",
+        "Fremantle Markets"
+      ],
+      "bestLuxury": [
+        "Wildflower",
+        "Cape Arid Rooms",
+        "Balthazar",
+        "Rottnest Express (B Shed)"
+      ],
+      "bestCouples": [
+        "Wildflower",
+        "The Bell Tower",
+        "Wine Merchant",
+        "Balthazar"
+      ],
+      "bestKids": [
+        "Perth Zoo",
+        "AQWA",
+        "Scitech",
+        "Caversham Wildlife Park"
+      ],
+      "bestSolo": [
+        "WA Maritime Museum",
+        "Walyalup Fremantle Arts Centre",
+        "Petition",
+        "La Veen Coffee (Maison)"
+      ],
+      "bestUnique": [
+        "The Perth Mint",
+        "Fremantle Prison",
+        "Rottnest Express (B Shed)",
+        "WA Maritime Museum"
+      ],
+      "bestBreakfast": [
+        "Post",
+        "Petition",
+        "Mary Street Bakery (Highgate)",
+        "La Veen Coffee (Maison)"
+      ],
+      "bestLunch": [
+        "Wildflower",
+        "Long Chim",
+        "Little Creatures Fremantle",
+        "Bread in Common"
+      ],
+      "bestDinner": [
+        "Wildflower",
+        "Long Chim",
+        "Bread in Common",
+        "Balthazar"
+      ],
+      "bestCocktails": [
+        "Lalla Rookh",
+        "Mechanics Institute",
+        "Wine Merchant",
+        "Beer Corner"
+      ],
+      "bestBakeries": [
+        "Mary Street Bakery (Highgate)"
+      ],
+      "bestCoffee": [
+        "La Veen Coffee (Maison)",
+        "Petition",
+        "Mary Street Bakery (Highgate)"
+      ]
+    },
+    "queries": {
+      "Kings Park and Botanic Garden": "Kings Park and Botanic Garden Fraser Avenue Kings Park Perth",
+      "WA Museum Boola Bardip": "WA Museum Boola Bardip Perth Cultural Centre Perth",
+      "WA Maritime Museum": "WA Maritime Museum Victoria Quay Road Fremantle",
+      "Art Gallery of Western Australia": "Art Gallery of Western Australia Perth Cultural Centre Perth",
+      "Fremantle Prison": "Fremantle Prison 1 The Terrace Fremantle",
+      "Fremantle Markets": "Fremantle Markets 74 South Terrace Fremantle",
+      "The Perth Mint": "The Perth Mint 310 Hay Street East Perth",
+      "AQWA": "AQWA 91 Southside Drive Hillarys Perth",
+      "Scitech": "Scitech City West Centre Railway Street Sutherland Street West Perth",
+      "The Bell Tower": "The Bell Tower Barrack Square Riverside Drive Perth",
+      "Perth Zoo": "Perth Zoo 20 Labouchere Road South Perth",
+      "Caversham Wildlife Park": "Caversham Wildlife Park 233B Drumpellier Drive Whiteman Perth",
+      "Walyalup Fremantle Arts Centre": "Walyalup Fremantle Arts Centre 1 Finnerty Street Fremantle",
+      "Rottnest Express (B Shed)": "Rottnest Express B Shed 1 Peter Hughes Drive Fremantle",
+      "Wildflower": "Wildflower COMO The Treasury 1 Cathedral Avenue Perth",
+      "Long Chim": "Long Chim State Buildings St Georges Terrace Barrack Street Perth",
+      "Post": "Post Postal Hall 1 Cathedral Avenue Perth",
+      "Petition": "Petition State Buildings St Georges Terrace Barrack Street Perth",
+      "Wine Merchant": "Wine Merchant State Buildings St Georges Terrace Barrack Street Perth",
+      "Beer Corner": "Beer Corner State Buildings St Georges Terrace Barrack Street Perth",
+      "Cape Arid Rooms": "Cape Arid Rooms COMO The Treasury 1 Cathedral Avenue Perth",
+      "Mary Street Bakery (Highgate)": "Mary Street Bakery 507 Beaufort Street Highgate Perth",
+      "Lalla Rookh": "Lalla Rookh 77 St Georges Terrace Perth",
+      "Little Creatures Fremantle": "Little Creatures 40 Mews Road Fremantle",
+      "Mechanics Institute": "Mechanics Institute 222 William Street Northbridge Perth",
+      "La Veen Coffee (Maison)": "La Veen Coffee Maison 10 Adelaide Terrace East Perth",
+      "Bread in Common": "Bread in Common 43 Pakenham Street Fremantle",
+      "Balthazar": "Balthazar 6 The Esplanade Perth"
+    },
+    "summary": "Galleries, museums, Kings Park, Fremantle sights and family attractions, with breakfast spots, dinners, bars, a bakery and coffee checked against their own websites.",
+    "highlights": [
+      "Kings Park and Botanic Garden",
+      "WA Museum Boola Bardip",
+      "Art Gallery of Western Australia",
+      "Fremantle Prison"
+    ],
+    "tip": "Check closing days before you plan: the Art Gallery of Western Australia, WA Museum Boola Bardip and Fremantle Prison close on Good Friday and Christmas Day, while Perth Zoo says it opens every day of the year.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Good Friday and Christmas Day",
+        "copy": "The Art Gallery of Western Australia, WA Museum Boola Bardip and Fremantle Prison close on Good Friday and Christmas Day, and the WA Maritime Museum also closes on Boxing Day and New Year's Day. Perth Zoo says it opens every day of the year, and Long Chim is closed every Sunday and Monday."
+      },
+      {
+        "label": "Tickets",
+        "value": "Free galleries, $15 museums",
+        "copy": "The Art Gallery of Western Australia, Kings Park and Walyalup Fremantle Arts Centre are free, while WA Museum Boola Bardip and the WA Maritime Museum charge $15 general admission with juniors 15 and under free. The Perth Mint Gold Tour is unavailable during restoration works, but the self-guided Discover The Perth Mint runs every 30 minutes from 9:30am to 3:30pm."
+      },
+      {
+        "label": "Arrival and queues",
+        "value": "Arrive early for ferries",
+        "copy": "Rottnest Express asks you to arrive 30–40 minutes before your ferry at B Shed, where renovations affect road and parking access. The Bell Tower's last entry is 3.45pm, and it may close earlier for private events."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags and dress code",
+        "copy": "The Art Gallery of Western Australia requires all backpacks and large bags to go in its free cloakroom and allows no food or drink in the galleries. Wildflower requests smart attire and asks you to avoid activewear, beachwear, thongs and caps."
+      }
+    ],
+    "dek": "Pair a free morning at the Art Gallery and Kings Park with a separate Fremantle day, and book dinner around restaurants that close early in the week.",
+    "intro": [
+      "Your Perth visit can start in the Perth Cultural Centre, where two state institutions sit side by side in the same precinct. The Art Gallery of Western Australia is free to visit, opens 10am–5pm daily and closes on Good Friday and Christmas Day; Tim Burns – The Kinetic Moment runs until 28 February 2027. WA Museum Boola Bardip opens 9:30am–5pm, charges $15 general admission with juniors 15 and under free, and is showing Dinosaurs Uncovered, which it calls a world premiere exhibition, until 26 April 2027. At the gallery, you must leave large bags and all backpacks in the free cloakroom.",
+      "Kings Park and Botanic Garden on Fraser Avenue is free and open daily, with free guided walks at 10am and 1pm leaving from outside Aspects of Kings Park. By the river, The Bell Tower at Barrack Square opens 10am–4pm daily with last entry at 3.45pm, though it may close earlier for private events. The Perth Mint at 310 Hay Street, East Perth, is undergoing restoration works, so its Gold Tour is unavailable; the self-guided Discover The Perth Mint runs every 30 minutes instead. With children, Perth Zoo in South Perth says it is open 9am–5pm every day of the year, and AQWA at Hillarys opens 9am–4pm.",
+      "Fremantle deserves its own day. Fremantle Prison at 1 The Terrace opens 9am–5pm seven days and closes on Good Friday and Christmas Day, though its café is closed for renovations. Fremantle Markets on South Terrace trade Friday, Saturday, Sunday and public holiday Mondays. The WA Maritime Museum shows Under a Western Sky until 31 January 2027 and Treasures of the Viking Age: The Galloway Hoard from 18 December 2026 to 19 July 2027, with entry by donation on the second Tuesday of each month. Rottnest Express ferries leave from B Shed, where renovations affect road and parking access.",
+      "For food, the State Buildings on St Georges Terrace group several venues: Post serves breakfast daily from 6:30am, Petition opens from 7am on weekdays, and Wildflower, on Level 4 of COMO The Treasury, serves dinner Tuesday to Saturday and requests smart attire. Long Chim in the basement opens Tuesday to Saturday from noon. For drinks, Lalla Rookh's website recommends bookings but says walk-ins are available, and Little Creatures in Fremantle runs brewery tours every day except Wednesday. Mary Street Bakery's Highgate store opens 7am–3pm daily, and Bread in Common in Fremantle opens from noon."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with the free Art Gallery of Western Australia and Kings Park and Botanic Garden, then add WA Museum Boola Bardip for Dinosaurs Uncovered, which runs until 26 April 2027."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Post from 6:30am or coffee at La Veen Coffee (Maison) from 7am, then join a free guided walk in Kings Park at 10am."
+      ],
+      [
+        "Before booking",
+        "Remember that the Art Gallery of Western Australia, WA Museum Boola Bardip and Fremantle Prison close on Good Friday and Christmas Day, and that Long Chim is closed every Sunday and Monday."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Rottnest Island's official site and Optus Stadium's tour page refused automated reading (HTTP 403); Fleur, Gordon Street Garage and Perth City Farm sites did not resolve; Chu Bakery's site showed no readable content; Fraser's Restaurant pages gave no address or hours; Hylin showed no hours. Several places were confirmed on current booking pages but with only a copyright-year date (State Buildings venues, Mary Street Bakery, Bread in Common, Fremantle Markets), and Lalla Rookh (footer dated 2015), Caversham Wildlife Park (footer dated 2025), Mechanics Institute, Balthazar and Perth Zoo published hours on pages with no 2026 date. Scitech's regular weekly hours, Kings Park opening times and street numbers for the Perth Cultural Centre venues were not published on the pages read.",
+  "injectionLikeText": []
+}
