@@ -5,6 +5,279 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Wellington, New Zealand": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-05",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Zealandia, Wellington Zoo, the Wellington City Council Botanic Garden page, Harbourside Market and Loretta returned HTTP 403. Whitebait had a certificate error, Prefab and Mr Go's refused connections, and Leeds Street Bakery's domain did not resolve, so none of these were used. Several fetches were briefly rate-limited by the fetch safety check before a single retry. Hawthorn Lounge was read at hawthornlounge.co.nz because its www address has a certificate mismatch. Hanging Ditch publishes no hours, and Weta Workshop publishes no times. Moore Wilson's showed only that day's closing time. Hiakai lists hours only for Wednesday to Saturday without naming closed days. Fidel's and Havana Bar label their hours as spring hours. Parliament's Visitor Centre hours come from a page originally published in 2015. Maranui Cafe's home and contact pages give different Friday opening times, and its latest dated content is from 2025. Shelly Bay Baker's notices give no year. Several places (Floriditas, Ortega, The Library, Hanging Ditch, Fidel's, Havana Bar) had no dated 2026 content and are marked medium confidence.",
+    "sourceUrls": [
+      "docs/content-research/wellington-2026-12-05.md",
+      "docs/content-research/wellington-2026-12-05.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "All 87 input entries (e.g. \"A neighborhood walk in Wellington\", \"A local market, food hall, or shopping street\", \"Morning cafe near Your main base in Wellington\")",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Zealandia",
+        "url": "https://www.visitzealandia.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 403 Forbidden to automated fetch; not bypassed."
+      },
+      {
+        "name": "Wellington Zoo",
+        "url": "https://wellingtonzoo.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 403 Forbidden to automated fetch; not bypassed."
+      },
+      {
+        "name": "Wellington Botanic Garden",
+        "url": "https://wellington.govt.nz/parks-and-recreation/places-to-go/botanic-garden",
+        "checkedOn": "2026-12-05",
+        "reason": "Wellington City Council page returned HTTP 403 Forbidden (an earlier attempt was rate-limited by the fetch safety check)."
+      },
+      {
+        "name": "Harbourside Market",
+        "url": "https://www.harboursidemarket.co.nz/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 403 Forbidden (an earlier attempt was rate-limited)."
+      },
+      {
+        "name": "Loretta",
+        "url": "https://www.loretta.net.nz/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 403 Forbidden."
+      },
+      {
+        "name": "Rita",
+        "url": "https://www.rita.co.nz/",
+        "checkedOn": "2026-12-05",
+        "reason": "Own site says Rita's last day is 'the 12th of December' and it is fully booked until then; its replacement opens in February 2027."
+      },
+      {
+        "name": "Whitebait",
+        "url": "https://www.whitebait.co.nz/",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate error (hostname does not match certificate); not bypassed."
+      },
+      {
+        "name": "Prefab",
+        "url": "https://www.prefab.co.nz/",
+        "checkedOn": "2026-12-05",
+        "reason": "Connection refused (ECONNREFUSED); site not readable."
+      },
+      {
+        "name": "Mr Go's",
+        "url": "https://www.mrgos.co.nz/",
+        "checkedOn": "2026-12-05",
+        "reason": "Connection refused (ECONNREFUSED); site not readable."
+      },
+      {
+        "name": "Leeds Street Bakery",
+        "url": "https://www.leedsstreetbakery.co.nz/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain did not resolve (ENOTFOUND); no official page read."
+      },
+      {
+        "name": "Wellington Night Market",
+        "url": "https://www.wellingtonnightmarket.co.nz/",
+        "checkedOn": "2026-12-05",
+        "reason": "The domain now hosts an unrelated crypto site; no official market page found."
+      },
+      {
+        "name": "Garage Project",
+        "url": "https://www.garageproject.co.nz/",
+        "checkedOn": "2026-12-05",
+        "reason": "Home page is an online shop with no venue address or hours; the visit page returned 404."
+      },
+      {
+        "name": "Customs (Coffee Supreme)",
+        "url": "https://www.coffeesupreme.com/pages/cafe-finder",
+        "checkedOn": "2026-12-05",
+        "reason": "The Coffee Supreme home page and cafe finder showed no Wellington cafe address (store locator did not load)."
+      },
+      {
+        "name": "Peoples Coffee",
+        "url": "https://www.peoplescoffee.co.nz/",
+        "checkedOn": "2026-12-05",
+        "reason": "Home page lists no Wellington cafe address or hours."
+      },
+      {
+        "name": "Havana Coffee Works",
+        "url": "https://www.havana.co.nz/",
+        "checkedOn": "2026-12-05",
+        "reason": "Home page lists no cafe address or hours."
+      },
+      {
+        "name": "Crumpet",
+        "url": "https://www.crumpet.nz/",
+        "checkedOn": "2026-12-05",
+        "reason": "crumpet.nz is an unrelated Auckland jewellery studio; no official bar site found."
+      }
+    ],
+    "placeSources": {
+      "Te Papa": {
+        "url": "https://www.tepapa.govt.nz/visit",
+        "sourceType": "official public operator (Museum of New Zealand Te Papa Tongarewa)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The exhibitions page lists 'Slow Burn: Women and Photography' (Feb 2026 to 31 January 2027) as on now and 'Game Worlds' running 12 December 2026 to 26 April 2027. It also says Phar Lap is not publicly accessible from 27 October until late May 2027."
+      },
+      "Wellington Cable Car": {
+        "url": "https://www.wellingtoncablecar.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The site says \"Hours differ between 24 December 2026 to 4 January 2027\" and links to a Summer timetable 2026/2027. Cars run every 10 minutes."
+      },
+      "Weta Workshop (Miramar)": {
+        "url": "https://www.wetaworkshop.com/tours/wellington",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The site takes online bookings for tours, which start \"from $63 NZD\", and has a 'Manage my booking' portal. The page has no dated 2026 content (copyright 2024)."
+      },
+      "Wellington Museum": {
+        "url": "https://www.museumswellington.org.nz/wellington-museum/",
+        "sourceType": "official public operator (Wheako Poneke Wellington / Museums Wellington)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The page links to an article titled 'Wellington Museum continues to welcome visitors after seismic assessment' and lists current galleries. Its footer is dated 2026."
+      },
+      "Space Place": {
+        "url": "https://www.museumswellington.org.nz/space-place/",
+        "sourceType": "official public operator (Wheako Poneke Wellington / Museums Wellington)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The page publishes current term-time and school-holiday hours, ticket prices (adult $16, child $10, family $49), Xmas in the Planetarium tickets \"on sale now\", and Astronomy on Tap 2026."
+      },
+      "City Gallery Wellington": {
+        "url": "https://citygallery.org.nz/",
+        "sourceType": "official public operator (Wheako Poneke Wellington)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Cornelia Parker is \"On now\" from 10 October 2026 to 7 March 2027. The site has news posts dated October 2026."
+      },
+      "Parliament Buildings tours": {
+        "url": "https://www3.parliament.nz/en/visit-and-learn/visit/visitor-centre/",
+        "sourceType": "official public body (New Zealand Parliament)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The tour page recommends booking in advance because numbers are limited, and says to arrive 15 minutes early for security screening. Bags and coats \"must be left in secure storage in the Visitor Centre\". The pages are not dated 2026 (originally published 2015 and 2024)."
+      },
+      "Logan Brown": {
+        "url": "https://www.loganbrown.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The site says \"Logan Brown awarded a Michelin Star in 2026\" and offers a 'Reserve now' link. The page shows a 2026 'Last updated' date."
+      },
+      "Hiakai": {
+        "url": "https://www.hiakai.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The site publishes weekly hours and has a 2026 copyright footer."
+      },
+      "Floriditas": {
+        "url": "https://www.floriditas.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The site takes table reservations \"any day for breakfast, lunch and dinner\" and says weekend brunch and public holidays are \"walk-ins only\". There is no dated 2026 content."
+      },
+      "Hawthorn Lounge": {
+        "url": "https://hawthornlounge.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The site publishes weekly hours with a 2026 copyright footer."
+      },
+      "Moore Wilson's (Tory Street)": {
+        "url": "https://www.moorewilsons.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The site showed a live 'Open today' notice for the Wellington store. It has no dated 2026 content."
+      },
+      "The Hangar (Flight Coffee)": {
+        "url": "https://www.flightcoffee.co.nz/pages/the-flight-coffee-hangar",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The page has a 'Book a table' link, a newly arrived blend, a June 2026 product image and a 2026 copyright footer."
+      },
+      "Hanging Ditch": {
+        "url": "https://www.hangingditch.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The site takes table booking enquiries and says \"Twenty is our limit for a standard table booking\". There is no dated 2026 content."
+      },
+      "Ortega": {
+        "url": "https://www.ortega.co.nz/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The reservations page says bookings are recommended by phone on 04 382 9559 and that online reservations aren't available. There is no dated 2026 content."
+      },
+      "Shelly Bay Baker (Lambton Quay)": {
+        "url": "https://www.shellybaybaker.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The site has recent posts, including a Labour Day notice ('Park Rd and Lambton Quay cafes closed Monday 26th') and a giveaway closing 'Friday 27 November'. Neither post states a year."
+      },
+      "Shed 5": {
+        "url": "https://www.shed5.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The site links to its MICHELIN Guide 2026 selection. It posts holiday hours: closed 1st to 4th January 2027, \"Open as normal from 5th January 2027\"."
+      },
+      "Fidel's": {
+        "url": "https://www.havanabar.co.nz/",
+        "sourceType": "operator's own site (fidelscafe.com redirects here)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The site publishes hours for Fidel's and offers private functions. There is no dated 2026 content."
+      },
+      "Havana Bar": {
+        "url": "https://www.havanabar.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The site publishes hours and says it is \"Available for private functions for all occasions any day of the week\". There is no dated 2026 content."
+      },
+      "The Library": {
+        "url": "https://www.thelibrary.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The site publishes weekly hours and has a 'Make a booking' link. There is no dated 2026 content."
+      },
+      "Charley Noble": {
+        "url": "https://www.charleynoble.co.nz/reservations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The reservations page publishes booking rules and special-day notices (December 25 and 26 closed), with no year given. The home page shows a 2026 Michelin badge image."
+      },
+      "Arobake (Aro Street)": {
+        "url": "https://www.arobake.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The site publishes current shop hours for its Aro Street, Lambton Square and Petone shops. Its image uploads are dated 2026."
+      },
+      "Nairn Street Cottage": {
+        "url": "https://www.museumswellington.org.nz/nairn-street-cottage/",
+        "sourceType": "official public operator (Wheako Poneke Wellington / Museums Wellington)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Unsettling Nairn Street runs \"Weekends until 14 March 2027\", and \"Entry is currently FREE\" while it runs. Regular history tours return after it ends."
+      },
+      "Cable Car Museum": {
+        "url": "https://www.museumswellington.org.nz/cable-car-museum/",
+        "sourceType": "official public operator (Wheako Poneke Wellington / Museums Wellington)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The page offers \"Free General Admission\" and publishes current hours, with a 2026 copyright footer."
+      },
+      "Wellington Chocolate Factory (Eva Street)": {
+        "url": "https://www.wcf.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The site takes bookings for Chocolatier Experiences and states \"Holiday shutdown 25 Dec to 4 Jan. Reopening 5 Jan 2027.\""
+      },
+      "Maranui Cafe": {
+        "url": "https://www.maranuicafe.co.nz/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "The site publishes hours and says \"Sorry we do not take reservations!\" Its latest dates are 2025 (copyright 2025 and a holiday-closure note for 2025)."
+      }
+    }
+  },
   "Cebu, Philippines": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-05",

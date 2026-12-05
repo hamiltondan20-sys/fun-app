@@ -16059,4 +16059,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Wellington, New Zealand: source review of 2026-12-05 (docs/content-research/wellington-2026-12-05.md).
+  {
+    const cityKey = "Wellington, New Zealand";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Te Papa","Wellington Cable Car","Parliament Buildings tours","City Gallery Wellington"],
+      bestFirstTimers: ["Te Papa","Wellington Cable Car","Wellington Museum","Space Place"],
+      bestRestaurants: ["Logan Brown","Hiakai","Shed 5","Charley Noble"],
+      bestBudget: ["Wellington Museum","Cable Car Museum","Nairn Street Cottage","Moore Wilson's (Tory Street)"],
+      bestLuxury: ["Logan Brown","Hiakai","Weta Workshop (Miramar)"],
+      bestCouples: ["Hiakai","Hawthorn Lounge","Space Place","Ortega"],
+      bestKids: ["Space Place","Wellington Cable Car","Wellington Chocolate Factory (Eva Street)","Te Papa"],
+      bestSolo: ["City Gallery Wellington","The Hangar (Flight Coffee)","Floriditas","The Library"],
+      bestUnique: ["Weta Workshop (Miramar)","Nairn Street Cottage","Wellington Chocolate Factory (Eva Street)","Space Place"],
+      bestBreakfast: ["Floriditas","Maranui Cafe","Fidel's","The Hangar (Flight Coffee)"],
+      bestLunch: ["Charley Noble","Shed 5","Floriditas","Moore Wilson's (Tory Street)"],
+      bestDinner: ["Logan Brown","Ortega","Shed 5","Hiakai"],
+      bestCocktails: ["Hawthorn Lounge","Hanging Ditch","The Library","Havana Bar"],
+      bestBakeries: ["Shelly Bay Baker (Lambton Quay)","Arobake (Aro Street)"],
+      bestCoffee: ["The Hangar (Flight Coffee)","Fidel's","Floriditas","Maranui Cafe"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Te Papa": "Te Papa 55 Cable Street Wellington",
+      "Wellington Cable Car": "Wellington Cable Car 280 Lambton Quay Wellington",
+      "Parliament Buildings tours": "Parliament Visitor Centre Molesworth Street Wellington",
+      "City Gallery Wellington": "City Gallery Wellington 67 Victoria Street Wellington",
+      "Wellington Museum": "Wellington Museum 3 Jervois Quay Wellington",
+      "Space Place": "Space Place 40 Salamanca Road Kelburn Wellington",
+      "Logan Brown": "Logan Brown 192 Cuba Street Wellington",
+      "Hiakai": "Hiakai 40 Wallace Street Wellington",
+      "Shed 5": "Shed 5 Queens Wharf Wellington",
+      "Charley Noble": "Charley Noble 1 Post Office Square Wellington",
+      "Cable Car Museum": "Cable Car Museum 1A Upland Road Kelburn Wellington",
+      "Nairn Street Cottage": "Nairn Street Cottage 68 Nairn Street Wellington",
+      "Moore Wilson's (Tory Street)": "Moore Wilson's Tory Street College Street Wellington",
+      "Weta Workshop (Miramar)": "Weta Workshop 1 Weka Street Miramar Wellington",
+      "Hawthorn Lounge": "Hawthorn Lounge 82 Tory Street Wellington",
+      "Ortega": "Ortega 16 Majoribanks Street Wellington",
+      "Wellington Chocolate Factory (Eva Street)": "Wellington Chocolate Factory 5 Eva Street Wellington",
+      "The Hangar (Flight Coffee)": "The Hangar 119 Dixon Street Wellington",
+      "Floriditas": "Floriditas 161 Cuba Street Wellington",
+      "The Library": "The Library 53 Courtenay Place Wellington",
+      "Maranui Cafe": "Maranui Cafe 7 Lyall Parade Lyall Bay Wellington",
+      "Fidel's": "Fidel's 34 Wigan Street Wellington",
+      "Hanging Ditch": "Hanging Ditch 14 Leeds Street Wellington",
+      "Havana Bar": "Havana Bar 32a Wigan Street Wellington",
+      "Shelly Bay Baker (Lambton Quay)": "Shelly Bay Baker 126 Lambton Quay Wellington",
+      "Arobake (Aro Street)": "Arobake 83 Aro Street Wellington"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Wellington" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Waterfront museums, the cable car, Parliament tours and Te Aro's cafes, restaurants, bakeries and cocktail bars, each checked against its own website.";
+    cityGuide.highlights = ["Te Papa","Wellington Cable Car","City Gallery Wellington","Weta Workshop (Miramar)"];
+    cityGuide.tip = "Te Papa is open every day except Christmas Day, but Hawthorn Lounge is closed on Sunday and Monday and Nairn Street Cottage opens only at weekends, 12pm to 4pm, so plan those around your days.";
+    data.destinationFacts[cityKey] = "Te Papa is open every day except Christmas Day, but Hawthorn Lounge is closed on Sunday and Monday and Nairn Street Cottage opens only at weekends, 12pm to 4pm, so plan those around your days.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Waterfront museums, the cable car, Parliament tours and Te Aro's cafes, restaurants, bakeries and cocktail bars, each checked against its own website.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check before you go",
+        "copy": "Te Papa and Weta Workshop open every day except Christmas Day, while Hawthorn Lounge is closed on Sunday and Monday. Nairn Street Cottage opens only at weekends, 12pm to 4pm, and Arobake on Aro Street is closed on Sundays and public holidays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Free for many, paid for some",
+        "copy": "Te Papa is free for New Zealanders and residents, and international visitors aged 16 and over pay NZ$35. Wellington Museum and the Cable Car Museum have free general admission, while Weta Workshop tours start from NZ$63 booked online."
+      },
+      {
+        "label": "Walk-in or book",
+        "value": "Rules vary by venue",
+        "copy": "Charley Noble is walk-in for dinner Monday to Saturday unless you are a group of eight or more, and Floriditas is walk-in only for weekend brunch. Maranui Cafe takes no reservations, and Ortega takes bookings by phone rather than online."
+      },
+      {
+        "label": "Parliament rules",
+        "value": "Arrive 15 minutes early",
+        "copy": "Parliament asks you to arrive 15 minutes before your tour for security screening and to leave bags and coats in secure storage in the Visitor Centre. Children under 12 must be with an adult, with no more than four children per adult."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Base yourself between the waterfront and Cuba Street, put the free museums and the cable car on your first day, and book Parliament tours and dinners in advance.",
+      intro: [
+        "Wellington's harbour-front core puts several major stops within walking distance of each other. Te Papa, at 55 Cable Street, is open every day from 10am to 6pm except Christmas Day. Entry is free for New Zealanders and residents, and international visitors aged 16 and over pay NZ$35. Current exhibitions include Slow Burn: Women and Photography, on until 31 January 2027, and Game Worlds, a playable exhibition running from 12 December 2026 to 26 April 2027. The Phar Lap display is closed until late May 2027. Along the quay, Wellington Museum at 3 Jervois Quay opens 10am to 5pm daily with free general admission.",
+        "For a view from above, take the Wellington Cable Car from Cable Car Lane at 280 Lambton Quay. Cars run every 10 minutes, the service is closed on Christmas Day, and hours differ from 24 December 2026 to 4 January 2027. At the top in Kelburn, the Cable Car Museum is free and open 10am to 5pm daily. Nearby, Space Place at 40 Salamanca Road runs planetarium shows and opens late on several evenings a week. Back in town, City Gallery Wellington on Victoria Street shows Cornelia Parker until 7 March 2027 and stays open until 9pm on Thursdays.",
+        "Cuba Street and Te Aro hold much of the eating. Floriditas at 161 Cuba Street opens seven days from 7am (7.30am on Sundays) and takes bookings, but weekend brunch is walk-in only. Charley Noble at 1 Post Office Square takes lunch bookings Monday to Friday but is walk-in for dinner Monday to Saturday unless you are a group of eight or more. For dinner, Logan Brown at 192 Cuba Street opens Wednesday to Sunday from 5pm and says it was awarded a Michelin Star in 2026. Hiakai on Wallace Street lists hours Wednesday to Saturday from 5:30pm, and Ortega in Mount Victoria recommends booking by phone.",
+        "For drinks, Hawthorn Lounge at 82 Tory Street opens 5pm to 3am Tuesday to Saturday and is closed on Sunday and Monday. The Library, upstairs at 53 Courtenay Place, opens from 5pm every day. For mornings, The Hangar on Dixon Street is open seven days from 7am to 2pm, and Shelly Bay Baker on Lambton Quay opens on weekdays. On a weekend afternoon you can visit Nairn Street Cottage at 68 Nairn Street, open 12pm to 4pm, with free entry while Unsettling Nairn Street runs until 14 March 2027. Further out in Miramar, Weta Workshop runs tours every day except Christmas Day."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at Te Papa, open every day except Christmas Day, then ride the Wellington Cable Car up to the free Cable Car Museum in Kelburn."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Floriditas or The Hangar, both open seven days, then walk to City Gallery Wellington for Cornelia Parker, on until 7 March 2027."
+        ],
+        [
+          "Before booking",
+          "Hawthorn Lounge is closed on Sunday and Monday, Nairn Street Cottage opens only at weekends, and Charley Noble takes dinner bookings only for groups of eight or more from Monday to Saturday."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

@@ -1,0 +1,526 @@
+{
+  "city": "Wellington, New Zealand",
+  "checkedOn": "2026-12-05",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Te Papa",
+      "kind": "museum",
+      "url": "https://www.tepapa.govt.nz/visit",
+      "sourceType": "official public operator (Museum of New Zealand Te Papa Tongarewa)",
+      "address": "55 Cable Street, Wellington",
+      "operatingEvidence": "The exhibitions page lists 'Slow Burn: Women and Photography' (Feb 2026 to 31 January 2027) as on now and 'Game Worlds' running 12 December 2026 to 26 April 2027. It also says Phar Lap is not publicly accessible from 27 October until late May 2027.",
+      "hours": "\"Open every day 10am-6pm\" (except Christmas Day)",
+      "confidence": "high"
+    },
+    {
+      "name": "Wellington Cable Car",
+      "kind": "landmark",
+      "url": "https://www.wellingtoncablecar.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "Cable Car Lane, 280 Lambton Quay, Wellington",
+      "operatingEvidence": "The site says \"Hours differ between 24 December 2026 to 4 January 2027\" and links to a Summer timetable 2026/2027. Cars run every 10 minutes.",
+      "hours": "Mon-Thu 7:30am-8:00pm; Fri 7:30am-9:00pm; Sat 8:30am-9:00pm; Sun and public holidays 8:30am-7:00pm; \"closed on Christmas Day, 25 December\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Weta Workshop (Miramar)",
+      "kind": "landmark",
+      "url": "https://www.wetaworkshop.com/tours/wellington",
+      "sourceType": "operator's own site",
+      "address": "1 Weka Street, Miramar, Wellington 6022",
+      "operatingEvidence": "The site takes online bookings for tours, which start \"from $63 NZD\", and has a 'Manage my booking' portal. The page has no dated 2026 content (copyright 2024).",
+      "hours": "\"7 days (except Christmas Day)\"; times not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Wellington Museum",
+      "kind": "museum",
+      "url": "https://www.museumswellington.org.nz/wellington-museum/",
+      "sourceType": "official public operator (Wheako Poneke Wellington / Museums Wellington)",
+      "address": "3 Jervois Quay, Queens Wharf",
+      "operatingEvidence": "The page links to an article titled 'Wellington Museum continues to welcome visitors after seismic assessment' and lists current galleries. Its footer is dated 2026.",
+      "hours": "\"10am to 5pm, 7 days a week\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Space Place",
+      "kind": "museum",
+      "url": "https://www.museumswellington.org.nz/space-place/",
+      "sourceType": "official public operator (Wheako Poneke Wellington / Museums Wellington)",
+      "address": "40 Salamanca Rd, Kelburn, Wellington 6012",
+      "operatingEvidence": "The page publishes current term-time and school-holiday hours, ticket prices (adult $16, child $10, family $49), Xmas in the Planetarium tickets \"on sale now\", and Astronomy on Tap 2026.",
+      "hours": "Hours vary between term time and school holidays, with late evening openings on several days; \"Closed 5pm Thursday 24th December and Christmas Day\"",
+      "confidence": "high"
+    },
+    {
+      "name": "City Gallery Wellington",
+      "kind": "museum",
+      "url": "https://citygallery.org.nz/",
+      "sourceType": "official public operator (Wheako Poneke Wellington)",
+      "address": "67 Victoria Street, Wellington",
+      "operatingEvidence": "Cornelia Parker is \"On now\" from 10 October 2026 to 7 March 2027. The site has news posts dated October 2026.",
+      "hours": "Mon-Sun 10am-5pm, Thursday until 9pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Parliament Buildings tours",
+      "kind": "landmark",
+      "url": "https://www3.parliament.nz/en/visit-and-learn/visit/visitor-centre/",
+      "sourceType": "official public body (New Zealand Parliament)",
+      "address": "Parliament Buildings, Molesworth Street, Wellington 6160 (Visitor Centre on the ground floor of the Beehive)",
+      "operatingEvidence": "The tour page recommends booking in advance because numbers are limited, and says to arrive 15 minutes early for security screening. Bags and coats \"must be left in secure storage in the Visitor Centre\". The pages are not dated 2026 (originally published 2015 and 2024).",
+      "hours": "Visitor Centre page (originally published 11 December 2015): \"open 7 days a week 9:30 a.m. to 5:00 p.m.\"; closed on Christmas Day, Boxing Day, New Year's Day, 2 January, Waitangi Day, Good Friday, Easter Sunday and ANZAC Day",
+      "confidence": "medium"
+    },
+    {
+      "name": "Logan Brown",
+      "kind": "meal",
+      "url": "https://www.loganbrown.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "192 Cuba Street, Corner of Cuba & Vivian Streets, Wellington",
+      "operatingEvidence": "The site says \"Logan Brown awarded a Michelin Star in 2026\" and offers a 'Reserve now' link. The page shows a 2026 'Last updated' date.",
+      "hours": "\"Open Wednesday to Sunday\", \"From 5pm for dinner\", \"Friday lunch from noon\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Hiakai",
+      "kind": "meal",
+      "url": "https://www.hiakai.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "40 Wallace Street, Wellington, 6021",
+      "operatingEvidence": "The site publishes weekly hours and has a 2026 copyright footer.",
+      "hours": "Wed-Sat 5:30pm-12:00am (no other days listed)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Floriditas",
+      "kind": "cafe",
+      "url": "https://www.floriditas.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "161 Cuba Street, Te Aro, Wellington 6011",
+      "operatingEvidence": "The site takes table reservations \"any day for breakfast, lunch and dinner\" and says weekend brunch and public holidays are \"walk-ins only\". There is no dated 2026 content.",
+      "hours": "\"7 days\", \"7am-late, and 7.30am on Sundays\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hawthorn Lounge",
+      "kind": "bar",
+      "url": "https://hawthornlounge.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "2/82 Tory Street Wellington, 6011",
+      "operatingEvidence": "The site publishes weekly hours with a 2026 copyright footer.",
+      "hours": "Tue-Sat \"5:00 PM - 3:00 AM\"; Monday and Sunday \"Closed\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Moore Wilson's (Tory Street)",
+      "kind": "market",
+      "url": "https://www.moorewilsons.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "Corner of Tory Street & College Street, Te Aro, Wellington 6011",
+      "operatingEvidence": "The site showed a live 'Open today' notice for the Wellington store. It has no dated 2026 content.",
+      "hours": "\"Open today ... until 6:00PM\" (weekly hours not published on the page read)",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Hangar (Flight Coffee)",
+      "kind": "cafe",
+      "url": "https://www.flightcoffee.co.nz/pages/the-flight-coffee-hangar",
+      "sourceType": "operator's own site",
+      "address": "119 Dixon Street, Te Aro, Wellington 6011",
+      "operatingEvidence": "The page has a 'Book a table' link, a newly arrived blend, a June 2026 product image and a 2026 copyright footer.",
+      "hours": "\"Open 7 days days from 7am – 2pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Hanging Ditch",
+      "kind": "bar",
+      "url": "https://www.hangingditch.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "14 Leeds Street, Te Aro, Wellington 6011 (Hannah's Factory Courtyard)",
+      "operatingEvidence": "The site takes table booking enquiries and says \"Twenty is our limit for a standard table booking\". There is no dated 2026 content.",
+      "hours": "not published (the Hours heading is empty)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ortega",
+      "kind": "meal",
+      "url": "https://www.ortega.co.nz/contact",
+      "sourceType": "operator's own site",
+      "address": "16 Majoribanks Street Mt Victoria Wellington",
+      "operatingEvidence": "The reservations page says bookings are recommended by phone on 04 382 9559 and that online reservations aren't available. There is no dated 2026 content.",
+      "hours": "\"5.00pm - late Tuesday-Saturday\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Shelly Bay Baker (Lambton Quay)",
+      "kind": "bakery",
+      "url": "https://www.shellybaybaker.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "Level 7, 126 Lambton Quay (bakery at 133A Park Road, Miramar)",
+      "operatingEvidence": "The site has recent posts, including a Labour Day notice ('Park Rd and Lambton Quay cafes closed Monday 26th') and a giveaway closing 'Friday 27 November'. Neither post states a year.",
+      "hours": "Lambton Quay: \"Mon–Fri, 8am–2pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Shed 5",
+      "kind": "meal",
+      "url": "https://www.shed5.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "Queens Wharf, Wellington Central, Wellington 6011",
+      "operatingEvidence": "The site links to its MICHELIN Guide 2026 selection. It posts holiday hours: closed 1st to 4th January 2027, \"Open as normal from 5th January 2027\".",
+      "hours": "Seven days: lunch 12pm-3pm, dinner 5:30pm-9:30pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Fidel's",
+      "kind": "cafe",
+      "url": "https://www.havanabar.co.nz/",
+      "sourceType": "operator's own site (fidelscafe.com redirects here)",
+      "address": "32a - 34 Wigan St, Te Aro, Wellington",
+      "operatingEvidence": "The site publishes hours for Fidel's and offers private functions. There is no dated 2026 content.",
+      "hours": "Listed as \"Spring Hours\": \"Tuesday — Saturday 8am - 3pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Havana Bar",
+      "kind": "bar",
+      "url": "https://www.havanabar.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "32a - 34 Wigan St, Te Aro, Wellington",
+      "operatingEvidence": "The site publishes hours and says it is \"Available for private functions for all occasions any day of the week\". There is no dated 2026 content.",
+      "hours": "Listed as \"Spring Hours\": \"Tuesday — Thursday 5pm - LATE\", \"Friday / Saturday 3pm - LATE\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Library",
+      "kind": "bar",
+      "url": "https://www.thelibrary.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "Upstairs, 53 Courtenay Place, Wellington",
+      "operatingEvidence": "The site publishes weekly hours and has a 'Make a booking' link. There is no dated 2026 content.",
+      "hours": "Monday-Sunday \"5pm - late\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Charley Noble",
+      "kind": "meal",
+      "url": "https://www.charleynoble.co.nz/reservations",
+      "sourceType": "operator's own site",
+      "address": "1 Post Office Square, Te Aro, Wellington",
+      "operatingEvidence": "The reservations page publishes booking rules and special-day notices (December 25 and 26 closed), with no year given. The home page shows a 2026 Michelin badge image.",
+      "hours": "Mon-Fri lunch and dinner 11:30am-late; Sat-Sun dinner only 5:00pm-late",
+      "confidence": "medium"
+    },
+    {
+      "name": "Arobake (Aro Street)",
+      "kind": "bakery",
+      "url": "https://www.arobake.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "83 Aro Street, Aro Valley",
+      "operatingEvidence": "The site publishes current shop hours for its Aro Street, Lambton Square and Petone shops. Its image uploads are dated 2026.",
+      "hours": "Weekdays 7am-5.15pm, Saturday 7am-3.30pm; closed Sundays and public holidays",
+      "confidence": "medium"
+    },
+    {
+      "name": "Nairn Street Cottage",
+      "kind": "museum",
+      "url": "https://www.museumswellington.org.nz/nairn-street-cottage/",
+      "sourceType": "official public operator (Wheako Poneke Wellington / Museums Wellington)",
+      "address": "68 Nairn Street, Mount Cook",
+      "operatingEvidence": "Unsettling Nairn Street runs \"Weekends until 14 March 2027\", and \"Entry is currently FREE\" while it runs. Regular history tours return after it ends.",
+      "hours": "\"Weekends, 12pm – 4pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Cable Car Museum",
+      "kind": "museum",
+      "url": "https://www.museumswellington.org.nz/cable-car-museum/",
+      "sourceType": "official public operator (Wheako Poneke Wellington / Museums Wellington)",
+      "address": "1A Upland Road, Kelburn",
+      "operatingEvidence": "The page offers \"Free General Admission\" and publishes current hours, with a 2026 copyright footer.",
+      "hours": "\"10am to 5pm, 7 days a week\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Wellington Chocolate Factory (Eva Street)",
+      "kind": "landmark",
+      "url": "https://www.wcf.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "5 Eva Street, Te Aro, Wellington",
+      "operatingEvidence": "The site takes bookings for Chocolatier Experiences and states \"Holiday shutdown 25 Dec to 4 Jan. Reopening 5 Jan 2027.\"",
+      "hours": "Every day 10am-4pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Maranui Cafe",
+      "kind": "cafe",
+      "url": "https://www.maranuicafe.co.nz/contact",
+      "sourceType": "operator's own site",
+      "address": "Maranui Surf Life Saving Club, 7 Lyall Parade, Lyall Bay 6022, Wellington",
+      "operatingEvidence": "The site publishes hours and says \"Sorry we do not take reservations!\" Its latest dates are 2025 (copyright 2025 and a holiday-closure note for 2025).",
+      "hours": "Home and contact pages differ on Friday opening: contact page \"7am to 4pm Monday - Thursday\", \"7am to 5pm Friday\", \"8am - 4pm Saturday & Sunday\"; home page gives Friday 8AM-5PM",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "All 87 input entries (e.g. \"A neighborhood walk in Wellington\", \"A local market, food hall, or shopping street\", \"Morning cafe near Your main base in Wellington\")",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Zealandia",
+      "reason": "Official site returned HTTP 403 Forbidden to automated fetch; not bypassed.",
+      "url": "https://www.visitzealandia.com/"
+    },
+    {
+      "name": "Wellington Zoo",
+      "reason": "Official site returned HTTP 403 Forbidden to automated fetch; not bypassed.",
+      "url": "https://wellingtonzoo.com/"
+    },
+    {
+      "name": "Wellington Botanic Garden",
+      "reason": "Wellington City Council page returned HTTP 403 Forbidden (an earlier attempt was rate-limited by the fetch safety check).",
+      "url": "https://wellington.govt.nz/parks-and-recreation/places-to-go/botanic-garden"
+    },
+    {
+      "name": "Harbourside Market",
+      "reason": "Official site returned HTTP 403 Forbidden (an earlier attempt was rate-limited).",
+      "url": "https://www.harboursidemarket.co.nz/"
+    },
+    {
+      "name": "Loretta",
+      "reason": "Official site returned HTTP 403 Forbidden.",
+      "url": "https://www.loretta.net.nz/"
+    },
+    {
+      "name": "Rita",
+      "reason": "Own site says Rita's last day is 'the 12th of December' and it is fully booked until then; its replacement opens in February 2027.",
+      "url": "https://www.rita.co.nz/"
+    },
+    {
+      "name": "Whitebait",
+      "reason": "Certificate error (hostname does not match certificate); not bypassed.",
+      "url": "https://www.whitebait.co.nz/"
+    },
+    {
+      "name": "Prefab",
+      "reason": "Connection refused (ECONNREFUSED); site not readable.",
+      "url": "https://www.prefab.co.nz/"
+    },
+    {
+      "name": "Mr Go's",
+      "reason": "Connection refused (ECONNREFUSED); site not readable.",
+      "url": "https://www.mrgos.co.nz/"
+    },
+    {
+      "name": "Leeds Street Bakery",
+      "reason": "Domain did not resolve (ENOTFOUND); no official page read.",
+      "url": "https://www.leedsstreetbakery.co.nz/"
+    },
+    {
+      "name": "Wellington Night Market",
+      "reason": "The domain now hosts an unrelated crypto site; no official market page found.",
+      "url": "https://www.wellingtonnightmarket.co.nz/"
+    },
+    {
+      "name": "Garage Project",
+      "reason": "Home page is an online shop with no venue address or hours; the visit page returned 404.",
+      "url": "https://www.garageproject.co.nz/"
+    },
+    {
+      "name": "Customs (Coffee Supreme)",
+      "reason": "The Coffee Supreme home page and cafe finder showed no Wellington cafe address (store locator did not load).",
+      "url": "https://www.coffeesupreme.com/pages/cafe-finder"
+    },
+    {
+      "name": "Peoples Coffee",
+      "reason": "Home page lists no Wellington cafe address or hours.",
+      "url": "https://www.peoplescoffee.co.nz/"
+    },
+    {
+      "name": "Havana Coffee Works",
+      "reason": "Home page lists no cafe address or hours.",
+      "url": "https://www.havana.co.nz/"
+    },
+    {
+      "name": "Crumpet",
+      "reason": "crumpet.nz is an unrelated Auckland jewellery studio; no official bar site found.",
+      "url": "https://www.crumpet.nz/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Te Papa",
+        "Wellington Cable Car",
+        "Parliament Buildings tours",
+        "City Gallery Wellington"
+      ],
+      "bestFirstTimers": [
+        "Te Papa",
+        "Wellington Cable Car",
+        "Wellington Museum",
+        "Space Place"
+      ],
+      "bestRestaurants": [
+        "Logan Brown",
+        "Hiakai",
+        "Shed 5",
+        "Charley Noble"
+      ],
+      "bestBudget": [
+        "Wellington Museum",
+        "Cable Car Museum",
+        "Nairn Street Cottage",
+        "Moore Wilson's (Tory Street)"
+      ],
+      "bestLuxury": [
+        "Logan Brown",
+        "Hiakai",
+        "Weta Workshop (Miramar)"
+      ],
+      "bestCouples": [
+        "Hiakai",
+        "Hawthorn Lounge",
+        "Space Place",
+        "Ortega"
+      ],
+      "bestKids": [
+        "Space Place",
+        "Wellington Cable Car",
+        "Wellington Chocolate Factory (Eva Street)",
+        "Te Papa"
+      ],
+      "bestSolo": [
+        "City Gallery Wellington",
+        "The Hangar (Flight Coffee)",
+        "Floriditas",
+        "The Library"
+      ],
+      "bestUnique": [
+        "Weta Workshop (Miramar)",
+        "Nairn Street Cottage",
+        "Wellington Chocolate Factory (Eva Street)",
+        "Space Place"
+      ],
+      "bestBreakfast": [
+        "Floriditas",
+        "Maranui Cafe",
+        "Fidel's",
+        "The Hangar (Flight Coffee)"
+      ],
+      "bestLunch": [
+        "Charley Noble",
+        "Shed 5",
+        "Floriditas",
+        "Moore Wilson's (Tory Street)"
+      ],
+      "bestDinner": [
+        "Logan Brown",
+        "Ortega",
+        "Shed 5",
+        "Hiakai"
+      ],
+      "bestCocktails": [
+        "Hawthorn Lounge",
+        "Hanging Ditch",
+        "The Library",
+        "Havana Bar"
+      ],
+      "bestBakeries": [
+        "Shelly Bay Baker (Lambton Quay)",
+        "Arobake (Aro Street)"
+      ],
+      "bestCoffee": [
+        "The Hangar (Flight Coffee)",
+        "Fidel's",
+        "Floriditas",
+        "Maranui Cafe"
+      ]
+    },
+    "queries": {
+      "Te Papa": "Te Papa 55 Cable Street Wellington",
+      "Wellington Cable Car": "Wellington Cable Car 280 Lambton Quay Wellington",
+      "Weta Workshop (Miramar)": "Weta Workshop 1 Weka Street Miramar Wellington",
+      "Wellington Museum": "Wellington Museum 3 Jervois Quay Wellington",
+      "Space Place": "Space Place 40 Salamanca Road Kelburn Wellington",
+      "City Gallery Wellington": "City Gallery Wellington 67 Victoria Street Wellington",
+      "Parliament Buildings tours": "Parliament Visitor Centre Molesworth Street Wellington",
+      "Logan Brown": "Logan Brown 192 Cuba Street Wellington",
+      "Hiakai": "Hiakai 40 Wallace Street Wellington",
+      "Floriditas": "Floriditas 161 Cuba Street Wellington",
+      "Hawthorn Lounge": "Hawthorn Lounge 82 Tory Street Wellington",
+      "Moore Wilson's (Tory Street)": "Moore Wilson's Tory Street College Street Wellington",
+      "The Hangar (Flight Coffee)": "The Hangar 119 Dixon Street Wellington",
+      "Hanging Ditch": "Hanging Ditch 14 Leeds Street Wellington",
+      "Ortega": "Ortega 16 Majoribanks Street Wellington",
+      "Shelly Bay Baker (Lambton Quay)": "Shelly Bay Baker 126 Lambton Quay Wellington",
+      "Shed 5": "Shed 5 Queens Wharf Wellington",
+      "Fidel's": "Fidel's 34 Wigan Street Wellington",
+      "Havana Bar": "Havana Bar 32a Wigan Street Wellington",
+      "The Library": "The Library 53 Courtenay Place Wellington",
+      "Charley Noble": "Charley Noble 1 Post Office Square Wellington",
+      "Arobake (Aro Street)": "Arobake 83 Aro Street Wellington",
+      "Nairn Street Cottage": "Nairn Street Cottage 68 Nairn Street Wellington",
+      "Cable Car Museum": "Cable Car Museum 1A Upland Road Kelburn Wellington",
+      "Wellington Chocolate Factory (Eva Street)": "Wellington Chocolate Factory 5 Eva Street Wellington",
+      "Maranui Cafe": "Maranui Cafe 7 Lyall Parade Lyall Bay Wellington"
+    },
+    "summary": "Waterfront museums, the cable car, Parliament tours and Te Aro's cafes, restaurants, bakeries and cocktail bars, each checked against its own website.",
+    "highlights": [
+      "Te Papa",
+      "Wellington Cable Car",
+      "City Gallery Wellington",
+      "Weta Workshop (Miramar)"
+    ],
+    "tip": "Te Papa is open every day except Christmas Day, but Hawthorn Lounge is closed on Sunday and Monday and Nairn Street Cottage opens only at weekends, 12pm to 4pm, so plan those around your days.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Check before you go",
+        "copy": "Te Papa and Weta Workshop open every day except Christmas Day, while Hawthorn Lounge is closed on Sunday and Monday. Nairn Street Cottage opens only at weekends, 12pm to 4pm, and Arobake on Aro Street is closed on Sundays and public holidays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Free for many, paid for some",
+        "copy": "Te Papa is free for New Zealanders and residents, and international visitors aged 16 and over pay NZ$35. Wellington Museum and the Cable Car Museum have free general admission, while Weta Workshop tours start from NZ$63 booked online."
+      },
+      {
+        "label": "Walk-in or book",
+        "value": "Rules vary by venue",
+        "copy": "Charley Noble is walk-in for dinner Monday to Saturday unless you are a group of eight or more, and Floriditas is walk-in only for weekend brunch. Maranui Cafe takes no reservations, and Ortega takes bookings by phone rather than online."
+      },
+      {
+        "label": "Parliament rules",
+        "value": "Arrive 15 minutes early",
+        "copy": "Parliament asks you to arrive 15 minutes before your tour for security screening and to leave bags and coats in secure storage in the Visitor Centre. Children under 12 must be with an adult, with no more than four children per adult."
+      }
+    ],
+    "dek": "Base yourself between the waterfront and Cuba Street, put the free museums and the cable car on your first day, and book Parliament tours and dinners in advance.",
+    "intro": [
+      "Wellington's harbour-front core puts several major stops within walking distance of each other. Te Papa, at 55 Cable Street, is open every day from 10am to 6pm except Christmas Day. Entry is free for New Zealanders and residents, and international visitors aged 16 and over pay NZ$35. Current exhibitions include Slow Burn: Women and Photography, on until 31 January 2027, and Game Worlds, a playable exhibition running from 12 December 2026 to 26 April 2027. The Phar Lap display is closed until late May 2027. Along the quay, Wellington Museum at 3 Jervois Quay opens 10am to 5pm daily with free general admission.",
+      "For a view from above, take the Wellington Cable Car from Cable Car Lane at 280 Lambton Quay. Cars run every 10 minutes, the service is closed on Christmas Day, and hours differ from 24 December 2026 to 4 January 2027. At the top in Kelburn, the Cable Car Museum is free and open 10am to 5pm daily. Nearby, Space Place at 40 Salamanca Road runs planetarium shows and opens late on several evenings a week. Back in town, City Gallery Wellington on Victoria Street shows Cornelia Parker until 7 March 2027 and stays open until 9pm on Thursdays.",
+      "Cuba Street and Te Aro hold much of the eating. Floriditas at 161 Cuba Street opens seven days from 7am (7.30am on Sundays) and takes bookings, but weekend brunch is walk-in only. Charley Noble at 1 Post Office Square takes lunch bookings Monday to Friday but is walk-in for dinner Monday to Saturday unless you are a group of eight or more. For dinner, Logan Brown at 192 Cuba Street opens Wednesday to Sunday from 5pm and says it was awarded a Michelin Star in 2026. Hiakai on Wallace Street lists hours Wednesday to Saturday from 5:30pm, and Ortega in Mount Victoria recommends booking by phone.",
+      "For drinks, Hawthorn Lounge at 82 Tory Street opens 5pm to 3am Tuesday to Saturday and is closed on Sunday and Monday. The Library, upstairs at 53 Courtenay Place, opens from 5pm every day. For mornings, The Hangar on Dixon Street is open seven days from 7am to 2pm, and Shelly Bay Baker on Lambton Quay opens on weekdays. On a weekend afternoon you can visit Nairn Street Cottage at 68 Nairn Street, open 12pm to 4pm, with free entry while Unsettling Nairn Street runs until 14 March 2027. Further out in Miramar, Weta Workshop runs tours every day except Christmas Day."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at Te Papa, open every day except Christmas Day, then ride the Wellington Cable Car up to the free Cable Car Museum in Kelburn."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Floriditas or The Hangar, both open seven days, then walk to City Gallery Wellington for Cornelia Parker, on until 7 March 2027."
+      ],
+      [
+        "Before booking",
+        "Hawthorn Lounge is closed on Sunday and Monday, Nairn Street Cottage opens only at weekends, and Charley Noble takes dinner bookings only for groups of eight or more from Monday to Saturday."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Zealandia, Wellington Zoo, the Wellington City Council Botanic Garden page, Harbourside Market and Loretta returned HTTP 403. Whitebait had a certificate error, Prefab and Mr Go's refused connections, and Leeds Street Bakery's domain did not resolve, so none of these were used. Several fetches were briefly rate-limited by the fetch safety check before a single retry. Hawthorn Lounge was read at hawthornlounge.co.nz because its www address has a certificate mismatch. Hanging Ditch publishes no hours, and Weta Workshop publishes no times. Moore Wilson's showed only that day's closing time. Hiakai lists hours only for Wednesday to Saturday without naming closed days. Fidel's and Havana Bar label their hours as spring hours. Parliament's Visitor Centre hours come from a page originally published in 2015. Maranui Cafe's home and contact pages give different Friday opening times, and its latest dated content is from 2025. Shelly Bay Baker's notices give no year. Several places (Floriditas, Ortega, The Library, Hanging Ditch, Fidel's, Havana Bar) had no dated 2026 content and are marked medium confidence.",
+  "injectionLikeText": []
+}
