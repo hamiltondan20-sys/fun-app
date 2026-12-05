@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 133.
+- Source-verified (complete dated evidence format): 134.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 304.
-- Published destinations: 205; country hubs: 20; sitemap URLs: 234.
+- Held back: 303.
+- Published destinations: 206; country hubs: 20; sitemap URLs: 235.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -220,7 +220,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Hangzhou, China | hangzhou | source-verified | source-checked | 17 | 25 | 14 | 13 | None |
 | Hanoi, Vietnam | hanoi | source-verified | source-checked | 8 | 18 | 13 | 12 | None |
 | Harare, Zimbabwe | harare | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Havana, Cuba | havana | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Havana, Cuba | havana | source-verified | source-checked | 25 | 23 | 15 | 12 | None |
 | Hawaii, United States | hawaii | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |
 | Heidelberg, Germany | heidelberg | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
 | Helsinki, Finland | helsinki | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |

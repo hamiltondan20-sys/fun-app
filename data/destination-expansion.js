@@ -13952,4 +13952,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 18 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Havana, Cuba: source review of 2026-12-04 (docs/content-research/havana-2026-12-04.md).
+  {
+    const cityKey = "Havana, Cuba";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Museo de la Ciudad","Castillo de la Real Fuerza","Museo de Arte Colonial","Hotel Nacional de Cuba"],
+      bestFirstTimers: ["Museo de la Ciudad","Castillo de la Real Fuerza","Espacio para el Desarrollo Cultural Comunitario (Palacio de los Condes de Jaruco)","Café Bohemia"],
+      bestRestaurants: ["Comedor de Aguiar (Hotel Nacional de Cuba)","San Cristobal Panoramic Restaurant (Gran Hotel Manzana Kempinski)","La Barraca (Hotel Nacional de Cuba)","Café Bohemia"],
+      bestBudget: ["Quinta de los Molinos","Centro Hispanoamericano de Cultura","Casa Oswaldo Guayasamín","El Rincón del Cine (Hotel Nacional de Cuba)"],
+      bestLuxury: ["San Cristobal Panoramic Restaurant (Gran Hotel Manzana Kempinski)","Comedor de Aguiar (Hotel Nacional de Cuba)","Bar Constante (Gran Hotel Manzana Kempinski)","Swimming Pool Terrace and Bar El Surtidor (Gran Hotel Manzana Kempinski)"],
+      bestCouples: ["Rooftop Bar Capablanca (Hotel Nacional de Cuba)","San Cristobal Panoramic Restaurant (Gran Hotel Manzana Kempinski)","Centro Hispanoamericano de Cultura","Teatro Martí"],
+      bestKids: ["Quinta de los Molinos","Castillo de la Real Fuerza","Museo Casa de África"],
+      bestSolo: ["Casa Víctor Hugo","Casa Eusebio Leal","Casa de las Tejas Verdes","Café Bohemia"],
+      bestUnique: ["Museo Napoleónico","Casa de las Tejas Verdes","Casa Titón y Mirtha","Museo Casa de África"],
+      bestBreakfast: ["Confluencias (Gran Hotel Manzana Kempinski)","Café Bohemia","Swimming Pool Terrace and Bar El Surtidor (Gran Hotel Manzana Kempinski)"],
+      bestLunch: ["La Barraca (Hotel Nacional de Cuba)","San Cristobal Panoramic Restaurant (Gran Hotel Manzana Kempinski)","Swimming Pool Terrace and Bar El Surtidor (Gran Hotel Manzana Kempinski)","El Rincón del Cine (Hotel Nacional de Cuba)"],
+      bestDinner: ["Comedor de Aguiar (Hotel Nacional de Cuba)","San Cristobal Panoramic Restaurant (Gran Hotel Manzana Kempinski)","La Barraca (Hotel Nacional de Cuba)"],
+      bestCocktails: ["Bar Constante (Gran Hotel Manzana Kempinski)","Rooftop Bar Capablanca (Hotel Nacional de Cuba)","El Arsenal Lobby Lounge and Bar (Gran Hotel Manzana Kempinski)","Café Bohemia"],
+      bestBakeries: ["Café Bohemia"],
+      bestCoffee: ["Café Bohemia","El Rincón del Cine (Hotel Nacional de Cuba)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Museo de la Ciudad": "Museo de la Ciudad Tacón Obispo La Habana Vieja Havana",
+      "Castillo de la Real Fuerza": "Castillo de la Real Fuerza O'Reilly Avenida del Puerto Havana",
+      "Museo de Arte Colonial": "Museo de Arte Colonial San Ignacio 61 Plaza de la Catedral Havana",
+      "Hotel Nacional de Cuba": "Hotel Nacional de Cuba Calle 21 y O Vedado Havana",
+      "Espacio para el Desarrollo Cultural Comunitario (Palacio de los Condes de Jaruco)": "Palacio de los Condes de Jaruco Muralla San Ignacio Plaza Vieja Havana",
+      "Café Bohemia": "Café Bohemia San Ignacio 364 Plaza Vieja Havana",
+      "Comedor de Aguiar (Hotel Nacional de Cuba)": "Hotel Nacional de Cuba Calle 21 y O Vedado Havana",
+      "San Cristobal Panoramic Restaurant (Gran Hotel Manzana Kempinski)": "Gran Hotel Manzana Kempinski San Rafael Havana",
+      "La Barraca (Hotel Nacional de Cuba)": "Hotel Nacional de Cuba Calle 21 y O Vedado Havana",
+      "Quinta de los Molinos": "Quinta de los Molinos Avenida Salvador Allende Havana",
+      "Centro Hispanoamericano de Cultura": "Centro Hispanoamericano de Cultura Malecón 17 Havana",
+      "Casa Oswaldo Guayasamín": "Casa Oswaldo Guayasamín Obrapía Oficios Havana",
+      "El Rincón del Cine (Hotel Nacional de Cuba)": "Hotel Nacional de Cuba Calle 21 y O Vedado Havana",
+      "Bar Constante (Gran Hotel Manzana Kempinski)": "Gran Hotel Manzana Kempinski San Rafael Havana",
+      "Swimming Pool Terrace and Bar El Surtidor (Gran Hotel Manzana Kempinski)": "Gran Hotel Manzana Kempinski San Rafael Havana",
+      "Rooftop Bar Capablanca (Hotel Nacional de Cuba)": "Hotel Nacional de Cuba Calle 21 y O Vedado Havana",
+      "Teatro Martí": "Teatro Martí Dragones Prado Havana",
+      "Museo Casa de África": "Museo Casa de África Obrapía 157 Havana",
+      "Casa Víctor Hugo": "Casa Víctor Hugo O'Reilly 311 Havana",
+      "Casa Eusebio Leal": "Casa Eusebio Leal Amargura Mercaderes Havana",
+      "Casa de las Tejas Verdes": "Casa de las Tejas Verdes Calle 2 Miramar Havana",
+      "Museo Napoleónico": "Museo Napoleónico San Miguel 1159 Vedado Havana",
+      "Casa Titón y Mirtha": "Casa Titón y Mirtha Leonor Pérez 101 Havana",
+      "Confluencias (Gran Hotel Manzana Kempinski)": "Gran Hotel Manzana Kempinski San Rafael Havana",
+      "El Arsenal Lobby Lounge and Bar (Gran Hotel Manzana Kempinski)": "Gran Hotel Manzana Kempinski San Rafael Havana"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Havana" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Old Havana museums, heritage houses and galleries run by the Office of the Historian, with hotel restaurants, bars and a Plaza Vieja café checked against their own websites.";
+    cityGuide.highlights = ["Museo de la Ciudad","Castillo de la Real Fuerza","Museo de Arte Colonial","Hotel Nacional de Cuba"];
+    cityGuide.tip = "The Office of the Historian's directory lists Tuesday-to-Sunday hours and no Monday hours for Museo de la Ciudad, Castillo de la Real Fuerza and Museo de Arte Colonial, so plan those visits for Tuesday to Sunday.";
+    data.destinationFacts[cityKey] = "The Office of the Historian's directory lists Tuesday-to-Sunday hours and no Monday hours for Museo de la Ciudad, Castillo de la Real Fuerza and Museo de Arte Colonial, so plan those visits for Tuesday to Sunday.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Old Havana museums, heritage houses and galleries run by the Office of the Historian, with hotel restaurants, bars and a Plaza Vieja café checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "No Monday hours at the main museums",
+        "copy": "The Office of the Historian's directory lists Tuesday-to-Sunday hours and no Monday hours for Museo de la Ciudad, Castillo de la Real Fuerza and Museo de Arte Colonial. Casa de las Tejas Verdes in Miramar lists weekday hours only, Monday to Friday."
+      },
+      {
+        "label": "Tickets",
+        "value": "600 MN for foreign visitors",
+        "copy": "The directory lists entry to Castillo de la Real Fuerza and Museo de Arte Colonial at 600 MN for foreign visitors, and a guided visit at Museo de Arte Colonial at 960 MN. These prices come from undated directory pages."
+      },
+      {
+        "label": "Dress code",
+        "value": "Smart casual at the Kempinski bars",
+        "copy": "Gran Hotel Manzana Kempinski lists smart casual dress for Bar Constante and El Arsenal Lobby Lounge and Bar, and casual dress for Confluencias and the San Cristobal Panoramic Restaurant."
+      },
+      {
+        "label": "Renovations",
+        "value": "Check Hotel Nacional outlets",
+        "copy": "Hotel Nacional de Cuba says La Veranda is under renovation, with Standard Room guests taking breakfast in the 1930 Hall, and that the Churchill Bar is closed for renovation."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan Old Havana's museums for Tuesday to Sunday, and keep evenings for the hotel bars and dining rooms that publish their hours.",
+      intro: [
+        "Old Havana's museums are run by the Office of the Historian (OHC), and its online directory is a practical planning tool for you. It lists Museo de la Ciudad on Tacón between Obispo and O'Reilly, Castillo de la Real Fuerza on O'Reilly, and Museo de Arte Colonial on San Ignacio by Plaza de la Catedral, each with Tuesday-to-Sunday hours and no Monday hours. The castle and the colonial art museum show an entry price of 600 MN for foreign visitors, and Museo de Arte Colonial lists a separate guided-visit fee. Treat these as directory figures, since the pages are undated.",
+        "A short walk away, Museo Casa de África on Obrapía has reopened after restoration, and the OHC says it is again receiving the public with a reorganised collection, including a new room dedicated to Fernando Ortiz. On Plaza Vieja, the former Palace of the Counts of Jaruco hosts the group exhibition Crisálida from 26 November to 4 January, while Casa Oswaldo Guayasamín on Obrapía shows Axiomática íntima from 11 November to 30 December. On the Malecón, the Centro Hispanoamericano de Cultura shows the exhibition Paredón from 3 December to 4 January.",
+        "For food and drinks, two hotels publish the clearest schedules. Gran Hotel Manzana Kempinski on San Rafael Street lists breakfast at Confluencias from 07:00, lunch and dinner at the San Cristobal Panoramic Restaurant, and Bar Constante, which faces El Floridita and stays open until 03:00 from Tuesday to Sunday. Bar Constante and El Arsenal Lobby Lounge and Bar ask for smart casual dress. In Vedado, Hotel Nacional de Cuba lists dinner at Comedor de Aguiar from 7:00 p.m. and the Capablanca rooftop bar from 7:00 p.m. to 2:00 a.m.",
+        "For a slower start, Café Bohemia on Plaza Vieja describes Italian espresso made with Cuban coffee and fresh pastries, though its site gives no hours. Further out, Museo Napoleónico in Vedado lists Tuesday-to-Saturday hours with a short Sunday morning, Casa de las Tejas Verdes in Miramar opens on weekdays, and the Quinta de los Molinos garden on Avenida Salvador Allende has what the OHC calls Cuba's first butterfly house. Hotel Nacional notes that La Veranda and the Churchill Bar are closed for renovation, so check before you plan around them."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at Museo de la Ciudad and Castillo de la Real Fuerza, then walk to Museo de Arte Colonial on Plaza de la Catedral, all listed with Tuesday-to-Sunday hours."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Confluencias in Gran Hotel Manzana Kempinski, listed daily from 07:00 to 11:00, or an espresso and pastry at Café Bohemia on Plaza Vieja."
+        ],
+        [
+          "Before booking",
+          "Avoid Mondays for Museo de la Ciudad, Castillo de la Real Fuerza and Museo de Arte Colonial, which list no Monday hours, and pack smart casual clothes for Bar Constante."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

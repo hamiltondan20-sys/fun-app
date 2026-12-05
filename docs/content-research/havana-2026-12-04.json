@@ -1,0 +1,930 @@
+{
+  "city": "Havana, Cuba",
+  "checkedOn": "2026-12-04",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Museo de la Ciudad",
+      "kind": "museum",
+      "url": "https://habanacultural.ohc.cu/directorio/museo-de-la-ciudad/",
+      "sourceType": "official public operator (Oficina del Historiador de la Ciudad de La Habana)",
+      "address": "Tacón, e/ Obispo y O´Reilly.",
+      "operatingEvidence": "An OHC article dated 30 June 2026 (https://habanacultural.ohc.cu/otro-verano-para-descubrir-el-centro-historico-habanero/) says summer 2026 Rutas y Andares tickets were sold at the Museo de la Ciudad, \"a la venta (100 cup)\".",
+      "hours": "From the undated OHC directory page: \"De martes a domingo, de 9:30 a.m. a 5:00 p.m.\" (no Monday hours listed)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Castillo de la Real Fuerza",
+      "kind": "landmark",
+      "url": "https://habanacultural.ohc.cu/directorio/castillo-de-la-real-fuerza/",
+      "sourceType": "official public operator (Oficina del Historiador de la Ciudad de La Habana)",
+      "address": "O´Reilly, e/ Avenida del Puerto y Tacón",
+      "operatingEvidence": "The OHC article dated 30 June 2026 names the Castillo de la Real Fuerza as a sales point for summer 2026 Rutas y Andares tickets. The directory lists \"Entrada: 50 MN nacionales; 600 MN extranjeros.\"",
+      "hours": "From the undated OHC directory page: \"De martes domingo, de 9:30 a.m. a 3:30 p.m.\" (no Monday hours listed)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Museo de Arte Colonial",
+      "kind": "museum",
+      "url": "https://habanacultural.ohc.cu/directorio/museo-de-arte-colonial-casa-del-marques-de-arcos-palacio-de-lombillo/",
+      "sourceType": "official public operator (Oficina del Historiador de la Ciudad de La Habana)",
+      "address": "San Ignacio núm. 61, entre Empedrado y O'Reilly, Plaza de la Catedral",
+      "operatingEvidence": "The OHC cartelera lists \"Propuestas en el Museo de Arte Colonial\" for 12 December 2026, with an open rehearsal on 12 and 13 December and a reading club on 19 December closing the exhibition \"Cecilia Valdés: Costumbrismo Ilustrado\" (https://habanacultural.ohc.cu/cartelera/propuestas-en-el-museo-de-arte-colonial/).",
+      "hours": "From the undated OHC directory page: \"De martes a domingo, de 9:30 a.m. a 3:00 p.m.\"; entry \"50 MN navionales y 600 MN extranjeros\"; guided visit \"80 MN nacionales y 960 MN extranjeros\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo Napoleónico",
+      "kind": "museum",
+      "url": "https://habanacultural.ohc.cu/directorio/museo-napoleonico/",
+      "sourceType": "official public operator (Oficina del Historiador de la Ciudad de La Habana)",
+      "address": "San Miguel núm. 1159, e/Mazón y Ronda, El Vedado, Plaza de la Revolución",
+      "operatingEvidence": "The OHC cartelera lists the \"Coloquio Internacional de Estudios Napoleónicos\" from 7 December 2026, \"Lugar: Museo Napoleónico de La Habana\" (https://habanacultural.ohc.cu/cartelera/coloquio-internacional-de-estudios-napoleonicos/).",
+      "hours": "From the undated OHC directory page: \"Martes a sábado de 9:30am a 5:00pm., domingo de 9:30am a 12:00 m.\" (ticket prices there are still quoted in CUC, so the page is old)",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo Casa de África",
+      "kind": "museum",
+      "url": "https://habanacultural.ohc.cu/una-casa-para-toda-africa/",
+      "sourceType": "official public operator (Oficina del Historiador de la Ciudad de La Habana)",
+      "address": "Obrapía número 157, entre Mercaderes y San Ignacio",
+      "operatingEvidence": "An OHC article dated 2 December 2026 says the restored museum \"vuelve a recibir al público con una nueva organización de sus colecciones\", including a new Sala Fernando Ortiz and \"aula museo\" sessions for primary school pupils.",
+      "hours": "From the undated OHC directory page: \"De martes a sábado, de 9:30 a.m. a 5:00 p.m.; domingo, de 9:30 a.m. a 1:00 p.m\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Casa Víctor Hugo",
+      "kind": "museum",
+      "url": "https://habanacultural.ohc.cu/directorio/casa-victor-hugo/",
+      "sourceType": "official public operator (Oficina del Historiador de la Ciudad de La Habana)",
+      "address": "O´Reilly núm. 311, e/ Habana y Aguiar",
+      "operatingEvidence": "The OHC cartelera lists \"Vocal Sampling en concierto\" on 11 December 2026 and \"Cine del Ayer\" on 17 December 2026, both with \"Lugar: Casa Víctor Hugo\".",
+      "hours": "From the undated OHC directory page: \"De lunes a viernes, de 9:30 a.m. a 4:30 p.m.; sábados de 9:30 a.m. a 1:00 p.m.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Teatro Martí",
+      "kind": "landmark",
+      "url": "https://habanacultural.ohc.cu/un-teatro-marti-vibrante-para-servus/",
+      "sourceType": "official public operator (Oficina del Historiador de la Ciudad de La Habana)",
+      "address": "Dragones, e/ Prado y Zulueta (OHC directory, https://habanacultural.ohc.cu/directorio/teatro-marti/)",
+      "operatingEvidence": "An OHC article dated 23 June 2026 reports \"La función única de Servus\" by Susana Pous y Micompañía at the \"habanero Teatro Martí\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Espacio para el Desarrollo Cultural Comunitario (Palacio de los Condes de Jaruco)",
+      "kind": "museum",
+      "url": "https://habanacultural.ohc.cu/cartelera/exposicion-colectiva-crisalida/",
+      "sourceType": "official public operator (Oficina del Historiador de la Ciudad de La Habana)",
+      "address": "Calle Muralla, esq a San Ignacio, Plaza Vieja",
+      "operatingEvidence": "The OHC cartelera lists the group exhibition \"Crisálida\" (listed 26 November 2026) running 26 November to 4 January in the \"antiguo Palacio de los Condes de Jaruco (Plaza Vieja)\", and a book presentation there on 17 December.",
+      "hours": "OHC directory (undated): \"De 8:30 a.m. a 3:00 p.m.\"; the site footer gives the Centro de Información Cultural as \"Lunes a viernes, de 9:00 a.m. a 4:00 p.m.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Casa Oswaldo Guayasamín",
+      "kind": "museum",
+      "url": "https://habanacultural.ohc.cu/cartelera/exposicion-personal-axiomatica-intima/",
+      "sourceType": "official public operator (Oficina del Historiador de la Ciudad de La Habana)",
+      "address": "Obrapía, e/ Oficios y Mercaderes (OHC directory, https://habanacultural.ohc.cu/directorio/casa-oswaldo-guayasamin/)",
+      "operatingEvidence": "The OHC cartelera lists the solo exhibition \"Axiomática íntima\" (listed 11 November 2026) from 11 November to 30 December at the \"Museo Casa Oswaldo Guayasamín\".",
+      "hours": "From the undated OHC directory page: \"De martes a sábado, de 9:30 a.m. a 5:00 p.m.; domingo, de 9:30 a.m. a 1:00 p.m.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Centro Hispanoamericano de Cultura",
+      "kind": "museum",
+      "url": "https://habanacultural.ohc.cu/cartelera/exposicion-personal-paredon/",
+      "sourceType": "official public operator (Oficina del Historiador de la Ciudad de La Habana)",
+      "address": "Malecón núm. 17, e/ Prado y Capdevilla (OHC directory, https://habanacultural.ohc.cu/directorio/centro-hispanoamericano-de-cultura/)",
+      "operatingEvidence": "The OHC cartelera lists the solo exhibition \"Paredón\" (listed 3 December 2026) from 3 December to 4 January at the Centro Hispanoamericano de Cultura.",
+      "hours": "From the undated OHC directory page: \"De lunes a sábado, de 9:30 a.m. a 5:00 p.m.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Casa de las Tejas Verdes",
+      "kind": "museum",
+      "url": "https://habanacultural.ohc.cu/cartelera/centenario-de-la-casa-de-las-tejas-verdes/",
+      "sourceType": "official public operator (Oficina del Historiador de la Ciudad de La Habana)",
+      "address": "Calle 2 e/ 3ra. y 5ta., Miramar (OHC directory, https://habanacultural.ohc.cu/directorio/casa-de-las-tejas-verdes/)",
+      "operatingEvidence": "The OHC cartelera lists a centenary concert and the opening of the exhibition \"Qué reviva el DANZÓN\" on 10 December 2026 at 3:30 p.m. The directory calls it a \"Centro promotor para la arquitectura moderna y contemporánea, el urbanismo y el diseño interior\".",
+      "hours": "From the undated OHC directory page: \"de lunes a viernes, de 9:00 a.m. a 5:00 p.m.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Quinta de los Molinos",
+      "kind": "park",
+      "url": "https://habanacultural.ohc.cu/directorio/quinta-de-los-molinos/",
+      "sourceType": "official public operator (Oficina del Historiador de la Ciudad de La Habana)",
+      "address": "Avenida Salvador Allende, Centro Habana, La Habana.",
+      "operatingEvidence": "The OHC article dated 30 June 2026 lists a Special Route at Quinta de los Molinos in the summer 2026 programme. The directory describes a 4-hectare botanical garden with Cuba's first butterfly house.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Casa Eusebio Leal",
+      "kind": "museum",
+      "url": "https://habanacultural.ohc.cu/directorio/casa-eusebio-leal/",
+      "sourceType": "official public operator (Oficina del Historiador de la Ciudad de La Habana)",
+      "address": "Amargura, e/ Mercaderes y San Ignacio",
+      "operatingEvidence": "The OHC article dated 30 June 2026 lists an August 2026 Niños Guías del Patrimonio session and a Ruta Joven workshop at Casa Eusebio Leal.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Casa Titón y Mirtha",
+      "kind": "museum",
+      "url": "https://habanacultural.ohc.cu/cartelera/semana-titoniana-2026/",
+      "sourceType": "official public operator (Oficina del Historiador de la Ciudad de La Habana)",
+      "address": "Leonor Pérez núm. 101, e/ Cuba y Damas (OHC directory, https://habanacultural.ohc.cu/directorio/)",
+      "operatingEvidence": "The OHC cartelera lists \"Semana Titoniana 2026\" from 18 to 23 December at Casa Titón y Mirtha, with screenings, a children's and family cine club and talks.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "San Cristobal Panoramic Restaurant (Gran Hotel Manzana Kempinski)",
+      "kind": "meal",
+      "url": "https://www.kempinski.com/en/havana/gran-hotel-kempinski-la-habana/dining/san-cristobal-panoramic-restaurant/",
+      "sourceType": "operator's own site (Kempinski Hotels)",
+      "address": "Gran Hotel Manzana Kempinski, San Rafael Street, La Habana Vieja, La Habana, CP 10100, Cuba (hotel location page)",
+      "operatingEvidence": "The page lists daily brunch, lunch, dinner and bar hours with \"BOOK NOW\" buttons, phone +53 7869 91 79 and a \"© 2026 Kempinski Hotels\" footer. Dress code \"Casual\".",
+      "hours": "As listed: \"Brunch: Mon-Tue 09:30-11:00; Wed 09:30-12:00; Thu-Sun 09:30-11:00; Lunch: Mon-Sun 12:00-03:00; Dinner: Mon-Sun 19:00-22:00; Bar: Mon-Sun 11:00-23:00\" (the lunch end time appears to be a typo)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Confluencias (Gran Hotel Manzana Kempinski)",
+      "kind": "meal",
+      "url": "https://www.kempinski.com/en/gran-hotel-kempinski-la-habana/restaurants-bars/confluencias",
+      "sourceType": "operator's own site (Kempinski Hotels)",
+      "address": "Gran Hotel Manzana Kempinski, San Rafael Street, La Habana Vieja, La Habana, CP 10100, Cuba (hotel location page)",
+      "operatingEvidence": "The page lists breakfast hours with a \"BOOK NOW\" button and a \"© 2026 Kempinski Hotels\" footer. Dress code \"Casual\".",
+      "hours": "\"Mon - Sun 07:00 - 11:00\" (breakfast); lunch and dinner hours not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bar Constante (Gran Hotel Manzana Kempinski)",
+      "kind": "bar",
+      "url": "https://www.kempinski.com/en/gran-hotel-kempinski-la-habana/restaurants-bars/bar-constante",
+      "sourceType": "operator's own site (Kempinski Hotels)",
+      "address": "Gran Hotel Manzana Kempinski, San Rafael Street, La Habana Vieja, La Habana, CP 10100, Cuba; \"Located on the first floor, with a privileged view opposite the famous Cuban Bar El Floridita\"",
+      "operatingEvidence": "The page lists opening hours, a \"BOOK NOW\" button and a \"© 2026 Kempinski Hotels\" footer; it serves traditional Cuban cocktails and seats 31. Dress code \"Smart Casual\".",
+      "hours": "\"Mon 15:00 - 23:00\" and \"Tue - Sun 15:00 - 03:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Swimming Pool Terrace and Bar El Surtidor (Gran Hotel Manzana Kempinski)",
+      "kind": "bar",
+      "url": "https://www.kempinski.com/en/gran-hotel-kempinski-la-habana/restaurants-bars/swimming-pool-terrace-and-bar-el-surtidor",
+      "sourceType": "operator's own site (Kempinski Hotels)",
+      "address": "Gran Hotel Manzana Kempinski, San Rafael Street, La Habana Vieja, La Habana, CP 10100, Cuba (hotel location page)",
+      "operatingEvidence": "The page lists daily breakfast, brunch, lunch and bar hours with a \"BOOK NOW\" button and a \"© 2026 Kempinski Hotels\" footer; a poolside terrace serving cocktails and tapas. Dress code \"Casual\".",
+      "hours": "Mon-Sun: breakfast 9:00-10:30, brunch 10:30-12:00, lunch 12:00-15:00, bar 10:30-23:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "El Arsenal Lobby Lounge and Bar (Gran Hotel Manzana Kempinski)",
+      "kind": "bar",
+      "url": "https://www.kempinski.com/en/gran-hotel-kempinski-la-habana/restaurants-bars/el-arsenal-lobby-lounge-and-bar",
+      "sourceType": "operator's own site (Kempinski Hotels)",
+      "address": "Gran Hotel Manzana Kempinski, San Rafael Street, La Habana Vieja, La Habana, CP 10100, Cuba; in the lobby",
+      "operatingEvidence": "The page lists opening hours and a dress code on the hotel's current site (footer \"© 2026 Kempinski Hotels\" on its sister pages). Dress code \"Smart Casual\".",
+      "hours": "\"Mon 00:00 - 19:00\" and \"Tue - Sun 00:00 - 00:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hotel Nacional de Cuba",
+      "kind": "landmark",
+      "url": "https://www.hotelnacionaldecuba.com/contact",
+      "sourceType": "operator's own site",
+      "address": "Calle 21 y O, Vedado, Plaza, La Habana, 10400, Cuba",
+      "operatingEvidence": "The home page offers \"Book Now and Get Free Breakfast\", airport transfers \"from $45.00\" and \"Buy Tickets\" for the cabaret; the restaurants page says the historic pool \"officially re-opened in 2025\".",
+      "hours": "not published for the hotel; cabaret days conflict between pages (\"Friday through Sunday\" on the home page, \"Saturday through Tuesday\" on the restaurants page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Comedor de Aguiar (Hotel Nacional de Cuba)",
+      "kind": "meal",
+      "url": "https://hotelnacionaldecuba.com/restaurants-and-bars/",
+      "sourceType": "operator's own site",
+      "address": "Hotel Nacional de Cuba, Calle 21 y O, Vedado, Plaza, La Habana, 10400, Cuba",
+      "operatingEvidence": "Listed with lunch and dinner hours on the hotel's restaurants page, which also carries current renovation notices for other outlets.",
+      "hours": "Lunch 12:30 p.m. to 3:30 p.m.; dinner 7:00 p.m. to 12:00 a.m.",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Barraca (Hotel Nacional de Cuba)",
+      "kind": "meal",
+      "url": "https://hotelnacionaldecuba.com/restaurants-and-bars/",
+      "sourceType": "operator's own site",
+      "address": "Hotel Nacional de Cuba, Calle 21 y O, Vedado, Plaza, La Habana, 10400, Cuba; in the courtyard",
+      "operatingEvidence": "Listed with hours on the hotel's restaurants page, described as air-conditioned with garden and sea views.",
+      "hours": "12:00 p.m. to 12:00 a.m.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Rooftop Bar Capablanca (Hotel Nacional de Cuba)",
+      "kind": "bar",
+      "url": "https://hotelnacionaldecuba.com/restaurants-and-bars/",
+      "sourceType": "operator's own site",
+      "address": "Hotel Nacional de Cuba, Calle 21 y O, Vedado, Plaza, La Habana, 10400, Cuba; rooftop",
+      "operatingEvidence": "Listed with hours on the hotel's restaurants page alongside current renovation notices for other outlets.",
+      "hours": "7:00 p.m. to 2:00 a.m.",
+      "confidence": "medium"
+    },
+    {
+      "name": "El Rincón del Cine (Hotel Nacional de Cuba)",
+      "kind": "cafe",
+      "url": "https://hotelnacionaldecuba.com/restaurants-and-bars/",
+      "sourceType": "operator's own site",
+      "address": "Hotel Nacional de Cuba, Calle 21 y O, Vedado, Plaza, La Habana, 10400, Cuba",
+      "operatingEvidence": "Listed as a cafeteria with hours on the hotel's restaurants page alongside current renovation notices for other outlets.",
+      "hours": "11:00 a.m. to 11:00 p.m.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Bohemia",
+      "kind": "cafe",
+      "url": "https://havanabohemia.com/food",
+      "sourceType": "operator's own site (Havana Bohemia)",
+      "address": "Calle San Ignacio 364, between Calle Muralla and Calle Teniente Rey, Plaza Vieja, Havana",
+      "operatingEvidence": "The site describes \"house-made pastas, artisanal pizzas, and fresh pastries\" and breakfast with \"Italian espresso crafted from premium Cuban coffee\", and the home page links to live room booking. No dated 2026 text.",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Museo Nacional de Bellas Artes",
+      "reason": "Official site unreadable: www.bellasartes.co.cu returned HTTP 500 and bellasartes.co.cu has a certificate name mismatch. Not evidence of closure.",
+      "url": "https://www.bellasartes.co.cu/"
+    },
+    {
+      "name": "Casa de las Américas",
+      "reason": "Certificate error (unable to get local issuer certificate); not bypassed. Not evidence of closure.",
+      "url": "https://www.casadelasamericas.org/"
+    },
+    {
+      "name": "Fábrica de Arte Cubano",
+      "reason": "Official domain fac.cu did not resolve (DNS failure). Not evidence of closure.",
+      "url": "https://fac.cu/"
+    },
+    {
+      "name": "Palacio del Segundo Cabo",
+      "reason": "Certificate error (unable to verify the first certificate); not bypassed.",
+      "url": "https://segundocabo.ohc.cu/"
+    },
+    {
+      "name": "Ballet Nacional de Cuba / Gran Teatro de La Habana Alicia Alonso",
+      "reason": "Official site refused the connection (ECONNREFUSED).",
+      "url": "https://www.balletcuba.cult.cu/"
+    },
+    {
+      "name": "Acuario Nacional de Cuba",
+      "reason": "Official domain did not resolve (DNS failure).",
+      "url": "https://www.acuarionacional.cu/"
+    },
+    {
+      "name": "Habaguanex restaurants and cafés (Café El Escorial, El Floridita and others)",
+      "reason": "habaguanex.cu did not resolve; the OHC heritage company page lists no individual venues and is dated 2021.",
+      "url": "https://www.habaguanex.cu/es/restaurantes/"
+    },
+    {
+      "name": "El Floridita",
+      "reason": "Site returned HTTP 522; not readable.",
+      "url": "https://www.floridita-cuba.com/"
+    },
+    {
+      "name": "Tropicana cabaret",
+      "reason": "cabaret-tropicana.com shows unrelated take-away food listings with no address or show information; not usable as an official source.",
+      "url": "https://www.cabaret-tropicana.com/"
+    },
+    {
+      "name": "La Guarida",
+      "reason": "Official site gives no written address (only a map link) and no hours; latest footer \"Copyright © 2025\". Cannot meet the address rule.",
+      "url": "https://laguaridaodoo.com/"
+    },
+    {
+      "name": "Café Arcángel",
+      "reason": "Official site gives an address (Concordia 57) and hours, but no current content: the newest dates are from 2017 and 2018.",
+      "url": "https://www.cafearcangel.com/"
+    },
+    {
+      "name": "Dulcería Bianchini",
+      "reason": "Official domain did not resolve (DNS failure).",
+      "url": "https://www.dulceriabianchini.com/"
+    },
+    {
+      "name": "Mediterráneo Havana",
+      "reason": "Official domain did not resolve (DNS failure).",
+      "url": "https://www.mediterraneohavana.com/"
+    },
+    {
+      "name": "Iberostar Grand Packard",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.iberostar.com/en/hotels/havana/iberostar-grand-packard/"
+    },
+    {
+      "name": "Meliá Cohiba",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.melia.com/en/hotels/cuba/havana/melia-cohiba"
+    },
+    {
+      "name": "Gran Hotel Bristol",
+      "reason": "Meliá page refused automated reading (HTTP 403).",
+      "url": "https://www.melia.com/es/hoteles/cuba/la-habana/gran-hotel-bristol-habana-vieja-6613"
+    },
+    {
+      "name": "SO/ Paseo del Prado",
+      "reason": "Guessed official URL returned HTTP 404; no official page found.",
+      "url": "https://www.so-hotels.com/en/havana"
+    },
+    {
+      "name": "Capitolio Nacional",
+      "reason": "OHC directory gives an address (Prado, e/ San José y Dragones) but no hours, tickets or dated 2026 content.",
+      "url": "https://habanacultural.ohc.cu/directorio/capitolio-nacional/"
+    },
+    {
+      "name": "Cámara Oscura",
+      "reason": "OHC directory gives address and hours but no current evidence; its prices are still in CUC, so the page is old.",
+      "url": "https://habanacultural.ohc.cu/directorio/camara-oscura/"
+    },
+    {
+      "name": "Paladar San Cristóbal",
+      "reason": "No official website found; only aggregator and review listings.",
+      "url": ""
+    },
+    {
+      "name": "Paladar Los Mercaderes",
+      "reason": "Only a third-party hosted page (restaurantwebexperts.com) and aggregator listings found; no official site.",
+      "url": ""
+    },
+    {
+      "name": "El Café (Amargura 358)",
+      "reason": "Only a third-party hosted page (restaurantwebexperts.com) found; not treated as official.",
+      "url": "https://restaurantwebexperts.com/elcafe/"
+    },
+    {
+      "name": "Doña Eutimia",
+      "reason": "No official website found.",
+      "url": ""
+    },
+    {
+      "name": "El del Frente",
+      "reason": "No official website found.",
+      "url": ""
+    },
+    {
+      "name": "El Cocinero",
+      "reason": "No official website found.",
+      "url": ""
+    },
+    {
+      "name": "Otramanera",
+      "reason": "No official website found.",
+      "url": ""
+    },
+    {
+      "name": "Museo de la Revolución",
+      "reason": "No official website found; only news and aggregator pages.",
+      "url": ""
+    },
+    {
+      "name": "Churchill Bar (Hotel Nacional de Cuba)",
+      "reason": "Hotel page says \"closed due to undergoing renovation\".",
+      "url": "https://hotelnacionaldecuba.com/restaurants-and-bars/"
+    },
+    {
+      "name": "La Veranda (Hotel Nacional de Cuba)",
+      "reason": "Hotel page says \"Currently under renovation\".",
+      "url": "https://hotelnacionaldecuba.com/restaurants-and-bars/"
+    },
+    {
+      "name": "Havana historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in Havana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-first neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local lunch",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market in Old Havana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-focused walk through Vedado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature dinner from Cuba",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tasting or cooking experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided market walk in Old Havana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-cost local meal in Vedado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free neighborhood wandering",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A casual cafe stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Old Havana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private food walk or cooking class",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near Vedado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for a day trip",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Vedado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Old Havana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Havana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Old Havana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly market walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Vedado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to Havana historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Old Havana market or cafe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided food walk through Vedado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class or tasting",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Havana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Cuba",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Old Havana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Havana historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Old Havana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Vedado bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Havana historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Old Havana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around Vedado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Havana historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Old Havana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Cuba near Vedado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Old Havana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Vedado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Old Havana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Vedado morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Havana historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Old Havana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Vedado",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in Malecon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Museo de la Ciudad",
+        "Castillo de la Real Fuerza",
+        "Museo de Arte Colonial",
+        "Hotel Nacional de Cuba"
+      ],
+      "bestFirstTimers": [
+        "Museo de la Ciudad",
+        "Castillo de la Real Fuerza",
+        "Espacio para el Desarrollo Cultural Comunitario (Palacio de los Condes de Jaruco)",
+        "Café Bohemia"
+      ],
+      "bestRestaurants": [
+        "Comedor de Aguiar (Hotel Nacional de Cuba)",
+        "San Cristobal Panoramic Restaurant (Gran Hotel Manzana Kempinski)",
+        "La Barraca (Hotel Nacional de Cuba)",
+        "Café Bohemia"
+      ],
+      "bestBudget": [
+        "Quinta de los Molinos",
+        "Centro Hispanoamericano de Cultura",
+        "Casa Oswaldo Guayasamín",
+        "El Rincón del Cine (Hotel Nacional de Cuba)"
+      ],
+      "bestLuxury": [
+        "San Cristobal Panoramic Restaurant (Gran Hotel Manzana Kempinski)",
+        "Comedor de Aguiar (Hotel Nacional de Cuba)",
+        "Bar Constante (Gran Hotel Manzana Kempinski)",
+        "Swimming Pool Terrace and Bar El Surtidor (Gran Hotel Manzana Kempinski)"
+      ],
+      "bestCouples": [
+        "Rooftop Bar Capablanca (Hotel Nacional de Cuba)",
+        "San Cristobal Panoramic Restaurant (Gran Hotel Manzana Kempinski)",
+        "Centro Hispanoamericano de Cultura",
+        "Teatro Martí"
+      ],
+      "bestKids": [
+        "Quinta de los Molinos",
+        "Castillo de la Real Fuerza",
+        "Museo Casa de África"
+      ],
+      "bestSolo": [
+        "Casa Víctor Hugo",
+        "Casa Eusebio Leal",
+        "Casa de las Tejas Verdes",
+        "Café Bohemia"
+      ],
+      "bestUnique": [
+        "Museo Napoleónico",
+        "Casa de las Tejas Verdes",
+        "Casa Titón y Mirtha",
+        "Museo Casa de África"
+      ],
+      "bestBreakfast": [
+        "Confluencias (Gran Hotel Manzana Kempinski)",
+        "Café Bohemia",
+        "Swimming Pool Terrace and Bar El Surtidor (Gran Hotel Manzana Kempinski)"
+      ],
+      "bestLunch": [
+        "La Barraca (Hotel Nacional de Cuba)",
+        "San Cristobal Panoramic Restaurant (Gran Hotel Manzana Kempinski)",
+        "Swimming Pool Terrace and Bar El Surtidor (Gran Hotel Manzana Kempinski)",
+        "El Rincón del Cine (Hotel Nacional de Cuba)"
+      ],
+      "bestDinner": [
+        "Comedor de Aguiar (Hotel Nacional de Cuba)",
+        "San Cristobal Panoramic Restaurant (Gran Hotel Manzana Kempinski)",
+        "La Barraca (Hotel Nacional de Cuba)"
+      ],
+      "bestCocktails": [
+        "Bar Constante (Gran Hotel Manzana Kempinski)",
+        "Rooftop Bar Capablanca (Hotel Nacional de Cuba)",
+        "El Arsenal Lobby Lounge and Bar (Gran Hotel Manzana Kempinski)",
+        "Café Bohemia"
+      ],
+      "bestBakeries": [
+        "Café Bohemia"
+      ],
+      "bestCoffee": [
+        "Café Bohemia",
+        "El Rincón del Cine (Hotel Nacional de Cuba)"
+      ]
+    },
+    "queries": {
+      "Museo de la Ciudad": "Museo de la Ciudad Tacón Obispo La Habana Vieja Havana",
+      "Castillo de la Real Fuerza": "Castillo de la Real Fuerza O'Reilly Avenida del Puerto Havana",
+      "Museo de Arte Colonial": "Museo de Arte Colonial San Ignacio 61 Plaza de la Catedral Havana",
+      "Museo Napoleónico": "Museo Napoleónico San Miguel 1159 Vedado Havana",
+      "Museo Casa de África": "Museo Casa de África Obrapía 157 Havana",
+      "Casa Víctor Hugo": "Casa Víctor Hugo O'Reilly 311 Havana",
+      "Teatro Martí": "Teatro Martí Dragones Prado Havana",
+      "Espacio para el Desarrollo Cultural Comunitario (Palacio de los Condes de Jaruco)": "Palacio de los Condes de Jaruco Muralla San Ignacio Plaza Vieja Havana",
+      "Casa Oswaldo Guayasamín": "Casa Oswaldo Guayasamín Obrapía Oficios Havana",
+      "Centro Hispanoamericano de Cultura": "Centro Hispanoamericano de Cultura Malecón 17 Havana",
+      "Casa de las Tejas Verdes": "Casa de las Tejas Verdes Calle 2 Miramar Havana",
+      "Quinta de los Molinos": "Quinta de los Molinos Avenida Salvador Allende Havana",
+      "Casa Eusebio Leal": "Casa Eusebio Leal Amargura Mercaderes Havana",
+      "Casa Titón y Mirtha": "Casa Titón y Mirtha Leonor Pérez 101 Havana",
+      "San Cristobal Panoramic Restaurant (Gran Hotel Manzana Kempinski)": "Gran Hotel Manzana Kempinski San Rafael Havana",
+      "Confluencias (Gran Hotel Manzana Kempinski)": "Gran Hotel Manzana Kempinski San Rafael Havana",
+      "Bar Constante (Gran Hotel Manzana Kempinski)": "Gran Hotel Manzana Kempinski San Rafael Havana",
+      "Swimming Pool Terrace and Bar El Surtidor (Gran Hotel Manzana Kempinski)": "Gran Hotel Manzana Kempinski San Rafael Havana",
+      "El Arsenal Lobby Lounge and Bar (Gran Hotel Manzana Kempinski)": "Gran Hotel Manzana Kempinski San Rafael Havana",
+      "Hotel Nacional de Cuba": "Hotel Nacional de Cuba Calle 21 y O Vedado Havana",
+      "Comedor de Aguiar (Hotel Nacional de Cuba)": "Hotel Nacional de Cuba Calle 21 y O Vedado Havana",
+      "La Barraca (Hotel Nacional de Cuba)": "Hotel Nacional de Cuba Calle 21 y O Vedado Havana",
+      "Rooftop Bar Capablanca (Hotel Nacional de Cuba)": "Hotel Nacional de Cuba Calle 21 y O Vedado Havana",
+      "El Rincón del Cine (Hotel Nacional de Cuba)": "Hotel Nacional de Cuba Calle 21 y O Vedado Havana",
+      "Café Bohemia": "Café Bohemia San Ignacio 364 Plaza Vieja Havana"
+    },
+    "summary": "Old Havana museums, heritage houses and galleries run by the Office of the Historian, with hotel restaurants, bars and a Plaza Vieja café checked against their own websites.",
+    "highlights": [
+      "Museo de la Ciudad",
+      "Castillo de la Real Fuerza",
+      "Museo de Arte Colonial",
+      "Hotel Nacional de Cuba"
+    ],
+    "tip": "The Office of the Historian's directory lists Tuesday-to-Sunday hours and no Monday hours for Museo de la Ciudad, Castillo de la Real Fuerza and Museo de Arte Colonial, so plan those visits for Tuesday to Sunday.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "No Monday hours at the main museums",
+        "copy": "The Office of the Historian's directory lists Tuesday-to-Sunday hours and no Monday hours for Museo de la Ciudad, Castillo de la Real Fuerza and Museo de Arte Colonial. Casa de las Tejas Verdes in Miramar lists weekday hours only, Monday to Friday."
+      },
+      {
+        "label": "Tickets",
+        "value": "600 MN for foreign visitors",
+        "copy": "The directory lists entry to Castillo de la Real Fuerza and Museo de Arte Colonial at 600 MN for foreign visitors, and a guided visit at Museo de Arte Colonial at 960 MN. These prices come from undated directory pages."
+      },
+      {
+        "label": "Dress code",
+        "value": "Smart casual at the Kempinski bars",
+        "copy": "Gran Hotel Manzana Kempinski lists smart casual dress for Bar Constante and El Arsenal Lobby Lounge and Bar, and casual dress for Confluencias and the San Cristobal Panoramic Restaurant."
+      },
+      {
+        "label": "Renovations",
+        "value": "Check Hotel Nacional outlets",
+        "copy": "Hotel Nacional de Cuba says La Veranda is under renovation, with Standard Room guests taking breakfast in the 1930 Hall, and that the Churchill Bar is closed for renovation."
+      }
+    ],
+    "dek": "Plan Old Havana's museums for Tuesday to Sunday, and keep evenings for the hotel bars and dining rooms that publish their hours.",
+    "intro": [
+      "Old Havana's museums are run by the Office of the Historian (OHC), and its online directory is a practical planning tool for you. It lists Museo de la Ciudad on Tacón between Obispo and O'Reilly, Castillo de la Real Fuerza on O'Reilly, and Museo de Arte Colonial on San Ignacio by Plaza de la Catedral, each with Tuesday-to-Sunday hours and no Monday hours. The castle and the colonial art museum show an entry price of 600 MN for foreign visitors, and Museo de Arte Colonial lists a separate guided-visit fee. Treat these as directory figures, since the pages are undated.",
+      "A short walk away, Museo Casa de África on Obrapía has reopened after restoration, and the OHC says it is again receiving the public with a reorganised collection, including a new room dedicated to Fernando Ortiz. On Plaza Vieja, the former Palace of the Counts of Jaruco hosts the group exhibition Crisálida from 26 November to 4 January, while Casa Oswaldo Guayasamín on Obrapía shows Axiomática íntima from 11 November to 30 December. On the Malecón, the Centro Hispanoamericano de Cultura shows the exhibition Paredón from 3 December to 4 January.",
+      "For food and drinks, two hotels publish the clearest schedules. Gran Hotel Manzana Kempinski on San Rafael Street lists breakfast at Confluencias from 07:00, lunch and dinner at the San Cristobal Panoramic Restaurant, and Bar Constante, which faces El Floridita and stays open until 03:00 from Tuesday to Sunday. Bar Constante and El Arsenal Lobby Lounge and Bar ask for smart casual dress. In Vedado, Hotel Nacional de Cuba lists dinner at Comedor de Aguiar from 7:00 p.m. and the Capablanca rooftop bar from 7:00 p.m. to 2:00 a.m.",
+      "For a slower start, Café Bohemia on Plaza Vieja describes Italian espresso made with Cuban coffee and fresh pastries, though its site gives no hours. Further out, Museo Napoleónico in Vedado lists Tuesday-to-Saturday hours with a short Sunday morning, Casa de las Tejas Verdes in Miramar opens on weekdays, and the Quinta de los Molinos garden on Avenida Salvador Allende has what the OHC calls Cuba's first butterfly house. Hotel Nacional notes that La Veranda and the Churchill Bar are closed for renovation, so check before you plan around them."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at Museo de la Ciudad and Castillo de la Real Fuerza, then walk to Museo de Arte Colonial on Plaza de la Catedral, all listed with Tuesday-to-Sunday hours."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Confluencias in Gran Hotel Manzana Kempinski, listed daily from 07:00 to 11:00, or an espresso and pastry at Café Bohemia on Plaza Vieja."
+      ],
+      [
+        "Before booking",
+        "Avoid Mondays for Museo de la Ciudad, Castillo de la Real Fuerza and Museo de Arte Colonial, which list no Monday hours, and pack smart casual clothes for Bar Constante."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Most museum hours and prices come from the Office of the Historian's online directory, whose pages are undated (footer © 2025; some prices still in CUC), so they are attributed rather than presented as current; operating evidence for those venues comes from dated 2026 OHC cartelera and news pages. Most exhibition pages give day and month without a year; the year comes from the cartelera listing dates. Hotel Nacional de Cuba gives conflicting cabaret days (Friday to Sunday on its home page, Saturday to Tuesday on its restaurants page), so the cabaret is not described. San Cristobal Panoramic Restaurant lists lunch as \"12:00-03:00\", likely a typo. Café Bohemia, Teatro Martí, Quinta de los Molinos, Casa Eusebio Leal and Casa Titón y Mirtha publish no hours. Havana's independent paladares mostly have no official websites, so none could be confirmed. Sites that could not be read: Museo Nacional de Bellas Artes (HTTP 500 and certificate mismatch), Casa de las Américas and Palacio del Segundo Cabo (certificate errors), Fábrica de Arte Cubano, Acuario Nacional, Habaguanex, Dulcería Bianchini and Mediterráneo Havana (DNS failures), Ballet Nacional de Cuba (connection refused), El Floridita (HTTP 522), and Iberostar and Meliá hotel pages (HTTP 403). The December 2026 OHC agenda PDF could not be text-extracted.",
+  "injectionLikeText": []
+}
