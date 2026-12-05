@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 141.
+- Source-verified (complete dated evidence format): 142.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 296.
-- Published destinations: 213; country hubs: 20; sitemap URLs: 242.
+- Held back: 295.
+- Published destinations: 214; country hubs: 20; sitemap URLs: 243.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -298,7 +298,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Luxor, Egypt | luxor | source-verified | source-checked | 18 | 46 | 15 | 15 | None |
 | Lyon, France | lyon | source-verified | source-checked | 25 | 47 | 15 | 15 | None |
 | Maasai Mara, Kenya | maasai-mara | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
-| Macau, China | macau | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Macau, China | macau | source-verified | source-checked | 28 | 46 | 15 | 15 | None |
 | Machu Picchu, Peru | machu-picchu | classifier-passed | not-reviewed | 0 | 8 | 15 | 4 | None |
 | Madagascar, Madagascar | madagascar | classifier-passed | not-reviewed | 0 | 5 | 15 | 3 | None |
 | Madeira, Portugal | madeira | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |

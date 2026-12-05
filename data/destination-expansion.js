@@ -14793,4 +14793,113 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Macau, China: source review of 2026-12-05 (docs/content-research/macau-2026-12-05.md).
+  {
+    const cityKey = "Macau, China";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Ruins of St. Paul's","Macao Museum","Guia Fortress","Macau Tower"],
+      bestFirstTimers: ["Ruins of St. Paul's","Macao Museum","Macau Tower","Taipa Houses"],
+      bestRestaurants: ["Robuchon au Dôme","The Eight","Lai Heen","Antonio"],
+      bestBudget: ["Macao Museum","Taipa Houses","Mount Fortress Corridor","Gourmet Pavilion (Wynn Palace)"],
+      bestLuxury: ["Robuchon au Dôme","Chef Tam's Seasons","8½ Otto e Mezzo BOMBANA","Estuary by Vicky Cheng"],
+      bestCouples: ["360 Cafe","Wing Lei Bar (Wynn Palace)","Estuary by Vicky Cheng","Guia Fortress"],
+      bestKids: ["Macao Science Center","Macao Grand Prix Museum","Macau Tower","Gourmet Pavilion (Wynn Palace)"],
+      bestSolo: ["Macao Museum of Art","Mount Fortress Corridor","Round-The-Clock Coffee Shop (Grand Lisboa)","Long Bar (Raffles at Galaxy Macau)"],
+      bestUnique: ["Macao Grand Prix Museum","360 Cafe","Taipa Houses","Macao Museum of Art"],
+      bestBreakfast: ["Café de Paris Monte-Carlo (Galaxy Macau)","Quente! A Sichuan Bistrô (Wynn Macau)","Round-The-Clock Coffee Shop (Grand Lisboa)"],
+      bestLunch: ["Wing Lei (Wynn Macau)","Lai Heen","Tromba Rija","Gourmet Pavilion (Wynn Palace)"],
+      bestDinner: ["The Eight","Chef Tam's Seasons","Antonio","Tromba Rija"],
+      bestCocktails: ["Long Bar (Raffles at Galaxy Macau)","Wing Lei Bar (Wynn Palace)","Lotus Lounge (Grand Lisboa)","8½ Otto e Mezzo BOMBANA"],
+      bestBakeries: ["Lord Stow's Bakery Café (The Venetian Macao)","Patisserie (Macau Tower)","Gourmet Pavilion (Wynn Palace)"],
+      bestCoffee: ["Round-The-Clock Coffee Shop (Grand Lisboa)","Patisserie (Macau Tower)","Café de Paris Monte-Carlo (Galaxy Macau)","Lotus Lounge (Grand Lisboa)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Ruins of St. Paul's": "Ruins of St. Paul's Company of Jesus Square Macau",
+      "Macao Museum": "Macao Museum 112 Largo do Museu de Macau Macau",
+      "Guia Fortress": "Guia Fortress Guia Hill Macau",
+      "Macau Tower": "Macau Tower Largo da Torre de Macau Macau",
+      "Taipa Houses": "Taipa Houses Avenida da Praia Taipa Macau",
+      "Robuchon au Dôme": "Robuchon au Dôme Grand Lisboa Avenida de Lisboa Macau",
+      "The Eight": "The Eight Grand Lisboa Avenida de Lisboa Macau",
+      "Lai Heen": "Lai Heen The Ritz-Carlton Macau Galaxy Resort Cotai Macau",
+      "Antonio": "Antonio 18-A Rua dos Clerigos Taipa Macau",
+      "Mount Fortress Corridor": "Mount Fortress Corridor Caminho dos Artilheiros Macau",
+      "Gourmet Pavilion (Wynn Palace)": "Gourmet Pavilion Wynn Palace Avenida da Nave Desportiva Cotai Macau",
+      "Chef Tam's Seasons": "Chef Tam's Seasons Wynn Palace Avenida da Nave Desportiva Cotai Macau",
+      "8½ Otto e Mezzo BOMBANA": "8½ Otto e Mezzo BOMBANA Galaxy Resort Cotai Macau",
+      "Estuary by Vicky Cheng": "Estuary by Vicky Cheng Capella at Galaxy Macau Cotai Macau",
+      "360 Cafe": "360 Cafe Macau Tower Largo da Torre de Macau Macau",
+      "Wing Lei Bar (Wynn Palace)": "Wing Lei Bar Wynn Palace Avenida da Nave Desportiva Cotai Macau",
+      "Macao Science Center": "Macao Science Center Avenida Dr. Sun Yat-Sen Macau",
+      "Macao Grand Prix Museum": "Macao Grand Prix Museum 431 Rua de Luís Gonzaga Gomes Macau",
+      "Macao Museum of Art": "Macao Museum of Art Avenida Xian Xing Hai Macau",
+      "Round-The-Clock Coffee Shop (Grand Lisboa)": "Round-The-Clock Coffee Shop Grand Lisboa Avenida de Lisboa Macau",
+      "Long Bar (Raffles at Galaxy Macau)": "Long Bar Raffles at Galaxy Macau Cotai Macau",
+      "Café de Paris Monte-Carlo (Galaxy Macau)": "Café de Paris Monte-Carlo Galaxy Resort Cotai Macau",
+      "Quente! A Sichuan Bistrô (Wynn Macau)": "Quente A Sichuan Bistro Wynn Macau Rua Cidade de Sintra Macau",
+      "Wing Lei (Wynn Macau)": "Wing Lei Wynn Macau Rua Cidade de Sintra Macau",
+      "Tromba Rija": "Tromba Rija Macau Tower Largo da Torre de Macau Macau",
+      "Lotus Lounge (Grand Lisboa)": "Lotus Lounge Grand Lisboa Avenida de Lisboa Macau",
+      "Lord Stow's Bakery Café (The Venetian Macao)": "Lord Stow's Bakery Café The Venetian Macao Cotai Macau",
+      "Patisserie (Macau Tower)": "Patisserie Macau Tower Largo da Torre de Macau Macau"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Macau" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Macau's heritage sites, museums and Macau Tower, with breakfast spots, Cantonese and Portuguese dinners, bakeries and cocktail bars across the peninsula, Taipa and Cotai, checked against their own websites or the government bodies that run them.";
+    cityGuide.highlights = ["Ruins of St. Paul's","Macao Museum","Guia Fortress","Macau Tower"];
+    cityGuide.tip = "Plan around closing days: the Macao Museum, Macao Museum of Art and Taipa Houses close on Mondays, the Macao Grand Prix Museum on Tuesdays and the Macao Science Center on Thursdays.";
+    data.destinationFacts[cityKey] = "Plan around closing days: the Macao Museum, Macao Museum of Art and Taipa Houses close on Mondays, the Macao Grand Prix Museum on Tuesdays and the Macao Science Center on Thursdays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Macau's heritage sites, museums and Macau Tower, with breakfast spots, Cantonese and Portuguese dinners, bakeries and cocktail bars across the peninsula, Taipa and Cotai, checked against their own websites or the government bodies that run them.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Monday, Tuesday, Thursday",
+        "copy": "The Macao Museum, Macao Museum of Art and Taipa Houses close on Mondays, the Macao Grand Prix Museum on Tuesdays and the Macao Science Center on Thursdays. The Museum of Sacred Art and Crypt at the Ruins of St. Paul's closes on Tuesdays from 14:00."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Date-specific tickets",
+        "copy": "Macau Tower observation deck tickets are non-transferable and must be used on the date you select. The Eight requires reservations at least one day in advance, and Robuchon au Dôme takes a deposit for online bookings."
+      },
+      {
+        "label": "Walk-ins and free entry",
+        "value": "Free Tuesdays",
+        "copy": "The Macao Museum is free on Tuesdays and on the 15th of each month, and Taipa Houses is always free. At Wynn Palace's Gourmet Pavilion, open Wednesday to Monday, you can walk in or queue for a Food Hall table."
+      },
+      {
+        "label": "Age and dress rules",
+        "value": "Smart casual",
+        "copy": "Robuchon au Dôme welcomes children aged 10 or above and asks for smart casual dress, with ankle-length trousers for men. Wing Lei Bar and Lotus Lounge admit guests aged 18 or above, and Macau Tower requires children under 11 to be with an adult holding a valid ticket."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Anchor your days on the historic peninsula around museum closing days, then book Cotai and Grand Lisboa dinners ahead.",
+      intro: [
+        "This guide covers Macau's historic peninsula, Taipa and Cotai, using only places whose own websites, or the government bodies that run them, could be read. Start at the Ruins of St. Paul's on Company of Jesus Square, where the Cultural Affairs Bureau lists the ruins and the Museum of Sacred Art and Crypt as open 09:00–18:00, with no admission after 17:30; the museum and crypt close on Tuesdays from 14:00. Guia Fortress, on Guia Hill, lists 09:00–18:00 for the fortress and 10:00–17:00 for its chapel.",
+        "The Macao Museum, at 112 Largo do Museu de Macau, opens 10:00–18:00 and closes on Mondays; adult admission is MOP 15, and entry is free on Tuesdays and on the 15th of each month. Its exhibition on Wu Zetian and Shendu Luoyang runs until 28 February 2027. The Macao Museum of Art on Avenida Xian Xing Hai opens 10:00–19:00 and also closes on Mondays. It shows Parallel Stories: Lineage of Jade – The Art of Pan Yuliang until 28 February 2027, and Timeless Bloom joins it from 12 December 2026. Taipa Houses closes on Mondays too, and entry is free.",
+        "If you are travelling with children, the Macao Science Center on Avenida Dr. Sun Yat-Sen opens 10:00–18:00 and closes on Thursdays. The Macao Grand Prix Museum at 431 Rua de Luís Gonzaga Gomes keeps the same hours but closes on Tuesdays. At Macau Tower the observation deck opens 10:00–20:00. Tickets must be used on the date you choose, and children under 11 need an adult with a valid ticket. The revolving 360 Cafe on the 60th floor serves lunch and dinner buffets and an afternoon tea set, while Tromba Rija on the ground floor serves Portuguese food daily.",
+        "Book the big tables ahead. The Eight at Grand Lisboa asks for reservations at least one day in advance and closes on Mondays. Robuchon au Dôme, on the 43rd floor, closes on Tuesdays and Wednesdays and welcomes children aged 10 or above. In Cotai, Lai Heen at The Ritz-Carlton Macau closes on Mondays, and Wynn Palace's Gourmet Pavilion food hall, open Wednesday to Monday, lets you walk in or queue for a table. For drinks, Long Bar at Raffles at Galaxy Macau opens 18:00–01:00 Tuesday to Sunday, and Wing Lei Bar admits guests aged 18 or over."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair the Ruins of St. Paul's with the Macao Museum, avoiding Mondays, when the museum closes."
+        ],
+        [
+          "A slower morning",
+          "Café de Paris Monte-Carlo at Galaxy Macau serves breakfast and brunch from 7:00 to 15:00, and the Round-The-Clock Coffee Shop at Grand Lisboa is open 24 hours."
+        ],
+        [
+          "Before booking",
+          "The Eight needs reservations at least one day ahead and closes on Mondays, while Robuchon au Dôme closes on Tuesdays and Wednesdays."
+        ]
+      ],
+      trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

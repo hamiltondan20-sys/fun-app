@@ -1,0 +1,910 @@
+{
+  "city": "Macau, China",
+  "checkedOn": "2026-12-05",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Ruins of St. Paul's",
+      "kind": "landmark",
+      "url": "https://culture.dscd.gov.mo/en/StPaul",
+      "sourceType": "official public operator (Macao SAR Culture and Sports Bureau / Cultural Affairs Bureau)",
+      "address": "Address: Company of Jesus Square.",
+      "operatingEvidence": "Current government venue page publishes visiting hours for the ruins, the Sacred Art Museum and Crypt, and the Church of Mater Dei façade (\"24 hours\"); the museum and crypt are \"Closed on Tuesdays, from 14:00 onwards.\"",
+      "hours": "Ruins of St. Paul's College: \"09:00-18:00 (No admission after 17:30)\"; Sacred Art Museum and Crypt: \"09:00-18:00 (No admission after 17:30)\", \"Closed on Tuesdays, from 14:00 onwards\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Guia Fortress",
+      "kind": "landmark",
+      "url": "https://culture.dscd.gov.mo/en/GuiaFortress",
+      "sourceType": "official public operator (Macao SAR Culture and Sports Bureau / Cultural Affairs Bureau)",
+      "address": "Address: Guia Hill.",
+      "operatingEvidence": "Current government venue page lists visiting hours for the fortress, information centre and chapel, describing the site as \"Situated on the peak of Guia Hill – the highest point of Macao Peninsular.\"",
+      "hours": "Fortress and Information Centre: \"09:00-18:00 (No admission after 17:30)\"; Chapel: \"10:00-17:00\"; no closing day stated",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mount Fortress Corridor",
+      "kind": "scenic",
+      "url": "https://culture.dscd.gov.mo/en/MountFortressCorridor",
+      "sourceType": "official public operator (Macao SAR Culture and Sports Bureau / Cultural Affairs Bureau)",
+      "address": "Address: Caminho dos Artilheiros, Beco dos Artilheiros",
+      "operatingEvidence": "Current government venue page publishes opening hours of \"7am - 7pm\".",
+      "hours": "\"Opening hours: 7am - 7pm\"; no closing day stated",
+      "confidence": "medium"
+    },
+    {
+      "name": "Macao Museum",
+      "kind": "museum",
+      "url": "https://www.macaumuseum.gov.mo/visit/access",
+      "sourceType": "official public operator (Macao SAR Cultural Affairs Bureau museum site)",
+      "address": "澳門博物館前地112號 (112 Largo do Museu de Macau)",
+      "operatingEvidence": "Home page lists the current exhibition on Wu Zetian and Shendu Luoyang, \"2026-09-24 ~ 2027-02-28\", and 2026 notices; visitor page publishes hours and prices (adult \"澳門幣15.00\").",
+      "hours": "\"上午10時至下午6時\" (10:00–18:00, ticket sales stop 17:30); \"逢星期一休館\" (closed Mondays, open on public holidays); free on Tuesdays and the 15th of each month",
+      "confidence": "high"
+    },
+    {
+      "name": "Macao Museum of Art",
+      "kind": "museum",
+      "url": "https://www.mam.gov.mo/en/",
+      "sourceType": "official public operator (Macao SAR Cultural Affairs Bureau museum site)",
+      "address": "Address: Av. Xian Xing Hai, Macao (contact page https://www.mam.gov.mo/en/list/55/)",
+      "operatingEvidence": "Lists current exhibitions including \"Parallel Stories: Lineage of Jade – The Art of Pan Yuliang\" (27 November 2026 to 28 February 2027) and \"Timeless Bloom: Botanical Treasures of the Forbidden City and Macao\" (12 December 2026 to 7 March 2027).",
+      "hours": "\"10am – 7pm (last entry at 6:30pm).\" \"Closed on Mondays and open on public holidays.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Taipa Houses",
+      "kind": "museum",
+      "url": "https://culture.dscd.gov.mo/cn/housesmuseum",
+      "sourceType": "official public operator (Macao SAR Culture and Sports Bureau / Cultural Affairs Bureau)",
+      "address": "澳門氹仔海邊馬路 (Avenida da Praia, Taipa; stated for the Casa de Recepções section)",
+      "operatingEvidence": "Current government museum page publishes hours, a Monday closing day and \"免費入場\" (free admission). No dated 2026 notice specific to the houses.",
+      "hours": "\"上午10時至下午7時，下午6時30分停止入場\" (10:00–19:00, last entry 18:30); \"逢星期一休息\" (closed Mondays); the reception house section separately lists 10:00-22:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Macao Science Center",
+      "kind": "museum",
+      "url": "https://www.msc.org.mo/zh/article-detail/9/open-time",
+      "sourceType": "operator's own site (Macao Science Center Ltd)",
+      "address": "澳門孫逸仙大馬路澳門科學館 (Macao Science Center, Avenida Dr. Sun Yat-Sen)",
+      "operatingEvidence": "Home page lists current programmes such as the \"科技探究樂園\" exhibition (2026-11-20 to 2026-12-12) and planetarium events in December 2026.",
+      "hours": "\"星期一至日早上十時至下午六時\" (10:00–18:00); \"逢星期四及農曆年除夕休館，公眾假期照常開放\" (closed Thursdays and Lunar New Year's Eve, open on public holidays)",
+      "confidence": "high"
+    },
+    {
+      "name": "Macao Grand Prix Museum",
+      "kind": "museum",
+      "url": "https://mgpm.macaotourism.gov.mo/",
+      "sourceType": "official public operator (Macao Government Tourism Office, which runs the museum)",
+      "address": "澳門高美士街431號 (431 Rua de Luís Gonzaga Gomes)",
+      "operatingEvidence": "Notices dated 2026-11-26 and 2026-11-06, including a new exhibition area for racing month; the second-floor motorcycle exhibit is closed 2–8 December 2026 for maintenance.",
+      "hours": "\"星期一至日上午10時至下午6時（最後入場時間下午5時30分）\"; \"逢星期二休館\" (closed Tuesdays)",
+      "confidence": "high"
+    },
+    {
+      "name": "Macau Tower",
+      "kind": "scenic",
+      "url": "https://www.macautower.com.mo/observation-deck",
+      "sourceType": "operator's own site (Macau Tower Convention & Entertainment Centre)",
+      "address": "Largo da Torre de Macau, Macau (contact page https://www.macautower.com.mo/contact-us)",
+      "operatingEvidence": "Ticket offers dated \"01 Dec 2026 – 31 Dec 2026\" and resident promotions from \"1 December 2026 to 28 February 2027\"; adult on-site ticket \"MOP 208\".",
+      "hours": "\"Observation Deck (Levels 58 and 61): 10:00 to 20:00\"; \"180 Lounge (Level 59): 12:00 to 20:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "360 Cafe",
+      "kind": "meal",
+      "url": "https://www.macautower.com.mo/en/dining/360-cafe/",
+      "sourceType": "operator's own site (Macau Tower Convention & Entertainment Centre)",
+      "address": "Location: 60/F, Macau Tower Convention & Entertainment Centre (Largo da Torre de Macau)",
+      "operatingEvidence": "Revolving café; 25th anniversary dinner buffet offer \"From 1 November until 20 December 2026\" and Christmas prices for 24–26 and 31 December 2026.",
+      "hours": "Monday to Sunday: lunch buffet \"11:30 - 13:00 | 13:30 - 15:00\"; afternoon tea \"15:30 - 17:30\"; dinner buffet \"18:30 - 22:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Tromba Rija",
+      "kind": "meal",
+      "url": "https://www.macautower.com.mo/en/dining/tromba-rija/",
+      "sourceType": "operator's own site (Macau Tower Convention & Entertainment Centre)",
+      "address": "G/F, Macau Tower Convention & Entertainment Centre (Largo da Torre de Macau)",
+      "operatingEvidence": "Portuguese restaurant with a Christmas family-style menu \"From 1 December 2026 until 1 January 2027\" and dated December 2026 buffets.",
+      "hours": "\"Monday - Sunday 12:00 - 22:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Patisserie (Macau Tower)",
+      "kind": "bakery",
+      "url": "https://www.macautower.com.mo/en/dining/patisserie/",
+      "sourceType": "operator's own site (Macau Tower Convention & Entertainment Centre)",
+      "address": "Location: Patisserie, LG Floor, Macau Tower (Largo da Torre de Macau)",
+      "operatingEvidence": "Current outlet page lists \"European quality breads, cakes, pastries, desserts, coffee\" with published hours; 2026 copyright and a current Christmas takeaway banner.",
+      "hours": "\"Opening Hours: 10:00 - 19:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Robuchon au Dôme",
+      "kind": "meal",
+      "url": "https://www.grandlisboa.com/en/restaurants-n-bars/robuchon-au-dome",
+      "sourceType": "operator's own site (Grand Lisboa Hotel)",
+      "address": "43/F, Grand Lisboa, Avenida de Lisboa, Macau (street from https://www.grandlisboa.com/en/getting-here)",
+      "operatingEvidence": "Lists \"three MICHELIN Stars\" from 2009 to 2026, a Christmas feast on 24 and 25 December 2026 and online booking with a deposit.",
+      "hours": "\"Lunch: 12:00 p.m. to 2:30 p.m.\"; \"Dinner: 6:30 p.m. to 10:30 p.m.\"; closed Tuesdays and Wednesdays",
+      "confidence": "high"
+    },
+    {
+      "name": "The Eight",
+      "kind": "meal",
+      "url": "https://www.grandlisboa.com/en/restaurants-n-bars/the-eight",
+      "sourceType": "operator's own site (Grand Lisboa Hotel)",
+      "address": "2/F, Grand Lisboa, Avenida de Lisboa, Macau",
+      "operatingEvidence": "Cites \"two MICHELIN Stars from the MICHELIN Guide Hong Kong and Macau 2026\"; \"Reservations are required at least one day in advance.\"",
+      "hours": "\"Lunch: 11:30 a.m. to 3:00 p.m.\"; \"Dinner: 6:00 p.m. to 10:00 p.m.\"; \"(Closed on Mondays)\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Round-The-Clock Coffee Shop (Grand Lisboa)",
+      "kind": "cafe",
+      "url": "https://www.grandlisboa.com/en/restaurants-n-bars/round-the-clock-coffee-shop",
+      "sourceType": "operator's own site (Grand Lisboa Hotel)",
+      "address": "U2/F, Grand Lisboa, Avenida de Lisboa, Macau",
+      "operatingEvidence": "\"Open 24 hours daily\", serving dim sum, Macanese dishes, cakes and coffee, with breakfast and midnight menus (menu files coded 2026).",
+      "hours": "\"24 hours\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Lotus Lounge (Grand Lisboa)",
+      "kind": "bar",
+      "url": "https://www.grandlisboa.com/en/restaurants-n-bars/lotus-lounge",
+      "sourceType": "operator's own site (Grand Lisboa Hotel)",
+      "address": "G/F, Grand Lisboa, Avenida de Lisboa, Macau",
+      "operatingEvidence": "Current venue page offers \"a cocktail or an exquisite glass of wine\" with light bites; \"Aged 18 or above are welcome.\"",
+      "hours": "\"9:00 a.m. to 7:00 p.m.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Wing Lei (Wynn Macau)",
+      "kind": "meal",
+      "url": "https://www.wynnresortsmacau.com/en/wynn-macau/dining/wing-lei",
+      "sourceType": "operator's own site (Wynn Resorts Macau)",
+      "address": "\"Wing Lei is located on G/F, Wynn Macau\"; Rua Cidade de Sintra, NAPE, Macau",
+      "operatingEvidence": "Cantonese restaurant with seasonal and white truffle menus (files coded 2026) and \"Wine Spectator 2026\" award; booking by phone +853 8986 3663.",
+      "hours": "Lunch Monday to Saturday \"11:30 am to 3:00 pm\", Sunday and public holidays \"10:30 am to 3:30 pm\"; dinner \"6:00 pm to 11:00 pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Quente! A Sichuan Bistrô (Wynn Macau)",
+      "kind": "meal",
+      "url": "https://www.wynnresortsmacau.com/en/wynn-macau/dining/quente-a-sichuan-bistro",
+      "sourceType": "operator's own site (Wynn Resorts Macau)",
+      "address": "Wynn Macau, Rua Cidade de Sintra, NAPE, Macau",
+      "operatingEvidence": "Current page lists breakfast and à la carte service, \"Diners of all ages are welcome\", with menu files coded 2026.",
+      "hours": "Breakfast \"7:00 am to 11:00 am\"; à la carte \"11:00 am to 11:00 pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Wing Lei Bar (Wynn Palace)",
+      "kind": "bar",
+      "url": "https://www.wynnresortsmacau.com/en/wynn-palace/dining/wing-lei-bar",
+      "sourceType": "operator's own site (Wynn Resorts Macau)",
+      "address": "Wynn Palace, Avenida da Nave Desportiva, Cotai, Macau",
+      "operatingEvidence": "Christmas cocktails menu \"December 1, 2026 to January 1, 2027\"; \"SCMP 100 Top Tables 2026 Guide\".",
+      "hours": "Daily \"5:00 pm to 1:00 am\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Chef Tam's Seasons",
+      "kind": "meal",
+      "url": "https://www.wynnresortsmacau.com/en/wynn-palace/dining/chef-tams-seasons",
+      "sourceType": "operator's own site (Wynn Resorts Macau)",
+      "address": "\"G/F, North Esplanade, Wynn Palace in Cotai\"; Avenida da Nave Desportiva, Cotai, Macau",
+      "operatingEvidence": "Lists \"Two MICHELIN Stars\" and \"SCMP 100 Top Tables 2026 Guide\" with current lunch and dinner hours.",
+      "hours": "Lunch \"12:00 pm to 3:00 pm\"; dinner \"5:30 pm to 10:30 pm\"; no closing day stated",
+      "confidence": "high"
+    },
+    {
+      "name": "Gourmet Pavilion (Wynn Palace)",
+      "kind": "market",
+      "url": "https://www.wynnresortsmacau.com/en/wynn-palace/dining/gourmet-pavilion",
+      "sourceType": "operator's own site (Wynn Resorts Macau)",
+      "address": "\"Right of the South Atrium\", Wynn Palace, Avenida da Nave Desportiva, Cotai, Macau",
+      "operatingEvidence": "Food hall of 17 outlets, including the \"Buns & Bubbles・Bakery\"; Food Hall guests can \"walk in or queue for a table\". Only a 2026 copyright date.",
+      "hours": "Wednesday to Monday: Food Hall \"11:30 am–10:30 pm\"; seated restaurants lunch 11:30 am–2:30 pm, dinner 5:30–10:30 pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lai Heen",
+      "kind": "meal",
+      "url": "https://www.galaxymacau.com/dining/restaurants/lai-heen/",
+      "sourceType": "operator's own site (Galaxy Macau)",
+      "address": "\"The Ritz-Carlton Macau, 51/F\"; Galaxy Resort, Cotai, Macau (https://www.galaxymacau.com/contact-us/)",
+      "operatingEvidence": "\"1-Michelin-starred Restaurant\" (2026), \"Forbes Travel Guide 2026 - Five-Star Award\".",
+      "hours": "Lunch \"Tuesday to Friday: 12:00 – 15:00; Saturday to Sunday: 11:30 – 13:00 and 13:30 – 15:00\"; dinner \"Tuesday to Sunday: 18:00 – 22:00\"; \"(Closed on Monday)\"",
+      "confidence": "high"
+    },
+    {
+      "name": "8½ Otto e Mezzo BOMBANA",
+      "kind": "meal",
+      "url": "https://www.galaxymacau.com/dining/restaurants/8-1-2-otto-e-mezzo-bombana/",
+      "sourceType": "operator's own site (Galaxy Macau)",
+      "address": "\"1031, 1/F, Galaxy Resort (take the escalator at The Ritz-Carlton Café)\"; Galaxy Resort, Cotai, Macau",
+      "operatingEvidence": "2026 Michelin star, \"A Night of Italian Excellence\" dinner on 5 December 2026 and special services on 30 and 31 December.",
+      "hours": "Lunch \"12:00 – 15:00 (Friday to Monday)\"; dinner \"18:00 – 23:00 (Thursday to Monday)\"; bar same sessions",
+      "confidence": "high"
+    },
+    {
+      "name": "Estuary by Vicky Cheng",
+      "kind": "meal",
+      "url": "https://www.galaxymacau.com/dining/restaurants/estuary-vicky-cheng/",
+      "sourceType": "operator's own site (Galaxy Macau)",
+      "address": "\"G/F, Capella at Galaxy Macau\"; Galaxy Resort, Cotai, Macau",
+      "operatingEvidence": "French restaurant citing \"Black Pearl Master Chef Award 2026\" and \"No. 2 at Asia's 50 Best Restaurants 2026\"; menus uploaded November 2026.",
+      "hours": "\"18:00 – 22:30, Tuesday to Saturday\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Botanica (Capella at Galaxy Macau)",
+      "kind": "meal",
+      "url": "https://www.galaxymacau.com/dining/restaurants/botanica/",
+      "sourceType": "operator's own site (Galaxy Macau)",
+      "address": "\"1F, Capella at Galaxy Macau\"; Galaxy Resort, Cotai, Macau",
+      "operatingEvidence": "\"Reimagined international comfort food\"; menus dated October 2026 and a \"Soirée de la Truffe\" offer on 12 December 2026.",
+      "hours": "Breakfast 7:00–14:00 (hotel guests only); lunch, afternoon tea and dinner later in the day (times not quoted)",
+      "confidence": "high"
+    },
+    {
+      "name": "Café de Paris Monte-Carlo (Galaxy Macau)",
+      "kind": "cafe",
+      "url": "https://www.galaxymacau.com/dining/restaurants/cafe-de-paris/",
+      "sourceType": "operator's own site (Galaxy Macau)",
+      "address": "\"Galaxy Resort, G/F, G003\", Cotai, Macau",
+      "operatingEvidence": "Breakfast and brunch with coffee, cake and cocktails; semi-buffet breakfast menu file dated 8 November 2026.",
+      "hours": "\"7:00 – 15:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Long Bar (Raffles at Galaxy Macau)",
+      "kind": "bar",
+      "url": "https://www.galaxymacau.com/dining/restaurants/long-bar/",
+      "sourceType": "operator's own site (Galaxy Macau)",
+      "address": "\"Raffles at Galaxy Macau\"; Galaxy Resort, Cotai, Macau",
+      "operatingEvidence": "Gin bar serving \"expertly made classic cocktails\" including the Macau Sling; menu dated August 2026.",
+      "hours": "\"18:00 – 01:00, Tuesday to Sunday\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Antonio",
+      "kind": "meal",
+      "url": "https://www.antoniomacau.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Rua dos Clerigos No.18-A – 18-B, Taipa, Macau\"",
+      "operatingEvidence": "Current site publishes daily hours and reservations (\"Tel: (853) 2888 8668\", reservations@antoniomacau.com); only a 2026 copyright date.",
+      "hours": "\"Monday – Sunday: 11:00 am – 10:00 pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lord Stow's Bakery Café (The Venetian Macao)",
+      "kind": "bakery",
+      "url": "https://www.venetianmacao.com/restaurants/lord-stow-bakery-cafe.html",
+      "sourceType": "operator's venue page (The Venetian Macao)",
+      "address": "\"Shop 308 & 870, Level 3, The Venetian Macao\", Cotai",
+      "operatingEvidence": "Current resort listing publishes the branch's location and hours; no dated 2026 content.",
+      "hours": "\"10:00am – 10:30pm\"",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Mandarin's House",
+      "reason": "Official page (Cultural Affairs Bureau) publishes hours (closed Wednesdays) but the address field is blank and there is no dated current content.",
+      "url": "https://www.wh.mo/mandarinhouse/"
+    },
+    {
+      "name": "Lord Stow's Bakery (Coloane original)",
+      "reason": "Official home page shows no address or hours; the contact page returned 404.",
+      "url": "https://www.lordstow.com/"
+    },
+    {
+      "name": "Koi Kei Bakery",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.koikei.com/"
+    },
+    {
+      "name": "Jade Dragon (City of Dreams)",
+      "reason": "City of Dreams dining site refused automated reading (HTTP 403).",
+      "url": "https://www.cityofdreamsmacau.com/en/dining"
+    },
+    {
+      "name": "Cuppa Coffee (Studio City)",
+      "reason": "Official page refused automated reading (HTTP 403).",
+      "url": "https://www.studiocity-macau.com/en/dining/cuppacoffee"
+    },
+    {
+      "name": "Restaurante Litoral",
+      "reason": "Official domain did not resolve (DNS failure); not evidence of closure.",
+      "url": "https://www.restaurante-litoral.com/"
+    },
+    {
+      "name": "Blooom Coffee House",
+      "reason": "Guessed official domain did not resolve; no official page found.",
+      "url": "https://www.blooomcoffee.com/"
+    },
+    {
+      "name": "Macao Giant Panda Pavilion",
+      "reason": "Official panda sites (macaupanda.org.mo and macaupanda.iam.gov.mo) did not resolve; no readable official page.",
+      "url": "https://www.macaupanda.org.mo/"
+    },
+    {
+      "name": "Bar Cristal (Wynn Macau)",
+      "reason": "Official page: \"Bar Cristal is currently closed until further notice\".",
+      "url": "https://www.wynnresortsmacau.com/en/wynn-macau/dining/bar-cristal"
+    },
+    {
+      "name": "% Arabica Macau",
+      "reason": "Official page found carries no Macau address or hours.",
+      "url": "https://arabica.com/en/?p=12822"
+    },
+    {
+      "name": "Red Market (Mercado Vermelho)",
+      "reason": "IAM site returned no readable content; no official page with address and hours could be read.",
+      "url": "https://www.iam.gov.mo/e/"
+    },
+    {
+      "name": "Lou Lim Ieoc Garden",
+      "reason": "IAM site returned no readable content; no official page could be read.",
+      "url": "https://www.iam.gov.mo/e/"
+    },
+    {
+      "name": "A-Ma Temple",
+      "reason": "No readable official page found (wh.mo site pages returned 404).",
+      "url": "https://www.wh.mo/en/"
+    },
+    {
+      "name": "Senado Square / Leal Senado Building",
+      "reason": "No readable official page found (wh.mo and IAM pages not readable).",
+      "url": "https://www.wh.mo/en/"
+    },
+    {
+      "name": "Mandarin Oriental, Macau restaurants",
+      "reason": "Dining page content was truncated; no outlet, address or hours readable.",
+      "url": "https://www.mandarinoriental.com/en/macau/one-central/dine"
+    },
+    {
+      "name": "Macau historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood walk through Cotai",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A second museum or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Macau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Historic Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in Cotai",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects China",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe near Taipa Village",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Macau historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free walking route through Historic Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near Cotai",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in Taipa Village",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around Macau historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time when available",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Macau historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Historic Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near Cotai",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Cotai",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in Taipa Village",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Historic Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Macau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at Macau historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near Cotai",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to Taipa Village",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Historic Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to Macau historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Historic Centre cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through Cotai",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in Taipa Village",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of Taipa Village",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Macau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in China",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Historic Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Macau historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Historic Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Cotai bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Macau historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through Taipa Village",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Historic Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around Cotai",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Macau historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in Taipa Village",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Historic Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from China near Cotai",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to Taipa Village",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Historic Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Cotai",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Taipa Village",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Historic Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Cotai morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Macau historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Historic Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Cotai",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in Taipa Village",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Ruins of St. Paul's",
+        "Macao Museum",
+        "Guia Fortress",
+        "Macau Tower"
+      ],
+      "bestFirstTimers": [
+        "Ruins of St. Paul's",
+        "Macao Museum",
+        "Macau Tower",
+        "Taipa Houses"
+      ],
+      "bestRestaurants": [
+        "Robuchon au Dôme",
+        "The Eight",
+        "Lai Heen",
+        "Antonio"
+      ],
+      "bestBudget": [
+        "Macao Museum",
+        "Taipa Houses",
+        "Mount Fortress Corridor",
+        "Gourmet Pavilion (Wynn Palace)"
+      ],
+      "bestLuxury": [
+        "Robuchon au Dôme",
+        "Chef Tam's Seasons",
+        "8½ Otto e Mezzo BOMBANA",
+        "Estuary by Vicky Cheng"
+      ],
+      "bestCouples": [
+        "360 Cafe",
+        "Wing Lei Bar (Wynn Palace)",
+        "Estuary by Vicky Cheng",
+        "Guia Fortress"
+      ],
+      "bestKids": [
+        "Macao Science Center",
+        "Macao Grand Prix Museum",
+        "Macau Tower",
+        "Gourmet Pavilion (Wynn Palace)"
+      ],
+      "bestSolo": [
+        "Macao Museum of Art",
+        "Mount Fortress Corridor",
+        "Round-The-Clock Coffee Shop (Grand Lisboa)",
+        "Long Bar (Raffles at Galaxy Macau)"
+      ],
+      "bestUnique": [
+        "Macao Grand Prix Museum",
+        "360 Cafe",
+        "Taipa Houses",
+        "Macao Museum of Art"
+      ],
+      "bestBreakfast": [
+        "Café de Paris Monte-Carlo (Galaxy Macau)",
+        "Quente! A Sichuan Bistrô (Wynn Macau)",
+        "Round-The-Clock Coffee Shop (Grand Lisboa)"
+      ],
+      "bestLunch": [
+        "Wing Lei (Wynn Macau)",
+        "Lai Heen",
+        "Tromba Rija",
+        "Gourmet Pavilion (Wynn Palace)"
+      ],
+      "bestDinner": [
+        "The Eight",
+        "Chef Tam's Seasons",
+        "Antonio",
+        "Tromba Rija"
+      ],
+      "bestCocktails": [
+        "Long Bar (Raffles at Galaxy Macau)",
+        "Wing Lei Bar (Wynn Palace)",
+        "Lotus Lounge (Grand Lisboa)",
+        "8½ Otto e Mezzo BOMBANA"
+      ],
+      "bestBakeries": [
+        "Lord Stow's Bakery Café (The Venetian Macao)",
+        "Patisserie (Macau Tower)",
+        "Gourmet Pavilion (Wynn Palace)"
+      ],
+      "bestCoffee": [
+        "Round-The-Clock Coffee Shop (Grand Lisboa)",
+        "Patisserie (Macau Tower)",
+        "Café de Paris Monte-Carlo (Galaxy Macau)",
+        "Lotus Lounge (Grand Lisboa)"
+      ]
+    },
+    "queries": {
+      "Ruins of St. Paul's": "Ruins of St. Paul's Company of Jesus Square Macau",
+      "Guia Fortress": "Guia Fortress Guia Hill Macau",
+      "Mount Fortress Corridor": "Mount Fortress Corridor Caminho dos Artilheiros Macau",
+      "Macao Museum": "Macao Museum 112 Largo do Museu de Macau Macau",
+      "Macao Museum of Art": "Macao Museum of Art Avenida Xian Xing Hai Macau",
+      "Taipa Houses": "Taipa Houses Avenida da Praia Taipa Macau",
+      "Macao Science Center": "Macao Science Center Avenida Dr. Sun Yat-Sen Macau",
+      "Macao Grand Prix Museum": "Macao Grand Prix Museum 431 Rua de Luís Gonzaga Gomes Macau",
+      "Macau Tower": "Macau Tower Largo da Torre de Macau Macau",
+      "360 Cafe": "360 Cafe Macau Tower Largo da Torre de Macau Macau",
+      "Tromba Rija": "Tromba Rija Macau Tower Largo da Torre de Macau Macau",
+      "Patisserie (Macau Tower)": "Patisserie Macau Tower Largo da Torre de Macau Macau",
+      "Robuchon au Dôme": "Robuchon au Dôme Grand Lisboa Avenida de Lisboa Macau",
+      "The Eight": "The Eight Grand Lisboa Avenida de Lisboa Macau",
+      "Round-The-Clock Coffee Shop (Grand Lisboa)": "Round-The-Clock Coffee Shop Grand Lisboa Avenida de Lisboa Macau",
+      "Lotus Lounge (Grand Lisboa)": "Lotus Lounge Grand Lisboa Avenida de Lisboa Macau",
+      "Wing Lei (Wynn Macau)": "Wing Lei Wynn Macau Rua Cidade de Sintra Macau",
+      "Quente! A Sichuan Bistrô (Wynn Macau)": "Quente A Sichuan Bistro Wynn Macau Rua Cidade de Sintra Macau",
+      "Wing Lei Bar (Wynn Palace)": "Wing Lei Bar Wynn Palace Avenida da Nave Desportiva Cotai Macau",
+      "Chef Tam's Seasons": "Chef Tam's Seasons Wynn Palace Avenida da Nave Desportiva Cotai Macau",
+      "Gourmet Pavilion (Wynn Palace)": "Gourmet Pavilion Wynn Palace Avenida da Nave Desportiva Cotai Macau",
+      "Lai Heen": "Lai Heen The Ritz-Carlton Macau Galaxy Resort Cotai Macau",
+      "8½ Otto e Mezzo BOMBANA": "8½ Otto e Mezzo BOMBANA Galaxy Resort Cotai Macau",
+      "Estuary by Vicky Cheng": "Estuary by Vicky Cheng Capella at Galaxy Macau Cotai Macau",
+      "Botanica (Capella at Galaxy Macau)": "Botanica Capella at Galaxy Macau Cotai Macau",
+      "Café de Paris Monte-Carlo (Galaxy Macau)": "Café de Paris Monte-Carlo Galaxy Resort Cotai Macau",
+      "Long Bar (Raffles at Galaxy Macau)": "Long Bar Raffles at Galaxy Macau Cotai Macau",
+      "Antonio": "Antonio 18-A Rua dos Clerigos Taipa Macau",
+      "Lord Stow's Bakery Café (The Venetian Macao)": "Lord Stow's Bakery Café The Venetian Macao Cotai Macau"
+    },
+    "summary": "Macau's heritage sites, museums and Macau Tower, with breakfast spots, Cantonese and Portuguese dinners, bakeries and cocktail bars across the peninsula, Taipa and Cotai, checked against their own websites or the government bodies that run them.",
+    "highlights": [
+      "Ruins of St. Paul's",
+      "Macao Museum",
+      "Guia Fortress",
+      "Macau Tower"
+    ],
+    "tip": "Plan around closing days: the Macao Museum, Macao Museum of Art and Taipa Houses close on Mondays, the Macao Grand Prix Museum on Tuesdays and the Macao Science Center on Thursdays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Monday, Tuesday, Thursday",
+        "copy": "The Macao Museum, Macao Museum of Art and Taipa Houses close on Mondays, the Macao Grand Prix Museum on Tuesdays and the Macao Science Center on Thursdays. The Museum of Sacred Art and Crypt at the Ruins of St. Paul's closes on Tuesdays from 14:00."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Date-specific tickets",
+        "copy": "Macau Tower observation deck tickets are non-transferable and must be used on the date you select. The Eight requires reservations at least one day in advance, and Robuchon au Dôme takes a deposit for online bookings."
+      },
+      {
+        "label": "Walk-ins and free entry",
+        "value": "Free Tuesdays",
+        "copy": "The Macao Museum is free on Tuesdays and on the 15th of each month, and Taipa Houses is always free. At Wynn Palace's Gourmet Pavilion, open Wednesday to Monday, you can walk in or queue for a Food Hall table."
+      },
+      {
+        "label": "Age and dress rules",
+        "value": "Smart casual",
+        "copy": "Robuchon au Dôme welcomes children aged 10 or above and asks for smart casual dress, with ankle-length trousers for men. Wing Lei Bar and Lotus Lounge admit guests aged 18 or above, and Macau Tower requires children under 11 to be with an adult holding a valid ticket."
+      }
+    ],
+    "dek": "Anchor your days on the historic peninsula around museum closing days, then book Cotai and Grand Lisboa dinners ahead.",
+    "intro": [
+      "This guide covers Macau's historic peninsula, Taipa and Cotai, using only places whose own websites, or the government bodies that run them, could be read. Start at the Ruins of St. Paul's on Company of Jesus Square, where the Cultural Affairs Bureau lists the ruins and the Museum of Sacred Art and Crypt as open 09:00–18:00, with no admission after 17:30; the museum and crypt close on Tuesdays from 14:00. Guia Fortress, on Guia Hill, lists 09:00–18:00 for the fortress and 10:00–17:00 for its chapel.",
+      "The Macao Museum, at 112 Largo do Museu de Macau, opens 10:00–18:00 and closes on Mondays; adult admission is MOP 15, and entry is free on Tuesdays and on the 15th of each month. Its exhibition on Wu Zetian and Shendu Luoyang runs until 28 February 2027. The Macao Museum of Art on Avenida Xian Xing Hai opens 10:00–19:00 and also closes on Mondays. It shows Parallel Stories: Lineage of Jade – The Art of Pan Yuliang until 28 February 2027, and Timeless Bloom joins it from 12 December 2026. Taipa Houses closes on Mondays too, and entry is free.",
+      "If you are travelling with children, the Macao Science Center on Avenida Dr. Sun Yat-Sen opens 10:00–18:00 and closes on Thursdays. The Macao Grand Prix Museum at 431 Rua de Luís Gonzaga Gomes keeps the same hours but closes on Tuesdays. At Macau Tower the observation deck opens 10:00–20:00. Tickets must be used on the date you choose, and children under 11 need an adult with a valid ticket. The revolving 360 Cafe on the 60th floor serves lunch and dinner buffets and an afternoon tea set, while Tromba Rija on the ground floor serves Portuguese food daily.",
+      "Book the big tables ahead. The Eight at Grand Lisboa asks for reservations at least one day in advance and closes on Mondays. Robuchon au Dôme, on the 43rd floor, closes on Tuesdays and Wednesdays and welcomes children aged 10 or above. In Cotai, Lai Heen at The Ritz-Carlton Macau closes on Mondays, and Wynn Palace's Gourmet Pavilion food hall, open Wednesday to Monday, lets you walk in or queue for a table. For drinks, Long Bar at Raffles at Galaxy Macau opens 18:00–01:00 Tuesday to Sunday, and Wing Lei Bar admits guests aged 18 or over."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair the Ruins of St. Paul's with the Macao Museum, avoiding Mondays, when the museum closes."
+      ],
+      [
+        "A slower morning",
+        "Café de Paris Monte-Carlo at Galaxy Macau serves breakfast and brunch from 7:00 to 15:00, and the Round-The-Clock Coffee Shop at Grand Lisboa is open 24 hours."
+      ],
+      [
+        "Before booking",
+        "The Eight needs reservations at least one day ahead and closes on Mondays, while Robuchon au Dôme closes on Tuesdays and Wednesdays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Heritage sites (Ruins of St. Paul's, Guia Fortress, Mount Fortress Corridor, Taipa Houses) are confirmed from current government venue pages that publish hours but carry no site-specific dated notice; Antonio, Gourmet Pavilion, Patisserie (Macau Tower), Lotus Lounge and the Venetian branch of Lord Stow's show published hours with little or no dated content. Galaxy Macau venues give only a hotel and floor plus the resort's \"Galaxy Resort, Cotai\" address, and Taipa Houses lists two different hour ranges. Koi Kei, City of Dreams and Studio City refused automated reading (403); Restaurante Litoral, Blooom and the Macao Giant Panda Pavilion sites did not resolve; the Municipal Affairs Bureau (IAM) site returned no readable content, so the Red Market and Lou Lim Ieoc Garden could not be checked; wh.mo pages for A-Ma Temple and Senado Square returned 404; Mandarin's House's page has no address.",
+  "injectionLikeText": []
+}
