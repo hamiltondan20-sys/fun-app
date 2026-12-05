@@ -1,0 +1,899 @@
+{
+  "city": "Interlaken, Switzerland",
+  "checkedOn": "2026-12-04",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Radius by Stefan Beer",
+      "kind": "meal",
+      "url": "https://www.victoria-jungfrau.ch/en/restaurants-bars/radius-by-stefan-beer/",
+      "sourceType": "operator's own site (Victoria-Jungfrau Grand Hotel & Spa)",
+      "address": "Höheweg 41, CH-3800 Interlaken",
+      "operatingEvidence": "Fine-dining restaurant where \"All visible ingredients on the plate come from within a 50-kilometer radius\"; page shows a December 2026 calendar, wine list and awards PDFs labelled 2026/11, and the heading \"17 GAULTMILLAU POINTS & 1 MICHELIN STAR\". Elegant attire requested (\"gentlemen: long trousers, closed shoes\"); \"certain reservations may require a down payment\".",
+      "hours": "Tuesday to Saturday, 7:00 PM to 9:30 PM (no Sunday or Monday hours listed)",
+      "confidence": "high"
+    },
+    {
+      "name": "La Terrasse Brasserie",
+      "kind": "meal",
+      "url": "https://www.victoria-jungfrau.ch/en/restaurants-bars/la-terrasse-brasserie/",
+      "sourceType": "operator's own site (Victoria-Jungfrau Grand Hotel & Spa)",
+      "address": "Höheweg 41, CH-3800 Interlaken",
+      "operatingEvidence": "Current page lists an \"Additional Closure\" on Thursdays 3, 10 and 17 December 2026 and 7, 14, 21 and 28 January 2027, with online booking via Zenchef. Breakfast dress code: sleepwear, bathrobes, slippers and spa attire not suitable; dogs not allowed.",
+      "hours": "Sunday Brunch 11:30 AM – 2:00 PM; Small Menu Thursday to Monday 2:00 PM – 6:00 PM; Dinner Thursday to Monday 6:00 PM – 9:30 PM (breakfast and lunch hours not published)",
+      "confidence": "high"
+    },
+    {
+      "name": "Sapori Trattoria e Pizzeria",
+      "kind": "meal",
+      "url": "https://www.victoria-jungfrau.ch/en/restaurants-bars/sapori-trattoria-e-pizzeria/",
+      "sourceType": "operator's own site (Victoria-Jungfrau Grand Hotel & Spa)",
+      "address": "Höheweg 41, CH-3800 Interlaken",
+      "operatingEvidence": "Italian restaurant with homemade pasta and stone-oven pizza (\"A taste of Italy right in the heart of Interlaken\"); December 2026 calendar, current lunch-menu PDF and a \"TRILOGIA ONLY ON THURSDAY\" menu; booking via Zenchef.",
+      "hours": "Daily: lunch 11:30 AM – 2:00 PM, dinner 6:00 PM – 10:00 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Victoria Bar & Terrasse",
+      "kind": "bar",
+      "url": "https://www.victoria-jungfrau.ch/en/restaurants-bars/victoria-bar-terrasse/",
+      "sourceType": "operator's own site (Victoria-Jungfrau Grand Hotel & Spa)",
+      "address": "Höheweg 41, CH-3800 Interlaken",
+      "operatingEvidence": "Hotel bar offering specialty coffee, classic cocktails, fine spirits and aperitifs; a pianist rota runs from August 2026 to January 2027 (\"With each new month, the pianist in our Victoria Bar also changes\").",
+      "hours": "\"Daily 10 AM to 11 PM (kitchen open from 11:30 AM to 10:30 PM)\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Winter Garden (Victoria-Jungfrau)",
+      "kind": "meal",
+      "url": "https://www.victoria-jungfrau.ch/en/restaurants-bars/winter-garden/",
+      "sourceType": "operator's own site (Victoria-Jungfrau Grand Hotel & Spa)",
+      "address": "Höheweg 41, CH-3800 Interlaken (on the promenade)",
+      "operatingEvidence": "Seasonal venue \"From 27. November 2026, through 10. January 2027\" with winter dishes, cheese fondue, mulled wine and punch; table booking online.",
+      "hours": "\"Open daily 14:00 – 21:00\" (27 November 2026 to 10 January 2027)",
+      "confidence": "high"
+    },
+    {
+      "name": "Magic Park Interlaken",
+      "kind": "park",
+      "url": "https://magicpark-interlaken.ch/",
+      "sourceType": "operator's own site",
+      "address": "Kursaalgarten, main entrance \"über den Höheweg 73\", 3800 Interlaken",
+      "operatingEvidence": "Winter park with ice rink, soft-hockey zone, ice-hockey mini golf and ice stock shooting, running \"Vom 18. Dezember 2026 bis 28. Februar 2027\"; adults CHF 11, children 5–16 CHF 7, under 5 free, skate rental CHF 9. Vouchers at the tourist office and, from 18 December, at the cash desk.",
+      "hours": "\"Montag–Freitag: 15:00–22:00 Uhr\"; \"Samstag–Sonntag: 11:00–22:00 Uhr\" (season 18 December 2026 to 28 February 2027; holiday hours may differ)",
+      "confidence": "high"
+    },
+    {
+      "name": "Rugenbräu brewery (Matten)",
+      "kind": "landmark",
+      "url": "https://www.rugenbraeu.ch/de/rundgaenge/",
+      "sourceType": "operator's own site",
+      "address": "Rugenbräu AG, Wagnerenstrasse 40, 3800 Matten bei Interlaken",
+      "operatingEvidence": "About 90-minute brewery tours ending with a beer tasting, booked by phone (+41 33 826 46 61); homepage lists 2026 events including Sunday sales on 13 December 2026 with its Gnuss-Wält shop. Tours not wheelchair accessible; dogs not permitted.",
+      "hours": "Tours Tuesday to Friday 9:00–18:00, Saturday 9:30–16:00; \"Montags und an Sonn- und Feiertagen finden keine Besichtigungen statt\". Groups up to 10 pay CHF 280 flat, larger groups CHF 28 per person.",
+      "confidence": "high"
+    },
+    {
+      "name": "Casino Interlaken",
+      "kind": "landmark",
+      "url": "https://www.casino-interlaken.ch/",
+      "sourceType": "operator's own site",
+      "address": "Casino Interlaken AG, Strandbadstrasse 44, CH-3800 Interlaken",
+      "operatingEvidence": "Current Adventskalender 2026 (prize chance daily \"ab dem 1. Dezember\") and Silvester 2026 promotion. House rules: \"Das Mindestalter für den Einlass ist 18 Jahre\", ID required (passport, identity card or driving licence), no headwear.",
+      "hours": "\"So-Do von 12:00 – 02.00 Uhr, Fr – Sa von 12:00 – 03.00 Uhr\"; tables \"ab 18:00 Uhr\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Paragliding Interlaken",
+      "kind": "scenic",
+      "url": "https://www.paragliding-interlaken.ch/",
+      "sourceType": "operator's own site",
+      "address": "Paragliding Interlaken GmbH, Höheweg 125, CH-3800 Interlaken",
+      "operatingEvidence": "States \"Die Wintersaison dauert jeweils vom 1. November bis am 31. März\", with availability shown in the booking calendar; on-page customer reviews dated 27 November to 3 December 2026 describe completed flights.",
+      "hours": "not published (winter season 1 November to 31 March; bookings by calendar)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bebbis Restaurant (Bahnhofstrasse 16)",
+      "kind": "meal",
+      "url": "https://www.bebbis.com/",
+      "sourceType": "operator's own site (Boesch Hospitality AG)",
+      "address": "\"Bahnhofstrasse 16, 3800 Interlaken\"",
+      "operatingEvidence": "Hours notice for the Interlaken head office, \"Open 365 days a year\"; lunch, coffee and a \"traditional fondue dinner\" mentioned; footer \"© 2026 Bebbis Restaurant\".",
+      "hours": "\"11:00 AM - 23:00 PM\", every day",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bäckerei Konditorei Mohler",
+      "kind": "bakery",
+      "url": "https://www.konditorei-mohler.ch/",
+      "sourceType": "operator's own site",
+      "address": "Kreuzgasse 4 (bei der Kirche), 3800 Unterseen / Interlaken",
+      "operatingEvidence": "News post dated 16 July 2026 and footer \"© 2026\"; bakery hours published, tea room and terrace hours on a separate page.",
+      "hours": "Monday closed; Tuesday to Friday 06:30–18:30; Saturday 06:30–16:00; Sunday closed",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurant La Petite Suisse",
+      "kind": "meal",
+      "url": "https://www.grandbeaurivage.ch/",
+      "sourceType": "operator's own site (Grand Hotel Beau Rivage)",
+      "address": "Höheweg 211, 3800 Interlaken",
+      "operatingEvidence": "Winter restaurant \"Täglich von November bis April | 18.00 bis 21.30 Uhr\"; the hotel page also lists a Housi Knecht sculpture exhibition \"1. November 2026 – 3. Januar 2027\".",
+      "hours": "Daily from November to April, 18:00 to 21:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Bar Le Vieux Rivage",
+      "kind": "bar",
+      "url": "https://www.grandbeaurivage.ch/",
+      "sourceType": "operator's own site (Grand Hotel Beau Rivage)",
+      "address": "Höheweg 211, 3800 Interlaken",
+      "operatingEvidence": "Hotel bar with published daily hours on a page carrying current 2026–27 exhibition dates.",
+      "hours": "\"Täglich von 16.00 bis 00.00 Uhr\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Kunsthaus Interlaken",
+      "kind": "museum",
+      "url": "https://kunsthausinterlaken.ch/",
+      "sourceType": "operator's own site",
+      "address": "Jungfraustrasse 55, CH-3800 Interlaken",
+      "operatingEvidence": "Next exhibition \"CANTONALE BERNE JURA\", 6 December 2026 to 31 January 2027.",
+      "hours": "\"Mi-Sa, 14 – 17 Uhr\"; \"Sonntag, 11 – 17 Uhr\" (no Monday or Tuesday hours listed)",
+      "confidence": "high"
+    },
+    {
+      "name": "Bödelibad Interlaken",
+      "kind": "park",
+      "url": "https://boedelibad-interlaken.ch/",
+      "sourceType": "operator's own site (Freiluft- und Hallenbad Bödeli AG)",
+      "address": "Untere Goldey 61, 3800 Unterseen",
+      "operatingEvidence": "Indoor pool and wellness complex; 2026 notices for the outdoor season (14 May to 20 September) and the revision closure (21 September to 2 October 2026), both now past.",
+      "hours": "\"Montag, 14.00 – 21.00\"; \"Dienstag und Donnerstag, 9.00 – 21.00\"; \"Mittwoch und Freitag 7.00 – 21.00\"; \"Samstag/Sonntag und Feiertage 9.00 – 18.00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurant Hirschen (Matten)",
+      "kind": "meal",
+      "url": "https://www.hirschen-interlaken.ch/",
+      "sourceType": "operator's own site (Hotel Hirschen)",
+      "address": "Hauptstrasse 11, CH-3800 Matten-Interlaken",
+      "operatingEvidence": "Hours notice: \"Täglich durchgehend warme Küche von 11.00 Uhr bis 22.00 Uhr\". The page carries no dated content.",
+      "hours": "11:00–22:30, warm kitchen daily 11:00–22:00 (as published on an undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Rösterei & Café Heer (Interlaken)",
+      "kind": "cafe",
+      "url": "https://www.roestereiheer.ch/",
+      "sourceType": "operator's own site",
+      "address": "Rösterei & Café Heer, Rosenstrasse 7, 3800 Interlaken",
+      "operatingEvidence": "Specialty roastery café; barista courses dated 28 November and 19 December 2026, a latte art course on 31 January 2027, and a 2026 coffee Advent calendar (\"Der Adventskalender ist zurück!\").",
+      "hours": "Interlaken: \"Dienstag bis Samstag 9.00 – 17.00 Uhr\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Hotel & Restaurant Luegibrüggli",
+      "kind": "meal",
+      "url": "https://www.luegibrueggli.ch/",
+      "sourceType": "operator's own site",
+      "address": "Luegibrüggli 1, CH-3800 Unterseen",
+      "operatingEvidence": "Hours notice with rest days; footer \"© 2026\". Seasonal changes are on a separate \"Aktuell / Öffnungszeiten\" page not read.",
+      "hours": "Monday 9.00–23.00; Thursday to Sunday 9.00–23.00; Tuesday and Wednesday \"Ruhetag\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Restaurant Goldener Anker",
+      "kind": "bar",
+      "url": "https://www.anker.ch/de/events",
+      "sourceType": "operator's own site",
+      "address": "Marktgasse 57, 3800 Interlaken",
+      "operatingEvidence": "Restaurant, bar and stage with a current events list: Silvester dinner with live music on 31 December 2026, \"Bonnie Sings Amy\" on 30 January 2027, Sanja Shane & Band on 20 February 2027.",
+      "hours": "Closed Monday and Tuesday; Wednesday, Thursday, Sunday 13:00–23:30; Friday, Saturday 13:00–00:30",
+      "confidence": "high"
+    },
+    {
+      "name": "St. Beatus Caves",
+      "kind": "scenic",
+      "url": "https://www.beatushoehlen.swiss/infocenter/",
+      "sourceType": "official operator (Beatushöhlen-Genossenschaft)",
+      "address": "Beatushöhlen-Genossenschaft, CH-3800 Sundlauenen bei Interlaken (map link on the official page: Staatsstrasse 30, 3800 Sundlauenen)",
+      "operatingEvidence": "\"Ganzjährig geöffnet!\"; \"Wintersaison: 21.11.2026 – 20.03.2027\" with winter hours; about 1 km of walkable cave; adults CHF 22, children 6–16 CHF 13, under 5 free, museum included.",
+      "hours": "Winter season (21 November 2026 to 20 March 2027): caves Mon–Fri 10:00–17:00 (last entry 16:15), Sat 10:00–18:30 (last entry 17:45), Sun 10:00–17:00 (last entry 16:15); museum daily 12:00–17:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Eissportzentrum Jungfrau",
+      "kind": "park",
+      "url": "https://www.eissport-interlaken.ch/eissport/eislauf",
+      "sourceType": "operator's own site (Eissportzentrum Jungfrau AG)",
+      "address": "Eissportzentrum Jungfrau AG, Tellweg 7, 3800 Matten bei Interlaken",
+      "operatingEvidence": "Current notice \"Freitag, 4. Dezember erst ab 13:00 Uhr geöffnet\" (Speedy Cup in the morning); public skating prices from CHF 4 (children) to CHF 6 (adults), skate rental CHF 4.50/5.50.",
+      "hours": "Public skating (season not labelled on the page): Mon, Tue, Thu 08:30–11:30 and 13:00–16:30; Wed 08:30–11:30 and 13:00–16:15; Fri 08:30–11:30 and 13:00–16:00; Sat 13:15–16:00; Sun 13:00–16:30",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mystery Rooms Interlaken",
+      "kind": "landmark",
+      "url": "https://www.mystery-rooms.com/interlaken/",
+      "sourceType": "operator's own site",
+      "address": "\"Bernastr. 33 – CH-3800 Interlaken\"",
+      "operatingEvidence": "Escape games with booking links per game, ages 9+ to 12+ by game; \"Spieler im Alter von unter 12 Jahren müssen in Begleitung eines Erwachsenen sein\"; footer \"© 2026 Mystery Rooms\". Also listed by the Gemeinde Interlaken leisure-facilities page.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Restaurant Laterne",
+      "kind": "meal",
+      "url": "https://www.restaurant-laterne.ch/",
+      "sourceType": "operator's own site",
+      "address": "Obere Bönigstrasse 18, CH-3800 Interlaken",
+      "operatingEvidence": "Hours notice for the warm kitchen with last orders at 21:00. No dated content on the page.",
+      "hours": "Warm kitchen 11:30–13:30 and 18:00–21:00 (as published on an undated page; closing days not stated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zentrum Artos",
+      "kind": "museum",
+      "url": "https://www.artos.ch/",
+      "sourceType": "operator's own site",
+      "address": "Alpenstrasse 45, 3800 Interlaken",
+      "operatingEvidence": "Exhibition \"Kunst inspiriert von der Schöpfung\" from 14 November 2026 to 28 January 2027; \"Die Werke können täglich besichtigt werden.\"",
+      "hours": "not published (exhibition viewable daily)",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Harder Kulm (Harderbahn)",
+      "reason": "Jungfrau Railways pages read give no 2026 operating season or December service and no street address for the valley station",
+      "url": "https://www.jungfrau.ch/en-gb/harder-kulm/"
+    },
+    {
+      "name": "Jungfraujoch – Top of Europe",
+      "reason": "Outside Interlaken (Jungfrau region day trip); official page gives no address and does not state December 2026 opening",
+      "url": "https://www.jungfrau.ch/en-gb/jungfraujoch-top-of-europe/"
+    },
+    {
+      "name": "Grand Café Restaurant Schuh",
+      "reason": "No current-dated content: latest notice concerns reservations for 31.12.2024 and 01.01.2025, footer © 2024; hours could not be treated as current",
+      "url": "https://www.schuh-interlaken.ch/en/"
+    },
+    {
+      "name": "Hotel Metropole 18th-floor restaurant",
+      "reason": "Restaurant not named and no hours; hotel under renovation from end of October 2026 to about end of April 2027",
+      "url": "https://www.metropole-interlaken.ch/"
+    },
+    {
+      "name": "Congress Kursaal Interlaken",
+      "reason": "Conference venue page lists no public restaurant or opening hours",
+      "url": "https://www.congress-interlaken.ch/"
+    },
+    {
+      "name": "Hüsi Bierhaus",
+      "reason": "Site returned only a page title, no readable content (likely script-rendered)",
+      "url": "https://huesi-bierhaus.com/"
+    },
+    {
+      "name": "Funky Chocolate Club",
+      "reason": "Site returned only a page title, no readable content (likely script-rendered)",
+      "url": "https://funkychocolateclub.ch/"
+    },
+    {
+      "name": "The Hey Hotel / Restaurant & Bar Lisi",
+      "reason": "Fetch failed: self-signed certificate; not bypassed",
+      "url": "https://www.thehey.ch/"
+    },
+    {
+      "name": "Mattenhof Resort",
+      "reason": "Fetch failed: certificate does not match hostname; not bypassed",
+      "url": "https://www.mattenhof.ch/"
+    },
+    {
+      "name": "Schlosskirche Interlaken",
+      "reason": "Fetch failed: certificate does not match hostname; no other official operator page found",
+      "url": "https://www.schlosskirche.ch/"
+    },
+    {
+      "name": "Kloster & Schloss Interlaken",
+      "reason": "No official operator page found; only tourism-board listings",
+      "url": ""
+    },
+    {
+      "name": "Touristik-Museum Unterseen",
+      "reason": "Site returned no readable content",
+      "url": "https://www.touristikmuseum.ch/"
+    },
+    {
+      "name": "Bäckerei-Konditorei Steininger",
+      "reason": "Site redirects to http only; no https page available",
+      "url": "https://www.baeckerei-steininger.ch/"
+    },
+    {
+      "name": "Hotel Interlaken (Taverne)",
+      "reason": "Homepage returned only a heading; /en/ returned 404",
+      "url": "https://www.hotelinterlaken.ch/"
+    },
+    {
+      "name": "Royal St. Georges (Brasserie St. Georges)",
+      "reason": "Accor restaurant page gives no address, hours or dated content",
+      "url": "https://mgallery.accor.com/en/hotels/8983/restaurants.html"
+    },
+    {
+      "name": "Hotel Du Nord (Im Gade)",
+      "reason": "Restaurant not mentioned; no 2026 content (latest item August 2025)",
+      "url": "https://www.hotel-dunord.ch/"
+    },
+    {
+      "name": "Hotel Artos restaurant",
+      "reason": "No restaurant name, hours or dated content on the hotel page",
+      "url": "https://www.hotel-artos.ch/"
+    },
+    {
+      "name": "Outdoor Interlaken",
+      "reason": "Office listed in Wilderswil; page gives no winter activities, dates or Interlaken address",
+      "url": "https://outdoor.ch/"
+    },
+    {
+      "name": "Skydive Switzerland",
+      "reason": "Drop zone at Reichenbach im Kandertal and heliport in Lauterbrunnen, outside Interlaken",
+      "url": "https://www.skydiveswitzerland.com/"
+    },
+    {
+      "name": "Heimwehfluh",
+      "reason": "Official site returned 404",
+      "url": "https://www.heimwehfluh.ch/"
+    },
+    {
+      "name": "Restaurant Des Alpes",
+      "reason": "Municipality reports reopening only in mid-December 2026 (opening apéro 15 December); not yet operating",
+      "url": "https://www.interlaken-gemeinde.ch/"
+    },
+    {
+      "name": "Hotel Krebs",
+      "reason": "Fetch failed: DNS lookup error",
+      "url": "https://www.hotel-krebs.ch/"
+    },
+    {
+      "name": "Bäckerei-Konditorei Feuz (Bönigen)",
+      "reason": "No official website found; only tourism-board listings",
+      "url": ""
+    },
+    {
+      "name": "C+ coffee (Marktgasse 8)",
+      "reason": "No official website found; only aggregator listings",
+      "url": ""
+    },
+    {
+      "name": "Restaurant Stadthaus (Unterseen)",
+      "reason": "No official site found; stadthaus.ch belongs to Hotel Stadthaus in Burgdorf",
+      "url": "https://www.stadthaus.ch/"
+    },
+    {
+      "name": "A scenic viewpoint near Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A landscape experience shaped by the weather",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy outdoor walk near Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local village or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional meal near Your main base in Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge, village, or trailhead dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Switzerland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A simple lunch between outdoor stops",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A warm drink after a day outside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A meal with a view of the landscape",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short trail or viewpoint near Your main base in Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Low-cost time outdoors near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A picnic or simple local meal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public lookout or scenic drive",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure nature day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private guide for A scenic viewpoint near Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A comfortable stay near Your main base in Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between outdoor highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge or scenic stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first outdoor stop near Your main base in Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly nature outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A wildlife or landscape experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early outdoor start near Your main base in Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet scenic break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal after the day's main outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Switzerland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A scenic viewpoint near Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A scenic viewpoint near Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A scenic viewpoint near Interlaken and A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Switzerland near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A scenic viewpoint near Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Interlaken",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Alpenblick Gourmetstübli (Wilderswil)",
+      "url": "https://www.hotel-alpenblick.ch/",
+      "reason": "Own site says the restaurant is closed from 8 November to 10 December 2026 inclusive; not confirmed (removed 2026-12-04)."
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "St. Beatus Caves",
+        "Kunsthaus Interlaken",
+        "Magic Park Interlaken",
+        "Paragliding Interlaken"
+      ],
+      "bestFirstTimers": [
+        "Winter Garden (Victoria-Jungfrau)",
+        "St. Beatus Caves",
+        "Paragliding Interlaken",
+        "Victoria Bar & Terrasse"
+      ],
+      "bestRestaurants": [
+        "Radius by Stefan Beer",
+        "Sapori Trattoria e Pizzeria",
+        "Bebbis Restaurant (Bahnhofstrasse 16)"
+      ],
+      "bestBudget": [
+        "Eissportzentrum Jungfrau",
+        "Rösterei & Café Heer (Interlaken)",
+        "Bäckerei Konditorei Mohler",
+        "Bödelibad Interlaken"
+      ],
+      "bestLuxury": [
+        "Radius by Stefan Beer",
+        "Victoria Bar & Terrasse",
+        "Restaurant La Petite Suisse"
+      ],
+      "bestCouples": [
+        "Winter Garden (Victoria-Jungfrau)",
+        "Bar Le Vieux Rivage",
+        "Restaurant La Petite Suisse",
+        "Radius by Stefan Beer"
+      ],
+      "bestKids": [
+        "Magic Park Interlaken",
+        "St. Beatus Caves",
+        "Bödelibad Interlaken",
+        "Mystery Rooms Interlaken"
+      ],
+      "bestSolo": [
+        "Kunsthaus Interlaken",
+        "Rösterei & Café Heer (Interlaken)",
+        "Zentrum Artos",
+        "Rugenbräu brewery (Matten)"
+      ],
+      "bestUnique": [
+        "Rugenbräu brewery (Matten)",
+        "Mystery Rooms Interlaken",
+        "Restaurant Goldener Anker",
+        "Casino Interlaken"
+      ],
+      "bestBreakfast": [
+        "Bäckerei Konditorei Mohler",
+        "Rösterei & Café Heer (Interlaken)",
+        "La Terrasse Brasserie"
+      ],
+      "bestLunch": [
+        "Sapori Trattoria e Pizzeria",
+        "Bebbis Restaurant (Bahnhofstrasse 16)",
+        "Restaurant Hirschen (Matten)",
+        "Restaurant Laterne"
+      ],
+      "bestDinner": [
+        "La Terrasse Brasserie",
+        "Restaurant La Petite Suisse",
+        "Hotel & Restaurant Luegibrüggli",
+        "Restaurant Hirschen (Matten)"
+      ],
+      "bestCocktails": [
+        "Victoria Bar & Terrasse",
+        "Bar Le Vieux Rivage",
+        "Restaurant Goldener Anker"
+      ],
+      "bestBakeries": [
+        "Bäckerei Konditorei Mohler"
+      ],
+      "bestCoffee": [
+        "Rösterei & Café Heer (Interlaken)",
+        "Victoria Bar & Terrasse",
+        "Bäckerei Konditorei Mohler"
+      ]
+    },
+    "queries": {
+      "Radius by Stefan Beer": "Radius by Stefan Beer Höheweg 41 Interlaken",
+      "La Terrasse Brasserie": "La Terrasse Brasserie Victoria-Jungfrau Höheweg 41 Interlaken",
+      "Sapori Trattoria e Pizzeria": "Sapori Trattoria e Pizzeria Höheweg 41 Interlaken",
+      "Victoria Bar & Terrasse": "Victoria Bar Victoria-Jungfrau Höheweg 41 Interlaken",
+      "Winter Garden (Victoria-Jungfrau)": "Victoria-Jungfrau Winter Garden Höheweg 41 Interlaken",
+      "Magic Park Interlaken": "Magic Park Kursaalgarten Höheweg 73 Interlaken",
+      "Rugenbräu brewery (Matten)": "Rugenbräu Wagnerenstrasse 40 Matten bei Interlaken",
+      "Casino Interlaken": "Casino Interlaken Strandbadstrasse 44 Interlaken",
+      "Paragliding Interlaken": "Paragliding Interlaken Höheweg 125 Interlaken",
+      "Bebbis Restaurant (Bahnhofstrasse 16)": "Bebbis Restaurant Bahnhofstrasse 16 Interlaken",
+      "Bäckerei Konditorei Mohler": "Bäckerei Konditorei Mohler Kreuzgasse 4 Unterseen",
+      "Restaurant La Petite Suisse": "Restaurant La Petite Suisse Grand Beau Rivage Höheweg 211 Interlaken",
+      "Bar Le Vieux Rivage": "Bar Le Vieux Rivage Höheweg 211 Interlaken",
+      "Kunsthaus Interlaken": "Kunsthaus Interlaken Jungfraustrasse 55 Interlaken",
+      "Bödelibad Interlaken": "Bödelibad Untere Goldey 61 Unterseen",
+      "Restaurant Hirschen (Matten)": "Hotel Hirschen Hauptstrasse 11 Matten bei Interlaken",
+      "Rösterei & Café Heer (Interlaken)": "Rösterei Café Heer Rosenstrasse 7 Interlaken",
+      "Hotel & Restaurant Luegibrüggli": "Hotel Restaurant Luegibrüggli Luegibrüggli 1 Unterseen",
+      "Restaurant Goldener Anker": "Restaurant Goldener Anker Marktgasse 57 Interlaken",
+      "St. Beatus Caves": "St. Beatus-Höhlen Staatsstrasse 30 Sundlauenen",
+      "Eissportzentrum Jungfrau": "Eissportzentrum Jungfrau Tellweg 7 Matten bei Interlaken",
+      "Mystery Rooms Interlaken": "Mystery Rooms Bernastrasse 33 Interlaken",
+      "Restaurant Laterne": "Restaurant Laterne Obere Bönigstrasse 18 Interlaken",
+      "Zentrum Artos": "Zentrum Artos Alpenstrasse 45 Interlaken"
+    },
+    "summary": "Caves, galleries, winter ice rinks and hotel dining in Interlaken, with breakfast spots, coffee, a bakery and cocktail bars checked against their own websites.",
+    "highlights": [
+      "St. Beatus Caves",
+      "Kunsthaus Interlaken",
+      "Magic Park Interlaken",
+      "Winter Garden (Victoria-Jungfrau)"
+    ],
+    "tip": "Mondays are thin in Interlaken: Bäckerei Konditorei Mohler and Restaurant Goldener Anker are closed, Rösterei & Café Heer opens Tuesday to Saturday, Kunsthaus Interlaken opens Wednesday to Sunday, and Rugenbräu runs no brewery tours.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Watch Monday to Wednesday",
+        "copy": "Bäckerei Konditorei Mohler closes on Sunday and Monday, Restaurant Goldener Anker on Monday and Tuesday, and Hotel & Restaurant Luegibrüggli on Tuesday and Wednesday. Kunsthaus Interlaken opens Wednesday to Sunday, and Rösterei & Café Heer Tuesday to Saturday."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book dinners and tours ahead",
+        "copy": "Radius by Stefan Beer says some reservations may require a down payment, and Rugenbräu brewery tours run Tuesday to Saturday by phone booking, at CHF 280 for groups of up to 10. St. Beatus Caves charges adults CHF 22 and children aged 6 to 16 CHF 13, with the museum included."
+      },
+      {
+        "label": "Winter seasons",
+        "value": "Dated winter venues",
+        "copy": "The Victoria-Jungfrau's Winter Garden opens daily from 14:00 to 21:00 until 10 January 2027, and Magic Park Interlaken runs from 18 December 2026 to 28 February 2027. Magic Park vouchers are sold at the tourist office and, from 18 December, at the park's cash desk."
+      },
+      {
+        "label": "Rules",
+        "value": "Age, ID and dress",
+        "copy": "Casino Interlaken admits only over-18s with a passport, identity card or driving licence, and bans headwear. Radius by Stefan Beer asks for elegant attire (long trousers and closed shoes for men), and La Terrasse Brasserie and Radius do not allow dogs."
+      }
+    ],
+    "dek": "Book Höheweg dinners ahead and plan around Monday and Tuesday closures, then keep winter evenings for the hotel bars and ice rinks.",
+    "intro": [
+      "This guide covers Interlaken with neighbouring Unterseen, Matten and Wilderswil, checked in early December. Much of winter life runs along Höheweg. The Victoria-Jungfrau Grand Hotel & Spa sets up its Winter Garden on the promenade from 27 November 2026 to 10 January 2027, open daily from 14:00 to 21:00 for cheese fondue, mulled wine and punch. In the Kursaalgarten, Magic Park Interlaken runs from 18 December 2026 to 28 February 2027, with an ice rink, ice-hockey mini golf and ice stock shooting, open from 15:00 on weekdays and from 11:00 at weekends.",
+      "For indoor culture, Kunsthaus Interlaken on Jungfraustrasse opens Wednesday to Saturday from 14:00 to 17:00 and on Sunday from 11:00, and shows the Cantonale Berne Jura from 6 December 2026 to 31 January 2027. Zentrum Artos on Alpenstrasse shows the exhibition \"Kunst inspiriert von der Schöpfung\" until 28 January 2027, viewable daily. Just outside town, the St. Beatus Caves stay open all year; in the winter season to 20 March 2027 you can walk about a kilometre of cave from 10:00, until 17:00 most days and 18:30 on Saturdays.",
+      "Dinner is where booking matters. Radius by Stefan Beer, which the Victoria-Jungfrau says holds a Michelin star and 17 GaultMillau points, serves Tuesday to Saturday from 19:00 and asks for elegant attire. In the same hotel, La Terrasse Brasserie serves dinner Thursday to Monday, and Sapori serves pasta and stone-oven pizza daily at lunch and dinner. At the Grand Beau-Rivage, Restaurant La Petite Suisse opens daily from November to April, 18:00 to 21:30. Up the hill in Unterseen, Hotel & Restaurant Luegibrüggli closes on Tuesday and Wednesday.",
+      "Mornings start early at Bäckerei Konditorei Mohler in Unterseen, open from 06:30 Tuesday to Saturday, while Rösterei & Café Heer on Rosenstrasse roasts its own coffee and opens Tuesday to Saturday from 9:00. For evenings, the Victoria Bar opens daily until 23:00 with a pianist who changes each month, and Bar Le Vieux Rivage stays open until midnight. Restaurant Goldener Anker on Marktgasse hosts concerts into 2027 and closes on Monday and Tuesday. Casino Interlaken admits over-18s with ID only."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start on Höheweg at the Victoria-Jungfrau's Winter Garden, open daily from 14:00 to 21:00 until 10 January 2027, and give a daytime slot to the St. Beatus Caves, open every day through the winter season."
+      ],
+      [
+        "A slower morning",
+        "Bäckerei Konditorei Mohler opens at 06:30 and Rösterei & Café Heer at 9:00, both Tuesday to Saturday, so plan Sunday and Monday mornings elsewhere."
+      ],
+      [
+        "Before booking",
+        "Radius by Stefan Beer serves dinner Tuesday to Saturday and may ask for a down payment, while La Terrasse Brasserie serves dinner Thursday to Monday, with extra Thursday closures listed for December 2026 and January 2027."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Hours for Restaurant Hirschen (Matten) and Restaurant Laterne come from undated pages, and Eissportzentrum Jungfrau's public-skating hours are not labelled by season, so they are not stated as current in the guide copy. Paragliding Interlaken, Mystery Rooms Interlaken and Zentrum Artos publish no regular hours, and La Terrasse Brasserie publishes no breakfast or lunch hours. The Alpenblick restaurant in Wilderswil is closed until 10 December 2026 inclusive. Sites that could not be read include The Hey Hotel and Mattenhof (certificate errors), Hüsi Bierhaus and Funky Chocolate Club (no readable content), the Touristik-Museum Unterseen and Hotel Interlaken; the Harderbahn's winter operation could not be confirmed on the pages read.",
+  "injectionLikeText": []
+}

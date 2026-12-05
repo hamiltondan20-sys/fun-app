@@ -13748,4 +13748,109 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Interlaken, Switzerland: source review of 2026-12-04 (docs/content-research/interlaken-2026-12-04.md).
+  {
+    const cityKey = "Interlaken, Switzerland";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["St. Beatus Caves","Kunsthaus Interlaken","Magic Park Interlaken","Paragliding Interlaken"],
+      bestFirstTimers: ["Winter Garden (Victoria-Jungfrau)","St. Beatus Caves","Paragliding Interlaken","Victoria Bar & Terrasse"],
+      bestRestaurants: ["Radius by Stefan Beer","Sapori Trattoria e Pizzeria","Bebbis Restaurant (Bahnhofstrasse 16)"],
+      bestBudget: ["Eissportzentrum Jungfrau","Rösterei & Café Heer (Interlaken)","Bäckerei Konditorei Mohler","Bödelibad Interlaken"],
+      bestLuxury: ["Radius by Stefan Beer","Victoria Bar & Terrasse","Restaurant La Petite Suisse"],
+      bestCouples: ["Winter Garden (Victoria-Jungfrau)","Bar Le Vieux Rivage","Restaurant La Petite Suisse","Radius by Stefan Beer"],
+      bestKids: ["Magic Park Interlaken","St. Beatus Caves","Bödelibad Interlaken","Mystery Rooms Interlaken"],
+      bestSolo: ["Kunsthaus Interlaken","Rösterei & Café Heer (Interlaken)","Zentrum Artos","Rugenbräu brewery (Matten)"],
+      bestUnique: ["Rugenbräu brewery (Matten)","Mystery Rooms Interlaken","Restaurant Goldener Anker","Casino Interlaken"],
+      bestBreakfast: ["Bäckerei Konditorei Mohler","Rösterei & Café Heer (Interlaken)","La Terrasse Brasserie"],
+      bestLunch: ["Sapori Trattoria e Pizzeria","Bebbis Restaurant (Bahnhofstrasse 16)","Restaurant Hirschen (Matten)","Restaurant Laterne"],
+      bestDinner: ["La Terrasse Brasserie","Restaurant La Petite Suisse","Hotel & Restaurant Luegibrüggli","Restaurant Hirschen (Matten)"],
+      bestCocktails: ["Victoria Bar & Terrasse","Bar Le Vieux Rivage","Restaurant Goldener Anker"],
+      bestBakeries: ["Bäckerei Konditorei Mohler"],
+      bestCoffee: ["Rösterei & Café Heer (Interlaken)","Victoria Bar & Terrasse","Bäckerei Konditorei Mohler"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "St. Beatus Caves": "St. Beatus-Höhlen Staatsstrasse 30 Sundlauenen",
+      "Kunsthaus Interlaken": "Kunsthaus Interlaken Jungfraustrasse 55 Interlaken",
+      "Magic Park Interlaken": "Magic Park Kursaalgarten Höheweg 73 Interlaken",
+      "Paragliding Interlaken": "Paragliding Interlaken Höheweg 125 Interlaken",
+      "Winter Garden (Victoria-Jungfrau)": "Victoria-Jungfrau Winter Garden Höheweg 41 Interlaken",
+      "Victoria Bar & Terrasse": "Victoria Bar Victoria-Jungfrau Höheweg 41 Interlaken",
+      "Radius by Stefan Beer": "Radius by Stefan Beer Höheweg 41 Interlaken",
+      "Sapori Trattoria e Pizzeria": "Sapori Trattoria e Pizzeria Höheweg 41 Interlaken",
+      "Bebbis Restaurant (Bahnhofstrasse 16)": "Bebbis Restaurant Bahnhofstrasse 16 Interlaken",
+      "Eissportzentrum Jungfrau": "Eissportzentrum Jungfrau Tellweg 7 Matten bei Interlaken",
+      "Rösterei & Café Heer (Interlaken)": "Rösterei Café Heer Rosenstrasse 7 Interlaken",
+      "Bäckerei Konditorei Mohler": "Bäckerei Konditorei Mohler Kreuzgasse 4 Unterseen",
+      "Bödelibad Interlaken": "Bödelibad Untere Goldey 61 Unterseen",
+      "Restaurant La Petite Suisse": "Restaurant La Petite Suisse Grand Beau Rivage Höheweg 211 Interlaken",
+      "Bar Le Vieux Rivage": "Bar Le Vieux Rivage Höheweg 211 Interlaken",
+      "Mystery Rooms Interlaken": "Mystery Rooms Bernastrasse 33 Interlaken",
+      "Zentrum Artos": "Zentrum Artos Alpenstrasse 45 Interlaken",
+      "Rugenbräu brewery (Matten)": "Rugenbräu Wagnerenstrasse 40 Matten bei Interlaken",
+      "Restaurant Goldener Anker": "Restaurant Goldener Anker Marktgasse 57 Interlaken",
+      "Casino Interlaken": "Casino Interlaken Strandbadstrasse 44 Interlaken",
+      "La Terrasse Brasserie": "La Terrasse Brasserie Victoria-Jungfrau Höheweg 41 Interlaken",
+      "Restaurant Hirschen (Matten)": "Hotel Hirschen Hauptstrasse 11 Matten bei Interlaken",
+      "Restaurant Laterne": "Restaurant Laterne Obere Bönigstrasse 18 Interlaken",
+      "Hotel & Restaurant Luegibrüggli": "Hotel Restaurant Luegibrüggli Luegibrüggli 1 Unterseen"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Interlaken" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Caves, galleries, winter ice rinks and hotel dining in Interlaken, with breakfast spots, coffee, a bakery and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["St. Beatus Caves","Kunsthaus Interlaken","Magic Park Interlaken","Winter Garden (Victoria-Jungfrau)"];
+    cityGuide.tip = "Mondays are thin in Interlaken: Bäckerei Konditorei Mohler and Restaurant Goldener Anker are closed, Rösterei & Café Heer opens Tuesday to Saturday, Kunsthaus Interlaken opens Wednesday to Sunday, and Rugenbräu runs no brewery tours.";
+    data.destinationFacts[cityKey] = "Mondays are thin in Interlaken: Bäckerei Konditorei Mohler and Restaurant Goldener Anker are closed, Rösterei & Café Heer opens Tuesday to Saturday, Kunsthaus Interlaken opens Wednesday to Sunday, and Rugenbräu runs no brewery tours.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Caves, galleries, winter ice rinks and hotel dining in Interlaken, with breakfast spots, coffee, a bakery and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Watch Monday to Wednesday",
+        "copy": "Bäckerei Konditorei Mohler closes on Sunday and Monday, Restaurant Goldener Anker on Monday and Tuesday, and Hotel & Restaurant Luegibrüggli on Tuesday and Wednesday. Kunsthaus Interlaken opens Wednesday to Sunday, and Rösterei & Café Heer Tuesday to Saturday."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book dinners and tours ahead",
+        "copy": "Radius by Stefan Beer says some reservations may require a down payment, and Rugenbräu brewery tours run Tuesday to Saturday by phone booking, at CHF 280 for groups of up to 10. St. Beatus Caves charges adults CHF 22 and children aged 6 to 16 CHF 13, with the museum included."
+      },
+      {
+        "label": "Winter seasons",
+        "value": "Dated winter venues",
+        "copy": "The Victoria-Jungfrau's Winter Garden opens daily from 14:00 to 21:00 until 10 January 2027, and Magic Park Interlaken runs from 18 December 2026 to 28 February 2027. Magic Park vouchers are sold at the tourist office and, from 18 December, at the park's cash desk."
+      },
+      {
+        "label": "Rules",
+        "value": "Age, ID and dress",
+        "copy": "Casino Interlaken admits only over-18s with a passport, identity card or driving licence, and bans headwear. Radius by Stefan Beer asks for elegant attire (long trousers and closed shoes for men), and La Terrasse Brasserie and Radius do not allow dogs."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book Höheweg dinners ahead and plan around Monday and Tuesday closures, then keep winter evenings for the hotel bars and ice rinks.",
+      intro: [
+        "This guide covers Interlaken with neighbouring Unterseen, Matten and Wilderswil, checked in early December. Much of winter life runs along Höheweg. The Victoria-Jungfrau Grand Hotel & Spa sets up its Winter Garden on the promenade from 27 November 2026 to 10 January 2027, open daily from 14:00 to 21:00 for cheese fondue, mulled wine and punch. In the Kursaalgarten, Magic Park Interlaken runs from 18 December 2026 to 28 February 2027, with an ice rink, ice-hockey mini golf and ice stock shooting, open from 15:00 on weekdays and from 11:00 at weekends.",
+        "For indoor culture, Kunsthaus Interlaken on Jungfraustrasse opens Wednesday to Saturday from 14:00 to 17:00 and on Sunday from 11:00, and shows the Cantonale Berne Jura from 6 December 2026 to 31 January 2027. Zentrum Artos on Alpenstrasse shows the exhibition \"Kunst inspiriert von der Schöpfung\" until 28 January 2027, viewable daily. Just outside town, the St. Beatus Caves stay open all year; in the winter season to 20 March 2027 you can walk about a kilometre of cave from 10:00, until 17:00 most days and 18:30 on Saturdays.",
+        "Dinner is where booking matters. Radius by Stefan Beer, which the Victoria-Jungfrau says holds a Michelin star and 17 GaultMillau points, serves Tuesday to Saturday from 19:00 and asks for elegant attire. In the same hotel, La Terrasse Brasserie serves dinner Thursday to Monday, and Sapori serves pasta and stone-oven pizza daily at lunch and dinner. At the Grand Beau-Rivage, Restaurant La Petite Suisse opens daily from November to April, 18:00 to 21:30. Up the hill in Unterseen, Hotel & Restaurant Luegibrüggli closes on Tuesday and Wednesday.",
+        "Mornings start early at Bäckerei Konditorei Mohler in Unterseen, open from 06:30 Tuesday to Saturday, while Rösterei & Café Heer on Rosenstrasse roasts its own coffee and opens Tuesday to Saturday from 9:00. For evenings, the Victoria Bar opens daily until 23:00 with a pianist who changes each month, and Bar Le Vieux Rivage stays open until midnight. Restaurant Goldener Anker on Marktgasse hosts concerts into 2027 and closes on Monday and Tuesday. Casino Interlaken admits over-18s with ID only."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start on Höheweg at the Victoria-Jungfrau's Winter Garden, open daily from 14:00 to 21:00 until 10 January 2027, and give a daytime slot to the St. Beatus Caves, open every day through the winter season."
+        ],
+        [
+          "A slower morning",
+          "Bäckerei Konditorei Mohler opens at 06:30 and Rösterei & Café Heer at 9:00, both Tuesday to Saturday, so plan Sunday and Monday mornings elsewhere."
+        ],
+        [
+          "Before booking",
+          "Radius by Stefan Beer serves dinner Tuesday to Saturday and may ask for a down payment, while La Terrasse Brasserie serves dinner Thursday to Monday, with extra Thursday closures listed for December 2026 and January 2027."
+        ]
+      ],
+      trust: "All 24 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
