@@ -5,6 +5,709 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Boracay, Philippines": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-05",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and menu details do not guarantee availability. Many resort pages show current activity only through 2026 copyright lines and offers, and publish no hours: Henann Regency, Coast Boracay, Astoria Boracay, Mövenpick, Belmont and Savoy outlets are confirmed at medium confidence for that reason. Dos Mestizos' hours come from an undated page, and House Brew Café's hours are tied on its own page to pandemic-era curfew rules. Mövenpick's The Café gives two different times for its daily Chocolate Hour. Shangri-La Boracay and Henann Crystal Sands refused automated reading (403); Crimson Boracay publishes no exact address; Boracay Mandarin had a certificate error; Ferra Hotel, Café del Mar, Hue Hotels, Boracay Regency and the Municipality of Malay site could not be reached. No official websites were found for Real Coffee & Tea Cafe, The Sunny Side Cafe or D'Mall, and no independent bakery or public beach site with an official page could be confirmed. Ariel's Point listed trip dates only to July 2026.",
+    "sourceUrls": [
+      "docs/content-research/boracay-2026-12-05.md",
+      "docs/content-research/boracay-2026-12-05.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Shangri-La Boracay (Rima, Sirena, Vintana)",
+        "url": "https://www.shangri-la.com/boracay/boracayresort/dining/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 403 to automated fetch; not bypassed."
+      },
+      {
+        "name": "Henann Crystal Sands (Sapphire)",
+        "url": "https://www.henann.com/boracay/henanncrystalsands",
+        "checkedOn": "2026-12-05",
+        "reason": "Official page returned HTTP 403; not bypassed."
+      },
+      {
+        "name": "Henann Prime Beach (Sea Salt)",
+        "url": "https://www.henann.com/boracay/henannprimebeach",
+        "checkedOn": "2026-12-05",
+        "reason": "Official page returned HTTP 404."
+      },
+      {
+        "name": "Crimson Resort and Spa Boracay (Saffron Café, Azure Beach Club, Mosaic Latin Grill)",
+        "url": "https://www.crimsonhotel.com/boracay/dining/",
+        "checkedOn": "2026-12-05",
+        "reason": "Site shows hours and offers dated to December 2026, but publishes no exact address, only \"Station Zero\"; contact page 404."
+      },
+      {
+        "name": "Discovery Shores Boracay",
+        "url": "https://www.discoveryshoresboracay.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Homepage gives only \"White Beach Station 1\"; no venues, address or dated content; dining page empty."
+      },
+      {
+        "name": "barLO Resto Lounge (Two Seasons Boracay)",
+        "url": "https://www.twoseasonsresorts.com/boracay/",
+        "checkedOn": "2026-12-05",
+        "reason": "Only \"beachfront location in Station 1\" given; no exact address or hours."
+      },
+      {
+        "name": "Sea Wind Boracay restaurant and bar",
+        "url": "https://www.seawindboracay.ph/",
+        "checkedOn": "2026-12-05",
+        "reason": "Address published, but its restaurant, grill and bar are not named."
+      },
+      {
+        "name": "Ariel's Point",
+        "url": "https://www.arielspoint.com/contact/",
+        "checkedOn": "2026-12-05",
+        "reason": "Cliff-diving site is reached by boat away from Boracay (booking office only on the island); its booking form lists trip dates only from 7 February to 31 July 2026, so current operation in December is not shown."
+      },
+      {
+        "name": "Habagat Kiteboarding Center",
+        "url": "https://www.kiteboracay.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "No 2026 or current content (copyright 2022, latest uploads 2024); page also carries unrelated casino promotion text."
+      },
+      {
+        "name": "Mandala Spa",
+        "url": "https://www.mandalaspa.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain redirects to an unrelated gambling registration site; not followed."
+      },
+      {
+        "name": "Lemoni Café",
+        "url": "https://www.lemonicafe.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "lemonicafe.com is a Miami café, not the Boracay venue; no official Boracay site found."
+      },
+      {
+        "name": "Calypso Diving",
+        "url": "https://www.calypsodiving.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "calypsodiving.com is an unrelated research-diving company; no Boracay site found."
+      },
+      {
+        "name": "Victory Divers",
+        "url": "https://www.victorydivers.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain is a parked Namecheap page."
+      },
+      {
+        "name": "Epic Boracay",
+        "url": "https://www.epicboracay.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Site shows only \"Coming Soon.\" with no address or hours."
+      },
+      {
+        "name": "Empress' Cafe Boracay",
+        "url": "https://empress-cafe-boracay.wegic.app/location",
+        "checkedOn": "2026-12-05",
+        "reason": "Site gives only \"Station 2, Boracay Island\" and copyright 2023; no current evidence."
+      },
+      {
+        "name": "Spider House",
+        "url": "https://www.spiderhouseresort.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain is a for-sale placeholder."
+      },
+      {
+        "name": "Jony's Beach Resort",
+        "url": "https://www.jonysboracay.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain redirects to a GoDaddy for-sale page."
+      },
+      {
+        "name": "Boracay Mandarin Island Hotel",
+        "url": "https://www.boracaymandarin.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate error (hostname not in certificate); not bypassed."
+      },
+      {
+        "name": "Ferra Hotel",
+        "url": "https://www.ferrahotel.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 522 from server."
+      },
+      {
+        "name": "Nami Resort",
+        "url": "https://www.namiresorts.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Page returned no readable content."
+      },
+      {
+        "name": "Ambassador in Paradise",
+        "url": "https://www.ambassadorinparadise.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Page returned only a title; no address or venues."
+      },
+      {
+        "name": "Boracay Tropics",
+        "url": "https://www.boracaytropics.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Only a Makati sales-office address; no Boracay address or venues."
+      },
+      {
+        "name": "Café del Mar Boracay",
+        "url": "https://www.cafedelmarboracay.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain does not resolve (DNS failure)."
+      },
+      {
+        "name": "Hue Hotels and Resorts Boracay",
+        "url": "https://www.huehotelsandresorts.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain does not resolve (DNS failure)."
+      },
+      {
+        "name": "Boracay Regency",
+        "url": "https://www.boracayregency.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "DNS lookup failed (EAI_AGAIN)."
+      },
+      {
+        "name": "Municipality of Malay",
+        "url": "https://malay.gov.ph/",
+        "checkedOn": "2026-12-05",
+        "reason": "malay.gov.ph does not resolve (DNS failure); entry rules taken instead from the Provincial Government of Aklan's Boracay iPass site."
+      },
+      {
+        "name": "Fairways & Bluewater: The Veranda, La Terraza Bistro, Infinity Restobar, Paradise Cove Bar, Amihan Bar, Cabana Pool Bar, Lucia Pool Bar",
+        "url": "https://www.fairwaysandbluewater.com/dining",
+        "checkedOn": "2026-12-05",
+        "reason": "Official dining page marks each \"Temporarily unavailable\" with no reopening date."
+      },
+      {
+        "name": "Real Coffee & Tea Cafe",
+        "checkedOn": "2026-12-05",
+        "reason": "No official website found; only blogs and listings."
+      },
+      {
+        "name": "The Sunny Side Cafe",
+        "checkedOn": "2026-12-05",
+        "reason": "No official website found; only blogs and listings."
+      },
+      {
+        "name": "D'Mall Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "No official website found; only booking aggregators."
+      },
+      {
+        "name": "Boracay shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or coastal outing near Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market near Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic walk with room to linger",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby beach or island day",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Philippines",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Boracay shoreline or waterfront walk and A boat or coastal outing near Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Boracay shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A boat or coastal outing near Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Philippines",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Boracay shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Boracay shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Boracay shoreline or waterfront walk and A boat or coastal outing near Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Philippines near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Boracay shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Boracay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Fairways & Bluewater Boracay": {
+        "url": "https://www.fairwaysandbluewater.com/golf",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Golf page describes \"its 18-hole championship golf course\", a \"6,524-yard facility\" with pro shop, locker rooms and club rentals, with a live BOOK NOW link; site footer \"Copyright ©2026\" and July 2026 banners."
+      },
+      "Kudetah Trattoria (Fairways & Bluewater)": {
+        "url": "https://www.fairwaysandbluewater.com/dining",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current dining page lists Italian dishes overlooking the beach and Sibuyan Sea, without the \"Temporarily unavailable\" flag given to other outlets; footer \"Copyright ©2026\"."
+      },
+      "Laguna Cafe (Fairways & Bluewater)": {
+        "url": "https://www.fairwaysandbluewater.com/dining",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Listed as an al fresco restaurant with golf course and Laguna Pool views serving modern Asian dishes; not flagged unavailable; footer \"Copyright ©2026\"."
+      },
+      "The Skydeck Bar (Fairways & Bluewater)": {
+        "url": "https://www.fairwaysandbluewater.com/dining",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Listed as serving bar favorites with an unobstructed sea view, with hours and no unavailability flag; footer \"Copyright ©2026\"."
+      },
+      "Glass Lounge (Fairways & Bluewater)": {
+        "url": "https://www.fairwaysandbluewater.com/dining",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Listed as a glass-bottom rooftop lounge overlooking the Sibuyan Sea, with hours and no unavailability flag; footer \"Copyright ©2026\"."
+      },
+      "White Barn Brewing Co. (Fairways & Bluewater)": {
+        "url": "https://www.fairwaysandbluewater.com/dining",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Listed as the resort's craft brewery and gastropub with island-inspired beers; not flagged unavailable; footer \"Copyright ©2026\"."
+      },
+      "Monterey Gelato Bar (Fairways & Bluewater)": {
+        "url": "https://www.fairwaysandbluewater.com/dining",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Listed on the current dining page as a gelato bar; not flagged unavailable; footer \"Copyright ©2026\"."
+      },
+      "Tartine (The Lind Boracay)": {
+        "url": "https://www.thelindhotels.com/boracay/dining/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Dining page lists Tartine as the all-day dining spot with hours and a BOOK NOW link; homepage footer \"© Copyright 2026\" and \"Tatler Best Spotlight 2026\" badge."
+      },
+      "Crust (The Lind Boracay)": {
+        "url": "https://www.thelindhotels.com/boracay/dining/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Facing the beach, Crust is the hotel's bar and Mediterranean restaurant, built around a rustic brick oven\"; homepage names its \"handcrafted cocktails\"; menu PDF linked with an October 2026 file date."
+      },
+      "Yím (The Lind Boracay)": {
+        "url": "https://www.thelindhotels.com/boracay/dining/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Thai restaurant listed with hours; current offers include Yím Specials and Yím Signature Cocktails; homepage \"© Copyright 2026\"."
+      },
+      "Sea Breeze Restaurant (Henann Regency)": {
+        "url": "https://www.henann.com/boracay/henannregency",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Named among the resort's current outlets; page footer \"© 2026 Henann Group Of Resorts\"."
+      },
+      "Christina's (Henann Regency)": {
+        "url": "https://www.henann.com/boracay/henannregency",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Named among the resort's current outlets; page footer \"© 2026 Henann Group Of Resorts\"."
+      },
+      "The Market (Mövenpick Resort & Spa Boracay)": {
+        "url": "https://movenpick.accor.com/en/hotels/boracay/B4P1.html",
+        "sourceType": "operator's own site (Accor)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Live hotel page lists The Market as the poolside breakfast buffet among seven outlets; it says to \"contact the hotel directly for restaurant details and opening hours.\""
+      },
+      "The Café (Mövenpick Resort & Spa Boracay)": {
+        "url": "https://movenpick.accor.com/en/asia/philippines/boracay/resort-spa-boracay/restaurants/the-cafe.html",
+        "sourceType": "operator's own site (Accor)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Outlet page: \"From morning coffee through to afternoon tea to evening cocktails\"; \"Must-try treats include irresistible cakes\" and signature sandwiches."
+      },
+      "Sol Marina Beach Club (Mövenpick Resort & Spa Boracay)": {
+        "url": "https://movenpick.accor.com/en/asia/philippines/boracay/resort-spa-boracay/restaurants/sol-marina-beach-club.html",
+        "sourceType": "operator's own site (Accor)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Outlet page describes sun beds, loungers and cabanas facing the water, \"the ultimate destination to enjoy a chill-out mood in Punta Bunga, Boracay\", with sunset views."
+      },
+      "Cha Cha's (Coast Boracay)": {
+        "url": "https://www.coastboracay.net/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage names Cha Cha's, serving \"sun-kissed cuisine\", alongside current early-booking and extended-stay offers; footer \"© 2026 by COAST BORACAY\"."
+      },
+      "White Café (Astoria Boracay)": {
+        "url": "https://www.astoriaboracay.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage names White Café as its dining outlet and runs an \"Astoria Christmas Gourmet Collection\" promotion (image alt \"Astoria 2026 gourmet takeaways promotion\"); footer \"Copyright © 2026\"."
+      },
+      "Aria Cucina Italiana": {
+        "url": "https://www.aria.com.ph/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Own site describes \"a beachfront Italian restaurant in D'Mall, Station 2, Boracay\", with hours and in-island delivery daily 11:00 A.M. to 11:00 P.M.; footer \"© 2026 ARIA\"."
+      },
+      "Dos Mestizos": {
+        "url": "https://www.dosmestizos.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Own site gives the Boracay address, weekly hours, and reservation and event links; no dated content was found, so hours are attributed to the site, not stated as confirmed current."
+      },
+      "Star Lounge (The District Boracay)": {
+        "url": "https://thedistrictboracay.com/boracay-dining/star-lounge/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"This is open to public from 4pm–10pm, with a Happy Hour special offer from 4pm to 8pm daily.\" Roof deck can be hired for 30 to 80 guests; site copyright 2013–2026."
+      },
+      "Hakata Boracay (The District Boracay)": {
+        "url": "https://thedistrictboracay.com/boracay-dining/hakata-boracay/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Hakata Boracay is the newest restaurant at The District Boracay, serving authentic Japanese cuisines\"; site copyright 2013–2026 and a December 2026 flash-sale pop-up."
+      },
+      "House Brew Café (The District Boracay)": {
+        "url": "https://thedistrictboracay.com/boracay-dining/house-brew-cafe/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"House Brew Cafe offers healthy meal options, delectable pastries, and specialty coffees and drinks\"; linked from the current homepage menu."
+      },
+      "Belmont Cafe (Belmont Hotel Boracay)": {
+        "url": "https://www.belmonthotelboracay.com/",
+        "sourceType": "operator's own site (Archipelago International)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage lists Belmont Cafe for local and international cuisine and a Halal menu PDF; footer \"Copyright 2026 © Archipelago International\"."
+      },
+      "Newcoast Beach Bar (Belmont Hotel Boracay)": {
+        "url": "https://www.belmonthotelboracay.com/",
+        "sourceType": "operator's own site (Archipelago International)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage lists a beachfront bar serving \"signature cocktails, pizzas, and bar bites\"; footer \"Copyright 2026\"."
+      },
+      "Vienne (Savoy Hotel Boracay)": {
+        "url": "https://www.savoyhotelboracay.com.ph/",
+        "sourceType": "operator's own site (Archipelago International)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage names Vienne as the hotel's Halal restaurant with a Halal-certified kitchen; footer \"Copyright © 2026\"."
+      }
+    }
+  },
   "Brisbane, Australia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-05",

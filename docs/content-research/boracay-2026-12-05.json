@@ -1,0 +1,932 @@
+{
+  "city": "Boracay, Philippines",
+  "checkedOn": "2026-12-05",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Fairways & Bluewater Boracay",
+      "kind": "landmark",
+      "url": "https://www.fairwaysandbluewater.com/golf",
+      "sourceType": "operator's own site",
+      "address": "Station 1, Barangay Balabag and Yapak, Boracay Island, Malay, Aklan, Philippines 5608",
+      "operatingEvidence": "Golf page describes \"its 18-hole championship golf course\", a \"6,524-yard facility\" with pro shop, locker rooms and club rentals, with a live BOOK NOW link; site footer \"Copyright ©2026\" and July 2026 banners.",
+      "hours": "not published (tee times not listed)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kudetah Trattoria (Fairways & Bluewater)",
+      "kind": "meal",
+      "url": "https://www.fairwaysandbluewater.com/dining",
+      "sourceType": "operator's own site",
+      "address": "Fairways & Bluewater, Station 1, Barangay Balabag and Yapak, Boracay Island, Malay, Aklan, Philippines 5608",
+      "operatingEvidence": "Current dining page lists Italian dishes overlooking the beach and Sibuyan Sea, without the \"Temporarily unavailable\" flag given to other outlets; footer \"Copyright ©2026\".",
+      "hours": "\"Open from 11 am to 10 pm.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Laguna Cafe (Fairways & Bluewater)",
+      "kind": "meal",
+      "url": "https://www.fairwaysandbluewater.com/dining",
+      "sourceType": "operator's own site",
+      "address": "Fairways & Bluewater, Station 1, Barangay Balabag and Yapak, Boracay Island, Malay, Aklan, Philippines 5608",
+      "operatingEvidence": "Listed as an al fresco restaurant with golf course and Laguna Pool views serving modern Asian dishes; not flagged unavailable; footer \"Copyright ©2026\".",
+      "hours": "\"Serving until 10 pm.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Skydeck Bar (Fairways & Bluewater)",
+      "kind": "bar",
+      "url": "https://www.fairwaysandbluewater.com/dining",
+      "sourceType": "operator's own site",
+      "address": "Fairways & Bluewater, Station 1, Barangay Balabag and Yapak, Boracay Island, Malay, Aklan, Philippines 5608",
+      "operatingEvidence": "Listed as serving bar favorites with an unobstructed sea view, with hours and no unavailability flag; footer \"Copyright ©2026\".",
+      "hours": "\"Open from 11 am to 10 pm.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Glass Lounge (Fairways & Bluewater)",
+      "kind": "bar",
+      "url": "https://www.fairwaysandbluewater.com/dining",
+      "sourceType": "operator's own site",
+      "address": "Fairways & Bluewater, Station 1, Barangay Balabag and Yapak, Boracay Island, Malay, Aklan, Philippines 5608",
+      "operatingEvidence": "Listed as a glass-bottom rooftop lounge overlooking the Sibuyan Sea, with hours and no unavailability flag; footer \"Copyright ©2026\".",
+      "hours": "\"Open from 11 am to 10 pm.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "White Barn Brewing Co. (Fairways & Bluewater)",
+      "kind": "bar",
+      "url": "https://www.fairwaysandbluewater.com/dining",
+      "sourceType": "operator's own site",
+      "address": "Fairways & Bluewater, Station 1, Barangay Balabag and Yapak, Boracay Island, Malay, Aklan, Philippines 5608",
+      "operatingEvidence": "Listed as the resort's craft brewery and gastropub with island-inspired beers; not flagged unavailable; footer \"Copyright ©2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Monterey Gelato Bar (Fairways & Bluewater)",
+      "kind": "cafe",
+      "url": "https://www.fairwaysandbluewater.com/dining",
+      "sourceType": "operator's own site",
+      "address": "Fairways & Bluewater, Station 1, Barangay Balabag and Yapak, Boracay Island, Malay, Aklan, Philippines 5608",
+      "operatingEvidence": "Listed on the current dining page as a gelato bar; not flagged unavailable; footer \"Copyright ©2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tartine (The Lind Boracay)",
+      "kind": "meal",
+      "url": "https://www.thelindhotels.com/boracay/dining/",
+      "sourceType": "operator's own site",
+      "address": "Station 1, White Beach, Barangay Balabag, Boracay Island, Malay, Aklan, Philippines",
+      "operatingEvidence": "Dining page lists Tartine as the all-day dining spot with hours and a BOOK NOW link; homepage footer \"© Copyright 2026\" and \"Tatler Best Spotlight 2026\" badge.",
+      "hours": "6:30 AM to 10:00 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Crust (The Lind Boracay)",
+      "kind": "meal",
+      "url": "https://www.thelindhotels.com/boracay/dining/",
+      "sourceType": "operator's own site",
+      "address": "Station 1, White Beach, Barangay Balabag, Boracay Island, Malay, Aklan, Philippines",
+      "operatingEvidence": "\"Facing the beach, Crust is the hotel's bar and Mediterranean restaurant, built around a rustic brick oven\"; homepage names its \"handcrafted cocktails\"; menu PDF linked with an October 2026 file date.",
+      "hours": "11:00 AM to 10:00 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Yím (The Lind Boracay)",
+      "kind": "meal",
+      "url": "https://www.thelindhotels.com/boracay/dining/",
+      "sourceType": "operator's own site",
+      "address": "Station 1, White Beach, Barangay Balabag, Boracay Island, Malay, Aklan, Philippines",
+      "operatingEvidence": "Thai restaurant listed with hours; current offers include Yím Specials and Yím Signature Cocktails; homepage \"© Copyright 2026\".",
+      "hours": "11:00 AM to 10:00 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Sea Breeze Restaurant (Henann Regency)",
+      "kind": "meal",
+      "url": "https://www.henann.com/boracay/henannregency",
+      "sourceType": "operator's own site",
+      "address": "Beachfront, Station 2, Boracay Island, Malay Aklan, 5608 Philippines",
+      "operatingEvidence": "Named among the resort's current outlets; page footer \"© 2026 Henann Group Of Resorts\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Christina's (Henann Regency)",
+      "kind": "meal",
+      "url": "https://www.henann.com/boracay/henannregency",
+      "sourceType": "operator's own site",
+      "address": "Beachfront, Station 2, Boracay Island, Malay Aklan, 5608 Philippines",
+      "operatingEvidence": "Named among the resort's current outlets; page footer \"© 2026 Henann Group Of Resorts\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Market (Mövenpick Resort & Spa Boracay)",
+      "kind": "meal",
+      "url": "https://movenpick.accor.com/en/hotels/boracay/B4P1.html",
+      "sourceType": "operator's own site (Accor)",
+      "address": "Punta Bunga Cove Barangay Yapak, 5608, BORACAY MALAY AKLAN, Philippines",
+      "operatingEvidence": "Live hotel page lists The Market as the poolside breakfast buffet among seven outlets; it says to \"contact the hotel directly for restaurant details and opening hours.\"",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Café (Mövenpick Resort & Spa Boracay)",
+      "kind": "cafe",
+      "url": "https://movenpick.accor.com/en/asia/philippines/boracay/resort-spa-boracay/restaurants/the-cafe.html",
+      "sourceType": "operator's own site (Accor)",
+      "address": "Punta Bunga Cove, Barangay Yapak, 5608 Boracay, Malay, Aklan, Philippines",
+      "operatingEvidence": "Outlet page: \"From morning coffee through to afternoon tea to evening cocktails\"; \"Must-try treats include irresistible cakes\" and signature sandwiches.",
+      "hours": "not published (a daily Chocolate Hour is given inconsistently as 3.00-4.00 pm and 4.00-5.00 pm)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sol Marina Beach Club (Mövenpick Resort & Spa Boracay)",
+      "kind": "bar",
+      "url": "https://movenpick.accor.com/en/asia/philippines/boracay/resort-spa-boracay/restaurants/sol-marina-beach-club.html",
+      "sourceType": "operator's own site (Accor)",
+      "address": "Punta Bunga Cove, Barangay Yapak, 5608 Boracay, Malay, Aklan, Philippines",
+      "operatingEvidence": "Outlet page describes sun beds, loungers and cabanas facing the water, \"the ultimate destination to enjoy a chill-out mood in Punta Bunga, Boracay\", with sunset views.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cha Cha's (Coast Boracay)",
+      "kind": "meal",
+      "url": "https://www.coastboracay.net/",
+      "sourceType": "operator's own site",
+      "address": "Station 2 Beachfront, Brgy. Balabag, Malay, Boracay Island, Aklan, Philippines",
+      "operatingEvidence": "Homepage names Cha Cha's, serving \"sun-kissed cuisine\", alongside current early-booking and extended-stay offers; footer \"© 2026 by COAST BORACAY\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "White Café (Astoria Boracay)",
+      "kind": "meal",
+      "url": "https://www.astoriaboracay.com/",
+      "sourceType": "operator's own site",
+      "address": "Station 1, Barangay Balabag, Boracay Island, Malay, Aklan, Philippines 5608",
+      "operatingEvidence": "Homepage names White Café as its dining outlet and runs an \"Astoria Christmas Gourmet Collection\" promotion (image alt \"Astoria 2026 gourmet takeaways promotion\"); footer \"Copyright © 2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Aria Cucina Italiana",
+      "kind": "meal",
+      "url": "https://www.aria.com.ph/",
+      "sourceType": "operator's own site",
+      "address": "Beach front, D'mall of Boracay, Boracay Island, Philippines",
+      "operatingEvidence": "Own site describes \"a beachfront Italian restaurant in D'Mall, Station 2, Boracay\", with hours and in-island delivery daily 11:00 A.M. to 11:00 P.M.; footer \"© 2026 ARIA\".",
+      "hours": "\"10:00 AM – 12:00 AM Everyday\"; \"10:00 AM – 1:00 AM Superpeak\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Dos Mestizos",
+      "kind": "meal",
+      "url": "https://www.dosmestizos.com/",
+      "sourceType": "operator's own site",
+      "address": "Main Road, Station 1, across from Seawind Resort Boracay Island, Aklan, Philippines 5608",
+      "operatingEvidence": "Own site gives the Boracay address, weekly hours, and reservation and event links; no dated content was found, so hours are attributed to the site, not stated as confirmed current.",
+      "hours": "Monday through Sunday, 11am–11pm (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Star Lounge (The District Boracay)",
+      "kind": "bar",
+      "url": "https://thedistrictboracay.com/boracay-dining/star-lounge/",
+      "sourceType": "operator's own site",
+      "address": "Station 2, Brgy. Balabag, Boracay Island, Malay, Aklan, Philippines",
+      "operatingEvidence": "\"This is open to public from 4pm–10pm, with a Happy Hour special offer from 4pm to 8pm daily.\" Roof deck can be hired for 30 to 80 guests; site copyright 2013–2026.",
+      "hours": "Breakfast (2F) 7am–10am; roof deck (3F) open to the public 4pm–10pm daily; Happy Hour 4pm–8pm daily",
+      "confidence": "high"
+    },
+    {
+      "name": "Hakata Boracay (The District Boracay)",
+      "kind": "meal",
+      "url": "https://thedistrictboracay.com/boracay-dining/hakata-boracay/",
+      "sourceType": "operator's own site",
+      "address": "Station 2, Brgy. Balabag, Boracay Island, Malay, Aklan, Philippines (ground floor, next to the lobby)",
+      "operatingEvidence": "\"Hakata Boracay is the newest restaurant at The District Boracay, serving authentic Japanese cuisines\"; site copyright 2013–2026 and a December 2026 flash-sale pop-up.",
+      "hours": "Open from 11am to 10pm",
+      "confidence": "high"
+    },
+    {
+      "name": "House Brew Café (The District Boracay)",
+      "kind": "cafe",
+      "url": "https://thedistrictboracay.com/boracay-dining/house-brew-cafe/",
+      "sourceType": "operator's own site",
+      "address": "Station 2, Brgy. Balabag, Boracay Island, Malay, Aklan, Philippines (ground floor, next to the lobby)",
+      "operatingEvidence": "\"House Brew Cafe offers healthy meal options, delectable pastries, and specialty coffees and drinks\"; linked from the current homepage menu.",
+      "hours": "7am to 10pm per the page, which ties these hours to pandemic-era curfew rules; treat as unconfirmed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Belmont Cafe (Belmont Hotel Boracay)",
+      "kind": "meal",
+      "url": "https://www.belmonthotelboracay.com/",
+      "sourceType": "operator's own site (Archipelago International)",
+      "address": "Newcoast Drive, Boracay Newcoast, Barangay Yapak, Boracay Island, Malay, Aklan, Philippines",
+      "operatingEvidence": "Homepage lists Belmont Cafe for local and international cuisine and a Halal menu PDF; footer \"Copyright 2026 © Archipelago International\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Newcoast Beach Bar (Belmont Hotel Boracay)",
+      "kind": "bar",
+      "url": "https://www.belmonthotelboracay.com/",
+      "sourceType": "operator's own site (Archipelago International)",
+      "address": "Newcoast Drive, Boracay Newcoast, Barangay Yapak, Boracay Island, Malay, Aklan, Philippines",
+      "operatingEvidence": "Homepage lists a beachfront bar serving \"signature cocktails, pizzas, and bar bites\"; footer \"Copyright 2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Vienne (Savoy Hotel Boracay)",
+      "kind": "meal",
+      "url": "https://www.savoyhotelboracay.com.ph/",
+      "sourceType": "operator's own site (Archipelago International)",
+      "address": "Newcoast Drive, Boracay Newcoast, Barangay Yapak, Boracay Island, Malay, Aklan, Philippines",
+      "operatingEvidence": "Homepage names Vienne as the hotel's Halal restaurant with a Halal-certified kitchen; footer \"Copyright © 2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Shangri-La Boracay (Rima, Sirena, Vintana)",
+      "reason": "Official site returned HTTP 403 to automated fetch; not bypassed.",
+      "url": "https://www.shangri-la.com/boracay/boracayresort/dining/"
+    },
+    {
+      "name": "Henann Crystal Sands (Sapphire)",
+      "reason": "Official page returned HTTP 403; not bypassed.",
+      "url": "https://www.henann.com/boracay/henanncrystalsands"
+    },
+    {
+      "name": "Henann Prime Beach (Sea Salt)",
+      "reason": "Official page returned HTTP 404.",
+      "url": "https://www.henann.com/boracay/henannprimebeach"
+    },
+    {
+      "name": "Crimson Resort and Spa Boracay (Saffron Café, Azure Beach Club, Mosaic Latin Grill)",
+      "reason": "Site shows hours and offers dated to December 2026, but publishes no exact address, only \"Station Zero\"; contact page 404.",
+      "url": "https://www.crimsonhotel.com/boracay/dining/"
+    },
+    {
+      "name": "Discovery Shores Boracay",
+      "reason": "Homepage gives only \"White Beach Station 1\"; no venues, address or dated content; dining page empty.",
+      "url": "https://www.discoveryshoresboracay.com/"
+    },
+    {
+      "name": "barLO Resto Lounge (Two Seasons Boracay)",
+      "reason": "Only \"beachfront location in Station 1\" given; no exact address or hours.",
+      "url": "https://www.twoseasonsresorts.com/boracay/"
+    },
+    {
+      "name": "Sea Wind Boracay restaurant and bar",
+      "reason": "Address published, but its restaurant, grill and bar are not named.",
+      "url": "https://www.seawindboracay.ph/"
+    },
+    {
+      "name": "Ariel's Point",
+      "reason": "Cliff-diving site is reached by boat away from Boracay (booking office only on the island); its booking form lists trip dates only from 7 February to 31 July 2026, so current operation in December is not shown.",
+      "url": "https://www.arielspoint.com/contact/"
+    },
+    {
+      "name": "Habagat Kiteboarding Center",
+      "reason": "No 2026 or current content (copyright 2022, latest uploads 2024); page also carries unrelated casino promotion text.",
+      "url": "https://www.kiteboracay.com/"
+    },
+    {
+      "name": "Mandala Spa",
+      "reason": "Domain redirects to an unrelated gambling registration site; not followed.",
+      "url": "https://www.mandalaspa.com/"
+    },
+    {
+      "name": "Lemoni Café",
+      "reason": "lemonicafe.com is a Miami café, not the Boracay venue; no official Boracay site found.",
+      "url": "https://www.lemonicafe.com/"
+    },
+    {
+      "name": "Calypso Diving",
+      "reason": "calypsodiving.com is an unrelated research-diving company; no Boracay site found.",
+      "url": "https://www.calypsodiving.com/"
+    },
+    {
+      "name": "Victory Divers",
+      "reason": "Domain is a parked Namecheap page.",
+      "url": "https://www.victorydivers.com/"
+    },
+    {
+      "name": "Epic Boracay",
+      "reason": "Site shows only \"Coming Soon.\" with no address or hours.",
+      "url": "https://www.epicboracay.com/"
+    },
+    {
+      "name": "Empress' Cafe Boracay",
+      "reason": "Site gives only \"Station 2, Boracay Island\" and copyright 2023; no current evidence.",
+      "url": "https://empress-cafe-boracay.wegic.app/location"
+    },
+    {
+      "name": "Spider House",
+      "reason": "Domain is a for-sale placeholder.",
+      "url": "https://www.spiderhouseresort.com/"
+    },
+    {
+      "name": "Jony's Beach Resort",
+      "reason": "Domain redirects to a GoDaddy for-sale page.",
+      "url": "https://www.jonysboracay.com/"
+    },
+    {
+      "name": "Boracay Mandarin Island Hotel",
+      "reason": "Certificate error (hostname not in certificate); not bypassed.",
+      "url": "https://www.boracaymandarin.com/"
+    },
+    {
+      "name": "Ferra Hotel",
+      "reason": "HTTP 522 from server.",
+      "url": "https://www.ferrahotel.com/"
+    },
+    {
+      "name": "Nami Resort",
+      "reason": "Page returned no readable content.",
+      "url": "https://www.namiresorts.com/"
+    },
+    {
+      "name": "Ambassador in Paradise",
+      "reason": "Page returned only a title; no address or venues.",
+      "url": "https://www.ambassadorinparadise.com/"
+    },
+    {
+      "name": "Boracay Tropics",
+      "reason": "Only a Makati sales-office address; no Boracay address or venues.",
+      "url": "https://www.boracaytropics.com/"
+    },
+    {
+      "name": "Café del Mar Boracay",
+      "reason": "Domain does not resolve (DNS failure).",
+      "url": "https://www.cafedelmarboracay.com/"
+    },
+    {
+      "name": "Hue Hotels and Resorts Boracay",
+      "reason": "Domain does not resolve (DNS failure).",
+      "url": "https://www.huehotelsandresorts.com/"
+    },
+    {
+      "name": "Boracay Regency",
+      "reason": "DNS lookup failed (EAI_AGAIN).",
+      "url": "https://www.boracayregency.com/"
+    },
+    {
+      "name": "Municipality of Malay",
+      "reason": "malay.gov.ph does not resolve (DNS failure); entry rules taken instead from the Provincial Government of Aklan's Boracay iPass site.",
+      "url": "https://malay.gov.ph/"
+    },
+    {
+      "name": "Fairways & Bluewater: The Veranda, La Terraza Bistro, Infinity Restobar, Paradise Cove Bar, Amihan Bar, Cabana Pool Bar, Lucia Pool Bar",
+      "reason": "Official dining page marks each \"Temporarily unavailable\" with no reopening date.",
+      "url": "https://www.fairwaysandbluewater.com/dining"
+    },
+    {
+      "name": "Real Coffee & Tea Cafe",
+      "reason": "No official website found; only blogs and listings.",
+      "url": ""
+    },
+    {
+      "name": "The Sunny Side Cafe",
+      "reason": "No official website found; only blogs and listings.",
+      "url": ""
+    },
+    {
+      "name": "D'Mall Boracay",
+      "reason": "No official website found; only booking aggregators.",
+      "url": ""
+    },
+    {
+      "name": "Boracay shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or coastal outing near Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset view by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market near Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic walk with room to linger",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby beach or island day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Philippines",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Boracay shoreline or waterfront walk and A boat or coastal outing near Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Boracay shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A boat or coastal outing near Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Philippines",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Boracay shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Boracay shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Boracay shoreline or waterfront walk and A boat or coastal outing near Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Philippines near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Boracay shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Boracay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Fairways & Bluewater Boracay",
+        "Sol Marina Beach Club (Mövenpick Resort & Spa Boracay)",
+        "Star Lounge (The District Boracay)",
+        "Glass Lounge (Fairways & Bluewater)"
+      ],
+      "bestFirstTimers": [
+        "Aria Cucina Italiana",
+        "Crust (The Lind Boracay)",
+        "Star Lounge (The District Boracay)",
+        "Sea Breeze Restaurant (Henann Regency)"
+      ],
+      "bestRestaurants": [
+        "Kudetah Trattoria (Fairways & Bluewater)",
+        "Yím (The Lind Boracay)",
+        "Christina's (Henann Regency)",
+        "Hakata Boracay (The District Boracay)"
+      ],
+      "bestBudget": [
+        "Star Lounge (The District Boracay)"
+      ],
+      "bestLuxury": [
+        "Fairways & Bluewater Boracay",
+        "The Skydeck Bar (Fairways & Bluewater)",
+        "Sol Marina Beach Club (Mövenpick Resort & Spa Boracay)",
+        "Glass Lounge (Fairways & Bluewater)"
+      ],
+      "bestCouples": [
+        "Crust (The Lind Boracay)",
+        "Sol Marina Beach Club (Mövenpick Resort & Spa Boracay)",
+        "Glass Lounge (Fairways & Bluewater)",
+        "Yím (The Lind Boracay)"
+      ],
+      "bestKids": [
+        "Monterey Gelato Bar (Fairways & Bluewater)",
+        "The Café (Mövenpick Resort & Spa Boracay)",
+        "Fairways & Bluewater Boracay"
+      ],
+      "bestSolo": [
+        "House Brew Café (The District Boracay)",
+        "Hakata Boracay (The District Boracay)",
+        "Aria Cucina Italiana"
+      ],
+      "bestUnique": [
+        "White Barn Brewing Co. (Fairways & Bluewater)",
+        "Glass Lounge (Fairways & Bluewater)",
+        "Vienne (Savoy Hotel Boracay)"
+      ],
+      "bestBreakfast": [
+        "Tartine (The Lind Boracay)",
+        "The Market (Mövenpick Resort & Spa Boracay)",
+        "Star Lounge (The District Boracay)"
+      ],
+      "bestLunch": [
+        "Cha Cha's (Coast Boracay)",
+        "Laguna Cafe (Fairways & Bluewater)",
+        "Kudetah Trattoria (Fairways & Bluewater)",
+        "Belmont Cafe (Belmont Hotel Boracay)"
+      ],
+      "bestDinner": [
+        "Yím (The Lind Boracay)",
+        "Christina's (Henann Regency)",
+        "Dos Mestizos",
+        "White Café (Astoria Boracay)"
+      ],
+      "bestCocktails": [
+        "Crust (The Lind Boracay)",
+        "Newcoast Beach Bar (Belmont Hotel Boracay)",
+        "The Skydeck Bar (Fairways & Bluewater)",
+        "Star Lounge (The District Boracay)"
+      ],
+      "bestBakeries": [
+        "The Café (Mövenpick Resort & Spa Boracay)",
+        "House Brew Café (The District Boracay)"
+      ],
+      "bestCoffee": [
+        "House Brew Café (The District Boracay)",
+        "The Café (Mövenpick Resort & Spa Boracay)"
+      ]
+    },
+    "queries": {
+      "Fairways & Bluewater Boracay": "Fairways & Bluewater Station 1 Balabag Yapak Boracay",
+      "Kudetah Trattoria (Fairways & Bluewater)": "Kudetah Trattoria Fairways & Bluewater Yapak Boracay",
+      "Laguna Cafe (Fairways & Bluewater)": "Laguna Cafe Fairways & Bluewater Yapak Boracay",
+      "The Skydeck Bar (Fairways & Bluewater)": "Skydeck Bar Fairways & Bluewater Yapak Boracay",
+      "Glass Lounge (Fairways & Bluewater)": "Glass Lounge Fairways & Bluewater Yapak Boracay",
+      "White Barn Brewing Co. (Fairways & Bluewater)": "White Barn Brewing Co Fairways & Bluewater Yapak Boracay",
+      "Monterey Gelato Bar (Fairways & Bluewater)": "Monterey Gelato Bar Fairways & Bluewater Yapak Boracay",
+      "Tartine (The Lind Boracay)": "Tartine The Lind Station 1 White Beach Balabag Boracay",
+      "Crust (The Lind Boracay)": "Crust The Lind Station 1 White Beach Balabag Boracay",
+      "Yím (The Lind Boracay)": "Yim The Lind Station 1 White Beach Balabag Boracay",
+      "Sea Breeze Restaurant (Henann Regency)": "Sea Breeze Henann Regency Station 2 Beachfront Boracay",
+      "Christina's (Henann Regency)": "Christina's Henann Regency Station 2 Beachfront Boracay",
+      "The Market (Mövenpick Resort & Spa Boracay)": "The Market Movenpick Punta Bunga Cove Yapak Boracay",
+      "The Café (Mövenpick Resort & Spa Boracay)": "The Cafe Movenpick Punta Bunga Cove Yapak Boracay",
+      "Sol Marina Beach Club (Mövenpick Resort & Spa Boracay)": "Sol Marina Beach Club Movenpick Punta Bunga Cove Yapak Boracay",
+      "Cha Cha's (Coast Boracay)": "Cha Cha's Coast Boracay Station 2 Beachfront Balabag Boracay",
+      "White Café (Astoria Boracay)": "White Cafe Astoria Station 1 Balabag Boracay",
+      "Aria Cucina Italiana": "Aria Cucina Italiana D'Mall Station 2 Boracay",
+      "Dos Mestizos": "Dos Mestizos Main Road Station 1 Boracay",
+      "Star Lounge (The District Boracay)": "Star Lounge The District Station 2 Balabag Boracay",
+      "Hakata Boracay (The District Boracay)": "Hakata Boracay The District Station 2 Balabag Boracay",
+      "House Brew Café (The District Boracay)": "House Brew Cafe The District Station 2 Balabag Boracay",
+      "Belmont Cafe (Belmont Hotel Boracay)": "Belmont Cafe Newcoast Drive Yapak Boracay",
+      "Newcoast Beach Bar (Belmont Hotel Boracay)": "Newcoast Beach Bar Newcoast Drive Yapak Boracay",
+      "Vienne (Savoy Hotel Boracay)": "Vienne Savoy Hotel Newcoast Drive Yapak Boracay"
+    },
+    "summary": "Resort restaurants, beach bars, cafés and a championship golf course along White Beach, Punta Bunga and Newcoast, checked against their own websites.",
+    "highlights": [
+      "Fairways & Bluewater Boracay",
+      "Star Lounge (The District Boracay)",
+      "Sol Marina Beach Club (Mövenpick Resort & Spa Boracay)",
+      "Crust (The Lind Boracay)"
+    ],
+    "tip": "Register on the Provincial Government of Aklan's Boracay iPass before you travel, since your QR code is scanned on entry and exit, and note that none of the venues checked here publishes a weekly closing day.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "None published",
+        "copy": "None of the confirmed venues lists a weekly closing day: Aria Cucina Italiana gives \"10:00 AM – 12:00 AM Everyday\", and Dos Mestizos' undated site lists Monday to Sunday, 11am–11pm."
+      },
+      {
+        "label": "Island entry",
+        "value": "Boracay iPass QR",
+        "copy": "The Provincial Government of Aklan's Boracay iPass registers your trip and issues a QR code scanned on entry and exit, covering the port terminal fee and Malay's environmental fee. Children aged 5 and below are exempt from a terminal pass with proof, and bookings are not refundable but can be transferred before the QR is scanned."
+      },
+      {
+        "label": "Walk-in",
+        "value": "Star Lounge from 4pm",
+        "copy": "The roof deck at Star Lounge (The District Boracay) is open to the public 4pm–10pm daily, with Happy Hour from 4pm to 8pm. It can also be hired privately for 30 to 80 guests."
+      },
+      {
+        "label": "Hours and Halal",
+        "value": "Check ahead",
+        "copy": "Mövenpick Resort & Spa Boracay asks you to contact the hotel for restaurant opening hours, and several Fairways & Bluewater outlets are marked temporarily unavailable. Vienne at Savoy Hotel Boracay has a Halal-certified kitchen, and Belmont Hotel Boracay publishes a Halal menu."
+      }
+    ],
+    "dek": "Sort your Boracay iPass before the crossing, then plan meals around the published hours, since many resort outlets list none.",
+    "intro": [
+      "This guide covers Boracay Island itself, using only venues that publish a Boracay address on their own sites. On White Beach at Station 1, The Lind Boracay runs three restaurants: Tartine, the all-day spot open from 6:30 AM to 10:00 PM; Crust, a beachfront Mediterranean restaurant and bar \"built around a rustic brick oven\"; and Thai-focused Yím. Crust and Yím are both open 11:00 AM to 10:00 PM. Across the main road, Dos Mestizos' undated site lists Monday to Sunday, 11am–11pm. Astoria Boracay, also on Station 1, serves meals at White Café.",
+      "Station 2 has the densest cluster. Aria Cucina Italiana sits on the D'Mall beachfront and gives \"10:00 AM – 12:00 AM Everyday\", running to 1:00 AM on superpeak days. At The District Boracay, Star Lounge serves breakfast on its second floor from 7am to 10am, and its roof deck is open to the public from 4pm to 10pm daily, with Happy Hour from 4pm to 8pm. Hakata Boracay serves Japanese food from 11am to 10pm. House Brew Café offers pastries and specialty coffee, though its page ties its hours to pandemic-era curfew rules, so check them on arrival.",
+      "Further along the beachfront, Henann Regency lists Sea Breeze Restaurant and Christina's, and Coast Boracay has Cha Cha's; none publishes hours. North on the Yapak side, Fairways & Bluewater Boracay centres on an 18-hole, 6,524-yard championship golf course with a pro shop and club rentals. Its Kudetah Trattoria, The Skydeck Bar and the glass-bottom Glass Lounge are each listed from 11 am to 10 pm, while several other outlets are marked temporarily unavailable. White Barn Brewing Co. pours the resort's own craft beers.",
+      "At Punta Bunga Cove, Mövenpick Resort & Spa Boracay has The Market for poolside breakfast, The Café for coffee and cakes, and Sol Marina Beach Club with sun beds and cabanas facing the water; the hotel asks you to contact it for opening hours. On Newcoast Drive, Belmont Hotel Boracay has Belmont Cafe and Newcoast Beach Bar, and Savoy Hotel Boracay runs Vienne with a Halal-certified kitchen. Before you cross, register on the Provincial Government of Aklan's Boracay iPass, whose QR code is scanned on entry and exit."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start on Station 2 with lunch at Aria Cucina Italiana, then head to the Star Lounge roof deck, open to the public from 4pm daily."
+      ],
+      [
+        "A slower morning",
+        "Take breakfast at Tartine from 6:30 AM or at Mövenpick's poolside The Market, then coffee and cake at The Café."
+      ],
+      [
+        "Before booking",
+        "Register on Boracay iPass for your entry QR code; none of the venues checked here publishes a weekly closing day, but several list no hours at all."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and menu details do not guarantee availability. Many resort pages show current activity only through 2026 copyright lines and offers, and publish no hours: Henann Regency, Coast Boracay, Astoria Boracay, Mövenpick, Belmont and Savoy outlets are confirmed at medium confidence for that reason. Dos Mestizos' hours come from an undated page, and House Brew Café's hours are tied on its own page to pandemic-era curfew rules. Mövenpick's The Café gives two different times for its daily Chocolate Hour. Shangri-La Boracay and Henann Crystal Sands refused automated reading (403); Crimson Boracay publishes no exact address; Boracay Mandarin had a certificate error; Ferra Hotel, Café del Mar, Hue Hotels, Boracay Regency and the Municipality of Malay site could not be reached. No official websites were found for Real Coffee & Tea Cafe, The Sunny Side Cafe or D'Mall, and no independent bakery or public beach site with an official page could be confirmed. Ariel's Point listed trip dates only to July 2026.",
+  "injectionLikeText": []
+}

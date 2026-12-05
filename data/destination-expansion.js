@@ -15428,4 +15428,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Boracay, Philippines: source review of 2026-12-05 (docs/content-research/boracay-2026-12-05.md).
+  {
+    const cityKey = "Boracay, Philippines";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Fairways & Bluewater Boracay","Sol Marina Beach Club (Mövenpick Resort & Spa Boracay)","Star Lounge (The District Boracay)","Glass Lounge (Fairways & Bluewater)"],
+      bestFirstTimers: ["Aria Cucina Italiana","Crust (The Lind Boracay)","Star Lounge (The District Boracay)","Sea Breeze Restaurant (Henann Regency)"],
+      bestRestaurants: ["Kudetah Trattoria (Fairways & Bluewater)","Yím (The Lind Boracay)","Christina's (Henann Regency)","Hakata Boracay (The District Boracay)"],
+      bestBudget: ["Star Lounge (The District Boracay)"],
+      bestLuxury: ["Fairways & Bluewater Boracay","The Skydeck Bar (Fairways & Bluewater)","Sol Marina Beach Club (Mövenpick Resort & Spa Boracay)","Glass Lounge (Fairways & Bluewater)"],
+      bestCouples: ["Crust (The Lind Boracay)","Sol Marina Beach Club (Mövenpick Resort & Spa Boracay)","Glass Lounge (Fairways & Bluewater)","Yím (The Lind Boracay)"],
+      bestKids: ["Monterey Gelato Bar (Fairways & Bluewater)","The Café (Mövenpick Resort & Spa Boracay)","Fairways & Bluewater Boracay"],
+      bestSolo: ["House Brew Café (The District Boracay)","Hakata Boracay (The District Boracay)","Aria Cucina Italiana"],
+      bestUnique: ["White Barn Brewing Co. (Fairways & Bluewater)","Glass Lounge (Fairways & Bluewater)","Vienne (Savoy Hotel Boracay)"],
+      bestBreakfast: ["Tartine (The Lind Boracay)","The Market (Mövenpick Resort & Spa Boracay)","Star Lounge (The District Boracay)"],
+      bestLunch: ["Cha Cha's (Coast Boracay)","Laguna Cafe (Fairways & Bluewater)","Kudetah Trattoria (Fairways & Bluewater)","Belmont Cafe (Belmont Hotel Boracay)"],
+      bestDinner: ["Yím (The Lind Boracay)","Christina's (Henann Regency)","Dos Mestizos","White Café (Astoria Boracay)"],
+      bestCocktails: ["Crust (The Lind Boracay)","Newcoast Beach Bar (Belmont Hotel Boracay)","The Skydeck Bar (Fairways & Bluewater)","Star Lounge (The District Boracay)"],
+      bestBakeries: ["The Café (Mövenpick Resort & Spa Boracay)","House Brew Café (The District Boracay)"],
+      bestCoffee: ["House Brew Café (The District Boracay)","The Café (Mövenpick Resort & Spa Boracay)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Fairways & Bluewater Boracay": "Fairways & Bluewater Station 1 Balabag Yapak Boracay",
+      "Sol Marina Beach Club (Mövenpick Resort & Spa Boracay)": "Sol Marina Beach Club Movenpick Punta Bunga Cove Yapak Boracay",
+      "Star Lounge (The District Boracay)": "Star Lounge The District Station 2 Balabag Boracay",
+      "Glass Lounge (Fairways & Bluewater)": "Glass Lounge Fairways & Bluewater Yapak Boracay",
+      "Aria Cucina Italiana": "Aria Cucina Italiana D'Mall Station 2 Boracay",
+      "Crust (The Lind Boracay)": "Crust The Lind Station 1 White Beach Balabag Boracay",
+      "Sea Breeze Restaurant (Henann Regency)": "Sea Breeze Henann Regency Station 2 Beachfront Boracay",
+      "Kudetah Trattoria (Fairways & Bluewater)": "Kudetah Trattoria Fairways & Bluewater Yapak Boracay",
+      "Yím (The Lind Boracay)": "Yim The Lind Station 1 White Beach Balabag Boracay",
+      "Christina's (Henann Regency)": "Christina's Henann Regency Station 2 Beachfront Boracay",
+      "Hakata Boracay (The District Boracay)": "Hakata Boracay The District Station 2 Balabag Boracay",
+      "The Skydeck Bar (Fairways & Bluewater)": "Skydeck Bar Fairways & Bluewater Yapak Boracay",
+      "Monterey Gelato Bar (Fairways & Bluewater)": "Monterey Gelato Bar Fairways & Bluewater Yapak Boracay",
+      "The Café (Mövenpick Resort & Spa Boracay)": "The Cafe Movenpick Punta Bunga Cove Yapak Boracay",
+      "House Brew Café (The District Boracay)": "House Brew Cafe The District Station 2 Balabag Boracay",
+      "White Barn Brewing Co. (Fairways & Bluewater)": "White Barn Brewing Co Fairways & Bluewater Yapak Boracay",
+      "Vienne (Savoy Hotel Boracay)": "Vienne Savoy Hotel Newcoast Drive Yapak Boracay",
+      "Tartine (The Lind Boracay)": "Tartine The Lind Station 1 White Beach Balabag Boracay",
+      "The Market (Mövenpick Resort & Spa Boracay)": "The Market Movenpick Punta Bunga Cove Yapak Boracay",
+      "Cha Cha's (Coast Boracay)": "Cha Cha's Coast Boracay Station 2 Beachfront Balabag Boracay",
+      "Laguna Cafe (Fairways & Bluewater)": "Laguna Cafe Fairways & Bluewater Yapak Boracay",
+      "Belmont Cafe (Belmont Hotel Boracay)": "Belmont Cafe Newcoast Drive Yapak Boracay",
+      "Dos Mestizos": "Dos Mestizos Main Road Station 1 Boracay",
+      "White Café (Astoria Boracay)": "White Cafe Astoria Station 1 Balabag Boracay",
+      "Newcoast Beach Bar (Belmont Hotel Boracay)": "Newcoast Beach Bar Newcoast Drive Yapak Boracay"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Boracay" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Resort restaurants, beach bars, cafés and a championship golf course along White Beach, Punta Bunga and Newcoast, checked against their own websites.";
+    cityGuide.highlights = ["Fairways & Bluewater Boracay","Star Lounge (The District Boracay)","Sol Marina Beach Club (Mövenpick Resort & Spa Boracay)","Crust (The Lind Boracay)"];
+    cityGuide.tip = "Register on the Provincial Government of Aklan's Boracay iPass before you travel, since your QR code is scanned on entry and exit, and note that none of the venues checked here publishes a weekly closing day.";
+    data.destinationFacts[cityKey] = "Register on the Provincial Government of Aklan's Boracay iPass before you travel, since your QR code is scanned on entry and exit, and note that none of the venues checked here publishes a weekly closing day.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Resort restaurants, beach bars, cafés and a championship golf course along White Beach, Punta Bunga and Newcoast, checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "None published",
+        "copy": "None of the confirmed venues lists a weekly closing day: Aria Cucina Italiana gives \"10:00 AM – 12:00 AM Everyday\", and Dos Mestizos' undated site lists Monday to Sunday, 11am–11pm."
+      },
+      {
+        "label": "Island entry",
+        "value": "Boracay iPass QR",
+        "copy": "The Provincial Government of Aklan's Boracay iPass registers your trip and issues a QR code scanned on entry and exit, covering the port terminal fee and Malay's environmental fee. Children aged 5 and below are exempt from a terminal pass with proof, and bookings are not refundable but can be transferred before the QR is scanned."
+      },
+      {
+        "label": "Walk-in",
+        "value": "Star Lounge from 4pm",
+        "copy": "The roof deck at Star Lounge (The District Boracay) is open to the public 4pm–10pm daily, with Happy Hour from 4pm to 8pm. It can also be hired privately for 30 to 80 guests."
+      },
+      {
+        "label": "Hours and Halal",
+        "value": "Check ahead",
+        "copy": "Mövenpick Resort & Spa Boracay asks you to contact the hotel for restaurant opening hours, and several Fairways & Bluewater outlets are marked temporarily unavailable. Vienne at Savoy Hotel Boracay has a Halal-certified kitchen, and Belmont Hotel Boracay publishes a Halal menu."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Sort your Boracay iPass before the crossing, then plan meals around the published hours, since many resort outlets list none.",
+      intro: [
+        "This guide covers Boracay Island itself, using only venues that publish a Boracay address on their own sites. On White Beach at Station 1, The Lind Boracay runs three restaurants: Tartine, the all-day spot open from 6:30 AM to 10:00 PM; Crust, a beachfront Mediterranean restaurant and bar \"built around a rustic brick oven\"; and Thai-focused Yím. Crust and Yím are both open 11:00 AM to 10:00 PM. Across the main road, Dos Mestizos' undated site lists Monday to Sunday, 11am–11pm. Astoria Boracay, also on Station 1, serves meals at White Café.",
+        "Station 2 has the densest cluster. Aria Cucina Italiana sits on the D'Mall beachfront and gives \"10:00 AM – 12:00 AM Everyday\", running to 1:00 AM on superpeak days. At The District Boracay, Star Lounge serves breakfast on its second floor from 7am to 10am, and its roof deck is open to the public from 4pm to 10pm daily, with Happy Hour from 4pm to 8pm. Hakata Boracay serves Japanese food from 11am to 10pm. House Brew Café offers pastries and specialty coffee, though its page ties its hours to pandemic-era curfew rules, so check them on arrival.",
+        "Further along the beachfront, Henann Regency lists Sea Breeze Restaurant and Christina's, and Coast Boracay has Cha Cha's; none publishes hours. North on the Yapak side, Fairways & Bluewater Boracay centres on an 18-hole, 6,524-yard championship golf course with a pro shop and club rentals. Its Kudetah Trattoria, The Skydeck Bar and the glass-bottom Glass Lounge are each listed from 11 am to 10 pm, while several other outlets are marked temporarily unavailable. White Barn Brewing Co. pours the resort's own craft beers.",
+        "At Punta Bunga Cove, Mövenpick Resort & Spa Boracay has The Market for poolside breakfast, The Café for coffee and cakes, and Sol Marina Beach Club with sun beds and cabanas facing the water; the hotel asks you to contact it for opening hours. On Newcoast Drive, Belmont Hotel Boracay has Belmont Cafe and Newcoast Beach Bar, and Savoy Hotel Boracay runs Vienne with a Halal-certified kitchen. Before you cross, register on the Provincial Government of Aklan's Boracay iPass, whose QR code is scanned on entry and exit."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start on Station 2 with lunch at Aria Cucina Italiana, then head to the Star Lounge roof deck, open to the public from 4pm daily."
+        ],
+        [
+          "A slower morning",
+          "Take breakfast at Tartine from 6:30 AM or at Mövenpick's poolside The Market, then coffee and cake at The Café."
+        ],
+        [
+          "Before booking",
+          "Register on Boracay iPass for your entry QR code; none of the venues checked here publishes a weekly closing day, but several list no hours at all."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
