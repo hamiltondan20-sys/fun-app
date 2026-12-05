@@ -15952,4 +15952,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Cebu, Philippines: source review of 2026-12-05 (docs/content-research/cebu-2026-12-05.md).
+  {
+    const cityKey = "Cebu, Philippines";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Basilica Minore del Santo Niño de Cebu","National Museum of the Philippines – Cebu","Casa Gorordo Museum","Basilica Minore del Santo Niño Museum"],
+      bestFirstTimers: ["Basilica Minore del Santo Niño de Cebu","Basilica Minore del Santo Niño Museum","National Museum of the Philippines – Cebu","Blu Bar & Grill (Marco Polo Plaza Cebu)"],
+      bestRestaurants: ["Blu Bar & Grill (Marco Polo Plaza Cebu)","Benjarong (Dusit Thani Mactan Cebu)","The Cove (Bluewater Maribago)","Café Marco (Marco Polo Plaza Cebu)"],
+      bestBudget: ["Bo's Coffee (Casa Gorordo)","SM Seaside City Cebu","SM City Cebu","Grab and Go (Seda Central Bloc Cebu)"],
+      bestLuxury: ["Benjarong (Dusit Thani Mactan Cebu)","Blu Bar & Grill (Marco Polo Plaza Cebu)","Le Petit Chef Mactan Cebu (Dusit Thani Mactan Cebu)","The Sails (Mövenpick Hotel Mactan Island Cebu)"],
+      bestCouples: ["Blu Bar & Grill (Marco Polo Plaza Cebu)","Straight Up Roof Deck Bar (Seda Central Bloc Cebu)","Oyster Bar (Bluewater Maribago)","Benjarong (Dusit Thani Mactan Cebu)"],
+      bestKids: ["Cebu Ocean Park","SM Seaside City Cebu","Le Petit Chef Mactan Cebu (Dusit Thani Mactan Cebu)","Pizzeria Delfino's (Bluewater Maribago)"],
+      bestSolo: ["Casa Gorordo Museum","Bo's Coffee (Casa Gorordo)","National Museum of the Philippines – Cebu","Grab and Go (Seda Central Bloc Cebu)"],
+      bestUnique: ["Le Petit Chef Mactan Cebu (Dusit Thani Mactan Cebu)","Seafood Night Market (Tradewinds Café, Dusit Thani Mactan Cebu)","Basilica Minore del Santo Niño Museum","Cebu Ocean Park"],
+      bestBreakfast: ["Café Marco (Marco Polo Plaza Cebu)","Misto Restaurant (Seda Ayala Center Cebu)","Allegro Restaurant (Bluewater Maribago)","The Abalone (JPark Island Resort & Waterpark)"],
+      bestLunch: ["Café Marco (Marco Polo Plaza Cebu)","The Cove (Bluewater Maribago)","Coral Seafood Restaurant (JPark Island Resort & Waterpark)","Misto Restaurant (Seda Ayala Center Cebu)"],
+      bestDinner: ["Blu Bar & Grill (Marco Polo Plaza Cebu)","Benjarong (Dusit Thani Mactan Cebu)","Seafood Night Market (Tradewinds Café, Dusit Thani Mactan Cebu)","The Cove (Bluewater Maribago)"],
+      bestCocktails: ["Straight Up Roof Deck Bar (Seda Central Bloc Cebu)","Oyster Bar (Bluewater Maribago)","Lobby Lounge (Marco Polo Plaza Cebu)","Sunset Sports Bar (Dusit Thani Mactan Cebu)"],
+      bestBakeries: ["Lobby Lounge (Marco Polo Plaza Cebu)","Grab and Go (Seda Central Bloc Cebu)"],
+      bestCoffee: ["Bo's Coffee (Casa Gorordo)","Grab and Go (Seda Central Bloc Cebu)","Lobby Lounge (Mövenpick Hotel Mactan Island Cebu)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Basilica Minore del Santo Niño de Cebu": "Basilica Minore del Santo Niño Osmeña Boulevard Cebu City",
+      "National Museum of the Philippines – Cebu": "National Museum of the Philippines Cebu A. Pigafetta St Cebu City",
+      "Casa Gorordo Museum": "Casa Gorordo Museum 35 E. Aboitiz St Cebu City",
+      "Basilica Minore del Santo Niño Museum": "Basilica Minore del Santo Niño Museum Santo Niño Pilgrim Center Osmeña Blvd P. Burgos St Cebu City",
+      "Blu Bar & Grill (Marco Polo Plaza Cebu)": "Blu Bar & Grill Marco Polo Plaza Cebu Veterans Drive Nivel Hills Apas Cebu City",
+      "Benjarong (Dusit Thani Mactan Cebu)": "Benjarong Dusit Thani Mactan Punta Engaño Road Lapu-Lapu City",
+      "The Cove (Bluewater Maribago)": "The Cove Bluewater Maribago Buyong Maribago Lapu-Lapu City",
+      "Café Marco (Marco Polo Plaza Cebu)": "Café Marco Marco Polo Plaza Cebu Veterans Drive Nivel Hills Apas Cebu City",
+      "Bo's Coffee (Casa Gorordo)": "Bo's Coffee 35 Eduardo Aboitiz St Cebu City",
+      "SM Seaside City Cebu": "SM Seaside City Cebu South Road Properties Cebu City",
+      "SM City Cebu": "SM City Cebu Juan Luna Ave North Reclamation Area Cebu City",
+      "Grab and Go (Seda Central Bloc Cebu)": "Grab and Go Seda Central Bloc Padriga Street Cebu IT Park Cebu City",
+      "Le Petit Chef Mactan Cebu (Dusit Thani Mactan Cebu)": "Le Petit Chef Dusit Thani Mactan Punta Engaño Road Lapu-Lapu City",
+      "The Sails (Mövenpick Hotel Mactan Island Cebu)": "The Sails Mövenpick Hotel Mactan Island Punta Engaño Lapu-Lapu City",
+      "Straight Up Roof Deck Bar (Seda Central Bloc Cebu)": "Straight Up Roof Deck Bar Seda Central Bloc Padriga Street Cebu IT Park Cebu City",
+      "Oyster Bar (Bluewater Maribago)": "Oyster Bar Bluewater Maribago Buyong Maribago Lapu-Lapu City",
+      "Cebu Ocean Park": "Cebu Ocean Park SM Seaside Complex Mambaling Cebu City",
+      "Pizzeria Delfino's (Bluewater Maribago)": "Pizzeria Delfino's Bluewater Maribago Buyong Maribago Lapu-Lapu City",
+      "Seafood Night Market (Tradewinds Café, Dusit Thani Mactan Cebu)": "Tradewinds Café Dusit Thani Mactan Punta Engaño Road Lapu-Lapu City",
+      "Misto Restaurant (Seda Ayala Center Cebu)": "Misto Restaurant Seda Ayala Center Cebu Cardinal Rosales Avenue Cebu City",
+      "Allegro Restaurant (Bluewater Maribago)": "Allegro Restaurant Bluewater Maribago Buyong Maribago Lapu-Lapu City",
+      "The Abalone (JPark Island Resort & Waterpark)": "The Abalone JPark Island Resort M.L. Quezon National Highway Maribago Lapu-Lapu City",
+      "Coral Seafood Restaurant (JPark Island Resort & Waterpark)": "Coral Seafood Restaurant JPark Island Resort M.L. Quezon National Highway Maribago Lapu-Lapu City",
+      "Lobby Lounge (Marco Polo Plaza Cebu)": "Lobby Lounge Marco Polo Plaza Cebu Veterans Drive Nivel Hills Apas Cebu City",
+      "Sunset Sports Bar (Dusit Thani Mactan Cebu)": "Sunset Sports Bar Dusit Thani Mactan Punta Engaño Road Lapu-Lapu City",
+      "Lobby Lounge (Mövenpick Hotel Mactan Island Cebu)": "Lobby Lounge Mövenpick Hotel Mactan Island Punta Engaño Lapu-Lapu City"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Cebu" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Cebu City's basilica, museums and malls plus Mactan resort dining and bars, with breakfast spots, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Basilica Minore del Santo Niño de Cebu","National Museum of the Philippines – Cebu","Casa Gorordo Museum","Cebu Ocean Park"];
+    cityGuide.tip = "Save Casa Gorordo Museum and Blu Bar & Grill for Monday to Saturday, since both list hours for those days only, and time the Basilica Minore del Santo Niño Museum around its 11:45 AM to 1:00 PM midday break.";
+    data.destinationFacts[cityKey] = "Save Casa Gorordo Museum and Blu Bar & Grill for Monday to Saturday, since both list hours for those days only, and time the Basilica Minore del Santo Niño Museum around its 11:45 AM to 1:00 PM midday break.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Cebu City's basilica, museums and malls plus Mactan resort dining and bars, with breakfast spots, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "No Sunday hours at two stops",
+        "copy": "Casa Gorordo Museum's undated website lists Monday to Saturday, 9:00 AM to 5:00 PM, and Blu Bar & Grill lists Monday to Saturday, 4:30 to 11pm. The Seafood Night Market at Dusit Thani Mactan Cebu runs on Saturdays only, 18:00 to 22:00."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book online where offered",
+        "copy": "Cebu Ocean Park sells tickets online at a weekday promo rate of ₱750 and ₱900 on weekends and holidays. Le Petit Chef Mactan Cebu takes reservations through an external booking site, and the National Museum of the Philippines – Cebu lists a reservations email, cebu.reservations@nationalmuseum.gov.ph."
+      },
+      {
+        "label": "Hours to plan around",
+        "value": "Midday breaks and late bars",
+        "copy": "The Basilica Minore del Santo Niño Museum opens 8:00 AM to 11:45 AM and 1:00 PM to 4:45 PM daily, and the basilica gates open 4:00 AM to 9:00 PM. Straight Up Roof Deck Bar at Seda Central Bloc Cebu lists 5:00 PM to 1:00 AM."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress and resort notices",
+        "copy": "Sunset Sports Bar at Dusit Thani Mactan Cebu states a casual dress code. Marco Polo Plaza Cebu notes its jacuzzi and kiddie pool are temporarily unavailable, and JPark Island Resort warns its dining hours may change without prior notice."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Base yourself in Cebu City for the basilica and museums, keep the Mactan resort tables for a slower day near the airport, and check which places list no Sunday hours before you plan the weekend.",
+      intro: [
+        "Cebu City is the base for this guide, with Mactan Island, home to the airport and the resort strip at Punta Engaño and Maribago, as the beach side. In the old centre on Osmeña Boulevard, the Basilica Minore del Santo Niño de Cebu opens its gates from 4:00 AM to 9:00 PM every day and publishes full Mass schedules in Cebuano and English. Below its Pilgrim Center, the Basilica Minore del Santo Niño Museum opens daily from 8:00 AM to 11:45 AM and again from 1:00 PM to 4:45 PM, so you should plan around the lunch break.",
+        "A short walk away on A. Pigafetta Street, the National Museum of the Philippines – Cebu says it has three permanent galleries on the first floor and two changing galleries upstairs. It does not publish hours online, but it lists a reservations email. Casa Gorordo Museum, a National Historical Landmark on E. Aboitiz Street, says it recently finished a two-year enhancement project. Its undated website lists Monday to Saturday, 9:00 AM to 5:00 PM. Bo's Coffee has a branch at the same address if you want a cup before or after.",
+        "For families, Cebu Ocean Park at the SM Seaside Complex sells tickets online, at ₱750 on weekdays and ₱900 on weekends and holidays. Its undated website lists daily hours of 10am to 6pm. SM Seaside City Cebu and SM City Cebu both publish regular hours of 10:00 AM to 9:00 PM Monday to Thursday and to 10:00 PM Friday to Sunday, with separate holiday hours posted through 1 January 2027. Blu Bar & Grill at Marco Polo Plaza Cebu takes online bookings and lists Monday to Saturday, 4:30 to 11pm. Straight Up Roof Deck Bar at Seda Central Bloc serves cocktails from 5:00 PM to 1:00 AM.",
+        "On Mactan, Bluewater Maribago publishes daily hours for The Cove, which serves live seafood, and for its Oyster Bar, open 10:00 am to 10:00 pm. Allegro there serves a breakfast buffet from 6:00 to 10:00 am. At Dusit Thani Mactan Cebu, the Seafood Night Market runs on Saturdays from 18:00 to 22:00, and Le Petit Chef pairs dinner with 3D animation and takes bookings online. Mövenpick Hotel Mactan Island Cebu says its Ibiza Beach Club is under reconstruction, but its Lobby Lounge holds a Chocolate Hour every afternoon."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Basilica Minore del Santo Niño de Cebu and its museum, which close for lunch from 11:45 AM to 1:00 PM, then walk to the National Museum of the Philippines – Cebu on A. Pigafetta Street."
+        ],
+        [
+          "A slower morning",
+          "Take breakfast at Café Marco (6 to 10am) or Misto at Seda Ayala Center Cebu (buffet 6:00 to 10:00 AM), then visit Casa Gorordo Museum, whose website lists Monday to Saturday hours."
+        ],
+        [
+          "Before booking",
+          "Blu Bar & Grill lists no Sunday hours and the Dusit Thani Seafood Night Market runs on Saturdays only, so book those, and Cebu Ocean Park's online tickets, with the day in mind."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

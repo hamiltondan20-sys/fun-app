@@ -1,0 +1,936 @@
+{
+  "city": "Cebu, Philippines",
+  "checkedOn": "2026-12-05",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Basilica Minore del Santo Niño de Cebu",
+      "kind": "landmark",
+      "url": "https://www.santoninodecebubasilica.org/mass-and-confession-schedules/",
+      "sourceType": "operator's own site (Basilica Minore del Sto. Niño de Cebu)",
+      "address": "Osmeña Boulevard, 6000 Cebu City (contact page https://www.santoninodecebubasilica.org/contact-us/)",
+      "operatingEvidence": "Homepage news dated 2026, e.g. \"May 1, 2026\" \"461st KAPLAG\" and daily reflections dated \"June 30, 2026\"; published Mass and confession schedules.",
+      "hours": "Gate: \"Monday to Sunday 4:00 AM\" to \"Monday to Sunday 9:00 PM\"; weekday, Friday novena and Sunday Mass schedules published.",
+      "confidence": "high"
+    },
+    {
+      "name": "Basilica Minore del Santo Niño Museum",
+      "kind": "museum",
+      "url": "https://santoninodecebubasilica.org/basilica-minore-del-santo-nino/museum/",
+      "sourceType": "operator's own site (Basilica Minore del Sto. Niño de Cebu)",
+      "address": "Basement, Santo Niño Pilgrim Center, Osmeña Blvd., cor. P. Burgos St., Cebu City, Philippines 6000",
+      "operatingEvidence": "Museum page names a current curator (\"2021–present\") and the basilica's schedule page lists museum hours; footer \"© 2026\".",
+      "hours": "\"MONDAY TO SUNDAY 8:00 AM to 11:45 AM and 1:00 PM to 4:45 PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "National Museum of the Philippines – Cebu",
+      "kind": "museum",
+      "url": "https://www.nationalmuseum.gov.ph/nmp-cebu-2/",
+      "sourceType": "official public operator (National Museum of the Philippines)",
+      "address": "A. Pigafetta St., Brgy. San Roque (Ciudad), Cebu City 6000",
+      "operatingEvidence": "Page states \"Currently, the NMP Cebu has 3 permanent galleries at the first floor and 2 changing galleries at the second floor\" and gives a reservations address (cebu.reservations@nationalmuseum.gov.ph); the NMP site carries 2026 news.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Casa Gorordo Museum",
+      "kind": "museum",
+      "url": "https://casagorordomuseum.org/",
+      "sourceType": "operator's own site (Ramon Aboitiz Foundation)",
+      "address": "35 E. Aboitiz St., Cebu City 6000 Philippines",
+      "operatingEvidence": "Site publishes visiting hours and says it \"recently underwent a two-year enhancement project\"; RAFI's homepage (2026 items) promotes a virtual tour of the museum. Page itself is undated (footer \"Copyright © 2020\").",
+      "hours": "\"Monday To Saturday, 9:00 AM - 5:00 PM\" (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cebu Ocean Park",
+      "kind": "landmark",
+      "url": "https://www.cebuoceanpark.com/",
+      "sourceType": "operator's own site",
+      "address": "Cebu Ocean Park SM Seaside Complex Mambaling, Cebu City Cebu, 6000",
+      "operatingEvidence": "Online ticket rates published (weekday promo ₱750, weekend/holiday ₱900) with a Buy Tickets link, and Aquadining \"PHP2,000 per pax\". No dated 2026 text.",
+      "hours": "\"Open Everyday\" \"10am - 6pm\" (undated page, footer Copyright 2020)",
+      "confidence": "medium"
+    },
+    {
+      "name": "SM Seaside City Cebu",
+      "kind": "landmark",
+      "url": "https://www.smsupermalls.com/sm-mall-hours",
+      "sourceType": "operator's own site (SM Supermalls)",
+      "address": "South Road Properties, Cebu City",
+      "operatingEvidence": "Mall-hours page lists holiday hours running to \"Jan 1, 2027 12:00 pm to 10:00 pm\".",
+      "hours": "\"Monday - Thursday: 10:00 AM - 9:00 PM\"; \"Friday - Sunday: 10:00 AM - 10:00 PM\"; separate holiday hours from November 16 to 1 January 2027",
+      "confidence": "high"
+    },
+    {
+      "name": "SM City Cebu",
+      "kind": "landmark",
+      "url": "https://www.smsupermalls.com/sm-mall-hours",
+      "sourceType": "operator's own site (SM Supermalls)",
+      "address": "Juan Luna Ave. cor. Cabahug and Kaoshiung Streets, North Reclamation Area, Cebu Port Center, Mabolo, Cebu City",
+      "operatingEvidence": "Mall-hours page lists holiday hours running to \"January 1, 2027 12:00 pm to 10:00 pm\".",
+      "hours": "\"Monday - Thursday: 10:00 AM - 9:00 PM\"; \"Friday - Sunday: 10:00 AM - 10:00 PM\"; separate holiday hours to 1 January 2027",
+      "confidence": "high"
+    },
+    {
+      "name": "Bo's Coffee (Casa Gorordo)",
+      "kind": "cafe",
+      "url": "https://www.boscoffee.com/pages/store-locator-2",
+      "sourceType": "operator's own site (Bo's Coffee store locator)",
+      "address": "35 Eduardo Aboitiz St, Cebu City, 6000 Cebu",
+      "operatingEvidence": "Listed as a branch on the current store locator; site footer \"© 2026 Bo's Coffee\".",
+      "hours": "not published for this branch",
+      "confidence": "medium"
+    },
+    {
+      "name": "Blu Bar & Grill (Marco Polo Plaza Cebu)",
+      "kind": "meal",
+      "url": "https://www.marcopolohotels.com/en/marco-polo-plaza-cebu/dining/blu-bar-grill",
+      "sourceType": "operator's own site (Marco Polo Hotels)",
+      "address": "Cebu Veterans Drive, Nivel Hills Apas, Cebu City, 6000, The Philippines",
+      "operatingEvidence": "Online table booking link and reservation phone/email published; hotel guest advisory notes only the jacuzzi and kiddie pool are \"temporarily unavailable\".",
+      "hours": "\"Monday to Saturday 4.30 to 11pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Marco (Marco Polo Plaza Cebu)",
+      "kind": "meal",
+      "url": "https://www.marcopolohotels.com/en/marco-polo-plaza-cebu/dining/cafe-marco",
+      "sourceType": "operator's own site (Marco Polo Hotels)",
+      "address": "Cebu Veterans Drive, Nivel Hills Apas, Cebu City, 6000, The Philippines",
+      "operatingEvidence": "\"Book A Table\" link and menu PDF; described as \"a chic and vibrant all-day dining destination\" with \"live cooking\".",
+      "hours": "\"Breakfast: 6 to 10am\"; \"Lunch: 12 noon to 2.30pm\"; \"Dinner: 6 to 10pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lobby Lounge (Marco Polo Plaza Cebu)",
+      "kind": "bakery",
+      "url": "https://www.marcopolohotels.com/en/marco-polo-plaza-cebu/dining/lobby-lounge",
+      "sourceType": "operator's own site (Marco Polo Hotels)",
+      "address": "Cebu Veterans Drive, Nivel Hills Apas, Cebu City, 6000, The Philippines",
+      "operatingEvidence": "\"Book A Table\" link; offers \"a refined afternoon tea accompanied by artisan cakes and house made pastries\" and \"artisanal cocktails\".",
+      "hours": "\"Open daily\" \"8am to 11pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Misto Restaurant (Seda Ayala Center Cebu)",
+      "kind": "meal",
+      "url": "https://ayalalandhospitality.com/en/seda/hotels/seda-ayala-center-cebu/dining/misto-restaurant",
+      "sourceType": "operator's own site (Ayala Land Hospitality / Seda)",
+      "address": "Cardinal Rosales Avenue, Cebu Business Park, Cebu City 6000, Philippines (hotel contact page)",
+      "operatingEvidence": "Online \"Reserve A Table\" form; hotel page shows \"Travelers Choice 2026\" and a New Year's Eve offer to \"Ring in 2027\".",
+      "hours": "\"6:00 AM - 10:00 PM\"; \"Buffet breakfast: 6:00 AM - 10:00 AM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Straight Up Roof Deck Bar (Seda Central Bloc Cebu)",
+      "kind": "bar",
+      "url": "https://ayalalandhospitality.com/en/seda/hotels/seda-central-bloc-cebu/dining/straight-up-rood-deck-bar",
+      "sourceType": "operator's own site (Ayala Land Hospitality / Seda)",
+      "address": "Cebu I.T. Park, Padriga Street, Apas Cebu City 6000, Philippines (hotel contact page)",
+      "operatingEvidence": "\"Reserve A Table\" link; handcrafted cocktails and live music; hotel page shows \"Travelers Choice 2026\" and holiday offers counting down to 2027.",
+      "hours": "\"5:00 PM to 1:00 AM\" (days not stated)",
+      "confidence": "high"
+    },
+    {
+      "name": "Grab and Go (Seda Central Bloc Cebu)",
+      "kind": "cafe",
+      "url": "https://ayalalandhospitality.com/en/seda/hotels/seda-central-bloc-cebu/dining",
+      "sourceType": "operator's own site (Ayala Land Hospitality / Seda)",
+      "address": "Cebu I.T. Park, Padriga Street, Apas Cebu City 6000, Philippines (hotel contact page)",
+      "operatingEvidence": "Dining page lists the café with \"coffee, pastries, salads, sandwiches, and local delicacies\"; hotel page \"© 2026\" and 2027 countdown offers.",
+      "hours": "Conflicting on the hotel's pages: \"5:00 AM - 2:00 AM\" in the listing, \"from 6:00 AM to 10:00 PM\" in the description",
+      "confidence": "medium"
+    },
+    {
+      "name": "Benjarong (Dusit Thani Mactan Cebu)",
+      "kind": "meal",
+      "url": "https://www.dusit.com/dusitthani-mactancebu/dining/benjarong/",
+      "sourceType": "operator's own site (Dusit Hotels)",
+      "address": "Punta Engaño Road, Mactan Island, Lapu-Lapu City 6015, Cebu, Philippines",
+      "operatingEvidence": "Three-course set lunch \"Serving from 12:00 to 14:30 only\"; menu file uploaded January 2026 (path uploads/2026/01).",
+      "hours": "Set lunch 12:00–14:30; other hours not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Le Petit Chef Mactan Cebu (Dusit Thani Mactan Cebu)",
+      "kind": "meal",
+      "url": "https://www.dusit.com/dusitthani-mactancebu/dining/le-petit-chef-mactan-cebu/",
+      "sourceType": "operator's own site (Dusit Hotels)",
+      "address": "Punta Engaño Road, Mactan Island, Lapu-Lapu City 6015, Cebu, Philippines",
+      "operatingEvidence": "\"Reserve a Table\" link to booking.lepetitchef.com; \"we bring dining to life with 3D animation and world-class cuisine\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Seafood Night Market (Tradewinds Café, Dusit Thani Mactan Cebu)",
+      "kind": "meal",
+      "url": "https://www.dusit.com/dusitthani-mactancebu/experience/seafood-night-market/",
+      "sourceType": "operator's own site (Dusit Hotels)",
+      "address": "Punta Engaño Road, Mactan Island, Lapu-Lapu City 6015, Cebu, Philippines",
+      "operatingEvidence": "Online reservation form for a \"Seafood Dinner Buffet\" with \"live cooking stations\".",
+      "hours": "\"Saturdays from 18:00-22:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sunset Sports Bar (Dusit Thani Mactan Cebu)",
+      "kind": "bar",
+      "url": "https://www.dusit.com/dusitthani-mactancebu/dining/sunset-bar/",
+      "sourceType": "operator's own site (Dusit Hotels)",
+      "address": "Punta Engaño Road, Mactan Island, Lapu-Lapu City 6015, Cebu, Philippines",
+      "operatingEvidence": "Published daily hours, \"signature cocktails\", casual dress code. Footer \"© 2025\".",
+      "hours": "\"10:00 to 00:00 Daily\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Allegro Restaurant (Bluewater Maribago)",
+      "kind": "meal",
+      "url": "https://www.bluewatermaribago.com.ph/dining/",
+      "sourceType": "operator's own site (Bluewater Maribago Beach Resort)",
+      "address": "Buyong Maribago, Lapu-Lapu City, Cebu Philippines 6015",
+      "operatingEvidence": "\"Make a Reservation\" link; menu files named 2026; footer \"© 2026 Bluewater Maribago Beach Resort\".",
+      "hours": "Breakfast buffet 6:00–10:00 am, lunch buffet 11:30 am–2:00 pm, themed dinner 6:00–9:00 pm daily; \"All-day dining open 24 hours daily\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The Cove (Bluewater Maribago)",
+      "kind": "meal",
+      "url": "https://www.bluewatermaribago.com.ph/dining/",
+      "sourceType": "operator's own site (Bluewater Maribago Beach Resort)",
+      "address": "Buyong Maribago, Lapu-Lapu City, Cebu Philippines 6015",
+      "operatingEvidence": "\"Live Seafood | Ala Carte Menu\" with reservation link; site \"© 2026\" and 2026 menu files.",
+      "hours": "Daily 11:00 am–3:00 pm and 6:00–10:00 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Oyster Bar (Bluewater Maribago)",
+      "kind": "bar",
+      "url": "https://www.bluewatermaribago.com.ph/dining/",
+      "sourceType": "operator's own site (Bluewater Maribago Beach Resort)",
+      "address": "Buyong Maribago, Lapu-Lapu City, Cebu Philippines 6015",
+      "operatingEvidence": "\"Cocktail Bar & Light Bites | Ala Carte Menu\" with reservation link; site \"© 2026\".",
+      "hours": "Daily 10:00 am–10:00 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Pizzeria Delfino's (Bluewater Maribago)",
+      "kind": "meal",
+      "url": "https://www.bluewatermaribago.com.ph/dining/",
+      "sourceType": "operator's own site (Bluewater Maribago Beach Resort)",
+      "address": "Buyong Maribago, Lapu-Lapu City, Cebu Philippines 6015",
+      "operatingEvidence": "\"Pizza & Pasta | Ala Carte Menu\" with reservation link; site \"© 2026\".",
+      "hours": "Daily 11:00 am–10:00 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "The Abalone (JPark Island Resort & Waterpark)",
+      "kind": "meal",
+      "url": "https://www.jparkislandresort.com/dining",
+      "sourceType": "operator's own site (JPark Island Resort & Waterpark)",
+      "address": "M.L. Quezon National Highway, Maribago, Lapu-Lapu City, Cebu, Philippines 6015",
+      "operatingEvidence": "Dining page publishes buffet schedules and notes \"Operating hours may change without prior notice\"; no 2026-dated text.",
+      "hours": "Breakfast buffet \"6:30 AM to 10 AM\"; à la carte \"11 AM to 2 PM\"; weekend brunch buffet \"11:30 AM to 2 PM\"; dinner buffet \"6 PM to 10 PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Coral Seafood Restaurant (JPark Island Resort & Waterpark)",
+      "kind": "meal",
+      "url": "https://www.jparkislandresort.com/dining",
+      "sourceType": "operator's own site (JPark Island Resort & Waterpark)",
+      "address": "M.L. Quezon National Highway, Maribago, Lapu-Lapu City, Cebu, Philippines 6015",
+      "operatingEvidence": "Listed with published hours on the resort's dining page; no 2026-dated text.",
+      "hours": "\"11 AM to 12 AM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Sails (Mövenpick Hotel Mactan Island Cebu)",
+      "kind": "meal",
+      "url": "https://movenpick.accor.com/en/hotels/cebu/B4N9.html",
+      "sourceType": "operator's own site (Mövenpick / Accor)",
+      "address": "Punta Engaño, Mactan Island, 6015 Lapu-Lapu City, Cebu, Philippines",
+      "operatingEvidence": "Hotel page describes all-day dining \"with a breakfast buffet\" plus à la carte lunch and dinner, alongside a current reconstruction notice for another outlet.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lobby Lounge (Mövenpick Hotel Mactan Island Cebu)",
+      "kind": "cafe",
+      "url": "https://movenpick.accor.com/en/hotels/cebu/B4N9.html",
+      "sourceType": "operator's own site (Mövenpick / Accor)",
+      "address": "Punta Engaño, Mactan Island, 6015 Lapu-Lapu City, Cebu, Philippines",
+      "operatingEvidence": "Hotel page lists specialty coffee and a Chocolate Hour \"every afternoon\".",
+      "hours": "not published (Chocolate Hour \"every afternoon\")",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Zubuchon",
+      "reason": "Official site returned HTTP 500; could not be read.",
+      "url": "https://www.zubuchon.com/"
+    },
+    {
+      "name": "Abaca Baking Company / Abaca Group outlets",
+      "reason": "Official site refused connection (ECONNREFUSED) after an earlier rate-limited safety check; not read.",
+      "url": "https://www.abacagroup.com/"
+    },
+    {
+      "name": "Shangri-La Mactan, Cebu",
+      "reason": "Official site returned HTTP 403 (refuses automated reading); not bypassed.",
+      "url": "https://www.shangri-la.com/cebu/mactanresort/"
+    },
+    {
+      "name": "Nustar Resort Cebu",
+      "reason": "Official site returned HTTP 403; not bypassed.",
+      "url": "https://www.nustar.ph/"
+    },
+    {
+      "name": "Radisson Blu Cebu",
+      "reason": "Official site returned HTTP 403; not bypassed.",
+      "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-cebu"
+    },
+    {
+      "name": "House of Lechon",
+      "reason": "Certificate error on the site tried (unable to get local issuer certificate); not bypassed.",
+      "url": "https://www.houseoflechon.com.ph/"
+    },
+    {
+      "name": "Golden Cowrie",
+      "reason": "Group site returned only \"Loading...\"; nothing readable.",
+      "url": "https://www.alwaysafeast.ph/"
+    },
+    {
+      "name": "Lantaw Native Restaurant",
+      "reason": "No reachable official site found (domain tried does not resolve).",
+      "url": "https://www.lantawrestaurants.com/"
+    },
+    {
+      "name": "Sky Experience Adventure (Crown Regency)",
+      "reason": "The domain now carries unrelated adult-content links and no visitor details; not an official source.",
+      "url": "https://www.skyexperienceadventure.com/"
+    },
+    {
+      "name": "Plantation Bay Resort and Spa",
+      "reason": "No street address on the official pages read (homepage, contact page).",
+      "url": "https://www.plantationbay.com/"
+    },
+    {
+      "name": "Crimson Resort and Spa Mactan",
+      "reason": "Official page gives no street address, hours or dated content.",
+      "url": "https://www.crimsonhotel.com/mactan/"
+    },
+    {
+      "name": "Costabella Tropical Beach Hotel",
+      "reason": "Address published but no current operating evidence or outlet hours on the page read.",
+      "url": "https://www.costabellaresort.com/"
+    },
+    {
+      "name": "Waterfront Cebu City Hotel & Casino",
+      "reason": "Official page gives only \"LAHUG, CEBU CITY\", no street address, and no outlet hours.",
+      "url": "https://www.waterfronthotels.com.ph/waterfront-cebu-city-hotel-casino/"
+    },
+    {
+      "name": "Puso Bistro & Bar (Quest Hotel Cebu)",
+      "reason": "Hours and 2026 promo published but no street address on the official pages.",
+      "url": "https://www.questhotelsandresorts.com/cebu/dine/puso-bistro-bar"
+    },
+    {
+      "name": "bai Hotel Cebu",
+      "reason": "In Mandaue City, outside the Cebu City / Mactan scope of this guide.",
+      "url": "https://www.baihotels.com/"
+    },
+    {
+      "name": "Ibiza Beach Club (Mövenpick Hotel Mactan Island Cebu)",
+      "reason": "Hotel page says it is under reconstruction (notice dated August 30, 2025), with a refreshed venue \"coming soon\".",
+      "url": "https://movenpick.accor.com/en/hotels/cebu/B4N9.html"
+    },
+    {
+      "name": "DID – Dine in the Dark (Dusit Thani Mactan Cebu)",
+      "reason": "Page gives no schedule, booking or other current operating evidence.",
+      "url": "https://www.dusit.com/dusitthani-mactancebu/dining/did-dine-in-the-dark-mactan-cebu/"
+    },
+    {
+      "name": "Museo Sugbo",
+      "reason": "Official provincial article (August 28, 2025) gives only \"Cebu City\", no street address or hours.",
+      "url": "https://www.cebu.gov.ph/2383/museo-sugbo-reopens-with-unveiling-of-cultural-property-and-provincial-marker/"
+    },
+    {
+      "name": "Magellan's Cross",
+      "reason": "Basilica page gives no address or visiting hours for the cross itself.",
+      "url": "https://santoninodecebubasilica.org/basilica-minore-del-santo-nino/magellans-cross/"
+    },
+    {
+      "name": "USC Museum (University of San Carlos)",
+      "reason": "No hours or current operating evidence; latest exhibition listing dated 2018.",
+      "url": "https://usc.edu.ph/catholic-educational-institution-academics/museums"
+    },
+    {
+      "name": "Ayala Center Cebu",
+      "reason": "Official mall page shows no address or hours and only \"Copyright © 2019\".",
+      "url": "https://www.ayalamalls.com/main/malls/ayala-center-cebu"
+    },
+    {
+      "name": "Titay's Liloan Rosquillos",
+      "reason": "Official homepage lists no store addresses; store-locator URL returned 404.",
+      "url": "https://www.titays.com/"
+    },
+    {
+      "name": "Fort San Pedro",
+      "reason": "No official operator page found; only third-party listings.",
+      "url": ""
+    },
+    {
+      "name": "Cathedral Museum of Cebu",
+      "reason": "No official site found; only third-party listings.",
+      "url": ""
+    },
+    {
+      "name": "1730 Jesuit House",
+      "reason": "No official site found; only third-party listings.",
+      "url": ""
+    },
+    {
+      "name": "Carbon Market",
+      "reason": "No official operator page found.",
+      "url": ""
+    },
+    {
+      "name": "Mactan Shrine (Liberty Shrine)",
+      "reason": "No official Lapu-Lapu City or NHCP page found.",
+      "url": ""
+    },
+    {
+      "name": "Cebu shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or coastal outing near Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset view by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market near Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic walk with room to linger",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby beach or island day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Philippines",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Cebu shoreline or waterfront walk and A boat or coastal outing near Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Cebu shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A boat or coastal outing near Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Philippines",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Cebu shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Cebu shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Cebu shoreline or waterfront walk and A boat or coastal outing near Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Philippines near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Cebu shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Cebu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Basilica Minore del Santo Niño de Cebu",
+        "National Museum of the Philippines – Cebu",
+        "Casa Gorordo Museum",
+        "Basilica Minore del Santo Niño Museum"
+      ],
+      "bestFirstTimers": [
+        "Basilica Minore del Santo Niño de Cebu",
+        "Basilica Minore del Santo Niño Museum",
+        "National Museum of the Philippines – Cebu",
+        "Blu Bar & Grill (Marco Polo Plaza Cebu)"
+      ],
+      "bestRestaurants": [
+        "Blu Bar & Grill (Marco Polo Plaza Cebu)",
+        "Benjarong (Dusit Thani Mactan Cebu)",
+        "The Cove (Bluewater Maribago)",
+        "Café Marco (Marco Polo Plaza Cebu)"
+      ],
+      "bestBudget": [
+        "Bo's Coffee (Casa Gorordo)",
+        "SM Seaside City Cebu",
+        "SM City Cebu",
+        "Grab and Go (Seda Central Bloc Cebu)"
+      ],
+      "bestLuxury": [
+        "Benjarong (Dusit Thani Mactan Cebu)",
+        "Blu Bar & Grill (Marco Polo Plaza Cebu)",
+        "Le Petit Chef Mactan Cebu (Dusit Thani Mactan Cebu)",
+        "The Sails (Mövenpick Hotel Mactan Island Cebu)"
+      ],
+      "bestCouples": [
+        "Blu Bar & Grill (Marco Polo Plaza Cebu)",
+        "Straight Up Roof Deck Bar (Seda Central Bloc Cebu)",
+        "Oyster Bar (Bluewater Maribago)",
+        "Benjarong (Dusit Thani Mactan Cebu)"
+      ],
+      "bestKids": [
+        "Cebu Ocean Park",
+        "SM Seaside City Cebu",
+        "Le Petit Chef Mactan Cebu (Dusit Thani Mactan Cebu)",
+        "Pizzeria Delfino's (Bluewater Maribago)"
+      ],
+      "bestSolo": [
+        "Casa Gorordo Museum",
+        "Bo's Coffee (Casa Gorordo)",
+        "National Museum of the Philippines – Cebu",
+        "Grab and Go (Seda Central Bloc Cebu)"
+      ],
+      "bestUnique": [
+        "Le Petit Chef Mactan Cebu (Dusit Thani Mactan Cebu)",
+        "Seafood Night Market (Tradewinds Café, Dusit Thani Mactan Cebu)",
+        "Basilica Minore del Santo Niño Museum",
+        "Cebu Ocean Park"
+      ],
+      "bestBreakfast": [
+        "Café Marco (Marco Polo Plaza Cebu)",
+        "Misto Restaurant (Seda Ayala Center Cebu)",
+        "Allegro Restaurant (Bluewater Maribago)",
+        "The Abalone (JPark Island Resort & Waterpark)"
+      ],
+      "bestLunch": [
+        "Café Marco (Marco Polo Plaza Cebu)",
+        "The Cove (Bluewater Maribago)",
+        "Coral Seafood Restaurant (JPark Island Resort & Waterpark)",
+        "Misto Restaurant (Seda Ayala Center Cebu)"
+      ],
+      "bestDinner": [
+        "Blu Bar & Grill (Marco Polo Plaza Cebu)",
+        "Benjarong (Dusit Thani Mactan Cebu)",
+        "Seafood Night Market (Tradewinds Café, Dusit Thani Mactan Cebu)",
+        "The Cove (Bluewater Maribago)"
+      ],
+      "bestCocktails": [
+        "Straight Up Roof Deck Bar (Seda Central Bloc Cebu)",
+        "Oyster Bar (Bluewater Maribago)",
+        "Lobby Lounge (Marco Polo Plaza Cebu)",
+        "Sunset Sports Bar (Dusit Thani Mactan Cebu)"
+      ],
+      "bestBakeries": [
+        "Lobby Lounge (Marco Polo Plaza Cebu)",
+        "Grab and Go (Seda Central Bloc Cebu)"
+      ],
+      "bestCoffee": [
+        "Bo's Coffee (Casa Gorordo)",
+        "Grab and Go (Seda Central Bloc Cebu)",
+        "Lobby Lounge (Mövenpick Hotel Mactan Island Cebu)"
+      ]
+    },
+    "queries": {
+      "Basilica Minore del Santo Niño de Cebu": "Basilica Minore del Santo Niño Osmeña Boulevard Cebu City",
+      "Basilica Minore del Santo Niño Museum": "Basilica Minore del Santo Niño Museum Santo Niño Pilgrim Center Osmeña Blvd P. Burgos St Cebu City",
+      "National Museum of the Philippines – Cebu": "National Museum of the Philippines Cebu A. Pigafetta St Cebu City",
+      "Casa Gorordo Museum": "Casa Gorordo Museum 35 E. Aboitiz St Cebu City",
+      "Cebu Ocean Park": "Cebu Ocean Park SM Seaside Complex Mambaling Cebu City",
+      "SM Seaside City Cebu": "SM Seaside City Cebu South Road Properties Cebu City",
+      "SM City Cebu": "SM City Cebu Juan Luna Ave North Reclamation Area Cebu City",
+      "Bo's Coffee (Casa Gorordo)": "Bo's Coffee 35 Eduardo Aboitiz St Cebu City",
+      "Blu Bar & Grill (Marco Polo Plaza Cebu)": "Blu Bar & Grill Marco Polo Plaza Cebu Veterans Drive Nivel Hills Apas Cebu City",
+      "Café Marco (Marco Polo Plaza Cebu)": "Café Marco Marco Polo Plaza Cebu Veterans Drive Nivel Hills Apas Cebu City",
+      "Lobby Lounge (Marco Polo Plaza Cebu)": "Lobby Lounge Marco Polo Plaza Cebu Veterans Drive Nivel Hills Apas Cebu City",
+      "Misto Restaurant (Seda Ayala Center Cebu)": "Misto Restaurant Seda Ayala Center Cebu Cardinal Rosales Avenue Cebu City",
+      "Straight Up Roof Deck Bar (Seda Central Bloc Cebu)": "Straight Up Roof Deck Bar Seda Central Bloc Padriga Street Cebu IT Park Cebu City",
+      "Grab and Go (Seda Central Bloc Cebu)": "Grab and Go Seda Central Bloc Padriga Street Cebu IT Park Cebu City",
+      "Benjarong (Dusit Thani Mactan Cebu)": "Benjarong Dusit Thani Mactan Punta Engaño Road Lapu-Lapu City",
+      "Le Petit Chef Mactan Cebu (Dusit Thani Mactan Cebu)": "Le Petit Chef Dusit Thani Mactan Punta Engaño Road Lapu-Lapu City",
+      "Seafood Night Market (Tradewinds Café, Dusit Thani Mactan Cebu)": "Tradewinds Café Dusit Thani Mactan Punta Engaño Road Lapu-Lapu City",
+      "Sunset Sports Bar (Dusit Thani Mactan Cebu)": "Sunset Sports Bar Dusit Thani Mactan Punta Engaño Road Lapu-Lapu City",
+      "Allegro Restaurant (Bluewater Maribago)": "Allegro Restaurant Bluewater Maribago Buyong Maribago Lapu-Lapu City",
+      "The Cove (Bluewater Maribago)": "The Cove Bluewater Maribago Buyong Maribago Lapu-Lapu City",
+      "Oyster Bar (Bluewater Maribago)": "Oyster Bar Bluewater Maribago Buyong Maribago Lapu-Lapu City",
+      "Pizzeria Delfino's (Bluewater Maribago)": "Pizzeria Delfino's Bluewater Maribago Buyong Maribago Lapu-Lapu City",
+      "The Abalone (JPark Island Resort & Waterpark)": "The Abalone JPark Island Resort M.L. Quezon National Highway Maribago Lapu-Lapu City",
+      "Coral Seafood Restaurant (JPark Island Resort & Waterpark)": "Coral Seafood Restaurant JPark Island Resort M.L. Quezon National Highway Maribago Lapu-Lapu City",
+      "The Sails (Mövenpick Hotel Mactan Island Cebu)": "The Sails Mövenpick Hotel Mactan Island Punta Engaño Lapu-Lapu City",
+      "Lobby Lounge (Mövenpick Hotel Mactan Island Cebu)": "Lobby Lounge Mövenpick Hotel Mactan Island Punta Engaño Lapu-Lapu City"
+    },
+    "summary": "Cebu City's basilica, museums and malls plus Mactan resort dining and bars, with breakfast spots, dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Basilica Minore del Santo Niño de Cebu",
+      "National Museum of the Philippines – Cebu",
+      "Casa Gorordo Museum",
+      "Cebu Ocean Park"
+    ],
+    "tip": "Save Casa Gorordo Museum and Blu Bar & Grill for Monday to Saturday, since both list hours for those days only, and time the Basilica Minore del Santo Niño Museum around its 11:45 AM to 1:00 PM midday break.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "No Sunday hours at two stops",
+        "copy": "Casa Gorordo Museum's undated website lists Monday to Saturday, 9:00 AM to 5:00 PM, and Blu Bar & Grill lists Monday to Saturday, 4:30 to 11pm. The Seafood Night Market at Dusit Thani Mactan Cebu runs on Saturdays only, 18:00 to 22:00."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book online where offered",
+        "copy": "Cebu Ocean Park sells tickets online at a weekday promo rate of ₱750 and ₱900 on weekends and holidays. Le Petit Chef Mactan Cebu takes reservations through an external booking site, and the National Museum of the Philippines – Cebu lists a reservations email, cebu.reservations@nationalmuseum.gov.ph."
+      },
+      {
+        "label": "Hours to plan around",
+        "value": "Midday breaks and late bars",
+        "copy": "The Basilica Minore del Santo Niño Museum opens 8:00 AM to 11:45 AM and 1:00 PM to 4:45 PM daily, and the basilica gates open 4:00 AM to 9:00 PM. Straight Up Roof Deck Bar at Seda Central Bloc Cebu lists 5:00 PM to 1:00 AM."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress and resort notices",
+        "copy": "Sunset Sports Bar at Dusit Thani Mactan Cebu states a casual dress code. Marco Polo Plaza Cebu notes its jacuzzi and kiddie pool are temporarily unavailable, and JPark Island Resort warns its dining hours may change without prior notice."
+      }
+    ],
+    "dek": "Base yourself in Cebu City for the basilica and museums, keep the Mactan resort tables for a slower day near the airport, and check which places list no Sunday hours before you plan the weekend.",
+    "intro": [
+      "Cebu City is the base for this guide, with Mactan Island, home to the airport and the resort strip at Punta Engaño and Maribago, as the beach side. In the old centre on Osmeña Boulevard, the Basilica Minore del Santo Niño de Cebu opens its gates from 4:00 AM to 9:00 PM every day and publishes full Mass schedules in Cebuano and English. Below its Pilgrim Center, the Basilica Minore del Santo Niño Museum opens daily from 8:00 AM to 11:45 AM and again from 1:00 PM to 4:45 PM, so you should plan around the lunch break.",
+      "A short walk away on A. Pigafetta Street, the National Museum of the Philippines – Cebu says it has three permanent galleries on the first floor and two changing galleries upstairs. It does not publish hours online, but it lists a reservations email. Casa Gorordo Museum, a National Historical Landmark on E. Aboitiz Street, says it recently finished a two-year enhancement project. Its undated website lists Monday to Saturday, 9:00 AM to 5:00 PM. Bo's Coffee has a branch at the same address if you want a cup before or after.",
+      "For families, Cebu Ocean Park at the SM Seaside Complex sells tickets online, at ₱750 on weekdays and ₱900 on weekends and holidays. Its undated website lists daily hours of 10am to 6pm. SM Seaside City Cebu and SM City Cebu both publish regular hours of 10:00 AM to 9:00 PM Monday to Thursday and to 10:00 PM Friday to Sunday, with separate holiday hours posted through 1 January 2027. Blu Bar & Grill at Marco Polo Plaza Cebu takes online bookings and lists Monday to Saturday, 4:30 to 11pm. Straight Up Roof Deck Bar at Seda Central Bloc serves cocktails from 5:00 PM to 1:00 AM.",
+      "On Mactan, Bluewater Maribago publishes daily hours for The Cove, which serves live seafood, and for its Oyster Bar, open 10:00 am to 10:00 pm. Allegro there serves a breakfast buffet from 6:00 to 10:00 am. At Dusit Thani Mactan Cebu, the Seafood Night Market runs on Saturdays from 18:00 to 22:00, and Le Petit Chef pairs dinner with 3D animation and takes bookings online. Mövenpick Hotel Mactan Island Cebu says its Ibiza Beach Club is under reconstruction, but its Lobby Lounge holds a Chocolate Hour every afternoon."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the Basilica Minore del Santo Niño de Cebu and its museum, which close for lunch from 11:45 AM to 1:00 PM, then walk to the National Museum of the Philippines – Cebu on A. Pigafetta Street."
+      ],
+      [
+        "A slower morning",
+        "Take breakfast at Café Marco (6 to 10am) or Misto at Seda Ayala Center Cebu (buffet 6:00 to 10:00 AM), then visit Casa Gorordo Museum, whose website lists Monday to Saturday hours."
+      ],
+      [
+        "Before booking",
+        "Blu Bar & Grill lists no Sunday hours and the Dusit Thani Seafood Night Market runs on Saturdays only, so book those, and Cebu Ocean Park's online tickets, with the day in mind."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Hours for Casa Gorordo Museum and Cebu Ocean Park come from undated pages (footers dated 2020) and may have changed; the National Museum of the Philippines – Cebu, Benjarong, Le Petit Chef, The Sails, Mövenpick's Lobby Lounge and Bo's Coffee (Casa Gorordo) publish no hours, and Seda Central Bloc gives two different sets of hours for Grab and Go. JPark Island Resort and Dusit Thani Mactan Cebu outlets carry no 2026-dated text. Sites that could not be read: Zubuchon (HTTP 500), Abaca Group (connection refused), Shangri-La Mactan, Nustar and Radisson Blu Cebu (HTTP 403), House of Lechon (certificate error) and Golden Cowrie (page did not load). Several well-known sights, including Magellan's Cross, Fort San Pedro, Museo Sugbo and the 1730 Jesuit House, were left out because no official page with an address was found. Independent Cebu cafés, bakeries and lechon houses mostly publish only on social media, so bakeries are limited to hotel pastry counters.",
+  "injectionLikeText": []
+}

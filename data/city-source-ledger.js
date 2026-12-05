@@ -5,6 +5,695 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Cebu, Philippines": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-05",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Hours for Casa Gorordo Museum and Cebu Ocean Park come from undated pages (footers dated 2020) and may have changed; the National Museum of the Philippines – Cebu, Benjarong, Le Petit Chef, The Sails, Mövenpick's Lobby Lounge and Bo's Coffee (Casa Gorordo) publish no hours, and Seda Central Bloc gives two different sets of hours for Grab and Go. JPark Island Resort and Dusit Thani Mactan Cebu outlets carry no 2026-dated text. Sites that could not be read: Zubuchon (HTTP 500), Abaca Group (connection refused), Shangri-La Mactan, Nustar and Radisson Blu Cebu (HTTP 403), House of Lechon (certificate error) and Golden Cowrie (page did not load). Several well-known sights, including Magellan's Cross, Fort San Pedro, Museo Sugbo and the 1730 Jesuit House, were left out because no official page with an address was found. Independent Cebu cafés, bakeries and lechon houses mostly publish only on social media, so bakeries are limited to hotel pastry counters.",
+    "sourceUrls": [
+      "docs/content-research/cebu-2026-12-05.md",
+      "docs/content-research/cebu-2026-12-05.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Zubuchon",
+        "url": "https://www.zubuchon.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 500; could not be read."
+      },
+      {
+        "name": "Abaca Baking Company / Abaca Group outlets",
+        "url": "https://www.abacagroup.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site refused connection (ECONNREFUSED) after an earlier rate-limited safety check; not read."
+      },
+      {
+        "name": "Shangri-La Mactan, Cebu",
+        "url": "https://www.shangri-la.com/cebu/mactanresort/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 403 (refuses automated reading); not bypassed."
+      },
+      {
+        "name": "Nustar Resort Cebu",
+        "url": "https://www.nustar.ph/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 403; not bypassed."
+      },
+      {
+        "name": "Radisson Blu Cebu",
+        "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 403; not bypassed."
+      },
+      {
+        "name": "House of Lechon",
+        "url": "https://www.houseoflechon.com.ph/",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate error on the site tried (unable to get local issuer certificate); not bypassed."
+      },
+      {
+        "name": "Golden Cowrie",
+        "url": "https://www.alwaysafeast.ph/",
+        "checkedOn": "2026-12-05",
+        "reason": "Group site returned only \"Loading...\"; nothing readable."
+      },
+      {
+        "name": "Lantaw Native Restaurant",
+        "url": "https://www.lantawrestaurants.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "No reachable official site found (domain tried does not resolve)."
+      },
+      {
+        "name": "Sky Experience Adventure (Crown Regency)",
+        "url": "https://www.skyexperienceadventure.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "The domain now carries unrelated adult-content links and no visitor details; not an official source."
+      },
+      {
+        "name": "Plantation Bay Resort and Spa",
+        "url": "https://www.plantationbay.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "No street address on the official pages read (homepage, contact page)."
+      },
+      {
+        "name": "Crimson Resort and Spa Mactan",
+        "url": "https://www.crimsonhotel.com/mactan/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official page gives no street address, hours or dated content."
+      },
+      {
+        "name": "Costabella Tropical Beach Hotel",
+        "url": "https://www.costabellaresort.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Address published but no current operating evidence or outlet hours on the page read."
+      },
+      {
+        "name": "Waterfront Cebu City Hotel & Casino",
+        "url": "https://www.waterfronthotels.com.ph/waterfront-cebu-city-hotel-casino/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official page gives only \"LAHUG, CEBU CITY\", no street address, and no outlet hours."
+      },
+      {
+        "name": "Puso Bistro & Bar (Quest Hotel Cebu)",
+        "url": "https://www.questhotelsandresorts.com/cebu/dine/puso-bistro-bar",
+        "checkedOn": "2026-12-05",
+        "reason": "Hours and 2026 promo published but no street address on the official pages."
+      },
+      {
+        "name": "bai Hotel Cebu",
+        "url": "https://www.baihotels.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "In Mandaue City, outside the Cebu City / Mactan scope of this guide."
+      },
+      {
+        "name": "Ibiza Beach Club (Mövenpick Hotel Mactan Island Cebu)",
+        "url": "https://movenpick.accor.com/en/hotels/cebu/B4N9.html",
+        "checkedOn": "2026-12-05",
+        "reason": "Hotel page says it is under reconstruction (notice dated August 30, 2025), with a refreshed venue \"coming soon\"."
+      },
+      {
+        "name": "DID – Dine in the Dark (Dusit Thani Mactan Cebu)",
+        "url": "https://www.dusit.com/dusitthani-mactancebu/dining/did-dine-in-the-dark-mactan-cebu/",
+        "checkedOn": "2026-12-05",
+        "reason": "Page gives no schedule, booking or other current operating evidence."
+      },
+      {
+        "name": "Museo Sugbo",
+        "url": "https://www.cebu.gov.ph/2383/museo-sugbo-reopens-with-unveiling-of-cultural-property-and-provincial-marker/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official provincial article (August 28, 2025) gives only \"Cebu City\", no street address or hours."
+      },
+      {
+        "name": "Magellan's Cross",
+        "url": "https://santoninodecebubasilica.org/basilica-minore-del-santo-nino/magellans-cross/",
+        "checkedOn": "2026-12-05",
+        "reason": "Basilica page gives no address or visiting hours for the cross itself."
+      },
+      {
+        "name": "USC Museum (University of San Carlos)",
+        "url": "https://usc.edu.ph/catholic-educational-institution-academics/museums",
+        "checkedOn": "2026-12-05",
+        "reason": "No hours or current operating evidence; latest exhibition listing dated 2018."
+      },
+      {
+        "name": "Ayala Center Cebu",
+        "url": "https://www.ayalamalls.com/main/malls/ayala-center-cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "Official mall page shows no address or hours and only \"Copyright © 2019\"."
+      },
+      {
+        "name": "Titay's Liloan Rosquillos",
+        "url": "https://www.titays.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official homepage lists no store addresses; store-locator URL returned 404."
+      },
+      {
+        "name": "Fort San Pedro",
+        "checkedOn": "2026-12-05",
+        "reason": "No official operator page found; only third-party listings."
+      },
+      {
+        "name": "Cathedral Museum of Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "No official site found; only third-party listings."
+      },
+      {
+        "name": "1730 Jesuit House",
+        "checkedOn": "2026-12-05",
+        "reason": "No official site found; only third-party listings."
+      },
+      {
+        "name": "Carbon Market",
+        "checkedOn": "2026-12-05",
+        "reason": "No official operator page found."
+      },
+      {
+        "name": "Mactan Shrine (Liberty Shrine)",
+        "checkedOn": "2026-12-05",
+        "reason": "No official Lapu-Lapu City or NHCP page found."
+      },
+      {
+        "name": "Cebu shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or coastal outing near Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market near Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic walk with room to linger",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby beach or island day",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Philippines",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Cebu shoreline or waterfront walk and A boat or coastal outing near Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Cebu shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A boat or coastal outing near Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Philippines",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Cebu shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Cebu shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Cebu shoreline or waterfront walk and A boat or coastal outing near Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Philippines near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Cebu shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Cebu",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Basilica Minore del Santo Niño de Cebu": {
+        "url": "https://www.santoninodecebubasilica.org/mass-and-confession-schedules/",
+        "sourceType": "operator's own site (Basilica Minore del Sto. Niño de Cebu)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage news dated 2026, e.g. \"May 1, 2026\" \"461st KAPLAG\" and daily reflections dated \"June 30, 2026\"; published Mass and confession schedules."
+      },
+      "Basilica Minore del Santo Niño Museum": {
+        "url": "https://santoninodecebubasilica.org/basilica-minore-del-santo-nino/museum/",
+        "sourceType": "operator's own site (Basilica Minore del Sto. Niño de Cebu)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Museum page names a current curator (\"2021–present\") and the basilica's schedule page lists museum hours; footer \"© 2026\"."
+      },
+      "National Museum of the Philippines – Cebu": {
+        "url": "https://www.nationalmuseum.gov.ph/nmp-cebu-2/",
+        "sourceType": "official public operator (National Museum of the Philippines)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Page states \"Currently, the NMP Cebu has 3 permanent galleries at the first floor and 2 changing galleries at the second floor\" and gives a reservations address (cebu.reservations@nationalmuseum.gov.ph); the NMP site carries 2026 news."
+      },
+      "Casa Gorordo Museum": {
+        "url": "https://casagorordomuseum.org/",
+        "sourceType": "operator's own site (Ramon Aboitiz Foundation)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Site publishes visiting hours and says it \"recently underwent a two-year enhancement project\"; RAFI's homepage (2026 items) promotes a virtual tour of the museum. Page itself is undated (footer \"Copyright © 2020\")."
+      },
+      "Cebu Ocean Park": {
+        "url": "https://www.cebuoceanpark.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online ticket rates published (weekday promo ₱750, weekend/holiday ₱900) with a Buy Tickets link, and Aquadining \"PHP2,000 per pax\". No dated 2026 text."
+      },
+      "SM Seaside City Cebu": {
+        "url": "https://www.smsupermalls.com/sm-mall-hours",
+        "sourceType": "operator's own site (SM Supermalls)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Mall-hours page lists holiday hours running to \"Jan 1, 2027 12:00 pm to 10:00 pm\"."
+      },
+      "SM City Cebu": {
+        "url": "https://www.smsupermalls.com/sm-mall-hours",
+        "sourceType": "operator's own site (SM Supermalls)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Mall-hours page lists holiday hours running to \"January 1, 2027 12:00 pm to 10:00 pm\"."
+      },
+      "Bo's Coffee (Casa Gorordo)": {
+        "url": "https://www.boscoffee.com/pages/store-locator-2",
+        "sourceType": "operator's own site (Bo's Coffee store locator)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Listed as a branch on the current store locator; site footer \"© 2026 Bo's Coffee\"."
+      },
+      "Blu Bar & Grill (Marco Polo Plaza Cebu)": {
+        "url": "https://www.marcopolohotels.com/en/marco-polo-plaza-cebu/dining/blu-bar-grill",
+        "sourceType": "operator's own site (Marco Polo Hotels)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online table booking link and reservation phone/email published; hotel guest advisory notes only the jacuzzi and kiddie pool are \"temporarily unavailable\"."
+      },
+      "Café Marco (Marco Polo Plaza Cebu)": {
+        "url": "https://www.marcopolohotels.com/en/marco-polo-plaza-cebu/dining/cafe-marco",
+        "sourceType": "operator's own site (Marco Polo Hotels)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Book A Table\" link and menu PDF; described as \"a chic and vibrant all-day dining destination\" with \"live cooking\"."
+      },
+      "Lobby Lounge (Marco Polo Plaza Cebu)": {
+        "url": "https://www.marcopolohotels.com/en/marco-polo-plaza-cebu/dining/lobby-lounge",
+        "sourceType": "operator's own site (Marco Polo Hotels)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Book A Table\" link; offers \"a refined afternoon tea accompanied by artisan cakes and house made pastries\" and \"artisanal cocktails\"."
+      },
+      "Misto Restaurant (Seda Ayala Center Cebu)": {
+        "url": "https://ayalalandhospitality.com/en/seda/hotels/seda-ayala-center-cebu/dining/misto-restaurant",
+        "sourceType": "operator's own site (Ayala Land Hospitality / Seda)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online \"Reserve A Table\" form; hotel page shows \"Travelers Choice 2026\" and a New Year's Eve offer to \"Ring in 2027\"."
+      },
+      "Straight Up Roof Deck Bar (Seda Central Bloc Cebu)": {
+        "url": "https://ayalalandhospitality.com/en/seda/hotels/seda-central-bloc-cebu/dining/straight-up-rood-deck-bar",
+        "sourceType": "operator's own site (Ayala Land Hospitality / Seda)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Reserve A Table\" link; handcrafted cocktails and live music; hotel page shows \"Travelers Choice 2026\" and holiday offers counting down to 2027."
+      },
+      "Grab and Go (Seda Central Bloc Cebu)": {
+        "url": "https://ayalalandhospitality.com/en/seda/hotels/seda-central-bloc-cebu/dining",
+        "sourceType": "operator's own site (Ayala Land Hospitality / Seda)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Dining page lists the café with \"coffee, pastries, salads, sandwiches, and local delicacies\"; hotel page \"© 2026\" and 2027 countdown offers."
+      },
+      "Benjarong (Dusit Thani Mactan Cebu)": {
+        "url": "https://www.dusit.com/dusitthani-mactancebu/dining/benjarong/",
+        "sourceType": "operator's own site (Dusit Hotels)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Three-course set lunch \"Serving from 12:00 to 14:30 only\"; menu file uploaded January 2026 (path uploads/2026/01)."
+      },
+      "Le Petit Chef Mactan Cebu (Dusit Thani Mactan Cebu)": {
+        "url": "https://www.dusit.com/dusitthani-mactancebu/dining/le-petit-chef-mactan-cebu/",
+        "sourceType": "operator's own site (Dusit Hotels)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Reserve a Table\" link to booking.lepetitchef.com; \"we bring dining to life with 3D animation and world-class cuisine\"."
+      },
+      "Seafood Night Market (Tradewinds Café, Dusit Thani Mactan Cebu)": {
+        "url": "https://www.dusit.com/dusitthani-mactancebu/experience/seafood-night-market/",
+        "sourceType": "operator's own site (Dusit Hotels)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online reservation form for a \"Seafood Dinner Buffet\" with \"live cooking stations\"."
+      },
+      "Sunset Sports Bar (Dusit Thani Mactan Cebu)": {
+        "url": "https://www.dusit.com/dusitthani-mactancebu/dining/sunset-bar/",
+        "sourceType": "operator's own site (Dusit Hotels)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Published daily hours, \"signature cocktails\", casual dress code. Footer \"© 2025\"."
+      },
+      "Allegro Restaurant (Bluewater Maribago)": {
+        "url": "https://www.bluewatermaribago.com.ph/dining/",
+        "sourceType": "operator's own site (Bluewater Maribago Beach Resort)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Make a Reservation\" link; menu files named 2026; footer \"© 2026 Bluewater Maribago Beach Resort\"."
+      },
+      "The Cove (Bluewater Maribago)": {
+        "url": "https://www.bluewatermaribago.com.ph/dining/",
+        "sourceType": "operator's own site (Bluewater Maribago Beach Resort)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Live Seafood | Ala Carte Menu\" with reservation link; site \"© 2026\" and 2026 menu files."
+      },
+      "Oyster Bar (Bluewater Maribago)": {
+        "url": "https://www.bluewatermaribago.com.ph/dining/",
+        "sourceType": "operator's own site (Bluewater Maribago Beach Resort)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Cocktail Bar & Light Bites | Ala Carte Menu\" with reservation link; site \"© 2026\"."
+      },
+      "Pizzeria Delfino's (Bluewater Maribago)": {
+        "url": "https://www.bluewatermaribago.com.ph/dining/",
+        "sourceType": "operator's own site (Bluewater Maribago Beach Resort)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Pizza & Pasta | Ala Carte Menu\" with reservation link; site \"© 2026\"."
+      },
+      "The Abalone (JPark Island Resort & Waterpark)": {
+        "url": "https://www.jparkislandresort.com/dining",
+        "sourceType": "operator's own site (JPark Island Resort & Waterpark)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Dining page publishes buffet schedules and notes \"Operating hours may change without prior notice\"; no 2026-dated text."
+      },
+      "Coral Seafood Restaurant (JPark Island Resort & Waterpark)": {
+        "url": "https://www.jparkislandresort.com/dining",
+        "sourceType": "operator's own site (JPark Island Resort & Waterpark)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Listed with published hours on the resort's dining page; no 2026-dated text."
+      },
+      "The Sails (Mövenpick Hotel Mactan Island Cebu)": {
+        "url": "https://movenpick.accor.com/en/hotels/cebu/B4N9.html",
+        "sourceType": "operator's own site (Mövenpick / Accor)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hotel page describes all-day dining \"with a breakfast buffet\" plus à la carte lunch and dinner, alongside a current reconstruction notice for another outlet."
+      },
+      "Lobby Lounge (Mövenpick Hotel Mactan Island Cebu)": {
+        "url": "https://movenpick.accor.com/en/hotels/cebu/B4N9.html",
+        "sourceType": "operator's own site (Mövenpick / Accor)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hotel page lists specialty coffee and a Chocolate Hour \"every afternoon\"."
+      }
+    }
+  },
   "Bogota, Colombia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-05",
