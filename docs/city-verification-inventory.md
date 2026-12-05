@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 136.
+- Source-verified (complete dated evidence format): 137.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 301.
-- Published destinations: 208; country hubs: 20; sitemap URLs: 237.
+- Held back: 300.
+- Published destinations: 209; country hubs: 20; sitemap URLs: 238.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -373,7 +373,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Palawan, Philippines | palawan | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
 | Palermo, Italy | palermo | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |
 | Palm Springs, United States | palm-springs | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Palma de Mallorca, Spain | palma-de-mallorca | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Palma de Mallorca, Spain | palma-de-mallorca | source-verified | source-checked | 20 | 48 | 15 | 15 | None |
 | Pamukkale, Turkey | pamukkale | held-back | not-reviewed | 0 | 4 | 15 | 2 | has 4 named places across 2 categories; needs at least 5 named places across 3 categories |
 | Panama Canal, Panama | panama-canal | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |
 | Papua New Guinea, Papua New Guinea | papua-new-guinea | classifier-passed | not-reviewed | 0 | 6 | 15 | 4 | None |

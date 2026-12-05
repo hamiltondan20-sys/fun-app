@@ -1,0 +1,927 @@
+{
+  "city": "Palma de Mallorca, Spain",
+  "checkedOn": "2026-12-04",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Palacio Real de La Almudaina",
+      "kind": "landmark",
+      "url": "https://tickets.patrimonionacional.es/en/tickets/palacio-almudaina",
+      "sourceType": "official public operator (Patrimonio Nacional ticketing)",
+      "address": "Palau Reial s/n. 07001 Palma de Mallorca – Balearic Islands",
+      "operatingEvidence": "Live ticket sales with a 2026 closure calendar: closed \"January 1, January 6, May 1, December 24, December 25, and December 31\"; \"there may be additional closures also due to official events.\" Basic ticket €8, reduced €5; free Wednesdays and Sundays from 15:00 for EU, Latin American and resident visitors at the ticket office.",
+      "hours": "Winter (October to March): Tuesday to Sunday 10:00–18:00; summer (April to September): Tuesday to Sunday 10:00–19:00; ticket offices and access close one hour earlier; closed Mondays.",
+      "confidence": "high"
+    },
+    {
+      "name": "Es Baluard Museu d'Art Contemporani",
+      "kind": "museum",
+      "url": "https://www.esbaluard.org/en/visit/",
+      "sourceType": "operator's own site",
+      "address": "Plaça Porta Santa Catalina, 10, 07012 Palma",
+      "operatingEvidence": "Current exhibitions include \"Katharina Grosse. Arrels\" (28 May 2026 to 31 January 2027) and \"Ghada Amer. Sculpture Since 1991\" (18 September 2026 to 31 January 2027). General ticket €8; Friday ticket \"You decide\" from €0.10.",
+      "hours": "\"Tuesday to Saturday, from 10 am to 8 pm.\" \"Sunday, from 10 am to 3 pm.\" \"Monday, closed.\" Closed 1 January and 25 December.",
+      "confidence": "high"
+    },
+    {
+      "name": "Fundació Miró Mallorca",
+      "kind": "museum",
+      "url": "https://miromallorca.com/en/visitans/",
+      "sourceType": "operator's own site",
+      "address": "Carrer de Saridakis, 29, 07015 Palma, Illes Balears, Spain",
+      "operatingEvidence": "Exhibition \"Reencountering Miro. The magic spark\" runs 11 February 2026 to 2 May 2027; transport notice dated from 5 March 2026. Son Boter is \"temporarily closed to the public\" for rehabilitation works. General admission €10; \"We are a friendly cashless Foundation.\"",
+      "hours": "Winter (16 September to 15 May): Tuesday to Saturday 10:00–18:00; Sunday and holidays 10:00–15:00. Summer (16 May to 15 September): Tuesday to Saturday 10:00–19:00; Sunday and holidays 10:00–15:00. Closed Mondays, 25 December and 1 January.",
+      "confidence": "high"
+    },
+    {
+      "name": "Mercat de l'Olivar",
+      "kind": "market",
+      "url": "https://mercatolivar.com/",
+      "sourceType": "operator's own site",
+      "address": "Plaza del Olivar, número 4, Palma (between Plaça de Espanya and Carrer Sant Miquel)",
+      "operatingEvidence": "News dated 3 December 2026: the market \"estará abierto estas Navidades\" on 24 and 31 December and 2 and 5 January; item dated 30 November 2026 on opening Monday 7 December.",
+      "hours": "Monday to Friday \"de 7:00 a 14:30 h\" (partial opening 14:30–20:00); Saturday 7:00–15:00; food stalls Monday to Saturday until 16:00; Sundays \"cerrado\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Mercat de Santa Catalina",
+      "kind": "market",
+      "url": "https://mercatdesantacatalina.com/horarios/",
+      "sourceType": "operator's own site",
+      "address": "Plaça de la Navegació, s/n · 07013 Palma (Illes Balears)",
+      "operatingEvidence": "2026 notices posted, e.g. \"12 octubre cerrado\" (30 September 2026) and \"15 agosto cerrado\" (10 August 2026); \"Pescaderías cerradas los lunes.\"",
+      "hours": "\"Horario marco, de lunes a sábado\": commercial stalls 7:00–15:00; restaurant stalls 7:00–17:00; fish stalls closed Mondays.",
+      "confidence": "high"
+    },
+    {
+      "name": "Palma Aquarium",
+      "kind": "landmark",
+      "url": "https://www.palmaaquarium.com/en/plan-your-visit",
+      "sourceType": "operator's own site",
+      "address": "C/ Manuela de los Herreros i Sorà, 21. 07610 Palma de Mallorca (contact page)",
+      "operatingEvidence": "\"Advance ticket sales\" online; special dates for the current season: \"Dec 24–26 & 31 last entry 1pm | Jan 1 opens at 11am.\" Lockers \"Only available for card payment.\"",
+      "hours": "Monday to Friday 10:00–15:30 (last admission 14:00); weekends and public holidays, including 23 December to 6 January, 10:00–17:30 (last admission 16:00).",
+      "confidence": "high"
+    },
+    {
+      "name": "Auditòrium de Palma",
+      "kind": "landmark",
+      "url": "https://www.auditoriumpalma.com/",
+      "sourceType": "operator's own site",
+      "address": "Av. Gabriel Roca, 18. 07014 Palma - Illes Balears",
+      "operatingEvidence": "Programme listed from December 2026 to June 2027, e.g. The Book of Mormon 4–7 February 2027 and Orquestra Simfònica Illes Balears cycle concerts.",
+      "hours": "Box office hours not published.",
+      "confidence": "high"
+    },
+    {
+      "name": "Marc Fosh",
+      "kind": "meal",
+      "url": "https://www.marcfosh.com/",
+      "sourceType": "operator's own site",
+      "address": "Carrer de la Missió, 7A, 07003 Palma de Mallorca",
+      "operatingEvidence": "Current menus with prices (Lunch ADN Menu €69; Marc Menu €139) and online reservations; 2026 cookbook offer code \"SUMMER26\".",
+      "hours": "\"TUESDAY TO SATURDAY – 1:00 TO 2:30 PM AND 7:30 TO 9 PM\"; \"SUNDAYS AND MONDAY CLOSED.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Adrián Quetglas",
+      "kind": "meal",
+      "url": "https://www.adrianquetglas.es/",
+      "sourceType": "operator's own site",
+      "address": "Passeig de Mallorca, 20 07012 Palma Illes Balears, España",
+      "operatingEvidence": "Online booking with reservation hours \"de Martes a Jueves de 13 a 15h (viernes y sábado de 13 a 14h) y de 20 a 21h\"; 5-step and 8-step menus described. No dated 2026 content seen.",
+      "hours": "Reservation times as above; \"Domingo y Lunes cerrado\".",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ca'n Eduardo",
+      "kind": "meal",
+      "url": "https://www.caneduardo.com/",
+      "sourceType": "operator's own site",
+      "address": "C/ Contramuelle Mollet, 3, 07012 Palma, Islas Baleares",
+      "operatingEvidence": "Links a 2026 menu, 2026 wine list and Christmas 2026 menu; paellas (minimum two people) from €23 to €32 per person.",
+      "hours": "Monday closed; Tuesday to Saturday 13:00–22:00; Sunday 13:00–15:30 (the page also says \"abierto hasta las 00 h\").",
+      "confidence": "high"
+    },
+    {
+      "name": "Mesón Ca'n Pedro (Génova)",
+      "kind": "meal",
+      "url": "https://www.canpedro.es/",
+      "sourceType": "operator's own site",
+      "address": "Carrer Rector Vives, 14, 07015 Palma, Illes Balears",
+      "operatingEvidence": "Live site with reservations by web or phone; open since 1976, serving Mallorcan dishes and grills. No dated 2026 content seen.",
+      "hours": "Sunday to Saturday 12:30–23:45.",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Bodeguilla",
+      "kind": "meal",
+      "url": "https://www.la-bodeguilla.com/",
+      "sourceType": "operator's own site",
+      "address": "Carrer de Sant Jaume, 3, 07012 Palma de Mallorca",
+      "operatingEvidence": "Current food menu, wine list (\"more than 300\" wine references) and New Year's Eve menu PDFs; footer \"La Bodeguilla © 2026\".",
+      "hours": "\"Lunes a Domingo 13:00-23:00\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Forn de Sant Joan",
+      "kind": "meal",
+      "url": "https://fornprojects.com/restaurante/forn/",
+      "sourceType": "operator's own site",
+      "address": "Carrer de Sant Joan 4, 07012 Palma, Illes Balears",
+      "operatingEvidence": "\"Menú Degustación FORN 2026\" and New Year's Eve menu published; menu includes cocktails and mocktails; online booking.",
+      "hours": "13:00–16:00 and 18:00–22:30; \"MIÉRCOLES CERRADO\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Fera Palma",
+      "kind": "meal",
+      "url": "https://www.ferapalma.com/",
+      "sourceType": "operator's own site",
+      "address": "Carrer de la Concepció, 4, Palma de Mallorca, 07012",
+      "operatingEvidence": "White truffle menus (PDFs dated October 2026): \"White truffle returns to our kitchens\"; Christmas menus for 24 and 25 December; bar section for original cocktails.",
+      "hours": "Thursday and Sunday 18:30–24:00; Friday, Saturday and Monday 13:00–17:00 and 18:30–24:00; closed Tuesday and Wednesday.",
+      "confidence": "high"
+    },
+    {
+      "name": "Vandal Palma",
+      "kind": "meal",
+      "url": "https://www.vandalpalma.com/",
+      "sourceType": "operator's own site",
+      "address": "Plaça del Progrés, 15, Santa Catalina, Palma",
+      "operatingEvidence": "News item dated 12 November 2026; New Year's Eve menu; reservations via WhatsApp.",
+      "hours": "19:00–23:00 every day except Tuesday.",
+      "confidence": "high"
+    },
+    {
+      "name": "Patron Lunares",
+      "kind": "meal",
+      "url": "https://www.patronlunares.com/",
+      "sourceType": "operator's own site",
+      "address": "Carrer de la Fàbrica, 30. 07013 Palma de Mallorca. Illes Balears (España)",
+      "operatingEvidence": "Live site with a \"RESERVA TU MESA\" link and published daily hours; seafood restaurant. Linked menu PDF dated April 2025; no 2026 content seen.",
+      "hours": "Monday to Sunday 13:00–00:00.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Horno Santo Cristo (Paraires)",
+      "kind": "bakery",
+      "url": "https://www.hornosantocristo.com/tiendas",
+      "sourceType": "operator's own site",
+      "address": "Carrer Paraires, 2, 07001 Palma de Mallorca",
+      "operatingEvidence": "Current shop list with hours per branch and an online shop selling ensaimadas and coca de patata; footer \"Copyright © 2026\".",
+      "hours": "Monday to Saturday \"08:15 AM - 20:00PM\"; Sunday \"08:30 AM - 13:00PM\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Ca'n Joan de s'Aigo (Ca'n Sanç)",
+      "kind": "bakery",
+      "url": "https://www.canjoandesaigo.com/",
+      "sourceType": "operator's own site",
+      "address": "Carrer Can Sanç, 10, 07001 Palma",
+      "operatingEvidence": "Current branch list and product range (ensaimada, hot chocolate, almond ice cream); order notice: \"Elaboram ensaïmades per encàrrec, amb un mínim de dos dies d'antelació.\" Footer \"©2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Molienda (Bisbe)",
+      "kind": "cafe",
+      "url": "https://lamolienda.es/",
+      "sourceType": "operator's own site",
+      "address": "Carrer del Bisbe Campins, 11, 07012 Palma de Mallorca",
+      "operatingEvidence": "Current café list with hours; roaster \"Desde 2013\"; footer \"La Molienda © 2026\".",
+      "hours": "Monday to Friday 08:00–16:00; Saturday and Sunday 08:30–14:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Rialto Living",
+      "kind": "cafe",
+      "url": "https://www.rialtoliving.com/",
+      "sourceType": "operator's own site",
+      "address": "C. Sant Feliu 3, 07012 Palma de Mallorca",
+      "operatingEvidence": "Concept store with Café Rialto inside; store hours published; footer \"© 2026 Rialto Living\".",
+      "hours": "Store: \"Monday to Saturday from 11.00 to 19.00 h\"; separate café hours not published.",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Catedral de Mallorca (La Seu)",
+      "reason": "Official site returned HTTP 403 Forbidden to automated fetch; not bypassed.",
+      "url": "https://catedraldemallorca.org/en/"
+    },
+    {
+      "name": "Castell de Bellver",
+      "reason": "Official site refused the connection (ECONNREFUSED).",
+      "url": "https://castelldebellver.palma.cat/"
+    },
+    {
+      "name": "Casal Solleric",
+      "reason": "Official site refused the connection (ECONNREFUSED).",
+      "url": "https://casalsolleric.palma.cat/"
+    },
+    {
+      "name": "CaixaForum Palma",
+      "reason": "Official site returned HTTP 403 Forbidden.",
+      "url": "https://caixaforum.org/es/palma"
+    },
+    {
+      "name": "Museu de Mallorca",
+      "reason": "Official address redirects to a government login page; no visitor information readable.",
+      "url": "https://museudemallorca.caib.es/"
+    },
+    {
+      "name": "Museu Fundación Juan March (Palma)",
+      "reason": "Official page failed with too many redirects.",
+      "url": "https://www.march.es/en/palma"
+    },
+    {
+      "name": "Palau March Museu",
+      "reason": "Address and hours shown, but no current operating evidence: latest dated events 2020 and footer © 2023.",
+      "url": "https://www.fundacionbmarch.es/es/inicio/"
+    },
+    {
+      "name": "Zaranda",
+      "reason": "Own site says \"CERRADO POR FIN DE TEMPORADA\"; reopening planned March 2027.",
+      "url": "https://www.zaranda.es/"
+    },
+    {
+      "name": "Tren de Sóller (Palma station)",
+      "reason": "Own site lists a train closure from 23 November 2026 to 1 February 2027.",
+      "url": "https://trendesoller.com/en/"
+    },
+    {
+      "name": "Brassclub",
+      "reason": "Certificate has expired; not bypassed.",
+      "url": "https://www.brassclub.com/"
+    },
+    {
+      "name": "DINS Santi Taura",
+      "reason": "Own site certificate has expired; El Llorenç hotel page names it but gives no hours or current content.",
+      "url": "https://www.santitaura.com/"
+    },
+    {
+      "name": "Abaco",
+      "reason": "bar-abaco.com does not resolve; bar-abaco.es shows only a cookie notice.",
+      "url": "https://www.bar-abaco.es/"
+    },
+    {
+      "name": "Arabay (cafés)",
+      "reason": "Official site returned HTTP 429 Too Many Requests.",
+      "url": "https://www.arabay.com/"
+    },
+    {
+      "name": "Singular Rooftop Terrace (Hotel Sant Francesc)",
+      "reason": "No hours, seasonal dates or 2026 content on the hotel site (footer © 2022).",
+      "url": "https://www.hotelsantfrancesc.com/en/"
+    },
+    {
+      "name": "Quadrat (Hotel Sant Francesc)",
+      "reason": "No hours or 2026 content on the hotel site.",
+      "url": "https://www.hotelsantfrancesc.com/en/"
+    },
+    {
+      "name": "CUIT rooftop (Nakar Hotel)",
+      "reason": "No hours and no 2026 content (latest dated images 2023).",
+      "url": "https://www.nakarhotel.com/"
+    },
+    {
+      "name": "Sky Bar (Hotel Almudaina)",
+      "reason": "No hours; footer \"Copyright 2019\".",
+      "url": "https://www.hotelalmudaina.com/"
+    },
+    {
+      "name": "Es Princep Rooftop",
+      "reason": "Hotel site live for 2026 but gives no rooftop hours or seasonal dates.",
+      "url": "https://www.esprincep.com/"
+    },
+    {
+      "name": "The Rooftop Cocktail Bar (El Llorenç Parc de la Mar)",
+      "reason": "No hours; page says rooftop offering runs in the warm months without dates.",
+      "url": "https://www.elllorenc.com/es/"
+    },
+    {
+      "name": "Restaurante Botànic (Can Bordoy)",
+      "reason": "Hotel address read but no restaurant hours or operating details; restaurant page 404.",
+      "url": "https://www.canbordoy.com/"
+    },
+    {
+      "name": "Hotel Calatrava Sea Bar",
+      "reason": "No bar details, hours or 2026 content.",
+      "url": "https://www.calatravahotel.com/"
+    },
+    {
+      "name": "La Vermutería (Can Cera)",
+      "reason": "No hours published.",
+      "url": "https://www.cancerahotel.com/"
+    },
+    {
+      "name": "Katmandu Park",
+      "reason": "Located in Magaluf (outside Palma); page copyright 2025, no current-season information.",
+      "url": "https://mallorca.katmanduparks.com/"
+    },
+    {
+      "name": "Casa Jacinto",
+      "reason": "Official domain now shows a restaurant at Calle del Reloj 20, Madrid; no Palma address.",
+      "url": "https://restaurantecasajacinto.es/"
+    },
+    {
+      "name": "Tast Unió",
+      "reason": "No branch street address on the official site.",
+      "url": "https://www.tast.com/"
+    },
+    {
+      "name": "Cappuccino Grand Café",
+      "reason": "No café address or hours; footer © 2022.",
+      "url": "https://www.cappuccinograndcafe.es/"
+    },
+    {
+      "name": "Fornet de la Soca",
+      "reason": "Online shop live (© 2026) but no shop address or hours on pages read.",
+      "url": "https://www.fornetdelasoca.com/"
+    },
+    {
+      "name": "Mama Carmen's",
+      "reason": "No address, hours or menu on the page read.",
+      "url": "https://www.mamacarmens.com/"
+    },
+    {
+      "name": "Santa (steakhouse)",
+      "reason": "No address, hours or menu on the page read.",
+      "url": "https://www.santapalma.com/"
+    },
+    {
+      "name": "Hotel Saratoga Sky Bar",
+      "reason": "Certificate name mismatch; not bypassed.",
+      "url": "https://www.hotelsaratoga.es/"
+    },
+    {
+      "name": "Café La Lonja",
+      "reason": "Certificate name mismatch; not bypassed.",
+      "url": "https://www.cafelalonja.com/"
+    },
+    {
+      "name": "Kairiku",
+      "reason": "Certificate name mismatch; not bypassed.",
+      "url": "https://www.kairiku.es/"
+    },
+    {
+      "name": "Teatre Principal de Palma",
+      "reason": "Official site returned HTTP 403 Forbidden.",
+      "url": "https://www.teatreprincipal.com/"
+    },
+    {
+      "name": "Mercat 1930",
+      "reason": "Connection refused.",
+      "url": "https://www.mercat1930.com/"
+    },
+    {
+      "name": "Noti Coffee Roasters",
+      "reason": "Domain tried does not resolve; official site not found.",
+      "url": "https://www.noticoffee.com/"
+    },
+    {
+      "name": "Bar Bosch",
+      "reason": "Domains tried did not resolve or returned 404; official site not found.",
+      "url": "https://www.barbosch.com/"
+    },
+    {
+      "name": "Poble Espanyol (Palma)",
+      "reason": "Fetched domain is the Barcelona Poble Espanyol; Palma site not found.",
+      "url": "https://www.poble-espanyol.com/"
+    },
+    {
+      "name": "Mercado Gastronómico San Juan",
+      "reason": "Domain tried now hosts an unrelated news site.",
+      "url": "https://www.mercadosanjuanpalma.es/"
+    },
+    {
+      "name": "City Sightseeing Palma",
+      "reason": "Page read gives no Palma stops, start address or operating dates.",
+      "url": "https://www.city-sightseeing.com/en/94/palma-de-mallorca"
+    },
+    {
+      "name": "Palma de Mallorca beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A water-based outing near Palma de Mallorca",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Palma de Mallorca historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Palma de Mallorca",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Spain",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Palma de Mallorca beach or shoreline day and A water-based outing near Palma de Mallorca",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Palma de Mallorca",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Palma de Mallorca",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Palma de Mallorca beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A water-based outing near Palma de Mallorca",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Palma de Mallorca",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Palma de Mallorca",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Palma de Mallorca",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Palma de Mallorca",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Palma de Mallorca",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Spain",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Palma de Mallorca",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Palma de Mallorca beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Palma de Mallorca",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Palma de Mallorca beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Palma de Mallorca",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Palma de Mallorca beach or shoreline day and A water-based outing near Palma de Mallorca",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Palma de Mallorca",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Spain near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Palma de Mallorca",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Palma de Mallorca",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Palma de Mallorca beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Palma de Mallorca",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Palacio Real de La Almudaina",
+        "Es Baluard Museu d'Art Contemporani",
+        "Fundació Miró Mallorca",
+        "Mercat de l'Olivar"
+      ],
+      "bestFirstTimers": [
+        "Palacio Real de La Almudaina",
+        "Es Baluard Museu d'Art Contemporani",
+        "Mercat de l'Olivar",
+        "Ca'n Joan de s'Aigo (Ca'n Sanç)"
+      ],
+      "bestRestaurants": [
+        "Marc Fosh",
+        "Ca'n Eduardo",
+        "Vandal Palma",
+        "Forn de Sant Joan"
+      ],
+      "bestBudget": [
+        "Mercat de Santa Catalina",
+        "Mercat de l'Olivar",
+        "Es Baluard Museu d'Art Contemporani",
+        "Horno Santo Cristo (Paraires)"
+      ],
+      "bestLuxury": [
+        "Marc Fosh",
+        "Adrián Quetglas",
+        "Fera Palma"
+      ],
+      "bestCouples": [
+        "Fera Palma",
+        "Auditòrium de Palma",
+        "Forn de Sant Joan",
+        "La Bodeguilla"
+      ],
+      "bestKids": [
+        "Palma Aquarium",
+        "Auditòrium de Palma",
+        "Ca'n Joan de s'Aigo (Ca'n Sanç)",
+        "Mercat de Santa Catalina"
+      ],
+      "bestSolo": [
+        "Fundació Miró Mallorca",
+        "La Molienda (Bisbe)",
+        "Mercat de Santa Catalina",
+        "Rialto Living"
+      ],
+      "bestUnique": [
+        "Fundació Miró Mallorca",
+        "Auditòrium de Palma",
+        "Rialto Living",
+        "Ca'n Joan de s'Aigo (Ca'n Sanç)"
+      ],
+      "bestBreakfast": [
+        "Ca'n Joan de s'Aigo (Ca'n Sanç)",
+        "La Molienda (Bisbe)",
+        "Horno Santo Cristo (Paraires)",
+        "Mercat de Santa Catalina"
+      ],
+      "bestLunch": [
+        "Ca'n Eduardo",
+        "Mercat de l'Olivar",
+        "Adrián Quetglas",
+        "Patron Lunares"
+      ],
+      "bestDinner": [
+        "Vandal Palma",
+        "Fera Palma",
+        "Mesón Ca'n Pedro (Génova)",
+        "La Bodeguilla"
+      ],
+      "bestCocktails": [
+        "Forn de Sant Joan",
+        "Fera Palma"
+      ],
+      "bestBakeries": [
+        "Horno Santo Cristo (Paraires)",
+        "Ca'n Joan de s'Aigo (Ca'n Sanç)"
+      ],
+      "bestCoffee": [
+        "La Molienda (Bisbe)",
+        "Rialto Living",
+        "Ca'n Joan de s'Aigo (Ca'n Sanç)"
+      ]
+    },
+    "queries": {
+      "Palacio Real de La Almudaina": "Palacio Real de La Almudaina Palau Reial Palma de Mallorca",
+      "Es Baluard Museu d'Art Contemporani": "Es Baluard Museu d'Art Contemporani Plaça Porta Santa Catalina 10 Palma",
+      "Fundació Miró Mallorca": "Fundació Miró Mallorca Carrer de Saridakis 29 Palma",
+      "Mercat de l'Olivar": "Mercat de l'Olivar Plaça de l'Olivar 4 Palma",
+      "Mercat de Santa Catalina": "Mercat de Santa Catalina Plaça de la Navegació Palma",
+      "Palma Aquarium": "Palma Aquarium Carrer Manuela de los Herreros i Sorà 21 Palma",
+      "Auditòrium de Palma": "Auditòrium de Palma Avinguda Gabriel Roca 18 Palma",
+      "Marc Fosh": "Marc Fosh Carrer de la Missió 7A Palma",
+      "Adrián Quetglas": "Adrián Quetglas Passeig de Mallorca 20 Palma",
+      "Ca'n Eduardo": "Ca'n Eduardo Contramuelle Mollet 3 Palma",
+      "Mesón Ca'n Pedro (Génova)": "Mesón Ca'n Pedro Carrer Rector Vives 14 Palma",
+      "La Bodeguilla": "La Bodeguilla Carrer de Sant Jaume 3 Palma",
+      "Forn de Sant Joan": "Forn de Sant Joan Carrer de Sant Joan 4 Palma",
+      "Fera Palma": "Fera Palma Carrer de la Concepció 4 Palma",
+      "Vandal Palma": "Vandal Palma Plaça del Progrés 15 Palma",
+      "Patron Lunares": "Patron Lunares Carrer de la Fàbrica 30 Palma",
+      "Horno Santo Cristo (Paraires)": "Horno Santo Cristo Carrer Paraires 2 Palma",
+      "Ca'n Joan de s'Aigo (Ca'n Sanç)": "Ca'n Joan de s'Aigo Carrer Can Sanç 10 Palma",
+      "La Molienda (Bisbe)": "La Molienda Carrer del Bisbe Campins 11 Palma",
+      "Rialto Living": "Rialto Living Carrer Sant Feliu 3 Palma"
+    },
+    "summary": "A royal palace, art museums, food markets and an aquarium, with breakfast bakeries, coffee, seafood lunches, tasting-menu dinners and evening venues checked against their own websites.",
+    "highlights": [
+      "Palacio Real de La Almudaina",
+      "Es Baluard Museu d'Art Contemporani",
+      "Fundació Miró Mallorca",
+      "Mercat de l'Olivar"
+    ],
+    "tip": "Es Baluard, Fundació Miró Mallorca and the Palacio Real de La Almudaina all close on Mondays, so keep Monday for Mercat de l'Olivar and Palma Aquarium instead.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays for museums",
+        "copy": "Es Baluard, Fundació Miró Mallorca, the Palacio Real de La Almudaina and Ca'n Eduardo close on Mondays. Mercat de l'Olivar closes on Sundays, and Marc Fosh and Adrián Quetglas close on both Sundays and Mondays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Free and low-cost slots",
+        "copy": "Fundació Miró Mallorca is free on Saturdays from 3 p.m. and on the first Sunday of each month, and Es Baluard's Friday \"You decide\" ticket starts at €0.10. At the Almudaina, EU, Latin American and resident visitors enter free on Wednesday and Sunday afternoons from 15:00, at the ticket office only."
+      },
+      {
+        "label": "Last entry",
+        "value": "Arrive early",
+        "copy": "Palma Aquarium's last admission is 14:00 on weekdays and 16:00 at weekends and on holidays. The Almudaina's ticket office closes an hour before the palace, and Fundació Miró Mallorca stops selling tickets 45 minutes before closing."
+      },
+      {
+        "label": "Bags and payment",
+        "value": "Pack light, carry a card",
+        "copy": "Es Baluard does not allow large backpacks or packages over 30x30 cm, and its cloakroom is free. Fundació Miró Mallorca calls itself a cashless foundation, and Palma Aquarium's entrance lockers take card payment only."
+      }
+    ],
+    "dek": "Book dinners around each restaurant's closing day, and keep Mondays for markets and the aquarium rather than museums.",
+    "intro": [
+      "Palma rewards a slow start in the old town. The Palacio Real de La Almudaina, run by Patrimonio Nacional, opens Tuesday to Sunday from 10:00 to 18:00 between October and March, and its ticket office closes an hour earlier; its 2026 calendar also lists closures on 24, 25 and 31 December. Nearby, Es Baluard Museu d'Art Contemporani opens Tuesday to Saturday from 10:00 to 20:00 and Sunday from 10:00 to 15:00, and closes on Mondays. On Fridays its \"You decide\" ticket starts at €0.10, and Katharina Grosse's \"Arrels\" runs until 31 January 2027.",
+      "For Miró, head west to Fundació Miró Mallorca on Carrer de Saridakis. From 16 September to 15 May it opens Tuesday to Saturday from 10:00 to 18:00 and on Sundays and holidays from 10:00 to 15:00, and it closes on Mondays. Entry is free on Saturdays from 3 p.m. and on the first Sunday of each month, ticket sales stop 45 minutes before closing, and the foundation describes itself as cashless. \"Reencountering Miró. The magic spark\" runs until 2 May 2027, while the Son Boter building is temporarily closed for rehabilitation works.",
+      "Food shopping suits the morning. Mercat de l'Olivar trades Monday to Friday from 7:00 to 14:30 and Saturday from 7:00 to 15:00, closes on Sundays, and says it will open on 24 and 31 December and on 2 and 5 January. Mercat de Santa Catalina's stalls work Monday to Saturday from 7:00 to 15:00, its restaurant stalls until 17:00, and its fish stalls close on Mondays. For breakfast, Horno Santo Cristo on Carrer Paraires opens at 08:15 Monday to Saturday, La Molienda on Carrer del Bisbe Campins at 08:00 on weekdays, and Ca'n Joan de s'Aigo makes ensaïmades to order with two days' notice.",
+      "Plan dinners around closing days. Marc Fosh and Adrián Quetglas both close on Sundays and Mondays, and Marc Fosh's ADN lunch menu costs €69. Ca'n Eduardo, on the Contramuelle Mollet quay, closes on Mondays and publishes a 2026 menu with paellas from €23 per person. Forn de Sant Joan closes on Wednesdays, Vandal Palma on Tuesdays, and Fera Palma on Tuesdays and Wednesdays, while La Bodeguilla, Mesón Ca'n Pedro and Patron Lunares list daily hours. For an evening out, the Auditòrium de Palma's listings run into June 2027, including The Book of Mormon from 4 to 7 February 2027."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair the Palacio Real de La Almudaina with Es Baluard on any day except Monday, when both are closed."
+      ],
+      [
+        "A slower morning",
+        "Start with an ensaïmada at Horno Santo Cristo on Carrer Paraires or a coffee at La Molienda, then browse Mercat de l'Olivar, which closes on Sundays."
+      ],
+      [
+        "Before booking",
+        "Check closing days: Marc Fosh and Adrián Quetglas close on Sundays and Mondays, Ca'n Eduardo on Mondays, Vandal Palma on Tuesdays and Fera Palma on Tuesdays and Wednesdays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and holiday hours may differ. Only 20 places could be confirmed, below the 25–35 target, and the cocktail list relies on two restaurants whose menus include cocktails, because no dedicated cocktail bar's site could be read. Several major sites could not be read: Catedral de Mallorca and CaixaForum Palma (HTTP 403), Castell de Bellver and Casal Solleric (connection refused), Museu de Mallorca (redirect to a login page) and Museu Fundación Juan March (redirect loop); Brassclub and DINS Santi Taura had expired certificates. Published only partially: Ca'n Joan de s'Aigo shows no opening hours; Rialto Living shows store hours but not separate café hours; Auditòrium de Palma shows no box office hours; Adrián Quetglas, Mesón Ca'n Pedro and Patron Lunares publish hours but no dated 2026 content (Patron Lunares' linked menu is dated April 2025). Palma Aquarium's address comes from its contact page, not the visit page.",
+  "injectionLikeText": []
+}

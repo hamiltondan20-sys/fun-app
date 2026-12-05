@@ -14256,4 +14256,105 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 21 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Palma de Mallorca, Spain: source review of 2026-12-04 (docs/content-research/palma-de-mallorca-2026-12-04.md).
+  {
+    const cityKey = "Palma de Mallorca, Spain";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Palacio Real de La Almudaina","Es Baluard Museu d'Art Contemporani","Fundació Miró Mallorca","Mercat de l'Olivar"],
+      bestFirstTimers: ["Palacio Real de La Almudaina","Es Baluard Museu d'Art Contemporani","Mercat de l'Olivar","Ca'n Joan de s'Aigo (Ca'n Sanç)"],
+      bestRestaurants: ["Marc Fosh","Ca'n Eduardo","Vandal Palma","Forn de Sant Joan"],
+      bestBudget: ["Mercat de Santa Catalina","Mercat de l'Olivar","Es Baluard Museu d'Art Contemporani","Horno Santo Cristo (Paraires)"],
+      bestLuxury: ["Marc Fosh","Adrián Quetglas","Fera Palma"],
+      bestCouples: ["Fera Palma","Auditòrium de Palma","Forn de Sant Joan","La Bodeguilla"],
+      bestKids: ["Palma Aquarium","Auditòrium de Palma","Ca'n Joan de s'Aigo (Ca'n Sanç)","Mercat de Santa Catalina"],
+      bestSolo: ["Fundació Miró Mallorca","La Molienda (Bisbe)","Mercat de Santa Catalina","Rialto Living"],
+      bestUnique: ["Fundació Miró Mallorca","Auditòrium de Palma","Rialto Living","Ca'n Joan de s'Aigo (Ca'n Sanç)"],
+      bestBreakfast: ["Ca'n Joan de s'Aigo (Ca'n Sanç)","La Molienda (Bisbe)","Horno Santo Cristo (Paraires)","Mercat de Santa Catalina"],
+      bestLunch: ["Ca'n Eduardo","Mercat de l'Olivar","Adrián Quetglas","Patron Lunares"],
+      bestDinner: ["Vandal Palma","Fera Palma","Mesón Ca'n Pedro (Génova)","La Bodeguilla"],
+      bestCocktails: ["Forn de Sant Joan","Fera Palma"],
+      bestBakeries: ["Horno Santo Cristo (Paraires)","Ca'n Joan de s'Aigo (Ca'n Sanç)"],
+      bestCoffee: ["La Molienda (Bisbe)","Rialto Living","Ca'n Joan de s'Aigo (Ca'n Sanç)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Palacio Real de La Almudaina": "Palacio Real de La Almudaina Palau Reial Palma de Mallorca",
+      "Es Baluard Museu d'Art Contemporani": "Es Baluard Museu d'Art Contemporani Plaça Porta Santa Catalina 10 Palma",
+      "Fundació Miró Mallorca": "Fundació Miró Mallorca Carrer de Saridakis 29 Palma",
+      "Mercat de l'Olivar": "Mercat de l'Olivar Plaça de l'Olivar 4 Palma",
+      "Ca'n Joan de s'Aigo (Ca'n Sanç)": "Ca'n Joan de s'Aigo Carrer Can Sanç 10 Palma",
+      "Marc Fosh": "Marc Fosh Carrer de la Missió 7A Palma",
+      "Ca'n Eduardo": "Ca'n Eduardo Contramuelle Mollet 3 Palma",
+      "Vandal Palma": "Vandal Palma Plaça del Progrés 15 Palma",
+      "Forn de Sant Joan": "Forn de Sant Joan Carrer de Sant Joan 4 Palma",
+      "Mercat de Santa Catalina": "Mercat de Santa Catalina Plaça de la Navegació Palma",
+      "Horno Santo Cristo (Paraires)": "Horno Santo Cristo Carrer Paraires 2 Palma",
+      "Adrián Quetglas": "Adrián Quetglas Passeig de Mallorca 20 Palma",
+      "Fera Palma": "Fera Palma Carrer de la Concepció 4 Palma",
+      "Auditòrium de Palma": "Auditòrium de Palma Avinguda Gabriel Roca 18 Palma",
+      "La Bodeguilla": "La Bodeguilla Carrer de Sant Jaume 3 Palma",
+      "Palma Aquarium": "Palma Aquarium Carrer Manuela de los Herreros i Sorà 21 Palma",
+      "La Molienda (Bisbe)": "La Molienda Carrer del Bisbe Campins 11 Palma",
+      "Rialto Living": "Rialto Living Carrer Sant Feliu 3 Palma",
+      "Patron Lunares": "Patron Lunares Carrer de la Fàbrica 30 Palma",
+      "Mesón Ca'n Pedro (Génova)": "Mesón Ca'n Pedro Carrer Rector Vives 14 Palma"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Palma de Mallorca" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "A royal palace, art museums, food markets and an aquarium, with breakfast bakeries, coffee, seafood lunches, tasting-menu dinners and evening venues checked against their own websites.";
+    cityGuide.highlights = ["Palacio Real de La Almudaina","Es Baluard Museu d'Art Contemporani","Fundació Miró Mallorca","Mercat de l'Olivar"];
+    cityGuide.tip = "Es Baluard, Fundació Miró Mallorca and the Palacio Real de La Almudaina all close on Mondays, so keep Monday for Mercat de l'Olivar and Palma Aquarium instead.";
+    data.destinationFacts[cityKey] = "Es Baluard, Fundació Miró Mallorca and the Palacio Real de La Almudaina all close on Mondays, so keep Monday for Mercat de l'Olivar and Palma Aquarium instead.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "A royal palace, art museums, food markets and an aquarium, with breakfast bakeries, coffee, seafood lunches, tasting-menu dinners and evening venues checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays for museums",
+        "copy": "Es Baluard, Fundació Miró Mallorca, the Palacio Real de La Almudaina and Ca'n Eduardo close on Mondays. Mercat de l'Olivar closes on Sundays, and Marc Fosh and Adrián Quetglas close on both Sundays and Mondays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Free and low-cost slots",
+        "copy": "Fundació Miró Mallorca is free on Saturdays from 3 p.m. and on the first Sunday of each month, and Es Baluard's Friday \"You decide\" ticket starts at €0.10. At the Almudaina, EU, Latin American and resident visitors enter free on Wednesday and Sunday afternoons from 15:00, at the ticket office only."
+      },
+      {
+        "label": "Last entry",
+        "value": "Arrive early",
+        "copy": "Palma Aquarium's last admission is 14:00 on weekdays and 16:00 at weekends and on holidays. The Almudaina's ticket office closes an hour before the palace, and Fundació Miró Mallorca stops selling tickets 45 minutes before closing."
+      },
+      {
+        "label": "Bags and payment",
+        "value": "Pack light, carry a card",
+        "copy": "Es Baluard does not allow large backpacks or packages over 30x30 cm, and its cloakroom is free. Fundació Miró Mallorca calls itself a cashless foundation, and Palma Aquarium's entrance lockers take card payment only."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book dinners around each restaurant's closing day, and keep Mondays for markets and the aquarium rather than museums.",
+      intro: [
+        "Palma rewards a slow start in the old town. The Palacio Real de La Almudaina, run by Patrimonio Nacional, opens Tuesday to Sunday from 10:00 to 18:00 between October and March, and its ticket office closes an hour earlier; its 2026 calendar also lists closures on 24, 25 and 31 December. Nearby, Es Baluard Museu d'Art Contemporani opens Tuesday to Saturday from 10:00 to 20:00 and Sunday from 10:00 to 15:00, and closes on Mondays. On Fridays its \"You decide\" ticket starts at €0.10, and Katharina Grosse's \"Arrels\" runs until 31 January 2027.",
+        "For Miró, head west to Fundació Miró Mallorca on Carrer de Saridakis. From 16 September to 15 May it opens Tuesday to Saturday from 10:00 to 18:00 and on Sundays and holidays from 10:00 to 15:00, and it closes on Mondays. Entry is free on Saturdays from 3 p.m. and on the first Sunday of each month, ticket sales stop 45 minutes before closing, and the foundation describes itself as cashless. \"Reencountering Miró. The magic spark\" runs until 2 May 2027, while the Son Boter building is temporarily closed for rehabilitation works.",
+        "Food shopping suits the morning. Mercat de l'Olivar trades Monday to Friday from 7:00 to 14:30 and Saturday from 7:00 to 15:00, closes on Sundays, and says it will open on 24 and 31 December and on 2 and 5 January. Mercat de Santa Catalina's stalls work Monday to Saturday from 7:00 to 15:00, its restaurant stalls until 17:00, and its fish stalls close on Mondays. For breakfast, Horno Santo Cristo on Carrer Paraires opens at 08:15 Monday to Saturday, La Molienda on Carrer del Bisbe Campins at 08:00 on weekdays, and Ca'n Joan de s'Aigo makes ensaïmades to order with two days' notice.",
+        "Plan dinners around closing days. Marc Fosh and Adrián Quetglas both close on Sundays and Mondays, and Marc Fosh's ADN lunch menu costs €69. Ca'n Eduardo, on the Contramuelle Mollet quay, closes on Mondays and publishes a 2026 menu with paellas from €23 per person. Forn de Sant Joan closes on Wednesdays, Vandal Palma on Tuesdays, and Fera Palma on Tuesdays and Wednesdays, while La Bodeguilla, Mesón Ca'n Pedro and Patron Lunares list daily hours. For an evening out, the Auditòrium de Palma's listings run into June 2027, including The Book of Mormon from 4 to 7 February 2027."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair the Palacio Real de La Almudaina with Es Baluard on any day except Monday, when both are closed."
+        ],
+        [
+          "A slower morning",
+          "Start with an ensaïmada at Horno Santo Cristo on Carrer Paraires or a coffee at La Molienda, then browse Mercat de l'Olivar, which closes on Sundays."
+        ],
+        [
+          "Before booking",
+          "Check closing days: Marc Fosh and Adrián Quetglas close on Sundays and Mondays, Ca'n Eduardo on Mondays, Vandal Palma on Tuesdays and Fera Palma on Tuesdays and Wednesdays."
+        ]
+      ],
+      trust: "All 20 distinct recommendations in this guide were checked against their operators' own websites on December 4, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

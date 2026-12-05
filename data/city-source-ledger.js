@@ -5,6 +5,736 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Palma de Mallorca, Spain": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-04",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and holiday hours may differ. Only 20 places could be confirmed, below the 25–35 target, and the cocktail list relies on two restaurants whose menus include cocktails, because no dedicated cocktail bar's site could be read. Several major sites could not be read: Catedral de Mallorca and CaixaForum Palma (HTTP 403), Castell de Bellver and Casal Solleric (connection refused), Museu de Mallorca (redirect to a login page) and Museu Fundación Juan March (redirect loop); Brassclub and DINS Santi Taura had expired certificates. Published only partially: Ca'n Joan de s'Aigo shows no opening hours; Rialto Living shows store hours but not separate café hours; Auditòrium de Palma shows no box office hours; Adrián Quetglas, Mesón Ca'n Pedro and Patron Lunares publish hours but no dated 2026 content (Patron Lunares' linked menu is dated April 2025). Palma Aquarium's address comes from its contact page, not the visit page.",
+    "sourceUrls": [
+      "docs/content-research/palma-de-mallorca-2026-12-04.md",
+      "docs/content-research/palma-de-mallorca-2026-12-04.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Catedral de Mallorca (La Seu)",
+        "url": "https://catedraldemallorca.org/en/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site returned HTTP 403 Forbidden to automated fetch; not bypassed."
+      },
+      {
+        "name": "Castell de Bellver",
+        "url": "https://castelldebellver.palma.cat/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site refused the connection (ECONNREFUSED)."
+      },
+      {
+        "name": "Casal Solleric",
+        "url": "https://casalsolleric.palma.cat/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site refused the connection (ECONNREFUSED)."
+      },
+      {
+        "name": "CaixaForum Palma",
+        "url": "https://caixaforum.org/es/palma",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site returned HTTP 403 Forbidden."
+      },
+      {
+        "name": "Museu de Mallorca",
+        "url": "https://museudemallorca.caib.es/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official address redirects to a government login page; no visitor information readable."
+      },
+      {
+        "name": "Museu Fundación Juan March (Palma)",
+        "url": "https://www.march.es/en/palma",
+        "checkedOn": "2026-12-04",
+        "reason": "Official page failed with too many redirects."
+      },
+      {
+        "name": "Palau March Museu",
+        "url": "https://www.fundacionbmarch.es/es/inicio/",
+        "checkedOn": "2026-12-04",
+        "reason": "Address and hours shown, but no current operating evidence: latest dated events 2020 and footer © 2023."
+      },
+      {
+        "name": "Zaranda",
+        "url": "https://www.zaranda.es/",
+        "checkedOn": "2026-12-04",
+        "reason": "Own site says \"CERRADO POR FIN DE TEMPORADA\"; reopening planned March 2027."
+      },
+      {
+        "name": "Tren de Sóller (Palma station)",
+        "url": "https://trendesoller.com/en/",
+        "checkedOn": "2026-12-04",
+        "reason": "Own site lists a train closure from 23 November 2026 to 1 February 2027."
+      },
+      {
+        "name": "Brassclub",
+        "url": "https://www.brassclub.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Certificate has expired; not bypassed."
+      },
+      {
+        "name": "DINS Santi Taura",
+        "url": "https://www.santitaura.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Own site certificate has expired; El Llorenç hotel page names it but gives no hours or current content."
+      },
+      {
+        "name": "Abaco",
+        "url": "https://www.bar-abaco.es/",
+        "checkedOn": "2026-12-04",
+        "reason": "bar-abaco.com does not resolve; bar-abaco.es shows only a cookie notice."
+      },
+      {
+        "name": "Arabay (cafés)",
+        "url": "https://www.arabay.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site returned HTTP 429 Too Many Requests."
+      },
+      {
+        "name": "Singular Rooftop Terrace (Hotel Sant Francesc)",
+        "url": "https://www.hotelsantfrancesc.com/en/",
+        "checkedOn": "2026-12-04",
+        "reason": "No hours, seasonal dates or 2026 content on the hotel site (footer © 2022)."
+      },
+      {
+        "name": "Quadrat (Hotel Sant Francesc)",
+        "url": "https://www.hotelsantfrancesc.com/en/",
+        "checkedOn": "2026-12-04",
+        "reason": "No hours or 2026 content on the hotel site."
+      },
+      {
+        "name": "CUIT rooftop (Nakar Hotel)",
+        "url": "https://www.nakarhotel.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "No hours and no 2026 content (latest dated images 2023)."
+      },
+      {
+        "name": "Sky Bar (Hotel Almudaina)",
+        "url": "https://www.hotelalmudaina.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "No hours; footer \"Copyright 2019\"."
+      },
+      {
+        "name": "Es Princep Rooftop",
+        "url": "https://www.esprincep.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Hotel site live for 2026 but gives no rooftop hours or seasonal dates."
+      },
+      {
+        "name": "The Rooftop Cocktail Bar (El Llorenç Parc de la Mar)",
+        "url": "https://www.elllorenc.com/es/",
+        "checkedOn": "2026-12-04",
+        "reason": "No hours; page says rooftop offering runs in the warm months without dates."
+      },
+      {
+        "name": "Restaurante Botànic (Can Bordoy)",
+        "url": "https://www.canbordoy.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Hotel address read but no restaurant hours or operating details; restaurant page 404."
+      },
+      {
+        "name": "Hotel Calatrava Sea Bar",
+        "url": "https://www.calatravahotel.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "No bar details, hours or 2026 content."
+      },
+      {
+        "name": "La Vermutería (Can Cera)",
+        "url": "https://www.cancerahotel.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "No hours published."
+      },
+      {
+        "name": "Katmandu Park",
+        "url": "https://mallorca.katmanduparks.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Located in Magaluf (outside Palma); page copyright 2025, no current-season information."
+      },
+      {
+        "name": "Casa Jacinto",
+        "url": "https://restaurantecasajacinto.es/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official domain now shows a restaurant at Calle del Reloj 20, Madrid; no Palma address."
+      },
+      {
+        "name": "Tast Unió",
+        "url": "https://www.tast.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "No branch street address on the official site."
+      },
+      {
+        "name": "Cappuccino Grand Café",
+        "url": "https://www.cappuccinograndcafe.es/",
+        "checkedOn": "2026-12-04",
+        "reason": "No café address or hours; footer © 2022."
+      },
+      {
+        "name": "Fornet de la Soca",
+        "url": "https://www.fornetdelasoca.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Online shop live (© 2026) but no shop address or hours on pages read."
+      },
+      {
+        "name": "Mama Carmen's",
+        "url": "https://www.mamacarmens.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "No address, hours or menu on the page read."
+      },
+      {
+        "name": "Santa (steakhouse)",
+        "url": "https://www.santapalma.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "No address, hours or menu on the page read."
+      },
+      {
+        "name": "Hotel Saratoga Sky Bar",
+        "url": "https://www.hotelsaratoga.es/",
+        "checkedOn": "2026-12-04",
+        "reason": "Certificate name mismatch; not bypassed."
+      },
+      {
+        "name": "Café La Lonja",
+        "url": "https://www.cafelalonja.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Certificate name mismatch; not bypassed."
+      },
+      {
+        "name": "Kairiku",
+        "url": "https://www.kairiku.es/",
+        "checkedOn": "2026-12-04",
+        "reason": "Certificate name mismatch; not bypassed."
+      },
+      {
+        "name": "Teatre Principal de Palma",
+        "url": "https://www.teatreprincipal.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Official site returned HTTP 403 Forbidden."
+      },
+      {
+        "name": "Mercat 1930",
+        "url": "https://www.mercat1930.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Connection refused."
+      },
+      {
+        "name": "Noti Coffee Roasters",
+        "url": "https://www.noticoffee.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Domain tried does not resolve; official site not found."
+      },
+      {
+        "name": "Bar Bosch",
+        "url": "https://www.barbosch.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Domains tried did not resolve or returned 404; official site not found."
+      },
+      {
+        "name": "Poble Espanyol (Palma)",
+        "url": "https://www.poble-espanyol.com/",
+        "checkedOn": "2026-12-04",
+        "reason": "Fetched domain is the Barcelona Poble Espanyol; Palma site not found."
+      },
+      {
+        "name": "Mercado Gastronómico San Juan",
+        "url": "https://www.mercadosanjuanpalma.es/",
+        "checkedOn": "2026-12-04",
+        "reason": "Domain tried now hosts an unrelated news site."
+      },
+      {
+        "name": "City Sightseeing Palma",
+        "url": "https://www.city-sightseeing.com/en/94/palma-de-mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "Page read gives no Palma stops, start address or operating dates."
+      },
+      {
+        "name": "Palma de Mallorca beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Palma de Mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Palma de Mallorca historic center or old town",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Palma de Mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Spain",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Palma de Mallorca beach or shoreline day and A water-based outing near Palma de Mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Palma de Mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Palma de Mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Palma de Mallorca beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Palma de Mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Palma de Mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Palma de Mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Palma de Mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Palma de Mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Palma de Mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Spain",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Palma de Mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Palma de Mallorca beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Palma de Mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Palma de Mallorca beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Palma de Mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Palma de Mallorca beach or shoreline day and A water-based outing near Palma de Mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Palma de Mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Spain near A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Palma de Mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Palma de Mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Palma de Mallorca beach or shoreline day",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Palma de Mallorca",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-04",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Palacio Real de La Almudaina": {
+        "url": "https://tickets.patrimonionacional.es/en/tickets/palacio-almudaina",
+        "sourceType": "official public operator (Patrimonio Nacional ticketing)",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Live ticket sales with a 2026 closure calendar: closed \"January 1, January 6, May 1, December 24, December 25, and December 31\"; \"there may be additional closures also due to official events.\" Basic ticket €8, reduced €5; free Wednesdays and Sundays from 15:00 for EU, Latin American and resident visitors at the ticket office."
+      },
+      "Es Baluard Museu d'Art Contemporani": {
+        "url": "https://www.esbaluard.org/en/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Current exhibitions include \"Katharina Grosse. Arrels\" (28 May 2026 to 31 January 2027) and \"Ghada Amer. Sculpture Since 1991\" (18 September 2026 to 31 January 2027). General ticket €8; Friday ticket \"You decide\" from €0.10."
+      },
+      "Fundació Miró Mallorca": {
+        "url": "https://miromallorca.com/en/visitans/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Exhibition \"Reencountering Miro. The magic spark\" runs 11 February 2026 to 2 May 2027; transport notice dated from 5 March 2026. Son Boter is \"temporarily closed to the public\" for rehabilitation works. General admission €10; \"We are a friendly cashless Foundation.\""
+      },
+      "Mercat de l'Olivar": {
+        "url": "https://mercatolivar.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "News dated 3 December 2026: the market \"estará abierto estas Navidades\" on 24 and 31 December and 2 and 5 January; item dated 30 November 2026 on opening Monday 7 December."
+      },
+      "Mercat de Santa Catalina": {
+        "url": "https://mercatdesantacatalina.com/horarios/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "2026 notices posted, e.g. \"12 octubre cerrado\" (30 September 2026) and \"15 agosto cerrado\" (10 August 2026); \"Pescaderías cerradas los lunes.\""
+      },
+      "Palma Aquarium": {
+        "url": "https://www.palmaaquarium.com/en/plan-your-visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "\"Advance ticket sales\" online; special dates for the current season: \"Dec 24–26 & 31 last entry 1pm | Jan 1 opens at 11am.\" Lockers \"Only available for card payment.\""
+      },
+      "Auditòrium de Palma": {
+        "url": "https://www.auditoriumpalma.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Programme listed from December 2026 to June 2027, e.g. The Book of Mormon 4–7 February 2027 and Orquestra Simfònica Illes Balears cycle concerts."
+      },
+      "Marc Fosh": {
+        "url": "https://www.marcfosh.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Current menus with prices (Lunch ADN Menu €69; Marc Menu €139) and online reservations; 2026 cookbook offer code \"SUMMER26\"."
+      },
+      "Adrián Quetglas": {
+        "url": "https://www.adrianquetglas.es/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Online booking with reservation hours \"de Martes a Jueves de 13 a 15h (viernes y sábado de 13 a 14h) y de 20 a 21h\"; 5-step and 8-step menus described. No dated 2026 content seen."
+      },
+      "Ca'n Eduardo": {
+        "url": "https://www.caneduardo.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Links a 2026 menu, 2026 wine list and Christmas 2026 menu; paellas (minimum two people) from €23 to €32 per person."
+      },
+      "Mesón Ca'n Pedro (Génova)": {
+        "url": "https://www.canpedro.es/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Live site with reservations by web or phone; open since 1976, serving Mallorcan dishes and grills. No dated 2026 content seen."
+      },
+      "La Bodeguilla": {
+        "url": "https://www.la-bodeguilla.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Current food menu, wine list (\"more than 300\" wine references) and New Year's Eve menu PDFs; footer \"La Bodeguilla © 2026\"."
+      },
+      "Forn de Sant Joan": {
+        "url": "https://fornprojects.com/restaurante/forn/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "\"Menú Degustación FORN 2026\" and New Year's Eve menu published; menu includes cocktails and mocktails; online booking."
+      },
+      "Fera Palma": {
+        "url": "https://www.ferapalma.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "White truffle menus (PDFs dated October 2026): \"White truffle returns to our kitchens\"; Christmas menus for 24 and 25 December; bar section for original cocktails."
+      },
+      "Vandal Palma": {
+        "url": "https://www.vandalpalma.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "News item dated 12 November 2026; New Year's Eve menu; reservations via WhatsApp."
+      },
+      "Patron Lunares": {
+        "url": "https://www.patronlunares.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Live site with a \"RESERVA TU MESA\" link and published daily hours; seafood restaurant. Linked menu PDF dated April 2025; no 2026 content seen."
+      },
+      "Horno Santo Cristo (Paraires)": {
+        "url": "https://www.hornosantocristo.com/tiendas",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Current shop list with hours per branch and an online shop selling ensaimadas and coca de patata; footer \"Copyright © 2026\"."
+      },
+      "Ca'n Joan de s'Aigo (Ca'n Sanç)": {
+        "url": "https://www.canjoandesaigo.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Current branch list and product range (ensaimada, hot chocolate, almond ice cream); order notice: \"Elaboram ensaïmades per encàrrec, amb un mínim de dos dies d'antelació.\" Footer \"©2026\"."
+      },
+      "La Molienda (Bisbe)": {
+        "url": "https://lamolienda.es/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Current café list with hours; roaster \"Desde 2013\"; footer \"La Molienda © 2026\"."
+      },
+      "Rialto Living": {
+        "url": "https://www.rialtoliving.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-04",
+        "operatingEvidence": "Concept store with Café Rialto inside; store hours published; footer \"© 2026 Rialto Living\"."
+      }
+    }
+  },
   "Ibiza, Spain": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-04",
