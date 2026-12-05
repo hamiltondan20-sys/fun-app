@@ -15322,4 +15322,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Brisbane, Australia: source review of 2026-12-05 (docs/content-research/brisbane-2026-12-05.md).
+  {
+    const cityKey = "Brisbane, Australia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Queensland Museum Kurilpa","Museum of Brisbane","Brisbane Botanic Gardens Mt Coot-tha","Howard Smith Wharves"],
+      bestFirstTimers: ["Museum of Brisbane","Queensland Museum Kurilpa","City Botanic Gardens"],
+      bestRestaurants: ["Essa","OTTO Brisbane","Greca","Hellenika"],
+      bestBudget: ["Museum of Brisbane","City Botanic Gardens","Brisbane Botanic Gardens Mt Coot-tha","Jan Powers Farmers Markets (Brisbane Powerhouse)"],
+      bestLuxury: ["SK Steak & Oyster","Sushi Room","Essa","OTTO Brisbane"],
+      bestCouples: ["Yoko","Blackbird","Mr Percival's"],
+      bestKids: ["Queensland Museum Kurilpa","Sir Thomas Brisbane Planetarium","Eat Street Northshore"],
+      bestSolo: ["Museum of Brisbane","Brisbane Powerhouse","Blackstar Coffee (West End)","Sunshine"],
+      bestUnique: ["Sir Thomas Brisbane Planetarium","Eat Street Northshore","Brisbane Powerhouse","Savile Row"],
+      bestBreakfast: ["Hellenika","Sprout Artisan Bakery (Newstead)","Fonzie Abbott (Fox St, Albion)","The Gardens Club café (City Botanic Gardens)"],
+      bestLunch: ["Bar Alto","Greca","Sunshine","Yoko"],
+      bestDinner: ["Essa","OTTO Brisbane","SK Steak & Oyster","Blackbird"],
+      bestCocktails: ["Savile Row","Blackbird","Mr Percival's"],
+      bestBakeries: ["Sprout Artisan Bakery (Newstead)"],
+      bestCoffee: ["Blackstar Coffee (West End)","Fonzie Abbott (Fox St, Albion)","The Gardens Club café (City Botanic Gardens)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Queensland Museum Kurilpa": "Queensland Museum Kurilpa Grey Street and Melbourne Street South Brisbane",
+      "Museum of Brisbane": "Museum of Brisbane City Hall King George Square Brisbane",
+      "Brisbane Botanic Gardens Mt Coot-tha": "Brisbane Botanic Gardens 152 Mount Coot-tha Road Brisbane",
+      "Howard Smith Wharves": "Howard Smith Wharves 5 Boundary Street Brisbane City",
+      "City Botanic Gardens": "City Botanic Gardens 147 Alice Street Brisbane",
+      "Essa": "Essa 181 Robertson Street Fortitude Valley Brisbane",
+      "OTTO Brisbane": "OTTO Brisbane Sidon Street South Brisbane",
+      "Greca": "Greca 5 Boundary Street Brisbane City",
+      "Hellenika": "Hellenika The Calile Hotel 48 James Street Fortitude Valley Brisbane",
+      "Jan Powers Farmers Markets (Brisbane Powerhouse)": "Jan Powers Farmers Markets Brisbane Powerhouse Lamington Street New Farm Brisbane",
+      "SK Steak & Oyster": "SK Steak & Oyster The Calile Hotel 48 James Street Fortitude Valley Brisbane",
+      "Sushi Room": "Sushi Room The Calile Hotel 48 James Street Fortitude Valley Brisbane",
+      "Yoko": "Yoko 5 Boundary Street Brisbane City",
+      "Blackbird": "Blackbird Riverside Centre 123 Eagle Street Brisbane",
+      "Mr Percival's": "Mr Percival's 5 Boundary Street Brisbane City",
+      "Sir Thomas Brisbane Planetarium": "Sir Thomas Brisbane Planetarium Mt Coot-tha Road Brisbane",
+      "Eat Street Northshore": "Eat Street Northshore 221D MacArthur Avenue Hamilton Brisbane",
+      "Brisbane Powerhouse": "Brisbane Powerhouse 119 Lamington Street New Farm Brisbane",
+      "Blackstar Coffee (West End)": "Blackstar Coffee 44 Thomas Street West End Brisbane",
+      "Sunshine": "Sunshine 39 James Street Fortitude Valley Brisbane",
+      "Savile Row": "Savile Row 667 Ann Street Fortitude Valley Brisbane",
+      "Sprout Artisan Bakery (Newstead)": "Sprout Artisan Bakery 60 Skyring Terrace Newstead Brisbane",
+      "Fonzie Abbott (Fox St, Albion)": "Fonzie Abbott 40 Fox Street Albion Brisbane",
+      "The Gardens Club café (City Botanic Gardens)": "Gardens Club cafe City Botanic Gardens 147 Alice Street Brisbane",
+      "Bar Alto": "Bar Alto 119 Lamington Street New Farm Brisbane"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Brisbane" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, botanic gardens, a planetarium and dining precincts, with breakfast cafés, a bakery, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Queensland Museum Kurilpa","Museum of Brisbane","Brisbane Botanic Gardens Mt Coot-tha","Howard Smith Wharves"];
+    cityGuide.tip = "Museum of Brisbane closes on Christmas Day, Boxing Day, New Year's Day and Good Friday, and Queensland Museum Kurilpa closes on Good Friday, Christmas Day and Boxing Day, so plan holiday visits around those dates.";
+    data.destinationFacts[cityKey] = "Museum of Brisbane closes on Christmas Day, Boxing Day, New Year's Day and Good Friday, and Queensland Museum Kurilpa closes on Good Friday, Christmas Day and Boxing Day, so plan holiday visits around those dates.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, botanic gardens, a planetarium and dining precincts, with breakfast cafés, a bakery, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Holidays and Mondays",
+        "copy": "Museum of Brisbane closes on Christmas Day, Boxing Day, New Year's Day and Good Friday, and Queensland Museum Kurilpa on Good Friday, Christmas Day and Boxing Day. The Sir Thomas Brisbane Planetarium opens on Mondays only during Queensland school holidays, and the bar at Bar Alto is closed on Mondays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Free, but book",
+        "copy": "Museum of Brisbane's Clock Tower Tours are free but need a ticket for everyone, including children, with seven people per tour. The Sir Thomas Brisbane Planetarium is free to visit, but Cosmic Skydome shows are charged and should be booked in advance."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Some tables, no reservations",
+        "copy": "Hellenika, SK Steak & Oyster and Sushi Room at The Calile Hotel say bookings are recommended but walk-ins are welcome. Blackstar Coffee in West End does not take table reservations."
+      },
+      {
+        "label": "Group rules",
+        "value": "Set menus from 7",
+        "copy": "At Greca and Yoko, groups of seven or more must order a set menu, and changes with less than 72 hours' notice cost $50 a person. On Museum of Brisbane's Clock Tower Tours, children 12 and under must be supervised by an adult."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book Museum of Brisbane's free Clock Tower Tours and any Planetarium Skydome show ahead, and check restaurant days, since Essa, OTTO Brisbane and Bar Alto do not open every day.",
+      intro: [
+        "Two museums anchor a first visit to Brisbane. Queensland Museum Kurilpa, on the corner of Grey and Melbourne Streets at South Bank, opens daily from 9:30am to 5pm and closes on Good Friday, Christmas Day and Boxing Day; it has announced a Terracotta Warriors exhibition opening in June 2027. Museum of Brisbane, on Level 3 of City Hall at King George Square, is free and opens daily from 10am to 5pm. Its free Clock Tower Tours leave every 15 minutes from 10:15am, take seven people each, and need a ticket for everyone, so you should book them online.",
+        "For green space, City Botanic Gardens at 147 Alice Street is open 24 hours, with hour-long guided walks at 11am and 1pm from Monday to Saturday, except public holidays. Brisbane Botanic Gardens Mt Coot-tha is free to enter and opens at 8am daily, closing at 6pm from September to March and at 5pm from April to August; its Visitor Information Centre is showing Then & Now, an exhibition marking the gardens' 50 years. The Sir Thomas Brisbane Planetarium on Mt Coot-tha Road is free to visit, opens Tuesday to Sunday from 10am to 4pm, and charges for its Cosmic Skydome shows.",
+        "Howard Smith Wharves at 5 Boundary Street gathers Greca, Yoko, Mr Percival's and Felons Brewing Co. in one precinct; at Greca and Yoko, groups of seven or more take a set menu. In Fortitude Valley, The Calile Hotel at 48 James Street houses Hellenika, open seven days from 7am, plus SK Steak & Oyster and Sushi Room, and all three welcome walk-ins. Essa on Robertson Street serves dinner Tuesday to Saturday and lunch on Friday and Sunday, while OTTO Brisbane at South Bank opens Wednesday to Sunday and was named Best Wine List QLD at the 2026 Australia's Wine List of the Year Awards.",
+        "Markets and coffee fill the gaps between sights. Jan Powers Farmers Markets run at Brisbane Powerhouse in New Farm every Saturday from 6am to 12pm, with a break over the holidays before the market returns on 16 January 2027. Eat Street Northshore in Hamilton opens Friday and Saturday from 4pm to 10pm and Sunday from 4pm to 9pm, with dynamic entry pricing. For an early start, Fonzie Abbott on Fox Street in Albion opens at 5:30am on weekdays, Sprout Artisan Bakery in Newstead opens at 6:30am daily, and Blackstar Coffee in West End opens at 7am but takes no table reservations."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at Museum of Brisbane in City Hall, open daily from 10am to 5pm except Christmas Day, Boxing Day, New Year's Day and Good Friday, then visit Queensland Museum Kurilpa, which closes on Good Friday, Christmas Day and Boxing Day."
+        ],
+        [
+          "A slower morning",
+          "Join a free one-hour guided walk at Brisbane Botanic Gardens Mt Coot-tha, which leaves the Visitor Information Centre at 11am and 1pm daily."
+        ],
+        [
+          "Before booking",
+          "Greca and Yoko at Howard Smith Wharves ask groups of seven or more to take a set menu and charge $50 a person for changes made with less than 72 hours' notice."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

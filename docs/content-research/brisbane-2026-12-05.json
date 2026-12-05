@@ -1,0 +1,871 @@
+{
+  "city": "Brisbane, Australia",
+  "checkedOn": "2026-12-05",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Queensland Museum Kurilpa",
+      "kind": "museum",
+      "url": "https://www.museum.qld.gov.au/kurilpa",
+      "sourceType": "official public operator (Queensland Museum)",
+      "address": "Corner of Grey and Melbourne Streets, South Bank, South Brisbane, Queensland",
+      "operatingEvidence": "Current site says \"Open daily\" and announces \"Terracotta Warriors exhibition opens at Queensland Museum Kurilpa in June 2027\"; a 2026 giving appeal is linked.",
+      "hours": "Open daily 9:30am to 5pm; open from 1:30pm Anzac Day; closed Good Friday, Christmas Day and Boxing Day.",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum of Brisbane",
+      "kind": "museum",
+      "url": "https://www.museumofbrisbane.com.au/visit/",
+      "sourceType": "operator's own site",
+      "address": "Level 3, Brisbane City Hall, King George Square, Brisbane 4000",
+      "operatingEvidence": "Visit page lists free entry, current exhibitions including \"In Residence: A Decade of Creative Practice\", and a Good Friday closure dated 26 March 2027. Clock Tower Tours page offers free bookable tours \"Daily, every 15 minutes\" (page © 2026).",
+      "hours": "Monday to Sunday 10:00am to 5:00pm; opens 1:30pm Anzac Day; closed Christmas Day, Boxing Day, New Year's Day and Good Friday. Clock Tower Tours 10:15am to 4:45pm daily.",
+      "confidence": "high"
+    },
+    {
+      "name": "Brisbane Powerhouse",
+      "kind": "landmark",
+      "url": "https://brisbanepowerhouse.org/",
+      "sourceType": "operator's own site",
+      "address": "119 Lamington St, New Farm QLD 4005",
+      "operatingEvidence": "Current program lists shows including Brisbane Portrait Prize and Cirque du Sleigh, plus \"Powerhouse Farmers Markets\" (page © 2026).",
+      "hours": "\"Building open 9am till late. 7 days a week\"; reception 9am to 5pm Monday to Friday.",
+      "confidence": "high"
+    },
+    {
+      "name": "Howard Smith Wharves",
+      "kind": "landmark",
+      "url": "https://howardsmithwharves.com/",
+      "sourceType": "operator's own site",
+      "address": "5 Boundary St, Brisbane City 4000",
+      "operatingEvidence": "Precinct site lists current venues and a promotion running \"November 3, 2026 to January 31, 2027\" plus a New Year's Eve 2026 event.",
+      "hours": "not published (precinct page)",
+      "confidence": "high"
+    },
+    {
+      "name": "Sir Thomas Brisbane Planetarium",
+      "kind": "museum",
+      "url": "https://www.brisbane.qld.gov.au/libraries-venues-and-facilities/venue-and-places/sir-thomas-brisbane-planetarium",
+      "sourceType": "official public operator (Brisbane City Council)",
+      "address": "Mt Coot-tha Road, Mt Coot-tha Qld 4066",
+      "operatingEvidence": "Council page (© 2026) publishes current Cosmic Skydome prices (adult $17.50) and advises booking shows in advance.",
+      "hours": "Tuesday to Sunday 10am to 4pm; Monday 10am to 4pm during Queensland school holidays only.",
+      "confidence": "high"
+    },
+    {
+      "name": "Brisbane Botanic Gardens Mt Coot-tha",
+      "kind": "park",
+      "url": "https://www.brisbane.qld.gov.au/parks-and-recreation/botanic-gardens/brisbane-botanic-gardens-mt-coot-tha",
+      "sourceType": "official public operator (Brisbane City Council)",
+      "address": "152 Mount Coot-tha Road, Mt Coot-tha Qld 4066",
+      "operatingEvidence": "Page says entry is free, free guided walks leave daily at 11am and 1pm, and the \"Then & Now\" exhibition on the gardens' 50 years is on at the Visitor Information Centre; booked-walk documents updated in 2026.",
+      "hours": "Open 7 days: 8am to 6pm September to March, 8am to 5pm April to August; Visitor Information Centre 9am to 4pm daily (closed Christmas Day and Boxing Day).",
+      "confidence": "high"
+    },
+    {
+      "name": "City Botanic Gardens",
+      "kind": "park",
+      "url": "https://www.brisbane.qld.gov.au/parks-and-recreation/botanic-gardens/city-botanic-gardens",
+      "sourceType": "official public operator (Brisbane City Council)",
+      "address": "147 Alice Street, Brisbane City Qld 4000",
+      "operatingEvidence": "Council page (© 2026) lists guided walks at 11am and 1pm Monday to Saturday; booked-walk PDF modified January 2026.",
+      "hours": "\"Open 24 hours, 7 days a week.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The Gardens Club café (City Botanic Gardens)",
+      "kind": "cafe",
+      "url": "https://www.brisbane.qld.gov.au/parks-and-recreation/botanic-gardens/city-botanic-gardens",
+      "sourceType": "official public operator (Brisbane City Council)",
+      "address": "City Botanic Gardens, 147 Alice Street, Brisbane City Qld 4000",
+      "operatingEvidence": "Council's current gardens page (© 2026) lists the café's trading hours.",
+      "hours": "7am to 3pm Monday to Friday; 7am to 4pm Saturday and Sunday.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Jan Powers Farmers Markets (Brisbane Powerhouse)",
+      "kind": "market",
+      "url": "https://janpowersfarmersmarkets.com.au/",
+      "sourceType": "operator's own site",
+      "address": "Brisbane Powerhouse, Lamington St, New Farm",
+      "operatingEvidence": "Lists the next Powerhouse market on Sat 5 Dec and says the final market of the year is 19 December, \"returning 16 January 2027\".",
+      "hours": "\"Every Saturday, 6am - 12pm.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Eat Street Northshore",
+      "kind": "market",
+      "url": "https://www.eatstreetnorthshore.com.au/",
+      "sourceType": "operator's own site",
+      "address": "221D MacArthur Avenue, Hamilton QLD 4007",
+      "operatingEvidence": "Promotes \"Christmas at Eat Street Northshore\" (27 Nov 2026 to 3 Jan 2027) and a 4 December line-up; entry pricing is \"subject to dynamic pricing\".",
+      "hours": "\"OPEN FRI–SAT 4–10PM · SUN 4–9PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "OTTO Brisbane",
+      "kind": "meal",
+      "url": "https://www.brisbane.ottoristorante.com.au/contact-us",
+      "sourceType": "operator's own site",
+      "address": "Sidon Street, South Bank South Brisbane QLD 4101",
+      "operatingEvidence": "Home page says \"OTTO Brisbane was named Best Wine List QLD\" at the 2026 Australia's Wine List of the Year Awards; online reservations open.",
+      "hours": "Wednesday to Sunday; all-day dining 12pm to 9pm, bar 12pm till late.",
+      "confidence": "high"
+    },
+    {
+      "name": "Essa",
+      "kind": "meal",
+      "url": "https://essa.restaurant/",
+      "sourceType": "operator's own site",
+      "address": "181 Robertson Street, Fortitude Valley QLD 4006",
+      "operatingEvidence": "Current site (© 2026 ESSA) takes online bookings: \"Bookings are best made online\"; lists Test Kitchen Wednesdays and Sunday School.",
+      "hours": "Dinner Tuesday to Saturday from 5pm; lunch Friday and Sunday from 12pm.",
+      "confidence": "high"
+    },
+    {
+      "name": "Greca",
+      "kind": "meal",
+      "url": "https://www.orkhestra.com.au/venues/greca",
+      "sourceType": "operator's own site (Orkhestra group)",
+      "address": "Howard Smith Wharves, 3/5 Boundary Street, Brisbane City QLD 4000",
+      "operatingEvidence": "Current venue page takes OpenTable bookings and sets group rules: groups of 7 or more on a set menu; 72 hours' notice for changes.",
+      "hours": "Monday to Thursday 11:30am to 10:30pm; Friday and Saturday 11:30am to 11pm; Sunday 11:30am to 10pm.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Yoko",
+      "kind": "meal",
+      "url": "https://www.orkhestra.com.au/venues/yoko",
+      "sourceType": "operator's own site (Orkhestra group)",
+      "address": "2/5 Boundary St, Brisbane City QLD 4000",
+      "operatingEvidence": "Current venue page takes OpenTable bookings; groups of 7 or more order a set menu; changes need 72 hours' notice to avoid a $50 per person fee.",
+      "hours": "Monday to Friday midday to 11pm; Saturday 11:30am to 11pm; Sunday midday to 9pm.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mr Percival's",
+      "kind": "bar",
+      "url": "https://www.mrpercivals.com.au/",
+      "sourceType": "operator's own site",
+      "address": "5 Boundary Street, Brisbane City QLD 4000",
+      "operatingEvidence": "Site (\"2026 ©\") offers online bookings and states trading hours.",
+      "hours": "\"11am till late - 7 days a week\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Felons Brewing Co. (Howard Smith Wharves)",
+      "kind": "bar",
+      "url": "https://felonsbrewingco.com.au/",
+      "sourceType": "operator's own site",
+      "address": "5 Boundary Street, Brisbane City QLD 4000",
+      "operatingEvidence": "Sells a \"2026 Imperial Stout\" and says \"Walk in any time or book your spot.\"",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hellenika",
+      "kind": "meal",
+      "url": "https://www.st-albans.com.au/venues/hellenika",
+      "sourceType": "operator's own site (St Albans group)",
+      "address": "Level 1 The Calile Hotel 48 James St Fortitude Valley QLD 4006",
+      "operatingEvidence": "Current venue page takes SevenRooms bookings: \"Bookings recommended, however walk-ins welcome.\" Group site lists 2026 events at sister venues.",
+      "hours": "\"Open 7 days, 7am to late\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "SK Steak & Oyster",
+      "kind": "meal",
+      "url": "https://www.st-albans.com.au/venues/sk-steak-and-oyster",
+      "sourceType": "operator's own site (St Albans group)",
+      "address": "Ground Level, The Calile Hotel, 48 James St, Fortitude Valley QLD 4006",
+      "operatingEvidence": "Lists \"Christmas Lunch at SK Steak & Oyster\" on 25.12.2026; \"Bookings recommended, however walk-ins welcome\".",
+      "hours": "Lunch Wednesday to Sunday 11:30am to 2:30pm; dinner 7 days from 5:30pm.",
+      "confidence": "high"
+    },
+    {
+      "name": "Sushi Room",
+      "kind": "meal",
+      "url": "https://www.st-albans.com.au/venues/sushi-room",
+      "sourceType": "operator's own site (St Albans group)",
+      "address": "Ground Level The Calile Hotel 48 James St Fortitude Valley QLD 4006",
+      "operatingEvidence": "Current venue page takes bookings (\"Bookings recommended, however walk-ins welcome\") and lists an event on 17.01.2027.",
+      "hours": "Lunch Friday to Sunday 12pm to 2:30pm; dinner 7 days from 5:30pm.",
+      "confidence": "high"
+    },
+    {
+      "name": "Sunshine",
+      "kind": "meal",
+      "url": "https://www.st-albans.com.au/venues/sunshine",
+      "sourceType": "operator's own site (St Albans group)",
+      "address": "39 James St, Fortitude Valley QLD 4006",
+      "operatingEvidence": "Current venue page describes eat-in and takeaway \"Mediterranean-inspired\" food with an alfresco courtyard and states trading hours.",
+      "hours": "\"Open 7 days, 11am to 8pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bar Alto",
+      "kind": "meal",
+      "url": "https://www.baralto.com.au/",
+      "sourceType": "operator's own site",
+      "address": "The Powerhouse, 119 Lamington Street, New Farm QLD 4005",
+      "operatingEvidence": "Current site takes bookings online and by phone and lists restaurant and bar hours; also listed on Brisbane Powerhouse's 2026 site.",
+      "hours": "Lunch Tuesday to Sunday from 11:30; dinner Wednesday to Saturday from 5:30; bar closed Monday, Tuesday and Sunday 9:30am to 5pm, Wednesday to Saturday 9:30am until late.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Blackbird",
+      "kind": "bar",
+      "url": "https://www.blackbirdbrisbane.com.au/",
+      "sourceType": "operator's own site",
+      "address": "Riverside Centre, 123 Eagle St, Brisbane City QLD 4000",
+      "operatingEvidence": "Current site offers \"Book Now\" reservations and publishes restaurant and bar hours.",
+      "hours": "Restaurant Monday to Thursday and Sunday 12pm to 10:30pm, Friday and Saturday 12pm until late; bar daily from 11:30am until late.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Savile Row",
+      "kind": "bar",
+      "url": "https://www.savilerowbar.com.au/",
+      "sourceType": "operator's own site",
+      "address": "667 Ann St, Fortitude Valley, Brisbane (\"Behind the orange door\")",
+      "operatingEvidence": "Site links to reservations and lists trading hours, but its footer reads \"2024 | SAVILE ROW\", so currency is unconfirmed.",
+      "hours": "As published on its site (footer dated 2024): Sunday to Thursday 6pm to 2am; Friday and Saturday 6pm to 3am.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sprout Artisan Bakery (Newstead)",
+      "kind": "bakery",
+      "url": "https://www.sproutartisanbakery.com.au/",
+      "sourceType": "operator's own site",
+      "address": "Shop 4, 60 Skyring Terrace, Newstead",
+      "operatingEvidence": "Site (© 2026) runs a pre-order shop and lists current hours for its bakeries and market stalls.",
+      "hours": "Monday to Sunday 6:30am to 2:00pm.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Fonzie Abbott (Fox St, Albion)",
+      "kind": "cafe",
+      "url": "https://fonzieabbott.com/",
+      "sourceType": "operator's own site",
+      "address": "40 Fox St Albion QLD 4010",
+      "operatingEvidence": "Current site lists the Fox St restaurant and a drive-thru with trading hours and sells merchandise.",
+      "hours": "Monday to Friday 5:30am to 5pm; Saturday and Sunday 6am to 3pm.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Blackstar Coffee (West End)",
+      "kind": "cafe",
+      "url": "https://www.blackstarcoffee.com.au/",
+      "sourceType": "operator's own site",
+      "address": "44 Thomas St, West End, QLD, 4101",
+      "operatingEvidence": "Site (\"© 2007-2026 Blackstar Coffee Roasters\") lists café hours and says the café does not take table reservations.",
+      "hours": "\"7AM to 2:30PM (Mon-Tue)\", \"7AM to 4:30PM (Wed-Sun)\".",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Queensland Art Gallery | Gallery of Modern Art (QAGOMA)",
+      "reason": "Official site refused automated reading (HTTP 403); not bypassed. Not evidence of closure.",
+      "url": "https://www.qagoma.qld.gov.au/visit"
+    },
+    {
+      "name": "Lone Pine Koala Sanctuary",
+      "reason": "Official site refused automated reading (HTTP 403); not bypassed. Not evidence of closure.",
+      "url": "https://www.lonepinekoalasanctuary.com/"
+    },
+    {
+      "name": "Story Bridge Adventure Climb",
+      "reason": "Official site returned nothing readable.",
+      "url": "https://www.sbac.net.au/"
+    },
+    {
+      "name": "Gerard's Bistro",
+      "reason": "Official site returned nothing readable.",
+      "url": "https://gerardsbistro.com.au/"
+    },
+    {
+      "name": "Agnes",
+      "reason": "Old site says \"Agnes has moved to our new website\"; the new page's safety check was rate-limited, so address and hours could not be read.",
+      "url": "https://anyday.com.au/agnes-venue-page"
+    },
+    {
+      "name": "Fiume Rooftop Bar",
+      "reason": "Fetch safety check rate-limited; page not read.",
+      "url": "https://fiumebar.com.au/"
+    },
+    {
+      "name": "Mt Coot-tha Summit (Brisbane Lookout)",
+      "reason": "Fetch safety check rate-limited; page not read.",
+      "url": "https://www.brisbanelookout.com/"
+    },
+    {
+      "name": "Cobbler",
+      "reason": "Official URL tried did not resolve (DNS failure); no official page read. Not evidence of closure.",
+      "url": "https://www.cobblerbar.com.au/"
+    },
+    {
+      "name": "Death & Taxes",
+      "reason": "Official URL tried did not resolve (DNS failure); no official page read. Not evidence of closure.",
+      "url": "https://www.deathandtaxesbrisbane.com.au/"
+    },
+    {
+      "name": "Chouquette",
+      "reason": "Domain redirects to an unrelated cookie business (loaded-cookies.com.au); no official page for the bakery found.",
+      "url": "https://www.chouquette.com.au/"
+    },
+    {
+      "name": "Coffee Anthology",
+      "reason": "Domain redirects to a review site (Zomato), which is not acceptable evidence.",
+      "url": "https://www.coffeeanthology.com.au/"
+    },
+    {
+      "name": "Lune Croissanterie (Brisbane)",
+      "reason": "Official site gives Brisbane addresses (Shop 10, 79 Adelaide St via Burnett Lane; Shop 1, 13-17 Manning St, South Brisbane) but no hours or current-operation evidence for those stores.",
+      "url": "https://www.lunecroissanterie.com/locations"
+    },
+    {
+      "name": "Nodo",
+      "reason": "Official site redirects to nododonuts.com, which lists no café addresses or hours.",
+      "url": "https://nododonuts.com/"
+    },
+    {
+      "name": "South Bank Parklands",
+      "reason": "Operator page read gives no Parklands address or general hours; only event listings.",
+      "url": "https://www.visitsouthbank.com.au/"
+    },
+    {
+      "name": "Brisbane shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or coastal outing near Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset view by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market near Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic walk with room to linger",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby beach or island day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Australia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Brisbane shoreline or waterfront walk and A boat or coastal outing near Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Brisbane shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A boat or coastal outing near Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Australia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Brisbane shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Brisbane shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Brisbane shoreline or waterfront walk and A boat or coastal outing near Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Australia near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Brisbane shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Brisbane",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "The Wheel of Brisbane",
+      "url": "https://thewheelofbrisbane.com.au/",
+      "reason": "Own site shows a \"We are closed\" banner (checked 2026-12-05 run); places whose own site says they are closed are not confirmed."
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Queensland Museum Kurilpa",
+        "Museum of Brisbane",
+        "Brisbane Botanic Gardens Mt Coot-tha",
+        "Howard Smith Wharves"
+      ],
+      "bestFirstTimers": [
+        "Museum of Brisbane",
+        "Queensland Museum Kurilpa",
+        "City Botanic Gardens"
+      ],
+      "bestRestaurants": [
+        "Essa",
+        "OTTO Brisbane",
+        "Greca",
+        "Hellenika"
+      ],
+      "bestBudget": [
+        "Museum of Brisbane",
+        "City Botanic Gardens",
+        "Brisbane Botanic Gardens Mt Coot-tha",
+        "Jan Powers Farmers Markets (Brisbane Powerhouse)"
+      ],
+      "bestLuxury": [
+        "SK Steak & Oyster",
+        "Sushi Room",
+        "Essa",
+        "OTTO Brisbane"
+      ],
+      "bestCouples": [
+        "Yoko",
+        "Blackbird",
+        "Mr Percival's"
+      ],
+      "bestKids": [
+        "Queensland Museum Kurilpa",
+        "Sir Thomas Brisbane Planetarium",
+        "Eat Street Northshore"
+      ],
+      "bestSolo": [
+        "Museum of Brisbane",
+        "Brisbane Powerhouse",
+        "Blackstar Coffee (West End)",
+        "Sunshine"
+      ],
+      "bestUnique": [
+        "Sir Thomas Brisbane Planetarium",
+        "Eat Street Northshore",
+        "Brisbane Powerhouse",
+        "Savile Row"
+      ],
+      "bestBreakfast": [
+        "Hellenika",
+        "Sprout Artisan Bakery (Newstead)",
+        "Fonzie Abbott (Fox St, Albion)",
+        "The Gardens Club café (City Botanic Gardens)"
+      ],
+      "bestLunch": [
+        "Bar Alto",
+        "Greca",
+        "Sunshine",
+        "Yoko"
+      ],
+      "bestDinner": [
+        "Essa",
+        "OTTO Brisbane",
+        "SK Steak & Oyster",
+        "Blackbird"
+      ],
+      "bestCocktails": [
+        "Savile Row",
+        "Blackbird",
+        "Mr Percival's"
+      ],
+      "bestBakeries": [
+        "Sprout Artisan Bakery (Newstead)"
+      ],
+      "bestCoffee": [
+        "Blackstar Coffee (West End)",
+        "Fonzie Abbott (Fox St, Albion)",
+        "The Gardens Club café (City Botanic Gardens)"
+      ]
+    },
+    "queries": {
+      "Queensland Museum Kurilpa": "Queensland Museum Kurilpa Grey Street and Melbourne Street South Brisbane",
+      "Museum of Brisbane": "Museum of Brisbane City Hall King George Square Brisbane",
+      "Brisbane Powerhouse": "Brisbane Powerhouse 119 Lamington Street New Farm Brisbane",
+      "Howard Smith Wharves": "Howard Smith Wharves 5 Boundary Street Brisbane City",
+      "Sir Thomas Brisbane Planetarium": "Sir Thomas Brisbane Planetarium Mt Coot-tha Road Brisbane",
+      "Brisbane Botanic Gardens Mt Coot-tha": "Brisbane Botanic Gardens 152 Mount Coot-tha Road Brisbane",
+      "City Botanic Gardens": "City Botanic Gardens 147 Alice Street Brisbane",
+      "The Gardens Club café (City Botanic Gardens)": "Gardens Club cafe City Botanic Gardens 147 Alice Street Brisbane",
+      "Jan Powers Farmers Markets (Brisbane Powerhouse)": "Jan Powers Farmers Markets Brisbane Powerhouse Lamington Street New Farm Brisbane",
+      "Eat Street Northshore": "Eat Street Northshore 221D MacArthur Avenue Hamilton Brisbane",
+      "OTTO Brisbane": "OTTO Brisbane Sidon Street South Brisbane",
+      "Essa": "Essa 181 Robertson Street Fortitude Valley Brisbane",
+      "Greca": "Greca 5 Boundary Street Brisbane City",
+      "Yoko": "Yoko 5 Boundary Street Brisbane City",
+      "Mr Percival's": "Mr Percival's 5 Boundary Street Brisbane City",
+      "Felons Brewing Co. (Howard Smith Wharves)": "Felons Brewing Co 5 Boundary Street Brisbane City",
+      "Hellenika": "Hellenika The Calile Hotel 48 James Street Fortitude Valley Brisbane",
+      "SK Steak & Oyster": "SK Steak & Oyster The Calile Hotel 48 James Street Fortitude Valley Brisbane",
+      "Sushi Room": "Sushi Room The Calile Hotel 48 James Street Fortitude Valley Brisbane",
+      "Sunshine": "Sunshine 39 James Street Fortitude Valley Brisbane",
+      "Bar Alto": "Bar Alto 119 Lamington Street New Farm Brisbane",
+      "Blackbird": "Blackbird Riverside Centre 123 Eagle Street Brisbane",
+      "Savile Row": "Savile Row 667 Ann Street Fortitude Valley Brisbane",
+      "Sprout Artisan Bakery (Newstead)": "Sprout Artisan Bakery 60 Skyring Terrace Newstead Brisbane",
+      "Fonzie Abbott (Fox St, Albion)": "Fonzie Abbott 40 Fox Street Albion Brisbane",
+      "Blackstar Coffee (West End)": "Blackstar Coffee 44 Thomas Street West End Brisbane"
+    },
+    "summary": "Museums, botanic gardens, a planetarium and dining precincts, with breakfast cafés, a bakery, dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Queensland Museum Kurilpa",
+      "Museum of Brisbane",
+      "Brisbane Botanic Gardens Mt Coot-tha",
+      "Howard Smith Wharves"
+    ],
+    "tip": "Museum of Brisbane closes on Christmas Day, Boxing Day, New Year's Day and Good Friday, and Queensland Museum Kurilpa closes on Good Friday, Christmas Day and Boxing Day, so plan holiday visits around those dates.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Holidays and Mondays",
+        "copy": "Museum of Brisbane closes on Christmas Day, Boxing Day, New Year's Day and Good Friday, and Queensland Museum Kurilpa on Good Friday, Christmas Day and Boxing Day. The Sir Thomas Brisbane Planetarium opens on Mondays only during Queensland school holidays, and the bar at Bar Alto is closed on Mondays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Free, but book",
+        "copy": "Museum of Brisbane's Clock Tower Tours are free but need a ticket for everyone, including children, with seven people per tour. The Sir Thomas Brisbane Planetarium is free to visit, but Cosmic Skydome shows are charged and should be booked in advance."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Some tables, no reservations",
+        "copy": "Hellenika, SK Steak & Oyster and Sushi Room at The Calile Hotel say bookings are recommended but walk-ins are welcome. Blackstar Coffee in West End does not take table reservations."
+      },
+      {
+        "label": "Group rules",
+        "value": "Set menus from 7",
+        "copy": "At Greca and Yoko, groups of seven or more must order a set menu, and changes with less than 72 hours' notice cost $50 a person. On Museum of Brisbane's Clock Tower Tours, children 12 and under must be supervised by an adult."
+      }
+    ],
+    "dek": "Book Museum of Brisbane's free Clock Tower Tours and any Planetarium Skydome show ahead, and check restaurant days, since Essa, OTTO Brisbane and Bar Alto do not open every day.",
+    "intro": [
+      "Two museums anchor a first visit to Brisbane. Queensland Museum Kurilpa, on the corner of Grey and Melbourne Streets at South Bank, opens daily from 9:30am to 5pm and closes on Good Friday, Christmas Day and Boxing Day; it has announced a Terracotta Warriors exhibition opening in June 2027. Museum of Brisbane, on Level 3 of City Hall at King George Square, is free and opens daily from 10am to 5pm. Its free Clock Tower Tours leave every 15 minutes from 10:15am, take seven people each, and need a ticket for everyone, so you should book them online.",
+      "For green space, City Botanic Gardens at 147 Alice Street is open 24 hours, with hour-long guided walks at 11am and 1pm from Monday to Saturday, except public holidays. Brisbane Botanic Gardens Mt Coot-tha is free to enter and opens at 8am daily, closing at 6pm from September to March and at 5pm from April to August; its Visitor Information Centre is showing Then & Now, an exhibition marking the gardens' 50 years. The Sir Thomas Brisbane Planetarium on Mt Coot-tha Road is free to visit, opens Tuesday to Sunday from 10am to 4pm, and charges for its Cosmic Skydome shows.",
+      "Howard Smith Wharves at 5 Boundary Street gathers Greca, Yoko, Mr Percival's and Felons Brewing Co. in one precinct; at Greca and Yoko, groups of seven or more take a set menu. In Fortitude Valley, The Calile Hotel at 48 James Street houses Hellenika, open seven days from 7am, plus SK Steak & Oyster and Sushi Room, and all three welcome walk-ins. Essa on Robertson Street serves dinner Tuesday to Saturday and lunch on Friday and Sunday, while OTTO Brisbane at South Bank opens Wednesday to Sunday and was named Best Wine List QLD at the 2026 Australia's Wine List of the Year Awards.",
+      "Markets and coffee fill the gaps between sights. Jan Powers Farmers Markets run at Brisbane Powerhouse in New Farm every Saturday from 6am to 12pm, with a break over the holidays before the market returns on 16 January 2027. Eat Street Northshore in Hamilton opens Friday and Saturday from 4pm to 10pm and Sunday from 4pm to 9pm, with dynamic entry pricing. For an early start, Fonzie Abbott on Fox Street in Albion opens at 5:30am on weekdays, Sprout Artisan Bakery in Newstead opens at 6:30am daily, and Blackstar Coffee in West End opens at 7am but takes no table reservations."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at Museum of Brisbane in City Hall, open daily from 10am to 5pm except Christmas Day, Boxing Day, New Year's Day and Good Friday, then visit Queensland Museum Kurilpa, which closes on Good Friday, Christmas Day and Boxing Day."
+      ],
+      [
+        "A slower morning",
+        "Join a free one-hour guided walk at Brisbane Botanic Gardens Mt Coot-tha, which leaves the Visitor Information Centre at 11am and 1pm daily."
+      ],
+      [
+        "Before booking",
+        "Greca and Yoko at Howard Smith Wharves ask groups of seven or more to take a set menu and charge $50 a person for changes made with less than 72 hours' notice."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. QAGOMA and Lone Pine Koala Sanctuary refused automated reading (HTTP 403); Story Bridge Adventure Climb and Gerard's Bistro returned nothing readable; Agnes's new site, Fiume Rooftop Bar and the Mt Coot-tha Summit site could not be checked because the fetch safety check was rate-limited; the URLs tried for Cobbler and Death & Taxes did not resolve. None of these failures is evidence of closure. The Wheel of Brisbane page shows an undated \"We are closed\" banner alongside current hours and 2026 New Year's Eve tickets, so check before going. Savile Row's hours come from a page whose footer is dated 2024. Howard Smith Wharves and Felons Brewing Co. publish no opening hours, Blackbird's public holiday hours were on a page not read, and Lune's Brisbane stores were excluded because no hours or current-operation evidence were published.",
+  "injectionLikeText": []
+}

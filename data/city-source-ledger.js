@@ -5,6 +5,622 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Brisbane, Australia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-05",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. QAGOMA and Lone Pine Koala Sanctuary refused automated reading (HTTP 403); Story Bridge Adventure Climb and Gerard's Bistro returned nothing readable; Agnes's new site, Fiume Rooftop Bar and the Mt Coot-tha Summit site could not be checked because the fetch safety check was rate-limited; the URLs tried for Cobbler and Death & Taxes did not resolve. None of these failures is evidence of closure. The Wheel of Brisbane page shows an undated \"We are closed\" banner alongside current hours and 2026 New Year's Eve tickets, so check before going. Savile Row's hours come from a page whose footer is dated 2024. Howard Smith Wharves and Felons Brewing Co. publish no opening hours, Blackbird's public holiday hours were on a page not read, and Lune's Brisbane stores were excluded because no hours or current-operation evidence were published.",
+    "sourceUrls": [
+      "docs/content-research/brisbane-2026-12-05.md",
+      "docs/content-research/brisbane-2026-12-05.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Queensland Art Gallery | Gallery of Modern Art (QAGOMA)",
+        "url": "https://www.qagoma.qld.gov.au/visit",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site refused automated reading (HTTP 403); not bypassed. Not evidence of closure."
+      },
+      {
+        "name": "Lone Pine Koala Sanctuary",
+        "url": "https://www.lonepinekoalasanctuary.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site refused automated reading (HTTP 403); not bypassed. Not evidence of closure."
+      },
+      {
+        "name": "Story Bridge Adventure Climb",
+        "url": "https://www.sbac.net.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned nothing readable."
+      },
+      {
+        "name": "Gerard's Bistro",
+        "url": "https://gerardsbistro.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned nothing readable."
+      },
+      {
+        "name": "Agnes",
+        "url": "https://anyday.com.au/agnes-venue-page",
+        "checkedOn": "2026-12-05",
+        "reason": "Old site says \"Agnes has moved to our new website\"; the new page's safety check was rate-limited, so address and hours could not be read."
+      },
+      {
+        "name": "Fiume Rooftop Bar",
+        "url": "https://fiumebar.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Fetch safety check rate-limited; page not read."
+      },
+      {
+        "name": "Mt Coot-tha Summit (Brisbane Lookout)",
+        "url": "https://www.brisbanelookout.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Fetch safety check rate-limited; page not read."
+      },
+      {
+        "name": "Cobbler",
+        "url": "https://www.cobblerbar.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official URL tried did not resolve (DNS failure); no official page read. Not evidence of closure."
+      },
+      {
+        "name": "Death & Taxes",
+        "url": "https://www.deathandtaxesbrisbane.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official URL tried did not resolve (DNS failure); no official page read. Not evidence of closure."
+      },
+      {
+        "name": "Chouquette",
+        "url": "https://www.chouquette.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain redirects to an unrelated cookie business (loaded-cookies.com.au); no official page for the bakery found."
+      },
+      {
+        "name": "Coffee Anthology",
+        "url": "https://www.coffeeanthology.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain redirects to a review site (Zomato), which is not acceptable evidence."
+      },
+      {
+        "name": "Lune Croissanterie (Brisbane)",
+        "url": "https://www.lunecroissanterie.com/locations",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site gives Brisbane addresses (Shop 10, 79 Adelaide St via Burnett Lane; Shop 1, 13-17 Manning St, South Brisbane) but no hours or current-operation evidence for those stores."
+      },
+      {
+        "name": "Nodo",
+        "url": "https://nododonuts.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site redirects to nododonuts.com, which lists no café addresses or hours."
+      },
+      {
+        "name": "South Bank Parklands",
+        "url": "https://www.visitsouthbank.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Operator page read gives no Parklands address or general hours; only event listings."
+      },
+      {
+        "name": "Brisbane shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or coastal outing near Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market near Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic walk with room to linger",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby beach or island day",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Australia",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Brisbane shoreline or waterfront walk and A boat or coastal outing near Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Brisbane shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A boat or coastal outing near Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Australia",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Brisbane shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Brisbane shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Brisbane shoreline or waterfront walk and A boat or coastal outing near Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Australia near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Brisbane shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Brisbane",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "The Wheel of Brisbane",
+        "url": "https://thewheelofbrisbane.com.au/",
+        "checkedOn": "2026-12-05",
+        "reason": "Own site shows a \"We are closed\" banner (checked 2026-12-05 run); places whose own site says they are closed are not confirmed."
+      }
+    ],
+    "placeSources": {
+      "Queensland Museum Kurilpa": {
+        "url": "https://www.museum.qld.gov.au/kurilpa",
+        "sourceType": "official public operator (Queensland Museum)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current site says \"Open daily\" and announces \"Terracotta Warriors exhibition opens at Queensland Museum Kurilpa in June 2027\"; a 2026 giving appeal is linked."
+      },
+      "Museum of Brisbane": {
+        "url": "https://www.museumofbrisbane.com.au/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Visit page lists free entry, current exhibitions including \"In Residence: A Decade of Creative Practice\", and a Good Friday closure dated 26 March 2027. Clock Tower Tours page offers free bookable tours \"Daily, every 15 minutes\" (page © 2026)."
+      },
+      "Brisbane Powerhouse": {
+        "url": "https://brisbanepowerhouse.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current program lists shows including Brisbane Portrait Prize and Cirque du Sleigh, plus \"Powerhouse Farmers Markets\" (page © 2026)."
+      },
+      "Howard Smith Wharves": {
+        "url": "https://howardsmithwharves.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Precinct site lists current venues and a promotion running \"November 3, 2026 to January 31, 2027\" plus a New Year's Eve 2026 event."
+      },
+      "Sir Thomas Brisbane Planetarium": {
+        "url": "https://www.brisbane.qld.gov.au/libraries-venues-and-facilities/venue-and-places/sir-thomas-brisbane-planetarium",
+        "sourceType": "official public operator (Brisbane City Council)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Council page (© 2026) publishes current Cosmic Skydome prices (adult $17.50) and advises booking shows in advance."
+      },
+      "Brisbane Botanic Gardens Mt Coot-tha": {
+        "url": "https://www.brisbane.qld.gov.au/parks-and-recreation/botanic-gardens/brisbane-botanic-gardens-mt-coot-tha",
+        "sourceType": "official public operator (Brisbane City Council)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Page says entry is free, free guided walks leave daily at 11am and 1pm, and the \"Then & Now\" exhibition on the gardens' 50 years is on at the Visitor Information Centre; booked-walk documents updated in 2026."
+      },
+      "City Botanic Gardens": {
+        "url": "https://www.brisbane.qld.gov.au/parks-and-recreation/botanic-gardens/city-botanic-gardens",
+        "sourceType": "official public operator (Brisbane City Council)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Council page (© 2026) lists guided walks at 11am and 1pm Monday to Saturday; booked-walk PDF modified January 2026."
+      },
+      "The Gardens Club café (City Botanic Gardens)": {
+        "url": "https://www.brisbane.qld.gov.au/parks-and-recreation/botanic-gardens/city-botanic-gardens",
+        "sourceType": "official public operator (Brisbane City Council)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Council's current gardens page (© 2026) lists the café's trading hours."
+      },
+      "Jan Powers Farmers Markets (Brisbane Powerhouse)": {
+        "url": "https://janpowersfarmersmarkets.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Lists the next Powerhouse market on Sat 5 Dec and says the final market of the year is 19 December, \"returning 16 January 2027\"."
+      },
+      "Eat Street Northshore": {
+        "url": "https://www.eatstreetnorthshore.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Promotes \"Christmas at Eat Street Northshore\" (27 Nov 2026 to 3 Jan 2027) and a 4 December line-up; entry pricing is \"subject to dynamic pricing\"."
+      },
+      "OTTO Brisbane": {
+        "url": "https://www.brisbane.ottoristorante.com.au/contact-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Home page says \"OTTO Brisbane was named Best Wine List QLD\" at the 2026 Australia's Wine List of the Year Awards; online reservations open."
+      },
+      "Essa": {
+        "url": "https://essa.restaurant/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current site (© 2026 ESSA) takes online bookings: \"Bookings are best made online\"; lists Test Kitchen Wednesdays and Sunday School."
+      },
+      "Greca": {
+        "url": "https://www.orkhestra.com.au/venues/greca",
+        "sourceType": "operator's own site (Orkhestra group)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current venue page takes OpenTable bookings and sets group rules: groups of 7 or more on a set menu; 72 hours' notice for changes."
+      },
+      "Yoko": {
+        "url": "https://www.orkhestra.com.au/venues/yoko",
+        "sourceType": "operator's own site (Orkhestra group)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current venue page takes OpenTable bookings; groups of 7 or more order a set menu; changes need 72 hours' notice to avoid a $50 per person fee."
+      },
+      "Mr Percival's": {
+        "url": "https://www.mrpercivals.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Site (\"2026 ©\") offers online bookings and states trading hours."
+      },
+      "Hellenika": {
+        "url": "https://www.st-albans.com.au/venues/hellenika",
+        "sourceType": "operator's own site (St Albans group)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current venue page takes SevenRooms bookings: \"Bookings recommended, however walk-ins welcome.\" Group site lists 2026 events at sister venues."
+      },
+      "SK Steak & Oyster": {
+        "url": "https://www.st-albans.com.au/venues/sk-steak-and-oyster",
+        "sourceType": "operator's own site (St Albans group)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Lists \"Christmas Lunch at SK Steak & Oyster\" on 25.12.2026; \"Bookings recommended, however walk-ins welcome\"."
+      },
+      "Sushi Room": {
+        "url": "https://www.st-albans.com.au/venues/sushi-room",
+        "sourceType": "operator's own site (St Albans group)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current venue page takes bookings (\"Bookings recommended, however walk-ins welcome\") and lists an event on 17.01.2027."
+      },
+      "Sunshine": {
+        "url": "https://www.st-albans.com.au/venues/sunshine",
+        "sourceType": "operator's own site (St Albans group)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current venue page describes eat-in and takeaway \"Mediterranean-inspired\" food with an alfresco courtyard and states trading hours."
+      },
+      "Bar Alto": {
+        "url": "https://www.baralto.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current site takes bookings online and by phone and lists restaurant and bar hours; also listed on Brisbane Powerhouse's 2026 site."
+      },
+      "Blackbird": {
+        "url": "https://www.blackbirdbrisbane.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current site offers \"Book Now\" reservations and publishes restaurant and bar hours."
+      },
+      "Savile Row": {
+        "url": "https://www.savilerowbar.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Site links to reservations and lists trading hours, but its footer reads \"2024 | SAVILE ROW\", so currency is unconfirmed."
+      },
+      "Sprout Artisan Bakery (Newstead)": {
+        "url": "https://www.sproutartisanbakery.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Site (© 2026) runs a pre-order shop and lists current hours for its bakeries and market stalls."
+      },
+      "Fonzie Abbott (Fox St, Albion)": {
+        "url": "https://fonzieabbott.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current site lists the Fox St restaurant and a drive-thru with trading hours and sells merchandise."
+      },
+      "Blackstar Coffee (West End)": {
+        "url": "https://www.blackstarcoffee.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Site (\"© 2007-2026 Blackstar Coffee Roasters\") lists café hours and says the café does not take table reservations."
+      }
+    }
+  },
   "Perth, Australia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-05",
