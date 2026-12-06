@@ -17131,4 +17131,113 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Taipei, Taiwan: source review of 2026-12-06 (docs/content-research/taipei-2026-12-06.md).
+  {
+    const cityKey = "Taipei, Taiwan";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Chiang Kai-shek Memorial Hall","Taipei 101 Observatory","National Taiwan Museum (Main Building)","Taipei Fine Arts Museum"],
+      bestFirstTimers: ["Chiang Kai-shek Memorial Hall","Taipei 101 Observatory","Huashan 1914 Creative Park","Maokong Gondola"],
+      bestRestaurants: ["Taïrroir","Le Palais (Palais de Chine Hotel)","Silks House (Regent Taipei)","Kao Chi (Xinsheng)"],
+      bestBudget: ["Chiang Kai-shek Memorial Hall","Huashan 1914 Creative Park","National Taiwan Museum (Main Building)","Simple Kaffa (Huashan Flagship)"],
+      bestLuxury: ["Taïrroir","Le Palais (Palais de Chine Hotel)","Logy","The Pearl Lounge & Bar (Okura Prestige Taipei)"],
+      bestCouples: ["Maokong Gondola","Taipei 101 Observatory","Gallery Lounge (Regent Taipei)","Logy"],
+      bestKids: ["Taipei Zoo","Taipei Astronomical Museum","Taipei Children's Amusement Park","National Taiwan Museum (Main Building)"],
+      bestSolo: ["MoCA Taipei","Taipei Fine Arts Museum","Fika Fika Cafe (Yitong)","Songshan Cultural and Creative Park"],
+      bestUnique: ["Maokong Gondola","MoCA Taipei","Addiction Aquatic Development","Songshan Cultural and Creative Park"],
+      bestBreakfast: ["Grand Garden Restaurant (Grand Hotel Taipei)","Kao Chi (Xinsheng)","Fika Fika Cafe (Yitong)"],
+      bestLunch: ["Addiction Aquatic Development","Golden Dragon (Grand Hotel Taipei)","Chun Shui Tang (Huashan)","Kao Chi (Xinsheng)"],
+      bestDinner: ["Taïrroir","Le Palais (Palais de Chine Hotel)","Silks House (Regent Taipei)","Logy"],
+      bestCocktails: ["Gallery Lounge (Regent Taipei)","The Pearl Lounge & Bar (Okura Prestige Taipei)","BAR (Hotel Royal Nikko Taipei)"],
+      bestBakeries: ["Wu Pao Chun Bakery (Taipei Xinyi Flagship)","Vigor Kobo (Songjiang Flagship)"],
+      bestCoffee: ["Simple Kaffa (Huashan Flagship)","Simple Kaffa Sola (Taipei 101)","Fika Fika Cafe (Yitong)","Chun Shui Tang (Huashan)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Chiang Kai-shek Memorial Hall": "Chiang Kai-shek Memorial Hall 21 Zhongshan South Road Taipei",
+      "Taipei 101 Observatory": "Taipei 101 Observatory 7 Xinyi Road Section 5 Taipei",
+      "National Taiwan Museum (Main Building)": "National Taiwan Museum 2 Xiangyang Road Taipei",
+      "Taipei Fine Arts Museum": "Taipei Fine Arts Museum 181 Zhongshan North Road Section 3 Taipei",
+      "Huashan 1914 Creative Park": "Huashan 1914 Creative Park 1 Bade Road Section 1 Taipei",
+      "Maokong Gondola": "Maokong Gondola Taipei Zoo Station 8 Xinguang Road Section 2 Taipei",
+      "Taïrroir": "Taïrroir 299 Lequn 3rd Road Taipei",
+      "Le Palais (Palais de Chine Hotel)": "Le Palais Palais de Chine Hotel 3 Chengde Road Section 1 Taipei",
+      "Silks House (Regent Taipei)": "Silks House Regent Taipei 3 Lane 39 Zhongshan North Road Section 2 Taipei",
+      "Kao Chi (Xinsheng)": "Kao Chi 167 Xinsheng South Road Section 1 Taipei",
+      "Simple Kaffa (Huashan Flagship)": "Simple Kaffa 27 Zhongxiao East Road Section 2 Taipei",
+      "Logy": "Logy 39 Lane 258 Ruiguang Road Taipei",
+      "The Pearl Lounge & Bar (Okura Prestige Taipei)": "The Pearl Lounge Okura Prestige 9 Nanjing East Road Section 1 Taipei",
+      "Gallery Lounge (Regent Taipei)": "Gallery Lounge Regent Taipei 3 Lane 39 Zhongshan North Road Section 2 Taipei",
+      "Taipei Zoo": "Taipei Zoo 30 Xinguang Road Section 2 Taipei",
+      "Taipei Astronomical Museum": "Taipei Astronomical Museum 363 Jihe Road Taipei",
+      "Taipei Children's Amusement Park": "Taipei Children's Amusement Park 55 Chengde Road Section 5 Taipei",
+      "MoCA Taipei": "MoCA Taipei 39 Chang-An West Road Taipei",
+      "Fika Fika Cafe (Yitong)": "Fika Fika Cafe 33 Yitong Street Taipei",
+      "Songshan Cultural and Creative Park": "Songshan Cultural and Creative Park 133 Guangfu South Road Taipei",
+      "Addiction Aquatic Development": "Addiction Aquatic Development 18 Alley 2 Lane 410 Minzu East Road Taipei",
+      "Grand Garden Restaurant (Grand Hotel Taipei)": "Grand Garden Restaurant Grand Hotel 1 Lane 1 Zhongshan North Road Section 4 Taipei",
+      "Golden Dragon (Grand Hotel Taipei)": "Golden Dragon Grand Hotel 1 Lane 1 Zhongshan North Road Section 4 Taipei",
+      "Chun Shui Tang (Huashan)": "Chun Shui Tang 1 Bade Road Section 1 Taipei",
+      "BAR (Hotel Royal Nikko Taipei)": "Hotel Royal Nikko Taipei Bar 37-1 Zhongshan North Road Section 2 Taipei",
+      "Wu Pao Chun Bakery (Taipei Xinyi Flagship)": "Wu Pao Chun Bakery 124 Xinyi Road Section 5 Taipei",
+      "Vigor Kobo (Songjiang Flagship)": "Vigor Kobo 485 Songjiang Road Taipei",
+      "Simple Kaffa Sola (Taipei 101)": "Simple Kaffa Sola 7 Xinyi Road Section 5 Taipei"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Taipei" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Memorials, museums, views and the zoo, with breakfast spots, dinners, hotel bars, bakeries and coffee checked against their own websites.";
+    cityGuide.highlights = ["Chiang Kai-shek Memorial Hall","Taipei 101 Observatory","National Taiwan Museum (Main Building)","Maokong Gondola"];
+    cityGuide.tip = "The National Taiwan Museum, Taipei Fine Arts Museum, MoCA Taipei and Taipei Astronomical Museum all close on Mondays, so give Monday to Chiang Kai-shek Memorial Hall, which opens daily apart from a few listed holidays.";
+    data.destinationFacts[cityKey] = "The National Taiwan Museum, Taipei Fine Arts Museum, MoCA Taipei and Taipei Astronomical Museum all close on Mondays, so give Monday to Chiang Kai-shek Memorial Hall, which opens daily apart from a few listed holidays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Memorials, museums, views and the zoo, with breakfast spots, dinners, hotel bars, bakeries and coffee checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays",
+        "copy": "The National Taiwan Museum, Taipei Fine Arts Museum, MoCA Taipei and Taipei Astronomical Museum close on Mondays. The Maokong Gondola also closes on Mondays for maintenance, except on national holidays and the first and third Mondays from October to March."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Taïrroir: 30 days ahead",
+        "copy": "Taïrroir accepts reservations only within 30 days of your date and charges NT$3,000 per person at lunch or NT$5,000 at dinner for cancellations under three days or no-shows."
+      },
+      {
+        "label": "Entry times",
+        "value": "Last zoo entry 4:00pm",
+        "copy": "Taipei Zoo's last entry is 4:00pm, and the animal exhibits close at 4:30pm. Taipei 101 Observatory tickets are sold at the counter on Office Tower 1F or through its online link."
+      },
+      {
+        "label": "Dress and age rules",
+        "value": "Smart casual",
+        "copy": "The Pearl Lounge & Bar at Okura Prestige Taipei admits no under-18s after 20:00 and asks for smart casual with no shorts or slippers. Taïrroir and Silks House also ask men to avoid shorts and slippers."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan museums for Tuesday to Sunday, and book Taïrroir inside its 30-day window.",
+      intro: [
+        "Start at Chiang Kai-shek Memorial Hall on Zhongshan South Road, where the hall opens 9:00 AM to 6:00 PM and the surrounding park from 5:00 AM to midnight. The honor guard's ceremonial drills take place on Democracy Boulevard on the hour from 9:00 AM to 5:00 PM, last about 15 minutes and are cancelled in rain. From December 17, 2026 to March 1, 2027, Gallery 1 hosts the TOMICA & PLARAIL Traffic Festival. Close by, the National Taiwan Museum's Main Building on Xiangyang Road opens Tuesday to Sunday, 9:30 am to 5 pm, and a combined ticket with its Natural History Branch costs NT$30.",
+        "Mondays close several museums, so plan art for other days. The Taipei Fine Arts Museum on Zhongshan North Road opens Tuesday to Sunday from 9:30 to 17:30, stays open to 20:30 on Saturdays and is free after 17:00 that evening. MoCA Taipei on Chang-An West Road opens Tuesday to Sunday, 10AM to 6PM. For height, the Taipei 101 Observatory's own page lists 10:00 to 21:00 every day on the 89th floor, with tickets at the counter on Office Tower 1F or online. Huashan 1914 Creative Park's outdoor areas are open 24 hours, and Songshan Cultural and Creative Park's are too.",
+        "Further south, Taipei Zoo on Xinguang Road opens 9:00am to 5:00pm with last entry at 4:00pm, and several houses, including the Giant Panda House, close on rotating Mondays. The Maokong Gondola starts from its Taipei Zoo station and runs 9:00 to 21:00 on weekdays and to 22:00 on holidays; it closes on Mondays for maintenance, except national holidays and the first and third Mondays from October to March. In Shilin, the Taipei Astronomical Museum closes on Mondays but stays open to 20:00 on Saturdays, while Taipei Children's Amusement Park notes that some rides have stopped operating.",
+        "For dinner, Taïrroir on Lequn 3rd Road takes reservations only within 30 days, serves no lunch Tuesday to Thursday and asks for smart casual dress. Le Palais at the Palais de Chine Hotel says it holds three Michelin stars for 2026. For a slower start, Kao Chi's Xinsheng branch opens at 8:30 on weekends, and Simple Kaffa's Huashan flagship serves coffee from 10:00 to 17:00 with no closing day. Wu Pao Chun Bakery's Xinyi flagship opens 10:30 to 20:00. For a nightcap, The Pearl Lounge & Bar at Okura Prestige Taipei admits no under-18s after 20:00."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair Chiang Kai-shek Memorial Hall's hourly honor guard drills, held 9:00 AM to 5:00 PM, with the nearby National Taiwan Museum on any day but Monday, when the museum is closed."
+        ],
+        [
+          "A slower morning",
+          "Kao Chi's Xinsheng branch opens at 8:30 on weekends, and Fika Fika Cafe's Yitong shop opens at 08:00 Tuesday to Sunday and 10:30 on Mondays."
+        ],
+        [
+          "Before booking",
+          "Taïrroir only takes reservations within 30 days and serves no lunch Tuesday to Thursday, so plan a dinner there if you visit midweek."
+        ]
+      ],
+      trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

@@ -5,6 +5,687 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Taipei, Taiwan": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-06",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The National Palace Museum showed a bot check; Longshan Temple's English page returned 404; Chia Te, W Taipei, Grand Hyatt and Shangri-La returned 403; Draft Land and Yu Jan Shin did not resolve; Kimpton Da An had a certificate error; Kavalan Whisky Bar sits behind an age gate; Din Tai Fung, CAMA café, SunnyHills, Kuo Yuan Ye and Mandarin Oriental pages loaded no readable branch details, so none of these are used. Le Palais and Taipei Children's Amusement Park publish no readable hours. Addiction Aquatic Development's hours come from a site whose newest dated items are from 2017, Grand Garden Restaurant's from a page with a 2018 footer, and Taipei 101 Observatory's from an undated page; Logy, Fika Fika Cafe, Songshan Cultural and Creative Park and Vigor Kobo show current hours but no 2026-dated content. Restaurant, bar and café checks were partly carried out by delegated automated reads of the same official pages.",
+    "sourceUrls": [
+      "docs/content-research/taipei-2026-12-06.md",
+      "docs/content-research/taipei-2026-12-06.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "National Palace Museum",
+        "url": "https://www.npm.gov.tw/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "Site returned only a bot check (\"Challenge Validation\"); not bypassed."
+      },
+      {
+        "name": "Longshan Temple",
+        "url": "https://www.lungshan.org.tw/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official English page returned HTTP 404."
+      },
+      {
+        "name": "National Dr. Sun Yat-sen Memorial Hall",
+        "url": "https://www.yatsen.gov.tw/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "Hours not published; page shows a banner \"2024.2.26 closed for renovation\" and no reopening statement, so current opening is unconfirmed."
+      },
+      {
+        "name": "Beitou Hot Spring Museum",
+        "url": "https://hotspringmuseum.taipei/en/index.aspx",
+        "checkedOn": "2026-12-06",
+        "reason": "Address shown but no hours and no current or 2026 content."
+      },
+      {
+        "name": "Din Tai Fung (Xinyi)",
+        "url": "https://www.dintaifung.com.tw/eng/store.php?cid=1",
+        "checkedOn": "2026-12-06",
+        "reason": "Store list loads by script; branch address and hours not readable on the official site."
+      },
+      {
+        "name": "Mume",
+        "url": "https://www.mume.tw/",
+        "checkedOn": "2026-12-06",
+        "reason": "Address shown but hours not published and no current-dated content; only an external booking link."
+      },
+      {
+        "name": "Raw",
+        "url": "https://www.raw.com.tw/",
+        "checkedOn": "2026-12-06",
+        "reason": "Site shows no address, hours or restaurant booking; says it will return \"以全新形式回歸\"."
+      },
+      {
+        "name": "Shin Yeh",
+        "url": "https://www.shinyeh.com.tw/",
+        "checkedOn": "2026-12-06",
+        "reason": "Home page lists no branches; branch pages returned HTTP 404."
+      },
+      {
+        "name": "Mandarin Oriental Taipei (Ya Ge, M.O. Bar)",
+        "url": "https://www.mandarinoriental.com/en/taipei/songshan/dine",
+        "checkedOn": "2026-12-06",
+        "reason": "Pages returned only navigation, nothing readable."
+      },
+      {
+        "name": "Draft Land",
+        "url": "https://www.draftland.com.tw",
+        "checkedOn": "2026-12-06",
+        "reason": "DNS failure (getaddrinfo ENOTFOUND)."
+      },
+      {
+        "name": "Chia Te Bakery",
+        "url": "https://www.chiate88.com",
+        "checkedOn": "2026-12-06",
+        "reason": "HTTP 403 Forbidden."
+      },
+      {
+        "name": "W Taipei",
+        "url": "https://www.wtaipei.com",
+        "checkedOn": "2026-12-06",
+        "reason": "Redirects to marriott.com, which returned HTTP 403."
+      },
+      {
+        "name": "Grand Hyatt Taipei",
+        "url": "https://www.hyatt.com/grand-hyatt/en-US/taiwh-grand-hyatt-taipei/dining",
+        "checkedOn": "2026-12-06",
+        "reason": "HTTP 403 Forbidden."
+      },
+      {
+        "name": "Shangri-La Far Eastern, Taipei",
+        "url": "https://www.shangri-la.com/taipei/fareasternplaza/dining/",
+        "checkedOn": "2026-12-06",
+        "reason": "HTTP 403 Forbidden."
+      },
+      {
+        "name": "Kimpton Da An",
+        "url": "https://www.kimptondaanhotel.com",
+        "checkedOn": "2026-12-06",
+        "reason": "Certificate error (unable to verify the first certificate)."
+      },
+      {
+        "name": "Kavalan Whisky Bar",
+        "url": "https://www.kavalanwhisky.com",
+        "checkedOn": "2026-12-06",
+        "reason": "Age-verification gate; not bypassed."
+      },
+      {
+        "name": "GABEE",
+        "url": "https://www.gabee.cc",
+        "checkedOn": "2026-12-06",
+        "reason": "HTTP 456 error."
+      },
+      {
+        "name": "SunnyHills (Minsheng Park)",
+        "url": "https://www.sunnyhills.com.tw/index/zh-tw/",
+        "checkedOn": "2026-12-06",
+        "reason": "Nothing readable beyond the page title."
+      },
+      {
+        "name": "CAMA café",
+        "url": "https://www.camacafe.com/Store",
+        "checkedOn": "2026-12-06",
+        "reason": "Store list loads by script; no branch address readable."
+      },
+      {
+        "name": "Louisa Coffee",
+        "url": "https://www.louisacoffee.co/visit",
+        "checkedOn": "2026-12-06",
+        "reason": "Store search interface only; no branch listed."
+      },
+      {
+        "name": "Kuo Yuan Ye",
+        "url": "https://www.kuos.com/zh-TW/pages/northern-region-sales-channel",
+        "checkedOn": "2026-12-06",
+        "reason": "Store list not readable."
+      },
+      {
+        "name": "Yu Jan Shin",
+        "url": "https://www.yujanshin.com.tw",
+        "checkedOn": "2026-12-06",
+        "reason": "DNS failure (ENOTFOUND); no official URL found."
+      },
+      {
+        "name": "Bar Mood, Indulge Experimental Bistro, Ounce, Room by Le Kief, Rufous Coffee",
+        "checkedOn": "2026-12-06",
+        "reason": "No official website found; only listings, guides and social media."
+      },
+      {
+        "name": "A neighborhood walk in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Taipei waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Taiwan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in Taipei and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Taipei cafe or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Taiwan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in Taipei and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Taiwan near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Taipei",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Chiang Kai-shek Memorial Hall": {
+        "url": "https://www.cksmh.gov.tw/en/cp.aspx?n=6369",
+        "sourceType": "official public operator (National Chiang Kai-shek Memorial Hall)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Home page (https://www.cksmh.gov.tw/en/) last updated 2026-12-02 announces the TOMICA & PLARAIL Traffic Festival \"Held at Gallery 1 ... from Dec. 17, 2026, to Mar. 1, 2027\". Visit Info lists ceremonial honor guard drills hourly 9:00 AM to 5:00 PM, about 15 minutes each, cancelled in rain."
+      },
+      "National Taiwan Museum (Main Building)": {
+        "url": "https://www.ntm.gov.tw/en/cp.aspx?n=5674",
+        "sourceType": "official public operator (National Taiwan Museum)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "The museum publishes \"NTM Opening and Closing Dates for Holidays and Commemorative Days in Year 2026\" (https://www.ntm.gov.tw/en/News_Content.aspx?n=5713&s=251424), stating \"The museum's regular weekly closing day is Monday.\" English guided tours run on Sunday afternoons."
+      },
+      "Taipei Fine Arts Museum": {
+        "url": "https://www.tfam.museum/index.aspx?ddlLang=en-us",
+        "sourceType": "official public operator (Taipei City Government museum)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current programme lists \"Taipei Art Awards 2026\" and other shows; a December 2026 news notice covers Lunar New Year closures. Exhibition list marked \"Update:2026/11/15\"."
+      },
+      "MoCA Taipei": {
+        "url": "https://www.mocataipei.org.tw/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current exhibitions include \"The Museum After\" (09/19 to 12/31) and \"Becoming Volunteers: On-Site\" (11/28 to 12/31), listed with 2026 weekdays."
+      },
+      "Huashan 1914 Creative Park": {
+        "url": "https://www.huashan1914.com/w/huashan1914_en/index",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Lists \"2026華山聖誕村\" (2026 Huashan Christmas Village) from 27 November 2026 to 3 January 2027."
+      },
+      "Taipei 101 Observatory": {
+        "url": "https://www.taipei-101.com.tw/en/observatory",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Live hours notice and a \"Buy Tickets Online\" booking link; tickets at \"the Observatory Ticket Counter on the Office Tower 1F\". No 2026-dated content on the page."
+      },
+      "Taipei Zoo": {
+        "url": "https://english.zoo.gov.taipei/cp.aspx?n=4AC205302039EC51",
+        "sourceType": "official public operator (Taipei City Government)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "English home page (https://english.zoo.gov.taipei/) has news dated 2026-11-06, 2026-11-03 and 2026-10-28, including Malayan tapirs Putri and Treepeva's debut at the Tropical Rainforest Pool."
+      },
+      "Maokong Gondola": {
+        "url": "https://english.gondola.taipei/cp.aspx?n=0FC5FEA256DB1B77",
+        "sourceType": "official public operator (Taipei Rapid Transit Corporation)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hours page updated \"2026-10-29\"; it states the gondola \"is closed on Mondays for general maintenance\" except national holidays and \"the first and third Mondays from October to March\"."
+      },
+      "Taipei Astronomical Museum": {
+        "url": "https://tam.gov.taipei/cp.aspx?n=D7A6936DE433333F",
+        "sourceType": "official public operator (Taipei City Government)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Home page (https://tam.gov.taipei/) updated 115-12-06 (2026) lists the \"2026《星塵印記》\" badge DIY activity and a 2026 notice that the 2F rest area is closed for renovation."
+      },
+      "Songshan Cultural and Creative Park": {
+        "url": "https://www.songshanculturalpark.org/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hours notice only: \"戶外空間 24 小時開放\" and indoor spaces 8:00-22:00. No dated 2026 content found."
+      },
+      "Taipei Children's Amusement Park": {
+        "url": "https://www.tcap.taipei/",
+        "sourceType": "official public operator (Taipei City Government)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Page updated 115-12-06 (2026) with a 115-11-06 day-pass promotion; a 115-09-02 notice says some rides have stopped operating (\"部分遊具停止營運\")."
+      },
+      "Kao Chi (Xinsheng)": {
+        "url": "https://www.kao-chi.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Home page has a \"2026 品味相聚\" set-menu section and a 尾牙/春酒 banquet promotion marked \"【新生店限定】\"."
+      },
+      "Taïrroir": {
+        "url": "https://tairroir.com/reservation?locale=en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Live reservation page with an \"Updated Opening Hours\" list for December and January; \"we only accept reservations within 30 days prior to your desired date\"."
+      },
+      "Le Palais (Palais de Chine Hotel)": {
+        "url": "https://www.palaisdechinehotel.com/pdc-tw/pages/31/31/365",
+        "sourceType": "operator's own site (hotel)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"2026 年，頤宮中餐廳再度榮登米其林三星寶座\"; a 君品 X 頤宮 package runs \"until 2026/12/30\"."
+      },
+      "Silks House (Regent Taipei)": {
+        "url": "https://www.regenttaiwan.com/dining/silks-house",
+        "sourceType": "operator's own site (hotel)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current seasonal menu \"季節限定-秋蟹饗宴\" and online booking; hotel news items dated 2026."
+      },
+      "Golden Dragon (Grand Hotel Taipei)": {
+        "url": "https://grand-hotel.org/EN/official/restaurant-detail.aspx?gh=TP&serno=2",
+        "sourceType": "operator's own site (hotel)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Three menu PDFs titled with \"2026\" (set, banquet and general menus); booking by phone, email or online."
+      },
+      "Grand Garden Restaurant (Grand Hotel Taipei)": {
+        "url": "https://grand-hotel.org/EN/official/restaurant-detail.aspx?gh=TP&serno=1",
+        "sourceType": "operator's own site (hotel)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current buffet price list with booking by phone or email; no 2026-dated content (footer \"Copyright © 2018\")."
+      },
+      "Logy": {
+        "url": "https://www.logy.tw/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Live hours and \"We accept reservations online.\" Latest dated content is from 2025 (relocation); nothing dated 2026."
+      },
+      "Addiction Aquatic Development": {
+        "url": "https://www.addiction.com.tw/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hours notice \"營業時間 週一至週日 07:00~22:00\" on the live site; newest dated items are from 2017."
+      },
+      "Gallery Lounge (Regent Taipei)": {
+        "url": "https://www.regenttaiwan.com/dining/gallery",
+        "sourceType": "operator's own site (hotel)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Online booking and \"調酒與佐酒小點\" (cocktails and bar snacks); hotel home page carries 2026 Christmas news."
+      },
+      "The Pearl Lounge & Bar (Okura Prestige Taipei)": {
+        "url": "https://www.okurataipei.com.tw/dining-detail/the-pearl/",
+        "sourceType": "operator's own site (hotel)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hotel home page has news dated 2026/12/04; bar page gives hours, minimum spend and booking by phone or form."
+      },
+      "BAR (Hotel Royal Nikko Taipei)": {
+        "url": "https://www.royal-taipei.com.tw/dining-detail/E4",
+        "sourceType": "operator's own site (hotel)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Bar page lists cocktails and whisky with a drinks menu and \"Copyright © 2026\"; home page news posted 01.Dec.2026."
+      },
+      "Simple Kaffa (Huashan Flagship)": {
+        "url": "https://simplekaffa.com/journal/shoplist",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Shop list dated \"2026/02/22\" names \"興波咖啡 華山旗艦店\"."
+      },
+      "Simple Kaffa Sola (Taipei 101)": {
+        "url": "https://simplekaffa.com/journal/shoplist",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed as \"天空興波\" in the shop list dated \"2026/02/22\"."
+      },
+      "Fika Fika Cafe (Yitong)": {
+        "url": "https://www.fikafikacafe.com/pages/%E4%BC%8A%E9%80%9A%E9%96%80%E5%B8%82-%E8%8F%9C%E5%96%AE",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Live Yitong menu page with house rules: \"內用低消為一人一杯飲品\", \"用餐時間為兩個小時\". No 2026-dated content."
+      },
+      "Wu Pao Chun Bakery (Taipei Xinyi Flagship)": {
+        "url": "https://www.wupaochun.com/pages/retail-store",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Site carries \"2026義香盛宴\" and \"榮獲 2026 A.A. Clean Label 三星驗證殊榮\"."
+      },
+      "Chun Shui Tang (Huashan)": {
+        "url": "https://www.chunshuitang.com.tw/location-detail/huashan_store/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Branch page with online ordering link and \"Copyright © 2026 Chun Shui Tang\"."
+      },
+      "Vigor Kobo (Songjiang Flagship)": {
+        "url": "https://www.vigorkobo.com/pages/store-info",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current store list; newest dated item is a 2025 price adjustment."
+      }
+    }
+  },
   "Siem Reap, Cambodia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-06",

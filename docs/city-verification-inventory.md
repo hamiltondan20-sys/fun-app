@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 163.
+- Source-verified (complete dated evidence format): 164.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 274.
-- Published destinations: 235; country hubs: 20; sitemap URLs: 264.
+- Held back: 273.
+- Published destinations: 236; country hubs: 20; sitemap URLs: 265.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -472,7 +472,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Suva, Fiji | suva | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Suzhou, China | suzhou | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Sydney, Australia | sydney | source-verified | source-checked | 25 | 48 | 15 | 15 | None |
-| Taipei, Taiwan | taipei | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Taipei, Taiwan | taipei | source-verified | source-checked | 28 | 43 | 15 | 15 | None |
 | Taj Mahal, India | taj-mahal | classifier-passed | not-reviewed | 0 | 8 | 15 | 4 | None |
 | Tallinn, Estonia | tallinn | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Tangier, Morocco | tangier | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |

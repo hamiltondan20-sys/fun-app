@@ -1,0 +1,937 @@
+{
+  "city": "Taipei, Taiwan",
+  "checkedOn": "2026-12-06",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Chiang Kai-shek Memorial Hall",
+      "kind": "landmark",
+      "url": "https://www.cksmh.gov.tw/en/cp.aspx?n=6369",
+      "sourceType": "official public operator (National Chiang Kai-shek Memorial Hall)",
+      "address": "No.21, Zhongshan S.Rd., Zhongzheng Dist.,Taipei City 100012, Taiwan (R.O.C)",
+      "operatingEvidence": "Home page (https://www.cksmh.gov.tw/en/) last updated 2026-12-02 announces the TOMICA & PLARAIL Traffic Festival \"Held at Gallery 1 ... from Dec. 17, 2026, to Mar. 1, 2027\". Visit Info lists ceremonial honor guard drills hourly 9:00 AM to 5:00 PM, about 15 minutes each, cancelled in rain.",
+      "hours": "\"Opening hours: 9:00 AM - 6:00 PM\"; park \"Open daily from 5:00 AM to 12:00 AM\"; closed \"Lunar New Year's Eve, Lunar New Year's Day, 228 Peace Memorial Day\", maintenance and natural-disaster days",
+      "confidence": "high"
+    },
+    {
+      "name": "National Taiwan Museum (Main Building)",
+      "kind": "museum",
+      "url": "https://www.ntm.gov.tw/en/cp.aspx?n=5674",
+      "sourceType": "official public operator (National Taiwan Museum)",
+      "address": "No. 2, Xiangyang Rd., Zhongzheng Dist., Taipei City 100007",
+      "operatingEvidence": "The museum publishes \"NTM Opening and Closing Dates for Holidays and Commemorative Days in Year 2026\" (https://www.ntm.gov.tw/en/News_Content.aspx?n=5713&s=251424), stating \"The museum's regular weekly closing day is Monday.\" English guided tours run on Sunday afternoons.",
+      "hours": "\"Tuesday-Sunday: 9:30 am-5 pm\" (ticket booth closes 4:30 pm); \"Closed on Mondays, the Eve and the first day of the Lunar New Year\"; combined ticket with Natural History Branch \"NT$30 Regular / NT$15 Discount\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Taipei Fine Arts Museum",
+      "kind": "museum",
+      "url": "https://www.tfam.museum/index.aspx?ddlLang=en-us",
+      "sourceType": "official public operator (Taipei City Government museum)",
+      "address": "No.181, Sec. 3, Zhongshan N. Rd., Zhongshan Dist., Taipei City 104227, Taiwan",
+      "operatingEvidence": "Current programme lists \"Taipei Art Awards 2026\" and other shows; a December 2026 news notice covers Lunar New Year closures. Exhibition list marked \"Update:2026/11/15\".",
+      "hours": "Monday closed; Tuesday to Sunday 9:30-17:30; Saturday 9:30-20:30, with free admission on Saturdays after 17:00",
+      "confidence": "high"
+    },
+    {
+      "name": "MoCA Taipei",
+      "kind": "museum",
+      "url": "https://www.mocataipei.org.tw/en",
+      "sourceType": "operator's own site",
+      "address": "NO.39 Chang-An West Road Taipei, Taiwan 103",
+      "operatingEvidence": "Current exhibitions include \"The Museum After\" (09/19 to 12/31) and \"Becoming Volunteers: On-Site\" (11/28 to 12/31), listed with 2026 weekdays.",
+      "hours": "\"Tue. - Sun. 10AM - 6PM\"; \"Closed on Mon.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Huashan 1914 Creative Park",
+      "kind": "landmark",
+      "url": "https://www.huashan1914.com/w/huashan1914_en/index",
+      "sourceType": "operator's own site",
+      "address": "No. 1, Sec. 1, Bade Rd., Zhongzheng Dist., Taipei City 10058, Taiwan",
+      "operatingEvidence": "Lists \"2026華山聖誕村\" (2026 Huashan Christmas Village) from 27 November 2026 to 3 January 2027.",
+      "hours": "\"Outdoor areas are open 24 hours\"; visitor service 9:30-21:00; indoor hours vary by event or shop",
+      "confidence": "high"
+    },
+    {
+      "name": "Taipei 101 Observatory",
+      "kind": "scenic",
+      "url": "https://www.taipei-101.com.tw/en/observatory",
+      "sourceType": "operator's own site",
+      "address": "89F.,No. 7, Sec. 5, Xinyi Rd., Xinyi Dist., Taipei City 110, Taiwan (R.O.C.)",
+      "operatingEvidence": "Live hours notice and a \"Buy Tickets Online\" booking link; tickets at \"the Observatory Ticket Counter on the Office Tower 1F\". No 2026-dated content on the page.",
+      "hours": "\"Mondays - Friday 10:00 - 21:00\"; \"Weekends and National Holidays 10:00 - 21:00\" (page undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Taipei Zoo",
+      "kind": "park",
+      "url": "https://english.zoo.gov.taipei/cp.aspx?n=4AC205302039EC51",
+      "sourceType": "official public operator (Taipei City Government)",
+      "address": "No. 30, Sec.2, Xinguang Rd., Wenshan Dist., Taipei City 116016, Taiwan, R.O.C.",
+      "operatingEvidence": "English home page (https://english.zoo.gov.taipei/) has news dated 2026-11-06, 2026-11-03 and 2026-10-28, including Malayan tapirs Putri and Treepeva's debut at the Tropical Rainforest Pool.",
+      "hours": "Zoo \"9:00am - 5:00pm\", last entry \"4:00pm\", animal exhibits \"9:00am - 4:30pm\"; several houses including the Giant Panda House close on rotating Mondays",
+      "confidence": "high"
+    },
+    {
+      "name": "Maokong Gondola",
+      "kind": "scenic",
+      "url": "https://english.gondola.taipei/cp.aspx?n=0FC5FEA256DB1B77",
+      "sourceType": "official public operator (Taipei Rapid Transit Corporation)",
+      "address": "Taipei Zoo Station: \"No.8, Sec. 2, Xinguang Rd., Wenshan Dist., Taipei City 116, Taiwan (R.O.C.)\" (https://english.gondola.taipei/cp.aspx?n=0D063A42CCAFFBEF)",
+      "operatingEvidence": "Hours page updated \"2026-10-29\"; it states the gondola \"is closed on Mondays for general maintenance\" except national holidays and \"the first and third Mondays from October to March\".",
+      "hours": "\"Weekdays: 9:00~21:00\"; \"Holidays: 9:00~22:00\"; closed Lunar New Year's Eve",
+      "confidence": "high"
+    },
+    {
+      "name": "Taipei Astronomical Museum",
+      "kind": "museum",
+      "url": "https://tam.gov.taipei/cp.aspx?n=D7A6936DE433333F",
+      "sourceType": "official public operator (Taipei City Government)",
+      "address": "111013 臺北市士林區基河路363號",
+      "operatingEvidence": "Home page (https://tam.gov.taipei/) updated 115-12-06 (2026) lists the \"2026《星塵印記》\" badge DIY activity and a 2026 notice that the 2F rest area is closed for renovation.",
+      "hours": "\"週日及週二至週五：09：00-17：00\"; \"週六：09：00-20：00\"; \"每週一休館\" (closed Mondays, open on national holidays)",
+      "confidence": "high"
+    },
+    {
+      "name": "Songshan Cultural and Creative Park",
+      "kind": "landmark",
+      "url": "https://www.songshanculturalpark.org/en",
+      "sourceType": "operator's own site",
+      "address": "110055 台北市信義區光復南路133號",
+      "operatingEvidence": "Hours notice only: \"戶外空間 24 小時開放\" and indoor spaces 8:00-22:00. No dated 2026 content found.",
+      "hours": "Outdoor 24 hours; \"室內空間 8:00 - 22:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Taipei Children's Amusement Park",
+      "kind": "park",
+      "url": "https://www.tcap.taipei/",
+      "sourceType": "official public operator (Taipei City Government)",
+      "address": "111063 臺北市士林區承德路5段55號",
+      "operatingEvidence": "Page updated 115-12-06 (2026) with a 115-11-06 day-pass promotion; a 115-09-02 notice says some rides have stopped operating (\"部分遊具停止營運\").",
+      "hours": "not published (the 'today's operating hours' panel was empty)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kao Chi (Xinsheng)",
+      "kind": "meal",
+      "url": "https://www.kao-chi.com/",
+      "sourceType": "operator's own site",
+      "address": "北市新生南路一段167號",
+      "operatingEvidence": "Home page has a \"2026 品味相聚\" set-menu section and a 尾牙/春酒 banquet promotion marked \"【新生店限定】\".",
+      "hours": "Mon-Fri 10:00~21:30; Sat-Sun 8:30~21:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Taïrroir",
+      "kind": "meal",
+      "url": "https://tairroir.com/reservation?locale=en",
+      "sourceType": "operator's own site",
+      "address": "6F No.299, Lequn 3rd Rd., Zhongshan Dist., Taipei City 104, Taiwan",
+      "operatingEvidence": "Live reservation page with an \"Updated Opening Hours\" list for December and January; \"we only accept reservations within 30 days prior to your desired date\".",
+      "hours": "\"Lunch 12:00 – 14:30 (Last seating at 12:30)\"; \"Dinner 18:30 – 22:30 (Last seating at 19:30)\"; \"Closed on Tuesday, Wednesday and Thursday lunch.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Le Palais (Palais de Chine Hotel)",
+      "kind": "meal",
+      "url": "https://www.palaisdechinehotel.com/pdc-tw/pages/31/31/365",
+      "sourceType": "operator's own site (hotel)",
+      "address": "103 台北市大同區承德路一段3號",
+      "operatingEvidence": "\"2026 年，頤宮中餐廳再度榮登米其林三星寶座\"; a 君品 X 頤宮 package runs \"until 2026/12/30\".",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Silks House (Regent Taipei)",
+      "kind": "meal",
+      "url": "https://www.regenttaiwan.com/dining/silks-house",
+      "sourceType": "operator's own site (hotel)",
+      "address": "104 台灣台北市中山區中山北路二段 39 巷 3 號 (3F)",
+      "operatingEvidence": "Current seasonal menu \"季節限定-秋蟹饗宴\" and online booking; hotel news items dated 2026.",
+      "hours": "Lunch 11:30-14:30, dinner 17:30-21:30 (last orders 30 minutes before close)",
+      "confidence": "high"
+    },
+    {
+      "name": "Golden Dragon (Grand Hotel Taipei)",
+      "kind": "meal",
+      "url": "https://grand-hotel.org/EN/official/restaurant-detail.aspx?gh=TP&serno=2",
+      "sourceType": "operator's own site (hotel)",
+      "address": "No. 1, Ln. 1, Sec. 4, Zhongshan N. Rd., Zhongshan Dist., Taipei City 104027 (https://grand-hotel.org/EN/official/about-floor.aspx?gh=TP)",
+      "operatingEvidence": "Three menu PDFs titled with \"2026\" (set, banquet and general menus); booking by phone, email or online.",
+      "hours": "Holiday morning tea 07:30-11:00; lunch with dim sum 11:30-14:30; dinner 17:30-21:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Grand Garden Restaurant (Grand Hotel Taipei)",
+      "kind": "meal",
+      "url": "https://grand-hotel.org/EN/official/restaurant-detail.aspx?gh=TP&serno=1",
+      "sourceType": "operator's own site (hotel)",
+      "address": "No. 1, Ln. 1, Sec. 4, Zhongshan N. Rd., Zhongshan Dist., Taipei City 104027",
+      "operatingEvidence": "Current buffet price list with booking by phone or email; no 2026-dated content (footer \"Copyright © 2018\").",
+      "hours": "Per the restaurant page (footer dated 2018, so not confirmed as current): breakfast 06:00-10:00, lunch 11:30-14:00, afternoon tea 14:30-16:30, dinner 18:00-21:30",
+      "confidence": "medium"
+    },
+    {
+      "name": "Logy",
+      "kind": "meal",
+      "url": "https://www.logy.tw/",
+      "sourceType": "operator's own site",
+      "address": "1F., No.39, Ln.258, Ruiguang Rd., Neihu Dist., Taipei",
+      "operatingEvidence": "Live hours and \"We accept reservations online.\" Latest dated content is from 2025 (relocation); nothing dated 2026.",
+      "hours": "Lunch Fri-Sun 12:00-15:00 (last order 12:30); dinner Wed-Sun 18:30-22:30 (last order 19:00)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Addiction Aquatic Development",
+      "kind": "market",
+      "url": "https://www.addiction.com.tw/",
+      "sourceType": "operator's own site",
+      "address": "No.18, Aly. 2, Ln. 410, Minzu E. Rd., Zhongshan Dist., Taipei City.",
+      "operatingEvidence": "Hours notice \"營業時間 週一至週日 07:00~22:00\" on the live site; newest dated items are from 2017.",
+      "hours": "Per its site, whose newest dated items are from 2017: \"週一至週日 07:00~22:00\"; live seafood area \"06:00~16:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Gallery Lounge (Regent Taipei)",
+      "kind": "bar",
+      "url": "https://www.regenttaiwan.com/dining/gallery",
+      "sourceType": "operator's own site (hotel)",
+      "address": "104 台灣台北市中山區中山北路二段 39 巷 3 號 (2F)",
+      "operatingEvidence": "Online booking and \"調酒與佐酒小點\" (cocktails and bar snacks); hotel home page carries 2026 Christmas news.",
+      "hours": "10:00-24:00; drinks last order 23:30; food 11:30-23:00",
+      "confidence": "high"
+    },
+    {
+      "name": "The Pearl Lounge & Bar (Okura Prestige Taipei)",
+      "kind": "bar",
+      "url": "https://www.okurataipei.com.tw/dining-detail/the-pearl/",
+      "sourceType": "operator's own site (hotel)",
+      "address": "10450 台北市中山區南京東路一段 9 號 (1F)",
+      "operatingEvidence": "Hotel home page has news dated 2026/12/04; bar page gives hours, minimum spend and booking by phone or form.",
+      "hours": "\"每日：10:00 ~ 23:00\", last order 21:30; no under-18s after 20:00; minimum NT$330 per seat 10:00-17:59 and NT$600 per seat 18:00-23:00",
+      "confidence": "high"
+    },
+    {
+      "name": "BAR (Hotel Royal Nikko Taipei)",
+      "kind": "bar",
+      "url": "https://www.royal-taipei.com.tw/dining-detail/E4",
+      "sourceType": "operator's own site (hotel)",
+      "address": "台北市中山區中山北路二段37-1號 (2F)",
+      "operatingEvidence": "Bar page lists cocktails and whisky with a drinks menu and \"Copyright © 2026\"; home page news posted 01.Dec.2026.",
+      "hours": "10:00-22:30",
+      "confidence": "medium"
+    },
+    {
+      "name": "Simple Kaffa (Huashan Flagship)",
+      "kind": "cafe",
+      "url": "https://simplekaffa.com/journal/shoplist",
+      "sourceType": "operator's own site",
+      "address": "台北市中正區忠孝東路二段27號",
+      "operatingEvidence": "Shop list dated \"2026/02/22\" names \"興波咖啡 華山旗艦店\".",
+      "hours": "\"10:00-17:00，無公休\" (no closing day)",
+      "confidence": "high"
+    },
+    {
+      "name": "Simple Kaffa Sola (Taipei 101)",
+      "kind": "cafe",
+      "url": "https://simplekaffa.com/journal/shoplist",
+      "sourceType": "operator's own site",
+      "address": "台北市信義區信義路五段7號88樓",
+      "operatingEvidence": "Listed as \"天空興波\" in the shop list dated \"2026/02/22\".",
+      "hours": "\"09:00-19:00，無公休\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Fika Fika Cafe (Yitong)",
+      "kind": "cafe",
+      "url": "https://www.fikafikacafe.com/pages/%E4%BC%8A%E9%80%9A%E9%96%80%E5%B8%82-%E8%8F%9C%E5%96%AE",
+      "sourceType": "operator's own site",
+      "address": "台北市中山區伊通街33號（伊通公園旁）",
+      "operatingEvidence": "Live Yitong menu page with house rules: \"內用低消為一人一杯飲品\", \"用餐時間為兩個小時\". No 2026-dated content.",
+      "hours": "Monday 10:30-20:00; Tuesday-Sunday 08:00-20:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Wu Pao Chun Bakery (Taipei Xinyi Flagship)",
+      "kind": "bakery",
+      "url": "https://www.wupaochun.com/pages/retail-store",
+      "sourceType": "operator's own site",
+      "address": "臺北市信義區信義路五段124、126號1F",
+      "operatingEvidence": "Site carries \"2026義香盛宴\" and \"榮獲 2026 A.A. Clean Label 三星驗證殊榮\".",
+      "hours": "10:30-20:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Chun Shui Tang (Huashan)",
+      "kind": "cafe",
+      "url": "https://www.chunshuitang.com.tw/location-detail/huashan_store/",
+      "sourceType": "operator's own site",
+      "address": "台北市中正區八德路一段1號",
+      "operatingEvidence": "Branch page with online ordering link and \"Copyright © 2026 Chun Shui Tang\".",
+      "hours": "\"週一～週日 10:30-21:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Vigor Kobo (Songjiang Flagship)",
+      "kind": "bakery",
+      "url": "https://www.vigorkobo.com/pages/store-info",
+      "sourceType": "operator's own site",
+      "address": "台北市中山區松江路485號",
+      "operatingEvidence": "Current store list; newest dated item is a 2025 price adjustment.",
+      "hours": "09:00-19:00",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "National Palace Museum",
+      "reason": "Site returned only a bot check (\"Challenge Validation\"); not bypassed.",
+      "url": "https://www.npm.gov.tw/en/"
+    },
+    {
+      "name": "Longshan Temple",
+      "reason": "Official English page returned HTTP 404.",
+      "url": "https://www.lungshan.org.tw/en/"
+    },
+    {
+      "name": "National Dr. Sun Yat-sen Memorial Hall",
+      "reason": "Hours not published; page shows a banner \"2024.2.26 closed for renovation\" and no reopening statement, so current opening is unconfirmed.",
+      "url": "https://www.yatsen.gov.tw/en/"
+    },
+    {
+      "name": "Beitou Hot Spring Museum",
+      "reason": "Address shown but no hours and no current or 2026 content.",
+      "url": "https://hotspringmuseum.taipei/en/index.aspx"
+    },
+    {
+      "name": "Din Tai Fung (Xinyi)",
+      "reason": "Store list loads by script; branch address and hours not readable on the official site.",
+      "url": "https://www.dintaifung.com.tw/eng/store.php?cid=1"
+    },
+    {
+      "name": "Mume",
+      "reason": "Address shown but hours not published and no current-dated content; only an external booking link.",
+      "url": "https://www.mume.tw/"
+    },
+    {
+      "name": "Raw",
+      "reason": "Site shows no address, hours or restaurant booking; says it will return \"以全新形式回歸\".",
+      "url": "https://www.raw.com.tw/"
+    },
+    {
+      "name": "Shin Yeh",
+      "reason": "Home page lists no branches; branch pages returned HTTP 404.",
+      "url": "https://www.shinyeh.com.tw/"
+    },
+    {
+      "name": "Mandarin Oriental Taipei (Ya Ge, M.O. Bar)",
+      "reason": "Pages returned only navigation, nothing readable.",
+      "url": "https://www.mandarinoriental.com/en/taipei/songshan/dine"
+    },
+    {
+      "name": "Draft Land",
+      "reason": "DNS failure (getaddrinfo ENOTFOUND).",
+      "url": "https://www.draftland.com.tw"
+    },
+    {
+      "name": "Chia Te Bakery",
+      "reason": "HTTP 403 Forbidden.",
+      "url": "https://www.chiate88.com"
+    },
+    {
+      "name": "W Taipei",
+      "reason": "Redirects to marriott.com, which returned HTTP 403.",
+      "url": "https://www.wtaipei.com"
+    },
+    {
+      "name": "Grand Hyatt Taipei",
+      "reason": "HTTP 403 Forbidden.",
+      "url": "https://www.hyatt.com/grand-hyatt/en-US/taiwh-grand-hyatt-taipei/dining"
+    },
+    {
+      "name": "Shangri-La Far Eastern, Taipei",
+      "reason": "HTTP 403 Forbidden.",
+      "url": "https://www.shangri-la.com/taipei/fareasternplaza/dining/"
+    },
+    {
+      "name": "Kimpton Da An",
+      "reason": "Certificate error (unable to verify the first certificate).",
+      "url": "https://www.kimptondaanhotel.com"
+    },
+    {
+      "name": "Kavalan Whisky Bar",
+      "reason": "Age-verification gate; not bypassed.",
+      "url": "https://www.kavalanwhisky.com"
+    },
+    {
+      "name": "GABEE",
+      "reason": "HTTP 456 error.",
+      "url": "https://www.gabee.cc"
+    },
+    {
+      "name": "SunnyHills (Minsheng Park)",
+      "reason": "Nothing readable beyond the page title.",
+      "url": "https://www.sunnyhills.com.tw/index/zh-tw/"
+    },
+    {
+      "name": "CAMA café",
+      "reason": "Store list loads by script; no branch address readable.",
+      "url": "https://www.camacafe.com/Store"
+    },
+    {
+      "name": "Louisa Coffee",
+      "reason": "Store search interface only; no branch listed.",
+      "url": "https://www.louisacoffee.co/visit"
+    },
+    {
+      "name": "Kuo Yuan Ye",
+      "reason": "Store list not readable.",
+      "url": "https://www.kuos.com/zh-TW/pages/northern-region-sales-channel"
+    },
+    {
+      "name": "Yu Jan Shin",
+      "reason": "DNS failure (ENOTFOUND); no official URL found.",
+      "url": "https://www.yujanshin.com.tw"
+    },
+    {
+      "name": "Bar Mood, Indulge Experimental Bistro, Ounce, Room by Le Kief, Rufous Coffee",
+      "reason": "No official website found; only listings, guides and social media.",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood walk in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Taipei waterfront, park, or main viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or cultural stop in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects Taiwan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between A neighborhood walk in Taipei and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost walk through Your main base in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public park or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around A neighborhood walk in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for A neighborhood walk in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local driver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at A neighborhood walk in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A neighborhood walk in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Taipei cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Taiwan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A neighborhood walk in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A neighborhood walk in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A neighborhood walk in Taipei and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Taiwan near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A neighborhood walk in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Taipei",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Chiang Kai-shek Memorial Hall",
+        "Taipei 101 Observatory",
+        "National Taiwan Museum (Main Building)",
+        "Taipei Fine Arts Museum"
+      ],
+      "bestFirstTimers": [
+        "Chiang Kai-shek Memorial Hall",
+        "Taipei 101 Observatory",
+        "Huashan 1914 Creative Park",
+        "Maokong Gondola"
+      ],
+      "bestRestaurants": [
+        "Taïrroir",
+        "Le Palais (Palais de Chine Hotel)",
+        "Silks House (Regent Taipei)",
+        "Kao Chi (Xinsheng)"
+      ],
+      "bestBudget": [
+        "Chiang Kai-shek Memorial Hall",
+        "Huashan 1914 Creative Park",
+        "National Taiwan Museum (Main Building)",
+        "Simple Kaffa (Huashan Flagship)"
+      ],
+      "bestLuxury": [
+        "Taïrroir",
+        "Le Palais (Palais de Chine Hotel)",
+        "Logy",
+        "The Pearl Lounge & Bar (Okura Prestige Taipei)"
+      ],
+      "bestCouples": [
+        "Maokong Gondola",
+        "Taipei 101 Observatory",
+        "Gallery Lounge (Regent Taipei)",
+        "Logy"
+      ],
+      "bestKids": [
+        "Taipei Zoo",
+        "Taipei Astronomical Museum",
+        "Taipei Children's Amusement Park",
+        "National Taiwan Museum (Main Building)"
+      ],
+      "bestSolo": [
+        "MoCA Taipei",
+        "Taipei Fine Arts Museum",
+        "Fika Fika Cafe (Yitong)",
+        "Songshan Cultural and Creative Park"
+      ],
+      "bestUnique": [
+        "Maokong Gondola",
+        "MoCA Taipei",
+        "Addiction Aquatic Development",
+        "Songshan Cultural and Creative Park"
+      ],
+      "bestBreakfast": [
+        "Grand Garden Restaurant (Grand Hotel Taipei)",
+        "Kao Chi (Xinsheng)",
+        "Fika Fika Cafe (Yitong)"
+      ],
+      "bestLunch": [
+        "Addiction Aquatic Development",
+        "Golden Dragon (Grand Hotel Taipei)",
+        "Chun Shui Tang (Huashan)",
+        "Kao Chi (Xinsheng)"
+      ],
+      "bestDinner": [
+        "Taïrroir",
+        "Le Palais (Palais de Chine Hotel)",
+        "Silks House (Regent Taipei)",
+        "Logy"
+      ],
+      "bestCocktails": [
+        "Gallery Lounge (Regent Taipei)",
+        "The Pearl Lounge & Bar (Okura Prestige Taipei)",
+        "BAR (Hotel Royal Nikko Taipei)"
+      ],
+      "bestBakeries": [
+        "Wu Pao Chun Bakery (Taipei Xinyi Flagship)",
+        "Vigor Kobo (Songjiang Flagship)"
+      ],
+      "bestCoffee": [
+        "Simple Kaffa (Huashan Flagship)",
+        "Simple Kaffa Sola (Taipei 101)",
+        "Fika Fika Cafe (Yitong)",
+        "Chun Shui Tang (Huashan)"
+      ]
+    },
+    "queries": {
+      "Chiang Kai-shek Memorial Hall": "Chiang Kai-shek Memorial Hall 21 Zhongshan South Road Taipei",
+      "National Taiwan Museum (Main Building)": "National Taiwan Museum 2 Xiangyang Road Taipei",
+      "Taipei Fine Arts Museum": "Taipei Fine Arts Museum 181 Zhongshan North Road Section 3 Taipei",
+      "MoCA Taipei": "MoCA Taipei 39 Chang-An West Road Taipei",
+      "Huashan 1914 Creative Park": "Huashan 1914 Creative Park 1 Bade Road Section 1 Taipei",
+      "Taipei 101 Observatory": "Taipei 101 Observatory 7 Xinyi Road Section 5 Taipei",
+      "Taipei Zoo": "Taipei Zoo 30 Xinguang Road Section 2 Taipei",
+      "Maokong Gondola": "Maokong Gondola Taipei Zoo Station 8 Xinguang Road Section 2 Taipei",
+      "Taipei Astronomical Museum": "Taipei Astronomical Museum 363 Jihe Road Taipei",
+      "Songshan Cultural and Creative Park": "Songshan Cultural and Creative Park 133 Guangfu South Road Taipei",
+      "Taipei Children's Amusement Park": "Taipei Children's Amusement Park 55 Chengde Road Section 5 Taipei",
+      "Kao Chi (Xinsheng)": "Kao Chi 167 Xinsheng South Road Section 1 Taipei",
+      "Taïrroir": "Taïrroir 299 Lequn 3rd Road Taipei",
+      "Le Palais (Palais de Chine Hotel)": "Le Palais Palais de Chine Hotel 3 Chengde Road Section 1 Taipei",
+      "Silks House (Regent Taipei)": "Silks House Regent Taipei 3 Lane 39 Zhongshan North Road Section 2 Taipei",
+      "Golden Dragon (Grand Hotel Taipei)": "Golden Dragon Grand Hotel 1 Lane 1 Zhongshan North Road Section 4 Taipei",
+      "Grand Garden Restaurant (Grand Hotel Taipei)": "Grand Garden Restaurant Grand Hotel 1 Lane 1 Zhongshan North Road Section 4 Taipei",
+      "Logy": "Logy 39 Lane 258 Ruiguang Road Taipei",
+      "Addiction Aquatic Development": "Addiction Aquatic Development 18 Alley 2 Lane 410 Minzu East Road Taipei",
+      "Gallery Lounge (Regent Taipei)": "Gallery Lounge Regent Taipei 3 Lane 39 Zhongshan North Road Section 2 Taipei",
+      "The Pearl Lounge & Bar (Okura Prestige Taipei)": "The Pearl Lounge Okura Prestige 9 Nanjing East Road Section 1 Taipei",
+      "BAR (Hotel Royal Nikko Taipei)": "Hotel Royal Nikko Taipei Bar 37-1 Zhongshan North Road Section 2 Taipei",
+      "Simple Kaffa (Huashan Flagship)": "Simple Kaffa 27 Zhongxiao East Road Section 2 Taipei",
+      "Simple Kaffa Sola (Taipei 101)": "Simple Kaffa Sola 7 Xinyi Road Section 5 Taipei",
+      "Fika Fika Cafe (Yitong)": "Fika Fika Cafe 33 Yitong Street Taipei",
+      "Wu Pao Chun Bakery (Taipei Xinyi Flagship)": "Wu Pao Chun Bakery 124 Xinyi Road Section 5 Taipei",
+      "Chun Shui Tang (Huashan)": "Chun Shui Tang 1 Bade Road Section 1 Taipei",
+      "Vigor Kobo (Songjiang Flagship)": "Vigor Kobo 485 Songjiang Road Taipei"
+    },
+    "summary": "Memorials, museums, views and the zoo, with breakfast spots, dinners, hotel bars, bakeries and coffee checked against their own websites.",
+    "highlights": [
+      "Chiang Kai-shek Memorial Hall",
+      "Taipei 101 Observatory",
+      "National Taiwan Museum (Main Building)",
+      "Maokong Gondola"
+    ],
+    "tip": "The National Taiwan Museum, Taipei Fine Arts Museum, MoCA Taipei and Taipei Astronomical Museum all close on Mondays, so give Monday to Chiang Kai-shek Memorial Hall, which opens daily apart from a few listed holidays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays",
+        "copy": "The National Taiwan Museum, Taipei Fine Arts Museum, MoCA Taipei and Taipei Astronomical Museum close on Mondays. The Maokong Gondola also closes on Mondays for maintenance, except on national holidays and the first and third Mondays from October to March."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Taïrroir: 30 days ahead",
+        "copy": "Taïrroir accepts reservations only within 30 days of your date and charges NT$3,000 per person at lunch or NT$5,000 at dinner for cancellations under three days or no-shows."
+      },
+      {
+        "label": "Entry times",
+        "value": "Last zoo entry 4:00pm",
+        "copy": "Taipei Zoo's last entry is 4:00pm, and the animal exhibits close at 4:30pm. Taipei 101 Observatory tickets are sold at the counter on Office Tower 1F or through its online link."
+      },
+      {
+        "label": "Dress and age rules",
+        "value": "Smart casual",
+        "copy": "The Pearl Lounge & Bar at Okura Prestige Taipei admits no under-18s after 20:00 and asks for smart casual with no shorts or slippers. Taïrroir and Silks House also ask men to avoid shorts and slippers."
+      }
+    ],
+    "dek": "Plan museums for Tuesday to Sunday, and book Taïrroir inside its 30-day window.",
+    "intro": [
+      "Start at Chiang Kai-shek Memorial Hall on Zhongshan South Road, where the hall opens 9:00 AM to 6:00 PM and the surrounding park from 5:00 AM to midnight. The honor guard's ceremonial drills take place on Democracy Boulevard on the hour from 9:00 AM to 5:00 PM, last about 15 minutes and are cancelled in rain. From December 17, 2026 to March 1, 2027, Gallery 1 hosts the TOMICA & PLARAIL Traffic Festival. Close by, the National Taiwan Museum's Main Building on Xiangyang Road opens Tuesday to Sunday, 9:30 am to 5 pm, and a combined ticket with its Natural History Branch costs NT$30.",
+      "Mondays close several museums, so plan art for other days. The Taipei Fine Arts Museum on Zhongshan North Road opens Tuesday to Sunday from 9:30 to 17:30, stays open to 20:30 on Saturdays and is free after 17:00 that evening. MoCA Taipei on Chang-An West Road opens Tuesday to Sunday, 10AM to 6PM. For height, the Taipei 101 Observatory's own page lists 10:00 to 21:00 every day on the 89th floor, with tickets at the counter on Office Tower 1F or online. Huashan 1914 Creative Park's outdoor areas are open 24 hours, and Songshan Cultural and Creative Park's are too.",
+      "Further south, Taipei Zoo on Xinguang Road opens 9:00am to 5:00pm with last entry at 4:00pm, and several houses, including the Giant Panda House, close on rotating Mondays. The Maokong Gondola starts from its Taipei Zoo station and runs 9:00 to 21:00 on weekdays and to 22:00 on holidays; it closes on Mondays for maintenance, except national holidays and the first and third Mondays from October to March. In Shilin, the Taipei Astronomical Museum closes on Mondays but stays open to 20:00 on Saturdays, while Taipei Children's Amusement Park notes that some rides have stopped operating.",
+      "For dinner, Taïrroir on Lequn 3rd Road takes reservations only within 30 days, serves no lunch Tuesday to Thursday and asks for smart casual dress. Le Palais at the Palais de Chine Hotel says it holds three Michelin stars for 2026. For a slower start, Kao Chi's Xinsheng branch opens at 8:30 on weekends, and Simple Kaffa's Huashan flagship serves coffee from 10:00 to 17:00 with no closing day. Wu Pao Chun Bakery's Xinyi flagship opens 10:30 to 20:00. For a nightcap, The Pearl Lounge & Bar at Okura Prestige Taipei admits no under-18s after 20:00."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair Chiang Kai-shek Memorial Hall's hourly honor guard drills, held 9:00 AM to 5:00 PM, with the nearby National Taiwan Museum on any day but Monday, when the museum is closed."
+      ],
+      [
+        "A slower morning",
+        "Kao Chi's Xinsheng branch opens at 8:30 on weekends, and Fika Fika Cafe's Yitong shop opens at 08:00 Tuesday to Sunday and 10:30 on Mondays."
+      ],
+      [
+        "Before booking",
+        "Taïrroir only takes reservations within 30 days and serves no lunch Tuesday to Thursday, so plan a dinner there if you visit midweek."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The National Palace Museum showed a bot check; Longshan Temple's English page returned 404; Chia Te, W Taipei, Grand Hyatt and Shangri-La returned 403; Draft Land and Yu Jan Shin did not resolve; Kimpton Da An had a certificate error; Kavalan Whisky Bar sits behind an age gate; Din Tai Fung, CAMA café, SunnyHills, Kuo Yuan Ye and Mandarin Oriental pages loaded no readable branch details, so none of these are used. Le Palais and Taipei Children's Amusement Park publish no readable hours. Addiction Aquatic Development's hours come from a site whose newest dated items are from 2017, Grand Garden Restaurant's from a page with a 2018 footer, and Taipei 101 Observatory's from an undated page; Logy, Fika Fika Cafe, Songshan Cultural and Creative Park and Vigor Kobo show current hours but no 2026-dated content. Restaurant, bar and café checks were partly carried out by delegated automated reads of the same official pages.",
+  "injectionLikeText": []
+}
