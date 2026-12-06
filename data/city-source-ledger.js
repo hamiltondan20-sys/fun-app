@@ -5,6 +5,617 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Antwerp, Belgium": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-05",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several sites could not be read and were not bypassed: Botanic Sanctuary Antwerp, the City of Antwerp page for the Vogelenmarkt and the NMBS page for Antwerp Central Station (HTTP 403), De Vagant (connection refused) and The Dirty Rabbit (expired certificate); no readable official site was found for Dogma Cocktails, BelRoy's Bijou, Frituur No.1, Wolf or Sint-Carolus Borromeuskerk. Museum Plantin-Moretus was left out because its homepage shows an undated closure notice and no current hours. Some confirmed places are published only partially: Antwerp Zoo and DIVA show no weekly hours on the pages read, Zilte gives its location as the top floor of the MAS without a street address, Sint-Pauluskerk gives no regular visiting hours, the Rubens House library hours were not readable, and SIPS shows Tuesday and Wednesday hours only for specific dates. Fiskebar, Ciro's, Normo Coffee, Désirée de Lille and The Bakery publish current hours but no year-dated content.",
+    "sourceUrls": [
+      "docs/content-research/antwerp-2026-12-05.md",
+      "docs/content-research/antwerp-2026-12-05.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "A local market in Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood food walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal from Belgium",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cooking or tasting experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market in Your main base in Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-focused walk through A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature dinner from Belgium",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tasting or cooking experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided market walk in Your main base in Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-cost local meal in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free neighborhood wandering",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A casual cafe stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private food walk or cooking class",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A neighborhood food walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for a day trip",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A neighborhood food walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly market walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food hall everyone can browse",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short neighborhood walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure afternoon",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A local market in Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Antwerp market or cafe",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided food walk through A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class or tasting",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Belgium",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A local market in Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A local market in Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A local market in Antwerp and A neighborhood food walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Belgium near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A local market in Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Antwerp",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Museum Plantin-Moretus",
+        "url": "https://www.museumplantinmoretus.be/en",
+        "checkedOn": "2026-12-05",
+        "reason": "Address read (Vrijdagmarkt 22) but no current operating evidence: homepage says \"closed from 3 August to 4 December\" with no year, and no hours or dated exhibitions were readable on the pages fetched."
+      },
+      {
+        "name": "Het Pomphuis",
+        "url": "https://www.hetpomphuis.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "Own site says it is \"closed from 1st of January for a minimum of five years\"."
+      },
+      {
+        "name": "De Groote Witte Arend",
+        "url": "https://www.degrootewittearend.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain now shows an unrelated blog (posts on leftovers and IPTV); no restaurant address or hours."
+      },
+      {
+        "name": "Snijders&Rockoxhuis",
+        "url": "https://www.snijdersrockoxhuis.be/en",
+        "checkedOn": "2026-12-05",
+        "reason": "Page read shows no address or hours, and the exhibition listed is undated."
+      },
+      {
+        "name": "Botanic Sanctuary Antwerp",
+        "url": "https://www.botanicantwerp.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "Site returned HTTP 403 Forbidden; not bypassed."
+      },
+      {
+        "name": "Vogelenmarkt",
+        "url": "https://www.antwerpen.be/info/vogelenmarkt",
+        "checkedOn": "2026-12-05",
+        "reason": "City of Antwerp page returned HTTP 403 Forbidden; not bypassed."
+      },
+      {
+        "name": "Antwerp Central Station",
+        "url": "https://www.belgiantrain.be/en/station-information/antwerp-central",
+        "checkedOn": "2026-12-05",
+        "reason": "NMBS/SNCB station page returned HTTP 403 Forbidden; not bypassed."
+      },
+      {
+        "name": "De Vagant",
+        "url": "https://www.devagant.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "Connection refused by the site; not bypassed."
+      },
+      {
+        "name": "The Dirty Rabbit",
+        "url": "https://www.thedirtyrabbit.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "Site certificate has expired; not bypassed."
+      },
+      {
+        "name": "Dogma Cocktails",
+        "url": "https://www.dogmacocktails.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "No official site confirmed; the domain tried returned no readable content."
+      },
+      {
+        "name": "BelRoy's Bijou",
+        "url": "https://www.belroysbijou.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain tried does not resolve; no official site confirmed."
+      },
+      {
+        "name": "Frituur No.1",
+        "url": "https://www.frituurno1.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain tried does not resolve; no official site confirmed."
+      },
+      {
+        "name": "Wolf food hall",
+        "url": "https://www.wolf-antwerpen.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain tried does not resolve; no official site confirmed."
+      },
+      {
+        "name": "Sint-Carolus Borromeuskerk",
+        "url": "https://www.sintcarolusborromeus.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain tried does not resolve; no official site confirmed."
+      },
+      {
+        "name": "Hotel FRANQ",
+        "url": "https://www.hotelfranq.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Address read (Kipdorp 10-12) but the restaurant and bar are not named and no hours are published on the page read."
+      }
+    ],
+    "placeSources": {
+      "Cathedral of Our Lady": {
+        "url": "https://www.dekathedraal.be/en/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Visit page lists dated 2026 exceptions (\"Sunday, 20 December 2026: closed to tourism all day\") and admission of \"€12.00 per person\" for adults; homepage lists a 20 December 2026 Christmas concert."
+      },
+      "MAS (Museum aan de Stroom)": {
+        "url": "https://mas.be/en/page/how-when-get-here",
+        "sourceType": "official public operator (City of Antwerp museum)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage lists the exhibition \"We are here\" running to \"30.08.2027\" plus current displays such as \"City at war. Antwerp, 1940-1945\"."
+      },
+      "KMSKA (Royal Museum of Fine Arts Antwerp)": {
+        "url": "https://kmska.be/en/opening-hours-and-tickets",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage lists \"Philip Aguirre y Otegui\" from 3 October 2026 to 17 January 2027 and weekly KMSKA LATE on Thursdays; ticket page says \"Your visit can start every half hour.\""
+      },
+      "Rubens House (Rubenshuis)": {
+        "url": "https://www.rubenshuis.be/en",
+        "sourceType": "official public operator (City of Antwerp museum)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Rubens Experience and garden shown as \"Open from 10 a.m. to 6 p.m.\"; the page notes \"The artist's residence is temporarily closed due to renovations\", reopening \"in phases\" with no date."
+      },
+      "Red Star Line Museum": {
+        "url": "https://www.redstarline.be/en",
+        "sourceType": "official public operator (City of Antwerp museum)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Temporary exhibition Between Languages runs \"Friday 20 November 2026 until Sunday 11 April 2027\"."
+      },
+      "FOMU (FotoMuseum Antwerpen)": {
+        "url": "https://www.fomu.be/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current exhibitions include Families (20.03.2026 to 23.05.2027) and Graciela Iturbide's Eyes to Fly With (18.09.2026 to 17.01.2027)."
+      },
+      "M HKA": {
+        "url": "https://www.muhka.be/en/visit/practical/opening-hours/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage lists the exhibition \"Lee Bul: From 1998 to Now\" running 13 November 2026 to 7 March 2027."
+      },
+      "DIVA (Museum for Diamonds, Jewellery and Silver)": {
+        "url": "https://divamuseum.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Inspired by Queen Louise-Marie\" runs 9 October 2026 to 11 April 2027; \"In de Kijker: Anita Evenepoel\" runs 19 November 2026 to 23 March 2027."
+      },
+      "Museum Mayer van den Bergh (at the Maagdenhuis)": {
+        "url": "https://www.museummayervandenbergh.be/en",
+        "sourceType": "official public operator (City of Antwerp museum)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Own building \"closed until 2030 for major restoration and expansion\"; exhibition \"Beloved. An intimate look at masterpieces\" runs at the Maagdenhuis from 20 June 2025 until 17 September 2028, 10:00-17:00."
+      },
+      "Middelheim Museum": {
+        "url": "https://www.middelheimmuseum.be/en/content/plan-your-visit",
+        "sourceType": "official public operator (City of Antwerp museum)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current visit page publishes seasonal hours and says \"Admission to the Middelheim Museum is free.\""
+      },
+      "Antwerp Zoo": {
+        "url": "https://www.zooantwerpen.be/en/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage sells tickets (\"Buy your tickets online and walk straight in\") and shows today's hours; footer \"© 2026 Zoo Antwerpen\"."
+      },
+      "The Jane": {
+        "url": "https://www.thejaneantwerp.com/reservations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Reservations page lists closures \"20 Dec 2026 to 5 Jan 2027\" and says bookings open on the 1st of each month for the month three months ahead."
+      },
+      "Zilte": {
+        "url": "https://www.zilte.be/reserveren",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Closed \"Van maandag 28 december 2026 tot en met dinsdag 5 januari 2027\"; tables bookable up to 90 days ahead."
+      },
+      "Dôme": {
+        "url": "https://www.domeantwerp.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online booking link and a menu PDF uploaded in October 2026 (\"MENU-BDD-NL-1026\")."
+      },
+      "Fiskebar": {
+        "url": "https://www.fiskebar.be/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Contact page publishes current seatings and holiday closures (24 and 25 December, 1 January); no year-dated content."
+      },
+      "Ciro's": {
+        "url": "https://www.ciros.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage publishes weekly hours and holiday closures (\"gesloten op 24 en 31 december\"); no year-dated content."
+      },
+      "Antwerp City Brewery (De Koninck)": {
+        "url": "https://www.dekoninck.be/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Lists a Winter Bar kickoff on 7 December and a comedy show on 17 December, with \"©2026\" footer; Sunday tastings \"Reservations are mandatory.\""
+      },
+      "The Bakery (Antwerp City Brewery)": {
+        "url": "https://www.dekoninck.be/en/crafts/the-bakery",
+        "sourceType": "operator's own site (De Koninck)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current brewery page lists the bakery's weekly hours and sourdough bread and pastries; the only dated item is a 2020 news post."
+      },
+      "Le Pain Quotidien (Dewael)": {
+        "url": "https://lepainquotidien.com/be/en/locations/Dewael/Leopold-de-Waelplaats-8",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Branch page lists dated holiday hours (\"24/12/2026: 07:00 to 16:00\", \"25/12/2026: Closed\")."
+      },
+      "Caffènation (Antwerp City, Mechelsesteenweg)": {
+        "url": "https://caffenation.be/pages/antwerpcitycenter",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current bar page publishes weekly hours; homepage carries 2026 posts (\"Geisha Coffee at Caffenation in 2026\")."
+      },
+      "Normo Coffee (Minderbroedersrui)": {
+        "url": "https://b2c.normocoffee.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current shop site publishes coffee bar hours; no year-dated content."
+      },
+      "Désirée de Lille (Schrijnwerkersstraat)": {
+        "url": "https://www.desiree.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Site lists the Antwerp tearoom with waffles, baked goods and breakfast, open every day; copyright 2025, no 2026-dated text."
+      },
+      "Philip's Biscuits (Korte Gasthuisstraat)": {
+        "url": "https://www.philipsbiscuits.be/pages/onze-winkels",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Shops page lists this branch with weekly hours; footer \"© Philip's Biscuits 2026\"."
+      },
+      "The Chocolate Line (Meir)": {
+        "url": "https://www.thechocolateline.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Year-end hours for 2026-2027 published (\"25/12/2026: GESLOTEN\")."
+      },
+      "SIPS": {
+        "url": "https://www.sips-cocktails.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Weekly hours published with \"© Have a sips, 2026\" footer; private events and reservations by contact."
+      }
+    }
+  },
   "Bergen, Norway": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-05",

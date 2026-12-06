@@ -1,0 +1,871 @@
+{
+  "city": "Antwerp, Belgium",
+  "checkedOn": "2026-12-05",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Cathedral of Our Lady",
+      "kind": "landmark",
+      "url": "https://www.dekathedraal.be/en/visit",
+      "sourceType": "operator's own site",
+      "address": "Groenplaats 21, 2000 Antwerp",
+      "operatingEvidence": "Visit page lists dated 2026 exceptions (\"Sunday, 20 December 2026: closed to tourism all day\") and admission of \"€12.00 per person\" for adults; homepage lists a 20 December 2026 Christmas concert.",
+      "hours": "Weekdays 10 am-5 pm; Saturday 10 am-3 pm; Sunday 1 pm-5 pm; open every day of the year \"except January 1\".",
+      "confidence": "high"
+    },
+    {
+      "name": "MAS (Museum aan de Stroom)",
+      "kind": "museum",
+      "url": "https://mas.be/en/page/how-when-get-here",
+      "sourceType": "official public operator (City of Antwerp museum)",
+      "address": "Hanzestedenplaats 1 | 2000 Antwerpen",
+      "operatingEvidence": "Homepage lists the exhibition \"We are here\" running to \"30.08.2027\" plus current displays such as \"City at war. Antwerp, 1940-1945\".",
+      "hours": "Galleries Tuesday to Sunday 10:00-17:00 (last access 16:00); closed Monday except Easter Monday and Whit Monday. Boulevard and panorama Tuesday to Sunday 9:30-22:00, until midnight from 1 April to 31 October. Closed 1 January, 1 May, 25 December.",
+      "confidence": "high"
+    },
+    {
+      "name": "KMSKA (Royal Museum of Fine Arts Antwerp)",
+      "kind": "museum",
+      "url": "https://kmska.be/en/opening-hours-and-tickets",
+      "sourceType": "operator's own site",
+      "address": "Leopold de Waelplaats 1, 2000 Antwerpen",
+      "operatingEvidence": "Homepage lists \"Philip Aguirre y Otegui\" from 3 October 2026 to 17 January 2027 and weekly KMSKA LATE on Thursdays; ticket page says \"Your visit can start every half hour.\"",
+      "hours": "Weekdays 10:00am-5:00pm; Thursday KMSKA LATE 10:00am-10:00pm (except summer and Christmas holidays); Saturday, Sunday and public holidays 10:00am-6:00pm; closed 25 December and 1 January.",
+      "confidence": "high"
+    },
+    {
+      "name": "Rubens House (Rubenshuis)",
+      "kind": "museum",
+      "url": "https://www.rubenshuis.be/en",
+      "sourceType": "official public operator (City of Antwerp museum)",
+      "address": "Hopland 13, 2000 Antwerpen",
+      "operatingEvidence": "Rubens Experience and garden shown as \"Open from 10 a.m. to 6 p.m.\"; the page notes \"The artist's residence is temporarily closed due to renovations\", reopening \"in phases\" with no date.",
+      "hours": "Rubens Experience and garden 10 a.m.-6 p.m. as shown on the homepage; library hours not published on the page read; residence closed.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Red Star Line Museum",
+      "kind": "museum",
+      "url": "https://www.redstarline.be/en",
+      "sourceType": "official public operator (City of Antwerp museum)",
+      "address": "Montevideostraat 3, 2000 Antwerp",
+      "operatingEvidence": "Temporary exhibition Between Languages runs \"Friday 20 November 2026 until Sunday 11 April 2027\".",
+      "hours": "\"Open Tuesday - Sunday: from 10 a.m. to 5 p.m.\"; closed Monday.",
+      "confidence": "high"
+    },
+    {
+      "name": "FOMU (FotoMuseum Antwerpen)",
+      "kind": "museum",
+      "url": "https://www.fomu.be/en",
+      "sourceType": "operator's own site",
+      "address": "Waalsekaai 47, 2000 Antwerp",
+      "operatingEvidence": "Current exhibitions include Families (20.03.2026 to 23.05.2027) and Graciela Iturbide's Eyes to Fly With (18.09.2026 to 17.01.2027).",
+      "hours": "\"Tuesday - Sunday 10 - 18 h\"; \"Monday Closed\".",
+      "confidence": "high"
+    },
+    {
+      "name": "M HKA",
+      "kind": "museum",
+      "url": "https://www.muhka.be/en/visit/practical/opening-hours/",
+      "sourceType": "operator's own site",
+      "address": "\"Leuvenstraat 32\" \"2000 Antwerp\" (from https://www.muhka.be/en/visit/practical/getting-there/)",
+      "operatingEvidence": "Homepage lists the exhibition \"Lee Bul: From 1998 to Now\" running 13 November 2026 to 7 March 2027.",
+      "hours": "Tuesday to Sunday \"11:00–18:00\"; Monday \"Closed\"; last Thursday of the month \"11:00–21:00\"; closed 1 January and 25 December.",
+      "confidence": "high"
+    },
+    {
+      "name": "DIVA (Museum for Diamonds, Jewellery and Silver)",
+      "kind": "museum",
+      "url": "https://divamuseum.be/",
+      "sourceType": "operator's own site",
+      "address": "Suikerrui 17-19 2000 Antwerpen",
+      "operatingEvidence": "\"Inspired by Queen Louise-Marie\" runs 9 October 2026 to 11 April 2027; \"In de Kijker: Anita Evenepoel\" runs 19 November 2026 to 23 March 2027.",
+      "hours": "not published on the page read",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum Mayer van den Bergh (at the Maagdenhuis)",
+      "kind": "museum",
+      "url": "https://www.museummayervandenbergh.be/en",
+      "sourceType": "official public operator (City of Antwerp museum)",
+      "address": "Lange Gasthuisstraat 33, 2000 Antwerp, Belgium",
+      "operatingEvidence": "Own building \"closed until 2030 for major restoration and expansion\"; exhibition \"Beloved. An intimate look at masterpieces\" runs at the Maagdenhuis from 20 June 2025 until 17 September 2028, 10:00-17:00.",
+      "hours": "Exhibition 10:00-17:00; weekly closing days not stated on the page read.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Middelheim Museum",
+      "kind": "park",
+      "url": "https://www.middelheimmuseum.be/en/content/plan-your-visit",
+      "sourceType": "official public operator (City of Antwerp museum)",
+      "address": "Middelheimlaan 61, 2020 Antwerp",
+      "operatingEvidence": "Current visit page publishes seasonal hours and says \"Admission to the Middelheim Museum is free.\"",
+      "hours": "April 10 AM-7 PM; May to August 10 AM-8 PM; September 10 AM-7 PM; October to March 10 AM-5 PM; closed Mondays except Easter Monday and Whit Monday; closed 1 January, 1 May, 25 December.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Antwerp Zoo",
+      "kind": "park",
+      "url": "https://www.zooantwerpen.be/en/contact/",
+      "sourceType": "operator's own site",
+      "address": "Koningin Astridplein 20-26 2018 Antwerp",
+      "operatingEvidence": "Homepage sells tickets (\"Buy your tickets online and walk straight in\") and shows today's hours; footer \"© 2026 Zoo Antwerpen\".",
+      "hours": "Weekly hours not published on the pages read (homepage showed \"Today 10:00 - 16:00\").",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sint-Pauluskerk (St Paul's Church)",
+      "kind": "landmark",
+      "url": "https://www.sintpaulusantwerpen.be/",
+      "sourceType": "operator's own site (parish)",
+      "address": "\"aan de Veemarkt in Antwerpen\"; vespers entrance \"corner of Veemarkt/Zwartzusterstraat\"",
+      "operatingEvidence": "Posts dated December 2026, including a sung Mass on 13 December 2026 and a New Year concert on Saturday 9 January 2027 at 15:00.",
+      "hours": "Regular visiting hours not published on the page read.",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Jane",
+      "kind": "meal",
+      "url": "https://www.thejaneantwerp.com/reservations",
+      "sourceType": "operator's own site",
+      "address": "Limastraat 5, 2000 Antwerp",
+      "operatingEvidence": "Reservations page lists closures \"20 Dec 2026 to 5 Jan 2027\" and says bookings open on the 1st of each month for the month three months ahead.",
+      "hours": "Wednesday evening through Saturday; lunch at 12:00 or 12:30, dinner at 19:00 or 19:30.",
+      "confidence": "high"
+    },
+    {
+      "name": "Zilte",
+      "kind": "meal",
+      "url": "https://www.zilte.be/reserveren",
+      "sourceType": "operator's own site",
+      "address": "Top floor of the MAS museum, Antwerp (no street address on the page; MAS is at Hanzestedenplaats 1)",
+      "operatingEvidence": "Closed \"Van maandag 28 december 2026 tot en met dinsdag 5 januari 2027\"; tables bookable up to 90 days ahead.",
+      "hours": "Lunch from 12:00 and dinner from 19:00, Monday to Friday; Friday evening eight-course menu only.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Dôme",
+      "kind": "meal",
+      "url": "https://www.domeantwerp.be/",
+      "sourceType": "operator's own site",
+      "address": "Grotehondstraat 2, 2018 Antwerp",
+      "operatingEvidence": "Online booking link and a menu PDF uploaded in October 2026 (\"MENU-BDD-NL-1026\").",
+      "hours": "Lunch 12:00-13:30; dinner 18:00-21:30; \"Gesloten op zondagavond.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Fiskebar",
+      "kind": "meal",
+      "url": "https://www.fiskebar.be/contact/",
+      "sourceType": "operator's own site",
+      "address": "Marnixplaats 11, 2000 Antwerpen",
+      "operatingEvidence": "Contact page publishes current seatings and holiday closures (24 and 25 December, 1 January); no year-dated content.",
+      "hours": "Monday, Wednesday-Friday lunch 12:00-14:30 and evening seatings 18:00-20:00 and from 20:30; Saturday and Sunday continuous from 12:00; \"Dinsdag gesloten\".",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ciro's",
+      "kind": "meal",
+      "url": "https://www.ciros.be/",
+      "sourceType": "operator's own site",
+      "address": "Amerikalei 6, 2000 Antwerpen",
+      "operatingEvidence": "Homepage publishes weekly hours and holiday closures (\"gesloten op 24 en 31 december\"); no year-dated content.",
+      "hours": "Monday and Tuesday closed; Wednesday, Thursday, Friday and Sunday 12:00-22:00; Saturday 17:00-22:00.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Antwerp City Brewery (De Koninck)",
+      "kind": "bar",
+      "url": "https://www.dekoninck.be/en",
+      "sourceType": "operator's own site",
+      "address": "Mechelsesteenweg 291, 2018 Antwerp",
+      "operatingEvidence": "Lists a Winter Bar kickoff on 7 December and a comedy show on 17 December, with \"©2026\" footer; Sunday tastings \"Reservations are mandatory.\"",
+      "hours": "Monday closed; tour Tuesday-Sunday 11:00-17:30; bar Tuesday-Wednesday 11:00-19:00, Thursday-Saturday 11:00-22:00, Sunday 11:00-20:00.",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Bakery (Antwerp City Brewery)",
+      "kind": "bakery",
+      "url": "https://www.dekoninck.be/en/crafts/the-bakery",
+      "sourceType": "operator's own site (De Koninck)",
+      "address": "Boomgaardstraat 1, 2018 Antwerpen",
+      "operatingEvidence": "Current brewery page lists the bakery's weekly hours and sourdough bread and pastries; the only dated item is a 2020 news post.",
+      "hours": "Monday closed; Tuesday-Friday 07:30-17:00; Saturday 07:30-15:30; Sunday 07:30-13:00.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Le Pain Quotidien (Dewael)",
+      "kind": "cafe",
+      "url": "https://lepainquotidien.com/be/en/locations/Dewael/Leopold-de-Waelplaats-8",
+      "sourceType": "operator's own site",
+      "address": "Leopold de Waelplaats 8, Antwerp",
+      "operatingEvidence": "Branch page lists dated holiday hours (\"24/12/2026: 07:00 to 16:00\", \"25/12/2026: Closed\").",
+      "hours": "Monday to Saturday 07:00-18:00; Sunday 08:00-18:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Caffènation (Antwerp City, Mechelsesteenweg)",
+      "kind": "cafe",
+      "url": "https://caffenation.be/pages/antwerpcitycenter",
+      "sourceType": "operator's own site",
+      "address": "Mechelsesteenweg 16 2000 Antwerp Belgium",
+      "operatingEvidence": "Current bar page publishes weekly hours; homepage carries 2026 posts (\"Geisha Coffee at Caffenation in 2026\").",
+      "hours": "Monday-Friday 8:00 AM-5:00 PM; Saturday 9:00 AM-5:00 PM; Sundays and holidays 10:00 AM-5:00 PM.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Normo Coffee (Minderbroedersrui)",
+      "kind": "cafe",
+      "url": "https://b2c.normocoffee.be/",
+      "sourceType": "operator's own site",
+      "address": "Minderbroedersrui 30, 2000 Antwerpen",
+      "operatingEvidence": "Current shop site publishes coffee bar hours; no year-dated content.",
+      "hours": "Weekdays and Saturday 08:30-17:00; \"Zondag en feestdagen gesloten.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Désirée de Lille (Schrijnwerkersstraat)",
+      "kind": "bakery",
+      "url": "https://www.desiree.be/",
+      "sourceType": "operator's own site",
+      "address": "Schrijnwerkersstraat 16, 2000 Antwerpen",
+      "operatingEvidence": "Site lists the Antwerp tearoom with waffles, baked goods and breakfast, open every day; copyright 2025, no 2026-dated text.",
+      "hours": "\"Weekdagen: 11u00 - 18u00, Zaterdag: 10u00 tot 19u00 & Zondag: 12u00 tot 18u00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Philip's Biscuits (Korte Gasthuisstraat)",
+      "kind": "bakery",
+      "url": "https://www.philipsbiscuits.be/pages/onze-winkels",
+      "sourceType": "operator's own site",
+      "address": "Korte Gasthuisstraat 39, Antwerpen",
+      "operatingEvidence": "Shops page lists this branch with weekly hours; footer \"© Philip's Biscuits 2026\".",
+      "hours": "\"Maandag-zaterdag: 10u tot 18u\", \"1e zondag van de maand: 12u tot 18u\", \"Feestdagen: gesloten\".",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Chocolate Line (Meir)",
+      "kind": "bakery",
+      "url": "https://www.thechocolateline.be/",
+      "sourceType": "operator's own site",
+      "address": "Meir 50, 2000 Antwerpen",
+      "operatingEvidence": "Year-end hours for 2026-2027 published (\"25/12/2026: GESLOTEN\").",
+      "hours": "Tuesday-Saturday 9:30-18:30; Sunday and Monday 10:30-18:30; open every day including public holidays except 25 December and 1 January this season.",
+      "confidence": "high"
+    },
+    {
+      "name": "SIPS",
+      "kind": "bar",
+      "url": "https://www.sips-cocktails.com/",
+      "sourceType": "operator's own site",
+      "address": "Gillisplaats 8, 2000 Antwerpen",
+      "operatingEvidence": "Weekly hours published with \"© Have a sips, 2026\" footer; private events and reservations by contact.",
+      "hours": "Monday and Thursday closed; Friday 17:00-01:00; Saturday 16:00-01:00; Sunday 15:00-20:00; Tuesday and Wednesday hours shown only for 10 and 11 November.",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "A local market in Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal from Belgium",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cooking or tasting experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market in Your main base in Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-focused walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature dinner from Belgium",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tasting or cooking experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided market walk in Your main base in Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-cost local meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free neighborhood wandering",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A casual cafe stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private food walk or cooking class",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for a day trip",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly market walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A local market in Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Antwerp market or cafe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided food walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class or tasting",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Belgium",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A local market in Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A local market in Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A local market in Antwerp and A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Belgium near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A local market in Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Antwerp",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Museum Plantin-Moretus",
+      "reason": "Address read (Vrijdagmarkt 22) but no current operating evidence: homepage says \"closed from 3 August to 4 December\" with no year, and no hours or dated exhibitions were readable on the pages fetched.",
+      "url": "https://www.museumplantinmoretus.be/en"
+    },
+    {
+      "name": "Het Pomphuis",
+      "reason": "Own site says it is \"closed from 1st of January for a minimum of five years\".",
+      "url": "https://www.hetpomphuis.be/"
+    },
+    {
+      "name": "De Groote Witte Arend",
+      "reason": "Domain now shows an unrelated blog (posts on leftovers and IPTV); no restaurant address or hours.",
+      "url": "https://www.degrootewittearend.be/"
+    },
+    {
+      "name": "Snijders&Rockoxhuis",
+      "reason": "Page read shows no address or hours, and the exhibition listed is undated.",
+      "url": "https://www.snijdersrockoxhuis.be/en"
+    },
+    {
+      "name": "Botanic Sanctuary Antwerp",
+      "reason": "Site returned HTTP 403 Forbidden; not bypassed.",
+      "url": "https://www.botanicantwerp.be/"
+    },
+    {
+      "name": "Vogelenmarkt",
+      "reason": "City of Antwerp page returned HTTP 403 Forbidden; not bypassed.",
+      "url": "https://www.antwerpen.be/info/vogelenmarkt"
+    },
+    {
+      "name": "Antwerp Central Station",
+      "reason": "NMBS/SNCB station page returned HTTP 403 Forbidden; not bypassed.",
+      "url": "https://www.belgiantrain.be/en/station-information/antwerp-central"
+    },
+    {
+      "name": "De Vagant",
+      "reason": "Connection refused by the site; not bypassed.",
+      "url": "https://www.devagant.be/"
+    },
+    {
+      "name": "The Dirty Rabbit",
+      "reason": "Site certificate has expired; not bypassed.",
+      "url": "https://www.thedirtyrabbit.be/"
+    },
+    {
+      "name": "Dogma Cocktails",
+      "reason": "No official site confirmed; the domain tried returned no readable content.",
+      "url": "https://www.dogmacocktails.com/"
+    },
+    {
+      "name": "BelRoy's Bijou",
+      "reason": "Domain tried does not resolve; no official site confirmed.",
+      "url": "https://www.belroysbijou.be/"
+    },
+    {
+      "name": "Frituur No.1",
+      "reason": "Domain tried does not resolve; no official site confirmed.",
+      "url": "https://www.frituurno1.be/"
+    },
+    {
+      "name": "Wolf food hall",
+      "reason": "Domain tried does not resolve; no official site confirmed.",
+      "url": "https://www.wolf-antwerpen.be/"
+    },
+    {
+      "name": "Sint-Carolus Borromeuskerk",
+      "reason": "Domain tried does not resolve; no official site confirmed.",
+      "url": "https://www.sintcarolusborromeus.be/"
+    },
+    {
+      "name": "Hotel FRANQ",
+      "reason": "Address read (Kipdorp 10-12) but the restaurant and bar are not named and no hours are published on the page read.",
+      "url": "https://www.hotelfranq.com/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Cathedral of Our Lady",
+        "MAS (Museum aan de Stroom)",
+        "KMSKA (Royal Museum of Fine Arts Antwerp)",
+        "Rubens House (Rubenshuis)"
+      ],
+      "bestFirstTimers": [
+        "Cathedral of Our Lady",
+        "MAS (Museum aan de Stroom)",
+        "Rubens House (Rubenshuis)",
+        "The Chocolate Line (Meir)"
+      ],
+      "bestRestaurants": [
+        "The Jane",
+        "Zilte",
+        "Dôme",
+        "Fiskebar"
+      ],
+      "bestBudget": [
+        "Middelheim Museum",
+        "Caffènation (Antwerp City, Mechelsesteenweg)",
+        "Philip's Biscuits (Korte Gasthuisstraat)",
+        "Le Pain Quotidien (Dewael)"
+      ],
+      "bestLuxury": [
+        "The Jane",
+        "Zilte",
+        "Dôme"
+      ],
+      "bestCouples": [
+        "Middelheim Museum",
+        "Zilte",
+        "SIPS",
+        "MAS (Museum aan de Stroom)"
+      ],
+      "bestKids": [
+        "Antwerp Zoo",
+        "Middelheim Museum",
+        "MAS (Museum aan de Stroom)",
+        "Désirée de Lille (Schrijnwerkersstraat)"
+      ],
+      "bestSolo": [
+        "FOMU (FotoMuseum Antwerpen)",
+        "M HKA",
+        "Red Star Line Museum",
+        "Normo Coffee (Minderbroedersrui)"
+      ],
+      "bestUnique": [
+        "Red Star Line Museum",
+        "DIVA (Museum for Diamonds, Jewellery and Silver)",
+        "Antwerp City Brewery (De Koninck)",
+        "Museum Mayer van den Bergh (at the Maagdenhuis)"
+      ],
+      "bestBreakfast": [
+        "Le Pain Quotidien (Dewael)",
+        "The Bakery (Antwerp City Brewery)",
+        "Caffènation (Antwerp City, Mechelsesteenweg)",
+        "Désirée de Lille (Schrijnwerkersstraat)"
+      ],
+      "bestLunch": [
+        "Fiskebar",
+        "Ciro's",
+        "Zilte",
+        "Le Pain Quotidien (Dewael)"
+      ],
+      "bestDinner": [
+        "Ciro's",
+        "Fiskebar",
+        "The Jane",
+        "Dôme"
+      ],
+      "bestCocktails": [
+        "SIPS",
+        "Antwerp City Brewery (De Koninck)"
+      ],
+      "bestBakeries": [
+        "The Bakery (Antwerp City Brewery)",
+        "Philip's Biscuits (Korte Gasthuisstraat)",
+        "Désirée de Lille (Schrijnwerkersstraat)",
+        "The Chocolate Line (Meir)"
+      ],
+      "bestCoffee": [
+        "Normo Coffee (Minderbroedersrui)",
+        "Caffènation (Antwerp City, Mechelsesteenweg)",
+        "Le Pain Quotidien (Dewael)",
+        "Désirée de Lille (Schrijnwerkersstraat)"
+      ]
+    },
+    "queries": {
+      "Cathedral of Our Lady": "Cathedral of Our Lady Groenplaats 21 Antwerp",
+      "MAS (Museum aan de Stroom)": "MAS Museum aan de Stroom Hanzestedenplaats 1 Antwerp",
+      "KMSKA (Royal Museum of Fine Arts Antwerp)": "KMSKA Leopold de Waelplaats 1 Antwerp",
+      "Rubens House (Rubenshuis)": "Rubenshuis Hopland 13 Antwerp",
+      "Red Star Line Museum": "Red Star Line Museum Montevideostraat 3 Antwerp",
+      "FOMU (FotoMuseum Antwerpen)": "FOMU Waalsekaai 47 Antwerp",
+      "M HKA": "M HKA Leuvenstraat 32 Antwerp",
+      "DIVA (Museum for Diamonds, Jewellery and Silver)": "DIVA Suikerrui 17 Antwerp",
+      "Museum Mayer van den Bergh (at the Maagdenhuis)": "Maagdenhuis Lange Gasthuisstraat 33 Antwerp",
+      "Middelheim Museum": "Middelheim Museum Middelheimlaan 61 Antwerp",
+      "Antwerp Zoo": "ZOO Antwerpen Koningin Astridplein 26 Antwerp",
+      "Sint-Pauluskerk (St Paul's Church)": "Sint-Pauluskerk Veemarkt Antwerp",
+      "The Jane": "The Jane Limastraat 5 Antwerp",
+      "Zilte": "Zilte MAS Hanzestedenplaats 1 Antwerp",
+      "Dôme": "Dôme Grotehondstraat 2 Antwerp",
+      "Fiskebar": "Fiskebar Marnixplaats 11 Antwerp",
+      "Ciro's": "Ciro's Amerikalei 6 Antwerp",
+      "Antwerp City Brewery (De Koninck)": "De Koninck Mechelsesteenweg 291 Antwerp",
+      "The Bakery (Antwerp City Brewery)": "The Bakery Boomgaardstraat 1 Antwerp",
+      "Le Pain Quotidien (Dewael)": "Le Pain Quotidien Leopold de Waelplaats 8 Antwerp",
+      "Caffènation (Antwerp City, Mechelsesteenweg)": "Caffenation Mechelsesteenweg 16 Antwerp",
+      "Normo Coffee (Minderbroedersrui)": "Normo Coffee Minderbroedersrui 30 Antwerp",
+      "Désirée de Lille (Schrijnwerkersstraat)": "Desiree de Lille Schrijnwerkersstraat 16 Antwerp",
+      "Philip's Biscuits (Korte Gasthuisstraat)": "Philip's Biscuits Korte Gasthuisstraat 39 Antwerp",
+      "The Chocolate Line (Meir)": "The Chocolate Line Meir 50 Antwerp",
+      "SIPS": "SIPS Gillisplaats 8 Antwerp"
+    },
+    "summary": "Cathedral, museums, a free sculpture park and the zoo, with breakfast spots, bakeries, dinners and bars checked against their own websites.",
+    "highlights": [
+      "Cathedral of Our Lady",
+      "MAS (Museum aan de Stroom)",
+      "KMSKA (Royal Museum of Fine Arts Antwerp)",
+      "Rubens House (Rubenshuis)"
+    ],
+    "tip": "Plan museum days around Mondays, when MAS galleries, the Red Star Line Museum, FOMU, M HKA and Middelheim Museum are closed, and reserve a timed KMSKA slot even if you hold a museum pass.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays for several museums",
+        "copy": "MAS galleries, the Red Star Line Museum, FOMU, M HKA and Middelheim Museum close on Mondays (MAS and Middelheim open on Easter Monday and Whit Monday). KMSKA publishes hours for every day of the week and closes on 25 December and 1 January, and the Cathedral of Our Lady is open every day except 1 January."
+      },
+      {
+        "label": "Tickets",
+        "value": "Timed slots at KMSKA",
+        "copy": "KMSKA visits start every half hour, and museum pass and A-card holders must also reserve a ticket. At the Cathedral of Our Lady adults pay €12, while under-18s and residents of the Province of Antwerp enter free."
+      },
+      {
+        "label": "Restaurant booking",
+        "value": "Book months ahead",
+        "copy": "The Jane opens bookings on the 1st of each month for the month three months ahead and serves Wednesday evening to Saturday. Zilte takes tables up to 90 days ahead, serves Monday to Friday only, and asks for allergies at least 24 hours in advance."
+      },
+      {
+        "label": "House rules",
+        "value": "Dogs, dress and age",
+        "copy": "Fiskebar does not allow dogs inside, though they are welcome on the terrace, and The Jane has no dress code but notes most guests choose casual chic. Antwerp City Brewery asks you to confirm legal drinking age, and its Sunday tastings require a reservation."
+      }
+    ],
+    "dek": "Book KMSKA's timed slot and any dinner at The Jane or Zilte first, then keep Mondays for the cathedral, the zoo and cafés rather than the museums that close that day.",
+    "intro": [
+      "This Antwerp guide uses only places whose own websites were read on 5 December 2026. On Groenplaats, the Cathedral of Our Lady opens 10 am to 5 pm on weekdays, 10 am to 3 pm on Saturday and 1 pm to 5 pm on Sunday, and closes only on 1 January; adults pay €12 and under-18s enter free. At Hopland 13, the Rubens House shows its Rubens Experience and garden from 10 a.m. to 6 p.m., but the artist's residence itself is temporarily closed for renovation, with reopening planned in phases and no date given.",
+      "On Hanzestedenplaats, the MAS galleries open Tuesday to Sunday, 10:00 to 17:00, while its boulevard and panorama run 9:30 to 22:00, and until midnight from 1 April to 31 October; the exhibition We are here runs until 30 August 2027. Nearby, the Red Star Line Museum (Tuesday to Sunday, 10 a.m. to 5 p.m.) shows Between Languages until 11 April 2027. On Leopold de Waelplaats, KMSKA asks every visitor, museum pass holders included, to reserve a timed slot, stays open until 10:00pm on Thursdays outside summer and Christmas holidays, and shows Philip Aguirre y Otegui until 17 January 2027.",
+      "For photography and contemporary art, FOMU on Waalsekaai (Tuesday to Sunday, 10 to 18 h) has Families until 23 May 2027, and M HKA shows Lee Bul: From 1998 to Now until 7 March 2027. DIVA on Suikerrui has jewellery inspired by Queen Louise-Marie until 11 April 2027. Museum Mayer van den Bergh is closed until 2030 for restoration, but you can see its exhibition Beloved at the Maagdenhuis until 17 September 2028. Middelheim Museum's sculpture park is free, welcomes picnics and closes on Mondays.",
+      "For food, The Jane on Limastraat serves Wednesday evening to Saturday and opens bookings three months ahead, while Zilte, on the top floor of the MAS, serves lunch and dinner Monday to Friday. Fiskebar on Marnixplaats closes on Tuesdays, Ciro's on Amerikalei on Mondays and Tuesdays, and Dôme on Grotehondstraat on Sunday evenings. Mornings can start at 07:30 at The Bakery on Boomgaardstraat (Tuesday to Sunday) or at 07:00 at Le Pain Quotidien opposite KMSKA, and SIPS on Gillisplaats pours cocktails from the afternoon on Friday to Sunday."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with the Cathedral of Our Lady, open every day except 1 January, and the MAS, whose galleries close on Mondays."
+      ],
+      [
+        "A slower morning",
+        "Le Pain Quotidien on Leopold de Waelplaats opens at 07:00 Monday to Saturday, ahead of KMSKA opposite at 10:00."
+      ],
+      [
+        "Before booking",
+        "Reserve a timed KMSKA slot even with a museum pass, and book The Jane early, since its reservations open on the 1st of each month for three months ahead."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several sites could not be read and were not bypassed: Botanic Sanctuary Antwerp, the City of Antwerp page for the Vogelenmarkt and the NMBS page for Antwerp Central Station (HTTP 403), De Vagant (connection refused) and The Dirty Rabbit (expired certificate); no readable official site was found for Dogma Cocktails, BelRoy's Bijou, Frituur No.1, Wolf or Sint-Carolus Borromeuskerk. Museum Plantin-Moretus was left out because its homepage shows an undated closure notice and no current hours. Some confirmed places are published only partially: Antwerp Zoo and DIVA show no weekly hours on the pages read, Zilte gives its location as the top floor of the MAS without a street address, Sint-Pauluskerk gives no regular visiting hours, the Rubens House library hours were not readable, and SIPS shows Tuesday and Wednesday hours only for specific dates. Fiskebar, Ciro's, Normo Coffee, Désirée de Lille and The Bakery publish current hours but no year-dated content.",
+  "injectionLikeText": []
+}

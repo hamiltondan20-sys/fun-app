@@ -16277,4 +16277,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Antwerp, Belgium: source review of 2026-12-05 (docs/content-research/antwerp-2026-12-05.md).
+  {
+    const cityKey = "Antwerp, Belgium";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Cathedral of Our Lady","MAS (Museum aan de Stroom)","KMSKA (Royal Museum of Fine Arts Antwerp)","Rubens House (Rubenshuis)"],
+      bestFirstTimers: ["Cathedral of Our Lady","MAS (Museum aan de Stroom)","Rubens House (Rubenshuis)","The Chocolate Line (Meir)"],
+      bestRestaurants: ["The Jane","Zilte","Dôme","Fiskebar"],
+      bestBudget: ["Middelheim Museum","Caffènation (Antwerp City, Mechelsesteenweg)","Philip's Biscuits (Korte Gasthuisstraat)","Le Pain Quotidien (Dewael)"],
+      bestLuxury: ["The Jane","Zilte","Dôme"],
+      bestCouples: ["Middelheim Museum","Zilte","SIPS","MAS (Museum aan de Stroom)"],
+      bestKids: ["Antwerp Zoo","Middelheim Museum","MAS (Museum aan de Stroom)","Désirée de Lille (Schrijnwerkersstraat)"],
+      bestSolo: ["FOMU (FotoMuseum Antwerpen)","M HKA","Red Star Line Museum","Normo Coffee (Minderbroedersrui)"],
+      bestUnique: ["Red Star Line Museum","DIVA (Museum for Diamonds, Jewellery and Silver)","Antwerp City Brewery (De Koninck)","Museum Mayer van den Bergh (at the Maagdenhuis)"],
+      bestBreakfast: ["Le Pain Quotidien (Dewael)","The Bakery (Antwerp City Brewery)","Caffènation (Antwerp City, Mechelsesteenweg)","Désirée de Lille (Schrijnwerkersstraat)"],
+      bestLunch: ["Fiskebar","Ciro's","Zilte","Le Pain Quotidien (Dewael)"],
+      bestDinner: ["Ciro's","Fiskebar","The Jane","Dôme"],
+      bestCocktails: ["SIPS","Antwerp City Brewery (De Koninck)"],
+      bestBakeries: ["The Bakery (Antwerp City Brewery)","Philip's Biscuits (Korte Gasthuisstraat)","Désirée de Lille (Schrijnwerkersstraat)","The Chocolate Line (Meir)"],
+      bestCoffee: ["Normo Coffee (Minderbroedersrui)","Caffènation (Antwerp City, Mechelsesteenweg)","Le Pain Quotidien (Dewael)","Désirée de Lille (Schrijnwerkersstraat)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Cathedral of Our Lady": "Cathedral of Our Lady Groenplaats 21 Antwerp",
+      "MAS (Museum aan de Stroom)": "MAS Museum aan de Stroom Hanzestedenplaats 1 Antwerp",
+      "KMSKA (Royal Museum of Fine Arts Antwerp)": "KMSKA Leopold de Waelplaats 1 Antwerp",
+      "Rubens House (Rubenshuis)": "Rubenshuis Hopland 13 Antwerp",
+      "The Chocolate Line (Meir)": "The Chocolate Line Meir 50 Antwerp",
+      "The Jane": "The Jane Limastraat 5 Antwerp",
+      "Zilte": "Zilte MAS Hanzestedenplaats 1 Antwerp",
+      "Dôme": "Dôme Grotehondstraat 2 Antwerp",
+      "Fiskebar": "Fiskebar Marnixplaats 11 Antwerp",
+      "Middelheim Museum": "Middelheim Museum Middelheimlaan 61 Antwerp",
+      "Caffènation (Antwerp City, Mechelsesteenweg)": "Caffenation Mechelsesteenweg 16 Antwerp",
+      "Philip's Biscuits (Korte Gasthuisstraat)": "Philip's Biscuits Korte Gasthuisstraat 39 Antwerp",
+      "Le Pain Quotidien (Dewael)": "Le Pain Quotidien Leopold de Waelplaats 8 Antwerp",
+      "SIPS": "SIPS Gillisplaats 8 Antwerp",
+      "Antwerp Zoo": "ZOO Antwerpen Koningin Astridplein 26 Antwerp",
+      "Désirée de Lille (Schrijnwerkersstraat)": "Desiree de Lille Schrijnwerkersstraat 16 Antwerp",
+      "FOMU (FotoMuseum Antwerpen)": "FOMU Waalsekaai 47 Antwerp",
+      "M HKA": "M HKA Leuvenstraat 32 Antwerp",
+      "Red Star Line Museum": "Red Star Line Museum Montevideostraat 3 Antwerp",
+      "Normo Coffee (Minderbroedersrui)": "Normo Coffee Minderbroedersrui 30 Antwerp",
+      "DIVA (Museum for Diamonds, Jewellery and Silver)": "DIVA Suikerrui 17 Antwerp",
+      "Antwerp City Brewery (De Koninck)": "De Koninck Mechelsesteenweg 291 Antwerp",
+      "Museum Mayer van den Bergh (at the Maagdenhuis)": "Maagdenhuis Lange Gasthuisstraat 33 Antwerp",
+      "The Bakery (Antwerp City Brewery)": "The Bakery Boomgaardstraat 1 Antwerp",
+      "Ciro's": "Ciro's Amerikalei 6 Antwerp"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Antwerp" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Cathedral, museums, a free sculpture park and the zoo, with breakfast spots, bakeries, dinners and bars checked against their own websites.";
+    cityGuide.highlights = ["Cathedral of Our Lady","MAS (Museum aan de Stroom)","KMSKA (Royal Museum of Fine Arts Antwerp)","Rubens House (Rubenshuis)"];
+    cityGuide.tip = "Plan museum days around Mondays, when MAS galleries, the Red Star Line Museum, FOMU, M HKA and Middelheim Museum are closed, and reserve a timed KMSKA slot even if you hold a museum pass.";
+    data.destinationFacts[cityKey] = "Plan museum days around Mondays, when MAS galleries, the Red Star Line Museum, FOMU, M HKA and Middelheim Museum are closed, and reserve a timed KMSKA slot even if you hold a museum pass.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Cathedral, museums, a free sculpture park and the zoo, with breakfast spots, bakeries, dinners and bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays for several museums",
+        "copy": "MAS galleries, the Red Star Line Museum, FOMU, M HKA and Middelheim Museum close on Mondays (MAS and Middelheim open on Easter Monday and Whit Monday). KMSKA publishes hours for every day of the week and closes on 25 December and 1 January, and the Cathedral of Our Lady is open every day except 1 January."
+      },
+      {
+        "label": "Tickets",
+        "value": "Timed slots at KMSKA",
+        "copy": "KMSKA visits start every half hour, and museum pass and A-card holders must also reserve a ticket. At the Cathedral of Our Lady adults pay €12, while under-18s and residents of the Province of Antwerp enter free."
+      },
+      {
+        "label": "Restaurant booking",
+        "value": "Book months ahead",
+        "copy": "The Jane opens bookings on the 1st of each month for the month three months ahead and serves Wednesday evening to Saturday. Zilte takes tables up to 90 days ahead, serves Monday to Friday only, and asks for allergies at least 24 hours in advance."
+      },
+      {
+        "label": "House rules",
+        "value": "Dogs, dress and age",
+        "copy": "Fiskebar does not allow dogs inside, though they are welcome on the terrace, and The Jane has no dress code but notes most guests choose casual chic. Antwerp City Brewery asks you to confirm legal drinking age, and its Sunday tastings require a reservation."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book KMSKA's timed slot and any dinner at The Jane or Zilte first, then keep Mondays for the cathedral, the zoo and cafés rather than the museums that close that day.",
+      intro: [
+        "This Antwerp guide uses only places whose own websites were read on 5 December 2026. On Groenplaats, the Cathedral of Our Lady opens 10 am to 5 pm on weekdays, 10 am to 3 pm on Saturday and 1 pm to 5 pm on Sunday, and closes only on 1 January; adults pay €12 and under-18s enter free. At Hopland 13, the Rubens House shows its Rubens Experience and garden from 10 a.m. to 6 p.m., but the artist's residence itself is temporarily closed for renovation, with reopening planned in phases and no date given.",
+        "On Hanzestedenplaats, the MAS galleries open Tuesday to Sunday, 10:00 to 17:00, while its boulevard and panorama run 9:30 to 22:00, and until midnight from 1 April to 31 October; the exhibition We are here runs until 30 August 2027. Nearby, the Red Star Line Museum (Tuesday to Sunday, 10 a.m. to 5 p.m.) shows Between Languages until 11 April 2027. On Leopold de Waelplaats, KMSKA asks every visitor, museum pass holders included, to reserve a timed slot, stays open until 10:00pm on Thursdays outside summer and Christmas holidays, and shows Philip Aguirre y Otegui until 17 January 2027.",
+        "For photography and contemporary art, FOMU on Waalsekaai (Tuesday to Sunday, 10 to 18 h) has Families until 23 May 2027, and M HKA shows Lee Bul: From 1998 to Now until 7 March 2027. DIVA on Suikerrui has jewellery inspired by Queen Louise-Marie until 11 April 2027. Museum Mayer van den Bergh is closed until 2030 for restoration, but you can see its exhibition Beloved at the Maagdenhuis until 17 September 2028. Middelheim Museum's sculpture park is free, welcomes picnics and closes on Mondays.",
+        "For food, The Jane on Limastraat serves Wednesday evening to Saturday and opens bookings three months ahead, while Zilte, on the top floor of the MAS, serves lunch and dinner Monday to Friday. Fiskebar on Marnixplaats closes on Tuesdays, Ciro's on Amerikalei on Mondays and Tuesdays, and Dôme on Grotehondstraat on Sunday evenings. Mornings can start at 07:30 at The Bakery on Boomgaardstraat (Tuesday to Sunday) or at 07:00 at Le Pain Quotidien opposite KMSKA, and SIPS on Gillisplaats pours cocktails from the afternoon on Friday to Sunday."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with the Cathedral of Our Lady, open every day except 1 January, and the MAS, whose galleries close on Mondays."
+        ],
+        [
+          "A slower morning",
+          "Le Pain Quotidien on Leopold de Waelplaats opens at 07:00 Monday to Saturday, ahead of KMSKA opposite at 10:00."
+        ],
+        [
+          "Before booking",
+          "Reserve a timed KMSKA slot even with a museum pass, and book The Jane early, since its reservations open on the 1st of each month for three months ahead."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
