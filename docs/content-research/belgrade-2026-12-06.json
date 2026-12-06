@@ -1,0 +1,941 @@
+{
+  "city": "Belgrade, Serbia",
+  "checkedOn": "2026-12-06",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Belgrade Fortress (Kalemegdan)",
+      "kind": "landmark",
+      "url": "https://www.beogradskatvrdjava.co.rs/%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%98%D0%B5/",
+      "sourceType": "official public operator (JP Beogradska tvrđava)",
+      "address": "Facilities in the Upper Town (\"Римски бунар\", \"Сахат кула\", \"Војни бункер\") and Lower Town (\"Велики барутни магацин\"); Nebojša Tower on \"Bulevar Vojvode Bojovića\"; operator office \"Теразије 3 / V, 11000 Београд\"",
+      "operatingEvidence": "Visitor page gives winter hours \"У периоду од 15. октобра до 15. априла\" of 10:00-17:00 (last entry 16:30); homepage lists a Sahat Kapija gallery exhibition dated \"30. новембар 2026.\" Roman Well, Military Bunker, Big Gunpowder Magazine and Casemates must be booked at least 24 hours ahead.",
+      "hours": "Winter (15 October to 15 April): 10:00-17:00, last entry 16:30; Roman Well, Clock Tower, Bunker, Casemates, Big Gunpowder Magazine Tuesday-Sunday, closed Mondays; Nebojša Tower Wednesday-Sunday, closed Mondays and Tuesdays",
+      "confidence": "high"
+    },
+    {
+      "name": "National Museum of Serbia",
+      "kind": "museum",
+      "url": "https://www.narodnimuzej.rs/posetite-nas/",
+      "sourceType": "operator's own site (national museum)",
+      "address": "\"Трг Републике 1а\", Стари Град, 11000 Београд",
+      "operatingEvidence": "Homepage announces the exhibition \"Doba vere\" (Age of Faith) opening Thursday 3 December 2026 at 18:00, and a 05.12.2026 notice on a Đorđe Krstić exhibition. Visit page lists tickets and free Sunday entry to the permanent collection.",
+      "hours": "Tuesday, Wednesday, Friday, Sunday 10:00-18:00; Thursday and Saturday 12:00-20:00; closed Mondays",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum of Vuk and Dositej",
+      "kind": "museum",
+      "url": "https://www.narodnimuzej.rs/posetite-nas/",
+      "sourceType": "official public operator (National Museum of Serbia)",
+      "address": "\"Господар Јевремова 21\", Стари град, 11000 Београд",
+      "operatingEvidence": "Listed on the National Museum's current visit page with hours and a 200 RSD individual ticket; no closure notice.",
+      "hours": "Tuesday, Wednesday, Friday, Sunday 10:00-18:00; Thursday and Saturday 12:00-20:00; closed Mondays",
+      "confidence": "medium"
+    },
+    {
+      "name": "Museum of Contemporary Art Belgrade",
+      "kind": "museum",
+      "url": "https://www.msub.org.rs/",
+      "sourceType": "operator's own site",
+      "address": "\"Ušće 10, blok 15, 11070 Beograd\"",
+      "operatingEvidence": "Homepage lists 2026 exhibitions including \"Vremenske bombe\" dated 30.10.2026 and \"Predrag Nešković: Zemlja – vazduh\" dated 14.10.2026.",
+      "hours": "\"od 11:00 do 19:00\"; Thursday and Saturday \"od 12:00 do 20:00\"; \"Utorkom zatvoreno\" (closed Tuesdays)",
+      "confidence": "high"
+    },
+    {
+      "name": "Nikola Tesla Museum",
+      "kind": "museum",
+      "url": "https://tesla-museum.org/poseta/planirajte-posetu/",
+      "sourceType": "operator's own site",
+      "address": "\"Крунска 51, 11111 Београд\"",
+      "operatingEvidence": "Plan-your-visit page shows a tour schedule for 7 December with hourly English tours 11:00-17:00; homepage has notices dated 03.12.2026 and 01.12.2026. Tickets are cash in dinars only.",
+      "hours": "Monday 10:00-18:00; Tuesday-Sunday 10:00-20:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum of Yugoslavia",
+      "kind": "museum",
+      "url": "https://muzej-jugoslavije.org/posetite-nas/",
+      "sourceType": "operator's own site",
+      "address": "\"Mihaila Mike Jankovića 6, 11040 Beograd, Srbija\"",
+      "operatingEvidence": "Visit page lists 2026 holiday closures (Good Friday 10.4.2026, Easter 12-13.4.2026); homepage lists the exhibition \"Čitaj i deli dalje\" running September 2026 to March 2027. Homepage status line also read \"Muzej je trenutno zatvoren\" alongside today's hours 10:00-18:00.",
+      "hours": "\"Utorak - Nedelja 10:00-18:00\"; closed Mondays and 1 January, 7 January",
+      "confidence": "medium"
+    },
+    {
+      "name": "Museum of Applied Art",
+      "kind": "museum",
+      "url": "https://www.mpu.rs/",
+      "sourceType": "operator's own site",
+      "address": "\"Вука Караџића 18, Београд\"",
+      "operatingEvidence": "Homepage announces \"METANOIA\" by Nemanja Maraš opening 3 December 2026 at 18:00; the permanent exhibition is unavailable while a new display is prepared.",
+      "hours": "Monday-Saturday 11:00-20:00; \"НЕДЕЉА: Музеј не ради за посетиоце\" (closed Sundays)",
+      "confidence": "high"
+    },
+    {
+      "name": "Ethnographic Museum",
+      "kind": "museum",
+      "url": "https://etnografskimuzej.rs/",
+      "sourceType": "operator's own site",
+      "address": "\"Studentski trg 13, Belgrade\"",
+      "operatingEvidence": "Homepage lists current exhibitions \"Српске свадбе пре 125 година\" and \"Трагови\", plus permanent displays; no closure notice. No 2026 dates shown.",
+      "hours": "10:00-20:00 Thursday to Tuesday; closed Wednesdays",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zepter Museum",
+      "kind": "museum",
+      "url": "https://zeptermuzej.rs/",
+      "sourceType": "operator's own site",
+      "address": "\"Knez Mihailova 42, 11000 Beograd, Srbija\"",
+      "operatingEvidence": "Homepage post on Milan Stašević's exhibition \"Iza vidljivog\" dated 20.11.2026.",
+      "hours": "Tuesday-Friday 12-20h; Saturday-Sunday 10-20h; Monday not listed",
+      "confidence": "high"
+    },
+    {
+      "name": "National Theatre in Belgrade",
+      "kind": "landmark",
+      "url": "https://www.narodnopozoriste.rs/",
+      "sourceType": "operator's own site",
+      "address": "\"Француска 3 · 11000 Београд · Србија\"",
+      "operatingEvidence": "Repertoire runs from 7 December 2026 to 16 January 2027, including \"Крцко Орашчић\" (The Nutcracker) on the Main Stage on several December 2026 dates.",
+      "hours": "Box office hours not published; box office phone \"011 2620-946\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Avala Tower",
+      "kind": "scenic",
+      "url": "https://www.avalskitoranj.rs/",
+      "sourceType": "operator's own site (Emisiona tehnika i veze d.o.o.)",
+      "address": "\"Avalski put BB 11223 Beli Potok, Beograd, Srbija\"",
+      "operatingEvidence": "Site publishes winter hours for 1 November to 31 March and daily ticket prices (adult 400 dinars); an event listed for Saturday 26 December, year not stated. Viewing platform closes temporarily in extremely strong wind.",
+      "hours": "Winter (1 November to 31 March): 9:00-18:00, as listed on the site (page undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ada Ciganlija",
+      "kind": "park",
+      "url": "https://www.adaciganlija.rs/",
+      "sourceType": "official public operator (JP Ada Ciganlija)",
+      "address": "\"Ada Ciganlija 2, 11000 Belgrade\"",
+      "operatingEvidence": "Public enterprise news dated 10 October 2026 (panoramic balloon) and 19 September 2026 (Belgrade Business Run&Walk).",
+      "hours": "Park hours not published; office weekdays 07:30-15:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Kalenić Market",
+      "kind": "market",
+      "url": "https://www.bgpijace.rs/?cat=66",
+      "sourceType": "official public operator (JKP Beogradske pijace)",
+      "address": "\"Максима Горког 2Б\", Врачар",
+      "operatingEvidence": "Listed among the city company's markets as a green market; working-hours page gives \"Током целе седмице: од 06 до 19 часова\". No dated content.",
+      "hours": "Green markets: every day 06:00-19:00 (operator page, undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zeleni Venac Market",
+      "kind": "market",
+      "url": "https://www.bgpijace.rs/?cat=66",
+      "sourceType": "official public operator (JKP Beogradske pijace)",
+      "address": "\"Зелени венац 2\", Савски венац",
+      "operatingEvidence": "Listed among the city company's markets as a green market, with its own garage (\"Пијаца Зелени венац: од 06 до 21 час\"). No dated content.",
+      "hours": "Green markets: every day 06:00-19:00 (operator page, undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zemun Market",
+      "kind": "market",
+      "url": "https://www.bgpijace.rs/?cat=66",
+      "sourceType": "official public operator (JKP Beogradske pijace)",
+      "address": "\"Масариков трг 17\", Земун",
+      "operatingEvidence": "Listed among the city company's markets as a green market. No dated content.",
+      "hours": "Green markets: every day 06:00-19:00 (operator page, undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hotel Moskva Pastry Shop",
+      "kind": "bakery",
+      "url": "https://www.hotelmoskva.rs/en/pastry-moskva/",
+      "sourceType": "operator's own site (Hotel Moskva)",
+      "address": "\"Balkanska 1, 11000 Beograd\"",
+      "operatingEvidence": "Hotel site presents \"Moskva Schnitte & Cafe & Pastry Shop\" and describes the Moskva Schnitt as \"a refreshing fruit cake\" with almonds, cherries and pineapple. No dated content.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Restaurant Tchaikovsky (Hotel Moskva)",
+      "kind": "meal",
+      "url": "https://www.hotelmoskva.rs/en/restoran-en-us/",
+      "sourceType": "operator's own site (Hotel Moskva)",
+      "address": "\"Balkanska 1, 11000 Beograd\"",
+      "operatingEvidence": "Online table booking link, restaurant phone and email, and linked lunch, dinner, wine and breakfast menus; daily menu of traditional Serbian cuisine.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Šaran",
+      "kind": "meal",
+      "url": "https://www.saran.co.rs/",
+      "sourceType": "operator's own site",
+      "address": "\"Kej Oslobođenja 53, Zemun, 11000 Beograd, Srbija\"",
+      "operatingEvidence": "News item \"Dani Istre 2026\" dated 2 February 2026; river-fish menu and reservations by phone and email.",
+      "hours": "Monday closed (\"ponedeljkom ne radimo\"); Tuesday-Wednesday 15:00-00:00; Thursday-Sunday 13:00-01:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Dva jelena",
+      "kind": "meal",
+      "url": "https://www.dvajelena.rs/",
+      "sourceType": "operator's own site",
+      "address": "\"Skadarska 32\", \"11 000 Beograd, Srbija\"",
+      "operatingEvidence": "Links a 2026 menu PDF and online table booking; footer \"@2026\".",
+      "hours": "\"Ponedeljak - Nedelja\" 10:00-01:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Frans",
+      "kind": "meal",
+      "url": "https://www.frans.rs/",
+      "sourceType": "operator's own site",
+      "address": "\"Bulevar oslobođenja 18G, 11115 Beograd\"",
+      "operatingEvidence": "Online reservations page, food, dessert and drinks menus; footer \"Copyright © 2026\"; history since 1982.",
+      "hours": "\"Pon - Sub | Mon - Sat | 9h - 00h\"; Sunday not listed",
+      "confidence": "high"
+    },
+    {
+      "name": "Homa (Central)",
+      "kind": "meal",
+      "url": "https://www.homa.rs/",
+      "sourceType": "operator's own site",
+      "address": "\"Žorža Klemensoa 19 (entrance from Senjanina Ive)\", Belgrade",
+      "operatingEvidence": "Hours and contacts for each location; footer \"© 2026 HOMA\" and 2026 image uploads.",
+      "hours": "\"09:00 - 00:00\", kitchen until 22:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Kafeterija (Magazin 1907)",
+      "kind": "cafe",
+      "url": "https://www.kafeterija.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Kralja Petra 16\"",
+      "operatingEvidence": "Live location list showed Magazin 1907 \"Open until 23:00\" among 48 Belgrade locations.",
+      "hours": "Weekly hours not published; status line read open until 23:00 on the day checked",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pržionica",
+      "kind": "cafe",
+      "url": "https://www.przionica.rs/",
+      "sourceType": "operator's own site",
+      "address": "\"Добрачина 59Б, Београд\"",
+      "operatingEvidence": "Site lists the Dobračina address and weekly hours; footer \"Copyright © 2025\", no 2026 content.",
+      "hours": "Monday-Friday 08:00-18:00; Saturday-Sunday 09:00-18:00 (site dated 2025)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ruski car",
+      "kind": "cafe",
+      "url": "https://www.ruskicar.rs/",
+      "sourceType": "operator's own site",
+      "address": "\"Obilićev venac 29\", on the corner with Knez Mihailova",
+      "operatingEvidence": "Site lists hours and a menu with breakfast, pasta, grill and pizza; latest dated posts 07/07/2024.",
+      "hours": "Monday-Sunday 08:00-00:00 (site last dated 2024)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hleb i kifle (Knez Mihailova 34)",
+      "kind": "bakery",
+      "url": "https://www.hlebikifle.rs/lokacije/",
+      "sourceType": "operator's own site",
+      "address": "\"Кнез Михаилова 34\"",
+      "operatingEvidence": "Locations page lists the branch with hours; homepage promotions dated 01.12.2026 (December cake discount, seeded sourdough bread).",
+      "hours": "08:00-20:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Mama Shelter Belgrade",
+      "kind": "bar",
+      "url": "https://mamashelter.com/belgrade/",
+      "sourceType": "operator's own site",
+      "address": "\"Kneza Mihaila 54A 11000, Belgrade\" (4th floor; garage entrance Uzun Mirkova 11)",
+      "operatingEvidence": "Event listings from 06/12/2026 to 31/12/2026 including a brunch series and live music nights.",
+      "hours": "Restaurant 06:30-01:00 seven days (FAQ); drinks 07:00-00:00; lunch/dinner 12:00-23:00; Sunday brunch 12:00-17:00",
+      "confidence": "high"
+    },
+    {
+      "name": "The Lobby Bar (Square Nine)",
+      "kind": "bar",
+      "url": "https://squarenine.rs/restaurants-and-bars/",
+      "sourceType": "operator's own site (Square Nine hotel)",
+      "address": "\"STUDENTSKI TRG 9, BELGRADE 11000, SERBIA\" (hotel contact page)",
+      "operatingEvidence": "Restaurants and bars page lists the bar's hours and a table-booking link. No 2026-dated content.",
+      "hours": "Daily 8:00-00:00; weekends until 00:30",
+      "confidence": "medium"
+    },
+    {
+      "name": "EBISU (Square Nine)",
+      "kind": "bar",
+      "url": "https://squarenine.rs/restaurants-and-bars/",
+      "sourceType": "operator's own site (Square Nine hotel)",
+      "address": "\"STUDENTSKI TRG 9, BELGRADE 11000, SERBIA\" (hotel contact page)",
+      "operatingEvidence": "Rooftop restaurant and bar with published hours and a \"BOOK A TABLE\" link.",
+      "hours": "18:00-01:00, kitchen closes 23:00; closed Mondays and Tuesdays",
+      "confidence": "medium"
+    },
+    {
+      "name": "Beefbar (Square Nine)",
+      "kind": "meal",
+      "url": "https://squarenine.rs/restaurants-and-bars/",
+      "sourceType": "operator's own site (Square Nine hotel)",
+      "address": "\"STUDENTSKI TRG 9, BELGRADE 11000, SERBIA\" (hotel contact page)",
+      "operatingEvidence": "Published lunch and dinner hours and a table-booking link.",
+      "hours": "Monday-Sunday lunch 13:00-16:00, dinner 19:00-00:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Twenty Two (Metropol Palace)",
+      "kind": "bar",
+      "url": "https://www.metropolpalace.com/",
+      "sourceType": "operator's own site (Metropol Palace hotel)",
+      "address": "\"Bulevar kralja Aleksandra 69, Beograd\"",
+      "operatingEvidence": "Rooftop restaurant: \"Visit us every day for lunch, cocktail or dinner\"; reservation call to action; footer \"COPYRIGHT © 2026\".",
+      "hours": "not published (open every day per site)",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Temple of Saint Sava",
+      "reason": "Official site shows no current content (latest notice dated 2 January 2007) and no address or visiting hours",
+      "url": "https://www.hramsvetogsave.com/"
+    },
+    {
+      "name": "Belgrade City Museum",
+      "reason": "Fetch failed: certificate has expired; not bypassed",
+      "url": "https://www.mgb.org.rs/"
+    },
+    {
+      "name": "Military Museum",
+      "reason": "Fetch failed: connection reset (ECONNRESET)",
+      "url": "https://www.muzej.mod.gov.rs/"
+    },
+    {
+      "name": "Botanical Garden Jevremovac",
+      "reason": "Fetch failed: certificate error (unable to verify the first certificate); not bypassed",
+      "url": "https://jevremovac.bio.bg.ac.rs/"
+    },
+    {
+      "name": "Belgrade Zoo",
+      "reason": "Fetch failed: self-signed certificate in chain; not bypassed",
+      "url": "https://www.zoovrt.rs/"
+    },
+    {
+      "name": "Lapidarium (Big Gunpowder Magazine, National Museum)",
+      "reason": "Operator's season is 1 April to 1 November, which excludes December; counted as closed",
+      "url": "https://www.narodnimuzej.rs/posetite-nas/"
+    },
+    {
+      "name": "Gallery of Frescoes",
+      "reason": "National Museum's visit page says it is currently closed to visitors, no reopening date",
+      "url": "https://www.narodnimuzej.rs/posetite-nas/"
+    },
+    {
+      "name": "Tri šešira",
+      "reason": "No street number on official site and no 2026 content (latest dated entry 2025)",
+      "url": "https://www.trisesira.rs/"
+    },
+    {
+      "name": "Bar Central",
+      "reason": "Fetch failed: DNS lookup failure (EAI_AGAIN) on repeated attempts",
+      "url": "https://www.barcentral.rs/"
+    },
+    {
+      "name": "Lorenzo & Kakalamba",
+      "reason": "No official site could be reached (domain not found)",
+      "url": "https://www.lorenzoikakalamba.rs/"
+    },
+    {
+      "name": "Little Bay",
+      "reason": "Site redirects to a bot-check page (check.kabi.si); not bypassed",
+      "url": "https://www.littlebay.rs/"
+    },
+    {
+      "name": "Rakia Bar",
+      "reason": "Site redirects to a non-https shop page; no bar address read",
+      "url": "https://www.rakiabar.com/"
+    },
+    {
+      "name": "Smokvica",
+      "reason": "Official site gives no street addresses for its restaurants",
+      "url": "https://www.smokvica.rs/"
+    },
+    {
+      "name": "Mala fabrika ukusa",
+      "reason": "Fetch failed: DNS lookup failure (EAI_AGAIN)",
+      "url": "https://www.mfu.rs/"
+    },
+    {
+      "name": "Salon 5",
+      "reason": "Fetch failed: DNS lookup failure (EAI_AGAIN)",
+      "url": "https://www.salon5.rs/"
+    },
+    {
+      "name": "Bistro Grad",
+      "reason": "Official site returned a 'nothing found' page; no address or hours",
+      "url": "https://www.bistrograd.rs/"
+    },
+    {
+      "name": "Saint Ten hotel restaurant",
+      "reason": "Official site gives no address or restaurant hours",
+      "url": "https://www.saintten.com/"
+    },
+    {
+      "name": "Manufaktura",
+      "reason": "Domain checked belongs to a software company, not the restaurant; official restaurant site not found",
+      "url": "https://www.manufaktura.rs/"
+    },
+    {
+      "name": "Ambar",
+      "reason": "Site checked lists only US locations; no Belgrade branch found",
+      "url": "https://www.ambarrestaurant.com/"
+    },
+    {
+      "name": "A neighborhood walk in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Belgrade waterfront, park, or main viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or cultural stop in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects Serbia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between A neighborhood walk in Belgrade and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost walk through Your main base in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public park or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around A neighborhood walk in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for A neighborhood walk in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local driver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at A neighborhood walk in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A neighborhood walk in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Belgrade cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Serbia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A neighborhood walk in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A neighborhood walk in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A neighborhood walk in Belgrade and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Serbia near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A neighborhood walk in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Belgrade",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Belgrade Fortress (Kalemegdan)",
+        "National Museum of Serbia",
+        "Museum of Yugoslavia",
+        "Nikola Tesla Museum"
+      ],
+      "bestFirstTimers": [
+        "Belgrade Fortress (Kalemegdan)",
+        "National Museum of Serbia",
+        "Nikola Tesla Museum",
+        "Zeleni Venac Market"
+      ],
+      "bestRestaurants": [
+        "Dva jelena",
+        "Šaran",
+        "Frans",
+        "Restaurant Tchaikovsky (Hotel Moskva)"
+      ],
+      "bestBudget": [
+        "National Museum of Serbia",
+        "Ada Ciganlija",
+        "Kalenić Market",
+        "Hleb i kifle (Knez Mihailova 34)"
+      ],
+      "bestLuxury": [
+        "Beefbar (Square Nine)",
+        "EBISU (Square Nine)",
+        "Restaurant Tchaikovsky (Hotel Moskva)",
+        "Frans"
+      ],
+      "bestCouples": [
+        "Avala Tower",
+        "The Twenty Two (Metropol Palace)",
+        "Šaran",
+        "National Theatre in Belgrade"
+      ],
+      "bestKids": [
+        "Nikola Tesla Museum",
+        "Ada Ciganlija",
+        "Avala Tower",
+        "Mama Shelter Belgrade"
+      ],
+      "bestSolo": [
+        "Museum of Contemporary Art Belgrade",
+        "Ethnographic Museum",
+        "Zepter Museum",
+        "Kafeterija (Magazin 1907)"
+      ],
+      "bestUnique": [
+        "Museum of Vuk and Dositej",
+        "Museum of Applied Art",
+        "Avala Tower",
+        "Zemun Market"
+      ],
+      "bestBreakfast": [
+        "Homa (Central)",
+        "Ruski car",
+        "Mama Shelter Belgrade",
+        "The Lobby Bar (Square Nine)"
+      ],
+      "bestLunch": [
+        "Dva jelena",
+        "Beefbar (Square Nine)",
+        "Homa (Central)",
+        "Zeleni Venac Market"
+      ],
+      "bestDinner": [
+        "Šaran",
+        "Frans",
+        "Dva jelena",
+        "EBISU (Square Nine)"
+      ],
+      "bestCocktails": [
+        "The Lobby Bar (Square Nine)",
+        "EBISU (Square Nine)",
+        "The Twenty Two (Metropol Palace)",
+        "Mama Shelter Belgrade"
+      ],
+      "bestBakeries": [
+        "Hotel Moskva Pastry Shop",
+        "Hleb i kifle (Knez Mihailova 34)"
+      ],
+      "bestCoffee": [
+        "Kafeterija (Magazin 1907)",
+        "Pržionica",
+        "Ruski car",
+        "Hotel Moskva Pastry Shop"
+      ]
+    },
+    "queries": {
+      "Belgrade Fortress (Kalemegdan)": "Belgrade Fortress Kalemegdan Upper Town Belgrade",
+      "National Museum of Serbia": "National Museum of Serbia Trg Republike 1a Belgrade",
+      "Museum of Vuk and Dositej": "Museum of Vuk and Dositej Gospodar Jevremova 21 Belgrade",
+      "Museum of Contemporary Art Belgrade": "Museum of Contemporary Art Usce 10 Blok 15 Belgrade",
+      "Nikola Tesla Museum": "Nikola Tesla Museum Krunska 51 Belgrade",
+      "Museum of Yugoslavia": "Museum of Yugoslavia Mihaila Mike Jankovica 6 Belgrade",
+      "Museum of Applied Art": "Museum of Applied Art Vuka Karadzica 18 Belgrade",
+      "Ethnographic Museum": "Ethnographic Museum Studentski trg 13 Belgrade",
+      "Zepter Museum": "Zepter Museum Knez Mihailova 42 Belgrade",
+      "National Theatre in Belgrade": "National Theatre Francuska 3 Belgrade",
+      "Avala Tower": "Avala Tower Avalski put Beli Potok Belgrade",
+      "Ada Ciganlija": "Ada Ciganlija 2 Belgrade",
+      "Kalenić Market": "Kalenic Market Maksima Gorkog 2B Belgrade",
+      "Zeleni Venac Market": "Zeleni Venac Market Zeleni venac 2 Belgrade",
+      "Zemun Market": "Zemun Market Masarikov trg 17 Belgrade",
+      "Hotel Moskva Pastry Shop": "Hotel Moskva Pastry Shop Balkanska 1 Belgrade",
+      "Restaurant Tchaikovsky (Hotel Moskva)": "Restaurant Tchaikovsky Hotel Moskva Balkanska 1 Belgrade",
+      "Šaran": "Saran Kej Oslobodjenja 53 Zemun Belgrade",
+      "Dva jelena": "Dva jelena Skadarska 32 Belgrade",
+      "Frans": "Frans Bulevar oslobodjenja 18G Belgrade",
+      "Homa (Central)": "Homa Zorza Klemansoa 19 Belgrade",
+      "Kafeterija (Magazin 1907)": "Kafeterija Magazin 1907 Kralja Petra 16 Belgrade",
+      "Pržionica": "Przionica Dobracina 59B Belgrade",
+      "Ruski car": "Ruski car Obilicev venac 29 Belgrade",
+      "Hleb i kifle (Knez Mihailova 34)": "Hleb i kifle Knez Mihailova 34 Belgrade",
+      "Mama Shelter Belgrade": "Mama Shelter Kneza Mihaila 54A Belgrade",
+      "The Lobby Bar (Square Nine)": "Square Nine Lobby Bar Studentski trg 9 Belgrade",
+      "EBISU (Square Nine)": "EBISU Square Nine Studentski trg 9 Belgrade",
+      "Beefbar (Square Nine)": "Beefbar Square Nine Studentski trg 9 Belgrade",
+      "The Twenty Two (Metropol Palace)": "The Twenty Two Metropol Palace Bulevar kralja Aleksandra 69 Belgrade"
+    },
+    "summary": "Fortress sites, museums, markets and a theatre, with breakfast spots, dinners, bakeries, coffee and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Belgrade Fortress (Kalemegdan)",
+      "National Museum of Serbia",
+      "Nikola Tesla Museum",
+      "Museum of Yugoslavia"
+    ],
+    "tip": "Avoid Mondays for sightseeing: the National Museum of Serbia, the Museum of Yugoslavia, most Belgrade Fortress facilities and Šaran are closed, and four fortress facilities must be booked at least 24 hours ahead.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays, plus a few others",
+        "copy": "The National Museum of Serbia, the Museum of Yugoslavia, most Belgrade Fortress facilities and Šaran close on Mondays. The Museum of Contemporary Art Belgrade closes on Tuesdays, the Ethnographic Museum on Wednesdays and the Museum of Applied Art on Sundays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Cash and free days",
+        "copy": "The Nikola Tesla Museum runs hourly guided tours of about 45 minutes; English tours cost 800 RSD and are paid in cash dinars only. The National Museum of Serbia's permanent collection is free on Sundays."
+      },
+      {
+        "label": "Booking",
+        "value": "24 hours ahead at the fortress",
+        "copy": "At Belgrade Fortress (Kalemegdan) the Roman Well, Military Bunker, Big Gunpowder Magazine and Casemates must be booked at least 24 hours ahead, while Nebojša Tower needs no booking. Groups of more than 10 at the Nikola Tesla Museum must book at least a day before."
+      },
+      {
+        "label": "Winter hours",
+        "value": "Shorter days, weather rules",
+        "copy": "From 15 October to 15 April, Belgrade Fortress facilities open 10:00 to 17:00 with last entry at 16:30. Avala Tower lists winter hours of 9:00 to 18:00 from 1 November to 31 March, and its viewing platform closes temporarily in extremely strong wind."
+      }
+    ],
+    "dek": "Plan museum days around the Monday closures and book Belgrade Fortress facility visits at least a day ahead.",
+    "intro": [
+      "Belgrade Fortress (Kalemegdan) is run by the public enterprise Beogradska tvrđava, and its facilities, including the Roman Well, Clock Tower and Military Bunker in the Upper Town, open 10:00 to 17:00 from 15 October to 15 April, with last entry at 16:30 and Mondays closed. You need to book the Roman Well, Military Bunker, Big Gunpowder Magazine and Casemates at least 24 hours ahead, while Nebojša Tower, open Wednesday to Sunday, needs no booking. On Trg Republike, the National Museum of Serbia stays open until 20:00 on Thursdays and Saturdays, closes on Mondays and lets you into its permanent collection free on Sundays.",
+      "The National Museum's exhibition Doba vere (Age of Faith), on art in Serbian lands under Ottoman rule, opened on 3 December 2026. At the Museum of Yugoslavia, open Tuesday to Sunday from 10:00 to 18:00, an exhibition on wartime leaflets, Čitaj i deli dalje, runs from September 2026 to March 2027. The Nikola Tesla Museum on Krunska opens every day, with hourly guided tours of about 45 minutes; English tours cost 800 RSD, paid in cash dinars only. Across the river, the Museum of Contemporary Art Belgrade at Ušće closes on Tuesdays and stays open until 20:00 on Thursdays and Saturdays.",
+      "For dinner, Dva jelena on Skadarska opens daily from 10:00 to 01:00 and publishes a 2026 menu, while Šaran on the Zemun quay serves river fish and closes on Mondays. Frans on Bulevar oslobođenja, open Monday to Saturday, traces its story back to 1982. At the Square Nine hotel on Studentski trg, Beefbar serves lunch and dinner daily, the rooftop EBISU opens from 18:00 and closes on Mondays and Tuesdays, and The Lobby Bar opens at 8:00. The Twenty Two, the rooftop restaurant at Metropol Palace, invites you every day for lunch, cocktails or dinner.",
+      "For a slower morning, Homa (Central) on Žorža Klemansoa opens at 09:00, and Mama Shelter Belgrade, on the fourth floor at Kneza Mihaila 54A, serves Sunday brunch from 12:00 to 17:00 for 30 EUR. Hotel Moskva's pastry shop on Balkanska sells its own Moskva Schnitt, a fruit cake made with almonds, cherries and pineapple. Hleb i kifle on Knez Mihailova opens from 08:00 to 20:00. The city company Beogradske pijace runs Kalenić, Zeleni Venac and Zemun markets, and its site lists green markets as open every day from 06:00 to 19:00."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with Belgrade Fortress (Kalemegdan) and the National Museum of Serbia, but not on a Monday, when the museum and most fortress facilities are closed."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Homa (Central), take coffee at Kafeterija (Magazin 1907), then walk to the Zepter Museum on Knez Mihailova, which opens at 12:00 Tuesday to Friday and 10:00 at weekends."
+      ],
+      [
+        "Before booking",
+        "Book fortress facility visits at least 24 hours ahead, carry dinars in cash for the Nikola Tesla Museum, and avoid Mondays for Šaran and Tuesdays for the Museum of Contemporary Art Belgrade."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Museum of Yugoslavia homepage showed a 'currently closed' status line next to today's opening hours, which may be a time-of-day indicator; its visit page lists no closure. Hours for Pržionica (site dated 2025), Ruski car (site last dated 2024), Avala Tower and the Beogradske pijace markets come from undated or older pages. Hotel Moskva's pastry shop and Restaurant Tchaikovsky, and The Twenty Two, publish no opening hours; Kafeterija shows only a live status, not weekly hours. The National Theatre publishes no box office hours. The Ethnographic Museum's www address failed a certificate check; the non-www site was read. Sites that could not be read: Belgrade City Museum and Botanical Garden Jevremovac and Belgrade Zoo (certificate errors), Military Museum (connection reset), Bar Central, Mala fabrika ukusa and Salon 5 (DNS failures), and Little Bay (bot check).",
+  "injectionLikeText": []
+}

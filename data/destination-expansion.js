@@ -18729,4 +18729,115 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Belgrade, Serbia: source review of 2026-12-06 (docs/content-research/belgrade-2026-12-06.md).
+  {
+    const cityKey = "Belgrade, Serbia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Belgrade Fortress (Kalemegdan)","National Museum of Serbia","Museum of Yugoslavia","Nikola Tesla Museum"],
+      bestFirstTimers: ["Belgrade Fortress (Kalemegdan)","National Museum of Serbia","Nikola Tesla Museum","Zeleni Venac Market"],
+      bestRestaurants: ["Dva jelena","Šaran","Frans","Restaurant Tchaikovsky (Hotel Moskva)"],
+      bestBudget: ["National Museum of Serbia","Ada Ciganlija","Kalenić Market","Hleb i kifle (Knez Mihailova 34)"],
+      bestLuxury: ["Beefbar (Square Nine)","EBISU (Square Nine)","Restaurant Tchaikovsky (Hotel Moskva)","Frans"],
+      bestCouples: ["Avala Tower","The Twenty Two (Metropol Palace)","Šaran","National Theatre in Belgrade"],
+      bestKids: ["Nikola Tesla Museum","Ada Ciganlija","Avala Tower","Mama Shelter Belgrade"],
+      bestSolo: ["Museum of Contemporary Art Belgrade","Ethnographic Museum","Zepter Museum","Kafeterija (Magazin 1907)"],
+      bestUnique: ["Museum of Vuk and Dositej","Museum of Applied Art","Avala Tower","Zemun Market"],
+      bestBreakfast: ["Homa (Central)","Ruski car","Mama Shelter Belgrade","The Lobby Bar (Square Nine)"],
+      bestLunch: ["Dva jelena","Beefbar (Square Nine)","Homa (Central)","Zeleni Venac Market"],
+      bestDinner: ["Šaran","Frans","Dva jelena","EBISU (Square Nine)"],
+      bestCocktails: ["The Lobby Bar (Square Nine)","EBISU (Square Nine)","The Twenty Two (Metropol Palace)","Mama Shelter Belgrade"],
+      bestBakeries: ["Hotel Moskva Pastry Shop","Hleb i kifle (Knez Mihailova 34)"],
+      bestCoffee: ["Kafeterija (Magazin 1907)","Pržionica","Ruski car","Hotel Moskva Pastry Shop"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Belgrade Fortress (Kalemegdan)": "Belgrade Fortress Kalemegdan Upper Town Belgrade",
+      "National Museum of Serbia": "National Museum of Serbia Trg Republike 1a Belgrade",
+      "Museum of Yugoslavia": "Museum of Yugoslavia Mihaila Mike Jankovica 6 Belgrade",
+      "Nikola Tesla Museum": "Nikola Tesla Museum Krunska 51 Belgrade",
+      "Zeleni Venac Market": "Zeleni Venac Market Zeleni venac 2 Belgrade",
+      "Dva jelena": "Dva jelena Skadarska 32 Belgrade",
+      "Šaran": "Saran Kej Oslobodjenja 53 Zemun Belgrade",
+      "Frans": "Frans Bulevar oslobodjenja 18G Belgrade",
+      "Restaurant Tchaikovsky (Hotel Moskva)": "Restaurant Tchaikovsky Hotel Moskva Balkanska 1 Belgrade",
+      "Ada Ciganlija": "Ada Ciganlija 2 Belgrade",
+      "Kalenić Market": "Kalenic Market Maksima Gorkog 2B Belgrade",
+      "Hleb i kifle (Knez Mihailova 34)": "Hleb i kifle Knez Mihailova 34 Belgrade",
+      "Beefbar (Square Nine)": "Beefbar Square Nine Studentski trg 9 Belgrade",
+      "EBISU (Square Nine)": "EBISU Square Nine Studentski trg 9 Belgrade",
+      "Avala Tower": "Avala Tower Avalski put Beli Potok Belgrade",
+      "The Twenty Two (Metropol Palace)": "The Twenty Two Metropol Palace Bulevar kralja Aleksandra 69 Belgrade",
+      "National Theatre in Belgrade": "National Theatre Francuska 3 Belgrade",
+      "Mama Shelter Belgrade": "Mama Shelter Kneza Mihaila 54A Belgrade",
+      "Museum of Contemporary Art Belgrade": "Museum of Contemporary Art Usce 10 Blok 15 Belgrade",
+      "Ethnographic Museum": "Ethnographic Museum Studentski trg 13 Belgrade",
+      "Zepter Museum": "Zepter Museum Knez Mihailova 42 Belgrade",
+      "Kafeterija (Magazin 1907)": "Kafeterija Magazin 1907 Kralja Petra 16 Belgrade",
+      "Museum of Vuk and Dositej": "Museum of Vuk and Dositej Gospodar Jevremova 21 Belgrade",
+      "Museum of Applied Art": "Museum of Applied Art Vuka Karadzica 18 Belgrade",
+      "Zemun Market": "Zemun Market Masarikov trg 17 Belgrade",
+      "Homa (Central)": "Homa Zorza Klemansoa 19 Belgrade",
+      "Ruski car": "Ruski car Obilicev venac 29 Belgrade",
+      "The Lobby Bar (Square Nine)": "Square Nine Lobby Bar Studentski trg 9 Belgrade",
+      "Hotel Moskva Pastry Shop": "Hotel Moskva Pastry Shop Balkanska 1 Belgrade",
+      "Pržionica": "Przionica Dobracina 59B Belgrade"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Belgrade" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Fortress sites, museums, markets and a theatre, with breakfast spots, dinners, bakeries, coffee and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Belgrade Fortress (Kalemegdan)","National Museum of Serbia","Nikola Tesla Museum","Museum of Yugoslavia"];
+    cityGuide.tip = "Avoid Mondays for sightseeing: the National Museum of Serbia, the Museum of Yugoslavia, most Belgrade Fortress facilities and Šaran are closed, and four fortress facilities must be booked at least 24 hours ahead.";
+    data.destinationFacts[cityKey] = "Avoid Mondays for sightseeing: the National Museum of Serbia, the Museum of Yugoslavia, most Belgrade Fortress facilities and Šaran are closed, and four fortress facilities must be booked at least 24 hours ahead.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Fortress sites, museums, markets and a theatre, with breakfast spots, dinners, bakeries, coffee and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays, plus a few others",
+        "copy": "The National Museum of Serbia, the Museum of Yugoslavia, most Belgrade Fortress facilities and Šaran close on Mondays. The Museum of Contemporary Art Belgrade closes on Tuesdays, the Ethnographic Museum on Wednesdays and the Museum of Applied Art on Sundays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Cash and free days",
+        "copy": "The Nikola Tesla Museum runs hourly guided tours of about 45 minutes; English tours cost 800 RSD and are paid in cash dinars only. The National Museum of Serbia's permanent collection is free on Sundays."
+      },
+      {
+        "label": "Booking",
+        "value": "24 hours ahead at the fortress",
+        "copy": "At Belgrade Fortress (Kalemegdan) the Roman Well, Military Bunker, Big Gunpowder Magazine and Casemates must be booked at least 24 hours ahead, while Nebojša Tower needs no booking. Groups of more than 10 at the Nikola Tesla Museum must book at least a day before."
+      },
+      {
+        "label": "Winter hours",
+        "value": "Shorter days, weather rules",
+        "copy": "From 15 October to 15 April, Belgrade Fortress facilities open 10:00 to 17:00 with last entry at 16:30. Avala Tower lists winter hours of 9:00 to 18:00 from 1 November to 31 March, and its viewing platform closes temporarily in extremely strong wind."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan museum days around the Monday closures and book Belgrade Fortress facility visits at least a day ahead.",
+      intro: [
+        "Belgrade Fortress (Kalemegdan) is run by the public enterprise Beogradska tvrđava, and its facilities, including the Roman Well, Clock Tower and Military Bunker in the Upper Town, open 10:00 to 17:00 from 15 October to 15 April, with last entry at 16:30 and Mondays closed. You need to book the Roman Well, Military Bunker, Big Gunpowder Magazine and Casemates at least 24 hours ahead, while Nebojša Tower, open Wednesday to Sunday, needs no booking. On Trg Republike, the National Museum of Serbia stays open until 20:00 on Thursdays and Saturdays, closes on Mondays and lets you into its permanent collection free on Sundays.",
+        "The National Museum's exhibition Doba vere (Age of Faith), on art in Serbian lands under Ottoman rule, opened on 3 December 2026. At the Museum of Yugoslavia, open Tuesday to Sunday from 10:00 to 18:00, an exhibition on wartime leaflets, Čitaj i deli dalje, runs from September 2026 to March 2027. The Nikola Tesla Museum on Krunska opens every day, with hourly guided tours of about 45 minutes; English tours cost 800 RSD, paid in cash dinars only. Across the river, the Museum of Contemporary Art Belgrade at Ušće closes on Tuesdays and stays open until 20:00 on Thursdays and Saturdays.",
+        "For dinner, Dva jelena on Skadarska opens daily from 10:00 to 01:00 and publishes a 2026 menu, while Šaran on the Zemun quay serves river fish and closes on Mondays. Frans on Bulevar oslobođenja, open Monday to Saturday, traces its story back to 1982. At the Square Nine hotel on Studentski trg, Beefbar serves lunch and dinner daily, the rooftop EBISU opens from 18:00 and closes on Mondays and Tuesdays, and The Lobby Bar opens at 8:00. The Twenty Two, the rooftop restaurant at Metropol Palace, invites you every day for lunch, cocktails or dinner.",
+        "For a slower morning, Homa (Central) on Žorža Klemansoa opens at 09:00, and Mama Shelter Belgrade, on the fourth floor at Kneza Mihaila 54A, serves Sunday brunch from 12:00 to 17:00 for 30 EUR. Hotel Moskva's pastry shop on Balkanska sells its own Moskva Schnitt, a fruit cake made with almonds, cherries and pineapple. Hleb i kifle on Knez Mihailova opens from 08:00 to 20:00. The city company Beogradske pijace runs Kalenić, Zeleni Venac and Zemun markets, and its site lists green markets as open every day from 06:00 to 19:00."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with Belgrade Fortress (Kalemegdan) and the National Museum of Serbia, but not on a Monday, when the museum and most fortress facilities are closed."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Homa (Central), take coffee at Kafeterija (Magazin 1907), then walk to the Zepter Museum on Knez Mihailova, which opens at 12:00 Tuesday to Friday and 10:00 at weekends."
+        ],
+        [
+          "Before booking",
+          "Book fortress facility visits at least 24 hours ahead, carry dinars in cash for the Nikola Tesla Museum, and avoid Mondays for Šaran and Tuesdays for the Museum of Contemporary Art Belgrade."
+        ]
+      ],
+      trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

@@ -5,6 +5,676 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Belgrade, Serbia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-06",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Museum of Yugoslavia homepage showed a 'currently closed' status line next to today's opening hours, which may be a time-of-day indicator; its visit page lists no closure. Hours for Pržionica (site dated 2025), Ruski car (site last dated 2024), Avala Tower and the Beogradske pijace markets come from undated or older pages. Hotel Moskva's pastry shop and Restaurant Tchaikovsky, and The Twenty Two, publish no opening hours; Kafeterija shows only a live status, not weekly hours. The National Theatre publishes no box office hours. The Ethnographic Museum's www address failed a certificate check; the non-www site was read. Sites that could not be read: Belgrade City Museum and Botanical Garden Jevremovac and Belgrade Zoo (certificate errors), Military Museum (connection reset), Bar Central, Mala fabrika ukusa and Salon 5 (DNS failures), and Little Bay (bot check).",
+    "sourceUrls": [
+      "docs/content-research/belgrade-2026-12-06.md",
+      "docs/content-research/belgrade-2026-12-06.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Temple of Saint Sava",
+        "url": "https://www.hramsvetogsave.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site shows no current content (latest notice dated 2 January 2007) and no address or visiting hours"
+      },
+      {
+        "name": "Belgrade City Museum",
+        "url": "https://www.mgb.org.rs/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: certificate has expired; not bypassed"
+      },
+      {
+        "name": "Military Museum",
+        "url": "https://www.muzej.mod.gov.rs/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: connection reset (ECONNRESET)"
+      },
+      {
+        "name": "Botanical Garden Jevremovac",
+        "url": "https://jevremovac.bio.bg.ac.rs/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: certificate error (unable to verify the first certificate); not bypassed"
+      },
+      {
+        "name": "Belgrade Zoo",
+        "url": "https://www.zoovrt.rs/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: self-signed certificate in chain; not bypassed"
+      },
+      {
+        "name": "Lapidarium (Big Gunpowder Magazine, National Museum)",
+        "url": "https://www.narodnimuzej.rs/posetite-nas/",
+        "checkedOn": "2026-12-06",
+        "reason": "Operator's season is 1 April to 1 November, which excludes December; counted as closed"
+      },
+      {
+        "name": "Gallery of Frescoes",
+        "url": "https://www.narodnimuzej.rs/posetite-nas/",
+        "checkedOn": "2026-12-06",
+        "reason": "National Museum's visit page says it is currently closed to visitors, no reopening date"
+      },
+      {
+        "name": "Tri šešira",
+        "url": "https://www.trisesira.rs/",
+        "checkedOn": "2026-12-06",
+        "reason": "No street number on official site and no 2026 content (latest dated entry 2025)"
+      },
+      {
+        "name": "Bar Central",
+        "url": "https://www.barcentral.rs/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: DNS lookup failure (EAI_AGAIN) on repeated attempts"
+      },
+      {
+        "name": "Lorenzo & Kakalamba",
+        "url": "https://www.lorenzoikakalamba.rs/",
+        "checkedOn": "2026-12-06",
+        "reason": "No official site could be reached (domain not found)"
+      },
+      {
+        "name": "Little Bay",
+        "url": "https://www.littlebay.rs/",
+        "checkedOn": "2026-12-06",
+        "reason": "Site redirects to a bot-check page (check.kabi.si); not bypassed"
+      },
+      {
+        "name": "Rakia Bar",
+        "url": "https://www.rakiabar.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Site redirects to a non-https shop page; no bar address read"
+      },
+      {
+        "name": "Smokvica",
+        "url": "https://www.smokvica.rs/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site gives no street addresses for its restaurants"
+      },
+      {
+        "name": "Mala fabrika ukusa",
+        "url": "https://www.mfu.rs/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: DNS lookup failure (EAI_AGAIN)"
+      },
+      {
+        "name": "Salon 5",
+        "url": "https://www.salon5.rs/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: DNS lookup failure (EAI_AGAIN)"
+      },
+      {
+        "name": "Bistro Grad",
+        "url": "https://www.bistrograd.rs/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site returned a 'nothing found' page; no address or hours"
+      },
+      {
+        "name": "Saint Ten hotel restaurant",
+        "url": "https://www.saintten.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site gives no address or restaurant hours"
+      },
+      {
+        "name": "Manufaktura",
+        "url": "https://www.manufaktura.rs/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain checked belongs to a software company, not the restaurant; official restaurant site not found"
+      },
+      {
+        "name": "Ambar",
+        "url": "https://www.ambarrestaurant.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Site checked lists only US locations; no Belgrade branch found"
+      },
+      {
+        "name": "A neighborhood walk in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Belgrade waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Serbia",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in Belgrade and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Belgrade cafe or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Serbia",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in Belgrade and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Serbia near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Belgrade",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Belgrade Fortress (Kalemegdan)": {
+        "url": "https://www.beogradskatvrdjava.co.rs/%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%98%D0%B5/",
+        "sourceType": "official public operator (JP Beogradska tvrđava)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Visitor page gives winter hours \"У периоду од 15. октобра до 15. априла\" of 10:00-17:00 (last entry 16:30); homepage lists a Sahat Kapija gallery exhibition dated \"30. новембар 2026.\" Roman Well, Military Bunker, Big Gunpowder Magazine and Casemates must be booked at least 24 hours ahead."
+      },
+      "National Museum of Serbia": {
+        "url": "https://www.narodnimuzej.rs/posetite-nas/",
+        "sourceType": "operator's own site (national museum)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage announces the exhibition \"Doba vere\" (Age of Faith) opening Thursday 3 December 2026 at 18:00, and a 05.12.2026 notice on a Đorđe Krstić exhibition. Visit page lists tickets and free Sunday entry to the permanent collection."
+      },
+      "Museum of Vuk and Dositej": {
+        "url": "https://www.narodnimuzej.rs/posetite-nas/",
+        "sourceType": "official public operator (National Museum of Serbia)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed on the National Museum's current visit page with hours and a 200 RSD individual ticket; no closure notice."
+      },
+      "Museum of Contemporary Art Belgrade": {
+        "url": "https://www.msub.org.rs/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage lists 2026 exhibitions including \"Vremenske bombe\" dated 30.10.2026 and \"Predrag Nešković: Zemlja – vazduh\" dated 14.10.2026."
+      },
+      "Nikola Tesla Museum": {
+        "url": "https://tesla-museum.org/poseta/planirajte-posetu/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Plan-your-visit page shows a tour schedule for 7 December with hourly English tours 11:00-17:00; homepage has notices dated 03.12.2026 and 01.12.2026. Tickets are cash in dinars only."
+      },
+      "Museum of Yugoslavia": {
+        "url": "https://muzej-jugoslavije.org/posetite-nas/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Visit page lists 2026 holiday closures (Good Friday 10.4.2026, Easter 12-13.4.2026); homepage lists the exhibition \"Čitaj i deli dalje\" running September 2026 to March 2027. Homepage status line also read \"Muzej je trenutno zatvoren\" alongside today's hours 10:00-18:00."
+      },
+      "Museum of Applied Art": {
+        "url": "https://www.mpu.rs/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage announces \"METANOIA\" by Nemanja Maraš opening 3 December 2026 at 18:00; the permanent exhibition is unavailable while a new display is prepared."
+      },
+      "Ethnographic Museum": {
+        "url": "https://etnografskimuzej.rs/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage lists current exhibitions \"Српске свадбе пре 125 година\" and \"Трагови\", plus permanent displays; no closure notice. No 2026 dates shown."
+      },
+      "Zepter Museum": {
+        "url": "https://zeptermuzej.rs/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage post on Milan Stašević's exhibition \"Iza vidljivog\" dated 20.11.2026."
+      },
+      "National Theatre in Belgrade": {
+        "url": "https://www.narodnopozoriste.rs/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Repertoire runs from 7 December 2026 to 16 January 2027, including \"Крцко Орашчић\" (The Nutcracker) on the Main Stage on several December 2026 dates."
+      },
+      "Avala Tower": {
+        "url": "https://www.avalskitoranj.rs/",
+        "sourceType": "operator's own site (Emisiona tehnika i veze d.o.o.)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Site publishes winter hours for 1 November to 31 March and daily ticket prices (adult 400 dinars); an event listed for Saturday 26 December, year not stated. Viewing platform closes temporarily in extremely strong wind."
+      },
+      "Ada Ciganlija": {
+        "url": "https://www.adaciganlija.rs/",
+        "sourceType": "official public operator (JP Ada Ciganlija)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Public enterprise news dated 10 October 2026 (panoramic balloon) and 19 September 2026 (Belgrade Business Run&Walk)."
+      },
+      "Kalenić Market": {
+        "url": "https://www.bgpijace.rs/?cat=66",
+        "sourceType": "official public operator (JKP Beogradske pijace)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed among the city company's markets as a green market; working-hours page gives \"Током целе седмице: од 06 до 19 часова\". No dated content."
+      },
+      "Zeleni Venac Market": {
+        "url": "https://www.bgpijace.rs/?cat=66",
+        "sourceType": "official public operator (JKP Beogradske pijace)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed among the city company's markets as a green market, with its own garage (\"Пијаца Зелени венац: од 06 до 21 час\"). No dated content."
+      },
+      "Zemun Market": {
+        "url": "https://www.bgpijace.rs/?cat=66",
+        "sourceType": "official public operator (JKP Beogradske pijace)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed among the city company's markets as a green market. No dated content."
+      },
+      "Hotel Moskva Pastry Shop": {
+        "url": "https://www.hotelmoskva.rs/en/pastry-moskva/",
+        "sourceType": "operator's own site (Hotel Moskva)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hotel site presents \"Moskva Schnitte & Cafe & Pastry Shop\" and describes the Moskva Schnitt as \"a refreshing fruit cake\" with almonds, cherries and pineapple. No dated content."
+      },
+      "Restaurant Tchaikovsky (Hotel Moskva)": {
+        "url": "https://www.hotelmoskva.rs/en/restoran-en-us/",
+        "sourceType": "operator's own site (Hotel Moskva)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Online table booking link, restaurant phone and email, and linked lunch, dinner, wine and breakfast menus; daily menu of traditional Serbian cuisine."
+      },
+      "Šaran": {
+        "url": "https://www.saran.co.rs/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "News item \"Dani Istre 2026\" dated 2 February 2026; river-fish menu and reservations by phone and email."
+      },
+      "Dva jelena": {
+        "url": "https://www.dvajelena.rs/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Links a 2026 menu PDF and online table booking; footer \"@2026\"."
+      },
+      "Frans": {
+        "url": "https://www.frans.rs/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Online reservations page, food, dessert and drinks menus; footer \"Copyright © 2026\"; history since 1982."
+      },
+      "Homa (Central)": {
+        "url": "https://www.homa.rs/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hours and contacts for each location; footer \"© 2026 HOMA\" and 2026 image uploads."
+      },
+      "Kafeterija (Magazin 1907)": {
+        "url": "https://www.kafeterija.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Live location list showed Magazin 1907 \"Open until 23:00\" among 48 Belgrade locations."
+      },
+      "Pržionica": {
+        "url": "https://www.przionica.rs/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Site lists the Dobračina address and weekly hours; footer \"Copyright © 2025\", no 2026 content."
+      },
+      "Ruski car": {
+        "url": "https://www.ruskicar.rs/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Site lists hours and a menu with breakfast, pasta, grill and pizza; latest dated posts 07/07/2024."
+      },
+      "Hleb i kifle (Knez Mihailova 34)": {
+        "url": "https://www.hlebikifle.rs/lokacije/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Locations page lists the branch with hours; homepage promotions dated 01.12.2026 (December cake discount, seeded sourdough bread)."
+      },
+      "Mama Shelter Belgrade": {
+        "url": "https://mamashelter.com/belgrade/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Event listings from 06/12/2026 to 31/12/2026 including a brunch series and live music nights."
+      },
+      "The Lobby Bar (Square Nine)": {
+        "url": "https://squarenine.rs/restaurants-and-bars/",
+        "sourceType": "operator's own site (Square Nine hotel)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Restaurants and bars page lists the bar's hours and a table-booking link. No 2026-dated content."
+      },
+      "EBISU (Square Nine)": {
+        "url": "https://squarenine.rs/restaurants-and-bars/",
+        "sourceType": "operator's own site (Square Nine hotel)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Rooftop restaurant and bar with published hours and a \"BOOK A TABLE\" link."
+      },
+      "Beefbar (Square Nine)": {
+        "url": "https://squarenine.rs/restaurants-and-bars/",
+        "sourceType": "operator's own site (Square Nine hotel)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Published lunch and dinner hours and a table-booking link."
+      },
+      "The Twenty Two (Metropol Palace)": {
+        "url": "https://www.metropolpalace.com/",
+        "sourceType": "operator's own site (Metropol Palace hotel)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Rooftop restaurant: \"Visit us every day for lunch, cocktail or dinner\"; reservation call to action; footer \"COPYRIGHT © 2026\"."
+      }
+    }
+  },
   "Baku, Azerbaijan": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-06",
