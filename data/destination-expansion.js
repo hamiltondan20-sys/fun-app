@@ -17669,4 +17669,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Ljubljana, Slovenia: source review of 2026-12-06 (docs/content-research/ljubljana-2026-12-06.md).
+  {
+    const cityKey = "Ljubljana, Slovenia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Ljubljana Castle","National Gallery of Slovenia","Ljubljana Central Market","Plečnik House"],
+      bestFirstTimers: ["Ljubljana Castle","Ljubljana Central Market","City Museum of Ljubljana","National Museum of Slovenia (Muzejska)"],
+      bestRestaurants: ["Restavracija Strelec","Tabar","Gostilna Sokol","Slovenska hiša"],
+      bestBudget: ["Ljubljana Central Market","Okrepčevalnica Ribca","Ljubljana Botanical Garden","Gallery Cukrarna"],
+      bestLuxury: ["Restavracija Strelec","Champagne Suzy (Vander Urbani Resort)"],
+      bestCouples: ["Restavracija Strelec","Kolibri Cocktail Bar","Grajska kavarna Lolita","Ljubljana Castle"],
+      bestKids: ["Ljubljana Zoo","Slovenian Museum of Natural History","Ljubljana Castle","Slovene Ethnographic Museum"],
+      bestSolo: ["Moderna galerija (MG+)","Museum of Contemporary Art Metelkova (+MSUM)","Stow (City Museum)","Gallery Cukrarna"],
+      bestUnique: ["Plečnik House","Museum of Contemporary Art Metelkova (+MSUM)","Slovene Ethnographic Museum"],
+      bestBreakfast: ["Le Petit Café","Slovenska hiša","Gostilna Sokol"],
+      bestLunch: ["Okrepčevalnica Ribca","Tabar","Gostilna Sokol"],
+      bestDinner: ["Restavracija Strelec","Tabar","Gostilna Sokol"],
+      bestCocktails: ["Kolibri Cocktail Bar","Champagne Suzy (Vander Urbani Resort)","Slovenska hiša"],
+      bestBakeries: ["Lolita (Cankarjevo nabrežje)","Kavarna Cacao (Tržaška cesta)"],
+      bestCoffee: ["Stow (City Museum)","Stow (Cukrarna)","Grajska kavarna Lolita"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Ljubljana Castle": "Ljubljana Castle Grajska planota Ljubljana",
+      "National Gallery of Slovenia": "National Gallery of Slovenia Puharjeva ulica 9 Ljubljana",
+      "Ljubljana Central Market": "Ljubljana Central Market Pogačarjev trg 1 Ljubljana",
+      "Plečnik House": "Plečnik House Karunova 4 Ljubljana",
+      "City Museum of Ljubljana": "City Museum of Ljubljana Gosposka 15 Ljubljana",
+      "National Museum of Slovenia (Muzejska)": "National Museum of Slovenia Muzejska ulica 1 Ljubljana",
+      "Restavracija Strelec": "Restavracija Strelec Grajska planota 1 Ljubljana",
+      "Tabar": "Tabar Trubarjeva cesta 72 Ljubljana",
+      "Gostilna Sokol": "Gostilna Sokol Ciril Metodov trg 18 Ljubljana",
+      "Slovenska hiša": "Slovenska hiša Cankarjevo nabrežje 13 Ljubljana",
+      "Okrepčevalnica Ribca": "Okrepčevalnica Ribca Zemljemerska ulica 7 Ljubljana",
+      "Ljubljana Botanical Garden": "Botanični vrt Ižanska cesta 15 Ljubljana",
+      "Gallery Cukrarna": "Galerija Cukrarna Poljanski nasip 40 Ljubljana",
+      "Champagne Suzy (Vander Urbani Resort)": "Champagne Suzy Vander Urbani Resort Krojaška ulica 6 Ljubljana",
+      "Kolibri Cocktail Bar": "Kolibri Cocktail Bar Židovska steza 2 Ljubljana",
+      "Grajska kavarna Lolita": "Grajska kavarna Lolita Grajska planota 1 Ljubljana",
+      "Ljubljana Zoo": "ZOO Ljubljana Večna pot 70 Ljubljana",
+      "Slovenian Museum of Natural History": "Slovenian Museum of Natural History Prešernova cesta 20 Ljubljana",
+      "Slovene Ethnographic Museum": "Slovene Ethnographic Museum Metelkova ulica 2 Ljubljana",
+      "Moderna galerija (MG+)": "Moderna galerija Cankarjeva 15 Ljubljana",
+      "Museum of Contemporary Art Metelkova (+MSUM)": "Museum of Contemporary Art Metelkova Maistrova 3 Ljubljana",
+      "Stow (City Museum)": "Stow Gosposka 15 Ljubljana",
+      "Le Petit Café": "Le Petit Café Trg francoske revolucije 4 Ljubljana",
+      "Lolita (Cankarjevo nabrežje)": "Lolita Cankarjevo nabrežje 1 Ljubljana",
+      "Kavarna Cacao (Tržaška cesta)": "Kavarna Cacao Tržaška cesta 2 Ljubljana",
+      "Stow (Cukrarna)": "Stow Poljanski nasip 40 Ljubljana"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Ljubljana" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Castle, museums, galleries, the central market and the zoo, with breakfast spots, dinners, cocktail bars, patisseries and coffee checked against their own websites.";
+    cityGuide.highlights = ["Ljubljana Castle","National Gallery of Slovenia","Plečnik House","Ljubljana Central Market"];
+    cityGuide.tip = "The National Gallery of Slovenia, City Museum of Ljubljana, Plečnik House and Gallery Cukrarna close on Mondays, while Ljubljana Castle and Ljubljana Zoo open every day of the year.";
+    data.destinationFacts[cityKey] = "The National Gallery of Slovenia, City Museum of Ljubljana, Plečnik House and Gallery Cukrarna close on Mondays, while Ljubljana Castle and Ljubljana Zoo open every day of the year.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Castle, museums, galleries, the central market and the zoo, with breakfast spots, dinners, cocktail bars, patisseries and coffee checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays for most museums",
+        "copy": "The National Gallery of Slovenia, City Museum of Ljubljana, Plečnik House and Gallery Cukrarna close on Mondays and on 1 January, 1 November and 25 December. Restavracija Strelec closes on Sundays and public holidays, and Tabar closes on Sundays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Buy castle tickets a day ahead",
+        "copy": "Ljubljana Castle tickets cost less online when bought at least one day before your visit, and the last tickets are sold an hour before closing. The National Gallery of Slovenia is free on the first Sunday of each month."
+      },
+      {
+        "label": "Booking",
+        "value": "Guided tours only at Plečnik House",
+        "copy": "Plečnik House can only be visited on a guided tour that starts every full hour, and private groups must book at least 5 working days ahead. Restavracija Strelec takes its last reservations at 20:30."
+      },
+      {
+        "label": "Age rules",
+        "value": "Young children often free",
+        "copy": "At Ljubljana Castle, children under 7 visiting with their parents get free tickets. At the City Museum of Ljubljana, children up to age 6 enter free."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book Plečnik House and castle tickets ahead, and save Mondays for the castle, the zoo and the market rather than the galleries.",
+      intro: [
+        "Start at Ljubljana Castle, which says it is open 365 days a year. A Castle Ticket covers a return funicular trip, the Viewing Tower, the Museum of Puppetry and the Slovenian History exhibition, and you pay less if you buy online at least one day before your visit; the last tickets are sold an hour before closing. The spatial installation Stretch 3789 runs to 31 January 2027. Up on the castle plateau, Restavracija Strelec serves dinner from 17:00 on weekdays and opens at noon on Saturdays, takes its last reservations at 20:30 and closes on Sundays and public holidays.",
+        "Plan gallery days around Mondays. The National Gallery of Slovenia, the City Museum of Ljubljana, Plečnik House and Gallery Cukrarna close that day and on 1 January, 1 November and 25 December, while Moderna galerija and +MSUM publish Tuesday-to-Sunday hours. The National Gallery stays open to 20:00 on Thursdays, admits you free on the first Sunday of each month and shows France Podrekar from 10 December 2026 to 4 April 2027. At the City Museum, Fragments of Time runs until 12 September 2027, and at +MSUM, Builders runs until February 2027.",
+        "Plečnik House in Trnovo can only be seen on a guided tour that starts every full hour, in Slovenian and English, and the museum recommends booking a date online; its Ginkgo biloba installation runs to 24 January 2027. The Slovene Ethnographic Museum's Masks: From ritual to carnival runs until 29 August 2027. If you need a Monday plan, the National Museum of Slovenia's Muzejska building opens every day except a few public holidays, with Thursdays to 20:00, and Ljubljana Zoo on Večna pot welcomes visitors 365 days a year, with entry until 16:00.",
+        "For food, Ljubljana Central Market spreads across Vodnikov trg, Pogačarjev trg and Plečnik's arcades on the river; the covered markets open 7:00–16:00 on weekdays and 7:00–14:00 on Saturdays, and stallholders set their own hours within those times. Le Petit Café on Trg francoske revolucije serves French-style breakfasts from 7:30 every day, and Slovenska hiša lists a traditional Slovenian breakfast alongside house cocktails. In the evening, Kolibri Cocktail Bar on Židovska steza opens from 18:00, and Tabar in Center Rog serves until midnight from Monday to Saturday."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair Ljubljana Castle, open every day of the year, with the Central Market's covered halls, which open 7:00–16:00 on weekdays and 7:00–14:00 on Saturdays."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Le Petit Café from 7:30, then coffee at Stow in the City Museum of Ljubljana, which opens at 10:00 from Tuesday to Sunday."
+        ],
+        [
+          "Before booking",
+          "Avoid Mondays for the National Gallery of Slovenia, City Museum of Ljubljana, Plečnik House and Gallery Cukrarna, and book Plečnik House's guided tour and Restavracija Strelec, which closes on Sundays and public holidays, in advance."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

@@ -5,6 +5,675 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Ljubljana, Slovenia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-06",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Ljubljana Castle's site gives no street number, only directions via Krekov trg and Ulica na grad. Hours were not published or not readable for the Slovene Ethnographic Museum, Lolita, Grajska kavarna Lolita, both Stow cafés and Kavarna Cacao; the Natural History Museum showed only the current day's hours, and the zoo and botanical garden hours pages could not be read. Several confirmed venues (Kolibri, Gostilna Sokol, Champagne Suzy, Ribca, Le Petit Café) show hours or booking but no dated 2026 news, so they are rated medium. Slovenska hiša's site gives two addresses and contradicts itself on reservations. Gostilna Šestica, Hotel Cubo and NUK failed on certificate errors, and several other sites did not resolve or returned errors (see notUsed). On two pages (Ljubljana Castle Slovenian homepage, cacao.si) the fetch tool reported an instruction-like line that matched this review's own prompt wording; it was not quoted and appears to be a false flag, not page text.",
+    "sourceUrls": [
+      "docs/content-research/ljubljana-2026-12-06.md",
+      "docs/content-research/ljubljana-2026-12-06.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "A neighborhood walk in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Ljubljana waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Slovenia",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in Ljubljana and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Ljubljana cafe or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Slovenia",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in Ljubljana and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Slovenia near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Ljubljana",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "JB Restavracija",
+        "url": "https://www.jb-slo.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Own site now titles it 'Golf Resort Arboretum, Radomlje', outside Ljubljana; no address, hours or dated content on the page."
+      },
+      {
+        "name": "Gostilna Na Gradu",
+        "url": "https://www.nagradu.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain redirects (301) to Hiša Fink in Irča vas, Novo mesto; no Ljubljana Castle venue on the page."
+      },
+      {
+        "name": "Gostilna Šestica",
+        "url": "https://www.sestica.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed with an SSL error (WRONG_VERSION_NUMBER); not bypassed."
+      },
+      {
+        "name": "Monstera Bistro",
+        "url": "https://www.monsterabistro.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain shows unrelated articles (property tax, flooring trends); no restaurant address, hours or menu."
+      },
+      {
+        "name": "Atelje (Grand Hotel Union)",
+        "url": "https://www.atelje.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "atelje.si redirects to an unrelated print site; uhotels.si did not resolve (DNS)."
+      },
+      {
+        "name": "Odprta kuhna",
+        "url": "https://www.odprtakuhna.si/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "Own site says 'Season 14 is in the books'; seasonal, no current venue address or hours."
+      },
+      {
+        "name": "Nebotičnik (Skyscraper café-bar)",
+        "url": "https://www.neboticnik.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "Own site publishes hours but no street address; /en and /kontakt returned 404."
+      },
+      {
+        "name": "PEN KLUB restavracija",
+        "url": "https://www.kaval-group.si/pen-klub",
+        "checkedOn": "2026-12-06",
+        "reason": "Own page: 'restavracija PEN KLUB je zaradi prenove stavbe začasno zaprta' (temporarily closed for renovation, no date)."
+      },
+      {
+        "name": "Sax pub",
+        "url": "https://www.kaval-group.si/sax-pub",
+        "checkedOn": "2026-12-06",
+        "reason": "Beer and whiskey pub with no dated 2026 content and no cocktails listed; not needed."
+      },
+      {
+        "name": "Ek bistro",
+        "url": "https://www.ekbistro.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "Own site publishes hours but no street address."
+      },
+      {
+        "name": "Hood Burger",
+        "url": "https://www.hoodburger.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "Own homepage gives only the headquarters address, no branch address or hours."
+      },
+      {
+        "name": "Hotel Cubo restaurant",
+        "url": "https://www.cubo-ljubljana.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed with a certificate error ('unable to verify the first certificate'); not bypassed."
+      },
+      {
+        "name": "National and University Library (NUK)",
+        "url": "https://www.nuk.uni-lj.si/eng",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed with a certificate error ('unable to verify the first certificate'); not bypassed."
+      },
+      {
+        "name": "Slovenian National Opera and Ballet Theatre",
+        "url": "https://www.opera.si/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "Homepage gives address (Župančičeva 1) but no dated performances or box-office hours; not confirmed as current."
+      },
+      {
+        "name": "Klobasarna",
+        "url": "https://www.klobasarna.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "Own site returned HTTP 500."
+      },
+      {
+        "name": "Druga violina",
+        "url": "https://www.drugaviolina.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "drugaviolina.si did not resolve (DNS); no other official site found (Instagram only, not accepted)."
+      },
+      {
+        "name": "Gostilna Dela",
+        "url": "https://www.gostilnadela.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "gostilnadela.si did not resolve (DNS)."
+      },
+      {
+        "name": "Črno zrno",
+        "url": "https://www.crnozrno.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "crnozrno.si did not resolve (DNS); no official site found."
+      },
+      {
+        "name": "Café Čokl",
+        "url": "https://www.cokl.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "cokl.si did not resolve (DNS)."
+      },
+      {
+        "name": "Kavarna Zvezda",
+        "url": "https://www.kavarnazvezda.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "kavarnazvezda.si did not resolve (DNS)."
+      },
+      {
+        "name": "Pekarna Ana",
+        "url": "https://www.pekarnaana.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "pekarnaana.si did not resolve (DNS EAI_AGAIN)."
+      },
+      {
+        "name": "Pekarna Osem",
+        "checkedOn": "2026-12-06",
+        "reason": "No official website found; only tourism-board and review listings."
+      },
+      {
+        "name": "Pekarna Pečjak",
+        "url": "https://www.pecjak.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain shows a hosting default page ('the website ... is not available at this time')."
+      }
+    ],
+    "placeSources": {
+      "Ljubljana Castle": {
+        "url": "https://www.ljubljanskigrad.si/en/plan-your-visit/opening-hours/",
+        "sourceType": "official public operator (Ljubljanski grad, City of Ljubljana)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage lists 'Stretch 3789' 'from 15. Oct 2026 to 31. Jan 2027' and 'Illustrations in Motion' to '10. Jan 2027', a Christmas market 27 Nov 2026 to 6 Jan 2027 and a 2026 visitor count. Tickets page: buy online 'at least one day before your planned visit'; 'the last ticket purchase is possible up to one hour before the Castle closes'; Castle Ticket includes return funicular, Viewing Tower, Museum of Puppetry and Slovenian History exhibition; children under 7 with parents free."
+      },
+      "National Gallery of Slovenia": {
+        "url": "https://www.ng-slo.si/en/visit-us/opening-hours-and-entrance-fee",
+        "sourceType": "official public operator (Narodna galerija)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage lists 'France Podrekar (1887–1964)' 10 Dec. 2026 – 4 Apr. 2027, 'Through Time' 19 Nov. 2026 – 14 Mar. 2027, and the renovated permanent collection: 'The National Gallery's permanent collection is once again on display in all its splendor!'"
+      },
+      "National Museum of Slovenia (Muzejska)": {
+        "url": "https://www.nms.si/en/plan-your-visit/opening-hours-and-contact",
+        "sourceType": "official public operator (Narodni muzej Slovenije)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Opening-hours page publishes '2026' hours for the Muzejska building; homepage lists the UNICUM 2026 ceramics triennial (15 May – 15 October 2026)."
+      },
+      "Slovenian Museum of Natural History": {
+        "url": "https://www.pms-lj.si/en/",
+        "sourceType": "official public operator (Prirodoslovni muzej Slovenije)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage shows a live daily notice: 'Muzej je danes odprt med 10. in 18. uro' (open today 10:00–18:00). No dated 2026 exhibitions were listed."
+      },
+      "Slovene Ethnographic Museum": {
+        "url": "https://www.etno-muzej.si/en",
+        "sourceType": "official public operator (Slovenski etnografski muzej)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Temporary exhibition 'Masks: From ritual to carnival' runs 15.01.2026 – 29.08.2027."
+      },
+      "Moderna galerija (MG+)": {
+        "url": "https://www.mg-lj.si/en/",
+        "sourceType": "official public operator (Moderna galerija)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Lists 'Gregor Perušek (1887–1940)' at MG+, 18 June 2026 to 3 January 2027, and a New Year's party on 11 December 2026."
+      },
+      "Museum of Contemporary Art Metelkova (+MSUM)": {
+        "url": "https://www.mg-lj.si/en/",
+        "sourceType": "official public operator (Moderna galerija)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Lists 'Builders: A Selection from a Collection' March 2026 to February 2027 and 'The End' 24 September 2026 to 7 March 2027 at +MSUM."
+      },
+      "Gallery Cukrarna": {
+        "url": "https://www.cukrarna.art/en",
+        "sourceType": "official public operator (MGML, City of Ljubljana)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current exhibitions 'untranquil now' 7 July 2026 to 3 January 2027 (adults €10) and Špela Petrič: 'Eating Back' (free entry), 15 September 2026 to 10 January 2027."
+      },
+      "City Museum of Ljubljana": {
+        "url": "https://mgml.si/en/city-museum/visit-us/",
+        "sourceType": "official public operator (MGML, City of Ljubljana)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "MGML homepage lists 'Fragments of Time' at the City Museum, 22 Oct 2026 – 12 Sep 2027, and 'A Barrel Which Spent Two Millennia in Water', 11 Nov 2026 – 21 Mar 2027. Permanent exhibition 'Ljubljana. History. City.' €10, children up to 6 free."
+      },
+      "Plečnik House": {
+        "url": "https://mgml.si/en/plecnik-house/",
+        "sourceType": "official public operator (MGML, City of Ljubljana)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "'Hiša Plečnik House X Ana Sluga: Ginkgo biloba – prišlek' 16.10.2026–24.1.2027. 'Visits of the original Plečnik's home are only possible with a guided tour that begins every full hour'; online booking recommended; private groups 'at least 5 working days in advance'."
+      },
+      "Ljubljana Zoo": {
+        "url": "https://www.zoo.si/en/",
+        "sourceType": "official public operator (ZOO Ljubljana)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "News dated 26 March 2026: 'Opening of Pr' levčku Café at ZOO Ljubljana'; 'we welcome visitors 365 days a year'."
+      },
+      "Ljubljana Botanical Garden": {
+        "url": "https://www.botanicni-vrt.si/",
+        "sourceType": "official public operator (University of Ljubljana Botanic Garden)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Page last updated 5 December 2026; book presentation on 2 December and advent wreath workshop on 26 November. Tea house Čajnica Primula 'je zaprta' (closed)."
+      },
+      "Ljubljana Central Market": {
+        "url": "https://www.lpt.si/en/marketplaces/descriptions-and-working-hours-of-marketplaces/ljubljana-central-market",
+        "sourceType": "official public operator (Javno podjetje Ljubljanska parkirišča in tržnice)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Operator publishes current seasonal operating hours; 'Tenants/vendors freely set their own working hours within the operating hours of individual marketplaces.' No dated 2026 market notice."
+      },
+      "Restavracija Strelec": {
+        "url": "https://www.restavracija-strelec.si",
+        "sourceType": "operator's own site (Kaval Group)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Booking via 'Rezerviraj'; 'Zadnje rezervacije sprejemamo ob 20.30 uri'; footer '© 2026'."
+      },
+      "Lolita (Cankarjevo nabrežje)": {
+        "url": "https://www.kaval-group.si/lolita-cankarjevo-nabrezje",
+        "sourceType": "operator's own site (Kaval Group)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Patisserie selling cakes, custom cakes, macarons and ice cream; news items dated 25 March 2026 tagged to this location."
+      },
+      "Grajska kavarna Lolita": {
+        "url": "https://www.kaval-group.si/grajska-kavarna-lolita",
+        "sourceType": "operator's own site (Kaval Group)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Castle café serving 'aromatično kavo, raznovrstnimi napitki, koktajli, vrhunskimi vini' with Lolita pastries; news items dated 25 March 2026 tagged to this location."
+      },
+      "Stow (City Museum)": {
+        "url": "https://www.stow.si/",
+        "sourceType": "operator's own site (Stow Coffee Roasters)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Roaster's site lists this café; '© Stow Coffee Roasters 2026' and an Instagram caption 'Panama 2026 Day 2'."
+      },
+      "Stow (Cukrarna)": {
+        "url": "https://www.stow.si/",
+        "sourceType": "operator's own site (Stow Coffee Roasters)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Roaster's site lists this café; '© Stow Coffee Roasters 2026'."
+      },
+      "Slovenska hiša": {
+        "url": "https://www.slovenskahisa.si/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Menu linked as 'SLOVENSKA-HISA-cenik-junij-2026-SLO-web.pdf'; traditional Slovenian breakfast €5.80; house cocktails Ljubljana Mule, Slovenski Negroni, Lavanda €9.00. FAQ: 'Rezervacije v Slovenski hiši žal niso možne', though the contact section invites table reservations."
+      },
+      "Kolibri Cocktail Bar": {
+        "url": "https://www.kolibri-bar.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Table request form ('Zahtevajte mizo') and published weekly hours; no dated 2026 content (footer © 2017)."
+      },
+      "Gostilna Sokol": {
+        "url": "https://www.gostilna-sokol.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Reservation form with note 'rezervacija ni potrjena dokler vas ne kontakteramo'; published hours; no dated 2026 content."
+      },
+      "Champagne Suzy (Vander Urbani Resort)": {
+        "url": "https://www.vanderhotel.com/",
+        "sourceType": "operator's own site (Vander Urbani Resort)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hotel site lists Champagne Suzy as a 'Cocktail bar' with weekly hours, alongside HAUS restaurant; no dated 2026 content."
+      },
+      "Tabar": {
+        "url": "https://www.tabar.si/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Page published 'Aug 24, 2026'; reservations via r.venuo.net/tabar."
+      },
+      "Okrepčevalnica Ribca": {
+        "url": "https://www.ribca.si/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Published weekly hours; footer 'InfoSlovenija © 2026. Vse pravice pridržane Okrepčevalnica Ribca.'"
+      },
+      "Le Petit Café": {
+        "url": "https://www.lepetit.si/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Breakfasts of 'klasike francoskih juter: Croque Madam & Croque Monsieur'; footer '© Le Petit Cafe 2026'."
+      },
+      "Kavarna Cacao (Tržaška cesta)": {
+        "url": "https://www.cacao.si/",
+        "sourceType": "operator's own site (GDA d.o.o.)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Café selling ice cream, desserts and cakes, with online cake ordering for pickup; footer '2019 - 2026'."
+      }
+    }
+  },
   "Tbilisi, Georgia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-06",

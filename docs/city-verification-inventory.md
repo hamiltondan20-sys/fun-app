@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 168.
+- Source-verified (complete dated evidence format): 169.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 269.
-- Published destinations: 240; country hubs: 20; sitemap URLs: 269.
+- Held back: 268.
+- Published destinations: 241; country hubs: 20; sitemap URLs: 270.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -288,7 +288,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Lima, Peru | lima | source-verified | source-checked | 25 | 53 | 15 | 15 | None |
 | Lisbon, Portugal | lisbon | source-verified | source-checked | 15 | 39 | 15 | 15 | None |
 | Liverpool, United Kingdom | liverpool | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Ljubljana, Slovenia | ljubljana | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Ljubljana, Slovenia | ljubljana | source-verified | source-checked | 26 | 40 | 15 | 14 | None |
 | Lombok, Indonesia | lombok | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |
 | London, United Kingdom | london | source-verified | source-checked | 30 | 43 | 15 | 15 | None |
 | Los Angeles, United States | los-angeles | source-verified | source-checked | 26 | 57 | 15 | 15 | None |
