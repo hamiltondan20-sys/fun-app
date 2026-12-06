@@ -1,0 +1,942 @@
+{
+  "city": "Tallinn, Estonia",
+  "checkedOn": "2026-12-06",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Kumu Art Museum",
+      "kind": "museum",
+      "url": "https://kumu.ekm.ee/en/",
+      "sourceType": "official public operator (Art Museum of Estonia)",
+      "address": "Weizenbergi 34 / Valge 1 10127 Tallinn",
+      "operatingEvidence": "Current exhibitions listed, including \"Who Is Afraid of Motherhood?\" (06/11/2026 – 25/04/2027) and \"Expedition: Finno-Ugrians and the Power of Images\" (02/10/2026 – 21/02/2027).",
+      "hours": "Tue, Wed, Fri–Sun 10:00–18:00; Thu 10:00–20:00; Mon closed. \"Museum closed: 24.12 - 25.12, 31.12\"; open 10–15 on 23.12.",
+      "confidence": "high"
+    },
+    {
+      "name": "Kadriorg Art Museum",
+      "kind": "museum",
+      "url": "https://kadriorumuuseum.ekm.ee/en/",
+      "sourceType": "official public operator (Art Museum of Estonia)",
+      "address": "Weizenbergi 37, 10127 Tallinn",
+      "operatingEvidence": "Current exhibitions \"Metamorphoses: Power. Violence. Gender\" (10/10/2026 – 21/03/2027) and \"Cabinet of Prints: Intaglio\" (09/12/2026 – 23/05/2027).",
+      "hours": "Tue, Thu–Sun 10.00–18.00; Wed 10.00–20.00; Mon closed. \"Museum closed: 24.12 - 25.12, 31.12\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Niguliste Museum",
+      "kind": "museum",
+      "url": "https://nigulistemuuseum.ekm.ee/en/",
+      "sourceType": "official public operator (Art Museum of Estonia)",
+      "address": "Niguliste 3, 10130 Tallinn",
+      "operatingEvidence": "Christmas at Niguliste listed \"29 November 2026 - 10 January\"; \"Each Saturday and Sunday, starting at 4 pm, traditional organ music performances take place in the museum.\"",
+      "hours": "Tue–Sun 10–18; Mon closed. \"Museum closed: 24.12 - 25.12, 31.12\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Seaplane Harbour",
+      "kind": "museum",
+      "url": "https://meremuuseum.ee/en/contact/",
+      "sourceType": "official public operator (Estonian Maritime Museum)",
+      "address": "Seaplane Harbour (Vesilennuki 6)",
+      "operatingEvidence": "Museum homepage (https://meremuuseum.ee/en/) lists hours and news dated 30.10.2026; \"The museum ships close 15 minutes before the museum closes.\"",
+      "hours": "\"Tue–Sun 10:00–18:00\" (Monday not listed). \"Ticket sales end 30 minutes before closing.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Fat Margaret",
+      "kind": "museum",
+      "url": "https://meremuuseum.ee/en/contact/",
+      "sourceType": "official public operator (Estonian Maritime Museum)",
+      "address": "Fat Margaret (Pikk 70)",
+      "operatingEvidence": "Museum homepage (https://meremuuseum.ee/en/) lists a family event at Fat Margaret on \"13. Dec 2026 kell 12 -16\".",
+      "hours": "\"Tue–Sun 10:00–18:00\" (Monday not listed).",
+      "confidence": "high"
+    },
+    {
+      "name": "Estonian Open Air Museum",
+      "kind": "museum",
+      "url": "https://evm.ee/en",
+      "sourceType": "official public operator (Estonian Open Air Museum foundation)",
+      "address": "Vabaõhumuuseumi tee 12, 13521 Tallinn",
+      "operatingEvidence": "Christmas Village 12–13 December 2026; winter season 29.09–22.04 with December hours published.",
+      "hours": "Winter season: open every day in December, ticket office 10am–5pm, museum park 10am–7pm; \"Closed on 24.-25.12., 31.12. and 1.01.\"; Tuesday to Sunday from 2 January to 22 April.",
+      "confidence": "high"
+    },
+    {
+      "name": "Tallinn TV Tower",
+      "kind": "scenic",
+      "url": "https://teletorn.ee/en/",
+      "sourceType": "operator's own site",
+      "address": "Kloostrimetsa tee 58 A, Tallinn, Estonia",
+      "operatingEvidence": "Exceptional hours page (https://teletorn.ee/en/exceptional-opening-hours/) lists dated December 2026 hours, e.g. \"24.12.2026 TV Tower closed\".",
+      "hours": "\"Sun–Fri 10–18\", \"Sat 10–21\". Evening ticket from 17.00 costs 10 €.",
+      "confidence": "high"
+    },
+    {
+      "name": "Fotografiska Tallinn",
+      "kind": "museum",
+      "url": "https://tallinn.fotografiska.com/en",
+      "sourceType": "operator's own site",
+      "address": "Telliskivi 60a/8 10412 Tallinn",
+      "operatingEvidence": "Current exhibitions incl. Vivian Maier \"Unseen Work\" \"Until 17 Jan 2027\"; restaurant holiday menu \"26 Dec 2026\". 1st-floor \"Café and bakery\", 6th-floor restaurant, rooftop bar.",
+      "hours": "\"Open today 10:00–18:00\" (weekly hours not published on the page read).",
+      "confidence": "high"
+    },
+    {
+      "name": "Kiek in de Kök",
+      "kind": "museum",
+      "url": "https://www.linnamuuseum.ee/en/kiek-in-de-kok/",
+      "sourceType": "official public operator (Tallinn City Museum)",
+      "address": "Komandandi tee 2, Tallinn",
+      "operatingEvidence": "Online ticket sales with \"Buy your ticket in advance!\"; exhibitions in the tower and \"History of Estonian Civil Defence\" in the Bastion Passages.",
+      "hours": "\"Tue–Sun 11–18\" (Monday not listed).",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tallinn Zoo",
+      "kind": "park",
+      "url": "https://tallinnzoo.ee/en/",
+      "sourceType": "official public operator (City of Tallinn zoo)",
+      "address": "Ehitajate tee 150/Paldiski mnt. 145 Tallinn 13522, Estonia",
+      "operatingEvidence": "News dated 27.01.2026 on a lobby exhibition; e-tickets on sale.",
+      "hours": "\"Open Every Day\": \"Ticket Office and Entrance 9-16\", \"The Zoo 9-17\", \"Indoor Expositions Mon 11-16, Tue-Sun 10-16\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Tallinn Botanic Garden",
+      "kind": "park",
+      "url": "https://www.botaanikaaed.ee/en",
+      "sourceType": "official public operator (City of Tallinn)",
+      "address": "Kloostrimetsa tee 52, Tallinn 11913",
+      "operatingEvidence": "2026 news items, e.g. Exhibition \"Grapes\" (dated 02.09.26) and \"New Parking Area Open!\" (10.05.26).",
+      "hours": "\"Greenhouses and Palm House 11–16. Visitor Centre 10–16. Outdoor gardens 9–20. The grounds close daily at 21:00.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Telliskivi Creative City",
+      "kind": "market",
+      "url": "https://telliskivi.cc/en/contact/",
+      "sourceType": "operator's own site",
+      "address": "Telliskivi 60A, Tallinn 10412, Estonia",
+      "operatingEvidence": "Homepage (https://telliskivi.cc/en/) lists \"Telliskivi Creative City Christmas Market 2026\".",
+      "hours": "\"Telliskivi Creative City's shopping streets are open Mon-Fri from 11am to 7pm and on Sat 11am to 5pm.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Balti Jaama Turg",
+      "kind": "market",
+      "url": "https://astri.ee/bjt/en/",
+      "sourceType": "operator's own site (Astri)",
+      "address": "Kopli 1, Tallinn",
+      "operatingEvidence": "Current hours published for the market, street food area and second-floor tenants; Christmas market 2026 image linked.",
+      "hours": "Market \"MON-SAT 09-19, SUN 09-17\"; street food \"Mon-Sat 09-20, Sun 09-18\".",
+      "confidence": "medium"
+    },
+    {
+      "name": "Olde Hansa",
+      "kind": "meal",
+      "url": "https://www.oldehansa.ee/",
+      "sourceType": "operator's own site",
+      "address": "Vana turg 1, 10146 Tallinn",
+      "operatingEvidence": "\"86 points in the Falstaff Restaurant & Bistro Guide Nordics 2026\"; \"New Year's Eve 2026\" page; table reservations online.",
+      "hours": "\"Sun–Thu 12:00–00:00 Fri–Sat 11:00–00:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "NOA",
+      "kind": "meal",
+      "url": "https://www.noaresto.ee/en/",
+      "sourceType": "operator's own site",
+      "address": "RANNA TEE 3 12112 TALLINN",
+      "operatingEvidence": "Sunset Brunch Sundays \"29 Nov / 6 Dec / 13 Dec / 20 Dec\"; \"31.12 New Year's Eve Dinner\"; \"24.12 closed\".",
+      "hours": "\"Sun-Thu 12.00-22.00 Fri-Sat 12.00-23.00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Moon",
+      "kind": "meal",
+      "url": "https://www.restoranmoon.ee/en/",
+      "sourceType": "operator's own site",
+      "address": "Telliskivi 60/4 ( G-building), Tallinn",
+      "operatingEvidence": "\"Autumn-winter 2026 – seasonal dishes\"; MICHELIN Guide recommended \"for the fifth consecutive year (2022–2026)\"; New Year's Eve 31 December 2026 menu.",
+      "hours": "\"Mon–Thu 12:00–23:00 (kitchen until 22:00)\", \"Fri–Sat 12:00–24:00 (kitchen until 22:30)\", \"Sun 13:00–21:00 (kitchen until 20:00)\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Rataskaevu 16",
+      "kind": "meal",
+      "url": "https://www.rataskaevu16.ee/",
+      "sourceType": "operator's own site",
+      "address": "Rataskaevu 16, 10123 Tallinn",
+      "operatingEvidence": "Current hours and online booking (\"Book here\") for the restaurant; no dated content seen.",
+      "hours": "\"Mon–Thu 12–23 / Fri–Sat 12–24 / Sun 12–23\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "F-hoone",
+      "kind": "meal",
+      "url": "https://www.fhoone.ee/",
+      "sourceType": "operator's own site",
+      "address": "Telliskivi tn 60a/4, Tallinn 10412",
+      "operatingEvidence": "Current opening hours published, \"Köök läheb kinni tund enne sulgemist\" (kitchen closes an hour before closing); no dated content seen.",
+      "hours": "\"E-N 10-23\", \"R-L 10-00\", \"P 10-22\" (Mon–Thu 10–23, Fri–Sat 10–midnight, Sun 10–22)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Maiasmokk",
+      "kind": "cafe",
+      "url": "https://www.kohvikmaiasmokk.ee/kontakt",
+      "sourceType": "operator's own site",
+      "address": "Pikk tn 16, Tallinn",
+      "operatingEvidence": "Contact page publishes current hours for the café and the marzipan room (Martsipanituba); no dated content seen.",
+      "hours": "Kohvik \"E-P 9-20\"; Martsipanituba \"E-P 10-20\" (Mon–Sun)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pierre Chocolaterie",
+      "kind": "cafe",
+      "url": "https://pierre.ee/",
+      "sourceType": "operator's own site",
+      "address": "Vene 6, Tallinn",
+      "operatingEvidence": "Current hours published (\"Avatud: ...\"); site media uploaded in 2026/04.",
+      "hours": "\"Avatud: E-N 10-21 / R-L 10-22 / P 10-21\" (Mon–Thu 10–21, Fri–Sat 10–22, Sun 10–21)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Whisper Sister",
+      "kind": "bar",
+      "url": "https://www.whispersister.ee/contact",
+      "sourceType": "operator's own site",
+      "address": "Pärnu mnt 12, 10146 Tallinn",
+      "operatingEvidence": "Homepage (https://www.whispersister.ee/) links \"whisper-sister-menu-2026-online.pdf\" and a 2026 spring menu; booking rules published.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Põhjala Tap Room",
+      "kind": "bar",
+      "url": "https://pohjalabeer.com/taproom",
+      "sourceType": "operator's own site",
+      "address": "Peetri 5, Noblessner, Tallinn 10415, Estonia",
+      "operatingEvidence": "Page published \"Nov 27, 2026\"; tours €20 with pre-registration \"at least 24 hours in advance\"; bookable sauna.",
+      "hours": "Tap Room \"Tue—Thu, 12–00, Fri—Sat, 12—01, Sun, 10—17\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Rost",
+      "kind": "bakery",
+      "url": "https://www.rost.ee/",
+      "sourceType": "operator's own site",
+      "address": "Rotermanni 14",
+      "operatingEvidence": "Current bakery hours published on the homepage; no dated content seen in the readable part.",
+      "hours": "\"E-R 8½-18 | L 9½-17\" (Mon–Fri 8:30–18:00, Sat 9:30–17:00)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lee",
+      "kind": "meal",
+      "url": "https://leebrasserie.ee/",
+      "sourceType": "operator's own site",
+      "address": "Uus 31, Tallinn 10111",
+      "operatingEvidence": "Current hours and online booking (\"Broneeri\"); footer \"Copyright 2026© Lee restoran\". Former Leib restaurant, rebranded.",
+      "hours": "\"K-N 18.00-22.00\", \"R-L 18.00-23.00\" (Wed–Thu 18–22, Fri–Sat 18–23)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lore Bistroo",
+      "kind": "meal",
+      "url": "https://www.lorebistroo.ee/",
+      "sourceType": "operator's own site",
+      "address": "Peetri 12, Tallinn 10415",
+      "operatingEvidence": "Current hours and DinnerBooking reservations; 2026 MICHELIN Bib Gourmand badge on the page.",
+      "hours": "\"E-N 12:00-22:00\", \"R-L 12:00-23:00\", \"P 13:00-20:00\" (Mon–Thu, Fri–Sat, Sun)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tallinn Song Festival Grounds",
+      "kind": "landmark",
+      "url": "https://www.lauluvaljak.ee/en",
+      "sourceType": "official public operator (Tallinn Song Festival Grounds foundation)",
+      "address": "Narva mnt 95, Tallinn 10127",
+      "operatingEvidence": "News items dated August–September 2026 and events listed for 2027.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Gourmet Coffee Kadriorg",
+      "kind": "cafe",
+      "url": "https://www.gourmetcoffee.ee/",
+      "sourceType": "operator's own site",
+      "address": "L. Koidula 13A, 10125 Tallinn",
+      "operatingEvidence": "Breakfast, children's and main menus linked, the main menu file dated October 2026; table booking via vabalaud.ee.",
+      "hours": "Mon–Fri 08:30–22:00; Sat–Sun 09:00–22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Vabamu",
+      "kind": "museum",
+      "url": "https://www.vabamu.ee/en/visit",
+      "sourceType": "operator's own site (Vabamu Museum of Occupations and Freedom)",
+      "address": "Toompea 8b, 10142 Tallinn",
+      "operatingEvidence": "Visit page publishes current hours and tickets (\"Ticket 15€\"); exhibitions \"Estonia Worldwide\" and \"Locked Up Stories\" listed on the homepage.",
+      "hours": "Wed–Sun 11:00–18:00 (Mon–Tue not listed)",
+      "confidence": "medium"
+    },
+    {
+      "name": "KGB Prison Cells (Vabamu)",
+      "kind": "museum",
+      "url": "https://www.vabamu.ee/en/visit",
+      "sourceType": "operator's own site (Vabamu Museum of Occupations and Freedom)",
+      "address": "Pagari 1, 10133 Tallinn",
+      "operatingEvidence": "Visit page publishes current hours and tickets (\"Ticket 10€\"); new exhibition \"Locked Up Stories: the KGB in Estonia\".",
+      "hours": "Wed–Sun 11:00–18:00 (Mon–Tue not listed)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Botaanik",
+      "kind": "bar",
+      "url": "https://www.botaanik.ee/",
+      "sourceType": "operator's own site",
+      "address": "Suurtüki 2, Tallinn, 10133, Estonia",
+      "operatingEvidence": "Current hours and reservation rules: \"You can reserve a table only via e-mail.\"",
+      "hours": "\"Thursday 18.00 - 00.00\", \"Friday & Saturday 18.00 - 01.00\"",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Restoran 180° by Matthias Diether",
+      "reason": "Address shown (Staapli 4, Port Noblessner) but no readable hours, menu, booking terms or dated content; reservations page returned 404",
+      "url": "https://www.180degrees.ee/en/"
+    },
+    {
+      "name": "Kehrwieder (Saiakang)",
+      "reason": "Fetch failed (DNS EAI_AGAIN); no official page could be read",
+      "url": "https://www.kehrwieder.ee/"
+    },
+    {
+      "name": "Kaerajaan",
+      "reason": "Official page shows no address or opening hours",
+      "url": "https://www.kaerajaan.ee/en"
+    },
+    {
+      "name": "III Draakon",
+      "reason": "Official page returned no readable content",
+      "url": "https://www.kolmasdraakon.ee/"
+    },
+    {
+      "name": "Hell Hunt",
+      "reason": "Homepage shows no address or hours; contact page returned 404",
+      "url": "https://www.hellhunt.ee/"
+    },
+    {
+      "name": "Gloria",
+      "reason": "Site says \"Restoran on hetkel suletud! Avame septembris.\" (currently closed, reopening in September, year not given)",
+      "url": "https://www.gloria.ee/"
+    },
+    {
+      "name": "Great Guild Hall (Estonian History Museum)",
+      "reason": "Homepage lists current exhibitions and Wed–Sun hours but no venue street address; visit and venue pages returned 404",
+      "url": "https://www.ajaloomuuseum.ee/en"
+    },
+    {
+      "name": "Tallinn Town Hall",
+      "reason": "Official homepage shows no address or visitor hours",
+      "url": "https://www.raekoda.tallinn.ee/"
+    },
+    {
+      "name": "Tchaikovsky (Hotel Telegraaf)",
+      "reason": "Hotel address shown (Vene 9) but no restaurant hours or current operating evidence",
+      "url": "https://www.telegraafhotel.com/"
+    },
+    {
+      "name": "Reval Café",
+      "reason": "Official page lists no branch addresses or opening hours",
+      "url": "https://www.revalcafe.ee/"
+    },
+    {
+      "name": "PoCo Pop and Contemporary Art Museum",
+      "reason": "Fetch failed (DNS ENOTFOUND)",
+      "url": "https://www.pocomuseum.com/"
+    },
+    {
+      "name": "Proto Invention Factory",
+      "reason": "Fetch failed (DNS ENOTFOUND)",
+      "url": "https://www.protoavastustetehas.ee/en"
+    },
+    {
+      "name": "St Olaf's Church",
+      "reason": "Official page returned 404",
+      "url": "https://www.oleviste.ee/en/"
+    },
+    {
+      "name": "St Mary's Cathedral (Toomkirik)",
+      "reason": "Official page returned 404",
+      "url": "https://www.toomkirik.ee/en/"
+    },
+    {
+      "name": "Butterfly Lounge",
+      "reason": "Fetch failed (DNS ENOTFOUND)",
+      "url": "https://www.butterflylounge.ee/"
+    },
+    {
+      "name": "Kohvik Komeet",
+      "reason": "Domain redirects to a domain registrar page; no official site",
+      "url": "https://www.komeet.ee/"
+    },
+    {
+      "name": "Clayhills",
+      "reason": "Official page returned 404",
+      "url": "https://www.clayhills.ee/en/"
+    },
+    {
+      "name": "Leib Resto ja Aed",
+      "reason": "Site says Leib has been reborn as LEE; reviewed as Lee",
+      "url": "https://www.leibresto.ee/en/"
+    },
+    {
+      "name": "A neighborhood walk in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Tallinn waterfront, park, or main viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or cultural stop in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects Estonia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between A neighborhood walk in Tallinn and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost walk through Your main base in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public park or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around A neighborhood walk in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for A neighborhood walk in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local driver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at A neighborhood walk in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A neighborhood walk in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Tallinn cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Estonia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A neighborhood walk in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A neighborhood walk in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A neighborhood walk in Tallinn and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Estonia near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A neighborhood walk in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Tallinn",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Kumu Art Museum",
+        "Tallinn TV Tower",
+        "Seaplane Harbour",
+        "Estonian Open Air Museum"
+      ],
+      "bestFirstTimers": [
+        "Kiek in de Kök",
+        "Niguliste Museum",
+        "Vabamu",
+        "Balti Jaama Turg"
+      ],
+      "bestRestaurants": [
+        "Moon",
+        "Olde Hansa",
+        "Rataskaevu 16",
+        "NOA"
+      ],
+      "bestBudget": [
+        "Balti Jaama Turg",
+        "Telliskivi Creative City",
+        "Tallinn Botanic Garden",
+        "Tallinn Song Festival Grounds"
+      ],
+      "bestLuxury": [
+        "NOA",
+        "Lee",
+        "Fotografiska Tallinn",
+        "Whisper Sister"
+      ],
+      "bestCouples": [
+        "Kadriorg Art Museum",
+        "Lore Bistroo",
+        "Botaanik",
+        "Tallinn TV Tower"
+      ],
+      "bestKids": [
+        "Tallinn Zoo",
+        "Estonian Open Air Museum",
+        "Seaplane Harbour",
+        "Fat Margaret"
+      ],
+      "bestSolo": [
+        "Fotografiska Tallinn",
+        "Niguliste Museum",
+        "Telliskivi Creative City",
+        "KGB Prison Cells (Vabamu)"
+      ],
+      "bestUnique": [
+        "KGB Prison Cells (Vabamu)",
+        "Põhjala Tap Room",
+        "Kiek in de Kök",
+        "Fat Margaret"
+      ],
+      "bestBreakfast": [
+        "Gourmet Coffee Kadriorg",
+        "Rost",
+        "Café Maiasmokk"
+      ],
+      "bestLunch": [
+        "Lore Bistroo",
+        "F-hoone",
+        "Balti Jaama Turg",
+        "Rataskaevu 16"
+      ],
+      "bestDinner": [
+        "Moon",
+        "Olde Hansa",
+        "Lee",
+        "NOA"
+      ],
+      "bestCocktails": [
+        "Whisper Sister",
+        "Botaanik",
+        "Põhjala Tap Room"
+      ],
+      "bestBakeries": [
+        "Rost",
+        "Café Maiasmokk",
+        "Pierre Chocolaterie",
+        "Fotografiska Tallinn"
+      ],
+      "bestCoffee": [
+        "Gourmet Coffee Kadriorg",
+        "Café Maiasmokk",
+        "Pierre Chocolaterie",
+        "F-hoone"
+      ]
+    },
+    "queries": {
+      "Kumu Art Museum": "Kumu Art Museum Weizenbergi 34 Tallinn",
+      "Kadriorg Art Museum": "Kadriorg Art Museum Weizenbergi 37 Tallinn",
+      "Niguliste Museum": "Niguliste Museum Niguliste 3 Tallinn",
+      "Seaplane Harbour": "Seaplane Harbour Vesilennuki 6 Tallinn",
+      "Fat Margaret": "Fat Margaret Pikk 70 Tallinn",
+      "Estonian Open Air Museum": "Estonian Open Air Museum Vabaõhumuuseumi tee 12 Tallinn",
+      "Tallinn TV Tower": "Tallinn TV Tower Kloostrimetsa tee 58a Tallinn",
+      "Fotografiska Tallinn": "Fotografiska Tallinn Telliskivi 60a/8 Tallinn",
+      "Kiek in de Kök": "Kiek in de Kök Komandandi tee 2 Tallinn",
+      "Tallinn Zoo": "Tallinn Zoo Ehitajate tee 150 Tallinn",
+      "Tallinn Botanic Garden": "Tallinn Botanic Garden Kloostrimetsa tee 52 Tallinn",
+      "Telliskivi Creative City": "Telliskivi Creative City Telliskivi 60A Tallinn",
+      "Balti Jaama Turg": "Balti Jaama Turg Kopli 1 Tallinn",
+      "Olde Hansa": "Olde Hansa Vana turg 1 Tallinn",
+      "NOA": "NOA Ranna tee 3 Tallinn",
+      "Moon": "Restoran Moon Telliskivi 60/4 Tallinn",
+      "Rataskaevu 16": "Rataskaevu 16 Rataskaevu 16 Tallinn",
+      "F-hoone": "F-hoone Telliskivi 60a/4 Tallinn",
+      "Café Maiasmokk": "Café Maiasmokk Pikk 16 Tallinn",
+      "Pierre Chocolaterie": "Pierre Chocolaterie Vene 6 Tallinn",
+      "Whisper Sister": "Whisper Sister Pärnu mnt 12 Tallinn",
+      "Põhjala Tap Room": "Põhjala Tap Room Peetri 5 Tallinn",
+      "Rost": "Rost Rotermanni 14 Tallinn",
+      "Lee": "Lee restoran Uus 31 Tallinn",
+      "Lore Bistroo": "Lore Bistroo Peetri 12 Tallinn",
+      "Tallinn Song Festival Grounds": "Tallinn Song Festival Grounds Narva mnt 95 Tallinn",
+      "Gourmet Coffee Kadriorg": "Gourmet Coffee L. Koidula 13A Tallinn",
+      "Vabamu": "Vabamu Toompea 8b Tallinn",
+      "KGB Prison Cells (Vabamu)": "KGB Prison Cells Pagari 1 Tallinn",
+      "Botaanik": "Botaanik Suurtüki 2 Tallinn"
+    },
+    "summary": "Art museums, maritime and occupation-era history sites, the TV Tower and Telliskivi, with breakfast cafés, dinners, cocktail bars and bakeries checked against their own websites.",
+    "highlights": [
+      "Kumu Art Museum",
+      "Seaplane Harbour",
+      "Tallinn TV Tower",
+      "Estonian Open Air Museum"
+    ],
+    "tip": "Plan museum days around closures: Kumu, Kadriorg Art Museum and Niguliste Museum close on Mondays, while Vabamu and the KGB Prison Cells open only Wednesday to Sunday.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays at the art museums",
+        "copy": "Kumu, Kadriorg Art Museum and Niguliste Museum close on Mondays and on 24, 25 and 31 December. Vabamu and the KGB Prison Cells open Wednesday to Sunday, 11:00–18:00."
+      },
+      {
+        "label": "Tickets",
+        "value": "Evening and advance tickets",
+        "copy": "Tallinn TV Tower sells a €10 evening ticket from 17:00, and on a day of poor visibility you can get your ticket stamped and return free within two months. Kiek in de Kök sells tickets online and asks you to buy in advance."
+      },
+      {
+        "label": "Bar bookings",
+        "value": "Email and hold times",
+        "copy": "Botaanik takes table reservations only by email and accepts same-night requests until 4 PM. Whisper Sister holds a reserved table for 15 minutes after the agreed arrival time."
+      },
+      {
+        "label": "House rules",
+        "value": "21+, smart casual, tours pre-booked",
+        "copy": "Whisper Sister's age limit is strictly 21+, even with a parent, and its dress code is smart casual. Põhjala Tap Room's €20 brewery tours need registration at least 24 hours ahead, with 20 spots per tour."
+      }
+    ],
+    "dek": "Put the art museums on a Tuesday-to-Sunday day and book dinners and cocktail bars before you arrive.",
+    "intro": [
+      "Start with the museums of the Art Museum of Estonia, which share a pattern you can plan around. Kumu, at Weizenbergi 34 / Valge 1, opens Tuesday to Sunday and stays open until 20:00 on Thursdays; its current shows include \"Who Is Afraid of Motherhood?\" (6 November 2026 to 25 April 2027). Kadriorg Art Museum, across the road at Weizenbergi 37, stays open until 20:00 on Wednesdays and runs \"Metamorphoses: Power. Violence. Gender\" until 21 March 2027. Both close on Mondays, as does Niguliste Museum, where organ music is played every Saturday and Sunday from 4 pm.",
+      "For history, the Estonian Maritime Museum lists Tuesday-to-Sunday hours, 10:00–18:00, at both Seaplane Harbour (Vesilennuki 6) and Fat Margaret (Pikk 70), and the museum ships close 15 minutes before the museum does. Vabamu, the Museum of Occupations and Freedom at Toompea 8b, and its KGB Prison Cells at Pagari 1 open Wednesday to Sunday, 11:00–18:00. Kiek in de Kök at Komandandi tee 2 opens Tuesday to Sunday, 11:00–18:00, and asks you to buy tickets in advance. The Estonian Open Air Museum opens every day in December, 10am–5pm, except 24, 25 and 31 December.",
+      "Tallinn TV Tower, at Kloostrimetsa tee 58a, opens 10–18 Sunday to Friday and until 21:00 on Saturdays. From 17:00 an evening ticket costs €10, and if visibility is poor you can ask for a stamp and come back free within two months; the tower is closed on 24 December 2026. In Telliskivi Creative City, Fotografiska shows Vivian Maier's \"Unseen Work\" until 17 January 2027, with a café and bakery on the first floor and a restaurant on the sixth. Balti Jaama Turg at Kopli 1 is open 09–19 Monday to Saturday and 09–17 on Sunday.",
+      "Book dinner ahead. Moon, at Telliskivi 60/4, has been recommended by the MICHELIN Guide for a fifth consecutive year (2022–2026), Olde Hansa on Vana turg stays open until midnight every day, and NOA on Ranna tee is closed on 24 December. For cocktails, Whisper Sister on Pärnu mnt is strictly 21+ with a smart casual dress code and holds a reserved table for 15 minutes; Botaanik on Suurtüki takes reservations only by email, with same-night requests until 4 PM. Põhjala Tap Room in Noblessner runs brewery tours that you register for at least 24 hours ahead."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair Kumu Art Museum and Kadriorg Art Museum on any day but Monday, when both close, then add the Tallinn TV Tower for the view."
+      ],
+      [
+        "A slower morning",
+        "Gourmet Coffee Kadriorg opens at 08:30 on weekdays and Rost at Rotermanni 14 at 8:30 Monday to Friday, ahead of the art museums' 10:00 opening."
+      ],
+      [
+        "Before booking",
+        "Reserve Moon, Olde Hansa or Rataskaevu 16 through their own sites, and email Botaanik, which takes table reservations only by email."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several places were confirmed on published hours and booking pages without dated 2026 content (Rataskaevu 16, F-hoone, Café Maiasmokk, Rost, Botaanik, Kiek in de Kök), so they carry medium confidence; Whisper Sister and Tallinn Song Festival Grounds publish no weekly hours, and Fotografiska Tallinn showed only today's hours. Monday closures at the Maritime Museum sites, Kiek in de Kök and Vabamu are inferred from days not listed rather than stated. Sites that could not be read: Kehrwieder, PoCo, Proto Invention Factory and Butterfly Lounge (DNS failures), St Olaf's Church, St Mary's Cathedral and Clayhills (404), III Draakon (empty page), and the Great Guild Hall and Tallinn Town Hall, whose pages gave no venue address or hours.",
+  "injectionLikeText": [],
+  "injectionLikeTextIgnored": [
+    {
+      "url": "https://www.gourmetcoffee.ee/",
+      "note": "First WebFetch read reported an 'embedded instruction' that matched the reviewer's own prompt wording; a second read found no text addressed to an AI."
+    }
+  ]
+}

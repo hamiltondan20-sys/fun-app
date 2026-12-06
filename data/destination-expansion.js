@@ -17240,4 +17240,115 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Tallinn, Estonia: source review of 2026-12-06 (docs/content-research/tallinn-2026-12-06.md).
+  {
+    const cityKey = "Tallinn, Estonia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Kumu Art Museum","Tallinn TV Tower","Seaplane Harbour","Estonian Open Air Museum"],
+      bestFirstTimers: ["Kiek in de Kök","Niguliste Museum","Vabamu","Balti Jaama Turg"],
+      bestRestaurants: ["Moon","Olde Hansa","Rataskaevu 16","NOA"],
+      bestBudget: ["Balti Jaama Turg","Telliskivi Creative City","Tallinn Botanic Garden","Tallinn Song Festival Grounds"],
+      bestLuxury: ["NOA","Lee","Fotografiska Tallinn","Whisper Sister"],
+      bestCouples: ["Kadriorg Art Museum","Lore Bistroo","Botaanik","Tallinn TV Tower"],
+      bestKids: ["Tallinn Zoo","Estonian Open Air Museum","Seaplane Harbour","Fat Margaret"],
+      bestSolo: ["Fotografiska Tallinn","Niguliste Museum","Telliskivi Creative City","KGB Prison Cells (Vabamu)"],
+      bestUnique: ["KGB Prison Cells (Vabamu)","Põhjala Tap Room","Kiek in de Kök","Fat Margaret"],
+      bestBreakfast: ["Gourmet Coffee Kadriorg","Rost","Café Maiasmokk"],
+      bestLunch: ["Lore Bistroo","F-hoone","Balti Jaama Turg","Rataskaevu 16"],
+      bestDinner: ["Moon","Olde Hansa","Lee","NOA"],
+      bestCocktails: ["Whisper Sister","Botaanik","Põhjala Tap Room"],
+      bestBakeries: ["Rost","Café Maiasmokk","Pierre Chocolaterie","Fotografiska Tallinn"],
+      bestCoffee: ["Gourmet Coffee Kadriorg","Café Maiasmokk","Pierre Chocolaterie","F-hoone"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Kumu Art Museum": "Kumu Art Museum Weizenbergi 34 Tallinn",
+      "Tallinn TV Tower": "Tallinn TV Tower Kloostrimetsa tee 58a Tallinn",
+      "Seaplane Harbour": "Seaplane Harbour Vesilennuki 6 Tallinn",
+      "Estonian Open Air Museum": "Estonian Open Air Museum Vabaõhumuuseumi tee 12 Tallinn",
+      "Kiek in de Kök": "Kiek in de Kök Komandandi tee 2 Tallinn",
+      "Niguliste Museum": "Niguliste Museum Niguliste 3 Tallinn",
+      "Vabamu": "Vabamu Toompea 8b Tallinn",
+      "Balti Jaama Turg": "Balti Jaama Turg Kopli 1 Tallinn",
+      "Moon": "Restoran Moon Telliskivi 60/4 Tallinn",
+      "Olde Hansa": "Olde Hansa Vana turg 1 Tallinn",
+      "Rataskaevu 16": "Rataskaevu 16 Rataskaevu 16 Tallinn",
+      "NOA": "NOA Ranna tee 3 Tallinn",
+      "Telliskivi Creative City": "Telliskivi Creative City Telliskivi 60A Tallinn",
+      "Tallinn Botanic Garden": "Tallinn Botanic Garden Kloostrimetsa tee 52 Tallinn",
+      "Tallinn Song Festival Grounds": "Tallinn Song Festival Grounds Narva mnt 95 Tallinn",
+      "Lee": "Lee restoran Uus 31 Tallinn",
+      "Fotografiska Tallinn": "Fotografiska Tallinn Telliskivi 60a/8 Tallinn",
+      "Whisper Sister": "Whisper Sister Pärnu mnt 12 Tallinn",
+      "Kadriorg Art Museum": "Kadriorg Art Museum Weizenbergi 37 Tallinn",
+      "Lore Bistroo": "Lore Bistroo Peetri 12 Tallinn",
+      "Botaanik": "Botaanik Suurtüki 2 Tallinn",
+      "Tallinn Zoo": "Tallinn Zoo Ehitajate tee 150 Tallinn",
+      "Fat Margaret": "Fat Margaret Pikk 70 Tallinn",
+      "KGB Prison Cells (Vabamu)": "KGB Prison Cells Pagari 1 Tallinn",
+      "Põhjala Tap Room": "Põhjala Tap Room Peetri 5 Tallinn",
+      "Gourmet Coffee Kadriorg": "Gourmet Coffee L. Koidula 13A Tallinn",
+      "Rost": "Rost Rotermanni 14 Tallinn",
+      "Café Maiasmokk": "Café Maiasmokk Pikk 16 Tallinn",
+      "F-hoone": "F-hoone Telliskivi 60a/4 Tallinn",
+      "Pierre Chocolaterie": "Pierre Chocolaterie Vene 6 Tallinn"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Tallinn" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Art museums, maritime and occupation-era history sites, the TV Tower and Telliskivi, with breakfast cafés, dinners, cocktail bars and bakeries checked against their own websites.";
+    cityGuide.highlights = ["Kumu Art Museum","Seaplane Harbour","Tallinn TV Tower","Estonian Open Air Museum"];
+    cityGuide.tip = "Plan museum days around closures: Kumu, Kadriorg Art Museum and Niguliste Museum close on Mondays, while Vabamu and the KGB Prison Cells open only Wednesday to Sunday.";
+    data.destinationFacts[cityKey] = "Plan museum days around closures: Kumu, Kadriorg Art Museum and Niguliste Museum close on Mondays, while Vabamu and the KGB Prison Cells open only Wednesday to Sunday.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Art museums, maritime and occupation-era history sites, the TV Tower and Telliskivi, with breakfast cafés, dinners, cocktail bars and bakeries checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays at the art museums",
+        "copy": "Kumu, Kadriorg Art Museum and Niguliste Museum close on Mondays and on 24, 25 and 31 December. Vabamu and the KGB Prison Cells open Wednesday to Sunday, 11:00–18:00."
+      },
+      {
+        "label": "Tickets",
+        "value": "Evening and advance tickets",
+        "copy": "Tallinn TV Tower sells a €10 evening ticket from 17:00, and on a day of poor visibility you can get your ticket stamped and return free within two months. Kiek in de Kök sells tickets online and asks you to buy in advance."
+      },
+      {
+        "label": "Bar bookings",
+        "value": "Email and hold times",
+        "copy": "Botaanik takes table reservations only by email and accepts same-night requests until 4 PM. Whisper Sister holds a reserved table for 15 minutes after the agreed arrival time."
+      },
+      {
+        "label": "House rules",
+        "value": "21+, smart casual, tours pre-booked",
+        "copy": "Whisper Sister's age limit is strictly 21+, even with a parent, and its dress code is smart casual. Põhjala Tap Room's €20 brewery tours need registration at least 24 hours ahead, with 20 spots per tour."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Put the art museums on a Tuesday-to-Sunday day and book dinners and cocktail bars before you arrive.",
+      intro: [
+        "Start with the museums of the Art Museum of Estonia, which share a pattern you can plan around. Kumu, at Weizenbergi 34 / Valge 1, opens Tuesday to Sunday and stays open until 20:00 on Thursdays; its current shows include \"Who Is Afraid of Motherhood?\" (6 November 2026 to 25 April 2027). Kadriorg Art Museum, across the road at Weizenbergi 37, stays open until 20:00 on Wednesdays and runs \"Metamorphoses: Power. Violence. Gender\" until 21 March 2027. Both close on Mondays, as does Niguliste Museum, where organ music is played every Saturday and Sunday from 4 pm.",
+        "For history, the Estonian Maritime Museum lists Tuesday-to-Sunday hours, 10:00–18:00, at both Seaplane Harbour (Vesilennuki 6) and Fat Margaret (Pikk 70), and the museum ships close 15 minutes before the museum does. Vabamu, the Museum of Occupations and Freedom at Toompea 8b, and its KGB Prison Cells at Pagari 1 open Wednesday to Sunday, 11:00–18:00. Kiek in de Kök at Komandandi tee 2 opens Tuesday to Sunday, 11:00–18:00, and asks you to buy tickets in advance. The Estonian Open Air Museum opens every day in December, 10am–5pm, except 24, 25 and 31 December.",
+        "Tallinn TV Tower, at Kloostrimetsa tee 58a, opens 10–18 Sunday to Friday and until 21:00 on Saturdays. From 17:00 an evening ticket costs €10, and if visibility is poor you can ask for a stamp and come back free within two months; the tower is closed on 24 December 2026. In Telliskivi Creative City, Fotografiska shows Vivian Maier's \"Unseen Work\" until 17 January 2027, with a café and bakery on the first floor and a restaurant on the sixth. Balti Jaama Turg at Kopli 1 is open 09–19 Monday to Saturday and 09–17 on Sunday.",
+        "Book dinner ahead. Moon, at Telliskivi 60/4, has been recommended by the MICHELIN Guide for a fifth consecutive year (2022–2026), Olde Hansa on Vana turg stays open until midnight every day, and NOA on Ranna tee is closed on 24 December. For cocktails, Whisper Sister on Pärnu mnt is strictly 21+ with a smart casual dress code and holds a reserved table for 15 minutes; Botaanik on Suurtüki takes reservations only by email, with same-night requests until 4 PM. Põhjala Tap Room in Noblessner runs brewery tours that you register for at least 24 hours ahead."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair Kumu Art Museum and Kadriorg Art Museum on any day but Monday, when both close, then add the Tallinn TV Tower for the view."
+        ],
+        [
+          "A slower morning",
+          "Gourmet Coffee Kadriorg opens at 08:30 on weekdays and Rost at Rotermanni 14 at 8:30 Monday to Friday, ahead of the art museums' 10:00 opening."
+        ],
+        [
+          "Before booking",
+          "Reserve Moon, Olde Hansa or Rataskaevu 16 through their own sites, and email Botaanik, which takes table reservations only by email."
+        ]
+      ],
+      trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

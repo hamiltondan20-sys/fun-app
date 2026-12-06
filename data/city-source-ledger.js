@@ -5,6 +5,670 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Tallinn, Estonia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-06",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several places were confirmed on published hours and booking pages without dated 2026 content (Rataskaevu 16, F-hoone, Café Maiasmokk, Rost, Botaanik, Kiek in de Kök), so they carry medium confidence; Whisper Sister and Tallinn Song Festival Grounds publish no weekly hours, and Fotografiska Tallinn showed only today's hours. Monday closures at the Maritime Museum sites, Kiek in de Kök and Vabamu are inferred from days not listed rather than stated. Sites that could not be read: Kehrwieder, PoCo, Proto Invention Factory and Butterfly Lounge (DNS failures), St Olaf's Church, St Mary's Cathedral and Clayhills (404), III Draakon (empty page), and the Great Guild Hall and Tallinn Town Hall, whose pages gave no venue address or hours.",
+    "sourceUrls": [
+      "docs/content-research/tallinn-2026-12-06.md",
+      "docs/content-research/tallinn-2026-12-06.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Restoran 180° by Matthias Diether",
+        "url": "https://www.180degrees.ee/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "Address shown (Staapli 4, Port Noblessner) but no readable hours, menu, booking terms or dated content; reservations page returned 404"
+      },
+      {
+        "name": "Kehrwieder (Saiakang)",
+        "url": "https://www.kehrwieder.ee/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed (DNS EAI_AGAIN); no official page could be read"
+      },
+      {
+        "name": "Kaerajaan",
+        "url": "https://www.kaerajaan.ee/en",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page shows no address or opening hours"
+      },
+      {
+        "name": "III Draakon",
+        "url": "https://www.kolmasdraakon.ee/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page returned no readable content"
+      },
+      {
+        "name": "Hell Hunt",
+        "url": "https://www.hellhunt.ee/",
+        "checkedOn": "2026-12-06",
+        "reason": "Homepage shows no address or hours; contact page returned 404"
+      },
+      {
+        "name": "Gloria",
+        "url": "https://www.gloria.ee/",
+        "checkedOn": "2026-12-06",
+        "reason": "Site says \"Restoran on hetkel suletud! Avame septembris.\" (currently closed, reopening in September, year not given)"
+      },
+      {
+        "name": "Great Guild Hall (Estonian History Museum)",
+        "url": "https://www.ajaloomuuseum.ee/en",
+        "checkedOn": "2026-12-06",
+        "reason": "Homepage lists current exhibitions and Wed–Sun hours but no venue street address; visit and venue pages returned 404"
+      },
+      {
+        "name": "Tallinn Town Hall",
+        "url": "https://www.raekoda.tallinn.ee/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official homepage shows no address or visitor hours"
+      },
+      {
+        "name": "Tchaikovsky (Hotel Telegraaf)",
+        "url": "https://www.telegraafhotel.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Hotel address shown (Vene 9) but no restaurant hours or current operating evidence"
+      },
+      {
+        "name": "Reval Café",
+        "url": "https://www.revalcafe.ee/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page lists no branch addresses or opening hours"
+      },
+      {
+        "name": "PoCo Pop and Contemporary Art Museum",
+        "url": "https://www.pocomuseum.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed (DNS ENOTFOUND)"
+      },
+      {
+        "name": "Proto Invention Factory",
+        "url": "https://www.protoavastustetehas.ee/en",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed (DNS ENOTFOUND)"
+      },
+      {
+        "name": "St Olaf's Church",
+        "url": "https://www.oleviste.ee/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page returned 404"
+      },
+      {
+        "name": "St Mary's Cathedral (Toomkirik)",
+        "url": "https://www.toomkirik.ee/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page returned 404"
+      },
+      {
+        "name": "Butterfly Lounge",
+        "url": "https://www.butterflylounge.ee/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed (DNS ENOTFOUND)"
+      },
+      {
+        "name": "Kohvik Komeet",
+        "url": "https://www.komeet.ee/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain redirects to a domain registrar page; no official site"
+      },
+      {
+        "name": "Clayhills",
+        "url": "https://www.clayhills.ee/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page returned 404"
+      },
+      {
+        "name": "Leib Resto ja Aed",
+        "url": "https://www.leibresto.ee/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "Site says Leib has been reborn as LEE; reviewed as Lee"
+      },
+      {
+        "name": "A neighborhood walk in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Tallinn waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Estonia",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in Tallinn and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Tallinn cafe or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Estonia",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in Tallinn and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Estonia near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Tallinn",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Kumu Art Museum": {
+        "url": "https://kumu.ekm.ee/en/",
+        "sourceType": "official public operator (Art Museum of Estonia)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current exhibitions listed, including \"Who Is Afraid of Motherhood?\" (06/11/2026 – 25/04/2027) and \"Expedition: Finno-Ugrians and the Power of Images\" (02/10/2026 – 21/02/2027)."
+      },
+      "Kadriorg Art Museum": {
+        "url": "https://kadriorumuuseum.ekm.ee/en/",
+        "sourceType": "official public operator (Art Museum of Estonia)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current exhibitions \"Metamorphoses: Power. Violence. Gender\" (10/10/2026 – 21/03/2027) and \"Cabinet of Prints: Intaglio\" (09/12/2026 – 23/05/2027)."
+      },
+      "Niguliste Museum": {
+        "url": "https://nigulistemuuseum.ekm.ee/en/",
+        "sourceType": "official public operator (Art Museum of Estonia)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Christmas at Niguliste listed \"29 November 2026 - 10 January\"; \"Each Saturday and Sunday, starting at 4 pm, traditional organ music performances take place in the museum.\""
+      },
+      "Seaplane Harbour": {
+        "url": "https://meremuuseum.ee/en/contact/",
+        "sourceType": "official public operator (Estonian Maritime Museum)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Museum homepage (https://meremuuseum.ee/en/) lists hours and news dated 30.10.2026; \"The museum ships close 15 minutes before the museum closes.\""
+      },
+      "Fat Margaret": {
+        "url": "https://meremuuseum.ee/en/contact/",
+        "sourceType": "official public operator (Estonian Maritime Museum)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Museum homepage (https://meremuuseum.ee/en/) lists a family event at Fat Margaret on \"13. Dec 2026 kell 12 -16\"."
+      },
+      "Estonian Open Air Museum": {
+        "url": "https://evm.ee/en",
+        "sourceType": "official public operator (Estonian Open Air Museum foundation)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Christmas Village 12–13 December 2026; winter season 29.09–22.04 with December hours published."
+      },
+      "Tallinn TV Tower": {
+        "url": "https://teletorn.ee/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Exceptional hours page (https://teletorn.ee/en/exceptional-opening-hours/) lists dated December 2026 hours, e.g. \"24.12.2026 TV Tower closed\"."
+      },
+      "Fotografiska Tallinn": {
+        "url": "https://tallinn.fotografiska.com/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current exhibitions incl. Vivian Maier \"Unseen Work\" \"Until 17 Jan 2027\"; restaurant holiday menu \"26 Dec 2026\". 1st-floor \"Café and bakery\", 6th-floor restaurant, rooftop bar."
+      },
+      "Kiek in de Kök": {
+        "url": "https://www.linnamuuseum.ee/en/kiek-in-de-kok/",
+        "sourceType": "official public operator (Tallinn City Museum)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Online ticket sales with \"Buy your ticket in advance!\"; exhibitions in the tower and \"History of Estonian Civil Defence\" in the Bastion Passages."
+      },
+      "Tallinn Zoo": {
+        "url": "https://tallinnzoo.ee/en/",
+        "sourceType": "official public operator (City of Tallinn zoo)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "News dated 27.01.2026 on a lobby exhibition; e-tickets on sale."
+      },
+      "Tallinn Botanic Garden": {
+        "url": "https://www.botaanikaaed.ee/en",
+        "sourceType": "official public operator (City of Tallinn)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "2026 news items, e.g. Exhibition \"Grapes\" (dated 02.09.26) and \"New Parking Area Open!\" (10.05.26)."
+      },
+      "Telliskivi Creative City": {
+        "url": "https://telliskivi.cc/en/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage (https://telliskivi.cc/en/) lists \"Telliskivi Creative City Christmas Market 2026\"."
+      },
+      "Balti Jaama Turg": {
+        "url": "https://astri.ee/bjt/en/",
+        "sourceType": "operator's own site (Astri)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current hours published for the market, street food area and second-floor tenants; Christmas market 2026 image linked."
+      },
+      "Olde Hansa": {
+        "url": "https://www.oldehansa.ee/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"86 points in the Falstaff Restaurant & Bistro Guide Nordics 2026\"; \"New Year's Eve 2026\" page; table reservations online."
+      },
+      "NOA": {
+        "url": "https://www.noaresto.ee/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Sunset Brunch Sundays \"29 Nov / 6 Dec / 13 Dec / 20 Dec\"; \"31.12 New Year's Eve Dinner\"; \"24.12 closed\"."
+      },
+      "Moon": {
+        "url": "https://www.restoranmoon.ee/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"Autumn-winter 2026 – seasonal dishes\"; MICHELIN Guide recommended \"for the fifth consecutive year (2022–2026)\"; New Year's Eve 31 December 2026 menu."
+      },
+      "Rataskaevu 16": {
+        "url": "https://www.rataskaevu16.ee/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current hours and online booking (\"Book here\") for the restaurant; no dated content seen."
+      },
+      "F-hoone": {
+        "url": "https://www.fhoone.ee/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current opening hours published, \"Köök läheb kinni tund enne sulgemist\" (kitchen closes an hour before closing); no dated content seen."
+      },
+      "Café Maiasmokk": {
+        "url": "https://www.kohvikmaiasmokk.ee/kontakt",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Contact page publishes current hours for the café and the marzipan room (Martsipanituba); no dated content seen."
+      },
+      "Pierre Chocolaterie": {
+        "url": "https://pierre.ee/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current hours published (\"Avatud: ...\"); site media uploaded in 2026/04."
+      },
+      "Whisper Sister": {
+        "url": "https://www.whispersister.ee/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage (https://www.whispersister.ee/) links \"whisper-sister-menu-2026-online.pdf\" and a 2026 spring menu; booking rules published."
+      },
+      "Põhjala Tap Room": {
+        "url": "https://pohjalabeer.com/taproom",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Page published \"Nov 27, 2026\"; tours €20 with pre-registration \"at least 24 hours in advance\"; bookable sauna."
+      },
+      "Rost": {
+        "url": "https://www.rost.ee/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current bakery hours published on the homepage; no dated content seen in the readable part."
+      },
+      "Lee": {
+        "url": "https://leebrasserie.ee/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current hours and online booking (\"Broneeri\"); footer \"Copyright 2026© Lee restoran\". Former Leib restaurant, rebranded."
+      },
+      "Lore Bistroo": {
+        "url": "https://www.lorebistroo.ee/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current hours and DinnerBooking reservations; 2026 MICHELIN Bib Gourmand badge on the page."
+      },
+      "Tallinn Song Festival Grounds": {
+        "url": "https://www.lauluvaljak.ee/en",
+        "sourceType": "official public operator (Tallinn Song Festival Grounds foundation)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "News items dated August–September 2026 and events listed for 2027."
+      },
+      "Gourmet Coffee Kadriorg": {
+        "url": "https://www.gourmetcoffee.ee/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Breakfast, children's and main menus linked, the main menu file dated October 2026; table booking via vabalaud.ee."
+      },
+      "Vabamu": {
+        "url": "https://www.vabamu.ee/en/visit",
+        "sourceType": "operator's own site (Vabamu Museum of Occupations and Freedom)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Visit page publishes current hours and tickets (\"Ticket 15€\"); exhibitions \"Estonia Worldwide\" and \"Locked Up Stories\" listed on the homepage."
+      },
+      "KGB Prison Cells (Vabamu)": {
+        "url": "https://www.vabamu.ee/en/visit",
+        "sourceType": "operator's own site (Vabamu Museum of Occupations and Freedom)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Visit page publishes current hours and tickets (\"Ticket 10€\"); new exhibition \"Locked Up Stories: the KGB in Estonia\"."
+      },
+      "Botaanik": {
+        "url": "https://www.botaanik.ee/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current hours and reservation rules: \"You can reserve a table only via e-mail.\""
+      }
+    }
+  },
   "Taipei, Taiwan": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-06",
