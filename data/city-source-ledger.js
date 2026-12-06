@@ -5,6 +5,633 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Nassau, Bahamas": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-06",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and Baha Mar pages note that hours and days are subject to change. Several places were published only partially: Graycliff Restaurant's lunch and dinner hours, Café Martinique's opening times and Dolphin Encounters' departure times are not listed, and the National Art Gallery's hours table shows Sunday as '10 pm–5 pm' while its notice says 10 am–5 pm. Hours for Green Parrot and Louis & Steen's Coffee Cottage come from pages dated 2024, and Doongalik's hours come from an undated page. Pirates of Nassau (certificate error), Lukka Kairi (SSL error), Pirate Republic (HTTP 402), the Ocean Club (HTTP 403) and the AMMC forts site (domain not found) could not be read. Ardastra Gardens appears open, but none of the pages read published a street address, so it is not included.",
+    "sourceUrls": [
+      "docs/content-research/nassau-2026-12-06.md",
+      "docs/content-research/nassau-2026-12-06.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Ardastra Gardens, Zoo & Conservation Centre",
+        "url": "https://ardastra.com/visitor-registration/",
+        "checkedOn": "2026-12-06",
+        "reason": "Operating (daily hours, 2026 Easter event, closed Christmas Day, Boxing Day and New Year's Day) but no street address published on the official pages read; its 'Our Location' section is empty and the contact page returned 404."
+      },
+      {
+        "name": "Pirates of Nassau Museum",
+        "url": "https://www.piratesofnassau.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Certificate error (hostname not in certificate); not bypassed. Not evidence of closure."
+      },
+      {
+        "name": "Fort Fincastle, Fort Charlotte and Queen's Staircase (AMMC)",
+        "url": "https://www.ammc.gov.bs/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official AMMC domain did not resolve (ENOTFOUND); no official page found. Not evidence of closure."
+      },
+      {
+        "name": "Clifton Heritage National Park",
+        "url": "https://cliftonheritage.org/",
+        "checkedOn": "2026-12-06",
+        "reason": "cliftonheritage.org now serves unrelated lottery/betting content; no official park page found."
+      },
+      {
+        "name": "Café Matisse",
+        "url": "https://www.cafematisse.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Former domain redirects to Matisse 167, a restaurant in Rutherford, New Jersey; no official Nassau page found."
+      },
+      {
+        "name": "Lukka Kairi",
+        "url": "https://www.lukkakairi.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "SSL error (WRONG_VERSION_NUMBER); not bypassed. Not evidence of closure."
+      },
+      {
+        "name": "Pirate Republic Brewing",
+        "url": "https://www.piraterepublicbahamas.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Site returned HTTP 402; nothing readable. Not evidence of closure."
+      },
+      {
+        "name": "Van Breugel's Bistro & Bar",
+        "url": "https://www.vanbreugels.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain redirects to the directory site bahamaslocal.com; no official page."
+      },
+      {
+        "name": "Dune / The Ocean Club, A Four Seasons Resort",
+        "url": "https://www.fourseasons.com/oceanclub/dining/",
+        "checkedOn": "2026-12-06",
+        "reason": "Site returned HTTP 403; not bypassed."
+      },
+      {
+        "name": "Joe Merchant's Bakery (Margaritaville Beach Resort Nassau)",
+        "url": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "Resort site says the bakery is \"Currently closed\"."
+      },
+      {
+        "name": "Bahamas Rum Cake Factory",
+        "url": "https://www.thebahamasrumcakefactory.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site read shows no address, hours or operating notice beyond a 2026 copyright line."
+      },
+      {
+        "name": "European and Swiss Bakery (Cable Beach / Prince George Arcade)",
+        "url": "https://myswissbakery.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site shows branch locations but no hours, dated content or other current-operation evidence."
+      },
+      {
+        "name": "British Colonial Nassau",
+        "url": "https://britishcolonial.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Page content truncated; no address, outlets or hours readable."
+      },
+      {
+        "name": "Purity Bakery",
+        "checkedOn": "2026-12-06",
+        "reason": "No official website found; only tourism-board and third-party listings, which are not accepted as evidence."
+      },
+      {
+        "name": "Bond (Baha Mar)",
+        "url": "https://bahamar.com/bond/",
+        "checkedOn": "2026-12-06",
+        "reason": "Readable and operating (Friday and Saturday 11pm–4am, adults 18+) but a nightclub rather than a guide pick; omitted."
+      },
+      {
+        "name": "A neighborhood walk in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Nassau waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Bahamas",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in Nassau and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Nassau cafe or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Bahamas",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in Nassau and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Bahamas near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Nassau",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "National Art Gallery of The Bahamas": {
+        "url": "https://nagb.org.bs/admission/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Exhibitions page lists current shows including \"The Gaulin Woman: Uncovering Our Bahamian Selves\" (through May 2027) and \"Entangled Islands: Ireland & the Caribbean\" (through February 2027). Admission page: \"Reservations are not required, just walk in\"; payment on site only; general admission $10."
+      },
+      "Graycliff Restaurant": {
+        "url": "https://www.graycliff.com/dining/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Dining page with current reservation links and rules: \"Afternoon Tea is offered Daily from 12:00pm to 3:00pm, reservations are required\"; \"the dress code is strictly enforced\". Footer \"Copyright 2026\"."
+      },
+      "Graycliff Chocolatier": {
+        "url": "https://www.graycliff.com/graycliff-chocolatier/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Chocolate shop and factory with bookable classes: \"Classes daily at 9:45am; 1:00pm and 3:00pm\"; Chocolate & Spirits Pairing \"Monday to Friday at 11:15am\" (adults only). Footer \"Copyright 2026\"."
+      },
+      "John Watling's Distillery": {
+        "url": "https://www.johnwatlings.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage offers \"FREE WALK-IN TOUR\", \"No reservations needed\" and a \"FREE TOUR AND COMPLIMENTARY COCKTAIL SAMPLE\"; the on-site John Watling's Tavern page (johnwatlings.com/visit-us/cocktails/) lists the same daily hours. Image uploads dated 2026 on the homepage."
+      },
+      "Louis & Steen's Coffee Cottage (John Watling's Distillery)": {
+        "url": "https://johnwatlings.com/visit-us/coffee/",
+        "sourceType": "official public operator (John Watling's Distillery site)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Coffee page describes \"rich, handcrafted coffee blends\" and a \"classic café au lait\" and links a current menu PDF. Page footer is dated 2024, so hours are as published there."
+      },
+      "Louis & Steen's (Market Orléans)": {
+        "url": "https://www.louisandsteens.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage lists the Market Orléans food hall and specialty market with weekly hours and an order-ahead app. No dated 2026 text was read."
+      },
+      "Dolphin Encounters (Blue Lagoon Island)": {
+        "url": "https://www.dolphinencounters.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Offers dated \"May 4, 2026\" (\"Splash 50\") and \"October 23, 2026\" (\"20% Off For Guests 55+\"); every animal programme \"includes a roundtrip ferry, grilled lunch, beach access, and lockers.\" Personal cameras, phones and GoPros are not allowed on animal platforms."
+      },
+      "Green Parrot (Harbour Front)": {
+        "url": "https://www.greenparrotbar.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Site lists \"OPEN 7 DAYS A WEEK • Breakfast, Lunch, Dinner\" and Monday–Friday happy hour 4–7pm. Page is dated \"© 2024\" and says \"hours May be subject to change.\""
+      },
+      "The Poop Deck (East Bay Street)": {
+        "url": "https://www.thepoopdeck.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Site lists opening \"7 days a week\" with footer \"© 2026 The Poop Deck\"."
+      },
+      "Twin Brothers (Arawak Cay)": {
+        "url": "https://www.twinbrothersbahamas.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Twin Brothers Seafood & Steakhouse site lists daily hours; footer \"© 2026 Twin Brothers Arawak Cay\"."
+      },
+      "Aquaventure (Atlantis Paradise Island)": {
+        "url": "https://www.atlantisbahamas.com/things-to-do/aquaventure-water-park",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Page publishes seasonal hours and access rules: \"Every stay at Atlantis Paradise Island comes with unlimited access to Aquaventure\"; non-staying visitors use an \"Atlantis Day Pass\". Leap of Faith, Challenger Slide and The Surge have a 48-inch height requirement."
+      },
+      "The Dig and Marine Habitat (Atlantis Paradise Island)": {
+        "url": "https://www.atlantisbahamas.com/things-to-do/marine-habitat",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Page publishes a feeding schedule, e.g. \"Predator Lagoon - Tuesday- Sunday 8am & 3pm\", and describes a habitat \"representing over 250 marine species.\" Access rules for non-guests not stated."
+      },
+      "Nobu (Atlantis Paradise Island)": {
+        "url": "https://www.atlantisbahamas.com/dining/finedining/nobu",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Restaurant page with live reservations: \"Reservations encouraged\"; dress \"Resort Casual\"; \"Parties with children under 6 years are welcome to dine at Nobu any time prior to 6:30 pm.\""
+      },
+      "Café Martinique (Atlantis Paradise Island)": {
+        "url": "https://www.atlantisbahamas.com/dining/fine-dining/cafe-martinique",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Restaurant page with reservations: \"Reservations encouraged\"; \"Resort Chic attire\" and \"a dress code is enforced\"; cancel by 4 PM on the day or a $50-per-person no-show fee may apply; parties with children under 6 have a last seating at 6:30 PM."
+      },
+      "Fish by José Andrés (Atlantis Paradise Island)": {
+        "url": "https://www.atlantisbahamas.com/dining/finedining/fish-by-jose-andres",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Restaurant page: \"Reservations encouraged. Reservations required for guests not staying at The Cove or The Reef.\" A $50-per-person no-show fee applies if not cancelled before 4PM on the day. Dress \"Resort Casual\"."
+      },
+      "Carna (Baha Mar)": {
+        "url": "https://bahamar.com/carna/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Restaurant page links \"Carna-Baha-Mar-Menu-January-2026.pdf\"; \"Reservations recommended\"; \"Children 5 and Under Eat Free\"."
+      },
+      "Katsuya (Baha Mar)": {
+        "url": "https://bahamar.com/katsuya/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Restaurant page links \"Katsuya-Baha-Mar-Menu-January-2026.pdf\"; \"Reservations recommended\"."
+      },
+      "Marcus Fish + Chop House (Baha Mar)": {
+        "url": "https://bahamar.com/marcus/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Restaurant page links a \"SUMMER-2026\" menu; \"Reservations recommended\"."
+      },
+      "Costa (Rosewood Baha Mar)": {
+        "url": "https://bahamar.com/costa/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Restaurant page links menu file \"Costa-Baha-Mar-Menu_10.26.26.pdf\"; \"Reservations recommended\"."
+      },
+      "Café Madeleine (Baha Mar)": {
+        "url": "https://bahamar.com/cafe-madeleine/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Page offers \"freshly baked pastries and bagels, delicious Mojo coffee\" with a reservations link; site pages carry 2026 menu and fact-book files."
+      },
+      "Breakfast Café (Rosewood Baha Mar)": {
+        "url": "https://bahamar.com/breakfast-cafe/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Page links \"Breakfast-Cafe-Rosewood-Baha-Mar-Menu-2026.pdf\"; serves a Johnny Cake sandwich, pressed juices and \"locally roasted coffee\"."
+      },
+      "The Swimming Pig (Baha Mar)": {
+        "url": "https://bahamar.com/the-swimming-pig/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed among Baha Mar's current restaurants and bars; described as an \"elegant spin on the classic comforts of a typical English pub\" with \"Elevated Pub Fare\"."
+      },
+      "Skybar (SLS Baha Mar)": {
+        "url": "https://bahamar.com/skybar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Bar page links \"Sky-Bar-Baha-Mar-Menu-January-2026.pdf\"."
+      },
+      "Manor Bar (Rosewood Baha Mar)": {
+        "url": "https://bahamar.com/manor-bar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Bar page links \"Manor-Bar-Baha-Mar-Menu-2026-1.pdf\"; \"Manor Bar is an adults-only venue, all patrons must be at least 18 years old.\""
+      },
+      "Jon Batiste's Jazz Club (Baha Mar)": {
+        "url": "https://bahamar.com/jazz-club/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Page lists weekly hours and a live \"Schedule & Tickets\" booking link (jbjazzclub.realtimereservation.com)."
+      },
+      "The Retreat Garden (Bahamas National Trust)": {
+        "url": "https://bnt.bs/contact-us/",
+        "sourceType": "official public operator (Bahamas National Trust)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "BNT contact page lists park hours; the park-fees page (bnt.bs/park-admission-fees/) lists The Retreat Garden in the New Providence multi-park pass (daily adult pass $51) and \"Access remains free for BNT MEMBERS.\" Footer \"Copyright © 2026\"."
+      },
+      "Doongalik Studios Art Gallery": {
+        "url": "https://www.doongalik.com/contact-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Contact page publishes gallery and farmers' market hours; the market runs \"in season only, which is usually October to July\". No dated 2026 content was read."
+      }
+    }
+  },
   "Luang Prabang, Laos": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-06",

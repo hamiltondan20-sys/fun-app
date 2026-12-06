@@ -18195,4 +18195,112 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 23 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Nassau, Bahamas: source review of 2026-12-06 (docs/content-research/nassau-2026-12-06.md).
+  {
+    const cityKey = "Nassau, Bahamas";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["National Art Gallery of The Bahamas","John Watling's Distillery","Aquaventure (Atlantis Paradise Island)","Dolphin Encounters (Blue Lagoon Island)"],
+      bestFirstTimers: ["National Art Gallery of The Bahamas","John Watling's Distillery","Graycliff Chocolatier","Twin Brothers (Arawak Cay)"],
+      bestRestaurants: ["Graycliff Restaurant","Marcus Fish + Chop House (Baha Mar)","Fish by José Andrés (Atlantis Paradise Island)","Twin Brothers (Arawak Cay)"],
+      bestBudget: ["John Watling's Distillery","The Retreat Garden (Bahamas National Trust)","Twin Brothers (Arawak Cay)","Doongalik Studios Art Gallery"],
+      bestLuxury: ["Graycliff Restaurant","Café Martinique (Atlantis Paradise Island)","Nobu (Atlantis Paradise Island)","Manor Bar (Rosewood Baha Mar)"],
+      bestCouples: ["Café Martinique (Atlantis Paradise Island)","Skybar (SLS Baha Mar)","Jon Batiste's Jazz Club (Baha Mar)","Graycliff Restaurant"],
+      bestKids: ["Aquaventure (Atlantis Paradise Island)","The Dig and Marine Habitat (Atlantis Paradise Island)","Dolphin Encounters (Blue Lagoon Island)","Carna (Baha Mar)"],
+      bestSolo: ["National Art Gallery of The Bahamas","The Retreat Garden (Bahamas National Trust)","Doongalik Studios Art Gallery","Louis & Steen's Coffee Cottage (John Watling's Distillery)"],
+      bestUnique: ["Graycliff Chocolatier","Jon Batiste's Jazz Club (Baha Mar)","Doongalik Studios Art Gallery","John Watling's Distillery"],
+      bestBreakfast: ["Breakfast Café (Rosewood Baha Mar)","Café Madeleine (Baha Mar)","Green Parrot (Harbour Front)","The Swimming Pig (Baha Mar)"],
+      bestLunch: ["Twin Brothers (Arawak Cay)","Costa (Rosewood Baha Mar)","Marcus Fish + Chop House (Baha Mar)","The Poop Deck (East Bay Street)"],
+      bestDinner: ["Carna (Baha Mar)","Katsuya (Baha Mar)","Graycliff Restaurant","Fish by José Andrés (Atlantis Paradise Island)"],
+      bestCocktails: ["Skybar (SLS Baha Mar)","Manor Bar (Rosewood Baha Mar)","John Watling's Distillery","Green Parrot (Harbour Front)"],
+      bestBakeries: ["Café Madeleine (Baha Mar)","Graycliff Chocolatier"],
+      bestCoffee: ["Louis & Steen's (Market Orléans)","Louis & Steen's Coffee Cottage (John Watling's Distillery)","Café Madeleine (Baha Mar)","Breakfast Café (Rosewood Baha Mar)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "National Art Gallery of The Bahamas": "National Art Gallery of The Bahamas West Hill Street Nassau",
+      "John Watling's Distillery": "John Watling's Distillery 17 Delancy Street Nassau",
+      "Aquaventure (Atlantis Paradise Island)": "Aquaventure Atlantis One Casino Drive Paradise Island Nassau",
+      "Dolphin Encounters (Blue Lagoon Island)": "Dolphin Encounters One Marina Drive Paradise Island Nassau",
+      "Graycliff Chocolatier": "Graycliff Chocolatier West Hill Street Nassau",
+      "Twin Brothers (Arawak Cay)": "Twin Brothers Fish Fry Arawak Cay Nassau",
+      "Graycliff Restaurant": "Graycliff Restaurant West Hill Street Nassau",
+      "Marcus Fish + Chop House (Baha Mar)": "Marcus Fish + Chop House Baha Mar Blvd Nassau",
+      "Fish by José Andrés (Atlantis Paradise Island)": "Fish by José Andrés The Cove Atlantis One Casino Drive Paradise Island Nassau",
+      "The Retreat Garden (Bahamas National Trust)": "The Retreat Garden Village Road Nassau",
+      "Doongalik Studios Art Gallery": "Doongalik Studios Art Gallery 20 Village Road Nassau",
+      "Café Martinique (Atlantis Paradise Island)": "Café Martinique Marina Village Atlantis One Casino Drive Paradise Island Nassau",
+      "Nobu (Atlantis Paradise Island)": "Nobu Atlantis One Casino Drive Paradise Island Nassau",
+      "Manor Bar (Rosewood Baha Mar)": "Manor Bar Rosewood Baha Mar Blvd Nassau",
+      "Skybar (SLS Baha Mar)": "Skybar SLS Baha Mar Blvd Nassau",
+      "Jon Batiste's Jazz Club (Baha Mar)": "Jon Batiste's Jazz Club Baha Mar Blvd Nassau",
+      "The Dig and Marine Habitat (Atlantis Paradise Island)": "The Dig Atlantis One Casino Drive Paradise Island Nassau",
+      "Carna (Baha Mar)": "Carna Baha Mar Blvd Nassau",
+      "Louis & Steen's Coffee Cottage (John Watling's Distillery)": "Louis & Steen's Coffee Cottage 17 Delancy Street Nassau",
+      "Breakfast Café (Rosewood Baha Mar)": "Breakfast Café Rosewood Baha Mar Blvd Nassau",
+      "Café Madeleine (Baha Mar)": "Café Madeleine Baha Mar Blvd Nassau",
+      "Green Parrot (Harbour Front)": "Green Parrot Harbour Front East Bay Street Nassau",
+      "The Swimming Pig (Baha Mar)": "The Swimming Pig Baha Mar Blvd Nassau",
+      "Costa (Rosewood Baha Mar)": "Costa Rosewood Baha Mar Blvd Nassau",
+      "The Poop Deck (East Bay Street)": "The Poop Deck East Bay Street Nassau",
+      "Katsuya (Baha Mar)": "Katsuya Baha Mar Blvd Nassau",
+      "Louis & Steen's (Market Orléans)": "Louis & Steen's Market Orleans Windsor Field Road Nassau"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Nassau" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Galleries, a rum distillery, gardens and Paradise Island attractions, with breakfast spots, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["National Art Gallery of The Bahamas","John Watling's Distillery","Aquaventure (Atlantis Paradise Island)","Dolphin Encounters (Blue Lagoon Island)"];
+    cityGuide.tip = "Plan around closing days: the National Art Gallery of The Bahamas is closed on Mondays and all public holidays in The Bahamas, Café Martinique at Atlantis is closed on Sundays, and Graycliff Chocolatier closes on Christmas Day and New Year's Day.";
+    data.destinationFacts[cityKey] = "Plan around closing days: the National Art Gallery of The Bahamas is closed on Mondays and all public holidays in The Bahamas, Café Martinique at Atlantis is closed on Sundays, and Graycliff Chocolatier closes on Christmas Day and New Year's Day.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Galleries, a rum distillery, gardens and Paradise Island attractions, with breakfast spots, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays, Sundays and holidays",
+        "copy": "The National Art Gallery of The Bahamas is closed on Mondays and all public holidays in The Bahamas, and Café Martinique at Atlantis is closed on Sundays. John Watling's Distillery closes on Bahamian national holidays, and Graycliff Chocolatier closes on Christmas Day and New Year's Day."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinners and tea",
+        "copy": "Graycliff's daily afternoon tea (12pm to 3pm) requires a reservation, and Fish by José Andrés requires one if you aren't staying at The Cove or The Reef. Fish and Café Martinique charge a $50-per-person no-show fee unless you cancel before 4pm on the day."
+      },
+      {
+        "label": "Walk-in",
+        "value": "No booking needed",
+        "copy": "The National Art Gallery says reservations are not required and payment is taken on site only, with general admission at $10. John Watling's Distillery offers a free walk-in tour with no reservation needed."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress codes and ages",
+        "copy": "Graycliff Restaurant strictly enforces its dress code, asking gentlemen to wear long trousers at dinner, and Manor Bar at Rosewood Baha Mar admits only guests aged 18 and over. Dolphin Encounters doesn't allow personal cameras, phones or GoPros on its animal platforms."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Pair downtown's walk-in gallery and free distillery tour with one booked resort dinner, and check holiday closing days before Christmas.",
+      intro: [
+        "Downtown Nassau suits a slow morning on foot. The National Art Gallery of The Bahamas, on West and West Hill Streets, opens Tuesday to Sunday from 10am to 5pm, with last entry at 4:30pm. It is closed on Mondays and all public holidays in The Bahamas. You can simply walk in: general admission is $10, paid on site. Current shows include The Gaulin Woman: Uncovering Our Bahamian Selves, listed through May 2027, and Entangled Islands: Ireland & the Caribbean, listed through February 2027. On West Hill Street, Graycliff Chocolatier opens daily from 9am to 5pm, except on Christmas Day and New Year's Day.",
+        "Close by, John Watling's Distillery at the Buena Vista Estate on Delancy Street runs a free walk-in tour with a complimentary cocktail sample. Its site lists daily hours of 10am to 6pm, with closures on Bahamian national holidays. Louis & Steen's Coffee Cottage shares the estate. For a greener hour, the Bahamas National Trust's Retreat Garden on Village Road lists hours of 9am to 4pm on Mondays, Wednesdays and Fridays. Doongalik Studios Art Gallery, also on Village Road, hosts a seasonal farmers' market that it says usually runs from October to July.",
+        "For lunch, Twin Brothers at the Fish Fry on Arawak Cay opens daily from 11am to 9pm, and The Poop Deck on East Bay Street serves from noon to 10pm seven days a week. Graycliff Restaurant strictly enforces its dress code. Jackets are suggested at dinner, and gentlemen are asked to wear long trousers. Its afternoon tea runs daily from 12pm to 3pm and needs a reservation. Out at Baha Mar, Carna and Katsuya serve dinner daily from 6pm to 10pm, and Marcus Fish + Chop House serves both lunch and dinner by the ocean.",
+        "On Paradise Island, every Atlantis stay includes unlimited Aquaventure access, and day visitors need an Atlantis Day Pass. Fish by José Andrés requires a reservation if you aren't staying at The Cove or The Reef. Café Martinique is closed on Sundays, and both restaurants charge a $50-per-person no-show fee if you don't cancel by 4pm. Dolphin Encounters sails to Blue Lagoon Island from One Marina Drive, with ferry and lunch included. After dark, Skybar sits on the 20th floor of SLS, and Manor Bar at Rosewood Baha Mar admits only guests aged 18 and over."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start downtown at the National Art Gallery of The Bahamas, which is closed on Mondays and public holidays, then take John Watling's Distillery's free walk-in tour."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Rosewood Baha Mar's Breakfast Café from 7:30am or Café Madeleine from 7am, or take a coffee at Louis & Steen's Market Orléans."
+        ],
+        [
+          "Before booking",
+          "Reserve Graycliff's afternoon tea and, unless you are staying at The Cove or The Reef, Fish by José Andrés, and remember that Café Martinique is closed on Sundays."
+        ]
+      ],
+      trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

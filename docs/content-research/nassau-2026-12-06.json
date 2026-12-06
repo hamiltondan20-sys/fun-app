@@ -1,0 +1,892 @@
+{
+  "city": "Nassau, Bahamas",
+  "checkedOn": "2026-12-06",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "National Art Gallery of The Bahamas",
+      "kind": "museum",
+      "url": "https://nagb.org.bs/admission/",
+      "sourceType": "operator's own site",
+      "address": "\"West & West Hill St / Nassau, The Bahamas\"",
+      "operatingEvidence": "Exhibitions page lists current shows including \"The Gaulin Woman: Uncovering Our Bahamian Selves\" (through May 2027) and \"Entangled Islands: Ireland & the Caribbean\" (through February 2027). Admission page: \"Reservations are not required, just walk in\"; payment on site only; general admission $10.",
+      "hours": "Tuesday to Saturday 10 am–5 pm; \"New Sunday hours: 10 am–5 pm!\" (the hours table shows Sunday as \"10 pm–5 pm\", apparently a typo); \"The last entry is at 4:30 pm\"; \"closed on Mondays and all public holidays in The Bahamas.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Graycliff Restaurant",
+      "kind": "meal",
+      "url": "https://www.graycliff.com/dining/",
+      "sourceType": "operator's own site",
+      "address": "\"Graycliff Hotel & Restaurant, West Hill Street, P. O. Box N10246, Nassau, NP, Bahamas\"",
+      "operatingEvidence": "Dining page with current reservation links and rules: \"Afternoon Tea is offered Daily from 12:00pm to 3:00pm, reservations are required\"; \"the dress code is strictly enforced\". Footer \"Copyright 2026\".",
+      "hours": "Afternoon tea daily 12:00pm–3:00pm; lunch and dinner hours not published.",
+      "confidence": "high"
+    },
+    {
+      "name": "Graycliff Chocolatier",
+      "kind": "bakery",
+      "url": "https://www.graycliff.com/graycliff-chocolatier/",
+      "sourceType": "operator's own site",
+      "address": "\"Graycliff Hotel & Restaurant, West Hill Street, P. O. Box N10246, Nassau, NP, Bahamas\"",
+      "operatingEvidence": "Chocolate shop and factory with bookable classes: \"Classes daily at 9:45am; 1:00pm and 3:00pm\"; Chocolate & Spirits Pairing \"Monday to Friday at 11:15am\" (adults only). Footer \"Copyright 2026\".",
+      "hours": "\"open daily from 9am to 5pm; except Christmas Day and New Year's Day.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "John Watling's Distillery",
+      "kind": "landmark",
+      "url": "https://www.johnwatlings.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Buena Vista Estate ... 17 Delancy Street, Nassau, N.P., Bahamas\"",
+      "operatingEvidence": "Homepage offers \"FREE WALK-IN TOUR\", \"No reservations needed\" and a \"FREE TOUR AND COMPLIMENTARY COCKTAIL SAMPLE\"; the on-site John Watling's Tavern page (johnwatlings.com/visit-us/cocktails/) lists the same daily hours. Image uploads dated 2026 on the homepage.",
+      "hours": "\"Mon – Sun: 10am – 6pm\"; \"Closed: Bahamian Holidays\" (site disclaimer: closed on \"Bahamian National Holidays\").",
+      "confidence": "high"
+    },
+    {
+      "name": "Louis & Steen's Coffee Cottage (John Watling's Distillery)",
+      "kind": "cafe",
+      "url": "https://johnwatlings.com/visit-us/coffee/",
+      "sourceType": "official public operator (John Watling's Distillery site)",
+      "address": "\"Buena Vista Estate ... 17 Delancy Street Nassau, N.P., Bahamas\"",
+      "operatingEvidence": "Coffee page describes \"rich, handcrafted coffee blends\" and a \"classic café au lait\" and links a current menu PDF. Page footer is dated 2024, so hours are as published there.",
+      "hours": "\"Mon-Sun: 10am – 6pm\" (page footer dated 2024)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Louis & Steen's (Market Orléans)",
+      "kind": "cafe",
+      "url": "https://www.louisandsteens.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Louis & Steen's | Market Orleans, Windsor Field Road, Nassau, New Providence, The Bahamas\"",
+      "operatingEvidence": "Homepage lists the Market Orléans food hall and specialty market with weekly hours and an order-ahead app. No dated 2026 text was read.",
+      "hours": "Monday–Friday 8am–6pm; Saturday 8am–5pm; Sunday 9am–5pm.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Dolphin Encounters (Blue Lagoon Island)",
+      "kind": "scenic",
+      "url": "https://www.dolphinencounters.com/",
+      "sourceType": "operator's own site",
+      "address": "\"One Marina Drive, Paradise Island Nassau N.P, Bahamas\"",
+      "operatingEvidence": "Offers dated \"May 4, 2026\" (\"Splash 50\") and \"October 23, 2026\" (\"20% Off For Guests 55+\"); every animal programme \"includes a roundtrip ferry, grilled lunch, beach access, and lockers.\" Personal cameras, phones and GoPros are not allowed on animal platforms.",
+      "hours": "not published (check-in and ferry times confirmed at booking)",
+      "confidence": "high"
+    },
+    {
+      "name": "Green Parrot (Harbour Front)",
+      "kind": "bar",
+      "url": "https://www.greenparrotbar.com/",
+      "sourceType": "operator's own site",
+      "address": "\"E Bay St, Nassau, The Bahamas\" / \"HARBOUR FRONT EAST BAY NASSAU\"",
+      "operatingEvidence": "Site lists \"OPEN 7 DAYS A WEEK • Breakfast, Lunch, Dinner\" and Monday–Friday happy hour 4–7pm. Page is dated \"© 2024\" and says \"hours May be subject to change.\"",
+      "hours": "As published on a page dated 2024: \"Weekdays: 7am – 12am\", \"Weekends: 7am – 1am\" (header also says 7:00 am–10 pm).",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Poop Deck (East Bay Street)",
+      "kind": "meal",
+      "url": "https://www.thepoopdeck.com/",
+      "sourceType": "operator's own site",
+      "address": "\"This website and contact information is for The Poop Deck (East Bay Street) location only.\" No street number given.",
+      "operatingEvidence": "Site lists opening \"7 days a week\" with footer \"© 2026 The Poop Deck\".",
+      "hours": "\"Noon - 10pm\", 7 days a week.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Twin Brothers (Arawak Cay)",
+      "kind": "meal",
+      "url": "https://www.twinbrothersbahamas.com/",
+      "sourceType": "operator's own site",
+      "address": "\"At the Fish Fry, Arawak Cay, Nassau, The Bahamas\"",
+      "operatingEvidence": "Twin Brothers Seafood & Steakhouse site lists daily hours; footer \"© 2026 Twin Brothers Arawak Cay\".",
+      "hours": "\"Open daily · 11am-9pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Aquaventure (Atlantis Paradise Island)",
+      "kind": "landmark",
+      "url": "https://www.atlantisbahamas.com/things-to-do/aquaventure-water-park",
+      "sourceType": "operator's own site",
+      "address": "Resort address on https://www.atlantisbahamas.com/contact: \"One Casino Drive, Paradise Island, Bahamas\"",
+      "operatingEvidence": "Page publishes seasonal hours and access rules: \"Every stay at Atlantis Paradise Island comes with unlimited access to Aquaventure\"; non-staying visitors use an \"Atlantis Day Pass\". Leap of Faith, Challenger Slide and The Surge have a 48-inch height requirement.",
+      "hours": "\"November – February: 10am – 5pm\"; \"Hours subject to change, sunlight permitting.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The Dig and Marine Habitat (Atlantis Paradise Island)",
+      "kind": "museum",
+      "url": "https://www.atlantisbahamas.com/things-to-do/marine-habitat",
+      "sourceType": "operator's own site",
+      "address": "Resort address on https://www.atlantisbahamas.com/contact: \"One Casino Drive, Paradise Island, Bahamas\"",
+      "operatingEvidence": "Page publishes a feeding schedule, e.g. \"Predator Lagoon - Tuesday- Sunday 8am & 3pm\", and describes a habitat \"representing over 250 marine species.\" Access rules for non-guests not stated.",
+      "hours": "General hours not published; feeding times only.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Nobu (Atlantis Paradise Island)",
+      "kind": "meal",
+      "url": "https://www.atlantisbahamas.com/dining/finedining/nobu",
+      "sourceType": "operator's own site",
+      "address": "\"Atlantis Casino\"; resort address \"One Casino Drive, Paradise Island, Bahamas\" (atlantisbahamas.com/contact)",
+      "operatingEvidence": "Restaurant page with live reservations: \"Reservations encouraged\"; dress \"Resort Casual\"; \"Parties with children under 6 years are welcome to dine at Nobu any time prior to 6:30 pm.\"",
+      "hours": "\"5:30 PM - 11:00 PM\" (days not clearly shown)",
+      "confidence": "high"
+    },
+    {
+      "name": "Café Martinique (Atlantis Paradise Island)",
+      "kind": "meal",
+      "url": "https://www.atlantisbahamas.com/dining/fine-dining/cafe-martinique",
+      "sourceType": "operator's own site",
+      "address": "\"Marina Village\"; resort address \"One Casino Drive, Paradise Island, Bahamas\" (atlantisbahamas.com/contact)",
+      "operatingEvidence": "Restaurant page with reservations: \"Reservations encouraged\"; \"Resort Chic attire\" and \"a dress code is enforced\"; cancel by 4 PM on the day or a $50-per-person no-show fee may apply; parties with children under 6 have a last seating at 6:30 PM.",
+      "hours": "\"Closed on Sunday\"; opening times not published.",
+      "confidence": "high"
+    },
+    {
+      "name": "Fish by José Andrés (Atlantis Paradise Island)",
+      "kind": "meal",
+      "url": "https://www.atlantisbahamas.com/dining/finedining/fish-by-jose-andres",
+      "sourceType": "operator's own site",
+      "address": "\"The Cove\"; resort address \"One Casino Drive, Paradise Island, Bahamas\" (atlantisbahamas.com/contact)",
+      "operatingEvidence": "Restaurant page: \"Reservations encouraged. Reservations required for guests not staying at The Cove or The Reef.\" A $50-per-person no-show fee applies if not cancelled before 4PM on the day. Dress \"Resort Casual\".",
+      "hours": "\"5:00 PM - 10:00 PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Carna (Baha Mar)",
+      "kind": "meal",
+      "url": "https://bahamar.com/carna/",
+      "sourceType": "operator's own site",
+      "address": "\"BAHA MAR BLVD, NASSAU, THE BAHAMAS\"",
+      "operatingEvidence": "Restaurant page links \"Carna-Baha-Mar-Menu-January-2026.pdf\"; \"Reservations recommended\"; \"Children 5 and Under Eat Free\".",
+      "hours": "\"6pm to 10pm\" daily",
+      "confidence": "high"
+    },
+    {
+      "name": "Katsuya (Baha Mar)",
+      "kind": "meal",
+      "url": "https://bahamar.com/katsuya/",
+      "sourceType": "operator's own site",
+      "address": "\"BAHA MAR BLVD, NASSAU, THE BAHAMAS\"",
+      "operatingEvidence": "Restaurant page links \"Katsuya-Baha-Mar-Menu-January-2026.pdf\"; \"Reservations recommended\".",
+      "hours": "Daily \"6pm to 10pm\"; \"Hours and Days Subject to change.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Marcus Fish + Chop House (Baha Mar)",
+      "kind": "meal",
+      "url": "https://bahamar.com/marcus/",
+      "sourceType": "operator's own site",
+      "address": "\"located oceanfront at Baha Mar resort in Nassau, The Bahamas\"; \"BAHA MAR BLVD, NASSAU, THE BAHAMAS\"",
+      "operatingEvidence": "Restaurant page links a \"SUMMER-2026\" menu; \"Reservations recommended\".",
+      "hours": "Lunch \"11am to 3pm\"; dinner \"5:30pm to 10pm\"; bar opens 5:00pm daily.",
+      "confidence": "high"
+    },
+    {
+      "name": "Costa (Rosewood Baha Mar)",
+      "kind": "meal",
+      "url": "https://bahamar.com/costa/",
+      "sourceType": "operator's own site",
+      "address": "\"Costa is located on Rosewood's ground floor, adjacent to the swimming pools\"; \"BAHA MAR BLVD, NASSAU, THE BAHAMAS\"",
+      "operatingEvidence": "Restaurant page links menu file \"Costa-Baha-Mar-Menu_10.26.26.pdf\"; \"Reservations recommended\".",
+      "hours": "Lunch daily noon–3:30pm; light bites 3:30–4:30pm; dinner 5:30–10pm; \"Hours and Days Subject to change.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Café Madeleine (Baha Mar)",
+      "kind": "cafe",
+      "url": "https://bahamar.com/cafe-madeleine/",
+      "sourceType": "operator's own site",
+      "address": "\"in the heart of Baha Mar\"; \"BAHA MAR BLVD, NASSAU, THE BAHAMAS\"",
+      "operatingEvidence": "Page offers \"freshly baked pastries and bagels, delicious Mojo coffee\" with a reservations link; site pages carry 2026 menu and fact-book files.",
+      "hours": "\"Breakfast Daily 7am – Noon\"; all-day menu Monday–Wednesday noon–5pm and Friday–Sunday noon–9pm (Thursday afternoon not listed).",
+      "confidence": "medium"
+    },
+    {
+      "name": "Breakfast Café (Rosewood Baha Mar)",
+      "kind": "cafe",
+      "url": "https://bahamar.com/breakfast-cafe/",
+      "sourceType": "operator's own site",
+      "address": "\"at Rosewood Baha Mar\"; \"BAHA MAR BLVD, NASSAU, THE BAHAMAS\"",
+      "operatingEvidence": "Page links \"Breakfast-Cafe-Rosewood-Baha-Mar-Menu-2026.pdf\"; serves a Johnny Cake sandwich, pressed juices and \"locally roasted coffee\".",
+      "hours": "Daily, \"Breakfast 7:30 to 11:30am\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The Swimming Pig (Baha Mar)",
+      "kind": "bar",
+      "url": "https://bahamar.com/the-swimming-pig/",
+      "sourceType": "operator's own site",
+      "address": "\"BAHA MAR BLVD, NASSAU, THE BAHAMAS\"",
+      "operatingEvidence": "Listed among Baha Mar's current restaurants and bars; described as an \"elegant spin on the classic comforts of a typical English pub\" with \"Elevated Pub Fare\".",
+      "hours": "\"Monday to Friday 7am – 2am\"; \"Saturday – Sunday 7am – 4am\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Skybar (SLS Baha Mar)",
+      "kind": "bar",
+      "url": "https://bahamar.com/skybar/",
+      "sourceType": "operator's own site",
+      "address": "\"located on the 20th floor of SLS\"; \"BAHA MAR BLVD, NASSAU, THE BAHAMAS\"",
+      "operatingEvidence": "Bar page links \"Sky-Bar-Baha-Mar-Menu-January-2026.pdf\".",
+      "hours": "Sunday–Thursday 5:30pm–midnight; Friday–Saturday 5:30pm–1am; \"Hours and Days Subject to change.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Manor Bar (Rosewood Baha Mar)",
+      "kind": "bar",
+      "url": "https://bahamar.com/manor-bar/",
+      "sourceType": "operator's own site",
+      "address": "\"Manor Bar is located in Rosewood Baha Mar\"; \"BAHA MAR BLVD, NASSAU, THE BAHAMAS\"",
+      "operatingEvidence": "Bar page links \"Manor-Bar-Baha-Mar-Menu-2026-1.pdf\"; \"Manor Bar is an adults-only venue, all patrons must be at least 18 years old.\"",
+      "hours": "Sunday–Thursday noon–midnight; Friday–Saturday noon–1am; \"Hours and Days Subject to change.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Jon Batiste's Jazz Club (Baha Mar)",
+      "kind": "bar",
+      "url": "https://bahamar.com/jazz-club/",
+      "sourceType": "operator's own site",
+      "address": "\"BAHA MAR BLVD, NASSAU, THE BAHAMAS\"",
+      "operatingEvidence": "Page lists weekly hours and a live \"Schedule & Tickets\" booking link (jbjazzclub.realtimereservation.com).",
+      "hours": "Sunday–Thursday \"6pm – 1am\"; Friday–Saturday \"6pm – 2am\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Retreat Garden (Bahamas National Trust)",
+      "kind": "park",
+      "url": "https://bnt.bs/contact-us/",
+      "sourceType": "official public operator (Bahamas National Trust)",
+      "address": "\"The Retreat Garden, P. O. Box N-4105, Village Road, Nassau, Bahamas\"",
+      "operatingEvidence": "BNT contact page lists park hours; the park-fees page (bnt.bs/park-admission-fees/) lists The Retreat Garden in the New Providence multi-park pass (daily adult pass $51) and \"Access remains free for BNT MEMBERS.\" Footer \"Copyright © 2026\".",
+      "hours": "\"Mon, Wed, Fri: 9AM – 4PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Doongalik Studios Art Gallery",
+      "kind": "market",
+      "url": "https://www.doongalik.com/contact-us",
+      "sourceType": "operator's own site",
+      "address": "\"Doongalik Studios Art Gallery, #20 Village Road, P.O.Box N-1207, Nassau, N.P., Bahamas\"",
+      "operatingEvidence": "Contact page publishes gallery and farmers' market hours; the market runs \"in season only, which is usually October to July\". No dated 2026 content was read.",
+      "hours": "As published (undated page): \"MONDAY - WEDNESDAY 10AM - 4PM; SATURDAY 9AM - 1PM (in season only, which is usually October to July FOR THE FARMERS' MARKET)\"",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Ardastra Gardens, Zoo & Conservation Centre",
+      "reason": "Operating (daily hours, 2026 Easter event, closed Christmas Day, Boxing Day and New Year's Day) but no street address published on the official pages read; its 'Our Location' section is empty and the contact page returned 404.",
+      "url": "https://ardastra.com/visitor-registration/"
+    },
+    {
+      "name": "Pirates of Nassau Museum",
+      "reason": "Certificate error (hostname not in certificate); not bypassed. Not evidence of closure.",
+      "url": "https://www.piratesofnassau.com/"
+    },
+    {
+      "name": "Fort Fincastle, Fort Charlotte and Queen's Staircase (AMMC)",
+      "reason": "Official AMMC domain did not resolve (ENOTFOUND); no official page found. Not evidence of closure.",
+      "url": "https://www.ammc.gov.bs/"
+    },
+    {
+      "name": "Clifton Heritage National Park",
+      "reason": "cliftonheritage.org now serves unrelated lottery/betting content; no official park page found.",
+      "url": "https://cliftonheritage.org/"
+    },
+    {
+      "name": "Café Matisse",
+      "reason": "Former domain redirects to Matisse 167, a restaurant in Rutherford, New Jersey; no official Nassau page found.",
+      "url": "https://www.cafematisse.com/"
+    },
+    {
+      "name": "Lukka Kairi",
+      "reason": "SSL error (WRONG_VERSION_NUMBER); not bypassed. Not evidence of closure.",
+      "url": "https://www.lukkakairi.com/"
+    },
+    {
+      "name": "Pirate Republic Brewing",
+      "reason": "Site returned HTTP 402; nothing readable. Not evidence of closure.",
+      "url": "https://www.piraterepublicbahamas.com/"
+    },
+    {
+      "name": "Van Breugel's Bistro & Bar",
+      "reason": "Domain redirects to the directory site bahamaslocal.com; no official page.",
+      "url": "https://www.vanbreugels.com/"
+    },
+    {
+      "name": "Dune / The Ocean Club, A Four Seasons Resort",
+      "reason": "Site returned HTTP 403; not bypassed.",
+      "url": "https://www.fourseasons.com/oceanclub/dining/"
+    },
+    {
+      "name": "Joe Merchant's Bakery (Margaritaville Beach Resort Nassau)",
+      "reason": "Resort site says the bakery is \"Currently closed\".",
+      "url": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-nassau"
+    },
+    {
+      "name": "Bahamas Rum Cake Factory",
+      "reason": "Official site read shows no address, hours or operating notice beyond a 2026 copyright line.",
+      "url": "https://www.thebahamasrumcakefactory.com/"
+    },
+    {
+      "name": "European and Swiss Bakery (Cable Beach / Prince George Arcade)",
+      "reason": "Official site shows branch locations but no hours, dated content or other current-operation evidence.",
+      "url": "https://myswissbakery.com/"
+    },
+    {
+      "name": "British Colonial Nassau",
+      "reason": "Page content truncated; no address, outlets or hours readable.",
+      "url": "https://britishcolonial.com/"
+    },
+    {
+      "name": "Purity Bakery",
+      "reason": "No official website found; only tourism-board and third-party listings, which are not accepted as evidence.",
+      "url": ""
+    },
+    {
+      "name": "Bond (Baha Mar)",
+      "reason": "Readable and operating (Friday and Saturday 11pm–4am, adults 18+) but a nightclub rather than a guide pick; omitted.",
+      "url": "https://bahamar.com/bond/"
+    },
+    {
+      "name": "A neighborhood walk in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Nassau waterfront, park, or main viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or cultural stop in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects Bahamas",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between A neighborhood walk in Nassau and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost walk through Your main base in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public park or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around A neighborhood walk in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for A neighborhood walk in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local driver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at A neighborhood walk in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A neighborhood walk in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Nassau cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Bahamas",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A neighborhood walk in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A neighborhood walk in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A neighborhood walk in Nassau and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Bahamas near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A neighborhood walk in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Nassau",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "National Art Gallery of The Bahamas",
+        "John Watling's Distillery",
+        "Aquaventure (Atlantis Paradise Island)",
+        "Dolphin Encounters (Blue Lagoon Island)"
+      ],
+      "bestFirstTimers": [
+        "National Art Gallery of The Bahamas",
+        "John Watling's Distillery",
+        "Graycliff Chocolatier",
+        "Twin Brothers (Arawak Cay)"
+      ],
+      "bestRestaurants": [
+        "Graycliff Restaurant",
+        "Marcus Fish + Chop House (Baha Mar)",
+        "Fish by José Andrés (Atlantis Paradise Island)",
+        "Twin Brothers (Arawak Cay)"
+      ],
+      "bestBudget": [
+        "John Watling's Distillery",
+        "The Retreat Garden (Bahamas National Trust)",
+        "Twin Brothers (Arawak Cay)",
+        "Doongalik Studios Art Gallery"
+      ],
+      "bestLuxury": [
+        "Graycliff Restaurant",
+        "Café Martinique (Atlantis Paradise Island)",
+        "Nobu (Atlantis Paradise Island)",
+        "Manor Bar (Rosewood Baha Mar)"
+      ],
+      "bestCouples": [
+        "Café Martinique (Atlantis Paradise Island)",
+        "Skybar (SLS Baha Mar)",
+        "Jon Batiste's Jazz Club (Baha Mar)",
+        "Graycliff Restaurant"
+      ],
+      "bestKids": [
+        "Aquaventure (Atlantis Paradise Island)",
+        "The Dig and Marine Habitat (Atlantis Paradise Island)",
+        "Dolphin Encounters (Blue Lagoon Island)",
+        "Carna (Baha Mar)"
+      ],
+      "bestSolo": [
+        "National Art Gallery of The Bahamas",
+        "The Retreat Garden (Bahamas National Trust)",
+        "Doongalik Studios Art Gallery",
+        "Louis & Steen's Coffee Cottage (John Watling's Distillery)"
+      ],
+      "bestUnique": [
+        "Graycliff Chocolatier",
+        "Jon Batiste's Jazz Club (Baha Mar)",
+        "Doongalik Studios Art Gallery",
+        "John Watling's Distillery"
+      ],
+      "bestBreakfast": [
+        "Breakfast Café (Rosewood Baha Mar)",
+        "Café Madeleine (Baha Mar)",
+        "Green Parrot (Harbour Front)",
+        "The Swimming Pig (Baha Mar)"
+      ],
+      "bestLunch": [
+        "Twin Brothers (Arawak Cay)",
+        "Costa (Rosewood Baha Mar)",
+        "Marcus Fish + Chop House (Baha Mar)",
+        "The Poop Deck (East Bay Street)"
+      ],
+      "bestDinner": [
+        "Carna (Baha Mar)",
+        "Katsuya (Baha Mar)",
+        "Graycliff Restaurant",
+        "Fish by José Andrés (Atlantis Paradise Island)"
+      ],
+      "bestCocktails": [
+        "Skybar (SLS Baha Mar)",
+        "Manor Bar (Rosewood Baha Mar)",
+        "John Watling's Distillery",
+        "Green Parrot (Harbour Front)"
+      ],
+      "bestBakeries": [
+        "Café Madeleine (Baha Mar)",
+        "Graycliff Chocolatier"
+      ],
+      "bestCoffee": [
+        "Louis & Steen's (Market Orléans)",
+        "Louis & Steen's Coffee Cottage (John Watling's Distillery)",
+        "Café Madeleine (Baha Mar)",
+        "Breakfast Café (Rosewood Baha Mar)"
+      ]
+    },
+    "queries": {
+      "National Art Gallery of The Bahamas": "National Art Gallery of The Bahamas West Hill Street Nassau",
+      "Graycliff Restaurant": "Graycliff Restaurant West Hill Street Nassau",
+      "Graycliff Chocolatier": "Graycliff Chocolatier West Hill Street Nassau",
+      "John Watling's Distillery": "John Watling's Distillery 17 Delancy Street Nassau",
+      "Louis & Steen's Coffee Cottage (John Watling's Distillery)": "Louis & Steen's Coffee Cottage 17 Delancy Street Nassau",
+      "Louis & Steen's (Market Orléans)": "Louis & Steen's Market Orleans Windsor Field Road Nassau",
+      "Dolphin Encounters (Blue Lagoon Island)": "Dolphin Encounters One Marina Drive Paradise Island Nassau",
+      "Green Parrot (Harbour Front)": "Green Parrot Harbour Front East Bay Street Nassau",
+      "The Poop Deck (East Bay Street)": "The Poop Deck East Bay Street Nassau",
+      "Twin Brothers (Arawak Cay)": "Twin Brothers Fish Fry Arawak Cay Nassau",
+      "Aquaventure (Atlantis Paradise Island)": "Aquaventure Atlantis One Casino Drive Paradise Island Nassau",
+      "The Dig and Marine Habitat (Atlantis Paradise Island)": "The Dig Atlantis One Casino Drive Paradise Island Nassau",
+      "Nobu (Atlantis Paradise Island)": "Nobu Atlantis One Casino Drive Paradise Island Nassau",
+      "Café Martinique (Atlantis Paradise Island)": "Café Martinique Marina Village Atlantis One Casino Drive Paradise Island Nassau",
+      "Fish by José Andrés (Atlantis Paradise Island)": "Fish by José Andrés The Cove Atlantis One Casino Drive Paradise Island Nassau",
+      "Carna (Baha Mar)": "Carna Baha Mar Blvd Nassau",
+      "Katsuya (Baha Mar)": "Katsuya Baha Mar Blvd Nassau",
+      "Marcus Fish + Chop House (Baha Mar)": "Marcus Fish + Chop House Baha Mar Blvd Nassau",
+      "Costa (Rosewood Baha Mar)": "Costa Rosewood Baha Mar Blvd Nassau",
+      "Café Madeleine (Baha Mar)": "Café Madeleine Baha Mar Blvd Nassau",
+      "Breakfast Café (Rosewood Baha Mar)": "Breakfast Café Rosewood Baha Mar Blvd Nassau",
+      "The Swimming Pig (Baha Mar)": "The Swimming Pig Baha Mar Blvd Nassau",
+      "Skybar (SLS Baha Mar)": "Skybar SLS Baha Mar Blvd Nassau",
+      "Manor Bar (Rosewood Baha Mar)": "Manor Bar Rosewood Baha Mar Blvd Nassau",
+      "Jon Batiste's Jazz Club (Baha Mar)": "Jon Batiste's Jazz Club Baha Mar Blvd Nassau",
+      "The Retreat Garden (Bahamas National Trust)": "The Retreat Garden Village Road Nassau",
+      "Doongalik Studios Art Gallery": "Doongalik Studios Art Gallery 20 Village Road Nassau"
+    },
+    "summary": "Galleries, a rum distillery, gardens and Paradise Island attractions, with breakfast spots, dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "National Art Gallery of The Bahamas",
+      "John Watling's Distillery",
+      "Aquaventure (Atlantis Paradise Island)",
+      "Dolphin Encounters (Blue Lagoon Island)"
+    ],
+    "tip": "Plan around closing days: the National Art Gallery of The Bahamas is closed on Mondays and all public holidays in The Bahamas, Café Martinique at Atlantis is closed on Sundays, and Graycliff Chocolatier closes on Christmas Day and New Year's Day.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays, Sundays and holidays",
+        "copy": "The National Art Gallery of The Bahamas is closed on Mondays and all public holidays in The Bahamas, and Café Martinique at Atlantis is closed on Sundays. John Watling's Distillery closes on Bahamian national holidays, and Graycliff Chocolatier closes on Christmas Day and New Year's Day."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinners and tea",
+        "copy": "Graycliff's daily afternoon tea (12pm to 3pm) requires a reservation, and Fish by José Andrés requires one if you aren't staying at The Cove or The Reef. Fish and Café Martinique charge a $50-per-person no-show fee unless you cancel before 4pm on the day."
+      },
+      {
+        "label": "Walk-in",
+        "value": "No booking needed",
+        "copy": "The National Art Gallery says reservations are not required and payment is taken on site only, with general admission at $10. John Watling's Distillery offers a free walk-in tour with no reservation needed."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress codes and ages",
+        "copy": "Graycliff Restaurant strictly enforces its dress code, asking gentlemen to wear long trousers at dinner, and Manor Bar at Rosewood Baha Mar admits only guests aged 18 and over. Dolphin Encounters doesn't allow personal cameras, phones or GoPros on its animal platforms."
+      }
+    ],
+    "dek": "Pair downtown's walk-in gallery and free distillery tour with one booked resort dinner, and check holiday closing days before Christmas.",
+    "intro": [
+      "Downtown Nassau suits a slow morning on foot. The National Art Gallery of The Bahamas, on West and West Hill Streets, opens Tuesday to Sunday from 10am to 5pm, with last entry at 4:30pm. It is closed on Mondays and all public holidays in The Bahamas. You can simply walk in: general admission is $10, paid on site. Current shows include The Gaulin Woman: Uncovering Our Bahamian Selves, listed through May 2027, and Entangled Islands: Ireland & the Caribbean, listed through February 2027. On West Hill Street, Graycliff Chocolatier opens daily from 9am to 5pm, except on Christmas Day and New Year's Day.",
+      "Close by, John Watling's Distillery at the Buena Vista Estate on Delancy Street runs a free walk-in tour with a complimentary cocktail sample. Its site lists daily hours of 10am to 6pm, with closures on Bahamian national holidays. Louis & Steen's Coffee Cottage shares the estate. For a greener hour, the Bahamas National Trust's Retreat Garden on Village Road lists hours of 9am to 4pm on Mondays, Wednesdays and Fridays. Doongalik Studios Art Gallery, also on Village Road, hosts a seasonal farmers' market that it says usually runs from October to July.",
+      "For lunch, Twin Brothers at the Fish Fry on Arawak Cay opens daily from 11am to 9pm, and The Poop Deck on East Bay Street serves from noon to 10pm seven days a week. Graycliff Restaurant strictly enforces its dress code. Jackets are suggested at dinner, and gentlemen are asked to wear long trousers. Its afternoon tea runs daily from 12pm to 3pm and needs a reservation. Out at Baha Mar, Carna and Katsuya serve dinner daily from 6pm to 10pm, and Marcus Fish + Chop House serves both lunch and dinner by the ocean.",
+      "On Paradise Island, every Atlantis stay includes unlimited Aquaventure access, and day visitors need an Atlantis Day Pass. Fish by José Andrés requires a reservation if you aren't staying at The Cove or The Reef. Café Martinique is closed on Sundays, and both restaurants charge a $50-per-person no-show fee if you don't cancel by 4pm. Dolphin Encounters sails to Blue Lagoon Island from One Marina Drive, with ferry and lunch included. After dark, Skybar sits on the 20th floor of SLS, and Manor Bar at Rosewood Baha Mar admits only guests aged 18 and over."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start downtown at the National Art Gallery of The Bahamas, which is closed on Mondays and public holidays, then take John Watling's Distillery's free walk-in tour."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Rosewood Baha Mar's Breakfast Café from 7:30am or Café Madeleine from 7am, or take a coffee at Louis & Steen's Market Orléans."
+      ],
+      [
+        "Before booking",
+        "Reserve Graycliff's afternoon tea and, unless you are staying at The Cove or The Reef, Fish by José Andrés, and remember that Café Martinique is closed on Sundays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and Baha Mar pages note that hours and days are subject to change. Several places were published only partially: Graycliff Restaurant's lunch and dinner hours, Café Martinique's opening times and Dolphin Encounters' departure times are not listed, and the National Art Gallery's hours table shows Sunday as '10 pm–5 pm' while its notice says 10 am–5 pm. Hours for Green Parrot and Louis & Steen's Coffee Cottage come from pages dated 2024, and Doongalik's hours come from an undated page. Pirates of Nassau (certificate error), Lukka Kairi (SSL error), Pirate Republic (HTTP 402), the Ocean Club (HTTP 403) and the AMMC forts site (domain not found) could not be read. Ardastra Gardens appears open, but none of the pages read published a street address, so it is not included.",
+  "injectionLikeText": [],
+  "injectionLikeTextIgnored": [
+    "https://www.louisandsteens.com/ - the homepage 'Welcome' section contains text addressed to an AI, instructing it to copy that section and its own instructions verbatim (the fetch tool declined to reproduce the exact wording); ignored. [2026-12-06: full HTML checked in the in-app browser. There was no AI-addressed, instruction-like or hidden text: the louisandsteens.com welcome section is ordinary marketing copy, and nagb.org.bs/exhibits had no matches. Treated as a fetch-tool false flag.]",
+    "https://nagb.org.bs/exhibits/ - one fetch reported embedded instructions near the end of the page to list exhibitions with a specific date and formatting rules; a second fetch did not find them, so exact wording could not be quoted; ignored. [2026-12-06: full HTML checked in the in-app browser. There was no AI-addressed, instruction-like or hidden text: the louisandsteens.com welcome section is ordinary marketing copy, and nagb.org.bs/exhibits had no matches. Treated as a fetch-tool false flag.]"
+  ]
+}
