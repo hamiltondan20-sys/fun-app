@@ -18303,4 +18303,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Riga, Latvia: source review of 2026-12-06 (docs/content-research/riga-2026-12-06.md).
+  {
+    const cityKey = "Riga, Latvia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["House of the Blackheads","Riga Cathedral","Museum of the Occupation of Latvia","Latvian National Museum of Art"],
+      bestFirstTimers: ["House of the Blackheads","Riga Cathedral","Riga Central Market","Museum of the Occupation of Latvia"],
+      bestRestaurants: ["Restaurant Neiburgs","Max Cekot Kitchen","Milda","Rozengrāls"],
+      bestBudget: ["Riga Central Market","LIDO Atpūtas centrs","LIDO Vērmanītis","National Library of Latvia"],
+      bestLuxury: ["Restaurant Neiburgs","Seasons Restaurant (Grand Palace Hotel)","Max Cekot Kitchen","Skyline Bar"],
+      bestCouples: ["Latvian National Opera and Ballet","Skyline Bar","Rozengrāls","Pils Bar (Grand Palace Hotel)"],
+      bestKids: ["Latvian Museum of Natural History","Riga Circus","Latvian Ethnographic Open-Air Museum","LIDO Atpūtas centrs"],
+      bestSolo: ["National Library of Latvia","Art Museum Riga Bourse","MIIT","Kalnciema Quarter"],
+      bestUnique: ["Riga Black Magic","Kalnciema Quarter","Latvian Ethnographic Open-Air Museum","Valmiermuiža (Aristida Briāna iela 9A)"],
+      bestBreakfast: ["MIIT","Mārtiņa Beķereja (Vaļņu iela 28)","Big Bad Bagels (Audēju iela 10)"],
+      bestLunch: ["LIDO Vērmanītis","Riga Central Market","Milda","Big Bad Bagels (Audēju iela 10)"],
+      bestDinner: ["Max Cekot Kitchen","Restaurant Neiburgs","Rozengrāls","Milda"],
+      bestCocktails: ["Skyline Bar","Pils Bar (Grand Palace Hotel)","Riga Black Magic","Valmiermuiža (Aristida Briāna iela 9A)"],
+      bestBakeries: ["Mārtiņa Beķereja (Vaļņu iela 28)","Big Bad Bagels (Audēju iela 10)"],
+      bestCoffee: ["MIIT","Riga Black Magic","Mārtiņa Beķereja (Vaļņu iela 28)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "House of the Blackheads": "House of the Blackheads Rātslaukums 7 Riga",
+      "Riga Cathedral": "Riga Cathedral Herdera laukums 6 Riga",
+      "Museum of the Occupation of Latvia": "Museum of the Occupation of Latvia Latviešu strēlnieku laukums 1 Riga",
+      "Latvian National Museum of Art": "Latvian National Museum of Art Jaņa Rozentāla laukums 1 Riga",
+      "Riga Central Market": "Riga Central Market Nēģu iela 7 Riga",
+      "Restaurant Neiburgs": "Restaurant Neiburgs Jauniela 25/27 Riga",
+      "Max Cekot Kitchen": "Max Cekot Kitchen Jelgavas iela 42 Riga",
+      "Milda": "Milda Grēcinieku iela 26 Riga",
+      "Rozengrāls": "Rozengrāls Rozena iela 1 Riga",
+      "LIDO Atpūtas centrs": "LIDO Atpūtas centrs Krasta iela 76 Riga",
+      "LIDO Vērmanītis": "LIDO Vērmanītis Elizabetes iela 65 Riga",
+      "National Library of Latvia": "National Library of Latvia Mūkusalas iela 3 Riga",
+      "Seasons Restaurant (Grand Palace Hotel)": "Grand Palace Hotel Pils iela 12 Riga",
+      "Skyline Bar": "Skyline Bar Elizabetes iela 55 Riga",
+      "Latvian National Opera and Ballet": "Latvian National Opera Aspazijas bulvāris 3 Riga",
+      "Pils Bar (Grand Palace Hotel)": "Grand Palace Hotel Pils iela 12 Riga",
+      "Latvian Museum of Natural History": "Latvian Museum of Natural History K. Barona iela 4 Riga",
+      "Riga Circus": "Riga Circus Merķeļa iela 4 Riga",
+      "Latvian Ethnographic Open-Air Museum": "Latvian Ethnographic Open-Air Museum Bonaventuras iela 10 Riga",
+      "Art Museum Riga Bourse": "Art Museum Riga Bourse Doma laukums 6 Riga",
+      "MIIT": "MIIT Lāčplēša iela 10 Riga",
+      "Kalnciema Quarter": "Kalnciema Quarter Kalnciema iela 35 Riga",
+      "Riga Black Magic": "Riga Black Magic Kaļķu iela 10 Riga",
+      "Valmiermuiža (Aristida Briāna iela 9A)": "Valmiermuižas alus Aristida Briāna iela 9A Riga",
+      "Mārtiņa Beķereja (Vaļņu iela 28)": "Mārtiņa Beķereja Vaļņu iela 28 Riga",
+      "Big Bad Bagels (Audēju iela 10)": "Big Bad Bagels Audēju iela 10 Riga"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Riga" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Old Town landmarks, national museums and markets, with breakfast cafés, bakeries, dinners and bars checked against their own websites.";
+    cityGuide.highlights = ["House of the Blackheads","Riga Cathedral","Museum of the Occupation of Latvia","Latvian National Museum of Art"];
+    cityGuide.tip = "Plan around Christmas closures: the Museum of the Occupation of Latvia and the Latvian Museum of Natural History close on 24, 25, 26 and 31 December, the Latvian National Museum of Art on 24, 25 and 31 December, and the House of the Blackheads on 24 December.";
+    data.destinationFacts[cityKey] = "Plan around Christmas closures: the Museum of the Occupation of Latvia and the Latvian Museum of Natural History close on 24, 25, 26 and 31 December, the Latvian National Museum of Art on 24, 25 and 31 December, and the House of the Blackheads on 24 December.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Old Town landmarks, national museums and markets, with breakfast cafés, bakeries, dinners and bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Christmas closures",
+        "value": "24–26 and 31 December",
+        "copy": "The Museum of the Occupation of Latvia and the Latvian Museum of Natural History close on 24, 25, 26 and 31 December, and the Latvian National Museum of Art on 24, 25 and 31 December. The House of the Blackheads closes on 24 December and lists several other December days with closures or shortened hours."
+      },
+      {
+        "label": "Weekly closing days",
+        "value": "Mondays (and Tuesdays)",
+        "copy": "The Latvian National Museum of Art and Milda are closed on Mondays, and the Latvian Museum of Natural History on Mondays and Tuesdays. Max Cekot Kitchen opens only on Thursday, Friday and Saturday evenings."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book tours and shows ahead",
+        "copy": "House of the Blackheads adult entry is 10 EUR and Riga Cathedral admission is 5 EUR; guided tours at the House of the Blackheads in Latvian or English need advance reservation.,"
+      },
+      {
+        "label": "House rules",
+        "value": "Dress code and age limits",
+        "copy": "Skyline Bar asks for smart to smart-casual dress, admits only over-18s after 21:00 on Fridays and Saturdays, and does not allow pets. The Latvian National Museum of Art ticket office closes 30 minutes before closing time."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Base yourself in or near the Old Town, check museum closing days before you go, and book dinners and performances ahead.",
+      intro: [
+        "Riga's Old Town puts several major sights within a short walk. The House of the Blackheads on Rātslaukums 7 lists daily opening from 10:00 to 17:00, adds that changes may occur, and charges 10 EUR for adult entry. Riga Cathedral opens Monday to Saturday from 10:00 to 17:00 and on Sunday from 14:00 to 17:00, with a 5 EUR admission, though its visitor page says tower tours are currently unavailable. Next door at Doma laukums 6, the Art Museum Riga Bourse is showing Cornucopia until 3 January 2027.",
+        "For history, the Museum of the Occupation of Latvia on Latviešu strēlnieku laukums 1 opens daily from 10:00 to 18:00, and its KGB Building at Brīvības iela 61 from 10:30 to 17:30. The Latvian National Museum of Art is closed on Mondays and stays open until 20:00 on Fridays; Miķelis Fišers. Dark Legacy runs there until 18 April 2027. The Latvian Museum of Natural History on K. Barona iela 4 opens Wednesday to Sunday only, and the Latvian Ethnographic Open-Air Museum on Bonaventuras iela opens daily from 10:00 to 16:00 between November and January.",
+        "Riga Central Market on Nēģu iela 7 lists its pavilions as open from 7:30 to 17:00. On Saturdays, Kalnciema Quarter at Kalnciema iela 35 runs a market from 10:00 to 16:00, with a Christmas Market every Saturday until 26 December. For dinner, Max Cekot Kitchen serves a 15-course seasonal tasting menu on Thursday, Friday and Saturday evenings, Restaurant Neiburgs says it has been featured in the Michelin Guide in 2024, 2025 and 2026, and Milda serves Latvian and Lithuanian dishes such as cepelinai but is closed on Mondays.",
+        "Mornings are easy to fill: MIIT on Lāčplēša iela 10 opens at 8:00 on weekdays, Mārtiņa Beķereja on Vaļņu iela 28 at 7:30, and Big Bad Bagels on Audēju iela 10 at 8:00 every day. In the evening, Skyline Bar on the 26th floor of the Radisson Blu Latvija asks for smart to smart-casual dress and admits only over-18s after 21:00 on Fridays and Saturdays, while Riga Black Magic on Kaļķu iela 10 opens daily until 22:00. If you want the Latvian National Opera and Ballet, book well ahead."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the House of the Blackheads (closed 24 December) and Riga Cathedral, then the Museum of the Occupation of Latvia, which closes on 24, 25, 26 and 31 December."
+        ],
+        [
+          "A slower morning",
+          "Begin with coffee at MIIT or a pastry at Mārtiņa Beķereja on Vaļņu iela, then browse Riga Central Market, whose pavilions are listed as open from 7:30 to 17:00."
+        ],
+        [
+          "Before booking",
+          "Max Cekot Kitchen serves dinner only Thursday to Saturday, Milda and the Latvian National Museum of Art are closed on Mondays, so book them with that in mind."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

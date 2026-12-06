@@ -5,6 +5,676 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Riga, Latvia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-06",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several official sites could not be read: the Art Nouveau Museum and St. Peter's Church (certificate errors), Riga Zoo (HTTP 403), the Museum of Riga History and Navigation and Riga Motor Museum (connection refused), Riga Porcelain Museum (TLS error), Folkklubs Ala Pagrabs (timeout) and several restaurants and cafés whose domains failed or returned 404; none of these failures is evidence of closure. Some places are published only partially: Riga Cathedral gives its parish registered address rather than a visitor address, the National Library of Latvia, Art Museum Riga Bourse and the Latvian National Opera and Ballet hours or box-office hours were not on the pages read, Restaurant Neiburgs publishes no hours, Seasons Restaurant's day range is inconsistent, and Skyline Bar's day-to-hours mapping was inferred from page layout. Max Cekot Kitchen, Milda, Big Bad Bagels and the two LIDO branches show current menus or hours but no 2026-dated content. The Latvian National Museum of Art's December holiday schedule on its site is labelled for 2025, so only its standing holiday closures are used.",
+    "sourceUrls": [
+      "docs/content-research/riga-2026-12-06.md",
+      "docs/content-research/riga-2026-12-06.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Art Nouveau Museum (Riga)",
+        "url": "https://www.jugendstils.riga.lv/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "certificate error on official site (host not in certificate); not bypassed"
+      },
+      {
+        "name": "St. Peter's Church (Riga)",
+        "url": "https://www.peterbaznica.riga.lv/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "certificate error on official site (host not in certificate); not bypassed"
+      },
+      {
+        "name": "Riga Zoo",
+        "url": "https://www.rigazoo.lv/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "official site returned HTTP 403 to automated fetch; not bypassed"
+      },
+      {
+        "name": "Museum of Riga History and Navigation",
+        "url": "https://www.rigamuz.lv/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "official site refused connection (ECONNREFUSED)"
+      },
+      {
+        "name": "Riga Motor Museum",
+        "url": "https://www.motormuzejs.lv/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "official site refused connection (ECONNREFUSED)"
+      },
+      {
+        "name": "Riga Porcelain Museum",
+        "url": "https://www.porcelanamuzejs.riga.lv/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "TLS error on official site (unrecognized name); not bypassed"
+      },
+      {
+        "name": "Folkklubs Ala Pagrabs",
+        "url": "https://www.folkklubs.lv/",
+        "checkedOn": "2026-12-06",
+        "reason": "official site timed out"
+      },
+      {
+        "name": "Mentzendorff's House",
+        "url": "https://www.mentcendorfanams.lv/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "official domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "Vincents",
+        "url": "https://www.restorans.lv/",
+        "checkedOn": "2026-12-06",
+        "reason": "official site returned HTTP 404; no other official page found"
+      },
+      {
+        "name": "Rocket Bean Roastery",
+        "url": "https://www.rocketbeanroastery.com/lv/",
+        "checkedOn": "2026-12-06",
+        "reason": "official site redirect target returned HTTP 404"
+      },
+      {
+        "name": "3 Pavāri",
+        "url": "https://www.3pavari.lv/",
+        "checkedOn": "2026-12-06",
+        "reason": "official site gives only a company registration address (Torņa iela 4) and no restaurant street address or hours; contacts page 404"
+      },
+      {
+        "name": "Fazenda Bazārs",
+        "url": "https://www.fazenda.lv/",
+        "checkedOn": "2026-12-06",
+        "reason": "address published but no hours and no current or 2026-dated content"
+      },
+      {
+        "name": "Caffeine (coffee chain)",
+        "url": "https://www.caffeine.lv/",
+        "checkedOn": "2026-12-06",
+        "reason": "only an outlying branch address (Lielezeres iela 18) published; 2026 dating inferred only from image paths"
+      },
+      {
+        "name": "Lāči bakery",
+        "url": "https://www.laci.lv/",
+        "checkedOn": "2026-12-06",
+        "reason": "no Riga shop or café address published on official site"
+      },
+      {
+        "name": "Aqua Luna",
+        "url": "https://www.aqualuna.lv/",
+        "checkedOn": "2026-12-06",
+        "reason": "official site returned no readable content"
+      },
+      {
+        "name": "Latvian Academy of Sciences panorama",
+        "url": "https://www.lza.lv/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "official site gives no visitor address, hours or viewing-terrace information"
+      },
+      {
+        "name": "University of Latvia Museum",
+        "url": "https://www.muzejs.lu.lv/",
+        "checkedOn": "2026-12-06",
+        "reason": "2026 news found but no address or hours on page read"
+      },
+      {
+        "name": "Gimlet Nordic Cocktail Bar",
+        "url": "https://www.gimletnights.lv/",
+        "checkedOn": "2026-12-06",
+        "reason": "no official website found (only directories and social media); guessed domain did not resolve"
+      },
+      {
+        "name": "Gardu Mutīte",
+        "url": "https://www.gardumutite.lv/",
+        "checkedOn": "2026-12-06",
+        "reason": "official domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "Innocent Café",
+        "url": "https://www.innocentcafe.lv/",
+        "checkedOn": "2026-12-06",
+        "reason": "official domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "Province (restaurant)",
+        "url": "https://www.province.lv/",
+        "checkedOn": "2026-12-06",
+        "reason": "official domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "Herbārijs",
+        "url": "https://www.herbarijs.lv/",
+        "checkedOn": "2026-12-06",
+        "reason": "domain belongs to an unrelated business (bouquet preservation); no official restaurant page found"
+      },
+      {
+        "name": "Pētergailis",
+        "url": "https://www.petergailis.lv/",
+        "checkedOn": "2026-12-06",
+        "reason": "domain belongs to a publisher, not the restaurant; no official restaurant page found"
+      },
+      {
+        "name": "A neighborhood walk in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Riga waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Latvia",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in Riga and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Riga cafe or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Latvia",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in Riga and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Latvia near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Riga",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "House of the Blackheads": {
+        "url": "https://www.melngalvjunams.lv/en/visit-us/exposition-and-working-hours",
+        "sourceType": "official public operator (Rīgas nami, City of Riga)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "News item dated 03.11.26 on the homepage; hours page lists dated December notices, e.g. \"December 24 - exhibition is closed\" and \"December 25 - 31 exhibition is open every day from 10.00-17.00\"."
+      },
+      "Riga Cathedral": {
+        "url": "https://doms.lv/en/pages/47",
+        "sourceType": "operator's own site (Rīgas Doms)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Visitor page links a weekly schedule PDF dated \"04.12.-14.12.2026\"; \"Admission fee - 5 EUR\". Notice: \"TOWER TOURS ARE CURRENTLY UNAVAILABLE!\""
+      },
+      "Museum of the Occupation of Latvia": {
+        "url": "https://okupacijasmuzejs.lv/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "News dated 09.10.2026, 17.09.2026 and 11.09.2026, e.g. \"The Museum was visited by the Ambassador of Canada\"."
+      },
+      "Latvian National Museum of Art": {
+        "url": "https://lnmm.gov.lv/en/latvian-national-museum-of-art/visit/lnma-opening-hours",
+        "sourceType": "official public operator (Latvian National Museum of Art)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current exhibitions on lnmm.gov.lv: \"Miķelis Fišers. Dark Legacy\" 05.12.2026-18.04.2027; \"Laimdota Malle. Stardust\" 28.11.2026-21.02.2027."
+      },
+      "Art Museum Riga Bourse": {
+        "url": "https://lnmm.gov.lv/en/art-museum-riga-bourse",
+        "sourceType": "official public operator (Latvian National Museum of Art)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current exhibition \"Cornucopia\", 26.09.2026-03.01.2027."
+      },
+      "Latvian Museum of Natural History": {
+        "url": "https://www.dabasmuzejs.gov.lv/en/visit/opening-hours",
+        "sourceType": "official public operator (national museum)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Opening-hours page lists December 2026 holiday changes, e.g. \"24.12. closed (Christmas Eve)\"; homepage banner \"Open from 10:00 to 17:00\"; footer \"© 2026\"."
+      },
+      "Latvian Ethnographic Open-Air Museum": {
+        "url": "https://www.lebm.gov.lv/en/opening-hours",
+        "sourceType": "official public operator (national museum)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Opening hours published 28.05.2026; homepage events dated 2026, e.g. Miķeļi festival \"On 27 September 2026\"."
+      },
+      "National Library of Latvia": {
+        "url": "https://www.lnb.lv/en",
+        "sourceType": "official public body (national library)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Events listed for 8, 9 and 10 December 2026; \"Visit the Castle of Light building and exhibitions.\""
+      },
+      "Latvian National Opera and Ballet": {
+        "url": "https://www.opera.lv/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "December performance listings (e.g. Giselle 10 Dec, The Nutcracker 12-19 Dec, New Year Gala 23 and 27 Dec), most marked sold out; footer \"© 2026\"."
+      },
+      "Riga Circus": {
+        "url": "https://www.cirks.lv/en/calendar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Calendar lists \"Christmas Feast at the Circus\" on 18, 19, 20 and 22 December 2026; tickets via bezrindas.lv."
+      },
+      "Riga Central Market": {
+        "url": "https://centraltirgus.lv/en/",
+        "sourceType": "official public operator (Rīgas nami, City of Riga)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"THE FARMERS' NIGHT MARKET SEASON 2026 HAS BEGUN\"; live \"Today's working hours\" panel."
+      },
+      "Kalnciema Quarter": {
+        "url": "https://www.kalnciemaiela.lv/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "2026 event calendar: Christmas Market \"Every Saturday from 28 November to 26 December\"; ceramics pop-up from 5 December to 9 January."
+      },
+      "Restaurant Neiburgs": {
+        "url": "https://www.neiburgs.com/",
+        "sourceType": "operator's own site (Hotel Neiburgs)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"featured in the Michelin Guide for three consecutive years — 2024, 2025, and 2026\"; described as open \"all-day long\"."
+      },
+      "Seasons Restaurant (Grand Palace Hotel)": {
+        "url": "https://www.grandpalaceriga.com/",
+        "sourceType": "operator's own site (Grand Palace Hotel)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Restaurant menu file dated August 2026 (\"..._08-2026_R.pdf\") linked from the hotel site."
+      },
+      "Pils Bar (Grand Palace Hotel)": {
+        "url": "https://www.grandpalaceriga.com/",
+        "sourceType": "operator's own site (Grand Palace Hotel)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed on the hotel site alongside a menu file dated August 2026."
+      },
+      "Max Cekot Kitchen": {
+        "url": "https://www.maxcekot.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"15-course seasonal tasting menu\" with a \"Book Table\" link; footer reads \"Copyright © 2025\" (no 2026-dated content)."
+      },
+      "Milda": {
+        "url": "https://www.restoransmilda.lv/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Published current menu (e.g. grey peas with smoked bacon, cepelinai, kūgelis) and weekly hours; no 2026-dated content."
+      },
+      "Rozengrāls": {
+        "url": "https://www.rozengrals.lv/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Reservation link and published hours; footer \"©2026 Rozengrals\"."
+      },
+      "LIDO Atpūtas centrs": {
+        "url": "https://www.lido.lv/en/restaurants-and-shops/lido-atputas-centrs",
+        "sourceType": "operator's own site (LIDO)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current branch page with weekly hours; no 2026-dated content."
+      },
+      "LIDO Vērmanītis": {
+        "url": "https://www.lido.lv/en/restaurants-and-shops/lido-vermanitis",
+        "sourceType": "operator's own site (LIDO)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current branch page with weekly hours; no 2026-dated content."
+      },
+      "Skyline Bar": {
+        "url": "https://www.skylinebar.lv/",
+        "sourceType": "operator's own site (Radisson Blu Latvija)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Holiday hours dated \"23.12.2026\" to \"31.12.2026\" (31 December \"tikai ar rezervācijām\", reservations only); brunch dates 15.11.2026 and 29.11.2026."
+      },
+      "Valmiermuiža (Aristida Briāna iela 9A)": {
+        "url": "https://www.valmiermuiza.lv/pages/riga",
+        "sourceType": "operator's own site (Valmiermuižas alus)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Branch page with weekly hours and offer (\"more than 200 beers from Latvian small breweries\", snacks); footer \"© 2026\"."
+      },
+      "Riga Black Magic": {
+        "url": "https://www.blackmagic.lv/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "News posts dated 3 February 2026 (e.g. chocolate masterclass); footer \"Riga Black Magic 2026\"."
+      },
+      "MIIT": {
+        "url": "https://www.miit.lv/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Breakfast, dinner and drinks menus linked; footer \"© 2014 - 2026 miit coffee\"."
+      },
+      "Mārtiņa Beķereja (Vaļņu iela 28)": {
+        "url": "https://www.bekereja.lv/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Branch list with hours; images uploaded across 2026 and footer \"© 2026\"."
+      },
+      "Big Bad Bagels (Audēju iela 10)": {
+        "url": "https://www.bigbadbagels.lv/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Branch list with current weekly hours; no 2026-dated content found (latest dates 2023)."
+      }
+    }
+  },
   "Nassau, Bahamas": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-06",
