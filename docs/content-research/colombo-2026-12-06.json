@@ -1,0 +1,993 @@
+{
+  "city": "Colombo, Sri Lanka",
+  "checkedOn": "2026-12-06",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Gangaramaya Temple",
+      "kind": "landmark",
+      "url": "https://gangaramaya.com/",
+      "sourceType": "operator's own site (Gangaramaya Temple)",
+      "address": "Gangaramaya, 61, Sri Jinarathana Road, Colombo 2, Sri Lanka",
+      "operatingEvidence": "Sells \"ENTRY TICKETS ONLINE\" and announces the \"Nawam Maha Perahera 2027\", held \"19th & 20th of February 2027\". Its Seema Malaka page credits Geoffrey Bawa with the design of the shrine on Beira Lake.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Number 11 (Geoffrey Bawa Trust)",
+      "kind": "museum",
+      "url": "https://www.geoffreybawa.com/number-11",
+      "sourceType": "operator's own site (Geoffrey Bawa Trust)",
+      "address": "No.11, 33rd Lane, Bagatelle Road, Colombo 03",
+      "operatingEvidence": "Tour schedule and prices published: \"Number 11 may only be visited by joining one of the Trust's guided tours\"; tickets \"allocated on a first-come, first-served basis\". The Trust's homepage carries a 2026 exhibition programme. Foreign entry LKR 5,000; private tours USD 275 for up to 4, book at least two weeks ahead; no flash or tripods; not wheelchair accessible.",
+      "hours": "Guided tours (undated page): Mon-Fri 10:00am, 2:00pm, 3:30pm; Sat 11:00am, 4:00pm; Sun 11:00am",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ministry of Crab (Old Dutch Hospital)",
+      "kind": "meal",
+      "url": "https://www.ministryofcrab.com/colombo/",
+      "sourceType": "operator's own site",
+      "address": "\"OLD Dutch Hospital\", Colombo Fort (\"Built by the Dutch in 1681 as a hospital\")",
+      "operatingEvidence": "Menu PDF dated 22.10.2026, \"© 2026 Ministry of Crab Pte Ltd\", online reservations and a 2026 list of Poya closure dates ending 23 Dec.",
+      "hours": "Daily 12 noon to 10:30 PM, last order 9:30 PM; closed on Poya (full moon) days",
+      "confidence": "high"
+    },
+    {
+      "name": "The Gallery Café",
+      "kind": "meal",
+      "url": "https://www.paradiseroad.lk/international/content/7-The-Gallery-Cafe",
+      "sourceType": "operator's own site (Paradise Road)",
+      "address": "2 ALFRED HOUSE ROAD COLOMBO 3 SRI LANKA",
+      "operatingEvidence": "Dine-in, take-away and private dining menus published, with WhatsApp reservations; the Paradise Road site lists a 12 November to 2 December 2026 exhibition.",
+      "hours": "\"Open - 10 AM - Midnight\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Paradise Road Café (Dharmapala Mawatha)",
+      "kind": "cafe",
+      "url": "https://www.paradiseroad.lk/international/content/17-paradise-road-cafe",
+      "sourceType": "operator's own site (Paradise Road)",
+      "address": "213 DHARMAPALA MAWATHA, COLOMBO 7",
+      "operatingEvidence": "Listed among Paradise Road's current establishments, offering \"all-day Brunch\"; the site carries 2026 exhibition dates.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tintagel Colombo",
+      "kind": "cafe",
+      "url": "https://paradiseroadhotels.com/tintagel/",
+      "sourceType": "operator's own site (Paradise Road Hotels)",
+      "address": "65 Rosmead Place,Colombo 7,Sri lanka",
+      "operatingEvidence": "Signature High Tea \"Now serving daily, 3 – 6 PM\"; page footer \"© 2026\".",
+      "hours": "\"Open - 6.30 AM - 11 PM\" (paradiseroad.lk); high tea daily 3-6 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "The Verandah (Galle Face Hotel)",
+      "kind": "meal",
+      "url": "https://www.gallefacehotel.com/dining/the-verandah",
+      "sourceType": "operator's own site (Galle Face Hotel)",
+      "address": "2 Galle Road, Colombo 3, Sri Lanka",
+      "operatingEvidence": "Meal times and buffet pricing published; hotel lists 2026 awards and \"© 2026\".",
+      "hours": "Breakfast 7.00am-10.30am; Lunch 12.30pm-2.30pm; High Tea 4.00pm-6.00pm; Dinner 7.00pm-10.30pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Travellers' Bar (Galle Face Hotel)",
+      "kind": "bar",
+      "url": "https://www.gallefacehotel.com/dining/travellers-bar",
+      "sourceType": "operator's own site (Galle Face Hotel)",
+      "address": "2 Galle Road, Colombo 3, Sri Lanka",
+      "operatingEvidence": "Bar \"overlooking the Indian Ocean\" with \"creative cocktails\"; page \"© 2026\" with images from October and November 2026. Dress code \"Casual\".",
+      "hours": "\"9am to Midnight (Sunday to Saturday)\"",
+      "confidence": "high"
+    },
+    {
+      "name": "1864 Limited Edition (Galle Face Hotel)",
+      "kind": "meal",
+      "url": "https://www.gallefacehotel.com/dining",
+      "sourceType": "operator's own site (Galle Face Hotel)",
+      "address": "2 Galle Road, Colombo 3, Sri Lanka",
+      "operatingEvidence": "Fine dining with bar, wine cellar and art gallery; current offers include the Cellar Noir Dining Experience, \"Tuesday to Saturday, from 7:00 PM\". Dress code \"Casual Elegant\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Firebeach (Galle Face Hotel)",
+      "kind": "bar",
+      "url": "https://www.gallefacehotel.com/dining",
+      "sourceType": "operator's own site (Galle Face Hotel)",
+      "address": "2 Galle Road, Colombo 3, Sri Lanka",
+      "operatingEvidence": "Al fresco beach club; current offers \"Firebeach Sunset Dinner for Two\" (daily from sunset) and \"Sangria Sundown\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "King of the Mambo (Galle Face Hotel)",
+      "kind": "bar",
+      "url": "https://www.gallefacehotel.com/dining",
+      "sourceType": "operator's own site (Galle Face Hotel)",
+      "address": "2 Galle Road, Colombo 3, Sri Lanka",
+      "operatingEvidence": "Havana-inspired venue with cocktails and music; current offer \"Seaside Romance Dinner Experience at King of the Mambo\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Nihonbashi (Port City Colombo)",
+      "kind": "meal",
+      "url": "https://www.nihonbashi.lk/",
+      "sourceType": "operator's own site",
+      "address": "Nihonbashi Restaurant, Plot 01, Port City, No. 5 and 6, Shop, 01-12 Chaithya Rd, Colombo 01.",
+      "operatingEvidence": "Food menu dated March 2026 and beverage menu dated 10.07.2026; reservations by email and hotline.",
+      "hours": "Lunch 12 PM – 2:30 PM; Dinner 6 PM – 10:30 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Upali's by Nawaloka",
+      "kind": "meal",
+      "url": "https://www.upalis.com/",
+      "sourceType": "operator's own site",
+      "address": "No. 65, C.W.W. Kannangara Mawatha, Colombo 07, Sri Lanka",
+      "operatingEvidence": "Menu published and notice \"Direct Delivery is Back\"; \"Copyright © 2026 Upali's\".",
+      "hours": "Monday to Sunday, 8:00 AM to 11:00 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Harbour Court (The Kingsbury)",
+      "kind": "meal",
+      "url": "https://www.thekingsburyhotel.com/dining",
+      "sourceType": "operator's own site (The Kingsbury)",
+      "address": "The Kingsbury 48,Janadhipathi Mawatha, Colombo 01,Sri Lanka.",
+      "operatingEvidence": "International buffet, \"Open all day\", dress code \"Smart casual\"; hotel homepage lists a lunch buffet offer for 1–31 December 2026.",
+      "hours": "\"Open all day\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Kings Steakbar (The Kingsbury)",
+      "kind": "meal",
+      "url": "https://www.thekingsburyhotel.com/dining",
+      "sourceType": "operator's own site (The Kingsbury)",
+      "address": "The Kingsbury 48,Janadhipathi Mawatha, Colombo 01,Sri Lanka.",
+      "operatingEvidence": "\"Fine dining\", \"Dinner & Sunday carvery\", dress code \"Smart casual\"; December 2026 offer published on the hotel homepage.",
+      "hours": "\"Dinner & Sunday carvery\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Sky Lounge (The Kingsbury)",
+      "kind": "bar",
+      "url": "https://www.thekingsburyhotel.com/dining",
+      "sourceType": "operator's own site (The Kingsbury)",
+      "address": "The Kingsbury 48,Janadhipathi Mawatha, Colombo 01,Sri Lanka.",
+      "operatingEvidence": "Rooftop bar serving \"Cocktails, mocktails & Western cuisine\", dress code \"Smart casual\"; December 2026 beverage offers on the homepage.",
+      "hours": "\"Dinner\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Churros (The Kingsbury)",
+      "kind": "bakery",
+      "url": "https://www.thekingsburyhotel.com/dining",
+      "sourceType": "operator's own site (The Kingsbury)",
+      "address": "The Kingsbury 48,Janadhipathi Mawatha, Colombo 01,Sri Lanka.",
+      "operatingEvidence": "\"Cuisine: Patisserie\", \"Open all day\"; hotel homepage carries December 2026 offers.",
+      "hours": "\"Open all day\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ocean (The Kingsbury)",
+      "kind": "meal",
+      "url": "https://www.thekingsburyhotel.com/dining",
+      "sourceType": "operator's own site (The Kingsbury)",
+      "address": "The Kingsbury 48,Janadhipathi Mawatha, Colombo 01,Sri Lanka.",
+      "operatingEvidence": "\"Cuisine: Seafood\", \"Lunch & dinner\", dress code \"Smart casual\"; hotel homepage carries December 2026 offers.",
+      "hours": "\"Lunch & dinner\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Kumbuk",
+      "kind": "cafe",
+      "url": "https://www.cafekumbuk.com/",
+      "sourceType": "operator's own site",
+      "address": "3/1 Thambiah Avenue (off Independence Avenue), Colombo 7, Sri Lanka",
+      "operatingEvidence": "Hours notice and menu published; the page is undated and the menu file is from November 2023, so currency is less certain.",
+      "hours": "\"Open 9am–6pm Mon, Wed-Sun Closed Tue\" (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Colombo Coffee Company (Ward Place)",
+      "kind": "cafe",
+      "url": "https://www.coffee.lk/contact",
+      "sourceType": "operator's own site",
+      "address": "No. 38 Ward Pl, Colombo 00700 Sri Lanka",
+      "operatingEvidence": "Contact page lists its Colombo location among current sites; homepage metadata modified 2026-11-30 and online shop active.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "ISSO (Colombo 03)",
+      "kind": "meal",
+      "url": "https://www.isso.lk/",
+      "sourceType": "operator's own site",
+      "address": "53 Ananda Coomaraswamy Mawatha, Colombo 03",
+      "operatingEvidence": "Hours and \"Order online\" links to menu.isso.lk; footer \"© 2025\".",
+      "hours": "\"Mon — Sun: 11am – 11pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Avartana (ITC Ratnadipa)",
+      "kind": "meal",
+      "url": "https://www.itchotels.com/in/en/itcratnadipa-colombo",
+      "sourceType": "operator's own site (ITC Hotels)",
+      "address": "21, Galle Face Centre Road, Colombo 01",
+      "operatingEvidence": "Progressive South Indian fine dining with hours listed; \"Copyright © ITC Hotels Limited 2026\".",
+      "hours": "18:30–23:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Ahasa (ITC Ratnadipa)",
+      "kind": "bar",
+      "url": "https://www.itchotels.com/in/en/itcratnadipa-colombo",
+      "sourceType": "operator's own site (ITC Hotels)",
+      "address": "21, Galle Face Centre Road, Colombo 01",
+      "operatingEvidence": "Sky bridge bar with afternoon tea 15:00–17:00 and Luxury Hour 17:30–19:30; page \"© ITC Hotels Limited 2026\".",
+      "hours": "15:00–02:00 (dining section also shows a period ending 01:00)",
+      "confidence": "high"
+    },
+    {
+      "name": "Nutmeg (ITC Ratnadipa)",
+      "kind": "bakery",
+      "url": "https://www.itchotels.com/in/en/itcratnadipa-colombo",
+      "sourceType": "operator's own site (ITC Hotels)",
+      "address": "21, Galle Face Centre Road, Colombo 01",
+      "operatingEvidence": "Baked goods outlet with hours listed on the 2026 hotel page.",
+      "hours": "09:00–21:00",
+      "confidence": "high"
+    },
+    {
+      "name": "The Islander (ITC Ratnadipa)",
+      "kind": "meal",
+      "url": "https://www.itchotels.com/in/en/itcratnadipa-colombo",
+      "sourceType": "operator's own site (ITC Hotels)",
+      "address": "21, Galle Face Centre Road, Colombo 01",
+      "operatingEvidence": "Seafood restaurant and rooftop bar with hours listed on the 2026 hotel page.",
+      "hours": "Restaurant 18:00–23:00; bar 17:00–00:00, 17:00–01:30 on weekends",
+      "confidence": "high"
+    },
+    {
+      "name": "Ward7 (Jetwing Colombo Seven)",
+      "kind": "bar",
+      "url": "https://www.jetwinghotels.com/jetwingcolomboseven/",
+      "sourceType": "operator's own site (Jetwing Hotels)",
+      "address": "57, Ward Place, Colombo 7, 00700, Sri Lanka",
+      "operatingEvidence": "\"Ward7 – Rooftop Resto-bar\", described as \"one of Colombo's highest rooftop bars\"; booking widget live with December 2026 dates and January 2026 assets.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "t-Lounge by Dilmah (Chatham Street)",
+      "kind": "cafe",
+      "url": "https://www.dilmaht-lounge.com/sri-lanka/",
+      "sourceType": "operator's own site (Dilmah)",
+      "address": "Dutch Square Block B, 62/2, Chatham Street, Colombo 1, Sri Lanka",
+      "operatingEvidence": "Hours notice and phone published; page carries no 2026 dates, so currency is less certain.",
+      "hours": "8:30 am to 7:30 pm, every day (undated page)",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Colombo National Museum",
+      "reason": "Official museum page returned HTTP 500; the department's pages give only its office P.O. Box address, not the museum's address or hours.",
+      "url": "https://museum.gov.lk/v1/museum/colombo"
+    },
+    {
+      "name": "Dutch Museum of Colombo",
+      "reason": "Official page returned HTTP 500.",
+      "url": "https://www.museum.gov.lk/v1/museum/colombo/dutch"
+    },
+    {
+      "name": "Colombo Lotus Tower",
+      "reason": "Official site returned only a page title to automated reading (script-rendered); no address, hours or tickets readable.",
+      "url": "https://colombolotustower.lk/tickets"
+    },
+    {
+      "name": "Cinnamon Grand Colombo (restaurants and bars)",
+      "reason": "HTTP 403, site refuses automated reading.",
+      "url": "https://www.cinnamonhotels.com/cinnamon-grand-colombo"
+    },
+    {
+      "name": "Cinnamon Life City of Dreams",
+      "reason": "HTTP 403, site refuses automated reading.",
+      "url": "https://www.cinnamonhotels.com/cinnamon-life-city-of-dreams-sri-lanka"
+    },
+    {
+      "name": "Shangri-La Colombo (restaurants and bars)",
+      "reason": "HTTP 403, site refuses automated reading.",
+      "url": "https://www.shangri-la.com/colombo/shangrila/"
+    },
+    {
+      "name": "Hilton Colombo",
+      "reason": "HTTP 403, site refuses automated reading.",
+      "url": "https://www.hilton.com/en/hotels/cmbhitw-hilton-colombo/"
+    },
+    {
+      "name": "Taj Samudra Colombo",
+      "reason": "HTTP 403, site refuses automated reading.",
+      "url": "https://www.tajhotels.com/en-in/hotels/taj-samudra-colombo"
+    },
+    {
+      "name": "One Galle Face Mall",
+      "reason": "HTTP 403 on onegalleface.com; oneGallefacemall.com is a parked domain.",
+      "url": "https://www.onegalleface.com/"
+    },
+    {
+      "name": "Mount Lavinia Hotel",
+      "reason": "HTTP 503 Service Unavailable.",
+      "url": "https://www.mountlaviniahotel.com/"
+    },
+    {
+      "name": "Museum of Modern and Contemporary Art (MMCA Sri Lanka)",
+      "reason": "Visit page says it has moved from its temporary premises at Crescat Boulevard but gives no new address or hours.",
+      "url": "https://www.mmca-srilanka.org/visit/"
+    },
+    {
+      "name": "Saskia Fernando Gallery",
+      "reason": "Current exhibitions listed (Safarnama, 3 Dec 2026 - 3 Jan 2027) but no address found on readable pages; contact page 404.",
+      "url": "https://www.saskiafernandogallery.com/exhibitions/"
+    },
+    {
+      "name": "Lionel Wendt Art Centre",
+      "reason": "Address published (18 Guildford Crescent, Colombo 7) but no gallery hours, listings or 2026 content to show current operation.",
+      "url": "https://www.lionelwendt.org/contact"
+    },
+    {
+      "name": "Paradise Road Galleries",
+      "reason": "No street address published; the listed exhibition ended 2 December 2026.",
+      "url": "https://www.paradiseroad.lk/international/content/8-paradise-road-galleries"
+    },
+    {
+      "name": "Barefoot (Galle Road)",
+      "reason": "Site names the Galle Road flagship and courtyard cafe but gives no street address or hours; visit/contact pages 404.",
+      "url": "https://www.barefootceylon.com/"
+    },
+    {
+      "name": "The Bawa Space",
+      "reason": "Only listing is the Akurugraphy exhibition ending 6 December 2026 (today); too short-lived to recommend.",
+      "url": "https://www.geoffreybawa.com/"
+    },
+    {
+      "name": "Seema Malaka",
+      "reason": "Official page gives only \"located on Beira Lake\", no exact address or hours; mentioned via Gangaramaya Temple instead.",
+      "url": "https://gangaramaya.com/the-seema-malaka/"
+    },
+    {
+      "name": "Port City Colombo",
+      "reason": "Developer site gives only an office address and no visitor hours or public-space details.",
+      "url": "https://www.portcitycolombo.lk/"
+    },
+    {
+      "name": "Colombo City Centre",
+      "reason": "No street address on page; latest content dated 2024.",
+      "url": "https://www.colombocitycentre.lk/"
+    },
+    {
+      "name": "Perera & Sons",
+      "reason": "Official site gives only head office address; no specific branch address readable.",
+      "url": "https://www.pereraandsons.com/"
+    },
+    {
+      "name": "Barista (Colombo outlets)",
+      "reason": "Official site lists outlet counts and head office only; no individual outlet address.",
+      "url": "https://www.barista.lk/"
+    },
+    {
+      "name": "Raja Bojun",
+      "reason": "Connection refused.",
+      "url": "https://www.rajabojun.lk/"
+    },
+    {
+      "name": "Java Lounge",
+      "reason": "SSL error (wrong version number).",
+      "url": "https://www.javalounge.lk/"
+    },
+    {
+      "name": "Botanik",
+      "reason": "Domain did not resolve (DNS failure).",
+      "url": "https://www.botanik.lk/"
+    },
+    {
+      "name": "Paan Paan",
+      "reason": "Domain did not resolve (DNS failure).",
+      "url": "https://www.paanpaan.lk/"
+    },
+    {
+      "name": "Galadari Hotel",
+      "reason": "Domain did not resolve (DNS failure).",
+      "url": "https://www.galadarihotel.lk/"
+    },
+    {
+      "name": "Whight & Co",
+      "reason": "Domain did not resolve (DNS failure).",
+      "url": "https://www.whightandco.com/"
+    },
+    {
+      "name": "Kopi Kade",
+      "reason": "kopikade.lk is an unrelated online marketplace; no official cafe site found.",
+      "url": "https://www.kopikade.lk/"
+    },
+    {
+      "name": "Dehiwala National Zoological Gardens",
+      "reason": "Connection refused.",
+      "url": "https://www.zoo.gov.lk/"
+    },
+    {
+      "name": "Sri Lanka Planetarium",
+      "reason": "Connection refused.",
+      "url": "https://www.planetarium.gov.lk/"
+    },
+    {
+      "name": "Old Dutch Hospital Shopping Precinct",
+      "reason": "Certificate error (hostname not in certificate); not bypassed.",
+      "url": "https://www.dutchhospital.lk/"
+    },
+    {
+      "name": "Arcade Independence Square",
+      "reason": "Domain redirects to an unrelated French website.",
+      "url": "https://www.arcadeindependencesquare.com/"
+    },
+    {
+      "name": "Good Market",
+      "reason": "Page returned only a title; no address or market days readable.",
+      "url": "https://www.goodmarket.global/"
+    },
+    {
+      "name": "ON14 (OZO Colombo)",
+      "reason": "Hotel page returned 404.",
+      "url": "https://www.ozohotels.com/colombo/"
+    },
+    {
+      "name": "Viharamahadevi Park",
+      "reason": "Colombo Municipal Council site has no park page, address or hours.",
+      "url": "https://www.colombo.mc.gov.lk/"
+    },
+    {
+      "name": "Galle Face Green / Beira Lake / Pettah Floating Market",
+      "reason": "UDA site has no pages, addresses or hours for these sites.",
+      "url": "https://www.uda.gov.lk/"
+    },
+    {
+      "name": "A neighborhood walk in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Colombo waterfront, park, or main viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or cultural stop in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects Sri Lanka",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between A neighborhood walk in Colombo and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost walk through Your main base in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public park or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around A neighborhood walk in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for A neighborhood walk in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local driver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at A neighborhood walk in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A neighborhood walk in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Colombo cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Sri Lanka",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A neighborhood walk in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A neighborhood walk in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A neighborhood walk in Colombo and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Sri Lanka near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A neighborhood walk in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Colombo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Gangaramaya Temple",
+        "Number 11 (Geoffrey Bawa Trust)",
+        "Ahasa (ITC Ratnadipa)",
+        "Travellers' Bar (Galle Face Hotel)"
+      ],
+      "bestFirstTimers": [
+        "Gangaramaya Temple",
+        "Ministry of Crab (Old Dutch Hospital)",
+        "The Verandah (Galle Face Hotel)",
+        "Number 11 (Geoffrey Bawa Trust)"
+      ],
+      "bestRestaurants": [
+        "Ministry of Crab (Old Dutch Hospital)",
+        "Nihonbashi (Port City Colombo)",
+        "Avartana (ITC Ratnadipa)",
+        "The Gallery Café"
+      ],
+      "bestBudget": [
+        "Upali's by Nawaloka",
+        "ISSO (Colombo 03)",
+        "Café Kumbuk",
+        "t-Lounge by Dilmah (Chatham Street)"
+      ],
+      "bestLuxury": [
+        "Avartana (ITC Ratnadipa)",
+        "Kings Steakbar (The Kingsbury)",
+        "1864 Limited Edition (Galle Face Hotel)",
+        "Tintagel Colombo"
+      ],
+      "bestCouples": [
+        "Firebeach (Galle Face Hotel)",
+        "King of the Mambo (Galle Face Hotel)",
+        "The Gallery Café",
+        "Ahasa (ITC Ratnadipa)"
+      ],
+      "bestKids": [
+        "Harbour Court (The Kingsbury)",
+        "Churros (The Kingsbury)",
+        "Nutmeg (ITC Ratnadipa)",
+        "Café Kumbuk"
+      ],
+      "bestSolo": [
+        "t-Lounge by Dilmah (Chatham Street)",
+        "Colombo Coffee Company (Ward Place)",
+        "Gangaramaya Temple",
+        "Travellers' Bar (Galle Face Hotel)"
+      ],
+      "bestUnique": [
+        "Number 11 (Geoffrey Bawa Trust)",
+        "Ahasa (ITC Ratnadipa)",
+        "King of the Mambo (Galle Face Hotel)",
+        "Ministry of Crab (Old Dutch Hospital)"
+      ],
+      "bestBreakfast": [
+        "The Verandah (Galle Face Hotel)",
+        "Upali's by Nawaloka",
+        "Paradise Road Café (Dharmapala Mawatha)",
+        "Harbour Court (The Kingsbury)"
+      ],
+      "bestLunch": [
+        "Nihonbashi (Port City Colombo)",
+        "Upali's by Nawaloka",
+        "The Gallery Café",
+        "ISSO (Colombo 03)"
+      ],
+      "bestDinner": [
+        "Ministry of Crab (Old Dutch Hospital)",
+        "Avartana (ITC Ratnadipa)",
+        "The Islander (ITC Ratnadipa)",
+        "Ocean (The Kingsbury)"
+      ],
+      "bestCocktails": [
+        "Travellers' Bar (Galle Face Hotel)",
+        "Sky Lounge (The Kingsbury)",
+        "Ward7 (Jetwing Colombo Seven)",
+        "Ahasa (ITC Ratnadipa)"
+      ],
+      "bestBakeries": [
+        "Nutmeg (ITC Ratnadipa)",
+        "Churros (The Kingsbury)"
+      ],
+      "bestCoffee": [
+        "Colombo Coffee Company (Ward Place)",
+        "Café Kumbuk",
+        "t-Lounge by Dilmah (Chatham Street)",
+        "The Gallery Café"
+      ]
+    },
+    "queries": {
+      "Gangaramaya Temple": "Gangaramaya Temple 61 Sri Jinarathana Road Colombo",
+      "Number 11 (Geoffrey Bawa Trust)": "Number 11 Geoffrey Bawa 33rd Lane Bagatelle Road Colombo",
+      "Ministry of Crab (Old Dutch Hospital)": "Ministry of Crab Old Dutch Hospital Colombo Fort Colombo",
+      "The Gallery Café": "The Gallery Café 2 Alfred House Road Colombo",
+      "Paradise Road Café (Dharmapala Mawatha)": "Paradise Road Café 213 Dharmapala Mawatha Colombo",
+      "Tintagel Colombo": "Tintagel Colombo 65 Rosmead Place Colombo",
+      "The Verandah (Galle Face Hotel)": "The Verandah Galle Face Hotel 2 Galle Road Colombo",
+      "Travellers' Bar (Galle Face Hotel)": "Travellers' Bar Galle Face Hotel 2 Galle Road Colombo",
+      "1864 Limited Edition (Galle Face Hotel)": "1864 Limited Edition Galle Face Hotel 2 Galle Road Colombo",
+      "Firebeach (Galle Face Hotel)": "Firebeach Galle Face Hotel 2 Galle Road Colombo",
+      "King of the Mambo (Galle Face Hotel)": "King of the Mambo Galle Face Hotel 2 Galle Road Colombo",
+      "Nihonbashi (Port City Colombo)": "Nihonbashi Chaithya Road Port City Colombo",
+      "Upali's by Nawaloka": "Upali's 65 C.W.W. Kannangara Mawatha Colombo",
+      "Harbour Court (The Kingsbury)": "Harbour Court The Kingsbury 48 Janadhipathi Mawatha Colombo",
+      "Kings Steakbar (The Kingsbury)": "Kings Steakbar The Kingsbury 48 Janadhipathi Mawatha Colombo",
+      "Sky Lounge (The Kingsbury)": "Sky Lounge The Kingsbury 48 Janadhipathi Mawatha Colombo",
+      "Churros (The Kingsbury)": "Churros The Kingsbury 48 Janadhipathi Mawatha Colombo",
+      "Ocean (The Kingsbury)": "Ocean The Kingsbury 48 Janadhipathi Mawatha Colombo",
+      "Café Kumbuk": "Café Kumbuk 3/1 Thambiah Avenue Colombo",
+      "Colombo Coffee Company (Ward Place)": "Colombo Coffee Company 38 Ward Place Colombo",
+      "ISSO (Colombo 03)": "ISSO 53 Ananda Coomaraswamy Mawatha Colombo",
+      "Avartana (ITC Ratnadipa)": "Avartana ITC Ratnadipa 21 Galle Face Centre Road Colombo",
+      "Ahasa (ITC Ratnadipa)": "Ahasa ITC Ratnadipa 21 Galle Face Centre Road Colombo",
+      "Nutmeg (ITC Ratnadipa)": "Nutmeg ITC Ratnadipa 21 Galle Face Centre Road Colombo",
+      "The Islander (ITC Ratnadipa)": "The Islander ITC Ratnadipa 21 Galle Face Centre Road Colombo",
+      "Ward7 (Jetwing Colombo Seven)": "Ward7 Jetwing Colombo Seven 57 Ward Place Colombo",
+      "t-Lounge by Dilmah (Chatham Street)": "t-Lounge by Dilmah 62/2 Chatham Street Colombo"
+    },
+    "summary": "A Buddhist temple, Geoffrey Bawa's house and seafront hotel bars, with breakfast spots, dinners, bakeries and tea and coffee stops checked against their own websites.",
+    "highlights": [
+      "Gangaramaya Temple",
+      "Number 11 (Geoffrey Bawa Trust)",
+      "Travellers' Bar (Galle Face Hotel)",
+      "Ministry of Crab (Old Dutch Hospital)"
+    ],
+    "tip": "Ministry of Crab closes on Poya (full moon) days, and Café Kumbuk's undated website says it is closed on Tuesdays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Poya days and Tuesdays",
+        "copy": "Ministry of Crab closes on Poya (full moon) days. Café Kumbuk's undated website says it is closed on Tuesdays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Guided tours only",
+        "copy": "Number 11 can only be visited on one of the Geoffrey Bawa Trust's guided tours, with foreign entry listed at LKR 5,000, and private tours should be booked at least two weeks ahead. Gangaramaya Temple sells entry tickets online."
+      },
+      {
+        "label": "Walk-in and queues",
+        "value": "First come, first served",
+        "copy": "Number 11 tour numbers are limited and tickets are allocated on a first-come, first-served basis. Ministry of Crab takes bookings online, by email and on WhatsApp, with last orders at 9.30pm."
+      },
+      {
+        "label": "Dress and house rules",
+        "value": "Smart casual in Colombo 1",
+        "copy": "The Kingsbury lists smart casual for Harbour Court, Kings Steakbar and Sky Lounge, while Galle Face Hotel lists casual for Travellers' Bar and casual elegant for 1864 Limited Edition. Number 11 allows photos without flash or tripods in some rooms and is not wheelchair accessible."
+      }
+    ],
+    "dek": "Plan crab dinners around Poya days and book a Number 11 tour early, then spend your evenings at the seafront hotel bars along Galle Road.",
+    "intro": [
+      "Every place in this Colombo guide was checked on its own website, and most sit in Colombo 1, 3 and 7. Start at Gangaramaya Temple on Sri Jinarathana Road in Colombo 2, which sells entry tickets online; its site lists the Navam Maha Perahera pageant for 19 and 20 February 2027, and its Seema Malaka page credits Geoffrey Bawa with the shrine on Beira Lake. For more Bawa, Number 11 on 33rd Lane, Bagatelle Road, can only be seen on one of the Bawa Trust's guided tours. Tour numbers are limited, and the house has steps and is not wheelchair accessible.",
+      "On the seafront, the Galle Face Hotel at 2 Galle Road houses several venues. The Verandah lists breakfast from 7am to 10.30am and high tea from 4pm to 6pm, and Travellers' Bar, which looks over the Indian Ocean, is open from 9am to midnight every day with a casual dress code. Further north in Colombo 1, The Kingsbury lists smart casual dress for Harbour Court, Sky Lounge and its Churros patisserie. At ITC Ratnadipa on Galle Face Centre Road, Ahasa, the sky bridge bar, opens at 3pm and serves afternoon tea until 5pm, while Nutmeg sells baked goods from 9am to 9pm.",
+      "For dinner, Ministry of Crab occupies the Old Dutch Hospital in Colombo Fort, which its site says the Dutch built in 1681. It opens daily from noon to 10.30pm, with last orders at 9.30pm, but closes on Poya (full moon) days. Nihonbashi is in Port City Colombo on Chaithya Road, serving lunch from 12pm to 2.30pm and dinner from 6pm to 10.30pm. At ITC Ratnadipa, Avartana serves progressive South Indian food from 6.30pm to 11pm, and Upali's by Nawaloka in Colombo 7 lists daily hours of 8am to 11pm.",
+      "Slower mornings suit Colombo 7 and Colombo 3. Tintagel Colombo on Rosmead Place serves its signature high tea daily from 3pm to 6pm, and Paradise Road's site lists The Gallery Café at 2 Alfred House Road as open from 10am to midnight. Café Kumbuk on Thambiah Avenue says it is closed on Tuesdays and open 9am to 6pm on other days, though that page is undated and its menu file is from 2023. For tea, the t-Lounge by Dilmah on Chatham Street lists 8.30am to 7.30pm every day, also on an undated page, and Colombo Coffee Company has a café at 38 Ward Place."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair Gangaramaya Temple, which sells entry tickets online, with a Number 11 guided tour and an evening at the Galle Face Hotel's Travellers' Bar."
+      ],
+      [
+        "A slower morning",
+        "Take breakfast at The Verandah from 7am, or go to Café Kumbuk on any day except Tuesday, when its undated website says it is closed."
+      ],
+      [
+        "Before booking",
+        "Check Poya (full moon) days, when Ministry of Crab closes, and book a Number 11 tour ahead, since tour numbers are limited."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Colombo National Museum and Dutch Museum pages returned server errors, the Lotus Tower site rendered no readable text, and the Cinnamon Grand, Cinnamon Life, Shangri-La, Hilton, Taj Samudra and One Galle Face sites refused automated reading, so none of these are included. Gangaramaya Temple publishes no opening hours or ticket prices on readable pages; Paradise Road Café, Firebeach, King of the Mambo, 1864 Limited Edition, Colombo Coffee Company and Ward7 publish no hours; The Kingsbury gives only meal periods. Café Kumbuk, t-Lounge by Dilmah (Chatham Street) and the Number 11 tour page are undated, so their hours are attributed to those pages. Ministry of Crab's address is given as the Old Dutch Hospital building in Colombo Fort, not a street number. No park, market or public museum could be confirmed.",
+  "injectionLikeText": []
+}

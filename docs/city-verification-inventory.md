@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 169.
+- Source-verified (complete dated evidence format): 170.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 268.
-- Published destinations: 241; country hubs: 20; sitemap URLs: 270.
+- Held back: 267.
+- Published destinations: 242; country hubs: 20; sitemap URLs: 271.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -141,7 +141,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Coimbra, Portugal | coimbra | source-verified | source-checked | 24 | 35 | 15 | 15 | None |
 | Colmar, France | colmar | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Cologne, Germany | cologne | source-verified | source-checked | 27 | 46 | 15 | 15 | None |
-| Colombo, Sri Lanka | colombo | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Colombo, Sri Lanka | colombo | source-verified | source-checked | 27 | 43 | 15 | 15 | None |
 | Como, Italy | como | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Copenhagen, Denmark | copenhagen | source-verified | source-checked | 28 | 51 | 15 | 15 | None |
 | Coral Coast, Fiji | coral-coast | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |

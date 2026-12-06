@@ -5,6 +5,760 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Colombo, Sri Lanka": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-06",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Colombo National Museum and Dutch Museum pages returned server errors, the Lotus Tower site rendered no readable text, and the Cinnamon Grand, Cinnamon Life, Shangri-La, Hilton, Taj Samudra and One Galle Face sites refused automated reading, so none of these are included. Gangaramaya Temple publishes no opening hours or ticket prices on readable pages; Paradise Road Café, Firebeach, King of the Mambo, 1864 Limited Edition, Colombo Coffee Company and Ward7 publish no hours; The Kingsbury gives only meal periods. Café Kumbuk, t-Lounge by Dilmah (Chatham Street) and the Number 11 tour page are undated, so their hours are attributed to those pages. Ministry of Crab's address is given as the Old Dutch Hospital building in Colombo Fort, not a street number. No park, market or public museum could be confirmed.",
+    "sourceUrls": [
+      "docs/content-research/colombo-2026-12-06.md",
+      "docs/content-research/colombo-2026-12-06.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Colombo National Museum",
+        "url": "https://museum.gov.lk/v1/museum/colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "Official museum page returned HTTP 500; the department's pages give only its office P.O. Box address, not the museum's address or hours."
+      },
+      {
+        "name": "Dutch Museum of Colombo",
+        "url": "https://www.museum.gov.lk/v1/museum/colombo/dutch",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page returned HTTP 500."
+      },
+      {
+        "name": "Colombo Lotus Tower",
+        "url": "https://colombolotustower.lk/tickets",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site returned only a page title to automated reading (script-rendered); no address, hours or tickets readable."
+      },
+      {
+        "name": "Cinnamon Grand Colombo (restaurants and bars)",
+        "url": "https://www.cinnamonhotels.com/cinnamon-grand-colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "HTTP 403, site refuses automated reading."
+      },
+      {
+        "name": "Cinnamon Life City of Dreams",
+        "url": "https://www.cinnamonhotels.com/cinnamon-life-city-of-dreams-sri-lanka",
+        "checkedOn": "2026-12-06",
+        "reason": "HTTP 403, site refuses automated reading."
+      },
+      {
+        "name": "Shangri-La Colombo (restaurants and bars)",
+        "url": "https://www.shangri-la.com/colombo/shangrila/",
+        "checkedOn": "2026-12-06",
+        "reason": "HTTP 403, site refuses automated reading."
+      },
+      {
+        "name": "Hilton Colombo",
+        "url": "https://www.hilton.com/en/hotels/cmbhitw-hilton-colombo/",
+        "checkedOn": "2026-12-06",
+        "reason": "HTTP 403, site refuses automated reading."
+      },
+      {
+        "name": "Taj Samudra Colombo",
+        "url": "https://www.tajhotels.com/en-in/hotels/taj-samudra-colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "HTTP 403, site refuses automated reading."
+      },
+      {
+        "name": "One Galle Face Mall",
+        "url": "https://www.onegalleface.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "HTTP 403 on onegalleface.com; oneGallefacemall.com is a parked domain."
+      },
+      {
+        "name": "Mount Lavinia Hotel",
+        "url": "https://www.mountlaviniahotel.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "HTTP 503 Service Unavailable."
+      },
+      {
+        "name": "Museum of Modern and Contemporary Art (MMCA Sri Lanka)",
+        "url": "https://www.mmca-srilanka.org/visit/",
+        "checkedOn": "2026-12-06",
+        "reason": "Visit page says it has moved from its temporary premises at Crescat Boulevard but gives no new address or hours."
+      },
+      {
+        "name": "Saskia Fernando Gallery",
+        "url": "https://www.saskiafernandogallery.com/exhibitions/",
+        "checkedOn": "2026-12-06",
+        "reason": "Current exhibitions listed (Safarnama, 3 Dec 2026 - 3 Jan 2027) but no address found on readable pages; contact page 404."
+      },
+      {
+        "name": "Lionel Wendt Art Centre",
+        "url": "https://www.lionelwendt.org/contact",
+        "checkedOn": "2026-12-06",
+        "reason": "Address published (18 Guildford Crescent, Colombo 7) but no gallery hours, listings or 2026 content to show current operation."
+      },
+      {
+        "name": "Paradise Road Galleries",
+        "url": "https://www.paradiseroad.lk/international/content/8-paradise-road-galleries",
+        "checkedOn": "2026-12-06",
+        "reason": "No street address published; the listed exhibition ended 2 December 2026."
+      },
+      {
+        "name": "Barefoot (Galle Road)",
+        "url": "https://www.barefootceylon.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Site names the Galle Road flagship and courtyard cafe but gives no street address or hours; visit/contact pages 404."
+      },
+      {
+        "name": "The Bawa Space",
+        "url": "https://www.geoffreybawa.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Only listing is the Akurugraphy exhibition ending 6 December 2026 (today); too short-lived to recommend."
+      },
+      {
+        "name": "Seema Malaka",
+        "url": "https://gangaramaya.com/the-seema-malaka/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page gives only \"located on Beira Lake\", no exact address or hours; mentioned via Gangaramaya Temple instead."
+      },
+      {
+        "name": "Port City Colombo",
+        "url": "https://www.portcitycolombo.lk/",
+        "checkedOn": "2026-12-06",
+        "reason": "Developer site gives only an office address and no visitor hours or public-space details."
+      },
+      {
+        "name": "Colombo City Centre",
+        "url": "https://www.colombocitycentre.lk/",
+        "checkedOn": "2026-12-06",
+        "reason": "No street address on page; latest content dated 2024."
+      },
+      {
+        "name": "Perera & Sons",
+        "url": "https://www.pereraandsons.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site gives only head office address; no specific branch address readable."
+      },
+      {
+        "name": "Barista (Colombo outlets)",
+        "url": "https://www.barista.lk/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site lists outlet counts and head office only; no individual outlet address."
+      },
+      {
+        "name": "Raja Bojun",
+        "url": "https://www.rajabojun.lk/",
+        "checkedOn": "2026-12-06",
+        "reason": "Connection refused."
+      },
+      {
+        "name": "Java Lounge",
+        "url": "https://www.javalounge.lk/",
+        "checkedOn": "2026-12-06",
+        "reason": "SSL error (wrong version number)."
+      },
+      {
+        "name": "Botanik",
+        "url": "https://www.botanik.lk/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain did not resolve (DNS failure)."
+      },
+      {
+        "name": "Paan Paan",
+        "url": "https://www.paanpaan.lk/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain did not resolve (DNS failure)."
+      },
+      {
+        "name": "Galadari Hotel",
+        "url": "https://www.galadarihotel.lk/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain did not resolve (DNS failure)."
+      },
+      {
+        "name": "Whight & Co",
+        "url": "https://www.whightandco.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain did not resolve (DNS failure)."
+      },
+      {
+        "name": "Kopi Kade",
+        "url": "https://www.kopikade.lk/",
+        "checkedOn": "2026-12-06",
+        "reason": "kopikade.lk is an unrelated online marketplace; no official cafe site found."
+      },
+      {
+        "name": "Dehiwala National Zoological Gardens",
+        "url": "https://www.zoo.gov.lk/",
+        "checkedOn": "2026-12-06",
+        "reason": "Connection refused."
+      },
+      {
+        "name": "Sri Lanka Planetarium",
+        "url": "https://www.planetarium.gov.lk/",
+        "checkedOn": "2026-12-06",
+        "reason": "Connection refused."
+      },
+      {
+        "name": "Old Dutch Hospital Shopping Precinct",
+        "url": "https://www.dutchhospital.lk/",
+        "checkedOn": "2026-12-06",
+        "reason": "Certificate error (hostname not in certificate); not bypassed."
+      },
+      {
+        "name": "Arcade Independence Square",
+        "url": "https://www.arcadeindependencesquare.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain redirects to an unrelated French website."
+      },
+      {
+        "name": "Good Market",
+        "url": "https://www.goodmarket.global/",
+        "checkedOn": "2026-12-06",
+        "reason": "Page returned only a title; no address or market days readable."
+      },
+      {
+        "name": "ON14 (OZO Colombo)",
+        "url": "https://www.ozohotels.com/colombo/",
+        "checkedOn": "2026-12-06",
+        "reason": "Hotel page returned 404."
+      },
+      {
+        "name": "Viharamahadevi Park",
+        "url": "https://www.colombo.mc.gov.lk/",
+        "checkedOn": "2026-12-06",
+        "reason": "Colombo Municipal Council site has no park page, address or hours."
+      },
+      {
+        "name": "Galle Face Green / Beira Lake / Pettah Floating Market",
+        "url": "https://www.uda.gov.lk/",
+        "checkedOn": "2026-12-06",
+        "reason": "UDA site has no pages, addresses or hours for these sites."
+      },
+      {
+        "name": "A neighborhood walk in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Colombo waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Sri Lanka",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in Colombo and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Colombo cafe or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Sri Lanka",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in Colombo and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Sri Lanka near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Colombo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Gangaramaya Temple": {
+        "url": "https://gangaramaya.com/",
+        "sourceType": "operator's own site (Gangaramaya Temple)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Sells \"ENTRY TICKETS ONLINE\" and announces the \"Nawam Maha Perahera 2027\", held \"19th & 20th of February 2027\". Its Seema Malaka page credits Geoffrey Bawa with the design of the shrine on Beira Lake."
+      },
+      "Number 11 (Geoffrey Bawa Trust)": {
+        "url": "https://www.geoffreybawa.com/number-11",
+        "sourceType": "operator's own site (Geoffrey Bawa Trust)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Tour schedule and prices published: \"Number 11 may only be visited by joining one of the Trust's guided tours\"; tickets \"allocated on a first-come, first-served basis\". The Trust's homepage carries a 2026 exhibition programme. Foreign entry LKR 5,000; private tours USD 275 for up to 4, book at least two weeks ahead; no flash or tripods; not wheelchair accessible."
+      },
+      "Ministry of Crab (Old Dutch Hospital)": {
+        "url": "https://www.ministryofcrab.com/colombo/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Menu PDF dated 22.10.2026, \"© 2026 Ministry of Crab Pte Ltd\", online reservations and a 2026 list of Poya closure dates ending 23 Dec."
+      },
+      "The Gallery Café": {
+        "url": "https://www.paradiseroad.lk/international/content/7-The-Gallery-Cafe",
+        "sourceType": "operator's own site (Paradise Road)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Dine-in, take-away and private dining menus published, with WhatsApp reservations; the Paradise Road site lists a 12 November to 2 December 2026 exhibition."
+      },
+      "Paradise Road Café (Dharmapala Mawatha)": {
+        "url": "https://www.paradiseroad.lk/international/content/17-paradise-road-cafe",
+        "sourceType": "operator's own site (Paradise Road)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed among Paradise Road's current establishments, offering \"all-day Brunch\"; the site carries 2026 exhibition dates."
+      },
+      "Tintagel Colombo": {
+        "url": "https://paradiseroadhotels.com/tintagel/",
+        "sourceType": "operator's own site (Paradise Road Hotels)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Signature High Tea \"Now serving daily, 3 – 6 PM\"; page footer \"© 2026\"."
+      },
+      "The Verandah (Galle Face Hotel)": {
+        "url": "https://www.gallefacehotel.com/dining/the-verandah",
+        "sourceType": "operator's own site (Galle Face Hotel)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Meal times and buffet pricing published; hotel lists 2026 awards and \"© 2026\"."
+      },
+      "Travellers' Bar (Galle Face Hotel)": {
+        "url": "https://www.gallefacehotel.com/dining/travellers-bar",
+        "sourceType": "operator's own site (Galle Face Hotel)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Bar \"overlooking the Indian Ocean\" with \"creative cocktails\"; page \"© 2026\" with images from October and November 2026. Dress code \"Casual\"."
+      },
+      "1864 Limited Edition (Galle Face Hotel)": {
+        "url": "https://www.gallefacehotel.com/dining",
+        "sourceType": "operator's own site (Galle Face Hotel)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Fine dining with bar, wine cellar and art gallery; current offers include the Cellar Noir Dining Experience, \"Tuesday to Saturday, from 7:00 PM\". Dress code \"Casual Elegant\"."
+      },
+      "Firebeach (Galle Face Hotel)": {
+        "url": "https://www.gallefacehotel.com/dining",
+        "sourceType": "operator's own site (Galle Face Hotel)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Al fresco beach club; current offers \"Firebeach Sunset Dinner for Two\" (daily from sunset) and \"Sangria Sundown\"."
+      },
+      "King of the Mambo (Galle Face Hotel)": {
+        "url": "https://www.gallefacehotel.com/dining",
+        "sourceType": "operator's own site (Galle Face Hotel)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Havana-inspired venue with cocktails and music; current offer \"Seaside Romance Dinner Experience at King of the Mambo\"."
+      },
+      "Nihonbashi (Port City Colombo)": {
+        "url": "https://www.nihonbashi.lk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Food menu dated March 2026 and beverage menu dated 10.07.2026; reservations by email and hotline."
+      },
+      "Upali's by Nawaloka": {
+        "url": "https://www.upalis.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Menu published and notice \"Direct Delivery is Back\"; \"Copyright © 2026 Upali's\"."
+      },
+      "Harbour Court (The Kingsbury)": {
+        "url": "https://www.thekingsburyhotel.com/dining",
+        "sourceType": "operator's own site (The Kingsbury)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "International buffet, \"Open all day\", dress code \"Smart casual\"; hotel homepage lists a lunch buffet offer for 1–31 December 2026."
+      },
+      "Kings Steakbar (The Kingsbury)": {
+        "url": "https://www.thekingsburyhotel.com/dining",
+        "sourceType": "operator's own site (The Kingsbury)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"Fine dining\", \"Dinner & Sunday carvery\", dress code \"Smart casual\"; December 2026 offer published on the hotel homepage."
+      },
+      "Sky Lounge (The Kingsbury)": {
+        "url": "https://www.thekingsburyhotel.com/dining",
+        "sourceType": "operator's own site (The Kingsbury)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Rooftop bar serving \"Cocktails, mocktails & Western cuisine\", dress code \"Smart casual\"; December 2026 beverage offers on the homepage."
+      },
+      "Churros (The Kingsbury)": {
+        "url": "https://www.thekingsburyhotel.com/dining",
+        "sourceType": "operator's own site (The Kingsbury)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"Cuisine: Patisserie\", \"Open all day\"; hotel homepage carries December 2026 offers."
+      },
+      "Ocean (The Kingsbury)": {
+        "url": "https://www.thekingsburyhotel.com/dining",
+        "sourceType": "operator's own site (The Kingsbury)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"Cuisine: Seafood\", \"Lunch & dinner\", dress code \"Smart casual\"; hotel homepage carries December 2026 offers."
+      },
+      "Café Kumbuk": {
+        "url": "https://www.cafekumbuk.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hours notice and menu published; the page is undated and the menu file is from November 2023, so currency is less certain."
+      },
+      "Colombo Coffee Company (Ward Place)": {
+        "url": "https://www.coffee.lk/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Contact page lists its Colombo location among current sites; homepage metadata modified 2026-11-30 and online shop active."
+      },
+      "ISSO (Colombo 03)": {
+        "url": "https://www.isso.lk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hours and \"Order online\" links to menu.isso.lk; footer \"© 2025\"."
+      },
+      "Avartana (ITC Ratnadipa)": {
+        "url": "https://www.itchotels.com/in/en/itcratnadipa-colombo",
+        "sourceType": "operator's own site (ITC Hotels)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Progressive South Indian fine dining with hours listed; \"Copyright © ITC Hotels Limited 2026\"."
+      },
+      "Ahasa (ITC Ratnadipa)": {
+        "url": "https://www.itchotels.com/in/en/itcratnadipa-colombo",
+        "sourceType": "operator's own site (ITC Hotels)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Sky bridge bar with afternoon tea 15:00–17:00 and Luxury Hour 17:30–19:30; page \"© ITC Hotels Limited 2026\"."
+      },
+      "Nutmeg (ITC Ratnadipa)": {
+        "url": "https://www.itchotels.com/in/en/itcratnadipa-colombo",
+        "sourceType": "operator's own site (ITC Hotels)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Baked goods outlet with hours listed on the 2026 hotel page."
+      },
+      "The Islander (ITC Ratnadipa)": {
+        "url": "https://www.itchotels.com/in/en/itcratnadipa-colombo",
+        "sourceType": "operator's own site (ITC Hotels)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Seafood restaurant and rooftop bar with hours listed on the 2026 hotel page."
+      },
+      "Ward7 (Jetwing Colombo Seven)": {
+        "url": "https://www.jetwinghotels.com/jetwingcolomboseven/",
+        "sourceType": "operator's own site (Jetwing Hotels)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"Ward7 – Rooftop Resto-bar\", described as \"one of Colombo's highest rooftop bars\"; booking widget live with December 2026 dates and January 2026 assets."
+      },
+      "t-Lounge by Dilmah (Chatham Street)": {
+        "url": "https://www.dilmaht-lounge.com/sri-lanka/",
+        "sourceType": "operator's own site (Dilmah)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hours notice and phone published; page carries no 2026 dates, so currency is less certain."
+      }
+    }
+  },
   "Ljubljana, Slovenia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-06",

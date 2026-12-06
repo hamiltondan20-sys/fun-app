@@ -17776,4 +17776,112 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Colombo, Sri Lanka: source review of 2026-12-06 (docs/content-research/colombo-2026-12-06.md).
+  {
+    const cityKey = "Colombo, Sri Lanka";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Gangaramaya Temple","Number 11 (Geoffrey Bawa Trust)","Ahasa (ITC Ratnadipa)","Travellers' Bar (Galle Face Hotel)"],
+      bestFirstTimers: ["Gangaramaya Temple","Ministry of Crab (Old Dutch Hospital)","The Verandah (Galle Face Hotel)","Number 11 (Geoffrey Bawa Trust)"],
+      bestRestaurants: ["Ministry of Crab (Old Dutch Hospital)","Nihonbashi (Port City Colombo)","Avartana (ITC Ratnadipa)","The Gallery Café"],
+      bestBudget: ["Upali's by Nawaloka","ISSO (Colombo 03)","Café Kumbuk","t-Lounge by Dilmah (Chatham Street)"],
+      bestLuxury: ["Avartana (ITC Ratnadipa)","Kings Steakbar (The Kingsbury)","1864 Limited Edition (Galle Face Hotel)","Tintagel Colombo"],
+      bestCouples: ["Firebeach (Galle Face Hotel)","King of the Mambo (Galle Face Hotel)","The Gallery Café","Ahasa (ITC Ratnadipa)"],
+      bestKids: ["Harbour Court (The Kingsbury)","Churros (The Kingsbury)","Nutmeg (ITC Ratnadipa)","Café Kumbuk"],
+      bestSolo: ["t-Lounge by Dilmah (Chatham Street)","Colombo Coffee Company (Ward Place)","Gangaramaya Temple","Travellers' Bar (Galle Face Hotel)"],
+      bestUnique: ["Number 11 (Geoffrey Bawa Trust)","Ahasa (ITC Ratnadipa)","King of the Mambo (Galle Face Hotel)","Ministry of Crab (Old Dutch Hospital)"],
+      bestBreakfast: ["The Verandah (Galle Face Hotel)","Upali's by Nawaloka","Paradise Road Café (Dharmapala Mawatha)","Harbour Court (The Kingsbury)"],
+      bestLunch: ["Nihonbashi (Port City Colombo)","Upali's by Nawaloka","The Gallery Café","ISSO (Colombo 03)"],
+      bestDinner: ["Ministry of Crab (Old Dutch Hospital)","Avartana (ITC Ratnadipa)","The Islander (ITC Ratnadipa)","Ocean (The Kingsbury)"],
+      bestCocktails: ["Travellers' Bar (Galle Face Hotel)","Sky Lounge (The Kingsbury)","Ward7 (Jetwing Colombo Seven)","Ahasa (ITC Ratnadipa)"],
+      bestBakeries: ["Nutmeg (ITC Ratnadipa)","Churros (The Kingsbury)"],
+      bestCoffee: ["Colombo Coffee Company (Ward Place)","Café Kumbuk","t-Lounge by Dilmah (Chatham Street)","The Gallery Café"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Gangaramaya Temple": "Gangaramaya Temple 61 Sri Jinarathana Road Colombo",
+      "Number 11 (Geoffrey Bawa Trust)": "Number 11 Geoffrey Bawa 33rd Lane Bagatelle Road Colombo",
+      "Ahasa (ITC Ratnadipa)": "Ahasa ITC Ratnadipa 21 Galle Face Centre Road Colombo",
+      "Travellers' Bar (Galle Face Hotel)": "Travellers' Bar Galle Face Hotel 2 Galle Road Colombo",
+      "Ministry of Crab (Old Dutch Hospital)": "Ministry of Crab Old Dutch Hospital Colombo Fort Colombo",
+      "The Verandah (Galle Face Hotel)": "The Verandah Galle Face Hotel 2 Galle Road Colombo",
+      "Nihonbashi (Port City Colombo)": "Nihonbashi Chaithya Road Port City Colombo",
+      "Avartana (ITC Ratnadipa)": "Avartana ITC Ratnadipa 21 Galle Face Centre Road Colombo",
+      "The Gallery Café": "The Gallery Café 2 Alfred House Road Colombo",
+      "Upali's by Nawaloka": "Upali's 65 C.W.W. Kannangara Mawatha Colombo",
+      "ISSO (Colombo 03)": "ISSO 53 Ananda Coomaraswamy Mawatha Colombo",
+      "Café Kumbuk": "Café Kumbuk 3/1 Thambiah Avenue Colombo",
+      "t-Lounge by Dilmah (Chatham Street)": "t-Lounge by Dilmah 62/2 Chatham Street Colombo",
+      "Kings Steakbar (The Kingsbury)": "Kings Steakbar The Kingsbury 48 Janadhipathi Mawatha Colombo",
+      "1864 Limited Edition (Galle Face Hotel)": "1864 Limited Edition Galle Face Hotel 2 Galle Road Colombo",
+      "Tintagel Colombo": "Tintagel Colombo 65 Rosmead Place Colombo",
+      "Firebeach (Galle Face Hotel)": "Firebeach Galle Face Hotel 2 Galle Road Colombo",
+      "King of the Mambo (Galle Face Hotel)": "King of the Mambo Galle Face Hotel 2 Galle Road Colombo",
+      "Harbour Court (The Kingsbury)": "Harbour Court The Kingsbury 48 Janadhipathi Mawatha Colombo",
+      "Churros (The Kingsbury)": "Churros The Kingsbury 48 Janadhipathi Mawatha Colombo",
+      "Nutmeg (ITC Ratnadipa)": "Nutmeg ITC Ratnadipa 21 Galle Face Centre Road Colombo",
+      "Colombo Coffee Company (Ward Place)": "Colombo Coffee Company 38 Ward Place Colombo",
+      "Paradise Road Café (Dharmapala Mawatha)": "Paradise Road Café 213 Dharmapala Mawatha Colombo",
+      "The Islander (ITC Ratnadipa)": "The Islander ITC Ratnadipa 21 Galle Face Centre Road Colombo",
+      "Ocean (The Kingsbury)": "Ocean The Kingsbury 48 Janadhipathi Mawatha Colombo",
+      "Sky Lounge (The Kingsbury)": "Sky Lounge The Kingsbury 48 Janadhipathi Mawatha Colombo",
+      "Ward7 (Jetwing Colombo Seven)": "Ward7 Jetwing Colombo Seven 57 Ward Place Colombo"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Colombo" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "A Buddhist temple, Geoffrey Bawa's house and seafront hotel bars, with breakfast spots, dinners, bakeries and tea and coffee stops checked against their own websites.";
+    cityGuide.highlights = ["Gangaramaya Temple","Number 11 (Geoffrey Bawa Trust)","Travellers' Bar (Galle Face Hotel)","Ministry of Crab (Old Dutch Hospital)"];
+    cityGuide.tip = "Ministry of Crab closes on Poya (full moon) days, and Café Kumbuk's undated website says it is closed on Tuesdays.";
+    data.destinationFacts[cityKey] = "Ministry of Crab closes on Poya (full moon) days, and Café Kumbuk's undated website says it is closed on Tuesdays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "A Buddhist temple, Geoffrey Bawa's house and seafront hotel bars, with breakfast spots, dinners, bakeries and tea and coffee stops checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Poya days and Tuesdays",
+        "copy": "Ministry of Crab closes on Poya (full moon) days. Café Kumbuk's undated website says it is closed on Tuesdays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Guided tours only",
+        "copy": "Number 11 can only be visited on one of the Geoffrey Bawa Trust's guided tours, with foreign entry listed at LKR 5,000, and private tours should be booked at least two weeks ahead. Gangaramaya Temple sells entry tickets online."
+      },
+      {
+        "label": "Walk-in and queues",
+        "value": "First come, first served",
+        "copy": "Number 11 tour numbers are limited and tickets are allocated on a first-come, first-served basis. Ministry of Crab takes bookings online, by email and on WhatsApp, with last orders at 9.30pm."
+      },
+      {
+        "label": "Dress and house rules",
+        "value": "Smart casual in Colombo 1",
+        "copy": "The Kingsbury lists smart casual for Harbour Court, Kings Steakbar and Sky Lounge, while Galle Face Hotel lists casual for Travellers' Bar and casual elegant for 1864 Limited Edition. Number 11 allows photos without flash or tripods in some rooms and is not wheelchair accessible."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan crab dinners around Poya days and book a Number 11 tour early, then spend your evenings at the seafront hotel bars along Galle Road.",
+      intro: [
+        "Every place in this Colombo guide was checked on its own website, and most sit in Colombo 1, 3 and 7. Start at Gangaramaya Temple on Sri Jinarathana Road in Colombo 2, which sells entry tickets online; its site lists the Navam Maha Perahera pageant for 19 and 20 February 2027, and its Seema Malaka page credits Geoffrey Bawa with the shrine on Beira Lake. For more Bawa, Number 11 on 33rd Lane, Bagatelle Road, can only be seen on one of the Bawa Trust's guided tours. Tour numbers are limited, and the house has steps and is not wheelchair accessible.",
+        "On the seafront, the Galle Face Hotel at 2 Galle Road houses several venues. The Verandah lists breakfast from 7am to 10.30am and high tea from 4pm to 6pm, and Travellers' Bar, which looks over the Indian Ocean, is open from 9am to midnight every day with a casual dress code. Further north in Colombo 1, The Kingsbury lists smart casual dress for Harbour Court, Sky Lounge and its Churros patisserie. At ITC Ratnadipa on Galle Face Centre Road, Ahasa, the sky bridge bar, opens at 3pm and serves afternoon tea until 5pm, while Nutmeg sells baked goods from 9am to 9pm.",
+        "For dinner, Ministry of Crab occupies the Old Dutch Hospital in Colombo Fort, which its site says the Dutch built in 1681. It opens daily from noon to 10.30pm, with last orders at 9.30pm, but closes on Poya (full moon) days. Nihonbashi is in Port City Colombo on Chaithya Road, serving lunch from 12pm to 2.30pm and dinner from 6pm to 10.30pm. At ITC Ratnadipa, Avartana serves progressive South Indian food from 6.30pm to 11pm, and Upali's by Nawaloka in Colombo 7 lists daily hours of 8am to 11pm.",
+        "Slower mornings suit Colombo 7 and Colombo 3. Tintagel Colombo on Rosmead Place serves its signature high tea daily from 3pm to 6pm, and Paradise Road's site lists The Gallery Café at 2 Alfred House Road as open from 10am to midnight. Café Kumbuk on Thambiah Avenue says it is closed on Tuesdays and open 9am to 6pm on other days, though that page is undated and its menu file is from 2023. For tea, the t-Lounge by Dilmah on Chatham Street lists 8.30am to 7.30pm every day, also on an undated page, and Colombo Coffee Company has a café at 38 Ward Place."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair Gangaramaya Temple, which sells entry tickets online, with a Number 11 guided tour and an evening at the Galle Face Hotel's Travellers' Bar."
+        ],
+        [
+          "A slower morning",
+          "Take breakfast at The Verandah from 7am, or go to Café Kumbuk on any day except Tuesday, when its undated website says it is closed."
+        ],
+        [
+          "Before booking",
+          "Check Poya (full moon) days, when Ministry of Crab closes, and book a Number 11 tour ahead, since tour numbers are limited."
+        ]
+      ],
+      trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
