@@ -1,0 +1,905 @@
+{
+  "city": "Luang Prabang, Laos",
+  "checkedOn": "2026-12-06",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Traditional Arts and Ethnology Centre (TAEC)",
+      "kind": "museum",
+      "url": "https://www.taeclaos.org/contact-us/",
+      "sourceType": "operator's own site",
+      "address": "Behind Dara Market, Ban Khamyong| Luang Prabang, Lao PDR",
+      "operatingEvidence": "Contact page publishes hours 'Open 8am – 5pm (Tuesday- Sunday, Closed mondays)'; the current exhibitions page (https://www.taeclaos.org/current-exhibitions/) lists the special exhibition 'Between Worlds: Living with Spirits in Laos' (no dates given), and the events page lists free tours 'Tuesdays & Fridays 3pm' with a 35,000 kip entry ticket.",
+      "hours": "Open 8am – 5pm (Tuesday- Sunday, Closed mondays)",
+      "confidence": "high"
+    },
+    {
+      "name": "UXO Lao Visitor Information Center",
+      "kind": "museum",
+      "url": "https://uxolao.gov.la/2026/09/18/the-visitor-information-center-of-uxo-lao-successfully-renovated-and-now-open/",
+      "sourceType": "official public operator (UXO Lao)",
+      "address": "'located behind the Souphanouvong Monument in Wat Naviengkham village at the center of Luang Prabang city' (https://uxolao.gov.la/the-uxo-problem/uxo-lao-visitor-center/); 2026 post: 'located in Naviengkham Village, Luang Prabang City'",
+      "operatingEvidence": "Post dated 18 September 2026, 'The Visitor Information Center of UXO Lao Successfully Renovated And Now Open!', says the centre 'is now open to visitors as usual'. The undated visitor-centre page says 'Admission to the museum is free, but donations are welcome'.",
+      "hours": "Every day, 8:00 AM to 4:00 PM (18 September 2026 post). An undated UXO Lao page still lists '08:00am to 11:30am and 13:00pm to 16:00pm on Monday through Friday'.",
+      "confidence": "high"
+    },
+    {
+      "name": "Ock Pop Tok Living Crafts Centre",
+      "kind": "landmark",
+      "url": "https://www.ockpoptok.com/our-shops/",
+      "sourceType": "operator's own site",
+      "address": "125/10 Ban Saylom, Luang Prabang, Lao PDR",
+      "operatingEvidence": "Classes page (https://www.ockpoptok.com/classes/) lists natural dyeing ($59, half-day), silk weaving, Hmong batik and bamboo weaving classes, stating 'Prices are valid from October 1st, 2026 to September 30th, 2027'. Free tuk tuk pick-up is 'ONLY at our shop in town and the Post Office'.",
+      "hours": "Open Daily 8.00AM – 7.30PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Ock Pop Tok Boutique Shop",
+      "kind": "landmark",
+      "url": "https://www.ockpoptok.com/our-shops/",
+      "sourceType": "operator's own site",
+      "address": "07 Ban Phonheung Phayalaungmuengchan Rd, Luang Prabang 06000",
+      "operatingEvidence": "Shops page lists the town boutique with daily hours; the classes page (prices valid from 1 October 2026) names the shop in town as one of only two free tuk tuk pick-up points for the Living Crafts Centre.",
+      "hours": "Open Daily 8.00AM – 8.00PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Silk Road Kitchen (Ock Pop Tok)",
+      "kind": "meal",
+      "url": "https://www.ockpoptok.com/silk-road-kitchen/",
+      "sourceType": "operator's own site",
+      "address": "125/10 Ban Saylom, Lao PDR (at the Living Crafts Centre)",
+      "operatingEvidence": "Page links a seasonal menu labelled 'June-26' and a second menu uploaded November 2026; last order is at 20:00 and a free tuk tuk shuttle runs from town 8:00–21:00.",
+      "hours": "Open everyday from 7:30 to 20:30 (last order 20:00)",
+      "confidence": "high"
+    },
+    {
+      "name": "Mekong Kingdoms Sunset Cruise",
+      "kind": "scenic",
+      "url": "https://www.mekongkingdoms.com/our-boats/",
+      "sourceType": "operator's own site",
+      "address": "Operator address: 'Setthathirath Rd, Hua Xieng Village, Luang Prabang, LAO PDR 06000, PO Box 1142' (departure pier not stated)",
+      "operatingEvidence": "Boats page describes 'two-hour sunset cruises with canapés and free-flow drinks' with an 'Inquire Now' booking route; the homepage cites '#2 Best River Cruise in Asia-Pacific at the Travel + Leisure Luxury Awards Asia Pacific 2026'.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Free the Bears Luang Prabang Wildlife Sanctuary",
+      "kind": "park",
+      "url": "https://freethebears.org/pages/bear-care-tour-laos",
+      "sourceType": "operator's own site (Free the Bears)",
+      "address": "'located 14km from Luang Prabang in a stunning mountain valley beside the rural village of Ban Nong Tok'",
+      "operatingEvidence": "Bookable 3-hour tour with a minimum donation of 'USD $60 per adult' (kids 0-3 free, 4-15 half price); the sanctuary is not open to the public, so a tour is the only way to visit. The homepage carries a post 'A GIANT new arrival at Luang Prabang Wildlife Sanctuary'.",
+      "hours": "not published (by booked tour only)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Laos Buffalo Dairy",
+      "kind": "landmark",
+      "url": "https://www.laosbuffalodairy.com/tours",
+      "sourceType": "operator's own site",
+      "address": "Laos Buffalo Dairy, Ban Muang Khay, Luang Prabang. Laos. ('on the road to Kuangsi Waterfall')",
+      "operatingEvidence": "Tours page lists Tour 1 at USD 11.50 (children 3–12 $5.50) and says 'Same-day bookings are accepted with a minimum of 1 hour's advance notice' for Tour 2; the site footer reads '© Copyright 2025'.",
+      "hours": "Monday – Sunday 9am – 5pm (homepage); 'Tours Available from: 9:30 am - 5:00 pm Everyday'",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tamarind",
+      "kind": "meal",
+      "url": "https://www.tamarindlaos.com/cookingschool",
+      "sourceType": "operator's own site",
+      "address": "Ban Wat Sene, Luang Prabang, Lao PDR ('Find us on the Nam Khan River')",
+      "operatingEvidence": "Cooking school page links 2026 class brochures and lists an evening class '4:00-8:30pm, Monday to Saturday' at $34 and a daytime class with market tour at $40; the homepage states restaurant hours.",
+      "hours": "Monday–Saturday (closed on Sundays), 11am–10pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Manda de Laos",
+      "kind": "meal",
+      "url": "https://www.mandadelaos.com/",
+      "sourceType": "operator's own site",
+      "address": "Unit 1 Ban That Luang, 10 Norrassan Road, Luang Prabang, Laos",
+      "operatingEvidence": "Online booking is open, including a Christmas Eve booking link dated 2026-12-24: 'On 24 and 31 December, dinner by the lotus pond is a festive set menu, pre-ordered when you book.' The site says 'Advance Reservations are a MUST'.",
+      "hours": "Breakfast 7:00–10:00; Lunch 12:00–17:00; Dinner 17:00–22:30; Bar 12:00 until late ('Open every day, lunch and dinner')",
+      "confidence": "high"
+    },
+    {
+      "name": "L'Éléphant",
+      "kind": "meal",
+      "url": "https://www.elephant-restau.com/en/contact",
+      "sourceType": "operator's own site",
+      "address": "Ban Vat Nong, Luang Prabang, Lao PDR (map link refers to Kounxoua Road)",
+      "operatingEvidence": "Contact page publishes daily lunch and dinner hours and online table booking; the cuisine page lists current menus such as Burgundy snails and coq au vin. Footer '© 2026 L'Éléphant'.",
+      "hours": "OPEN DAILY · Lunch: 11:30 AM – 2:30 PM · Dinner: 6:00 PM – 10:00 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Restaurant at Amantaka",
+      "kind": "meal",
+      "url": "https://www.aman.com/resorts/amantaka/dining",
+      "sourceType": "operator's own site (Aman)",
+      "address": "55/3 Kingkitsarath Road, Ban Thongchaleun, Luang Prabang, Laos",
+      "operatingEvidence": "Dining page describes breakfast, lunch and dinner of 'authentic local and French-influenced cuisine' and says 'Restaurants are open to Aman guests and non-residents (subject to availability)', with reservations by phone or email.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Amantaka Lounge",
+      "kind": "bar",
+      "url": "https://www.aman.com/resorts/amantaka/dining",
+      "sourceType": "operator's own site (Aman)",
+      "address": "55/3 Kingkitsarath Road, Ban Thongchaleun, Luang Prabang, Laos",
+      "operatingEvidence": "Dining page describes the Lounge as 'a convivial space in which to relax', known for cocktails such as the Makkam and the Laojito; non-residents admitted subject to availability.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Amantaka Pool Terrace",
+      "kind": "meal",
+      "url": "https://www.aman.com/resorts/amantaka/dining",
+      "sourceType": "operator's own site (Aman)",
+      "address": "55/3 Kingkitsarath Road, Ban Thongchaleun, Luang Prabang, Laos",
+      "operatingEvidence": "Dining page describes 'a casual alfresco dining venue for lunch and dinner'; non-residents admitted subject to availability.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Great House (Rosewood Luang Prabang)",
+      "kind": "meal",
+      "url": "https://www.rosewoodhotels.com/en/luang-prabang/dining",
+      "sourceType": "operator's own site (Rosewood)",
+      "address": "Ban Nadueay Village, Luang Prabang, 06000, Laos PDR",
+      "operatingEvidence": "Dining page has a 'Reserve' option for 'A fine dining restaurant in Luang Prabang with a nurturing approach to Laotian flavors and French-inspired dishes'; a current offer for 'stays until July 2027' includes breakfast at The Great House.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Elephant Bridge Bar (Rosewood Luang Prabang)",
+      "kind": "bar",
+      "url": "https://www.rosewoodhotels.com/en/luang-prabang/dining",
+      "sourceType": "operator's own site (Rosewood)",
+      "address": "Ban Nadueay Village, Luang Prabang, 06000, Laos PDR",
+      "operatingEvidence": "Dining page: 'Housed over a creek where elephants once roamed, The Elephant Bridge Bar in Laos serves enticing cocktails', with a 'Reserve' option.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "3 Nagas Restaurant",
+      "kind": "meal",
+      "url": "https://mgallery.accor.com/en/hotels/9641.html",
+      "sourceType": "operator's own site (Accor MGallery)",
+      "address": "Vat Nong Village, 0600, LUANG PRABANG, Lao people's democratic republic",
+      "operatingEvidence": "Hotel page lists the restaurant serving regional Lao cuisine in an indoor bistro or courtyard; the offers page is taking bookings ('Book 3 days in advance to enjoy up to 15% off'). No closure notice.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Nagini Bar (3 Nagas)",
+      "kind": "bar",
+      "url": "https://mgallery.accor.com/en/hotels/9641.html",
+      "sourceType": "operator's own site (Accor MGallery)",
+      "address": "Vat Nong Village, 0600, LUANG PRABANG, Lao people's democratic republic",
+      "operatingEvidence": "Hotel page lists Nagini Bar for cocktails, plus beer and wine by the glass or bottle; hotel bookable with no closure notice.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Elephant Blanc (Homm Souvannaphoum)",
+      "kind": "meal",
+      "url": "https://all.accor.com/hotel/B1X0/index.en.shtml",
+      "sourceType": "operator's own site (Accor booking page for Homm Souvannaphoum Luang Prabang)",
+      "address": "Rue Chao Fa Ngum, Ban Thatluang, 23624 LUANG PRABANG, Lao people's democratic republic",
+      "operatingEvidence": "Hotel page names its restaurant ELEPHANT BLANC and carries a dated 2026 operational notice about a temporary pool closure, showing the property is operating.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "L'Atelier (Pullman Luang Prabang)",
+      "kind": "meal",
+      "url": "https://pullman.accor.com/en/hotels/luang-prabang/9112/restaurants/r001.html",
+      "sourceType": "operator's own site (Accor Pullman)",
+      "address": "Ban Pong Wanh, 06000, LUANG PRABANG, Lao people's democratic republic",
+      "operatingEvidence": "Restaurant page publishes weekly hours for every day of the week; no closure notice.",
+      "hours": "Monday–Sunday 06:00 - 22:30",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Junction (Pullman Luang Prabang)",
+      "kind": "cafe",
+      "url": "https://pullman.accor.com/en/hotels/luang-prabang/9112/restaurants/b001.html",
+      "sourceType": "operator's own site (Accor Pullman)",
+      "address": "Ban Pong Wanh, 06000, LUANG PRABANG, Lao people's democratic republic",
+      "operatingEvidence": "Page describes 'This lobby bar & lounge, overlooking serene rice paddies', serving coffee and juices by morning and wines by evening; no closure notice.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "H2O Pool Bar (Pullman Luang Prabang)",
+      "kind": "bar",
+      "url": "https://pullman.accor.com/en/hotels/luang-prabang/9112/restaurants/b002.html",
+      "sourceType": "operator's own site (Accor Pullman)",
+      "address": "Ban Pong Wanh, 06000, LUANG PRABANG, Lao people's democratic republic",
+      "operatingEvidence": "Page invites guests to 'Immerse yourself in the vibrant atmosphere of H2O Pool Bar', with drinks and light meals 'from morning refreshments to sunset toasts'; no closure notice.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "TAEC Boutique",
+      "kind": "landmark",
+      "url": "https://www.taeclaos.org/contact-us/",
+      "sourceType": "operator's own site",
+      "address": "Main Road, Ban Van Sene | Luang Prabang, Lao PDR",
+      "operatingEvidence": "TAEC's contact page lists the town boutique with daily opening hours alongside the museum shop.",
+      "hours": "9am to 9pm every day",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Sofitel Luang Prabang (Governor's Grill, PING, The Library, Firepit)",
+      "reason": "Official page: 'the hotel will temporarily close from 4 June 2026 The hotel will reopen on 15 February 2027'. Closed as of today.",
+      "url": "https://sofitel.accor.com/en/hotels/9669.html"
+    },
+    {
+      "name": "Pha Tad Ke Botanical Garden",
+      "reason": "Official site says it has closed permanently: 'we are now definitely closed'.",
+      "url": "https://www.pha-tad-ke.com/"
+    },
+    {
+      "name": "MandaLao Elephant Conservation",
+      "reason": "Official domain redirects to a GoDaddy for-sale parking page; no official page readable.",
+      "url": "https://www.mandalao.com/"
+    },
+    {
+      "name": "Living Land Farm",
+      "reason": "Domain now hosts an unrelated home-improvement blog; no official page readable.",
+      "url": "https://www.livinglandlao.com/"
+    },
+    {
+      "name": "Khaiphaen (TREE Alliance)",
+      "reason": "TREE Alliance domain redirects to an unrelated gambling site; no official page readable. Not followed.",
+      "url": "https://www.tree-alliance.org/"
+    },
+    {
+      "name": "Luang Say Residence (La Belle Epoque, 1861 Bar)",
+      "reason": "Site appears compromised (spam image paths); no address or hours; not used.",
+      "url": "https://www.luangsayresidence.com/"
+    },
+    {
+      "name": "Shompoo Cruise",
+      "reason": "Domain redirects to a parked page; no official page readable.",
+      "url": "https://www.shompoocruise.com/"
+    },
+    {
+      "name": "Avani+ Luang Prabang (Main Street Bar & Grill)",
+      "reason": "Official Minor Hotels pages return HTTP 410 Gone; status not confirmed (a fetch failure is not evidence of closure).",
+      "url": "https://www.minorhotels.com/en/avani/luang-prabang"
+    },
+    {
+      "name": "Kiridara Luang Prabang",
+      "reason": "Fetch failed: connection refused.",
+      "url": "https://www.kiridara.com/"
+    },
+    {
+      "name": "Kuang Si Butterfly Park",
+      "reason": "Fetch failed: domain does not resolve.",
+      "url": "https://www.butterflyparklaos.com/"
+    },
+    {
+      "name": "Icon Klub",
+      "reason": "Fetch failed: HTTP 404.",
+      "url": "https://www.iconklub.com/"
+    },
+    {
+      "name": "Belmond La Résidence Phou Vao",
+      "reason": "Belmond pages read show only the London head-office address; no property address, venue names or hours readable.",
+      "url": "https://belmond.com/hotels/asia/laos/luang-prabang/belmond-la-residence-phou-vao/dining"
+    },
+    {
+      "name": "Victoria Xiengthong Palace",
+      "reason": "Operating (offers 'Valid until 24 Dec 2026') but no hotel address published on the group homepage read (an older hotel URL returned 404).",
+      "url": "https://www.victoriahotels.asia/"
+    },
+    {
+      "name": "Le Bistro Café Ban Vat Sene",
+      "reason": "Hours published ('Open daily from 6:30 to 22:00', conflicting with '8:30 to 22:00' in the intro) but no street address, only a map image.",
+      "url": "https://bistrobanvatsene.com/"
+    },
+    {
+      "name": "Le Calao",
+      "reason": "Address published but no current operating evidence: no hours, no booking, only '©2017'.",
+      "url": "https://calao-restau.com/"
+    },
+    {
+      "name": "Saffron Coffee",
+      "reason": "Official site gives only a PO Box (PO Box 494) and no café address or hours; café page 404.",
+      "url": "https://www.saffroncoffee.com/"
+    },
+    {
+      "name": "Sinouk Coffee (Luang Prabang)",
+      "reason": "Official site lists only the Vientiane office; Luang Prabang location page not readable (404).",
+      "url": "https://www.sinouk-coffee.com/"
+    },
+    {
+      "name": "Joma Bakery Cafe (Joma Nava)",
+      "reason": "Branch named with hours but no village or street location given.",
+      "url": "https://www.joma.biz/contact"
+    },
+    {
+      "name": "Big Brother Mouse",
+      "reason": "Official site mentions 'our shop in town' but gives no address, hours or 2026 content; contact page 404.",
+      "url": "https://www.bigbrothermouse.com/"
+    },
+    {
+      "name": "Utopia Luang Prabang",
+      "reason": "Official site has no address, hours or dated content (only a Facebook link).",
+      "url": "https://www.utopialuangprabang.com/"
+    },
+    {
+      "name": "Garavek Storytelling",
+      "reason": "Official homepage gives no address, show times or prices; contact and about pages 404.",
+      "url": "https://www.garavek.com/"
+    },
+    {
+      "name": "Satri House",
+      "reason": "Official homepage shows only a booking widget; no address or venue details.",
+      "url": "https://www.satrihouse.com/"
+    },
+    {
+      "name": "The Apsara Rive Droite",
+      "reason": "Only a plus code ('V4VV+85') and no restaurant or bar details or operating evidence beyond a copyright line.",
+      "url": "https://www.theapsara.com/"
+    },
+    {
+      "name": "Tat Kuang Si Bear Rescue Centre (Free the Bears)",
+      "reason": "Tour published, but location given only as near 'the iconic Kuang Si waterfall'; no exact location.",
+      "url": "https://freethebears.org/pages/bear-care-tour-laos"
+    },
+    {
+      "name": "Le Banneton Café & French Bakery",
+      "reason": "No official website found; only directories and social media.",
+      "url": ""
+    },
+    {
+      "name": "Tamnak Lao Restaurant & Cooking School",
+      "reason": "No official website found; only booking aggregators.",
+      "url": ""
+    },
+    {
+      "name": "Royal Palace (National Museum), Wat Xieng Thong, Mount Phousi, Kuang Si Falls",
+      "reason": "No official site of the operating public body found; tourism boards and aggregators not allowed as evidence.",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood walk in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Luang Prabang waterfront, park, or main viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or cultural stop in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects Laos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between A neighborhood walk in Luang Prabang and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost walk through Your main base in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public park or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around A neighborhood walk in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for A neighborhood walk in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local driver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at A neighborhood walk in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A neighborhood walk in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Luang Prabang cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Laos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A neighborhood walk in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A neighborhood walk in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A neighborhood walk in Luang Prabang and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Laos near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A neighborhood walk in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Luang Prabang",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Joma Bakery Cafe (Vatsen)",
+      "reason": "2026-12-06: the official contact page gives only a village name, with no street address or exact location",
+      "url": "https://www.joma.biz/contact"
+    },
+    {
+      "name": "Joma Bakery Cafe (Huaxieng)",
+      "reason": "2026-12-06: the official contact page gives only a village name, with no street address or exact location",
+      "url": "https://www.joma.biz/contact"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Traditional Arts and Ethnology Centre (TAEC)",
+        "UXO Lao Visitor Information Center",
+        "Ock Pop Tok Living Crafts Centre",
+        "Mekong Kingdoms Sunset Cruise"
+      ],
+      "bestFirstTimers": [
+        "Traditional Arts and Ethnology Centre (TAEC)",
+        "UXO Lao Visitor Information Center",
+        "Ock Pop Tok Boutique Shop",
+        "Mekong Kingdoms Sunset Cruise"
+      ],
+      "bestRestaurants": [
+        "Manda de Laos",
+        "Tamarind",
+        "L'Éléphant",
+        "The Great House (Rosewood Luang Prabang)"
+      ],
+      "bestBudget": [
+        "UXO Lao Visitor Information Center",
+        "Traditional Arts and Ethnology Centre (TAEC)",
+        "Laos Buffalo Dairy"
+      ],
+      "bestLuxury": [
+        "The Restaurant at Amantaka",
+        "The Great House (Rosewood Luang Prabang)",
+        "Elephant Bridge Bar (Rosewood Luang Prabang)",
+        "Amantaka Lounge"
+      ],
+      "bestCouples": [
+        "Mekong Kingdoms Sunset Cruise",
+        "Manda de Laos",
+        "Elephant Bridge Bar (Rosewood Luang Prabang)",
+        "Amantaka Pool Terrace"
+      ],
+      "bestKids": [
+        "Laos Buffalo Dairy",
+        "Free the Bears Luang Prabang Wildlife Sanctuary",
+        "Tamarind",
+        "Ock Pop Tok Living Crafts Centre"
+      ],
+      "bestSolo": [
+        "Traditional Arts and Ethnology Centre (TAEC)",
+        "Ock Pop Tok Living Crafts Centre",
+        "Silk Road Kitchen (Ock Pop Tok)",
+        "TAEC Boutique"
+      ],
+      "bestUnique": [
+        "Free the Bears Luang Prabang Wildlife Sanctuary",
+        "Ock Pop Tok Living Crafts Centre",
+        "Tamarind",
+        "UXO Lao Visitor Information Center"
+      ],
+      "bestBreakfast": [
+        "Silk Road Kitchen (Ock Pop Tok)",
+        "L'Atelier (Pullman Luang Prabang)"
+      ],
+      "bestLunch": [
+        "Silk Road Kitchen (Ock Pop Tok)",
+        "L'Éléphant",
+        "Elephant Blanc (Homm Souvannaphoum)",
+        "Amantaka Pool Terrace"
+      ],
+      "bestDinner": [
+        "Manda de Laos",
+        "L'Éléphant",
+        "3 Nagas Restaurant",
+        "The Restaurant at Amantaka"
+      ],
+      "bestCocktails": [
+        "Elephant Bridge Bar (Rosewood Luang Prabang)",
+        "Amantaka Lounge",
+        "Nagini Bar (3 Nagas)",
+        "H2O Pool Bar (Pullman Luang Prabang)"
+      ],
+      "bestBakeries": [],
+      "bestCoffee": [
+        "The Junction (Pullman Luang Prabang)"
+      ]
+    },
+    "queries": {
+      "Traditional Arts and Ethnology Centre (TAEC)": "Traditional Arts and Ethnology Centre Ban Khamyong Luang Prabang",
+      "UXO Lao Visitor Information Center": "UXO Lao Visitor Information Center Naviengkham Village Luang Prabang",
+      "Ock Pop Tok Living Crafts Centre": "Ock Pop Tok Living Crafts Centre 125/10 Ban Saylom Luang Prabang",
+      "Ock Pop Tok Boutique Shop": "Ock Pop Tok Boutique 07 Phayalaungmuengchan Road Ban Phonheung Luang Prabang",
+      "Silk Road Kitchen (Ock Pop Tok)": "Silk Road Kitchen Ock Pop Tok 125/10 Ban Saylom Luang Prabang",
+      "Mekong Kingdoms Sunset Cruise": "Mekong Kingdoms Setthathirath Road Hua Xieng Luang Prabang",
+      "Free the Bears Luang Prabang Wildlife Sanctuary": "Free the Bears Luang Prabang Wildlife Sanctuary Ban Nong Tok Luang Prabang",
+      "Laos Buffalo Dairy": "Laos Buffalo Dairy Ban Muang Khay Luang Prabang",
+      "Tamarind": "Tamarind Restaurant Ban Wat Sene Nam Khan Luang Prabang",
+      "Manda de Laos": "Manda de Laos 10 Norrassan Road Ban That Luang Luang Prabang",
+      "L'Éléphant": "L'Elephant Restaurant Kounxoua Road Ban Vat Nong Luang Prabang",
+      "The Restaurant at Amantaka": "Amantaka 55/3 Kingkitsarath Road Ban Thongchaleun Luang Prabang",
+      "Amantaka Lounge": "Amantaka 55/3 Kingkitsarath Road Ban Thongchaleun Luang Prabang",
+      "Amantaka Pool Terrace": "Amantaka 55/3 Kingkitsarath Road Ban Thongchaleun Luang Prabang",
+      "The Great House (Rosewood Luang Prabang)": "Rosewood Luang Prabang The Great House Ban Nadueay Luang Prabang",
+      "Elephant Bridge Bar (Rosewood Luang Prabang)": "Rosewood Luang Prabang Elephant Bridge Bar Ban Nadueay Luang Prabang",
+      "3 Nagas Restaurant": "3 Nagas Luang Prabang MGallery Vat Nong Village Luang Prabang",
+      "Nagini Bar (3 Nagas)": "Nagini Bar 3 Nagas Vat Nong Village Luang Prabang",
+      "Elephant Blanc (Homm Souvannaphoum)": "Elephant Blanc Homm Souvannaphoum Rue Chao Fa Ngum Ban Thatluang Luang Prabang",
+      "L'Atelier (Pullman Luang Prabang)": "L'Atelier Pullman Luang Prabang Ban Pong Wanh Luang Prabang",
+      "The Junction (Pullman Luang Prabang)": "The Junction Pullman Luang Prabang Ban Pong Wanh Luang Prabang",
+      "H2O Pool Bar (Pullman Luang Prabang)": "H2O Pool Bar Pullman Luang Prabang Ban Pong Wanh Luang Prabang",
+      "TAEC Boutique": "TAEC Boutique Main Road Ban Van Sene Luang Prabang"
+    },
+    "summary": "Museums, craft centres, a river cruise and a wildlife sanctuary in Luang Prabang, with breakfast spots, dinners, bakeries and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Traditional Arts and Ethnology Centre (TAEC)",
+      "UXO Lao Visitor Information Center",
+      "Ock Pop Tok Living Crafts Centre",
+      "Mekong Kingdoms Sunset Cruise"
+    ],
+    "tip": "TAEC is closed on Mondays and Tamarind on Sundays, so plan the museum and a Lao cooking class for other days, and catch Ock Pop Tok's free tuk tuk from its town shop or the Post Office.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "TAEC Mondays, Tamarind Sundays",
+        "copy": "TAEC's contact page lists 8am to 5pm, Tuesday to Sunday, closed Mondays. Tamarind's restaurant is closed on Sundays, and its evening cooking class runs 4:00 to 8:30pm, Monday to Saturday."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve ahead",
+        "copy": "Manda de Laos says advance reservations are a must. Free the Bears' Luang Prabang Wildlife Sanctuary is not open to the public and is visited only on a booked three-hour tour, with a minimum donation of USD $60 per adult."
+      },
+      {
+        "label": "Getting there",
+        "value": "Free shuttle from town",
+        "copy": "Ock Pop Tok's free tuk tuk to the Living Crafts Centre picks up only at its shop in town and the Post Office, with no hotel pick-ups. Amantaka says its restaurants are open to non-residents subject to availability."
+      },
+      {
+        "label": "House rules",
+        "value": "No contact, age limits",
+        "copy": "Free the Bears says direct contact with the bears is not possible under any circumstances. Laos Buffalo Dairy's Tour 4 is not suitable for under-12s and Tour 5 is not suitable for under-18s."
+      }
+    ],
+    "dek": "Plan museum days around TAEC's Monday closing, keep Sunday free of Tamarind, and book dinners, classes and the bear sanctuary ahead.",
+    "intro": [
+      "Luang Prabang rewards an unhurried pace, and two museums give you context early. The Traditional Arts and Ethnology Centre, behind Dara Market in Ban Khamyong, lists opening hours of 8am to 5pm from Tuesday to Sunday and closes on Mondays. Its current exhibitions page includes the special exhibition Between Worlds: Living with Spirits in Laos, and its events page lists free tours on Tuesdays and Fridays at 3pm. UXO Lao says its renovated Visitor Information Center in Naviengkham Village reopened in September 2026 and is open every day from 8:00 AM to 4:00 PM.",
+      "Crafts and the river can fill your afternoons. Ock Pop Tok's Living Crafts Centre at 125/10 Ban Saylom lists daily hours of 8.00AM to 7.30PM and half-day classes such as natural dyeing, with prices valid from 1 October 2026 to 30 September 2027. Its free tuk tuk picks up only at the shop in town and the Post Office, not at hotels. Silk Road Kitchen on the same site is open until 20:30, with last orders at 20:00. Mekong Kingdoms runs two-hour sunset cruises with canapés and free-flow drinks; ask about the departure point when you enquire.",
+      "For dinner, Manda de Laos on Norrassan Road serves from 17:00 to 22:30 and says advance reservations are a must. Tamarind, on the Nam Khan River in Ban Wat Sene, closes on Sundays and runs evening cooking classes from 4:00 to 8:30pm, Monday to Saturday. L'Éléphant in Ban Vat Nong lists lunch and dinner every day. For cocktails, Rosewood's Elephant Bridge Bar sits over a creek, and the Lounge at Amantaka serves drinks such as the Laojito.",
+      "Families have options outside town. Laos Buffalo Dairy, on the road to Kuangsi Waterfall in Ban Muang Khay, lists daily hours of 9am to 5pm on a site last dated 2025, with tours from USD 11.50 and reduced prices for children aged 3 to 12. Free the Bears' Luang Prabang Wildlife Sanctuary, beside Ban Nong Tok village, is not open to the public and is visited only on a booked three-hour tour; direct contact with the bears is not possible."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at TAEC, which is closed on Mondays, and the UXO Lao Visitor Information Center, then end the day on a Mekong Kingdoms sunset cruise."
+      ],
+      [
+        "A slower morning",
+        "Catch Ock Pop Tok's free tuk tuk from its town shop to a morning class at the Living Crafts Centre, which opens at 8.00AM, and stay for lunch at Silk Road Kitchen."
+      ],
+      [
+        "Before booking",
+        "Reserve Manda de Laos ahead, remember Tamarind is closed on Sundays, and arrange a Free the Bears sanctuary tour in advance."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. TAEC's exhibitions page gives no exhibition dates. UXO Lao's 18 September 2026 post gives daily hours of 8:00 AM to 4:00 PM, while an undated UXO Lao page still lists Monday to Friday hours with a lunch break; the free-admission statement comes from that undated page. Laos Buffalo Dairy's hours come from a site whose footer is dated 2025. Joma's branches are named by village only, with no street address, and the Pullman, Rosewood, Amantaka, 3 Nagas and Homm Souvannaphoum venues publish no venue hours except L'Atelier. Mekong Kingdoms does not state its departure pier. The Sofitel Luang Prabang is temporarily closed until 15 February 2027 and Pha Tad Ke Botanical Garden has closed permanently. Sites that could not be read or were unusable: Avani+ (HTTP 410), Kiridara (connection refused), Kuang Si Butterfly Park (domain does not resolve), Icon Klub (404), MandaLao, Shompoo Cruise and Living Land (domains parked or repurposed), TREE Alliance (redirects to an unrelated site), and Luang Say Residence (apparently compromised). Belmond La Résidence Phou Vao and Victoria Xiengthong Palace pages gave no property address. Royal Palace, Wat Xieng Thong, Mount Phousi and Kuang Si Falls are left out because no official operator page was found.",
+  "injectionLikeText": []
+}

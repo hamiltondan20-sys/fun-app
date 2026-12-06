@@ -18091,4 +18091,108 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 20 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Luang Prabang, Laos: source review of 2026-12-06 (docs/content-research/luang-prabang-2026-12-06.md).
+  {
+    const cityKey = "Luang Prabang, Laos";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Traditional Arts and Ethnology Centre (TAEC)","UXO Lao Visitor Information Center","Ock Pop Tok Living Crafts Centre","Mekong Kingdoms Sunset Cruise"],
+      bestFirstTimers: ["Traditional Arts and Ethnology Centre (TAEC)","UXO Lao Visitor Information Center","Ock Pop Tok Boutique Shop","Mekong Kingdoms Sunset Cruise"],
+      bestRestaurants: ["Manda de Laos","Tamarind","L'Éléphant","The Great House (Rosewood Luang Prabang)"],
+      bestBudget: ["UXO Lao Visitor Information Center","Traditional Arts and Ethnology Centre (TAEC)","Laos Buffalo Dairy"],
+      bestLuxury: ["The Restaurant at Amantaka","The Great House (Rosewood Luang Prabang)","Elephant Bridge Bar (Rosewood Luang Prabang)","Amantaka Lounge"],
+      bestCouples: ["Mekong Kingdoms Sunset Cruise","Manda de Laos","Elephant Bridge Bar (Rosewood Luang Prabang)","Amantaka Pool Terrace"],
+      bestKids: ["Laos Buffalo Dairy","Free the Bears Luang Prabang Wildlife Sanctuary","Tamarind","Ock Pop Tok Living Crafts Centre"],
+      bestSolo: ["Traditional Arts and Ethnology Centre (TAEC)","Ock Pop Tok Living Crafts Centre","Silk Road Kitchen (Ock Pop Tok)","TAEC Boutique"],
+      bestUnique: ["Free the Bears Luang Prabang Wildlife Sanctuary","Ock Pop Tok Living Crafts Centre","Tamarind","UXO Lao Visitor Information Center"],
+      bestBreakfast: ["Silk Road Kitchen (Ock Pop Tok)","L'Atelier (Pullman Luang Prabang)"],
+      bestLunch: ["Silk Road Kitchen (Ock Pop Tok)","L'Éléphant","Elephant Blanc (Homm Souvannaphoum)","Amantaka Pool Terrace"],
+      bestDinner: ["Manda de Laos","L'Éléphant","3 Nagas Restaurant","The Restaurant at Amantaka"],
+      bestCocktails: ["Elephant Bridge Bar (Rosewood Luang Prabang)","Amantaka Lounge","Nagini Bar (3 Nagas)","H2O Pool Bar (Pullman Luang Prabang)"],
+      bestBakeries: [],
+      bestCoffee: ["The Junction (Pullman Luang Prabang)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Traditional Arts and Ethnology Centre (TAEC)": "Traditional Arts and Ethnology Centre Ban Khamyong Luang Prabang",
+      "UXO Lao Visitor Information Center": "UXO Lao Visitor Information Center Naviengkham Village Luang Prabang",
+      "Ock Pop Tok Living Crafts Centre": "Ock Pop Tok Living Crafts Centre 125/10 Ban Saylom Luang Prabang",
+      "Mekong Kingdoms Sunset Cruise": "Mekong Kingdoms Setthathirath Road Hua Xieng Luang Prabang",
+      "Ock Pop Tok Boutique Shop": "Ock Pop Tok Boutique 07 Phayalaungmuengchan Road Ban Phonheung Luang Prabang",
+      "Manda de Laos": "Manda de Laos 10 Norrassan Road Ban That Luang Luang Prabang",
+      "Tamarind": "Tamarind Restaurant Ban Wat Sene Nam Khan Luang Prabang",
+      "L'Éléphant": "L'Elephant Restaurant Kounxoua Road Ban Vat Nong Luang Prabang",
+      "The Great House (Rosewood Luang Prabang)": "Rosewood Luang Prabang The Great House Ban Nadueay Luang Prabang",
+      "Laos Buffalo Dairy": "Laos Buffalo Dairy Ban Muang Khay Luang Prabang",
+      "The Restaurant at Amantaka": "Amantaka 55/3 Kingkitsarath Road Ban Thongchaleun Luang Prabang",
+      "Elephant Bridge Bar (Rosewood Luang Prabang)": "Rosewood Luang Prabang Elephant Bridge Bar Ban Nadueay Luang Prabang",
+      "Amantaka Lounge": "Amantaka 55/3 Kingkitsarath Road Ban Thongchaleun Luang Prabang",
+      "Amantaka Pool Terrace": "Amantaka 55/3 Kingkitsarath Road Ban Thongchaleun Luang Prabang",
+      "Free the Bears Luang Prabang Wildlife Sanctuary": "Free the Bears Luang Prabang Wildlife Sanctuary Ban Nong Tok Luang Prabang",
+      "Silk Road Kitchen (Ock Pop Tok)": "Silk Road Kitchen Ock Pop Tok 125/10 Ban Saylom Luang Prabang",
+      "TAEC Boutique": "TAEC Boutique Main Road Ban Van Sene Luang Prabang",
+      "L'Atelier (Pullman Luang Prabang)": "L'Atelier Pullman Luang Prabang Ban Pong Wanh Luang Prabang",
+      "Elephant Blanc (Homm Souvannaphoum)": "Elephant Blanc Homm Souvannaphoum Rue Chao Fa Ngum Ban Thatluang Luang Prabang",
+      "3 Nagas Restaurant": "3 Nagas Luang Prabang MGallery Vat Nong Village Luang Prabang",
+      "Nagini Bar (3 Nagas)": "Nagini Bar 3 Nagas Vat Nong Village Luang Prabang",
+      "H2O Pool Bar (Pullman Luang Prabang)": "H2O Pool Bar Pullman Luang Prabang Ban Pong Wanh Luang Prabang",
+      "The Junction (Pullman Luang Prabang)": "The Junction Pullman Luang Prabang Ban Pong Wanh Luang Prabang"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Luang Prabang" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, craft centres, a river cruise and a wildlife sanctuary in Luang Prabang, with breakfast spots, dinners, bakeries and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Traditional Arts and Ethnology Centre (TAEC)","UXO Lao Visitor Information Center","Ock Pop Tok Living Crafts Centre","Mekong Kingdoms Sunset Cruise"];
+    cityGuide.tip = "TAEC is closed on Mondays and Tamarind on Sundays, so plan the museum and a Lao cooking class for other days, and catch Ock Pop Tok's free tuk tuk from its town shop or the Post Office.";
+    data.destinationFacts[cityKey] = "TAEC is closed on Mondays and Tamarind on Sundays, so plan the museum and a Lao cooking class for other days, and catch Ock Pop Tok's free tuk tuk from its town shop or the Post Office.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, craft centres, a river cruise and a wildlife sanctuary in Luang Prabang, with breakfast spots, dinners, bakeries and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "TAEC Mondays, Tamarind Sundays",
+        "copy": "TAEC's contact page lists 8am to 5pm, Tuesday to Sunday, closed Mondays. Tamarind's restaurant is closed on Sundays, and its evening cooking class runs 4:00 to 8:30pm, Monday to Saturday."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve ahead",
+        "copy": "Manda de Laos says advance reservations are a must. Free the Bears' Luang Prabang Wildlife Sanctuary is not open to the public and is visited only on a booked three-hour tour, with a minimum donation of USD $60 per adult."
+      },
+      {
+        "label": "Getting there",
+        "value": "Free shuttle from town",
+        "copy": "Ock Pop Tok's free tuk tuk to the Living Crafts Centre picks up only at its shop in town and the Post Office, with no hotel pick-ups. Amantaka says its restaurants are open to non-residents subject to availability."
+      },
+      {
+        "label": "House rules",
+        "value": "No contact, age limits",
+        "copy": "Free the Bears says direct contact with the bears is not possible under any circumstances. Laos Buffalo Dairy's Tour 4 is not suitable for under-12s and Tour 5 is not suitable for under-18s."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan museum days around TAEC's Monday closing, keep Sunday free of Tamarind, and book dinners, classes and the bear sanctuary ahead.",
+      intro: [
+        "Luang Prabang rewards an unhurried pace, and two museums give you context early. The Traditional Arts and Ethnology Centre, behind Dara Market in Ban Khamyong, lists opening hours of 8am to 5pm from Tuesday to Sunday and closes on Mondays. Its current exhibitions page includes the special exhibition Between Worlds: Living with Spirits in Laos, and its events page lists free tours on Tuesdays and Fridays at 3pm. UXO Lao says its renovated Visitor Information Center in Naviengkham Village reopened in September 2026 and is open every day from 8:00 AM to 4:00 PM.",
+        "Crafts and the river can fill your afternoons. Ock Pop Tok's Living Crafts Centre at 125/10 Ban Saylom lists daily hours of 8.00AM to 7.30PM and half-day classes such as natural dyeing, with prices valid from 1 October 2026 to 30 September 2027. Its free tuk tuk picks up only at the shop in town and the Post Office, not at hotels. Silk Road Kitchen on the same site is open until 20:30, with last orders at 20:00. Mekong Kingdoms runs two-hour sunset cruises with canapés and free-flow drinks; ask about the departure point when you enquire.",
+        "For dinner, Manda de Laos on Norrassan Road serves from 17:00 to 22:30 and says advance reservations are a must. Tamarind, on the Nam Khan River in Ban Wat Sene, closes on Sundays and runs evening cooking classes from 4:00 to 8:30pm, Monday to Saturday. L'Éléphant in Ban Vat Nong lists lunch and dinner every day. For cocktails, Rosewood's Elephant Bridge Bar sits over a creek, and the Lounge at Amantaka serves drinks such as the Laojito.",
+        "Families have options outside town. Laos Buffalo Dairy, on the road to Kuangsi Waterfall in Ban Muang Khay, lists daily hours of 9am to 5pm on a site last dated 2025, with tours from USD 11.50 and reduced prices for children aged 3 to 12. Free the Bears' Luang Prabang Wildlife Sanctuary, beside Ban Nong Tok village, is not open to the public and is visited only on a booked three-hour tour; direct contact with the bears is not possible."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at TAEC, which is closed on Mondays, and the UXO Lao Visitor Information Center, then end the day on a Mekong Kingdoms sunset cruise."
+        ],
+        [
+          "A slower morning",
+          "Catch Ock Pop Tok's free tuk tuk from its town shop to a morning class at the Living Crafts Centre, which opens at 8.00AM, and stay for lunch at Silk Road Kitchen."
+        ],
+        [
+          "Before booking",
+          "Reserve Manda de Laos ahead, remember Tamarind is closed on Sundays, and arrange a Free the Bears sanctuary tour in advance."
+        ]
+      ],
+      trust: "All 23 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
