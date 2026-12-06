@@ -1,0 +1,921 @@
+{
+  "city": "Kathmandu, Nepal",
+  "checkedOn": "2026-12-06",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Pashupatinath Temple",
+      "kind": "landmark",
+      "url": "https://www.pashupati.org.np/",
+      "sourceType": "official public operator (Pashupati Area Development Trust)",
+      "address": "\"Devuddhyan, Gaushala Kathmandu, Nepal\" (trust main office; temple location given as Gaushala, Kathmandu)",
+      "operatingEvidence": "Trust homepage lists current Haritalika Teej 2083 BS notices and upcoming Maghe Sankranti (Magh 1, 2083 BS); \"Non-Hindu visitors are not permitted inside the main sanctum\", \"Ghats: Open to all\". Contact/FAQ page: \"Modest and traditional dress is required\"; shorts and sleeveless tops not permitted; shoes off before entering any shrine.",
+      "hours": "\"Open daily: 4:00 AM – 9:00 PM\" (aarti schedules on the page conflict with each other)",
+      "confidence": "high"
+    },
+    {
+      "name": "Taragaon Next",
+      "kind": "museum",
+      "url": "https://taragaonnext.com/visit-us/",
+      "sourceType": "operator's own site",
+      "address": "\"Boudhanath Road, Kathmandu, Nepal\", next to the Hyatt Regency premises",
+      "operatingEvidence": "Exhibition \"Metamorphosis: from waste to art\" runs May 18, 2026 to December 31, 2028, with December 2026 events listed. Entry Rs 300 general, Rs 200 students, no advance booking; \"We do not have a cafe or restaurant\"; alcohol not allowed; \"Commercial photography is not allowed\".",
+      "hours": "\"Sunday to Saturday\", 10:00 AM to 5:30 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Siddhartha Art Gallery",
+      "kind": "museum",
+      "url": "https://www.siddharthaartgallery.com/contact-us",
+      "sourceType": "operator's own site",
+      "address": "\"Baber Mahal Revisited / Babar Mahal Kathmandu / Kathmandu, Nepal\"",
+      "operatingEvidence": "Homepage lists 2026 exhibitions including \"Sacred Splendor\" (October 6 to November 6, 2026); no upcoming show was listed at review.",
+      "hours": "\"Sunday - Friday : 11:00 am - 05:00 pm\"; \"Saturday : 12:00 - 5:00 pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Chandragiri Hills",
+      "kind": "scenic",
+      "url": "https://www.chandragirihills.com/contact",
+      "sourceType": "operator's own site",
+      "address": "\"Chandragiri Hills, Thankot, Kathmandu, Nepal\"",
+      "operatingEvidence": "Homepage describes the resort \"above the city—11 minutes by cable car\", online ticket booking, 2026 blog posts and an autumn package, and Cafe Kathmandu menus uploaded in 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Gokarna Forest Resort",
+      "kind": "scenic",
+      "url": "https://www.gokarna.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Rajnikunj, Thali – 5, Kathmandu 44600, Nepal\"",
+      "operatingEvidence": "Site describes an 18-hole, par-72 golf course, bird watching and forest bathing walks; Harmony Spa \"9:00 am to 9:00 pm daily\". Only dated item is the 2026 copyright.",
+      "hours": "Spa 9:00 am–9:00 pm daily; pool and fitness 7:00 am–9:00 pm daily; dining window \"7:00 am to 12:00 pm\" not tied to an outlet",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hotel Shanker",
+      "kind": "landmark",
+      "url": "https://www.shankerhotel.com.np/",
+      "sourceType": "operator's own site",
+      "address": "\"Lazimpat, Kathmandu 44600, Nepal\"",
+      "operatingEvidence": "Palace Journal posts uploaded 2026/11/13 and \"@2026 Hotel Shanker, Kathmandu\"; lists \"3 Restaurants + Bars\" without names or hours.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Krishnarpan (Dwarika's Hotel)",
+      "kind": "meal",
+      "url": "https://www.dwarikas.com/dining",
+      "sourceType": "operator's own site",
+      "address": "\"Battisputali, Kathmandu, Bagmati Province, 44600, Nepal\" (homepage)",
+      "operatingEvidence": "Fine dining \"carrying the country's geography from plains to peaks\"; \"Reservation required\"; booking form asks for a course selection. Homepage 2026 timeline entry.",
+      "hours": "6 PM – 10 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Toran (Dwarika's Hotel)",
+      "kind": "meal",
+      "url": "https://www.dwarikas.com/dining",
+      "sourceType": "operator's own site",
+      "address": "\"Battisputali, Kathmandu, Bagmati Province, 44600, Nepal\" (homepage)",
+      "operatingEvidence": "All-day dining from breakfast through dinner with indoor and Courtyard seating; bookable on the site's reservation form.",
+      "hours": "6:30 AM – 10 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Mako's (Dwarika's Hotel)",
+      "kind": "meal",
+      "url": "https://www.dwarikas.com/dining",
+      "sourceType": "operator's own site",
+      "address": "\"Battisputali, Kathmandu, Bagmati Province, 44600, Nepal\" (homepage)",
+      "operatingEvidence": "Japanese restaurant, sushi and sashimi in a room overlooking a Japanese garden; bookable on the site's reservation form.",
+      "hours": "11:30 AM – 10 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Fusion Bar (Dwarika's Hotel)",
+      "kind": "bar",
+      "url": "https://www.dwarikas.com/dining",
+      "sourceType": "operator's own site",
+      "address": "\"Battisputali, Kathmandu, Bagmati Province, 44600, Nepal\" (homepage)",
+      "operatingEvidence": "\"Cocktails lean on Himalayan botanicals\", with Nepali whiskies, raksi and small plates, in Dwarika Das's former home.",
+      "hours": "12 noon – 12 midnight",
+      "confidence": "high"
+    },
+    {
+      "name": "Kakori (The Soaltee Kathmandu)",
+      "kind": "meal",
+      "url": "https://www.soaltee.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Tahachal, Kathmandu, Nepal\" (postal code 44600)",
+      "operatingEvidence": "North Indian and Awadhi cuisine with live ghazals; site carries posts dated October 29, 2026.",
+      "hours": "\"Daily 7:00 PM – 10:45 PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Rodi Bar (The Soaltee Kathmandu)",
+      "kind": "bar",
+      "url": "https://www.soaltee.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Tahachal, Kathmandu, Nepal\" (postal code 44600)",
+      "operatingEvidence": "Listed as the evening bar and lounge on a site with posts dated October 29, 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Chimney (Hotel Yak & Yeti)",
+      "kind": "meal",
+      "url": "https://www.yakandyeti.com/dining",
+      "sourceType": "operator's own site",
+      "address": "\"Paryatak Marg, Durbar Marg, Ward no. 1, Kathmandu District\" (homepage)",
+      "operatingEvidence": "\"Traditional yet contemporary, serving modern comfort cuisine\"; only dated item \"© 2026 Hotel Yak & Yeti\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Spice Room (Hotel Yak & Yeti)",
+      "kind": "meal",
+      "url": "https://www.yakandyeti.com/dining",
+      "sourceType": "operator's own site",
+      "address": "\"Paryatak Marg, Durbar Marg, Ward no. 1, Kathmandu District\" (homepage)",
+      "operatingEvidence": "Listed as a current outlet: \"Authentic, Classic and Chic\"; only dated item the 2026 copyright.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Fire and Ice Pizzeria (Thamel)",
+      "kind": "meal",
+      "url": "https://www.fireandicepizzeria.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Sanchaya Kosh Bhawan, Tridevi Sadak, Thamel, Kathmandu\"",
+      "operatingEvidence": "Hours notice \"Open daily from 10 AM\", online ordering, \"© 2026 by Fire And Ice Pvt. Ltd.\"",
+      "hours": "\"Open daily from 10 AM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Le Sherpa",
+      "kind": "meal",
+      "url": "https://www.lesherpa.com.np/",
+      "sourceType": "operator's own site",
+      "address": "\"Maharajgunj, KTM, Nepal\", \"Opposite of President House\"",
+      "operatingEvidence": "Hours notice: \"Prior reservation is required for Breakfast\" and a weekend brunch; no dated 2026 content.",
+      "hours": "Conflicting on the page: \"8 AM - 10 PM\" vs \"11 AM - 10 PM (Monday to Friday)\", brunch \"8 AM - 1 PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Base Camp Cafe (Basera Boutique Hotel)",
+      "kind": "cafe",
+      "url": "https://www.baseraboutiquehotel.com.np/",
+      "sourceType": "operator's own site",
+      "address": "\"Singh Durbar, Babar Mahal Kathmandu, Nepal\"",
+      "operatingEvidence": "Cafe listed with hours and closing days; \"Copyright © 2026 | All Rights Reserved | Basera Boutique Hotel\".",
+      "hours": "8 AM to 9 PM; closed on Saturdays and public holidays",
+      "confidence": "medium"
+    },
+    {
+      "name": "Thamel Kitchen (Kathmandu Marriott Hotel)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/ktmmc-kathmandu-marriott-hotel/dining",
+      "sourceType": "operator's own site",
+      "address": "\"Manakamana Marg, Naxal, Kathmandu, Nepal, 44600\"",
+      "operatingEvidence": "All-day interactive kitchen for breakfast, lunch and dinner, listed with current daily hours; casual dress.",
+      "hours": "Daily 6:30 AM to 10:30 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Tahina Terrace (Kathmandu Marriott Hotel)",
+      "kind": "bar",
+      "url": "https://www.marriott.com/en-us/hotels/ktmmc-kathmandu-marriott-hotel/dining",
+      "sourceType": "operator's own site",
+      "address": "\"Manakamana Marg, Naxal, Kathmandu, Nepal, 44600\"",
+      "operatingEvidence": "Mediterranean lounge and restaurant with crafted cocktails, house-infused gins and Himalayan views.",
+      "hours": "Daily 1:00 PM to 10:00 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Kathmandu Baking Company (Kathmandu Marriott Hotel)",
+      "kind": "bakery",
+      "url": "https://www.marriott.com/en-us/hotels/ktmmc-kathmandu-marriott-hotel/dining",
+      "sourceType": "operator's own site",
+      "address": "\"Manakamana Marg, Naxal, Kathmandu, Nepal, 44600\"",
+      "operatingEvidence": "Coffee house and in-house patisserie with baked goods, salads and drinks.",
+      "hours": "Daily 8:00 AM to 9:30 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Edamame (Kathmandu Marriott Hotel)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/ktmmc-kathmandu-marriott-hotel/dining",
+      "sourceType": "operator's own site",
+      "address": "\"Manakamana Marg, Naxal, Kathmandu, Nepal, 44600\"",
+      "operatingEvidence": "Asian-fusion fine dining with wine and beer; smart casual dress.",
+      "hours": "Monday to Friday 5:30 PM to 10:30 PM; Saturday and Sunday 1:00 PM to 10:30 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Raksi Music Bar (Kathmandu Marriott Hotel)",
+      "kind": "bar",
+      "url": "https://www.marriott.com/en-us/hotels/ktmmc-kathmandu-marriott-hotel/dining",
+      "sourceType": "operator's own site",
+      "address": "\"Manakamana Marg, Naxal, Kathmandu, Nepal, 44600\"",
+      "operatingEvidence": "On-site music bar with a waterfall terrace.",
+      "hours": "Sunday to Thursday 5:00 PM to 12:00 AM; Friday and Saturday 5:00 PM to 1:00 AM",
+      "confidence": "high"
+    },
+    {
+      "name": "Nook (Aloft Kathmandu Thamel)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/ktmal-aloft-kathmandu-thamel/dining/",
+      "sourceType": "operator's own site",
+      "address": "\"Chhaya Devi Complex, Amrit Marg, Thamel, Kathmandu, Nepal, 44600\"",
+      "operatingEvidence": "All-day \"House Kitchen\" dining with breakfast for a fee; casual dress.",
+      "hours": "6:30–10:30 AM, 12:00–2:30 PM, 6:30–10:30 PM daily",
+      "confidence": "high"
+    },
+    {
+      "name": "Nylgiri (Aloft Kathmandu Thamel)",
+      "kind": "bar",
+      "url": "https://www.marriott.com/en-us/hotels/ktmal-aloft-kathmandu-thamel/dining/",
+      "sourceType": "operator's own site",
+      "address": "\"Chhaya Devi Complex, Amrit Marg, Thamel, Kathmandu, Nepal, 44600\"",
+      "operatingEvidence": "\"Our signature rooftop bar in Thamel\"; smart casual; reservations through SevenRooms.",
+      "hours": "Daily 5:00–11:00 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "W XYZ Bar (Aloft Kathmandu Thamel)",
+      "kind": "bar",
+      "url": "https://www.marriott.com/en-us/hotels/ktmal-aloft-kathmandu-thamel/dining/",
+      "sourceType": "operator's own site",
+      "address": "\"Chhaya Devi Complex, Amrit Marg, Thamel, Kathmandu, Nepal, 44600\"",
+      "operatingEvidence": "Cocktail bar with live music and pool in the evening; casual dress.",
+      "hours": "Daily 11:00 AM–11:00 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Himalayan Java (KGH Thamel)",
+      "kind": "cafe",
+      "url": "https://himalayanjava.com/locations/kgh-thamel/",
+      "sourceType": "operator's own site",
+      "address": "\"Kathmandu Guest House Premises, Saat Ghumti Marg, Thamel\"",
+      "operatingEvidence": "Branch listed under current locations; photos uploaded 2026/09; \"© Himalayan Java. 1999-2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Himalayan Java (Gallery Boudha)",
+      "kind": "cafe",
+      "url": "https://himalayanjava.com/locations/gallery-boudha/",
+      "sourceType": "operator's own site",
+      "address": "\"Location:Inside Boudhanath Stupa\"",
+      "operatingEvidence": "Branch listed under current locations; photos uploaded 2026/09; \"© Himalayan Java. 1999-2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Garden of Dreams",
+      "reason": "Official site gives hours (\"Everyday 09:00am – 9:00pm\") and fees but no street address or exact location on any page read (only \"situated in the midst of Kathmandu city\").",
+      "url": "https://www.gardenofdreams.org.np/contact"
+    },
+    {
+      "name": "Kaiser Cafe (Garden of Dreams)",
+      "reason": "Garden site says it is managed by Basera Boutique Hotel but gives no address or hours; Basera's site does not mention it.",
+      "url": "https://www.gardenofdreams.org.np/kaiser-cafe"
+    },
+    {
+      "name": "Patan Museum",
+      "reason": "Certificate error (host not in certificate's names); not bypassed. Also in Lalitpur rather than Kathmandu.",
+      "url": "https://www.patanmuseum.gov.np/"
+    },
+    {
+      "name": "Narayanhiti Palace Museum",
+      "reason": "Fetch failed: connection refused.",
+      "url": "https://narayanhitipalacemuseum.gov.np/"
+    },
+    {
+      "name": "National Museum of Nepal (Chhauni)",
+      "reason": "Fetch failed: connection reset.",
+      "url": "https://www.nationalmuseum.gov.np/"
+    },
+    {
+      "name": "Kathmandu Durbar Square / Hanuman Dhoka",
+      "reason": "Guessed official domain does not resolve; Kathmandu Metropolitan City site reset the connection; Department of Archaeology site has no page on the site.",
+      "url": "https://www.hanumandhokadurbar.gov.np/"
+    },
+    {
+      "name": "Swayambhunath Stupa",
+      "reason": "No official website for the managing committee found; only tourism board, news and third-party pages.",
+      "url": ""
+    },
+    {
+      "name": "Boudhanath Stupa",
+      "reason": "No official website for the Boudhanath Area Development Committee found; only directories and news.",
+      "url": ""
+    },
+    {
+      "name": "Shivapuri Nagarjun National Park",
+      "reason": "Fetch failed: connection reset; DNPWC page tried returned 404.",
+      "url": "https://snnp.gov.np/"
+    },
+    {
+      "name": "Bhojan Griha",
+      "reason": "Official site shows only \"SITE UNDER MAINTENANCE\"; no address or current information.",
+      "url": "https://www.bhojangriha.com/"
+    },
+    {
+      "name": "Roadhouse Cafe (Thamel)",
+      "reason": "Fetch failed: HTTP 522.",
+      "url": "https://www.roadhousecafe.com/"
+    },
+    {
+      "name": "Hotel Shangri-La Kathmandu",
+      "reason": "Fetch failed: HTTP 522.",
+      "url": "https://www.hotelshangrila.com/"
+    },
+    {
+      "name": "Hotel Annapurna",
+      "reason": "Domain redirects to an unrelated site (wexalon.online); not followed.",
+      "url": "https://www.annapurna-hotel.com/"
+    },
+    {
+      "name": "The Malla Hotel",
+      "reason": "Domain is parked for sale.",
+      "url": "https://www.hotelmalla.com/"
+    },
+    {
+      "name": "Nepal Art Council",
+      "reason": "Domain is a parked hosting page.",
+      "url": "https://www.nepalartcouncil.org/"
+    },
+    {
+      "name": "Kathmandu Guest House",
+      "reason": "Fetch failed: connection refused.",
+      "url": "https://www.kathmanduguesthouse.com/"
+    },
+    {
+      "name": "Hyatt Regency Kathmandu",
+      "reason": "Fetch refused: HTTP 403.",
+      "url": "https://www.hyatt.com/hyatt-regency/en-US/ktmhr-hyatt-regency-kathmandu/dining"
+    },
+    {
+      "name": "OR2K (Thamel)",
+      "reason": "Domain does not resolve.",
+      "url": "https://www.or2k.net/"
+    },
+    {
+      "name": "Baber Mahal Revisited / Chez Caroline",
+      "reason": "Domain does not resolve.",
+      "url": "https://www.babermahalrevisited.com/"
+    },
+    {
+      "name": "Thamel House Restaurant",
+      "reason": "Domain lookup failed (EAI_AGAIN).",
+      "url": "https://www.thamelhouse.com.np/"
+    },
+    {
+      "name": "The Old House (Durbar Marg)",
+      "reason": "Domain lookup failed (EAI_AGAIN).",
+      "url": "https://www.theoldhouse.com.np/"
+    },
+    {
+      "name": "Hotel Tibet",
+      "reason": "Domain does not resolve.",
+      "url": "https://www.hoteltibet.com.np/"
+    },
+    {
+      "name": "Nanglo Bakery Cafe",
+      "reason": "Official site lists no cafe branches or branch addresses, only a Jhamsikhel contact address.",
+      "url": "https://www.nanglo.com.np/"
+    },
+    {
+      "name": "A scenic viewpoint near Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A landscape experience shaped by the weather",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy outdoor walk near Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local village or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional meal near Your main base in Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge, village, or trailhead dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Nepal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A simple lunch between outdoor stops",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A warm drink after a day outside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A meal with a view of the landscape",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short trail or viewpoint near Your main base in Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Low-cost time outdoors near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A picnic or simple local meal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public lookout or scenic drive",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure nature day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private guide for A scenic viewpoint near Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A comfortable stay near Your main base in Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between outdoor highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge or scenic stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first outdoor stop near Your main base in Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly nature outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A wildlife or landscape experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early outdoor start near Your main base in Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet scenic break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal after the day's main outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Nepal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A scenic viewpoint near Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A scenic viewpoint near Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A scenic viewpoint near Kathmandu and A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Nepal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A scenic viewpoint near Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Kathmandu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Pashupatinath Temple",
+        "Taragaon Next",
+        "Chandragiri Hills",
+        "Siddhartha Art Gallery"
+      ],
+      "bestFirstTimers": [
+        "Pashupatinath Temple",
+        "Taragaon Next",
+        "Himalayan Java (KGH Thamel)",
+        "Fire and Ice Pizzeria (Thamel)"
+      ],
+      "bestRestaurants": [
+        "Krishnarpan (Dwarika's Hotel)",
+        "Kakori (The Soaltee Kathmandu)",
+        "Edamame (Kathmandu Marriott Hotel)",
+        "The Chimney (Hotel Yak & Yeti)"
+      ],
+      "bestBudget": [
+        "Taragaon Next",
+        "Himalayan Java (KGH Thamel)",
+        "Fire and Ice Pizzeria (Thamel)",
+        "Base Camp Cafe (Basera Boutique Hotel)"
+      ],
+      "bestLuxury": [
+        "Krishnarpan (Dwarika's Hotel)",
+        "Mako's (Dwarika's Hotel)",
+        "Gokarna Forest Resort",
+        "Hotel Shanker"
+      ],
+      "bestCouples": [
+        "Fusion Bar (Dwarika's Hotel)",
+        "Nylgiri (Aloft Kathmandu Thamel)",
+        "Krishnarpan (Dwarika's Hotel)",
+        "Chandragiri Hills"
+      ],
+      "bestKids": [
+        "Chandragiri Hills",
+        "Gokarna Forest Resort",
+        "Taragaon Next"
+      ],
+      "bestSolo": [
+        "Siddhartha Art Gallery",
+        "Himalayan Java (Gallery Boudha)",
+        "Base Camp Cafe (Basera Boutique Hotel)",
+        "W XYZ Bar (Aloft Kathmandu Thamel)"
+      ],
+      "bestUnique": [
+        "Taragaon Next",
+        "Kakori (The Soaltee Kathmandu)",
+        "Raksi Music Bar (Kathmandu Marriott Hotel)",
+        "Le Sherpa"
+      ],
+      "bestBreakfast": [
+        "Toran (Dwarika's Hotel)",
+        "Thamel Kitchen (Kathmandu Marriott Hotel)",
+        "Nook (Aloft Kathmandu Thamel)",
+        "Le Sherpa"
+      ],
+      "bestLunch": [
+        "Fire and Ice Pizzeria (Thamel)",
+        "Toran (Dwarika's Hotel)",
+        "Tahina Terrace (Kathmandu Marriott Hotel)",
+        "Base Camp Cafe (Basera Boutique Hotel)"
+      ],
+      "bestDinner": [
+        "Krishnarpan (Dwarika's Hotel)",
+        "Kakori (The Soaltee Kathmandu)",
+        "Edamame (Kathmandu Marriott Hotel)",
+        "Spice Room (Hotel Yak & Yeti)"
+      ],
+      "bestCocktails": [
+        "Fusion Bar (Dwarika's Hotel)",
+        "Nylgiri (Aloft Kathmandu Thamel)",
+        "Tahina Terrace (Kathmandu Marriott Hotel)",
+        "Rodi Bar (The Soaltee Kathmandu)"
+      ],
+      "bestBakeries": [
+        "Kathmandu Baking Company (Kathmandu Marriott Hotel)"
+      ],
+      "bestCoffee": [
+        "Himalayan Java (KGH Thamel)",
+        "Himalayan Java (Gallery Boudha)",
+        "Kathmandu Baking Company (Kathmandu Marriott Hotel)",
+        "Base Camp Cafe (Basera Boutique Hotel)"
+      ]
+    },
+    "queries": {
+      "Pashupatinath Temple": "Pashupatinath Temple Gaushala Kathmandu",
+      "Taragaon Next": "Taragaon Next Boudhanath Road Kathmandu",
+      "Siddhartha Art Gallery": "Siddhartha Art Gallery Baber Mahal Revisited Babar Mahal Kathmandu",
+      "Chandragiri Hills": "Chandragiri Hills Thankot Kathmandu",
+      "Gokarna Forest Resort": "Gokarna Forest Resort Rajnikunj Thali Kathmandu",
+      "Hotel Shanker": "Hotel Shanker Lazimpat Kathmandu",
+      "Krishnarpan (Dwarika's Hotel)": "Krishnarpan Dwarika's Hotel Battisputali Kathmandu",
+      "Toran (Dwarika's Hotel)": "Toran Dwarika's Hotel Battisputali Kathmandu",
+      "Mako's (Dwarika's Hotel)": "Mako's Dwarika's Hotel Battisputali Kathmandu",
+      "Fusion Bar (Dwarika's Hotel)": "Fusion Bar Dwarika's Hotel Battisputali Kathmandu",
+      "Kakori (The Soaltee Kathmandu)": "Kakori The Soaltee Kathmandu Tahachal Kathmandu",
+      "Rodi Bar (The Soaltee Kathmandu)": "Rodi Bar The Soaltee Kathmandu Tahachal Kathmandu",
+      "The Chimney (Hotel Yak & Yeti)": "The Chimney Hotel Yak & Yeti Durbar Marg Kathmandu",
+      "Spice Room (Hotel Yak & Yeti)": "Spice Room Hotel Yak & Yeti Durbar Marg Kathmandu",
+      "Fire and Ice Pizzeria (Thamel)": "Fire and Ice Pizzeria Tridevi Sadak Thamel Kathmandu",
+      "Le Sherpa": "Le Sherpa Maharajgunj Kathmandu",
+      "Base Camp Cafe (Basera Boutique Hotel)": "Base Camp Cafe Basera Boutique Hotel Babar Mahal Kathmandu",
+      "Thamel Kitchen (Kathmandu Marriott Hotel)": "Thamel Kitchen Kathmandu Marriott Hotel Manakamana Marg Naxal Kathmandu",
+      "Tahina Terrace (Kathmandu Marriott Hotel)": "Tahina Terrace Kathmandu Marriott Hotel Manakamana Marg Naxal Kathmandu",
+      "Kathmandu Baking Company (Kathmandu Marriott Hotel)": "Kathmandu Baking Company Kathmandu Marriott Hotel Manakamana Marg Naxal Kathmandu",
+      "Edamame (Kathmandu Marriott Hotel)": "Edamame Kathmandu Marriott Hotel Manakamana Marg Naxal Kathmandu",
+      "Raksi Music Bar (Kathmandu Marriott Hotel)": "Raksi Music Bar Kathmandu Marriott Hotel Manakamana Marg Naxal Kathmandu",
+      "Nook (Aloft Kathmandu Thamel)": "Nook Aloft Kathmandu Thamel Amrit Marg Kathmandu",
+      "Nylgiri (Aloft Kathmandu Thamel)": "Nylgiri Aloft Kathmandu Thamel Amrit Marg Kathmandu",
+      "W XYZ Bar (Aloft Kathmandu Thamel)": "W XYZ Bar Aloft Kathmandu Thamel Amrit Marg Kathmandu",
+      "Himalayan Java (KGH Thamel)": "Himalayan Java Kathmandu Guest House Saat Ghumti Marg Thamel Kathmandu",
+      "Himalayan Java (Gallery Boudha)": "Himalayan Java Gallery Boudhanath Stupa Kathmandu"
+    },
+    "summary": "Temples, galleries and a cable-car viewpoint, with breakfast spots, dinners, cocktail bars and coffee stops checked against their own websites.",
+    "highlights": [
+      "Pashupatinath Temple",
+      "Taragaon Next",
+      "Chandragiri Hills",
+      "Siddhartha Art Gallery"
+    ],
+    "tip": "Base Camp Cafe at Basera Boutique Hotel is closed on Saturdays and public holidays, while Taragaon Next opens every day and Siddhartha Art Gallery opens every day, from noon on Saturdays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Watch Saturdays",
+        "copy": "Base Camp Cafe at Basera Boutique Hotel is closed on Saturdays and public holidays. Siddhartha Art Gallery opens 11am to 5pm Sunday to Friday and noon to 5pm on Saturday, and Taragaon Next opens every day, 10am to 5:30pm."
+      },
+      {
+        "label": "Tickets",
+        "value": "Pay on the door",
+        "copy": "Taragaon Next needs no advance booking and charges Rs 300, or Rs 200 for students, in cash or by card. Chandragiri Hills sells cable car tickets online and has a cable car reservation line."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinners",
+        "copy": "Krishnarpan at Dwarika's Hotel states that reservations are required, and you choose a course menu when you book. Nylgiri, the rooftop bar at Aloft Kathmandu Thamel, takes reservations through SevenRooms."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress and conduct",
+        "copy": "Pashupatinath Temple requires modest dress, with no shorts or sleeveless tops, and only Hindus may enter the main sanctum. Taragaon Next allows no alcohol or commercial photography, and Nylgiri and Edamame ask for smart casual dress."
+      }
+    ],
+    "dek": "Plan your temple and gallery visits around opening days, and book Kathmandu's tasting-menu and rooftop tables before you arrive.",
+    "intro": [
+      "This guide covers temples, galleries and a viewpoint in Kathmandu, plus hotel restaurants, Thamel bars and coffee stops, each checked on its own website. At Pashupatinath Temple in Gaushala, the Pashupati Area Development Trust lists the temple as open daily from 4am to 9pm. Non-Hindu visitors are welcome on the ghats and in the gardens, but you can't enter the main sanctum unless you are Hindu. The trust asks for modest and traditional dress, says shorts and sleeveless tops are not permitted, and asks you to remove your shoes before entering any shrine.",
+      "On Boudhanath Road, Taragaon Next opens every day from 10am to 5:30pm. You don't need to book: entry is Rs 300, or Rs 200 for students, payable in cash or by card. Its exhibition \"Metamorphosis: from waste to art\" runs until 31 December 2028. There is no cafe, but you may bring your own food; alcohol and commercial photography are not allowed. For contemporary art, Siddhartha Art Gallery at Baber Mahal Revisited opens 11am to 5pm Sunday to Friday and noon to 5pm on Saturday.",
+      "For a view over the valley, Chandragiri Hills sits above the city at Thankot, 11 minutes by cable car, with tickets sold online and Cafe Kathmandu at the top. At Dwarika's Hotel in Battisputali, Krishnarpan serves dinner from 6pm to 10pm and requires a reservation, while Toran serves breakfast through dinner from 6:30am. Fusion Bar there pours cocktails built on Himalayan botanicals from noon to midnight. At The Soaltee Kathmandu in Tahachal, Kakori serves North Indian and Awadhi dishes with live ghazals, daily from 7pm to 10:45pm.",
+      "In Naxal, the Kathmandu Marriott Hotel's Kathmandu Baking Company bakes pastries and serves coffee daily from 8am to 9:30pm, and Raksi Music Bar stays open until 1am on Fridays and Saturdays. In Thamel, Nylgiri at Aloft Kathmandu Thamel is a smart-casual rooftop bar open 5pm to 11pm, Fire and Ice Pizzeria on Tridevi Sadak opens daily from 10am, and Himalayan Java has a branch in the Kathmandu Guest House premises. If you plan a Saturday coffee, note that Base Camp Cafe at Basera Boutique Hotel is closed on Saturdays and public holidays."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at Pashupatinath Temple, open daily from 4am to 9pm, in modest dress, then see the long-running waste-to-art exhibition at Taragaon Next on Boudhanath Road."
+      ],
+      [
+        "A slower morning",
+        "Take breakfast at Toran in Dwarika's Hotel from 6:30am or coffee at Himalayan Java in Thamel, and save Base Camp Cafe for a day other than Saturday, when it is closed."
+      ],
+      [
+        "Before booking",
+        "Reserve Krishnarpan, where reservations are required, and book Nylgiri's rooftop through SevenRooms before you go."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several sites could not be read: Patan Museum (certificate error), Narayanhiti Palace Museum, the National Museum, Kathmandu Guest House and Shivapuri Nagarjun National Park (connection refused or reset), Hyatt Regency Kathmandu (403), Roadhouse Cafe and Hotel Shangri-La (HTTP 522), and several restaurant domains that did not resolve. No official sites were found for Swayambhunath, Boudhanath or Kathmandu Durbar Square, and the Garden of Dreams site gives no address. Some places were published only partially: Chandragiri Hills, Hotel Shanker, Rodi Bar, The Chimney, Spice Room and both Himalayan Java branches list no hours; Le Sherpa and Pashupatinath show conflicting schedules on their own pages; and several venues show no dated 2026 content beyond a copyright line.",
+  "injectionLikeText": []
+}

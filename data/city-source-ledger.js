@@ -5,6 +5,675 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Kathmandu, Nepal": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-06",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several sites could not be read: Patan Museum (certificate error), Narayanhiti Palace Museum, the National Museum, Kathmandu Guest House and Shivapuri Nagarjun National Park (connection refused or reset), Hyatt Regency Kathmandu (403), Roadhouse Cafe and Hotel Shangri-La (HTTP 522), and several restaurant domains that did not resolve. No official sites were found for Swayambhunath, Boudhanath or Kathmandu Durbar Square, and the Garden of Dreams site gives no address. Some places were published only partially: Chandragiri Hills, Hotel Shanker, Rodi Bar, The Chimney, Spice Room and both Himalayan Java branches list no hours; Le Sherpa and Pashupatinath show conflicting schedules on their own pages; and several venues show no dated 2026 content beyond a copyright line.",
+    "sourceUrls": [
+      "docs/content-research/kathmandu-2026-12-06.md",
+      "docs/content-research/kathmandu-2026-12-06.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Garden of Dreams",
+        "url": "https://www.gardenofdreams.org.np/contact",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site gives hours (\"Everyday 09:00am – 9:00pm\") and fees but no street address or exact location on any page read (only \"situated in the midst of Kathmandu city\")."
+      },
+      {
+        "name": "Kaiser Cafe (Garden of Dreams)",
+        "url": "https://www.gardenofdreams.org.np/kaiser-cafe",
+        "checkedOn": "2026-12-06",
+        "reason": "Garden site says it is managed by Basera Boutique Hotel but gives no address or hours; Basera's site does not mention it."
+      },
+      {
+        "name": "Patan Museum",
+        "url": "https://www.patanmuseum.gov.np/",
+        "checkedOn": "2026-12-06",
+        "reason": "Certificate error (host not in certificate's names); not bypassed. Also in Lalitpur rather than Kathmandu."
+      },
+      {
+        "name": "Narayanhiti Palace Museum",
+        "url": "https://narayanhitipalacemuseum.gov.np/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: connection refused."
+      },
+      {
+        "name": "National Museum of Nepal (Chhauni)",
+        "url": "https://www.nationalmuseum.gov.np/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: connection reset."
+      },
+      {
+        "name": "Kathmandu Durbar Square / Hanuman Dhoka",
+        "url": "https://www.hanumandhokadurbar.gov.np/",
+        "checkedOn": "2026-12-06",
+        "reason": "Guessed official domain does not resolve; Kathmandu Metropolitan City site reset the connection; Department of Archaeology site has no page on the site."
+      },
+      {
+        "name": "Swayambhunath Stupa",
+        "checkedOn": "2026-12-06",
+        "reason": "No official website for the managing committee found; only tourism board, news and third-party pages."
+      },
+      {
+        "name": "Boudhanath Stupa",
+        "checkedOn": "2026-12-06",
+        "reason": "No official website for the Boudhanath Area Development Committee found; only directories and news."
+      },
+      {
+        "name": "Shivapuri Nagarjun National Park",
+        "url": "https://snnp.gov.np/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: connection reset; DNPWC page tried returned 404."
+      },
+      {
+        "name": "Bhojan Griha",
+        "url": "https://www.bhojangriha.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site shows only \"SITE UNDER MAINTENANCE\"; no address or current information."
+      },
+      {
+        "name": "Roadhouse Cafe (Thamel)",
+        "url": "https://www.roadhousecafe.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: HTTP 522."
+      },
+      {
+        "name": "Hotel Shangri-La Kathmandu",
+        "url": "https://www.hotelshangrila.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: HTTP 522."
+      },
+      {
+        "name": "Hotel Annapurna",
+        "url": "https://www.annapurna-hotel.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain redirects to an unrelated site (wexalon.online); not followed."
+      },
+      {
+        "name": "The Malla Hotel",
+        "url": "https://www.hotelmalla.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain is parked for sale."
+      },
+      {
+        "name": "Nepal Art Council",
+        "url": "https://www.nepalartcouncil.org/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain is a parked hosting page."
+      },
+      {
+        "name": "Kathmandu Guest House",
+        "url": "https://www.kathmanduguesthouse.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: connection refused."
+      },
+      {
+        "name": "Hyatt Regency Kathmandu",
+        "url": "https://www.hyatt.com/hyatt-regency/en-US/ktmhr-hyatt-regency-kathmandu/dining",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch refused: HTTP 403."
+      },
+      {
+        "name": "OR2K (Thamel)",
+        "url": "https://www.or2k.net/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain does not resolve."
+      },
+      {
+        "name": "Baber Mahal Revisited / Chez Caroline",
+        "url": "https://www.babermahalrevisited.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain does not resolve."
+      },
+      {
+        "name": "Thamel House Restaurant",
+        "url": "https://www.thamelhouse.com.np/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain lookup failed (EAI_AGAIN)."
+      },
+      {
+        "name": "The Old House (Durbar Marg)",
+        "url": "https://www.theoldhouse.com.np/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain lookup failed (EAI_AGAIN)."
+      },
+      {
+        "name": "Hotel Tibet",
+        "url": "https://www.hoteltibet.com.np/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain does not resolve."
+      },
+      {
+        "name": "Nanglo Bakery Cafe",
+        "url": "https://www.nanglo.com.np/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site lists no cafe branches or branch addresses, only a Jhamsikhel contact address."
+      },
+      {
+        "name": "A scenic viewpoint near Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A guided nature or wildlife outing",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A landscape experience shaped by the weather",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy outdoor walk near Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local village or cultural stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day outdoors",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional meal near Your main base in Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge, village, or trailhead dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Nepal",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A simple lunch between outdoor stops",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A warm drink after a day outside",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A meal with a view of the landscape",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short trail or viewpoint near Your main base in Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Low-cost time outdoors near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A picnic or simple local meal",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public lookout or scenic drive",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure nature day",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private guide for A scenic viewpoint near Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A comfortable stay near Your main base in Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special landscape outing",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between outdoor highlights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge or scenic stay near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A guided nature or wildlife outing",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first outdoor stop near Your main base in Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly nature outing",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A wildlife or landscape experience",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early outdoor start near Your main base in Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet scenic break in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal after the day's main outing",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon outdoors",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Nepal",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A scenic viewpoint near Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A scenic viewpoint near Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A scenic viewpoint near Kathmandu and A guided nature or wildlife outing",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Nepal near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A scenic viewpoint near Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Kathmandu",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Pashupatinath Temple": {
+        "url": "https://www.pashupati.org.np/",
+        "sourceType": "official public operator (Pashupati Area Development Trust)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Trust homepage lists current Haritalika Teej 2083 BS notices and upcoming Maghe Sankranti (Magh 1, 2083 BS); \"Non-Hindu visitors are not permitted inside the main sanctum\", \"Ghats: Open to all\". Contact/FAQ page: \"Modest and traditional dress is required\"; shorts and sleeveless tops not permitted; shoes off before entering any shrine."
+      },
+      "Taragaon Next": {
+        "url": "https://taragaonnext.com/visit-us/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Exhibition \"Metamorphosis: from waste to art\" runs May 18, 2026 to December 31, 2028, with December 2026 events listed. Entry Rs 300 general, Rs 200 students, no advance booking; \"We do not have a cafe or restaurant\"; alcohol not allowed; \"Commercial photography is not allowed\"."
+      },
+      "Siddhartha Art Gallery": {
+        "url": "https://www.siddharthaartgallery.com/contact-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage lists 2026 exhibitions including \"Sacred Splendor\" (October 6 to November 6, 2026); no upcoming show was listed at review."
+      },
+      "Chandragiri Hills": {
+        "url": "https://www.chandragirihills.com/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage describes the resort \"above the city—11 minutes by cable car\", online ticket booking, 2026 blog posts and an autumn package, and Cafe Kathmandu menus uploaded in 2026."
+      },
+      "Gokarna Forest Resort": {
+        "url": "https://www.gokarna.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Site describes an 18-hole, par-72 golf course, bird watching and forest bathing walks; Harmony Spa \"9:00 am to 9:00 pm daily\". Only dated item is the 2026 copyright."
+      },
+      "Hotel Shanker": {
+        "url": "https://www.shankerhotel.com.np/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Palace Journal posts uploaded 2026/11/13 and \"@2026 Hotel Shanker, Kathmandu\"; lists \"3 Restaurants + Bars\" without names or hours."
+      },
+      "Krishnarpan (Dwarika's Hotel)": {
+        "url": "https://www.dwarikas.com/dining",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Fine dining \"carrying the country's geography from plains to peaks\"; \"Reservation required\"; booking form asks for a course selection. Homepage 2026 timeline entry."
+      },
+      "Toran (Dwarika's Hotel)": {
+        "url": "https://www.dwarikas.com/dining",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "All-day dining from breakfast through dinner with indoor and Courtyard seating; bookable on the site's reservation form."
+      },
+      "Mako's (Dwarika's Hotel)": {
+        "url": "https://www.dwarikas.com/dining",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Japanese restaurant, sushi and sashimi in a room overlooking a Japanese garden; bookable on the site's reservation form."
+      },
+      "Fusion Bar (Dwarika's Hotel)": {
+        "url": "https://www.dwarikas.com/dining",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"Cocktails lean on Himalayan botanicals\", with Nepali whiskies, raksi and small plates, in Dwarika Das's former home."
+      },
+      "Kakori (The Soaltee Kathmandu)": {
+        "url": "https://www.soaltee.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "North Indian and Awadhi cuisine with live ghazals; site carries posts dated October 29, 2026."
+      },
+      "Rodi Bar (The Soaltee Kathmandu)": {
+        "url": "https://www.soaltee.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed as the evening bar and lounge on a site with posts dated October 29, 2026."
+      },
+      "The Chimney (Hotel Yak & Yeti)": {
+        "url": "https://www.yakandyeti.com/dining",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"Traditional yet contemporary, serving modern comfort cuisine\"; only dated item \"© 2026 Hotel Yak & Yeti\"."
+      },
+      "Spice Room (Hotel Yak & Yeti)": {
+        "url": "https://www.yakandyeti.com/dining",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed as a current outlet: \"Authentic, Classic and Chic\"; only dated item the 2026 copyright."
+      },
+      "Fire and Ice Pizzeria (Thamel)": {
+        "url": "https://www.fireandicepizzeria.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hours notice \"Open daily from 10 AM\", online ordering, \"© 2026 by Fire And Ice Pvt. Ltd.\""
+      },
+      "Le Sherpa": {
+        "url": "https://www.lesherpa.com.np/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hours notice: \"Prior reservation is required for Breakfast\" and a weekend brunch; no dated 2026 content."
+      },
+      "Base Camp Cafe (Basera Boutique Hotel)": {
+        "url": "https://www.baseraboutiquehotel.com.np/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Cafe listed with hours and closing days; \"Copyright © 2026 | All Rights Reserved | Basera Boutique Hotel\"."
+      },
+      "Thamel Kitchen (Kathmandu Marriott Hotel)": {
+        "url": "https://www.marriott.com/en-us/hotels/ktmmc-kathmandu-marriott-hotel/dining",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "All-day interactive kitchen for breakfast, lunch and dinner, listed with current daily hours; casual dress."
+      },
+      "Tahina Terrace (Kathmandu Marriott Hotel)": {
+        "url": "https://www.marriott.com/en-us/hotels/ktmmc-kathmandu-marriott-hotel/dining",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Mediterranean lounge and restaurant with crafted cocktails, house-infused gins and Himalayan views."
+      },
+      "Kathmandu Baking Company (Kathmandu Marriott Hotel)": {
+        "url": "https://www.marriott.com/en-us/hotels/ktmmc-kathmandu-marriott-hotel/dining",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Coffee house and in-house patisserie with baked goods, salads and drinks."
+      },
+      "Edamame (Kathmandu Marriott Hotel)": {
+        "url": "https://www.marriott.com/en-us/hotels/ktmmc-kathmandu-marriott-hotel/dining",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Asian-fusion fine dining with wine and beer; smart casual dress."
+      },
+      "Raksi Music Bar (Kathmandu Marriott Hotel)": {
+        "url": "https://www.marriott.com/en-us/hotels/ktmmc-kathmandu-marriott-hotel/dining",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "On-site music bar with a waterfall terrace."
+      },
+      "Nook (Aloft Kathmandu Thamel)": {
+        "url": "https://www.marriott.com/en-us/hotels/ktmal-aloft-kathmandu-thamel/dining/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "All-day \"House Kitchen\" dining with breakfast for a fee; casual dress."
+      },
+      "Nylgiri (Aloft Kathmandu Thamel)": {
+        "url": "https://www.marriott.com/en-us/hotels/ktmal-aloft-kathmandu-thamel/dining/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"Our signature rooftop bar in Thamel\"; smart casual; reservations through SevenRooms."
+      },
+      "W XYZ Bar (Aloft Kathmandu Thamel)": {
+        "url": "https://www.marriott.com/en-us/hotels/ktmal-aloft-kathmandu-thamel/dining/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Cocktail bar with live music and pool in the evening; casual dress."
+      },
+      "Himalayan Java (KGH Thamel)": {
+        "url": "https://himalayanjava.com/locations/kgh-thamel/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Branch listed under current locations; photos uploaded 2026/09; \"© Himalayan Java. 1999-2026\"."
+      },
+      "Himalayan Java (Gallery Boudha)": {
+        "url": "https://himalayanjava.com/locations/gallery-boudha/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Branch listed under current locations; photos uploaded 2026/09; \"© Himalayan Java. 1999-2026\"."
+      }
+    }
+  },
   "Gothenburg, Sweden": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-05",

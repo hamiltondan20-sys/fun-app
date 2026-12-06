@@ -16705,4 +16705,112 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Kathmandu, Nepal: source review of 2026-12-06 (docs/content-research/kathmandu-2026-12-06.md).
+  {
+    const cityKey = "Kathmandu, Nepal";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Pashupatinath Temple","Taragaon Next","Chandragiri Hills","Siddhartha Art Gallery"],
+      bestFirstTimers: ["Pashupatinath Temple","Taragaon Next","Himalayan Java (KGH Thamel)","Fire and Ice Pizzeria (Thamel)"],
+      bestRestaurants: ["Krishnarpan (Dwarika's Hotel)","Kakori (The Soaltee Kathmandu)","Edamame (Kathmandu Marriott Hotel)","The Chimney (Hotel Yak & Yeti)"],
+      bestBudget: ["Taragaon Next","Himalayan Java (KGH Thamel)","Fire and Ice Pizzeria (Thamel)","Base Camp Cafe (Basera Boutique Hotel)"],
+      bestLuxury: ["Krishnarpan (Dwarika's Hotel)","Mako's (Dwarika's Hotel)","Gokarna Forest Resort","Hotel Shanker"],
+      bestCouples: ["Fusion Bar (Dwarika's Hotel)","Nylgiri (Aloft Kathmandu Thamel)","Krishnarpan (Dwarika's Hotel)","Chandragiri Hills"],
+      bestKids: ["Chandragiri Hills","Gokarna Forest Resort","Taragaon Next"],
+      bestSolo: ["Siddhartha Art Gallery","Himalayan Java (Gallery Boudha)","Base Camp Cafe (Basera Boutique Hotel)","W XYZ Bar (Aloft Kathmandu Thamel)"],
+      bestUnique: ["Taragaon Next","Kakori (The Soaltee Kathmandu)","Raksi Music Bar (Kathmandu Marriott Hotel)","Le Sherpa"],
+      bestBreakfast: ["Toran (Dwarika's Hotel)","Thamel Kitchen (Kathmandu Marriott Hotel)","Nook (Aloft Kathmandu Thamel)","Le Sherpa"],
+      bestLunch: ["Fire and Ice Pizzeria (Thamel)","Toran (Dwarika's Hotel)","Tahina Terrace (Kathmandu Marriott Hotel)","Base Camp Cafe (Basera Boutique Hotel)"],
+      bestDinner: ["Krishnarpan (Dwarika's Hotel)","Kakori (The Soaltee Kathmandu)","Edamame (Kathmandu Marriott Hotel)","Spice Room (Hotel Yak & Yeti)"],
+      bestCocktails: ["Fusion Bar (Dwarika's Hotel)","Nylgiri (Aloft Kathmandu Thamel)","Tahina Terrace (Kathmandu Marriott Hotel)","Rodi Bar (The Soaltee Kathmandu)"],
+      bestBakeries: ["Kathmandu Baking Company (Kathmandu Marriott Hotel)"],
+      bestCoffee: ["Himalayan Java (KGH Thamel)","Himalayan Java (Gallery Boudha)","Kathmandu Baking Company (Kathmandu Marriott Hotel)","Base Camp Cafe (Basera Boutique Hotel)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Pashupatinath Temple": "Pashupatinath Temple Gaushala Kathmandu",
+      "Taragaon Next": "Taragaon Next Boudhanath Road Kathmandu",
+      "Chandragiri Hills": "Chandragiri Hills Thankot Kathmandu",
+      "Siddhartha Art Gallery": "Siddhartha Art Gallery Baber Mahal Revisited Babar Mahal Kathmandu",
+      "Himalayan Java (KGH Thamel)": "Himalayan Java Kathmandu Guest House Saat Ghumti Marg Thamel Kathmandu",
+      "Fire and Ice Pizzeria (Thamel)": "Fire and Ice Pizzeria Tridevi Sadak Thamel Kathmandu",
+      "Krishnarpan (Dwarika's Hotel)": "Krishnarpan Dwarika's Hotel Battisputali Kathmandu",
+      "Kakori (The Soaltee Kathmandu)": "Kakori The Soaltee Kathmandu Tahachal Kathmandu",
+      "Edamame (Kathmandu Marriott Hotel)": "Edamame Kathmandu Marriott Hotel Manakamana Marg Naxal Kathmandu",
+      "The Chimney (Hotel Yak & Yeti)": "The Chimney Hotel Yak & Yeti Durbar Marg Kathmandu",
+      "Base Camp Cafe (Basera Boutique Hotel)": "Base Camp Cafe Basera Boutique Hotel Babar Mahal Kathmandu",
+      "Mako's (Dwarika's Hotel)": "Mako's Dwarika's Hotel Battisputali Kathmandu",
+      "Gokarna Forest Resort": "Gokarna Forest Resort Rajnikunj Thali Kathmandu",
+      "Hotel Shanker": "Hotel Shanker Lazimpat Kathmandu",
+      "Fusion Bar (Dwarika's Hotel)": "Fusion Bar Dwarika's Hotel Battisputali Kathmandu",
+      "Nylgiri (Aloft Kathmandu Thamel)": "Nylgiri Aloft Kathmandu Thamel Amrit Marg Kathmandu",
+      "Himalayan Java (Gallery Boudha)": "Himalayan Java Gallery Boudhanath Stupa Kathmandu",
+      "W XYZ Bar (Aloft Kathmandu Thamel)": "W XYZ Bar Aloft Kathmandu Thamel Amrit Marg Kathmandu",
+      "Raksi Music Bar (Kathmandu Marriott Hotel)": "Raksi Music Bar Kathmandu Marriott Hotel Manakamana Marg Naxal Kathmandu",
+      "Le Sherpa": "Le Sherpa Maharajgunj Kathmandu",
+      "Toran (Dwarika's Hotel)": "Toran Dwarika's Hotel Battisputali Kathmandu",
+      "Thamel Kitchen (Kathmandu Marriott Hotel)": "Thamel Kitchen Kathmandu Marriott Hotel Manakamana Marg Naxal Kathmandu",
+      "Nook (Aloft Kathmandu Thamel)": "Nook Aloft Kathmandu Thamel Amrit Marg Kathmandu",
+      "Tahina Terrace (Kathmandu Marriott Hotel)": "Tahina Terrace Kathmandu Marriott Hotel Manakamana Marg Naxal Kathmandu",
+      "Spice Room (Hotel Yak & Yeti)": "Spice Room Hotel Yak & Yeti Durbar Marg Kathmandu",
+      "Rodi Bar (The Soaltee Kathmandu)": "Rodi Bar The Soaltee Kathmandu Tahachal Kathmandu",
+      "Kathmandu Baking Company (Kathmandu Marriott Hotel)": "Kathmandu Baking Company Kathmandu Marriott Hotel Manakamana Marg Naxal Kathmandu"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Kathmandu" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Temples, galleries and a cable-car viewpoint, with breakfast spots, dinners, cocktail bars and coffee stops checked against their own websites.";
+    cityGuide.highlights = ["Pashupatinath Temple","Taragaon Next","Chandragiri Hills","Siddhartha Art Gallery"];
+    cityGuide.tip = "Base Camp Cafe at Basera Boutique Hotel is closed on Saturdays and public holidays, while Taragaon Next opens every day and Siddhartha Art Gallery opens every day, from noon on Saturdays.";
+    data.destinationFacts[cityKey] = "Base Camp Cafe at Basera Boutique Hotel is closed on Saturdays and public holidays, while Taragaon Next opens every day and Siddhartha Art Gallery opens every day, from noon on Saturdays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Temples, galleries and a cable-car viewpoint, with breakfast spots, dinners, cocktail bars and coffee stops checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Watch Saturdays",
+        "copy": "Base Camp Cafe at Basera Boutique Hotel is closed on Saturdays and public holidays. Siddhartha Art Gallery opens 11am to 5pm Sunday to Friday and noon to 5pm on Saturday, and Taragaon Next opens every day, 10am to 5:30pm."
+      },
+      {
+        "label": "Tickets",
+        "value": "Pay on the door",
+        "copy": "Taragaon Next needs no advance booking and charges Rs 300, or Rs 200 for students, in cash or by card. Chandragiri Hills sells cable car tickets online and has a cable car reservation line."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinners",
+        "copy": "Krishnarpan at Dwarika's Hotel states that reservations are required, and you choose a course menu when you book. Nylgiri, the rooftop bar at Aloft Kathmandu Thamel, takes reservations through SevenRooms."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress and conduct",
+        "copy": "Pashupatinath Temple requires modest dress, with no shorts or sleeveless tops, and only Hindus may enter the main sanctum. Taragaon Next allows no alcohol or commercial photography, and Nylgiri and Edamame ask for smart casual dress."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan your temple and gallery visits around opening days, and book Kathmandu's tasting-menu and rooftop tables before you arrive.",
+      intro: [
+        "This guide covers temples, galleries and a viewpoint in Kathmandu, plus hotel restaurants, Thamel bars and coffee stops, each checked on its own website. At Pashupatinath Temple in Gaushala, the Pashupati Area Development Trust lists the temple as open daily from 4am to 9pm. Non-Hindu visitors are welcome on the ghats and in the gardens, but you can't enter the main sanctum unless you are Hindu. The trust asks for modest and traditional dress, says shorts and sleeveless tops are not permitted, and asks you to remove your shoes before entering any shrine.",
+        "On Boudhanath Road, Taragaon Next opens every day from 10am to 5:30pm. You don't need to book: entry is Rs 300, or Rs 200 for students, payable in cash or by card. Its exhibition \"Metamorphosis: from waste to art\" runs until 31 December 2028. There is no cafe, but you may bring your own food; alcohol and commercial photography are not allowed. For contemporary art, Siddhartha Art Gallery at Baber Mahal Revisited opens 11am to 5pm Sunday to Friday and noon to 5pm on Saturday.",
+        "For a view over the valley, Chandragiri Hills sits above the city at Thankot, 11 minutes by cable car, with tickets sold online and Cafe Kathmandu at the top. At Dwarika's Hotel in Battisputali, Krishnarpan serves dinner from 6pm to 10pm and requires a reservation, while Toran serves breakfast through dinner from 6:30am. Fusion Bar there pours cocktails built on Himalayan botanicals from noon to midnight. At The Soaltee Kathmandu in Tahachal, Kakori serves North Indian and Awadhi dishes with live ghazals, daily from 7pm to 10:45pm.",
+        "In Naxal, the Kathmandu Marriott Hotel's Kathmandu Baking Company bakes pastries and serves coffee daily from 8am to 9:30pm, and Raksi Music Bar stays open until 1am on Fridays and Saturdays. In Thamel, Nylgiri at Aloft Kathmandu Thamel is a smart-casual rooftop bar open 5pm to 11pm, Fire and Ice Pizzeria on Tridevi Sadak opens daily from 10am, and Himalayan Java has a branch in the Kathmandu Guest House premises. If you plan a Saturday coffee, note that Base Camp Cafe at Basera Boutique Hotel is closed on Saturdays and public holidays."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at Pashupatinath Temple, open daily from 4am to 9pm, in modest dress, then see the long-running waste-to-art exhibition at Taragaon Next on Boudhanath Road."
+        ],
+        [
+          "A slower morning",
+          "Take breakfast at Toran in Dwarika's Hotel from 6:30am or coffee at Himalayan Java in Thamel, and save Base Camp Cafe for a day other than Saturday, when it is closed."
+        ],
+        [
+          "Before booking",
+          "Reserve Krishnarpan, where reservations are required, and book Nylgiri's rooftop through SevenRooms before you go."
+        ]
+      ],
+      trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
