@@ -1,0 +1,880 @@
+{
+  "city": "Valletta, Malta",
+  "checkedOn": "2026-12-06",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Grand Master's Palace",
+      "kind": "landmark",
+      "url": "https://heritagemalta.mt/explore/grand-masters-palace/",
+      "sourceType": "official public operator (Heritage Malta)",
+      "address": "Grand Master's Palace, St George's Square, Valletta, Malta",
+      "operatingEvidence": "Current Heritage Malta page with dated December 2026 State Rooms and Armoury access notices and ticket prices (Adults €12). \"The Throne Room will remain closed to the public until further notice\"; the palace may occasionally close for state functions.",
+      "hours": "not published in readable text (Heritage Malta's opening-hours page shows hours as images); last admission 30 minutes before closing",
+      "confidence": "high"
+    },
+    {
+      "name": "Fort St Elmo and National War Museum",
+      "kind": "museum",
+      "url": "https://heritagemalta.mt/explore/fort-st-elmo-national-war-museum/",
+      "sourceType": "official public operator (Heritage Malta)",
+      "address": "Fort St Elmo And National War Museum, Mediterranean Street, Valletta, Malta",
+      "operatingEvidence": "Current page lists ticket prices (Adults €10.00) and a dated December 2026 early-closure notice; In Guardia show \"As per Schedule: 11.00 am - 12.00 pm\", with \"regular admission is permitted from 12:00pm onwards\" on those days. Opening-hours page: WW1 display in Section 4 closed and gun experience and Section 7 \"not operational until further notice\".",
+      "hours": "not published in readable text (hours shown as images on Heritage Malta's opening-hours page)",
+      "confidence": "high"
+    },
+    {
+      "name": "National Museum of Archaeology",
+      "kind": "museum",
+      "url": "https://heritagemalta.mt/explore/national-museum-of-archaeology/",
+      "sourceType": "official public operator (Heritage Malta)",
+      "address": "Auberge de Provence, Republic Street, Valletta, Malta",
+      "operatingEvidence": "Current page lists ticket prices (Adults €8.00) and a dated December 2026 early-closure notice; \"the children's room is temporarily closed for refurbishment until further notice.\"",
+      "hours": "not published in readable text (hours shown as images on Heritage Malta's opening-hours page)",
+      "confidence": "high"
+    },
+    {
+      "name": "MUŻA",
+      "kind": "museum",
+      "url": "https://heritagemalta.mt/explore/muza/",
+      "sourceType": "official public operator (Heritage Malta)",
+      "address": "Auberge D'Italie, Merchants Street, Valletta, Malta",
+      "operatingEvidence": "Current Heritage Malta page lists ticket prices (Adults €10) and a dated December 2026 early-closure notice; galleries named include \"A Noble Space\" and \"Signs and Tales\".",
+      "hours": "not published in readable text (hours shown as images on Heritage Malta's opening-hours page); muza.heritagemalta.mt returned 503",
+      "confidence": "high"
+    },
+    {
+      "name": "Underground Valletta",
+      "kind": "landmark",
+      "url": "https://heritagemalta.mt/explore/underground-valletta/",
+      "sourceType": "official public operator (Heritage Malta)",
+      "address": "Meeting point at MUŻA, Auberge D'Italie, Merchants Street, Valletta (\"Meet 30 minutes before the visit at MUŻA\")",
+      "operatingEvidence": "Heritage Malta page (©2026) sells this guided visit to tunnels, cisterns and WWII shelters: Adults (18+) €15.00; children under 6 are not admitted and children 6-11 must be accompanied.",
+      "hours": "not published on the page (refers to the opening-hours page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lascaris War Rooms",
+      "kind": "museum",
+      "url": "https://www.lascariswarrooms.com/",
+      "sourceType": "official operator's site (Fondazzjoni Wirt Artna)",
+      "address": "Lascaris War Rooms, Lascaris Ditch, VLT 2000, Valletta, Malta",
+      "operatingEvidence": "Page \"Copyright © Fondazzjoni Wirt Artna 2026\" with ticket prices (Adult €20), guided tours at 10:30 and 12:30 (+€5), and the War H.Q. Tunnel Tour at 10:00, 13:00 and 14:00; venue is cashless (card only).",
+      "hours": "Monday to Saturday 09:30-17:30, last admission 17:00; closed New Year's Eve, New Year's Day, Good Friday, Easter, Christmas Eve and Christmas Day",
+      "confidence": "high"
+    },
+    {
+      "name": "Saluting Battery",
+      "kind": "landmark",
+      "url": "https://www.salutingbattery.com/",
+      "sourceType": "official operator's site (Fondazzjoni Wirt Artna)",
+      "address": "Saluting Battery, Battery Street, Valletta, VLT1221, Malta",
+      "operatingEvidence": "Page sells tickets (Adults €3, children €1) and lists gun salute displays daily at 12:00 and 16:00, advising arrival about 15 minutes early; on-site payment card-only. No 2026 date was read on this page itself; the same operator's Lascaris page is dated 2026.",
+      "hours": "Monday - Saturday 09:30-17:30, last admission 17:00 (as listed on the Saluting Battery page); closed New Year's Eve, New Year's Day, Good Friday, Easter, Christmas Eve and Christmas Day",
+      "confidence": "medium"
+    },
+    {
+      "name": "Teatru Manoel",
+      "kind": "landmark",
+      "url": "https://www.teatrumanoel.mt/visit/",
+      "sourceType": "operator's own site",
+      "address": "Triq it-Teatru l-Antik, Valletta VLT 1426 (from https://www.teatrumanoel.mt/contact/)",
+      "operatingEvidence": "Homepage advertises the \"Season Programme 2026-27\"; visit page sells €10 guided tours and notes tours may be cancelled during rehearsals or technical work.",
+      "hours": "Guided tours: Monday to Friday 11:00 and 15:00 (1 September to 19 June), 10:30 and 12:00 (20 June to 31 August); Saturdays 10:30, 11:30 and 12:30; Sundays closed. Box office 1 September to 19 June: Monday to Friday 10am-5pm, Saturday 10am-1pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Casa Rocca Piccola",
+      "kind": "museum",
+      "url": "https://casaroccapiccola.com/getting-here/",
+      "sourceType": "operator's own site",
+      "address": "74 Republic Street, Valletta",
+      "operatingEvidence": "Homepage: \"BOOK YOUR TICKETS ONLINE NOW\"; FAQ blog post dated July 7, 2026.",
+      "hours": "Getting Here page (undated): audio tours from 10:00, last admission 16:00; guided tours daily at 10:00-16:00 on the hour; no guided tours on Sundays",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cafe Effervescence",
+      "kind": "cafe",
+      "url": "https://casaroccapiccola.com/cafe-effervescence/",
+      "sourceType": "operator's own site (Casa Rocca Piccola)",
+      "address": "Casa Rocca Piccola, 74 Republic Street, Valletta (cafe overlooks the palace garden)",
+      "operatingEvidence": "Listed on the current Casa Rocca Piccola site as serving \"a selection of cakes, snacks and ice cream as well as tea, coffee and drinks\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Valletta Contemporary",
+      "kind": "museum",
+      "url": "https://www.vallettacontemporary.com/words-in-space",
+      "sourceType": "operator's own site",
+      "address": "15, 16, 17, Triq Lvant (East Street), Valletta, VLT1253, Malta",
+      "operatingEvidence": "Current exhibition \"Words in Space\", \"11th October 2026 – 27th February 2027\".",
+      "hours": "Wednesday to Saturday 14:00 - 19:00; Sunday to Tuesday closed",
+      "confidence": "high"
+    },
+    {
+      "name": "Is-Suq tal-Belt",
+      "kind": "market",
+      "url": "https://www.issuqtalbelt.com/",
+      "sourceType": "operator's own site",
+      "address": "Triq il-Merkanti, Valletta, VLT 1175",
+      "operatingEvidence": "Footer \"© 2026. Is-Suq Tal-Belt\"; dated notice that the indoor Food Court closed at 18:00 on Monday 30 November; food court, food market and Merkanti rooftop restaurant listed.",
+      "hours": "Food Court (Level 0) Mon-Sun 11:00-22:00; SPAR food market (Level -1) Mon-Sun 07:00-21:00; \"subject to seasonal change\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Noni",
+      "kind": "meal",
+      "url": "https://noni.com.mt/",
+      "sourceType": "operator's own site",
+      "address": "Republic Street Valletta (no street number published)",
+      "operatingEvidence": "News posts dated November 2026, including \"NONI in 2026: A Year to Remember\" and \"Another Year with a Michelin Star\"; online table reservations.",
+      "hours": "Tuesday to Saturday 18.00-22.00; Monday & Sunday CLOSED",
+      "confidence": "medium"
+    },
+    {
+      "name": "Rubino",
+      "kind": "meal",
+      "url": "https://www.rubinomalta.com/",
+      "sourceType": "operator's own site",
+      "address": "53 Triq l-Ifran, Valletta VLT 1454 (from https://www.rubinomalta.com/contact)",
+      "operatingEvidence": "\"© Copyright 2026\" and a \"Michelin 2026\" logo; online booking and a priced main-course menu.",
+      "hours": "Monday to Friday 12:30-14:30 and 19:00-22:30; Saturday 19:00-22:30; Sunday closed",
+      "confidence": "high"
+    },
+    {
+      "name": "Ta' Nenu",
+      "kind": "bakery",
+      "url": "https://tanenu.com/",
+      "sourceType": "operator's own site (Maypole Group)",
+      "address": "143, St Dominic Street, Valletta, VLT 1605",
+      "operatingEvidence": "Food Menu 2026, Beverage Menu 2026 and Festive Menu 2026 PDFs; specialises in \"the Maltese traditional ftira\" in a \"typical bakery environment\". Booking requests are confirmed by staff; same-day bookings by phone.",
+      "hours": "Open every day: lunch 12:00-14:30, dinner 17:30-22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Trabuxu Wine Bar",
+      "kind": "bar",
+      "url": "https://trabuxu.com.mt/wine-bar",
+      "sourceType": "operator's own site",
+      "address": "2 Strait Street, Valletta VLT 1430 Malta",
+      "operatingEvidence": "Operator's site lists the wine bar with its weekly hours alongside the bistro and boutique rooms; no dated 2026 content was read.",
+      "hours": "Tuesday to Saturday 19:00 - 00:00 (as listed on the undated wine bar page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Trabuxu Bistro",
+      "kind": "meal",
+      "url": "https://trabuxu.com.mt/wine-bar",
+      "sourceType": "operator's own site",
+      "address": "8/9 South Street, Valletta, VLT 1104 Malta",
+      "operatingEvidence": "Listed with weekly hours on the operator's site; no dated 2026 content was read.",
+      "hours": "Monday to Saturday 12:00-15:00 and 19:00-23:00 (as listed on the undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Under Grain",
+      "kind": "meal",
+      "url": "https://grain.mt/under-grain/",
+      "sourceType": "operator's own site (Grain / AX Hotels)",
+      "address": "Rosselli - AX Privilege, 167 Merchants Street, Valletta VLT 1174 (hotel address from https://www.axhotelsmalta.com/rosselli/)",
+      "operatingEvidence": "\"©2026 Grain\", a \"michelin logo 2026\" image and four current menus; table booking online. Dress code \"Smart Casual (no shorts, no flip flops)\"; children over 12 may dine.",
+      "hours": "Tuesday to Saturday 19.00-22.00; closed Sunday and Monday",
+      "confidence": "high"
+    },
+    {
+      "name": "Grain Street",
+      "kind": "meal",
+      "url": "https://www.axhotelsmalta.com/rosselli/",
+      "sourceType": "operator's own site (AX Hotels)",
+      "address": "Rosselli - AX Privilege, 167 Merchants Street, Valletta VLT 1174, Malta",
+      "operatingEvidence": "Rosselli page with \"Festive Celebrations 2026\" lists Grain Street (Michelin Bib Gourmand) serving breakfast daily; tables bookable via grain.mt.",
+      "hours": "Breakfast daily 7:30-10:30am; other hours not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Rosselli - AX Privilege",
+      "kind": "landmark",
+      "url": "https://www.axhotelsmalta.com/rosselli/",
+      "sourceType": "operator's own site (AX Hotels)",
+      "address": "167 Merchants Street, Valletta VLT 1174, Malta",
+      "operatingEvidence": "Hotel page with \"Festive Celebrations 2026\" and \"©2026 AX Hotels\"; houses Under Grain and Grain Street.",
+      "hours": "not applicable (hotel)",
+      "confidence": "high"
+    },
+    {
+      "name": "Cheeky Monkey Gastropub",
+      "kind": "bar",
+      "url": "https://www.axhotelsmalta.com/the-saint-john/",
+      "sourceType": "operator's own site (AX Hotels)",
+      "address": "AX The Saint John, 176, Merchants Street, Valletta VLT 1174, Malta",
+      "operatingEvidence": "Named as \"Cheeky Monkey Gastropub Valletta\" on the hotel page carrying \"Festive Celebrations 2026\" and \"©2026 AX Hotels\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "ION Harbour",
+      "kind": "meal",
+      "url": "https://www.iniala.com/iniala-valletta",
+      "sourceType": "operator's own site (Iniala)",
+      "address": "Iniala Valletta, 11 St Barbara Bastion, Valletta, Malta",
+      "operatingEvidence": "Listed as ION Harbour by Simon Rogan, two Michelin stars, with an online \"RESERVE\" link; page footer \"© 2026 Iniala.com\".",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Iniala Valletta",
+      "kind": "landmark",
+      "url": "https://www.iniala.com/iniala-valletta",
+      "sourceType": "operator's own site (Iniala)",
+      "address": "11 St Barbara Bastion, Valletta, Malta",
+      "operatingEvidence": "Current hotel page (\"© 2026 Iniala.com\") with ION Harbour, Ark Lounge and Solis Club enquiries.",
+      "hours": "not applicable (hotel)",
+      "confidence": "high"
+    },
+    {
+      "name": "AX The Saint John",
+      "kind": "landmark",
+      "url": "https://www.axhotelsmalta.com/the-saint-john/",
+      "sourceType": "operator's own site (AX Hotels)",
+      "address": "176, Merchants Street, Valletta VLT 1174, Malta",
+      "operatingEvidence": "Hotel page with \"Festive Celebrations 2026\" and \"©2026 AX Hotels\"; home of Cheeky Monkey Gastropub.",
+      "hours": "not applicable (hotel)",
+      "confidence": "high"
+    },
+    {
+      "name": "Caffe Cordina",
+      "kind": "cafe",
+      "url": "https://caffecordina.com/the-caffe/",
+      "sourceType": "operator's own site",
+      "address": "244, Republic Street Valletta VLT 1114, Malta (homepage)",
+      "operatingEvidence": "Current menu file is cc-menu-2026.pdf; reservations on 2065 0400; online shop sells house kannoli, honey ring and nougat. Homepage calls it a place for \"your morning coffee in Valletta\". Visible footer still reads © 2020.",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "St John's Co-Cathedral",
+      "reason": "Official site returned HTTP 403 to automated fetch; not bypassed. Not evidence of closure.",
+      "url": "https://stjohnscocathedral.com/"
+    },
+    {
+      "name": "Over Grain",
+      "reason": "Official page: rooftop lounge \"is closed for it's seasonal break and will reopen in the Spring of 2027\".",
+      "url": "https://grain.mt/over-grain/"
+    },
+    {
+      "name": "Fortress Builders Interpretation Centre",
+      "reason": "Heritage Malta: closed to visitors from 15 Sep 2026 \"until further notice\".",
+      "url": "https://heritagemalta.mt/opening-hours/"
+    },
+    {
+      "name": "Malta Postal Museum",
+      "reason": "Address published (135 Archbishop Street) but no current dated content (footer 2014, exhibitions undated); exhibitions page also carried unrelated Russian-language text. No current operating evidence.",
+      "url": "https://www.maltapostalmuseum.com/"
+    },
+    {
+      "name": "Guzé Bistro",
+      "reason": "Official site (©2026) publishes no street address.",
+      "url": "https://www.guzebistro.com/"
+    },
+    {
+      "name": "Palazzo Consiglia",
+      "reason": "Operator's collection site gives only \"Valletta, Malta\", no street address.",
+      "url": "https://www.ikcollection.com/"
+    },
+    {
+      "name": "Lot 61 Coffee Roasters (Valletta)",
+      "reason": "Official site lot61.com.mt lists no cafe address, hours or dates.",
+      "url": "https://lot61.com.mt/"
+    },
+    {
+      "name": "Valletta Ferry Services",
+      "reason": "Official site failed with an SSL error (WRONG_VERSION_NUMBER); not bypassed.",
+      "url": "https://www.vallettaferryservices.com/"
+    },
+    {
+      "name": "Barrakka Lift",
+      "reason": "Transport Malta page returned HTTP 403; not bypassed.",
+      "url": "https://www.transport.gov.mt/maritime/ports-commercial/barrakka-lift-826"
+    },
+    {
+      "name": "Mediterranean Conference Centre",
+      "reason": "Official site returned HTTP 403; not bypassed.",
+      "url": "https://www.mcc.com.mt/"
+    },
+    {
+      "name": "The Malta Experience",
+      "reason": "Official page returned only a title, nothing readable.",
+      "url": "https://www.themaltaexperience.com/"
+    },
+    {
+      "name": "Legligin",
+      "reason": "Guessed official domain did not resolve (DNS failure); no official site found.",
+      "url": "https://www.legligin.com/"
+    },
+    {
+      "name": "Rampila",
+      "reason": "Guessed official domain did not resolve (DNS failure).",
+      "url": "https://www.rampilarestaurant.com/"
+    },
+    {
+      "name": "Embassy Valletta Hotel",
+      "reason": "Official site did not resolve (DNS failure).",
+      "url": "https://www.embassyvalletta.com/"
+    },
+    {
+      "name": "The Harbour Club",
+      "reason": "Guessed official domain did not resolve (DNS failure).",
+      "url": "https://theharbourclub.com.mt/"
+    },
+    {
+      "name": "Alchemy Cocktail Bar",
+      "reason": "Guessed official domain did not resolve; no official site found.",
+      "url": "https://www.alchemymalta.com/"
+    },
+    {
+      "name": "Grand Harbour Hotel",
+      "reason": "Official site redirects to a non-https page; not used.",
+      "url": "https://www.grandharbourhotel.com/"
+    },
+    {
+      "name": "Yard 32",
+      "reason": "No official website found; only directories and social media.",
+      "url": ""
+    },
+    {
+      "name": "Fernandõ Gastrotheque",
+      "reason": "Located in Sliema, outside Valletta; no official site found.",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood walk in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Valletta waterfront, park, or main viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or cultural stop in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects Malta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between A neighborhood walk in Valletta and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost walk through Your main base in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public park or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around A neighborhood walk in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for A neighborhood walk in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local driver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at A neighborhood walk in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A neighborhood walk in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Valletta cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Malta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A neighborhood walk in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A neighborhood walk in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A neighborhood walk in Valletta and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Malta near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A neighborhood walk in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Valletta",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Grand Master's Palace",
+        "Fort St Elmo and National War Museum",
+        "National Museum of Archaeology",
+        "Saluting Battery"
+      ],
+      "bestFirstTimers": [
+        "Grand Master's Palace",
+        "Saluting Battery",
+        "Lascaris War Rooms",
+        "Is-Suq tal-Belt"
+      ],
+      "bestRestaurants": [
+        "Noni",
+        "Under Grain",
+        "Rubino",
+        "Ta' Nenu"
+      ],
+      "bestBudget": [
+        "Saluting Battery",
+        "Is-Suq tal-Belt",
+        "Ta' Nenu",
+        "National Museum of Archaeology"
+      ],
+      "bestLuxury": [
+        "ION Harbour",
+        "Iniala Valletta",
+        "Rosselli - AX Privilege",
+        "Under Grain"
+      ],
+      "bestCouples": [
+        "Trabuxu Wine Bar",
+        "Noni",
+        "Teatru Manoel",
+        "ION Harbour"
+      ],
+      "bestKids": [
+        "Saluting Battery",
+        "Fort St Elmo and National War Museum",
+        "Lascaris War Rooms",
+        "Underground Valletta"
+      ],
+      "bestSolo": [
+        "MUŻA",
+        "Valletta Contemporary",
+        "Casa Rocca Piccola",
+        "Caffe Cordina"
+      ],
+      "bestUnique": [
+        "Underground Valletta",
+        "Lascaris War Rooms",
+        "Casa Rocca Piccola",
+        "Teatru Manoel"
+      ],
+      "bestBreakfast": [
+        "Grain Street",
+        "Caffe Cordina"
+      ],
+      "bestLunch": [
+        "Rubino",
+        "Ta' Nenu",
+        "Is-Suq tal-Belt",
+        "Trabuxu Bistro"
+      ],
+      "bestDinner": [
+        "Noni",
+        "Under Grain",
+        "Trabuxu Bistro",
+        "Ta' Nenu"
+      ],
+      "bestCocktails": [
+        "Trabuxu Wine Bar",
+        "Cheeky Monkey Gastropub"
+      ],
+      "bestBakeries": [
+        "Ta' Nenu",
+        "Caffe Cordina"
+      ],
+      "bestCoffee": [
+        "Caffe Cordina",
+        "Cafe Effervescence"
+      ]
+    },
+    "queries": {
+      "Grand Master's Palace": "Grand Master's Palace St George's Square Valletta",
+      "Fort St Elmo and National War Museum": "Fort St Elmo National War Museum Mediterranean Street Valletta",
+      "National Museum of Archaeology": "National Museum of Archaeology Republic Street Valletta",
+      "MUŻA": "MUŻA Auberge d'Italie Merchants Street Valletta",
+      "Underground Valletta": "MUŻA Auberge d'Italie Merchants Street Valletta",
+      "Lascaris War Rooms": "Lascaris War Rooms Lascaris Ditch Valletta",
+      "Saluting Battery": "Saluting Battery Battery Street Valletta",
+      "Teatru Manoel": "Teatru Manoel Triq it-Teatru l-Antik Valletta",
+      "Casa Rocca Piccola": "Casa Rocca Piccola 74 Republic Street Valletta",
+      "Cafe Effervescence": "Casa Rocca Piccola 74 Republic Street Valletta",
+      "Valletta Contemporary": "Valletta Contemporary 15 East Street Valletta",
+      "Is-Suq tal-Belt": "Is-Suq tal-Belt Merchants Street Valletta",
+      "Noni": "Noni Republic Street Valletta",
+      "Rubino": "Rubino 53 Old Bakery Street Valletta",
+      "Ta' Nenu": "Ta' Nenu 143 St Dominic Street Valletta",
+      "Trabuxu Wine Bar": "Trabuxu Wine Bar 2 Strait Street Valletta",
+      "Trabuxu Bistro": "Trabuxu Bistro 8 South Street Valletta",
+      "Under Grain": "Under Grain 167 Merchants Street Valletta",
+      "Grain Street": "Grain Street 167 Merchants Street Valletta",
+      "Rosselli - AX Privilege": "Rosselli AX Privilege 167 Merchants Street Valletta",
+      "Cheeky Monkey Gastropub": "Cheeky Monkey Gastropub 176 Merchants Street Valletta",
+      "ION Harbour": "ION Harbour 11 St Barbara Bastion Valletta",
+      "Iniala Valletta": "Iniala Valletta 11 St Barbara Bastion Valletta",
+      "AX The Saint John": "AX The Saint John 176 Merchants Street Valletta",
+      "Caffe Cordina": "Caffe Cordina 244 Republic Street Valletta"
+    },
+    "summary": "Palaces, forts, wartime tunnels and museums, with a market, ftira bakery, cafés, wine bar and Michelin-listed dinners checked against their own websites.",
+    "highlights": [
+      "Grand Master's Palace",
+      "Fort St Elmo and National War Museum",
+      "Lascaris War Rooms",
+      "Saluting Battery"
+    ],
+    "tip": "Heritage Malta closes all its museums and sites on 24, 25 and 31 December, 1 January and Good Friday, and the Lascaris War Rooms and Saluting Battery open Monday to Saturday only, so visit them before Sunday.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Heritage Malta: 24, 25, 31 Dec, 1 Jan, Good Friday",
+        "copy": "Heritage Malta sites such as the Grand Master's Palace and MUŻA close on 24, 25 and 31 December, 1 January and Good Friday. The Lascaris War Rooms and Saluting Battery open Monday to Saturday only, and Noni and Under Grain are closed on Sunday and Monday."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book online; card only at Wirt Artna sites",
+        "copy": "Casa Rocca Piccola asks you to book tickets online, and Ta' Nenu treats web requests as unconfirmed until staff call or email back. The Lascaris War Rooms and Saluting Battery are cashless on site and say buying online is cheapest."
+      },
+      {
+        "label": "Timed visits",
+        "value": "Salutes at 12:00 and 16:00",
+        "copy": "The Saluting Battery fires its gun salutes at 12:00 and 16:00 and suggests arriving about 15 minutes early. For Underground Valletta you meet at MUŻA 30 minutes before your visit."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress code and age limits",
+        "copy": "Under Grain asks for smart casual dress with no shorts or flip-flops and admits children over 12. Underground Valletta does not admit children under 6, and children aged 6 to 11 must come with an adult."
+      }
+    ],
+    "dek": "Book Valletta's tunnels, dinners and palace tours ahead, and keep Sunday and Monday plans flexible because several sights and restaurants close then.",
+    "intro": [
+      "Valletta's headline sights are largely run by Heritage Malta, which closes all its museums and sites on 24, 25 and 31 December, 1 January and Good Friday, with last admission 30 minutes before closing. At the Grand Master's Palace on St George's Square, adult tickets are €12, the Throne Room is closed until further notice, and the palace may close occasionally for state functions. Fort St Elmo and the National War Museum on Mediterranean Street charge adults €10; on In Guardia show days, regular admission starts from 12:00pm, and the WW1 display in Section 4 is closed until further notice.",
+      "MUŻA, the national community art museum in the Auberge d'Italie on Merchants Street, is also the meeting point for Underground Valletta, Heritage Malta's guided visit to tunnels, cisterns and wartime shelters. You meet 30 minutes before, adults pay €15, and children under 6 are not admitted. The National Museum of Archaeology occupies the Auberge de Provence on Republic Street, though its children's room is closed for refurbishment. The Lascaris War Rooms open Monday to Saturday from 09:30 to 17:30, and the Saluting Battery's page lists the same hours, with gun salutes at 12:00 and 16:00; both take cards only on site.",
+      "Casa Rocca Piccola, a family palace at 74 Republic Street, asks you to book tickets online; its Getting Here page lists guided tours on the hour from 10:00 to 16:00, with none on Sundays, and its garden Cafe Effervescence serves cakes, coffee and tea. Teatru Manoel on Triq it-Teatru l-Antik is running its 2026-27 season and offers €10 guided tours from Monday to Saturday. Valletta Contemporary on East Street shows Words in Space from 11 October 2026 to 27 February 2027, open Wednesday to Saturday from 14:00 to 19:00.",
+      "For food, Ta' Nenu at 143 St Dominic Street centres its menu on Maltese ftira and opens every day for lunch and dinner. Rubino at 53 Triq l-Ifran serves lunch on weekdays and dinner from Monday to Saturday, closing on Sundays. Noni on Republic Street and Under Grain in the Rosselli hotel on Merchants Street both serve dinner Tuesday to Saturday only, and Under Grain asks for smart casual dress. Grain Street, in the same hotel, serves breakfast daily from 7:30 to 10:30am, while Is-Suq tal-Belt's food court opens daily from 11:00 to 22:00."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair the Grand Master's Palace with the Saluting Battery's 12:00 gun salute and the Lascaris War Rooms beneath it, remembering both Wirt Artna sites open Monday to Saturday only."
+      ],
+      [
+        "A slower morning",
+        "Start with breakfast at Grain Street, served daily from 7:30 to 10:30am, then book a guided tour of Casa Rocca Piccola on Republic Street."
+      ],
+      [
+        "Before booking",
+        "Noni and Under Grain serve dinner Tuesday to Saturday only, and Heritage Malta sites close on 24, 25 and 31 December, 1 January and Good Friday."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. St John's Co-Cathedral, the Mediterranean Conference Centre and Transport Malta's Barrakka Lift page refused automated reading (HTTP 403), Valletta Ferry Services failed with an SSL error, and MUŻA's own site returned 503, so none of these are covered or confirmed as closed. Heritage Malta publishes its daily hours only as images, so regular hours for its Valletta sites were not read. Noni publishes no street number; Caffe Cordina, Cafe Effervescence, Cheeky Monkey Gastropub and ION Harbour publish no hours; Trabuxu's and the Saluting Battery's hours come from pages with no 2026 date, and Casa Rocca Piccola's tour times from an undated page. On several pages the automated reader reported instruction-like text that repeat reads did not reproduce and that could not be quoted, so nothing is listed as injection text.",
+  "injectionLikeText": []
+}

@@ -5,6 +5,638 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Valletta, Malta": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-06",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. St John's Co-Cathedral, the Mediterranean Conference Centre and Transport Malta's Barrakka Lift page refused automated reading (HTTP 403), Valletta Ferry Services failed with an SSL error, and MUŻA's own site returned 503, so none of these are covered or confirmed as closed. Heritage Malta publishes its daily hours only as images, so regular hours for its Valletta sites were not read. Noni publishes no street number; Caffe Cordina, Cafe Effervescence, Cheeky Monkey Gastropub and ION Harbour publish no hours; Trabuxu's and the Saluting Battery's hours come from pages with no 2026 date, and Casa Rocca Piccola's tour times from an undated page. On several pages the automated reader reported instruction-like text that repeat reads did not reproduce and that could not be quoted, so nothing is listed as injection text.",
+    "sourceUrls": [
+      "docs/content-research/valletta-2026-12-06.md",
+      "docs/content-research/valletta-2026-12-06.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "St John's Co-Cathedral",
+        "url": "https://stjohnscocathedral.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site returned HTTP 403 to automated fetch; not bypassed. Not evidence of closure."
+      },
+      {
+        "name": "Over Grain",
+        "url": "https://grain.mt/over-grain/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page: rooftop lounge \"is closed for it's seasonal break and will reopen in the Spring of 2027\"."
+      },
+      {
+        "name": "Fortress Builders Interpretation Centre",
+        "url": "https://heritagemalta.mt/opening-hours/",
+        "checkedOn": "2026-12-06",
+        "reason": "Heritage Malta: closed to visitors from 15 Sep 2026 \"until further notice\"."
+      },
+      {
+        "name": "Malta Postal Museum",
+        "url": "https://www.maltapostalmuseum.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Address published (135 Archbishop Street) but no current dated content (footer 2014, exhibitions undated); exhibitions page also carried unrelated Russian-language text. No current operating evidence."
+      },
+      {
+        "name": "Guzé Bistro",
+        "url": "https://www.guzebistro.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site (©2026) publishes no street address."
+      },
+      {
+        "name": "Palazzo Consiglia",
+        "url": "https://www.ikcollection.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Operator's collection site gives only \"Valletta, Malta\", no street address."
+      },
+      {
+        "name": "Lot 61 Coffee Roasters (Valletta)",
+        "url": "https://lot61.com.mt/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site lot61.com.mt lists no cafe address, hours or dates."
+      },
+      {
+        "name": "Valletta Ferry Services",
+        "url": "https://www.vallettaferryservices.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site failed with an SSL error (WRONG_VERSION_NUMBER); not bypassed."
+      },
+      {
+        "name": "Barrakka Lift",
+        "url": "https://www.transport.gov.mt/maritime/ports-commercial/barrakka-lift-826",
+        "checkedOn": "2026-12-06",
+        "reason": "Transport Malta page returned HTTP 403; not bypassed."
+      },
+      {
+        "name": "Mediterranean Conference Centre",
+        "url": "https://www.mcc.com.mt/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site returned HTTP 403; not bypassed."
+      },
+      {
+        "name": "The Malta Experience",
+        "url": "https://www.themaltaexperience.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page returned only a title, nothing readable."
+      },
+      {
+        "name": "Legligin",
+        "url": "https://www.legligin.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Guessed official domain did not resolve (DNS failure); no official site found."
+      },
+      {
+        "name": "Rampila",
+        "url": "https://www.rampilarestaurant.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Guessed official domain did not resolve (DNS failure)."
+      },
+      {
+        "name": "Embassy Valletta Hotel",
+        "url": "https://www.embassyvalletta.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site did not resolve (DNS failure)."
+      },
+      {
+        "name": "The Harbour Club",
+        "url": "https://theharbourclub.com.mt/",
+        "checkedOn": "2026-12-06",
+        "reason": "Guessed official domain did not resolve (DNS failure)."
+      },
+      {
+        "name": "Alchemy Cocktail Bar",
+        "url": "https://www.alchemymalta.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Guessed official domain did not resolve; no official site found."
+      },
+      {
+        "name": "Grand Harbour Hotel",
+        "url": "https://www.grandharbourhotel.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site redirects to a non-https page; not used."
+      },
+      {
+        "name": "Yard 32",
+        "checkedOn": "2026-12-06",
+        "reason": "No official website found; only directories and social media."
+      },
+      {
+        "name": "Fernandõ Gastrotheque",
+        "checkedOn": "2026-12-06",
+        "reason": "Located in Sliema, outside Valletta; no official site found."
+      },
+      {
+        "name": "A neighborhood walk in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Valletta waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Malta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in Valletta and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Valletta cafe or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Malta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in Valletta and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Malta near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Valletta",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Grand Master's Palace": {
+        "url": "https://heritagemalta.mt/explore/grand-masters-palace/",
+        "sourceType": "official public operator (Heritage Malta)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current Heritage Malta page with dated December 2026 State Rooms and Armoury access notices and ticket prices (Adults €12). \"The Throne Room will remain closed to the public until further notice\"; the palace may occasionally close for state functions."
+      },
+      "Fort St Elmo and National War Museum": {
+        "url": "https://heritagemalta.mt/explore/fort-st-elmo-national-war-museum/",
+        "sourceType": "official public operator (Heritage Malta)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current page lists ticket prices (Adults €10.00) and a dated December 2026 early-closure notice; In Guardia show \"As per Schedule: 11.00 am - 12.00 pm\", with \"regular admission is permitted from 12:00pm onwards\" on those days. Opening-hours page: WW1 display in Section 4 closed and gun experience and Section 7 \"not operational until further notice\"."
+      },
+      "National Museum of Archaeology": {
+        "url": "https://heritagemalta.mt/explore/national-museum-of-archaeology/",
+        "sourceType": "official public operator (Heritage Malta)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current page lists ticket prices (Adults €8.00) and a dated December 2026 early-closure notice; \"the children's room is temporarily closed for refurbishment until further notice.\""
+      },
+      "MUŻA": {
+        "url": "https://heritagemalta.mt/explore/muza/",
+        "sourceType": "official public operator (Heritage Malta)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current Heritage Malta page lists ticket prices (Adults €10) and a dated December 2026 early-closure notice; galleries named include \"A Noble Space\" and \"Signs and Tales\"."
+      },
+      "Underground Valletta": {
+        "url": "https://heritagemalta.mt/explore/underground-valletta/",
+        "sourceType": "official public operator (Heritage Malta)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Heritage Malta page (©2026) sells this guided visit to tunnels, cisterns and WWII shelters: Adults (18+) €15.00; children under 6 are not admitted and children 6-11 must be accompanied."
+      },
+      "Lascaris War Rooms": {
+        "url": "https://www.lascariswarrooms.com/",
+        "sourceType": "official operator's site (Fondazzjoni Wirt Artna)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Page \"Copyright © Fondazzjoni Wirt Artna 2026\" with ticket prices (Adult €20), guided tours at 10:30 and 12:30 (+€5), and the War H.Q. Tunnel Tour at 10:00, 13:00 and 14:00; venue is cashless (card only)."
+      },
+      "Saluting Battery": {
+        "url": "https://www.salutingbattery.com/",
+        "sourceType": "official operator's site (Fondazzjoni Wirt Artna)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Page sells tickets (Adults €3, children €1) and lists gun salute displays daily at 12:00 and 16:00, advising arrival about 15 minutes early; on-site payment card-only. No 2026 date was read on this page itself; the same operator's Lascaris page is dated 2026."
+      },
+      "Teatru Manoel": {
+        "url": "https://www.teatrumanoel.mt/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage advertises the \"Season Programme 2026-27\"; visit page sells €10 guided tours and notes tours may be cancelled during rehearsals or technical work."
+      },
+      "Casa Rocca Piccola": {
+        "url": "https://casaroccapiccola.com/getting-here/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage: \"BOOK YOUR TICKETS ONLINE NOW\"; FAQ blog post dated July 7, 2026."
+      },
+      "Cafe Effervescence": {
+        "url": "https://casaroccapiccola.com/cafe-effervescence/",
+        "sourceType": "operator's own site (Casa Rocca Piccola)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed on the current Casa Rocca Piccola site as serving \"a selection of cakes, snacks and ice cream as well as tea, coffee and drinks\"."
+      },
+      "Valletta Contemporary": {
+        "url": "https://www.vallettacontemporary.com/words-in-space",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current exhibition \"Words in Space\", \"11th October 2026 – 27th February 2027\"."
+      },
+      "Is-Suq tal-Belt": {
+        "url": "https://www.issuqtalbelt.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Footer \"© 2026. Is-Suq Tal-Belt\"; dated notice that the indoor Food Court closed at 18:00 on Monday 30 November; food court, food market and Merkanti rooftop restaurant listed."
+      },
+      "Noni": {
+        "url": "https://noni.com.mt/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "News posts dated November 2026, including \"NONI in 2026: A Year to Remember\" and \"Another Year with a Michelin Star\"; online table reservations."
+      },
+      "Rubino": {
+        "url": "https://www.rubinomalta.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"© Copyright 2026\" and a \"Michelin 2026\" logo; online booking and a priced main-course menu."
+      },
+      "Ta' Nenu": {
+        "url": "https://tanenu.com/",
+        "sourceType": "operator's own site (Maypole Group)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Food Menu 2026, Beverage Menu 2026 and Festive Menu 2026 PDFs; specialises in \"the Maltese traditional ftira\" in a \"typical bakery environment\". Booking requests are confirmed by staff; same-day bookings by phone."
+      },
+      "Trabuxu Wine Bar": {
+        "url": "https://trabuxu.com.mt/wine-bar",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Operator's site lists the wine bar with its weekly hours alongside the bistro and boutique rooms; no dated 2026 content was read."
+      },
+      "Trabuxu Bistro": {
+        "url": "https://trabuxu.com.mt/wine-bar",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed with weekly hours on the operator's site; no dated 2026 content was read."
+      },
+      "Under Grain": {
+        "url": "https://grain.mt/under-grain/",
+        "sourceType": "operator's own site (Grain / AX Hotels)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"©2026 Grain\", a \"michelin logo 2026\" image and four current menus; table booking online. Dress code \"Smart Casual (no shorts, no flip flops)\"; children over 12 may dine."
+      },
+      "Grain Street": {
+        "url": "https://www.axhotelsmalta.com/rosselli/",
+        "sourceType": "operator's own site (AX Hotels)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Rosselli page with \"Festive Celebrations 2026\" lists Grain Street (Michelin Bib Gourmand) serving breakfast daily; tables bookable via grain.mt."
+      },
+      "Rosselli - AX Privilege": {
+        "url": "https://www.axhotelsmalta.com/rosselli/",
+        "sourceType": "operator's own site (AX Hotels)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hotel page with \"Festive Celebrations 2026\" and \"©2026 AX Hotels\"; houses Under Grain and Grain Street."
+      },
+      "Cheeky Monkey Gastropub": {
+        "url": "https://www.axhotelsmalta.com/the-saint-john/",
+        "sourceType": "operator's own site (AX Hotels)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Named as \"Cheeky Monkey Gastropub Valletta\" on the hotel page carrying \"Festive Celebrations 2026\" and \"©2026 AX Hotels\"."
+      },
+      "ION Harbour": {
+        "url": "https://www.iniala.com/iniala-valletta",
+        "sourceType": "operator's own site (Iniala)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed as ION Harbour by Simon Rogan, two Michelin stars, with an online \"RESERVE\" link; page footer \"© 2026 Iniala.com\"."
+      },
+      "Iniala Valletta": {
+        "url": "https://www.iniala.com/iniala-valletta",
+        "sourceType": "operator's own site (Iniala)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current hotel page (\"© 2026 Iniala.com\") with ION Harbour, Ark Lounge and Solis Club enquiries."
+      },
+      "Caffe Cordina": {
+        "url": "https://caffecordina.com/the-caffe/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current menu file is cc-menu-2026.pdf; reservations on 2065 0400; online shop sells house kannoli, honey ring and nougat. Homepage calls it a place for \"your morning coffee in Valletta\". Visible footer still reads © 2020."
+      }
+    }
+  },
   "Kuala Lumpur, Malaysia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-06",

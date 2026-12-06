@@ -16920,4 +16920,109 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Valletta, Malta: source review of 2026-12-06 (docs/content-research/valletta-2026-12-06.md).
+  {
+    const cityKey = "Valletta, Malta";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Grand Master's Palace","Fort St Elmo and National War Museum","National Museum of Archaeology","Saluting Battery"],
+      bestFirstTimers: ["Grand Master's Palace","Saluting Battery","Lascaris War Rooms","Is-Suq tal-Belt"],
+      bestRestaurants: ["Noni","Under Grain","Rubino","Ta' Nenu"],
+      bestBudget: ["Saluting Battery","Is-Suq tal-Belt","Ta' Nenu","National Museum of Archaeology"],
+      bestLuxury: ["ION Harbour","Iniala Valletta","Rosselli - AX Privilege","Under Grain"],
+      bestCouples: ["Trabuxu Wine Bar","Noni","Teatru Manoel","ION Harbour"],
+      bestKids: ["Saluting Battery","Fort St Elmo and National War Museum","Lascaris War Rooms","Underground Valletta"],
+      bestSolo: ["MUŻA","Valletta Contemporary","Casa Rocca Piccola","Caffe Cordina"],
+      bestUnique: ["Underground Valletta","Lascaris War Rooms","Casa Rocca Piccola","Teatru Manoel"],
+      bestBreakfast: ["Grain Street","Caffe Cordina"],
+      bestLunch: ["Rubino","Ta' Nenu","Is-Suq tal-Belt","Trabuxu Bistro"],
+      bestDinner: ["Noni","Under Grain","Trabuxu Bistro","Ta' Nenu"],
+      bestCocktails: ["Trabuxu Wine Bar","Cheeky Monkey Gastropub"],
+      bestBakeries: ["Ta' Nenu","Caffe Cordina"],
+      bestCoffee: ["Caffe Cordina","Cafe Effervescence"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Grand Master's Palace": "Grand Master's Palace St George's Square Valletta",
+      "Fort St Elmo and National War Museum": "Fort St Elmo National War Museum Mediterranean Street Valletta",
+      "National Museum of Archaeology": "National Museum of Archaeology Republic Street Valletta",
+      "Saluting Battery": "Saluting Battery Battery Street Valletta",
+      "Lascaris War Rooms": "Lascaris War Rooms Lascaris Ditch Valletta",
+      "Is-Suq tal-Belt": "Is-Suq tal-Belt Merchants Street Valletta",
+      "Noni": "Noni Republic Street Valletta",
+      "Under Grain": "Under Grain 167 Merchants Street Valletta",
+      "Rubino": "Rubino 53 Old Bakery Street Valletta",
+      "Ta' Nenu": "Ta' Nenu 143 St Dominic Street Valletta",
+      "ION Harbour": "ION Harbour 11 St Barbara Bastion Valletta",
+      "Iniala Valletta": "Iniala Valletta 11 St Barbara Bastion Valletta",
+      "Rosselli - AX Privilege": "Rosselli AX Privilege 167 Merchants Street Valletta",
+      "Trabuxu Wine Bar": "Trabuxu Wine Bar 2 Strait Street Valletta",
+      "Teatru Manoel": "Teatru Manoel Triq it-Teatru l-Antik Valletta",
+      "Underground Valletta": "MUŻA Auberge d'Italie Merchants Street Valletta",
+      "MUŻA": "MUŻA Auberge d'Italie Merchants Street Valletta",
+      "Valletta Contemporary": "Valletta Contemporary 15 East Street Valletta",
+      "Casa Rocca Piccola": "Casa Rocca Piccola 74 Republic Street Valletta",
+      "Caffe Cordina": "Caffe Cordina 244 Republic Street Valletta",
+      "Grain Street": "Grain Street 167 Merchants Street Valletta",
+      "Trabuxu Bistro": "Trabuxu Bistro 8 South Street Valletta",
+      "Cheeky Monkey Gastropub": "Cheeky Monkey Gastropub 176 Merchants Street Valletta",
+      "Cafe Effervescence": "Casa Rocca Piccola 74 Republic Street Valletta"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Valletta" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Palaces, forts, wartime tunnels and museums, with a market, ftira bakery, cafés, wine bar and Michelin-listed dinners checked against their own websites.";
+    cityGuide.highlights = ["Grand Master's Palace","Fort St Elmo and National War Museum","Lascaris War Rooms","Saluting Battery"];
+    cityGuide.tip = "Heritage Malta closes all its museums and sites on 24, 25 and 31 December, 1 January and Good Friday, and the Lascaris War Rooms and Saluting Battery open Monday to Saturday only, so visit them before Sunday.";
+    data.destinationFacts[cityKey] = "Heritage Malta closes all its museums and sites on 24, 25 and 31 December, 1 January and Good Friday, and the Lascaris War Rooms and Saluting Battery open Monday to Saturday only, so visit them before Sunday.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Palaces, forts, wartime tunnels and museums, with a market, ftira bakery, cafés, wine bar and Michelin-listed dinners checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Heritage Malta: 24, 25, 31 Dec, 1 Jan, Good Friday",
+        "copy": "Heritage Malta sites such as the Grand Master's Palace and MUŻA close on 24, 25 and 31 December, 1 January and Good Friday. The Lascaris War Rooms and Saluting Battery open Monday to Saturday only, and Noni and Under Grain are closed on Sunday and Monday."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book online; card only at Wirt Artna sites",
+        "copy": "Casa Rocca Piccola asks you to book tickets online, and Ta' Nenu treats web requests as unconfirmed until staff call or email back. The Lascaris War Rooms and Saluting Battery are cashless on site and say buying online is cheapest."
+      },
+      {
+        "label": "Timed visits",
+        "value": "Salutes at 12:00 and 16:00",
+        "copy": "The Saluting Battery fires its gun salutes at 12:00 and 16:00 and suggests arriving about 15 minutes early. For Underground Valletta you meet at MUŻA 30 minutes before your visit."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress code and age limits",
+        "copy": "Under Grain asks for smart casual dress with no shorts or flip-flops and admits children over 12. Underground Valletta does not admit children under 6, and children aged 6 to 11 must come with an adult."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book Valletta's tunnels, dinners and palace tours ahead, and keep Sunday and Monday plans flexible because several sights and restaurants close then.",
+      intro: [
+        "Valletta's headline sights are largely run by Heritage Malta, which closes all its museums and sites on 24, 25 and 31 December, 1 January and Good Friday, with last admission 30 minutes before closing. At the Grand Master's Palace on St George's Square, adult tickets are €12, the Throne Room is closed until further notice, and the palace may close occasionally for state functions. Fort St Elmo and the National War Museum on Mediterranean Street charge adults €10; on In Guardia show days, regular admission starts from 12:00pm, and the WW1 display in Section 4 is closed until further notice.",
+        "MUŻA, the national community art museum in the Auberge d'Italie on Merchants Street, is also the meeting point for Underground Valletta, Heritage Malta's guided visit to tunnels, cisterns and wartime shelters. You meet 30 minutes before, adults pay €15, and children under 6 are not admitted. The National Museum of Archaeology occupies the Auberge de Provence on Republic Street, though its children's room is closed for refurbishment. The Lascaris War Rooms open Monday to Saturday from 09:30 to 17:30, and the Saluting Battery's page lists the same hours, with gun salutes at 12:00 and 16:00; both take cards only on site.",
+        "Casa Rocca Piccola, a family palace at 74 Republic Street, asks you to book tickets online; its Getting Here page lists guided tours on the hour from 10:00 to 16:00, with none on Sundays, and its garden Cafe Effervescence serves cakes, coffee and tea. Teatru Manoel on Triq it-Teatru l-Antik is running its 2026-27 season and offers €10 guided tours from Monday to Saturday. Valletta Contemporary on East Street shows Words in Space from 11 October 2026 to 27 February 2027, open Wednesday to Saturday from 14:00 to 19:00.",
+        "For food, Ta' Nenu at 143 St Dominic Street centres its menu on Maltese ftira and opens every day for lunch and dinner. Rubino at 53 Triq l-Ifran serves lunch on weekdays and dinner from Monday to Saturday, closing on Sundays. Noni on Republic Street and Under Grain in the Rosselli hotel on Merchants Street both serve dinner Tuesday to Saturday only, and Under Grain asks for smart casual dress. Grain Street, in the same hotel, serves breakfast daily from 7:30 to 10:30am, while Is-Suq tal-Belt's food court opens daily from 11:00 to 22:00."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair the Grand Master's Palace with the Saluting Battery's 12:00 gun salute and the Lascaris War Rooms beneath it, remembering both Wirt Artna sites open Monday to Saturday only."
+        ],
+        [
+          "A slower morning",
+          "Start with breakfast at Grain Street, served daily from 7:30 to 10:30am, then book a guided tour of Casa Rocca Piccola on Republic Street."
+        ],
+        [
+          "Before booking",
+          "Noni and Under Grain serve dinner Tuesday to Saturday only, and Heritage Malta sites close on 24, 25 and 31 December, 1 January and Good Friday."
+        ]
+      ],
+      trust: "All 24 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
