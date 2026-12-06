@@ -5,6 +5,772 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Vilnius, Lithuania": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-06",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Palace of the Grand Dukes publishes only summer hours, so its December closing days come from its events calendar; the Toy Museum publishes two conflicting sets of hours; Etno Dvaras, Ertlio Namas, Bernelių Užeiga, Gaspar's, the Vilna Gaon Museum and the opera's box office did not publish hours on the pages read. Gaspar's, Senoji Trobelė, Mr. Pub, Paupio turgus and the Theatre, Music and Cinema Museum carry no dated 2026 content beyond hours or booking pages. Vilnius Cathedral (503), Gediminas Castle Tower and other National Museum pages (unreadable), the National Gallery of Art (connection refused), the Museum of Occupations and Freedom Fights and the Money Museum (403), and several bars and hotels with certificate or connection errors could not be read, so they are left out; a failed fetch is not evidence of closure. Trakai Island Castle was left out because no castle address was published on the pages read.",
+    "sourceUrls": [
+      "docs/content-research/vilnius-2026-12-06.md",
+      "docs/content-research/vilnius-2026-12-06.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Vilnius Cathedral",
+        "url": "https://www.katedra.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "official site returned HTTP 503 Service Unavailable on two attempts"
+      },
+      {
+        "name": "Gediminas Castle Tower",
+        "url": "https://www.lnm.lt/en/museums/gediminas-castle-tower/",
+        "checkedOn": "2026-12-06",
+        "reason": "National Museum of Lithuania pages returned only a page title (content not readable by automated fetch); no address or hours read"
+      },
+      {
+        "name": "National Gallery of Art",
+        "url": "https://www.ldm.lt/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "Lithuanian National Museum of Art site refused the connection (ECONNREFUSED)"
+      },
+      {
+        "name": "Museum of Occupations and Freedom Fights",
+        "url": "https://genocid.lt/muziejus/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "official site returned HTTP 403 Forbidden"
+      },
+      {
+        "name": "Money Museum of the Bank of Lithuania",
+        "url": "https://www.pinigumuziejus.lt/en",
+        "checkedOn": "2026-12-06",
+        "reason": "official site returned HTTP 403 Forbidden"
+      },
+      {
+        "name": "Trakai Island Castle",
+        "url": "https://www.trakaimuziejus.lt/en",
+        "checkedOn": "2026-12-06",
+        "reason": "official museum page gives December hours (Wed–Sun 10:00–18:00) but only the museum's contact address (Kęstučio St. 4, Trakai), not the Island Castle's address; castle pages tried returned 404"
+      },
+      {
+        "name": "Energy and Technology Museum",
+        "url": "https://www.etm.lt/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "official page shows address but no hours and no 2026 content (footer © 2025); visitor page returned 404"
+      },
+      {
+        "name": "Vilnius TV Tower",
+        "url": "https://www.televizijosbokstas.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "official site shows only a poster image; no address, hours or operating text readable"
+      },
+      {
+        "name": "Halės turgus",
+        "url": "https://www.halesturgus.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "domain shows a domain-for-sale page; no official source found"
+      },
+      {
+        "name": "St Anne's Church",
+        "url": "https://www.onosbaznycia.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "domain tried is an unrelated news site; no official church page found"
+      },
+      {
+        "name": "Vilnius University ensemble",
+        "url": "https://www.vu.lt/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "university site gives only its general address; no visitor hours, tickets or operating details read (visitor page 404)"
+      },
+      {
+        "name": "Vingis Park",
+        "url": "https://www.vilniausparkai.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "park authority lists the park but gives no address or exact location"
+      },
+      {
+        "name": "Lukiškės Prison 2.0",
+        "url": "https://www.lukiskiukalejimas.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "address published (Lukiškių skg. 6) but no tour times, dated content or other operating evidence"
+      },
+      {
+        "name": "Lithuanian Railway Museum",
+        "url": "https://www.ltgmuziejus.lt/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "hours published but no street address on the page read; images dated 2025"
+      },
+      {
+        "name": "Džiaugsmas",
+        "url": "https://dziaugsmas.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "official site refused the connection (ECONNREFUSED)"
+      },
+      {
+        "name": "Sweet Root",
+        "url": "https://www.sweetroot.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "domain now hosts an unrelated blog; no official restaurant page found"
+      },
+      {
+        "name": "Šturmų švyturys",
+        "url": "https://www.sturmusvyturys.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "certificate error (hostname does not match certificate)"
+      },
+      {
+        "name": "Hotel Pacai",
+        "url": "https://www.pacai.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "official site refused the connection (ECONNREFUSED)"
+      },
+      {
+        "name": "Telegrafas (Kempinski Hotel Cathedral Square)",
+        "url": "https://www.kempinski.com/en/kempinski-hotel-cathedral-square",
+        "checkedOn": "2026-12-06",
+        "reason": "Kempinski pages fetched contained no Vilnius venue details; telegrafas.lt refused the connection"
+      },
+      {
+        "name": "Stikliai Hotel",
+        "url": "https://www.stikliaihotel.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "certificate error (unable to verify the first certificate)"
+      },
+      {
+        "name": "Astorija Bar (Radisson Collection Astorija)",
+        "url": "https://www.radissonhotels.com/en-us/hotels/radisson-collection-vilnius-astorija/dining/astorija-bar",
+        "checkedOn": "2026-12-06",
+        "reason": "official hotel site returned HTTP 403 Forbidden"
+      },
+      {
+        "name": "Alchemikas",
+        "url": "https://www.alchemikas.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "SSL error (WRONG_VERSION_NUMBER)"
+      },
+      {
+        "name": "Nick & Nora",
+        "url": "https://www.nicknora.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "domain does not resolve (ENOTFOUND); no official site found"
+      },
+      {
+        "name": "Nomads",
+        "url": "https://nomads.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "domain tried belongs to an unrelated web agency; no official bar site found"
+      },
+      {
+        "name": "Apoteka",
+        "url": "https://apoteka.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "certificate error (hostname does not match certificate)"
+      },
+      {
+        "name": "Artefaktai",
+        "url": "https://www.artefaktai.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "official page shows only the name and logos; no address, hours or operating evidence"
+      },
+      {
+        "name": "Shakespeare Hotel",
+        "url": "https://www.shakespeare.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "no bar or restaurant hours and no 2026 content (footer 2024)"
+      },
+      {
+        "name": "Narutis Hotel",
+        "url": "https://www.narutis.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "page truncated; no address, venue hours or dated content read"
+      },
+      {
+        "name": "Amberton Hotels",
+        "url": "https://www.amberton.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "SSL handshake failure"
+      },
+      {
+        "name": "Stebuklai",
+        "url": "https://www.stebuklai.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "domain redirects to a domain-registry sale page; no official site found"
+      },
+      {
+        "name": "Boulangerie",
+        "url": "https://www.boulangerie.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "certificate has expired"
+      },
+      {
+        "name": "Mano Guru",
+        "url": "https://www.manoguru.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "address published (Vilniaus g. 20) but no hours and no current content (footer © 2023)"
+      },
+      {
+        "name": "Holy Donut (Vokiečių g. 9)",
+        "url": "https://www.holydonut.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "official site served a compressed PDF that could not be read"
+      },
+      {
+        "name": "Caffeine",
+        "url": "https://www.caffeine.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "official page lists only highway rest-stop cafés; no Vilnius addresses readable"
+      },
+      {
+        "name": "Užupio kavinė",
+        "url": "https://www.uzupiokavine.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "hours published but no address and no dated content"
+      },
+      {
+        "name": "Crooked Nose & Coffee Stories",
+        "url": "https://www.crookednose.lt/",
+        "checkedOn": "2026-12-06",
+        "reason": "domain does not resolve (ENOTFOUND); no official site found"
+      },
+      {
+        "name": "A neighborhood walk in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Vilnius waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Lithuania",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in Vilnius and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Vilnius cafe or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Lithuania",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in Vilnius and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Lithuania near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Vilnius",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Palace of the Grand Dukes of Lithuania": {
+        "url": "https://www.valdovurumai.lt/en/visit",
+        "sourceType": "official public operator (National Museum – Palace of the Grand Dukes of Lithuania)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Events calendar for December 2026 and current exhibition \"Photographs by Antanas Sutkus. VALDAS ADAMKUS – 100\" (28 October 2026 to 14 March 2027); non-working days in 2026 include \"December 24–26\", and the calendar marks 7, 14, 21 and 28 December (Mondays) as \"The museum is not working\"."
+      },
+      "MO Museum": {
+        "url": "https://www.mo.lt/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current exhibitions \"How to Feel Real. Art, Technology and Us\" (10 October 2026 to 29 August 2027) and \"Shared Languages\" (27 November 2026 to 29 March 2027); full-price ticket €11, family ticket €22."
+      },
+      "Contemporary Art Centre": {
+        "url": "https://www.cac.lt/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current exhibitions \"Lina Lapelytė. Gatherings\" (9 October 2026 to 10 January 2027) and \"Agnieszka Polska. Horror Desire Fantasy\" (23 October 2026 to 10 January 2027)."
+      },
+      "Lithuanian National Opera and Ballet Theatre": {
+        "url": "https://www.opera.lt/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "December 2026 programme lists Paquita (11–18 December), Christmas Prelude (19 and 27 December), La bohème (22 December) and La traviata (30 and 31 December, 18:30)."
+      },
+      "Toy Museum": {
+        "url": "https://www.zaislumuziejus.lt/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "News items dated 13 November 2026 and 21 October 2026; \"Per valstybines šventes muziejus nedirba\" (closed on public holidays)."
+      },
+      "Gate of Dawn": {
+        "url": "https://www.ausrosvartai.lt/",
+        "sourceType": "operator's own site (Gate of Dawn parish)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current Mass timetable (Mon–Sat 9:00 and 10:00 at the chapel; Sunday 9:30 Lithuanian) and 2026 pages and footer."
+      },
+      "Bernardine Garden": {
+        "url": "https://www.vilniausparkai.lt/parkai/bernardinu-sodas/",
+        "sourceType": "official public operator (Vilniaus miesto parkai, city park authority)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "City park authority page with 2026 content; news item dated 13 November 2026 says \"Miesto parkai atviri lankytojams ištisus metus\" (city parks are open all year)."
+      },
+      "VU Botanical Garden (Kairėnai)": {
+        "url": "https://www.botanikos-sodas.vu.lt/",
+        "sourceType": "official public operator (Vilnius University)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Dated 2026 events: student floristry exhibition \"Dūzgiam Kalėdas sode!'2026\" (27 November to 10 December), Christmas wreath workshop on 13 December and Great Greenhouse day on 19 December."
+      },
+      "Vilnius Puppet Theatre Lėlė": {
+        "url": "https://www.teatraslele.lt/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Shadow performance \"Snow Queen\" at 12:00 on 12, 13, 19, 20, 27 and 30 December 2026 and 2 January 2027."
+      },
+      "Paupio turgus": {
+        "url": "https://www.paupioturgus.lt/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Weekly hours notice on the current site (footer \"© 2026 UAB „Darnu Group“\"); news items are from 2022."
+      },
+      "Vilna Gaon Museum of Jewish History": {
+        "url": "https://www.jmuseum.lt/en/",
+        "sourceType": "official public operator (state museum)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage announces a new exhibition on the Great Synagogue of Vilna and a Chanukah candle-lighting ceremony on 4 December (year not stated)."
+      },
+      "Lithuanian Theatre, Music and Cinema Museum": {
+        "url": "https://www.ltmkm.lt/en/",
+        "sourceType": "official public operator (state museum)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current hours notice: \"The museum is closed on Mondays, Tuesdays, and on public holidays.\" Its listed exhibition ended on 18 October 2026."
+      },
+      "Amandus": {
+        "url": "https://www.amandus.lt/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Live TableIn reservation widget for dinner; footer \"© 2026\"; sister one-table room EPOTHECA at Užupio g. 20."
+      },
+      "Nineteen18": {
+        "url": "https://nineteen18.lt/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Online SevenRooms booking: \"Reservations open every day at 10am for the next two months\"; tasting menu €115; no-show charge €50 per guest; cancel at least 2 days ahead."
+      },
+      "Lokys": {
+        "url": "https://www.lokys.lt/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Online table reservations and a \"NAUJIEJI METAI 2027\" (New Year 2027) event page; footer \"© 2026\"."
+      },
+      "Etno Dvaras (Pilies g. 16)": {
+        "url": "https://www.etnodvaras.lt/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Branch list with phone +370 656 13688; menu link to a \"kaledos-2026\" Christmas menu and a daily-lunch image uploaded 2026/09."
+      },
+      "Ertlio Namas": {
+        "url": "https://ertlionamas.lt/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Online reservation page; header shows the Michelin Guide 2026 Restaurant Selection logo; footer \"© 2026 Ertlio namas\"."
+      },
+      "Bernelių Užeiga (Pilies g. 10)": {
+        "url": "https://www.berneliuuzeiga.lt/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Pilies g. branch menu PDF uploaded April 2026, children's menu March 2026; footer \"Copyright © 2026\"."
+      },
+      "Gaspar's": {
+        "url": "https://www.gaspars.lt/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"Book a table\" link to a live Zenchef booking page; no dated 2026 content (latest dated items are 2025 award links)."
+      },
+      "Senoji Trobelė": {
+        "url": "https://www.senojitrobele.lt/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Online booking form and phone bookings; \"Rezervacijos tai pačiai dienai priimamos tik telefonu\" (same-day bookings by phone only). No dated 2026 content."
+      },
+      "Juoda Raudona": {
+        "url": "https://juodaraudona.lt/baras",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Bar page describing signature cocktails (\"autoriškų kokteilių\") and Friday karaoke after 23:00; footer \"© 2026 Juoda Raudona\"."
+      },
+      "Mr. Pub": {
+        "url": "https://www.mrpub.lt/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hours notice and \"wide selection of cocktails\"; kitchen \"open until 02:30\". Footer ©2025, no 2026-dated content."
+      },
+      "Taste Map Coffee Roasters": {
+        "url": "https://www.tastemap.lt/kavines",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Café list with hours; current holiday notices (order by 18 December for pre-holiday delivery; gift wrapping until 15 January); 2026 World Barista Championship mention."
+      },
+      "Huracan Coffee (Vokiečių g. 15)": {
+        "url": "https://huracan.lt/kavines/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Café list with hours; site news dated 30 January 2026 on Global Coffee Awards Europe."
+      },
+      "Huracan Coffee (Totorių g. 1)": {
+        "url": "https://huracan.lt/kavines/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Café list with hours; site news dated 30 January 2026."
+      },
+      "Pinavija Bakery & Tea Room": {
+        "url": "https://pinavija.lt/kontaktai/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current contacts page with branch hours; footer \"Copyright © 2026\"."
+      },
+      "Druska Miltai Vanduo (Sapiegų rūmai)": {
+        "url": "https://druskamiltaivanduo.lt/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Bread is baked each morning for all five venues; Christmas shop banner taking orders; footer \"© 2026\"."
+      },
+      "Druska Miltai Vanduo (Jasinskio 2)": {
+        "url": "https://druskamiltaivanduo.lt/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed venue with hours; Christmas shop banner; footer \"© 2026\"."
+      },
+      "MO Bistro": {
+        "url": "https://druskamiltaivanduo.lt/",
+        "sourceType": "operator's own site (Druska Miltai Vanduo)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed among the operator's current venues with hours; footer \"© 2026\"."
+      }
+    }
+  },
   "Montego Bay, Jamaica": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-06",

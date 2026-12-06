@@ -18510,4 +18510,114 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 19 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Vilnius, Lithuania: source review of 2026-12-06 (docs/content-research/vilnius-2026-12-06.md).
+  {
+    const cityKey = "Vilnius, Lithuania";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Palace of the Grand Dukes of Lithuania","MO Museum","Gate of Dawn","Contemporary Art Centre"],
+      bestFirstTimers: ["Palace of the Grand Dukes of Lithuania","Gate of Dawn","Bernardine Garden","Lokys"],
+      bestRestaurants: ["Nineteen18","Ertlio Namas","Amandus","Lokys"],
+      bestBudget: ["Bernardine Garden","Gate of Dawn","Paupio turgus","Druska Miltai Vanduo (Jasinskio 2)"],
+      bestLuxury: ["Nineteen18","Amandus","Ertlio Namas","Lithuanian National Opera and Ballet Theatre"],
+      bestCouples: ["Amandus","Lithuanian National Opera and Ballet Theatre","Bernardine Garden","Gaspar's"],
+      bestKids: ["Toy Museum","Vilnius Puppet Theatre Lėlė","VU Botanical Garden (Kairėnai)","Paupio turgus"],
+      bestSolo: ["MO Museum","Contemporary Art Centre","Taste Map Coffee Roasters","Lithuanian Theatre, Music and Cinema Museum"],
+      bestUnique: ["Vilna Gaon Museum of Jewish History","Lithuanian Theatre, Music and Cinema Museum","VU Botanical Garden (Kairėnai)","Senoji Trobelė"],
+      bestBreakfast: ["Druska Miltai Vanduo (Sapiegų rūmai)","Pinavija Bakery & Tea Room","Huracan Coffee (Vokiečių g. 15)"],
+      bestLunch: ["MO Bistro","Paupio turgus","Bernelių Užeiga (Pilies g. 10)","Etno Dvaras (Pilies g. 16)"],
+      bestDinner: ["Lokys","Senoji Trobelė","Gaspar's","Etno Dvaras (Pilies g. 16)"],
+      bestCocktails: ["Juoda Raudona","Mr. Pub"],
+      bestBakeries: ["Pinavija Bakery & Tea Room","Druska Miltai Vanduo (Sapiegų rūmai)","Druska Miltai Vanduo (Jasinskio 2)"],
+      bestCoffee: ["Taste Map Coffee Roasters","Huracan Coffee (Vokiečių g. 15)","Huracan Coffee (Totorių g. 1)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Palace of the Grand Dukes of Lithuania": "Palace of the Grand Dukes of Lithuania Katedros a. 4 Vilnius",
+      "MO Museum": "MO Museum Pylimo g. 17 Vilnius",
+      "Gate of Dawn": "Gate of Dawn Aušros vartų g. 14 Vilnius",
+      "Contemporary Art Centre": "Contemporary Art Centre Vokiečių g. 2 Vilnius",
+      "Bernardine Garden": "Bernardine Garden Maironio g. Vilnius",
+      "Lokys": "Lokys Stiklių g. 8 Vilnius",
+      "Nineteen18": "Nineteen18 Dominikonų g. 11 Vilnius",
+      "Ertlio Namas": "Ertlio Namas Šv. Jono g. 7 Vilnius",
+      "Amandus": "Amandus Užupio g. 22 Vilnius",
+      "Paupio turgus": "Paupio turgus Aukštaičių g. 7 Vilnius",
+      "Druska Miltai Vanduo (Jasinskio 2)": "Druska Miltai Vanduo Jasinskio g. 2 Vilnius",
+      "Lithuanian National Opera and Ballet Theatre": "Lithuanian National Opera and Ballet Theatre A. Vienuolio g. 1 Vilnius",
+      "Gaspar's": "Gaspar's Pylimo g. 23 Vilnius",
+      "Toy Museum": "Toy Museum Šiltadaržio g. 2 Vilnius",
+      "Vilnius Puppet Theatre Lėlė": "Vilnius Puppet Theatre Lėlė Arklių g. 5 Vilnius",
+      "VU Botanical Garden (Kairėnai)": "VU Botanical Garden Kairėnų g. 43 Vilnius",
+      "Taste Map Coffee Roasters": "Taste Map Coffee Roasters M. K. Čiurlionio g. 8 Vilnius",
+      "Lithuanian Theatre, Music and Cinema Museum": "Lithuanian Theatre, Music and Cinema Museum Vilniaus g. 41 Vilnius",
+      "Vilna Gaon Museum of Jewish History": "Vilna Gaon Museum of Jewish History Naugarduko g. 10 Vilnius",
+      "Senoji Trobelė": "Senoji Trobelė Naugarduko g. 36 Vilnius",
+      "Druska Miltai Vanduo (Sapiegų rūmai)": "Druska Miltai Vanduo L. Sapiegos g. 13 Vilnius",
+      "Pinavija Bakery & Tea Room": "Pinavija Bakery & Tea Room Vilniaus g. 21 Vilnius",
+      "Huracan Coffee (Vokiečių g. 15)": "Huracan Coffee Vokiečių g. 15 Vilnius",
+      "MO Bistro": "MO Bistro Pylimo g. 17 Vilnius",
+      "Bernelių Užeiga (Pilies g. 10)": "Bernelių Užeiga Pilies g. 10 Vilnius",
+      "Etno Dvaras (Pilies g. 16)": "Etno Dvaras Pilies g. 16 Vilnius",
+      "Juoda Raudona": "Juoda Raudona A. Vienuolio g. 4 Vilnius",
+      "Mr. Pub": "Mr. Pub Gedimino pr. 2A Vilnius",
+      "Huracan Coffee (Totorių g. 1)": "Huracan Coffee Totorių g. 1 Vilnius"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Vilnius" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Palaces, chapels, art museums and parks, with breakfast cafés, bakeries, Lithuanian dinners and bars checked against their own websites.";
+    cityGuide.highlights = ["Palace of the Grand Dukes of Lithuania","MO Museum","Gate of Dawn","Contemporary Art Centre"];
+    cityGuide.tip = "Plan around closing days: the Palace of the Grand Dukes of Lithuania is closed on Mondays in December and from 24 to 26 December 2026, the MO Museum closes on Tuesdays, and Amandus and Nineteen18 serve dinner only Wednesday to Saturday.";
+    data.destinationFacts[cityKey] = "Plan around closing days: the Palace of the Grand Dukes of Lithuania is closed on Mondays in December and from 24 to 26 December 2026, the MO Museum closes on Tuesdays, and Amandus and Nineteen18 serve dinner only Wednesday to Saturday.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Palaces, chapels, art museums and parks, with breakfast cafés, bakeries, Lithuanian dinners and bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays",
+        "copy": "The Palace of the Grand Dukes of Lithuania is closed on Mondays in December and from 24 to 26 December 2026, and the MO Museum closes on Tuesdays. The Lithuanian Theatre, Music and Cinema Museum closes on Mondays, Tuesdays and public holidays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book Nineteen18 early",
+        "copy": "Nineteen18 opens online reservations at 10am each day for the next two months, asks for card confirmation and may charge €50 per guest for a no-show. The MO Museum's full-price ticket is €11, and the Palace of the Grand Dukes sells its €13 adult ticket at the museum box office."
+      },
+      {
+        "label": "Same-day tables",
+        "value": "Phone ahead",
+        "copy": "Senoji Trobelė accepts same-day reservations by phone only. Lokys takes online table bookings and opens daily from 12:00 to 24:00."
+      },
+      {
+        "label": "Access and groups",
+        "value": "Check before you go",
+        "copy": "Ertlio Namas has a small step at the main entrance and three in the corridor, with a ramp on request and no fully accessible restroom. Nineteen18 asks parties of more than six to contact it by email."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Check closing days first, because several museums close on a Monday or Tuesday and the tasting-menu restaurants serve only Wednesday to Saturday.",
+      intro: [
+        "Vilnius rewards you for planning around a few fixed closing days. The Palace of the Grand Dukes of Lithuania at Katedros a. 4 is closed on Mondays in December and from 24 to 26 December 2026, and its exhibition \"Photographs by Antanas Sutkus. VALDAS ADAMKUS – 100\" runs until 14 March 2027. A short walk south through the Old Town, the Gate of Dawn chapel at Aušros vartų g. 14 lists opening from 7.00 to 19.00, with Masses every morning in Lithuanian and Polish. The Bernardine Garden is open daily from 07:00 to 22:00 between November and March.",
+        "For modern art, the MO Museum at Pylimo g. 17 opens every day from 10:00 to 20:00 except Tuesdays, with full-price tickets at €11. Its current shows are \"How to Feel Real. Art, Technology and Us\", until 29 August 2027, and \"Shared Languages\", until 29 March 2027. The Contemporary Art Centre at Vokiečių g. 2 opens Tuesday to Sunday from 11:00 to 20:00 and shows Lina Lapelytė and Agnieszka Polska until 10 January 2027. The Lithuanian Theatre, Music and Cinema Museum at Vilniaus g. 41 closes on Mondays, Tuesdays and public holidays.",
+        "Dinner bookings matter most at the small tasting rooms. Nineteen18 at Dominikonų g. 11 serves a €115 tasting menu Wednesday to Saturday, opens reservations at 10am each day for the next two months and may charge €50 per guest for a no-show. Amandus in Užupis also starts service at 19:00 from Wednesday to Saturday, and Ertlio Namas at Šv. Jono g. 7 shows the Michelin Guide 2026 selection on its site. For Lithuanian dishes with less ceremony, Lokys at Stiklių g. 8 opens daily from 12:00 to 24:00, and Senoji Trobelė at Naugarduko g. 36 takes same-day bookings by phone only.",
+        "Mornings are easy to fill. Pinavija Bakery & Tea Room at Vilniaus g. 21 opens daily from 8:30, Huracan Coffee at Vokiečių g. 15 from 7:00, and Druska Miltai Vanduo bakes bread each morning for its venues, including the café at L. Sapiegos g. 13. With children, the Vilnius Puppet Theatre Lėlė at Arklių g. 5 plays its shadow version of Snow Queen at 12:00 on set dates until 2 January 2027, and the Toy Museum at Šiltadaržio g. 2 closes on public holidays. The Lithuanian National Opera and Ballet Theatre stages La traviata on 30 and 31 December 2026."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with the Palace of the Grand Dukes of Lithuania, which is closed on Mondays in December 2026, then walk to the Gate of Dawn chapel, open from 7.00 to 19.00."
+        ],
+        [
+          "A slower morning",
+          "Pinavija Bakery & Tea Room on Vilniaus g. opens daily at 8:30, and Huracan Coffee on Vokiečių g. opens daily at 7:00."
+        ],
+        [
+          "Before booking",
+          "Nineteen18 opens reservations at 10am each day for the next two months and may charge €50 per guest for a no-show, while Amandus serves only Wednesday to Saturday from 19:00."
+        ]
+      ],
+      trust: "All 29 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
