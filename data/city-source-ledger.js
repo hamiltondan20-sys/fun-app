@@ -5,6 +5,777 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Tbilisi, Georgia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-06",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Many independent restaurants, cafés, bakeries and bars could not be confirmed because their sites failed (certificate errors at Barbarestan and Lolita, a maintenance page at Keto and Kote, connection or DNS failures at Coffee LAB, Machakhela, PAUL and others) or carried no current content, so dining leans on hotel venues whose operator pages publish hours. The Georgian National Museum's site showed no address or current exhibitions and only an apparently old hours page; Rustaveli Theatre's site showed spam; several hotel sites (Biltmore, Radisson, Hyatt, Hilton, Telegraph) refused automated reading. Hours were not published for Marjanishvili Theatre, Gabriadze Theatre or Tbilisi Zoo; Chinari lists only 'open for dinner'; Gabriadze Theatre's dates carry no year; the Zurab Tsereteli Museum of Modern Art's exhibition dates may be posting dates; Wyndham Grand's Lobby Lounge hours conflict with an 'around-the-clock' line. Entrée's 08:00-22:00 hours are stated for all branches, not per branch.",
+    "sourceUrls": [
+      "docs/content-research/tbilisi-2026-12-06.md",
+      "docs/content-research/tbilisi-2026-12-06.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "A neighborhood walk in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Tbilisi waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Georgia",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in Tbilisi and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Tbilisi cafe or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Georgia",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in Tbilisi and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Georgia near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Georgian National Museum (Simon Janashia Museum and branches)",
+        "url": "https://museum.ge/index.php?m=318",
+        "checkedOn": "2026-12-06",
+        "reason": "museum.ge readable but shows no address and no current exhibitions; its working-hours page (Tuesday-Sunday 10:00-18:00) appears dated (calendar June 2020, newest news 2017) and the pages carry unrelated third-party spam links"
+      },
+      {
+        "name": "Dimitri Shevardnadze National Gallery",
+        "url": "https://art.gov.ge/en/events/category/exhibitions/",
+        "checkedOn": "2026-12-06",
+        "reason": "art.gov.ge page does not clearly name its operator, shows an unrelated New York address in its header, and lists no exhibition after 22 November 2026"
+      },
+      {
+        "name": "Barbarestan",
+        "url": "https://barbarestan.ge/",
+        "checkedOn": "2026-12-06",
+        "reason": "certificate error (hostname not in certificate); not bypassed"
+      },
+      {
+        "name": "Lolita (Tbilisi)",
+        "url": "https://www.lolita.ge/",
+        "checkedOn": "2026-12-06",
+        "reason": "certificate error (hostname not in certificate); not bypassed"
+      },
+      {
+        "name": "Keto and Kote (restaurant)",
+        "url": "https://www.ketoandkote.ge/",
+        "checkedOn": "2026-12-06",
+        "reason": "official site shows 'temporarily unavailable' maintenance page; nothing readable"
+      },
+      {
+        "name": "Rustaveli National Theatre",
+        "url": "https://www.rustavelitheatre.ge/",
+        "checkedOn": "2026-12-06",
+        "reason": "site returned gambling-keyword spam with no theatre information"
+      },
+      {
+        "name": "Fabrika Tbilisi",
+        "url": "https://fabrikatbilisi.com/events",
+        "checkedOn": "2026-12-06",
+        "reason": "address published (8 Ninoshvili Str.) but no hours and latest dated events are from 2025; no current operating evidence"
+      },
+      {
+        "name": "Stamba Hotel / Café Stamba",
+        "url": "https://stambahotel.com/eat",
+        "checkedOn": "2026-12-06",
+        "reason": "address published (14 Kostava Str.) but no venue hours, menus or dated content (footer 2025)"
+      },
+      {
+        "name": "Rooms Hotel Tbilisi (The Kitchen, Lounge Bar, Garden Bar)",
+        "url": "https://www.roomshotels.com/locations/tbilisi",
+        "checkedOn": "2026-12-06",
+        "reason": "no street address on the pages read; contact page returned 404"
+      },
+      {
+        "name": "Funicular Restaurant Complex (Restaurant Funicular, Café Funicular)",
+        "url": "https://funicular.ge/",
+        "checkedOn": "2026-12-06",
+        "reason": "location published (Mtatsminda Plateau) but no hours and newest news item is from 2019"
+      },
+      {
+        "name": "Puri Guliani",
+        "url": "https://puriguliani.ge/?page=feedback",
+        "checkedOn": "2026-12-06",
+        "reason": "addresses published (Saarbrucken Square; 37 Abashidze Street) but no hours and newest stories date from 2024"
+      },
+      {
+        "name": "Bazari Orbeliani",
+        "url": "https://bazari.ge/",
+        "checkedOn": "2026-12-06",
+        "reason": "address published (V. Vekua Street 3a) but no hours and no 2026 content"
+      },
+      {
+        "name": "8000 Vintages (Tbilisi wine bars)",
+        "url": "https://8000vintages.ge/shop-bars/",
+        "checkedOn": "2026-12-06",
+        "reason": "branch addresses published but no hours, menus or dated content beyond a copyright line"
+      },
+      {
+        "name": "Writers' House of Georgia / Café Littera",
+        "url": "https://writershouse.ge/",
+        "checkedOn": "2026-12-06",
+        "reason": "address published (13 Ivane Machabeli St) but no hours, no café listing and no dated 2026 text; cafelitera.ge did not resolve"
+      },
+      {
+        "name": "Gabriadze Café",
+        "url": "https://www.gabriadze.com/cafe",
+        "checkedOn": "2026-12-06",
+        "reason": "address published (13 Ioane Shavteli St) but café page shows no hours, menu items or dated content"
+      },
+      {
+        "name": "Tbilisi State Conservatoire",
+        "url": "https://tsc.edu.ge/tscevent/",
+        "checkedOn": "2026-12-06",
+        "reason": "address published (Griboedov St. 8-10) but events calendar shows 'no results found'"
+      },
+      {
+        "name": "Sukhishvili Georgian National Ballet",
+        "url": "https://sukhishvili.net/",
+        "checkedOn": "2026-12-06",
+        "reason": "no Tbilisi performance listed; tour schedule starts January 2027 abroad"
+      },
+      {
+        "name": "National Botanical Garden of Georgia",
+        "url": "https://nbgg.ge/",
+        "checkedOn": "2026-12-06",
+        "reason": "official site is an 'under construction' placeholder"
+      },
+      {
+        "name": "Bassiani",
+        "url": "https://bassiani.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "official homepage shows only the site name; no address or events readable"
+      },
+      {
+        "name": "Iota Hotel Tbilisi",
+        "url": "https://iotahotels.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "official site shows only an intro page; no address or venues"
+      },
+      {
+        "name": "East Point",
+        "url": "https://eastpoint.ge/",
+        "checkedOn": "2026-12-06",
+        "reason": "shopping mall outside the centre (address and 10:00-22:00 hours published); not used as it is not a market or food hall"
+      },
+      {
+        "name": "Money Museum (National Bank of Georgia)",
+        "url": "https://moneymuseum.nbg.gov.ge/info-visitors?lng=eng",
+        "checkedOn": "2026-12-06",
+        "reason": "page gives a Kvareli address, outside Tbilisi; site marked 'working in test mode'"
+      },
+      {
+        "name": "Pheasant's Tears",
+        "url": "https://pheasantstears.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "official site lists only its Sighnaghi restaurant, outside Tbilisi"
+      },
+      {
+        "name": "Tbilisi Transport Company cable cars (Rike-Narikala)",
+        "url": "https://ttc.com.ge/ka/fares",
+        "checkedOn": "2026-12-06",
+        "reason": "operator pages read contain no cable-car stations, hours or fares"
+      },
+      {
+        "name": "Coffee LAB",
+        "url": "https://www.coffeelab.ge/",
+        "checkedOn": "2026-12-06",
+        "reason": "SSL error (wrong version number); not bypassed"
+      },
+      {
+        "name": "Machakhela",
+        "url": "https://machakhela.ge/",
+        "checkedOn": "2026-12-06",
+        "reason": "connection refused"
+      },
+      {
+        "name": "PAUL (Tbilisi)",
+        "url": "https://paul.ge/",
+        "checkedOn": "2026-12-06",
+        "reason": "connection refused"
+      },
+      {
+        "name": "Wine Factory N1",
+        "url": "https://winefactory.ge/",
+        "checkedOn": "2026-12-06",
+        "reason": "domain did not resolve"
+      },
+      {
+        "name": "Shavi Coffee Roasters",
+        "url": "https://shavicoffee.ge/",
+        "checkedOn": "2026-12-06",
+        "reason": "guessed domain did not resolve; no official site found"
+      },
+      {
+        "name": "Chernyi Cooperative Coffee Roasters",
+        "url": "https://chernyi.ge/",
+        "checkedOn": "2026-12-06",
+        "reason": "guessed domain did not resolve; no official site found"
+      },
+      {
+        "name": "Organique Josper Bar",
+        "url": "https://www.organique.ge/",
+        "checkedOn": "2026-12-06",
+        "reason": "domain did not resolve"
+      },
+      {
+        "name": "Purpur",
+        "url": "https://purpur.ge/",
+        "checkedOn": "2026-12-06",
+        "reason": "domain did not resolve"
+      },
+      {
+        "name": "Chreli Abano",
+        "url": "https://chreliabano.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "domain did not resolve"
+      },
+      {
+        "name": "Tbilisi Circus",
+        "url": "https://www.circus.ge/",
+        "checkedOn": "2026-12-06",
+        "reason": "domain did not resolve"
+      },
+      {
+        "name": "Galleria Tbilisi",
+        "url": "https://galleriatbilisi.ge/",
+        "checkedOn": "2026-12-06",
+        "reason": "domain did not resolve"
+      },
+      {
+        "name": "Shavi Lomi",
+        "checkedOn": "2026-12-06",
+        "reason": "no official website found; only review and delivery sites, which are not evidence"
+      },
+      {
+        "name": "The Biltmore Hotel Tbilisi",
+        "url": "https://www.millenniumhotels.com/en/tbilisi/the-biltmore-hotel-tbilisi/",
+        "checkedOn": "2026-12-06",
+        "reason": "HTTP 403 (refuses automated reading); not bypassed"
+      },
+      {
+        "name": "Radisson Blu Iveria Hotel / Radisson Blu Central Park Towers",
+        "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-tbilisi/dining",
+        "checkedOn": "2026-12-06",
+        "reason": "HTTP 403 (refuses automated reading); not bypassed"
+      },
+      {
+        "name": "Hyatt Regency Tbilisi",
+        "url": "https://www.hyatt.com/hyatt-regency/en-US/tbshr-hyatt-regency-tbilisi/dining",
+        "checkedOn": "2026-12-06",
+        "reason": "HTTP 403 (refuses automated reading); not bypassed"
+      },
+      {
+        "name": "Hilton Garden Inn Tbilisi Riverview",
+        "url": "https://www.hilton.com/en/hotels/tbsrigi-hilton-garden-inn-tbilisi-riverview/dining/",
+        "checkedOn": "2026-12-06",
+        "reason": "HTTP 403 (refuses automated reading); not bypassed"
+      },
+      {
+        "name": "The Telegraph Hoteli Georgia",
+        "url": "https://www.lhw.com/hotel/The-Telegraph-Hoteli-Georgia-Tbilisi-Georgia/services-amenities/dining",
+        "checkedOn": "2026-12-06",
+        "reason": "HTTP 403 on lhw.com (booking-type page; no own site checked); not bypassed"
+      }
+    ],
+    "placeSources": {
+      "State Silk Museum": {
+        "url": "https://silkmuseum.ge/en/visit",
+        "sourceType": "museum's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "What's-on page lists the exhibition \"Visual Ecology of a Faded Future\", 29.11.26 - 28.02.27, and an \"Online Collection\" news item dated 14.11.26. Standard ticket 12 GEL; free admission for everyone on the first Wednesday of each month; guide service 40 GEL with advance booking."
+      },
+      "Zurab Tsereteli Museum of Modern Art": {
+        "url": "https://tbilisimoma.ge/",
+        "sourceType": "museum's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage lists exhibitions dated 14.11.2026 (\"Red Carpet\"), 28.11.2026 (\"SILK ROAD - IMPRINTS IN MOTION\") and 08.12.2026 (\"FASHION FRAMES\"); the page does not say whether these are run or posting dates."
+      },
+      "National Parliamentary Library of Georgia": {
+        "url": "https://www.nplg.gov.ge/",
+        "sourceType": "official public body (National Parliamentary Library of Georgia)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage news dated 30.11.2026 and 11.11.2026 and an exhibition dated 02.11.2026 on Iakob Gogebashvili's \"Deda Ena\"."
+      },
+      "Tbilisi Zakaria Paliashvili Opera and Ballet State Theatre": {
+        "url": "https://www.opera.ge/",
+        "sourceType": "theatre's own site (state theatre)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage lists December 2026 performances of Keto and Kote (5-13 December) and Boheme (25, 26, 27, 29, 30 December), each with a ticket link."
+      },
+      "Marjanishvili Theatre": {
+        "url": "https://marjanishvili.com/",
+        "sourceType": "theatre's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage headline announces the premiere \"Life in a Wardrobe\" on 2, 3 and 10 December; box office phone +995 32 2955966."
+      },
+      "Gabriadze Theatre": {
+        "url": "https://www.gabriadze.com/",
+        "sourceType": "theatre's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage lists upcoming performance dates \"December 9, 10, 18, 19, 25, 27, 29, 30\" with Tickets buttons; no year is printed."
+      },
+      "Experimentorium Science Museum": {
+        "url": "https://experimentorium.ge/visit.html",
+        "sourceType": "museum's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Visit page: standard visit 35 GEL including guide, physics excursion and science show; family ticket 120 GEL; advance booking required for all visits; footer \"© 2026 Experimentorium Science Museum\"; winter programmes listed."
+      },
+      "Tbilisi Zoo": {
+        "url": "https://zoo.ge/",
+        "sourceType": "zoo's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage publishes ticket prices (under 3 free, ages 3-12 2 GEL, over 12 4 GEL; exotarium extra) and says tickets can be bought on site or online; footer \"2026 Tbilisi Zoo\"."
+      },
+      "Mtatsminda Park": {
+        "url": "https://park.ge/",
+        "sourceType": "park's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage notice: \"You can now top up your Mtatsminda Park card online\"; footer \"Copyright © 2026 Mtatsminda Park\"."
+      },
+      "Prospero's Books & Coffeehouse": {
+        "url": "https://prosperosbookshop.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "News items dated 2026-02-01, 2026-05-21 and 2026-10-15; coffeehouse described as in a courtyard off Rustaveli Avenue."
+      },
+      "Entrée (Amaghleba Street)": {
+        "url": "https://www.entree.ge/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current branch list of 17 Tbilisi locations with an hours notice \"We're open 08:00 - 22:00\"; no dated 2026 text."
+      },
+      "Gulama Restaurant (Paragraph Freedom Square)": {
+        "url": "https://www.marriott.com/en-us/hotels/tbslc-paragraph-freedom-square-a-luxury-collection-hotel-tbilisi/dining",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Dining page lists hours, \"Dress Code: Smart Casual\" and online booking via SevenRooms; footer \"© 1996 – 2026 Marriott International\"."
+      },
+      "Ostigan Grill Restaurant (Paragraph Freedom Square)": {
+        "url": "https://www.marriott.com/en-us/hotels/tbslc-paragraph-freedom-square-a-luxury-collection-hotel-tbilisi/dining",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Dining page lists hours, \"Dress Code: Smart Casual\", booking via SevenRooms or +995 0322-44 88 88."
+      },
+      "Chinari Bar & Lounge (Paragraph Freedom Square)": {
+        "url": "https://www.marriott.com/en-us/hotels/tbslc-paragraph-freedom-square-a-luxury-collection-hotel-tbilisi/dining",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Dining page: \"Open for Dinner\", \"Dress Code: Smart Casual\", booking via SevenRooms."
+      },
+      "Talan Lobby Lounge (Paragraph Freedom Square)": {
+        "url": "https://www.marriott.com/en-us/hotels/tbslc-paragraph-freedom-square-a-luxury-collection-hotel-tbilisi/dining",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Dining page lists hours and \"Dress Code: Casual\"; no booking link."
+      },
+      "ATI Rooftop Restaurant (Sheraton Grand Tbilisi Metechi Palace)": {
+        "url": "https://www.marriott.com/en-us/hotels/tbssi-sheraton-grand-tbilisi-metechi-palace/dining",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Dining page lists hours, smart casual dress code, booking via rezto.ge or +995 577213034, and Friday Afterwork Cocktails 8-10 PM."
+      },
+      "Craft House (Sheraton Grand Tbilisi Metechi Palace)": {
+        "url": "https://www.marriott.com/en-us/hotels/tbssi-sheraton-grand-tbilisi-metechi-palace/dining",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Dining page lists Craft House (Bar-B-Q) with daily hours, casual dress, phone +995 322-772020."
+      },
+      "Feast (Sheraton Grand Tbilisi Metechi Palace)": {
+        "url": "https://www.marriott.com/en-us/hotels/tbssi-sheraton-grand-tbilisi-metechi-palace/dining",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Dining page lists Feast with daily breakfast hours; FAQ says breakfast at Feast is available for a fee."
+      },
+      "Parnas Café & Restaurant (Tbilisi Marriott Hotel)": {
+        "url": "https://www.marriott.com/en-us/hotels/tbsmc-tbilisi-marriott-hotel/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Dining page: \"Book your table today\", breakfast buffet 75 GEL (weekdays 06:30-11:00, weekends 07:00-11:00), smart casual dress code."
+      },
+      "Majestic Cigar Lounge (Tbilisi Marriott Hotel)": {
+        "url": "https://www.marriott.com/en-us/hotels/tbsmc-tbilisi-marriott-hotel/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Dining page lists hours and smart casual dress code; phone +995 32-277 92 00."
+      },
+      "Lobby Lounge (Tbilisi Marriott Hotel)": {
+        "url": "https://www.marriott.com/en-us/hotels/tbsmc-tbilisi-marriott-hotel/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Dining page lists Lobby Lounge with daily hours; no booking information."
+      },
+      "Brasserie Freedom (Courtyard Tbilisi)": {
+        "url": "https://www.marriott.com/en-us/hotels/tbscy-courtyard-tbilisi/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Dining page lists Brasserie Freedom Restaurant and Bar (international) with daily hours, casual dress code, phone +995 32-2779100."
+      },
+      "Now Bar (Moxy Tbilisi)": {
+        "url": "https://www.marriott.com/en-us/hotels/tbsox-moxy-tbilisi/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Dining page lists Now Bar (restaurant and bar) with daily hours and casual dress code; Grab & Go Bar open 24/7."
+      },
+      "MING Lounge Bar & Terrace (Wyndham Grand Tbilisi)": {
+        "url": "https://www.wyndhamhotels.com/wyndham-grand/tbilisi-georgia/wyndham-grand-tbilisi/overview",
+        "sourceType": "operator's own site (Wyndham Hotels & Resorts)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hotel page lists MING (Japanese, Chinese and Korean dishes plus cocktails) with daily hours."
+      },
+      "Lobby Lounge (Wyndham Grand Tbilisi)": {
+        "url": "https://www.wyndhamhotels.com/wyndham-grand/tbilisi-georgia/wyndham-grand-tbilisi/overview",
+        "sourceType": "operator's own site (Wyndham Hotels & Resorts)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hotel page lists Lobby Lounge (European favourites) with daily hours; the same page also says food is served \"around-the-clock\", which conflicts."
+      }
+    }
+  },
   "Punta Cana, Dominican Republic": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-06",

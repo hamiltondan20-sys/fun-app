@@ -17563,4 +17563,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 24 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Tbilisi, Georgia: source review of 2026-12-06 (docs/content-research/tbilisi-2026-12-06.md).
+  {
+    const cityKey = "Tbilisi, Georgia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Tbilisi Zakaria Paliashvili Opera and Ballet State Theatre","Zurab Tsereteli Museum of Modern Art","State Silk Museum","Mtatsminda Park"],
+      bestFirstTimers: ["Tbilisi Zakaria Paliashvili Opera and Ballet State Theatre","Prospero's Books & Coffeehouse","National Parliamentary Library of Georgia","Zurab Tsereteli Museum of Modern Art"],
+      bestRestaurants: ["Ostigan Grill Restaurant (Paragraph Freedom Square)","ATI Rooftop Restaurant (Sheraton Grand Tbilisi Metechi Palace)","Parnas Café & Restaurant (Tbilisi Marriott Hotel)","Brasserie Freedom (Courtyard Tbilisi)"],
+      bestBudget: ["State Silk Museum","Tbilisi Zoo","National Parliamentary Library of Georgia","Entrée (Amaghleba Street)"],
+      bestLuxury: ["Ostigan Grill Restaurant (Paragraph Freedom Square)","Chinari Bar & Lounge (Paragraph Freedom Square)","ATI Rooftop Restaurant (Sheraton Grand Tbilisi Metechi Palace)","Majestic Cigar Lounge (Tbilisi Marriott Hotel)"],
+      bestCouples: ["Tbilisi Zakaria Paliashvili Opera and Ballet State Theatre","Chinari Bar & Lounge (Paragraph Freedom Square)","ATI Rooftop Restaurant (Sheraton Grand Tbilisi Metechi Palace)","Gabriadze Theatre"],
+      bestKids: ["Experimentorium Science Museum","Tbilisi Zoo","Mtatsminda Park"],
+      bestSolo: ["Prospero's Books & Coffeehouse","National Parliamentary Library of Georgia","State Silk Museum","Marjanishvili Theatre"],
+      bestUnique: ["Gabriadze Theatre","State Silk Museum","Experimentorium Science Museum","Marjanishvili Theatre"],
+      bestBreakfast: ["Gulama Restaurant (Paragraph Freedom Square)","Feast (Sheraton Grand Tbilisi Metechi Palace)","Parnas Café & Restaurant (Tbilisi Marriott Hotel)","Entrée (Amaghleba Street)"],
+      bestLunch: ["Brasserie Freedom (Courtyard Tbilisi)","Craft House (Sheraton Grand Tbilisi Metechi Palace)","Now Bar (Moxy Tbilisi)","Ostigan Grill Restaurant (Paragraph Freedom Square)"],
+      bestDinner: ["Ostigan Grill Restaurant (Paragraph Freedom Square)","ATI Rooftop Restaurant (Sheraton Grand Tbilisi Metechi Palace)","Parnas Café & Restaurant (Tbilisi Marriott Hotel)","Craft House (Sheraton Grand Tbilisi Metechi Palace)"],
+      bestCocktails: ["Chinari Bar & Lounge (Paragraph Freedom Square)","MING Lounge Bar & Terrace (Wyndham Grand Tbilisi)","Majestic Cigar Lounge (Tbilisi Marriott Hotel)","ATI Rooftop Restaurant (Sheraton Grand Tbilisi Metechi Palace)"],
+      bestBakeries: ["Entrée (Amaghleba Street)"],
+      bestCoffee: ["Prospero's Books & Coffeehouse","Talan Lobby Lounge (Paragraph Freedom Square)","Lobby Lounge (Tbilisi Marriott Hotel)","Lobby Lounge (Wyndham Grand Tbilisi)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Tbilisi Zakaria Paliashvili Opera and Ballet State Theatre": "Tbilisi Opera and Ballet Theatre 25 Rustaveli Avenue Tbilisi",
+      "Zurab Tsereteli Museum of Modern Art": "Zurab Tsereteli Museum of Modern Art 27 Rustaveli Avenue Tbilisi",
+      "State Silk Museum": "State Silk Museum 6 Giorgi Tsabadze St Tbilisi",
+      "Mtatsminda Park": "Mtatsminda Park Funicular Upper Plateau Tbilisi",
+      "Prospero's Books & Coffeehouse": "Prospero's Books 34 Rustaveli Avenue Tbilisi",
+      "National Parliamentary Library of Georgia": "National Parliamentary Library of Georgia 7 Gudiashvili Street Tbilisi",
+      "Ostigan Grill Restaurant (Paragraph Freedom Square)": "Ostigan Paragraph Freedom Square 2 Lado Gudiashvili Street Tbilisi",
+      "ATI Rooftop Restaurant (Sheraton Grand Tbilisi Metechi Palace)": "ATI Rooftop Sheraton Grand Metechi Palace 20 Telavi Street Tbilisi",
+      "Parnas Café & Restaurant (Tbilisi Marriott Hotel)": "Parnas Tbilisi Marriott Hotel 13 Rustaveli Avenue Tbilisi",
+      "Brasserie Freedom (Courtyard Tbilisi)": "Brasserie Freedom Courtyard Tbilisi 4 Freedom Square Tbilisi",
+      "Tbilisi Zoo": "Tbilisi Zoo 64 Merab Kostava Street Tbilisi",
+      "Entrée (Amaghleba Street)": "Entree 12 Amaghleba Street Tbilisi",
+      "Chinari Bar & Lounge (Paragraph Freedom Square)": "Chinari Bar Paragraph Freedom Square 2 Lado Gudiashvili Street Tbilisi",
+      "Majestic Cigar Lounge (Tbilisi Marriott Hotel)": "Majestic Cigar Lounge Tbilisi Marriott Hotel 13 Rustaveli Avenue Tbilisi",
+      "Gabriadze Theatre": "Gabriadze Theatre 13 Ioane Shavteli Street Tbilisi",
+      "Experimentorium Science Museum": "Experimentorium 5 9 April Street Tbilisi",
+      "Marjanishvili Theatre": "Marjanishvili Theatre 8 Marjanishvili Street Tbilisi",
+      "Gulama Restaurant (Paragraph Freedom Square)": "Paragraph Freedom Square 2 Lado Gudiashvili Street Tbilisi",
+      "Feast (Sheraton Grand Tbilisi Metechi Palace)": "Feast Sheraton Grand Metechi Palace 20 Telavi Street Tbilisi",
+      "Craft House (Sheraton Grand Tbilisi Metechi Palace)": "Craft House Sheraton Grand Metechi Palace 20 Telavi Street Tbilisi",
+      "Now Bar (Moxy Tbilisi)": "Moxy Tbilisi Saarbrucken Square Tbilisi",
+      "MING Lounge Bar & Terrace (Wyndham Grand Tbilisi)": "MING Wyndham Grand Tbilisi 3 Lado Gudiashvili Street Tbilisi",
+      "Talan Lobby Lounge (Paragraph Freedom Square)": "Talan Lobby Lounge Paragraph Freedom Square 2 Lado Gudiashvili Street Tbilisi",
+      "Lobby Lounge (Tbilisi Marriott Hotel)": "Tbilisi Marriott Hotel 13 Rustaveli Avenue Tbilisi",
+      "Lobby Lounge (Wyndham Grand Tbilisi)": "Wyndham Grand Tbilisi 3 Lado Gudiashvili Street Tbilisi"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Tbilisi" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, theatres, a library, family stops and hotel dining rooms around Rustaveli Avenue and Freedom Square, each checked against its own website.";
+    cityGuide.highlights = ["Tbilisi Zakaria Paliashvili Opera and Ballet State Theatre","Zurab Tsereteli Museum of Modern Art","State Silk Museum","Mtatsminda Park"];
+    cityGuide.tip = "Plan museum days around closures: the State Silk Museum is closed on Sunday and Monday, the Zurab Tsereteli Museum of Modern Art on Tuesday, and Experimentorium on Monday and for the whole of August.";
+    data.destinationFacts[cityKey] = "Plan museum days around closures: the State Silk Museum is closed on Sunday and Monday, the Zurab Tsereteli Museum of Modern Art on Tuesday, and Experimentorium on Monday and for the whole of August.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, theatres, a library, family stops and hotel dining rooms around Rustaveli Avenue and Freedom Square, each checked against its own website.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check before you go",
+        "copy": "The State Silk Museum is closed on Sunday and Monday, the Zurab Tsereteli Museum of Modern Art on Tuesday, and Experimentorium on Monday and for the whole of August. ATI Rooftop Restaurant at the Sheraton Grand Metechi Palace is also closed on Sunday and Monday."
+      },
+      {
+        "label": "Booking",
+        "value": "Book ahead",
+        "copy": "Experimentorium requires advance booking for every visit, by phone on +995 32 247 57 37, with a 35 GEL standard visit or a 120 GEL family ticket. Ostigan and Chinari at Paragraph Freedom Square take bookings through SevenRooms."
+      },
+      {
+        "label": "Tickets",
+        "value": "Low-cost entry",
+        "copy": "The State Silk Museum charges 12 GEL and is free for everyone on the first Wednesday of each month, with guides at 40 GEL booked in advance. Tbilisi Zoo charges 4 GEL over age 12 and sells tickets on site or online."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress and age",
+        "copy": "Ostigan, Chinari, ATI Rooftop and Parnas list a smart casual dress code. At Experimentorium, children under 14 must be accompanied by an adult."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Base yourself near Rustaveli Avenue, check each museum's day off, and book Experimentorium and hotel dinners ahead.",
+      intro: [
+        "Most of this Tbilisi guide sits on or near Rustaveli Avenue. The Tbilisi Zakaria Paliashvili Opera and Ballet State Theatre at Rustaveli 25 lists its upcoming performances, each with a ticket link on its site. The Zurab Tsereteli Museum of Modern Art at Rustaveli Ave. 27 publishes working hours of 11:00 to 18:00 and names Tuesday as its day off. At No. 34, Prospero's Books & Coffeehouse sits in a courtyard off the avenue, lists hours of 9:30 to 20:00 and has posted news through 2026.",
+        "For a quieter museum, the State Silk Museum at 6 Giorgi Tsabadze Street opens Tuesday to Saturday from 11:00 to 18:00 and is closed on Sunday and Monday. A standard ticket is 12 GEL, entry is free for everyone on the first Wednesday of each month, and a guide costs 40 GEL if you book ahead. Its exhibition Visual Ecology of a Faded Future runs from 29 November 2026 to 28 February 2027. The National Parliamentary Library of Georgia at 7 Gudiashvili Street says its reading halls open daily from 10:00 to 20:00.",
+        "With children, Experimentorium on Pavle Ingorokva Street, entered from 9 April Street, needs booking in advance for every visit. A standard visit costs 35 GEL and includes a guide, a physics excursion and a science show; it opens Tuesday to Sunday from 10:00 to 19:00 and closes on Mondays and for the whole of August. Tbilisi Zoo at 64 Kostava Street charges 2 GEL for ages 3 to 12 and 4 GEL above that. Mtatsminda Park, on the funicular's upper plateau, says its cable car runs daily from 11:00 to 22:30.",
+        "Hotel restaurants publish the clearest hours. At Paragraph Freedom Square, Gulama serves breakfast daily from 6:30 to 11:00 and Ostigan runs from noon to midnight, both smart casual and bookable through SevenRooms. ATI Rooftop at the Sheraton Grand Metechi Palace opens Tuesday to Saturday from 18:00 to 1:00, closed Sunday and Monday. Parnas at the Tbilisi Marriott opens daily from 7:00 to 1:00 and lists a 75 GEL breakfast buffet. Entrée states 08:00 to 22:00 for its branches, including 12 Amaghleba Street in Sololaki."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Walk Rustaveli Avenue from the Opera at No. 25 to the Zurab Tsereteli Museum of Modern Art at No. 27, closed on Tuesday, and Prospero's Books & Coffeehouse at No. 34."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Gulama (daily 6:30 to 11:00) or Entrée on Amaghleba Street, then visit the State Silk Museum, which opens at 11:00 Tuesday to Saturday and is closed on Sunday and Monday."
+        ],
+        [
+          "Before booking",
+          "Experimentorium needs advance booking for every visit and is closed on Monday and for the whole of August, and ATI Rooftop is closed on Sunday and Monday."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
