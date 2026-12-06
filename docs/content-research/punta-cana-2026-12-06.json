@@ -1,0 +1,916 @@
+{
+  "city": "Punta Cana, Dominican Republic",
+  "checkedOn": "2026-12-06",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Scape Park",
+      "kind": "park",
+      "url": "https://scapepark.com/contact/",
+      "sourceType": "operator's own site",
+      "address": "Cap Cana 23203, La Altragracia Province, Dominican Republic",
+      "operatingEvidence": "Homepage offers bookable packages (\"Full Admission\", \"Juanillo VIP\") and carries \"Copyright © 2026\"; FAQ says online reservations are not mandatory but secure your space. Rules page bans \"Professional photo/video equipment and drones\".",
+      "hours": "\"Open every day 9:00 AM - 5:00 PM (Attractions close at 4:30 PM)\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bávaro Adventure Park",
+      "kind": "park",
+      "url": "https://www.bavaroadventurepark.com/",
+      "sourceType": "operator's own site",
+      "address": "Boulevard Turístico del Este KM 8.5, Bávaro, La Altagracia, República Dominicana",
+      "operatingEvidence": "Homepage has a \"Book Now\" button and \"©2026. Bavaro Adventure Park\".",
+      "hours": "\"Every day: 8:30 - 18:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Coco Bongo Punta Cana",
+      "kind": "bar",
+      "url": "https://www.cocobongo.com/punta-cana/",
+      "sourceType": "operator's own site",
+      "address": "Centro Comercial Downtown Punta Cana, Carretera Barcelo Punta Cana, La Altagracia, Dominican Republic",
+      "operatingEvidence": "Live date selector with \"Comprar tickets / mesas\" and a listed \"New Year's Eve Punta Cana 2027\" event; footer \"© 2026 Coco Bongo Entertainment\".",
+      "hours": "Show times not published; reservation assistance \"Lunes a Domingo de 9:00 a.m. a 10:00 p.m.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "BlueMall Puntacana",
+      "kind": "market",
+      "url": "https://www.bluemallpuntacana.com.do/",
+      "sourceType": "operator's own site",
+      "address": "Boulevard Turístico esquina Carretera Juanillo, Punta Cana. República Dominicana",
+      "operatingEvidence": "Publishes current opening hours and a tenant list including Cakes By Vale and Café Santo Domingo; 2026-dated image uploads.",
+      "hours": "\"Lunes a Sábados 10:00 AM a 9:00 PM\"; \"Domingos y Feriados: 10:00 AM a 8:00 PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Ojos Indígenas Ecological Reserve",
+      "kind": "park",
+      "url": "https://www.puntacana.com/en/to-do/ojos-indigenas",
+      "sourceType": "operator's own site (Puntacana Resort & Club / Fundación Puntacana)",
+      "address": "Exact location: \"Ojos Indígenas Ecological Reserve\", Inriri lagoon, within Puntacana Resort & Club (no street address published)",
+      "operatingEvidence": "Tour priced \"External guests: USD$90\" and \"The tour lasts around 2 hours and 45 minutes\", with a \"Book Now\" link. No 2026-dated content.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Yola Restaurant",
+      "kind": "meal",
+      "url": "https://www.puntacana.com/en/dining/restaurants",
+      "sourceType": "operator's own site (Puntacana Resort & Club)",
+      "address": "Exact location: Puntacana Resort Marina, on the water",
+      "operatingEvidence": "Listed on the resort's dining page, which links 2026 menus for sister restaurants; reservations on 809.959.1010.",
+      "hours": "Dinner Mon and Wed–Sun 6:00–10:30 PM; closed Tuesday",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Yola Bar",
+      "kind": "bar",
+      "url": "https://www.puntacana.com/en/dining/bars",
+      "sourceType": "operator's own site (Puntacana Resort & Club)",
+      "address": "Exact location: at La Yola, Puntacana Resort Marina, \"Built over the Caribbean Sea\"",
+      "operatingEvidence": "Hours notice on the resort's bars page (undated).",
+      "hours": "6:30–10:30 PM (days not specified; undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bamboo Restaurant",
+      "kind": "meal",
+      "url": "https://www.puntacana.com/en/dining/restaurants",
+      "sourceType": "operator's own site (Puntacana Resort & Club)",
+      "address": "Exact location: Tortuga Bay, Puntacana Resort & Club",
+      "operatingEvidence": "Menu PDF dated \"bambo-23-01-2026\"; reservations 809.959.8229.",
+      "hours": "Breakfast 7:00–11:00 AM; lunch 12:00–5:00 PM; dinner 6:00–10:30 PM; daily",
+      "confidence": "high"
+    },
+    {
+      "name": "Bamboo Bar",
+      "kind": "bar",
+      "url": "https://www.puntacana.com/en/dining/bars",
+      "sourceType": "operator's own site (Puntacana Resort & Club)",
+      "address": "Exact location: next to Bamboo restaurant at Tortuga Bay, Puntacana Resort & Club",
+      "operatingEvidence": "Hours notice on the resort's bars page (undated).",
+      "hours": "11:00 a.m.–10:30 p.m. (days not specified; undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tortuga Bay Lounge",
+      "kind": "bar",
+      "url": "https://www.puntacana.com/en/dining/bars",
+      "sourceType": "operator's own site (Puntacana Resort & Club)",
+      "address": "Exact location: poolside, next to Bamboo restaurant, Tortuga Bay, Puntacana Resort & Club",
+      "operatingEvidence": "Hours notice on the resort's bars page (undated).",
+      "hours": "Daily 5:00 p.m.–12:00 a.m. (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Grill (La Cana Golf & Beach Club)",
+      "kind": "meal",
+      "url": "https://www.puntacana.com/en/dining/restaurants",
+      "sourceType": "operator's own site (Puntacana Resort & Club)",
+      "address": "Exact location: La Cana Golf & Beach Club, Puntacana Resort & Club",
+      "operatingEvidence": "Listed with current hours on the resort's dining page (which carries 2026 menus); lunch menu linked.",
+      "hours": "Mon–Sun breakfast 7:00–11:00 AM (Bar Los Plátanos); lunch 11:00 AM–6:00 PM; dinner closed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Los Plátanos Bar",
+      "kind": "bar",
+      "url": "https://www.puntacana.com/en/dining/bars",
+      "sourceType": "operator's own site (Puntacana Resort & Club)",
+      "address": "Exact location: \"Located at La Cana Golf & Beach Club\", Puntacana Resort & Club",
+      "operatingEvidence": "Hours notice on the resort's bars page (undated); also named as The Grill's breakfast venue on the dining page.",
+      "hours": "Monday to Sunday 7:00 a.m.–5:00 p.m. (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mabí Restaurant",
+      "kind": "meal",
+      "url": "https://www.puntacana.com/en/dining/restaurants",
+      "sourceType": "operator's own site (Puntacana Resort & Club)",
+      "address": "Exact location: Four Points hotel, Puntacana Village, \"directly in front of Punta Cana International Airport (PUJ)\"",
+      "operatingEvidence": "Menu PDF \"menu-rest.-mabi-2026\"; phone 809-959-4444 ext. 751.",
+      "hours": "Breakfast 6:30–10:30 AM (Sundays until 12:00 PM); lunch and dinner 12:00–10:30 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Brot (Galerías Puntacana)",
+      "kind": "bakery",
+      "url": "https://puntacanavillage.com/restaurants",
+      "sourceType": "official site of Puntacana Village (centre operator)",
+      "address": "Exact location: Galerías Puntacana, Puntacana Village",
+      "operatingEvidence": "Listed with hours and menu photos (croissants, lox bagel) in the village's restaurant directory (undated).",
+      "hours": "\"Mon–Fri 7:00 a.m.–7:00 p.m.; Fri & Sat 7:00 a.m.–5:00 p.m.\" (Friday appears twice; undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cakes by Vale (Galerías Puntacana)",
+      "kind": "bakery",
+      "url": "https://puntacanavillage.com/restaurants",
+      "sourceType": "official site of Puntacana Village (centre operator)",
+      "address": "Exact location: Galerías Puntacana, Puntacana Village",
+      "operatingEvidence": "Directory describes \"100% handmade pastry\" directed by pastry chef Warsaw Ramirez; brand also on BlueMall Puntacana's current tenant list.",
+      "hours": "Mon–Thu 9:00 a.m.–9:00 p.m.; Fri & Sat 9:00 a.m.–5:00 p.m.; Sunday not stated (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Vale Valentina (Galerías Puntacana)",
+      "kind": "cafe",
+      "url": "https://puntacanavillage.com/restaurants",
+      "sourceType": "official site of Puntacana Village (centre operator)",
+      "address": "Exact location: Galerías Puntacana, Puntacana Village",
+      "operatingEvidence": "Directory lists breakfast, brunch, lunch, snacks, dinner and drinks with hours (undated).",
+      "hours": "Sun–Thu 8:00 a.m.–11:00 p.m.; Fri & Sat 8:00 a.m.–12:00 a.m. (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mamma Luisa (Galerías Puntacana)",
+      "kind": "meal",
+      "url": "https://puntacanavillage.com/restaurants",
+      "sourceType": "official site of Puntacana Village (centre operator)",
+      "address": "Exact location: Galerías Puntacana, Puntacana Village",
+      "operatingEvidence": "Directory says it opened May 2004, \"the first restaurant at Galerías Puntacana\", with hours (undated).",
+      "hours": "Sun–Thu 12:00–11:00 p.m.; Fri & Sat 12:00 p.m.–12:00 a.m. (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Burlao Pub & Grill (Galerías Puntacana)",
+      "kind": "bar",
+      "url": "https://puntacanavillage.com/restaurants",
+      "sourceType": "official site of Puntacana Village (centre operator)",
+      "address": "Exact location: Galerías Puntacana, Puntacana Village",
+      "operatingEvidence": "Directory lists an American pub and Dominican bar-and-grill menu with hours (undated).",
+      "hours": "Sun–Thu 4:00–11:00 p.m.; Fri & Sat 4:00 p.m.–12:00 a.m. (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Gourmet Market (Galerías Puntacana)",
+      "kind": "market",
+      "url": "https://puntacanavillage.com/restaurants",
+      "sourceType": "official site of Puntacana Village (centre operator)",
+      "address": "Exact location: Galerías Puntacana, Puntacana Village",
+      "operatingEvidence": "Directory describes a simple menu suited to all ages, including children, with hours (undated).",
+      "hours": "Mon–Thu 12:00 p.m.–12:00 a.m.; Fri & Sat 8:00 a.m.–12:00 a.m.; Sunday not stated (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "El Burrito (Galerías Puntacana)",
+      "kind": "meal",
+      "url": "https://puntacanavillage.com/restaurants",
+      "sourceType": "official site of Puntacana Village (centre operator)",
+      "address": "Exact location: Galerías Puntacana, Puntacana Village",
+      "operatingEvidence": "Directory lists Tex-Mex (\"tacos al pastor, Burritos XL\") with hours (undated).",
+      "hours": "Sun–Thu 12:00–11:00 p.m.; Fri & Sat 12:00 p.m.–12:00 a.m. (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mediterraneo (Eden Roc Cap Cana)",
+      "kind": "meal",
+      "url": "https://www.edenroccapcana.com/dining",
+      "sourceType": "operator's own site (Eden Roc Cap Cana)",
+      "address": "Eden Roc, Cap Cana, Punta Cana, Provincia La Altagracia, Punta Cana 23000, Dominican Republic",
+      "operatingEvidence": "Hotel homepage cites \"Two MICHELIN Keys 2026\"; dining page takes reservations via the concierge by email and says \"Opening and closing schedule may vary according to the season.\"",
+      "hours": "Lunch 12:00–3:00 pm; dinner 6:00–10:30 pm (dining page undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Blue Grill + Bar (Eden Roc Cap Cana)",
+      "kind": "meal",
+      "url": "https://www.edenroccapcana.com/dining",
+      "sourceType": "operator's own site (Eden Roc Cap Cana)",
+      "address": "Eden Roc, Cap Cana, Punta Cana, Provincia La Altagracia, Punta Cana 23000, Dominican Republic",
+      "operatingEvidence": "Dining page lists breakfast, lunch, dinner and Sunday brunch, booked through the concierge by email; homepage has 2026 awards.",
+      "hours": "Breakfast 7:30–10:30 am; lunch 12:00–5:00 pm; dinner 6:30–10:30 pm (dining page undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Riva Bar (Eden Roc Cap Cana)",
+      "kind": "bar",
+      "url": "https://www.edenroccapcana.com/dining",
+      "sourceType": "operator's own site (Eden Roc Cap Cana)",
+      "address": "Eden Roc, Cap Cana, Punta Cana, Provincia La Altagracia, Punta Cana 23000, Dominican Republic",
+      "operatingEvidence": "Dining page lists cocktails, live piano and a dress code: \"Resort elegant for the evening\".",
+      "hours": "Daily 4:00 pm–12:00 am (dining page undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Eden Roc Beach Club",
+      "kind": "meal",
+      "url": "https://www.edenroccapcana.com/dining",
+      "sourceType": "operator's own site (Eden Roc Cap Cana)",
+      "address": "Eden Roc, Cap Cana, Punta Cana, Provincia La Altagracia, Punta Cana 23000, Dominican Republic",
+      "operatingEvidence": "Dining page lists a food and drink menu on a \"Blue Flag-certified private beach\".",
+      "hours": "Daily 8:00 am–7:00 pm (dining page undated)",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Mare",
+      "reason": "Own dining page gives only 'directly on the beach', no address or exact location",
+      "url": "https://www.puntacana.com/en/dining/restaurants"
+    },
+    {
+      "name": "Arena Beach Club",
+      "reason": "Own dining page gives only 'along the shore', no address or exact location",
+      "url": "https://www.puntacana.com/en/dining/restaurants"
+    },
+    {
+      "name": "Brassa Grill",
+      "reason": "Location not specified on own page",
+      "url": "https://www.puntacana.com/en/dining/restaurants"
+    },
+    {
+      "name": "Bao Restaurant",
+      "reason": "Location not specified on own page",
+      "url": "https://www.puntacana.com/en/dining/restaurants"
+    },
+    {
+      "name": "Ananí Restaurant",
+      "reason": "Location not specified on own page",
+      "url": "https://www.puntacana.com/en/dining/restaurants"
+    },
+    {
+      "name": "Playa Blanca Restaurant",
+      "reason": "Only 'beachfront on the Caribbean Sea'; page also contradicts itself on days open",
+      "url": "https://www.puntacana.com/en/dining/restaurants"
+    },
+    {
+      "name": "Don Queco Cigar Bar",
+      "reason": "Location not stated on own page",
+      "url": "https://www.puntacana.com/en/dining/bars"
+    },
+    {
+      "name": "Lobby Bar (Puntacana)",
+      "reason": "Location not stated on own page",
+      "url": "https://www.puntacana.com/en/dining/bars"
+    },
+    {
+      "name": "Kite Bar",
+      "reason": "Location not stated beyond 'poolside'",
+      "url": "https://www.puntacana.com/en/dining/bars"
+    },
+    {
+      "name": "El Dorado Water Park",
+      "reason": "Own site gives only 'Cap Cana, Dominican Republic', no address or exact location (closed Mondays per own page)",
+      "url": "https://eldoradowaterpark.com/contact"
+    },
+    {
+      "name": "Hard Rock Cafe Punta Cana",
+      "reason": "Own page: 'CERRADO TEMPORALMENTE' (temporarily closed, no reopening date); Rock Shop still open",
+      "url": "https://cafe.hardrock.com/punta-cana/"
+    },
+    {
+      "name": "La Palapa by Eden Roc",
+      "reason": "Eden Roc page lists hours but the Cap Cana dining directory says temporarily closed for renovations; conflicting, not used",
+      "url": "https://www.edenroccapcana.com/dining"
+    },
+    {
+      "name": "Jellyfish Restaurant",
+      "reason": "Fetch failed: SSL error (WRONG_VERSION_NUMBER)",
+      "url": "https://www.jellyfishrestaurant.com/"
+    },
+    {
+      "name": "Manatí Park Bávaro",
+      "reason": "Fetch returned unreadable content",
+      "url": "https://www.manatipark.com/"
+    },
+    {
+      "name": "Marinarium",
+      "reason": "Fetch failed: connection refused",
+      "url": "https://www.marinarium.com/"
+    },
+    {
+      "name": "Huracán Café",
+      "reason": "Fetch failed: domain not found",
+      "url": "https://www.huracancafe.com/"
+    },
+    {
+      "name": "Dolphin Discovery Punta Cana",
+      "reason": "No official Punta Cana page found; operator URLs led to the Jamaica park or 404",
+      "url": "https://www.dolphindiscovery.com/punta-cana/"
+    },
+    {
+      "name": "The Westin Puntacana Resort",
+      "reason": "Fetch failed: HTTP 403",
+      "url": "https://www.marriott.com/en-us/hotels/pujwi-the-westin-puntacana-resort/overview/"
+    },
+    {
+      "name": "Sanctuary Cap Cana",
+      "reason": "Redirects to Marriott, which returns HTTP 403",
+      "url": "https://www.sanctuarycapcana.com/"
+    },
+    {
+      "name": "Paradisus Palma Real restaurants",
+      "reason": "Fetch failed: HTTP 403",
+      "url": "https://www.melia.com/en/hotels/dominican-republic/punta-cana/paradisus-palma-real/restaurants"
+    },
+    {
+      "name": "Iberostar Grand Bávaro",
+      "reason": "Fetch failed: HTTP 403",
+      "url": "https://www.iberostar.com/en/hotels/punta-cana/iberostar-grand-bavaro/"
+    },
+    {
+      "name": "Palma Real Shopping Village",
+      "reason": "Own site returned no readable content",
+      "url": "https://www.palmarealshopping.com/"
+    },
+    {
+      "name": "Downtown Punta Cana",
+      "reason": "Own site publishes no address or hours",
+      "url": "https://downtownpuntacana.com/"
+    },
+    {
+      "name": "Marina Cap Cana",
+      "reason": "Own site has 2026 tournaments but no address or hours",
+      "url": "https://marinacapcana.com/"
+    },
+    {
+      "name": "Cap Cana directory venues (Harvest, Maralía, Granier, Marie Sweets & Café, Kawa, etc.)",
+      "reason": "Only listed in the Cap Cana community directory, not on each operator's own site",
+      "url": "https://capcana.com/where-to-eat-and-drink-in-cap-cana-fine-dining-beach-clubs-caribbean-cuisine/"
+    },
+    {
+      "name": "Kahkow (BlueMall Puntacana)",
+      "reason": "Brand's own site lists no Punta Cana branch",
+      "url": "https://kahkow.com/"
+    },
+    {
+      "name": "Hard Rock Hotel Punta Cana, Club Med Punta Cana, Barceló Bávaro Palace",
+      "reason": "Resorts read (addresses and 2026 content found) but venues named are for staying guests or unnamed; not used as guide entries",
+      "url": "https://hotel.hardrock.com/punta-cana"
+    },
+    {
+      "name": "A neighborhood walk in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Punta Cana waterfront, park, or main viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or cultural stop in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects Dominican Republic",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between A neighborhood walk in Punta Cana and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost walk through Your main base in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public park or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around A neighborhood walk in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for A neighborhood walk in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local driver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at A neighborhood walk in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A neighborhood walk in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Punta Cana cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Dominican Republic",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A neighborhood walk in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A neighborhood walk in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A neighborhood walk in Punta Cana and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Dominican Republic near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A neighborhood walk in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Punta Cana",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Pearl Beach Club",
+      "url": "https://www.pearlbeachclub.com/",
+      "reason": "2026-12-06 run check: official site gives only an area address (Bávaro, Punta Cana, Higüey 23000), no street or named site"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Scape Park",
+        "Bávaro Adventure Park",
+        "Ojos Indígenas Ecological Reserve",
+        "Coco Bongo Punta Cana"
+      ],
+      "bestFirstTimers": [
+        "Scape Park",
+        "BlueMall Puntacana",
+        "Coco Bongo Punta Cana",
+        "La Yola Restaurant"
+      ],
+      "bestRestaurants": [
+        "La Yola Restaurant",
+        "Bamboo Restaurant",
+        "Mediterraneo (Eden Roc Cap Cana)",
+        "Mamma Luisa (Galerías Puntacana)"
+      ],
+      "bestBudget": [
+        "El Burrito (Galerías Puntacana)",
+        "Brot (Galerías Puntacana)",
+        "Gourmet Market (Galerías Puntacana)",
+        "BlueMall Puntacana"
+      ],
+      "bestLuxury": [
+        "Bamboo Restaurant",
+        "Mediterraneo (Eden Roc Cap Cana)",
+        "Riva Bar (Eden Roc Cap Cana)",
+        "Eden Roc Beach Club"
+      ],
+      "bestCouples": [
+        "La Yola Restaurant",
+        "La Yola Bar",
+        "Riva Bar (Eden Roc Cap Cana)"
+      ],
+      "bestKids": [
+        "Scape Park",
+        "Bávaro Adventure Park",
+        "Gourmet Market (Galerías Puntacana)",
+        "Cakes by Vale (Galerías Puntacana)"
+      ],
+      "bestSolo": [
+        "Ojos Indígenas Ecological Reserve",
+        "Vale Valentina (Galerías Puntacana)",
+        "Los Plátanos Bar",
+        "Burlao Pub & Grill (Galerías Puntacana)"
+      ],
+      "bestUnique": [
+        "Ojos Indígenas Ecological Reserve",
+        "Scape Park",
+        "La Yola Bar",
+        "Coco Bongo Punta Cana"
+      ],
+      "bestBreakfast": [
+        "Bamboo Restaurant",
+        "Blue Grill + Bar (Eden Roc Cap Cana)",
+        "Mabí Restaurant",
+        "Vale Valentina (Galerías Puntacana)"
+      ],
+      "bestLunch": [
+        "The Grill (La Cana Golf & Beach Club)",
+        "Mabí Restaurant",
+        "Mamma Luisa (Galerías Puntacana)"
+      ],
+      "bestDinner": [
+        "La Yola Restaurant",
+        "Mediterraneo (Eden Roc Cap Cana)",
+        "Blue Grill + Bar (Eden Roc Cap Cana)",
+        "Bamboo Restaurant"
+      ],
+      "bestCocktails": [
+        "Riva Bar (Eden Roc Cap Cana)",
+        "Tortuga Bay Lounge",
+        "La Yola Bar",
+        "Bamboo Bar"
+      ],
+      "bestBakeries": [
+        "Cakes by Vale (Galerías Puntacana)",
+        "Brot (Galerías Puntacana)"
+      ],
+      "bestCoffee": [
+        "Vale Valentina (Galerías Puntacana)",
+        "Brot (Galerías Puntacana)"
+      ]
+    },
+    "queries": {
+      "Scape Park": "Scape Park Cap Cana 23203 Punta Cana",
+      "Bávaro Adventure Park": "Bávaro Adventure Park Boulevard Turístico del Este KM 8.5 Bávaro Punta Cana",
+      "Coco Bongo Punta Cana": "Coco Bongo Downtown Punta Cana Carretera Barcelo Punta Cana",
+      "BlueMall Puntacana": "BlueMall Puntacana Boulevard Turístico esquina Carretera Juanillo Punta Cana",
+      "Ojos Indígenas Ecological Reserve": "Ojos Indígenas Ecological Reserve Puntacana Resort & Club Punta Cana",
+      "La Yola Restaurant": "La Yola Restaurant Puntacana Resort Marina Punta Cana",
+      "La Yola Bar": "La Yola Puntacana Resort Marina Punta Cana",
+      "Bamboo Restaurant": "Bamboo Restaurant Tortuga Bay Puntacana Resort & Club Punta Cana",
+      "Bamboo Bar": "Bamboo Bar Tortuga Bay Puntacana Resort & Club Punta Cana",
+      "Tortuga Bay Lounge": "Tortuga Bay Lounge Puntacana Resort & Club Punta Cana",
+      "The Grill (La Cana Golf & Beach Club)": "The Grill La Cana Golf & Beach Club Puntacana Resort Punta Cana",
+      "Los Plátanos Bar": "Los Plátanos Bar La Cana Golf & Beach Club Puntacana Resort Punta Cana",
+      "Mabí Restaurant": "Mabí Restaurant Four Points by Sheraton Puntacana Village Punta Cana",
+      "Brot (Galerías Puntacana)": "Brot Galerías Puntacana Puntacana Village Punta Cana",
+      "Cakes by Vale (Galerías Puntacana)": "Cakes by Vale Galerías Puntacana Puntacana Village Punta Cana",
+      "Vale Valentina (Galerías Puntacana)": "Vale Valentina Galerías Puntacana Puntacana Village Punta Cana",
+      "Mamma Luisa (Galerías Puntacana)": "Mamma Luisa Galerías Puntacana Puntacana Village Punta Cana",
+      "Burlao Pub & Grill (Galerías Puntacana)": "Burlao Pub & Grill Galerías Puntacana Puntacana Village Punta Cana",
+      "Gourmet Market (Galerías Puntacana)": "Gourmet Market Galerías Puntacana Puntacana Village Punta Cana",
+      "El Burrito (Galerías Puntacana)": "El Burrito Galerías Puntacana Puntacana Village Punta Cana",
+      "Mediterraneo (Eden Roc Cap Cana)": "Mediterraneo Eden Roc Cap Cana Punta Cana 23000",
+      "Blue Grill + Bar (Eden Roc Cap Cana)": "Blue Grill + Bar Eden Roc Cap Cana Punta Cana 23000",
+      "Riva Bar (Eden Roc Cap Cana)": "Riva Bar Eden Roc Cap Cana Punta Cana 23000",
+      "Eden Roc Beach Club": "Eden Roc Beach Club Cap Cana Punta Cana 23000"
+    },
+    "summary": "Cave pools, adventure parks and an ecological reserve, with resort restaurants, Galerías Puntacana cafés and bakeries, and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Scape Park",
+      "Bávaro Adventure Park",
+      "Ojos Indígenas Ecological Reserve",
+      "Coco Bongo Punta Cana"
+    ],
+    "tip": "La Yola Restaurant is closed on Tuesdays, so book it for another night, while Scape Park and Bávaro Adventure Park both say they open every day.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "La Yola shuts Tuesdays",
+        "copy": "La Yola Restaurant serves dinner Monday and Wednesday to Sunday, 6:00–10:30 PM, and is closed on Tuesdays. Scape Park and Bávaro Adventure Park both say they open every day."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book tours and tables ahead",
+        "copy": "The Ojos Indígenas tour costs US$90 for external guests and lasts around 2 hours 45 minutes. Eden Roc's Mediterraneo and Blue Grill + Bar take reservations through the concierge by email, and Coco Bongo Punta Cana sells tickets and tables online."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Arrive early at Scape Park",
+        "copy": "Scape Park says online reservations are not mandatory but booking secures your space, especially for optional activities. Its attractions close at 4:30 PM and some run limited schedules."
+      },
+      {
+        "label": "Rules",
+        "value": "Zip-line limits and dress",
+        "copy": "Scape Park's zip lines have a 280 lb maximum weight, Zip Line Eco Adventure needs riders at least 1.20 m tall, and drones and professional camera gear are not permitted. Riva Bar at Eden Roc asks for resort elegant dress in the evening."
+      }
+    ],
+    "dek": "Plan Scape Park for the morning, because its attractions close at 4:30 PM, and keep La Yola for any night except Tuesday.",
+    "intro": [
+      "This guide covers Punta Cana and Bávaro on the Dominican Republic's east coast, using only places whose own websites publish an address or a named location plus current operating details. Much of the area is organised around resort communities. Puntacana Resort & Club runs restaurants at its marina, at Tortuga Bay and at La Cana Golf & Beach Club, while Cap Cana is home to Scape Park and Eden Roc. Galerías Puntacana and BlueMall Puntacana give you shops and casual food near the airport. Many venues share one resort setting, so the location for each comes from the operator's own page.",
+      "Scape Park in Cap Cana says it is open every day from 9:00 AM to 5:00 PM, with attractions closing at 4:30 PM. Its list includes the Blue Hole natural pool, a cave swim, the Iguabonita cave expedition and several zip lines, which carry a 280 lb weight limit. Bávaro Adventure Park, at KM 8.5 on Boulevard Turístico del Este, lists opening every day from 8:30 to 18:00. For a nature outing, the Ojos Indígenas tour at Puntacana costs US$90 for external guests and lasts around 2 hours 45 minutes.",
+      "For dinner, La Yola Restaurant sits on the water at Puntacana Resort Marina and serves Caribbean and Mediterranean seafood Monday and Wednesday to Sunday, 6:00–10:30 PM; it is closed on Tuesdays. Bamboo Restaurant at Tortuga Bay serves breakfast, lunch and dinner daily, and Mabí, at the Four Points in Puntacana Village opposite the airport, opens for breakfast at 6:30 AM. In Cap Cana, you book Eden Roc's Mediterraneo and Blue Grill + Bar through the hotel concierge by email, and Eden Roc notes that hours may vary by season.",
+      "For something casual, the Galerías Puntacana directory lists Brot, Cakes by Vale, Vale Valentina and Mamma Luisa, which it says opened in May 2004 as the centre's first restaurant; that directory is undated, so check hours when you arrive. BlueMall Puntacana, at Boulevard Turístico and Carretera Juanillo, opens Monday to Saturday from 10:00 AM to 9:00 PM and on Sundays from 10:00 AM to 8:00 PM. After dark, Riva Bar at Eden Roc asks for resort elegant dress, and Coco Bongo Punta Cana in Downtown Punta Cana sells show tickets and tables online."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with Scape Park in Cap Cana, open every day with attractions closing at 4:30 PM, and book La Yola Restaurant for any night except Tuesday, when it is closed."
+      ],
+      [
+        "A slower morning",
+        "Bamboo Restaurant at Tortuga Bay serves breakfast from 7:00 to 11:00 AM, or you can head to Vale Valentina in Galerías Puntacana, which its directory lists as opening at 8:00 AM."
+      ],
+      [
+        "Before booking",
+        "The Ojos Indígenas tour costs US$90 for external guests and runs about 2 hours 45 minutes, and Eden Roc's restaurants take reservations through the concierge by email."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and event details do not guarantee availability. Puntacana Resort, Galerías Puntacana and Eden Roc publish locations within their properties rather than street addresses, and Scape Park gives only a Cap Cana postal address. Hours for the Puntacana bars, the Galerías Puntacana venues, Eden Roc's dining outlets and Pearl Beach Club come from undated pages; Brot's listing names Friday twice, and Cakes by Vale and Gourmet Market give no Sunday hours. Coco Bongo publishes no show times, and the Ojos Indígenas page gives no opening hours. Sites that could not be read: Jellyfish Restaurant (SSL error), Manatí Park (unreadable), Marinarium (connection refused), Huracán Café (domain not found), and Marriott, Meliá and Iberostar hotel pages (HTTP 403). Hard Rock Cafe Punta Cana says it is temporarily closed.",
+  "injectionLikeText": []
+}

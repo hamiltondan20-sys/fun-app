@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 166.
+- Source-verified (complete dated evidence format): 167.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 271.
-- Published destinations: 238; country hubs: 20; sitemap URLs: 267.
+- Held back: 270.
+- Published destinations: 239; country hubs: 20; sitemap URLs: 268.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -402,7 +402,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Puerto Varas, Chile | puerto-varas | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Puglia, Italy | puglia | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Puno, Peru | puno | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Punta Cana, Dominican Republic | punta-cana | held-back | not-reviewed | 0 | 4 | 15 | 4 | has 4 named places across 4 categories; needs at least 5 named places across 3 categories |
+| Punta Cana, Dominican Republic | punta-cana | source-verified | source-checked | 24 | 47 | 15 | 15 | None |
 | Quebec City, Canada | quebec-city | source-verified | source-checked | 27 | 43 | 15 | 15 | None |
 | Queenstown, New Zealand | queenstown | source-verified | source-checked | 26 | 54 | 15 | 15 | None |
 | Rabat, Morocco | rabat | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |

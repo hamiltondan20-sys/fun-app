@@ -17458,4 +17458,109 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Punta Cana, Dominican Republic: source review of 2026-12-06 (docs/content-research/punta-cana-2026-12-06.md).
+  {
+    const cityKey = "Punta Cana, Dominican Republic";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Scape Park","Bávaro Adventure Park","Ojos Indígenas Ecological Reserve","Coco Bongo Punta Cana"],
+      bestFirstTimers: ["Scape Park","BlueMall Puntacana","Coco Bongo Punta Cana","La Yola Restaurant"],
+      bestRestaurants: ["La Yola Restaurant","Bamboo Restaurant","Mediterraneo (Eden Roc Cap Cana)","Mamma Luisa (Galerías Puntacana)"],
+      bestBudget: ["El Burrito (Galerías Puntacana)","Brot (Galerías Puntacana)","Gourmet Market (Galerías Puntacana)","BlueMall Puntacana"],
+      bestLuxury: ["Bamboo Restaurant","Mediterraneo (Eden Roc Cap Cana)","Riva Bar (Eden Roc Cap Cana)","Eden Roc Beach Club"],
+      bestCouples: ["La Yola Restaurant","La Yola Bar","Riva Bar (Eden Roc Cap Cana)"],
+      bestKids: ["Scape Park","Bávaro Adventure Park","Gourmet Market (Galerías Puntacana)","Cakes by Vale (Galerías Puntacana)"],
+      bestSolo: ["Ojos Indígenas Ecological Reserve","Vale Valentina (Galerías Puntacana)","Los Plátanos Bar","Burlao Pub & Grill (Galerías Puntacana)"],
+      bestUnique: ["Ojos Indígenas Ecological Reserve","Scape Park","La Yola Bar","Coco Bongo Punta Cana"],
+      bestBreakfast: ["Bamboo Restaurant","Blue Grill + Bar (Eden Roc Cap Cana)","Mabí Restaurant","Vale Valentina (Galerías Puntacana)"],
+      bestLunch: ["The Grill (La Cana Golf & Beach Club)","Mabí Restaurant","Mamma Luisa (Galerías Puntacana)"],
+      bestDinner: ["La Yola Restaurant","Mediterraneo (Eden Roc Cap Cana)","Blue Grill + Bar (Eden Roc Cap Cana)","Bamboo Restaurant"],
+      bestCocktails: ["Riva Bar (Eden Roc Cap Cana)","Tortuga Bay Lounge","La Yola Bar","Bamboo Bar"],
+      bestBakeries: ["Cakes by Vale (Galerías Puntacana)","Brot (Galerías Puntacana)"],
+      bestCoffee: ["Vale Valentina (Galerías Puntacana)","Brot (Galerías Puntacana)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Scape Park": "Scape Park Cap Cana 23203 Punta Cana",
+      "Bávaro Adventure Park": "Bávaro Adventure Park Boulevard Turístico del Este KM 8.5 Bávaro Punta Cana",
+      "Ojos Indígenas Ecological Reserve": "Ojos Indígenas Ecological Reserve Puntacana Resort & Club Punta Cana",
+      "Coco Bongo Punta Cana": "Coco Bongo Downtown Punta Cana Carretera Barcelo Punta Cana",
+      "BlueMall Puntacana": "BlueMall Puntacana Boulevard Turístico esquina Carretera Juanillo Punta Cana",
+      "La Yola Restaurant": "La Yola Restaurant Puntacana Resort Marina Punta Cana",
+      "Bamboo Restaurant": "Bamboo Restaurant Tortuga Bay Puntacana Resort & Club Punta Cana",
+      "Mediterraneo (Eden Roc Cap Cana)": "Mediterraneo Eden Roc Cap Cana Punta Cana 23000",
+      "Mamma Luisa (Galerías Puntacana)": "Mamma Luisa Galerías Puntacana Puntacana Village Punta Cana",
+      "El Burrito (Galerías Puntacana)": "El Burrito Galerías Puntacana Puntacana Village Punta Cana",
+      "Brot (Galerías Puntacana)": "Brot Galerías Puntacana Puntacana Village Punta Cana",
+      "Gourmet Market (Galerías Puntacana)": "Gourmet Market Galerías Puntacana Puntacana Village Punta Cana",
+      "Riva Bar (Eden Roc Cap Cana)": "Riva Bar Eden Roc Cap Cana Punta Cana 23000",
+      "Eden Roc Beach Club": "Eden Roc Beach Club Cap Cana Punta Cana 23000",
+      "La Yola Bar": "La Yola Puntacana Resort Marina Punta Cana",
+      "Cakes by Vale (Galerías Puntacana)": "Cakes by Vale Galerías Puntacana Puntacana Village Punta Cana",
+      "Vale Valentina (Galerías Puntacana)": "Vale Valentina Galerías Puntacana Puntacana Village Punta Cana",
+      "Los Plátanos Bar": "Los Plátanos Bar La Cana Golf & Beach Club Puntacana Resort Punta Cana",
+      "Burlao Pub & Grill (Galerías Puntacana)": "Burlao Pub & Grill Galerías Puntacana Puntacana Village Punta Cana",
+      "Blue Grill + Bar (Eden Roc Cap Cana)": "Blue Grill + Bar Eden Roc Cap Cana Punta Cana 23000",
+      "Mabí Restaurant": "Mabí Restaurant Four Points by Sheraton Puntacana Village Punta Cana",
+      "The Grill (La Cana Golf & Beach Club)": "The Grill La Cana Golf & Beach Club Puntacana Resort Punta Cana",
+      "Tortuga Bay Lounge": "Tortuga Bay Lounge Puntacana Resort & Club Punta Cana",
+      "Bamboo Bar": "Bamboo Bar Tortuga Bay Puntacana Resort & Club Punta Cana"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Punta Cana" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Cave pools, adventure parks and an ecological reserve, with resort restaurants, Galerías Puntacana cafés and bakeries, and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Scape Park","Bávaro Adventure Park","Ojos Indígenas Ecological Reserve","Coco Bongo Punta Cana"];
+    cityGuide.tip = "La Yola Restaurant is closed on Tuesdays, so book it for another night, while Scape Park and Bávaro Adventure Park both say they open every day.";
+    data.destinationFacts[cityKey] = "La Yola Restaurant is closed on Tuesdays, so book it for another night, while Scape Park and Bávaro Adventure Park both say they open every day.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Cave pools, adventure parks and an ecological reserve, with resort restaurants, Galerías Puntacana cafés and bakeries, and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "La Yola shuts Tuesdays",
+        "copy": "La Yola Restaurant serves dinner Monday and Wednesday to Sunday, 6:00–10:30 PM, and is closed on Tuesdays. Scape Park and Bávaro Adventure Park both say they open every day."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book tours and tables ahead",
+        "copy": "The Ojos Indígenas tour costs US$90 for external guests and lasts around 2 hours 45 minutes. Eden Roc's Mediterraneo and Blue Grill + Bar take reservations through the concierge by email, and Coco Bongo Punta Cana sells tickets and tables online."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Arrive early at Scape Park",
+        "copy": "Scape Park says online reservations are not mandatory but booking secures your space, especially for optional activities. Its attractions close at 4:30 PM and some run limited schedules."
+      },
+      {
+        "label": "Rules",
+        "value": "Zip-line limits and dress",
+        "copy": "Scape Park's zip lines have a 280 lb maximum weight, Zip Line Eco Adventure needs riders at least 1.20 m tall, and drones and professional camera gear are not permitted. Riva Bar at Eden Roc asks for resort elegant dress in the evening."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan Scape Park for the morning, because its attractions close at 4:30 PM, and keep La Yola for any night except Tuesday.",
+      intro: [
+        "This guide covers Punta Cana and Bávaro on the Dominican Republic's east coast, using only places whose own websites publish an address or a named location plus current operating details. Much of the area is organised around resort communities. Puntacana Resort & Club runs restaurants at its marina, at Tortuga Bay and at La Cana Golf & Beach Club, while Cap Cana is home to Scape Park and Eden Roc. Galerías Puntacana and BlueMall Puntacana give you shops and casual food near the airport. Many venues share one resort setting, so the location for each comes from the operator's own page.",
+        "Scape Park in Cap Cana says it is open every day from 9:00 AM to 5:00 PM, with attractions closing at 4:30 PM. Its list includes the Blue Hole natural pool, a cave swim, the Iguabonita cave expedition and several zip lines, which carry a 280 lb weight limit. Bávaro Adventure Park, at KM 8.5 on Boulevard Turístico del Este, lists opening every day from 8:30 to 18:00. For a nature outing, the Ojos Indígenas tour at Puntacana costs US$90 for external guests and lasts around 2 hours 45 minutes.",
+        "For dinner, La Yola Restaurant sits on the water at Puntacana Resort Marina and serves Caribbean and Mediterranean seafood Monday and Wednesday to Sunday, 6:00–10:30 PM; it is closed on Tuesdays. Bamboo Restaurant at Tortuga Bay serves breakfast, lunch and dinner daily, and Mabí, at the Four Points in Puntacana Village opposite the airport, opens for breakfast at 6:30 AM. In Cap Cana, you book Eden Roc's Mediterraneo and Blue Grill + Bar through the hotel concierge by email, and Eden Roc notes that hours may vary by season.",
+        "For something casual, the Galerías Puntacana directory lists Brot, Cakes by Vale, Vale Valentina and Mamma Luisa, which it says opened in May 2004 as the centre's first restaurant; that directory is undated, so check hours when you arrive. BlueMall Puntacana, at Boulevard Turístico and Carretera Juanillo, opens Monday to Saturday from 10:00 AM to 9:00 PM and on Sundays from 10:00 AM to 8:00 PM. After dark, Riva Bar at Eden Roc asks for resort elegant dress, and Coco Bongo Punta Cana in Downtown Punta Cana sells show tickets and tables online."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with Scape Park in Cap Cana, open every day with attractions closing at 4:30 PM, and book La Yola Restaurant for any night except Tuesday, when it is closed."
+        ],
+        [
+          "A slower morning",
+          "Bamboo Restaurant at Tortuga Bay serves breakfast from 7:00 to 11:00 AM, or you can head to Vale Valentina in Galerías Puntacana, which its directory lists as opening at 8:00 AM."
+        ],
+        [
+          "Before booking",
+          "The Ojos Indígenas tour costs US$90 for external guests and runs about 2 hours 45 minutes, and Eden Roc's restaurants take reservations through the concierge by email."
+        ]
+      ],
+      trust: "All 24 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
