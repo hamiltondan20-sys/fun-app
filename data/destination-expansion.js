@@ -16383,4 +16383,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Ghent, Belgium: source review of 2026-12-05 (docs/content-research/ghent-2026-12-05.md).
+  {
+    const cityKey = "Ghent, Belgium";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Saint Bavo's Cathedral","MSK Gent","STAM Ghent City Museum","Huis van Alijn"],
+      bestFirstTimers: ["Saint Bavo's Cathedral","MSK Gent","Herberg De Dulle Griet","Tierenteyn-Verlent"],
+      bestRestaurants: ["Pakhuis","OAK","Vrijmoed","Amadeus (Gent Patershol)"],
+      bestBudget: ["Ghent University Botanical Garden","Balls & Glory (Gent)","Wintercircus","Café Labath"],
+      bestLuxury: ["OAK","Vrijmoed","The Cobbler"],
+      bestCouples: ["Gent-Watertoerist","The Cobbler","Pakhuis","Brouwerij Gruut"],
+      bestKids: ["Industriemuseum","GUM Ghent University Museum","Ghent University Botanical Garden","Huis van Alijn"],
+      bestSolo: ["S.M.A.K.","Kunsthal Gent","Museum Dr. Guislain","Mokabon"],
+      bestUnique: ["Museum Dr. Guislain","Herberg De Dulle Griet","Tierenteyn-Verlent","Brouwerij Gruut"],
+      bestBreakfast: ["Bakkerij Himschoot (Groentenmarkt)","Café Labath","Madam Bakster"],
+      bestLunch: ["Balls & Glory (Gent)","Pakhuis","Vrijmoed"],
+      bestDinner: ["Pakhuis","OAK","Vrijmoed","Amadeus (Gent Patershol)"],
+      bestCocktails: ["Jigger's","The Cobbler","Wintercircus"],
+      bestBakeries: ["Bakkerij Himschoot (Groentenmarkt)","Madam Bakster"],
+      bestCoffee: ["Mokabon","Café Labath","Madam Bakster"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Saint Bavo's Cathedral": "Sint-Baafskathedraal Sint-Baafsplein Gent",
+      "MSK Gent": "MSK Gent Fernand Scribedreef 1 Gent",
+      "STAM Ghent City Museum": "STAM Godshuizenlaan 2 Gent",
+      "Huis van Alijn": "Huis van Alijn Kraanlei 65 Gent",
+      "Herberg De Dulle Griet": "Herberg De Dulle Griet Vrijdagmarkt 50 Gent",
+      "Tierenteyn-Verlent": "Tierenteyn-Verlent Groentenmarkt 3 Gent",
+      "Pakhuis": "Pakhuis Schuurkenstraat 4 Gent",
+      "OAK": "OAK Burgstraat 16 Gent",
+      "Vrijmoed": "Vrijmoed Vlaanderenstraat 22 Gent",
+      "Amadeus (Gent Patershol)": "Amadeus Plotersgracht 8 Gent",
+      "Ghent University Botanical Garden": "Plantentuin Universiteit Gent Ledeganckstraat 35 Gent",
+      "Balls & Glory (Gent)": "Balls & Glory Jakobijnenstraat 6 Gent",
+      "Wintercircus": "Wintercircus Sint-Pietersnieuwstraat 11 Gent",
+      "Café Labath": "Café Labath Oude Houtlei 1 Gent",
+      "The Cobbler": "The Cobbler 1898 The Post Graslei 16 Gent",
+      "Gent-Watertoerist": "Gent-Watertoerist Hoogpoort 39 Gent",
+      "Brouwerij Gruut": "Brouwerij Gruut Rembert Dodoensdreef 1 Gent",
+      "Industriemuseum": "Industriemuseum Minnemeers 10 Gent",
+      "GUM Ghent University Museum": "GUM Ledeganckstraat 35 Gent",
+      "S.M.A.K.": "S.M.A.K. Jan Hoetplein 1 Gent",
+      "Kunsthal Gent": "Kunsthal Gent Lange Steenstraat 14 Gent",
+      "Museum Dr. Guislain": "Museum Dr. Guislain Jozef Guislainstraat 43b Gent",
+      "Mokabon": "Mokabon Donkersteeg 35 Gent",
+      "Bakkerij Himschoot (Groentenmarkt)": "Bakkerij Himschoot Groentenmarkt 1 Gent",
+      "Madam Bakster": "Madam Bakster Brabantdam 142 Gent",
+      "Jigger's": "Jigger's Oudburg 16 Gent"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Ghent" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Cathedral, museums, beer halls and cocktail bars, with breakfast bakeries, coffee stops and dinner tables checked against their own websites.";
+    cityGuide.highlights = ["Saint Bavo's Cathedral","MSK Gent","STAM Ghent City Museum","Huis van Alijn"];
+    cityGuide.tip = "Plan around closing days: MSK Gent is closed on Mondays, and Design Museum Gent, Huis van Alijn, Industriemuseum and GUM are closed on Wednesdays.";
+    data.destinationFacts[cityKey] = "Plan around closing days: MSK Gent is closed on Mondays, and Design Museum Gent, Huis van Alijn, Industriemuseum and GUM are closed on Wednesdays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Cathedral, museums, beer halls and cocktail bars, with breakfast bakeries, coffee stops and dinner tables checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Wednesdays",
+        "copy": "MSK Gent is closed on Mondays. Design Museum Gent, Huis van Alijn, Industriemuseum and GUM are closed on Wednesdays, though the GUM's Botanical Garden is open every day."
+      },
+      {
+        "label": "Tickets",
+        "value": "Book museums ahead",
+        "copy": "MSK Gent says that at busy times no tickets are left at the desk, so buy online in advance. At Design Museum Gent an online time slot guarantees entry, and walk-ins are accepted while places remain."
+      },
+      {
+        "label": "Walk-in bars",
+        "value": "Mostly no booking",
+        "copy": "Herberg De Dulle Griet takes no reservations, and Jigger's only books groups of more than six. The Cobbler welcomes walk-ins all week and takes reservations from Sunday to Thursday."
+      },
+      {
+        "label": "House rules",
+        "value": "Shoe deposit, tour minimums",
+        "copy": "At Herberg De Dulle Griet the Max is served only indoors, and you leave one shoe as a deposit until the glass is finished. Brouwerij Gruut runs brewery visits by reservation only, for at least two people."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Pair a museum morning with a booked dinner, and check which museums close on Mondays or Wednesdays before you fix your days.",
+      intro: [
+        "Ghent's museum calendar runs well into 2027, so you can plan around exhibitions rather than chase them. At MSK Gent, Jenny Montigny runs until 10 January 2027, and you can watch the Ghent Altarpiece restoration live in the museum until 24 January 2027. MSK advises buying tickets in advance because at busy times none are left at the desk, and it is closed on Mondays. Saint Bavo's Cathedral is open daily except 1 January; during the final restoration phase seven of the altarpiece panels are shown as high-quality photographs, with completion expected in spring 2027.",
+        "STAM tells the story of Ghent in a permanent exhibition and shows The Parade until 18 May 2027. S.M.A.K. has Bendt Eyckermans' The Passenger until 21 February 2027, and Design Museum Gent's Public Matter(s): Design and Democracy runs until 11 April 2027. Design Museum Gent, Huis van Alijn, Industriemuseum and GUM are closed on Wednesdays, so that is a good day for MSK Gent or the GUM's Botanical Garden, which is open every day and free. At Huis van Alijn on Kraanlei, C'est Party! looks back at a century of nightlife until 30 September 2027.",
+        "For food, Pakhuis on Schuurkenstraat serves lunch and dinner from Monday to Saturday and is closed on Sundays and public holidays. OAK on Burgstraat opens Tuesday to Friday only, and Vrijmoed on Vlaanderenstraat is closed on Saturday, Sunday and Monday, so book a fine-dining night midweek. Amadeus says you are welcome every day with or without a reservation, and Balls & Glory on Jakobijnenstraat is open Monday to Saturday from 11:30 to 21:00. Mornings can start at Bakkerij Himschoot on Groentenmarkt, which opens at 07:30 on weekdays, or with coffee at Mokabon on Donkersteeg.",
+        "In the evening, Herberg De Dulle Griet on Vrijdagmarkt takes no reservations, serves its Max only indoors and asks for one of your shoes as a deposit. Jigger's on Oudburg needs no booking except for groups of more than six, while The Cobbler at 1898 The Post welcomes walk-ins all week and takes reservations from Sunday to Thursday. At Brouwerij Gruut, brewery visits are by reservation only, with a minimum of two people. Gent-Watertoerist's published 2026 schedule for individual boat trips ended on 2 November, but its group and private trips run all year if you book at least one week ahead."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at Saint Bavo's Cathedral, open daily except 1 January, then go on to MSK Gent on any day but Monday, when it is closed."
+        ],
+        [
+          "A slower morning",
+          "Begin at Bakkerij Himschoot on Groentenmarkt, then walk to Huis van Alijn on Kraanlei on any day except Wednesday, when it is closed."
+        ],
+        [
+          "Before booking",
+          "Buy MSK Gent tickets online in advance, and book OAK or Vrijmoed for a Tuesday to Friday, since OAK opens only on those days and Vrijmoed is closed from Saturday to Monday."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

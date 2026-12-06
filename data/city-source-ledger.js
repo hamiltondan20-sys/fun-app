@@ -5,6 +5,369 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Ghent, Belgium": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-05",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several official sites could not be read automatically: the Gravensteen, Sint-Pietersabdij, Groot Vleeshuis and Le Botaniste returned HTTP 403, the Belfort's pages gave no visitor details or showed a Stad Gent security check, and Souplounge, Bord'Eau and Simon Says had certificate errors; none of these failures is evidence of closure. Some places were published only partially: weekly hours were not readable for STAM, S.M.A.K. and Amadeus, and only weekend hours for Kunsthal Gent. Café Labath's hours come from a page dated 2023, and Gent-Watertoerist publishes no schedule for individual trips after 2 November 2026. Bakkerij Himschoot, Madam Bakster, Tierenteyn-Verlent, OAK, The Cobbler and Wintercircus publish hours but showed no 2026-dated content. Museum Dr. Guislain's permanent collection has been closed since February 2026 with no reopening date given.",
+    "sourceUrls": [
+      "docs/content-research/ghent-2026-12-05.md",
+      "docs/content-research/ghent-2026-12-05.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "All 80 input list entries (e.g. \"A local market in Ghent\", \"A neighborhood food walk\", \"A signature meal from Belgium\", \"Morning cafe near Your main base in Ghent\", \"Sunset drinks near Your main base in Ghent\", \"Local bakery near Your main base in Ghent\", \"Coffee near Your main base in Ghent\")",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Gravensteen",
+        "url": "https://historischehuizen.stad.gent/en/gravensteen",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 403 Forbidden on official site (Historische Huizen Gent); not bypassed"
+      },
+      {
+        "name": "Belfort (Belfry of Ghent)",
+        "url": "https://historischehuizen.stad.gent/nl/belfort",
+        "checkedOn": "2026-12-05",
+        "reason": "belfortgent.be redirects to Historische Huizen page with no visitor address, hours or dated notice; stad.gent page returned a security check (\"Oeps, de controle is niet gelukt\"); not bypassed"
+      },
+      {
+        "name": "Sint-Pietersabdij",
+        "url": "https://historischehuizen.stad.gent/nl/sint-pietersabdij/",
+        "checkedOn": "2026-12-05",
+        "reason": "redirects to Historische Huizen Gent, HTTP 403 Forbidden"
+      },
+      {
+        "name": "Groot Vleeshuis",
+        "url": "https://www.grootvleeshuis.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 403 Forbidden"
+      },
+      {
+        "name": "Le Botaniste (Gent)",
+        "url": "https://www.lebotaniste.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 403 Forbidden"
+      },
+      {
+        "name": "Café Theatre",
+        "url": "https://www.cafetheatre.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "official site: \"Cafe Theatre is gesloten door renovatie van de operagebouwen van Stad Gent\", no reopening date"
+      },
+      {
+        "name": "Holy Food Market",
+        "url": "https://www.holyfoodmarket.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "homepage gives no address or hours; contact page 404"
+      },
+      {
+        "name": "MOK Specialty Coffee",
+        "url": "https://www.mokcoffee.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "official site lists Brussels and Leuven branches only, no Ghent branch"
+      },
+      {
+        "name": "Souplounge",
+        "url": "https://www.souplounge.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "certificate error (hostname mismatch)"
+      },
+      {
+        "name": "Bord'Eau",
+        "url": "https://www.bordeau.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "certificate error (hostname mismatch)"
+      },
+      {
+        "name": "Simon Says",
+        "url": "https://www.simon-says.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "certificate error (self-signed certificate)"
+      },
+      {
+        "name": "Het Waterhuis aan de Bierkant",
+        "url": "https://www.waterhuisaandebierkant.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "connection refused"
+      },
+      {
+        "name": "Horseele",
+        "url": "https://www.horseele.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "connection refused"
+      },
+      {
+        "name": "Peaberry Coffeebar",
+        "url": "https://www.peaberry.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 503 Service Unavailable"
+      },
+      {
+        "name": "VIERNULVIER",
+        "url": "https://www.viernulvier.gent/en",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 412 Precondition Failed"
+      },
+      {
+        "name": "De Superette",
+        "url": "https://www.desuperette.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "guessed official domain did not resolve; official site not found"
+      },
+      {
+        "name": "Publiek",
+        "url": "https://www.publiekrestaurant.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "guessed official domain did not resolve; official site not found"
+      },
+      {
+        "name": "Brasserie Max",
+        "url": "https://www.brasseriemax.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "guessed official domain did not resolve; official site not found"
+      },
+      {
+        "name": "Koffeine",
+        "url": "https://www.koffeine.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "guessed official domain did not resolve; official site not found"
+      },
+      {
+        "name": "Hotel Harmony",
+        "url": "https://www.hotelharmony.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "DNS lookup failed"
+      },
+      {
+        "name": "'t Dreupelkot",
+        "url": "https://www.dreupelkot.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 404 on guessed official domain; official site not found"
+      },
+      {
+        "name": "Belga Queen Gent",
+        "url": "https://www.belgaqueen.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "domain redirects to an unrelated food blog; no official page"
+      },
+      {
+        "name": "Brooderie",
+        "url": "https://www.brooderie.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "domain redirects to a domain-sales portal; no official page"
+      },
+      {
+        "name": "Chambre Séparée",
+        "url": "https://www.chambreseparee.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "official page gives no address, opening days or booking details"
+      },
+      {
+        "name": "Volta",
+        "url": "https://www.voltagent.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "address shown but no opening hours or menu; only 2026 item is a Gentse Feesten pop-up"
+      },
+      {
+        "name": "Greenway (Nederkouter)",
+        "url": "https://www.greenway.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "address shown but no hours or operating notice beyond a copyright footer"
+      },
+      {
+        "name": "Mayana",
+        "url": "https://www.mayana.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "hours listed but no current dated content (images dated 2020-2021); left out as possibly stale"
+      },
+      {
+        "name": "Or Coffee",
+        "url": "https://www.orcoffee.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "official site lists no Ghent coffee bar address (roastery in Westrem only)"
+      },
+      {
+        "name": "Wasbar (Gent)",
+        "url": "https://www.wasbar.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Ghent branches named but no address or hours on the page"
+      },
+      {
+        "name": "De Bootjes van Gent",
+        "url": "https://www.debootjesvangent.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "page gives no departure address, schedule or prices"
+      },
+      {
+        "name": "De Krook",
+        "url": "https://www.dekrook.be/",
+        "checkedOn": "2026-12-05",
+        "reason": "page content truncated; no address or hours readable"
+      }
+    ],
+    "placeSources": {
+      "Saint Bavo's Cathedral": {
+        "url": "https://www.sintbaafskathedraal.be/nl/praktisch/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Site footer \"© 2026 Sint-Baafskathedraal Gent\"; ticket sales online (\"Individueel tot 15 pers.\", \"Groepen vanaf 15 pers.\"). Restoration notice: seven panels replaced by photographs, \"scheduled to be completed in spring 2027\"."
+      },
+      "MSK Gent": {
+        "url": "https://www.mskgent.be/en/plan-your-visit",
+        "sourceType": "official public operator (City of Ghent museum)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current exhibition Jenny Montigny \"until 10.01.27\"; Ghent Altarpiece restoration live \"until 24.01.27\". \"During busy times, there are no longer tickets available at the desk.\""
+      },
+      "S.M.A.K.": {
+        "url": "https://smak.be/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Bendt Eyckermans, \"The Passenger\", 31 Oct 2026 to 21 Feb 2027; \"On Ritual Time\", 10 Oct 2026 to 21 Feb 2027."
+      },
+      "STAM Ghent City Museum": {
+        "url": "https://www.stamgent.be/en",
+        "sourceType": "official public operator (City of Ghent museum)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"The Parade\" 16 October 2026 to 18 May 2027; \"Pier es ier!\" 20 November 2026 to 18 April 2027; permanent \"The Story of Ghent\"; online booking link."
+      },
+      "Industriemuseum": {
+        "url": "https://www.industriemuseum.be/en",
+        "sourceType": "official public operator (City of Ghent museum)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "News post dated 2026-09-25 (\"NEW MURAL ON THE STAIRTOWER\"); new exhibition \"Computer Says Hello\"; online tickets."
+      },
+      "GUM Ghent University Museum": {
+        "url": "https://www.gum.gent/en/museum-botanical-garden",
+        "sourceType": "official public operator (Ghent University)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Exhibition BORDERS; story dated 25.11.2026; \"GUM opens on Wednesdays 23 and 30 December 2026.\""
+      },
+      "Ghent University Botanical Garden": {
+        "url": "https://www.gum.gent/en/museum-botanical-garden",
+        "sourceType": "official public operator (Ghent University)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"The Botanical Garden is open every day.\" Admission free; \"GUM is closed on Wednesdays, the Botanical Garden is open.\""
+      },
+      "Huis van Alijn": {
+        "url": "https://www.huisvanalijn.be/en/opening-hours",
+        "sourceType": "official public operator (City of Ghent museum)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"C'est Party!\" 4 July 2026 to 30 September 2027; closed-dates list for 2026 published."
+      },
+      "Museum Dr. Guislain": {
+        "url": "https://www.museumdrguislain.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Sottobosco\" 24.10.2026 - 14.02.2027; \"Eigen huis\" to 27.06.2027. Permanent collection \"Op losse schroeven\" closed \"sinds februari 2026\", no reopening date."
+      },
+      "Kunsthal Gent": {
+        "url": "https://www.kunsthal.gent/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Temporary Centre for Shared Practice\", 25 September to 27 December 2026."
+      },
+      "Wintercircus": {
+        "url": "https://www.wintercircus.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Lists current venues incl. \"Rooftop Bar Bassie\" with a view over the city and \"Bakker Klaas\"; weekly plaza hours published. Dated items on page are from 2024-2025, none from 2026."
+      },
+      "Gent-Watertoerist": {
+        "url": "https://www.gent-watertoerist.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "2026 programme brochure (\"Programma2026.pdf\"); group/private trips \"Beschikbaar het hele jaar door, mits reservatie minimaal één week van tevoren.\""
+      },
+      "Brouwerij Gruut": {
+        "url": "https://www.gruut.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"© 2026 Brouwerij Gruut\"; \"Brouwerijbezoek: enkel na reservatie & min. 2 pers.\""
+      },
+      "Herberg De Dulle Griet": {
+        "url": "https://www.dullegriet.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"© 2026 Herberg De Dulle Griet\"; \"Reserveren is niet mogelijk!\"; the Max is served \"uitsluitend binnen\" with a shoe deposit."
+      },
+      "Jigger's": {
+        "url": "https://www.jiggers.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "2026 event dates (Gentse Feesten from 17/07/26; Patershol Feesten 14/08/26 - 16/08/26); \"NO RESERVATIONS needed\", \"Reservations only for groups bigger than 6\"."
+      },
+      "The Cobbler": {
+        "url": "https://www.1898thepost.com/the-cobbler/",
+        "sourceType": "operator's own site (1898 The Post hotel)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Walk-ins welcome all week; reservations \"from Sunday through Thursday\", bookings close \"11 PM the night before\". No 2026-dated content seen."
+      },
+      "Pakhuis": {
+        "url": "https://www.pakhuis.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Dated holiday notice: \"Gesloten op 24/12/2026 (enkel diner) - 25/12/2026 - 31/12/2026 - 01/01/2027\"; menu link."
+      },
+      "OAK": {
+        "url": "https://www.oakgent.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Live reservations and menu pages and shop; opening days published. No 2026-dated content seen."
+      },
+      "Vrijmoed": {
+        "url": "https://www.vrijmoed.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"© 2026 Restaurant Vrijmoed\"; menu and reservation sections."
+      },
+      "Amadeus (Gent Patershol)": {
+        "url": "https://amadeusresto.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"© 2026 Amadeus Restaurants\"; online booking per branch; \"Elke dag welkom, met of zonder reservatie.\""
+      },
+      "Balls & Glory (Gent)": {
+        "url": "https://ballsnglory.be/gent",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage \"Balls & Glory feestmenu\" (\"Feestmenu 2026\"), \"© 2012-2026\"; branch hours incl. December shopping Sundays."
+      },
+      "Bakkerij Himschoot (Groentenmarkt)": {
+        "url": "https://www.bakkerijhimschoot.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Branch list with current hours incl. Dok-Noord tearoom and Sunday stand at Gent-Sint-Pieters. No 2026-dated content seen."
+      },
+      "Madam Bakster": {
+        "url": "https://www.madambakster.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online shop with current cakes, granola and a \"Kerst brunchbox\"; serves \"100% plantaardige producten\". No 2026-dated content seen."
+      },
+      "Mokabon": {
+        "url": "https://www.mokabon.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"© 2026, mokabon\"; current Winter Blend and gift boxes on sale."
+      },
+      "Café Labath": {
+        "url": "https://www.cafelabath.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Site states \"OPEN EVERY DAY OF THE YEAR\"; page footer is \"©2023 by Café Labath\", no 2026 content."
+      },
+      "Tierenteyn-Verlent": {
+        "url": "https://www.tierenteyn-verlent.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Mustard shop with weekly hours published. No 2026-dated content seen."
+      }
+    }
+  },
   "Antwerp, Belgium": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-05",

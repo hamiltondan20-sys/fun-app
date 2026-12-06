@@ -1,0 +1,608 @@
+{
+  "city": "Ghent, Belgium",
+  "checkedOn": "2026-12-05",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Saint Bavo's Cathedral",
+      "kind": "landmark",
+      "url": "https://www.sintbaafskathedraal.be/nl/praktisch/",
+      "sourceType": "operator's own site",
+      "address": "\"Sint-Baafsplein\" / \"9000 Gent\" / \"België\"",
+      "operatingEvidence": "Site footer \"© 2026 Sint-Baafskathedraal Gent\"; ticket sales online (\"Individueel tot 15 pers.\", \"Groepen vanaf 15 pers.\"). Restoration notice: seven panels replaced by photographs, \"scheduled to be completed in spring 2027\".",
+      "hours": "\"Ma - Za: 8u30-17u30\", \"Zo: 10u00-17u30\"; Lam Gods entrance closes 17:00; AR tour \"laatste tijdslot 16u00!\"; open daily except 1 January.",
+      "confidence": "high"
+    },
+    {
+      "name": "MSK Gent",
+      "kind": "museum",
+      "url": "https://www.mskgent.be/en/plan-your-visit",
+      "sourceType": "official public operator (City of Ghent museum)",
+      "address": "\"Fernand Scribedreef 1, 9000 Gent\"",
+      "operatingEvidence": "Current exhibition Jenny Montigny \"until 10.01.27\"; Ghent Altarpiece restoration live \"until 24.01.27\". \"During busy times, there are no longer tickets available at the desk.\"",
+      "hours": "Tue-Fri 9:30-17:30; Sat-Sun 10:00-18:00; \"The museum is closed on Mondays.\" Closed 25-26 December and 1-2 January.",
+      "confidence": "high"
+    },
+    {
+      "name": "S.M.A.K.",
+      "kind": "museum",
+      "url": "https://smak.be/en",
+      "sourceType": "operator's own site",
+      "address": "\"Jan Hoetplein 1, 9000 Gent\"",
+      "operatingEvidence": "Bendt Eyckermans, \"The Passenger\", 31 Oct 2026 to 21 Feb 2027; \"On Ritual Time\", 10 Oct 2026 to 21 Feb 2027.",
+      "hours": "not published on the page read (only \"10:00\" shown)",
+      "confidence": "high"
+    },
+    {
+      "name": "STAM Ghent City Museum",
+      "kind": "museum",
+      "url": "https://www.stamgent.be/en",
+      "sourceType": "official public operator (City of Ghent museum)",
+      "address": "\"Bijlokesite Godshuizenlaan 2 - 9000 Gent\"",
+      "operatingEvidence": "\"The Parade\" 16 October 2026 to 18 May 2027; \"Pier es ier!\" 20 November 2026 to 18 April 2027; permanent \"The Story of Ghent\"; online booking link.",
+      "hours": "not published on the page read",
+      "confidence": "high"
+    },
+    {
+      "name": "Design Museum Gent",
+      "kind": "museum",
+      "url": "https://www.designmuseumgent.be/en/visit",
+      "sourceType": "official public operator (City of Ghent museum)",
+      "address": "\"Drabstraat 10, 9000 Ghent\" (main entrance)",
+      "operatingEvidence": "\"Public Matter(s): Design and Democracy\" 03.10.2026 to 11.04.2027; event on 09.12.2026. Online time slot \"guarantees entry\"; walk-ins accepted while places remain.",
+      "hours": "Mon, Tue, Thu, Fri 9:30-17:30; Sat, Sun, holidays 10:00-18:00; \"The museum is open every day except Wednesdays\"; closed 24, 25, 31 December and 1 January; late Thursday to 22:00 on the first Thursday of the month (except July and August).",
+      "confidence": "high"
+    },
+    {
+      "name": "Industriemuseum",
+      "kind": "museum",
+      "url": "https://www.industriemuseum.be/en",
+      "sourceType": "official public operator (City of Ghent museum)",
+      "address": "\"Minnemeers 10, 9000 Gent\"",
+      "operatingEvidence": "News post dated 2026-09-25 (\"NEW MURAL ON THE STAIRTOWER\"); new exhibition \"Computer Says Hello\"; online tickets.",
+      "hours": "Mon, Tue, Thu, Fri 9:00-17:00; weekends, holidays and school holidays 10:00-18:00; closed Wednesday (with exceptions); closed 24, 25, 31 December and 1 January.",
+      "confidence": "high"
+    },
+    {
+      "name": "GUM Ghent University Museum",
+      "kind": "museum",
+      "url": "https://www.gum.gent/en/museum-botanical-garden",
+      "sourceType": "official public operator (Ghent University)",
+      "address": "\"Ledeganckstraat 35, 9000 Ghent, Belgium\"",
+      "operatingEvidence": "Exhibition BORDERS; story dated 25.11.2026; \"GUM opens on Wednesdays 23 and 30 December 2026.\"",
+      "hours": "\"Mon - Tue - Thu - Fri: 9.30am to 5.30pm\"; \"Sat & Sun - Public holidays - School holidays: 10am to 6pm\"; closed Wednesdays; closed 24, 25, 31 December and 1 January; first Thursday of the month open until 10pm.",
+      "confidence": "high"
+    },
+    {
+      "name": "Ghent University Botanical Garden",
+      "kind": "park",
+      "url": "https://www.gum.gent/en/museum-botanical-garden",
+      "sourceType": "official public operator (Ghent University)",
+      "address": "\"Ledeganckstraat 35, 9000 Ghent, Belgium\" (shared GUM site)",
+      "operatingEvidence": "\"The Botanical Garden is open every day.\" Admission free; \"GUM is closed on Wednesdays, the Botanical Garden is open.\"",
+      "hours": "\"open every day\"; \"The greenhouses close daily at 4.30pm.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Huis van Alijn",
+      "kind": "museum",
+      "url": "https://www.huisvanalijn.be/en/opening-hours",
+      "sourceType": "official public operator (City of Ghent museum)",
+      "address": "\"Kraanlei 65, 9000 Ghent\" (from /en/address-and-accessibility)",
+      "operatingEvidence": "\"C'est Party!\" 4 July 2026 to 30 September 2027; closed-dates list for 2026 published.",
+      "hours": "Mon, Tue, Thu, Fri 9:00-17:00; Sat, Sun 10:00-18:00; \"Wednesday: closed, including during school and bank holidays\"; last entry half an hour before closing; closed 24, 25, 31 December 2026.",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum Dr. Guislain",
+      "kind": "museum",
+      "url": "https://www.museumdrguislain.be/",
+      "sourceType": "operator's own site",
+      "address": "\"Jozef Guislainstraat 43b, B-9000 Gent\"",
+      "operatingEvidence": "\"Sottobosco\" 24.10.2026 - 14.02.2027; \"Eigen huis\" to 27.06.2027. Permanent collection \"Op losse schroeven\" closed \"sinds februari 2026\", no reopening date.",
+      "hours": "Tue-Fri 10:00-17:00; Sat-Sun 13:00-18:00 (Monday not listed).",
+      "confidence": "high"
+    },
+    {
+      "name": "Kunsthal Gent",
+      "kind": "museum",
+      "url": "https://www.kunsthal.gent/en",
+      "sourceType": "operator's own site",
+      "address": "\"Lange Steenstraat 14, 9000 Gent\"",
+      "operatingEvidence": "\"Temporary Centre for Shared Practice\", 25 September to 27 December 2026.",
+      "hours": "partial: weekend 11:00-18:00; full weekly schedule not readable",
+      "confidence": "medium"
+    },
+    {
+      "name": "Wintercircus",
+      "kind": "landmark",
+      "url": "https://www.wintercircus.be/",
+      "sourceType": "operator's own site",
+      "address": "\"Sint-Pietersnieuwstraat 11 9000 Ghent\"",
+      "operatingEvidence": "Lists current venues incl. \"Rooftop Bar Bassie\" with a view over the city and \"Bakker Klaas\"; weekly plaza hours published. Dated items on page are from 2024-2025, none from 2026.",
+      "hours": "Mon-Thu 09:00-20:00; Fri-Sat 09:00-23:00; Sun 09:00-18:00 (plaza; \"hours sometimes change for events\").",
+      "confidence": "medium"
+    },
+    {
+      "name": "Gent-Watertoerist",
+      "kind": "scenic",
+      "url": "https://www.gent-watertoerist.be/",
+      "sourceType": "operator's own site",
+      "address": "\"Hoogpoort 39, 9000 Gent\" (contact address; boarding point on a separate page)",
+      "operatingEvidence": "2026 programme brochure (\"Programma2026.pdf\"); group/private trips \"Beschikbaar het hele jaar door, mits reservatie minimaal één week van tevoren.\"",
+      "hours": "Old schedule: individual trips daily 10:00-18:00 from 1 April 2026 to 2 November 2026; no schedule after 2 November 2026 published. Closed 25 December and 1 January.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Brouwerij Gruut",
+      "kind": "bar",
+      "url": "https://www.gruut.be/",
+      "sourceType": "operator's own site",
+      "address": "\"Rembert Dodoensdreef 1, 9000 Gent\"",
+      "operatingEvidence": "\"© 2026 Brouwerij Gruut\"; \"Brouwerijbezoek: enkel na reservatie & min. 2 pers.\"",
+      "hours": "\"Ma - vr: 14:00 - 20:00\"; \"Za - zo: 12:00 - 20:00\" (walk-ins; \"Openingsuren kunnen afwijken voor reservaties en groepen\").",
+      "confidence": "high"
+    },
+    {
+      "name": "Herberg De Dulle Griet",
+      "kind": "bar",
+      "url": "https://www.dullegriet.be/",
+      "sourceType": "operator's own site",
+      "address": "\"Vrijdagmarkt 50, 9000 Gent\"",
+      "operatingEvidence": "\"© 2026 Herberg De Dulle Griet\"; \"Reserveren is niet mogelijk!\"; the Max is served \"uitsluitend binnen\" with a shoe deposit.",
+      "hours": "Mon 16:30-01:00; Tue-Sat 12:00-01:00; Sun 12:00-19:30.",
+      "confidence": "high"
+    },
+    {
+      "name": "Jigger's",
+      "kind": "bar",
+      "url": "https://www.jiggers.be/",
+      "sourceType": "operator's own site",
+      "address": "\"Oudburg 16, 9000 Gent\"",
+      "operatingEvidence": "2026 event dates (Gentse Feesten from 17/07/26; Patershol Feesten 14/08/26 - 16/08/26); \"NO RESERVATIONS needed\", \"Reservations only for groups bigger than 6\".",
+      "hours": "Tue-Fri from 17:00; Sat from 16:00 (closing times not listed).",
+      "confidence": "high"
+    },
+    {
+      "name": "The Cobbler",
+      "kind": "bar",
+      "url": "https://www.1898thepost.com/the-cobbler/",
+      "sourceType": "operator's own site (1898 The Post hotel)",
+      "address": "\"Graslei 16, 9000 Ghent (Belgium)\" (hotel contact page)",
+      "operatingEvidence": "Walk-ins welcome all week; reservations \"from Sunday through Thursday\", bookings close \"11 PM the night before\". No 2026-dated content seen.",
+      "hours": "\"Sun – Thu: 5pm – 12am\"; \"Fri – Sat: 5pm – 1am\".",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pakhuis",
+      "kind": "meal",
+      "url": "https://www.pakhuis.be/",
+      "sourceType": "operator's own site",
+      "address": "\"Schuurkenstraat 4, 9000 Gent\"",
+      "operatingEvidence": "Dated holiday notice: \"Gesloten op 24/12/2026 (enkel diner) - 25/12/2026 - 31/12/2026 - 01/01/2027\"; menu link.",
+      "hours": "Restaurant Mon-Thu 12:00-14:15 and 18:30-22:30; Fri-Sat 12:00-14:15 and 18:30-23:00; \"Gesloten op zon - & feestdagen.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "OAK",
+      "kind": "meal",
+      "url": "https://www.oakgent.be/",
+      "sourceType": "operator's own site",
+      "address": "\"Burgstraat 16, 9000 Gent\"",
+      "operatingEvidence": "Live reservations and menu pages and shop; opening days published. No 2026-dated content seen.",
+      "hours": "\"Di-Vr:12-13.30 / 19-22\"; closed Saturday, Sunday, Monday.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Vrijmoed",
+      "kind": "meal",
+      "url": "https://www.vrijmoed.be/",
+      "sourceType": "operator's own site",
+      "address": "\"Vlaanderenstraat 22\", \"9000 Gent, Belgium\"",
+      "operatingEvidence": "\"© 2026 Restaurant Vrijmoed\"; menu and reservation sections.",
+      "hours": "Lunch \"12u00 – 13u30\"; dinner \"19u00 – 21u30\"; closed \"zaterdag, zondag en maandag\".",
+      "confidence": "medium"
+    },
+    {
+      "name": "Amadeus (Gent Patershol)",
+      "kind": "meal",
+      "url": "https://amadeusresto.be/",
+      "sourceType": "operator's own site",
+      "address": "\"Plotersgracht 8-10, 9000 Gent\"",
+      "operatingEvidence": "\"© 2026 Amadeus Restaurants\"; online booking per branch; \"Elke dag welkom, met of zonder reservatie.\"",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Balls & Glory (Gent)",
+      "kind": "meal",
+      "url": "https://ballsnglory.be/gent",
+      "sourceType": "operator's own site",
+      "address": "\"Jakobijnenstraat 6 , 9000 Gent\"",
+      "operatingEvidence": "Homepage \"Balls & Glory feestmenu\" (\"Feestmenu 2026\"), \"© 2012-2026\"; branch hours incl. December shopping Sundays.",
+      "hours": "\"Maandag - Zaterdag: 11u30-21u\"; 24 and 31 December until 16:00; closed 25 December and 1 January.",
+      "confidence": "high"
+    },
+    {
+      "name": "Bakkerij Himschoot (Groentenmarkt)",
+      "kind": "bakery",
+      "url": "https://www.bakkerijhimschoot.be/",
+      "sourceType": "operator's own site",
+      "address": "\"Groentenmarkt 1, 9000 Gent\"",
+      "operatingEvidence": "Branch list with current hours incl. Dok-Noord tearoom and Sunday stand at Gent-Sint-Pieters. No 2026-dated content seen.",
+      "hours": "\"Elke weekdag van 07:30 tot 18:00\"; \"In de weekend van 8:00 tot 18:00\".",
+      "confidence": "medium"
+    },
+    {
+      "name": "Madam Bakster",
+      "kind": "bakery",
+      "url": "https://www.madambakster.be/",
+      "sourceType": "operator's own site",
+      "address": "\"Brabantdam 142, 9000 Gent\" (koffiebar)",
+      "operatingEvidence": "Online shop with current cakes, granola and a \"Kerst brunchbox\"; serves \"100% plantaardige producten\". No 2026-dated content seen.",
+      "hours": "Wednesday to Sunday, \"We staan paraat van 10h en 18h.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mokabon",
+      "kind": "cafe",
+      "url": "https://www.mokabon.be/",
+      "sourceType": "operator's own site",
+      "address": "\"Donkersteeg 35, 9000 Gent\"",
+      "operatingEvidence": "\"© 2026, mokabon\"; current Winter Blend and gift boxes on sale.",
+      "hours": "\"ma - vr : 09:30 - 17:30\"; \"Zaterdag : 10:00 - 18:00\"; Sunday not listed.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Labath",
+      "kind": "cafe",
+      "url": "https://www.cafelabath.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Oude Houtlei 1, 9000 Gent\"",
+      "operatingEvidence": "Site states \"OPEN EVERY DAY OF THE YEAR\"; page footer is \"©2023 by Café Labath\", no 2026 content.",
+      "hours": "From a page dated ©2023: Mon-Fri 8.00-17.30; Sat-Sun and holidays 9.00-17.30.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tierenteyn-Verlent",
+      "kind": "market",
+      "url": "https://www.tierenteyn-verlent.be/",
+      "sourceType": "operator's own site",
+      "address": "\"Groentenmarkt 3, 9000 Gent\"",
+      "operatingEvidence": "Mustard shop with weekly hours published. No 2026-dated content seen.",
+      "hours": "Mon 13:00-18:00; Tue-Sat 10:00-18:00; closed Sundays and public holidays.",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "All 80 input list entries (e.g. \"A local market in Ghent\", \"A neighborhood food walk\", \"A signature meal from Belgium\", \"Morning cafe near Your main base in Ghent\", \"Sunset drinks near Your main base in Ghent\", \"Local bakery near Your main base in Ghent\", \"Coffee near Your main base in Ghent\")",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Gravensteen",
+      "reason": "HTTP 403 Forbidden on official site (Historische Huizen Gent); not bypassed",
+      "url": "https://historischehuizen.stad.gent/en/gravensteen"
+    },
+    {
+      "name": "Belfort (Belfry of Ghent)",
+      "reason": "belfortgent.be redirects to Historische Huizen page with no visitor address, hours or dated notice; stad.gent page returned a security check (\"Oeps, de controle is niet gelukt\"); not bypassed",
+      "url": "https://historischehuizen.stad.gent/nl/belfort"
+    },
+    {
+      "name": "Sint-Pietersabdij",
+      "reason": "redirects to Historische Huizen Gent, HTTP 403 Forbidden",
+      "url": "https://historischehuizen.stad.gent/nl/sint-pietersabdij/"
+    },
+    {
+      "name": "Groot Vleeshuis",
+      "reason": "HTTP 403 Forbidden",
+      "url": "https://www.grootvleeshuis.be/"
+    },
+    {
+      "name": "Le Botaniste (Gent)",
+      "reason": "HTTP 403 Forbidden",
+      "url": "https://www.lebotaniste.be/"
+    },
+    {
+      "name": "Café Theatre",
+      "reason": "official site: \"Cafe Theatre is gesloten door renovatie van de operagebouwen van Stad Gent\", no reopening date",
+      "url": "https://www.cafetheatre.com/"
+    },
+    {
+      "name": "Holy Food Market",
+      "reason": "homepage gives no address or hours; contact page 404",
+      "url": "https://www.holyfoodmarket.be/"
+    },
+    {
+      "name": "MOK Specialty Coffee",
+      "reason": "official site lists Brussels and Leuven branches only, no Ghent branch",
+      "url": "https://www.mokcoffee.be/"
+    },
+    {
+      "name": "Souplounge",
+      "reason": "certificate error (hostname mismatch)",
+      "url": "https://www.souplounge.be/"
+    },
+    {
+      "name": "Bord'Eau",
+      "reason": "certificate error (hostname mismatch)",
+      "url": "https://www.bordeau.be/"
+    },
+    {
+      "name": "Simon Says",
+      "reason": "certificate error (self-signed certificate)",
+      "url": "https://www.simon-says.be/"
+    },
+    {
+      "name": "Het Waterhuis aan de Bierkant",
+      "reason": "connection refused",
+      "url": "https://www.waterhuisaandebierkant.be/"
+    },
+    {
+      "name": "Horseele",
+      "reason": "connection refused",
+      "url": "https://www.horseele.be/"
+    },
+    {
+      "name": "Peaberry Coffeebar",
+      "reason": "HTTP 503 Service Unavailable",
+      "url": "https://www.peaberry.be/"
+    },
+    {
+      "name": "VIERNULVIER",
+      "reason": "HTTP 412 Precondition Failed",
+      "url": "https://www.viernulvier.gent/en"
+    },
+    {
+      "name": "De Superette",
+      "reason": "guessed official domain did not resolve; official site not found",
+      "url": "https://www.desuperette.be/"
+    },
+    {
+      "name": "Publiek",
+      "reason": "guessed official domain did not resolve; official site not found",
+      "url": "https://www.publiekrestaurant.be/"
+    },
+    {
+      "name": "Brasserie Max",
+      "reason": "guessed official domain did not resolve; official site not found",
+      "url": "https://www.brasseriemax.be/"
+    },
+    {
+      "name": "Koffeine",
+      "reason": "guessed official domain did not resolve; official site not found",
+      "url": "https://www.koffeine.be/"
+    },
+    {
+      "name": "Hotel Harmony",
+      "reason": "DNS lookup failed",
+      "url": "https://www.hotelharmony.be/"
+    },
+    {
+      "name": "'t Dreupelkot",
+      "reason": "HTTP 404 on guessed official domain; official site not found",
+      "url": "https://www.dreupelkot.be/"
+    },
+    {
+      "name": "Belga Queen Gent",
+      "reason": "domain redirects to an unrelated food blog; no official page",
+      "url": "https://www.belgaqueen.be/"
+    },
+    {
+      "name": "Brooderie",
+      "reason": "domain redirects to a domain-sales portal; no official page",
+      "url": "https://www.brooderie.be/"
+    },
+    {
+      "name": "Chambre Séparée",
+      "reason": "official page gives no address, opening days or booking details",
+      "url": "https://www.chambreseparee.be/"
+    },
+    {
+      "name": "Volta",
+      "reason": "address shown but no opening hours or menu; only 2026 item is a Gentse Feesten pop-up",
+      "url": "https://www.voltagent.be/"
+    },
+    {
+      "name": "Greenway (Nederkouter)",
+      "reason": "address shown but no hours or operating notice beyond a copyright footer",
+      "url": "https://www.greenway.be/"
+    },
+    {
+      "name": "Mayana",
+      "reason": "hours listed but no current dated content (images dated 2020-2021); left out as possibly stale",
+      "url": "https://www.mayana.be/"
+    },
+    {
+      "name": "Or Coffee",
+      "reason": "official site lists no Ghent coffee bar address (roastery in Westrem only)",
+      "url": "https://www.orcoffee.be/"
+    },
+    {
+      "name": "Wasbar (Gent)",
+      "reason": "Ghent branches named but no address or hours on the page",
+      "url": "https://www.wasbar.com/"
+    },
+    {
+      "name": "De Bootjes van Gent",
+      "reason": "page gives no departure address, schedule or prices",
+      "url": "https://www.debootjesvangent.be/"
+    },
+    {
+      "name": "De Krook",
+      "reason": "page content truncated; no address or hours readable",
+      "url": "https://www.dekrook.be/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Saint Bavo's Cathedral",
+        "MSK Gent",
+        "STAM Ghent City Museum",
+        "Huis van Alijn"
+      ],
+      "bestFirstTimers": [
+        "Saint Bavo's Cathedral",
+        "MSK Gent",
+        "Herberg De Dulle Griet",
+        "Tierenteyn-Verlent"
+      ],
+      "bestRestaurants": [
+        "Pakhuis",
+        "OAK",
+        "Vrijmoed",
+        "Amadeus (Gent Patershol)"
+      ],
+      "bestBudget": [
+        "Ghent University Botanical Garden",
+        "Balls & Glory (Gent)",
+        "Wintercircus",
+        "Café Labath"
+      ],
+      "bestLuxury": [
+        "OAK",
+        "Vrijmoed",
+        "The Cobbler"
+      ],
+      "bestCouples": [
+        "Gent-Watertoerist",
+        "The Cobbler",
+        "Pakhuis",
+        "Brouwerij Gruut"
+      ],
+      "bestKids": [
+        "Industriemuseum",
+        "GUM Ghent University Museum",
+        "Ghent University Botanical Garden",
+        "Huis van Alijn"
+      ],
+      "bestSolo": [
+        "S.M.A.K.",
+        "Kunsthal Gent",
+        "Museum Dr. Guislain",
+        "Mokabon"
+      ],
+      "bestUnique": [
+        "Museum Dr. Guislain",
+        "Herberg De Dulle Griet",
+        "Tierenteyn-Verlent",
+        "Brouwerij Gruut"
+      ],
+      "bestBreakfast": [
+        "Bakkerij Himschoot (Groentenmarkt)",
+        "Café Labath",
+        "Madam Bakster"
+      ],
+      "bestLunch": [
+        "Balls & Glory (Gent)",
+        "Pakhuis",
+        "Vrijmoed"
+      ],
+      "bestDinner": [
+        "Pakhuis",
+        "OAK",
+        "Vrijmoed",
+        "Amadeus (Gent Patershol)"
+      ],
+      "bestCocktails": [
+        "Jigger's",
+        "The Cobbler",
+        "Wintercircus"
+      ],
+      "bestBakeries": [
+        "Bakkerij Himschoot (Groentenmarkt)",
+        "Madam Bakster"
+      ],
+      "bestCoffee": [
+        "Mokabon",
+        "Café Labath",
+        "Madam Bakster"
+      ]
+    },
+    "queries": {
+      "Saint Bavo's Cathedral": "Sint-Baafskathedraal Sint-Baafsplein Gent",
+      "MSK Gent": "MSK Gent Fernand Scribedreef 1 Gent",
+      "S.M.A.K.": "S.M.A.K. Jan Hoetplein 1 Gent",
+      "STAM Ghent City Museum": "STAM Godshuizenlaan 2 Gent",
+      "Design Museum Gent": "Design Museum Gent Drabstraat 10 Gent",
+      "Industriemuseum": "Industriemuseum Minnemeers 10 Gent",
+      "GUM Ghent University Museum": "GUM Ledeganckstraat 35 Gent",
+      "Ghent University Botanical Garden": "Plantentuin Universiteit Gent Ledeganckstraat 35 Gent",
+      "Huis van Alijn": "Huis van Alijn Kraanlei 65 Gent",
+      "Museum Dr. Guislain": "Museum Dr. Guislain Jozef Guislainstraat 43b Gent",
+      "Kunsthal Gent": "Kunsthal Gent Lange Steenstraat 14 Gent",
+      "Wintercircus": "Wintercircus Sint-Pietersnieuwstraat 11 Gent",
+      "Gent-Watertoerist": "Gent-Watertoerist Hoogpoort 39 Gent",
+      "Brouwerij Gruut": "Brouwerij Gruut Rembert Dodoensdreef 1 Gent",
+      "Herberg De Dulle Griet": "Herberg De Dulle Griet Vrijdagmarkt 50 Gent",
+      "Jigger's": "Jigger's Oudburg 16 Gent",
+      "The Cobbler": "The Cobbler 1898 The Post Graslei 16 Gent",
+      "Pakhuis": "Pakhuis Schuurkenstraat 4 Gent",
+      "OAK": "OAK Burgstraat 16 Gent",
+      "Vrijmoed": "Vrijmoed Vlaanderenstraat 22 Gent",
+      "Amadeus (Gent Patershol)": "Amadeus Plotersgracht 8 Gent",
+      "Balls & Glory (Gent)": "Balls & Glory Jakobijnenstraat 6 Gent",
+      "Bakkerij Himschoot (Groentenmarkt)": "Bakkerij Himschoot Groentenmarkt 1 Gent",
+      "Madam Bakster": "Madam Bakster Brabantdam 142 Gent",
+      "Mokabon": "Mokabon Donkersteeg 35 Gent",
+      "Café Labath": "Café Labath Oude Houtlei 1 Gent",
+      "Tierenteyn-Verlent": "Tierenteyn-Verlent Groentenmarkt 3 Gent"
+    },
+    "summary": "Cathedral, museums, beer halls and cocktail bars, with breakfast bakeries, coffee stops and dinner tables checked against their own websites.",
+    "highlights": [
+      "Saint Bavo's Cathedral",
+      "MSK Gent",
+      "STAM Ghent City Museum",
+      "Huis van Alijn"
+    ],
+    "tip": "Plan around closing days: MSK Gent is closed on Mondays, and Design Museum Gent, Huis van Alijn, Industriemuseum and GUM are closed on Wednesdays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Wednesdays",
+        "copy": "MSK Gent is closed on Mondays. Design Museum Gent, Huis van Alijn, Industriemuseum and GUM are closed on Wednesdays, though the GUM's Botanical Garden is open every day."
+      },
+      {
+        "label": "Tickets",
+        "value": "Book museums ahead",
+        "copy": "MSK Gent says that at busy times no tickets are left at the desk, so buy online in advance. At Design Museum Gent an online time slot guarantees entry, and walk-ins are accepted while places remain."
+      },
+      {
+        "label": "Walk-in bars",
+        "value": "Mostly no booking",
+        "copy": "Herberg De Dulle Griet takes no reservations, and Jigger's only books groups of more than six. The Cobbler welcomes walk-ins all week and takes reservations from Sunday to Thursday."
+      },
+      {
+        "label": "House rules",
+        "value": "Shoe deposit, tour minimums",
+        "copy": "At Herberg De Dulle Griet the Max is served only indoors, and you leave one shoe as a deposit until the glass is finished. Brouwerij Gruut runs brewery visits by reservation only, for at least two people."
+      }
+    ],
+    "dek": "Pair a museum morning with a booked dinner, and check which museums close on Mondays or Wednesdays before you fix your days.",
+    "intro": [
+      "Ghent's museum calendar runs well into 2027, so you can plan around exhibitions rather than chase them. At MSK Gent, Jenny Montigny runs until 10 January 2027, and you can watch the Ghent Altarpiece restoration live in the museum until 24 January 2027. MSK advises buying tickets in advance because at busy times none are left at the desk, and it is closed on Mondays. Saint Bavo's Cathedral is open daily except 1 January; during the final restoration phase seven of the altarpiece panels are shown as high-quality photographs, with completion expected in spring 2027.",
+      "STAM tells the story of Ghent in a permanent exhibition and shows The Parade until 18 May 2027. S.M.A.K. has Bendt Eyckermans' The Passenger until 21 February 2027, and Design Museum Gent's Public Matter(s): Design and Democracy runs until 11 April 2027. Design Museum Gent, Huis van Alijn, Industriemuseum and GUM are closed on Wednesdays, so that is a good day for MSK Gent or the GUM's Botanical Garden, which is open every day and free. At Huis van Alijn on Kraanlei, C'est Party! looks back at a century of nightlife until 30 September 2027.",
+      "For food, Pakhuis on Schuurkenstraat serves lunch and dinner from Monday to Saturday and is closed on Sundays and public holidays. OAK on Burgstraat opens Tuesday to Friday only, and Vrijmoed on Vlaanderenstraat is closed on Saturday, Sunday and Monday, so book a fine-dining night midweek. Amadeus says you are welcome every day with or without a reservation, and Balls & Glory on Jakobijnenstraat is open Monday to Saturday from 11:30 to 21:00. Mornings can start at Bakkerij Himschoot on Groentenmarkt, which opens at 07:30 on weekdays, or with coffee at Mokabon on Donkersteeg.",
+      "In the evening, Herberg De Dulle Griet on Vrijdagmarkt takes no reservations, serves its Max only indoors and asks for one of your shoes as a deposit. Jigger's on Oudburg needs no booking except for groups of more than six, while The Cobbler at 1898 The Post welcomes walk-ins all week and takes reservations from Sunday to Thursday. At Brouwerij Gruut, brewery visits are by reservation only, with a minimum of two people. Gent-Watertoerist's published 2026 schedule for individual boat trips ended on 2 November, but its group and private trips run all year if you book at least one week ahead."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at Saint Bavo's Cathedral, open daily except 1 January, then go on to MSK Gent on any day but Monday, when it is closed."
+      ],
+      [
+        "A slower morning",
+        "Begin at Bakkerij Himschoot on Groentenmarkt, then walk to Huis van Alijn on Kraanlei on any day except Wednesday, when it is closed."
+      ],
+      [
+        "Before booking",
+        "Buy MSK Gent tickets online in advance, and book OAK or Vrijmoed for a Tuesday to Friday, since OAK opens only on those days and Vrijmoed is closed from Saturday to Monday."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several official sites could not be read automatically: the Gravensteen, Sint-Pietersabdij, Groot Vleeshuis and Le Botaniste returned HTTP 403, the Belfort's pages gave no visitor details or showed a Stad Gent security check, and Souplounge, Bord'Eau and Simon Says had certificate errors; none of these failures is evidence of closure. Some places were published only partially: weekly hours were not readable for STAM, S.M.A.K. and Amadeus, and only weekend hours for Kunsthal Gent. Café Labath's hours come from a page dated 2023, and Gent-Watertoerist publishes no schedule for individual trips after 2 November 2026. Bakkerij Himschoot, Madam Bakster, Tierenteyn-Verlent, OAK, The Cobbler and Wintercircus publish hours but showed no 2026-dated content. Museum Dr. Guislain's permanent collection has been closed since February 2026 with no reopening date given.",
+  "injectionLikeText": []
+}
