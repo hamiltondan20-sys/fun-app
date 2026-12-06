@@ -16490,4 +16490,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Rotterdam, Netherlands: source review of 2026-12-05 (docs/content-research/rotterdam-2026-12-05.md).
+  {
+    const cityKey = "Rotterdam, Netherlands";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Markthal","Euromast","Kunsthal","Depot Boijmans Van Beuningen"],
+      bestFirstTimers: ["Markthal","Spido","Euromast","Maritiem Museum"],
+      bestRestaurants: ["Restaurant FRED","Parkheuvel","FG Restaurant","Hotel New York"],
+      bestBudget: ["Markthal","Bokaal","Jordy's Bakery (Nieuwe Binnenweg)","Het Natuurhistorisch"],
+      bestLuxury: ["Parkheuvel","FG Restaurant","Restaurant FRED","NY Basement"],
+      bestCouples: ["Euromast","NY Basement","Hotel New York","Arboretum Trompenburg"],
+      bestKids: ["Diergaarde Blijdorp","Depot Boijmans Van Beuningen","Het Natuurhistorisch","Maritiem Museum"],
+      bestSolo: ["Nieuwe Instituut","Fenix","Urban Espressobar (Nieuwe Binnenweg)","Bokaal"],
+      bestUnique: ["Depot Boijmans Van Beuningen","Fenix","Nieuwe Instituut","Arboretum Trompenburg"],
+      bestBreakfast: ["Bertmans","Dudok Rotterdam","Hopper Coffee & Bakery (Schiedamse Vest)"],
+      bestLunch: ["De Ballentent","Dudok Rotterdam","Bertmans","Markthal"],
+      bestDinner: ["Restaurant FRED","Parkheuvel","FG Restaurant","Hotel New York"],
+      bestCocktails: ["NY Basement"],
+      bestBakeries: ["Koekela (Nieuwe Binnenweg)","Jordy's Bakery (Nieuwe Binnenweg)","Hopper Coffee & Bakery (Schiedamse Vest)"],
+      bestCoffee: ["Urban Espressobar (Nieuwe Binnenweg)","Hopper Coffee & Roastery (Zwaanshals)","Hopper Coffee & Bakery (Schiedamse Vest)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Markthal": "Markthal Ds. Jan Scharpstraat 298 Rotterdam",
+      "Euromast": "Euromast Parkhaven 20 Rotterdam",
+      "Kunsthal": "Kunsthal Westzeedijk 341 Rotterdam",
+      "Depot Boijmans Van Beuningen": "Depot Boijmans Van Beuningen Museumpark 24 Rotterdam",
+      "Spido": "Spido Willemsplein 85 Rotterdam",
+      "Maritiem Museum": "Maritiem Museum Leuvehaven 1 Rotterdam",
+      "Restaurant FRED": "Restaurant FRED Boompjes 41 Rotterdam",
+      "Parkheuvel": "Parkheuvel Heuvellaan 21 Rotterdam",
+      "FG Restaurant": "FG Restaurant Katshoek 37b Rotterdam",
+      "Hotel New York": "Hotel New York Koninginnenhoofd 1 Rotterdam",
+      "Bokaal": "Bokaal Nieuwemarkt 11 Rotterdam",
+      "Jordy's Bakery (Nieuwe Binnenweg)": "Jordy's Bakery Nieuwe Binnenweg 97a Rotterdam",
+      "Het Natuurhistorisch": "Het Natuurhistorisch Westzeedijk 345 Rotterdam",
+      "NY Basement": "NY Basement Koninginnenhoofd 1 Rotterdam",
+      "Arboretum Trompenburg": "Arboretum Trompenburg Honingerdijk 86 Rotterdam",
+      "Diergaarde Blijdorp": "Diergaarde Blijdorp Blijdorplaan 8 Rotterdam",
+      "Nieuwe Instituut": "Nieuwe Instituut Museumpark 25 Rotterdam",
+      "Fenix": "Fenix Paul Nijghkade 5 Rotterdam",
+      "Urban Espressobar (Nieuwe Binnenweg)": "Urban Espressobar Nieuwe Binnenweg 263 Rotterdam",
+      "Bertmans": "Bertmans Karel Doormanstraat 292 Rotterdam",
+      "Dudok Rotterdam": "Dudok Meent 88 Rotterdam",
+      "Hopper Coffee & Bakery (Schiedamse Vest)": "Hopper Coffee Schiedamse Vest 146 Rotterdam",
+      "De Ballentent": "De Ballentent Parkkade 1 Rotterdam",
+      "Koekela (Nieuwe Binnenweg)": "Koekela Nieuwe Binnenweg 79A Rotterdam",
+      "Hopper Coffee & Roastery (Zwaanshals)": "Hopper Coffee Roastery Zwaanshals 474 Rotterdam"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Rotterdam" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Markthal, Museumpark galleries, harbour tours and the Euromast, with breakfast spots, bakeries, coffee bars, dinners and a cocktail bar checked against their own websites.";
+    cityGuide.highlights = ["Markthal","Euromast","Kunsthal","Depot Boijmans Van Beuningen"];
+    cityGuide.tip = "The Kunsthal, Depot Boijmans Van Beuningen and Fenix are closed on Mondays, and the Maritiem Museum is too outside school holidays, so keep Monday for Markthal, the Euromast or Diergaarde Blijdorp.";
+    data.destinationFacts[cityKey] = "The Kunsthal, Depot Boijmans Van Beuningen and Fenix are closed on Mondays, and the Maritiem Museum is too outside school holidays, so keep Monday for Markthal, the Euromast or Diergaarde Blijdorp.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Markthal, Museumpark galleries, harbour tours and the Euromast, with breakfast spots, bakeries, coffee bars, dinners and a cocktail bar checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Museums shut Mondays",
+        "copy": "The Kunsthal, Depot Boijmans Van Beuningen and Fenix are closed on Mondays, and the Maritiem Museum is too outside school holidays. For dinner, Restaurant FRED is closed Wednesday and Sunday, and Parkheuvel is closed Tuesday and Wednesday."
+      },
+      {
+        "label": "Tickets",
+        "value": "Timed entry and online prices",
+        "copy": "The Kunsthal requires every visitor, Museumkaart holders included, to reserve a timed entry and start within 30 minutes of it. Euromast tickets are cheaper online (general ticket €13,50 online vs €17,50), and the Euroscoop ride to 185 metres costs extra."
+      },
+      {
+        "label": "Table bookings",
+        "value": "Book ahead, check group rules",
+        "copy": "Dudok Rotterdam takes no lunch reservations on Saturday and Sunday, while NY Basement books groups of up to 8 online and asks 9 or more to email. Restaurant FRED asks a deposit for parties of more than 6."
+      },
+      {
+        "label": "Rules",
+        "value": "Payment, ages and groups",
+        "copy": "On Spido boats and at its box office, payment is by PIN or credit card only, and groups of 20 or more must reserve by email. Admission to Depot Boijmans Van Beuningen is free for anyone aged 18 and under."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Reserve the Kunsthal's timed entry and your dinner table first, and put the museums on any day but Monday.",
+      intro: [
+        "Rotterdam rewards you with modern architecture, harbour views and museums within a short walk or tram ride of each other. You can start at Markthal on Ds. Jan Scharpstraat, open from 10.00 Monday to Saturday and from 12.00 on Sunday, then take Spido's 75-minute harbour tour from Willemsplein 85, where payment on board and at the box office is by PIN or card only. The Euromast at Parkhaven 20 is open daily from 09:30 to 22:00; its general ticket covers the 112-metre platforms, and the Euroscoop to 185 metres costs extra.",
+        "Museumpark gathers several of the city's museums. The Kunsthal, open Tuesday to Sunday from 10:00 to 17:00, asks every visitor to reserve a timed entry; Signac: Symphony of Colours runs there from 24 October 2026 to 28 February 2027. Next door, Depot Boijmans Van Beuningen opens Tuesday to Sunday from 11:00 to 17:00 and shows Marisol from 9 October 2026 to 29 March 2027, with free entry for anyone 18 and under. The main Boijmans building is under renovation and is expected to reopen in late 2030. The Nieuwe Instituut stays open until 21:00 on Thursdays.",
+        "Across the water, Fenix at Paul Nijghkade 5 is open Tuesday to Sunday from 10:00 to 17:00 and closed on Mondays, with exhibitions including Tornado and The Family of Migrants. The Maritiem Museum at Leuvehaven 1 opens Tuesday to Saturday from 10:00 and Sunday from 11:00, closes on Mondays outside school holidays, and gives a second ticket free on Tuesdays and Thursdays. With children, you can head to Diergaarde Blijdorp on Blijdorplaan, which lists hours of 09:00 to 17:00 and sells tickets online, or Het Natuurhistorisch on Westzeedijk, which is free for under-fours and Museumkaart holders.",
+        "For mornings, Bertmans on Karel Doormanstraat offers a €12,50 weekday breakfast deal from 08:30 to 10:00, and Dudok Rotterdam at Meent 88 has brought breakfast back and opens daily from 09:00, though it takes no lunch reservations at weekends. Koekela and Jordy's Bakery on Nieuwe Binnenweg cover pastries, with Urban Espressobar and Hopper for coffee. For dinner, book Restaurant FRED on Boompjes, closed Wednesday and Sunday, or Parkheuvel, closed Tuesday and Wednesday, then finish with cocktails at NY Basement beneath Hotel New York, open from 17:00 Tuesday to Saturday."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair Markthal with a Spido harbour tour from Willemsplein and a trip up the Euromast, which is open daily from 09:30 to 22:00."
+        ],
+        [
+          "A slower morning",
+          "Take the €12,50 weekday breakfast deal at Bertmans (08:30–10:00) or breakfast at Dudok Rotterdam on Meent, then pick up pastries at Koekela or coffee at Urban Espressobar."
+        ],
+        [
+          "Before booking",
+          "Reserve a timed entry for the Kunsthal, and remember that it, Depot Boijmans Van Beuningen and Fenix are closed on Mondays, as is the Maritiem Museum outside school holidays, while Restaurant FRED closes Wednesday and Sunday and Parkheuvel Tuesday and Wednesday."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

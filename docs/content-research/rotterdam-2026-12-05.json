@@ -1,0 +1,917 @@
+{
+  "city": "Rotterdam, Netherlands",
+  "checkedOn": "2026-12-05",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Markthal",
+      "kind": "market",
+      "url": "https://www.markthal.nl/",
+      "sourceType": "operator's own site",
+      "address": "Ds. Jan Scharpstraat 298, 3011 GZ Rotterdam",
+      "operatingEvidence": "Current December programme: \"Deze december verandert de Markthal in de Kersthal van Rotterdam\" (5–27 December); footer \"© Markthal 2026\".",
+      "hours": "Maandag t/m donderdag 10.00–20.00; vrijdag 10.00–21.00; zaterdag 10.00–20.00; zondag 12.00–18.00. \"Openingstijden kunnen varieëren\" per restaurant or food spot.",
+      "confidence": "high"
+    },
+    {
+      "name": "Euromast",
+      "kind": "scenic",
+      "url": "https://www.euromast.nl/",
+      "sourceType": "operator's own site",
+      "address": "Parkhaven 20, 3016 GM Rotterdam",
+      "operatingEvidence": "Online ticket sales (general ticket from €13,50 online vs €17,50; Euroscoop add-on), Christmas Eve menu notice, footer \"© 2026 Euromast\".",
+      "hours": "\"Dagelijks geopend 09:30 – 22:00 uur\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Kunsthal",
+      "kind": "museum",
+      "url": "https://www.kunsthal.nl/en/",
+      "sourceType": "operator's own site",
+      "address": "Museumpark Westzeedijk 341, 3015 AA Rotterdam",
+      "operatingEvidence": "Current exhibitions including \"Signac: Symphony of Colours\" (24 Oct 2026 – 28 Feb 2027) and \"Plastic Sea, Perfect Storm\" (3 Oct 2026 – 7 Mar 2027). Tickets page: visitors must reserve a timed entry, including Museumkaart holders.",
+      "hours": "\"Open from Tuesday to Sunday 10:00 – 17:00\" (closed Mondays)",
+      "confidence": "high"
+    },
+    {
+      "name": "Depot Boijmans Van Beuningen",
+      "kind": "museum",
+      "url": "https://www.boijmans.nl/en",
+      "sourceType": "operator's own site (Museum Boijmans Van Beuningen)",
+      "address": "Museumpark 24, Rotterdam",
+      "operatingEvidence": "Current exhibition \"Marisol\" (9 October 2026 – 29 March 2027); \"admission to the Depot is always free for children and young people aged 18 and under.\" Main museum under renovation: \"We expect to open the new Museum Boijmans Van Beuningen in late 2030.\"",
+      "hours": "Tuesday–Sunday 11:00–17:00 (Monday not listed as open)",
+      "confidence": "high"
+    },
+    {
+      "name": "Diergaarde Blijdorp",
+      "kind": "park",
+      "url": "https://www.diergaardeblijdorp.nl/",
+      "sourceType": "operator's own site",
+      "address": "Blijdorplaan 8, 3041 JG Rotterdam",
+      "operatingEvidence": "Dated news, e.g. \"Tijgerwissel\" (2 December 2026) and \"Komst gorilla Indigo\" (18 November 2026); online tickets: \"Koop je tickets direct online!\"",
+      "hours": "\"Wij zijn geopend van 09:00 - 17:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Maritiem Museum",
+      "kind": "museum",
+      "url": "https://maritiemmuseum.nl/en/plan-your-visit/opening-hours",
+      "sourceType": "operator's own site",
+      "address": "Leuvehaven 1, 3011 EA Rotterdam",
+      "operatingEvidence": "2026 opening-hours calendar (e.g. 25 December closed); homepage offer: second ticket free during off-peak hours every Tuesday and Thursday; timeslot booking for the Plons! exhibition.",
+      "hours": "Tuesday–Saturday 10:00–17:00; Sunday and public holidays 11:00–17:00; closed Monday except during school holidays (then 10:00–17:00).",
+      "confidence": "high"
+    },
+    {
+      "name": "Spido",
+      "kind": "scenic",
+      "url": "https://www.spido.nl/",
+      "sourceType": "operator's own site",
+      "address": "Willemsplein 85, 3016 DR Rotterdam",
+      "operatingEvidence": "Online ticket sales for the 75-minute \"Rondvaart Rotterdam\" (adults 18,75, children 10,55); fuel-fee notice for tickets bought before \"1 april 2026\"; footer \"© 2026 Spido\".",
+      "hours": "Office: \"Maandag t/m vrijdag van 09.00 uur – 17.00 uur\"; \"Zaterdag en zondag van 09.30 uur – 17.00 uur\". Departure times chosen when booking.",
+      "confidence": "high"
+    },
+    {
+      "name": "Fenix",
+      "kind": "museum",
+      "url": "https://www.fenix.nl/en/contact",
+      "sourceType": "operator's own site",
+      "address": "Paul Nijghkade 5, 3072 AT Rotterdam",
+      "operatingEvidence": "Current exhibitions listed (All Directions, The Family of Migrants, Tornado) with online tickets; Granucci Gelato \"Closed for the season\", reopening 2027.",
+      "hours": "Exhibitions, shop and O Anatolian Café: Tuesday–Sunday 10:00–17:00, closed Mondays (also open Mondays in central-region school holidays and on public holidays except Christmas Day and New Year's Day).",
+      "confidence": "high"
+    },
+    {
+      "name": "Hotel New York",
+      "kind": "meal",
+      "url": "https://www.hotelnewyork.nl/",
+      "sourceType": "operator's own site",
+      "address": "Koninginnenhoofd 1, Rotterdam",
+      "operatingEvidence": "Café-Restaurant menu \"HotelNewYork-Menukaart-Oktober-2026.pdf\"; news \"Kerst in Rotterdam 2026\" posted 9 oktober 2026; online \"Tafel reserveren\".",
+      "hours": "Not published as times; restaurant serves \"van 's ochtends vroeg tot 's avonds laat\".",
+      "confidence": "high"
+    },
+    {
+      "name": "NY Basement",
+      "kind": "bar",
+      "url": "https://hotelnewyork.nl/ny-basement/",
+      "sourceType": "operator's own site (Hotel New York)",
+      "address": "Basement of Hotel New York, Koninginnenhoofd 1, Rotterdam (\"NY Basement vind je in de basement van Hotel New York\")",
+      "operatingEvidence": "Cocktail bar with an 11-metre bar; Q2 2026 cocktail menu; online booking for groups up to 8, email info@nybasement.nl for 9 or more.",
+      "hours": "\"Dinsdag t/m donderdag: 17:00 – 00:00 uur\"; \"Vrijdag & zaterdag: 17:00 – 01:00 uur\" (Sunday and Monday not listed).",
+      "confidence": "high"
+    },
+    {
+      "name": "FG Restaurant",
+      "kind": "meal",
+      "url": "https://www.fgrestaurant.nl/",
+      "sourceType": "operator's own site",
+      "address": "Katshoek 37b, 3032 AE Rotterdam",
+      "operatingEvidence": "Published service times and online booking (\"Boek een beleving\"); footer \"Copyright © 2026 François Geurds Restaurant\".",
+      "hours": "Wednesday dinner entry 18:30–20:30; Thursday lunch 12:00–13:30 and dinner 18:30–20:30; Friday–Saturday lunch 12:00–13:30 and dinner 19:00–20:30. Sunday–Tuesday groups of 25+ only.",
+      "confidence": "high"
+    },
+    {
+      "name": "Parkheuvel",
+      "kind": "meal",
+      "url": "https://www.parkheuvel.nl/",
+      "sourceType": "operator's own site",
+      "address": "Heuvellaan 21, 3016 GL Rotterdam",
+      "operatingEvidence": "Club Leroy lunch on \"Sunday 20 September 2026\" and North Sea Jazz 2026 pop-up; footer \"© 2026 Restaurant Parkheuvel\".",
+      "hours": "Monday, Thursday, Friday 12:00–15:00 and 18:30–21:00; Tuesday and Wednesday closed; Saturday 18:30–21:00; Sunday 12:30–15:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurant FRED",
+      "kind": "meal",
+      "url": "https://www.restaurantfred.nl/",
+      "sourceType": "operator's own site",
+      "address": "Boompjes 41, 3011 XB Rotterdam",
+      "operatingEvidence": "Reopening notice \"Vanaf dinsdag 18 augustus is FRED weer open\" (a Tuesday in 2026); Michelin 2026 badge; footer \"Copyright © 2026\". Deposit for parties over 6.",
+      "hours": "Lunch Monday–Friday (arrival 12.00–13.00); dinner Monday–Saturday (arrival 18.30–19.30); \"WOENSDAG & ZONDAG GESLOTEN\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Nieuwe Instituut",
+      "kind": "museum",
+      "url": "https://www.nieuweinstituut.nl/en",
+      "sourceType": "operator's own site",
+      "address": "Museumpark 25, 3015 CB Rotterdam",
+      "operatingEvidence": "Current exhibitions: \"Prix de Rome Architecture 2026: Terminal Velocity\" (until 26 June 2027), \"SIDELINED\" (until 30 January 2027), The Collection Gallery (until 26 May 2029).",
+      "hours": "Tuesday–Wednesday 10.00–17.00; Thursday 10.00–21.00; Friday–Sunday 10.00–17.00 (Monday not listed).",
+      "confidence": "high"
+    },
+    {
+      "name": "Het Natuurhistorisch",
+      "kind": "museum",
+      "url": "https://www.hetnatuurhistorisch.nl/",
+      "sourceType": "operator's own site (Natuurhistorisch Museum Rotterdam)",
+      "address": "Westzeedijk 345 (Museumpark), 3015 AA Rotterdam",
+      "operatingEvidence": "\"Nu te zien\": exhibition Nationaal Park Rotterdam (no dates given); online ticket sales with prices (€13,50 adults, €7,50 ages 4–18).",
+      "hours": "\"dinsdag t/m zondag 11.00 - 17.00 uur\" (page undated; Monday not listed)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Arboretum Trompenburg",
+      "kind": "park",
+      "url": "https://www.trompenburg.nl/",
+      "sourceType": "operator's own site",
+      "address": "Honingerdijk 86, 3062 NX Rotterdam",
+      "operatingEvidence": "Event listing \"Groene Kerstmarkt 2026\" on 11–13 December; online ticket shop.",
+      "hours": "Full hours not on page read; undated winter notice: \"elke dag om 16:00 sluiten\".",
+      "confidence": "medium"
+    },
+    {
+      "name": "Dudok Rotterdam",
+      "kind": "meal",
+      "url": "https://www.dudok.nl/rotterdam/",
+      "sourceType": "operator's own site",
+      "address": "Meent 88, 3011 JP Rotterdam",
+      "operatingEvidence": "\"The Dudok breakfast is back!\" with breakfast menu and reservations; December holiday hours; footer \"© Dudok 2026\".",
+      "hours": "Restaurant \"Dagelijks geopend van 09:00 – 23:00\"; kitchen Sunday–Wednesday 09:00–18:00, Thursday–Saturday 09:00–20:00. No lunch reservations Saturday and Sunday.",
+      "confidence": "high"
+    },
+    {
+      "name": "Bertmans",
+      "kind": "meal",
+      "url": "https://www.bertmans.nl/",
+      "sourceType": "operator's own site",
+      "address": "Karel Doormanstraat 292, 3012 GP Rotterdam",
+      "operatingEvidence": "Live hours banner \"Vandaag geopend van 09:00 - 21:00\"; weekday breakfast deal €12,50, Monday–Friday 08:30–10:00; online booking.",
+      "hours": "\"Vandaag geopend van 09:00 - 21:00\" (full weekly hours not shown)",
+      "confidence": "medium"
+    },
+    {
+      "name": "De Ballentent",
+      "kind": "meal",
+      "url": "https://www.deballentent.nl/",
+      "sourceType": "operator's own site",
+      "address": "Parkkade 1, 3016 GN Rotterdam",
+      "operatingEvidence": "December notice: \"25 december 2026 zijn wij gesloten\", early closing 24 and 31 December 2026.",
+      "hours": "\"Maandag t/m vrijdag: 9:00u tot 23:00u\"; \"Zaterdag en zondag: 10:00u tot 23:00u\"; kitchen 11:00–21:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Koekela (Nieuwe Binnenweg)",
+      "kind": "bakery",
+      "url": "https://www.koekela.nl/",
+      "sourceType": "operator's own site",
+      "address": "Nieuwe Binnenweg 79A, 3014 GE Rotterdam",
+      "operatingEvidence": "Published shop hours and seasonal Sint/Christmas specials; footer \"© 2026 Koekela B.V.\".",
+      "hours": "\"Ma–vr 8:00–18:00\", \"Za 8:30–18:00\", \"Zo 9:30–17:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Jordy's Bakery (Nieuwe Binnenweg)",
+      "kind": "bakery",
+      "url": "https://www.jordysbakery.nl/",
+      "sourceType": "operator's own site",
+      "address": "Nieuwe Binnenweg 97a, 3014 GG Rotterdam",
+      "operatingEvidence": "News dated 17 November 2026 (\"Black Week: 10% korting op alle webshopbestellingen\"); footer \"© 2026 Jordy's Bakery\".",
+      "hours": "\"Ma–do 08:00–16:00, vr–zo 08:00–18:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Hopper Coffee & Bakery (Schiedamse Vest)",
+      "kind": "cafe",
+      "url": "https://www.hopper-coffee.nl/contact",
+      "sourceType": "operator's own site",
+      "address": "Schiedamse Vest 146, 3011 BG Rotterdam",
+      "operatingEvidence": "Contact page publishes branch hours and phone; no dated 2026 content seen.",
+      "hours": "\"ma-vr. 8.30 - 18.00\", \"za-zo. 9.30-18.00\" (contact page, undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hopper Coffee & Roastery (Zwaanshals)",
+      "kind": "cafe",
+      "url": "https://www.hopper-coffee.nl/contact",
+      "sourceType": "operator's own site",
+      "address": "Zwaanshals 474, 3035 KS Rotterdam",
+      "operatingEvidence": "Contact page publishes branch hours and phone; no dated 2026 content seen.",
+      "hours": "\"di-za. 9.00 - 17.00\", \"zo. 10.00-17.00\" (Monday not listed; contact page, undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Urban Espressobar (Nieuwe Binnenweg)",
+      "kind": "cafe",
+      "url": "https://www.urbanespressobar.nl/",
+      "sourceType": "operator's own site",
+      "address": "Nieuwe Binnenweg 263, 3021 GD Rotterdam",
+      "operatingEvidence": "Published hours and contact details; footer \"© 2026 URBAN ESPRESSOBAR\".",
+      "hours": "\"maandag – zaterdag 8.30 – 18.00\", \"zondag 10.00 – 18.00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bokaal",
+      "kind": "bar",
+      "url": "https://www.bokaalrotterdam.nl/",
+      "sourceType": "operator's own site",
+      "address": "Nieuwemarkt 11, 3011 HP Rotterdam",
+      "operatingEvidence": "Drinks and food menu file \"DrankFoodBokaal_November2026.pdf\"; craft-beer bar (\"Van unieke ambachtelijke bieren tot onze Rotterdamse specialiteiten\").",
+      "hours": "\"Elke dag van 11:00 tot 01:00\"",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Rotterdam shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or coastal outing near Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset view by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market near Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic walk with room to linger",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby beach or island day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Netherlands",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Rotterdam shoreline or waterfront walk and A boat or coastal outing near Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Rotterdam shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A boat or coastal outing near Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Netherlands",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Rotterdam shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Rotterdam shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Rotterdam shoreline or waterfront walk and A boat or coastal outing near Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Netherlands near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Rotterdam shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Rotterdam",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Wereldmuseum Rotterdam",
+      "reason": "Official site returned HTTP 403 Forbidden; not bypassed. Not evidence of closure.",
+      "url": "https://welkom.wereldmuseum.nl/en"
+    },
+    {
+      "name": "ss Rotterdam",
+      "reason": "Homepage and contact page read, but no street address or opening hours published on them; accessibility page returned 404.",
+      "url": "https://www.ssrotterdam.com/contact"
+    },
+    {
+      "name": "Kijk-Kubus (Kubuswoning)",
+      "reason": "Address (Overblaak 70) and hours published, but no current-dated content; page refers to \"anno 2024\", so hours cannot be treated as current.",
+      "url": "https://www.kubuswoning.nl/"
+    },
+    {
+      "name": "Restaurant Zeezout",
+      "reason": "July 2026 menu found, but no street address on the homepage; contact page returned 404.",
+      "url": "https://www.restaurantzeezout.nl/"
+    },
+    {
+      "name": "Restaurant De Jong",
+      "reason": "Official site returned HTTP 403 Forbidden; not bypassed.",
+      "url": "https://www.restaurantdejong.nl/"
+    },
+    {
+      "name": "Ballroom",
+      "reason": "Official site has a self-signed certificate error; not bypassed.",
+      "url": "https://www.ballroomrotterdam.nl/"
+    },
+    {
+      "name": "The Suicide Club",
+      "reason": "Redirected to http://www.thesuicideclub.nl; https version failed with a TLS error. Not bypassed.",
+      "url": "https://www.thesuicideclub.nl/"
+    },
+    {
+      "name": "Tales & Spirits",
+      "reason": "SSL error (wrong version number) on official site; not bypassed.",
+      "url": "https://www.talesandspirits.com/"
+    },
+    {
+      "name": "Stirr",
+      "reason": "Certificate does not match hostname; not bypassed.",
+      "url": "https://www.stirr.nl/"
+    },
+    {
+      "name": "The Rumah",
+      "reason": "Certificate does not match hostname; not bypassed.",
+      "url": "https://www.therumah.nl/"
+    },
+    {
+      "name": "Le Flamant Bleu",
+      "reason": "Official site certificate has expired; not bypassed.",
+      "url": "https://www.leflamantbleu.nl/"
+    },
+    {
+      "name": "Dr. Rotterdam",
+      "reason": "The guessed domain serves unrelated online-casino content; no official venue site found.",
+      "url": "https://www.drrotterdam.com/"
+    },
+    {
+      "name": "De Witte Aap",
+      "reason": "Official site gives no street address (contact page 404) and no dated content.",
+      "url": "https://www.dewitteaap.nl/"
+    },
+    {
+      "name": "Ter Marsch & Co",
+      "reason": "Official site returned HTTP 403 Forbidden; not bypassed.",
+      "url": "https://www.termarsch.nl/"
+    },
+    {
+      "name": "Man Met Bril Koffie",
+      "reason": "Site shows only the hotel address; café address and hours not found (café page 404).",
+      "url": "https://www.manmetbrilkoffie.com/"
+    },
+    {
+      "name": "Watertaxi Rotterdam",
+      "reason": "Operator site read, but no street address or operating hours published (on-demand service).",
+      "url": "https://www.watertaxirotterdam.nl/"
+    },
+    {
+      "name": "Rotown",
+      "reason": "Current December 2026 programme read, but no street address or bar hours found on the page.",
+      "url": "https://www.rotown.nl/"
+    },
+    {
+      "name": "Biergarten Rotterdam",
+      "reason": "Address not in readable page text (truncated); not confirmed.",
+      "url": "https://www.biergartenrotterdam.nl/"
+    },
+    {
+      "name": "Hotel Pincoffs (Brasserie & Bar)",
+      "reason": "Address published, but no bar hours and no current-dated content.",
+      "url": "https://www.hotelpincoffs.nl/"
+    },
+    {
+      "name": "Supermercado",
+      "reason": "Domain is a for-sale page; no venue content.",
+      "url": "https://www.supermercado.nl/"
+    },
+    {
+      "name": "Noah",
+      "reason": "Domain is a for-sale page; no venue content.",
+      "url": "https://www.noahrotterdam.nl/"
+    },
+    {
+      "name": "Bar Bù",
+      "reason": "Guessed domain redirects to a parking page; no official venue site found.",
+      "url": "https://www.barbu.nl/"
+    },
+    {
+      "name": "Op het Dak",
+      "reason": "DNS lookup failed for the official domain tried.",
+      "url": "https://www.ophetdak.com/"
+    },
+    {
+      "name": "Kopi Soe",
+      "reason": "DNS lookup failed for the domain tried.",
+      "url": "https://www.kopisoe.nl/"
+    },
+    {
+      "name": "Bazar",
+      "reason": "DNS lookup failed (temporary error); not retried.",
+      "url": "https://www.bazarrotterdam.nl/"
+    },
+    {
+      "name": "Café Opa",
+      "reason": "DNS lookup failed for the domain tried.",
+      "url": "https://www.cafeopa.nl/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Markthal",
+        "Euromast",
+        "Kunsthal",
+        "Depot Boijmans Van Beuningen"
+      ],
+      "bestFirstTimers": [
+        "Markthal",
+        "Spido",
+        "Euromast",
+        "Maritiem Museum"
+      ],
+      "bestRestaurants": [
+        "Restaurant FRED",
+        "Parkheuvel",
+        "FG Restaurant",
+        "Hotel New York"
+      ],
+      "bestBudget": [
+        "Markthal",
+        "Bokaal",
+        "Jordy's Bakery (Nieuwe Binnenweg)",
+        "Het Natuurhistorisch"
+      ],
+      "bestLuxury": [
+        "Parkheuvel",
+        "FG Restaurant",
+        "Restaurant FRED",
+        "NY Basement"
+      ],
+      "bestCouples": [
+        "Euromast",
+        "NY Basement",
+        "Hotel New York",
+        "Arboretum Trompenburg"
+      ],
+      "bestKids": [
+        "Diergaarde Blijdorp",
+        "Depot Boijmans Van Beuningen",
+        "Het Natuurhistorisch",
+        "Maritiem Museum"
+      ],
+      "bestSolo": [
+        "Nieuwe Instituut",
+        "Fenix",
+        "Urban Espressobar (Nieuwe Binnenweg)",
+        "Bokaal"
+      ],
+      "bestUnique": [
+        "Depot Boijmans Van Beuningen",
+        "Fenix",
+        "Nieuwe Instituut",
+        "Arboretum Trompenburg"
+      ],
+      "bestBreakfast": [
+        "Bertmans",
+        "Dudok Rotterdam",
+        "Hopper Coffee & Bakery (Schiedamse Vest)"
+      ],
+      "bestLunch": [
+        "De Ballentent",
+        "Dudok Rotterdam",
+        "Bertmans",
+        "Markthal"
+      ],
+      "bestDinner": [
+        "Restaurant FRED",
+        "Parkheuvel",
+        "FG Restaurant",
+        "Hotel New York"
+      ],
+      "bestCocktails": [
+        "NY Basement"
+      ],
+      "bestBakeries": [
+        "Koekela (Nieuwe Binnenweg)",
+        "Jordy's Bakery (Nieuwe Binnenweg)",
+        "Hopper Coffee & Bakery (Schiedamse Vest)"
+      ],
+      "bestCoffee": [
+        "Urban Espressobar (Nieuwe Binnenweg)",
+        "Hopper Coffee & Roastery (Zwaanshals)",
+        "Hopper Coffee & Bakery (Schiedamse Vest)"
+      ]
+    },
+    "queries": {
+      "Markthal": "Markthal Ds. Jan Scharpstraat 298 Rotterdam",
+      "Euromast": "Euromast Parkhaven 20 Rotterdam",
+      "Kunsthal": "Kunsthal Westzeedijk 341 Rotterdam",
+      "Depot Boijmans Van Beuningen": "Depot Boijmans Van Beuningen Museumpark 24 Rotterdam",
+      "Diergaarde Blijdorp": "Diergaarde Blijdorp Blijdorplaan 8 Rotterdam",
+      "Maritiem Museum": "Maritiem Museum Leuvehaven 1 Rotterdam",
+      "Spido": "Spido Willemsplein 85 Rotterdam",
+      "Fenix": "Fenix Paul Nijghkade 5 Rotterdam",
+      "Hotel New York": "Hotel New York Koninginnenhoofd 1 Rotterdam",
+      "NY Basement": "NY Basement Koninginnenhoofd 1 Rotterdam",
+      "FG Restaurant": "FG Restaurant Katshoek 37b Rotterdam",
+      "Parkheuvel": "Parkheuvel Heuvellaan 21 Rotterdam",
+      "Restaurant FRED": "Restaurant FRED Boompjes 41 Rotterdam",
+      "Nieuwe Instituut": "Nieuwe Instituut Museumpark 25 Rotterdam",
+      "Het Natuurhistorisch": "Het Natuurhistorisch Westzeedijk 345 Rotterdam",
+      "Arboretum Trompenburg": "Arboretum Trompenburg Honingerdijk 86 Rotterdam",
+      "Dudok Rotterdam": "Dudok Meent 88 Rotterdam",
+      "Bertmans": "Bertmans Karel Doormanstraat 292 Rotterdam",
+      "De Ballentent": "De Ballentent Parkkade 1 Rotterdam",
+      "Koekela (Nieuwe Binnenweg)": "Koekela Nieuwe Binnenweg 79A Rotterdam",
+      "Jordy's Bakery (Nieuwe Binnenweg)": "Jordy's Bakery Nieuwe Binnenweg 97a Rotterdam",
+      "Hopper Coffee & Bakery (Schiedamse Vest)": "Hopper Coffee Schiedamse Vest 146 Rotterdam",
+      "Hopper Coffee & Roastery (Zwaanshals)": "Hopper Coffee Roastery Zwaanshals 474 Rotterdam",
+      "Urban Espressobar (Nieuwe Binnenweg)": "Urban Espressobar Nieuwe Binnenweg 263 Rotterdam",
+      "Bokaal": "Bokaal Nieuwemarkt 11 Rotterdam"
+    },
+    "summary": "Markthal, Museumpark galleries, harbour tours and the Euromast, with breakfast spots, bakeries, coffee bars, dinners and a cocktail bar checked against their own websites.",
+    "highlights": [
+      "Markthal",
+      "Euromast",
+      "Kunsthal",
+      "Depot Boijmans Van Beuningen"
+    ],
+    "tip": "The Kunsthal, Depot Boijmans Van Beuningen and Fenix are closed on Mondays, and the Maritiem Museum is too outside school holidays, so keep Monday for Markthal, the Euromast or Diergaarde Blijdorp.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Museums shut Mondays",
+        "copy": "The Kunsthal, Depot Boijmans Van Beuningen and Fenix are closed on Mondays, and the Maritiem Museum is too outside school holidays. For dinner, Restaurant FRED is closed Wednesday and Sunday, and Parkheuvel is closed Tuesday and Wednesday."
+      },
+      {
+        "label": "Tickets",
+        "value": "Timed entry and online prices",
+        "copy": "The Kunsthal requires every visitor, Museumkaart holders included, to reserve a timed entry and start within 30 minutes of it. Euromast tickets are cheaper online (general ticket €13,50 online vs €17,50), and the Euroscoop ride to 185 metres costs extra."
+      },
+      {
+        "label": "Table bookings",
+        "value": "Book ahead, check group rules",
+        "copy": "Dudok Rotterdam takes no lunch reservations on Saturday and Sunday, while NY Basement books groups of up to 8 online and asks 9 or more to email. Restaurant FRED asks a deposit for parties of more than 6."
+      },
+      {
+        "label": "Rules",
+        "value": "Payment, ages and groups",
+        "copy": "On Spido boats and at its box office, payment is by PIN or credit card only, and groups of 20 or more must reserve by email. Admission to Depot Boijmans Van Beuningen is free for anyone aged 18 and under."
+      }
+    ],
+    "dek": "Reserve the Kunsthal's timed entry and your dinner table first, and put the museums on any day but Monday.",
+    "intro": [
+      "Rotterdam rewards you with modern architecture, harbour views and museums within a short walk or tram ride of each other. You can start at Markthal on Ds. Jan Scharpstraat, open from 10.00 Monday to Saturday and from 12.00 on Sunday, then take Spido's 75-minute harbour tour from Willemsplein 85, where payment on board and at the box office is by PIN or card only. The Euromast at Parkhaven 20 is open daily from 09:30 to 22:00; its general ticket covers the 112-metre platforms, and the Euroscoop to 185 metres costs extra.",
+      "Museumpark gathers several of the city's museums. The Kunsthal, open Tuesday to Sunday from 10:00 to 17:00, asks every visitor to reserve a timed entry; Signac: Symphony of Colours runs there from 24 October 2026 to 28 February 2027. Next door, Depot Boijmans Van Beuningen opens Tuesday to Sunday from 11:00 to 17:00 and shows Marisol from 9 October 2026 to 29 March 2027, with free entry for anyone 18 and under. The main Boijmans building is under renovation and is expected to reopen in late 2030. The Nieuwe Instituut stays open until 21:00 on Thursdays.",
+      "Across the water, Fenix at Paul Nijghkade 5 is open Tuesday to Sunday from 10:00 to 17:00 and closed on Mondays, with exhibitions including Tornado and The Family of Migrants. The Maritiem Museum at Leuvehaven 1 opens Tuesday to Saturday from 10:00 and Sunday from 11:00, closes on Mondays outside school holidays, and gives a second ticket free on Tuesdays and Thursdays. With children, you can head to Diergaarde Blijdorp on Blijdorplaan, which lists hours of 09:00 to 17:00 and sells tickets online, or Het Natuurhistorisch on Westzeedijk, which is free for under-fours and Museumkaart holders.",
+      "For mornings, Bertmans on Karel Doormanstraat offers a €12,50 weekday breakfast deal from 08:30 to 10:00, and Dudok Rotterdam at Meent 88 has brought breakfast back and opens daily from 09:00, though it takes no lunch reservations at weekends. Koekela and Jordy's Bakery on Nieuwe Binnenweg cover pastries, with Urban Espressobar and Hopper for coffee. For dinner, book Restaurant FRED on Boompjes, closed Wednesday and Sunday, or Parkheuvel, closed Tuesday and Wednesday, then finish with cocktails at NY Basement beneath Hotel New York, open from 17:00 Tuesday to Saturday."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair Markthal with a Spido harbour tour from Willemsplein and a trip up the Euromast, which is open daily from 09:30 to 22:00."
+      ],
+      [
+        "A slower morning",
+        "Take the €12,50 weekday breakfast deal at Bertmans (08:30–10:00) or breakfast at Dudok Rotterdam on Meent, then pick up pastries at Koekela or coffee at Urban Espressobar."
+      ],
+      [
+        "Before booking",
+        "Reserve a timed entry for the Kunsthal, and remember that it, Depot Boijmans Van Beuningen and Fenix are closed on Mondays, as is the Maritiem Museum outside school holidays, while Restaurant FRED closes Wednesday and Sunday and Parkheuvel Tuesday and Wednesday."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Wereldmuseum Rotterdam, Restaurant De Jong and Ter Marsch & Co refused automated reading (HTTP 403), and Ballroom, The Suicide Club, Tales & Spirits, Stirr, The Rumah and Le Flamant Bleu had certificate or TLS errors; none were bypassed, and none of these failures is evidence of closure. ss Rotterdam, Restaurant Zeezout and De Witte Aap published no readable address on the pages read. Hours for Hopper Coffee (both branches) and Het Natuurhistorisch come from undated pages; Bertmans shows only the current day's hours; Arboretum Trompenburg's full hours, NY Basement's Sunday and Monday hours, and Hotel New York's restaurant times were not published on the pages read, and its October 2026 menu PDF was not readable. The Kunsthal and Fenix ticket prices were not shown on the pages read, and Monday status for the Nieuwe Instituut and Het Natuurhistorisch is inferred only from Monday not being listed.",
+  "injectionLikeText": []
+}

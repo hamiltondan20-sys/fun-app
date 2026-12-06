@@ -5,6 +5,688 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Rotterdam, Netherlands": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-05",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Wereldmuseum Rotterdam, Restaurant De Jong and Ter Marsch & Co refused automated reading (HTTP 403), and Ballroom, The Suicide Club, Tales & Spirits, Stirr, The Rumah and Le Flamant Bleu had certificate or TLS errors; none were bypassed, and none of these failures is evidence of closure. ss Rotterdam, Restaurant Zeezout and De Witte Aap published no readable address on the pages read. Hours for Hopper Coffee (both branches) and Het Natuurhistorisch come from undated pages; Bertmans shows only the current day's hours; Arboretum Trompenburg's full hours, NY Basement's Sunday and Monday hours, and Hotel New York's restaurant times were not published on the pages read, and its October 2026 menu PDF was not readable. The Kunsthal and Fenix ticket prices were not shown on the pages read, and Monday status for the Nieuwe Instituut and Het Natuurhistorisch is inferred only from Monday not being listed.",
+    "sourceUrls": [
+      "docs/content-research/rotterdam-2026-12-05.md",
+      "docs/content-research/rotterdam-2026-12-05.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Rotterdam shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or coastal outing near Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market near Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic walk with room to linger",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby beach or island day",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Netherlands",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Rotterdam shoreline or waterfront walk and A boat or coastal outing near Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Rotterdam shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A boat or coastal outing near Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Netherlands",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Rotterdam shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Rotterdam shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Rotterdam shoreline or waterfront walk and A boat or coastal outing near Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Netherlands near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Rotterdam shoreline or waterfront walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Rotterdam",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Wereldmuseum Rotterdam",
+        "url": "https://welkom.wereldmuseum.nl/en",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 403 Forbidden; not bypassed. Not evidence of closure."
+      },
+      {
+        "name": "ss Rotterdam",
+        "url": "https://www.ssrotterdam.com/contact",
+        "checkedOn": "2026-12-05",
+        "reason": "Homepage and contact page read, but no street address or opening hours published on them; accessibility page returned 404."
+      },
+      {
+        "name": "Kijk-Kubus (Kubuswoning)",
+        "url": "https://www.kubuswoning.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "Address (Overblaak 70) and hours published, but no current-dated content; page refers to \"anno 2024\", so hours cannot be treated as current."
+      },
+      {
+        "name": "Restaurant Zeezout",
+        "url": "https://www.restaurantzeezout.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "July 2026 menu found, but no street address on the homepage; contact page returned 404."
+      },
+      {
+        "name": "Restaurant De Jong",
+        "url": "https://www.restaurantdejong.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 403 Forbidden; not bypassed."
+      },
+      {
+        "name": "Ballroom",
+        "url": "https://www.ballroomrotterdam.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site has a self-signed certificate error; not bypassed."
+      },
+      {
+        "name": "The Suicide Club",
+        "url": "https://www.thesuicideclub.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "Redirected to http://www.thesuicideclub.nl; https version failed with a TLS error. Not bypassed."
+      },
+      {
+        "name": "Tales & Spirits",
+        "url": "https://www.talesandspirits.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "SSL error (wrong version number) on official site; not bypassed."
+      },
+      {
+        "name": "Stirr",
+        "url": "https://www.stirr.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate does not match hostname; not bypassed."
+      },
+      {
+        "name": "The Rumah",
+        "url": "https://www.therumah.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate does not match hostname; not bypassed."
+      },
+      {
+        "name": "Le Flamant Bleu",
+        "url": "https://www.leflamantbleu.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site certificate has expired; not bypassed."
+      },
+      {
+        "name": "Dr. Rotterdam",
+        "url": "https://www.drrotterdam.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "The guessed domain serves unrelated online-casino content; no official venue site found."
+      },
+      {
+        "name": "De Witte Aap",
+        "url": "https://www.dewitteaap.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site gives no street address (contact page 404) and no dated content."
+      },
+      {
+        "name": "Ter Marsch & Co",
+        "url": "https://www.termarsch.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 403 Forbidden; not bypassed."
+      },
+      {
+        "name": "Man Met Bril Koffie",
+        "url": "https://www.manmetbrilkoffie.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Site shows only the hotel address; café address and hours not found (café page 404)."
+      },
+      {
+        "name": "Watertaxi Rotterdam",
+        "url": "https://www.watertaxirotterdam.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "Operator site read, but no street address or operating hours published (on-demand service)."
+      },
+      {
+        "name": "Rotown",
+        "url": "https://www.rotown.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "Current December 2026 programme read, but no street address or bar hours found on the page."
+      },
+      {
+        "name": "Biergarten Rotterdam",
+        "url": "https://www.biergartenrotterdam.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "Address not in readable page text (truncated); not confirmed."
+      },
+      {
+        "name": "Hotel Pincoffs (Brasserie & Bar)",
+        "url": "https://www.hotelpincoffs.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "Address published, but no bar hours and no current-dated content."
+      },
+      {
+        "name": "Supermercado",
+        "url": "https://www.supermercado.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain is a for-sale page; no venue content."
+      },
+      {
+        "name": "Noah",
+        "url": "https://www.noahrotterdam.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain is a for-sale page; no venue content."
+      },
+      {
+        "name": "Bar Bù",
+        "url": "https://www.barbu.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "Guessed domain redirects to a parking page; no official venue site found."
+      },
+      {
+        "name": "Op het Dak",
+        "url": "https://www.ophetdak.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "DNS lookup failed for the official domain tried."
+      },
+      {
+        "name": "Kopi Soe",
+        "url": "https://www.kopisoe.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "DNS lookup failed for the domain tried."
+      },
+      {
+        "name": "Bazar",
+        "url": "https://www.bazarrotterdam.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "DNS lookup failed (temporary error); not retried."
+      },
+      {
+        "name": "Café Opa",
+        "url": "https://www.cafeopa.nl/",
+        "checkedOn": "2026-12-05",
+        "reason": "DNS lookup failed for the domain tried."
+      }
+    ],
+    "placeSources": {
+      "Markthal": {
+        "url": "https://www.markthal.nl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current December programme: \"Deze december verandert de Markthal in de Kersthal van Rotterdam\" (5–27 December); footer \"© Markthal 2026\"."
+      },
+      "Euromast": {
+        "url": "https://www.euromast.nl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online ticket sales (general ticket from €13,50 online vs €17,50; Euroscoop add-on), Christmas Eve menu notice, footer \"© 2026 Euromast\"."
+      },
+      "Kunsthal": {
+        "url": "https://www.kunsthal.nl/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current exhibitions including \"Signac: Symphony of Colours\" (24 Oct 2026 – 28 Feb 2027) and \"Plastic Sea, Perfect Storm\" (3 Oct 2026 – 7 Mar 2027). Tickets page: visitors must reserve a timed entry, including Museumkaart holders."
+      },
+      "Depot Boijmans Van Beuningen": {
+        "url": "https://www.boijmans.nl/en",
+        "sourceType": "operator's own site (Museum Boijmans Van Beuningen)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current exhibition \"Marisol\" (9 October 2026 – 29 March 2027); \"admission to the Depot is always free for children and young people aged 18 and under.\" Main museum under renovation: \"We expect to open the new Museum Boijmans Van Beuningen in late 2030.\""
+      },
+      "Diergaarde Blijdorp": {
+        "url": "https://www.diergaardeblijdorp.nl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Dated news, e.g. \"Tijgerwissel\" (2 December 2026) and \"Komst gorilla Indigo\" (18 November 2026); online tickets: \"Koop je tickets direct online!\""
+      },
+      "Maritiem Museum": {
+        "url": "https://maritiemmuseum.nl/en/plan-your-visit/opening-hours",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "2026 opening-hours calendar (e.g. 25 December closed); homepage offer: second ticket free during off-peak hours every Tuesday and Thursday; timeslot booking for the Plons! exhibition."
+      },
+      "Spido": {
+        "url": "https://www.spido.nl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online ticket sales for the 75-minute \"Rondvaart Rotterdam\" (adults 18,75, children 10,55); fuel-fee notice for tickets bought before \"1 april 2026\"; footer \"© 2026 Spido\"."
+      },
+      "Fenix": {
+        "url": "https://www.fenix.nl/en/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current exhibitions listed (All Directions, The Family of Migrants, Tornado) with online tickets; Granucci Gelato \"Closed for the season\", reopening 2027."
+      },
+      "Hotel New York": {
+        "url": "https://www.hotelnewyork.nl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Café-Restaurant menu \"HotelNewYork-Menukaart-Oktober-2026.pdf\"; news \"Kerst in Rotterdam 2026\" posted 9 oktober 2026; online \"Tafel reserveren\"."
+      },
+      "NY Basement": {
+        "url": "https://hotelnewyork.nl/ny-basement/",
+        "sourceType": "operator's own site (Hotel New York)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Cocktail bar with an 11-metre bar; Q2 2026 cocktail menu; online booking for groups up to 8, email info@nybasement.nl for 9 or more."
+      },
+      "FG Restaurant": {
+        "url": "https://www.fgrestaurant.nl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Published service times and online booking (\"Boek een beleving\"); footer \"Copyright © 2026 François Geurds Restaurant\"."
+      },
+      "Parkheuvel": {
+        "url": "https://www.parkheuvel.nl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Club Leroy lunch on \"Sunday 20 September 2026\" and North Sea Jazz 2026 pop-up; footer \"© 2026 Restaurant Parkheuvel\"."
+      },
+      "Restaurant FRED": {
+        "url": "https://www.restaurantfred.nl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Reopening notice \"Vanaf dinsdag 18 augustus is FRED weer open\" (a Tuesday in 2026); Michelin 2026 badge; footer \"Copyright © 2026\". Deposit for parties over 6."
+      },
+      "Nieuwe Instituut": {
+        "url": "https://www.nieuweinstituut.nl/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current exhibitions: \"Prix de Rome Architecture 2026: Terminal Velocity\" (until 26 June 2027), \"SIDELINED\" (until 30 January 2027), The Collection Gallery (until 26 May 2029)."
+      },
+      "Het Natuurhistorisch": {
+        "url": "https://www.hetnatuurhistorisch.nl/",
+        "sourceType": "operator's own site (Natuurhistorisch Museum Rotterdam)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Nu te zien\": exhibition Nationaal Park Rotterdam (no dates given); online ticket sales with prices (€13,50 adults, €7,50 ages 4–18)."
+      },
+      "Arboretum Trompenburg": {
+        "url": "https://www.trompenburg.nl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Event listing \"Groene Kerstmarkt 2026\" on 11–13 December; online ticket shop."
+      },
+      "Dudok Rotterdam": {
+        "url": "https://www.dudok.nl/rotterdam/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"The Dudok breakfast is back!\" with breakfast menu and reservations; December holiday hours; footer \"© Dudok 2026\"."
+      },
+      "Bertmans": {
+        "url": "https://www.bertmans.nl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Live hours banner \"Vandaag geopend van 09:00 - 21:00\"; weekday breakfast deal €12,50, Monday–Friday 08:30–10:00; online booking."
+      },
+      "De Ballentent": {
+        "url": "https://www.deballentent.nl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "December notice: \"25 december 2026 zijn wij gesloten\", early closing 24 and 31 December 2026."
+      },
+      "Koekela (Nieuwe Binnenweg)": {
+        "url": "https://www.koekela.nl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Published shop hours and seasonal Sint/Christmas specials; footer \"© 2026 Koekela B.V.\"."
+      },
+      "Jordy's Bakery (Nieuwe Binnenweg)": {
+        "url": "https://www.jordysbakery.nl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "News dated 17 November 2026 (\"Black Week: 10% korting op alle webshopbestellingen\"); footer \"© 2026 Jordy's Bakery\"."
+      },
+      "Hopper Coffee & Bakery (Schiedamse Vest)": {
+        "url": "https://www.hopper-coffee.nl/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Contact page publishes branch hours and phone; no dated 2026 content seen."
+      },
+      "Hopper Coffee & Roastery (Zwaanshals)": {
+        "url": "https://www.hopper-coffee.nl/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Contact page publishes branch hours and phone; no dated 2026 content seen."
+      },
+      "Urban Espressobar (Nieuwe Binnenweg)": {
+        "url": "https://www.urbanespressobar.nl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Published hours and contact details; footer \"© 2026 URBAN ESPRESSOBAR\"."
+      },
+      "Bokaal": {
+        "url": "https://www.bokaalrotterdam.nl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Drinks and food menu file \"DrankFoodBokaal_November2026.pdf\"; craft-beer bar (\"Van unieke ambachtelijke bieren tot onze Rotterdamse specialiteiten\")."
+      }
+    }
+  },
   "Ghent, Belgium": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-05",
