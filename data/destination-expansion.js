@@ -18620,4 +18620,113 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 29 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Baku, Azerbaijan: source review of 2026-12-06 (docs/content-research/baku-2026-12-06.md).
+  {
+    const cityKey = "Baku, Azerbaijan";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Maiden Tower","Palace of the Shirvanshahs","YARAT Contemporary Art Space","Nizami Ganjavi National Museum of Azerbaijani Literature"],
+      bestFirstTimers: ["Maiden Tower","Palace of the Shirvanshahs","Museum of Azerbaijani Miniature Art","Baku Book Center"],
+      bestRestaurants: ["Tribeca (The Ritz-Carlton, Baku)","Fireworks Urban Kitchen (JW Marriott Absheron Baku)","OroNero Bar & Ristorante (JW Marriott Absheron Baku)","Dine & Bar 19 (Fairmont Baku)"],
+      bestBudget: ["Museum of Azerbaijani Miniature Art","Baku Book Center","Baku Roasting Company","Port Baku Mall"],
+      bestLuxury: ["Tribeca (The Ritz-Carlton, Baku)","Dine & Bar 19 (Fairmont Baku)","Nur Lounge (Fairmont Baku)","OroNero Bar & Ristorante (JW Marriott Absheron Baku)"],
+      bestCouples: ["Jazz Club (Fairmont Baku)","Blind Tiger Bar (The Ritz-Carlton, Baku)","Pasifico","Dine & Bar 19 (Fairmont Baku)"],
+      bestKids: ["Baku Zoo","Azerbaijan State Puppet Theatre","MADO (Fountain Square)","Port Baku Mall"],
+      bestSolo: ["Baku Book Center","YARAT Contemporary Art Space","Baku Roasting Company","Tahir Salahov House-Museum"],
+      bestUnique: ["Tahir Salahov House-Museum","Jazz Club (Fairmont Baku)","YARAT Contemporary Art Space","Museum of Azerbaijani Miniature Art"],
+      bestBreakfast: ["ZEST Lifestyle Café (JW Marriott Absheron Baku)","Tribeca (The Ritz-Carlton, Baku)","CafeCity (Fountain)","Entrée (Nigar Rafibeyli Street)"],
+      bestLunch: ["BESH Gastropub (Courtyard by Marriott Baku)","Zumrud Restaurant (Wyndham Baku)","ZEST Lifestyle Café (JW Marriott Absheron Baku)","CafeCity (Fountain)"],
+      bestDinner: ["Fireworks Urban Kitchen (JW Marriott Absheron Baku)","OroNero Bar & Ristorante (JW Marriott Absheron Baku)","White City Restaurant & Bar (Baku Marriott Hotel Boulevard)","Pasifico"],
+      bestCocktails: ["Blind Tiger Bar (The Ritz-Carlton, Baku)","Nur Lounge (Fairmont Baku)","Jazz Club (Fairmont Baku)","Pasifico"],
+      bestBakeries: ["Entrée (Nigar Rafibeyli Street)","MADO (Fountain Square)"],
+      bestCoffee: ["Baku Roasting Company","Starbucks (Port Baku)","The Market (Baku Marriott Hotel Boulevard)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Maiden Tower": "Maiden Tower 99 Neftchilar Avenue Baku",
+      "Palace of the Shirvanshahs": "Palace of the Shirvanshahs 76 1st Gasr Lane Baku",
+      "YARAT Contemporary Art Space": "YARAT Contemporary Art Space National Flag Square Bayil Baku",
+      "Nizami Ganjavi National Museum of Azerbaijani Literature": "Nizami Museum of Azerbaijani Literature 53 Istiglaliyyat Street Baku",
+      "Museum of Azerbaijani Miniature Art": "Museum of Azerbaijani Miniature Art 9 Sabir Street Baku",
+      "Baku Book Center": "Baku Book Center 5 Uzeyir Hajibeyli Street Baku",
+      "Tribeca (The Ritz-Carlton, Baku)": "Tribeca The Ritz-Carlton 3 Babek Avenue Baku",
+      "Fireworks Urban Kitchen (JW Marriott Absheron Baku)": "Fireworks Urban Kitchen JW Marriott Absheron 674 Azadliq Square Baku",
+      "OroNero Bar & Ristorante (JW Marriott Absheron Baku)": "OroNero JW Marriott Absheron 674 Azadliq Square Baku",
+      "Dine & Bar 19 (Fairmont Baku)": "Dine & Bar 19 Fairmont Baku Flame Towers 1A Mehdi Huseyn Baku",
+      "Baku Roasting Company": "Baku Roasting Company 12 Alasgar Alakbarov Street Baku",
+      "Port Baku Mall": "Port Baku Mall 151 Neftchilar Avenue Baku",
+      "Nur Lounge (Fairmont Baku)": "Nur Lounge Fairmont Baku Flame Towers 1A Mehdi Huseyn Baku",
+      "Jazz Club (Fairmont Baku)": "Jazz Club Fairmont Baku Flame Towers 1A Mehdi Huseyn Baku",
+      "Blind Tiger Bar (The Ritz-Carlton, Baku)": "Blind Tiger Bar The Ritz-Carlton 3 Babek Avenue Baku",
+      "Pasifico": "Pasifico 34 Neftchilar Avenue Seaside Boulevard Baku",
+      "Baku Zoo": "Baku Zoo 39 Bakikhanov Street Baku",
+      "Azerbaijan State Puppet Theatre": "Azerbaijan State Puppet Theatre 36 Neftchilar Avenue Baku",
+      "MADO (Fountain Square)": "MADO 49a Nigar Rafibeyli Street Baku",
+      "Tahir Salahov House-Museum": "Tahir Salahov House-Museum 1 3rd Ilyas Efendiyev Lane Baku",
+      "ZEST Lifestyle Café (JW Marriott Absheron Baku)": "ZEST Lifestyle Cafe JW Marriott Absheron 674 Azadliq Square Baku",
+      "CafeCity (Fountain)": "CafeCity Fountain 1 Islam Safarli Street Baku",
+      "Entrée (Nigar Rafibeyli Street)": "Entree 26 Nigar Rafibeyli Street Baku",
+      "BESH Gastropub (Courtyard by Marriott Baku)": "BESH Gastropub Courtyard by Marriott Fuzuli Street Baku",
+      "Zumrud Restaurant (Wyndham Baku)": "Zumrud Restaurant Wyndham Baku 12 Alasgar Gayibov Street Baku",
+      "White City Restaurant & Bar (Baku Marriott Hotel Boulevard)": "White City Restaurant Baku Marriott Hotel Boulevard 4C Khagani Rustamov Street Baku",
+      "Starbucks (Port Baku)": "Starbucks Port Baku 153 Neftchilar Avenue Baku",
+      "The Market (Baku Marriott Hotel Boulevard)": "The Market Baku Marriott Hotel Boulevard 4C Khagani Rustamov Street Baku"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Baku" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Old City monuments, galleries, a zoo and a puppet theatre, with breakfast spots, hotel dining rooms, cocktail bars, coffee and bakeries checked against their own websites.";
+    cityGuide.highlights = ["Maiden Tower","Palace of the Shirvanshahs","YARAT Contemporary Art Space","Nizami Ganjavi National Museum of Azerbaijani Literature"];
+    cityGuide.tip = "Maiden Tower and the Palace of the Shirvanshahs open daily from 10:00 to 19:00, but the Tahir Salahov House-Museum closes on the last Monday of each month, YARAT opens Tuesday to Sunday only, and the Jazz Club at Fairmont Baku opens Thursday to Saturday only.";
+    data.destinationFacts[cityKey] = "Maiden Tower and the Palace of the Shirvanshahs open daily from 10:00 to 19:00, but the Tahir Salahov House-Museum closes on the last Monday of each month, YARAT opens Tuesday to Sunday only, and the Jazz Club at Fairmont Baku opens Thursday to Saturday only.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Old City monuments, galleries, a zoo and a puppet theatre, with breakfast spots, hotel dining rooms, cocktail bars, coffee and bakeries checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check the weekday",
+        "copy": "Maiden Tower and the Palace of the Shirvanshahs open daily from 10:00 to 19:00, but the Tahir Salahov House-Museum closes on the last Monday of each month. YARAT opens Tuesday to Sunday only, and the Jazz Club at Fairmont Baku opens Thursday to Saturday only."
+      },
+      {
+        "label": "Tickets",
+        "value": "Local and foreign rates",
+        "copy": "The Old City reserve publishes separate local and foreign ticket prices for Maiden Tower and the Palace of the Shirvanshahs. Baku Zoo sells tickets through a link to iticket.az."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve the evenings",
+        "copy": "Tribeca at The Ritz-Carlton, Baku takes bookings through SevenRooms, and the Fairmont Jazz Club and Pasifico take table bookings by phone. Blind Tiger Bar needs no ticket for Saturday live music, but the hotel advises reserving a table to be sure of a seat."
+      },
+      {
+        "label": "Dress code",
+        "value": "Smart casual",
+        "copy": "Tribeca, Blind Tiger Bar, the Fairmont Jazz Club, Fireworks Urban Kitchen and OroNero all list smart casual dress. ZEST Lifestyle Café is casual, and Pasifico states a 7% service charge."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "See the Old City monuments by day, then book a hotel dinner or a Thursday-to-Saturday jazz night for the evening.",
+      intro: [
+        "Baku's Old City is run as a state reserve, and its own site lists the museums inside the walls. Maiden Tower, at 99 Neftchilar Avenue, and the Palace of the Shirvanshahs, at 76 1st Gasr Lane, both open daily from 10:00 to 19:00, with separate prices for local and foreign visitors. Smaller stops sit a few lanes away: the Museum of Azerbaijani Miniature Art on Sabir Street, and the Tahir Salahov House-Museum, which closes on the last Monday of each month. The reserve also runs a tourist information centre at 55 Boyuk Gala Street, open daily from 10:00 to 19:00.",
+        "Beyond the walls, YARAT Contemporary Art Space on National Flag Square opens Tuesday to Sunday from 12:00 to 22:00. Its current shows include Mimmo Paladino's The Sleepers and Khanlar Gasimov's Ipsius Interitus, both running until 30 May 2027, and the group exhibition Engram until 29 March 2027. In the centre, the Nizami Ganjavi National Museum of Azerbaijani Literature is at 53 Istiglaliyyat Street, and Baku Book Center on Uzeyir Hajibeyli Street stays open until 22:00 every day and hosts book presentations. With children, Baku Zoo on Bakikhanov Street opens 10:00 to 19:00 on weekdays and from 9:00 at weekends.",
+        "For a polished dinner, Tribeca at The Ritz-Carlton, Baku serves daily, takes bookings through SevenRooms and asks for smart casual dress. Blind Tiger Bar in the same hotel opens from 16:00 to 01:00 daily and has live music on Saturdays from 21:00. At Fairmont Baku in the Flame Towers, Nur Lounge opens from 09:00 to 01:00 daily, Dine & Bar 19 sits on the 19th floor, and the Jazz Club opens only Thursday to Saturday from 18:30, with reservations by phone. The JW Marriott Absheron dining page lists Fireworks Urban Kitchen from noon and OroNero from 17:00.",
+        "Mornings are easy to plan. ZEST Lifestyle Café at the JW Marriott Absheron opens at 6:00, Tribeca serves breakfast from 6:30 to 11:00, and CafeCity near Fountain Square publishes a priced breakfast menu. Baku Roasting Company on Alasgar Alakbarov Street lists 08:30 openings from Monday to Saturday and 10:00 on Sundays, though its site carries no 2026 date. For pastries, Entrée lists a branch at 26 Nigar Rafibeyli Street, and Starbucks at Port Baku opens from 09:00 to 23:30. Pasifico on Seaside Boulevard is an evening venue, opening at 18:00 and taking table bookings by phone."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with Maiden Tower and the Palace of the Shirvanshahs, both open daily from 10:00 to 19:00, then cross to YARAT, which opens Tuesday to Sunday only, from 12:00."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at ZEST from 6:00 or Tribeca from 6:30, then browse Baku Book Center, which opens at 10:00 from Monday to Saturday and 11:00 on Sundays."
+        ],
+        [
+          "Before booking",
+          "Reserve Tribeca through SevenRooms and the Fairmont Jazz Club by phone, remembering that the Jazz Club opens Thursday to Saturday only and the Tahir Salahov House-Museum closes on the last Monday of each month."
+        ]
+      ],
+      trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

@@ -1,0 +1,1008 @@
+{
+  "city": "Baku, Azerbaijan",
+  "checkedOn": "2026-12-06",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Maiden Tower",
+      "kind": "landmark",
+      "url": "https://icherisheher.gov.az/en/activity/historical-reference",
+      "sourceType": "official public operator (Icherisheher State Historical-Architectural Reserve Administration)",
+      "address": "99 Neftchilar Avenue",
+      "operatingEvidence": "The reserve site carries news dated to December 2026, including an item of 02.12.2026 that \"Maiden Tower was illuminated with red lights\"; its museums page lists current hours and ticket prices.",
+      "hours": "Daily, 10:00–19:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Palace of the Shirvanshahs",
+      "kind": "landmark",
+      "url": "https://icherisheher.gov.az/en/activity/historical-reference",
+      "sourceType": "official public operator (Icherisheher State Historical-Architectural Reserve Administration)",
+      "address": "76 1st Gasr Lane",
+      "operatingEvidence": "Listed with current hours and paid tickets on the reserve museums page; reserve news dated 16.11.2026 to 04.12.2026.",
+      "hours": "Daily, 10:00–19:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum of Azerbaijani Miniature Art",
+      "kind": "museum",
+      "url": "https://icherisheher.gov.az/en/activity/historical-reference",
+      "sourceType": "official public operator (Icherisheher State Historical-Architectural Reserve Administration)",
+      "address": "9 Sabir Street",
+      "operatingEvidence": "Listed with current hours and paid tickets on the reserve museums page; reserve news dated December 2026.",
+      "hours": "Daily, 10:00–19:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tahir Salahov House-Museum",
+      "kind": "museum",
+      "url": "https://icherisheher.gov.az/en/activity/historical-reference",
+      "sourceType": "official public operator (Icherisheher State Historical-Architectural Reserve Administration)",
+      "address": "1 3rd Ilyas Efendiyev Lane",
+      "operatingEvidence": "Listed with current hours, a closing day and paid tickets on the reserve museums page; reserve news dated December 2026.",
+      "hours": "Weekdays 10:00–18:00; weekends 11:00–17:00; closed \"Last Monday of each month\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Nizami Ganjavi National Museum of Azerbaijani Literature",
+      "kind": "museum",
+      "url": "https://www.nizamimuseum.az/en/",
+      "sourceType": "operator's own site",
+      "address": "AZ1001, Baku, Istiglaliyyat Street, 53",
+      "operatingEvidence": "Announcements dated 12 October and 24 November 2026, and news items dated 30 November to 4 December 2026.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "YARAT Contemporary Art Space",
+      "kind": "museum",
+      "url": "https://yarat.az/",
+      "sourceType": "operator's own site",
+      "address": "\"YARAT Contemporary Art Space, Bayil District (National Flag Square), Baku, Azerbaijan, AZ1003\" (contact page https://www.yarat.az/index.php?lang=en&page=17&yrtMaincatID=18&yrtSubcatID=23)",
+      "operatingEvidence": "Current exhibitions: Mimmo Paladino \"The Sleepers\" and Khanlar Gasimov \"Ipsius Interitus\", 3 December to 30 May 2027; \"Engram\" group exhibition, 29 October to 29 March 2027.",
+      "hours": "\"Tue - Sun: 12:00 > 22:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Baku Zoo",
+      "kind": "park",
+      "url": "https://www.bakuzoo.az/",
+      "sourceType": "operator's own site",
+      "address": "\"Bakı ş., Nərimanov r., A. Bakıxanov 39\"",
+      "operatingEvidence": "News dated 5 June 2026 (two Amur tiger cubs born), 1 November 2026 (monthly children's programmes) and 15 November 2026; \"Bilet Almaq\" ticket link to iticket.az.",
+      "hours": "Mon–Fri 10:00–19:00; Sat–Sun 9:00–19:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Baku Book Center",
+      "kind": "landmark",
+      "url": "https://bakubookcenter.az/",
+      "sourceType": "operator's own site",
+      "address": "\"Bakı, Üzeyir Hacıbəyli küçəsi 5\"",
+      "operatingEvidence": "Events dated 2026, including book presentations on 17 September and 8 October 2026 and a literary-musical evening on 29 September 2026.",
+      "hours": "Mon–Sat 10:00–22:00; Sun 11:00–22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Azerbaijan State Puppet Theatre",
+      "kind": "landmark",
+      "url": "https://www.kuklateatri.az/",
+      "sourceType": "operator's own site",
+      "address": "\"Neftçilər prospekti 36, Baku\"",
+      "operatingEvidence": "Publishes a current repertoire list; no dated 2026 performance was visible.",
+      "hours": "General working hours \"10:00 to 18:00\" (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Port Baku Mall",
+      "kind": "market",
+      "url": "https://www.portbakumall.az/",
+      "sourceType": "operator's own site",
+      "address": "\"Neftchilar Pr. 151, Baku\"",
+      "operatingEvidence": "Brand directory with store hours (most 10:00–22:00) and \"Copyright © 2026\".",
+      "hours": "No overall mall hours; most brands 10:00–22:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tribeca (The Ritz-Carlton, Baku)",
+      "kind": "meal",
+      "url": "https://www.ritzcarlton.com/en/hotels/gydrz-the-ritz-carlton-baku/dining/",
+      "sourceType": "operator's own site (The Ritz-Carlton)",
+      "address": "\"3 Babek Avenue, Nasimi District, Baku, Azerbaijan, AZ1025\"",
+      "operatingEvidence": "Booking via SevenRooms or +994 50-2908390; experience booking links carry 2026-09-16 dates, and the page describes a monthly brunch and an autumn afternoon-tea menu.",
+      "hours": "Daily 6:30–16:00 and 17:00–23:00; breakfast 6:30–11:00; weekend afternoon tea 15:00–17:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Blind Tiger Bar (The Ritz-Carlton, Baku)",
+      "kind": "bar",
+      "url": "https://www.ritzcarlton.com/en/hotels/gydrz-the-ritz-carlton-baku/dining/",
+      "sourceType": "operator's own site (The Ritz-Carlton)",
+      "address": "\"3 Babek Avenue, Nasimi District, Baku, Azerbaijan, AZ1025\"",
+      "operatingEvidence": "Speakeasy-style bar with Saturday live music from 21:00, \"No tickets required\", \"reserve a table to be sure of your seat\"; Cocktail Journey bookable online.",
+      "hours": "Daily 16:00–01:00",
+      "confidence": "high"
+    },
+    {
+      "name": "ZEST Lifestyle Café (JW Marriott Absheron Baku)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/gydjw-jw-marriott-absheron-baku/dining/",
+      "sourceType": "operator's own site (Marriott)",
+      "address": "\"674 Azadliq Square, Baku, Azerbaijan, AZ-1010\"",
+      "operatingEvidence": "Mediterranean café with published daily hours, \"Casual\" dress code and paid breakfast on the hotel dining page (© 2026).",
+      "hours": "\"Everyday, 6:00 AM–3:00 PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Fireworks Urban Kitchen (JW Marriott Absheron Baku)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/gydjw-jw-marriott-absheron-baku/dining/",
+      "sourceType": "operator's own site (Marriott)",
+      "address": "\"674 Azadliq Square, Baku, Azerbaijan, AZ-1010\"",
+      "operatingEvidence": "Steakhouse with published daily hours and \"Smart Casual\" dress code on the hotel dining page (© 2026).",
+      "hours": "\"Everyday, 12:00 PM–11:00 PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "OroNero Bar & Ristorante (JW Marriott Absheron Baku)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/gydjw-jw-marriott-absheron-baku/dining/",
+      "sourceType": "operator's own site (Marriott)",
+      "address": "\"674 Azadliq Square, Baku, Azerbaijan, AZ-1010\"",
+      "operatingEvidence": "Italian restaurant and bar with published daily hours and \"Smart Casual\" dress code on the hotel dining page (© 2026).",
+      "hours": "\"Everyday, 5:00 PM–11:00 PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Nur Lounge (Fairmont Baku)",
+      "kind": "bar",
+      "url": "https://www.fairmont.com/baku/dining/",
+      "sourceType": "operator's own site (Fairmont)",
+      "address": "\"Flame Towers, 1A Mehdi Huseyn, AZ1006 Baku\"",
+      "operatingEvidence": "Lounge with signature cocktails, teas and an evening pianist; \"Book a table\" +994 12 565 4848; hotel offers dated \"October 15th, 2026 — March 31st, 2027\".",
+      "hours": "\"09:00 to 01:00 daily\" (English page; the German page gives 10:00–23:00)",
+      "confidence": "high"
+    },
+    {
+      "name": "Jazz Club (Fairmont Baku)",
+      "kind": "bar",
+      "url": "https://www.fairmont.com/en/hotels/baku/fairmont-baku-flame-towers/dining/Jazz-Club.html",
+      "sourceType": "operator's own site (Fairmont)",
+      "address": "\"3rd floor, Flame Towers, 1A Mehdi Huseyn, AZ1006\"",
+      "operatingEvidence": "Published weekly hours, smart casual dress code and reservations on +994 55 400 70 07; hotel site carries 2026-dated offers.",
+      "hours": "Thursday–Saturday 18:30–01:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Dine & Bar 19 (Fairmont Baku)",
+      "kind": "meal",
+      "url": "https://www.fairmont.com/baku/dining/",
+      "sourceType": "operator's own site (Fairmont)",
+      "address": "\"Flame Towers, 1A Mehdi Huseyn, AZ1006 Baku\" (19th floor)",
+      "operatingEvidence": "\"Book a table\" +994 55 455 1919 on the hotel dining page, which carries 2026-dated offers.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "White City Restaurant & Bar (Baku Marriott Hotel Boulevard)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-gb/hotels/gydmb-baku-marriott-hotel-boulevard/dining",
+      "sourceType": "operator's own site (Marriott)",
+      "address": "\"Khagani Rustamov Street 4C, Khatai District, Baku, Azerbaijan, 1010\"",
+      "operatingEvidence": "Published daily hours and booking phone +994 50-2211169 on a maintained page that marks another venue \"temporarily closed\".",
+      "hours": "Daily 10:30–02:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Market (Baku Marriott Hotel Boulevard)",
+      "kind": "cafe",
+      "url": "https://www.marriott.com/en-gb/hotels/gydmb-baku-marriott-hotel-boulevard/dining",
+      "sourceType": "operator's own site (Marriott)",
+      "address": "\"Khagani Rustamov Street 4C, Khatai District, Baku, Azerbaijan, 1010\"",
+      "operatingEvidence": "Lobby coffee shop with published daily hours on a maintained dining page.",
+      "hours": "Daily 8:00–23:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "BESH Gastropub (Courtyard by Marriott Baku)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/gydcy-courtyard-baku/dining/",
+      "sourceType": "operator's own site (Marriott)",
+      "address": "\"300-303 quarter, at the intersection of M. Fuzuli and A. Topchubashov streets, Nasimi district, Baku, AZ1009\"",
+      "operatingEvidence": "Published daily hours on the hotel dining page.",
+      "hours": "Daily 6:30–23:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zumrud Restaurant (Wyndham Baku)",
+      "kind": "meal",
+      "url": "https://www.wyndhamhotels.com/wyndham/baku-azerbaijan/wyndham-baku/dining",
+      "sourceType": "operator's own site (Wyndham)",
+      "address": "\"Alasgar Gayibov str.12, Baku, Azerbaijan AZ1106\"",
+      "operatingEvidence": "Published daily hours for the restaurant, Lobby Bar and Garden Bar; footer ©2026.",
+      "hours": "Daily 7:00–00:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pasifico",
+      "kind": "bar",
+      "url": "https://pasifico.az/",
+      "sourceType": "operator's own site",
+      "address": "\"Neftchilar 34, Seaside Boulevard, Baku\"",
+      "operatingEvidence": "\"Call us to book a table\" (+994 50 285 00 21), menu links and a stated 7% service charge; the site carries no date.",
+      "hours": "Sun–Thu 18:00–02:00; Fri–Sat 18:00–06:00 (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Starbucks (Port Baku)",
+      "kind": "cafe",
+      "url": "https://www.starbucks.az/stores",
+      "sourceType": "operator's own site (Starbucks Azerbaijan)",
+      "address": "\"153 Neftciler Avenue, AZ 1010, Baku\"",
+      "operatingEvidence": "Store list with hours; menu page names seasonal Gingerbread and Toffee Nut lattes.",
+      "hours": "09:00–23:30",
+      "confidence": "medium"
+    },
+    {
+      "name": "CafeCity (Fountain)",
+      "kind": "cafe",
+      "url": "https://cafecity.az/en/products/cafecity-fountain/breakfast-menu",
+      "sourceType": "operator's own site",
+      "address": "\"Islam Safarli str. 1\" (https://cafecity.az/en/restaurant/brand/cafecity)",
+      "operatingEvidence": "Priced breakfast menu, e.g. \"Benedict Eggs\" 10.00 ₼; footer \"2026 © CafeCity\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Baku Roasting Company",
+      "kind": "cafe",
+      "url": "https://bakuroastingcompany.com/",
+      "sourceType": "operator's own site",
+      "address": "\"12 Ələsgər Ələkbərov küçəsi\"",
+      "operatingEvidence": "Published menu and hours, \"since 2008\"; nothing dated 2026.",
+      "hours": "Mon–Sat 08:30–21:00; Sun 10:00–21:00 (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Entrée (Nigar Rafibeyli Street)",
+      "kind": "bakery",
+      "url": "https://entree.ge/",
+      "sourceType": "operator's own site (Entrée chain)",
+      "address": "Nigar Rafibeyli St. 26 (listed in Georgian), +994 55 5059 591",
+      "operatingEvidence": "Baku branch listed on the chain site with the line \"Visit us every day 08:00–22:00\"; no 2026 date visible.",
+      "hours": "\"every day 08:00–22:00\" (chain-wide, undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "MADO (Fountain Square)",
+      "kind": "bakery",
+      "url": "https://mado.az/",
+      "sourceType": "operator's own site",
+      "address": "\"Nigar Rəfibəyli 49a, Səbail\"",
+      "operatingEvidence": "Menu categories including bakery products; footer \"2026 ©\".",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "A neighborhood walk in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Baku waterfront, park, or main viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or cultural stop in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects Azerbaijan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between A neighborhood walk in Baku and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost walk through Your main base in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public park or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around A neighborhood walk in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for A neighborhood walk in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local driver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at A neighborhood walk in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A neighborhood walk in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Baku cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Azerbaijan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A neighborhood walk in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A neighborhood walk in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A neighborhood walk in Baku and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Azerbaijan near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A neighborhood walk in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Baku",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Azerbaijan National Carpet Museum",
+      "reason": "Official site returned only its title \"National Carpet Museum\"; no readable address, hours or current content (tried /en, /index.php/en, /en/page/visitors)",
+      "url": "https://azcarpetmuseum.az/en"
+    },
+    {
+      "name": "Heydar Aliyev Center",
+      "reason": "Official site showed only navigation and image references, no address, hours or events; /en redirects to http",
+      "url": "https://heydaraliyevcenter.az/"
+    },
+    {
+      "name": "Baku Museum of Modern Art",
+      "reason": "HTTP 500 Internal Server Error",
+      "url": "https://mim.az/en/"
+    },
+    {
+      "name": "Azerbaijan National Museum of Art",
+      "reason": "Connection refused",
+      "url": "https://nationalartmuseum.az/"
+    },
+    {
+      "name": "National Museum of History of Azerbaijan",
+      "reason": "Domain redirects to an unrelated site (qebulol.az); no official site found",
+      "url": "https://www.azhistorymuseum.az/"
+    },
+    {
+      "name": "Yanardag",
+      "reason": "Official reserve page gives only \"Absheron Peninsula, The village of Mammadli\" (no exact address) and nothing newer than a 2021 footer",
+      "url": "https://yanardag.heritage.org.az/en/plan/index"
+    },
+    {
+      "name": "Mud Volcanoes Tourism Complex",
+      "reason": "Location given only as \"Absheron District\"; no exact address",
+      "url": "https://mud-volcanoes.heritage.org.az/language/en"
+    },
+    {
+      "name": "Ateshgah Fire Temple",
+      "reason": "Official pages give only \"Surakhani settlement\" / \"Surakhani village\", no hours, nothing newer than 2024",
+      "url": "https://ateshgahtemple.az/en/"
+    },
+    {
+      "name": "Gobustan State Reserve",
+      "reason": "No resolvable official site found (gobustan.gov.az and gobustan.heritage.org.az do not resolve)",
+      "url": ""
+    },
+    {
+      "name": "Azerbaijan State Opera and Ballet Theatre",
+      "reason": "Certificate error at opera.az; tob.az does not resolve",
+      "url": "https://www.opera.az/"
+    },
+    {
+      "name": "Azerbaijan State Philharmonic Hall",
+      "reason": "philharmonia.az and philharmonic.az do not resolve",
+      "url": "https://www.philharmonic.az/en"
+    },
+    {
+      "name": "International Mugham Center",
+      "reason": "No official site found; mugam.az does not resolve",
+      "url": "https://mugam.az/"
+    },
+    {
+      "name": "Baku Funicular / Seaside Boulevard",
+      "reason": "funicular.az does not resolve; bulvar.az DNS error",
+      "url": ""
+    },
+    {
+      "name": "Museum of Miniature Books",
+      "reason": "miniaturebooks.az does not resolve",
+      "url": ""
+    },
+    {
+      "name": "Sumakh",
+      "reason": "Address published (20/22 Khojali avenue) but no menu, hours, booking or date; /menu returns 404",
+      "url": "https://sumakh.az/"
+    },
+    {
+      "name": "Beefbar Baku",
+      "reason": "Site lists \"Beefbar Baku – 2027\"; not yet open",
+      "url": "https://beefbar.com/baku/"
+    },
+    {
+      "name": "PAUL (Port Baku)",
+      "reason": "Branch address published but no hours, menu or date; /menu redirects to http",
+      "url": "https://paul.az/"
+    },
+    {
+      "name": "Second Cup Azerbaijan",
+      "reason": "Connection refused",
+      "url": "https://www.secondcup.az/"
+    },
+    {
+      "name": "Mari Vanna Baku",
+      "reason": "HTTP 522",
+      "url": "https://marivanna.az/"
+    },
+    {
+      "name": "Chinar",
+      "reason": "No official site found; chinar.az does not resolve",
+      "url": ""
+    },
+    {
+      "name": "Coffee Moffie",
+      "reason": "No official site found; coffeemoffie.az does not resolve",
+      "url": ""
+    },
+    {
+      "name": "Shirvanshah Museum Restaurant",
+      "reason": "No official site found (social media and directories only)",
+      "url": ""
+    },
+    {
+      "name": "Nakhchivan, Firuze, Mangal, Qaynana, Burc Qala",
+      "reason": "No official sites found; maps, delivery apps and directories only",
+      "url": ""
+    },
+    {
+      "name": "La Guzu",
+      "reason": "Icherisheher reserve statement reports a fire at the restaurant on 3 December 2026; not confirmed",
+      "url": "https://icherisheher.gov.az/en/media/news/iceriseher-doevlet-tarix-memarliq-qorugu-idaresinin-yangin-hadisesi-ile-bagli-resmi-aciqlamasi"
+    },
+    {
+      "name": "Four Seasons Hotel Baku (Zafferano and bars)",
+      "reason": "HTTP 403 Forbidden",
+      "url": "https://www.fourseasons.com/baku/dining/"
+    },
+    {
+      "name": "Hilton Baku (360 Bar)",
+      "reason": "HTTP 403 Forbidden",
+      "url": "https://www.hilton.com/en/hotels/gydhihi-hilton-baku/dining/"
+    },
+    {
+      "name": "Hyatt Regency Baku",
+      "reason": "HTTP 403 Forbidden",
+      "url": "https://www.hyatt.com/hyatt-regency/en-US/bakhr-hyatt-regency-baku"
+    },
+    {
+      "name": "InterContinental Baku",
+      "reason": "HTTP 403 Forbidden",
+      "url": "https://www.ihg.com/intercontinental/hotels/gb/en/baku/bakha/hoteldetail/dining"
+    },
+    {
+      "name": "Radisson Hotel Baku",
+      "reason": "HTTP 403 Forbidden",
+      "url": "https://www.radissonhotels.com/en-us/hotels/radisson-hotel-baku/services"
+    },
+    {
+      "name": "Kempinski Hotel Badamdar",
+      "reason": "No address or named venues on the official page",
+      "url": "https://www.kempinski.com/en/hotel-badamdar"
+    },
+    {
+      "name": "Landmark Hotel Baku",
+      "reason": "HTTP 500",
+      "url": "https://thelandmarkbaku.az/"
+    },
+    {
+      "name": "Black City Lounge & Terrace (Baku Marriott Hotel Boulevard)",
+      "reason": "Official page says \"temporarily closed\"",
+      "url": "https://www.marriott.com/en-gb/hotels/gydmb-baku-marriott-hotel-boulevard/dining"
+    },
+    {
+      "name": "ABAKUZ (Sheraton Baku Intourist)",
+      "reason": "Official page gives conflicting hours (\"6:00 AM–1:00 AM\" and \"24/7\")",
+      "url": "https://www.marriott.com/en-us/hotels/gydsi-sheraton-baku-intourist/dining"
+    },
+    {
+      "name": "28 Mall",
+      "reason": "Connection refused",
+      "url": "https://28mall.az/"
+    },
+    {
+      "name": "Ganjlik Mall",
+      "reason": "Connection refused",
+      "url": "https://ganjlikmall.az/"
+    },
+    {
+      "name": "Deniz Mall",
+      "reason": "2026 posts but no address; contact page returns 404",
+      "url": "https://denizmall.az/"
+    },
+    {
+      "name": "Taza Bazaar",
+      "reason": "No official operator site found",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Maiden Tower",
+        "Palace of the Shirvanshahs",
+        "YARAT Contemporary Art Space",
+        "Nizami Ganjavi National Museum of Azerbaijani Literature"
+      ],
+      "bestFirstTimers": [
+        "Maiden Tower",
+        "Palace of the Shirvanshahs",
+        "Museum of Azerbaijani Miniature Art",
+        "Baku Book Center"
+      ],
+      "bestRestaurants": [
+        "Tribeca (The Ritz-Carlton, Baku)",
+        "Fireworks Urban Kitchen (JW Marriott Absheron Baku)",
+        "OroNero Bar & Ristorante (JW Marriott Absheron Baku)",
+        "Dine & Bar 19 (Fairmont Baku)"
+      ],
+      "bestBudget": [
+        "Museum of Azerbaijani Miniature Art",
+        "Baku Book Center",
+        "Baku Roasting Company",
+        "Port Baku Mall"
+      ],
+      "bestLuxury": [
+        "Tribeca (The Ritz-Carlton, Baku)",
+        "Dine & Bar 19 (Fairmont Baku)",
+        "Nur Lounge (Fairmont Baku)",
+        "OroNero Bar & Ristorante (JW Marriott Absheron Baku)"
+      ],
+      "bestCouples": [
+        "Jazz Club (Fairmont Baku)",
+        "Blind Tiger Bar (The Ritz-Carlton, Baku)",
+        "Pasifico",
+        "Dine & Bar 19 (Fairmont Baku)"
+      ],
+      "bestKids": [
+        "Baku Zoo",
+        "Azerbaijan State Puppet Theatre",
+        "MADO (Fountain Square)",
+        "Port Baku Mall"
+      ],
+      "bestSolo": [
+        "Baku Book Center",
+        "YARAT Contemporary Art Space",
+        "Baku Roasting Company",
+        "Tahir Salahov House-Museum"
+      ],
+      "bestUnique": [
+        "Tahir Salahov House-Museum",
+        "Jazz Club (Fairmont Baku)",
+        "YARAT Contemporary Art Space",
+        "Museum of Azerbaijani Miniature Art"
+      ],
+      "bestBreakfast": [
+        "ZEST Lifestyle Café (JW Marriott Absheron Baku)",
+        "Tribeca (The Ritz-Carlton, Baku)",
+        "CafeCity (Fountain)",
+        "Entrée (Nigar Rafibeyli Street)"
+      ],
+      "bestLunch": [
+        "BESH Gastropub (Courtyard by Marriott Baku)",
+        "Zumrud Restaurant (Wyndham Baku)",
+        "ZEST Lifestyle Café (JW Marriott Absheron Baku)",
+        "CafeCity (Fountain)"
+      ],
+      "bestDinner": [
+        "Fireworks Urban Kitchen (JW Marriott Absheron Baku)",
+        "OroNero Bar & Ristorante (JW Marriott Absheron Baku)",
+        "White City Restaurant & Bar (Baku Marriott Hotel Boulevard)",
+        "Pasifico"
+      ],
+      "bestCocktails": [
+        "Blind Tiger Bar (The Ritz-Carlton, Baku)",
+        "Nur Lounge (Fairmont Baku)",
+        "Jazz Club (Fairmont Baku)",
+        "Pasifico"
+      ],
+      "bestBakeries": [
+        "Entrée (Nigar Rafibeyli Street)",
+        "MADO (Fountain Square)"
+      ],
+      "bestCoffee": [
+        "Baku Roasting Company",
+        "Starbucks (Port Baku)",
+        "The Market (Baku Marriott Hotel Boulevard)"
+      ]
+    },
+    "queries": {
+      "Maiden Tower": "Maiden Tower 99 Neftchilar Avenue Baku",
+      "Palace of the Shirvanshahs": "Palace of the Shirvanshahs 76 1st Gasr Lane Baku",
+      "Museum of Azerbaijani Miniature Art": "Museum of Azerbaijani Miniature Art 9 Sabir Street Baku",
+      "Tahir Salahov House-Museum": "Tahir Salahov House-Museum 1 3rd Ilyas Efendiyev Lane Baku",
+      "Nizami Ganjavi National Museum of Azerbaijani Literature": "Nizami Museum of Azerbaijani Literature 53 Istiglaliyyat Street Baku",
+      "YARAT Contemporary Art Space": "YARAT Contemporary Art Space National Flag Square Bayil Baku",
+      "Baku Zoo": "Baku Zoo 39 Bakikhanov Street Baku",
+      "Baku Book Center": "Baku Book Center 5 Uzeyir Hajibeyli Street Baku",
+      "Azerbaijan State Puppet Theatre": "Azerbaijan State Puppet Theatre 36 Neftchilar Avenue Baku",
+      "Port Baku Mall": "Port Baku Mall 151 Neftchilar Avenue Baku",
+      "Tribeca (The Ritz-Carlton, Baku)": "Tribeca The Ritz-Carlton 3 Babek Avenue Baku",
+      "Blind Tiger Bar (The Ritz-Carlton, Baku)": "Blind Tiger Bar The Ritz-Carlton 3 Babek Avenue Baku",
+      "ZEST Lifestyle Café (JW Marriott Absheron Baku)": "ZEST Lifestyle Cafe JW Marriott Absheron 674 Azadliq Square Baku",
+      "Fireworks Urban Kitchen (JW Marriott Absheron Baku)": "Fireworks Urban Kitchen JW Marriott Absheron 674 Azadliq Square Baku",
+      "OroNero Bar & Ristorante (JW Marriott Absheron Baku)": "OroNero JW Marriott Absheron 674 Azadliq Square Baku",
+      "Nur Lounge (Fairmont Baku)": "Nur Lounge Fairmont Baku Flame Towers 1A Mehdi Huseyn Baku",
+      "Jazz Club (Fairmont Baku)": "Jazz Club Fairmont Baku Flame Towers 1A Mehdi Huseyn Baku",
+      "Dine & Bar 19 (Fairmont Baku)": "Dine & Bar 19 Fairmont Baku Flame Towers 1A Mehdi Huseyn Baku",
+      "White City Restaurant & Bar (Baku Marriott Hotel Boulevard)": "White City Restaurant Baku Marriott Hotel Boulevard 4C Khagani Rustamov Street Baku",
+      "The Market (Baku Marriott Hotel Boulevard)": "The Market Baku Marriott Hotel Boulevard 4C Khagani Rustamov Street Baku",
+      "BESH Gastropub (Courtyard by Marriott Baku)": "BESH Gastropub Courtyard by Marriott Fuzuli Street Baku",
+      "Zumrud Restaurant (Wyndham Baku)": "Zumrud Restaurant Wyndham Baku 12 Alasgar Gayibov Street Baku",
+      "Pasifico": "Pasifico 34 Neftchilar Avenue Seaside Boulevard Baku",
+      "Starbucks (Port Baku)": "Starbucks Port Baku 153 Neftchilar Avenue Baku",
+      "CafeCity (Fountain)": "CafeCity Fountain 1 Islam Safarli Street Baku",
+      "Baku Roasting Company": "Baku Roasting Company 12 Alasgar Alakbarov Street Baku",
+      "Entrée (Nigar Rafibeyli Street)": "Entree 26 Nigar Rafibeyli Street Baku",
+      "MADO (Fountain Square)": "MADO 49a Nigar Rafibeyli Street Baku"
+    },
+    "summary": "Old City monuments, galleries, a zoo and a puppet theatre, with breakfast spots, hotel dining rooms, cocktail bars, coffee and bakeries checked against their own websites.",
+    "highlights": [
+      "Maiden Tower",
+      "Palace of the Shirvanshahs",
+      "YARAT Contemporary Art Space",
+      "Nizami Ganjavi National Museum of Azerbaijani Literature"
+    ],
+    "tip": "Maiden Tower and the Palace of the Shirvanshahs open daily from 10:00 to 19:00, but the Tahir Salahov House-Museum closes on the last Monday of each month, YARAT opens Tuesday to Sunday only, and the Jazz Club at Fairmont Baku opens Thursday to Saturday only.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Check the weekday",
+        "copy": "Maiden Tower and the Palace of the Shirvanshahs open daily from 10:00 to 19:00, but the Tahir Salahov House-Museum closes on the last Monday of each month. YARAT opens Tuesday to Sunday only, and the Jazz Club at Fairmont Baku opens Thursday to Saturday only."
+      },
+      {
+        "label": "Tickets",
+        "value": "Local and foreign rates",
+        "copy": "The Old City reserve publishes separate local and foreign ticket prices for Maiden Tower and the Palace of the Shirvanshahs. Baku Zoo sells tickets through a link to iticket.az."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve the evenings",
+        "copy": "Tribeca at The Ritz-Carlton, Baku takes bookings through SevenRooms, and the Fairmont Jazz Club and Pasifico take table bookings by phone. Blind Tiger Bar needs no ticket for Saturday live music, but the hotel advises reserving a table to be sure of a seat."
+      },
+      {
+        "label": "Dress code",
+        "value": "Smart casual",
+        "copy": "Tribeca, Blind Tiger Bar, the Fairmont Jazz Club, Fireworks Urban Kitchen and OroNero all list smart casual dress. ZEST Lifestyle Café is casual, and Pasifico states a 7% service charge."
+      }
+    ],
+    "dek": "See the Old City monuments by day, then book a hotel dinner or a Thursday-to-Saturday jazz night for the evening.",
+    "intro": [
+      "Baku's Old City is run as a state reserve, and its own site lists the museums inside the walls. Maiden Tower, at 99 Neftchilar Avenue, and the Palace of the Shirvanshahs, at 76 1st Gasr Lane, both open daily from 10:00 to 19:00, with separate prices for local and foreign visitors. Smaller stops sit a few lanes away: the Museum of Azerbaijani Miniature Art on Sabir Street, and the Tahir Salahov House-Museum, which closes on the last Monday of each month. The reserve also runs a tourist information centre at 55 Boyuk Gala Street, open daily from 10:00 to 19:00.",
+      "Beyond the walls, YARAT Contemporary Art Space on National Flag Square opens Tuesday to Sunday from 12:00 to 22:00. Its current shows include Mimmo Paladino's The Sleepers and Khanlar Gasimov's Ipsius Interitus, both running until 30 May 2027, and the group exhibition Engram until 29 March 2027. In the centre, the Nizami Ganjavi National Museum of Azerbaijani Literature is at 53 Istiglaliyyat Street, and Baku Book Center on Uzeyir Hajibeyli Street stays open until 22:00 every day and hosts book presentations. With children, Baku Zoo on Bakikhanov Street opens 10:00 to 19:00 on weekdays and from 9:00 at weekends.",
+      "For a polished dinner, Tribeca at The Ritz-Carlton, Baku serves daily, takes bookings through SevenRooms and asks for smart casual dress. Blind Tiger Bar in the same hotel opens from 16:00 to 01:00 daily and has live music on Saturdays from 21:00. At Fairmont Baku in the Flame Towers, Nur Lounge opens from 09:00 to 01:00 daily, Dine & Bar 19 sits on the 19th floor, and the Jazz Club opens only Thursday to Saturday from 18:30, with reservations by phone. The JW Marriott Absheron dining page lists Fireworks Urban Kitchen from noon and OroNero from 17:00.",
+      "Mornings are easy to plan. ZEST Lifestyle Café at the JW Marriott Absheron opens at 6:00, Tribeca serves breakfast from 6:30 to 11:00, and CafeCity near Fountain Square publishes a priced breakfast menu. Baku Roasting Company on Alasgar Alakbarov Street lists 08:30 openings from Monday to Saturday and 10:00 on Sundays, though its site carries no 2026 date. For pastries, Entrée lists a branch at 26 Nigar Rafibeyli Street, and Starbucks at Port Baku opens from 09:00 to 23:30. Pasifico on Seaside Boulevard is an evening venue, opening at 18:00 and taking table bookings by phone."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with Maiden Tower and the Palace of the Shirvanshahs, both open daily from 10:00 to 19:00, then cross to YARAT, which opens Tuesday to Sunday only, from 12:00."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at ZEST from 6:00 or Tribeca from 6:30, then browse Baku Book Center, which opens at 10:00 from Monday to Saturday and 11:00 on Sundays."
+      ],
+      [
+        "Before booking",
+        "Reserve Tribeca through SevenRooms and the Fairmont Jazz Club by phone, remembering that the Jazz Club opens Thursday to Saturday only and the Tahir Salahov House-Museum closes on the last Monday of each month."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several major Baku sites could not be read or gave no usable details, including the Heydar Aliyev Center, the National Carpet Museum, the Museum of Modern Art, the National Art Museum, the Opera and Ballet Theatre, the Philharmonic, Four Seasons, Hilton and Hyatt; Yanardag, Ateshgah, Gobustan and the mud volcanoes lacked an exact address or current page. No Azerbaijani-cuisine restaurant could be confirmed on an official site. Hours for Pasifico, Baku Roasting Company, Entrée and the Puppet Theatre come from undated pages; the Nizami Museum, Dine & Bar 19, CafeCity and MADO publish no hours; Fairmont's English and German pages give different Nur Lounge hours; Entrée's Baku address is listed only in Georgian; YARAT's exhibition start years are inferred from the 2027 end dates.",
+  "injectionLikeText": []
+}
