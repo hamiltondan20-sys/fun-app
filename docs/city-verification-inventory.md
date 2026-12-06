@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 162.
+- Source-verified (complete dated evidence format): 163.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 275.
-- Published destinations: 234; country hubs: 20; sitemap URLs: 263.
+- Held back: 274.
+- Published destinations: 235; country hubs: 20; sitemap URLs: 264.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -453,7 +453,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Shenzhen, China | shenzhen | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Siargao, Philippines | siargao | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Sicily, Italy | sicily | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |
-| Siem Reap, Cambodia | siem-reap | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Siem Reap, Cambodia | siem-reap | source-verified | source-checked | 25 | 42 | 14 | 14 | None |
 | Singapore, Singapore | singapore | source-verified | source-checked | 13 | 33 | 15 | 15 | None |
 | Sintra, Portugal | sintra | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Sitges, Spain | sitges | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |

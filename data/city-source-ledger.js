@@ -5,6 +5,700 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Siem Reap, Cambodia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-06",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Angkor temple hours differ between Angkor Enterprise's live ticket page (entry 5:00 AM, closing 6:30 PM) and APSARA's 2021 temple pages, so the older figures are attributed; Mahob's hours come from a page last dated 2025 and The Bean Embassy's from an undated page. Hours were not published for Sombai, FCC Angkor, Cafe d'Angkor, Sofitel Angkor Phokeethra, The Heritage Restaurant or Trorkuon, and the Angkor National Museum does not state closing days. Malis, Park Hyatt, Shinta Mani, Anantara, Sister Srey, Theam's, Sala Bai and the Ecole du Bayon coffee shop returned 403 errors; Blue Pumpkin, Little Red Fox, Footprints, New Leaf, Kulen Elephant Forest and Made in Cambodia Market domains did not resolve. No bakery could be confirmed on an official site, so the bakeries list is empty.",
+    "sourceUrls": [
+      "docs/content-research/siem-reap-2026-12-06.md",
+      "docs/content-research/siem-reap-2026-12-06.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "War Museum Cambodia",
+        "url": "https://www.warmuseumcambodia.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official domain redirects to an unrelated site; no readable official page"
+      },
+      {
+        "name": "Malis Siem Reap",
+        "url": "https://malis.thalias.com.kh/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site (malis.thalias.com.kh) returned HTTP 403; not bypassed"
+      },
+      {
+        "name": "Park Hyatt Siem Reap (The Glasshouse, The Living Room)",
+        "url": "https://www.hyatt.com/park-hyatt/en-US/repph-park-hyatt-siem-reap",
+        "checkedOn": "2026-12-06",
+        "reason": "Official Hyatt page returned HTTP 403; not bypassed"
+      },
+      {
+        "name": "Shinta Mani Siem Reap",
+        "url": "https://www.shintamani.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site returned HTTP 403; not bypassed"
+      },
+      {
+        "name": "Anantara Angkor",
+        "url": "https://www.anantara.com/en/angkor-siem-reap",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site returned HTTP 403; not bypassed"
+      },
+      {
+        "name": "Sister Srey Cafe",
+        "url": "https://www.sistersreycafe.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site returned HTTP 403; not bypassed"
+      },
+      {
+        "name": "Theam's House / Theam's Gallery",
+        "url": "https://theamsgallery.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site returned HTTP 403; not bypassed"
+      },
+      {
+        "name": "Sala Bai Restaurant School",
+        "url": "https://www.salabai.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site returned HTTP 403; not bypassed"
+      },
+      {
+        "name": "Ecole du Bayon Coffee Shop",
+        "url": "https://www.ecoledubayon.org/coffee-shop-siem-reap-ecole-du-bayon/",
+        "checkedOn": "2026-12-06",
+        "reason": "Coffee shop page returned HTTP 403; home page gives no address or hours"
+      },
+      {
+        "name": "Viroth's Restaurant",
+        "url": "https://www.viroth-hotel.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official hotel site marks the restaurant \"Temporarily Closed\" with no reopening date"
+      },
+      {
+        "name": "Marum",
+        "url": "https://tree-alliance.org/our-restaurants/marum.php",
+        "checkedOn": "2026-12-06",
+        "reason": "Official TREE Alliance page redirects to an unrelated gambling site"
+      },
+      {
+        "name": "Mie Cafe",
+        "url": "https://www.miecafe-siemreap.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain now shows unrelated gambling content with a US address; no official restaurant page"
+      },
+      {
+        "name": "Chanrey Tree",
+        "url": "https://www.chanreytree.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Site gives an address but no hours or current operating evidence, and contains injected gambling spam"
+      },
+      {
+        "name": "Templation",
+        "url": "https://www.templation.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain shows only a web-hosting placeholder"
+      },
+      {
+        "name": "The Sugar Palm",
+        "url": "https://www.thesugarpalm.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site gives no address or hours; latest date 2021"
+      },
+      {
+        "name": "Spoons Cafe",
+        "url": "https://www.spoonscambodia.org/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site gives hours but no street address; copyright 2023"
+      },
+      {
+        "name": "BROWN Roastery Siem Reap",
+        "url": "https://www.browncoffee.com.kh/page/Location",
+        "checkedOn": "2026-12-06",
+        "reason": "Official store locator names the branch but gives no address or hours"
+      },
+      {
+        "name": "Amansara",
+        "url": "https://www.aman.com/resorts/amansara",
+        "checkedOn": "2026-12-06",
+        "reason": "Address given only as \"Road to Angkor\"; no current operating evidence beyond copyright footer"
+      },
+      {
+        "name": "Navutu Dreams Resort",
+        "url": "https://navuturesorts.com/siem-reap/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page gives no street address and no named restaurant hours"
+      },
+      {
+        "name": "Treeline Urban Resort",
+        "url": "https://www.treelinehotels.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Address published but no dining venue named or hours given"
+      },
+      {
+        "name": "Belmond La Residence d'Angkor",
+        "url": "https://www.belmond.com/hotels/asia/cambodia/siem-reap/belmond-la-residence-dangkor/",
+        "checkedOn": "2026-12-06",
+        "reason": "Page read showed no hotel address or venue details (only Belmond's London contact)"
+      },
+      {
+        "name": "The Blue Pumpkin",
+        "url": "https://www.tbpumpkin.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official domain does not resolve (DNS failure)"
+      },
+      {
+        "name": "Little Red Fox Espresso",
+        "url": "https://littleredfoxespresso.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official domain does not resolve (DNS failure)"
+      },
+      {
+        "name": "Kulen Elephant Forest",
+        "url": "https://www.kulenelephantforest.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official domain does not resolve (DNS failure)"
+      },
+      {
+        "name": "Footprints Cafe",
+        "url": "https://www.footprintscafes.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official domain does not resolve (DNS failure)"
+      },
+      {
+        "name": "New Leaf Book Cafe",
+        "url": "https://www.newleafbookcafe.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official domain does not resolve (DNS failure)"
+      },
+      {
+        "name": "Made in Cambodia Market",
+        "url": "https://www.madeincambodiamarket.org/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official domain does not resolve (DNS failure)"
+      },
+      {
+        "name": "Banteay Srei",
+        "url": "https://apsaraauthority.gov.kh/2021/08/04/banteay-srei/",
+        "checkedOn": "2026-12-06",
+        "reason": "APSARA page (2021) gives no exact location; not confirmed separately"
+      },
+      {
+        "name": "Siem Reap historic center or old town",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood walk through A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A second museum or cultural stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Siem Reap",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Siem Reap",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Cambodia",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Siem Reap historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free walking route through Your main base in Siem Reap",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around Siem Reap historic center or old town",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time when available",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Siem Reap historic center or old town",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Siem Reap",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Siem Reap",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Siem Reap",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at Siem Reap historic center or old town",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Siem Reap",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to Siem Reap historic center or old town",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Siem Reap cafe or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Siem Reap",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Cambodia",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Siem Reap",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Siem Reap historic center or old town",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Siem Reap",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Siem Reap historic center or old town",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Siem Reap",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Siem Reap historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Siem Reap",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Cambodia near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Siem Reap",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Siem Reap",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Siem Reap historic center or old town",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Siem Reap",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Angkor Wat": {
+        "url": "https://apsaraauthority.gov.kh/2021/06/14/angkor-wat/",
+        "sourceType": "official public operator (APSARA National Authority); tickets via Angkor Enterprise (https://www.angkorenterprise.gov.kh/en/available-tickets)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Angkor Enterprise's official ticket site currently sells Angkor Temples Park passes: 1-day $37, 3-day $62 (\"expires in 7 days\"), 7-day $72 (\"expires in 30 days\"). APSARA's Tourism Info page (header dated 6 December 2026) asks visitors to wear \"appropriate clothing, not touching or climbing\"."
+      },
+      "Angkor Thom and the Bayon": {
+        "url": "https://apsaraauthority.gov.kh/2021/07/03/angkor-thom/",
+        "sourceType": "official public operator (APSARA National Authority)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Within Angkor Temples Park, covered by passes currently sold on Angkor Enterprise's official ticket site; APSARA's 2026-dated Tourism Info page gives the visitor code of conduct."
+      },
+      "Angkor National Museum": {
+        "url": "https://www.angkornationalmuseum.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current exhibition: \"DANCING APSARAS\" art exhibition by Paskal in the Exhibition Hall, free to museum visitors (no dates given)."
+      },
+      "Phare, The Cambodian Circus": {
+        "url": "https://pharecircus.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Shows \"nightly at 8:00pm, year-round\"; seasonal 5:00pm matinees on Wednesdays, Fridays and Sundays from November 2026 to March 2027; online tickets from US$18 (Section C adult) to US$38 (Section A adult), adults 12+."
+      },
+      "Cambodia Landmine Museum": {
+        "url": "https://www.cambodialandminemuseum.org/",
+        "sourceType": "operator's own site (Cambodian Landmine Museum Relief Fund)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "2026 footer and 2026 image uploads; entry $7 foreign adults, children under 13 free, cash preferred; personal tours \"please arrange 48 hours ahead\"."
+      },
+      "APOPO Visitor Center": {
+        "url": "https://apopo.org/support-us/apopo-visitor-center/",
+        "sourceType": "operator's own site (APOPO)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Online booking at booking.apopo.org: \"PLEASE BOOK ONLINE TO AVOID DISAPPOINTMENT\"; $10 per person, children under 10 free."
+      },
+      "Artisans Angkor Craft Centre": {
+        "url": "https://artisansangkor.com/visit-us/siem-reap/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"Daily guided tours | 07:30 - 18:00\"; 2026 footer."
+      },
+      "Angkor Silk Farm": {
+        "url": "https://artisansangkor.com/angkor-silk-farm/",
+        "sourceType": "operator's own site (Artisans Angkor)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"Daily guided tours | 07:30 - 17:30\"; 2026 footer."
+      },
+      "Sombai Workshop": {
+        "url": "https://www.sombai.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Bookable visits: \"Visit the workshop for Free\"; tasting visit $5; cocktail class 5:30-7:30 PM, $22 booked direct. Footer dated 2024."
+      },
+      "Cuisine Wat Damnak": {
+        "url": "https://www.cuisinewatdamnak.com/siem-reap/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Dated December 2026 notices; tasting menu $45 (vegetarian $38); \"Reservation: must be made at least 24 hours in advance\"; guests aged 12 and above."
+      },
+      "Haven": {
+        "url": "https://www.havencambodia.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hours notice and reservations page: walk-ins welcome with a few indoor seats kept first-come, first-served; tables held 20 minutes; closed 31 December and 1 January."
+      },
+      "Mahob Khmer Cuisine": {
+        "url": "https://www.mahobkhmer.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hours notice on its own site; latest dated items are March 2025 press releases and a 2015-2025 copyright."
+      },
+      "Embassy Restaurant": {
+        "url": "https://www.embassy-restaurant.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Online reservations; \"we highly recommend making a reservation in advance\"; 2026 footer."
+      },
+      "FCC Angkor": {
+        "url": "https://www.fcccollection.com/angkor",
+        "sourceType": "operator's own site (FCC Collection)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hotel page with booking and venues The Mansion, Scribe (Khmer grill and full bar) and Pool Restaurant & Bar; fact sheet uploaded 2026/11."
+      },
+      "Elephant Bar (Raffles Grand Hotel d'Angkor)": {
+        "url": "https://www.raffles.com/siem-reap/dining/elephant-bar/",
+        "sourceType": "operator's own site (Raffles)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"open daily\"; happy hour daily 4:00pm-6:00pm; live pianist Tuesday to Sunday; \"Dress code: smart casual\", \"Slip-ons and flip-flops are not permitted.\""
+      },
+      "The Conservatory (Raffles Grand Hotel d'Angkor)": {
+        "url": "https://www.raffles.com/siem-reap/dining/the-conservatory/",
+        "sourceType": "operator's own site (Raffles)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hours notice: afternoon tea daily 2:30pm-5:30pm with Classic, Signature and Heritage menus; smart casual dress."
+      },
+      "Cafe d'Angkor (Raffles Grand Hotel d'Angkor)": {
+        "url": "https://www.raffles.com/siem-reap/dining/",
+        "sourceType": "operator's own site (Raffles)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"Home to our signature champagne breakfast\" and \"open for lunch and dinner\"; reservations via bookus.siemreap@raffles.com."
+      },
+      "Miss Wong (Siem Reap)": {
+        "url": "https://www.misswong.net/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "2026 footer; hours notice; signature cocktails named (Singapore Sling, Indochine Martini)."
+      },
+      "Asana Old Wooden House": {
+        "url": "https://www.asana-cambodia.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Bookable cocktail class \"Every day at 6pm\", $18 per person booked online; \"Every day & All year\"."
+      },
+      "Bay Phsar (Phum Baitang)": {
+        "url": "https://www.zannierhotels.com/hotels/phum-baitang/drink-dine/bay-phsar/",
+        "sourceType": "operator's own site (Zannier Hotels)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Book Now link; menus uploaded 2026/07; breakfast buffet and a la carte by the infinity pool."
+      },
+      "The Sunset Lounge (Phum Baitang)": {
+        "url": "https://www.zannierhotels.com/hotels/phum-baitang/drink-dine/the-sunset-lounge/",
+        "sourceType": "operator's own site (Zannier Hotels)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Book Now link; drinks menu uploaded 2026/07; colonial-style cocktails."
+      },
+      "The Bean Embassy": {
+        "url": "https://www.thebeanembassy.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hours notice \"Open Monday to Sunday\"; no dated 2026 content."
+      },
+      "Sofitel Angkor Phokeethra": {
+        "url": "https://www.sofitel-angkor-phokeethra.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current Festive Season offer and venues listed: The Citadel, Mouhot's Dream, Explorer's Tales Champagne Bar, Serpent Bar; 2026 footer."
+      },
+      "The Heritage Restaurant (Heritage Suites Hotel)": {
+        "url": "https://www.heritagesuiteshotel.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"© 2026 Heritage Suites Hotel\"; booking engine with 2026 dates; restaurant serves Khmer and European dishes."
+      },
+      "Trorkuon Khmer Restaurant (Jaya House River Park)": {
+        "url": "https://www.jayahousehotels.com/",
+        "sourceType": "operator's own site (Jaya House Hotels)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Restaurant marked \"Open daily\" on the hotel's site; no dated 2026 content."
+      }
+    }
+  },
   "Valletta, Malta": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-06",

@@ -17025,4 +17025,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 24 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Siem Reap, Cambodia: source review of 2026-12-06 (docs/content-research/siem-reap-2026-12-06.md).
+  {
+    const cityKey = "Siem Reap, Cambodia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Angkor Wat","Angkor Thom and the Bayon","Angkor National Museum","Cambodia Landmine Museum"],
+      bestFirstTimers: ["Angkor Wat","Angkor Thom and the Bayon","Phare, The Cambodian Circus","Angkor National Museum"],
+      bestRestaurants: ["Cuisine Wat Damnak","Haven","Mahob Khmer Cuisine","Embassy Restaurant"],
+      bestBudget: ["Sombai Workshop","Cambodia Landmine Museum","APOPO Visitor Center","Artisans Angkor Craft Centre"],
+      bestLuxury: ["The Sunset Lounge (Phum Baitang)","Elephant Bar (Raffles Grand Hotel d'Angkor)","Sofitel Angkor Phokeethra","The Heritage Restaurant (Heritage Suites Hotel)"],
+      bestCouples: ["The Sunset Lounge (Phum Baitang)","Cuisine Wat Damnak","The Conservatory (Raffles Grand Hotel d'Angkor)","Phare, The Cambodian Circus"],
+      bestKids: ["Phare, The Cambodian Circus","APOPO Visitor Center","Angkor Silk Farm","Cambodia Landmine Museum"],
+      bestSolo: ["Angkor National Museum","Asana Old Wooden House","The Bean Embassy","Artisans Angkor Craft Centre"],
+      bestUnique: ["Sombai Workshop","APOPO Visitor Center","Angkor Silk Farm","Phare, The Cambodian Circus"],
+      bestBreakfast: ["Bay Phsar (Phum Baitang)","Cafe d'Angkor (Raffles Grand Hotel d'Angkor)","The Bean Embassy"],
+      bestLunch: ["Embassy Restaurant","Mahob Khmer Cuisine","Haven","Trorkuon Khmer Restaurant (Jaya House River Park)"],
+      bestDinner: ["Cuisine Wat Damnak","Embassy Restaurant","FCC Angkor","Trorkuon Khmer Restaurant (Jaya House River Park)"],
+      bestCocktails: ["Elephant Bar (Raffles Grand Hotel d'Angkor)","Miss Wong (Siem Reap)","Asana Old Wooden House","The Sunset Lounge (Phum Baitang)"],
+      bestBakeries: [],
+      bestCoffee: ["The Bean Embassy","The Conservatory (Raffles Grand Hotel d'Angkor)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Angkor Wat": "Angkor Wat Angkor Archaeological Park Siem Reap",
+      "Angkor Thom and the Bayon": "Bayon Angkor Thom Angkor Archaeological Park Siem Reap",
+      "Angkor National Museum": "Angkor National Museum 968 Vithei Preah Sihanouk Siem Reap",
+      "Cambodia Landmine Museum": "Cambodia Landmine Museum Banteay Srei Road Siem Reap",
+      "Phare, The Cambodian Circus": "Phare The Cambodian Circus Ring Road Sok San Road Siem Reap",
+      "Cuisine Wat Damnak": "Cuisine Wat Damnak Wat Damnak Village Siem Reap",
+      "Haven": "Haven Chocolate Road Siem Reap",
+      "Mahob Khmer Cuisine": "Mahob Khmer Cuisine 137 Traing Village Siem Reap",
+      "Embassy Restaurant": "Embassy Restaurant Street 5 Mondul 1 Siem Reap",
+      "Sombai Workshop": "Sombai Wat Damnak Siem Reap",
+      "APOPO Visitor Center": "APOPO Visitor Center Koumai Road Siem Reap",
+      "Artisans Angkor Craft Centre": "Artisans Angkor Stung Thmey Street Siem Reap",
+      "The Sunset Lounge (Phum Baitang)": "The Sunset Lounge Phum Baitang Neelka Way Siem Reap",
+      "Elephant Bar (Raffles Grand Hotel d'Angkor)": "Elephant Bar Raffles Grand Hotel d'Angkor 1 Vithei Charles de Gaulle Siem Reap",
+      "Sofitel Angkor Phokeethra": "Sofitel Angkor Phokeethra Vithei Charles de Gaulle Siem Reap",
+      "The Heritage Restaurant (Heritage Suites Hotel)": "Heritage Suites Hotel Wat Polanka Slokram Siem Reap",
+      "The Conservatory (Raffles Grand Hotel d'Angkor)": "The Conservatory Raffles Grand Hotel d'Angkor 1 Vithei Charles de Gaulle Siem Reap",
+      "Angkor Silk Farm": "Angkor Silk Farm National Road 6 Puok Siem Reap",
+      "Asana Old Wooden House": "Asana Old Wooden House Street 7 The Lane Siem Reap",
+      "The Bean Embassy": "The Bean Embassy 52 Chocolate Road Siem Reap",
+      "Bay Phsar (Phum Baitang)": "Bay Phsar Phum Baitang Neelka Way Siem Reap",
+      "Cafe d'Angkor (Raffles Grand Hotel d'Angkor)": "Cafe d'Angkor Raffles Grand Hotel d'Angkor 1 Vithei Charles de Gaulle Siem Reap",
+      "Trorkuon Khmer Restaurant (Jaya House River Park)": "Jaya House River Park River Road Siem Reap",
+      "FCC Angkor": "FCC Angkor Pokambor Avenue Siem Reap",
+      "Miss Wong (Siem Reap)": "Miss Wong Street 26 Siem Reap"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Siem Reap" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Angkor temples, museums, craft workshops and a circus, with breakfast spots, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Angkor Wat","Angkor Thom and the Bayon","Angkor National Museum","Phare, The Cambodian Circus"];
+    cityGuide.tip = "Cuisine Wat Damnak is closed on Sundays and needs bookings at least 24 hours ahead, while Haven and Miss Wong are closed on Mondays, so plan those dinners and drinks around them.";
+    data.destinationFacts[cityKey] = "Cuisine Wat Damnak is closed on Sundays and needs bookings at least 24 hours ahead, while Haven and Miss Wong are closed on Mondays, so plan those dinners and drinks around them.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Angkor temples, museums, craft workshops and a circus, with breakfast spots, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Sun / Mon",
+        "copy": "Cuisine Wat Damnak is closed on Sundays, and Haven and Miss Wong are closed on Mondays. The Cambodia Landmine Museum and APOPO Visitor Center list opening every day."
+      },
+      {
+        "label": "Temple passes",
+        "value": "$37 / $62 / $72",
+        "copy": "Angkor Enterprise's official ticket site sells 1-day, 3-day (valid over 7 days) and 7-day (valid over 30 days) passes for Angkor Temples Park, with entry listed from 5:00 AM. Phare, The Cambodian Circus sells adult tickets online from US$18."
+      },
+      {
+        "label": "Booking and walk-ins",
+        "value": "Book ahead",
+        "copy": "Cuisine Wat Damnak takes reservations at least 24 hours in advance, and APOPO Visitor Center asks you to book online. Haven keeps a few indoor seats for walk-ins and holds booked tables for 20 minutes."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress and age",
+        "copy": "The APSARA Authority asks you to wear appropriate clothing and not touch or climb the temples, and its 2021 Angkor Wat page says children under 12 may not climb to the top. Cuisine Wat Damnak welcomes guests aged 12 and above, and the Elephant Bar's smart casual code rules out flip-flops."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Buy your temple pass on the official site, start early at Angkor, and book dinners such as Cuisine Wat Damnak at least a day ahead.",
+      intro: [
+        "Siem Reap is the base for the Angkor temples, and Angkor Enterprise's official ticket site sells a 1-day pass for $37, a 3-day pass for $62 valid over 7 days and a 7-day pass for $72 valid over 30 days, with entry to Angkor Temples Park listed from 5:00 AM. The APSARA Authority asks you to wear appropriate clothing and not to touch or climb the monuments; its 2021 Angkor Wat page adds that hats are prohibited and that children under 12 and pregnant women may not climb to the top. Angkor Thom, with the Bayon at its centre, sits just north of Angkor Wat.",
+        "Back in town, the Angkor National Museum on Preah Sihanouk Avenue lists 08:30 to 18:00 from 1 April to 30 September and 08:30 to 18:30 from 1 October to 31 March, and its Dancing Apsaras exhibition by Paskal is free to museum visitors. On the road to Banteay Srei, the Cambodia Landmine Museum opens every day from 7:30 AM to 5:30 PM, charges $7 for foreign adults and lets children under 13 in free. The APOPO Visitor Center lists daily hours of 8:30 AM to 5:00 PM, with the last tour at 4:30 PM, and asks you to book online.",
+        "For crafts, Artisans Angkor lists daily guided tours at its Stung Thmey Street centre from 07:30 to 18:00 and at the Angkor Silk Farm in Puok from 07:30 to 17:30. Sombai offers free visits to its Wat Damnak workshop and a $5 tasting. In the evening, Phare, The Cambodian Circus performs nightly at 8:00 PM at the corner of Ring Road and Sok San Road, and adds 5:00 PM matinees on Wednesdays, Fridays and Sundays from November 2026 to March 2027. Its adult tickets apply from age 12, and child tickets cover ages 5 to 11.",
+        "For dinner, Cuisine Wat Damnak serves seasonal tasting menus from $45, takes bookings at least 24 hours ahead, welcomes guests aged 12 and above and is closed on Sundays. Haven is open Tuesday to Sunday and keeps a few indoor seats for walk-ins, while Miss Wong pours cocktails from 5 PM to midnight, Tuesday to Sunday. Asana Old Wooden House runs a cocktail class every day at 6 PM, and the Elephant Bar at Raffles Grand Hotel d'Angkor asks for smart casual dress, with no flip-flops. For breakfast, Bay Phsar at Phum Baitang opens at 6:30 AM."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Buy an Angkor pass on the official Angkor Enterprise site, see Angkor Wat and Angkor Thom, then catch Phare, The Cambodian Circus at 8:00 PM."
+        ],
+        [
+          "A slower morning",
+          "Start with breakfast at Bay Phsar from 6:30 AM or coffee at The Bean Embassy, then visit the Angkor National Museum, which opens at 08:30."
+        ],
+        [
+          "Before booking",
+          "Cuisine Wat Damnak is closed on Sundays and needs 24 hours' notice, while Haven and Miss Wong are closed on Mondays."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
