@@ -1,0 +1,930 @@
+{
+  "city": "Bergen, Norway",
+  "checkedOn": "2026-12-05",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Bryggens Museum",
+      "kind": "museum",
+      "url": "https://bymuseet.no/en/museum/bryggens-museum/",
+      "sourceType": "official public operator (Bymuseet i Bergen)",
+      "address": "\"Dreggsallmenningen 3\" (visit address)",
+      "operatingEvidence": "Online ticket sales at shop.bymuseet.no and current exhibitions listed: main exhibition \"Below Ground\" and temporary exhibition \"Tales in Thread\". Adults NOK 170, children 0-17 free (under 14 accompanied by an adult).",
+      "hours": "\"12. January - 30. December\", \"Daily 10:00 - 17:00\"; closed 17 May, 23-26 December, 31 December (no year stated on page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Håkon's Hall",
+      "kind": "landmark",
+      "url": "https://bymuseet.no/en/museum/hakonshallen/",
+      "sourceType": "official public operator (Bymuseet i Bergen)",
+      "address": "\"Bergenhus Fortress, located at the end of Bryggen wharf\"",
+      "operatingEvidence": "Tickets sold at shop.bymuseet.no (adults NOK 120); page lists a schedule of closure dates through December. Fortress grounds: entry free, \"open 07:00-23:00\".",
+      "hours": "Daily 10:00-16:00, 2 January to 20 December, with listed closure dates including 7-13 and 21-31 December (no year stated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hanseatic Museum and Schøtstuene",
+      "kind": "museum",
+      "url": "https://hanseatiskemuseum.museumvest.no/apningstider",
+      "sourceType": "official public operator (Museum Vest)",
+      "address": "\"Øvregaten 50 5003 Bergen\"",
+      "operatingEvidence": "Dated winter schedule for November 2026 to March 2027: \"Mandag - søndag 10.00 - 16.00\", \"Stengt 24. - 26. desember 2026\", \"Stengt hverdagene 1. - 14. januar 2027\".",
+      "hours": "November 2026-March 2027: Monday-Sunday 10:00-16:00; closed 24-26 December 2026, weekdays 1-14 January 2027, 23 February 2027",
+      "confidence": "high"
+    },
+    {
+      "name": "Fløibanen",
+      "kind": "scenic",
+      "url": "https://www.floyen.no/en/about-us/how-to-find-us",
+      "sourceType": "operator's own site (Fløibanen AS)",
+      "address": "\"Fløibanen's city station is located in the heart of Bergen city center at Vetrlidsallmenningen 23A\"",
+      "operatingEvidence": "Homepage (https://floyen.no/en) shows a live timetable, \"Fløibanen (funicular): 08:00 - 00:00\", ticket office 09:00-17:00, and links to Christmas opening hours.",
+      "hours": "Funicular 08:00-00:00; ticket office 09:00-17:00 (as shown on homepage)",
+      "confidence": "high"
+    },
+    {
+      "name": "Fløirestauranten",
+      "kind": "meal",
+      "url": "https://www.floirestauranten.no/en",
+      "sourceType": "operator's own site",
+      "address": "\"Fløyfjellet 2, 5014 Bergen, Norway\"",
+      "operatingEvidence": "Online table booking via gastroplanner, Christmas party and Teslabberas offers; Peisestuen bar: \"We do not take reservations - just drop by!\"",
+      "hours": "Monday-Sunday 11:00-23:00; 24-25 December closed; 23 December and 1 January 11:00-16:00 (no year stated)",
+      "confidence": "high"
+    },
+    {
+      "name": "Ulriken643",
+      "kind": "scenic",
+      "url": "https://ulriken643.no/en/find-us",
+      "sourceType": "operator's own site",
+      "address": "\"Haukelandsbakken 40, 5009 Bergen\"",
+      "operatingEvidence": "Ticket prices and online booking (booking.ulriken643.no) on https://ulriken643.no/en/: round trip adult 435, child (4-16) 180; \"We do not have bookable departure times.\" Skyskraperen restaurant hours published for October-March.",
+      "hours": "Cable car \"runs continually, approx every 10-15 minutes during the low season\"; full timetable not published; Skyskraperen October-March: Monday closed",
+      "confidence": "high"
+    },
+    {
+      "name": "KODE Rasmus Meyer",
+      "kind": "museum",
+      "url": "https://www.kodebergen.no/en/visit",
+      "sourceType": "official public operator (KODE)",
+      "address": "\"Rasmus Meyers allé 9, Bergen\" (listed for Rasmus Meyer, Stenersen, Lysverket and Permanenten)",
+      "operatingEvidence": "Current exhibition \"Art Nouveau from Paris to Bergen!\" 6 March to 31 December 2026; permanent \"Edvard Munch and Rasmus Meyer's Collection\". Admission 200 NOK valid for all KODE museums the same day.",
+      "hours": "21 November to 18 May: Wednesday-Friday 11:00-18:00, Saturday-Sunday 11:00-16:00; closed 1 January, 1 May, 17 May, 24, 25 and 31 December",
+      "confidence": "high"
+    },
+    {
+      "name": "KODE Stenersen",
+      "kind": "museum",
+      "url": "https://www.kodebergen.no/en",
+      "sourceType": "official public operator (KODE)",
+      "address": "\"Rasmus Meyers allé 9, Bergen\" (single address listed for the art museums on https://www.kodebergen.no/en/visit)",
+      "operatingEvidence": "Exhibition Gardar Eide Einarsson, \"The Purpose Of a System is What It Does\", 30 October 2026 to 28 February 2027.",
+      "hours": "As KODE art museums: 21 November to 18 May Wednesday-Friday 11:00-18:00, Saturday-Sunday 11:00-16:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bergen Kunsthall",
+      "kind": "museum",
+      "url": "https://www.kunsthall.no/en/",
+      "sourceType": "operator's own site",
+      "address": "\"Rasmus Meyers allé 5, 5015 Bergen, Norway\"",
+      "operatingEvidence": "Current exhibitions: Sung Hwan Kim, \"Dirt in the Shape of You\", and Olof Marsja, \"A Proposal on How to Mend a Broken Line\", both 9 October 2026 to 3 January 2027.",
+      "hours": "Tuesday-Sunday 11:00-17:00, Thursday 11:00-20:00; closed 23-26 December, 31 December, 1 January, 1 May, 17 May",
+      "confidence": "high"
+    },
+    {
+      "name": "Landmark (Bergen Kunsthall)",
+      "kind": "cafe",
+      "url": "https://www.kunsthall.no/en/",
+      "sourceType": "operator's own site (Bergen Kunsthall)",
+      "address": "\"Rasmus Meyers allé 5, 5015 Bergen, Norway\"",
+      "operatingEvidence": "Café hours published on the current Kunsthall page alongside 2026-27 exhibitions; also used for concerts, club nights and talks.",
+      "hours": "Monday-Sunday 11:00-17:00, kitchen closes 16:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lysverket",
+      "kind": "meal",
+      "url": "https://www.lysverket.no/",
+      "sourceType": "operator's own site",
+      "address": "\"Rasmus Meyers allé 9, 5015 Bergen\"",
+      "operatingEvidence": "Online reservations via booking.gastroplanner.no/lysverket and booking email published with current hours.",
+      "hours": "\"Tuesday-Saturday: 06.00-11.00pm\"; \"Sunday-Monday: Closed\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bergen Aquarium",
+      "kind": "museum",
+      "url": "https://www.akvariet.no/en/opening-hours",
+      "sourceType": "operator's own site",
+      "address": "\"Nordnesbakken 4\" (https://www.akvariet.no/en/plan-your-visit/practical/how-to-find-us)",
+      "operatingEvidence": "Online tickets; homepage shows \"Open today: 10-18\" and \"© 2026 Akvariet i Bergen\".",
+      "hours": "\"1 September to 30 April: open every day from 10:00 to 18:00\"; closed 24, 25 and 31 December",
+      "confidence": "high"
+    },
+    {
+      "name": "VilVite",
+      "kind": "museum",
+      "url": "https://www.vilvite.no/opplev/billetter-og-apningstider/",
+      "sourceType": "operator's own site",
+      "address": "\"Thormøhlens gate 51\", 5006 Bergen",
+      "operatingEvidence": "\"Ticket prices 2026\" published (adult 250 NOK at weekends) and a dated December schedule: \"23. - 26. desember: Stengt\", \"27. - 30. desember: Utstillingen er åpen 10 - 17\".",
+      "hours": "\"Tirsdag - fredag kl. 9 - 15\", \"Lørdag - søndag kl. 10 - 17\"; closed 23-26 December, 31 December and 1 January",
+      "confidence": "high"
+    },
+    {
+      "name": "University Museum of Bergen",
+      "kind": "museum",
+      "url": "https://www.uib.no/en/university-museum-of-bergen/visit-the-museum/plan-your-visit",
+      "sourceType": "official public operator (University of Bergen)",
+      "address": "Exhibitions \"shown at Muséplassen 3\"",
+      "operatingEvidence": "Ticket prices published (adult NOK 180, 0-18 free); notes \"The building that used to house the cultural history exhibitions, the Historical Museum, is being renovated.\"",
+      "hours": "\"Tuesday-Saturday: 10am-4pm\", \"Sunday: 11am-5pm\", \"Monday: Closed\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Enhjørningen",
+      "kind": "meal",
+      "url": "https://www.enhjorningen.no/",
+      "sourceType": "operator's own site",
+      "address": "\"Enhjørningsgården 29, 5003 Bergen\"",
+      "operatingEvidence": "Table booking number published with current hours; \"© 2026 ØYVIND THORSEN AS\".",
+      "hours": "Monday-Saturday 16:00-23:00; Sunday closed except June, July and August",
+      "confidence": "medium"
+    },
+    {
+      "name": "To Kokker",
+      "kind": "meal",
+      "url": "https://www.tokokker.no/",
+      "sourceType": "operator's own site",
+      "address": "\"Enhjørningsgården 29, 5003 Bergen\"",
+      "operatingEvidence": "Table reservations by phone and email; current hours \"Åpen 17.00 - 23.00 Onsdag - Lørdag\".",
+      "hours": "Wednesday-Saturday 17:00-23:00; Sunday-Tuesday closed (Monday-Tuesday for private groups of 20+)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Baklommen",
+      "kind": "bar",
+      "url": "https://www.enhjorningen.no/baklommen-bar/",
+      "sourceType": "operator's own site (Enhjørningen)",
+      "address": "\"Enhjørningsgården 29, 5003 Bergen\" (venue address)",
+      "operatingEvidence": "Described as a \"Cocktail Bar\" with a \"wide range of cocktails\"; hours header \"ÅPENT ONSDAG - LØRDAG 18.00 - 01.00\".",
+      "hours": "Header: Wednesday-Saturday 18:00-01:00 (footer gives the restaurant's Monday-Saturday 16:00-23:00; conflict on page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bryggeloftet & Stuene",
+      "kind": "meal",
+      "url": "https://www.bryggeloftet.no/",
+      "sourceType": "operator's own site",
+      "address": "\"Adresse: Bryggen 11, 5003 Bergen\"",
+      "operatingEvidence": "Online booking via gastroplanner; seasonal menu notes such as lutefisk served 21 September to 15 March; Christmas closures listed.",
+      "hours": "\"Vi er åpent alle dager kl 12.00-23.00\"; closed Christmas Eve, 25-26 December, New Year's Eve and New Year's Day",
+      "confidence": "high"
+    },
+    {
+      "name": "Bryggen Tracteursted",
+      "kind": "meal",
+      "url": "https://www.bryggentracteursted.no/",
+      "sourceType": "operator's own site",
+      "address": "\"Bryggestredet 2, 5003 Bergen\"",
+      "operatingEvidence": "Hours stated as valid until 20.12.2026 and a dated Christmas 2026/27 schedule; online booking via gastroplanner.",
+      "hours": "\"Onsdag til søndag 17:00 til 23:00 (Siste bordbestilling kl. 21:00)\"; closed 23-25 December 2026 and 1 January 2027",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurant 1877",
+      "kind": "meal",
+      "url": "https://www.restaurant1877.no/",
+      "sourceType": "operator's own site",
+      "address": "\"Kjøttbasaren | Vetrlidsallmenningen 2 | 5014 Bergen\", entrance at Rosenkrantzgaten",
+      "operatingEvidence": "\"Bestill bord\" booking and gift cards; booking phone answered weekdays 12:00-16:00.",
+      "hours": "Monday-Friday from 12:00 (dinner from 18:00); Saturday from 12:00; Sunday not listed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cornelius Sjømatrestaurant",
+      "kind": "meal",
+      "url": "https://www.corneliusrestaurant.no/",
+      "sourceType": "operator's own site",
+      "address": "\"Vestrepollsveien 109, 5177 Bjorøyhamn\"; guest boat from Bryggen/Dreggekaien in Bergen",
+      "operatingEvidence": "Online booking via gastroplanner; 2026 summer lunch season (8 May to 29 August 2026) published; restaurant bookings for up to 12.",
+      "hours": "Dinner Monday-Saturday 18:00-23:00, Sunday closed; boat times vary through the year (winter page not read)",
+      "confidence": "medium"
+    },
+    {
+      "name": "SANN",
+      "kind": "meal",
+      "url": "https://www.colonialen.no/sann",
+      "sourceType": "operator's own site (Colonialen)",
+      "address": "\"Torgallmenningen 14\", 6th floor of SUNDT, lift entrance from Starvhusgaten",
+      "operatingEvidence": "Current menu with prices (4-course menu 950 kr; cocktails 179 kr) and online booking; lounge accepts drop-in.",
+      "hours": "Monday-Friday from 17:00, Saturday from 13:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "JEST",
+      "kind": "meal",
+      "url": "https://www.colonialen.no/jest",
+      "sourceType": "operator's own site (Colonialen)",
+      "address": "\"VÅGSALLMENNINGEN 6\"",
+      "operatingEvidence": "Current menu with prices (snack plates 545 NOK, pizza 195 NOK) and online booking.",
+      "hours": "\"søndag - torsdag 16.00 - 23.00\", \"fredag og lørdag 13.00 - 01.00\"; kitchen closes 22:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Fetevaren",
+      "kind": "cafe",
+      "url": "https://www.colonialen.no/fetevaren",
+      "sourceType": "operator's own site (Colonialen)",
+      "address": "\"Strandgaten 18\", Kroepelien-gården, 5013 Bergen",
+      "operatingEvidence": "\"Hver morgen får vi inn ferske bakervarer\"; weekly cheese-and-wine evenings listed on colonialen.no with dates from 13 January 2027.",
+      "hours": "\"man - lør 10 -17\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bien Centro",
+      "kind": "meal",
+      "url": "https://www.bienbar.no/",
+      "sourceType": "operator's own site",
+      "address": "\"Nordahl Bruns gate 9, Bergen\"",
+      "operatingEvidence": "Online table booking via gastroplanner with current hours.",
+      "hours": "Monday-Thursday 15:00-22:00; Friday 15:00-23:00; Saturday 12:00-23:00; Sunday 12:00-21:00; kitchen closes one hour before",
+      "confidence": "medium"
+    },
+    {
+      "name": "Amundsen Bar & Bistro",
+      "kind": "bar",
+      "url": "https://www.debergenske.no/en/norway-bergen/bars/amundsen",
+      "sourceType": "operator's own site (De Bergenske, Grand Hotel Terminus)",
+      "address": "\"Zander Kaaes gate 6, 5015 Bergen\"",
+      "operatingEvidence": "\"Book a table\" online booking; \"classic cocktails, carefully curated wines, a fantastic whisky cellar\"; Christmas menu notice.",
+      "hours": "\"Monday - Saturday: 16:00 - 23:30\", \"Sunday: 16:00 - 22:00\"; kitchen 16:00-22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Kaffemisjonen",
+      "kind": "cafe",
+      "url": "https://www.kaffemisjonen.no/",
+      "sourceType": "operator's own site",
+      "address": "\"Øvre Korskirkealmenning 5\", 5017 Bergen",
+      "operatingEvidence": "\"Vi jobber med å sette datoer for 2026\" (courses); states it is \"åpent alle dager gjennom hele året\".",
+      "hours": "Monday-Friday 08:00-18:00; Saturday-Sunday 10:00-18:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Blom",
+      "kind": "cafe",
+      "url": "https://www.kaffemisjonen.no/",
+      "sourceType": "operator's own site (Kaffemisjonen)",
+      "address": "\"John Lunds plass 1\", 5007 Bergen",
+      "operatingEvidence": "Listed with current hours on the operator's site, which mentions 2026 course planning.",
+      "hours": "Monday-Friday 08:00-17:00; Saturday-Sunday 10:00-17:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Godt Brød (Vestre Torggaten)",
+      "kind": "bakery",
+      "url": "https://www.godtbrod.no/godt-brod-bakerier/godt-brod-vestre-torggaten",
+      "sourceType": "operator's own site",
+      "address": "\"Vestre Torggaten 2\" 5015 Bergen (rendered \"Vestre Torggaten 25015 Bergen\")",
+      "operatingEvidence": "Branch page with hours and a Lucia saffron-bun ordering banner; homepage cookie declaration \"sist oppdatert 11/16/26\".",
+      "hours": "\"Man-Lør: 07:00-18:00 Søndag: 08:00-18:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Søstrene Hagelin",
+      "kind": "cafe",
+      "url": "https://www.sostrenehagelin.no/",
+      "sourceType": "operator's own site",
+      "address": "\"Strandgaten 3, Bergen\"",
+      "operatingEvidence": "Menu link to a file named \"SsHagelin-meny-202602\" (February 2026) with current hours.",
+      "hours": "\"Mandag - torsdag 09 - 19\", \"Fredag 09 - 18\", \"Lørdag 09 - 17\"; Sunday not listed",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Bare Restaurant",
+      "reason": "Official domain redirects to a De Bergenske listing page that does not mention Bare; no address or operating evidence found.",
+      "url": "https://www.barerestaurant.no/"
+    },
+    {
+      "name": "Pingvinen",
+      "reason": "Official domain redirects to a non-https booking portal; not read.",
+      "url": "https://pingvinen.no/"
+    },
+    {
+      "name": "Altona Vinbar (Hotel Augustin)",
+      "reason": "Certificate error on official site (hostname not in certificate); not bypassed.",
+      "url": "https://www.augustin.no/"
+    },
+    {
+      "name": "Apollon",
+      "reason": "HTTP 403 Forbidden on official site; not bypassed.",
+      "url": "https://www.apollon.no/"
+    },
+    {
+      "name": "Hanne på Høyden",
+      "reason": "Official domain did not resolve (ENOTFOUND); fetch failure, not evidence of closure.",
+      "url": "https://www.hannepaahoyden.no/"
+    },
+    {
+      "name": "Det Lille Kaffekompaniet",
+      "reason": "Domain tried did not resolve (ENOTFOUND); fetch failure, not evidence of closure.",
+      "url": "https://www.detlillekaffekompaniet.no/"
+    },
+    {
+      "name": "No Stress",
+      "reason": "Official site lists a 2026 Bergen menu but publishes no Bergen street address or hours in readable text.",
+      "url": "https://www.nostress.bar/"
+    },
+    {
+      "name": "Troldhaugen",
+      "reason": "Villa \"closed for renovation until summer 2027\"; café open only for events; official pages give no street address (only \"located at Hop in Bergen\").",
+      "url": "https://www.kodebergen.no/en/museums/troldhaugen"
+    },
+    {
+      "name": "Fantoft Stave Church",
+      "reason": "Official site publishes no address; only a 2027 season (15 May-15 September) and off-season hours \"updated weekly\" not shown.",
+      "url": "https://fantoftstavkirke.no/"
+    },
+    {
+      "name": "Old Bergen Museum",
+      "reason": "Seasonal (20 May-13 September, year not stated); no current dated operating evidence for the off-season.",
+      "url": "https://bymuseet.no/en/museum/gamle-bergen-museum/"
+    },
+    {
+      "name": "Leprosy Museum (St. Jørgen's Hospital)",
+      "reason": "Marked \"Closed for the season\" with no reopening date.",
+      "url": "https://www.bymuseet.no/en/apningstider/"
+    },
+    {
+      "name": "Damsgård Country Mansion",
+      "reason": "Official page: \"stengt grunnet restaurering\" (closed for restoration).",
+      "url": "https://www.bymuseet.no/en/apningstider/"
+    },
+    {
+      "name": "Rosenkrantz Tower",
+      "reason": "Hours only partially published (mentioned on Håkon's Hall page); no own page read.",
+      "url": "https://bymuseet.no/en/museum/hakonshallen/"
+    },
+    {
+      "name": "Fish Market / Mathallen (Fish Me, Fjellskål)",
+      "reason": "City of Bergen page (updated 18.03.2026) gives hours but no street address; Fjellskål's site redirects to non-https and was not read.",
+      "url": "https://www.bergen.kommune.no/hvaskjer/tema/fisketorget/mathallen"
+    },
+    {
+      "name": "Baker Brun",
+      "reason": "Official homepage lists no central Bergen branch address or hours.",
+      "url": "https://www.bakerbrun.no/"
+    },
+    {
+      "name": "Bien Basar",
+      "reason": "Named on operator's page but no address, hours or booking details published.",
+      "url": "https://www.bienbar.no/"
+    },
+    {
+      "name": "Skyskraperen (Ulriken)",
+      "reason": "Hours published on Ulriken643 site but no separate address; covered under Ulriken643.",
+      "url": "https://ulriken643.no/en/"
+    },
+    {
+      "name": "Nordnesparken",
+      "reason": "City of Bergen page tried returned 404.",
+      "url": "https://www.bergen.kommune.no/hvaskjer/tema/parker-og-friluftsomrader/nordnesparken"
+    },
+    {
+      "name": "A scenic viewpoint near Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A landscape experience shaped by the weather",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy outdoor walk near Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local village or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional meal near Your main base in Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge, village, or trailhead dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Norway",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A simple lunch between outdoor stops",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A warm drink after a day outside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A meal with a view of the landscape",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short trail or viewpoint near Your main base in Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Low-cost time outdoors near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A picnic or simple local meal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public lookout or scenic drive",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure nature day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private guide for A scenic viewpoint near Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A comfortable stay near Your main base in Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between outdoor highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge or scenic stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first outdoor stop near Your main base in Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly nature outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A wildlife or landscape experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early outdoor start near Your main base in Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet scenic break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal after the day's main outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Norway",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A scenic viewpoint near Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A scenic viewpoint near Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A scenic viewpoint near Bergen and A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Norway near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A scenic viewpoint near Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Bergen",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Bryggens Museum",
+        "Hanseatic Museum and Schøtstuene",
+        "Fløibanen",
+        "Håkon's Hall"
+      ],
+      "bestFirstTimers": [
+        "Fløibanen",
+        "Bryggens Museum",
+        "Hanseatic Museum and Schøtstuene",
+        "Ulriken643"
+      ],
+      "bestRestaurants": [
+        "Bryggeloftet & Stuene",
+        "Enhjørningen",
+        "Lysverket",
+        "Bryggen Tracteursted"
+      ],
+      "bestBudget": [
+        "Bien Centro",
+        "JEST",
+        "Godt Brød (Vestre Torggaten)",
+        "Fetevaren"
+      ],
+      "bestLuxury": [
+        "Cornelius Sjømatrestaurant",
+        "Lysverket",
+        "SANN",
+        "To Kokker"
+      ],
+      "bestCouples": [
+        "Fløirestauranten",
+        "Bryggen Tracteursted",
+        "SANN",
+        "Baklommen"
+      ],
+      "bestKids": [
+        "Bergen Aquarium",
+        "VilVite",
+        "University Museum of Bergen",
+        "Fløibanen"
+      ],
+      "bestSolo": [
+        "KODE Rasmus Meyer",
+        "KODE Stenersen",
+        "Bergen Kunsthall",
+        "Kaffemisjonen"
+      ],
+      "bestUnique": [
+        "Cornelius Sjømatrestaurant",
+        "Ulriken643",
+        "Håkon's Hall",
+        "Bergen Kunsthall"
+      ],
+      "bestBreakfast": [
+        "Godt Brød (Vestre Torggaten)",
+        "Søstrene Hagelin",
+        "Fetevaren",
+        "Kaffemisjonen"
+      ],
+      "bestLunch": [
+        "Bryggeloftet & Stuene",
+        "Restaurant 1877",
+        "Landmark (Bergen Kunsthall)",
+        "Fetevaren"
+      ],
+      "bestDinner": [
+        "Enhjørningen",
+        "To Kokker",
+        "Lysverket",
+        "Bryggen Tracteursted"
+      ],
+      "bestCocktails": [
+        "Baklommen",
+        "Amundsen Bar & Bistro",
+        "SANN"
+      ],
+      "bestBakeries": [
+        "Godt Brød (Vestre Torggaten)",
+        "Fetevaren"
+      ],
+      "bestCoffee": [
+        "Kaffemisjonen",
+        "Blom",
+        "Landmark (Bergen Kunsthall)",
+        "Godt Brød (Vestre Torggaten)"
+      ]
+    },
+    "queries": {
+      "Bryggens Museum": "Bryggens Museum Dreggsallmenningen 3 Bergen",
+      "Håkon's Hall": "Håkonshallen Bergenhus Festning Bergen",
+      "Hanseatic Museum and Schøtstuene": "Schøtstuene Øvregaten 50 Bergen",
+      "Fløibanen": "Fløibanen Vetrlidsallmenningen 23A Bergen",
+      "Fløirestauranten": "Fløirestauranten Fløyfjellet 2 Bergen",
+      "Ulriken643": "Ulriken643 Haukelandsbakken 40 Bergen",
+      "KODE Rasmus Meyer": "KODE Rasmus Meyer Rasmus Meyers allé 9 Bergen",
+      "KODE Stenersen": "KODE Stenersen Rasmus Meyers allé Bergen",
+      "Bergen Kunsthall": "Bergen Kunsthall Rasmus Meyers allé 5 Bergen",
+      "Landmark (Bergen Kunsthall)": "Landmark Bergen Kunsthall Rasmus Meyers allé 5 Bergen",
+      "Lysverket": "Lysverket Rasmus Meyers allé 9 Bergen",
+      "Bergen Aquarium": "Akvariet i Bergen Nordnesbakken 4 Bergen",
+      "VilVite": "VilVite Thormøhlens gate 51 Bergen",
+      "University Museum of Bergen": "Universitetsmuseet i Bergen Muséplassen 3 Bergen",
+      "Enhjørningen": "Enhjørningen Enhjørningsgården 29 Bergen",
+      "To Kokker": "To Kokker Enhjørningsgården 29 Bergen",
+      "Baklommen": "Baklommen Enhjørningsgården 29 Bergen",
+      "Bryggeloftet & Stuene": "Bryggeloftet & Stuene Bryggen 11 Bergen",
+      "Bryggen Tracteursted": "Bryggen Tracteursted Bryggestredet 2 Bergen",
+      "Restaurant 1877": "Restaurant 1877 Vetrlidsallmenningen 2 Bergen",
+      "Cornelius Sjømatrestaurant": "Cornelius Sjømatrestaurant Vestrepollsveien 109 Bjorøyhamn",
+      "SANN": "SANN Colonialen Torgallmenningen 14 Bergen",
+      "JEST": "JEST Colonialen Vågsallmenningen 6 Bergen",
+      "Fetevaren": "Fetevaren Strandgaten 18 Bergen",
+      "Bien Centro": "Bien Centro Nordahl Bruns gate 9 Bergen",
+      "Amundsen Bar & Bistro": "Amundsen Bar & Bistro Zander Kaaes gate 6 Bergen",
+      "Kaffemisjonen": "Kaffemisjonen Øvre Korskirkealmenning 5 Bergen",
+      "Blom": "Blom John Lunds plass 1 Bergen",
+      "Godt Brød (Vestre Torggaten)": "Godt Brød Vestre Torggaten 2 Bergen",
+      "Søstrene Hagelin": "Søstrene Hagelin Strandgaten 3 Bergen"
+    },
+    "summary": "Bryggen's museums, the Fløyen and Ulriken lifts, KODE's art museums and family science and aquarium visits, with breakfast spots, dinners, bakeries, coffee and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Bryggens Museum",
+      "Fløibanen",
+      "Ulriken643",
+      "KODE Rasmus Meyer"
+    ],
+    "tip": "Mondays are the hardest day for museums and dinners: KODE's art museums, the University Museum of Bergen, Lysverket and To Kokker are all closed, while Bergen Aquarium opens every day from 10:00 to 18:00 until 30 April.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Watch Mondays",
+        "copy": "KODE's art museums are closed on Monday and Tuesday until 18 May, and the University Museum of Bergen and Lysverket close on Mondays, Lysverket on Sundays too. To Kokker opens Wednesday to Saturday only."
+      },
+      {
+        "label": "Tickets",
+        "value": "One KODE ticket, no lift slots",
+        "copy": "A 200 NOK KODE ticket covers all KODE museums on the same day and under-18s enter free. Ulriken643 has no bookable departure times, and a round trip costs NOK 435 for adults and NOK 180 for children aged 4 to 16."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Some bars take drop-ins",
+        "copy": "Fløirestauranten's Peisestuen bar takes no reservations, and SANN's lounge accepts drop-in guests. Bryggen Tracteursted takes its last table booking at 21:00."
+      },
+      {
+        "label": "Age and group rules",
+        "value": "Under-14s with an adult",
+        "copy": "At Bryggens Museum and Håkon's Hall children up to 17 enter free, but under-14s must be accompanied by an adult. Cornelius Sjømatrestaurant takes restaurant bookings for up to 12; groups of 13 or more use its company inquiry form."
+      }
+    ],
+    "dek": "Book your dinner tables and check Monday closures first, then fit Bryggen, the two mountain lifts and the museums around them.",
+    "intro": [
+      "Bryggen is the natural place to start. Bryggens Museum at Dreggsallmenningen 3 shows its main exhibition, Below Ground, on everyday medieval life, and its page lists adult tickets at NOK 170 with under-18s free. The Hanseatic Museum and Schøtstuene at Øvregaten 50 opens daily from 10:00 to 16:00 from November 2026 to March 2027, but it is closed from 24 to 26 December 2026 and on weekdays from 1 to 14 January 2027. At the end of the wharf, Håkon's Hall stands inside Bergenhus Fortress, whose grounds are free and open from 07:00 to 23:00.",
+      "For views, Fløibanen leaves from Vetrlidsallmenningen 23A, and the operator's site shows the funicular running from 08:00 to midnight. At the top, Fløirestauranten at Fløyfjellet 2 serves from 11:00 to 23:00, and its Peisestuen bar takes no reservations. Ulriken643's cable car starts at Haukelandsbakken 40 and has no bookable departures; in the low season it runs about every 10 to 15 minutes. A round trip costs NOK 435 for adults. From October to March, the Skyskraperen restaurant at the summit is closed on Mondays.",
+      "KODE's art museums share Rasmus Meyers allé 9. From 21 November to 18 May they open Wednesday to Friday from 11:00 to 18:00 and at weekends from 11:00 to 16:00, and one 200 NOK ticket covers every KODE museum on the same day. Art Nouveau from Paris to Bergen! runs at Rasmus Meyer until 31 December 2026, and Gardar Eide Einarsson's exhibition at Stenersen runs until 28 February 2027. Bergen Kunsthall, at number 5, stays open until 20:00 on Thursdays. With children, Bergen Aquarium opens daily until 30 April, and VilVite opens from 10:00 to 17:00 at weekends.",
+      "For dinner, book ahead. Bryggeloftet & Stuene at Bryggen 11 opens every day from 12:00 to 23:00, Bryggen Tracteursted takes its last table booking at 21:00, and Enhjørningen and To Kokker share Enhjørningsgården 29, with To Kokker open Wednesday to Saturday only. Lysverket is closed on Sundays and Mondays. Mornings are easier: Godt Brød on Vestre Torggaten opens at 07:00 from Monday to Saturday, Søstrene Hagelin at 09:00, and Kaffemisjonen says it is open every day of the year. Later, Baklommen pours cocktails and Amundsen Bar & Bistro serves until 23:30 from Monday to Saturday."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at Bryggen with Bryggens Museum and the Hanseatic Museum and Schøtstuene, then ride Fløibanen from Vetrlidsallmenningen 23A for the view."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Godt Brød (Vestre Torggaten), Søstrene Hagelin or Kaffemisjonen, then walk to the KODE art museums, which open at 11:00 from Wednesday to Sunday."
+      ],
+      [
+        "Before booking",
+        "Plan around Monday closures at KODE, the University Museum of Bergen, Lysverket and To Kokker, and reserve dinner at Bryggen Tracteursted or Bryggeloftet & Stuene ahead."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several Bymuseet pages (Bryggens Museum, Håkon's Hall) list hours and closure dates without a year, so those are reported as the pages state them rather than as confirmed 2026 schedules. Baklommen's page gives conflicting hours, Ulriken643 publishes no full cable-car timetable, Restaurant 1877 and Søstrene Hagelin list no Sunday hours, and Cornelius Sjømatrestaurant's winter-schedule page was not read. KODE Stenersen and Landmark share addresses published for their wider buildings. Sites that could not be read: Hotel Augustin (certificate error), Apollon (403), Pingvinen and Fjellskål (redirect to non-https), Hanne på Høyden and Det Lille Kaffekompaniet (domains did not resolve), and a City of Bergen park page (404). Troldhaugen and Fantoft Stave Church publish no street address.",
+  "injectionLikeText": []
+}

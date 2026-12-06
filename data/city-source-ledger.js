@@ -5,6 +5,665 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Bergen, Norway": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-05",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several Bymuseet pages (Bryggens Museum, Håkon's Hall) list hours and closure dates without a year, so those are reported as the pages state them rather than as confirmed 2026 schedules. Baklommen's page gives conflicting hours, Ulriken643 publishes no full cable-car timetable, Restaurant 1877 and Søstrene Hagelin list no Sunday hours, and Cornelius Sjømatrestaurant's winter-schedule page was not read. KODE Stenersen and Landmark share addresses published for their wider buildings. Sites that could not be read: Hotel Augustin (certificate error), Apollon (403), Pingvinen and Fjellskål (redirect to non-https), Hanne på Høyden and Det Lille Kaffekompaniet (domains did not resolve), and a City of Bergen park page (404). Troldhaugen and Fantoft Stave Church publish no street address.",
+    "sourceUrls": [
+      "docs/content-research/bergen-2026-12-05.md",
+      "docs/content-research/bergen-2026-12-05.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Bare Restaurant",
+        "url": "https://www.barerestaurant.no/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official domain redirects to a De Bergenske listing page that does not mention Bare; no address or operating evidence found."
+      },
+      {
+        "name": "Pingvinen",
+        "url": "https://pingvinen.no/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official domain redirects to a non-https booking portal; not read."
+      },
+      {
+        "name": "Altona Vinbar (Hotel Augustin)",
+        "url": "https://www.augustin.no/",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate error on official site (hostname not in certificate); not bypassed."
+      },
+      {
+        "name": "Apollon",
+        "url": "https://www.apollon.no/",
+        "checkedOn": "2026-12-05",
+        "reason": "HTTP 403 Forbidden on official site; not bypassed."
+      },
+      {
+        "name": "Hanne på Høyden",
+        "url": "https://www.hannepaahoyden.no/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official domain did not resolve (ENOTFOUND); fetch failure, not evidence of closure."
+      },
+      {
+        "name": "Det Lille Kaffekompaniet",
+        "url": "https://www.detlillekaffekompaniet.no/",
+        "checkedOn": "2026-12-05",
+        "reason": "Domain tried did not resolve (ENOTFOUND); fetch failure, not evidence of closure."
+      },
+      {
+        "name": "No Stress",
+        "url": "https://www.nostress.bar/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site lists a 2026 Bergen menu but publishes no Bergen street address or hours in readable text."
+      },
+      {
+        "name": "Troldhaugen",
+        "url": "https://www.kodebergen.no/en/museums/troldhaugen",
+        "checkedOn": "2026-12-05",
+        "reason": "Villa \"closed for renovation until summer 2027\"; café open only for events; official pages give no street address (only \"located at Hop in Bergen\")."
+      },
+      {
+        "name": "Fantoft Stave Church",
+        "url": "https://fantoftstavkirke.no/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site publishes no address; only a 2027 season (15 May-15 September) and off-season hours \"updated weekly\" not shown."
+      },
+      {
+        "name": "Old Bergen Museum",
+        "url": "https://bymuseet.no/en/museum/gamle-bergen-museum/",
+        "checkedOn": "2026-12-05",
+        "reason": "Seasonal (20 May-13 September, year not stated); no current dated operating evidence for the off-season."
+      },
+      {
+        "name": "Leprosy Museum (St. Jørgen's Hospital)",
+        "url": "https://www.bymuseet.no/en/apningstider/",
+        "checkedOn": "2026-12-05",
+        "reason": "Marked \"Closed for the season\" with no reopening date."
+      },
+      {
+        "name": "Damsgård Country Mansion",
+        "url": "https://www.bymuseet.no/en/apningstider/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official page: \"stengt grunnet restaurering\" (closed for restoration)."
+      },
+      {
+        "name": "Rosenkrantz Tower",
+        "url": "https://bymuseet.no/en/museum/hakonshallen/",
+        "checkedOn": "2026-12-05",
+        "reason": "Hours only partially published (mentioned on Håkon's Hall page); no own page read."
+      },
+      {
+        "name": "Fish Market / Mathallen (Fish Me, Fjellskål)",
+        "url": "https://www.bergen.kommune.no/hvaskjer/tema/fisketorget/mathallen",
+        "checkedOn": "2026-12-05",
+        "reason": "City of Bergen page (updated 18.03.2026) gives hours but no street address; Fjellskål's site redirects to non-https and was not read."
+      },
+      {
+        "name": "Baker Brun",
+        "url": "https://www.bakerbrun.no/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official homepage lists no central Bergen branch address or hours."
+      },
+      {
+        "name": "Bien Basar",
+        "url": "https://www.bienbar.no/",
+        "checkedOn": "2026-12-05",
+        "reason": "Named on operator's page but no address, hours or booking details published."
+      },
+      {
+        "name": "Skyskraperen (Ulriken)",
+        "url": "https://ulriken643.no/en/",
+        "checkedOn": "2026-12-05",
+        "reason": "Hours published on Ulriken643 site but no separate address; covered under Ulriken643."
+      },
+      {
+        "name": "Nordnesparken",
+        "url": "https://www.bergen.kommune.no/hvaskjer/tema/parker-og-friluftsomrader/nordnesparken",
+        "checkedOn": "2026-12-05",
+        "reason": "City of Bergen page tried returned 404."
+      },
+      {
+        "name": "A scenic viewpoint near Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A guided nature or wildlife outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A landscape experience shaped by the weather",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy outdoor walk near Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local village or cultural stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day outdoors",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional meal near Your main base in Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge, village, or trailhead dinner",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Norway",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A simple lunch between outdoor stops",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A warm drink after a day outside",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A meal with a view of the landscape",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short trail or viewpoint near Your main base in Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Low-cost time outdoors near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A picnic or simple local meal",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public lookout or scenic drive",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure nature day",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private guide for A scenic viewpoint near Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A comfortable stay near Your main base in Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special landscape outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between outdoor highlights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge or scenic stay near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A guided nature or wildlife outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first outdoor stop near Your main base in Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly nature outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A wildlife or landscape experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early outdoor start near Your main base in Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet scenic break in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal after the day's main outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon outdoors",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Norway",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A scenic viewpoint near Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A scenic viewpoint near Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A scenic viewpoint near Bergen and A guided nature or wildlife outing",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Norway near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A scenic viewpoint near Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Bergen",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Bryggens Museum": {
+        "url": "https://bymuseet.no/en/museum/bryggens-museum/",
+        "sourceType": "official public operator (Bymuseet i Bergen)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online ticket sales at shop.bymuseet.no and current exhibitions listed: main exhibition \"Below Ground\" and temporary exhibition \"Tales in Thread\". Adults NOK 170, children 0-17 free (under 14 accompanied by an adult)."
+      },
+      "Håkon's Hall": {
+        "url": "https://bymuseet.no/en/museum/hakonshallen/",
+        "sourceType": "official public operator (Bymuseet i Bergen)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Tickets sold at shop.bymuseet.no (adults NOK 120); page lists a schedule of closure dates through December. Fortress grounds: entry free, \"open 07:00-23:00\"."
+      },
+      "Hanseatic Museum and Schøtstuene": {
+        "url": "https://hanseatiskemuseum.museumvest.no/apningstider",
+        "sourceType": "official public operator (Museum Vest)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Dated winter schedule for November 2026 to March 2027: \"Mandag - søndag 10.00 - 16.00\", \"Stengt 24. - 26. desember 2026\", \"Stengt hverdagene 1. - 14. januar 2027\"."
+      },
+      "Fløibanen": {
+        "url": "https://www.floyen.no/en/about-us/how-to-find-us",
+        "sourceType": "operator's own site (Fløibanen AS)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage (https://floyen.no/en) shows a live timetable, \"Fløibanen (funicular): 08:00 - 00:00\", ticket office 09:00-17:00, and links to Christmas opening hours."
+      },
+      "Fløirestauranten": {
+        "url": "https://www.floirestauranten.no/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online table booking via gastroplanner, Christmas party and Teslabberas offers; Peisestuen bar: \"We do not take reservations - just drop by!\""
+      },
+      "Ulriken643": {
+        "url": "https://ulriken643.no/en/find-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Ticket prices and online booking (booking.ulriken643.no) on https://ulriken643.no/en/: round trip adult 435, child (4-16) 180; \"We do not have bookable departure times.\" Skyskraperen restaurant hours published for October-March."
+      },
+      "KODE Rasmus Meyer": {
+        "url": "https://www.kodebergen.no/en/visit",
+        "sourceType": "official public operator (KODE)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current exhibition \"Art Nouveau from Paris to Bergen!\" 6 March to 31 December 2026; permanent \"Edvard Munch and Rasmus Meyer's Collection\". Admission 200 NOK valid for all KODE museums the same day."
+      },
+      "KODE Stenersen": {
+        "url": "https://www.kodebergen.no/en",
+        "sourceType": "official public operator (KODE)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Exhibition Gardar Eide Einarsson, \"The Purpose Of a System is What It Does\", 30 October 2026 to 28 February 2027."
+      },
+      "Bergen Kunsthall": {
+        "url": "https://www.kunsthall.no/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current exhibitions: Sung Hwan Kim, \"Dirt in the Shape of You\", and Olof Marsja, \"A Proposal on How to Mend a Broken Line\", both 9 October 2026 to 3 January 2027."
+      },
+      "Landmark (Bergen Kunsthall)": {
+        "url": "https://www.kunsthall.no/en/",
+        "sourceType": "operator's own site (Bergen Kunsthall)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Café hours published on the current Kunsthall page alongside 2026-27 exhibitions; also used for concerts, club nights and talks."
+      },
+      "Lysverket": {
+        "url": "https://www.lysverket.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online reservations via booking.gastroplanner.no/lysverket and booking email published with current hours."
+      },
+      "Bergen Aquarium": {
+        "url": "https://www.akvariet.no/en/opening-hours",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online tickets; homepage shows \"Open today: 10-18\" and \"© 2026 Akvariet i Bergen\"."
+      },
+      "VilVite": {
+        "url": "https://www.vilvite.no/opplev/billetter-og-apningstider/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Ticket prices 2026\" published (adult 250 NOK at weekends) and a dated December schedule: \"23. - 26. desember: Stengt\", \"27. - 30. desember: Utstillingen er åpen 10 - 17\"."
+      },
+      "University Museum of Bergen": {
+        "url": "https://www.uib.no/en/university-museum-of-bergen/visit-the-museum/plan-your-visit",
+        "sourceType": "official public operator (University of Bergen)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Ticket prices published (adult NOK 180, 0-18 free); notes \"The building that used to house the cultural history exhibitions, the Historical Museum, is being renovated.\""
+      },
+      "Enhjørningen": {
+        "url": "https://www.enhjorningen.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Table booking number published with current hours; \"© 2026 ØYVIND THORSEN AS\"."
+      },
+      "To Kokker": {
+        "url": "https://www.tokokker.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Table reservations by phone and email; current hours \"Åpen 17.00 - 23.00 Onsdag - Lørdag\"."
+      },
+      "Baklommen": {
+        "url": "https://www.enhjorningen.no/baklommen-bar/",
+        "sourceType": "operator's own site (Enhjørningen)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Described as a \"Cocktail Bar\" with a \"wide range of cocktails\"; hours header \"ÅPENT ONSDAG - LØRDAG 18.00 - 01.00\"."
+      },
+      "Bryggeloftet & Stuene": {
+        "url": "https://www.bryggeloftet.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online booking via gastroplanner; seasonal menu notes such as lutefisk served 21 September to 15 March; Christmas closures listed."
+      },
+      "Bryggen Tracteursted": {
+        "url": "https://www.bryggentracteursted.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Hours stated as valid until 20.12.2026 and a dated Christmas 2026/27 schedule; online booking via gastroplanner."
+      },
+      "Restaurant 1877": {
+        "url": "https://www.restaurant1877.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Bestill bord\" booking and gift cards; booking phone answered weekdays 12:00-16:00."
+      },
+      "Cornelius Sjømatrestaurant": {
+        "url": "https://www.corneliusrestaurant.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online booking via gastroplanner; 2026 summer lunch season (8 May to 29 August 2026) published; restaurant bookings for up to 12."
+      },
+      "SANN": {
+        "url": "https://www.colonialen.no/sann",
+        "sourceType": "operator's own site (Colonialen)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current menu with prices (4-course menu 950 kr; cocktails 179 kr) and online booking; lounge accepts drop-in."
+      },
+      "JEST": {
+        "url": "https://www.colonialen.no/jest",
+        "sourceType": "operator's own site (Colonialen)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current menu with prices (snack plates 545 NOK, pizza 195 NOK) and online booking."
+      },
+      "Fetevaren": {
+        "url": "https://www.colonialen.no/fetevaren",
+        "sourceType": "operator's own site (Colonialen)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Hver morgen får vi inn ferske bakervarer\"; weekly cheese-and-wine evenings listed on colonialen.no with dates from 13 January 2027."
+      },
+      "Bien Centro": {
+        "url": "https://www.bienbar.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online table booking via gastroplanner with current hours."
+      },
+      "Amundsen Bar & Bistro": {
+        "url": "https://www.debergenske.no/en/norway-bergen/bars/amundsen",
+        "sourceType": "operator's own site (De Bergenske, Grand Hotel Terminus)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Book a table\" online booking; \"classic cocktails, carefully curated wines, a fantastic whisky cellar\"; Christmas menu notice."
+      },
+      "Kaffemisjonen": {
+        "url": "https://www.kaffemisjonen.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "\"Vi jobber med å sette datoer for 2026\" (courses); states it is \"åpent alle dager gjennom hele året\"."
+      },
+      "Blom": {
+        "url": "https://www.kaffemisjonen.no/",
+        "sourceType": "operator's own site (Kaffemisjonen)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Listed with current hours on the operator's site, which mentions 2026 course planning."
+      },
+      "Godt Brød (Vestre Torggaten)": {
+        "url": "https://www.godtbrod.no/godt-brod-bakerier/godt-brod-vestre-torggaten",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Branch page with hours and a Lucia saffron-bun ordering banner; homepage cookie declaration \"sist oppdatert 11/16/26\"."
+      },
+      "Søstrene Hagelin": {
+        "url": "https://www.sostrenehagelin.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Menu link to a file named \"SsHagelin-meny-202602\" (February 2026) with current hours."
+      }
+    }
+  },
   "Wellington, New Zealand": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-05",

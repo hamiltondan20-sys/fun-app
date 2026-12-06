@@ -16166,4 +16166,115 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Bergen, Norway: source review of 2026-12-05 (docs/content-research/bergen-2026-12-05.md).
+  {
+    const cityKey = "Bergen, Norway";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Bryggens Museum","Hanseatic Museum and Schøtstuene","Fløibanen","Håkon's Hall"],
+      bestFirstTimers: ["Fløibanen","Bryggens Museum","Hanseatic Museum and Schøtstuene","Ulriken643"],
+      bestRestaurants: ["Bryggeloftet & Stuene","Enhjørningen","Lysverket","Bryggen Tracteursted"],
+      bestBudget: ["Bien Centro","JEST","Godt Brød (Vestre Torggaten)","Fetevaren"],
+      bestLuxury: ["Cornelius Sjømatrestaurant","Lysverket","SANN","To Kokker"],
+      bestCouples: ["Fløirestauranten","Bryggen Tracteursted","SANN","Baklommen"],
+      bestKids: ["Bergen Aquarium","VilVite","University Museum of Bergen","Fløibanen"],
+      bestSolo: ["KODE Rasmus Meyer","KODE Stenersen","Bergen Kunsthall","Kaffemisjonen"],
+      bestUnique: ["Cornelius Sjømatrestaurant","Ulriken643","Håkon's Hall","Bergen Kunsthall"],
+      bestBreakfast: ["Godt Brød (Vestre Torggaten)","Søstrene Hagelin","Fetevaren","Kaffemisjonen"],
+      bestLunch: ["Bryggeloftet & Stuene","Restaurant 1877","Landmark (Bergen Kunsthall)","Fetevaren"],
+      bestDinner: ["Enhjørningen","To Kokker","Lysverket","Bryggen Tracteursted"],
+      bestCocktails: ["Baklommen","Amundsen Bar & Bistro","SANN"],
+      bestBakeries: ["Godt Brød (Vestre Torggaten)","Fetevaren"],
+      bestCoffee: ["Kaffemisjonen","Blom","Landmark (Bergen Kunsthall)","Godt Brød (Vestre Torggaten)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Bryggens Museum": "Bryggens Museum Dreggsallmenningen 3 Bergen",
+      "Hanseatic Museum and Schøtstuene": "Schøtstuene Øvregaten 50 Bergen",
+      "Fløibanen": "Fløibanen Vetrlidsallmenningen 23A Bergen",
+      "Håkon's Hall": "Håkonshallen Bergenhus Festning Bergen",
+      "Ulriken643": "Ulriken643 Haukelandsbakken 40 Bergen",
+      "Bryggeloftet & Stuene": "Bryggeloftet & Stuene Bryggen 11 Bergen",
+      "Enhjørningen": "Enhjørningen Enhjørningsgården 29 Bergen",
+      "Lysverket": "Lysverket Rasmus Meyers allé 9 Bergen",
+      "Bryggen Tracteursted": "Bryggen Tracteursted Bryggestredet 2 Bergen",
+      "Bien Centro": "Bien Centro Nordahl Bruns gate 9 Bergen",
+      "JEST": "JEST Colonialen Vågsallmenningen 6 Bergen",
+      "Godt Brød (Vestre Torggaten)": "Godt Brød Vestre Torggaten 2 Bergen",
+      "Fetevaren": "Fetevaren Strandgaten 18 Bergen",
+      "Cornelius Sjømatrestaurant": "Cornelius Sjømatrestaurant Vestrepollsveien 109 Bjorøyhamn",
+      "SANN": "SANN Colonialen Torgallmenningen 14 Bergen",
+      "To Kokker": "To Kokker Enhjørningsgården 29 Bergen",
+      "Fløirestauranten": "Fløirestauranten Fløyfjellet 2 Bergen",
+      "Baklommen": "Baklommen Enhjørningsgården 29 Bergen",
+      "Bergen Aquarium": "Akvariet i Bergen Nordnesbakken 4 Bergen",
+      "VilVite": "VilVite Thormøhlens gate 51 Bergen",
+      "University Museum of Bergen": "Universitetsmuseet i Bergen Muséplassen 3 Bergen",
+      "KODE Rasmus Meyer": "KODE Rasmus Meyer Rasmus Meyers allé 9 Bergen",
+      "KODE Stenersen": "KODE Stenersen Rasmus Meyers allé Bergen",
+      "Bergen Kunsthall": "Bergen Kunsthall Rasmus Meyers allé 5 Bergen",
+      "Kaffemisjonen": "Kaffemisjonen Øvre Korskirkealmenning 5 Bergen",
+      "Søstrene Hagelin": "Søstrene Hagelin Strandgaten 3 Bergen",
+      "Restaurant 1877": "Restaurant 1877 Vetrlidsallmenningen 2 Bergen",
+      "Landmark (Bergen Kunsthall)": "Landmark Bergen Kunsthall Rasmus Meyers allé 5 Bergen",
+      "Amundsen Bar & Bistro": "Amundsen Bar & Bistro Zander Kaaes gate 6 Bergen",
+      "Blom": "Blom John Lunds plass 1 Bergen"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Bergen" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Bryggen's museums, the Fløyen and Ulriken lifts, KODE's art museums and family science and aquarium visits, with breakfast spots, dinners, bakeries, coffee and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Bryggens Museum","Fløibanen","Ulriken643","KODE Rasmus Meyer"];
+    cityGuide.tip = "Mondays are the hardest day for museums and dinners: KODE's art museums, the University Museum of Bergen, Lysverket and To Kokker are all closed, while Bergen Aquarium opens every day from 10:00 to 18:00 until 30 April.";
+    data.destinationFacts[cityKey] = "Mondays are the hardest day for museums and dinners: KODE's art museums, the University Museum of Bergen, Lysverket and To Kokker are all closed, while Bergen Aquarium opens every day from 10:00 to 18:00 until 30 April.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Bryggen's museums, the Fløyen and Ulriken lifts, KODE's art museums and family science and aquarium visits, with breakfast spots, dinners, bakeries, coffee and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Watch Mondays",
+        "copy": "KODE's art museums are closed on Monday and Tuesday until 18 May, and the University Museum of Bergen and Lysverket close on Mondays, Lysverket on Sundays too. To Kokker opens Wednesday to Saturday only."
+      },
+      {
+        "label": "Tickets",
+        "value": "One KODE ticket, no lift slots",
+        "copy": "A 200 NOK KODE ticket covers all KODE museums on the same day and under-18s enter free. Ulriken643 has no bookable departure times, and a round trip costs NOK 435 for adults and NOK 180 for children aged 4 to 16."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Some bars take drop-ins",
+        "copy": "Fløirestauranten's Peisestuen bar takes no reservations, and SANN's lounge accepts drop-in guests. Bryggen Tracteursted takes its last table booking at 21:00."
+      },
+      {
+        "label": "Age and group rules",
+        "value": "Under-14s with an adult",
+        "copy": "At Bryggens Museum and Håkon's Hall children up to 17 enter free, but under-14s must be accompanied by an adult. Cornelius Sjømatrestaurant takes restaurant bookings for up to 12; groups of 13 or more use its company inquiry form."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book your dinner tables and check Monday closures first, then fit Bryggen, the two mountain lifts and the museums around them.",
+      intro: [
+        "Bryggen is the natural place to start. Bryggens Museum at Dreggsallmenningen 3 shows its main exhibition, Below Ground, on everyday medieval life, and its page lists adult tickets at NOK 170 with under-18s free. The Hanseatic Museum and Schøtstuene at Øvregaten 50 opens daily from 10:00 to 16:00 from November 2026 to March 2027, but it is closed from 24 to 26 December 2026 and on weekdays from 1 to 14 January 2027. At the end of the wharf, Håkon's Hall stands inside Bergenhus Fortress, whose grounds are free and open from 07:00 to 23:00.",
+        "For views, Fløibanen leaves from Vetrlidsallmenningen 23A, and the operator's site shows the funicular running from 08:00 to midnight. At the top, Fløirestauranten at Fløyfjellet 2 serves from 11:00 to 23:00, and its Peisestuen bar takes no reservations. Ulriken643's cable car starts at Haukelandsbakken 40 and has no bookable departures; in the low season it runs about every 10 to 15 minutes. A round trip costs NOK 435 for adults. From October to March, the Skyskraperen restaurant at the summit is closed on Mondays.",
+        "KODE's art museums share Rasmus Meyers allé 9. From 21 November to 18 May they open Wednesday to Friday from 11:00 to 18:00 and at weekends from 11:00 to 16:00, and one 200 NOK ticket covers every KODE museum on the same day. Art Nouveau from Paris to Bergen! runs at Rasmus Meyer until 31 December 2026, and Gardar Eide Einarsson's exhibition at Stenersen runs until 28 February 2027. Bergen Kunsthall, at number 5, stays open until 20:00 on Thursdays. With children, Bergen Aquarium opens daily until 30 April, and VilVite opens from 10:00 to 17:00 at weekends.",
+        "For dinner, book ahead. Bryggeloftet & Stuene at Bryggen 11 opens every day from 12:00 to 23:00, Bryggen Tracteursted takes its last table booking at 21:00, and Enhjørningen and To Kokker share Enhjørningsgården 29, with To Kokker open Wednesday to Saturday only. Lysverket is closed on Sundays and Mondays. Mornings are easier: Godt Brød on Vestre Torggaten opens at 07:00 from Monday to Saturday, Søstrene Hagelin at 09:00, and Kaffemisjonen says it is open every day of the year. Later, Baklommen pours cocktails and Amundsen Bar & Bistro serves until 23:30 from Monday to Saturday."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at Bryggen with Bryggens Museum and the Hanseatic Museum and Schøtstuene, then ride Fløibanen from Vetrlidsallmenningen 23A for the view."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Godt Brød (Vestre Torggaten), Søstrene Hagelin or Kaffemisjonen, then walk to the KODE art museums, which open at 11:00 from Wednesday to Sunday."
+        ],
+        [
+          "Before booking",
+          "Plan around Monday closures at KODE, the University Museum of Bergen, Lysverket and To Kokker, and reserve dinner at Bryggen Tracteursted or Bryggeloftet & Stuene ahead."
+        ]
+      ],
+      trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
