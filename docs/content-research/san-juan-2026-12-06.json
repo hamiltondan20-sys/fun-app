@@ -1,0 +1,955 @@
+{
+  "city": "San Juan, Puerto Rico",
+  "checkedOn": "2026-12-06",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Castillo San Felipe del Morro",
+      "kind": "landmark",
+      "url": "https://www.nps.gov/saju/planyourvisit/directions.htm",
+      "sourceType": "official public operator (National Park Service, San Juan National Historic Site)",
+      "address": "Exact location on the park's directions page: GPS 18.4703808, -66.1236294; reached via Calle Norzagaray, \"It's a 5-minute walk across the grounds to the Castillo San Felipe del Morro entrance.\" Park headquarters: \"501 Norzagaray Street San Juan, PR 00901\".",
+      "operatingEvidence": "Park home page \"Last updated: October 13, 2026\"; fees page lists a \"Standard Pass\" at $10.00, \"Valid for 24 hours, valid for both fortifications\", and 2026 fee-free dates. \"This park does not accept cash.\"",
+      "hours": "not published (the park's hours section was empty on the pages read)",
+      "confidence": "high"
+    },
+    {
+      "name": "Castillo San Cristóbal",
+      "kind": "landmark",
+      "url": "https://www.nps.gov/saju/planyourvisit/directions.htm",
+      "sourceType": "official public operator (National Park Service, San Juan National Historic Site)",
+      "address": "Entrance \"at the Plaza Norzagaray at the corner of Calle Sol and Calle Norzagaray\" (GPS 18.4673965, -66.1117449).",
+      "operatingEvidence": "Park home page \"Last updated: October 13, 2026\"; the $10 Standard Pass is \"valid for both fortifications\" for 24 hours, with 2026 fee-free dates listed.",
+      "hours": "not published (the park's hours section was empty on the pages read)",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo de Arte de Puerto Rico",
+      "kind": "museum",
+      "url": "https://www.mapr.org/",
+      "sourceType": "operator's own site",
+      "address": "\"299 Avenida de Diego,\" Santurce, Puerto Rico 00909",
+      "operatingEvidence": "Home page lists exhibitions with 2026 dates, including \"Panteón de amor\" (noviembre 18, 2026), and current weekly hours, \"Sujeto a cambios\".",
+      "hours": "Wed, Fri, Sat 10:00 a.m.–5:00 p.m.; Thu 10:00 a.m.–8:00 p.m. (free 5:00–8:00 p.m.); Sun 11:00 a.m.–5:00 p.m.; Monday, Tuesday and holidays \"CERRADO\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo de las Américas",
+      "kind": "museum",
+      "url": "https://www.museolasamericas.org/horario-costos-localizacion/",
+      "sourceType": "operator's own site",
+      "address": "\"Cuartel de Ballajá, Segundo piso, Viejo San Juan, Puerto Rico 00901\"",
+      "operatingEvidence": "Home page lists exhibitions dated 2026, e.g. Colección de Carteles FPH \"En exhibición desde el 15.octubre.2026\", and a \"Calendario 2026\". Admission $8 adults, $5 seniors, children, teachers and students.",
+      "hours": "Tuesday–Friday 9am–12pm and 1pm–4pm; Saturday–Sunday 11am–4pm; no Monday hours listed. Holiday hours announced on social media.",
+      "confidence": "high"
+    },
+    {
+      "name": "MUSAN (Museo de los Santos y Arte Nacional)",
+      "kind": "museum",
+      "url": "https://musan.org/events-2/",
+      "sourceType": "operator's own site",
+      "address": "\"1673 Avenue Ponce de Leon, San Juan, PR 00909\"",
+      "operatingEvidence": "Exhibition \"Ánima Sola\" runs \"Through February 14, 2027\"; 2026 and 2027 closure dates published. Suggested donation $6 adults, $3 students.",
+      "hours": "\"Saturdays & Sundays 11am-4pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Centro de Bellas Artes",
+      "kind": "landmark",
+      "url": "https://www.cba.pr.gov/",
+      "sourceType": "official public operator (Centro de Bellas Artes, Government of Puerto Rico)",
+      "address": "\"Ave. Ponce De León Pda. 22½, San Juan, PR 00909\"",
+      "operatingEvidence": "Home page shows a \"Temporada 2026\" programme heading and \"© 2026\".",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Casa Bacardí",
+      "kind": "landmark",
+      "url": "https://www.bacardi.com/casa-bacardi/",
+      "sourceType": "operator's own site",
+      "address": "\"Carretera 165 KM 6.2, Cataño, Puerto Rico\"",
+      "operatingEvidence": "Lists current experiences (Legacy Tour 50 minutes, Mixology Class 75 minutes) with booking; \"Reservations are recommended to ensure availability\"; \"© 2026\".",
+      "hours": "Open daily 10:30 AM–7:00 PM, year-round except major holidays or private events.",
+      "confidence": "high"
+    },
+    {
+      "name": "Plaza Las Américas",
+      "kind": "market",
+      "url": "https://www.plazalasamericas.com/",
+      "sourceType": "operator's own site",
+      "address": "\"525 Ave. Franklin Delano Roosevelt, San Juan, PR 00918\"",
+      "operatingEvidence": "Home page lists 2026 content, including a blog post dated Dec 1 and the \"Christmas is more at PLAZA\" promotion running Nov 16 to Jan 6, 2027.",
+      "hours": "not readable (Hours heading present, times not in fetched content)",
+      "confidence": "high"
+    },
+    {
+      "name": "Barrachina",
+      "kind": "meal",
+      "url": "https://www.barrachina.com/",
+      "sourceType": "operator's own site",
+      "address": "\"104 Calle de la Fortaleza, San Juan, Puerto Rico 00901\"",
+      "operatingEvidence": "Site calls itself the \"Birthplace of the Piña Colada,\" \"crafted here in 1963 by Don Ramón Portas Mingot,\" and publishes weekly hours; no 2026-dated content (2024 copyright).",
+      "hours": "As published: Thursday–Tuesday 11 AM–9 PM; Wednesday 11 AM–5 PM.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Marmalade",
+      "kind": "meal",
+      "url": "https://www.marmaladepr.com/",
+      "sourceType": "operator's own site",
+      "address": "\"317 Fortaleza Street, Old San Juan, PR 00901\"",
+      "operatingEvidence": "Live OpenTable booking link and published hours \"Open daily from 5:00pm - 10:00pm\"; footer dated 2019.",
+      "hours": "As published: \"Open daily from 5:00pm - 10:00pm.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café El Punto",
+      "kind": "meal",
+      "url": "https://www.cafeelpunto.com/",
+      "sourceType": "operator's own site",
+      "address": "\"105 Fortaleza, San Juan PR 00926\"",
+      "operatingEvidence": "Menu PDF and reservations offered; signature dishes include \"stuffed avocado, whole red snapper, mofongo\"; copyright 2025.",
+      "hours": "not published (\"visit during normal business hours\")",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Berlin",
+      "kind": "cafe",
+      "url": "https://www.cafeberlinpr.com/",
+      "sourceType": "operator's own site",
+      "address": "\"407 San Francisco Street, Old San Juan,\" facing Plaza Colón",
+      "operatingEvidence": "Publishes weekly and holiday hours and says breakfast is served \"until 3pm\"; footer \"Copyright © 2022\".",
+      "hours": "As published (2022-dated site): Monday–Saturday 9am–6pm; Sunday 8am–6pm.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Patio del Níspero (Hotel El Convento)",
+      "kind": "meal",
+      "url": "https://www.elconvento.com/dining/",
+      "sourceType": "operator's own site (Hotel El Convento)",
+      "address": "\"100 Calle del Cristo, San Juan P.R. 00901\"",
+      "operatingEvidence": "Dining page lists Patio del Níspero serving local and international cuisine with brunch, reservations via OpenTable; no 2026-dated content.",
+      "hours": "Restaurants \"Open Daily: 7:00 am - 10:00 pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "1919 Restaurant (Condado Vanderbilt)",
+      "kind": "meal",
+      "url": "https://www.condadovanderbilt.com/dine/1919-restaurant",
+      "sourceType": "operator's own site (Condado Vanderbilt)",
+      "address": "\"1055 Ashford avenue San Juan, Puerto Rico 00907\" (hotel home page)",
+      "operatingEvidence": "Wine dinner dated \"Thursday, December 3, 2026\" and \"In The News (2026)\"; describes itself as \"an unparalleled fine-dining destination\". Dress code: \"Formal Attire; shoes required, no dressy shorts or beach sandals.\"",
+      "hours": "\"Tuesday - Saturday: 5:30 PM - 10:00 PM\"; \"Closed Sunday & Monday\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Marabar by 1919 (Condado Vanderbilt)",
+      "kind": "bar",
+      "url": "https://www.condadovanderbilt.com/dine/marabar-champagne-and-caviar-bar",
+      "sourceType": "operator's own site (Condado Vanderbilt)",
+      "address": "\"1055 Ashford avenue San Juan, Puerto Rico 00907\" (hotel home page)",
+      "operatingEvidence": "Event dated \"Saturday, December 12, 2026\"; reservations via Resy.",
+      "hours": "Tuesday–Saturday 5:00pm–10:00pm; \"Closed: Sunday & Monday\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Ola Oceanfront (Condado Vanderbilt)",
+      "kind": "meal",
+      "url": "https://www.condadovanderbilt.com/dine/ola-oceanfront",
+      "sourceType": "operator's own site (Condado Vanderbilt)",
+      "address": "\"1055 Ashford avenue San Juan, Puerto Rico 00907\" (hotel home page)",
+      "operatingEvidence": "Serves \"authentic fare brimming with the traditional flavors of Puerto Rico\" for breakfast, lunch and dinner; holiday menus and \"©2026 Condado Vanderbilt\".",
+      "hours": "Daily 7:00am–10:00pm (breakfast 7–11am, lunch 11am–5pm, dinner 5–10pm); Sunday brunch 11am–3pm.",
+      "confidence": "high"
+    },
+    {
+      "name": "VC Lounge (Condado Vanderbilt)",
+      "kind": "bar",
+      "url": "https://www.condadovanderbilt.com/dine/vc-lounge",
+      "sourceType": "operator's own site (Condado Vanderbilt)",
+      "address": "\"1055 Ashford avenue San Juan, Puerto Rico 00907\" (hotel home page)",
+      "operatingEvidence": "Cocktails, spirits and a tapas menu, including \"Centennial Cocktails\"; \"©2026 Condado Vanderbilt\".",
+      "hours": "Sunday–Wednesday 1:00pm–1:00am; Thursday–Saturday 1:00pm–2:00am; tapas Tuesday–Saturday 5:00pm–11:00pm.",
+      "confidence": "high"
+    },
+    {
+      "name": "Veritas Wine & Cognac Bar (Condado Vanderbilt)",
+      "kind": "bar",
+      "url": "https://www.condadovanderbilt.com/dine/veritas-wine-and-cognac-bar",
+      "sourceType": "operator's own site (Condado Vanderbilt)",
+      "address": "\"1055 Ashford avenue San Juan, Puerto Rico 00907\" (hotel home page)",
+      "operatingEvidence": "Current hours published; \"©2026 Condado Vanderbilt\".",
+      "hours": "\"Sunday - Wednesday 4:30pm - 11:00pm\"; \"Friday - Saturday 4:00pm - midnight\" (Thursday not listed).",
+      "confidence": "medium"
+    },
+    {
+      "name": "Caribar (Caribe Hilton)",
+      "kind": "bar",
+      "url": "https://www.caribehilton.com/dining/caribar",
+      "sourceType": "operator's own site (Caribe Hilton)",
+      "address": "\"1 San Geronimo Street,\" San Juan, Puerto Rico 00901",
+      "operatingEvidence": "Hotel credits itself with \"creating the world-famous Piña Colada\"; offer \"book by December 22, 2026\" and \"© 2026 Hilton Worldwide\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lola's Puerto Rican Cuisine (Caribe Hilton)",
+      "kind": "meal",
+      "url": "https://www.caribehilton.com/dining/lolas",
+      "sourceType": "operator's own site (Caribe Hilton)",
+      "address": "\"1 San Geronimo Street,\" San Juan, Puerto Rico 00901",
+      "operatingEvidence": "Menu of \"mofongo filled with shrimp, skirt steak or fried pork\" with local cocktails and rums; 2026 offer and \"© 2026 Hilton Worldwide\".",
+      "hours": "\"DAILY: 12:00PM to 11:00PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Aroma Cafe (La Concha Resort)",
+      "kind": "cafe",
+      "url": "https://www.laconcharesort.com/dining",
+      "sourceType": "operator's own site (La Concha Resort)",
+      "address": "\"1077 Ashford Ave, San Juan, Puerto Rico 00907\"",
+      "operatingEvidence": "\"The lobby café featuring grab & go breakfast, coffee, and fresh juice\"; page carries a notice dated December 20, 2026.",
+      "hours": "Daily 6:00 am–3:00 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "AQA Oceanfront (La Concha Resort)",
+      "kind": "meal",
+      "url": "https://www.laconcharesort.com/dining",
+      "sourceType": "operator's own site (La Concha Resort)",
+      "address": "\"1077 Ashford Ave, San Juan, Puerto Rico 00907\"",
+      "operatingEvidence": "Rotisserie and island-inspired cuisine; dining page carries a notice dated December 20, 2026.",
+      "hours": "Daily brunch 6:00 am–1:00 pm; Sunday brunch 11:00 am–3:00 pm; daily dinner 5:00 pm–10:00 pm.",
+      "confidence": "high"
+    },
+    {
+      "name": "Lobby Bar (La Concha Resort)",
+      "kind": "bar",
+      "url": "https://www.laconcharesort.com/dining",
+      "sourceType": "operator's own site (La Concha Resort)",
+      "address": "\"1077 Ashford Ave, San Juan, Puerto Rico 00907\"",
+      "operatingEvidence": "Serves food and drinks; dining page carries a notice dated December 20, 2026.",
+      "hours": "Sunday–Thursday 11:00 am–12:00 am; Friday–Saturday 11:00 am–2:00 am (food until 1:00 am).",
+      "confidence": "high"
+    },
+    {
+      "name": "Kasalta",
+      "kind": "bakery",
+      "url": "https://www.kasalta.com/",
+      "sourceType": "operator's own site",
+      "address": "\"1966 Calle McLeary, San Juan, 00911, Puerto Rico\"",
+      "operatingEvidence": "Menu sections published (Bandejas, Sandwiches y desayunos, Postres, Turrones, Deli); hours notice from 2020; no 2026 content.",
+      "hours": "From a 2020 notice: \"A partir del sábado 12 de septiembre de 2020, nuestro nuevo horario de operaciones será de 7:00 am a 9:00 pm.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Señor Paleta",
+      "kind": "cafe",
+      "url": "https://www.senorpaleta.com/",
+      "sourceType": "operator's own site",
+      "address": "\"153 Calle Tetuán, San Juan, PR 00901\"",
+      "operatingEvidence": "Publishes location and daily hours; footer \"© 2024\".",
+      "hours": "As published: Monday–Sunday 10:30am–10:30pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Gustos Coffee Co. (Miramar)",
+      "kind": "cafe",
+      "url": "https://gustoscoffeeco.com/miramar",
+      "sourceType": "operator's own site",
+      "address": "\"Miramar Plaza suite 105 950 Ave. Ponce de León, Miramar. Puerto Rico 00907\"",
+      "operatingEvidence": "\"Current Service Hours\" and \"Kitchen is Open!\" with a food menu; \"© 2026, Gustos Coffee Co.\"",
+      "hours": "\"Monday - Friday\" \"7:30 a.m. - 4:00 p.m.\"",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "La Factoría",
+      "reason": "Official site could not be fetched (DNS error EAI_AGAIN); not evidence of closure.",
+      "url": "https://www.lafactoriapr.com/"
+    },
+    {
+      "name": "Santaella",
+      "reason": "Official site certificate has expired; not bypassed.",
+      "url": "https://www.santaellapr.com/"
+    },
+    {
+      "name": "Museo de Arte Contemporáneo de Puerto Rico",
+      "reason": "Official site refused connection (ECONNREFUSED); not evidence of closure.",
+      "url": "https://www.museocontemporaneopr.org/"
+    },
+    {
+      "name": "Lote 23",
+      "reason": "Official site returns 404; no official evidence of operation.",
+      "url": "https://www.lote23.com/"
+    },
+    {
+      "name": "Raíces (Old San Juan)",
+      "reason": "Official site gives no street address or hours on pages read.",
+      "url": "https://www.restauranteraices.com/old-san-juan"
+    },
+    {
+      "name": "Café Cuatro Sombras",
+      "reason": "Official site pages read give no café address or hours.",
+      "url": "https://www.cuatrosombras.com/pages/contact"
+    },
+    {
+      "name": "Chocobar Cortés (Old San Juan)",
+      "reason": "Official pages read give no address or hours.",
+      "url": "https://www.chocobarcortes.com/old-san-juan/"
+    },
+    {
+      "name": "Hacienda San Pedro (Santurce café)",
+      "reason": "Official site lists only a Jayuya mailing address, no café address or hours.",
+      "url": "https://www.cafehsp.com/"
+    },
+    {
+      "name": "Caficultura",
+      "reason": "Domain is a for-sale parking page; no official site found.",
+      "url": "https://www.caficultura.com/"
+    },
+    {
+      "name": "Verde Mesa",
+      "reason": "Domain redirects to a domain-sale page; no official site found.",
+      "url": "https://www.verdemesa.com/"
+    },
+    {
+      "name": "Café Manolín",
+      "reason": "Official site could not be fetched (domain not found).",
+      "url": "https://www.cafemanolin.com/"
+    },
+    {
+      "name": "Jungle Bird",
+      "reason": "Official site could not be fetched (domain not found).",
+      "url": "https://www.junglebirdpr.com/"
+    },
+    {
+      "name": "Casita Miramar",
+      "reason": "Official site could not be fetched (DNS error EAI_AGAIN).",
+      "url": "https://www.casitamiramar.com/"
+    },
+    {
+      "name": "Pirilo Pizza Rustica",
+      "reason": "Official site could not be fetched (domain not found).",
+      "url": "https://www.pirilopr.com/"
+    },
+    {
+      "name": "Mario Pagán restaurants",
+      "reason": "Official site could not be fetched (domain not found).",
+      "url": "https://www.mariopagangroup.com/"
+    },
+    {
+      "name": "Vaca Brava",
+      "reason": "Official site returned no readable content.",
+      "url": "https://www.vacabrava.com/"
+    },
+    {
+      "name": "Museo del Niño",
+      "reason": "Official site returned no readable content.",
+      "url": "https://www.museodelninopr.org/"
+    },
+    {
+      "name": "Catedral de San Juan Bautista",
+      "reason": "Official site fetch failed (socket hang up); not evidence of closure.",
+      "url": "https://www.catedralsanjuan.com/"
+    },
+    {
+      "name": "Distrito T-Mobile",
+      "reason": "Official site certificate could not be verified; not bypassed.",
+      "url": "https://www.distritotmobile.com/"
+    },
+    {
+      "name": "La Fortaleza (Palacio de Santa Catalina)",
+      "reason": "Governor's site pages read give no visitor address or tour details; tours page returned 404.",
+      "url": "https://www.fortaleza.pr.gov/"
+    },
+    {
+      "name": "Museo Casa Blanca",
+      "reason": "ICP page lists admission but no address or hours.",
+      "url": "https://www.icp.pr.gov/museos-y-parques-2/"
+    },
+    {
+      "name": "El San Juan Hotel (Chandelier Bar)",
+      "reason": "Official page gives the address as Isla Verde Avenue, Carolina, a separate municipality; no venue hours. Fairmont domain not found.",
+      "url": "https://www.elsanjuanhotel.com/"
+    },
+    {
+      "name": "El Yunque National Forest",
+      "reason": "Outside San Juan (Río Grande); official page gives only a mailing address and lists several closures.",
+      "url": "https://www.fs.usda.gov/r08/elyunque"
+    },
+    {
+      "name": "Plaza del Mercado de Santurce",
+      "reason": "No official municipal page found; only third-party listings.",
+      "url": ""
+    },
+    {
+      "name": "Parque Luis Muñoz Marín",
+      "reason": "No official DRNA page found; only third-party listings and news.",
+      "url": ""
+    },
+    {
+      "name": "Cocina Abierta",
+      "reason": "No official site found; only booking-platform listings.",
+      "url": ""
+    },
+    {
+      "name": "Café Cola'o",
+      "reason": "No official site found.",
+      "url": ""
+    },
+    {
+      "name": "Pilao Bakery-Cafe",
+      "reason": "Only a social media profile found; not acceptable evidence.",
+      "url": ""
+    },
+    {
+      "name": "Museo de San Juan",
+      "reason": "No official page read; candidate site sanjuanciudadpatria.com could not be established as the municipality's own site and gave no museum address or hours.",
+      "url": "https://www.sanjuanciudadpatria.com/"
+    },
+    {
+      "name": "Panadería Artesanal Villa Palmeras",
+      "reason": "No official site found.",
+      "url": ""
+    },
+    {
+      "name": "Bobet's Bakehouse",
+      "reason": "No official site found.",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood walk in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "San Juan waterfront, park, or main viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or cultural stop in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects Puerto Rico",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between A neighborhood walk in San Juan and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost walk through Your main base in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public park or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around A neighborhood walk in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for A neighborhood walk in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local driver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at A neighborhood walk in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A neighborhood walk in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in San Juan cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Puerto Rico",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A neighborhood walk in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A neighborhood walk in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A neighborhood walk in San Juan and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Puerto Rico near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A neighborhood walk in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in San Juan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Castillo San Felipe del Morro",
+        "Castillo San Cristóbal",
+        "Museo de Arte de Puerto Rico",
+        "Museo de las Américas"
+      ],
+      "bestFirstTimers": [
+        "Castillo San Felipe del Morro",
+        "Castillo San Cristóbal",
+        "Barrachina",
+        "Museo de las Américas"
+      ],
+      "bestRestaurants": [
+        "Marmalade",
+        "1919 Restaurant (Condado Vanderbilt)",
+        "Lola's Puerto Rican Cuisine (Caribe Hilton)",
+        "Café El Punto"
+      ],
+      "bestBudget": [
+        "Café El Punto",
+        "Señor Paleta",
+        "Museo de Arte de Puerto Rico",
+        "Castillo San Cristóbal"
+      ],
+      "bestLuxury": [
+        "1919 Restaurant (Condado Vanderbilt)",
+        "Marabar by 1919 (Condado Vanderbilt)",
+        "Veritas Wine & Cognac Bar (Condado Vanderbilt)",
+        "Patio del Níspero (Hotel El Convento)"
+      ],
+      "bestCouples": [
+        "Marmalade",
+        "Marabar by 1919 (Condado Vanderbilt)",
+        "VC Lounge (Condado Vanderbilt)",
+        "Patio del Níspero (Hotel El Convento)"
+      ],
+      "bestKids": [
+        "Castillo San Felipe del Morro",
+        "Plaza Las Américas",
+        "Señor Paleta",
+        "Kasalta"
+      ],
+      "bestSolo": [
+        "Museo de las Américas",
+        "MUSAN (Museo de los Santos y Arte Nacional)",
+        "Gustos Coffee Co. (Miramar)",
+        "Centro de Bellas Artes"
+      ],
+      "bestUnique": [
+        "Casa Bacardí",
+        "MUSAN (Museo de los Santos y Arte Nacional)",
+        "Centro de Bellas Artes",
+        "Barrachina"
+      ],
+      "bestBreakfast": [
+        "Café Berlin",
+        "Kasalta",
+        "Ola Oceanfront (Condado Vanderbilt)",
+        "Aroma Cafe (La Concha Resort)"
+      ],
+      "bestLunch": [
+        "Café El Punto",
+        "Barrachina",
+        "Lola's Puerto Rican Cuisine (Caribe Hilton)",
+        "Kasalta"
+      ],
+      "bestDinner": [
+        "Marmalade",
+        "1919 Restaurant (Condado Vanderbilt)",
+        "AQA Oceanfront (La Concha Resort)",
+        "Patio del Níspero (Hotel El Convento)"
+      ],
+      "bestCocktails": [
+        "Caribar (Caribe Hilton)",
+        "VC Lounge (Condado Vanderbilt)",
+        "Lobby Bar (La Concha Resort)",
+        "Veritas Wine & Cognac Bar (Condado Vanderbilt)"
+      ],
+      "bestBakeries": [
+        "Kasalta"
+      ],
+      "bestCoffee": [
+        "Gustos Coffee Co. (Miramar)",
+        "Aroma Cafe (La Concha Resort)",
+        "Café Berlin"
+      ]
+    },
+    "queries": {
+      "Castillo San Felipe del Morro": "Castillo San Felipe del Morro Calle Norzagaray San Juan",
+      "Castillo San Cristóbal": "Castillo San Cristóbal Calle Norzagaray San Juan",
+      "Museo de Arte de Puerto Rico": "Museo de Arte de Puerto Rico 299 Avenida de Diego San Juan",
+      "Museo de las Américas": "Museo de las Américas Cuartel de Ballajá Viejo San Juan",
+      "MUSAN (Museo de los Santos y Arte Nacional)": "MUSAN 1673 Avenida Ponce de León San Juan",
+      "Centro de Bellas Artes": "Centro de Bellas Artes Avenida Ponce de León Parada 22 San Juan",
+      "Casa Bacardí": "Casa Bacardí Carretera 165 km 6.2 Cataño",
+      "Plaza Las Américas": "Plaza Las Américas 525 Avenida Franklin Delano Roosevelt San Juan",
+      "Barrachina": "Barrachina 104 Calle de la Fortaleza San Juan",
+      "Marmalade": "Marmalade 317 Calle de la Fortaleza San Juan",
+      "Café El Punto": "Café El Punto 105 Calle de la Fortaleza San Juan",
+      "Café Berlin": "Café Berlin 407 Calle San Francisco San Juan",
+      "Patio del Níspero (Hotel El Convento)": "Hotel El Convento 100 Calle del Cristo San Juan",
+      "1919 Restaurant (Condado Vanderbilt)": "1919 Restaurant Condado Vanderbilt 1055 Ashford Avenue San Juan",
+      "Marabar by 1919 (Condado Vanderbilt)": "Marabar Condado Vanderbilt 1055 Ashford Avenue San Juan",
+      "Ola Oceanfront (Condado Vanderbilt)": "Ola Oceanfront Condado Vanderbilt 1055 Ashford Avenue San Juan",
+      "VC Lounge (Condado Vanderbilt)": "VC Lounge Condado Vanderbilt 1055 Ashford Avenue San Juan",
+      "Veritas Wine & Cognac Bar (Condado Vanderbilt)": "Veritas Condado Vanderbilt 1055 Ashford Avenue San Juan",
+      "Caribar (Caribe Hilton)": "Caribar Caribe Hilton 1 Calle San Gerónimo San Juan",
+      "Lola's Puerto Rican Cuisine (Caribe Hilton)": "Lola's Caribe Hilton 1 Calle San Gerónimo San Juan",
+      "Aroma Cafe (La Concha Resort)": "Aroma Cafe La Concha Resort 1077 Ashford Avenue San Juan",
+      "AQA Oceanfront (La Concha Resort)": "AQA Oceanfront La Concha Resort 1077 Ashford Avenue San Juan",
+      "Lobby Bar (La Concha Resort)": "Lobby Bar La Concha Resort 1077 Ashford Avenue San Juan",
+      "Kasalta": "Kasalta 1966 Calle McLeary San Juan",
+      "Señor Paleta": "Señor Paleta 153 Calle Tetuán San Juan",
+      "Gustos Coffee Co. (Miramar)": "Gustos Coffee Co 950 Avenida Ponce de León Miramar San Juan"
+    },
+    "summary": "Spanish forts, art and history museums, Fortaleza Street tables, Condado hotel bars and morning cafés, each checked against its own website or the public body that runs it.",
+    "highlights": [
+      "Castillo San Felipe del Morro",
+      "Castillo San Cristóbal",
+      "Museo de Arte de Puerto Rico",
+      "Museo de las Américas"
+    ],
+    "tip": "Plan museum visits for Wednesday to Sunday: the Museo de Arte de Puerto Rico is closed Monday, Tuesday and holidays, the Museo de las Américas lists no Monday hours, and MUSAN opens only on Saturdays and Sundays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Check museum days first",
+        "copy": "The Museo de Arte de Puerto Rico is closed Monday, Tuesday and holidays, the Museo de las Américas lists no Monday hours, and MUSAN opens only on Saturdays and Sundays. 1919 Restaurant and Marabar by 1919 close on Sunday and Monday."
+      },
+      {
+        "label": "Fort tickets",
+        "value": "$10, card only",
+        "copy": "San Juan National Historic Site's $10 Standard Pass is valid for 24 hours at both Castillo San Felipe del Morro and Castillo San Cristóbal. The park says it does not accept cash."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve Casa Bacardí",
+        "copy": "Casa Bacardí recommends reservations for its tours and classes and allows changes or cancellations up to 24 hours ahead, while its Pavilion Bar, food kiosk and store take walk-ins. Marmalade and 1919 Restaurant take bookings through OpenTable."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress code and 18+",
+        "copy": "1919 Restaurant asks for formal attire, with shoes required and no dressy shorts or beach sandals. Casa Bacardí tours and tastings are for guests 18 and older, though minors may enter its Pavilion, store and food area with an adult."
+      }
+    ],
+    "dek": "Do the forts and Old San Juan on foot, keep Wednesday to Sunday for museums, and book Condado dinners and Casa Bacardí ahead.",
+    "intro": [
+      "Most first trips to San Juan start in Old San Juan, where the National Park Service runs Castillo San Felipe del Morro and Castillo San Cristóbal as San Juan National Historic Site. One $10 Standard Pass is valid for 24 hours at both fortifications, and the park says it does not accept cash, so bring a card. You enter San Cristóbal at Plaza Norzagaray, on the corner of Calle Sol and Calle Norzagaray, and the park describes a five-minute walk across the El Morro grounds from the entrance to the castle itself.",
+      "For art and history, the Museo de Arte de Puerto Rico at 299 Avenida de Diego in Santurce opens Wednesday to Sunday, stays open until 8:00 p.m. on Thursdays with free entry from 5:00 p.m., and is closed Monday, Tuesday and holidays. Back in Old San Juan, the Museo de las Américas fills the second floor of the Cuartel de Ballajá, opening Tuesday to Friday with a break from noon to 1:00 p.m., and from 11:00 a.m. at weekends. MUSAN, on Avenida Ponce de León, opens only on Saturdays and Sundays, and its Ánima Sola exhibition runs through February 14, 2027.",
+      "Calle de la Fortaleza holds several of this guide's tables. Barrachina, at number 104, calls itself the birthplace of the piña colada, crafted there in 1963, while the Caribe Hilton also credits itself with creating the drink, so you can try both claims, at Barrachina and at the hotel's Caribar. Marmalade, at 317 Fortaleza, lists dinner daily from 5:00 to 10:00 p.m. with booking through OpenTable. In Condado, 1919 Restaurant at the Condado Vanderbilt serves dinner Tuesday to Saturday, closes Sunday and Monday, and asks for formal attire with no beach sandals.",
+      "For a slower morning, Kasalta on Calle McLeary is a bakery and deli whose site announced 7:00 a.m. to 9:00 p.m. hours in September 2020, and Café Berlin, facing Plaza Colón, says it serves breakfast until 3:00 p.m. Gustos Coffee Co. in Miramar opens Monday to Friday only. Across the bay in Cataño, Casa Bacardí lists daily hours of 10:30 a.m. to 7:00 p.m., recommends reservations, lets you change a booking up to 24 hours ahead, and admits only guests 18 or older to its tours and tastings."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at Castillo San Felipe del Morro and Castillo San Cristóbal, where one $10 card-only pass covers both forts for 24 hours."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Café Berlin on Plaza Colón, or on a weekday take coffee at Gustos Coffee Co. in Miramar, which opens Monday to Friday only."
+      ],
+      [
+        "Before booking",
+        "Keep museum days for Wednesday to Sunday, since the Museo de Arte de Puerto Rico closes Monday and Tuesday and MUSAN opens only on Saturdays and Sundays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The National Park Service pages read publish no hours for either fort, and Plaza Las Américas' hours were not readable. Several sites show no 2026-dated content, so their hours are as published rather than confirmed current: Barrachina (2024 copyright), Marmalade (2019), Café Berlin (2022), Señor Paleta (2024), Patio del Níspero at Hotel El Convento, and Kasalta, whose hours come from a September 2020 notice. Caribar, Café El Punto and Centro de Bellas Artes publish no hours. Sites that could not be read or verified include La Factoría (DNS error), Santaella (expired certificate), the Museo de Arte Contemporáneo (connection refused), the Catedral de San Juan Bautista (connection dropped), Distrito T-Mobile (certificate error), Casita Miramar, Jungle Bird, Pirilo, Café Manolín and the Mario Pagán group (not found), and Vaca Brava and Museo del Niño (empty pages); none of these failures is evidence of closure. Casa Bacardí is in Cataño, across the bay from San Juan.",
+  "injectionLikeText": []
+}

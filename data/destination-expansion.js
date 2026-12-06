@@ -17351,4 +17351,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // San Juan, Puerto Rico: source review of 2026-12-06 (docs/content-research/san-juan-2026-12-06.md).
+  {
+    const cityKey = "San Juan, Puerto Rico";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Castillo San Felipe del Morro","Castillo San Cristóbal","Museo de Arte de Puerto Rico","Museo de las Américas"],
+      bestFirstTimers: ["Castillo San Felipe del Morro","Castillo San Cristóbal","Barrachina","Museo de las Américas"],
+      bestRestaurants: ["Marmalade","1919 Restaurant (Condado Vanderbilt)","Lola's Puerto Rican Cuisine (Caribe Hilton)","Café El Punto"],
+      bestBudget: ["Café El Punto","Señor Paleta","Museo de Arte de Puerto Rico","Castillo San Cristóbal"],
+      bestLuxury: ["1919 Restaurant (Condado Vanderbilt)","Marabar by 1919 (Condado Vanderbilt)","Veritas Wine & Cognac Bar (Condado Vanderbilt)","Patio del Níspero (Hotel El Convento)"],
+      bestCouples: ["Marmalade","Marabar by 1919 (Condado Vanderbilt)","VC Lounge (Condado Vanderbilt)","Patio del Níspero (Hotel El Convento)"],
+      bestKids: ["Castillo San Felipe del Morro","Plaza Las Américas","Señor Paleta","Kasalta"],
+      bestSolo: ["Museo de las Américas","MUSAN (Museo de los Santos y Arte Nacional)","Gustos Coffee Co. (Miramar)","Centro de Bellas Artes"],
+      bestUnique: ["Casa Bacardí","MUSAN (Museo de los Santos y Arte Nacional)","Centro de Bellas Artes","Barrachina"],
+      bestBreakfast: ["Café Berlin","Kasalta","Ola Oceanfront (Condado Vanderbilt)","Aroma Cafe (La Concha Resort)"],
+      bestLunch: ["Café El Punto","Barrachina","Lola's Puerto Rican Cuisine (Caribe Hilton)","Kasalta"],
+      bestDinner: ["Marmalade","1919 Restaurant (Condado Vanderbilt)","AQA Oceanfront (La Concha Resort)","Patio del Níspero (Hotel El Convento)"],
+      bestCocktails: ["Caribar (Caribe Hilton)","VC Lounge (Condado Vanderbilt)","Lobby Bar (La Concha Resort)","Veritas Wine & Cognac Bar (Condado Vanderbilt)"],
+      bestBakeries: ["Kasalta"],
+      bestCoffee: ["Gustos Coffee Co. (Miramar)","Aroma Cafe (La Concha Resort)","Café Berlin"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Castillo San Felipe del Morro": "Castillo San Felipe del Morro Calle Norzagaray San Juan",
+      "Castillo San Cristóbal": "Castillo San Cristóbal Calle Norzagaray San Juan",
+      "Museo de Arte de Puerto Rico": "Museo de Arte de Puerto Rico 299 Avenida de Diego San Juan",
+      "Museo de las Américas": "Museo de las Américas Cuartel de Ballajá Viejo San Juan",
+      "Barrachina": "Barrachina 104 Calle de la Fortaleza San Juan",
+      "Marmalade": "Marmalade 317 Calle de la Fortaleza San Juan",
+      "1919 Restaurant (Condado Vanderbilt)": "1919 Restaurant Condado Vanderbilt 1055 Ashford Avenue San Juan",
+      "Lola's Puerto Rican Cuisine (Caribe Hilton)": "Lola's Caribe Hilton 1 Calle San Gerónimo San Juan",
+      "Café El Punto": "Café El Punto 105 Calle de la Fortaleza San Juan",
+      "Señor Paleta": "Señor Paleta 153 Calle Tetuán San Juan",
+      "Marabar by 1919 (Condado Vanderbilt)": "Marabar Condado Vanderbilt 1055 Ashford Avenue San Juan",
+      "Veritas Wine & Cognac Bar (Condado Vanderbilt)": "Veritas Condado Vanderbilt 1055 Ashford Avenue San Juan",
+      "Patio del Níspero (Hotel El Convento)": "Hotel El Convento 100 Calle del Cristo San Juan",
+      "VC Lounge (Condado Vanderbilt)": "VC Lounge Condado Vanderbilt 1055 Ashford Avenue San Juan",
+      "Plaza Las Américas": "Plaza Las Américas 525 Avenida Franklin Delano Roosevelt San Juan",
+      "Kasalta": "Kasalta 1966 Calle McLeary San Juan",
+      "MUSAN (Museo de los Santos y Arte Nacional)": "MUSAN 1673 Avenida Ponce de León San Juan",
+      "Gustos Coffee Co. (Miramar)": "Gustos Coffee Co 950 Avenida Ponce de León Miramar San Juan",
+      "Centro de Bellas Artes": "Centro de Bellas Artes Avenida Ponce de León Parada 22 San Juan",
+      "Casa Bacardí": "Casa Bacardí Carretera 165 km 6.2 Cataño",
+      "Café Berlin": "Café Berlin 407 Calle San Francisco San Juan",
+      "Ola Oceanfront (Condado Vanderbilt)": "Ola Oceanfront Condado Vanderbilt 1055 Ashford Avenue San Juan",
+      "Aroma Cafe (La Concha Resort)": "Aroma Cafe La Concha Resort 1077 Ashford Avenue San Juan",
+      "AQA Oceanfront (La Concha Resort)": "AQA Oceanfront La Concha Resort 1077 Ashford Avenue San Juan",
+      "Caribar (Caribe Hilton)": "Caribar Caribe Hilton 1 Calle San Gerónimo San Juan",
+      "Lobby Bar (La Concha Resort)": "Lobby Bar La Concha Resort 1077 Ashford Avenue San Juan"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "San Juan" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Spanish forts, art and history museums, Fortaleza Street tables, Condado hotel bars and morning cafés, each checked against its own website or the public body that runs it.";
+    cityGuide.highlights = ["Castillo San Felipe del Morro","Castillo San Cristóbal","Museo de Arte de Puerto Rico","Museo de las Américas"];
+    cityGuide.tip = "Plan museum visits for Wednesday to Sunday: the Museo de Arte de Puerto Rico is closed Monday, Tuesday and holidays, the Museo de las Américas lists no Monday hours, and MUSAN opens only on Saturdays and Sundays.";
+    data.destinationFacts[cityKey] = "Plan museum visits for Wednesday to Sunday: the Museo de Arte de Puerto Rico is closed Monday, Tuesday and holidays, the Museo de las Américas lists no Monday hours, and MUSAN opens only on Saturdays and Sundays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Spanish forts, art and history museums, Fortaleza Street tables, Condado hotel bars and morning cafés, each checked against its own website or the public body that runs it.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check museum days first",
+        "copy": "The Museo de Arte de Puerto Rico is closed Monday, Tuesday and holidays, the Museo de las Américas lists no Monday hours, and MUSAN opens only on Saturdays and Sundays. 1919 Restaurant and Marabar by 1919 close on Sunday and Monday."
+      },
+      {
+        "label": "Fort tickets",
+        "value": "$10, card only",
+        "copy": "San Juan National Historic Site's $10 Standard Pass is valid for 24 hours at both Castillo San Felipe del Morro and Castillo San Cristóbal. The park says it does not accept cash."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve Casa Bacardí",
+        "copy": "Casa Bacardí recommends reservations for its tours and classes and allows changes or cancellations up to 24 hours ahead, while its Pavilion Bar, food kiosk and store take walk-ins. Marmalade and 1919 Restaurant take bookings through OpenTable."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress code and 18+",
+        "copy": "1919 Restaurant asks for formal attire, with shoes required and no dressy shorts or beach sandals. Casa Bacardí tours and tastings are for guests 18 and older, though minors may enter its Pavilion, store and food area with an adult."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Do the forts and Old San Juan on foot, keep Wednesday to Sunday for museums, and book Condado dinners and Casa Bacardí ahead.",
+      intro: [
+        "Most first trips to San Juan start in Old San Juan, where the National Park Service runs Castillo San Felipe del Morro and Castillo San Cristóbal as San Juan National Historic Site. One $10 Standard Pass is valid for 24 hours at both fortifications, and the park says it does not accept cash, so bring a card. You enter San Cristóbal at Plaza Norzagaray, on the corner of Calle Sol and Calle Norzagaray, and the park describes a five-minute walk across the El Morro grounds from the entrance to the castle itself.",
+        "For art and history, the Museo de Arte de Puerto Rico at 299 Avenida de Diego in Santurce opens Wednesday to Sunday, stays open until 8:00 p.m. on Thursdays with free entry from 5:00 p.m., and is closed Monday, Tuesday and holidays. Back in Old San Juan, the Museo de las Américas fills the second floor of the Cuartel de Ballajá, opening Tuesday to Friday with a break from noon to 1:00 p.m., and from 11:00 a.m. at weekends. MUSAN, on Avenida Ponce de León, opens only on Saturdays and Sundays, and its Ánima Sola exhibition runs through February 14, 2027.",
+        "Calle de la Fortaleza holds several of this guide's tables. Barrachina, at number 104, calls itself the birthplace of the piña colada, crafted there in 1963, while the Caribe Hilton also credits itself with creating the drink, so you can try both claims, at Barrachina and at the hotel's Caribar. Marmalade, at 317 Fortaleza, lists dinner daily from 5:00 to 10:00 p.m. with booking through OpenTable. In Condado, 1919 Restaurant at the Condado Vanderbilt serves dinner Tuesday to Saturday, closes Sunday and Monday, and asks for formal attire with no beach sandals.",
+        "For a slower morning, Kasalta on Calle McLeary is a bakery and deli whose site announced 7:00 a.m. to 9:00 p.m. hours in September 2020, and Café Berlin, facing Plaza Colón, says it serves breakfast until 3:00 p.m. Gustos Coffee Co. in Miramar opens Monday to Friday only. Across the bay in Cataño, Casa Bacardí lists daily hours of 10:30 a.m. to 7:00 p.m., recommends reservations, lets you change a booking up to 24 hours ahead, and admits only guests 18 or older to its tours and tastings."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at Castillo San Felipe del Morro and Castillo San Cristóbal, where one $10 card-only pass covers both forts for 24 hours."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Café Berlin on Plaza Colón, or on a weekday take coffee at Gustos Coffee Co. in Miramar, which opens Monday to Friday only."
+        ],
+        [
+          "Before booking",
+          "Keep museum days for Wednesday to Sunday, since the Museo de Arte de Puerto Rico closes Monday and Tuesday and MUSAN opens only on Saturdays and Sundays."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

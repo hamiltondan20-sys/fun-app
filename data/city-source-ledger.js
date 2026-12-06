@@ -5,6 +5,717 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "San Juan, Puerto Rico": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-06",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The National Park Service pages read publish no hours for either fort, and Plaza Las Américas' hours were not readable. Several sites show no 2026-dated content, so their hours are as published rather than confirmed current: Barrachina (2024 copyright), Marmalade (2019), Café Berlin (2022), Señor Paleta (2024), Patio del Níspero at Hotel El Convento, and Kasalta, whose hours come from a September 2020 notice. Caribar, Café El Punto and Centro de Bellas Artes publish no hours. Sites that could not be read or verified include La Factoría (DNS error), Santaella (expired certificate), the Museo de Arte Contemporáneo (connection refused), the Catedral de San Juan Bautista (connection dropped), Distrito T-Mobile (certificate error), Casita Miramar, Jungle Bird, Pirilo, Café Manolín and the Mario Pagán group (not found), and Vaca Brava and Museo del Niño (empty pages); none of these failures is evidence of closure. Casa Bacardí is in Cataño, across the bay from San Juan.",
+    "sourceUrls": [
+      "docs/content-research/san-juan-2026-12-06.md",
+      "docs/content-research/san-juan-2026-12-06.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "La Factoría",
+        "url": "https://www.lafactoriapr.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site could not be fetched (DNS error EAI_AGAIN); not evidence of closure."
+      },
+      {
+        "name": "Santaella",
+        "url": "https://www.santaellapr.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site certificate has expired; not bypassed."
+      },
+      {
+        "name": "Museo de Arte Contemporáneo de Puerto Rico",
+        "url": "https://www.museocontemporaneopr.org/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site refused connection (ECONNREFUSED); not evidence of closure."
+      },
+      {
+        "name": "Lote 23",
+        "url": "https://www.lote23.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site returns 404; no official evidence of operation."
+      },
+      {
+        "name": "Raíces (Old San Juan)",
+        "url": "https://www.restauranteraices.com/old-san-juan",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site gives no street address or hours on pages read."
+      },
+      {
+        "name": "Café Cuatro Sombras",
+        "url": "https://www.cuatrosombras.com/pages/contact",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site pages read give no café address or hours."
+      },
+      {
+        "name": "Chocobar Cortés (Old San Juan)",
+        "url": "https://www.chocobarcortes.com/old-san-juan/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official pages read give no address or hours."
+      },
+      {
+        "name": "Hacienda San Pedro (Santurce café)",
+        "url": "https://www.cafehsp.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site lists only a Jayuya mailing address, no café address or hours."
+      },
+      {
+        "name": "Caficultura",
+        "url": "https://www.caficultura.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain is a for-sale parking page; no official site found."
+      },
+      {
+        "name": "Verde Mesa",
+        "url": "https://www.verdemesa.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain redirects to a domain-sale page; no official site found."
+      },
+      {
+        "name": "Café Manolín",
+        "url": "https://www.cafemanolin.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site could not be fetched (domain not found)."
+      },
+      {
+        "name": "Jungle Bird",
+        "url": "https://www.junglebirdpr.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site could not be fetched (domain not found)."
+      },
+      {
+        "name": "Casita Miramar",
+        "url": "https://www.casitamiramar.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site could not be fetched (DNS error EAI_AGAIN)."
+      },
+      {
+        "name": "Pirilo Pizza Rustica",
+        "url": "https://www.pirilopr.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site could not be fetched (domain not found)."
+      },
+      {
+        "name": "Mario Pagán restaurants",
+        "url": "https://www.mariopagangroup.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site could not be fetched (domain not found)."
+      },
+      {
+        "name": "Vaca Brava",
+        "url": "https://www.vacabrava.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site returned no readable content."
+      },
+      {
+        "name": "Museo del Niño",
+        "url": "https://www.museodelninopr.org/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site returned no readable content."
+      },
+      {
+        "name": "Catedral de San Juan Bautista",
+        "url": "https://www.catedralsanjuan.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site fetch failed (socket hang up); not evidence of closure."
+      },
+      {
+        "name": "Distrito T-Mobile",
+        "url": "https://www.distritotmobile.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site certificate could not be verified; not bypassed."
+      },
+      {
+        "name": "La Fortaleza (Palacio de Santa Catalina)",
+        "url": "https://www.fortaleza.pr.gov/",
+        "checkedOn": "2026-12-06",
+        "reason": "Governor's site pages read give no visitor address or tour details; tours page returned 404."
+      },
+      {
+        "name": "Museo Casa Blanca",
+        "url": "https://www.icp.pr.gov/museos-y-parques-2/",
+        "checkedOn": "2026-12-06",
+        "reason": "ICP page lists admission but no address or hours."
+      },
+      {
+        "name": "El San Juan Hotel (Chandelier Bar)",
+        "url": "https://www.elsanjuanhotel.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page gives the address as Isla Verde Avenue, Carolina, a separate municipality; no venue hours. Fairmont domain not found."
+      },
+      {
+        "name": "El Yunque National Forest",
+        "url": "https://www.fs.usda.gov/r08/elyunque",
+        "checkedOn": "2026-12-06",
+        "reason": "Outside San Juan (Río Grande); official page gives only a mailing address and lists several closures."
+      },
+      {
+        "name": "Plaza del Mercado de Santurce",
+        "checkedOn": "2026-12-06",
+        "reason": "No official municipal page found; only third-party listings."
+      },
+      {
+        "name": "Parque Luis Muñoz Marín",
+        "checkedOn": "2026-12-06",
+        "reason": "No official DRNA page found; only third-party listings and news."
+      },
+      {
+        "name": "Cocina Abierta",
+        "checkedOn": "2026-12-06",
+        "reason": "No official site found; only booking-platform listings."
+      },
+      {
+        "name": "Café Cola'o",
+        "checkedOn": "2026-12-06",
+        "reason": "No official site found."
+      },
+      {
+        "name": "Pilao Bakery-Cafe",
+        "checkedOn": "2026-12-06",
+        "reason": "Only a social media profile found; not acceptable evidence."
+      },
+      {
+        "name": "Museo de San Juan",
+        "url": "https://www.sanjuanciudadpatria.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "No official page read; candidate site sanjuanciudadpatria.com could not be established as the municipality's own site and gave no museum address or hours."
+      },
+      {
+        "name": "Panadería Artesanal Villa Palmeras",
+        "checkedOn": "2026-12-06",
+        "reason": "No official site found."
+      },
+      {
+        "name": "Bobet's Bakehouse",
+        "checkedOn": "2026-12-06",
+        "reason": "No official site found."
+      },
+      {
+        "name": "A neighborhood walk in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "San Juan waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Puerto Rico",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in San Juan and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in San Juan cafe or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Puerto Rico",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in San Juan and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Puerto Rico near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in San Juan",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Castillo San Felipe del Morro": {
+        "url": "https://www.nps.gov/saju/planyourvisit/directions.htm",
+        "sourceType": "official public operator (National Park Service, San Juan National Historic Site)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Park home page \"Last updated: October 13, 2026\"; fees page lists a \"Standard Pass\" at $10.00, \"Valid for 24 hours, valid for both fortifications\", and 2026 fee-free dates. \"This park does not accept cash.\""
+      },
+      "Castillo San Cristóbal": {
+        "url": "https://www.nps.gov/saju/planyourvisit/directions.htm",
+        "sourceType": "official public operator (National Park Service, San Juan National Historic Site)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Park home page \"Last updated: October 13, 2026\"; the $10 Standard Pass is \"valid for both fortifications\" for 24 hours, with 2026 fee-free dates listed."
+      },
+      "Museo de Arte de Puerto Rico": {
+        "url": "https://www.mapr.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Home page lists exhibitions with 2026 dates, including \"Panteón de amor\" (noviembre 18, 2026), and current weekly hours, \"Sujeto a cambios\"."
+      },
+      "Museo de las Américas": {
+        "url": "https://www.museolasamericas.org/horario-costos-localizacion/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Home page lists exhibitions dated 2026, e.g. Colección de Carteles FPH \"En exhibición desde el 15.octubre.2026\", and a \"Calendario 2026\". Admission $8 adults, $5 seniors, children, teachers and students."
+      },
+      "MUSAN (Museo de los Santos y Arte Nacional)": {
+        "url": "https://musan.org/events-2/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Exhibition \"Ánima Sola\" runs \"Through February 14, 2027\"; 2026 and 2027 closure dates published. Suggested donation $6 adults, $3 students."
+      },
+      "Centro de Bellas Artes": {
+        "url": "https://www.cba.pr.gov/",
+        "sourceType": "official public operator (Centro de Bellas Artes, Government of Puerto Rico)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Home page shows a \"Temporada 2026\" programme heading and \"© 2026\"."
+      },
+      "Casa Bacardí": {
+        "url": "https://www.bacardi.com/casa-bacardi/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Lists current experiences (Legacy Tour 50 minutes, Mixology Class 75 minutes) with booking; \"Reservations are recommended to ensure availability\"; \"© 2026\"."
+      },
+      "Plaza Las Américas": {
+        "url": "https://www.plazalasamericas.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Home page lists 2026 content, including a blog post dated Dec 1 and the \"Christmas is more at PLAZA\" promotion running Nov 16 to Jan 6, 2027."
+      },
+      "Barrachina": {
+        "url": "https://www.barrachina.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Site calls itself the \"Birthplace of the Piña Colada,\" \"crafted here in 1963 by Don Ramón Portas Mingot,\" and publishes weekly hours; no 2026-dated content (2024 copyright)."
+      },
+      "Marmalade": {
+        "url": "https://www.marmaladepr.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Live OpenTable booking link and published hours \"Open daily from 5:00pm - 10:00pm\"; footer dated 2019."
+      },
+      "Café El Punto": {
+        "url": "https://www.cafeelpunto.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Menu PDF and reservations offered; signature dishes include \"stuffed avocado, whole red snapper, mofongo\"; copyright 2025."
+      },
+      "Café Berlin": {
+        "url": "https://www.cafeberlinpr.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Publishes weekly and holiday hours and says breakfast is served \"until 3pm\"; footer \"Copyright © 2022\"."
+      },
+      "Patio del Níspero (Hotel El Convento)": {
+        "url": "https://www.elconvento.com/dining/",
+        "sourceType": "operator's own site (Hotel El Convento)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Dining page lists Patio del Níspero serving local and international cuisine with brunch, reservations via OpenTable; no 2026-dated content."
+      },
+      "1919 Restaurant (Condado Vanderbilt)": {
+        "url": "https://www.condadovanderbilt.com/dine/1919-restaurant",
+        "sourceType": "operator's own site (Condado Vanderbilt)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Wine dinner dated \"Thursday, December 3, 2026\" and \"In The News (2026)\"; describes itself as \"an unparalleled fine-dining destination\". Dress code: \"Formal Attire; shoes required, no dressy shorts or beach sandals.\""
+      },
+      "Marabar by 1919 (Condado Vanderbilt)": {
+        "url": "https://www.condadovanderbilt.com/dine/marabar-champagne-and-caviar-bar",
+        "sourceType": "operator's own site (Condado Vanderbilt)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Event dated \"Saturday, December 12, 2026\"; reservations via Resy."
+      },
+      "Ola Oceanfront (Condado Vanderbilt)": {
+        "url": "https://www.condadovanderbilt.com/dine/ola-oceanfront",
+        "sourceType": "operator's own site (Condado Vanderbilt)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Serves \"authentic fare brimming with the traditional flavors of Puerto Rico\" for breakfast, lunch and dinner; holiday menus and \"©2026 Condado Vanderbilt\"."
+      },
+      "VC Lounge (Condado Vanderbilt)": {
+        "url": "https://www.condadovanderbilt.com/dine/vc-lounge",
+        "sourceType": "operator's own site (Condado Vanderbilt)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Cocktails, spirits and a tapas menu, including \"Centennial Cocktails\"; \"©2026 Condado Vanderbilt\"."
+      },
+      "Veritas Wine & Cognac Bar (Condado Vanderbilt)": {
+        "url": "https://www.condadovanderbilt.com/dine/veritas-wine-and-cognac-bar",
+        "sourceType": "operator's own site (Condado Vanderbilt)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current hours published; \"©2026 Condado Vanderbilt\"."
+      },
+      "Caribar (Caribe Hilton)": {
+        "url": "https://www.caribehilton.com/dining/caribar",
+        "sourceType": "operator's own site (Caribe Hilton)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hotel credits itself with \"creating the world-famous Piña Colada\"; offer \"book by December 22, 2026\" and \"© 2026 Hilton Worldwide\"."
+      },
+      "Lola's Puerto Rican Cuisine (Caribe Hilton)": {
+        "url": "https://www.caribehilton.com/dining/lolas",
+        "sourceType": "operator's own site (Caribe Hilton)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Menu of \"mofongo filled with shrimp, skirt steak or fried pork\" with local cocktails and rums; 2026 offer and \"© 2026 Hilton Worldwide\"."
+      },
+      "Aroma Cafe (La Concha Resort)": {
+        "url": "https://www.laconcharesort.com/dining",
+        "sourceType": "operator's own site (La Concha Resort)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"The lobby café featuring grab & go breakfast, coffee, and fresh juice\"; page carries a notice dated December 20, 2026."
+      },
+      "AQA Oceanfront (La Concha Resort)": {
+        "url": "https://www.laconcharesort.com/dining",
+        "sourceType": "operator's own site (La Concha Resort)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Rotisserie and island-inspired cuisine; dining page carries a notice dated December 20, 2026."
+      },
+      "Lobby Bar (La Concha Resort)": {
+        "url": "https://www.laconcharesort.com/dining",
+        "sourceType": "operator's own site (La Concha Resort)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Serves food and drinks; dining page carries a notice dated December 20, 2026."
+      },
+      "Kasalta": {
+        "url": "https://www.kasalta.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Menu sections published (Bandejas, Sandwiches y desayunos, Postres, Turrones, Deli); hours notice from 2020; no 2026 content."
+      },
+      "Señor Paleta": {
+        "url": "https://www.senorpaleta.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Publishes location and daily hours; footer \"© 2024\"."
+      },
+      "Gustos Coffee Co. (Miramar)": {
+        "url": "https://gustoscoffeeco.com/miramar",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"Current Service Hours\" and \"Kitchen is Open!\" with a food menu; \"© 2026, Gustos Coffee Co.\""
+      }
+    }
+  },
   "Tallinn, Estonia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-06",

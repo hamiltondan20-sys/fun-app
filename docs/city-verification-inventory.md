@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 165.
+- Source-verified (complete dated evidence format): 166.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 272.
-- Published destinations: 237; country hubs: 20; sitemap URLs: 266.
+- Held back: 271.
+- Published destinations: 238; country hubs: 20; sitemap URLs: 267.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -428,7 +428,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Samarkand, Uzbekistan | samarkand | classifier-passed | not-reviewed | 0 | 11 | 15 | 5 | None |
 | San Diego, United States | san-diego | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | San Francisco, United States | san-francisco | source-verified | source-checked | 31 | 50 | 15 | 15 | None |
-| San Juan, Puerto Rico | san-juan | held-back | not-reviewed | 0 | 4 | 15 | 4 | has 4 named places across 4 categories; needs at least 5 named places across 3 categories |
+| San Juan, Puerto Rico | san-juan | source-verified | source-checked | 26 | 35 | 15 | 14 | None |
 | San Miguel de Allende, Mexico | san-miguel-de-allende | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | San Sebastian, Spain | san-sebastian | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Santa Marta, Colombia | santa-marta | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
