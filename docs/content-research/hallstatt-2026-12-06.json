@@ -1,0 +1,829 @@
+{
+  "city": "Hallstatt, Austria",
+  "checkedOn": "2026-12-06",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Salzwelten Hallstatt",
+      "kind": "landmark",
+      "url": "https://www.salzwelten.at/en/hallstatt/prices-opening-hours",
+      "sourceType": "operator's own site (Salzwelten GmbH)",
+      "address": "Salzwelten Hallstatt, Salzbergstraße 21, 4830 Hallstatt, Austria",
+      "operatingEvidence": "Current price and hours page lists \"2.11.2026 - 6.1.2027 | 9:30 a.m. - 2:50 p.m.*\" and \"20.3.2027 - 31.10.2027 | 9:30 a.m. - 4:30 p.m.*\"; mine and funicular closed 7 to 29 January 2027 and on 24 and 31 December. FAQ: \"entry to the mine is only permitted for children aged four and older\"; dogs not allowed in the mines; tour about 90 minutes.",
+      "hours": "2 November 2026 to 6 January 2027, 9:30 a.m. to 2:50 p.m. (start of last guided tour); 20 March 2027 to 31 October 2027, 9:30 a.m. to 4:30 p.m.; closed 24 and 31 December and 7 to 29 January 2027",
+      "confidence": "high"
+    },
+    {
+      "name": "Hallstatt Funicular (Salzbergbahn)",
+      "kind": "scenic",
+      "url": "https://www.salzwelten.at/en/hallstatt/prices-opening-hours",
+      "sourceType": "operator's own site (Salzwelten GmbH)",
+      "address": "Operated by Salzwelten GmbH, Salzbergstraße 21, 4830 Hallstatt; runs up to the \"Hallstatt Funicular mountain station in the Hallstatt High Valley\"",
+      "operatingEvidence": "Current hours page gives funicular times with \"*Last ride down\", 2027 summer hours until 6:00 p.m., and closure from 7 to 29 January 2027; one-way tickets \"ONLY POSSIBLE IN THE SUMMER MONTHS\"; \"Children under 4 years free.\"",
+      "hours": "Follows the salt mine season; last ride down until 6:00 p.m. in summer 2027; closed 24 and 31 December and 7 to 29 January 2027",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hallstatt Skywalk (World Heritage View)",
+      "kind": "scenic",
+      "url": "https://www.salzwelten.at/en/hallstatt/discover-experience",
+      "sourceType": "operator's own site (Salzwelten GmbH)",
+      "address": "At the top of the Hallstatt Funicular, Salzwelten Hallstatt, Salzbergstraße 21, 4830 Hallstatt; a 12-metre viewing platform about 360 metres above Hallstatt's rooftops",
+      "operatingEvidence": "Operator describes the Skywalk reached after a funicular ride of a few minutes; children under 4 may ride the funicular and visit the Skywalk. Funicular dates published for 2026/27 on the prices page.",
+      "hours": "not published separately (reached via the funicular)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Rooftop Restaurant Weitblick 7000",
+      "kind": "meal",
+      "url": "https://www.salzwelten.at/en/weitblick",
+      "sourceType": "operator's own site (Salzwelten GmbH)",
+      "address": "\"located inside the Hallstatt Funicular mountain station in the Hallstatt High Valley\"; operator Salzwelten GmbH, Salzbergstraße 21, 4830 Hallstatt",
+      "operatingEvidence": "Lists \"2.11.2026 – 6.1.2027: 9:00 a.m.–3:00 p.m.\", closed 7 to 29 January 2027, reopening 30 January 2027; \"No, reservations are not required for spontaneous visits.\" Reachable without a mine tour by funicular or a walk of about 45 minutes.",
+      "hours": "2 November 2026 to 6 January 2027, 9:00 a.m. to 3:00 p.m. (hot food 10:30 a.m. to 2:00 p.m.); closed 7 to 29 January 2027; 30 January to 19 March 2027, 9:00 a.m. to 3:00 p.m.; 20 March to 31 October 2027, 9:00 a.m. to 5:00 p.m.; closed 24 and 31 December",
+      "confidence": "high"
+    },
+    {
+      "name": "Hallstättersee Schifffahrt (MS Stefanie ferry)",
+      "kind": "scenic",
+      "url": "https://www.hallstattschifffahrt.at/",
+      "sourceType": "operator's own site (Hallstättersee Schifffahrt Hemetsberger GmbH)",
+      "address": "Hallstättersee Schifffahrt Hemetsberger GmbH, Am Hof 126, 4830 Hallstatt",
+      "operatingEvidence": "Timetable PDF \"Fahrplan Markt zur Bahnstation 2026\" valid 14.12.25 to 13.12.26; the Stefanie runs all year, 365 days. \"Keine Kartenzahlung möglich – nur Bargeldzahlung!\"; tickets valid only on the day of purchase; departures can change when trains are late.",
+      "hours": "Year-round timetable between Hallstatt Markt and the railway station (times in the 2026 timetable PDF); the MS Hallstatt round trip runs May to September",
+      "confidence": "high"
+    },
+    {
+      "name": "Dachstein Krippenstein cable car",
+      "kind": "scenic",
+      "url": "https://www.dachstein-salzkammergut.com/en/winter/operation-times-winter",
+      "sourceType": "operator's own site (Dachstein Tourismus AG, Bergbahnen Dachstein Krippenstein)",
+      "address": "Winkl 34, 4831 Obertraun am Hallstättersee, Austria",
+      "operatingEvidence": "\"daily open from 19 December 2026 right through until Easter Monday, 29 March 2027\"; home page confirms the winter season starts 19.12.2026 and carries a blog post dated 21.09.2026.",
+      "hours": "19 December 2026 to 29 March 2027 daily: section 1 8:30 a.m. to 4:50 p.m., section 2 8:40 a.m. to 4:40 p.m., section 3 8:50 a.m. to 4:30 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "Pfarrkirche Hallstatt",
+      "kind": "landmark",
+      "url": "https://www.dioezese-linz.at/hallstatt",
+      "sourceType": "official public body (Pfarre Hallstatt, Diocese of Linz)",
+      "address": "Pfarre Hallstatt, Kirchenweg 40, 4830 Hallstatt",
+      "operatingEvidence": "Parish page lists December 2026 services, including 12 December at 10:30 in the Pfarrkirche Hallstatt, a \"Weihnachten 26\" parish newsletter and 2026 articles (Fronleichnam 2026, Almmesse Sattel 2026).",
+      "hours": "not published (service times only)",
+      "confidence": "high"
+    },
+    {
+      "name": "Seehotel Grüner Baum",
+      "kind": "meal",
+      "url": "https://www.gruenerbaum.cc/de/restaurant/",
+      "sourceType": "operator's own site",
+      "address": "Marktplatz 104, 4830 Hallstatt, Oberösterreich, Österreich",
+      "operatingEvidence": "Restaurant page describes the Seeterrasse with \"fangfrische Fische aus dem See\", Restaurant zum Salzbaron and the Kaiserstüberl for meals or coffee and cake; site carries room booking and cancellation terms. No dated content or hours seen.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Seewirt Zauner",
+      "kind": "meal",
+      "url": "https://www.seewirt-zauner.at/de/restaurant/restaurant-seewirt-salzkammergut.html",
+      "sourceType": "operator's own site",
+      "address": "Marktplatz 51, 4830 Hallstatt, Österreich",
+      "operatingEvidence": "Describes itself as a \"Fischspezialitätenrestaurant im Inneren Salzkammergut\" serving fish from Salzkammergut lakes and local streams; online booking and inquiry forms live. No dated content or hours seen.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bräugasthof Lobisser",
+      "kind": "meal",
+      "url": "https://www.brauhaus-lobisser.com/restaurant-braeugasthof/",
+      "sourceType": "operator's own site",
+      "address": "Seestraße 120 | A-4830 Hallstatt",
+      "operatingEvidence": "Restaurant page: \"In den Sommermonaten ist es uns leider nicht möglich, Tischreservierungen vorzunehmen!\"; garden under a 150-year-old chestnut tree; booking page live. Latest dated news is from 2021.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Restaurant Rudolfsturm",
+      "kind": "meal",
+      "url": "https://www.vitalhotelgosau.at/rudolfsturm-hallstatt/",
+      "sourceType": "operator's own site (rudolfsturmhallstatt.at redirects to the operator, Vitalhotel Gosau)",
+      "address": "Salzbergstraße 1, 4830 Hallstatt",
+      "operatingEvidence": "Operator page publishes \"Öffnungszeiten: 10:00 - 16:00 Uhr\" and \"Küchenzeiten: 11:00 - 15:00 Uhr\"; page is undated and gives no season dates.",
+      "hours": "\"10:00 - 16:00 Uhr\", kitchen \"11:00 - 15:00 Uhr\" (undated page, no season stated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Maislinger (Hallstatt)",
+      "kind": "bakery",
+      "url": "https://www.keltenbrot.at/standorte/",
+      "sourceType": "operator's own site (Bäckerei Maislinger, keltenbrot.at)",
+      "address": "Seestraße 156, 4830 Hallstatt",
+      "operatingEvidence": "Locations page lists the Hallstatt branch with hours; home page carries 2026 content including a calendar-week-49 lunch menu and a \"Weihnachten_Öffnungszeiten_2026\" notice.",
+      "hours": "Monday to Saturday 06:00 to 18:00; Sunday 07:00 to 17:00 (locations page, undated)",
+      "confidence": "high"
+    },
+    {
+      "name": "Maislinger (Obertraun)",
+      "kind": "bakery",
+      "url": "https://www.keltenbrot.at/standorte/",
+      "sourceType": "operator's own site (Bäckerei Maislinger, keltenbrot.at)",
+      "address": "Obertraun 175, 4831 Obertraun",
+      "operatingEvidence": "Locations page lists the Obertraun branch with hours; home page carries 2026 content.",
+      "hours": "Monday to Saturday 06:30 to 12:00 (locations page, undated); no Sunday hours listed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Simple 169",
+      "kind": "meal",
+      "url": "https://simple169.eatbu.com/",
+      "sourceType": "operator's own site",
+      "address": "Seestrasse 169, 4830 Hallstatt, Austria",
+      "operatingEvidence": "Publishes a menu (tarte flambée, curries, pulled pork burger, homemade pastries; long drinks, wine and coffee) and weekly hours; closed Wednesdays and Thursdays. No dated content.",
+      "hours": "Monday, Tuesday, Friday, Saturday and Sunday 10:15 a.m. to 5:30 p.m. (kitchen 11:00 a.m. to 4:45 p.m.); closed Wednesday and Thursday",
+      "confidence": "medium"
+    },
+    {
+      "name": "Salz Stüberl",
+      "kind": "meal",
+      "url": "https://www.salzstueberl.at/",
+      "sourceType": "operator's own site",
+      "address": "Salz Stüberl, Seestraße 169, 4830 Hallstatt",
+      "operatingEvidence": "Publishes weekly hours with Monday and Sunday as \"Ruhetag\" and describes salads, soups, \"Kasnocken oder Gulasch\", Schnitzel and a children's menu. No dated content.",
+      "hours": "Tuesday, Thursday, Friday, Saturday 11:00 to 18:00; Wednesday 8:00 to 18:00; closed Monday and Sunday",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lodge am Krippenstein",
+      "kind": "meal",
+      "url": "https://www.lodge.at/",
+      "sourceType": "operator's own site (Rosifka KG)",
+      "address": "Winkl 52, 4831 Obertraun, Austria",
+      "operatingEvidence": "\"URIGES HÜTTEN-RESTAURANT MIT GANZTÄGIG WARMER KÜCHE\" with Käsespätzle, Schweinebraten and strudel; room and table reservation forms live. Downloads are dated 2025.",
+      "hours": "\"Mo–So, 8:00–21:00\" (page undated; latest downloads 2025)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Restaurant Seeauer (Heritage.Hotel Hallstatt)",
+      "kind": "meal",
+      "url": "https://www.hotel-hallstatt.com/",
+      "sourceType": "operator's own site (Heritage.Hotel Hallstatt)",
+      "address": "Landungsplatz 101 A-4830 Hallstatt",
+      "operatingEvidence": "Hotel site describes Restaurant Seeauer serving Austrian classics and Salzkammergut specialties, with breakfast served there; winter packages bookable \"ab € 279,00\". Footer \"2026 © All Rights Reserved.\"",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Pension Leopoldine",
+      "kind": "cafe",
+      "url": "https://www.pension-leopoldine.at/",
+      "sourceType": "operator's own site",
+      "address": "Oberer Marktplatz 53, 4830 Hallstatt",
+      "operatingEvidence": "Site describes the café with a restaurant terrace, \"hausgemachte Kuchen\" and regional specialties; breakfast \"auf Anfrage verfügbar\"; easybooking room booking live (footer 2026).",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bergrestaurant Dachstein Krippenstein",
+      "kind": "meal",
+      "url": "https://www.dachstein-salzkammergut.com/en/gastronomy-stay-booking/mountain-restaurant-dachstein-krippenstein",
+      "sourceType": "operator's own site (Dachstein Tourismus AG)",
+      "address": "Mountain station (section 2), Dachstein Krippenstein, 2,100 m; operator Winkl 34, 4831 Obertraun",
+      "operatingEvidence": "Page lists \"winter opening hours: 20 December 2025 to 6 April 2026\", 9:30 a.m. to 4:30 p.m., warm meals 11:00 a.m. to 4:00 p.m.; reachable by lift for wheelchair users and prams. 2026/27 hours not yet posted on this page.",
+      "hours": "Winter 2025/26 (older notice): 9:30 a.m. to 4:30 p.m., warm meals 11:00 a.m. to 4:00 p.m.; cable car times also apply",
+      "confidence": "medium"
+    },
+    {
+      "name": "Marktbeisl Zur Ruth",
+      "kind": "bar",
+      "url": "https://www.derbl.at/marktbeisl-zur-ruth-hallstatt/",
+      "sourceType": "operator's own site (Derbl KG)",
+      "address": "Marktplatz 59, 4830 Hallstatt, Austria",
+      "operatingEvidence": "\"Café, Bar, Snacks\"; \"Öffnungszeiten: Jeweils ab ca. 12 Uhr mittags\"; serves the house beer \"Hallstatt. Das Bier.\" \"frisch gezapft aus dem Fass\" and Mehlspeisen from the Konditorei Derbl. No dated content.",
+      "hours": "\"Jeweils ab ca. 12 Uhr mittags\" (from about noon; undated, no closing time or rest days stated)",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Welterbemuseum Hallstatt",
+      "reason": "Official site shows hours and a special exhibition (18 April 2026 to December 2027) but publishes no street address on any page read; address requirement not met",
+      "url": "https://www.museum-hallstatt.at/?page_id=67"
+    },
+    {
+      "name": "Beinhaus (Michaelskapelle)",
+      "reason": "Parish site publishes no ossuary hours, admission or separate location; not confirmed separately from Pfarrkirche Hallstatt",
+      "url": "https://www.dioezese-linz.at/hallstatt"
+    },
+    {
+      "name": "Evangelische Christuskirche Hallstatt",
+      "reason": "Official parish site home page gives no address or visiting hours; Gottesdienste page returned 404",
+      "url": "https://www.evangelisch-hallstatt-obertraun.at/"
+    },
+    {
+      "name": "Gasthaus Mühle",
+      "reason": "Official site has a certificate error (hostname not in certificate); not bypassed",
+      "url": "https://www.hallstatturlaub.at/"
+    },
+    {
+      "name": "Heritage.Hotel Hallstatt (heritagehotel.at domain)",
+      "reason": "Certificate error on heritagehotel.at; the hotel's restaurant was instead confirmed on its other official domain, hotel-hallstatt.com",
+      "url": "https://www.heritagehotel.at/"
+    },
+    {
+      "name": "Gasthof Simony",
+      "reason": "Official site gives only \"Wolfengasse\" with no house number; its Impressum lists the Bräugasthof's Seestraße 120 company address, so no exact address for the guesthouse",
+      "url": "https://www.gasthof-simony.at/"
+    },
+    {
+      "name": "Café Derbl (restaurant)",
+      "reason": "Official derbl.at site does not describe a Café Derbl restaurant venue, hours or menu; only the Marktbeisl Zur Ruth was confirmed",
+      "url": "https://www.derbl.at/"
+    },
+    {
+      "name": "Hallstatt Hideaway",
+      "reason": "No official website found; only booking aggregators",
+      "url": ""
+    },
+    {
+      "name": "Muk's Schmankerl",
+      "reason": "No official website found; only tourism-board listings",
+      "url": ""
+    },
+    {
+      "name": "Schirmbar (Seestraße)",
+      "reason": "No official website found; only tourism-board listings",
+      "url": ""
+    },
+    {
+      "name": "Die Gemischtwarenhandlung am See",
+      "reason": "No official website found; only tourism-board listings",
+      "url": ""
+    },
+    {
+      "name": "Hotel Haus am See (Obertraun)",
+      "reason": "No official website found; only tourism-board and aggregator listings",
+      "url": ""
+    },
+    {
+      "name": "Seehotel am Hallstättersee (Obertraun)",
+      "reason": "No official website found; only tourism-board and aggregator listings",
+      "url": ""
+    },
+    {
+      "name": "Dormio Resort Obertraun",
+      "reason": "dormio.at redirects to dormio.de, which lists no Obertraun resort",
+      "url": "https://www.dormio.de/"
+    },
+    {
+      "name": "Bootsverleih Hemetsberger",
+      "reason": "The linked official site (hallstattschifffahrt.at) does not mention boat rental",
+      "url": "https://www.hallstattschifffahrt.at/"
+    },
+    {
+      "name": "A scenic viewpoint near Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A landscape experience shaped by the weather",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy outdoor walk near Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local village or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional meal near Your main base in Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge, village, or trailhead dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Austria",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A simple lunch between outdoor stops",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A warm drink after a day outside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A meal with a view of the landscape",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short trail or viewpoint near Your main base in Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Low-cost time outdoors near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A picnic or simple local meal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public lookout or scenic drive",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure nature day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private guide for A scenic viewpoint near Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A comfortable stay near Your main base in Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between outdoor highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge or scenic stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first outdoor stop near Your main base in Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly nature outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A wildlife or landscape experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early outdoor start near Your main base in Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet scenic break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal after the day's main outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Austria",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A scenic viewpoint near Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A scenic viewpoint near Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A scenic viewpoint near Hallstatt and A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Austria near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A scenic viewpoint near Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Hallstatt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Dachstein Giant Ice Cave",
+      "reason": "2026-12-06: closed for the winter; the operator's site lists only a summer season (May to autumn), so it is not open now",
+      "url": "https://www.dachstein-salzkammergut.com/en/summer/below-ground/dachstein-giant-ice-cave"
+    },
+    {
+      "name": "Mammut Cave",
+      "reason": "2026-12-06: closed for the winter; the operator's site lists only a summer season (May to autumn), so it is not open now",
+      "url": "https://www.dachstein-salzkammergut.com/en/summer/below-ground/mammut-cave"
+    },
+    {
+      "name": "Koppenbrüller Cave",
+      "reason": "2026-12-06: closed for the winter; the operator's site lists only a summer season (May to autumn), so it is not open now",
+      "url": "https://www.dachstein-salzkammergut.com/en/summer/below-ground/koppenbrueller-cave"
+    },
+    {
+      "name": "Erlebnisrestaurant Schönbergalm",
+      "reason": "2026-12-06: closed for the winter; the operator's site lists only a summer season (May to autumn), so it is not open now",
+      "url": "https://www.dachstein-salzkammergut.com/en/gastronomy-stay-booking/restaurant-schoenbergalm"
+    },
+    {
+      "name": "5fingers",
+      "reason": "2026-12-06: closed for the winter; the operator's site lists only a summer season (May to autumn), so it is not open now",
+      "url": "https://www.dachstein-salzkammergut.com/en/summer/above-ground/5fingers"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Salzwelten Hallstatt",
+        "Hallstatt Skywalk (World Heritage View)",
+        "Dachstein Krippenstein cable car",
+        "Pfarrkirche Hallstatt"
+      ],
+      "bestFirstTimers": [
+        "Hallstättersee Schifffahrt (MS Stefanie ferry)",
+        "Hallstatt Funicular (Salzbergbahn)",
+        "Salzwelten Hallstatt",
+        "Pfarrkirche Hallstatt"
+      ],
+      "bestRestaurants": [
+        "Seewirt Zauner",
+        "Bräugasthof Lobisser",
+        "Seehotel Grüner Baum",
+        "Restaurant Seeauer (Heritage.Hotel Hallstatt)"
+      ],
+      "bestBudget": [
+        "Maislinger (Hallstatt)",
+        "Simple 169",
+        "Salz Stüberl",
+        "Pfarrkirche Hallstatt"
+      ],
+      "bestLuxury": [
+        "Seehotel Grüner Baum",
+        "Restaurant Seeauer (Heritage.Hotel Hallstatt)",
+        "Rooftop Restaurant Weitblick 7000"
+      ],
+      "bestCouples": [
+        "Hallstatt Skywalk (World Heritage View)",
+        "Bräugasthof Lobisser",
+        "Seehotel Grüner Baum",
+        "Rooftop Restaurant Weitblick 7000"
+      ],
+      "bestKids": [
+        "Salzwelten Hallstatt",
+        "Hallstatt Funicular (Salzbergbahn)",
+        "Hallstättersee Schifffahrt (MS Stefanie ferry)",
+        "Maislinger (Hallstatt)"
+      ],
+      "bestSolo": [
+        "Hallstättersee Schifffahrt (MS Stefanie ferry)",
+        "Rooftop Restaurant Weitblick 7000",
+        "Dachstein Krippenstein cable car",
+        "Café Pension Leopoldine"
+      ],
+      "bestUnique": [
+        "Hallstatt Skywalk (World Heritage View)",
+        "Rooftop Restaurant Weitblick 7000",
+        "Dachstein Krippenstein cable car",
+        "Restaurant Rudolfsturm"
+      ],
+      "bestBreakfast": [
+        "Maislinger (Hallstatt)",
+        "Salz Stüberl",
+        "Restaurant Seeauer (Heritage.Hotel Hallstatt)",
+        "Lodge am Krippenstein"
+      ],
+      "bestLunch": [
+        "Rooftop Restaurant Weitblick 7000",
+        "Restaurant Rudolfsturm",
+        "Simple 169",
+        "Bergrestaurant Dachstein Krippenstein"
+      ],
+      "bestDinner": [
+        "Seewirt Zauner",
+        "Bräugasthof Lobisser",
+        "Seehotel Grüner Baum",
+        "Lodge am Krippenstein"
+      ],
+      "bestCocktails": [
+        "Marktbeisl Zur Ruth",
+        "Simple 169"
+      ],
+      "bestBakeries": [
+        "Maislinger (Hallstatt)",
+        "Maislinger (Obertraun)",
+        "Café Pension Leopoldine",
+        "Marktbeisl Zur Ruth"
+      ],
+      "bestCoffee": [
+        "Café Pension Leopoldine",
+        "Seehotel Grüner Baum",
+        "Simple 169"
+      ]
+    },
+    "queries": {
+      "Salzwelten Hallstatt": "Salzwelten Hallstatt Salzbergstraße 21 Hallstatt",
+      "Hallstatt Funicular (Salzbergbahn)": "Salzbergbahn Salzbergstraße Hallstatt",
+      "Hallstatt Skywalk (World Heritage View)": "Skywalk Welterbeblick Salzbergstraße Hallstatt",
+      "Rooftop Restaurant Weitblick 7000": "Weitblick 7000 Salzbergstraße Hallstatt",
+      "Hallstättersee Schifffahrt (MS Stefanie ferry)": "Hallstättersee Schifffahrt Am Hof 126 Hallstatt",
+      "Dachstein Krippenstein cable car": "Dachstein Krippenstein Seilbahn Winkl 34 Obertraun",
+      "Pfarrkirche Hallstatt": "Pfarrkirche Hallstatt Kirchenweg 40 Hallstatt",
+      "Seehotel Grüner Baum": "Seehotel Grüner Baum Marktplatz 104 Hallstatt",
+      "Seewirt Zauner": "Seewirt Zauner Marktplatz 51 Hallstatt",
+      "Bräugasthof Lobisser": "Bräugasthof Lobisser Seestraße 120 Hallstatt",
+      "Restaurant Rudolfsturm": "Restaurant Rudolfsturm Salzbergstraße 1 Hallstatt",
+      "Maislinger (Hallstatt)": "Bäckerei Maislinger Seestraße 156 Hallstatt",
+      "Maislinger (Obertraun)": "Bäckerei Maislinger Obertraun 175 Obertraun",
+      "Simple 169": "Simple 169 Seestraße 169 Hallstatt",
+      "Salz Stüberl": "Salz Stüberl Seestraße 169 Hallstatt",
+      "Lodge am Krippenstein": "Lodge am Krippenstein Winkl 52 Obertraun",
+      "Restaurant Seeauer (Heritage.Hotel Hallstatt)": "Heritage.Hotel Hallstatt Landungsplatz 101 Hallstatt",
+      "Café Pension Leopoldine": "Pension Leopoldine Oberer Marktplatz 53 Hallstatt",
+      "Bergrestaurant Dachstein Krippenstein": "Bergrestaurant Krippenstein Bergstation Obertraun",
+      "Marktbeisl Zur Ruth": "Marktbeisl Zur Ruth Marktplatz 59 Hallstatt"
+    },
+    "summary": "The salt mine, funicular and Skywalk, the lake ferry and the Dachstein Krippenstein cable car across the lake in Obertraun, with bakeries, lakeside fish restaurants and a market-square bar checked against their own websites.",
+    "highlights": [
+      "Salzwelten Hallstatt",
+      "Hallstatt Skywalk (World Heritage View)",
+      "Dachstein Krippenstein cable car",
+      "Hallstättersee Schifffahrt (MS Stefanie ferry)"
+    ],
+    "tip": "Salzwelten Hallstatt and its funicular close on 24 and 31 December 2026 and again from 7 to 29 January 2027, so plan your salt mine visit around those dates.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "24 and 31 December; 7 to 29 January 2027",
+        "copy": "Salzwelten Hallstatt and its funicular close on 24 and 31 December 2026 and from 7 to 29 January 2027. In the village, Simple 169 lists Wednesday and Thursday as closing days and Salz Stüberl lists Sunday and Monday."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book the mine online; cash for the ferry",
+        "copy": "Salzwelten says tours can sell out and online tickets let you pick a tour time; its listed winter dates run from 2 November 2026 to 6 January 2027. The Stefanie ferry takes cash only, and tickets are valid only on the day of purchase."
+      },
+      {
+        "label": "Walk-in and queues",
+        "value": "Walk in at Weitblick 7000",
+        "copy": "Weitblick 7000 says spontaneous visits need no reservation, and you can eat there without a mine tour. Bräugasthof Lobisser takes no table reservations in the summer months."
+      },
+      {
+        "label": "Rules",
+        "value": "Age 4+ in the mine; no dogs",
+        "copy": "Children may enter Salzwelten Hallstatt from age four and dogs are not allowed in the mine, which stays between 7 and 10 °C."
+      }
+    ],
+    "dek": "Book a Salzwelten tour time online, carry cash for the Stefanie ferry, and check the Dachstein Krippenstein season dates before you cross to Obertraun.",
+    "intro": [
+      "If you arrive by train, the Stefanie ferry of Hallstättersee Schifffahrt crosses from the station to Hallstatt Markt all year. The operator, based at Am Hof 126, takes cash only, sells tickets valid only on the day of purchase, and warns that departures can shift when trains run late. In the village, Salzwelten Hallstatt on Salzbergstraße runs the funicular up to the Hallstatt High Valley. At the top, the 12-metre Skywalk looks out about 360 metres above the rooftops, and Rooftop Restaurant Weitblick 7000 sits inside the mountain station. You can eat there without a mine tour.",
+      "The salt mine tour lasts about 90 minutes, and Salzwelten says to allow at least three hours in total. Children may enter the mine from age four, dogs are not allowed inside, and the tunnels stay between 7 and 10 °C. Its listed winter dates run from 2 November 2026 to 6 January 2027, with the last tour starting at 2:50 p.m. The mine and funicular close on 24 and 31 December and from 7 to 29 January 2027. Salzwelten has no visitor parking of its own, and tours can sell out, so book a time online.",
+      "Across the lake in Obertraun, the Dachstein Krippenstein cable car is listed as open daily from 19 December 2026 to 29 March 2027. At its section 2 mountain station, 2,100 metres up, Bergrestaurant Dachstein Krippenstein's latest posted notice, for winter 2025/26, gave hours of 9:30 a.m. to 4:30 p.m., with warm meals from 11:00 a.m. to 4:00 p.m., and the restaurant can be reached by lift with a wheelchair or pram. Lodge am Krippenstein at Winkl 52 calls itself a rustic hut restaurant with warm food all day, serving Käsespätzle, Schweinebraten and strudel, and its undated page lists Monday to Sunday, 8:00 to 21:00.",
+      "Back in Hallstatt, Seewirt Zauner on the Marktplatz calls itself a fish restaurant, using fish from Salzkammergut lakes and local streams. Seehotel Grüner Baum serves lake fish on its Seeterrasse, and Bräugasthof Lobisser on Seestraße takes no table reservations in the summer months. For simpler meals, Simple 169's page lists hours from 10:15 to 17:30 with Wednesday and Thursday closed, and Salz Stüberl lists Sunday and Monday as closing days. Maislinger's bakery is at Seestraße 156, and Marktbeisl Zur Ruth pours Hallstatt beer from about noon."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Ride the funicular to the Skywalk and book a Salzwelten tour, remembering that both close on 24 and 31 December 2026 and from 7 to 29 January 2027."
+      ],
+      [
+        "A slower morning",
+        "Start at Maislinger on Seestraße, whose locations page lists Monday to Saturday from 06:00 and Sunday from 07:00, then walk up to Pfarrkirche Hallstatt on Kirchenweg."
+      ],
+      [
+        "Before booking",
+        "Carry cash for the Stefanie ferry, and note that Simple 169 is closed on Wednesdays and Thursdays and Salz Stüberl on Sundays and Mondays."
+      ]
+    ]
+  },
+  "limitations": "This is a website review, not a visit or telephone confirmation. Advertised opening, booking and season details do not guarantee availability. The Welterbemuseum Hallstatt site was readable and lists hours and a special exhibition running from 18 April 2026 to December 2027, but it publishes no street address, so the museum was left out. The heritagehotel.at and hallstatturlaub.at (Gasthaus Mühle) sites returned certificate errors and were not bypassed; the Heritage.Hotel's restaurant was confirmed on its other official domain, hotel-hallstatt.com. Several places publish no opening hours: Seehotel Grüner Baum, Seewirt Zauner, Bräugasthof Lobisser, Restaurant Seeauer, Café Pension Leopoldine, 5fingers and the Skywalk. Hours for Restaurant Rudolfsturm, Lodge am Krippenstein, Simple 169, Salz Stüberl, Maislinger and Marktbeisl Zur Ruth come from undated pages. The Bergrestaurant Dachstein Krippenstein hours are from its winter 2025/26 notice. The Weitblick 7000 schedule has a row reading \"1.11.2027 – 6.1.2027\", probably a typo for 2028. The Dachstein operation-times page labels its summer list \"2026\" but gives 2027 dates. The Dachstein caves and Schönbergalm are closed in winter. The Bräugasthof's latest dated news is from 2021.",
+  "injectionLikeText": []
+}

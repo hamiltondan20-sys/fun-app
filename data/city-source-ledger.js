@@ -5,6 +5,611 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Hallstatt, Austria": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-06",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "This is a website review, not a visit or telephone confirmation. Advertised opening, booking and season details do not guarantee availability. The Welterbemuseum Hallstatt site was readable and lists hours and a special exhibition running from 18 April 2026 to December 2027, but it publishes no street address, so the museum was left out. The heritagehotel.at and hallstatturlaub.at (Gasthaus Mühle) sites returned certificate errors and were not bypassed; the Heritage.Hotel's restaurant was confirmed on its other official domain, hotel-hallstatt.com. Several places publish no opening hours: Seehotel Grüner Baum, Seewirt Zauner, Bräugasthof Lobisser, Restaurant Seeauer, Café Pension Leopoldine, 5fingers and the Skywalk. Hours for Restaurant Rudolfsturm, Lodge am Krippenstein, Simple 169, Salz Stüberl, Maislinger and Marktbeisl Zur Ruth come from undated pages. The Bergrestaurant Dachstein Krippenstein hours are from its winter 2025/26 notice. The Weitblick 7000 schedule has a row reading \"1.11.2027 – 6.1.2027\", probably a typo for 2028. The Dachstein operation-times page labels its summer list \"2026\" but gives 2027 dates. The Dachstein caves and Schönbergalm are closed in winter. The Bräugasthof's latest dated news is from 2021.",
+    "sourceUrls": [
+      "docs/content-research/hallstatt-2026-12-06.md",
+      "docs/content-research/hallstatt-2026-12-06.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Welterbemuseum Hallstatt",
+        "url": "https://www.museum-hallstatt.at/?page_id=67",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site shows hours and a special exhibition (18 April 2026 to December 2027) but publishes no street address on any page read; address requirement not met"
+      },
+      {
+        "name": "Beinhaus (Michaelskapelle)",
+        "url": "https://www.dioezese-linz.at/hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "Parish site publishes no ossuary hours, admission or separate location; not confirmed separately from Pfarrkirche Hallstatt"
+      },
+      {
+        "name": "Evangelische Christuskirche Hallstatt",
+        "url": "https://www.evangelisch-hallstatt-obertraun.at/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official parish site home page gives no address or visiting hours; Gottesdienste page returned 404"
+      },
+      {
+        "name": "Gasthaus Mühle",
+        "url": "https://www.hallstatturlaub.at/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site has a certificate error (hostname not in certificate); not bypassed"
+      },
+      {
+        "name": "Heritage.Hotel Hallstatt (heritagehotel.at domain)",
+        "url": "https://www.heritagehotel.at/",
+        "checkedOn": "2026-12-06",
+        "reason": "Certificate error on heritagehotel.at; the hotel's restaurant was instead confirmed on its other official domain, hotel-hallstatt.com"
+      },
+      {
+        "name": "Gasthof Simony",
+        "url": "https://www.gasthof-simony.at/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site gives only \"Wolfengasse\" with no house number; its Impressum lists the Bräugasthof's Seestraße 120 company address, so no exact address for the guesthouse"
+      },
+      {
+        "name": "Café Derbl (restaurant)",
+        "url": "https://www.derbl.at/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official derbl.at site does not describe a Café Derbl restaurant venue, hours or menu; only the Marktbeisl Zur Ruth was confirmed"
+      },
+      {
+        "name": "Hallstatt Hideaway",
+        "checkedOn": "2026-12-06",
+        "reason": "No official website found; only booking aggregators"
+      },
+      {
+        "name": "Muk's Schmankerl",
+        "checkedOn": "2026-12-06",
+        "reason": "No official website found; only tourism-board listings"
+      },
+      {
+        "name": "Schirmbar (Seestraße)",
+        "checkedOn": "2026-12-06",
+        "reason": "No official website found; only tourism-board listings"
+      },
+      {
+        "name": "Die Gemischtwarenhandlung am See",
+        "checkedOn": "2026-12-06",
+        "reason": "No official website found; only tourism-board listings"
+      },
+      {
+        "name": "Hotel Haus am See (Obertraun)",
+        "checkedOn": "2026-12-06",
+        "reason": "No official website found; only tourism-board and aggregator listings"
+      },
+      {
+        "name": "Seehotel am Hallstättersee (Obertraun)",
+        "checkedOn": "2026-12-06",
+        "reason": "No official website found; only tourism-board and aggregator listings"
+      },
+      {
+        "name": "Dormio Resort Obertraun",
+        "url": "https://www.dormio.de/",
+        "checkedOn": "2026-12-06",
+        "reason": "dormio.at redirects to dormio.de, which lists no Obertraun resort"
+      },
+      {
+        "name": "Bootsverleih Hemetsberger",
+        "url": "https://www.hallstattschifffahrt.at/",
+        "checkedOn": "2026-12-06",
+        "reason": "The linked official site (hallstattschifffahrt.at) does not mention boat rental"
+      },
+      {
+        "name": "A scenic viewpoint near Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A guided nature or wildlife outing",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A landscape experience shaped by the weather",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy outdoor walk near Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local village or cultural stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day outdoors",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional meal near Your main base in Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge, village, or trailhead dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Austria",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A simple lunch between outdoor stops",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A warm drink after a day outside",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A meal with a view of the landscape",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short trail or viewpoint near Your main base in Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Low-cost time outdoors near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A picnic or simple local meal",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public lookout or scenic drive",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure nature day",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private guide for A scenic viewpoint near Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A comfortable stay near Your main base in Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special landscape outing",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between outdoor highlights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge or scenic stay near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A guided nature or wildlife outing",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first outdoor stop near Your main base in Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly nature outing",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A wildlife or landscape experience",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early outdoor start near Your main base in Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet scenic break in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal after the day's main outing",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon outdoors",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Austria",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A scenic viewpoint near Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A scenic viewpoint near Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A scenic viewpoint near Hallstatt and A guided nature or wildlife outing",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Austria near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A scenic viewpoint near Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Hallstatt",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Dachstein Giant Ice Cave",
+        "url": "https://www.dachstein-salzkammergut.com/en/summer/below-ground/dachstein-giant-ice-cave",
+        "checkedOn": "2026-12-06",
+        "reason": "2026-12-06: closed for the winter; the operator's site lists only a summer season (May to autumn), so it is not open now"
+      },
+      {
+        "name": "Mammut Cave",
+        "url": "https://www.dachstein-salzkammergut.com/en/summer/below-ground/mammut-cave",
+        "checkedOn": "2026-12-06",
+        "reason": "2026-12-06: closed for the winter; the operator's site lists only a summer season (May to autumn), so it is not open now"
+      },
+      {
+        "name": "Koppenbrüller Cave",
+        "url": "https://www.dachstein-salzkammergut.com/en/summer/below-ground/koppenbrueller-cave",
+        "checkedOn": "2026-12-06",
+        "reason": "2026-12-06: closed for the winter; the operator's site lists only a summer season (May to autumn), so it is not open now"
+      },
+      {
+        "name": "Erlebnisrestaurant Schönbergalm",
+        "url": "https://www.dachstein-salzkammergut.com/en/gastronomy-stay-booking/restaurant-schoenbergalm",
+        "checkedOn": "2026-12-06",
+        "reason": "2026-12-06: closed for the winter; the operator's site lists only a summer season (May to autumn), so it is not open now"
+      },
+      {
+        "name": "5fingers",
+        "url": "https://www.dachstein-salzkammergut.com/en/summer/above-ground/5fingers",
+        "checkedOn": "2026-12-06",
+        "reason": "2026-12-06: closed for the winter; the operator's site lists only a summer season (May to autumn), so it is not open now"
+      }
+    ],
+    "placeSources": {
+      "Salzwelten Hallstatt": {
+        "url": "https://www.salzwelten.at/en/hallstatt/prices-opening-hours",
+        "sourceType": "operator's own site (Salzwelten GmbH)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current price and hours page lists \"2.11.2026 - 6.1.2027 | 9:30 a.m. - 2:50 p.m.*\" and \"20.3.2027 - 31.10.2027 | 9:30 a.m. - 4:30 p.m.*\"; mine and funicular closed 7 to 29 January 2027 and on 24 and 31 December. FAQ: \"entry to the mine is only permitted for children aged four and older\"; dogs not allowed in the mines; tour about 90 minutes."
+      },
+      "Hallstatt Funicular (Salzbergbahn)": {
+        "url": "https://www.salzwelten.at/en/hallstatt/prices-opening-hours",
+        "sourceType": "operator's own site (Salzwelten GmbH)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current hours page gives funicular times with \"*Last ride down\", 2027 summer hours until 6:00 p.m., and closure from 7 to 29 January 2027; one-way tickets \"ONLY POSSIBLE IN THE SUMMER MONTHS\"; \"Children under 4 years free.\""
+      },
+      "Hallstatt Skywalk (World Heritage View)": {
+        "url": "https://www.salzwelten.at/en/hallstatt/discover-experience",
+        "sourceType": "operator's own site (Salzwelten GmbH)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Operator describes the Skywalk reached after a funicular ride of a few minutes; children under 4 may ride the funicular and visit the Skywalk. Funicular dates published for 2026/27 on the prices page."
+      },
+      "Rooftop Restaurant Weitblick 7000": {
+        "url": "https://www.salzwelten.at/en/weitblick",
+        "sourceType": "operator's own site (Salzwelten GmbH)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Lists \"2.11.2026 – 6.1.2027: 9:00 a.m.–3:00 p.m.\", closed 7 to 29 January 2027, reopening 30 January 2027; \"No, reservations are not required for spontaneous visits.\" Reachable without a mine tour by funicular or a walk of about 45 minutes."
+      },
+      "Hallstättersee Schifffahrt (MS Stefanie ferry)": {
+        "url": "https://www.hallstattschifffahrt.at/",
+        "sourceType": "operator's own site (Hallstättersee Schifffahrt Hemetsberger GmbH)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Timetable PDF \"Fahrplan Markt zur Bahnstation 2026\" valid 14.12.25 to 13.12.26; the Stefanie runs all year, 365 days. \"Keine Kartenzahlung möglich – nur Bargeldzahlung!\"; tickets valid only on the day of purchase; departures can change when trains are late."
+      },
+      "Dachstein Krippenstein cable car": {
+        "url": "https://www.dachstein-salzkammergut.com/en/winter/operation-times-winter",
+        "sourceType": "operator's own site (Dachstein Tourismus AG, Bergbahnen Dachstein Krippenstein)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"daily open from 19 December 2026 right through until Easter Monday, 29 March 2027\"; home page confirms the winter season starts 19.12.2026 and carries a blog post dated 21.09.2026."
+      },
+      "Pfarrkirche Hallstatt": {
+        "url": "https://www.dioezese-linz.at/hallstatt",
+        "sourceType": "official public body (Pfarre Hallstatt, Diocese of Linz)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Parish page lists December 2026 services, including 12 December at 10:30 in the Pfarrkirche Hallstatt, a \"Weihnachten 26\" parish newsletter and 2026 articles (Fronleichnam 2026, Almmesse Sattel 2026)."
+      },
+      "Seehotel Grüner Baum": {
+        "url": "https://www.gruenerbaum.cc/de/restaurant/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Restaurant page describes the Seeterrasse with \"fangfrische Fische aus dem See\", Restaurant zum Salzbaron and the Kaiserstüberl for meals or coffee and cake; site carries room booking and cancellation terms. No dated content or hours seen."
+      },
+      "Seewirt Zauner": {
+        "url": "https://www.seewirt-zauner.at/de/restaurant/restaurant-seewirt-salzkammergut.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Describes itself as a \"Fischspezialitätenrestaurant im Inneren Salzkammergut\" serving fish from Salzkammergut lakes and local streams; online booking and inquiry forms live. No dated content or hours seen."
+      },
+      "Bräugasthof Lobisser": {
+        "url": "https://www.brauhaus-lobisser.com/restaurant-braeugasthof/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Restaurant page: \"In den Sommermonaten ist es uns leider nicht möglich, Tischreservierungen vorzunehmen!\"; garden under a 150-year-old chestnut tree; booking page live. Latest dated news is from 2021."
+      },
+      "Restaurant Rudolfsturm": {
+        "url": "https://www.vitalhotelgosau.at/rudolfsturm-hallstatt/",
+        "sourceType": "operator's own site (rudolfsturmhallstatt.at redirects to the operator, Vitalhotel Gosau)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Operator page publishes \"Öffnungszeiten: 10:00 - 16:00 Uhr\" and \"Küchenzeiten: 11:00 - 15:00 Uhr\"; page is undated and gives no season dates."
+      },
+      "Maislinger (Hallstatt)": {
+        "url": "https://www.keltenbrot.at/standorte/",
+        "sourceType": "operator's own site (Bäckerei Maislinger, keltenbrot.at)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Locations page lists the Hallstatt branch with hours; home page carries 2026 content including a calendar-week-49 lunch menu and a \"Weihnachten_Öffnungszeiten_2026\" notice."
+      },
+      "Maislinger (Obertraun)": {
+        "url": "https://www.keltenbrot.at/standorte/",
+        "sourceType": "operator's own site (Bäckerei Maislinger, keltenbrot.at)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Locations page lists the Obertraun branch with hours; home page carries 2026 content."
+      },
+      "Simple 169": {
+        "url": "https://simple169.eatbu.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Publishes a menu (tarte flambée, curries, pulled pork burger, homemade pastries; long drinks, wine and coffee) and weekly hours; closed Wednesdays and Thursdays. No dated content."
+      },
+      "Salz Stüberl": {
+        "url": "https://www.salzstueberl.at/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Publishes weekly hours with Monday and Sunday as \"Ruhetag\" and describes salads, soups, \"Kasnocken oder Gulasch\", Schnitzel and a children's menu. No dated content."
+      },
+      "Lodge am Krippenstein": {
+        "url": "https://www.lodge.at/",
+        "sourceType": "operator's own site (Rosifka KG)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"URIGES HÜTTEN-RESTAURANT MIT GANZTÄGIG WARMER KÜCHE\" with Käsespätzle, Schweinebraten and strudel; room and table reservation forms live. Downloads are dated 2025."
+      },
+      "Restaurant Seeauer (Heritage.Hotel Hallstatt)": {
+        "url": "https://www.hotel-hallstatt.com/",
+        "sourceType": "operator's own site (Heritage.Hotel Hallstatt)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hotel site describes Restaurant Seeauer serving Austrian classics and Salzkammergut specialties, with breakfast served there; winter packages bookable \"ab € 279,00\". Footer \"2026 © All Rights Reserved.\""
+      },
+      "Café Pension Leopoldine": {
+        "url": "https://www.pension-leopoldine.at/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Site describes the café with a restaurant terrace, \"hausgemachte Kuchen\" and regional specialties; breakfast \"auf Anfrage verfügbar\"; easybooking room booking live (footer 2026)."
+      },
+      "Bergrestaurant Dachstein Krippenstein": {
+        "url": "https://www.dachstein-salzkammergut.com/en/gastronomy-stay-booking/mountain-restaurant-dachstein-krippenstein",
+        "sourceType": "operator's own site (Dachstein Tourismus AG)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Page lists \"winter opening hours: 20 December 2025 to 6 April 2026\", 9:30 a.m. to 4:30 p.m., warm meals 11:00 a.m. to 4:00 p.m.; reachable by lift for wheelchair users and prams. 2026/27 hours not yet posted on this page."
+      },
+      "Marktbeisl Zur Ruth": {
+        "url": "https://www.derbl.at/marktbeisl-zur-ruth-hallstatt/",
+        "sourceType": "operator's own site (Derbl KG)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"Café, Bar, Snacks\"; \"Öffnungszeiten: Jeweils ab ca. 12 Uhr mittags\"; serves the house beer \"Hallstatt. Das Bier.\" \"frisch gezapft aus dem Fass\" and Mehlspeisen from the Konditorei Derbl. No dated content."
+      }
+    }
+  },
   "Bled, Slovenia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-06",

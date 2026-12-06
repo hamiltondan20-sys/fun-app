@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 171.
+- Source-verified (complete dated evidence format): 172.
 - Classifier-passed (published, not fully documented in that format): 72.
-- Held back: 266.
-- Published destinations: 243; country hubs: 20; sitemap URLs: 272.
+- Held back: 265.
+- Published destinations: 244; country hubs: 20; sitemap URLs: 273.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -214,7 +214,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Haiphong, Vietnam | haiphong | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Hakone, Japan | hakone | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Halifax, Canada | halifax | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Hallstatt, Austria | hallstatt | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Hallstatt, Austria | hallstatt | source-verified | source-checked | 20 | 38 | 15 | 15 | None |
 | Hamburg, Germany | hamburg | source-verified | source-checked | 31 | 49 | 15 | 15 | None |
 | Hamilton, Bermuda | hamilton | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Hangzhou, China | hangzhou | source-verified | source-checked | 17 | 25 | 14 | 13 | None |

@@ -17990,4 +17990,105 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Hallstatt, Austria: source review of 2026-12-06 (docs/content-research/hallstatt-2026-12-06.md).
+  {
+    const cityKey = "Hallstatt, Austria";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Salzwelten Hallstatt","Hallstatt Skywalk (World Heritage View)","Dachstein Krippenstein cable car","Pfarrkirche Hallstatt"],
+      bestFirstTimers: ["Hallstättersee Schifffahrt (MS Stefanie ferry)","Hallstatt Funicular (Salzbergbahn)","Salzwelten Hallstatt","Pfarrkirche Hallstatt"],
+      bestRestaurants: ["Seewirt Zauner","Bräugasthof Lobisser","Seehotel Grüner Baum","Restaurant Seeauer (Heritage.Hotel Hallstatt)"],
+      bestBudget: ["Maislinger (Hallstatt)","Simple 169","Salz Stüberl","Pfarrkirche Hallstatt"],
+      bestLuxury: ["Seehotel Grüner Baum","Restaurant Seeauer (Heritage.Hotel Hallstatt)","Rooftop Restaurant Weitblick 7000"],
+      bestCouples: ["Hallstatt Skywalk (World Heritage View)","Bräugasthof Lobisser","Seehotel Grüner Baum","Rooftop Restaurant Weitblick 7000"],
+      bestKids: ["Salzwelten Hallstatt","Hallstatt Funicular (Salzbergbahn)","Hallstättersee Schifffahrt (MS Stefanie ferry)","Maislinger (Hallstatt)"],
+      bestSolo: ["Hallstättersee Schifffahrt (MS Stefanie ferry)","Rooftop Restaurant Weitblick 7000","Dachstein Krippenstein cable car","Café Pension Leopoldine"],
+      bestUnique: ["Hallstatt Skywalk (World Heritage View)","Rooftop Restaurant Weitblick 7000","Dachstein Krippenstein cable car","Restaurant Rudolfsturm"],
+      bestBreakfast: ["Maislinger (Hallstatt)","Salz Stüberl","Restaurant Seeauer (Heritage.Hotel Hallstatt)","Lodge am Krippenstein"],
+      bestLunch: ["Rooftop Restaurant Weitblick 7000","Restaurant Rudolfsturm","Simple 169","Bergrestaurant Dachstein Krippenstein"],
+      bestDinner: ["Seewirt Zauner","Bräugasthof Lobisser","Seehotel Grüner Baum","Lodge am Krippenstein"],
+      bestCocktails: ["Marktbeisl Zur Ruth","Simple 169"],
+      bestBakeries: ["Maislinger (Hallstatt)","Maislinger (Obertraun)","Café Pension Leopoldine","Marktbeisl Zur Ruth"],
+      bestCoffee: ["Café Pension Leopoldine","Seehotel Grüner Baum","Simple 169"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Salzwelten Hallstatt": "Salzwelten Hallstatt Salzbergstraße 21 Hallstatt",
+      "Hallstatt Skywalk (World Heritage View)": "Skywalk Welterbeblick Salzbergstraße Hallstatt",
+      "Dachstein Krippenstein cable car": "Dachstein Krippenstein Seilbahn Winkl 34 Obertraun",
+      "Pfarrkirche Hallstatt": "Pfarrkirche Hallstatt Kirchenweg 40 Hallstatt",
+      "Hallstättersee Schifffahrt (MS Stefanie ferry)": "Hallstättersee Schifffahrt Am Hof 126 Hallstatt",
+      "Hallstatt Funicular (Salzbergbahn)": "Salzbergbahn Salzbergstraße Hallstatt",
+      "Seewirt Zauner": "Seewirt Zauner Marktplatz 51 Hallstatt",
+      "Bräugasthof Lobisser": "Bräugasthof Lobisser Seestraße 120 Hallstatt",
+      "Seehotel Grüner Baum": "Seehotel Grüner Baum Marktplatz 104 Hallstatt",
+      "Restaurant Seeauer (Heritage.Hotel Hallstatt)": "Heritage.Hotel Hallstatt Landungsplatz 101 Hallstatt",
+      "Maislinger (Hallstatt)": "Bäckerei Maislinger Seestraße 156 Hallstatt",
+      "Simple 169": "Simple 169 Seestraße 169 Hallstatt",
+      "Salz Stüberl": "Salz Stüberl Seestraße 169 Hallstatt",
+      "Rooftop Restaurant Weitblick 7000": "Weitblick 7000 Salzbergstraße Hallstatt",
+      "Café Pension Leopoldine": "Pension Leopoldine Oberer Marktplatz 53 Hallstatt",
+      "Restaurant Rudolfsturm": "Restaurant Rudolfsturm Salzbergstraße 1 Hallstatt",
+      "Lodge am Krippenstein": "Lodge am Krippenstein Winkl 52 Obertraun",
+      "Bergrestaurant Dachstein Krippenstein": "Bergrestaurant Krippenstein Bergstation Obertraun",
+      "Marktbeisl Zur Ruth": "Marktbeisl Zur Ruth Marktplatz 59 Hallstatt",
+      "Maislinger (Obertraun)": "Bäckerei Maislinger Obertraun 175 Obertraun"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Hallstatt" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "The salt mine, funicular and Skywalk, the lake ferry and the Dachstein Krippenstein cable car across the lake in Obertraun, with bakeries, lakeside fish restaurants and a market-square bar checked against their own websites.";
+    cityGuide.highlights = ["Salzwelten Hallstatt","Hallstatt Skywalk (World Heritage View)","Dachstein Krippenstein cable car","Hallstättersee Schifffahrt (MS Stefanie ferry)"];
+    cityGuide.tip = "Salzwelten Hallstatt and its funicular close on 24 and 31 December 2026 and again from 7 to 29 January 2027, so plan your salt mine visit around those dates.";
+    data.destinationFacts[cityKey] = "Salzwelten Hallstatt and its funicular close on 24 and 31 December 2026 and again from 7 to 29 January 2027, so plan your salt mine visit around those dates.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "The salt mine, funicular and Skywalk, the lake ferry and the Dachstein Krippenstein cable car across the lake in Obertraun, with bakeries, lakeside fish restaurants and a market-square bar checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "24 and 31 December; 7 to 29 January 2027",
+        "copy": "Salzwelten Hallstatt and its funicular close on 24 and 31 December 2026 and from 7 to 29 January 2027. In the village, Simple 169 lists Wednesday and Thursday as closing days and Salz Stüberl lists Sunday and Monday."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book the mine online; cash for the ferry",
+        "copy": "Salzwelten says tours can sell out and online tickets let you pick a tour time; its listed winter dates run from 2 November 2026 to 6 January 2027. The Stefanie ferry takes cash only, and tickets are valid only on the day of purchase."
+      },
+      {
+        "label": "Walk-in and queues",
+        "value": "Walk in at Weitblick 7000",
+        "copy": "Weitblick 7000 says spontaneous visits need no reservation, and you can eat there without a mine tour. Bräugasthof Lobisser takes no table reservations in the summer months."
+      },
+      {
+        "label": "Rules",
+        "value": "Age 4+ in the mine; no dogs",
+        "copy": "Children may enter Salzwelten Hallstatt from age four and dogs are not allowed in the mine, which stays between 7 and 10 °C."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book a Salzwelten tour time online, carry cash for the Stefanie ferry, and check the Dachstein Krippenstein season dates before you cross to Obertraun.",
+      intro: [
+        "If you arrive by train, the Stefanie ferry of Hallstättersee Schifffahrt crosses from the station to Hallstatt Markt all year. The operator, based at Am Hof 126, takes cash only, sells tickets valid only on the day of purchase, and warns that departures can shift when trains run late. In the village, Salzwelten Hallstatt on Salzbergstraße runs the funicular up to the Hallstatt High Valley. At the top, the 12-metre Skywalk looks out about 360 metres above the rooftops, and Rooftop Restaurant Weitblick 7000 sits inside the mountain station. You can eat there without a mine tour.",
+        "The salt mine tour lasts about 90 minutes, and Salzwelten says to allow at least three hours in total. Children may enter the mine from age four, dogs are not allowed inside, and the tunnels stay between 7 and 10 °C. Its listed winter dates run from 2 November 2026 to 6 January 2027, with the last tour starting at 2:50 p.m. The mine and funicular close on 24 and 31 December and from 7 to 29 January 2027. Salzwelten has no visitor parking of its own, and tours can sell out, so book a time online.",
+        "Across the lake in Obertraun, the Dachstein Krippenstein cable car is listed as open daily from 19 December 2026 to 29 March 2027. At its section 2 mountain station, 2,100 metres up, Bergrestaurant Dachstein Krippenstein's latest posted notice, for winter 2025/26, gave hours of 9:30 a.m. to 4:30 p.m., with warm meals from 11:00 a.m. to 4:00 p.m., and the restaurant can be reached by lift with a wheelchair or pram. Lodge am Krippenstein at Winkl 52 calls itself a rustic hut restaurant with warm food all day, serving Käsespätzle, Schweinebraten and strudel, and its undated page lists Monday to Sunday, 8:00 to 21:00.",
+        "Back in Hallstatt, Seewirt Zauner on the Marktplatz calls itself a fish restaurant, using fish from Salzkammergut lakes and local streams. Seehotel Grüner Baum serves lake fish on its Seeterrasse, and Bräugasthof Lobisser on Seestraße takes no table reservations in the summer months. For simpler meals, Simple 169's page lists hours from 10:15 to 17:30 with Wednesday and Thursday closed, and Salz Stüberl lists Sunday and Monday as closing days. Maislinger's bakery is at Seestraße 156, and Marktbeisl Zur Ruth pours Hallstatt beer from about noon."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Ride the funicular to the Skywalk and book a Salzwelten tour, remembering that both close on 24 and 31 December 2026 and from 7 to 29 January 2027."
+        ],
+        [
+          "A slower morning",
+          "Start at Maislinger on Seestraße, whose locations page lists Monday to Saturday from 06:00 and Sunday from 07:00, then walk up to Pfarrkirche Hallstatt on Kirchenweg."
+        ],
+        [
+          "Before booking",
+          "Carry cash for the Stefanie ferry, and note that Simple 169 is closed on Wednesdays and Thursdays and Salz Stüberl on Sundays and Mondays."
+        ]
+      ],
+      trust: "All 20 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
