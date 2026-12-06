@@ -5,6 +5,669 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Bled, Slovenia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-06",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Vila Bled and Pizzeria Rustika could not be read because of certificate errors, and the guessed domains for Hotel Lovec, Penzion Mayer and Hotel Ribno did not resolve; the old domains for Okarina, Ostarija Peglez'n and Slaščičarna Šmon now show unrelated content. The Sava Hotels venue pages (Café Park, Sladoglednica, Aperitiv Bar Park, Aperitiv Bar Rikli, Bistro Živa, Waterpark Wellness Živa) publish hours but no dated 2026 text. Bled Castle's price list is stated as valid from 1 January 2025. Arbor Bled's page gives conflicting weekend hours, Slaščičarna Zima's page also carries older undated closure notices, the Bled Ice Hall public skating schedule and Bled Rose Hotel restaurant hours were not published on the pages read, and the castle Wine Cellar and Printing Works have no hours of their own beyond the castle's. Seasonal sites such as Vintgar Gorge, Straža Bled, Royal Bled and Garden Village Bled were closed for winter when checked.",
+    "sourceUrls": [
+      "docs/content-research/bled-2026-12-06.md",
+      "docs/content-research/bled-2026-12-06.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Vintgar Gorge",
+        "url": "https://www.vintgar.si/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site says \"Vintgar Gorge is now closed for the season\"; no 2026 reopening date. It is also outside Bled (operated from Zgornje Gorje)."
+      },
+      {
+        "name": "Straža Bled",
+        "url": "https://www.straza-bled.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site says \"Straža je zaprta.\" (Straža is closed); no season dates given."
+      },
+      {
+        "name": "Restaurant Julijana (Grand Hotel Toplice)",
+        "url": "https://www.sava-hotels-resorts.com/en/sava-hotels-bled/services-and-experiences/gastronomy/restaurant-julijana/",
+        "checkedOn": "2026-12-06",
+        "reason": "Closed for the complete renovation of Grand Hotel Toplice; operator says it will reopen in autumn 2027."
+      },
+      {
+        "name": "Restaurant and Wine Bar Murka",
+        "url": "https://www.charming-bled.com/sl/gostilna-murka/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page: \"restavracija in vinski bar Murka začasno zaprta\" (temporarily closed), no reopening date."
+      },
+      {
+        "name": "Garden Restaurant (Garden Village Bled)",
+        "url": "https://www.gardenvillagebled.com/en/information/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site: \"Open: 1. April – 31. October\"; from November to March the restaurant is available for private events only."
+      },
+      {
+        "name": "Royal Bled (golf, Restaurant 9)",
+        "url": "https://www.royalbled.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site: \"we are closed from the winter period and plan to open the season 2027 end of March.\""
+      },
+      {
+        "name": "Vila Bled (restaurant and Kavarna Belvedere)",
+        "url": "https://www.vilabled.si/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "Certificate error (hostname not in certificate); not bypassed."
+      },
+      {
+        "name": "Pizzeria Rustika",
+        "url": "https://www.pizzeria-rustika.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Certificate error (hostname not in certificate); not bypassed."
+      },
+      {
+        "name": "Okarina",
+        "url": "https://www.okarina.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "okarina.com redirects to an unrelated apartment rental site (Apartments Poldi); no official restaurant page found."
+      },
+      {
+        "name": "Ostarija Peglez'n",
+        "url": "https://www.peglezen.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "peglezen.si is an unrelated laundry service; no official restaurant page found."
+      },
+      {
+        "name": "Slaščičarna Šmon",
+        "url": "https://www.smon.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "smon.si now carries unrelated lifestyle/ad content; no official bakery page found."
+      },
+      {
+        "name": "Penzion Mlino",
+        "url": "https://www.mlino.si/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official domain shows no address, hours or restaurant information."
+      },
+      {
+        "name": "Pr' Mrako (Mrak Homestead and Gallery Slavko Oblak)",
+        "url": "https://mrakova-domacija.si/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page gives hours (Wednesday–Sunday 9:00–17:00) but no street address or exact location, only the village of Rečica."
+      },
+      {
+        "name": "St Martin's Parish Church",
+        "url": "https://www.zupnija-bled.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "Parish site gives Mass times but only the parish office address (Slovenski trg 1), not the church's own address."
+      },
+      {
+        "name": "Hotel Stari Farovž (Old Parish House)",
+        "url": "https://www.blejskiotok.si/en/hotel-the-old-rectory/",
+        "checkedOn": "2026-12-06",
+        "reason": "Page gives only \"Near the Bled lake and St. Martin Church\" and the company address; no exact location."
+      },
+      {
+        "name": "Castle Coffeeshop (Bled Castle)",
+        "url": "https://www.jezersek.si/en/locations/bled-castle/castle-coffeeshop",
+        "checkedOn": "2026-12-06",
+        "reason": "Winter status conflicts: the castle site says the Castle Café opens \"from March to October\", while the operator's page lists November to December hours."
+      },
+      {
+        "name": "Grajsko kopališče (Castle Bathing Area)",
+        "url": "https://www.kopalisce-bled.si/en",
+        "checkedOn": "2026-12-06",
+        "reason": "Summer lido; official page gives the address (Veslaška promenada 11) but no 2026 season dates or current open status."
+      },
+      {
+        "name": "Bled Congress Centre",
+        "url": "https://www.kongresni-center-bled.si/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page shows \"No events.\" and no street address."
+      },
+      {
+        "name": "Garni hotel Berc",
+        "url": "https://www.hotel-berc.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site (Pod Stražo 13) lists no restaurant or café; not needed for any category."
+      },
+      {
+        "name": "Hotel Lovec",
+        "url": "https://www.hotel-lovec.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Guessed official domain does not resolve; no official site found."
+      },
+      {
+        "name": "Penzion Mayer",
+        "url": "https://www.penzion-mayer.si/",
+        "checkedOn": "2026-12-06",
+        "reason": "Guessed official domain does not resolve; no official site found."
+      },
+      {
+        "name": "Hotel Ribno",
+        "url": "https://www.hotelribno.si/en/",
+        "checkedOn": "2026-12-06",
+        "reason": "Guessed official domain does not resolve; no official site found."
+      },
+      {
+        "name": "Apropo Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "No official website found; only tourism-board and review listings."
+      },
+      {
+        "name": "A neighborhood walk in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Bled waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Slovenia",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in Bled and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Bled cafe or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Slovenia",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in Bled and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Slovenia near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Bled",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Bled Castle": {
+        "url": "https://www.blejski-grad.si/en/plan-your-visit/opening-hours/",
+        "sourceType": "official public operator (Bled Culture Institute / Zavod za kulturo Bled)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Opening-hours page: \"Bled Castle is open every day of the year, including Sundays and holidays.\" Home page lists dated events, e.g. \"Festive Season at Bled Castle\" 28 Nov 2026 to 2 Feb 2027. Price list (https://www.blejski-grad.si/en/plan-your-visit/price-list/) is stated as valid from 1 January 2025: adults 19.00 EUR, children 7.00 EUR, under-6s free."
+      },
+      "STOLP Gallery (Bled Castle)": {
+        "url": "https://www.blejski-grad.si/en/",
+        "sourceType": "official public operator (Bled Culture Institute)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current exhibition \"Ejti Štih: Potica and Art\" at the STOLP Gallery, 1 Dec 2026 to 2 Feb 2027. The Bled Culture Institute site (https://www.zavod-za-kulturo-bled.si/en/) also lists the \"Bled 2027 Calendar\" exhibition in the castle's Bitenc Room, 3 Nov 2026 to 30 Mar 2027."
+      },
+      "Bled Castle Printing Works": {
+        "url": "https://www.blejski-grad.si/en/discover-bled-castle/inside-the-castle/castle-printing-works/",
+        "sourceType": "official public operator (Bled Culture Institute)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Visitors can, with a master printer, \"prepare and print their own commemorative certificate\" on a replica of Gutenberg's press; a memorial room to Primož Trubar is above. No dated 2026 item on this subpage; castle open daily per opening-hours page."
+      },
+      "Bled Castle Wine Cellar": {
+        "url": "https://www.blejski-grad.si/en/discover-bled-castle/inside-the-castle/wine-cellar/",
+        "sourceType": "official public operator (Bled Culture Institute)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Tastings of \"more than twenty wines from the Vipava Valley\"; visitors \"can fill a bottle with wine from oak barrels and seal it with a special wax cap.\" No dated 2026 item on the subpage."
+      },
+      "Bled Castle Beehouse": {
+        "url": "https://www.blejski-grad.si/en/plan-your-visit/opening-hours/",
+        "sourceType": "official public operator (Bled Culture Institute)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed among current castle experiences on the opening-hours page with its own seasonal hours."
+      },
+      "Bled Castle Restaurant": {
+        "url": "https://www.jezersek.si/en/locations/bled-castle/bled-castle-restaurant",
+        "sourceType": "operator's own site (Jezeršek catering), plus castle site https://www.blejski-grad.si/en/discover-bled-castle/inside-the-castle/bled-castle-restaurant/",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Operator: \"A reservation in advance is required\"; a castle ticket does not guarantee a table; lunch (at least three courses) and dinner include the castle entrance fee; \"From 6 pm we only serve dishes from the tasting menu.\" Castle opening-hours page lists the restaurant as open daily year-round."
+      },
+      "Bled Island (Church of the Mother of God on the Lake)": {
+        "url": "https://www.blejskiotok.si/en/welcome-to-the-island/",
+        "sourceType": "operator's own site (Blejski otok d.o.o.)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Ticket prices stated as valid for 2026: adults €12.00, children up to and including 15 €5.00, family €24.00. Pletna boats run every day of the year; electric boat departs Bled centre hourly 10:00–18:00; \"no time limit\" on visits."
+      },
+      "Potičnica (Bled Island)": {
+        "url": "https://www.blejskiotok.si/en/poticnica-2/",
+        "sourceType": "operator's own site (Blejski otok d.o.o.)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Visitors can \"taste, buy or order poticas of various fillings and flavours\", sweet and savoury, made daily. Hours are given with the 2026 island price page."
+      },
+      "Café Park": {
+        "url": "https://www.sava-hotels-resorts.com/en/sava-hotels-bled/services-and-experiences/gastronomy/cafe-park/",
+        "sourceType": "operator's own site (Sava Hotels & Resorts)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Original Bled cream cake made by Hotel Park pastry chefs \"since 1953\", prepared fresh every day; resort offers page lists a box of 4 at 29,60 €. Page has no dated 2026 text (footer © 2024)."
+      },
+      "Sladoglednica Ice Cream Boutique": {
+        "url": "https://www.sava-hotels-resorts.com/en/sava-hotels-bled/services-and-experiences/gastronomy/sladoglednica-ice-cream-boutique/",
+        "sourceType": "operator's own site (Sava Hotels & Resorts)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homemade ice cream, \"sixteen flavours to choose from\". No dated 2026 text."
+      },
+      "Aperitiv Bar Park": {
+        "url": "https://www.sava-hotels-resorts.com/en/sava-hotels-bled/services-and-experiences/gastronomy/aperitiv-bar-park/",
+        "sourceType": "operator's own site (Sava Hotels & Resorts)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Serves an \"extensive wine list\", spirits and cocktails, snacks and the Original Bled cream cake. No dated 2026 text."
+      },
+      "Hotel Park": {
+        "url": "https://www.sava-hotels-resorts.com/en/sava-hotels-bled/accomodations/hotel-park",
+        "sourceType": "operator's own site (Sava Hotels & Resorts)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current offers: \"Prices down\" for stays 3 January–30 April 2027, book by 23 December 2026; Romantic Bled package for selected dates until 30 December 2026. Pets accepted with conditions (EUR 35/day)."
+      },
+      "Rikli Balance Hotel": {
+        "url": "https://www.sava-hotels-resorts.com/en/sava-hotels-bled/accomodations/rikli-balance-hotel/",
+        "sourceType": "operator's own site (Sava Hotels & Resorts)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Offer for stays 3 January–30 April 2027, \"Book by 23 December 2026\"; pool complex with free admission for hotel guests; \"Pets are not allowed.\""
+      },
+      "Aperitiv Bar Rikli": {
+        "url": "https://www.sava-hotels-resorts.com/en/sava-hotels-bled/services-and-experiences/gastronomy/aperitiv-bar-rikli/",
+        "sourceType": "operator's own site (Sava Hotels & Resorts)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hot and cold drinks, wines, spirits and cocktails, snacks and desserts; hotel page mentions an aperitif bar \"with an open fireplace\". No dated 2026 text on the bar page."
+      },
+      "Waterpark Wellness Živa": {
+        "url": "https://www.sava-hotels-resorts.com/en/sava-hotels-bled/services-and-experiences/pools-and-water-parks/waterpark-wellness-ziva/",
+        "sourceType": "operator's own site (Sava Hotels & Resorts)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Indoor and outdoor thermal pools, children's pool and indoor waterslide; \"Free admission for Rikli Balance Hotel guests\". No dated 2026 text on the page."
+      },
+      "Bistro Živa": {
+        "url": "https://www.sava-hotels-resorts.com/en/sava-hotels-bled/services-and-experiences/gastronomy/bistro-ziva/",
+        "sourceType": "operator's own site (Sava Hotels & Resorts)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Soups, salads, sandwiches, pasta and fries for children at Waterpark Wellness Živa. No dated 2026 text."
+      },
+      "Hotel Triglav Bled": {
+        "url": "https://www.hoteltriglavbled.si/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"We are open all year round\"; describes itself as \"the second hotel built in Bled\". Restaurant page carries hours \"valid from March 12, 2026\"."
+      },
+      "Restaurant 1906 (Hotel Triglav Bled)": {
+        "url": "https://www.hoteltriglavbled.si/en/restaurant-1906/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hours \"valid from March 12, 2026\". \"The restaurant no longer operates as a traditional evening à la carte venue\"; evenings for pre-arranged groups only. The site recommends making a reservation."
+      },
+      "Aperitivo Bar Wine Club & Terrace Lounge (Hotel Triglav Bled)": {
+        "url": "https://www.hoteltriglavbled.si/en/restaurant-1906/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed with hours \"valid from March 12, 2026\"."
+      },
+      "Gostilna Pri Planincu": {
+        "url": "https://www.pri-planincu.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"Odprti smo vsak dan od 12.00 do 21\" (open every day 12:00–21:00); \"Book a table\" link; menu includes mushroom soup, štruklji, venison goulash and Carniolan sausage. No dated 2026 text."
+      },
+      "Slaščičarna Zima": {
+        "url": "https://www.slascicarna-zima.si/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Daily fresh cakes and pastries including \"kremno rezino, blejsko grmado s smetano, gibanico\", plus hot and cold drinks; \"Odprto tudi med prazniki\" (open on public holidays). Older undated closure notices also appear on the page."
+      },
+      "Bled Rose Hotel": {
+        "url": "https://www.bledrose.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Rose restaurant (Slovenian and contemporary cuisine); New Year's Eve dinner 31 December 2026 from 19:00 at 179 € per person, paid at booking; \"božična večerja 24. 12., božični branč 25. 12. in novoletni branč 1. 1.\""
+      },
+      "Bled Ice Hall": {
+        "url": "https://www.ledena-dvorana.si/en",
+        "sourceType": "official public operator (Infrastruktura Bled d.o.o.)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "News item dated 06. 10. 2026; pages for public skating and skate rental and sharpening are listed."
+      },
+      "Arbor Bled": {
+        "url": "https://www.arborbled.si/en/home/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current weekly lunch menu dated Monday 7.12 to Friday 11.12 (weekday dates match December 2026); Italian, Mediterranean and Slovenian cooking."
+      },
+      "Vila Prešeren": {
+        "url": "https://www.vilapreseren.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Restaurant hours published; page timestamp \"2026-03-31 12:44\"."
+      }
+    }
+  },
   "Colombo, Sri Lanka": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-06",

@@ -17884,4 +17884,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Bled, Slovenia: source review of 2026-12-06 (docs/content-research/bled-2026-12-06.md).
+  {
+    const cityKey = "Bled, Slovenia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Bled Castle","Bled Island (Church of the Mother of God on the Lake)","STOLP Gallery (Bled Castle)","Bled Castle Printing Works"],
+      bestFirstTimers: ["Bled Castle","Bled Island (Church of the Mother of God on the Lake)","Café Park","Potičnica (Bled Island)"],
+      bestRestaurants: ["Bled Castle Restaurant","Gostilna Pri Planincu","Vila Prešeren","Restaurant 1906 (Hotel Triglav Bled)"],
+      bestBudget: ["Arbor Bled","Bistro Živa","Slaščičarna Zima","Gostilna Pri Planincu"],
+      bestLuxury: ["Rikli Balance Hotel","Hotel Park","Bled Rose Hotel","Hotel Triglav Bled"],
+      bestCouples: ["Bled Castle Wine Cellar","Bled Castle Restaurant","Aperitivo Bar Wine Club & Terrace Lounge (Hotel Triglav Bled)","Bled Island (Church of the Mother of God on the Lake)"],
+      bestKids: ["Waterpark Wellness Živa","Bled Ice Hall","Sladoglednica Ice Cream Boutique","Bled Castle Beehouse"],
+      bestSolo: ["STOLP Gallery (Bled Castle)","Bled Castle Printing Works","Café Park","Vila Prešeren"],
+      bestUnique: ["Bled Castle Printing Works","Bled Castle Wine Cellar","Potičnica (Bled Island)","Bled Castle Beehouse"],
+      bestBreakfast: ["Restaurant 1906 (Hotel Triglav Bled)","Vila Prešeren","Slaščičarna Zima"],
+      bestLunch: ["Arbor Bled","Gostilna Pri Planincu","Bistro Živa","Restaurant 1906 (Hotel Triglav Bled)"],
+      bestDinner: ["Bled Castle Restaurant","Gostilna Pri Planincu","Bled Rose Hotel"],
+      bestCocktails: ["Aperitiv Bar Park","Aperitiv Bar Rikli","Aperitivo Bar Wine Club & Terrace Lounge (Hotel Triglav Bled)"],
+      bestBakeries: ["Potičnica (Bled Island)","Slaščičarna Zima","Café Park"],
+      bestCoffee: ["Café Park","Slaščičarna Zima","Aperitiv Bar Rikli"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Bled Castle": "Bled Castle Grajska cesta 61 Bled",
+      "Bled Island (Church of the Mother of God on the Lake)": "Church of the Mother of God on the Lake Blejski otok Bled",
+      "STOLP Gallery (Bled Castle)": "STOLP Gallery Bled Castle Grajska cesta 61 Bled",
+      "Bled Castle Printing Works": "Bled Castle Printing Works Grajska cesta 61 Bled",
+      "Café Park": "Café Park Cesta svobode 15 Bled",
+      "Potičnica (Bled Island)": "Potičnica Blejski otok Bled",
+      "Bled Castle Restaurant": "Bled Castle Restaurant Grajska cesta 61 Bled",
+      "Gostilna Pri Planincu": "Gostilna Pri Planincu Grajska cesta 8 Bled",
+      "Vila Prešeren": "Vila Prešeren Veslaška promenada 14 Bled",
+      "Restaurant 1906 (Hotel Triglav Bled)": "Restaurant 1906 Kolodvorska cesta 33 Bled",
+      "Arbor Bled": "Restavracija Arbor Ljubljanska cesta 4 Bled",
+      "Bistro Živa": "Bistro Živa Cankarjeva cesta 4 Bled",
+      "Slaščičarna Zima": "Slaščičarna Zima Grajska cesta 3 Bled",
+      "Rikli Balance Hotel": "Rikli Balance Hotel Cankarjeva cesta 4 Bled",
+      "Hotel Park": "Hotel Park Cesta svobode 15 Bled",
+      "Bled Rose Hotel": "Bled Rose Hotel Cesta svobode 8 Bled",
+      "Hotel Triglav Bled": "Hotel Triglav Bled Kolodvorska cesta 33 Bled",
+      "Bled Castle Wine Cellar": "Bled Castle Wine Cellar Grajska cesta 61 Bled",
+      "Aperitivo Bar Wine Club & Terrace Lounge (Hotel Triglav Bled)": "Hotel Triglav Bled Aperitivo Bar Kolodvorska cesta 33 Bled",
+      "Waterpark Wellness Živa": "Waterpark Wellness Živa Cankarjeva cesta 4 Bled",
+      "Bled Ice Hall": "Ledena dvorana Ljubljanska cesta 5 Bled",
+      "Sladoglednica Ice Cream Boutique": "Sladoglednica Cesta svobode 15 Bled",
+      "Bled Castle Beehouse": "Bled Castle Beehouse Grajska cesta 61 Bled",
+      "Aperitiv Bar Park": "Aperitiv Bar Park Hotel Park Cesta svobode 15 Bled",
+      "Aperitiv Bar Rikli": "Aperitiv Bar Rikli Cankarjeva cesta 4 Bled"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Bled" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Bled Castle, Bled Island and lakeside hotels, with cream-cake cafés, potica, breakfast and brunch spots, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Bled Castle","Bled Island (Church of the Mother of God on the Lake)","STOLP Gallery (Bled Castle)","Bled Castle Printing Works"];
+    cityGuide.tip = "Bled Castle is open every day of the year, from 8:00 to 18:00 between November and March with last entry half an hour before closing, while the Bled Island church closes at 16:00 Monday to Thursday and 17:00 Friday to Sunday in January, February, November and December.";
+    data.destinationFacts[cityKey] = "Bled Castle is open every day of the year, from 8:00 to 18:00 between November and March with last entry half an hour before closing, while the Bled Island church closes at 16:00 Monday to Thursday and 17:00 Friday to Sunday in January, February, November and December.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Bled Castle, Bled Island and lakeside hotels, with cream-cake cafés, potica, breakfast and brunch spots, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Castle daily; brunch Thursday to Monday",
+        "copy": "Bled Castle is open every day of the year, including Sundays and holidays. Restaurant 1906 at Hotel Triglav Bled serves brunch Thursday to Monday only, with no brunch on Tuesday or Wednesday."
+      },
+      {
+        "label": "Tickets",
+        "value": "Island €12; castle price list from 2025",
+        "copy": "Bled Island lists 2026 tickets at €12 for adults, €5 for children up to 15 and €24 for a family. Bled Castle's price list, stated as valid from 1 January 2025, gives €19 for adults and €7 for children, with discounted tickets sold only at the castle ticket office."
+      },
+      {
+        "label": "Reservations",
+        "value": "Book the castle restaurant",
+        "copy": "Bled Castle Restaurant's operator says a reservation in advance is required and a castle ticket does not guarantee a table; from 18:00 only the tasting menu is served. Restaurant 1906 recommends booking and takes evening groups only by prior arrangement."
+      },
+      {
+        "label": "House rules",
+        "value": "Pets and pool access",
+        "copy": "Rikli Balance Hotel does not allow pets, while Hotel Park accepts them with conditions at EUR 35 per day. Rikli Balance Hotel guests get free admission to Waterpark Wellness Živa."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Reserve Bled Castle Restaurant ahead, and in winter plan your island visit around the church's 16:00 closing from Monday to Thursday.",
+      intro: [
+        "Bled Castle, at Grajska cesta 61, is open every day of the year, from 8:00 to 18:00 between November and March and from 8:00 to 20:00 between April and October, with last entry half an hour before closing. Inside, the museum traces the region's history, the Castle Printing Works lets you print a commemorative certificate on a replica of Gutenberg's press, and the Wine Cellar pours Vipava Valley wines and lets you bottle and wax-seal your own. The STOLP Gallery shows Ejti Štih: Potica and Art from 1 December 2026 to 2 February 2027, and the Bitenc Room hosts the Bled 2027 Calendar exhibition until 30 March 2027.",
+        "To reach Bled Island, you can take a pletna, a wooden boat rowed standing up, which the island's operator says runs every day of the year, or the electric boat that leaves Bled centre hourly from 10:00 to 18:00. Visits have no time limit. In January, February, November and December the church, Potičnica and gallery open from 8:30 to 16:00 Monday to Thursday and from 8:30 to 17:00 Friday to Sunday. Adult tickets for 2026 cost €12, children up to 15 pay €5 and a family ticket is €24. At Potičnica you can taste, buy or order potica, baked daily in sweet and savoury versions.",
+        "Back on shore, Café Park at Cesta svobode 15 sells the Original Bled cream cake, made by Hotel Park pastry chefs since 1953, and lists daily hours of 11:00 to 19:00; its Sladoglednica Ice Cream Boutique lists 11:00 to 21:00. Slaščičarna Zima on Grajska cesta lists 8:00 to 21:00 every day, public holidays included. For a sit-down meal, Gostilna Pri Planincu serves Slovenian dishes such as mushroom soup and venison goulash daily from 12:00 to 21:00, and Vila Prešeren on the lakeside promenade lists 9:00 to 18:00 Sunday to Thursday and 9:00 to 20:00 on Friday and Saturday.",
+        "Bled Castle Restaurant is open daily from noon to 22:00, but its operator says you need a reservation in advance, a castle ticket does not guarantee a table, and from 18:00 only the tasting menu is served. At Hotel Triglav Bled, Restaurant 1906 no longer runs an evening à la carte service; under hours valid from 12 March 2026 it serves breakfast daily from 7:30 to 10:00 and brunch Thursday to Monday from 11:00 to 14:00, and its Aperitivo Bar Wine Club & Terrace Lounge opens daily from 15:00 to 22:00. Aperitiv Bar Park and Aperitiv Bar Rikli both list cocktails daily from 10:00 to 22:00."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at Bled Castle, open every day of the year, then take a pletna or the electric boat to Bled Island, where 2026 adult tickets cost €12."
+        ],
+        [
+          "A slower morning",
+          "Restaurant 1906 serves breakfast daily from 7:30 and brunch Thursday to Monday, and Slaščičarna Zima opens at 8:00 every day."
+        ],
+        [
+          "Before booking",
+          "Reserve Bled Castle Restaurant in advance, because its operator says a castle ticket alone does not guarantee a table."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
