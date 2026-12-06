@@ -18410,4 +18410,104 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Montego Bay, Jamaica: source review of 2026-12-06 (docs/content-research/montego-bay-2026-12-06.md).
+  {
+    const cityKey = "Montego Bay, Jamaica";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Rose Hall Great House","Doctor's Cave Bathing Club","Harmony Beach Park","White Witch Golf Course"],
+      bestFirstTimers: ["Rose Hall Great House","Doctor's Cave Bathing Club","Pier 1","Margaritaville Montego Bay"],
+      bestRestaurants: ["Sugar Mill (Half Moon)","The Houseboat Grill","Marguerites","Pier 1"],
+      bestBudget: ["Harmony Beach Park","Juici Patties (36 St James St.)","Doctor's Cave Bathing Club"],
+      bestLuxury: ["Sugar Mill (Half Moon)","Delmare (Half Moon)","White Witch Golf Course","Half Moon Equestrian Centre"],
+      bestCouples: ["The Houseboat Grill","Marguerites","Lester's Bar (Half Moon)","Rose Hall Great House"],
+      bestKids: ["Half Moon Equestrian Centre","Harmony Beach Park","Doctor's Cave Bathing Club","North Pointe (Half Moon)"],
+      bestSolo: ["Harmony Beach Park","Juici Patties (36 St James St.)","19th Hole (Half Moon)","Maakit (Half Moon)"],
+      bestUnique: ["Rose Hall Great House","Dungeon Bar (Rose Hall Great House)","Half Moon Equestrian Centre"],
+      bestBreakfast: ["Hayward's (Half Moon)","Maakit (Half Moon)","19th Hole (Half Moon)"],
+      bestLunch: ["Pier 1","North Pointe (Half Moon)","Spice (Half Moon)","The Houseboat Grill"],
+      bestDinner: ["Sugar Mill (Half Moon)","Delmare (Half Moon)","Marguerites","The Houseboat Grill"],
+      bestCocktails: ["Lester's Bar (Half Moon)","Dungeon Bar (Rose Hall Great House)","Pier 1","Margaritaville Montego Bay"],
+      bestBakeries: ["Juici Patties (36 St James St.)","Maakit (Half Moon)"],
+      bestCoffee: ["Maakit (Half Moon)","19th Hole (Half Moon)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Rose Hall Great House": "Rose Hall Great House Rose Hall St. James Montego Bay",
+      "Doctor's Cave Bathing Club": "Doctor's Cave Bathing Club Jimmy Cliff Boulevard Montego Bay",
+      "Harmony Beach Park": "Harmony Beach Park Howard Cooke Boulevard Montego Bay",
+      "White Witch Golf Course": "White Witch Golf Course Rose Hall Montego Bay",
+      "Pier 1": "Pier 1 Howard Cooke Boulevard Montego Bay",
+      "Margaritaville Montego Bay": "Margaritaville Gloucester Avenue Montego Bay",
+      "Sugar Mill (Half Moon)": "Sugar Mill Half Moon Rose Hall Montego Bay",
+      "The Houseboat Grill": "The Houseboat Grill Tony Hart Boulevard Montego Freeport Montego Bay",
+      "Marguerites": "Marguerites Gloucester Avenue Montego Bay",
+      "Juici Patties (36 St James St.)": "Juici Patties 36 St James Street Montego Bay",
+      "Delmare (Half Moon)": "Delmare Half Moon Rose Hall Montego Bay",
+      "Half Moon Equestrian Centre": "Half Moon Equestrian Centre Rose Hall Montego Bay",
+      "Lester's Bar (Half Moon)": "Lester's Bar Half Moon Rose Hall Montego Bay",
+      "North Pointe (Half Moon)": "North Pointe Half Moon Rose Hall Montego Bay",
+      "19th Hole (Half Moon)": "19th Hole Half Moon Golf Course Rose Hall Montego Bay",
+      "Maakit (Half Moon)": "Maakit Half Moon Rose Hall Montego Bay",
+      "Dungeon Bar (Rose Hall Great House)": "Dungeon Bar Rose Hall Great House Rose Hall St. James Montego Bay",
+      "Hayward's (Half Moon)": "Hayward's Half Moon Rose Hall Montego Bay",
+      "Spice (Half Moon)": "Spice Half Moon Rose Hall Montego Bay"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Montego Bay" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Plantation great houses, beaches, waterfront restaurants and Half Moon's dining, bars and riding, checked against their own websites.";
+    cityGuide.highlights = ["Rose Hall Great House","Doctor's Cave Bathing Club","Harmony Beach Park","Half Moon Equestrian Centre"];
+    cityGuide.tip = "Rose Hall Great House day tours run Monday to Saturday and close on Sundays and public holidays, Harmony Beach Park's beach opens only Wednesday to Sunday, and the Sugar Mill at Half Moon serves dinner Friday to Monday and is closed Tuesday to Thursday.";
+    data.destinationFacts[cityKey] = "Rose Hall Great House day tours run Monday to Saturday and close on Sundays and public holidays, Harmony Beach Park's beach opens only Wednesday to Sunday, and the Sugar Mill at Half Moon serves dinner Friday to Monday and is closed Tuesday to Thursday.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Plantation great houses, beaches, waterfront restaurants and Half Moon's dining, bars and riding, checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check the day",
+        "copy": "Rose Hall Great House is closed on Sundays and public holidays, and the Sugar Mill at Half Moon is closed Tuesday to Thursday. The beach at Harmony Beach Park opens Wednesday to Sunday only, although the park itself opens daily."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Reserve ahead",
+        "copy": "Rose Hall's Haunted Night Tour (Wednesday to Saturday) requires a reservation, and the Sugar Mill and Delmare at Half Moon both state that reservations are required. Pier 1 says it is best to book because it is always full."
+      },
+      {
+        "label": "Walk-in and fees",
+        "value": "Beach entry",
+        "copy": "Doctor's Cave Bathing Club opens daily from 8:30am to 5:30pm and charges $8 for adults and $4 for children under 12. Harmony Beach Park is a free, public-access park run by the Urban Development Corporation."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress and riding",
+        "copy": "Half Moon's Sugar Mill and Delmare ask for smart casual dress, with no flip-flops, t-shirts, cutoffs or cargo shorts. At the Half Moon Equestrian Centre, helmets and closed shoes are required, and Swim with Horses is for riders aged 10 and over and under 220 lbs."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Put Rose Hall on a Monday-to-Saturday slot, save Harmony Beach Park's beach for Wednesday to Sunday, and book your dinners before you arrive.",
+      intro: [
+        "This guide covers Montego Bay through places that publish their own details. Rose Hall Great House, in Rose Hall, St. James, runs its day and garden tour Monday to Saturday from 9:15am to 4pm and is closed on Sundays and public holidays. Its haunted night tour runs Wednesday to Saturday evenings and needs a reservation; adult tickets are listed at US$30 for the day tour and US$35 at night. On the same estate, the White Witch Golf Course says it closes every April 30 and reopens November 1, so you can play it through the winter.",
+        "For the sea, Doctor's Cave Bathing Club on Jimmy Cliff Boulevard lists daily hours of 8:30am to 5:30pm, with admission of $8 for adults and $4 for children under 12. Harmony Beach Park, run by the Urban Development Corporation along Howard Cooke and Jimmy Cliff Boulevards, calls itself a free, public-access facility. The park opens 6am to 10pm daily, but its beach opens only Wednesday to Sunday, from 9am to 5pm. For a cheap bite in town, Juici Patties lists a branch at 36 St. James Street.",
+        "Pier 1 on Howard Cooke Boulevard opens Monday to Saturday from 11am to 11pm and on Sunday from noon, stays open late for Wednesday and Friday events, and advises you to book because it is always full. The Houseboat Grill at Montego Freeport is open daily, with its bar running from noon to 11pm, and asks guests to come casually elegant. On Gloucester Avenue, Marguerites serves dinner from 6pm to 10pm seven days a week, and Margaritaville runs its nightclub from 10pm to 4am.",
+        "At Half Moon in Rose Hall, the Sugar Mill reopened on October 14, 2026 and serves dinner Friday to Monday from 5:30pm to 10pm; it is closed Tuesday to Thursday and requires reservations and smart casual dress. Hayward's serves breakfast from 7am to 10:30am, Maakit sells coffee and pastries, and Lester's Bar pours cocktails from 5pm to midnight. The Half Moon Equestrian Centre offers rides Monday to Saturday, including pony rides for children 6 and under and Swim with Horses for riders aged 10 and over."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Take the Rose Hall Great House day tour (Monday to Saturday; closed Sundays and public holidays), then spend the afternoon at Doctor's Cave Bathing Club, open daily from 8:30am to 5:30pm."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Hayward's at Half Moon (7am to 10:30am) or coffee and a pastry at Maakit, then walk in Harmony Beach Park, whose beach opens Wednesday to Sunday."
+        ],
+        [
+          "Before booking",
+          "Reserve the Rose Hall night tour (Wednesday to Saturday) and the Sugar Mill, which serves dinner Friday to Monday and is closed Tuesday to Thursday."
+        ]
+      ],
+      trust: "All 19 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

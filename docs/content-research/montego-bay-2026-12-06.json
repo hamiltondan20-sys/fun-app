@@ -1,0 +1,840 @@
+{
+  "city": "Montego Bay, Jamaica",
+  "checkedOn": "2026-12-06",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Rose Hall Great House",
+      "kind": "landmark",
+      "url": "https://rosehall.com/faqs/",
+      "sourceType": "operator's own site (Rose Hall)",
+      "address": "'along the Elegant Corridor, Rose Hall, St. James' (no street address published)",
+      "operatingEvidence": "Current FAQ publishes tour schedules, prices and 'RESERVATIONS REQUIRED' for the night tour; the site carries a 2026 World Travel Awards voting banner for the Great House tour. No dated 2026 tour notice.",
+      "hours": "Day and Garden Tour 'Monday-Saturday From 9:15am to 4:00pm', 'Closed on Sundays & Public Holidays'; Haunted Night Tour 'Wednesday-Saturday From 6:30pm to 8:30pm' (departures 6:00-8:00pm). Adults US$30 day / US$35 night; child prices differ between pages.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Dungeon Bar (Rose Hall Great House)",
+      "kind": "bar",
+      "url": "https://rosehall.com/rose-hall/",
+      "sourceType": "operator's own site (Rose Hall)",
+      "address": "Inside Rose Hall Great House, 'Rose Hall, St. James'",
+      "operatingEvidence": "The current tour page lists a 'Witches Brew Cocktail at Dungeon Bar (not included in tour cost)' as part of the Great House visit.",
+      "hours": "not published separately (Great House tour hours apply)",
+      "confidence": "medium"
+    },
+    {
+      "name": "White Witch Golf Course",
+      "kind": "scenic",
+      "url": "https://rosehall.com/golf/",
+      "sourceType": "operator's own site (Rose Hall)",
+      "address": "'Jamaica's historic Rose Hall Estate', St. James",
+      "operatingEvidence": "Banner reads 'WE'RE OPEN! The White Witch Golf Course is open for the winter & spring season!'; season stated as 'We close every April 30 and reopen November 1', so it is in season in December. Tee times bookable online.",
+      "hours": "Seasonal: open November 1 to April 30; daily tee-time hours not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Doctor's Cave Bathing Club",
+      "kind": "scenic",
+      "url": "https://www.doctorscavebathingclub.com/general-admission",
+      "sourceType": "operator's own site",
+      "address": "'Jimmy Cliff Boulevard, Montego Bay'",
+      "operatingEvidence": "Current admission page lists prices (adults 12+ $8, children under 12 $4) and daily hours; footer 'Copyright ©2026 Doctor's Cave Bathing Club'. Club dates from 1906.",
+      "hours": "'Monday - Sunday 8:30 am - 5:30 pm'",
+      "confidence": "medium"
+    },
+    {
+      "name": "Harmony Beach Park",
+      "kind": "park",
+      "url": "https://udcja.com/harmony-beach-park",
+      "sourceType": "official public operator (Urban Development Corporation)",
+      "address": "'along Howard Cooke and Jimmy Cliff Boulevards in Montego Bay'",
+      "operatingEvidence": "UDC page describes a 'free, public-access facility' of 16 acres with current hours and no closure notice; site carries UDC posts dated September to November 2026.",
+      "hours": "Park 6am-10pm daily; beach 9am-5pm, Wednesday to Sunday only",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pier 1",
+      "kind": "meal",
+      "url": "https://www.pier1jamaica.com/",
+      "sourceType": "operator's own site",
+      "address": "'Howard Cooke Boulevard, Montego Bay, Jamaica'",
+      "operatingEvidence": "Online 'Book a Table' booking, priced menu (e.g. 'Braised Oxtail: US $20.00'), and a brochure uploaded October 2026. Site says 'It's best to make a reservation because we are always full.'",
+      "hours": "'Monday to Saturday: 11am - 11pm Sunday: 12pm - 11pm'; Wednesday event 'open till 2AM', Friday event 'open till 4AM'",
+      "confidence": "high"
+    },
+    {
+      "name": "The Houseboat Grill",
+      "kind": "meal",
+      "url": "https://www.thehouseboatgrill.com/",
+      "sourceType": "operator's own site",
+      "address": "'Tony Hart Blvd., Montego Freeport, Montego Bay Jamaica'",
+      "operatingEvidence": "Site lists 'OPEN DAILY' hours, linked dinner, drinks and wine menus and a reservation contact; footer 'Copyright ©2026'. A lobster-season banner on the same page is out of date (2024).",
+      "hours": "'OPEN DAILY' Lunch 12:00-3:00pm, Dinner 3:00-11:00pm, Bar 12:00-11:00pm. Dress: 'Come casually elegant. Heels not recommended.'",
+      "confidence": "medium"
+    },
+    {
+      "name": "Marguerites",
+      "kind": "meal",
+      "url": "https://www.margueritesjamaica.com/",
+      "sourceType": "operator's own site",
+      "address": "'Gloucester Ave, Montego Bay, Jamaica'",
+      "operatingEvidence": "Site shows a 'RESERVE NOW' booking link, phone 1.876.952.4777 and current hours; footer 'MARGUERITES © 2026'.",
+      "hours": "'6pm - 10pm, 7 days a week'",
+      "confidence": "medium"
+    },
+    {
+      "name": "Margaritaville Montego Bay",
+      "kind": "bar",
+      "url": "https://www.margaritavillecaribbean.com/montego-bay",
+      "sourceType": "operator's own site",
+      "address": "'Gloucester Ave, Montego Bay, Jamaica'",
+      "operatingEvidence": "Page publishes nightclub hours, a reservations line and a menu labelled September 2025; no 2026-dated content.",
+      "hours": "Nightclub (ClubVille / Margaritaville After Dark) 10:00pm-4:00am; restaurant, bar and water park hours not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Juici Patties (36 St James St.)",
+      "kind": "bakery",
+      "url": "https://juicipatties.com/locations/",
+      "sourceType": "operator's own site",
+      "address": "'36 St. James Street, Montego Bay P.O.'",
+      "operatingEvidence": "Branch is on the chain's current store locator; the site footer reads '© 2026 Juici Patties' with images uploaded in early 2026. No branch-specific notice.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sugar Mill (Half Moon)",
+      "kind": "meal",
+      "url": "https://www.halfmoon.com/dining/sugar-mill/",
+      "sourceType": "operator's own site (Half Moon)",
+      "address": "'Rose Hall, Montego Bay, St. James, Jamaica WI' (at Half Moon Golf Course)",
+      "operatingEvidence": "Half Moon dining page states 'Sugar Mill Reopens October 14, 2026'; restaurant page says 'Reservations are required' via OpenTable or +1 (876) 953-2211 ext 43.",
+      "hours": "Dinner Friday to Monday 5:30pm-10:00pm; closed Tuesday, Wednesday and Thursday. Smart casual (no torn jeans, flip-flops, t-shirts, cutoffs or cargo shorts).",
+      "confidence": "high"
+    },
+    {
+      "name": "Delmare (Half Moon)",
+      "kind": "meal",
+      "url": "https://www.halfmoon.com/dining/delmare/",
+      "sourceType": "operator's own site (Half Moon)",
+      "address": "'Rose Hall, Montego Bay, St. James, Jamaica WI'",
+      "operatingEvidence": "Current Italian dinner menu with prices and fees (10% tax, 15% service, $45 corkage); 'Reservations are required.'",
+      "hours": "Conflicting on the same page: 'Mon - Sun | 5:30 PM - 10:00 PM' and '5:30 pm - 8:30 pm, Closed Mondays & Fridays'. Smart casual.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hayward's (Half Moon)",
+      "kind": "meal",
+      "url": "https://www.halfmoon.com/dining/haywards",
+      "sourceType": "operator's own site (Half Moon)",
+      "address": "'Rose Hall', Montego Bay, St. James, Jamaica",
+      "operatingEvidence": "Current breakfast and dinner menus and an OpenTable 'Book a Table' link; Half Moon dining page notes it is 'Open for Breakfast and Dinner at Eclipse'.",
+      "hours": "Breakfast 7:00-10:30am (a la carte Monday to Thursday, buffet Friday to Sunday); other hours not published. Smart casual.",
+      "confidence": "high"
+    },
+    {
+      "name": "Lester's Bar (Half Moon)",
+      "kind": "bar",
+      "url": "https://www.halfmoon.com/dining/bars-and-cafes",
+      "sourceType": "operator's own site (Half Moon)",
+      "address": "Eclipse at Half Moon, 'Rose Hall, Montego Bay, St. James, Jamaica WI'",
+      "operatingEvidence": "Listed on Half Moon's current bars page with hours, Caribbean rums, live entertainment and signature cocktail 'Legacy 65'.",
+      "hours": "Mon-Sun 5:00pm-12:00am",
+      "confidence": "high"
+    },
+    {
+      "name": "North Pointe (Half Moon)",
+      "kind": "meal",
+      "url": "https://www.halfmoon.com/dining/north-pointe",
+      "sourceType": "operator's own site (Half Moon)",
+      "address": "Eclipse at Half Moon, 'Rose Hall, Montego Bay, St. James, Jamaica WI'",
+      "operatingEvidence": "Current lunch and dinner menu (tacos, sandwiches, grilled entrees) with a kids' menu.",
+      "hours": "Own page: bar 'Mon - Sun | 10:00 AM - 9:00 PM', grill 11:00am-9:00pm; the bars page lists 10:00am-6:00pm instead.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Maakit (Half Moon)",
+      "kind": "cafe",
+      "url": "https://www.halfmoon.com/dining/bars-and-cafes",
+      "sourceType": "operator's own site (Half Moon)",
+      "address": "Eclipse at Half Moon, 'Rose Hall, Montego Bay, St. James, Jamaica WI'",
+      "operatingEvidence": "Listed on the current bars and cafes page as serving 'freshly brewed coffee, pastries, hand-crafted sandwiches' and gifts from local artisans.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Spice (Half Moon)",
+      "kind": "meal",
+      "url": "https://www.halfmoon.com/dining/spice",
+      "sourceType": "operator's own site (Half Moon)",
+      "address": "'Rose Hall Montego Bay St. James, Jamaica WI'",
+      "operatingEvidence": "Current jerk grill menu and OpenTable link; the grill is marked '*Seasonal Closure*' with no dates; Half Moon's Friday Beach BBQ (6:00-10:00pm) is held here.",
+      "hours": "Bar 10:00am-5:00pm; grill lunch 11:00am-4:00pm, subject to an undated seasonal closure",
+      "confidence": "medium"
+    },
+    {
+      "name": "19th Hole (Half Moon)",
+      "kind": "cafe",
+      "url": "https://www.halfmoon.com/dining/bars-and-cafes",
+      "sourceType": "operator's own site (Half Moon)",
+      "address": "Half Moon Golf Course, 'Rose Hall, Montego Bay, St. James, Jamaica WI'",
+      "operatingEvidence": "Listed on the current bars and cafes page serving beer, craft cocktails, light fare and complimentary coffee.",
+      "hours": "Mon-Sun 7:00am-5:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Half Moon Equestrian Centre",
+      "kind": "landmark",
+      "url": "https://www.halfmoon.com/activities/equestrian-centre",
+      "sourceType": "operator's own site (Half Moon)",
+      "address": "'Rose Hall, Montego Bay, St. James, Jamaica'",
+      "operatingEvidence": "Current page lists rides with times and prices (Pony Park Rides US$30, Swim with Horses US$200) and booking phone 876.618.1777.",
+      "hours": "Horses and instruction 'from Mondays to Saturdays'; Pony Park Rides 9am-12 noon and 3:00-4:30pm; Swim with Horses 9am (ages 10+, under 220 lbs)",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Greenwood Great House",
+      "reason": "Official site marks it 'Temporarily Closed' with no reopening date.",
+      "url": "https://www.greenwoodgreathouse.com/"
+    },
+    {
+      "name": "Cinnamon Hill Great House",
+      "reason": "Tour hours published on rosehall.com, but no address or location given for this house.",
+      "url": "https://rosehall.com/faqs/"
+    },
+    {
+      "name": "Usain Bolt's Tracks & Records (Montego Bay)",
+      "reason": "Official locations page shows both 'Closed Until Further Notice' and a 12pm-9pm listing for this branch; status unclear.",
+      "url": "https://www.tracksandrecords.com/locations-new/"
+    },
+    {
+      "name": "National Museum West",
+      "reason": "Institute of Jamaica site gives Sam Sharpe Square but no hours, admission or current operating evidence for this museum.",
+      "url": "https://museums-ioj.org.jm/museums/"
+    },
+    {
+      "name": "Chukka Ocean Outpost at Sandy Bay",
+      "reason": "Official page has 2026 content but publishes no address or exact location.",
+      "url": "https://chukka.com/jamaica/ocean-outpost-at-sandy-bay"
+    },
+    {
+      "name": "Glistening Waters",
+      "reason": "Official site footer '© 2007 - 2019'; no current operating evidence. Also outside Montego Bay (Falmouth).",
+      "url": "https://www.glisteningwaters.com/"
+    },
+    {
+      "name": "S Hotel Montego Bay (Rocksteady and rooftop bar)",
+      "reason": "Address published (7 Jimmy Cliff Blvd) but no venue hours and no 2026 operating evidence; linked post-hurricane update page returned 404.",
+      "url": "https://www.shotelsjamaica.com/s-hotel-montego-bay/"
+    },
+    {
+      "name": "Hampden Estate rum tours",
+      "reason": "Official tours page gives only 'Trelawny, Jamaica', no exact address; outside Montego Bay.",
+      "url": "https://hampdenestaterum.com/hampden-estate-tours-contacts/"
+    },
+    {
+      "name": "Round Hill (Seaside Terrace)",
+      "reason": "Official dining pages name no venues with hours or access details.",
+      "url": "https://www.roundhill.com/fine-dining-restaurants-montego-bay"
+    },
+    {
+      "name": "Island Grill (Montego Bay)",
+      "reason": "Official locations page gives phone numbers only, no street addresses.",
+      "url": "https://www.islandgrillja.com/locations"
+    },
+    {
+      "name": "Tastee Patties (Montego Bay)",
+      "reason": "Official locations page did not show any Montego Bay address in readable text.",
+      "url": "https://www.tasteejamaica.com/locations"
+    },
+    {
+      "name": "Scotchies (Montego Bay)",
+      "reason": "Fetch failed: connection refused (ECONNREFUSED). Not evidence of closure.",
+      "url": "https://www.scotchies.com/"
+    },
+    {
+      "name": "Starbucks (Montego Bay)",
+      "reason": "Fetch failed: store locator refused connection (ECONNREFUSED). Not evidence of closure.",
+      "url": "https://starbucks.com.jm/find-a-store/"
+    },
+    {
+      "name": "Cafe Blue (Montego Bay)",
+      "reason": "Fetch failed: domain not found. Not evidence of closure.",
+      "url": "https://www.cafeblue.biz/"
+    },
+    {
+      "name": "Bellefield Great House",
+      "reason": "Fetch failed: site certificate expired; not bypassed. Not evidence of closure.",
+      "url": "https://bellefieldgreathouse.com/"
+    },
+    {
+      "name": "Hilton Rose Hall Resort & Spa",
+      "reason": "Fetch failed: connection refused (ECONNREFUSED). Not evidence of closure.",
+      "url": "https://hiltonbyplaya.com/rose-hall/dining-drinks"
+    },
+    {
+      "name": "Hyatt Ziva Rose Hall",
+      "reason": "Fetch failed: 403 Forbidden. Not evidence of closure.",
+      "url": "https://www.hyatt.com/ziva/en-US/mbjif-hyatt-ziva-rose-hall"
+    },
+    {
+      "name": "Sandals Montego Bay",
+      "reason": "Fetch failed: 403 Forbidden. Not evidence of closure.",
+      "url": "https://www.sandals.com/montego-bay/"
+    },
+    {
+      "name": "Montego Bay Yacht Club",
+      "reason": "Members' club; official site gives general hours only, no restaurant details and no 2026 content.",
+      "url": "https://www.mobayyachtclub.com/"
+    },
+    {
+      "name": "Riu Palace Jamaica / Riu Montego Bay restaurants",
+      "reason": "Hotel restaurants for resort guests; no public access or 2026 content stated.",
+      "url": "https://www.riu.com/en/hotel/jamaica/montego-bay/hotel-riu-palace-jamaica/gastronomy"
+    },
+    {
+      "name": "Tryall Club (Ooshan Bar & Restaurant)",
+      "reason": "Official site gives no hours or non-member access details.",
+      "url": "https://www.tryallclub.com/"
+    },
+    {
+      "name": "Seagrape Restaurant (Half Moon)",
+      "reason": "Restaurant page returned 404.",
+      "url": "https://www.halfmoon.com/dining/seagrape-restaurant"
+    },
+    {
+      "name": "Croydon Plantation",
+      "reason": "Domain now serves unrelated content (windshield repair); no plantation information.",
+      "url": "https://www.croydonplantation.com/"
+    },
+    {
+      "name": "Ras Natango Gallery and Garden",
+      "reason": "Fetch failed: domain not found. Not evidence of closure.",
+      "url": "https://www.rasnatango.com/"
+    },
+    {
+      "name": "A neighborhood walk in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Montego Bay waterfront, park, or main viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or cultural stop in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects Jamaica",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between A neighborhood walk in Montego Bay and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost walk through Your main base in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public park or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around A neighborhood walk in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for A neighborhood walk in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local driver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at A neighborhood walk in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A neighborhood walk in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Montego Bay cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Jamaica",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A neighborhood walk in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A neighborhood walk in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A neighborhood walk in Montego Bay and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Jamaica near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A neighborhood walk in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Montego Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Rose Hall Great House",
+        "Doctor's Cave Bathing Club",
+        "Harmony Beach Park",
+        "White Witch Golf Course"
+      ],
+      "bestFirstTimers": [
+        "Rose Hall Great House",
+        "Doctor's Cave Bathing Club",
+        "Pier 1",
+        "Margaritaville Montego Bay"
+      ],
+      "bestRestaurants": [
+        "Sugar Mill (Half Moon)",
+        "The Houseboat Grill",
+        "Marguerites",
+        "Pier 1"
+      ],
+      "bestBudget": [
+        "Harmony Beach Park",
+        "Juici Patties (36 St James St.)",
+        "Doctor's Cave Bathing Club"
+      ],
+      "bestLuxury": [
+        "Sugar Mill (Half Moon)",
+        "Delmare (Half Moon)",
+        "White Witch Golf Course",
+        "Half Moon Equestrian Centre"
+      ],
+      "bestCouples": [
+        "The Houseboat Grill",
+        "Marguerites",
+        "Lester's Bar (Half Moon)",
+        "Rose Hall Great House"
+      ],
+      "bestKids": [
+        "Half Moon Equestrian Centre",
+        "Harmony Beach Park",
+        "Doctor's Cave Bathing Club",
+        "North Pointe (Half Moon)"
+      ],
+      "bestSolo": [
+        "Harmony Beach Park",
+        "Juici Patties (36 St James St.)",
+        "19th Hole (Half Moon)",
+        "Maakit (Half Moon)"
+      ],
+      "bestUnique": [
+        "Rose Hall Great House",
+        "Dungeon Bar (Rose Hall Great House)",
+        "Half Moon Equestrian Centre"
+      ],
+      "bestBreakfast": [
+        "Hayward's (Half Moon)",
+        "Maakit (Half Moon)",
+        "19th Hole (Half Moon)"
+      ],
+      "bestLunch": [
+        "Pier 1",
+        "North Pointe (Half Moon)",
+        "Spice (Half Moon)",
+        "The Houseboat Grill"
+      ],
+      "bestDinner": [
+        "Sugar Mill (Half Moon)",
+        "Delmare (Half Moon)",
+        "Marguerites",
+        "The Houseboat Grill"
+      ],
+      "bestCocktails": [
+        "Lester's Bar (Half Moon)",
+        "Dungeon Bar (Rose Hall Great House)",
+        "Pier 1",
+        "Margaritaville Montego Bay"
+      ],
+      "bestBakeries": [
+        "Juici Patties (36 St James St.)",
+        "Maakit (Half Moon)"
+      ],
+      "bestCoffee": [
+        "Maakit (Half Moon)",
+        "19th Hole (Half Moon)"
+      ]
+    },
+    "queries": {
+      "Rose Hall Great House": "Rose Hall Great House Rose Hall St. James Montego Bay",
+      "Dungeon Bar (Rose Hall Great House)": "Dungeon Bar Rose Hall Great House Rose Hall St. James Montego Bay",
+      "White Witch Golf Course": "White Witch Golf Course Rose Hall Montego Bay",
+      "Doctor's Cave Bathing Club": "Doctor's Cave Bathing Club Jimmy Cliff Boulevard Montego Bay",
+      "Harmony Beach Park": "Harmony Beach Park Howard Cooke Boulevard Montego Bay",
+      "Pier 1": "Pier 1 Howard Cooke Boulevard Montego Bay",
+      "The Houseboat Grill": "The Houseboat Grill Tony Hart Boulevard Montego Freeport Montego Bay",
+      "Marguerites": "Marguerites Gloucester Avenue Montego Bay",
+      "Margaritaville Montego Bay": "Margaritaville Gloucester Avenue Montego Bay",
+      "Juici Patties (36 St James St.)": "Juici Patties 36 St James Street Montego Bay",
+      "Sugar Mill (Half Moon)": "Sugar Mill Half Moon Rose Hall Montego Bay",
+      "Delmare (Half Moon)": "Delmare Half Moon Rose Hall Montego Bay",
+      "Hayward's (Half Moon)": "Hayward's Half Moon Rose Hall Montego Bay",
+      "Lester's Bar (Half Moon)": "Lester's Bar Half Moon Rose Hall Montego Bay",
+      "North Pointe (Half Moon)": "North Pointe Half Moon Rose Hall Montego Bay",
+      "Maakit (Half Moon)": "Maakit Half Moon Rose Hall Montego Bay",
+      "Spice (Half Moon)": "Spice Half Moon Rose Hall Montego Bay",
+      "19th Hole (Half Moon)": "19th Hole Half Moon Golf Course Rose Hall Montego Bay",
+      "Half Moon Equestrian Centre": "Half Moon Equestrian Centre Rose Hall Montego Bay"
+    },
+    "summary": "Plantation great houses, beaches, waterfront restaurants and Half Moon's dining, bars and riding, checked against their own websites.",
+    "highlights": [
+      "Rose Hall Great House",
+      "Doctor's Cave Bathing Club",
+      "Harmony Beach Park",
+      "Half Moon Equestrian Centre"
+    ],
+    "tip": "Rose Hall Great House day tours run Monday to Saturday and close on Sundays and public holidays, Harmony Beach Park's beach opens only Wednesday to Sunday, and the Sugar Mill at Half Moon serves dinner Friday to Monday and is closed Tuesday to Thursday.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Check the day",
+        "copy": "Rose Hall Great House is closed on Sundays and public holidays, and the Sugar Mill at Half Moon is closed Tuesday to Thursday. The beach at Harmony Beach Park opens Wednesday to Sunday only, although the park itself opens daily."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Reserve ahead",
+        "copy": "Rose Hall's Haunted Night Tour (Wednesday to Saturday) requires a reservation, and the Sugar Mill and Delmare at Half Moon both state that reservations are required. Pier 1 says it is best to book because it is always full."
+      },
+      {
+        "label": "Walk-in and fees",
+        "value": "Beach entry",
+        "copy": "Doctor's Cave Bathing Club opens daily from 8:30am to 5:30pm and charges $8 for adults and $4 for children under 12. Harmony Beach Park is a free, public-access park run by the Urban Development Corporation."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress and riding",
+        "copy": "Half Moon's Sugar Mill and Delmare ask for smart casual dress, with no flip-flops, t-shirts, cutoffs or cargo shorts. At the Half Moon Equestrian Centre, helmets and closed shoes are required, and Swim with Horses is for riders aged 10 and over and under 220 lbs."
+      }
+    ],
+    "dek": "Put Rose Hall on a Monday-to-Saturday slot, save Harmony Beach Park's beach for Wednesday to Sunday, and book your dinners before you arrive.",
+    "intro": [
+      "This guide covers Montego Bay through places that publish their own details. Rose Hall Great House, in Rose Hall, St. James, runs its day and garden tour Monday to Saturday from 9:15am to 4pm and is closed on Sundays and public holidays. Its haunted night tour runs Wednesday to Saturday evenings and needs a reservation; adult tickets are listed at US$30 for the day tour and US$35 at night. On the same estate, the White Witch Golf Course says it closes every April 30 and reopens November 1, so you can play it through the winter.",
+      "For the sea, Doctor's Cave Bathing Club on Jimmy Cliff Boulevard lists daily hours of 8:30am to 5:30pm, with admission of $8 for adults and $4 for children under 12. Harmony Beach Park, run by the Urban Development Corporation along Howard Cooke and Jimmy Cliff Boulevards, calls itself a free, public-access facility. The park opens 6am to 10pm daily, but its beach opens only Wednesday to Sunday, from 9am to 5pm. For a cheap bite in town, Juici Patties lists a branch at 36 St. James Street.",
+      "Pier 1 on Howard Cooke Boulevard opens Monday to Saturday from 11am to 11pm and on Sunday from noon, stays open late for Wednesday and Friday events, and advises you to book because it is always full. The Houseboat Grill at Montego Freeport is open daily, with its bar running from noon to 11pm, and asks guests to come casually elegant. On Gloucester Avenue, Marguerites serves dinner from 6pm to 10pm seven days a week, and Margaritaville runs its nightclub from 10pm to 4am.",
+      "At Half Moon in Rose Hall, the Sugar Mill reopened on October 14, 2026 and serves dinner Friday to Monday from 5:30pm to 10pm; it is closed Tuesday to Thursday and requires reservations and smart casual dress. Hayward's serves breakfast from 7am to 10:30am, Maakit sells coffee and pastries, and Lester's Bar pours cocktails from 5pm to midnight. The Half Moon Equestrian Centre offers rides Monday to Saturday, including pony rides for children 6 and under and Swim with Horses for riders aged 10 and over."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Take the Rose Hall Great House day tour (Monday to Saturday; closed Sundays and public holidays), then spend the afternoon at Doctor's Cave Bathing Club, open daily from 8:30am to 5:30pm."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Hayward's at Half Moon (7am to 10:30am) or coffee and a pastry at Maakit, then walk in Harmony Beach Park, whose beach opens Wednesday to Sunday."
+      ],
+      [
+        "Before booking",
+        "Reserve the Rose Hall night tour (Wednesday to Saturday) and the Sugar Mill, which serves dinner Friday to Monday and is closed Tuesday to Thursday."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Many Montego Bay businesses publish little on their own sites, so this guide has fewer confirmed places than the 25-35 target, and Half Moon's venues make up a large share; most Half Moon venues are described for resort guests and their pages do not state whether non-guests can book. Several places were confirmed only partially: Rose Hall Great House gives no street address and no dated 2026 tour notice; Delmare lists two conflicting schedules; North Pointe's hours differ between two Half Moon pages; Spice's grill is marked with an undated seasonal closure; Maakit, Juici Patties (36 St James St.) and the Dungeon Bar publish no hours; Margaritaville's newest dated content is a September 2025 menu. Sites that could not be read: Scotchies, Starbucks Jamaica and Hilton Rose Hall (connection refused), Hyatt Ziva Rose Hall and Sandals (403), Cafe Blue and Ras Natango (domain not found) and Bellefield Great House (expired certificate); these failures are not evidence of closure. Usain Bolt's Tracks & Records shows conflicting open and closed notices, and Greenwood Great House is marked temporarily closed.",
+  "injectionLikeText": []
+}

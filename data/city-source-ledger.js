@@ -5,6 +5,640 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Montego Bay, Jamaica": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-06",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Many Montego Bay businesses publish little on their own sites, so this guide has fewer confirmed places than the 25-35 target, and Half Moon's venues make up a large share; most Half Moon venues are described for resort guests and their pages do not state whether non-guests can book. Several places were confirmed only partially: Rose Hall Great House gives no street address and no dated 2026 tour notice; Delmare lists two conflicting schedules; North Pointe's hours differ between two Half Moon pages; Spice's grill is marked with an undated seasonal closure; Maakit, Juici Patties (36 St James St.) and the Dungeon Bar publish no hours; Margaritaville's newest dated content is a September 2025 menu. Sites that could not be read: Scotchies, Starbucks Jamaica and Hilton Rose Hall (connection refused), Hyatt Ziva Rose Hall and Sandals (403), Cafe Blue and Ras Natango (domain not found) and Bellefield Great House (expired certificate); these failures are not evidence of closure. Usain Bolt's Tracks & Records shows conflicting open and closed notices, and Greenwood Great House is marked temporarily closed.",
+    "sourceUrls": [
+      "docs/content-research/montego-bay-2026-12-06.md",
+      "docs/content-research/montego-bay-2026-12-06.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Greenwood Great House",
+        "url": "https://www.greenwoodgreathouse.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site marks it 'Temporarily Closed' with no reopening date."
+      },
+      {
+        "name": "Cinnamon Hill Great House",
+        "url": "https://rosehall.com/faqs/",
+        "checkedOn": "2026-12-06",
+        "reason": "Tour hours published on rosehall.com, but no address or location given for this house."
+      },
+      {
+        "name": "Usain Bolt's Tracks & Records (Montego Bay)",
+        "url": "https://www.tracksandrecords.com/locations-new/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official locations page shows both 'Closed Until Further Notice' and a 12pm-9pm listing for this branch; status unclear."
+      },
+      {
+        "name": "National Museum West",
+        "url": "https://museums-ioj.org.jm/museums/",
+        "checkedOn": "2026-12-06",
+        "reason": "Institute of Jamaica site gives Sam Sharpe Square but no hours, admission or current operating evidence for this museum."
+      },
+      {
+        "name": "Chukka Ocean Outpost at Sandy Bay",
+        "url": "https://chukka.com/jamaica/ocean-outpost-at-sandy-bay",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page has 2026 content but publishes no address or exact location."
+      },
+      {
+        "name": "Glistening Waters",
+        "url": "https://www.glisteningwaters.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site footer '© 2007 - 2019'; no current operating evidence. Also outside Montego Bay (Falmouth)."
+      },
+      {
+        "name": "S Hotel Montego Bay (Rocksteady and rooftop bar)",
+        "url": "https://www.shotelsjamaica.com/s-hotel-montego-bay/",
+        "checkedOn": "2026-12-06",
+        "reason": "Address published (7 Jimmy Cliff Blvd) but no venue hours and no 2026 operating evidence; linked post-hurricane update page returned 404."
+      },
+      {
+        "name": "Hampden Estate rum tours",
+        "url": "https://hampdenestaterum.com/hampden-estate-tours-contacts/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official tours page gives only 'Trelawny, Jamaica', no exact address; outside Montego Bay."
+      },
+      {
+        "name": "Round Hill (Seaside Terrace)",
+        "url": "https://www.roundhill.com/fine-dining-restaurants-montego-bay",
+        "checkedOn": "2026-12-06",
+        "reason": "Official dining pages name no venues with hours or access details."
+      },
+      {
+        "name": "Island Grill (Montego Bay)",
+        "url": "https://www.islandgrillja.com/locations",
+        "checkedOn": "2026-12-06",
+        "reason": "Official locations page gives phone numbers only, no street addresses."
+      },
+      {
+        "name": "Tastee Patties (Montego Bay)",
+        "url": "https://www.tasteejamaica.com/locations",
+        "checkedOn": "2026-12-06",
+        "reason": "Official locations page did not show any Montego Bay address in readable text."
+      },
+      {
+        "name": "Scotchies (Montego Bay)",
+        "url": "https://www.scotchies.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: connection refused (ECONNREFUSED). Not evidence of closure."
+      },
+      {
+        "name": "Starbucks (Montego Bay)",
+        "url": "https://starbucks.com.jm/find-a-store/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: store locator refused connection (ECONNREFUSED). Not evidence of closure."
+      },
+      {
+        "name": "Cafe Blue (Montego Bay)",
+        "url": "https://www.cafeblue.biz/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: domain not found. Not evidence of closure."
+      },
+      {
+        "name": "Bellefield Great House",
+        "url": "https://bellefieldgreathouse.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: site certificate expired; not bypassed. Not evidence of closure."
+      },
+      {
+        "name": "Hilton Rose Hall Resort & Spa",
+        "url": "https://hiltonbyplaya.com/rose-hall/dining-drinks",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: connection refused (ECONNREFUSED). Not evidence of closure."
+      },
+      {
+        "name": "Hyatt Ziva Rose Hall",
+        "url": "https://www.hyatt.com/ziva/en-US/mbjif-hyatt-ziva-rose-hall",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: 403 Forbidden. Not evidence of closure."
+      },
+      {
+        "name": "Sandals Montego Bay",
+        "url": "https://www.sandals.com/montego-bay/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: 403 Forbidden. Not evidence of closure."
+      },
+      {
+        "name": "Montego Bay Yacht Club",
+        "url": "https://www.mobayyachtclub.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Members' club; official site gives general hours only, no restaurant details and no 2026 content."
+      },
+      {
+        "name": "Riu Palace Jamaica / Riu Montego Bay restaurants",
+        "url": "https://www.riu.com/en/hotel/jamaica/montego-bay/hotel-riu-palace-jamaica/gastronomy",
+        "checkedOn": "2026-12-06",
+        "reason": "Hotel restaurants for resort guests; no public access or 2026 content stated."
+      },
+      {
+        "name": "Tryall Club (Ooshan Bar & Restaurant)",
+        "url": "https://www.tryallclub.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site gives no hours or non-member access details."
+      },
+      {
+        "name": "Seagrape Restaurant (Half Moon)",
+        "url": "https://www.halfmoon.com/dining/seagrape-restaurant",
+        "checkedOn": "2026-12-06",
+        "reason": "Restaurant page returned 404."
+      },
+      {
+        "name": "Croydon Plantation",
+        "url": "https://www.croydonplantation.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain now serves unrelated content (windshield repair); no plantation information."
+      },
+      {
+        "name": "Ras Natango Gallery and Garden",
+        "url": "https://www.rasnatango.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: domain not found. Not evidence of closure."
+      },
+      {
+        "name": "A neighborhood walk in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Montego Bay waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Jamaica",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in Montego Bay and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Montego Bay cafe or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Jamaica",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in Montego Bay and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Jamaica near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Montego Bay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Rose Hall Great House": {
+        "url": "https://rosehall.com/faqs/",
+        "sourceType": "operator's own site (Rose Hall)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current FAQ publishes tour schedules, prices and 'RESERVATIONS REQUIRED' for the night tour; the site carries a 2026 World Travel Awards voting banner for the Great House tour. No dated 2026 tour notice."
+      },
+      "Dungeon Bar (Rose Hall Great House)": {
+        "url": "https://rosehall.com/rose-hall/",
+        "sourceType": "operator's own site (Rose Hall)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "The current tour page lists a 'Witches Brew Cocktail at Dungeon Bar (not included in tour cost)' as part of the Great House visit."
+      },
+      "White Witch Golf Course": {
+        "url": "https://rosehall.com/golf/",
+        "sourceType": "operator's own site (Rose Hall)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Banner reads 'WE'RE OPEN! The White Witch Golf Course is open for the winter & spring season!'; season stated as 'We close every April 30 and reopen November 1', so it is in season in December. Tee times bookable online."
+      },
+      "Doctor's Cave Bathing Club": {
+        "url": "https://www.doctorscavebathingclub.com/general-admission",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current admission page lists prices (adults 12+ $8, children under 12 $4) and daily hours; footer 'Copyright ©2026 Doctor's Cave Bathing Club'. Club dates from 1906."
+      },
+      "Harmony Beach Park": {
+        "url": "https://udcja.com/harmony-beach-park",
+        "sourceType": "official public operator (Urban Development Corporation)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "UDC page describes a 'free, public-access facility' of 16 acres with current hours and no closure notice; site carries UDC posts dated September to November 2026."
+      },
+      "Pier 1": {
+        "url": "https://www.pier1jamaica.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Online 'Book a Table' booking, priced menu (e.g. 'Braised Oxtail: US $20.00'), and a brochure uploaded October 2026. Site says 'It's best to make a reservation because we are always full.'"
+      },
+      "The Houseboat Grill": {
+        "url": "https://www.thehouseboatgrill.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Site lists 'OPEN DAILY' hours, linked dinner, drinks and wine menus and a reservation contact; footer 'Copyright ©2026'. A lobster-season banner on the same page is out of date (2024)."
+      },
+      "Marguerites": {
+        "url": "https://www.margueritesjamaica.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Site shows a 'RESERVE NOW' booking link, phone 1.876.952.4777 and current hours; footer 'MARGUERITES © 2026'."
+      },
+      "Margaritaville Montego Bay": {
+        "url": "https://www.margaritavillecaribbean.com/montego-bay",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Page publishes nightclub hours, a reservations line and a menu labelled September 2025; no 2026-dated content."
+      },
+      "Juici Patties (36 St James St.)": {
+        "url": "https://juicipatties.com/locations/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Branch is on the chain's current store locator; the site footer reads '© 2026 Juici Patties' with images uploaded in early 2026. No branch-specific notice."
+      },
+      "Sugar Mill (Half Moon)": {
+        "url": "https://www.halfmoon.com/dining/sugar-mill/",
+        "sourceType": "operator's own site (Half Moon)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Half Moon dining page states 'Sugar Mill Reopens October 14, 2026'; restaurant page says 'Reservations are required' via OpenTable or +1 (876) 953-2211 ext 43."
+      },
+      "Delmare (Half Moon)": {
+        "url": "https://www.halfmoon.com/dining/delmare/",
+        "sourceType": "operator's own site (Half Moon)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current Italian dinner menu with prices and fees (10% tax, 15% service, $45 corkage); 'Reservations are required.'"
+      },
+      "Hayward's (Half Moon)": {
+        "url": "https://www.halfmoon.com/dining/haywards",
+        "sourceType": "operator's own site (Half Moon)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current breakfast and dinner menus and an OpenTable 'Book a Table' link; Half Moon dining page notes it is 'Open for Breakfast and Dinner at Eclipse'."
+      },
+      "Lester's Bar (Half Moon)": {
+        "url": "https://www.halfmoon.com/dining/bars-and-cafes",
+        "sourceType": "operator's own site (Half Moon)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed on Half Moon's current bars page with hours, Caribbean rums, live entertainment and signature cocktail 'Legacy 65'."
+      },
+      "North Pointe (Half Moon)": {
+        "url": "https://www.halfmoon.com/dining/north-pointe",
+        "sourceType": "operator's own site (Half Moon)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current lunch and dinner menu (tacos, sandwiches, grilled entrees) with a kids' menu."
+      },
+      "Maakit (Half Moon)": {
+        "url": "https://www.halfmoon.com/dining/bars-and-cafes",
+        "sourceType": "operator's own site (Half Moon)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed on the current bars and cafes page as serving 'freshly brewed coffee, pastries, hand-crafted sandwiches' and gifts from local artisans."
+      },
+      "Spice (Half Moon)": {
+        "url": "https://www.halfmoon.com/dining/spice",
+        "sourceType": "operator's own site (Half Moon)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current jerk grill menu and OpenTable link; the grill is marked '*Seasonal Closure*' with no dates; Half Moon's Friday Beach BBQ (6:00-10:00pm) is held here."
+      },
+      "19th Hole (Half Moon)": {
+        "url": "https://www.halfmoon.com/dining/bars-and-cafes",
+        "sourceType": "operator's own site (Half Moon)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed on the current bars and cafes page serving beer, craft cocktails, light fare and complimentary coffee."
+      },
+      "Half Moon Equestrian Centre": {
+        "url": "https://www.halfmoon.com/activities/equestrian-centre",
+        "sourceType": "operator's own site (Half Moon)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current page lists rides with times and prices (Pony Park Rides US$30, Swim with Horses US$200) and booking phone 876.618.1777."
+      }
+    }
+  },
   "Riga, Latvia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-06",
