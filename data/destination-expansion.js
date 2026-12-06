@@ -16596,4 +16596,113 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Gothenburg, Sweden: source review of 2026-12-05 (docs/content-research/gothenburg-2026-12-05.md).
+  {
+    const cityKey = "Gothenburg, Sweden";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Liseberg","Göteborgs konstmuseum","Universeum","Sjöfartsmuseet Akvariet"],
+      bestFirstTimers: ["Liseberg","Göteborgs stadsmuseum","Stora Saluhallen","Feskekôrka"],
+      bestRestaurants: ["Bhoga","Sjömagasinet","SK Mat & Människor","Familjen"],
+      bestBudget: ["Stora Saluhallen","Göteborgs naturhistoriska museum","Röhsska museet","Viktors Kaffe (Geijersgatan)"],
+      bestLuxury: ["Bhoga","Heaven 23","Upper House","Sjömagasinet"],
+      bestCouples: ["Heaven 23","Champagnebaren","GöteborgsOperan","Sjömagasinet"],
+      bestKids: ["Universeum","Liseberg","Göteborgs naturhistoriska museum","World of Volvo"],
+      bestSolo: ["Världskulturmuseet","Röhsska museet","Da Matteo (Magasinsgatan)","Kafé Magasinet"],
+      bestUnique: ["Aeroseum","Feskekôrka","World of Volvo","GöteborgsOperan"],
+      bestBreakfast: ["Hotel Pigalle","Ahlströms Konditori (Korsgatan)","Da Matteo (Magasinsgatan)","Kafé Magasinet"],
+      bestLunch: ["Stora Saluhallen","Feskekôrka","Heaven 23","Hotel Pigalle"],
+      bestDinner: ["Bhoga","SK Mat & Människor","The Barn","Familjen"],
+      bestCocktails: ["Champagnebaren","Heaven 23","Upper House","Hotel Pigalle"],
+      bestBakeries: ["Café Husaren","Ahlströms Konditori (Korsgatan)","Steinbrenner & Nyberg (Stora Saluhallen)"],
+      bestCoffee: ["Da Matteo (Magasinsgatan)","Viktors Kaffe (Geijersgatan)","Café Husaren","Kafé Magasinet"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Liseberg": "Liseberg Örgrytevägen 5 Gothenburg",
+      "Göteborgs konstmuseum": "Göteborgs konstmuseum Götaplatsen 6 Gothenburg",
+      "Universeum": "Universeum Södra vägen 50 Gothenburg",
+      "Sjöfartsmuseet Akvariet": "Sjöfartsmuseet Akvariet Karl Johansgatan 1-3 Gothenburg",
+      "Göteborgs stadsmuseum": "Göteborgs stadsmuseum Norra Hamngatan 12 Gothenburg",
+      "Stora Saluhallen": "Stora Saluhallen Kungstorget Gothenburg",
+      "Feskekôrka": "Feskekôrka Fisktorget 4 Gothenburg",
+      "Bhoga": "Bhoga Norra Hamngatan 10 Gothenburg",
+      "Sjömagasinet": "Sjömagasinet Adolf Edelsvärds gata 5 Gothenburg",
+      "SK Mat & Människor": "SK Mat & Människor Johannebergsgatan 24 Gothenburg",
+      "Familjen": "Familjen Arkivgatan 7 Gothenburg",
+      "Göteborgs naturhistoriska museum": "Göteborgs naturhistoriska museum Museivägen 10 Gothenburg",
+      "Röhsska museet": "Röhsska museet Vasagatan 37-39 Gothenburg",
+      "Viktors Kaffe (Geijersgatan)": "Viktors Kaffe Geijersgatan 7 Gothenburg",
+      "Heaven 23": "Heaven 23 Mässans gata 10 Gothenburg",
+      "Upper House": "Upper House Mässans gata 24 Gothenburg",
+      "Champagnebaren": "Champagnebaren Kyrkogatan 13 Gothenburg",
+      "GöteborgsOperan": "GöteborgsOperan Christina Nilssons gata Gothenburg",
+      "World of Volvo": "World of Volvo Lyckholms Torg 1 Gothenburg",
+      "Världskulturmuseet": "Världskulturmuseet Södra vägen 54 Gothenburg",
+      "Da Matteo (Magasinsgatan)": "Da Matteo Magasinsgatan 17A Gothenburg",
+      "Kafé Magasinet": "Kafé Magasinet Tredje Långgatan 9 Gothenburg",
+      "Aeroseum": "Aeroseum Nya bergets väg 50 Gothenburg",
+      "Hotel Pigalle": "Hotel Pigalle Södra Hamngatan 2A Gothenburg",
+      "Ahlströms Konditori (Korsgatan)": "Ahlströms Konditori Korsgatan 2 Gothenburg",
+      "The Barn": "The Barn Kyrkogatan 11 Gothenburg",
+      "Café Husaren": "Café Husaren Haga Nygata 28 Gothenburg",
+      "Steinbrenner & Nyberg (Stora Saluhallen)": "Steinbrenner & Nyberg Stora Saluhallen Kungstorget Gothenburg"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Gothenburg" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, Liseberg, food halls and the opera, with breakfast cafés, bakeries, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Liseberg","Universeum","Göteborgs konstmuseum","Stora Saluhallen"];
+    cityGuide.tip = "Göteborgs konstmuseum, Röhsska museet, Göteborgs stadsmuseum, Sjöfartsmuseet Akvariet and Göteborgs naturhistoriska museum are closed on Mondays, and Stora Saluhallen is closed on Sundays.";
+    data.destinationFacts[cityKey] = "Göteborgs konstmuseum, Röhsska museet, Göteborgs stadsmuseum, Sjöfartsmuseet Akvariet and Göteborgs naturhistoriska museum are closed on Mondays, and Stora Saluhallen is closed on Sundays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, Liseberg, food halls and the opera, with breakfast cafés, bakeries, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Sundays",
+        "copy": "Göteborgs konstmuseum, Röhsska museet, Göteborgs stadsmuseum, Sjöfartsmuseet Akvariet and Göteborgs naturhistoriska museum are closed on Mondays. Stora Saluhallen is closed on Sundays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book a time slot",
+        "copy": "Universeum sells online tickets with an arrival time, charges SEK 30 more at the door and allows free cancellation up to 60 minutes before entry. Bhoga takes same-day online bookings until 14:00, and the menu you choose applies to the whole table."
+      },
+      {
+        "label": "Free entry",
+        "value": "Under 20s free",
+        "copy": "Göteborgs konstmuseum, Röhsska museet, Göteborgs stadsmuseum and Sjöfartsmuseet Akvariet charge 75 SEK for adults and admit under-20s free; Göteborgs naturhistoriska museum is 70 SEK, also free under 20. Världskulturmuseet is free for everyone under 19."
+      },
+      {
+        "label": "Rules",
+        "value": "Cashless and age rules",
+        "copy": "Göteborgs konstmuseum, Sjöfartsmuseet Akvariet, Göteborgs stadsmuseum and Universeum take card only, and Universeum asks children under 3 to have their own free ticket. At Göteborgs naturhistoriska museum, children under 12 must be accompanied by an adult."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book Universeum entry times and Bhoga tables online, and keep museum days to Tuesday through Sunday.",
+      intro: [
+        "Gothenburg's museums cluster around Götaplatsen and Korsvägen. At Götaplatsen 6, Göteborgs konstmuseum is showing \"Body. Ideal, Gaze, Freedom\" until 17 January 2027 and Tarik Kiswanson's \"The Passage\", the Stena Foundation Culture Scholarship 2026 exhibition, from 5 December 2026 to 28 February 2027. A short walk away on Vasagatan, Röhsska museet has Ilona Sagar's \"Omsorgens arkitektur\" from 7 November 2026 to 5 June 2027. Both museums, like Göteborgs stadsmuseum and Sjöfartsmuseet Akvariet, are closed on Mondays, charge 75 SEK for a single ticket and let you in free if you are under 20.",
+        "Korsvägen is the family hub. Liseberg's Christmas season, with the Luma Celestia light trail in Lisebergs Lustgård, runs from 14 November to 30 December, and its North Entrance is at Örgrytevägen 5. Next door, Universeum on Södra vägen is open every day from 10:00 to 18:00 and is running Space Weeks until 14 March; book online to choose an arrival time and save SEK 30. Världskulturmuseet, at Södra vägen 54, is free if you are under 19, and its entrance has temporarily moved to the south side of the building.",
+        "For food, Stora Saluhallen on Kungstorget opens Monday to Saturday and closes on Sundays; its vendors include the bakery Steinbrenner & Nyberg. Feskekôrka at Fisktorget 4 has fish counters from Tuesday to Saturday and Haldis Kök, which opens every day. In Haga, Café Husaren on Haga Nygata says the first Hagabulle cinnamon bun was baked there in 1985. Ahlströms Konditori, founded in 1901, opens at 07:00 on weekdays at Korsgatan 2, and Da Matteo on Magasinsgatan opens at 07:30.",
+        "For dinner, Bhoga at Norra Hamngatan 10 serves five-, seven- and nine-course menus, and online booking for the same day closes at 14:00. Sjömagasinet, in the Klippan cultural reserve, is open every day from 12:00 to 23:00 and serves its Christmas buffet until 25 December. SK Mat & Människor is closed on Sundays. For drinks, Heaven 23 at Gothia Towers stays open until 01:00 from Thursday to Saturday, while Champagnebaren on Kyrkogatan is closed on Sundays and Mondays. GöteborgsOperan stages \"Die Zauberflöte\" from 18 December 2026 to 21 January 2027."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair Liseberg and Universeum at Korsvägen, then walk up to Götaplatsen for Göteborgs konstmuseum."
+        ],
+        [
+          "A slower morning",
+          "Start with a Hagabulle at Café Husaren on Haga Nygata, or at Ahlströms Konditori on Korsgatan, which opens at 07:00 on weekdays."
+        ],
+        [
+          "Before booking",
+          "Göteborgs konstmuseum, Röhsska museet, Göteborgs stadsmuseum, Sjöfartsmuseet Akvariet and Göteborgs naturhistoriska museum are closed on Mondays, and Stora Saluhallen is closed on Sundays."
+        ]
+      ],
+      trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

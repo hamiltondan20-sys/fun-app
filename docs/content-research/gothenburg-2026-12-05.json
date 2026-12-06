@@ -1,0 +1,910 @@
+{
+  "city": "Gothenburg, Sweden",
+  "checkedOn": "2026-12-05",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Liseberg",
+      "kind": "landmark",
+      "url": "https://www.liseberg.se/en/good-to-know/find-us",
+      "sourceType": "operator's own site",
+      "address": "North Entrance: \"Örgrytevägen 5, 402 22 Gothenburg\"; South Entrance: \"Herman Lindholms torg 1, 412 63 Gothenburg\"",
+      "operatingEvidence": "Homepage (https://www.liseberg.se/en/) lists the Christmas season, including Luma Celestia at Lisebergs Lustgård, \"14 November–30 December\", and a Grease musical run; footer \"Copyright © 2026 Liseberg\". Oceana Waterworld \"opens 2027\".",
+      "hours": "No weekly hours; calendar-based. Homepage showed \"open 12:00–20:00\" for the day viewed.",
+      "confidence": "high"
+    },
+    {
+      "name": "Universeum",
+      "kind": "museum",
+      "url": "https://www.universeum.se/en/visit/opening-hours",
+      "sourceType": "operator's own site",
+      "address": "\"Södra vägen 50, Gothenburg\" (https://www.universeum.se/en/getting-here)",
+      "operatingEvidence": "Space Weeks: \"From 13 November to 14 March, Universeum is filled with space adventures\"; After Dark 2026/2027 programme published. Tickets page: online booking with an arrival time, door tickets \"cost SEK 30 more\", free cancellation \"up to 60 minutes before the booked entrance time\". Homepage notice: Miniverseum and level 0 closed for maintenance on the day viewed.",
+      "hours": "\"The House: 10:00–18:00, seven days a week\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Göteborgs konstmuseum",
+      "kind": "museum",
+      "url": "https://goteborgskonstmuseum.se/en/exhibitions/",
+      "sourceType": "official public operator (City of Gothenburg museum)",
+      "address": "\"Götaplatsen 6, 412 56 Göteborg\"",
+      "operatingEvidence": "Current exhibitions: \"Body. Ideal, Gaze, Freedom\" 7 March 2026 to 17 January 2027; \"Tarik Kiswanson – The Passage. The Stena Foundation Culture Scholarship 2026\" 5 December 2026 to 28 February 2027. Single ticket 75 SEK; free under 20; cashless.",
+      "hours": "\"Monday closed\"; Tuesday 11–18; Wednesday 11–20; Thursday 11–18; \"Friday to Sunday, and holidays 11 am to 5 pm\" (https://goteborgskonstmuseum.se/en/visit/)",
+      "confidence": "high"
+    },
+    {
+      "name": "Röhsska museet",
+      "kind": "museum",
+      "url": "https://www.rohsska.se/en/visit/",
+      "sourceType": "official public operator (City of Gothenburg museum)",
+      "address": "\"Vasagatan 37-39, 411 37 Göteborg, Sweden\"",
+      "operatingEvidence": "Exhibition \"Ilona Sagar: Omsorgens arkitektur\", \"7 november 2026 – 5 june 2027\". Adult ticket 75 SEK; under 20 and students free.",
+      "hours": "Monday closed; Tuesday–Wednesday 11–18; Thursday 11–20; Friday–Sunday 11–17",
+      "confidence": "high"
+    },
+    {
+      "name": "Världskulturmuseet",
+      "kind": "museum",
+      "url": "https://www.varldskulturmuseet.se/en/visit/",
+      "sourceType": "official public operator (National Museums of World Culture)",
+      "address": "\"Södra vägen 54, Göteborg\"",
+      "operatingEvidence": "Current admission published: day pass 160 SEK, \"Free admission for everyone under 19 years old\"; notice \"The entrance has been temporarily moved to the south side of the building.\" Caption mentions inauguration of \"Tatau\" on 27 June 2026.",
+      "hours": "Current pages show only the day's hours (\"11-17\"). The weekly hours page was last updated 19 October 2020 (Monday closed, Tuesday 11–17, Wednesday 11–20, Thursday–Sunday 11–17); not confirmed as current.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Göteborgs stadsmuseum",
+      "kind": "museum",
+      "url": "https://goteborgsstadsmuseum.se/en/visit/",
+      "sourceType": "official public operator (City of Gothenburg museum)",
+      "address": "\"Norra Hamngatan 12, 411 14 Göteborg\"",
+      "operatingEvidence": "Visit page refers to the 2026 Museum Card (\"From 17 November 2026, the 2026 Museum Card will therefore no longer be available to buy\") and a new card on sale from 1 January 2027. Single ticket 75 SEK; free under 20. Restaurant closed \"at the moment\".",
+      "hours": "Monday closed; Tuesday 10–18; Wednesday 10–20; Thursday 10–18; Friday–Sunday 10–17",
+      "confidence": "high"
+    },
+    {
+      "name": "Sjöfartsmuseet Akvariet",
+      "kind": "museum",
+      "url": "https://www.sjofartsmuseetakvariet.se/en/visit-us/",
+      "sourceType": "official public operator (City of Gothenburg museum)",
+      "address": "\"Karl Johansgatan 1–3, 414 59 Göteborg\"",
+      "operatingEvidence": "Visit page dated notices on the 2026 Museum Card (sales ended 17 November 2026, valid until 31 December 2026). Single ticket 75 SEK, \"Valid for one visit to the Maritime Museum and Aquarium\"; free under 20; cashless.",
+      "hours": "\"Mon closed / Tue 10 am–6 pm / Wed 10 am–8 pm / Thur 10 am–6 pm / Fri–Sun 10 am–5 pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Göteborgs naturhistoriska museum",
+      "kind": "museum",
+      "url": "https://www.gnm.se/besok-oss/planera-ditt-besok/",
+      "sourceType": "official public operator (Region Västra Götaland museum)",
+      "address": "\"Museivägen 10, 413 11 Gothenburg\" (https://www.gnm.se/en/)",
+      "operatingEvidence": "Plan-your-visit page lists an extra opening on Monday 4 January 2027, 10:00–17:00. Day ticket 70 SEK; free under 20; children under 12 must be accompanied by an adult.",
+      "hours": "Monday closed; Tuesday, Wednesday, Friday–Sunday 11:00–17:00; Thursday 11:00–20:00",
+      "confidence": "high"
+    },
+    {
+      "name": "World of Volvo",
+      "kind": "museum",
+      "url": "https://www.worldofvolvo.com/en",
+      "sourceType": "operator's own site",
+      "address": "\"Lyckholms Torg 1, 412 63 Gothenburg\"",
+      "operatingEvidence": "December Lights on 10, 11, 12, 17 and 18 December and a Lucia vehicle parade on 13 December; notice that \"some areas may be temporarily closed\" while the exhibition is prepared for Volvo's 100th anniversary in 2027.",
+      "hours": "Monday–Wednesday 10.00–17.00; Thursday 10.00–19.00; Friday–Saturday 10.00–17.00; Sunday 10.00–16.00",
+      "confidence": "high"
+    },
+    {
+      "name": "Aeroseum",
+      "kind": "museum",
+      "url": "https://www.aeroseum.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Nya bergets väg 50\", 417 46 Göteborg",
+      "operatingEvidence": "Lecture on 18 November 2026 listed; footer \"© Aeroseum 2026\". Adults 160 kr, ages 4–16 80 kr, family 400 kr.",
+      "hours": "\"Tisdag-söndag 11-18\" September to May; \"Alla dagar klockan 11-18\" June to August; \"Sista insläpp 17.00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "GöteborgsOperan",
+      "kind": "landmark",
+      "url": "https://www.opera.se/en/your-visit/how-to-get-here/",
+      "sourceType": "operator's own site",
+      "address": "\"Christina Nilssons gata, 411 04 Göteborg, Sweden\"; \"Our main public entrance is on Operagatan, opposite the bus stop ”Operan”.\"",
+      "operatingEvidence": "Homepage (https://www.opera.se/en/) lists \"Die Zauberflöte\" \"18 Dec 2026 — 21 Jan 2027, Main Stage\" and other current performances.",
+      "hours": "Not published as fixed hours; house hours \"vary in relation to performance start times\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Stora Saluhallen",
+      "kind": "market",
+      "url": "https://www.storasaluhallen.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Kungstorget, 411 17 Göteborg\"",
+      "operatingEvidence": "Extra Christmas opening \"söndagen den 20 december kl. 11–16\" and \"Öppettider 2027\" notice; vendor list includes bakeries, lunch counters and cheese shops.",
+      "hours": "Monday–Wednesday 10:00–18:00; Thursday–Friday 10:00–19:00; Saturday 10:00–17:00; Sunday closed",
+      "confidence": "high"
+    },
+    {
+      "name": "Steinbrenner & Nyberg (Stora Saluhallen)",
+      "kind": "bakery",
+      "url": "https://www.storasaluhallen.se/handlare",
+      "sourceType": "market operator's vendor list (Stora Saluhallen)",
+      "address": "Stora Saluhallen, \"Kungstorget, 411 17 Göteborg\"",
+      "operatingEvidence": "Listed among current hall vendors as a bakery focused on fresh bread. Own website (steinbrennerochnyberg.se) could not be reached (DNS failure).",
+      "hours": "Not published separately; hall hours Monday–Wednesday 10–18, Thursday–Friday 10–19, Saturday 10–17, Sunday closed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Feskekôrka",
+      "kind": "market",
+      "url": "https://www.feskekorka.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Fisktorget 4, Göteborg\"",
+      "operatingEvidence": "Current hours published for fish counters (Ebbes Fångst, Flåtens Fiskhandel) and restaurants Haldis Kök, Victor von G and Lilla Åstols Rökeri; outdoor Pråmenaden \"Öppnar igen till våren\". No dated 2026 content (footer \"© 2025\").",
+      "hours": "Fish counters Tuesday–Thursday 10:00–18:00, Friday 10:00–18:30, Saturday 10:00–17:00; Haldis Kök & Ekmans Bar open daily (Monday–Wednesday 11:30–20:00 … Sunday 12:00–20:00)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sjömagasinet",
+      "kind": "meal",
+      "url": "https://www.sjomagasinet.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Adolf Edelsvärds gata 5\", 414 51 Göteborg, in Klippans Kulturreservat",
+      "operatingEvidence": "2026 New Year's Eve menu linked; Christmas buffet runs 13 November to 25 December at 1295 SEK per adult; online table booking.",
+      "hours": "Open every day, Monday to Sunday, \"12.00-23.00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Heaven 23",
+      "kind": "bar",
+      "url": "https://www.heaven23.se/oppettider",
+      "sourceType": "operator's own site",
+      "address": "\"Mässans gata 10\" (Gothia Towers main entrance)",
+      "operatingEvidence": "Homepage says the restaurant is open \"alla dagar, året runt\" and \"I år firar Heaven 23 ett kvarts sekel över staden\"; online table booking. Site banner notes technical disruptions.",
+      "hours": "Monday–Wednesday 11:30–00:00; Thursday–Friday 11:30–01:00; Saturday 12:00–01:00; Sunday 12:00–00:00; lunch weekdays 11:30–14:00, weekends 12:00–15:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Upper House",
+      "kind": "bar",
+      "url": "https://www.upperhouse.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Mässans gata 24, Korsvägen\", \"412 51 Göteborg\"",
+      "operatingEvidence": "Bar on the 25th floor: \"har vi öppet vår bardel onsdag-lördag\"; current hotel packages for \"Göteborg Vin & Deli 2027\".",
+      "hours": "Bar open Wednesday–Saturday; times not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bhoga",
+      "kind": "meal",
+      "url": "https://www.bhoga.se/boka-bord/",
+      "sourceType": "operator's own site",
+      "address": "\"Norra Hamngatan 10, 411 14 Göteborg\"",
+      "operatingEvidence": "Booking page lists current menus: 9 courses 1,245/1,395 SEK, 7 courses 1,045/1,195 SEK, 5 courses 895 SEK, lunch 295 SEK; same-day online booking \"fram till kl 14\"; menu choice applies to the whole party.",
+      "hours": "Not published; phone answered \"mellan 14-17 tisdag till lördag\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Familjen",
+      "kind": "meal",
+      "url": "https://www.restaurangfamiljen.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Arkivgatan 7\", Göteborg",
+      "operatingEvidence": "Current menus linked, including a Nyårsmeny; online table booking. Footer \"© 2025\".",
+      "hours": "\"Mån - Tor: 17:00 - 23:00\"; \"Fre - Lör: 17:00 - till sent\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "SK Mat & Människor",
+      "kind": "meal",
+      "url": "https://www.skmat.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Johannebergsgatan 24\", 412 55 Göteborg",
+      "operatingEvidence": "Online table booking and menu link; footer \"© 2026 SK Mat & Människor\".",
+      "hours": "Monday–Saturday 17:00–midnight; \"Söndag: Stängt\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Barn",
+      "kind": "meal",
+      "url": "https://www.thebarn.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Kyrkogatan 11, 411 15 Göteborg\"",
+      "operatingEvidence": "Online table booking and take-away by phone; footer \"© The Barn 2026\". Holiday schedule shown covers 2025/26.",
+      "hours": "Closed Mondays; other days' times vary and were not fully readable",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hotel Pigalle",
+      "kind": "meal",
+      "url": "https://www.hotelpigalle.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Södra Hamngatan 2A, 411 06 Gothenburg\"",
+      "operatingEvidence": "Christmas and New Year schedule (dinner closed 23 and 24 December; New Year's Eve special on 31/12) and a private event on 6 February 2027; online table booking.",
+      "hours": "Dinner Sunday–Thursday 17:00–23:00, Friday–Saturday 17:00–00:00; breakfast Monday–Friday 06:30–10:30, Saturday–Sunday 07:00–11:00; weekend brunch 12:00–15:00; weekday lunch 11:30–14:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Champagnebaren",
+      "kind": "bar",
+      "url": "https://www.champagnebaren.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Kyrkogatan 13 411 15, Göteborg\"",
+      "operatingEvidence": "Current weekly hours and online table booking (\"Boka bord\"). No dated 2026 content.",
+      "hours": "Monday closed; Tuesday–Thursday 17.00–23.00; Friday 16.00–00.00; Saturday 12.00–00.00; Sunday closed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Da Matteo (Magasinsgatan)",
+      "kind": "cafe",
+      "url": "https://damatteo.se/pages/openinghours",
+      "sourceType": "operator's own site",
+      "address": "\"Magasinsgatan 17A\" (listed under cafés on https://damatteo.se/)",
+      "operatingEvidence": "Current opening-hours page for three cafés; footer \"© 2026, da Matteo\".",
+      "hours": "\"Mon-Fri 7.30-18, Sat 8-18, Sun 9-18\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Viktors Kaffe (Geijersgatan)",
+      "kind": "cafe",
+      "url": "https://www.viktorskaffe.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Geijersgatan 7\"",
+      "operatingEvidence": "Current hours for two cafés; second café at Brunnsparken 1 opened \"Den tredje november 2025\".",
+      "hours": "\"Måndag - fredag 07:30 -18:00\"; \"Lördag & söndag 09:00-18:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Husaren",
+      "kind": "bakery",
+      "url": "https://www.cafehusaren.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Haga Nygata 28, 411 22 Göteborg, Sverige\"",
+      "operatingEvidence": "Home of the Hagabulle: \"Den första Hagabullen bakades i Café Husarens anrika lokaler år 1985.\" Current hours shown; no dated 2026 content.",
+      "hours": "Page shows two versions (opening 08:00 or 08:30); closes 19:30 Monday–Thursday and 19:00 Friday–Sunday",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ahlströms Konditori (Korsgatan)",
+      "kind": "bakery",
+      "url": "https://www.ahlstromskonditori.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Korsgatan 2\"",
+      "operatingEvidence": "Current hours published; \"Ahlströms Konditori grundades 1901\". No dated 2026 content.",
+      "hours": "\"Vardagar: 07.00-19.00\"; \"Helger: 09.00-18.00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kafé Magasinet",
+      "kind": "cafe",
+      "url": "https://www.kafemagasinet.se/oppettider",
+      "sourceType": "operator's own site",
+      "address": "\"Tredje Långgatan 9\", \"413 03 Göteborg\" (https://www.kafemagasinet.se/)",
+      "operatingEvidence": "Current opening-hours page; says it serves breakfast and espresso in the morning and posts special hours weekly. No dated 2026 content.",
+      "hours": "Monday–Thursday 07:00–00:00; Friday 07:00–02:00; Saturday 09:00–02:00; Sunday 09:00–00:00",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Botaniska trädgården (Gothenburg Botanical Garden)",
+      "reason": "Certificate error on official site (hostname not in certificate); not bypassed",
+      "url": "https://www.gotbot.se/en/"
+    },
+    {
+      "name": "Thörnströms Kök",
+      "reason": "Official site returned HTTP 526; not readable",
+      "url": "https://www.thornstromskok.com/"
+    },
+    {
+      "name": "Koka",
+      "reason": "Official site unreachable (DNS failure on kokarestaurang.com, TLS error on koka.se)",
+      "url": "https://www.koka.se/"
+    },
+    {
+      "name": "Pâtisserie David",
+      "reason": "Official site gives a Malmö address (Östergatan 7 A, 211 25 Malmö); not in Gothenburg",
+      "url": "https://www.patisseriedavid.se/"
+    },
+    {
+      "name": "Bageri Leve",
+      "reason": "Official site gives a Malmö address; not in Gothenburg",
+      "url": "https://www.bagerileve.se/"
+    },
+    {
+      "name": "Puta Madre",
+      "reason": "No street address or opening hours on the official page read",
+      "url": "https://www.putamadre.se/"
+    },
+    {
+      "name": "Dorsia",
+      "reason": "No street address or restaurant/bar hours on the official pages read",
+      "url": "https://www.dorsia.se/kontakt"
+    },
+    {
+      "name": "Maritiman",
+      "reason": "Official site says it has closed for the season and reopens at Easter 2027",
+      "url": "https://www.maritiman.se/"
+    },
+    {
+      "name": "Röda Sten Konsthall",
+      "reason": "Page states \"Konsthallen har tillfälligt stängd\" with unclear dates; not confirmed as open",
+      "url": "https://rodastenkonsthall.se/"
+    },
+    {
+      "name": "Le Pain Français",
+      "reason": "Official page lists branches without branch addresses or hours",
+      "url": "https://www.lepainfrancais.se/"
+    },
+    {
+      "name": "Brogyllen",
+      "reason": "Official page gives breakfast hours but no branch street addresses (only an office address in Mölndal)",
+      "url": "https://www.brogyllen.se/"
+    },
+    {
+      "name": "Alkemisten Kaffebar",
+      "reason": "Addresses published but no opening hours or dated operating evidence beyond a copyright line; hours page returned 404",
+      "url": "https://www.alkemistenkaffebar.se/"
+    },
+    {
+      "name": "Gunnebo House",
+      "reason": "gunnebo.se redirects to an unrelated company; gunnebohus.se did not resolve",
+      "url": "https://gunnebo.se/en/"
+    },
+    {
+      "name": "Café Kringlan",
+      "reason": "Official domain tried did not resolve (DNS failure)",
+      "url": "https://www.cafekringlan.se/"
+    },
+    {
+      "name": "Petite France",
+      "reason": "Certificate error on official site; not bypassed",
+      "url": "https://www.petitefrance.se/"
+    },
+    {
+      "name": "Slottsskogen",
+      "reason": "Page read was a café event page with no operator, address or park hours; not confirmed",
+      "url": "https://www.slottsskogen.se/"
+    },
+    {
+      "name": "Paddan sightseeing boats",
+      "reason": "Operator page returned HTTP 404",
+      "url": "https://www.stromma.com/en-se/gothenburg/sightseeing/sightseeing-by-boat/paddan-sightseeing/"
+    },
+    {
+      "name": "Hasselblad Center",
+      "reason": "No current or upcoming exhibition listed on the Göteborgs konstmuseum exhibitions page",
+      "url": "https://goteborgskonstmuseum.se/en/exhibitions/"
+    },
+    {
+      "name": "A local market in Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal from Sweden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cooking or tasting experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market in Your main base in Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-focused walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature dinner from Sweden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tasting or cooking experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided market walk in Your main base in Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-cost local meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free neighborhood wandering",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A casual cafe stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private food walk or cooking class",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for a day trip",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly market walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A local market in Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Gothenburg market or cafe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided food walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class or tasting",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Sweden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A local market in Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A local market in Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A local market in Gothenburg and A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Sweden near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A local market in Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Gothenburg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Liseberg",
+        "Göteborgs konstmuseum",
+        "Universeum",
+        "Sjöfartsmuseet Akvariet"
+      ],
+      "bestFirstTimers": [
+        "Liseberg",
+        "Göteborgs stadsmuseum",
+        "Stora Saluhallen",
+        "Feskekôrka"
+      ],
+      "bestRestaurants": [
+        "Bhoga",
+        "Sjömagasinet",
+        "SK Mat & Människor",
+        "Familjen"
+      ],
+      "bestBudget": [
+        "Stora Saluhallen",
+        "Göteborgs naturhistoriska museum",
+        "Röhsska museet",
+        "Viktors Kaffe (Geijersgatan)"
+      ],
+      "bestLuxury": [
+        "Bhoga",
+        "Heaven 23",
+        "Upper House",
+        "Sjömagasinet"
+      ],
+      "bestCouples": [
+        "Heaven 23",
+        "Champagnebaren",
+        "GöteborgsOperan",
+        "Sjömagasinet"
+      ],
+      "bestKids": [
+        "Universeum",
+        "Liseberg",
+        "Göteborgs naturhistoriska museum",
+        "World of Volvo"
+      ],
+      "bestSolo": [
+        "Världskulturmuseet",
+        "Röhsska museet",
+        "Da Matteo (Magasinsgatan)",
+        "Kafé Magasinet"
+      ],
+      "bestUnique": [
+        "Aeroseum",
+        "Feskekôrka",
+        "World of Volvo",
+        "GöteborgsOperan"
+      ],
+      "bestBreakfast": [
+        "Hotel Pigalle",
+        "Ahlströms Konditori (Korsgatan)",
+        "Da Matteo (Magasinsgatan)",
+        "Kafé Magasinet"
+      ],
+      "bestLunch": [
+        "Stora Saluhallen",
+        "Feskekôrka",
+        "Heaven 23",
+        "Hotel Pigalle"
+      ],
+      "bestDinner": [
+        "Bhoga",
+        "SK Mat & Människor",
+        "The Barn",
+        "Familjen"
+      ],
+      "bestCocktails": [
+        "Champagnebaren",
+        "Heaven 23",
+        "Upper House",
+        "Hotel Pigalle"
+      ],
+      "bestBakeries": [
+        "Café Husaren",
+        "Ahlströms Konditori (Korsgatan)",
+        "Steinbrenner & Nyberg (Stora Saluhallen)"
+      ],
+      "bestCoffee": [
+        "Da Matteo (Magasinsgatan)",
+        "Viktors Kaffe (Geijersgatan)",
+        "Café Husaren",
+        "Kafé Magasinet"
+      ]
+    },
+    "queries": {
+      "Liseberg": "Liseberg Örgrytevägen 5 Gothenburg",
+      "Universeum": "Universeum Södra vägen 50 Gothenburg",
+      "Göteborgs konstmuseum": "Göteborgs konstmuseum Götaplatsen 6 Gothenburg",
+      "Röhsska museet": "Röhsska museet Vasagatan 37-39 Gothenburg",
+      "Världskulturmuseet": "Världskulturmuseet Södra vägen 54 Gothenburg",
+      "Göteborgs stadsmuseum": "Göteborgs stadsmuseum Norra Hamngatan 12 Gothenburg",
+      "Sjöfartsmuseet Akvariet": "Sjöfartsmuseet Akvariet Karl Johansgatan 1-3 Gothenburg",
+      "Göteborgs naturhistoriska museum": "Göteborgs naturhistoriska museum Museivägen 10 Gothenburg",
+      "World of Volvo": "World of Volvo Lyckholms Torg 1 Gothenburg",
+      "Aeroseum": "Aeroseum Nya bergets väg 50 Gothenburg",
+      "GöteborgsOperan": "GöteborgsOperan Christina Nilssons gata Gothenburg",
+      "Stora Saluhallen": "Stora Saluhallen Kungstorget Gothenburg",
+      "Steinbrenner & Nyberg (Stora Saluhallen)": "Steinbrenner & Nyberg Stora Saluhallen Kungstorget Gothenburg",
+      "Feskekôrka": "Feskekôrka Fisktorget 4 Gothenburg",
+      "Sjömagasinet": "Sjömagasinet Adolf Edelsvärds gata 5 Gothenburg",
+      "Heaven 23": "Heaven 23 Mässans gata 10 Gothenburg",
+      "Upper House": "Upper House Mässans gata 24 Gothenburg",
+      "Bhoga": "Bhoga Norra Hamngatan 10 Gothenburg",
+      "Familjen": "Familjen Arkivgatan 7 Gothenburg",
+      "SK Mat & Människor": "SK Mat & Människor Johannebergsgatan 24 Gothenburg",
+      "The Barn": "The Barn Kyrkogatan 11 Gothenburg",
+      "Hotel Pigalle": "Hotel Pigalle Södra Hamngatan 2A Gothenburg",
+      "Champagnebaren": "Champagnebaren Kyrkogatan 13 Gothenburg",
+      "Da Matteo (Magasinsgatan)": "Da Matteo Magasinsgatan 17A Gothenburg",
+      "Viktors Kaffe (Geijersgatan)": "Viktors Kaffe Geijersgatan 7 Gothenburg",
+      "Café Husaren": "Café Husaren Haga Nygata 28 Gothenburg",
+      "Ahlströms Konditori (Korsgatan)": "Ahlströms Konditori Korsgatan 2 Gothenburg",
+      "Kafé Magasinet": "Kafé Magasinet Tredje Långgatan 9 Gothenburg"
+    },
+    "summary": "Museums, Liseberg, food halls and the opera, with breakfast cafés, bakeries, dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Liseberg",
+      "Universeum",
+      "Göteborgs konstmuseum",
+      "Stora Saluhallen"
+    ],
+    "tip": "Göteborgs konstmuseum, Röhsska museet, Göteborgs stadsmuseum, Sjöfartsmuseet Akvariet and Göteborgs naturhistoriska museum are closed on Mondays, and Stora Saluhallen is closed on Sundays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Sundays",
+        "copy": "Göteborgs konstmuseum, Röhsska museet, Göteborgs stadsmuseum, Sjöfartsmuseet Akvariet and Göteborgs naturhistoriska museum are closed on Mondays. Stora Saluhallen is closed on Sundays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book a time slot",
+        "copy": "Universeum sells online tickets with an arrival time, charges SEK 30 more at the door and allows free cancellation up to 60 minutes before entry. Bhoga takes same-day online bookings until 14:00, and the menu you choose applies to the whole table."
+      },
+      {
+        "label": "Free entry",
+        "value": "Under 20s free",
+        "copy": "Göteborgs konstmuseum, Röhsska museet, Göteborgs stadsmuseum and Sjöfartsmuseet Akvariet charge 75 SEK for adults and admit under-20s free; Göteborgs naturhistoriska museum is 70 SEK, also free under 20. Världskulturmuseet is free for everyone under 19."
+      },
+      {
+        "label": "Rules",
+        "value": "Cashless and age rules",
+        "copy": "Göteborgs konstmuseum, Sjöfartsmuseet Akvariet, Göteborgs stadsmuseum and Universeum take card only, and Universeum asks children under 3 to have their own free ticket. At Göteborgs naturhistoriska museum, children under 12 must be accompanied by an adult."
+      }
+    ],
+    "dek": "Book Universeum entry times and Bhoga tables online, and keep museum days to Tuesday through Sunday.",
+    "intro": [
+      "Gothenburg's museums cluster around Götaplatsen and Korsvägen. At Götaplatsen 6, Göteborgs konstmuseum is showing \"Body. Ideal, Gaze, Freedom\" until 17 January 2027 and Tarik Kiswanson's \"The Passage\", the Stena Foundation Culture Scholarship 2026 exhibition, from 5 December 2026 to 28 February 2027. A short walk away on Vasagatan, Röhsska museet has Ilona Sagar's \"Omsorgens arkitektur\" from 7 November 2026 to 5 June 2027. Both museums, like Göteborgs stadsmuseum and Sjöfartsmuseet Akvariet, are closed on Mondays, charge 75 SEK for a single ticket and let you in free if you are under 20.",
+      "Korsvägen is the family hub. Liseberg's Christmas season, with the Luma Celestia light trail in Lisebergs Lustgård, runs from 14 November to 30 December, and its North Entrance is at Örgrytevägen 5. Next door, Universeum on Södra vägen is open every day from 10:00 to 18:00 and is running Space Weeks until 14 March; book online to choose an arrival time and save SEK 30. Världskulturmuseet, at Södra vägen 54, is free if you are under 19, and its entrance has temporarily moved to the south side of the building.",
+      "For food, Stora Saluhallen on Kungstorget opens Monday to Saturday and closes on Sundays; its vendors include the bakery Steinbrenner & Nyberg. Feskekôrka at Fisktorget 4 has fish counters from Tuesday to Saturday and Haldis Kök, which opens every day. In Haga, Café Husaren on Haga Nygata says the first Hagabulle cinnamon bun was baked there in 1985. Ahlströms Konditori, founded in 1901, opens at 07:00 on weekdays at Korsgatan 2, and Da Matteo on Magasinsgatan opens at 07:30.",
+      "For dinner, Bhoga at Norra Hamngatan 10 serves five-, seven- and nine-course menus, and online booking for the same day closes at 14:00. Sjömagasinet, in the Klippan cultural reserve, is open every day from 12:00 to 23:00 and serves its Christmas buffet until 25 December. SK Mat & Människor is closed on Sundays. For drinks, Heaven 23 at Gothia Towers stays open until 01:00 from Thursday to Saturday, while Champagnebaren on Kyrkogatan is closed on Sundays and Mondays. GöteborgsOperan stages \"Die Zauberflöte\" from 18 December 2026 to 21 January 2027."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair Liseberg and Universeum at Korsvägen, then walk up to Götaplatsen for Göteborgs konstmuseum."
+      ],
+      [
+        "A slower morning",
+        "Start with a Hagabulle at Café Husaren on Haga Nygata, or at Ahlströms Konditori on Korsgatan, which opens at 07:00 on weekdays."
+      ],
+      [
+        "Before booking",
+        "Göteborgs konstmuseum, Röhsska museet, Göteborgs stadsmuseum, Sjöfartsmuseet Akvariet and Göteborgs naturhistoriska museum are closed on Mondays, and Stora Saluhallen is closed on Sundays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several sites could not be read: Botaniska trädgården and Petite France (certificate errors), Thörnströms Kök (HTTP 526), Koka and Café Kringlan (domains did not resolve or TLS failed), Gunnebo House (domain redirects to an unrelated company) and the Paddan boat page (404). Partial publication: Världskulturmuseet's weekly hours come only from a page last updated in October 2020; Bhoga, Upper House, The Barn and GöteborgsOperan publish no complete fixed hours; Café Husaren shows two different opening times; Steinbrenner & Nyberg was confirmed only through Stora Saluhallen's vendor list because its own site did not resolve. Feskekôrka, Familjen, Champagnebaren, Café Husaren, Ahlströms Konditori and Kafé Magasinet show current hours but no dated 2026 content. World of Volvo says some areas may be temporarily closed during preparations for 2027, and Universeum reported Miniverseum and level 0 closed for maintenance on the day checked.",
+  "injectionLikeText": []
+}

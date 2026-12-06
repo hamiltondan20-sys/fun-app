@@ -5,6 +5,653 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Gothenburg, Sweden": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-05",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several sites could not be read: Botaniska trädgården and Petite France (certificate errors), Thörnströms Kök (HTTP 526), Koka and Café Kringlan (domains did not resolve or TLS failed), Gunnebo House (domain redirects to an unrelated company) and the Paddan boat page (404). Partial publication: Världskulturmuseet's weekly hours come only from a page last updated in October 2020; Bhoga, Upper House, The Barn and GöteborgsOperan publish no complete fixed hours; Café Husaren shows two different opening times; Steinbrenner & Nyberg was confirmed only through Stora Saluhallen's vendor list because its own site did not resolve. Feskekôrka, Familjen, Champagnebaren, Café Husaren, Ahlströms Konditori and Kafé Magasinet show current hours but no dated 2026 content. World of Volvo says some areas may be temporarily closed during preparations for 2027, and Universeum reported Miniverseum and level 0 closed for maintenance on the day checked.",
+    "sourceUrls": [
+      "docs/content-research/gothenburg-2026-12-05.md",
+      "docs/content-research/gothenburg-2026-12-05.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Botaniska trädgården (Gothenburg Botanical Garden)",
+        "url": "https://www.gotbot.se/en/",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate error on official site (hostname not in certificate); not bypassed"
+      },
+      {
+        "name": "Thörnströms Kök",
+        "url": "https://www.thornstromskok.com/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site returned HTTP 526; not readable"
+      },
+      {
+        "name": "Koka",
+        "url": "https://www.koka.se/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site unreachable (DNS failure on kokarestaurang.com, TLS error on koka.se)"
+      },
+      {
+        "name": "Pâtisserie David",
+        "url": "https://www.patisseriedavid.se/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site gives a Malmö address (Östergatan 7 A, 211 25 Malmö); not in Gothenburg"
+      },
+      {
+        "name": "Bageri Leve",
+        "url": "https://www.bagerileve.se/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site gives a Malmö address; not in Gothenburg"
+      },
+      {
+        "name": "Puta Madre",
+        "url": "https://www.putamadre.se/",
+        "checkedOn": "2026-12-05",
+        "reason": "No street address or opening hours on the official page read"
+      },
+      {
+        "name": "Dorsia",
+        "url": "https://www.dorsia.se/kontakt",
+        "checkedOn": "2026-12-05",
+        "reason": "No street address or restaurant/bar hours on the official pages read"
+      },
+      {
+        "name": "Maritiman",
+        "url": "https://www.maritiman.se/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official site says it has closed for the season and reopens at Easter 2027"
+      },
+      {
+        "name": "Röda Sten Konsthall",
+        "url": "https://rodastenkonsthall.se/",
+        "checkedOn": "2026-12-05",
+        "reason": "Page states \"Konsthallen har tillfälligt stängd\" with unclear dates; not confirmed as open"
+      },
+      {
+        "name": "Le Pain Français",
+        "url": "https://www.lepainfrancais.se/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official page lists branches without branch addresses or hours"
+      },
+      {
+        "name": "Brogyllen",
+        "url": "https://www.brogyllen.se/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official page gives breakfast hours but no branch street addresses (only an office address in Mölndal)"
+      },
+      {
+        "name": "Alkemisten Kaffebar",
+        "url": "https://www.alkemistenkaffebar.se/",
+        "checkedOn": "2026-12-05",
+        "reason": "Addresses published but no opening hours or dated operating evidence beyond a copyright line; hours page returned 404"
+      },
+      {
+        "name": "Gunnebo House",
+        "url": "https://gunnebo.se/en/",
+        "checkedOn": "2026-12-05",
+        "reason": "gunnebo.se redirects to an unrelated company; gunnebohus.se did not resolve"
+      },
+      {
+        "name": "Café Kringlan",
+        "url": "https://www.cafekringlan.se/",
+        "checkedOn": "2026-12-05",
+        "reason": "Official domain tried did not resolve (DNS failure)"
+      },
+      {
+        "name": "Petite France",
+        "url": "https://www.petitefrance.se/",
+        "checkedOn": "2026-12-05",
+        "reason": "Certificate error on official site; not bypassed"
+      },
+      {
+        "name": "Slottsskogen",
+        "url": "https://www.slottsskogen.se/",
+        "checkedOn": "2026-12-05",
+        "reason": "Page read was a café event page with no operator, address or park hours; not confirmed"
+      },
+      {
+        "name": "Paddan sightseeing boats",
+        "url": "https://www.stromma.com/en-se/gothenburg/sightseeing/sightseeing-by-boat/paddan-sightseeing/",
+        "checkedOn": "2026-12-05",
+        "reason": "Operator page returned HTTP 404"
+      },
+      {
+        "name": "Hasselblad Center",
+        "url": "https://goteborgskonstmuseum.se/en/exhibitions/",
+        "checkedOn": "2026-12-05",
+        "reason": "No current or upcoming exhibition listed on the Göteborgs konstmuseum exhibitions page"
+      },
+      {
+        "name": "A local market in Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood food walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal from Sweden",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cooking or tasting experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market in Your main base in Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-focused walk through A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature dinner from Sweden",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tasting or cooking experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided market walk in Your main base in Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-cost local meal in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free neighborhood wandering",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A casual cafe stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private food walk or cooking class",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A neighborhood food walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for a day trip",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A neighborhood food walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly market walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food hall everyone can browse",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short neighborhood walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure afternoon",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A local market in Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Gothenburg market or cafe",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided food walk through A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class or tasting",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Sweden",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A local market in Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A local market in Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A local market in Gothenburg and A neighborhood food walk",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Sweden near A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A local market in Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Gothenburg",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-05",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Liseberg": {
+        "url": "https://www.liseberg.se/en/good-to-know/find-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage (https://www.liseberg.se/en/) lists the Christmas season, including Luma Celestia at Lisebergs Lustgård, \"14 November–30 December\", and a Grease musical run; footer \"Copyright © 2026 Liseberg\". Oceana Waterworld \"opens 2027\"."
+      },
+      "Universeum": {
+        "url": "https://www.universeum.se/en/visit/opening-hours",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Space Weeks: \"From 13 November to 14 March, Universeum is filled with space adventures\"; After Dark 2026/2027 programme published. Tickets page: online booking with an arrival time, door tickets \"cost SEK 30 more\", free cancellation \"up to 60 minutes before the booked entrance time\". Homepage notice: Miniverseum and level 0 closed for maintenance on the day viewed."
+      },
+      "Göteborgs konstmuseum": {
+        "url": "https://goteborgskonstmuseum.se/en/exhibitions/",
+        "sourceType": "official public operator (City of Gothenburg museum)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current exhibitions: \"Body. Ideal, Gaze, Freedom\" 7 March 2026 to 17 January 2027; \"Tarik Kiswanson – The Passage. The Stena Foundation Culture Scholarship 2026\" 5 December 2026 to 28 February 2027. Single ticket 75 SEK; free under 20; cashless."
+      },
+      "Röhsska museet": {
+        "url": "https://www.rohsska.se/en/visit/",
+        "sourceType": "official public operator (City of Gothenburg museum)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Exhibition \"Ilona Sagar: Omsorgens arkitektur\", \"7 november 2026 – 5 june 2027\". Adult ticket 75 SEK; under 20 and students free."
+      },
+      "Världskulturmuseet": {
+        "url": "https://www.varldskulturmuseet.se/en/visit/",
+        "sourceType": "official public operator (National Museums of World Culture)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current admission published: day pass 160 SEK, \"Free admission for everyone under 19 years old\"; notice \"The entrance has been temporarily moved to the south side of the building.\" Caption mentions inauguration of \"Tatau\" on 27 June 2026."
+      },
+      "Göteborgs stadsmuseum": {
+        "url": "https://goteborgsstadsmuseum.se/en/visit/",
+        "sourceType": "official public operator (City of Gothenburg museum)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Visit page refers to the 2026 Museum Card (\"From 17 November 2026, the 2026 Museum Card will therefore no longer be available to buy\") and a new card on sale from 1 January 2027. Single ticket 75 SEK; free under 20. Restaurant closed \"at the moment\"."
+      },
+      "Sjöfartsmuseet Akvariet": {
+        "url": "https://www.sjofartsmuseetakvariet.se/en/visit-us/",
+        "sourceType": "official public operator (City of Gothenburg museum)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Visit page dated notices on the 2026 Museum Card (sales ended 17 November 2026, valid until 31 December 2026). Single ticket 75 SEK, \"Valid for one visit to the Maritime Museum and Aquarium\"; free under 20; cashless."
+      },
+      "Göteborgs naturhistoriska museum": {
+        "url": "https://www.gnm.se/besok-oss/planera-ditt-besok/",
+        "sourceType": "official public operator (Region Västra Götaland museum)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Plan-your-visit page lists an extra opening on Monday 4 January 2027, 10:00–17:00. Day ticket 70 SEK; free under 20; children under 12 must be accompanied by an adult."
+      },
+      "World of Volvo": {
+        "url": "https://www.worldofvolvo.com/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "December Lights on 10, 11, 12, 17 and 18 December and a Lucia vehicle parade on 13 December; notice that \"some areas may be temporarily closed\" while the exhibition is prepared for Volvo's 100th anniversary in 2027."
+      },
+      "Aeroseum": {
+        "url": "https://www.aeroseum.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Lecture on 18 November 2026 listed; footer \"© Aeroseum 2026\". Adults 160 kr, ages 4–16 80 kr, family 400 kr."
+      },
+      "GöteborgsOperan": {
+        "url": "https://www.opera.se/en/your-visit/how-to-get-here/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage (https://www.opera.se/en/) lists \"Die Zauberflöte\" \"18 Dec 2026 — 21 Jan 2027, Main Stage\" and other current performances."
+      },
+      "Stora Saluhallen": {
+        "url": "https://www.storasaluhallen.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Extra Christmas opening \"söndagen den 20 december kl. 11–16\" and \"Öppettider 2027\" notice; vendor list includes bakeries, lunch counters and cheese shops."
+      },
+      "Steinbrenner & Nyberg (Stora Saluhallen)": {
+        "url": "https://www.storasaluhallen.se/handlare",
+        "sourceType": "market operator's vendor list (Stora Saluhallen)",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Listed among current hall vendors as a bakery focused on fresh bread. Own website (steinbrennerochnyberg.se) could not be reached (DNS failure)."
+      },
+      "Feskekôrka": {
+        "url": "https://www.feskekorka.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current hours published for fish counters (Ebbes Fångst, Flåtens Fiskhandel) and restaurants Haldis Kök, Victor von G and Lilla Åstols Rökeri; outdoor Pråmenaden \"Öppnar igen till våren\". No dated 2026 content (footer \"© 2025\")."
+      },
+      "Sjömagasinet": {
+        "url": "https://www.sjomagasinet.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "2026 New Year's Eve menu linked; Christmas buffet runs 13 November to 25 December at 1295 SEK per adult; online table booking."
+      },
+      "Heaven 23": {
+        "url": "https://www.heaven23.se/oppettider",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Homepage says the restaurant is open \"alla dagar, året runt\" and \"I år firar Heaven 23 ett kvarts sekel över staden\"; online table booking. Site banner notes technical disruptions."
+      },
+      "Upper House": {
+        "url": "https://www.upperhouse.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Bar on the 25th floor: \"har vi öppet vår bardel onsdag-lördag\"; current hotel packages for \"Göteborg Vin & Deli 2027\"."
+      },
+      "Bhoga": {
+        "url": "https://www.bhoga.se/boka-bord/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Booking page lists current menus: 9 courses 1,245/1,395 SEK, 7 courses 1,045/1,195 SEK, 5 courses 895 SEK, lunch 295 SEK; same-day online booking \"fram till kl 14\"; menu choice applies to the whole party."
+      },
+      "Familjen": {
+        "url": "https://www.restaurangfamiljen.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current menus linked, including a Nyårsmeny; online table booking. Footer \"© 2025\"."
+      },
+      "SK Mat & Människor": {
+        "url": "https://www.skmat.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online table booking and menu link; footer \"© 2026 SK Mat & Människor\"."
+      },
+      "The Barn": {
+        "url": "https://www.thebarn.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Online table booking and take-away by phone; footer \"© The Barn 2026\". Holiday schedule shown covers 2025/26."
+      },
+      "Hotel Pigalle": {
+        "url": "https://www.hotelpigalle.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Christmas and New Year schedule (dinner closed 23 and 24 December; New Year's Eve special on 31/12) and a private event on 6 February 2027; online table booking."
+      },
+      "Champagnebaren": {
+        "url": "https://www.champagnebaren.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current weekly hours and online table booking (\"Boka bord\"). No dated 2026 content."
+      },
+      "Da Matteo (Magasinsgatan)": {
+        "url": "https://damatteo.se/pages/openinghours",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current opening-hours page for three cafés; footer \"© 2026, da Matteo\"."
+      },
+      "Viktors Kaffe (Geijersgatan)": {
+        "url": "https://www.viktorskaffe.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current hours for two cafés; second café at Brunnsparken 1 opened \"Den tredje november 2025\"."
+      },
+      "Café Husaren": {
+        "url": "https://www.cafehusaren.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Home of the Hagabulle: \"Den första Hagabullen bakades i Café Husarens anrika lokaler år 1985.\" Current hours shown; no dated 2026 content."
+      },
+      "Ahlströms Konditori (Korsgatan)": {
+        "url": "https://www.ahlstromskonditori.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current hours published; \"Ahlströms Konditori grundades 1901\". No dated 2026 content."
+      },
+      "Kafé Magasinet": {
+        "url": "https://www.kafemagasinet.se/oppettider",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-05",
+        "operatingEvidence": "Current opening-hours page; says it serves breakfast and espresso in the morning and posts special hours weekly. No dated 2026 content."
+      }
+    }
+  },
   "Rotterdam, Netherlands": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-05",
