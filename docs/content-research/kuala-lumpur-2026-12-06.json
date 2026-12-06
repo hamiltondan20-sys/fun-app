@@ -1,0 +1,963 @@
+{
+  "city": "Kuala Lumpur, Malaysia",
+  "checkedOn": "2026-12-06",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Islamic Arts Museum Malaysia",
+      "kind": "museum",
+      "url": "https://www.iamm.org.my/",
+      "sourceType": "operator's own site",
+      "address": "Jalan Lembah Perdana 50480, Kuala Lumpur, Malaysia",
+      "operatingEvidence": "Current exhibition \"Tatreez\", \"19 June 2026 – 25 April 2027\" in \"Special Galleries 1 and 2\"; footer \"Copyright © 2026\".",
+      "hours": "Galleries and Shop: \"Mondays to Sundays 9:30 AM – 6:00 PM\", \"Last entry 5:30 PM\"; MOZA Restaurant \"Mondays to Sundays 10:00 AM – 5:00 PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Muzium Negara",
+      "kind": "museum",
+      "url": "https://www.muziumnegara.gov.my/",
+      "sourceType": "official public operator (Jabatan Muzium Malaysia)",
+      "address": "Muzium Negara, Jabatan Muzium Malaysia, Jalan Damansara, 50566 Kuala Lumpur",
+      "operatingEvidence": "Lists 2026 programmes, including \"Pameran Khazanah Kars Malaysia\" (1 October – 31 December 2026, Dewan Tengah) and free guided tours throughout 2026; notice that bag and luggage lockers are now available.",
+      "hours": "\"Open daily from 9am to 5pm (last admission is 4.30 pm)\"; closed on the first and second days of Aidilfitri and the first day of Aidiladha",
+      "confidence": "high"
+    },
+    {
+      "name": "ILHAM Gallery",
+      "kind": "museum",
+      "url": "https://ilhamgallery.com/visit",
+      "sourceType": "operator's own site",
+      "address": "\"LEVELS 3 & 5, ILHAM TOWER / NO 8, JALAN BINJAI / 50450 KUALA LUMPUR\"",
+      "operatingEvidence": "Current exhibition \"Chia-Wei Hsu: Always Ambiguous with the Passage of Time\", 22 November 2026 – 28 February 2027 (Level 3); upcoming \"until today to enjoy this land\", 13 December 2026 – 9 May 2027 (Level 5).",
+      "hours": "\"Tuesday – Saturday, 11am – 7pm (Last entry 6:30pm)\"; \"Sunday, 11am – 5pm (Last entry 4:30pm)\"; closed Mondays and selected public holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Thean Hou Temple",
+      "kind": "landmark",
+      "url": "https://www.hainannet.com.my/introduction-of-the-selangor-federal-territory-hainan-association-thean-hou-temple/?lang=en",
+      "sourceType": "official operator (The Selangor & Federal Territory Hainan Association)",
+      "address": "\"65, Persiaran Endah, Off Jalan Syed Putra, 50460 Kuala Lumpur\"",
+      "operatingEvidence": "Dated notices on the operator's site include a 22/08/2026 members' notice and a charity item dated 01/11/2026; footer \"© 2026\".",
+      "hours": "The Shrine: \"Monday – Sunday : 8.00 am – 8.00 pm\", same on public holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Masjid Negara",
+      "kind": "landmark",
+      "url": "https://www.masjidnegara.gov.my/",
+      "sourceType": "official public operator (JAKIM)",
+      "address": "Masjid Negara, Jabatan Kemajuan Islam Malaysia (JAKIM), \"Jalan Perdana,\" 50480 Kuala Lumpur",
+      "operatingEvidence": "News post dated 15 November 2026 (ICT skills course) and \"karnival masjid negara 2026\" listing; footer \"Copyright © 2026 Masjid Negara\".",
+      "hours": "not published (visitor hours and dress code not shown on the page read)",
+      "confidence": "medium"
+    },
+    {
+      "name": "KL Bird Park",
+      "kind": "park",
+      "url": "https://www.klbirdpark.com/plan-your-visit",
+      "sourceType": "operator's own site",
+      "address": "\"920 Jalan Cenderawasih Taman Tasik Perdana 50480 Kuala Lumpur Malaysia\" (contact page)",
+      "operatingEvidence": "Current ticket table: adult RM 90.00, child RM 70.00, with MyKad rates; child defined as \"BORN in 2015-2023\"; bird show free; footer \"© 2026\".",
+      "hours": "\"9.00am to 5.30pm including Public Holidays and School Holidays\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Aquaria KLCC",
+      "kind": "scenic",
+      "url": "https://www.aquariaklcc.com/contact-us/",
+      "sourceType": "operator's own site",
+      "address": "\"Kuala Lumpur Convention Centre, Jalan Pinang, Kuala Lumpur City Centre, 50088 Kuala Lumpur\"",
+      "operatingEvidence": "Homepage sells General Admission, MyKad Holders and \"Timeslot Reservation\" tickets; footer \"© Copyright 2026 Aquawalk Sdn Bhd\".",
+      "hours": "\"10:00am – 8:00pm\" \"(last entry 7:00 pm)\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Central Market Kuala Lumpur",
+      "kind": "market",
+      "url": "https://www.centralmarket.com.my/",
+      "sourceType": "operator's own site",
+      "address": "\"Lot 3.04-3.06, Central Market Annexe, Jalan Hang Kasturi, 50050 Kuala Lumpur.\"",
+      "operatingEvidence": "Event calendar for December 2026 to January 2027, e.g. \"Aura Baru 2027\" (29 December 2026 – 3 January 2027); footer \"© 2026\".",
+      "hours": "\"Daily, 10.00am – 10.00pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Kwai Chai Hong",
+      "kind": "landmark",
+      "url": "https://www.kwaichaihong.com/",
+      "sourceType": "operator's own site (Bai Chuan Management)",
+      "address": "\"Kwai Chai Hong @ Lorong Panggung, 50000 Kuala Lumpur Malaysia\"",
+      "operatingEvidence": "Current hours and parking advice (open-air car park on Jalan Balai Polis); footer \"©2026 by Bai Chuan Management Sdn Bhd\".",
+      "hours": "\"Daily 9am - 12am\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Royal Selangor Visitor Centre",
+      "kind": "museum",
+      "url": "https://www.royalselangor.com/visitor-centre",
+      "sourceType": "operator's own site",
+      "address": "\"4 Jalan Usahawan 6, Setapak Jaya, 53300 Kuala Lumpur\" (company contact address shown on the visitor centre page)",
+      "operatingEvidence": "Visitor centre page offers pewter workshops (\"Shape pewter into take-home accessories in short fun-filled workshops\") and lists 2026 collections such as \"2026 The Year of the Horse\".",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Suria KLCC",
+      "kind": "market",
+      "url": "https://www.suriaklcc.com.my/",
+      "sourceType": "operator's own site",
+      "address": "\"Lot No. 241, Level 2, Suria KLCC, Kuala Lumpur City Centre\"",
+      "operatingEvidence": "Christmas 2026 campaign running 28 November 2026 to 3 January 2027, plus current pop-ups and store news.",
+      "hours": "\"10.00 am – 10.00 pm, Monday – Sunday\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Pavilion Kuala Lumpur",
+      "kind": "market",
+      "url": "https://www.pavilion-kl.com/contact-us",
+      "sourceType": "operator's own site",
+      "address": "\"Pavilion Kuala Lumpur, 168 Jalan Bukit Bintang, 55100 Kuala Lumpur, Malaysia.\"",
+      "operatingEvidence": "Homepage \"Happenings\" carry November 2026 seasonal features such as \"The Holiday Style Edit\" and \"A Season of Wonder & Gifting\".",
+      "hours": "not published on the pages read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Dewakan",
+      "kind": "meal",
+      "url": "https://www.dewakan.my/",
+      "sourceType": "operator's own site",
+      "address": "\"No. 10 Persiaran KLCC, 50088 Kuala Lumpur\", Level 48, Skyviews, Naza Tower, Platinum Park",
+      "operatingEvidence": "Live reservation terms (card pre-authorisation, \"RM870 nett per guest\" late-cancellation/no-show charge, half deposit for six or more); footer \"© 2015-2026 Dewakan\".",
+      "hours": "\"open for dinner service on Monday to Saturday from 6pm until closing\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Nadodi",
+      "kind": "meal",
+      "url": "https://www.nadodikl.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Level 7A, Four Seasons Hotel Kuala Lumpur, 145, Jalan Ampang, 50450 Kuala Lumpur, Malaysia\"",
+      "operatingEvidence": "Current site publishes opening hours and a Reservations link; no dated 2026 item seen.",
+      "hours": "\"Monday - Saturday 12pm to 10.30pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Beta KL",
+      "kind": "meal",
+      "url": "https://www.betakl.com/",
+      "sourceType": "operator's own site",
+      "address": "Cormar Suites, Jalan Perak, 50450 Kuala Lumpur",
+      "operatingEvidence": "Current site has a \"BOOK A TABLE\" link to its reservation page and published service hours; no dated 2026 text seen.",
+      "hours": "Tuesday to Sunday 6:00 PM – 10:00 PM; Friday and Saturday 6:00 PM – 11:00 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "ATAS (The RuMa)",
+      "kind": "meal",
+      "url": "https://www.theruma.com/",
+      "sourceType": "operator's own site (The RuMa Hotel and Residences)",
+      "address": "7 Jalan Kia Peng, 50450 Kuala Lumpur, Malaysia",
+      "operatingEvidence": "Hotel site lists ATAS (\"A Modern Tribute to Malaysian Cuisine\") alongside a \"1 Michelin Key 2026\" logo, a 2026 fact sheet and November 2026 afternoon-tea booking links.",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "SEVEN Lobby Bar (The RuMa)",
+      "kind": "bar",
+      "url": "https://www.theruma.com/",
+      "sourceType": "operator's own site (The RuMa Hotel and Residences)",
+      "address": "7 Jalan Kia Peng, 50450 Kuala Lumpur, Malaysia",
+      "operatingEvidence": "Listed on the hotel site for classic cocktails, spirits and snacks; site carries 2026 content (fact sheet, festive \"Starlit Wishes at The RuMa\").",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sabayon (EQ)",
+      "kind": "meal",
+      "url": "https://www.eqkualalumpur.equatorial.com/",
+      "sourceType": "operator's own site (EQ Kuala Lumpur)",
+      "address": "EQ, Equatorial Plaza, Jalan Sultan Ismail, 50250 Kuala Lumpur, Malaysia (Level 51)",
+      "operatingEvidence": "Current offer \"Festive Fine Dining With A View (Sabayon)\"; footer \"Copyright 2026\".",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sky51 (EQ)",
+      "kind": "bar",
+      "url": "https://www.eqkualalumpur.equatorial.com/",
+      "sourceType": "operator's own site (EQ Kuala Lumpur)",
+      "address": "EQ, Equatorial Plaza, Jalan Sultan Ismail, 50250 Kuala Lumpur, Malaysia (Level 51)",
+      "operatingEvidence": "Listed as the hotel's rooftop bar on Level 51 on a site carrying current festive offers and \"Copyright 2026\".",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Colonial Cafe (The Majestic Hotel)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/kulak-the-majestic-hotel-kuala-lumpur-autograph-collection/dining/",
+      "sourceType": "operator's own site (Marriott / The Majestic Hotel Kuala Lumpur)",
+      "address": "\"5 Jalan Sultan Hishamuddin, Kuala Lumpur, Malaysia, 50000\" (Majestic Wing)",
+      "operatingEvidence": "Hotel dining page: \"Open for lunch and dinner\", dress code \"Casual\", \"seats 120 guests indoors and outdoors\"; footer \"© 1996 – 2026\".",
+      "hours": "not published (meal periods only: lunch and dinner)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Contango (The Majestic Hotel)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/kulak-the-majestic-hotel-kuala-lumpur-autograph-collection/dining/",
+      "sourceType": "operator's own site (Marriott / The Majestic Hotel Kuala Lumpur)",
+      "address": "\"5 Jalan Sultan Hishamuddin, Kuala Lumpur, Malaysia, 50000\" (Tower Wing)",
+      "operatingEvidence": "Hotel dining page: \"Open for breakfast, lunch and dinner\", dress code \"Casual\"; footer \"© 1996 – 2026\".",
+      "hours": "not published (meal periods only: breakfast, lunch and dinner)",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Writers' Room (The Majestic Hotel)",
+      "kind": "bar",
+      "url": "https://www.marriott.com/en-us/hotels/kulak-the-majestic-hotel-kuala-lumpur-autograph-collection/dining/",
+      "sourceType": "operator's own site (Marriott / The Majestic Hotel Kuala Lumpur)",
+      "address": "\"5 Jalan Sultan Hishamuddin, Kuala Lumpur, Malaysia, 50000\"",
+      "operatingEvidence": "Hotel dining page describes it as a cocktail bar \"perfect for mid-afternoon tea parties, evening cocktails or late-night drinks\"; footer \"© 1996 – 2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Three X Co",
+      "kind": "bar",
+      "url": "https://www.threexco.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Level 3, Bangsar Shopping Center, 285, Jalan Maarof, Bangsar, 59000 Kuala Lumpur\"",
+      "operatingEvidence": "Current site publishes opening hours; no dated 2026 item seen.",
+      "hours": "Monday to Thursday 5pm – 12am; Friday and Saturday 5pm – 1am (Sunday not listed)",
+      "confidence": "medium"
+    },
+    {
+      "name": "VCR (Galloway)",
+      "kind": "cafe",
+      "url": "https://www.vcr.my/contact",
+      "sourceType": "operator's own site",
+      "address": "\"2 Jalan Galloway, 50150 Kuala Lumpur\"",
+      "operatingEvidence": "Contact page lists seven current outlets with hours and phone numbers, including VCR Galloway; no dated 2026 item seen.",
+      "hours": "Daily, 7:30 AM – 5:30 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kenny Hills Bakers (Bukit Tunku)",
+      "kind": "bakery",
+      "url": "https://www.kennyhillsbakers.com/pages/location",
+      "sourceType": "operator's own site",
+      "address": "\"Lot B-2, Taman Tunku, Off Jalan Langgak Tunku, Bukit Tunku, 50480\" Kuala Lumpur",
+      "operatingEvidence": "Homepage promotes a Christmas 2026 collection (\"/collections/christmas-2026\") with 1–3 day pre-orders; footer \"© 2026 Kenny Hills Bakers\".",
+      "hours": "8am – 10pm daily",
+      "confidence": "high"
+    },
+    {
+      "name": "Tommy Le Baker (Kampung Attap)",
+      "kind": "bakery",
+      "url": "https://www.tommylebaker.com/locations",
+      "sourceType": "operator's own site",
+      "address": "\"No 82, Jalan Rotan, Kampung Attap, 50460 Kuala Lumpur\"",
+      "operatingEvidence": "Locations page lists three current outlets (Kampung Attap, Bukit Tunku, Bukit Bintang outpost) and a job section with an image dated 2026-04-15.",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Petronas Twin Towers (Skybridge)",
+      "reason": "Fetch failed: certificate error (\"unable to verify the first certificate\"); not bypassed.",
+      "url": "https://www.petronastwintowers.com.my/"
+    },
+    {
+      "name": "KL Tower (Menara KL)",
+      "reason": "menarakl.com.my redirects to kltower.com.my, which returned HTTP 403 Forbidden.",
+      "url": "https://kltower.com.my/"
+    },
+    {
+      "name": "Petrosains",
+      "reason": "Fetch failed: certificate hostname mismatch; not bypassed.",
+      "url": "https://www.petrosains.com.my/"
+    },
+    {
+      "name": "National Art Gallery (Balai Seni Negara)",
+      "reason": "Official site returned HTTP 403 Forbidden.",
+      "url": "https://www.artgallery.gov.my/"
+    },
+    {
+      "name": "Galeri Petronas",
+      "reason": "Official domain did not resolve (DNS ENOTFOUND).",
+      "url": "https://www.galeripetronas.com.my/"
+    },
+    {
+      "name": "Perdana Botanical Garden",
+      "reason": "Guessed official domain did not resolve and no official DBKL page was found; only third-party listings.",
+      "url": "https://www.klbotanicalgarden.gov.my/"
+    },
+    {
+      "name": "Planetarium Negara",
+      "reason": "Official page returned only a title, no readable address, hours or notices.",
+      "url": "https://www.planetariumnegara.gov.my/"
+    },
+    {
+      "name": "Muzium Diraja",
+      "reason": "Jabatan Muzium Malaysia lists it as temporarily closed to visitors from 1 January 2026 to 31 January 2027.",
+      "url": "https://www.jmm.gov.my/"
+    },
+    {
+      "name": "Merdeka 118 (The View at 118)",
+      "reason": "No official operator page found; only resellers and news.",
+      "url": ""
+    },
+    {
+      "name": "Dewan Filharmonik PETRONAS",
+      "reason": "Address shown but no dated performances; Season 2027 events listed without dates.",
+      "url": "https://www.dfp.com.my/"
+    },
+    {
+      "name": "Bijan Bar & Restaurant",
+      "reason": "Official domain redirects to a parked page; no restaurant content.",
+      "url": "https://www.bijanrestaurant.com/"
+    },
+    {
+      "name": "Old China Café",
+      "reason": "Official site shows hours (11am – 10pm) but no address and no dated content.",
+      "url": "https://www.oldchina.com.my/cafe.html"
+    },
+    {
+      "name": "Madam Kwan's (KLCC)",
+      "reason": "Homepage gives only head-office address and \"© 2023\"; locations page returned 404.",
+      "url": "https://www.madamkwans.com.my/"
+    },
+    {
+      "name": "Marini's on 57",
+      "reason": "Group site gives Level 56 Menara 3 address but no hours, menu, booking or dated notice; only a 2026 copyright footer.",
+      "url": "https://marinisgroup.com/"
+    },
+    {
+      "name": "Bar Trigona (Four Seasons)",
+      "reason": "Four Seasons pages returned HTTP 403 Forbidden.",
+      "url": "https://www.fourseasons.com/kualalumpur/dining/lounges/bar_trigona/"
+    },
+    {
+      "name": "Lai Po Heen (Mandarin Oriental)",
+      "reason": "Official page content truncated to navigation; no address, hours or dated content readable.",
+      "url": "https://www.mandarinoriental.com/en/kuala-lumpur/petronas-towers/dine/lai-po-heen"
+    },
+    {
+      "name": "Mandarin Cake Shop (Mandarin Oriental)",
+      "reason": "Official page returned HTTP 404.",
+      "url": "https://www.mandarinoriental.com/en/kuala-lumpur/petronas-towers/dine/mandarin-cake-shop"
+    },
+    {
+      "name": "Lot 10 Hutong",
+      "reason": "Lot 10 site shows only the landlord's office address; no food-court address, hours or dated content.",
+      "url": "https://www.lot10.com.my/"
+    },
+    {
+      "name": "Levain Boulangerie & Patisserie",
+      "reason": "Address shown (7 Jalan Delima) but newest dated content is 2024; no hours or current notice.",
+      "url": "https://www.levain.com.my/"
+    },
+    {
+      "name": "Feeka Coffee Roasters",
+      "reason": "feekacoffee.com is an online coffee store with no café address; could not tie it to the Kuala Lumpur café.",
+      "url": "https://www.feekacoffee.com/"
+    },
+    {
+      "name": "PULP by Papa Palheta",
+      "reason": "Official site returned HTTP 403 Forbidden.",
+      "url": "https://www.papapalheta.com/"
+    },
+    {
+      "name": "Huckleberry",
+      "reason": "Guessed official domain did not resolve (DNS ENOTFOUND).",
+      "url": "https://www.huckleberry.com.my/"
+    },
+    {
+      "name": "LOKL Coffee Co",
+      "reason": "Guessed official domain did not resolve (DNS ENOTFOUND).",
+      "url": "https://www.lokl.com.my/"
+    },
+    {
+      "name": "Coley",
+      "reason": "Guessed official domain did not resolve (DNS ENOTFOUND).",
+      "url": "https://www.coley.com.my/"
+    },
+    {
+      "name": "Heli Lounge Bar",
+      "reason": "Guessed official domain did not resolve (DNS ENOTFOUND).",
+      "url": "https://www.helilounge.com.my/"
+    },
+    {
+      "name": "Akar",
+      "reason": "Guessed official domain did not resolve (DNS ENOTFOUND).",
+      "url": "https://www.akar.my/"
+    },
+    {
+      "name": "Potager",
+      "reason": "Guessed official domain did not resolve (DNS ENOTFOUND).",
+      "url": "https://www.potager.my/"
+    },
+    {
+      "name": "Restoran Rebung",
+      "reason": "Guessed official domain did not resolve (DNS ENOTFOUND).",
+      "url": "https://www.rebung.com.my/"
+    },
+    {
+      "name": "Ho Kow Hainam Kopitiam",
+      "reason": "Fetch failed (DNS EAI_AGAIN); no official page read.",
+      "url": "https://www.hokow.com/"
+    },
+    {
+      "name": "Wondermama",
+      "reason": "Domain redirects to a for-sale parking page.",
+      "url": "https://www.wondermama.co/"
+    },
+    {
+      "name": "Yut Kee",
+      "reason": "No official website found; only third-party listings.",
+      "url": ""
+    },
+    {
+      "name": "Badan Warisan Heritage Centre",
+      "reason": "Fetch failed (connection reset).",
+      "url": "https://www.badanwarisan.org.my/"
+    },
+    {
+      "name": "Mandarin Grill (Mandarin Oriental)",
+      "reason": "Official dining page content not readable (truncated to navigation).",
+      "url": "https://www.mandarinoriental.com/en/kuala-lumpur/petronas-towers/dine"
+    },
+    {
+      "name": "A neighborhood walk in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Kuala Lumpur waterfront, park, or main viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or cultural stop in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects Malaysia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between A neighborhood walk in Kuala Lumpur and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost walk through Your main base in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public park or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around A neighborhood walk in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for A neighborhood walk in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local driver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at A neighborhood walk in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A neighborhood walk in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Kuala Lumpur cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Malaysia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A neighborhood walk in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A neighborhood walk in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A neighborhood walk in Kuala Lumpur and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Malaysia near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A neighborhood walk in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Kuala Lumpur",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Islamic Arts Museum Malaysia",
+        "Muzium Negara",
+        "Thean Hou Temple",
+        "Central Market Kuala Lumpur"
+      ],
+      "bestFirstTimers": [
+        "Muzium Negara",
+        "Masjid Negara",
+        "Kwai Chai Hong",
+        "Suria KLCC"
+      ],
+      "bestRestaurants": [
+        "Dewakan",
+        "Nadodi",
+        "Beta KL",
+        "ATAS (The RuMa)"
+      ],
+      "bestBudget": [
+        "Thean Hou Temple",
+        "Kwai Chai Hong",
+        "Central Market Kuala Lumpur",
+        "Masjid Negara"
+      ],
+      "bestLuxury": [
+        "Dewakan",
+        "Sabayon (EQ)",
+        "Pavilion Kuala Lumpur",
+        "SEVEN Lobby Bar (The RuMa)"
+      ],
+      "bestCouples": [
+        "Sky51 (EQ)",
+        "Sabayon (EQ)",
+        "The Writers' Room (The Majestic Hotel)",
+        "Nadodi"
+      ],
+      "bestKids": [
+        "KL Bird Park",
+        "Aquaria KLCC",
+        "Royal Selangor Visitor Centre"
+      ],
+      "bestSolo": [
+        "ILHAM Gallery",
+        "VCR (Galloway)",
+        "Islamic Arts Museum Malaysia",
+        "Kwai Chai Hong"
+      ],
+      "bestUnique": [
+        "Royal Selangor Visitor Centre",
+        "Kwai Chai Hong",
+        "ILHAM Gallery",
+        "Thean Hou Temple"
+      ],
+      "bestBreakfast": [
+        "VCR (Galloway)",
+        "Kenny Hills Bakers (Bukit Tunku)",
+        "Contango (The Majestic Hotel)"
+      ],
+      "bestLunch": [
+        "Colonial Cafe (The Majestic Hotel)",
+        "Nadodi",
+        "Central Market Kuala Lumpur"
+      ],
+      "bestDinner": [
+        "Dewakan",
+        "Beta KL",
+        "ATAS (The RuMa)",
+        "Colonial Cafe (The Majestic Hotel)"
+      ],
+      "bestCocktails": [
+        "Sky51 (EQ)",
+        "Three X Co",
+        "The Writers' Room (The Majestic Hotel)",
+        "SEVEN Lobby Bar (The RuMa)"
+      ],
+      "bestBakeries": [
+        "Tommy Le Baker (Kampung Attap)",
+        "Kenny Hills Bakers (Bukit Tunku)"
+      ],
+      "bestCoffee": [
+        "VCR (Galloway)",
+        "Kenny Hills Bakers (Bukit Tunku)",
+        "Tommy Le Baker (Kampung Attap)"
+      ]
+    },
+    "queries": {
+      "Islamic Arts Museum Malaysia": "Islamic Arts Museum Malaysia Jalan Lembah Perdana Kuala Lumpur",
+      "Muzium Negara": "Muzium Negara Jalan Damansara Kuala Lumpur",
+      "ILHAM Gallery": "ILHAM Gallery Ilham Tower 8 Jalan Binjai Kuala Lumpur",
+      "Thean Hou Temple": "Thean Hou Temple 65 Persiaran Endah Kuala Lumpur",
+      "Masjid Negara": "Masjid Negara Jalan Perdana Kuala Lumpur",
+      "KL Bird Park": "KL Bird Park 920 Jalan Cenderawasih Kuala Lumpur",
+      "Aquaria KLCC": "Aquaria KLCC Kuala Lumpur Convention Centre Jalan Pinang Kuala Lumpur",
+      "Central Market Kuala Lumpur": "Central Market Jalan Hang Kasturi Kuala Lumpur",
+      "Kwai Chai Hong": "Kwai Chai Hong Lorong Panggung Kuala Lumpur",
+      "Royal Selangor Visitor Centre": "Royal Selangor Visitor Centre 4 Jalan Usahawan 6 Setapak Jaya Kuala Lumpur",
+      "Suria KLCC": "Suria KLCC Kuala Lumpur City Centre Kuala Lumpur",
+      "Pavilion Kuala Lumpur": "Pavilion Kuala Lumpur 168 Jalan Bukit Bintang Kuala Lumpur",
+      "Dewakan": "Dewakan Naza Tower 10 Persiaran KLCC Kuala Lumpur",
+      "Nadodi": "Nadodi Four Seasons Hotel 145 Jalan Ampang Kuala Lumpur",
+      "Beta KL": "Beta KL Cormar Suites Jalan Perak Kuala Lumpur",
+      "ATAS (The RuMa)": "ATAS The RuMa 7 Jalan Kia Peng Kuala Lumpur",
+      "SEVEN Lobby Bar (The RuMa)": "SEVEN Lobby Bar The RuMa 7 Jalan Kia Peng Kuala Lumpur",
+      "Sabayon (EQ)": "Sabayon EQ Jalan Sultan Ismail Kuala Lumpur",
+      "Sky51 (EQ)": "Sky51 EQ Jalan Sultan Ismail Kuala Lumpur",
+      "Colonial Cafe (The Majestic Hotel)": "Colonial Cafe The Majestic Hotel 5 Jalan Sultan Hishamuddin Kuala Lumpur",
+      "Contango (The Majestic Hotel)": "Contango The Majestic Hotel 5 Jalan Sultan Hishamuddin Kuala Lumpur",
+      "The Writers' Room (The Majestic Hotel)": "The Writers' Room The Majestic Hotel 5 Jalan Sultan Hishamuddin Kuala Lumpur",
+      "Three X Co": "Three X Co Bangsar Shopping Center 285 Jalan Maarof Kuala Lumpur",
+      "VCR (Galloway)": "VCR 2 Jalan Galloway Kuala Lumpur",
+      "Kenny Hills Bakers (Bukit Tunku)": "Kenny Hills Bakers Taman Tunku Jalan Langgak Tunku Kuala Lumpur",
+      "Tommy Le Baker (Kampung Attap)": "Tommy Le Baker 82 Jalan Rotan Kampung Attap Kuala Lumpur"
+    },
+    "summary": "Museums, temples, markets and malls, with breakfast cafés, bakeries, dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Islamic Arts Museum Malaysia",
+      "Muzium Negara",
+      "ILHAM Gallery",
+      "Thean Hou Temple"
+    ],
+    "tip": "ILHAM Gallery closes on Mondays and selected public holidays, and Muzium Negara closes on the first and second days of Aidilfitri and the first day of Aidiladha, so check your dates before planning a museum day.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "ILHAM Mondays; Muzium Negara Hari Raya",
+        "copy": "ILHAM Gallery closes on Mondays and selected public holidays. Muzium Negara closes on the first and second days of Aidilfitri and the first day of Aidiladha."
+      },
+      {
+        "label": "Tickets and last entry",
+        "value": "Timeslots at Aquaria KLCC",
+        "copy": "Aquaria KLCC sells timeslot reservations alongside general admission, with last entry at 7pm. KL Bird Park lists standard tickets at RM 90 for adults and RM 70 for children, with lower MyKad rates."
+      },
+      {
+        "label": "Booking dinner",
+        "value": "Card guarantee at Dewakan",
+        "copy": "Dewakan serves dinner Monday to Saturday from 6pm, pre-authorises a card and can charge RM870 nett per guest for a late cancellation or no-show. Parties of six or more pay a non-refundable 50% deposit."
+      },
+      {
+        "label": "House rules",
+        "value": "Dress code and gallery rules",
+        "copy": "Dewakan asks for an \"elegantly smart\" dress code with long trousers for men and no open-toed shoes, and says it is not suitable for children. ILHAM Gallery welcomes photography but not flash, food or drink."
+      }
+    ],
+    "dek": "Plan museum days around last entry and closing days, and book dinners such as Dewakan well ahead.",
+    "intro": [
+      "Kuala Lumpur's big museums sit around the Lake Gardens. The Islamic Arts Museum Malaysia on Jalan Lembah Perdana opens daily from 9:30am to 6pm, with last entry at 5:30pm, and its Tatreez exhibition runs in Special Galleries 1 and 2 until 25 April 2027. Muzium Negara on Jalan Damansara opens daily from 9am to 5pm, with last admission at 4:30pm, and closes on the first and second days of Aidilfitri and the first day of Aidiladha. Nearby, KL Bird Park opens daily from 9am to 5:30pm, public and school holidays included, and its bird show is free.",
+      "For contemporary art, ILHAM Gallery, on Levels 3 and 5 of Ilham Tower on Jalan Binjai, opens Tuesday to Saturday from 11am to 7pm and Sunday from 11am to 5pm, and closes on Mondays and selected public holidays. Chia-Wei Hsu: Always Ambiguous with the Passage of Time runs to 28 February 2027, and until today to enjoy this land runs on Level 5 from 13 December 2026 to 9 May 2027. You can take photos, but not with flash. Thean Hou Temple's shrine, off Jalan Syed Putra, is open daily from 8am to 8pm, public holidays included.",
+      "In the old centre, Central Market's annexe on Jalan Hang Kasturi opens daily from 10am to 10pm, and the restored lane of Kwai Chai Hong on Lorong Panggung is open daily from 9am to midnight. For an early start, VCR on Jalan Galloway pours coffee daily from 7:30am to 5:30pm, and Kenny Hills Bakers in Bukit Tunku opens daily at 8am. Suria KLCC opens from 10am to 10pm every day, and Aquaria KLCC, beneath the Kuala Lumpur Convention Centre, runs from 10am to 8pm with timeslot tickets and last entry at 7pm.",
+      "Book ahead for dinner. Dewakan, on Level 48 of Naza Tower, serves dinner Monday to Saturday from 6pm, asks for an \"elegantly smart\" dress code with no open-toed shoes, and says the meal is not suitable for children. Nadodi, on Level 7A of the Four Seasons, opens Monday to Saturday from noon to 10:30pm, and Beta KL on Jalan Perak serves dinner Tuesday to Sunday. For drinks, Sky51 is the rooftop bar on Level 51 of EQ, The Writers' Room at The Majestic Hotel mixes cocktails, and Three X Co in Bangsar Shopping Center opens from 5pm, Monday to Saturday."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair the Islamic Arts Museum Malaysia with Muzium Negara and KL Bird Park, keeping in mind that Muzium Negara closes on the first and second days of Aidilfitri and the first day of Aidiladha."
+      ],
+      [
+        "A slower morning",
+        "Start with coffee at VCR on Jalan Galloway from 7:30am, then visit Thean Hou Temple, whose shrine opens daily at 8am."
+      ],
+      [
+        "Before booking",
+        "ILHAM Gallery closes on Mondays and selected public holidays, and Dewakan serves dinner only Monday to Saturday and charges RM870 nett per guest for late cancellations or no-shows."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several sites could not be read: Petronas Twin Towers and Petrosains (certificate errors), KL Tower, the National Art Gallery, Four Seasons (Bar Trigona) and PULP by Papa Palheta (HTTP 403), Galeri Petronas and several guessed restaurant and bar domains (did not resolve), and Mandarin Oriental's dining pages (content truncated). Hours were not published on the pages read for Masjid Negara (including visitor hours and dress code), Royal Selangor Visitor Centre, Pavilion Kuala Lumpur, Tommy Le Baker, The RuMa's ATAS and SEVEN Lobby Bar, EQ's Sabayon and Sky51, and The Majestic Hotel's venues, which list meal periods only. Nadodi, Beta KL, Three X Co and VCR show current hours but no dated 2026 content. Royal Selangor's address is the company address shown on its visitor centre page.",
+  "injectionLikeText": []
+}

@@ -16813,4 +16813,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Kuala Lumpur, Malaysia: source review of 2026-12-06 (docs/content-research/kuala-lumpur-2026-12-06.md).
+  {
+    const cityKey = "Kuala Lumpur, Malaysia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Islamic Arts Museum Malaysia","Muzium Negara","Thean Hou Temple","Central Market Kuala Lumpur"],
+      bestFirstTimers: ["Muzium Negara","Masjid Negara","Kwai Chai Hong","Suria KLCC"],
+      bestRestaurants: ["Dewakan","Nadodi","Beta KL","ATAS (The RuMa)"],
+      bestBudget: ["Thean Hou Temple","Kwai Chai Hong","Central Market Kuala Lumpur","Masjid Negara"],
+      bestLuxury: ["Dewakan","Sabayon (EQ)","Pavilion Kuala Lumpur","SEVEN Lobby Bar (The RuMa)"],
+      bestCouples: ["Sky51 (EQ)","Sabayon (EQ)","The Writers' Room (The Majestic Hotel)","Nadodi"],
+      bestKids: ["KL Bird Park","Aquaria KLCC","Royal Selangor Visitor Centre"],
+      bestSolo: ["ILHAM Gallery","VCR (Galloway)","Islamic Arts Museum Malaysia","Kwai Chai Hong"],
+      bestUnique: ["Royal Selangor Visitor Centre","Kwai Chai Hong","ILHAM Gallery","Thean Hou Temple"],
+      bestBreakfast: ["VCR (Galloway)","Kenny Hills Bakers (Bukit Tunku)","Contango (The Majestic Hotel)"],
+      bestLunch: ["Colonial Cafe (The Majestic Hotel)","Nadodi","Central Market Kuala Lumpur"],
+      bestDinner: ["Dewakan","Beta KL","ATAS (The RuMa)","Colonial Cafe (The Majestic Hotel)"],
+      bestCocktails: ["Sky51 (EQ)","Three X Co","The Writers' Room (The Majestic Hotel)","SEVEN Lobby Bar (The RuMa)"],
+      bestBakeries: ["Tommy Le Baker (Kampung Attap)","Kenny Hills Bakers (Bukit Tunku)"],
+      bestCoffee: ["VCR (Galloway)","Kenny Hills Bakers (Bukit Tunku)","Tommy Le Baker (Kampung Attap)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Islamic Arts Museum Malaysia": "Islamic Arts Museum Malaysia Jalan Lembah Perdana Kuala Lumpur",
+      "Muzium Negara": "Muzium Negara Jalan Damansara Kuala Lumpur",
+      "Thean Hou Temple": "Thean Hou Temple 65 Persiaran Endah Kuala Lumpur",
+      "Central Market Kuala Lumpur": "Central Market Jalan Hang Kasturi Kuala Lumpur",
+      "Masjid Negara": "Masjid Negara Jalan Perdana Kuala Lumpur",
+      "Kwai Chai Hong": "Kwai Chai Hong Lorong Panggung Kuala Lumpur",
+      "Suria KLCC": "Suria KLCC Kuala Lumpur City Centre Kuala Lumpur",
+      "Dewakan": "Dewakan Naza Tower 10 Persiaran KLCC Kuala Lumpur",
+      "Nadodi": "Nadodi Four Seasons Hotel 145 Jalan Ampang Kuala Lumpur",
+      "Beta KL": "Beta KL Cormar Suites Jalan Perak Kuala Lumpur",
+      "ATAS (The RuMa)": "ATAS The RuMa 7 Jalan Kia Peng Kuala Lumpur",
+      "Sabayon (EQ)": "Sabayon EQ Jalan Sultan Ismail Kuala Lumpur",
+      "Pavilion Kuala Lumpur": "Pavilion Kuala Lumpur 168 Jalan Bukit Bintang Kuala Lumpur",
+      "SEVEN Lobby Bar (The RuMa)": "SEVEN Lobby Bar The RuMa 7 Jalan Kia Peng Kuala Lumpur",
+      "Sky51 (EQ)": "Sky51 EQ Jalan Sultan Ismail Kuala Lumpur",
+      "The Writers' Room (The Majestic Hotel)": "The Writers' Room The Majestic Hotel 5 Jalan Sultan Hishamuddin Kuala Lumpur",
+      "KL Bird Park": "KL Bird Park 920 Jalan Cenderawasih Kuala Lumpur",
+      "Aquaria KLCC": "Aquaria KLCC Kuala Lumpur Convention Centre Jalan Pinang Kuala Lumpur",
+      "Royal Selangor Visitor Centre": "Royal Selangor Visitor Centre 4 Jalan Usahawan 6 Setapak Jaya Kuala Lumpur",
+      "ILHAM Gallery": "ILHAM Gallery Ilham Tower 8 Jalan Binjai Kuala Lumpur",
+      "VCR (Galloway)": "VCR 2 Jalan Galloway Kuala Lumpur",
+      "Kenny Hills Bakers (Bukit Tunku)": "Kenny Hills Bakers Taman Tunku Jalan Langgak Tunku Kuala Lumpur",
+      "Contango (The Majestic Hotel)": "Contango The Majestic Hotel 5 Jalan Sultan Hishamuddin Kuala Lumpur",
+      "Colonial Cafe (The Majestic Hotel)": "Colonial Cafe The Majestic Hotel 5 Jalan Sultan Hishamuddin Kuala Lumpur",
+      "Three X Co": "Three X Co Bangsar Shopping Center 285 Jalan Maarof Kuala Lumpur",
+      "Tommy Le Baker (Kampung Attap)": "Tommy Le Baker 82 Jalan Rotan Kampung Attap Kuala Lumpur"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Kuala Lumpur" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, temples, markets and malls, with breakfast cafés, bakeries, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Islamic Arts Museum Malaysia","Muzium Negara","ILHAM Gallery","Thean Hou Temple"];
+    cityGuide.tip = "ILHAM Gallery closes on Mondays and selected public holidays, and Muzium Negara closes on the first and second days of Aidilfitri and the first day of Aidiladha, so check your dates before planning a museum day.";
+    data.destinationFacts[cityKey] = "ILHAM Gallery closes on Mondays and selected public holidays, and Muzium Negara closes on the first and second days of Aidilfitri and the first day of Aidiladha, so check your dates before planning a museum day.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, temples, markets and malls, with breakfast cafés, bakeries, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "ILHAM Mondays; Muzium Negara Hari Raya",
+        "copy": "ILHAM Gallery closes on Mondays and selected public holidays. Muzium Negara closes on the first and second days of Aidilfitri and the first day of Aidiladha."
+      },
+      {
+        "label": "Tickets and last entry",
+        "value": "Timeslots at Aquaria KLCC",
+        "copy": "Aquaria KLCC sells timeslot reservations alongside general admission, with last entry at 7pm. KL Bird Park lists standard tickets at RM 90 for adults and RM 70 for children, with lower MyKad rates."
+      },
+      {
+        "label": "Booking dinner",
+        "value": "Card guarantee at Dewakan",
+        "copy": "Dewakan serves dinner Monday to Saturday from 6pm, pre-authorises a card and can charge RM870 nett per guest for a late cancellation or no-show. Parties of six or more pay a non-refundable 50% deposit."
+      },
+      {
+        "label": "House rules",
+        "value": "Dress code and gallery rules",
+        "copy": "Dewakan asks for an \"elegantly smart\" dress code with long trousers for men and no open-toed shoes, and says it is not suitable for children. ILHAM Gallery welcomes photography but not flash, food or drink."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan museum days around last entry and closing days, and book dinners such as Dewakan well ahead.",
+      intro: [
+        "Kuala Lumpur's big museums sit around the Lake Gardens. The Islamic Arts Museum Malaysia on Jalan Lembah Perdana opens daily from 9:30am to 6pm, with last entry at 5:30pm, and its Tatreez exhibition runs in Special Galleries 1 and 2 until 25 April 2027. Muzium Negara on Jalan Damansara opens daily from 9am to 5pm, with last admission at 4:30pm, and closes on the first and second days of Aidilfitri and the first day of Aidiladha. Nearby, KL Bird Park opens daily from 9am to 5:30pm, public and school holidays included, and its bird show is free.",
+        "For contemporary art, ILHAM Gallery, on Levels 3 and 5 of Ilham Tower on Jalan Binjai, opens Tuesday to Saturday from 11am to 7pm and Sunday from 11am to 5pm, and closes on Mondays and selected public holidays. Chia-Wei Hsu: Always Ambiguous with the Passage of Time runs to 28 February 2027, and until today to enjoy this land runs on Level 5 from 13 December 2026 to 9 May 2027. You can take photos, but not with flash. Thean Hou Temple's shrine, off Jalan Syed Putra, is open daily from 8am to 8pm, public holidays included.",
+        "In the old centre, Central Market's annexe on Jalan Hang Kasturi opens daily from 10am to 10pm, and the restored lane of Kwai Chai Hong on Lorong Panggung is open daily from 9am to midnight. For an early start, VCR on Jalan Galloway pours coffee daily from 7:30am to 5:30pm, and Kenny Hills Bakers in Bukit Tunku opens daily at 8am. Suria KLCC opens from 10am to 10pm every day, and Aquaria KLCC, beneath the Kuala Lumpur Convention Centre, runs from 10am to 8pm with timeslot tickets and last entry at 7pm.",
+        "Book ahead for dinner. Dewakan, on Level 48 of Naza Tower, serves dinner Monday to Saturday from 6pm, asks for an \"elegantly smart\" dress code with no open-toed shoes, and says the meal is not suitable for children. Nadodi, on Level 7A of the Four Seasons, opens Monday to Saturday from noon to 10:30pm, and Beta KL on Jalan Perak serves dinner Tuesday to Sunday. For drinks, Sky51 is the rooftop bar on Level 51 of EQ, The Writers' Room at The Majestic Hotel mixes cocktails, and Three X Co in Bangsar Shopping Center opens from 5pm, Monday to Saturday."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair the Islamic Arts Museum Malaysia with Muzium Negara and KL Bird Park, keeping in mind that Muzium Negara closes on the first and second days of Aidilfitri and the first day of Aidiladha."
+        ],
+        [
+          "A slower morning",
+          "Start with coffee at VCR on Jalan Galloway from 7:30am, then visit Thean Hou Temple, whose shrine opens daily at 8am."
+        ],
+        [
+          "Before booking",
+          "ILHAM Gallery closes on Mondays and selected public holidays, and Dewakan serves dinner only Monday to Saturday and charges RM870 nett per guest for late cancellations or no-shows."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

@@ -5,6 +5,734 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Kuala Lumpur, Malaysia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-06",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several sites could not be read: Petronas Twin Towers and Petrosains (certificate errors), KL Tower, the National Art Gallery, Four Seasons (Bar Trigona) and PULP by Papa Palheta (HTTP 403), Galeri Petronas and several guessed restaurant and bar domains (did not resolve), and Mandarin Oriental's dining pages (content truncated). Hours were not published on the pages read for Masjid Negara (including visitor hours and dress code), Royal Selangor Visitor Centre, Pavilion Kuala Lumpur, Tommy Le Baker, The RuMa's ATAS and SEVEN Lobby Bar, EQ's Sabayon and Sky51, and The Majestic Hotel's venues, which list meal periods only. Nadodi, Beta KL, Three X Co and VCR show current hours but no dated 2026 content. Royal Selangor's address is the company address shown on its visitor centre page.",
+    "sourceUrls": [
+      "docs/content-research/kuala-lumpur-2026-12-06.md",
+      "docs/content-research/kuala-lumpur-2026-12-06.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Petronas Twin Towers (Skybridge)",
+        "url": "https://www.petronastwintowers.com.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: certificate error (\"unable to verify the first certificate\"); not bypassed."
+      },
+      {
+        "name": "KL Tower (Menara KL)",
+        "url": "https://kltower.com.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "menarakl.com.my redirects to kltower.com.my, which returned HTTP 403 Forbidden."
+      },
+      {
+        "name": "Petrosains",
+        "url": "https://www.petrosains.com.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: certificate hostname mismatch; not bypassed."
+      },
+      {
+        "name": "National Art Gallery (Balai Seni Negara)",
+        "url": "https://www.artgallery.gov.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site returned HTTP 403 Forbidden."
+      },
+      {
+        "name": "Galeri Petronas",
+        "url": "https://www.galeripetronas.com.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official domain did not resolve (DNS ENOTFOUND)."
+      },
+      {
+        "name": "Perdana Botanical Garden",
+        "url": "https://www.klbotanicalgarden.gov.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "Guessed official domain did not resolve and no official DBKL page was found; only third-party listings."
+      },
+      {
+        "name": "Planetarium Negara",
+        "url": "https://www.planetariumnegara.gov.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page returned only a title, no readable address, hours or notices."
+      },
+      {
+        "name": "Muzium Diraja",
+        "url": "https://www.jmm.gov.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "Jabatan Muzium Malaysia lists it as temporarily closed to visitors from 1 January 2026 to 31 January 2027."
+      },
+      {
+        "name": "Merdeka 118 (The View at 118)",
+        "checkedOn": "2026-12-06",
+        "reason": "No official operator page found; only resellers and news."
+      },
+      {
+        "name": "Dewan Filharmonik PETRONAS",
+        "url": "https://www.dfp.com.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "Address shown but no dated performances; Season 2027 events listed without dates."
+      },
+      {
+        "name": "Bijan Bar & Restaurant",
+        "url": "https://www.bijanrestaurant.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official domain redirects to a parked page; no restaurant content."
+      },
+      {
+        "name": "Old China Café",
+        "url": "https://www.oldchina.com.my/cafe.html",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site shows hours (11am – 10pm) but no address and no dated content."
+      },
+      {
+        "name": "Madam Kwan's (KLCC)",
+        "url": "https://www.madamkwans.com.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "Homepage gives only head-office address and \"© 2023\"; locations page returned 404."
+      },
+      {
+        "name": "Marini's on 57",
+        "url": "https://marinisgroup.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Group site gives Level 56 Menara 3 address but no hours, menu, booking or dated notice; only a 2026 copyright footer."
+      },
+      {
+        "name": "Bar Trigona (Four Seasons)",
+        "url": "https://www.fourseasons.com/kualalumpur/dining/lounges/bar_trigona/",
+        "checkedOn": "2026-12-06",
+        "reason": "Four Seasons pages returned HTTP 403 Forbidden."
+      },
+      {
+        "name": "Lai Po Heen (Mandarin Oriental)",
+        "url": "https://www.mandarinoriental.com/en/kuala-lumpur/petronas-towers/dine/lai-po-heen",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page content truncated to navigation; no address, hours or dated content readable."
+      },
+      {
+        "name": "Mandarin Cake Shop (Mandarin Oriental)",
+        "url": "https://www.mandarinoriental.com/en/kuala-lumpur/petronas-towers/dine/mandarin-cake-shop",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page returned HTTP 404."
+      },
+      {
+        "name": "Lot 10 Hutong",
+        "url": "https://www.lot10.com.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "Lot 10 site shows only the landlord's office address; no food-court address, hours or dated content."
+      },
+      {
+        "name": "Levain Boulangerie & Patisserie",
+        "url": "https://www.levain.com.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "Address shown (7 Jalan Delima) but newest dated content is 2024; no hours or current notice."
+      },
+      {
+        "name": "Feeka Coffee Roasters",
+        "url": "https://www.feekacoffee.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "feekacoffee.com is an online coffee store with no café address; could not tie it to the Kuala Lumpur café."
+      },
+      {
+        "name": "PULP by Papa Palheta",
+        "url": "https://www.papapalheta.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site returned HTTP 403 Forbidden."
+      },
+      {
+        "name": "Huckleberry",
+        "url": "https://www.huckleberry.com.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "Guessed official domain did not resolve (DNS ENOTFOUND)."
+      },
+      {
+        "name": "LOKL Coffee Co",
+        "url": "https://www.lokl.com.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "Guessed official domain did not resolve (DNS ENOTFOUND)."
+      },
+      {
+        "name": "Coley",
+        "url": "https://www.coley.com.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "Guessed official domain did not resolve (DNS ENOTFOUND)."
+      },
+      {
+        "name": "Heli Lounge Bar",
+        "url": "https://www.helilounge.com.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "Guessed official domain did not resolve (DNS ENOTFOUND)."
+      },
+      {
+        "name": "Akar",
+        "url": "https://www.akar.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "Guessed official domain did not resolve (DNS ENOTFOUND)."
+      },
+      {
+        "name": "Potager",
+        "url": "https://www.potager.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "Guessed official domain did not resolve (DNS ENOTFOUND)."
+      },
+      {
+        "name": "Restoran Rebung",
+        "url": "https://www.rebung.com.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "Guessed official domain did not resolve (DNS ENOTFOUND)."
+      },
+      {
+        "name": "Ho Kow Hainam Kopitiam",
+        "url": "https://www.hokow.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed (DNS EAI_AGAIN); no official page read."
+      },
+      {
+        "name": "Wondermama",
+        "url": "https://www.wondermama.co/",
+        "checkedOn": "2026-12-06",
+        "reason": "Domain redirects to a for-sale parking page."
+      },
+      {
+        "name": "Yut Kee",
+        "checkedOn": "2026-12-06",
+        "reason": "No official website found; only third-party listings."
+      },
+      {
+        "name": "Badan Warisan Heritage Centre",
+        "url": "https://www.badanwarisan.org.my/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed (connection reset)."
+      },
+      {
+        "name": "Mandarin Grill (Mandarin Oriental)",
+        "url": "https://www.mandarinoriental.com/en/kuala-lumpur/petronas-towers/dine",
+        "checkedOn": "2026-12-06",
+        "reason": "Official dining page content not readable (truncated to navigation)."
+      },
+      {
+        "name": "A neighborhood walk in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Kuala Lumpur waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Malaysia",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in Kuala Lumpur and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Kuala Lumpur cafe or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Malaysia",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in Kuala Lumpur and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Malaysia near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Kuala Lumpur",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Islamic Arts Museum Malaysia": {
+        "url": "https://www.iamm.org.my/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current exhibition \"Tatreez\", \"19 June 2026 – 25 April 2027\" in \"Special Galleries 1 and 2\"; footer \"Copyright © 2026\"."
+      },
+      "Muzium Negara": {
+        "url": "https://www.muziumnegara.gov.my/",
+        "sourceType": "official public operator (Jabatan Muzium Malaysia)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Lists 2026 programmes, including \"Pameran Khazanah Kars Malaysia\" (1 October – 31 December 2026, Dewan Tengah) and free guided tours throughout 2026; notice that bag and luggage lockers are now available."
+      },
+      "ILHAM Gallery": {
+        "url": "https://ilhamgallery.com/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current exhibition \"Chia-Wei Hsu: Always Ambiguous with the Passage of Time\", 22 November 2026 – 28 February 2027 (Level 3); upcoming \"until today to enjoy this land\", 13 December 2026 – 9 May 2027 (Level 5)."
+      },
+      "Thean Hou Temple": {
+        "url": "https://www.hainannet.com.my/introduction-of-the-selangor-federal-territory-hainan-association-thean-hou-temple/?lang=en",
+        "sourceType": "official operator (The Selangor & Federal Territory Hainan Association)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Dated notices on the operator's site include a 22/08/2026 members' notice and a charity item dated 01/11/2026; footer \"© 2026\"."
+      },
+      "Masjid Negara": {
+        "url": "https://www.masjidnegara.gov.my/",
+        "sourceType": "official public operator (JAKIM)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "News post dated 15 November 2026 (ICT skills course) and \"karnival masjid negara 2026\" listing; footer \"Copyright © 2026 Masjid Negara\"."
+      },
+      "KL Bird Park": {
+        "url": "https://www.klbirdpark.com/plan-your-visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current ticket table: adult RM 90.00, child RM 70.00, with MyKad rates; child defined as \"BORN in 2015-2023\"; bird show free; footer \"© 2026\"."
+      },
+      "Aquaria KLCC": {
+        "url": "https://www.aquariaklcc.com/contact-us/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage sells General Admission, MyKad Holders and \"Timeslot Reservation\" tickets; footer \"© Copyright 2026 Aquawalk Sdn Bhd\"."
+      },
+      "Central Market Kuala Lumpur": {
+        "url": "https://www.centralmarket.com.my/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Event calendar for December 2026 to January 2027, e.g. \"Aura Baru 2027\" (29 December 2026 – 3 January 2027); footer \"© 2026\"."
+      },
+      "Kwai Chai Hong": {
+        "url": "https://www.kwaichaihong.com/",
+        "sourceType": "operator's own site (Bai Chuan Management)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current hours and parking advice (open-air car park on Jalan Balai Polis); footer \"©2026 by Bai Chuan Management Sdn Bhd\"."
+      },
+      "Royal Selangor Visitor Centre": {
+        "url": "https://www.royalselangor.com/visitor-centre",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Visitor centre page offers pewter workshops (\"Shape pewter into take-home accessories in short fun-filled workshops\") and lists 2026 collections such as \"2026 The Year of the Horse\"."
+      },
+      "Suria KLCC": {
+        "url": "https://www.suriaklcc.com.my/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Christmas 2026 campaign running 28 November 2026 to 3 January 2027, plus current pop-ups and store news."
+      },
+      "Pavilion Kuala Lumpur": {
+        "url": "https://www.pavilion-kl.com/contact-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage \"Happenings\" carry November 2026 seasonal features such as \"The Holiday Style Edit\" and \"A Season of Wonder & Gifting\"."
+      },
+      "Dewakan": {
+        "url": "https://www.dewakan.my/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Live reservation terms (card pre-authorisation, \"RM870 nett per guest\" late-cancellation/no-show charge, half deposit for six or more); footer \"© 2015-2026 Dewakan\"."
+      },
+      "Nadodi": {
+        "url": "https://www.nadodikl.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current site publishes opening hours and a Reservations link; no dated 2026 item seen."
+      },
+      "Beta KL": {
+        "url": "https://www.betakl.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current site has a \"BOOK A TABLE\" link to its reservation page and published service hours; no dated 2026 text seen."
+      },
+      "ATAS (The RuMa)": {
+        "url": "https://www.theruma.com/",
+        "sourceType": "operator's own site (The RuMa Hotel and Residences)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hotel site lists ATAS (\"A Modern Tribute to Malaysian Cuisine\") alongside a \"1 Michelin Key 2026\" logo, a 2026 fact sheet and November 2026 afternoon-tea booking links."
+      },
+      "SEVEN Lobby Bar (The RuMa)": {
+        "url": "https://www.theruma.com/",
+        "sourceType": "operator's own site (The RuMa Hotel and Residences)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed on the hotel site for classic cocktails, spirits and snacks; site carries 2026 content (fact sheet, festive \"Starlit Wishes at The RuMa\")."
+      },
+      "Sabayon (EQ)": {
+        "url": "https://www.eqkualalumpur.equatorial.com/",
+        "sourceType": "operator's own site (EQ Kuala Lumpur)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current offer \"Festive Fine Dining With A View (Sabayon)\"; footer \"Copyright 2026\"."
+      },
+      "Sky51 (EQ)": {
+        "url": "https://www.eqkualalumpur.equatorial.com/",
+        "sourceType": "operator's own site (EQ Kuala Lumpur)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed as the hotel's rooftop bar on Level 51 on a site carrying current festive offers and \"Copyright 2026\"."
+      },
+      "Colonial Cafe (The Majestic Hotel)": {
+        "url": "https://www.marriott.com/en-us/hotels/kulak-the-majestic-hotel-kuala-lumpur-autograph-collection/dining/",
+        "sourceType": "operator's own site (Marriott / The Majestic Hotel Kuala Lumpur)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hotel dining page: \"Open for lunch and dinner\", dress code \"Casual\", \"seats 120 guests indoors and outdoors\"; footer \"© 1996 – 2026\"."
+      },
+      "Contango (The Majestic Hotel)": {
+        "url": "https://www.marriott.com/en-us/hotels/kulak-the-majestic-hotel-kuala-lumpur-autograph-collection/dining/",
+        "sourceType": "operator's own site (Marriott / The Majestic Hotel Kuala Lumpur)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hotel dining page: \"Open for breakfast, lunch and dinner\", dress code \"Casual\"; footer \"© 1996 – 2026\"."
+      },
+      "The Writers' Room (The Majestic Hotel)": {
+        "url": "https://www.marriott.com/en-us/hotels/kulak-the-majestic-hotel-kuala-lumpur-autograph-collection/dining/",
+        "sourceType": "operator's own site (Marriott / The Majestic Hotel Kuala Lumpur)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Hotel dining page describes it as a cocktail bar \"perfect for mid-afternoon tea parties, evening cocktails or late-night drinks\"; footer \"© 1996 – 2026\"."
+      },
+      "Three X Co": {
+        "url": "https://www.threexco.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current site publishes opening hours; no dated 2026 item seen."
+      },
+      "VCR (Galloway)": {
+        "url": "https://www.vcr.my/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Contact page lists seven current outlets with hours and phone numbers, including VCR Galloway; no dated 2026 item seen."
+      },
+      "Kenny Hills Bakers (Bukit Tunku)": {
+        "url": "https://www.kennyhillsbakers.com/pages/location",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage promotes a Christmas 2026 collection (\"/collections/christmas-2026\") with 1–3 day pre-orders; footer \"© 2026 Kenny Hills Bakers\"."
+      },
+      "Tommy Le Baker (Kampung Attap)": {
+        "url": "https://www.tommylebaker.com/locations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Locations page lists three current outlets (Kampung Attap, Bukit Tunku, Bukit Bintang outpost) and a job section with an image dated 2026-04-15."
+      }
+    }
+  },
   "Kathmandu, Nepal": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-06",
