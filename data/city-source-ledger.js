@@ -5,6 +5,694 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Washington, D.C., United States": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several official sites refused or failed automated reading and were left out rather than bypassed: the National Museum of Natural History, the National Museum of African American History and Culture, the National Gallery of Art, Dumbarton Oaks, Mount Vernon and the Kennedy Center (HTTP 403), Arlington National Cemetery (HTTP 503), Columbia Room and The Dabney (certificate errors) and the Hay-Adams (unreachable). Some confirmed places were published only partially: Rose's Luxury, Old Ebbitt Grill and Union Market's market hall show no hours; Martin's Tavern shows only brunch timing; the U.S. Holocaust Memorial Museum and the National Zoo list no closing days; Peregrine Espresso's hours come from a page whose footer is dated 2018; and Union Market's address is given for the Union Market District. The Washington Monument's address comes from its NPS directions page and its ticketing from the NPS fees page.",
+    "sourceUrls": [
+      "docs/content-research/washington-2026-12-10.md",
+      "docs/content-research/washington-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "National Museum of Natural History",
+        "url": "https://naturalhistory.si.edu/visit",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site returned HTTP 403 to automated fetch (naturalhistory.si.edu and si.edu pages); not bypassed."
+      },
+      {
+        "name": "National Museum of African American History and Culture",
+        "url": "https://nmaahc.si.edu/visit",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site returned HTTP 403 to automated fetch; not bypassed."
+      },
+      {
+        "name": "National Gallery of Art",
+        "url": "https://www.nga.gov/visit",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site returned HTTP 403 to automated fetch; not bypassed."
+      },
+      {
+        "name": "Dumbarton Oaks",
+        "url": "https://www.doaks.org/visit",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site returned HTTP 403 to automated fetch; not bypassed."
+      },
+      {
+        "name": "George Washington's Mount Vernon",
+        "url": "https://www.mountvernon.org/plan-your-visit/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site returned HTTP 403 to automated fetch; not bypassed."
+      },
+      {
+        "name": "John F. Kennedy Center for the Performing Arts",
+        "url": "https://www.kennedy-center.org/visit/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site returned HTTP 403 to automated fetch; not bypassed."
+      },
+      {
+        "name": "Arlington National Cemetery",
+        "url": "https://www.arlingtoncemetery.mil/Visit",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site returned HTTP 503 Service Unavailable; not evidence of closure."
+      },
+      {
+        "name": "Lincoln Memorial",
+        "url": "https://www.nps.gov/linc/planyourvisit/hours.htm",
+        "checkedOn": "2026-12-10",
+        "reason": "NPS hours page read showed no hours, location or current operating details (only the National Mall mailing address)."
+      },
+      {
+        "name": "White House Visitor Center",
+        "url": "https://www.nps.gov/whho/planyourvisit/hours.htm",
+        "checkedOn": "2026-12-10",
+        "reason": "NPS page read was last updated February 16, 2023 and listed no visitor-centre hours or location."
+      },
+      {
+        "name": "National Archives Museum",
+        "url": "https://www.archives.gov/museum/visit",
+        "checkedOn": "2026-12-10",
+        "reason": "Visit page returned HTTP 404."
+      },
+      {
+        "name": "Ford's Theatre",
+        "url": "https://www.fords.org/visit/",
+        "checkedOn": "2026-12-10",
+        "reason": "Address published (511 Tenth Street, NW) but the page read gave no hours, tickets or current operating evidence."
+      },
+      {
+        "name": "minibar by José Andrés",
+        "url": "https://www.minibarbyjoseandres.com/faq-minibar/",
+        "checkedOn": "2026-12-10",
+        "reason": "Pages read gave price and policies but no street address for the restaurant."
+      },
+      {
+        "name": "Jack Rose Dining Saloon",
+        "url": "https://www.jackrosediningsaloon.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Homepage showed no street address (only inside an ordering URL); hours page returned 404."
+      },
+      {
+        "name": "Columbia Room",
+        "url": "https://www.columbiaroomdc.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Certificate error (self-signed certificate); not bypassed."
+      },
+      {
+        "name": "The Dabney",
+        "url": "https://www.thedabney.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Certificate error (hostname does not match certificate); not bypassed."
+      },
+      {
+        "name": "Off the Record (Hay-Adams)",
+        "url": "https://www.thehayadams.com/dining/off-the-record/",
+        "checkedOn": "2026-12-10",
+        "reason": "Site could not be reached (DNS lookup failed)."
+      },
+      {
+        "name": "The Wydown",
+        "url": "https://www.thewydown.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Domain now shows unrelated online slot-game content; no cafe information."
+      },
+      {
+        "name": "Founding Farmers DC",
+        "url": "https://www.wearefoundingfarmers.com/locations/founding-farmers-dc/",
+        "checkedOn": "2026-12-10",
+        "reason": "Page returned no readable content beyond its title."
+      },
+      {
+        "name": "Kramers",
+        "url": "https://kramers.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Page returned no readable content beyond its title."
+      },
+      {
+        "name": "Slipstream",
+        "url": "https://www.slipstreamdc.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Page returned no readable content beyond its title."
+      },
+      {
+        "name": "Busboys and Poets (14th & V)",
+        "url": "https://www.busboysandpoets.com/locations/14th-v/",
+        "checkedOn": "2026-12-10",
+        "reason": "Location page showed no address or hours; latest date 2018."
+      },
+      {
+        "name": "Tatte Bakery & Cafe (DC branches)",
+        "url": "https://tattebakery.com/locations/",
+        "checkedOn": "2026-12-10",
+        "reason": "Locations page showed no DC addresses or hours."
+      },
+      {
+        "name": "Compass Coffee",
+        "url": "https://www.compasscoffee.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Homepage gave no cafe addresses; locations URL returned 404."
+      },
+      {
+        "name": "Allegory (Eaton DC)",
+        "url": "https://www.eatonworkshop.com/hotels/dc/food-drink/allegory",
+        "checkedOn": "2026-12-10",
+        "reason": "Bar page returned HTTP 404."
+      },
+      {
+        "name": "Washington historic center or old town",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood walk through A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A second museum or cultural stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Washington",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Washington",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects United States",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Washington historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free walking route through Your main base in Washington",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around Washington historic center or old town",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time when available",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Washington historic center or old town",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Washington",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Washington",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Washington",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at Washington historic center or old town",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Washington",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to Washington historic center or old town",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Washington cafe or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Washington",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in United States",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Washington",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Washington historic center or old town",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Washington",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Washington historic center or old town",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Washington",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Washington historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Washington",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United States near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Washington",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Washington",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Washington historic center or old town",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Washington",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "National Air and Space Museum": {
+        "url": "https://airandspace.si.edu/visit/museum-dc",
+        "sourceType": "official public operator (Smithsonian Institution)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page lists current daily hours and states \"Free timed-entry passes are required for all visitors, regardless of age\"; exhibitions \"Modern Military Aviation\" and \"At Home in Space\" are listed as \"Now Open\"."
+      },
+      "Washington Monument": {
+        "url": "https://www.nps.gov/wamo/planyourvisit/fees.htm",
+        "sourceType": "official public operator (National Park Service)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Fees page \"Last updated: November 10, 2026\" lists \"Closures for 2026\" and current ticketing: \"Free, same-day, timed tickets are available on a first-come, first-served basis\"; advance tickets carry \"a non-refundable $1.00 service charge\"."
+      },
+      "U.S. Capitol Visitor Center": {
+        "url": "https://www.visitthecapitol.gov/visit/directions-and-hours",
+        "sourceType": "official public operator (U.S. Capitol Visitor Center)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage (visitthecapitol.gov) shows a December 2026 calendar, e.g. Dec. 12, 2026 \"Open for Tours\" and \"Specialty Tour - Votes For Women\"; hours page says \"A reservation is recommended\" and the last tour is at 3:20 p.m."
+      },
+      "Library of Congress (Thomas Jefferson Building)": {
+        "url": "https://www.loc.gov/visit/",
+        "sourceType": "official public operator (Library of Congress)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page: \"Free timed-entry tickets are required\"; \"Free same-day tickets will be made available online each day at 9 a.m. ET\"; notes \"All photography sessions in 2026 are currently full.\""
+      },
+      "U.S. Botanic Garden": {
+        "url": "https://www.usbg.gov/visit",
+        "sourceType": "official public operator (U.S. Botanic Garden)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page lists current hours and the exhibit \"America's State Flowers: An America250 Celebration\"; \"Admission to the U.S. Botanic Garden is free. No tickets required.\""
+      },
+      "U.S. Holocaust Memorial Museum": {
+        "url": "https://www.ushmm.org/information/visit-the-museum",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page: \"Free timed-entry tickets are required to enter the Museum's Permanent Exhibition\"; also promotes an upcoming Auschwitz exhibition needing timed tickets (no dates given)."
+      },
+      "Planet Word": {
+        "url": "https://planetwordmuseum.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page shows current weekly hours, a \"Reserve Passes\" link and holiday notices for Friday, December 11 and Saturday, December 12; footer \"© 2026 Planet Word\"."
+      },
+      "National Building Museum": {
+        "url": "https://www.nbm.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page lists ticket prices (\"Exhibition Tickets: $10/Adult, $7/Youth and Seniors\") and the 2026 Blue Star Museums program; \"Visits to the Great Hall and the Museum Shop are always free\"."
+      },
+      "The Phillips Collection": {
+        "url": "https://www.phillipscollection.org/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current exhibitions \"Avery, Gottlieb & Rothko: By the Sea\" (October 24, 2026 - January 24, 2027) and \"2026 James McLaughlin Staff Show\" (December 1, 2026 - March 5, 2027); \"Advance reservations encouraged.\""
+      },
+      "International Spy Museum": {
+        "url": "https://www.spymuseum.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page gives this week's hours and says \"Advance timed tickets are recommended\"; footer \"© International Spy Museum 2026\"."
+      },
+      "Smithsonian's National Zoo": {
+        "url": "https://nationalzoo.si.edu/visit",
+        "sourceType": "official public operator (Smithsonian Institution)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page lists current hours and states \"Admission is free for everyone, but entry passes are required for all guests, including infants\"; a \"What's Changing at the Zoo?\" construction banner is shown."
+      },
+      "Eastern Market": {
+        "url": "https://easternmarket-dc.org/",
+        "sourceType": "official public operator (Eastern Market, DC)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage lists \"Thursday, December 10, 2026\" as a market date and a \"Friday, December 11th Night Market\"; footer \"© Copyright 2026. Eastern Market DC\"."
+      },
+      "Union Market": {
+        "url": "https://unionmarketdc.com/",
+        "sourceType": "operator's own site (Union Market District)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage lists December 2026 events, e.g. Friday, December 11, \"Nalls Holiday Market\" and \"Fictional Affairs Pop-Up at The ROW\"; footer \"©2026\"."
+      },
+      "The Wharf": {
+        "url": "https://www.wharfdc.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "The Wharf Ice Rink \"officially opens on Wednesday, December 16, 2026\" and will be \"open every Wednesday-Sunday through February\"; footer \"© 2026\"."
+      },
+      "Le Diplomate": {
+        "url": "https://www.lediplomatedc.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Wine list PDF dated November 2026 with \"2026 Beaujolais\"; New Year's Eve 2026-12-31 event linked; \"Book A Table\" via Resy."
+      },
+      "Albi": {
+        "url": "https://www.albidc.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage lists current hours, a Reservations page and 2026 press, e.g. \"Albi Is Washingtonian's #1 Restaurant for 2026\"."
+      },
+      "Rose's Luxury": {
+        "url": "https://www.rosesluxury.com/menu",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Menu page has a live booking form and \"Book Here\" link to Resy with options for \"Dinner\" and \"Roof Garden\"; no dated 2026 content found."
+      },
+      "Old Ebbitt Grill": {
+        "url": "https://www.ebbitt.com/menus",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Menus page lists late-night happy hour \"daily from 3pm - 5pm & 11pm - 1am\" and a kids brunch \"Available during brunch hours on Saturday & Sunday\"; homepage has a live reservation form. No dated 2026 content found."
+      },
+      "Martin's Tavern": {
+        "url": "https://www.martinstavern.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Lunch/brunch and dinner menus uploaded November 2026; brunch served every day \"until 4 pm\"; \"Reserve a Table\" via Resy."
+      },
+      "Ben's Chili Bowl (U Street)": {
+        "url": "https://www.benschilibowl.com/locations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Locations page lists current hours for each branch; footer \"© 2026 Ben's Chili Bowl\"."
+      },
+      "Café du Parc (Willard InterContinental)": {
+        "url": "https://www.cafeduparc.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Christmas menu PDF uploaded October 2026 and beverage menu May 2026; full meal hours published."
+      },
+      "Call Your Mother (Barracks Row)": {
+        "url": "https://www.callyourmotherdeli.com/locations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Locations page lists current hours for six DC branches and two new branches \"coming soon\" (Adams Morgan, NoMa); no dated 2026 content."
+      },
+      "Round Robin Bar (Willard InterContinental)": {
+        "url": "https://www.washington.intercontinental.com/round-robin-bar",
+        "sourceType": "operator's own site (Willard InterContinental)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Bar page lists hours including New Year's Eve hours and a Lobby Pop-Up Champagne Bar December 4-23; links to \"2026 Willard Holidays\"."
+      },
+      "Silver Lyan": {
+        "url": "https://www.silverlyan.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage lists current hours, booking and walk-in policy: \"We take walk-ins all night on a first come, first serve basis\"; footer \"©2026 Lore Group\"."
+      },
+      "Bread Furst": {
+        "url": "https://www.breadfurst.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Now accepting Christmas, New Year's Eve, & Galette de Rois orders!\"; at Rose Park Holiday Market Saturday 12/12, 1-4pm."
+      },
+      "Baked & Wired": {
+        "url": "https://www.bakedandwired.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage lists Christmas Eve, New Year's Eve and New Year's Day hours, Christmas Day \"CLOSED\"; footer \"© 2026 baked & wired\"."
+      },
+      "Peregrine Espresso (Eastern Market)": {
+        "url": "https://www.peregrineespresso.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage lists addresses and hours for two current cafes (Eastern Market, Union Market); no 2026 content, footer reads \"copyright peregrine espresso 2018\"."
+      },
+      "La Colombe (Chinatown)": {
+        "url": "https://www.lacolombe.com/pages/cafes",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Cafes page lists four current DC cafes with hours; footer \"Copyright 2026, La Colombe Coffee Workshop\"."
+      }
+    }
+  },
   "San Diego, United States": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",

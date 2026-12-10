@@ -1,0 +1,940 @@
+{
+  "city": "Washington, D.C., United States",
+  "checkedOn": "2026-12-10",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "National Air and Space Museum",
+      "kind": "museum",
+      "url": "https://airandspace.si.edu/visit/museum-dc",
+      "sourceType": "official public operator (Smithsonian Institution)",
+      "address": "\"650 Jefferson Drive SW, Washington, DC 20560\"; \"All visitors must enter through the doors on Jefferson Drive.\"",
+      "operatingEvidence": "Visit page lists current daily hours and states \"Free timed-entry passes are required for all visitors, regardless of age\"; exhibitions \"Modern Military Aviation\" and \"At Home in Space\" are listed as \"Now Open\".",
+      "hours": "\"10:00 am to 5:30 pm daily\"; closed December 25",
+      "confidence": "high"
+    },
+    {
+      "name": "Washington Monument",
+      "kind": "landmark",
+      "url": "https://www.nps.gov/wamo/planyourvisit/fees.htm",
+      "sourceType": "official public operator (National Park Service)",
+      "address": "\"2 15th St. NW Washington, D.C.\" (nps.gov/wamo directions page); same-day tickets at \"the Washington Monument Lodge located along 15th Street between Madison and Jefferson drives\"",
+      "operatingEvidence": "Fees page \"Last updated: November 10, 2026\" lists \"Closures for 2026\" and current ticketing: \"Free, same-day, timed tickets are available on a first-come, first-served basis\"; advance tickets carry \"a non-refundable $1.00 service charge\".",
+      "hours": "\"open daily from 9:00 a.m. - 5:00 p.m.\"; \"closed for Independence Day and Christmas Day and one day a month for maintenance\" (hours page, last updated July 1, 2026)",
+      "confidence": "high"
+    },
+    {
+      "name": "U.S. Capitol Visitor Center",
+      "kind": "landmark",
+      "url": "https://www.visitthecapitol.gov/visit/directions-and-hours",
+      "sourceType": "official public operator (U.S. Capitol Visitor Center)",
+      "address": "\"located beneath the East Front plaza of the U.S. Capitol at First Street and East Capitol Street\"",
+      "operatingEvidence": "Homepage (visitthecapitol.gov) shows a December 2026 calendar, e.g. Dec. 12, 2026 \"Open for Tours\" and \"Specialty Tour - Votes For Women\"; hours page says \"A reservation is recommended\" and the last tour is at 3:20 p.m.",
+      "hours": "\"8:30 a.m. to 4:30 p.m. Monday through Saturday\"; closed Sundays and on \"Thanksgiving Day, Christmas Day, New Year's Day and on Inauguration Day\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Library of Congress (Thomas Jefferson Building)",
+      "kind": "museum",
+      "url": "https://www.loc.gov/visit/",
+      "sourceType": "official public operator (Library of Congress)",
+      "address": "\"10 First Street SE, Washington, DC 20540\"",
+      "operatingEvidence": "Visit page: \"Free timed-entry tickets are required\"; \"Free same-day tickets will be made available online each day at 9 a.m. ET\"; notes \"All photography sessions in 2026 are currently full.\"",
+      "hours": "\"Tuesday through Saturday from 10 a.m. to 5 p.m.\", Thursday 10 a.m. to 8 p.m.; \"Closed: Sundays, Mondays, and select federal holidays.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "U.S. Botanic Garden",
+      "kind": "park",
+      "url": "https://www.usbg.gov/visit",
+      "sourceType": "official public operator (U.S. Botanic Garden)",
+      "address": "Conservatory: \"100 Maryland Ave SW, Washington, DC 20001\"",
+      "operatingEvidence": "Visit page lists current hours and the exhibit \"America's State Flowers: An America250 Celebration\"; \"Admission to the U.S. Botanic Garden is free. No tickets required.\"",
+      "hours": "Conservatory \"10 a.m. to 5 p.m. daily\"; outdoor gardens 7:30 a.m. to 5:00 (to 7:00 p.m. from April 1 to September 15); closed Dec. 25",
+      "confidence": "high"
+    },
+    {
+      "name": "U.S. Holocaust Memorial Museum",
+      "kind": "museum",
+      "url": "https://www.ushmm.org/information/visit-the-museum",
+      "sourceType": "operator's own site",
+      "address": "\"100 Raoul Wallenberg Place, SW Washington, DC 20024-2126\"",
+      "operatingEvidence": "Visit page: \"Free timed-entry tickets are required to enter the Museum's Permanent Exhibition\"; also promotes an upcoming Auschwitz exhibition needing timed tickets (no dates given).",
+      "hours": "\"open from 10 a.m. to 5:30 p.m.\"; closing days not listed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Planet Word",
+      "kind": "museum",
+      "url": "https://planetwordmuseum.org/visit/",
+      "sourceType": "operator's own site",
+      "address": "\"925 13th St. NW\", Washington, D.C. 20005",
+      "operatingEvidence": "Visit page shows current weekly hours, a \"Reserve Passes\" link and holiday notices for Friday, December 11 and Saturday, December 12; footer \"© 2026 Planet Word\".",
+      "hours": "Mon 10 a.m.-5 p.m.; Tue closed; Wed-Fri 10 a.m.-5 p.m.; Sat-Sun 10 a.m.-6 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "National Building Museum",
+      "kind": "museum",
+      "url": "https://www.nbm.org/visit/",
+      "sourceType": "operator's own site",
+      "address": "\"401 F Street NW, Washington, DC 20001\"",
+      "operatingEvidence": "Visit page lists ticket prices (\"Exhibition Tickets: $10/Adult, $7/Youth and Seniors\") and the 2026 Blue Star Museums program; \"Visits to the Great Hall and the Museum Shop are always free\".",
+      "hours": "\"Open Thursday - Monday, 10am - 5pm\"; \"Closed Tuesdays, Wednesdays, Thanksgiving, and Christmas\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The Phillips Collection",
+      "kind": "museum",
+      "url": "https://www.phillipscollection.org/visit",
+      "sourceType": "operator's own site",
+      "address": "\"1600 21st Street, NW, Washington, DC 20009\"",
+      "operatingEvidence": "Current exhibitions \"Avery, Gottlieb & Rothko: By the Sea\" (October 24, 2026 - January 24, 2027) and \"2026 James McLaughlin Staff Show\" (December 1, 2026 - March 5, 2027); \"Advance reservations encouraged.\"",
+      "hours": "Tue-Sat 10 am-5 pm; Sun 11 am-5 pm (10-11 am members); Monday closed; adults $20, 18 and under free; Third Thursdays free 5-8 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "International Spy Museum",
+      "kind": "museum",
+      "url": "https://www.spymuseum.org/visit/",
+      "sourceType": "operator's own site",
+      "address": "\"700 L'Enfant Plaza, SW Washington DC 20024\"",
+      "operatingEvidence": "Visit page gives this week's hours and says \"Advance timed tickets are recommended\"; footer \"© International Spy Museum 2026\".",
+      "hours": "This week: Mon-Fri 10:00 am-6:00 pm, Sat 9:00 am-7:00 pm, Sun 9:00 am-6:00 pm; last ticket one hour before closing",
+      "confidence": "medium"
+    },
+    {
+      "name": "Smithsonian's National Zoo",
+      "kind": "park",
+      "url": "https://nationalzoo.si.edu/visit",
+      "sourceType": "official public operator (Smithsonian Institution)",
+      "address": "\"3001 Connecticut Ave., NW\" / \"Washington, DC 20011\"",
+      "operatingEvidence": "Visit page lists current hours and states \"Admission is free for everyone, but entry passes are required for all guests, including infants\"; a \"What's Changing at the Zoo?\" construction banner is shown.",
+      "hours": "\"Grounds Open: 8 a.m. to 4 p.m.\" (last entry 3 p.m.); animal buildings 9 a.m. to 3:30 p.m.; closing days not stated",
+      "confidence": "medium"
+    },
+    {
+      "name": "Eastern Market",
+      "kind": "market",
+      "url": "https://easternmarket-dc.org/",
+      "sourceType": "official public operator (Eastern Market, DC)",
+      "address": "\"225 7th Street SE, Washington, DC 20003\"",
+      "operatingEvidence": "Homepage lists \"Thursday, December 10, 2026\" as a market date and a \"Friday, December 11th Night Market\"; footer \"© Copyright 2026. Eastern Market DC\".",
+      "hours": "Outdoor market \"Saturday & Sunday - 9am-4pm\"; \"Monday - CLOSED\"; indoor hours listed Tuesday to Sunday",
+      "confidence": "high"
+    },
+    {
+      "name": "Union Market",
+      "kind": "market",
+      "url": "https://unionmarketdc.com/",
+      "sourceType": "operator's own site (Union Market District)",
+      "address": "\"1309 5th Street NE Washington, DC 20002\" (given for Union Market District)",
+      "operatingEvidence": "Homepage lists December 2026 events, e.g. Friday, December 11, \"Nalls Holiday Market\" and \"Fictional Affairs Pop-Up at The ROW\"; footer \"©2026\".",
+      "hours": "not published for the market hall",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Wharf",
+      "kind": "scenic",
+      "url": "https://www.wharfdc.com/",
+      "sourceType": "operator's own site",
+      "address": "\"760 Maine Ave SW, Washington, DC 20024\"",
+      "operatingEvidence": "The Wharf Ice Rink \"officially opens on Wednesday, December 16, 2026\" and will be \"open every Wednesday-Sunday through February\"; footer \"© 2026\".",
+      "hours": "not published for the district; ice rink Wednesday-Sunday from December 16, 2026",
+      "confidence": "high"
+    },
+    {
+      "name": "Le Diplomate",
+      "kind": "meal",
+      "url": "https://www.lediplomatedc.com/",
+      "sourceType": "operator's own site",
+      "address": "\"1601 14th Street, NW / Washington, DC 20009\"",
+      "operatingEvidence": "Wine list PDF dated November 2026 with \"2026 Beaujolais\"; New Year's Eve 2026-12-31 event linked; \"Book A Table\" via Resy.",
+      "hours": "Brunch Sat-Sun 9:30am-3pm; lunch Mon-Fri 11:30am-3pm; dinner Sun-Thu 5-11pm, Fri-Sat 5pm-midnight",
+      "confidence": "high"
+    },
+    {
+      "name": "Albi",
+      "kind": "meal",
+      "url": "https://www.albidc.com/",
+      "sourceType": "operator's own site",
+      "address": "\"1346 4th St SE, Washington, DC\"",
+      "operatingEvidence": "Homepage lists current hours, a Reservations page and 2026 press, e.g. \"Albi Is Washingtonian's #1 Restaurant for 2026\".",
+      "hours": "\"Wednesday-Saturday 5PM-10PM\"; \"Closed Sunday - Tuesday\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Rose's Luxury",
+      "kind": "meal",
+      "url": "https://www.rosesluxury.com/menu",
+      "sourceType": "operator's own site",
+      "address": "\"717 8th Street SE, Washington, DC 20003\"",
+      "operatingEvidence": "Menu page has a live booking form and \"Book Here\" link to Resy with options for \"Dinner\" and \"Roof Garden\"; no dated 2026 content found.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Old Ebbitt Grill",
+      "kind": "meal",
+      "url": "https://www.ebbitt.com/menus",
+      "sourceType": "operator's own site",
+      "address": "\"675 15th Street NW, Washington, DC 20005\"",
+      "operatingEvidence": "Menus page lists late-night happy hour \"daily from 3pm - 5pm & 11pm - 1am\" and a kids brunch \"Available during brunch hours on Saturday & Sunday\"; homepage has a live reservation form. No dated 2026 content found.",
+      "hours": "not published (Hours & Location page returned 404)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Martin's Tavern",
+      "kind": "meal",
+      "url": "https://www.martinstavern.com/",
+      "sourceType": "operator's own site",
+      "address": "\"1264 WISCONSIN AVE NW,\" Washington, DC 20007",
+      "operatingEvidence": "Lunch/brunch and dinner menus uploaded November 2026; brunch served every day \"until 4 pm\"; \"Reserve a Table\" via Resy.",
+      "hours": "brunch daily until 4 pm; full hours not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ben's Chili Bowl (U Street)",
+      "kind": "meal",
+      "url": "https://www.benschilibowl.com/locations",
+      "sourceType": "operator's own site",
+      "address": "\"1213 U St NW, Washington, D.C. 20009\"",
+      "operatingEvidence": "Locations page lists current hours for each branch; footer \"© 2026 Ben's Chili Bowl\".",
+      "hours": "\"Sunday - Thursday: 11am to 11pm\"; \"Friday & Saturday: 11am - 4am\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café du Parc (Willard InterContinental)",
+      "kind": "meal",
+      "url": "https://www.cafeduparc.com/",
+      "sourceType": "operator's own site",
+      "address": "\"1401 Pennsylvania Avenue NW, Washington, D.C. 20004\"",
+      "operatingEvidence": "Christmas menu PDF uploaded October 2026 and beverage menu May 2026; full meal hours published.",
+      "hours": "Mon-Fri breakfast 6:30-10:30 a.m., lunch 11:30 a.m.-4:30 p.m., dinner 5:00-10:00 p.m.; weekends/holidays breakfast 6:30-11:00 a.m., dinner 5:30-10:00 p.m. (Sunday brunch end time given as both 2:00 and 2:30 p.m.)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Call Your Mother (Barracks Row)",
+      "kind": "meal",
+      "url": "https://www.callyourmotherdeli.com/locations",
+      "sourceType": "operator's own site",
+      "address": "\"701 8th St SE, Washington, DC 20003\"",
+      "operatingEvidence": "Locations page lists current hours for six DC branches and two new branches \"coming soon\" (Adams Morgan, NoMa); no dated 2026 content.",
+      "hours": "Weekdays 6:30am-2pm; weekends 6:30am-3pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Round Robin Bar (Willard InterContinental)",
+      "kind": "bar",
+      "url": "https://www.washington.intercontinental.com/round-robin-bar",
+      "sourceType": "operator's own site (Willard InterContinental)",
+      "address": "\"1401 Pennsylvania Avenue NW\", Washington, D.C. 20004 (hotel contact page)",
+      "operatingEvidence": "Bar page lists hours including New Year's Eve hours and a Lobby Pop-Up Champagne Bar December 4-23; links to \"2026 Willard Holidays\".",
+      "hours": "Mon-Thu 4:00 p.m.-midnight; Fri-Sat 1:00 p.m.-1:00 a.m.; Sun 1:00 p.m.-midnight",
+      "confidence": "high"
+    },
+    {
+      "name": "Silver Lyan",
+      "kind": "bar",
+      "url": "https://www.silverlyan.com/",
+      "sourceType": "operator's own site",
+      "address": "\"900 F St NW Washington, DC 20004\"",
+      "operatingEvidence": "Homepage lists current hours, booking and walk-in policy: \"We take walk-ins all night on a first come, first serve basis\"; footer \"©2026 Lore Group\".",
+      "hours": "\"Tuesday - Friday: 5pm - late\"; \"Saturday: 4pm - late\"; \"Sunday: 5pm - 11pm\"; Monday not listed",
+      "confidence": "high"
+    },
+    {
+      "name": "Bread Furst",
+      "kind": "bakery",
+      "url": "https://www.breadfurst.com/",
+      "sourceType": "operator's own site",
+      "address": "4434 Connecticut Avenue NW, Washington, DC 20008",
+      "operatingEvidence": "\"Now accepting Christmas, New Year's Eve, & Galette de Rois orders!\"; at Rose Park Holiday Market Saturday 12/12, 1-4pm.",
+      "hours": "\"Monday-Friday: 7am-7pm\"; weekends and holidays 8am-7pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Baked & Wired",
+      "kind": "bakery",
+      "url": "https://www.bakedandwired.com/",
+      "sourceType": "operator's own site",
+      "address": "\"1052 Thomas Jefferson St NW\", \"Washington DC 20007\"",
+      "operatingEvidence": "Homepage lists Christmas Eve, New Year's Eve and New Year's Day hours, Christmas Day \"CLOSED\"; footer \"© 2026 baked & wired\".",
+      "hours": "\"Store hours: 8 am - 4 pm daily\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Peregrine Espresso (Eastern Market)",
+      "kind": "cafe",
+      "url": "https://www.peregrineespresso.com/",
+      "sourceType": "operator's own site",
+      "address": "\"660 Pennsylvania Ave SE Washington, DC 20003\"",
+      "operatingEvidence": "Homepage lists addresses and hours for two current cafes (Eastern Market, Union Market); no 2026 content, footer reads \"copyright peregrine espresso 2018\".",
+      "hours": "\"Mon-Fri 7am-6pm\", \"Sat-Sun 8am-6pm\" (page footer dated 2018)",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Colombe (Chinatown)",
+      "kind": "cafe",
+      "url": "https://www.lacolombe.com/pages/cafes",
+      "sourceType": "operator's own site",
+      "address": "900 6th St NW, Washington, DC 20001",
+      "operatingEvidence": "Cafes page lists four current DC cafes with hours; footer \"Copyright 2026, La Colombe Coffee Workshop\".",
+      "hours": "6:00am-6:00pm Monday-Friday; 7:00am-6:00pm Saturday-Sunday",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "National Museum of Natural History",
+      "reason": "Official site returned HTTP 403 to automated fetch (naturalhistory.si.edu and si.edu pages); not bypassed.",
+      "url": "https://naturalhistory.si.edu/visit"
+    },
+    {
+      "name": "National Museum of African American History and Culture",
+      "reason": "Official site returned HTTP 403 to automated fetch; not bypassed.",
+      "url": "https://nmaahc.si.edu/visit"
+    },
+    {
+      "name": "National Gallery of Art",
+      "reason": "Official site returned HTTP 403 to automated fetch; not bypassed.",
+      "url": "https://www.nga.gov/visit"
+    },
+    {
+      "name": "Dumbarton Oaks",
+      "reason": "Official site returned HTTP 403 to automated fetch; not bypassed.",
+      "url": "https://www.doaks.org/visit"
+    },
+    {
+      "name": "George Washington's Mount Vernon",
+      "reason": "Official site returned HTTP 403 to automated fetch; not bypassed.",
+      "url": "https://www.mountvernon.org/plan-your-visit/"
+    },
+    {
+      "name": "John F. Kennedy Center for the Performing Arts",
+      "reason": "Official site returned HTTP 403 to automated fetch; not bypassed.",
+      "url": "https://www.kennedy-center.org/visit/"
+    },
+    {
+      "name": "Arlington National Cemetery",
+      "reason": "Official site returned HTTP 503 Service Unavailable; not evidence of closure.",
+      "url": "https://www.arlingtoncemetery.mil/Visit"
+    },
+    {
+      "name": "Lincoln Memorial",
+      "reason": "NPS hours page read showed no hours, location or current operating details (only the National Mall mailing address).",
+      "url": "https://www.nps.gov/linc/planyourvisit/hours.htm"
+    },
+    {
+      "name": "White House Visitor Center",
+      "reason": "NPS page read was last updated February 16, 2023 and listed no visitor-centre hours or location.",
+      "url": "https://www.nps.gov/whho/planyourvisit/hours.htm"
+    },
+    {
+      "name": "National Archives Museum",
+      "reason": "Visit page returned HTTP 404.",
+      "url": "https://www.archives.gov/museum/visit"
+    },
+    {
+      "name": "Ford's Theatre",
+      "reason": "Address published (511 Tenth Street, NW) but the page read gave no hours, tickets or current operating evidence.",
+      "url": "https://www.fords.org/visit/"
+    },
+    {
+      "name": "minibar by José Andrés",
+      "reason": "Pages read gave price and policies but no street address for the restaurant.",
+      "url": "https://www.minibarbyjoseandres.com/faq-minibar/"
+    },
+    {
+      "name": "Jack Rose Dining Saloon",
+      "reason": "Homepage showed no street address (only inside an ordering URL); hours page returned 404.",
+      "url": "https://www.jackrosediningsaloon.com/"
+    },
+    {
+      "name": "Columbia Room",
+      "reason": "Certificate error (self-signed certificate); not bypassed.",
+      "url": "https://www.columbiaroomdc.com/"
+    },
+    {
+      "name": "The Dabney",
+      "reason": "Certificate error (hostname does not match certificate); not bypassed.",
+      "url": "https://www.thedabney.com/"
+    },
+    {
+      "name": "Off the Record (Hay-Adams)",
+      "reason": "Site could not be reached (DNS lookup failed).",
+      "url": "https://www.thehayadams.com/dining/off-the-record/"
+    },
+    {
+      "name": "The Wydown",
+      "reason": "Domain now shows unrelated online slot-game content; no cafe information.",
+      "url": "https://www.thewydown.com/"
+    },
+    {
+      "name": "Founding Farmers DC",
+      "reason": "Page returned no readable content beyond its title.",
+      "url": "https://www.wearefoundingfarmers.com/locations/founding-farmers-dc/"
+    },
+    {
+      "name": "Kramers",
+      "reason": "Page returned no readable content beyond its title.",
+      "url": "https://kramers.com/"
+    },
+    {
+      "name": "Slipstream",
+      "reason": "Page returned no readable content beyond its title.",
+      "url": "https://www.slipstreamdc.com/"
+    },
+    {
+      "name": "Busboys and Poets (14th & V)",
+      "reason": "Location page showed no address or hours; latest date 2018.",
+      "url": "https://www.busboysandpoets.com/locations/14th-v/"
+    },
+    {
+      "name": "Tatte Bakery & Cafe (DC branches)",
+      "reason": "Locations page showed no DC addresses or hours.",
+      "url": "https://tattebakery.com/locations/"
+    },
+    {
+      "name": "Compass Coffee",
+      "reason": "Homepage gave no cafe addresses; locations URL returned 404.",
+      "url": "https://www.compasscoffee.com/"
+    },
+    {
+      "name": "Allegory (Eaton DC)",
+      "reason": "Bar page returned HTTP 404.",
+      "url": "https://www.eatonworkshop.com/hotels/dc/food-drink/allegory"
+    },
+    {
+      "name": "Washington historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A second museum or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Washington",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Washington",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects United States",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Washington historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free walking route through Your main base in Washington",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around Washington historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time when available",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Washington historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Washington",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Washington",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Washington",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at Washington historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Washington",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to Washington historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Washington cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Washington",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in United States",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Washington",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Washington historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Washington",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Washington historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Washington",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Washington historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Washington",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from United States near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Washington",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Washington",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Washington historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Washington",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Washington Monument",
+        "U.S. Capitol Visitor Center",
+        "Library of Congress (Thomas Jefferson Building)",
+        "National Air and Space Museum"
+      ],
+      "bestFirstTimers": [
+        "National Air and Space Museum",
+        "Washington Monument",
+        "U.S. Capitol Visitor Center",
+        "Eastern Market"
+      ],
+      "bestRestaurants": [
+        "Albi",
+        "Le Diplomate",
+        "Old Ebbitt Grill",
+        "Rose's Luxury"
+      ],
+      "bestBudget": [
+        "U.S. Botanic Garden",
+        "Smithsonian's National Zoo",
+        "Ben's Chili Bowl (U Street)",
+        "Library of Congress (Thomas Jefferson Building)"
+      ],
+      "bestLuxury": [
+        "Albi",
+        "Café du Parc (Willard InterContinental)",
+        "Round Robin Bar (Willard InterContinental)",
+        "The Phillips Collection"
+      ],
+      "bestCouples": [
+        "The Phillips Collection",
+        "The Wharf",
+        "Silver Lyan",
+        "Rose's Luxury"
+      ],
+      "bestKids": [
+        "Smithsonian's National Zoo",
+        "National Building Museum",
+        "International Spy Museum",
+        "Planet Word"
+      ],
+      "bestSolo": [
+        "U.S. Holocaust Memorial Museum",
+        "Planet Word",
+        "Union Market",
+        "Peregrine Espresso (Eastern Market)"
+      ],
+      "bestUnique": [
+        "Planet Word",
+        "International Spy Museum",
+        "National Building Museum",
+        "Union Market"
+      ],
+      "bestBreakfast": [
+        "Call Your Mother (Barracks Row)",
+        "Café du Parc (Willard InterContinental)",
+        "Martin's Tavern",
+        "Old Ebbitt Grill"
+      ],
+      "bestLunch": [
+        "Union Market",
+        "Eastern Market",
+        "Le Diplomate",
+        "Ben's Chili Bowl (U Street)"
+      ],
+      "bestDinner": [
+        "Albi",
+        "Rose's Luxury",
+        "Le Diplomate",
+        "Martin's Tavern"
+      ],
+      "bestCocktails": [
+        "Round Robin Bar (Willard InterContinental)",
+        "Silver Lyan"
+      ],
+      "bestBakeries": [
+        "Bread Furst",
+        "Baked & Wired"
+      ],
+      "bestCoffee": [
+        "Peregrine Espresso (Eastern Market)",
+        "La Colombe (Chinatown)"
+      ]
+    },
+    "queries": {
+      "National Air and Space Museum": "National Air and Space Museum 650 Jefferson Drive SW Washington DC",
+      "Washington Monument": "Washington Monument 2 15th St NW Washington DC",
+      "U.S. Capitol Visitor Center": "U.S. Capitol Visitor Center First Street and East Capitol Street Washington DC",
+      "Library of Congress (Thomas Jefferson Building)": "Library of Congress Thomas Jefferson Building 10 First Street SE Washington DC",
+      "U.S. Botanic Garden": "U.S. Botanic Garden 100 Maryland Ave SW Washington DC",
+      "U.S. Holocaust Memorial Museum": "U.S. Holocaust Memorial Museum 100 Raoul Wallenberg Place SW Washington DC",
+      "Planet Word": "Planet Word 925 13th St NW Washington DC",
+      "National Building Museum": "National Building Museum 401 F Street NW Washington DC",
+      "The Phillips Collection": "The Phillips Collection 1600 21st Street NW Washington DC",
+      "International Spy Museum": "International Spy Museum 700 L'Enfant Plaza SW Washington DC",
+      "Smithsonian's National Zoo": "Smithsonian's National Zoo 3001 Connecticut Ave NW Washington DC",
+      "Eastern Market": "Eastern Market 225 7th Street SE Washington DC",
+      "Union Market": "Union Market 1309 5th Street NE Washington DC",
+      "The Wharf": "The Wharf 760 Maine Ave SW Washington DC",
+      "Le Diplomate": "Le Diplomate 1601 14th Street NW Washington DC",
+      "Albi": "Albi 1346 4th St SE Washington DC",
+      "Rose's Luxury": "Rose's Luxury 717 8th Street SE Washington DC",
+      "Old Ebbitt Grill": "Old Ebbitt Grill 675 15th Street NW Washington DC",
+      "Martin's Tavern": "Martin's Tavern 1264 Wisconsin Ave NW Washington DC",
+      "Ben's Chili Bowl (U Street)": "Ben's Chili Bowl 1213 U St NW Washington DC",
+      "Café du Parc (Willard InterContinental)": "Café du Parc 1401 Pennsylvania Avenue NW Washington DC",
+      "Call Your Mother (Barracks Row)": "Call Your Mother 701 8th St SE Washington DC",
+      "Round Robin Bar (Willard InterContinental)": "Round Robin Bar Willard InterContinental 1401 Pennsylvania Avenue NW Washington DC",
+      "Silver Lyan": "Silver Lyan 900 F St NW Washington DC",
+      "Bread Furst": "Bread Furst 4434 Connecticut Avenue NW Washington DC",
+      "Baked & Wired": "Baked & Wired 1052 Thomas Jefferson St NW Washington DC",
+      "Peregrine Espresso (Eastern Market)": "Peregrine Espresso 660 Pennsylvania Ave SE Washington DC",
+      "La Colombe (Chinatown)": "La Colombe 900 6th St NW Washington DC"
+    },
+    "summary": "Monuments, Capitol Hill, Smithsonian and independent museums, markets and the Wharf, with breakfast spots, dinners, bakeries, coffee and cocktail bars checked against their own websites.",
+    "highlights": [
+      "National Air and Space Museum",
+      "Washington Monument",
+      "U.S. Capitol Visitor Center",
+      "Library of Congress (Thomas Jefferson Building)"
+    ],
+    "tip": "Plan around closing days: the Library of Congress Thomas Jefferson Building is closed Sundays and Mondays, the U.S. Capitol Visitor Center is closed Sundays and The Phillips Collection is closed Mondays, while the National Air and Space Museum opens daily with free timed-entry passes.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Check before you go",
+        "copy": "The Library of Congress Thomas Jefferson Building is closed Sundays and Mondays, the U.S. Capitol Visitor Center Sundays and The Phillips Collection Mondays. Planet Word closes Tuesdays, the National Building Museum Tuesdays and Wednesdays, and Albi Sunday to Tuesday."
+      },
+      {
+        "label": "Timed passes",
+        "value": "Free but required",
+        "copy": "The National Air and Space Museum, the Library of Congress Thomas Jefferson Building, the U.S. Holocaust Memorial Museum's Permanent Exhibition and the Smithsonian's National Zoo all require free timed-entry tickets or entry passes. Library of Congress same-day tickets are released online at 9 a.m. ET."
+      },
+      {
+        "label": "Same-day and walk-in",
+        "value": "Arrive early",
+        "copy": "Free same-day Washington Monument tickets are given out at the Lodge on 15th Street, whose window opens at 8:45 a.m.; advance tickets carry a $1.00 service charge. The Capitol Visitor Center recommends reservations, with the last tour at 3:20 p.m., and Silver Lyan takes walk-ins on a waitlist."
+      },
+      {
+        "label": "Rules",
+        "value": "IDs, doors and security",
+        "copy": "Silver Lyan asks all guests to have valid 21+ ID after 7pm, and all Capitol Visitor Center visitors pass through security screening. At the National Air and Space Museum, all visitors enter through the doors on Jefferson Drive."
+      }
+    ],
+    "dek": "Book free timed passes for the Mall museums and the Library of Congress first, then fit monuments, markets and dinners around each site's closing days.",
+    "intro": [
+      "Start on the National Mall, where much of this guide is free but timed. The National Air and Space Museum at 650 Jefferson Drive SW opens 10:00 am to 5:30 pm daily, closing only on December 25, and every visitor needs a free timed-entry pass; you enter through the Jefferson Drive doors. At the Washington Monument, free same-day tickets come from the Lodge on 15th Street, whose window opens at 8:45 a.m., while advance tickets are released 30 days ahead with a $1.00 service charge. The monument also closes one day a month for maintenance, plus Independence Day and Christmas Day.",
+      "On Capitol Hill, the U.S. Capitol Visitor Center sits beneath the East Front plaza at First Street and East Capitol Street and opens 8:30 a.m. to 4:30 p.m., Monday through Saturday; reservations are recommended and the last tour is at 3:20 p.m. Nearby, the Library of Congress Thomas Jefferson Building needs free timed tickets, opens Tuesday to Saturday with Thursday hours to 8 p.m., and closes Sundays and Mondays. The U.S. Botanic Garden Conservatory is free, needs no tickets and opens 10 a.m. to 5 p.m. daily, and Eastern Market's outdoor market runs Saturday and Sunday, 9am to 4pm.",
+      "Away from the Mall, The Phillips Collection near Dupont Circle shows Avery, Gottlieb & Rothko: By the Sea from October 24, 2026 to January 24, 2027; it closes Mondays, and Third Thursdays are free from 5 to 8 pm. Planet Word at 925 13th St. NW closes Tuesdays, and the National Building Museum opens Thursday to Monday, with its Great Hall always free. With children, you can visit the Smithsonian's National Zoo for free, though everyone, infants included, needs an entry pass, and the International Spy Museum recommends advance timed tickets.",
+      "For dinner, Albi on 4th St SE serves Wednesday to Saturday, 5PM to 10PM, and closes Sunday to Tuesday, while Le Diplomate on 14th Street adds weekend brunch from 9:30am to 3pm. Ben's Chili Bowl on U Street stays open until 4am on Fridays and Saturdays. At the Willard, Café du Parc serves breakfast from 6:30 a.m. and the Round Robin Bar opens at 4:00 p.m. Monday to Thursday. Silver Lyan takes walk-ins on a waitlist and asks for 21+ ID after 7pm, and Baked & Wired in Georgetown opens 8 am to 4 pm daily."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair the National Air and Space Museum, open daily with free timed passes, with the Washington Monument and a Monday-to-Saturday tour from the U.S. Capitol Visitor Center."
+      ],
+      [
+        "A slower morning",
+        "Start with a bagel at Call Your Mother on Barracks Row or coffee at Peregrine Espresso by Eastern Market, then walk to the Library of Congress Thomas Jefferson Building, which opens Tuesday to Saturday."
+      ],
+      [
+        "Before booking",
+        "Reserve free timed passes for the Library of Congress, the Air and Space Museum and the National Zoo, and remember the Jefferson Building is closed Sundays and Mondays, the Capitol Visitor Center Sundays and Albi Sunday to Tuesday."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several official sites refused or failed automated reading and were left out rather than bypassed: the National Museum of Natural History, the National Museum of African American History and Culture, the National Gallery of Art, Dumbarton Oaks, Mount Vernon and the Kennedy Center (HTTP 403), Arlington National Cemetery (HTTP 503), Columbia Room and The Dabney (certificate errors) and the Hay-Adams (unreachable). Some confirmed places were published only partially: Rose's Luxury, Old Ebbitt Grill and Union Market's market hall show no hours; Martin's Tavern shows only brunch timing; the U.S. Holocaust Memorial Museum and the National Zoo list no closing days; Peregrine Espresso's hours come from a page whose footer is dated 2018; and Union Market's address is given for the Union Market District. The Washington Monument's address comes from its NPS directions page and its ticketing from the NPS fees page.",
+  "injectionLikeText": []
+}

@@ -20718,4 +20718,113 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 31 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Washington, D.C., United States: source review of 2026-12-10 (docs/content-research/washington-2026-12-10.md).
+  {
+    const cityKey = "Washington, D.C., United States";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Washington Monument","U.S. Capitol Visitor Center","Library of Congress (Thomas Jefferson Building)","National Air and Space Museum"],
+      bestFirstTimers: ["National Air and Space Museum","Washington Monument","U.S. Capitol Visitor Center","Eastern Market"],
+      bestRestaurants: ["Albi","Le Diplomate","Old Ebbitt Grill","Rose's Luxury"],
+      bestBudget: ["U.S. Botanic Garden","Smithsonian's National Zoo","Ben's Chili Bowl (U Street)","Library of Congress (Thomas Jefferson Building)"],
+      bestLuxury: ["Albi","Café du Parc (Willard InterContinental)","Round Robin Bar (Willard InterContinental)","The Phillips Collection"],
+      bestCouples: ["The Phillips Collection","The Wharf","Silver Lyan","Rose's Luxury"],
+      bestKids: ["Smithsonian's National Zoo","National Building Museum","International Spy Museum","Planet Word"],
+      bestSolo: ["U.S. Holocaust Memorial Museum","Planet Word","Union Market","Peregrine Espresso (Eastern Market)"],
+      bestUnique: ["Planet Word","International Spy Museum","National Building Museum","Union Market"],
+      bestBreakfast: ["Call Your Mother (Barracks Row)","Café du Parc (Willard InterContinental)","Martin's Tavern","Old Ebbitt Grill"],
+      bestLunch: ["Union Market","Eastern Market","Le Diplomate","Ben's Chili Bowl (U Street)"],
+      bestDinner: ["Albi","Rose's Luxury","Le Diplomate","Martin's Tavern"],
+      bestCocktails: ["Round Robin Bar (Willard InterContinental)","Silver Lyan"],
+      bestBakeries: ["Bread Furst","Baked & Wired"],
+      bestCoffee: ["Peregrine Espresso (Eastern Market)","La Colombe (Chinatown)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Washington Monument": "Washington Monument 2 15th St NW Washington DC",
+      "U.S. Capitol Visitor Center": "U.S. Capitol Visitor Center First Street and East Capitol Street Washington DC",
+      "Library of Congress (Thomas Jefferson Building)": "Library of Congress Thomas Jefferson Building 10 First Street SE Washington DC",
+      "National Air and Space Museum": "National Air and Space Museum 650 Jefferson Drive SW Washington DC",
+      "Eastern Market": "Eastern Market 225 7th Street SE Washington DC",
+      "Albi": "Albi 1346 4th St SE Washington DC",
+      "Le Diplomate": "Le Diplomate 1601 14th Street NW Washington DC",
+      "Old Ebbitt Grill": "Old Ebbitt Grill 675 15th Street NW Washington DC",
+      "Rose's Luxury": "Rose's Luxury 717 8th Street SE Washington DC",
+      "U.S. Botanic Garden": "U.S. Botanic Garden 100 Maryland Ave SW Washington DC",
+      "Smithsonian's National Zoo": "Smithsonian's National Zoo 3001 Connecticut Ave NW Washington DC",
+      "Ben's Chili Bowl (U Street)": "Ben's Chili Bowl 1213 U St NW Washington DC",
+      "Café du Parc (Willard InterContinental)": "Café du Parc 1401 Pennsylvania Avenue NW Washington DC",
+      "Round Robin Bar (Willard InterContinental)": "Round Robin Bar Willard InterContinental 1401 Pennsylvania Avenue NW Washington DC",
+      "The Phillips Collection": "The Phillips Collection 1600 21st Street NW Washington DC",
+      "The Wharf": "The Wharf 760 Maine Ave SW Washington DC",
+      "Silver Lyan": "Silver Lyan 900 F St NW Washington DC",
+      "National Building Museum": "National Building Museum 401 F Street NW Washington DC",
+      "International Spy Museum": "International Spy Museum 700 L'Enfant Plaza SW Washington DC",
+      "Planet Word": "Planet Word 925 13th St NW Washington DC",
+      "U.S. Holocaust Memorial Museum": "U.S. Holocaust Memorial Museum 100 Raoul Wallenberg Place SW Washington DC",
+      "Union Market": "Union Market 1309 5th Street NE Washington DC",
+      "Peregrine Espresso (Eastern Market)": "Peregrine Espresso 660 Pennsylvania Ave SE Washington DC",
+      "Call Your Mother (Barracks Row)": "Call Your Mother 701 8th St SE Washington DC",
+      "Martin's Tavern": "Martin's Tavern 1264 Wisconsin Ave NW Washington DC",
+      "Bread Furst": "Bread Furst 4434 Connecticut Avenue NW Washington DC",
+      "Baked & Wired": "Baked & Wired 1052 Thomas Jefferson St NW Washington DC",
+      "La Colombe (Chinatown)": "La Colombe 900 6th St NW Washington DC"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Washington" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Monuments, Capitol Hill, Smithsonian and independent museums, markets and the Wharf, with breakfast spots, dinners, bakeries, coffee and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["National Air and Space Museum","Washington Monument","U.S. Capitol Visitor Center","Library of Congress (Thomas Jefferson Building)"];
+    cityGuide.tip = "Plan around closing days: the Library of Congress Thomas Jefferson Building is closed Sundays and Mondays, the U.S. Capitol Visitor Center is closed Sundays and The Phillips Collection is closed Mondays, while the National Air and Space Museum opens daily with free timed-entry passes.";
+    data.destinationFacts[cityKey] = "Plan around closing days: the Library of Congress Thomas Jefferson Building is closed Sundays and Mondays, the U.S. Capitol Visitor Center is closed Sundays and The Phillips Collection is closed Mondays, while the National Air and Space Museum opens daily with free timed-entry passes.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Monuments, Capitol Hill, Smithsonian and independent museums, markets and the Wharf, with breakfast spots, dinners, bakeries, coffee and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check before you go",
+        "copy": "The Library of Congress Thomas Jefferson Building is closed Sundays and Mondays, the U.S. Capitol Visitor Center Sundays and The Phillips Collection Mondays. Planet Word closes Tuesdays, the National Building Museum Tuesdays and Wednesdays, and Albi Sunday to Tuesday."
+      },
+      {
+        "label": "Timed passes",
+        "value": "Free but required",
+        "copy": "The National Air and Space Museum, the Library of Congress Thomas Jefferson Building, the U.S. Holocaust Memorial Museum's Permanent Exhibition and the Smithsonian's National Zoo all require free timed-entry tickets or entry passes. Library of Congress same-day tickets are released online at 9 a.m. ET."
+      },
+      {
+        "label": "Same-day and walk-in",
+        "value": "Arrive early",
+        "copy": "Free same-day Washington Monument tickets are given out at the Lodge on 15th Street, whose window opens at 8:45 a.m.; advance tickets carry a $1.00 service charge. The Capitol Visitor Center recommends reservations, with the last tour at 3:20 p.m., and Silver Lyan takes walk-ins on a waitlist."
+      },
+      {
+        "label": "Rules",
+        "value": "IDs, doors and security",
+        "copy": "Silver Lyan asks all guests to have valid 21+ ID after 7pm, and all Capitol Visitor Center visitors pass through security screening. At the National Air and Space Museum, all visitors enter through the doors on Jefferson Drive."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book free timed passes for the Mall museums and the Library of Congress first, then fit monuments, markets and dinners around each site's closing days.",
+      intro: [
+        "Start on the National Mall, where much of this guide is free but timed. The National Air and Space Museum at 650 Jefferson Drive SW opens 10:00 am to 5:30 pm daily, closing only on December 25, and every visitor needs a free timed-entry pass; you enter through the Jefferson Drive doors. At the Washington Monument, free same-day tickets come from the Lodge on 15th Street, whose window opens at 8:45 a.m., while advance tickets are released 30 days ahead with a $1.00 service charge. The monument also closes one day a month for maintenance, plus Independence Day and Christmas Day.",
+        "On Capitol Hill, the U.S. Capitol Visitor Center sits beneath the East Front plaza at First Street and East Capitol Street and opens 8:30 a.m. to 4:30 p.m., Monday through Saturday; reservations are recommended and the last tour is at 3:20 p.m. Nearby, the Library of Congress Thomas Jefferson Building needs free timed tickets, opens Tuesday to Saturday with Thursday hours to 8 p.m., and closes Sundays and Mondays. The U.S. Botanic Garden Conservatory is free, needs no tickets and opens 10 a.m. to 5 p.m. daily, and Eastern Market's outdoor market runs Saturday and Sunday, 9am to 4pm.",
+        "Away from the Mall, The Phillips Collection near Dupont Circle shows Avery, Gottlieb & Rothko: By the Sea from October 24, 2026 to January 24, 2027; it closes Mondays, and Third Thursdays are free from 5 to 8 pm. Planet Word at 925 13th St. NW closes Tuesdays, and the National Building Museum opens Thursday to Monday, with its Great Hall always free. With children, you can visit the Smithsonian's National Zoo for free, though everyone, infants included, needs an entry pass, and the International Spy Museum recommends advance timed tickets.",
+        "For dinner, Albi on 4th St SE serves Wednesday to Saturday, 5PM to 10PM, and closes Sunday to Tuesday, while Le Diplomate on 14th Street adds weekend brunch from 9:30am to 3pm. Ben's Chili Bowl on U Street stays open until 4am on Fridays and Saturdays. At the Willard, Café du Parc serves breakfast from 6:30 a.m. and the Round Robin Bar opens at 4:00 p.m. Monday to Thursday. Silver Lyan takes walk-ins on a waitlist and asks for 21+ ID after 7pm, and Baked & Wired in Georgetown opens 8 am to 4 pm daily."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair the National Air and Space Museum, open daily with free timed passes, with the Washington Monument and a Monday-to-Saturday tour from the U.S. Capitol Visitor Center."
+        ],
+        [
+          "A slower morning",
+          "Start with a bagel at Call Your Mother on Barracks Row or coffee at Peregrine Espresso by Eastern Market, then walk to the Library of Congress Thomas Jefferson Building, which opens Tuesday to Saturday."
+        ],
+        [
+          "Before booking",
+          "Reserve free timed passes for the Library of Congress, the Air and Space Museum and the National Zoo, and remember the Jefferson Building is closed Sundays and Mondays, the Capitol Visitor Center Sundays and Albi Sunday to Tuesday."
+        ]
+      ],
+      trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
