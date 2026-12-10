@@ -6,8 +6,8 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 189.
-- Classifier-passed (published, not fully documented in that format): 67.
+- Source-verified (complete dated evidence format): 190.
+- Classifier-passed (published, not fully documented in that format): 66.
 - Held back: 253.
 - Published destinations: 256; country hubs: 20; sitemap URLs: 285.
 
@@ -420,7 +420,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Rotterdam, Netherlands | rotterdam | source-verified | source-checked | 25 | 51 | 15 | 15 | None |
 | Rovaniemi, Finland | rovaniemi | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Sahara Desert, Morocco | sahara-desert | held-back | not-reviewed | 0 | 4 | 15 | 2 | has 4 named places across 2 categories; needs at least 5 named places across 3 categories |
-| Saint Petersburg, Russia | saint-petersburg | classifier-passed | not-reviewed | 0 | 6 | 15 | 4 | None |
+| Saint Petersburg, Russia | saint-petersburg | source-verified | source-checked | 28 | 42 | 15 | 15 | None |
 | Saint-Tropez, France | saint-tropez | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Salta, Argentina | salta | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Salvador, Brazil | salvador | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |

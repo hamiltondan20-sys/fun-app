@@ -1,0 +1,749 @@
+{
+  "city": "Saint Petersburg, Russia",
+  "checkedOn": "2026-12-10",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "St Isaac's Cathedral",
+      "kind": "landmark",
+      "url": "https://cathedral.ru/ru/visitors/time",
+      "sourceType": "official public operator (State Museum St Isaac's Cathedral)",
+      "address": "Санкт-Петербург, Исаакиевская пл., д. 4, лит. А",
+      "operatingEvidence": "Homepage posts dated 9-10 December 2026, including the exhibition \"Не весь умру…\" for Montferrand's 240th anniversary; hours page in force with copyright 2009-2026.",
+      "hours": "\"С 10:00 до 18:00\" (ticket offices 10:00-17:30); \"Выходной день – среда и 1 января\". Colonnade 10:00-18:00, closed the third Wednesday of the month from 1 October to 30 April.",
+      "confidence": "high"
+    },
+    {
+      "name": "Church of the Savior on Spilled Blood",
+      "kind": "landmark",
+      "url": "https://cathedral.ru/ru/spas/building",
+      "sourceType": "official public operator (State Museum St Isaac's Cathedral)",
+      "address": "наб. канала Грибоедова, д. 2б, лит. А",
+      "operatingEvidence": "Run by the same state museum, whose homepage has posts dated 9-10 December 2026; the hours page lists it as open 10:00-18:00.",
+      "hours": "\"С 10:00 до 18:00\" (ticket offices 10:00-17:30); \"Выходной день – среда и 1 января\" (https://cathedral.ru/ru/visitors/time).",
+      "confidence": "high"
+    },
+    {
+      "name": "Peterhof Grand Palace",
+      "kind": "museum",
+      "url": "https://peterhofmuseum.ru/objects/peterhof/bolshoy_petergofskiy_dvorets/info",
+      "sourceType": "official public operator (Peterhof State Museum-Reserve)",
+      "address": "Museum address \"ул. Разводная, д. 2, г. Петергоф, Санкт-Петербург, Россия, 198516\" (https://peterhofmuseum.ru/about/contacts); palace entrance and ticket offices are in the Lower Park.",
+      "operatingEvidence": "Complex tickets valid \"С 19 октября по 31 декабря 2026 года\"; homepage lists the exhibition \"Императрица. Линия жизни\" (26 September 2026 to 8 February 2027) and news dated 1-7 December 2026. Online sales \"временно недоступна\".",
+      "hours": "\"Открыто для посещений: 10:30-18:00\", \"Вход в музей до 17:00\", ticket offices 10:30-17:00; closing days not published on the page read.",
+      "confidence": "high"
+    },
+    {
+      "name": "Russian Museum (Mikhailovsky Palace)",
+      "kind": "museum",
+      "url": "https://www.rusmuseum.ru/",
+      "sourceType": "official public operator (State Russian Museum)",
+      "address": "Санкт-Петербург. Инженерная ул., 4.",
+      "operatingEvidence": "Current exhibitions include \"Айвазовский\" (16 October 2026 to 10 May 2027, Benois Wing) and \"Посвящение Василию Кандинскому\" (5 December 2026 to 15 February 2027, Benois Wing).",
+      "hours": "Not published as a weekly schedule; homepage shows only the current day's hours, 10:00-20:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Summer Garden",
+      "kind": "park",
+      "url": "https://www.rusmuseum.ru/",
+      "sourceType": "official public operator (State Russian Museum)",
+      "address": "Санкт-Петербург, Летний сад, Литер А",
+      "operatingEvidence": "Listed among the Russian Museum's current sites with the day's opening hours shown on the 2026 homepage alongside exhibitions running into 2027.",
+      "hours": "Not published as a weekly schedule; homepage shows only the current day's hours, 10:00-18:00.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Peter and Paul Fortress",
+      "kind": "landmark",
+      "url": "https://www.spbmuseum.ru/themuseum/visitors/regis.php",
+      "sourceType": "official public operator (State Museum of the History of St Petersburg)",
+      "address": "Санкт-Петербург, Петропавловская крепость, д.3 (https://www.spbmuseum.ru/themuseum/museum_complex/peterpaul_fortress/)",
+      "operatingEvidence": "News dated 9-10 December 2026; exhibition \"Маленькие Романовы\" runs 26 November 2026 to 19 October 2027 and the carillon exhibition 11 December 2026 to 12 June 2027.",
+      "hours": "Island 06:00-20:30 daily; inside the walls 09:50-19:30 daily. Peter and Paul Cathedral: Mon, Thu, Fri 10:00-18:00; Tue 10:00-17:00; Sat 10:00-17:45; Sun 11:00-18:00; Wednesday closed.",
+      "confidence": "high"
+    },
+    {
+      "name": "Catherine Palace (Tsarskoye Selo)",
+      "kind": "museum",
+      "url": "https://tzar.ru/",
+      "sourceType": "official public operator (Tsarskoye Selo State Museum-Reserve)",
+      "address": "ГМЗ «Царское Село» 196601, Санкт-Петербург, г. Пушкин, ул. Садовая, дом 7",
+      "operatingEvidence": "Homepage news dated 9-10 December 2026, including a new Arsenal display on coronation ceremonies; asks visitors to buy only at tkt.tzar.ru or the museum's box offices.",
+      "hours": "Homepage does not publish palace hours. The English visitor page (https://www.tzar.ru/en/visitors/workinhours/ekaterininsky_palace), which also carries 2022 schedule entries, says \"Open Wednesday–Monday\", 10:00-18:00, tickets until 16:45, closed Tuesdays; treat as possibly outdated.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Fabergé Museum",
+      "kind": "museum",
+      "url": "https://fabergemuseum.ru/",
+      "sourceType": "operator's own site",
+      "address": "Набережная реки Фонтанки, 21, Шуваловский дворец",
+      "operatingEvidence": "Announces the exhibition \"Золотой век русской аристократии в драгоценных подарках\" opening 12 December (2026-2027 in its link) and December concerts; footer 2011-2026.",
+      "hours": "\"Время работы: 10:00 - 20:45\", ticket offices 9:30-20:15, \"работает без выходных\"; halls close 15 minutes before the museum.",
+      "confidence": "high"
+    },
+    {
+      "name": "Kunstkamera",
+      "kind": "museum",
+      "url": "https://www.kunstkamera.ru/",
+      "sourceType": "official public operator (Peter the Great Museum of Anthropology and Ethnography, Russian Academy of Sciences)",
+      "address": "199034, г. Санкт-Петербург, Университетская наб., д.3",
+      "operatingEvidence": "Exhibition \"Серебряный клад Тиверского городка\" opened 9 December 2026 and runs until mid-February 2027; warns visitors to buy tickets only on the official website.",
+      "hours": "Not published on the page read.",
+      "confidence": "high"
+    },
+    {
+      "name": "New Holland Island",
+      "kind": "park",
+      "url": "https://www.newhollandsp.ru/",
+      "sourceType": "operator's own site",
+      "address": "190121, Санкт-Петербург, Набережная Адмиралтейского канала, 2",
+      "operatingEvidence": "Homepage banner links to the 2026-2027 New Year market and lists upcoming concerts and lectures.",
+      "hours": "Only an image of what appears to be the summer schedule: \"Понедельник–четверг 9:00–22:00, пятница–воскресенье 9:00–23:00\"; current winter hours not confirmed.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Erarta Museum of Contemporary Art",
+      "kind": "museum",
+      "url": "https://www.erarta.com/",
+      "sourceType": "operator's own site",
+      "address": "29-я линия Васильевского острова, дом 2",
+      "operatingEvidence": "Current exhibitions include \"Harley-Davidson. Дух свободы\" (10 October 2026 to 24 January 2027) and \"Ким Бёнхо. Блеск\" (20 November 2026 to 21 March 2027); on-site museum café.",
+      "hours": "\"открыт ежедневно, кроме вторника, с 11:00 до 23:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Palkin",
+      "kind": "meal",
+      "url": "https://palkin.ru/",
+      "sourceType": "operator's own site",
+      "address": "Санкт-Петербург, Невский пр. 47",
+      "operatingEvidence": "Live table reservation form (\"Для резервирования стола расскажите немного о себе\") and priced cakes and candy boxes; footer \"© 2026 ресторан «ПАЛКИНЪ»\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kupetz Eliseevs (Nevsky 56)",
+      "kind": "market",
+      "url": "https://kupetzeliseevs.ru/",
+      "sourceType": "operator's own site",
+      "address": "Санкт-Петербург, Невский проспект, д. 56",
+      "operatingEvidence": "Publishes daily store and restaurant hours, says the store has its own bakery making fresh pastries and lists restaurants including CoffeeShop. No 2026-dated content found (latest \"© 2025\").",
+      "hours": "\"С 10:00 до 23:00 (ежедневно)\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sevkabel Port",
+      "kind": "market",
+      "url": "https://sevcableport.ru/",
+      "sourceType": "operator's own site",
+      "address": "Кожевенная линия, 40, Гавань Васильевского острова, Санкт-Петербург, 199106",
+      "operatingEvidence": "Current programme includes the seaside rink (21 November to 14 March 2027) and the exhibition \"Текстоцентричность\" (to 10 January 2027); food court, cafés and a bar line are listed.",
+      "hours": "\"Кафе и большинство резидентов открыты с 10:00 и до 23:00\"; entry to the territory is free.",
+      "confidence": "high"
+    },
+    {
+      "name": "Central Naval Museum",
+      "kind": "museum",
+      "url": "https://www.navalmuseum.ru/",
+      "sourceType": "official public operator (Central Naval Museum)",
+      "address": "ул. Большая Морская, д. 69A; \"Посетительский вход - на набережной Крюкова канала\"",
+      "operatingEvidence": "Exhibition \"Вокруг света под Андреевским флагом\" runs 3 December 2026 to 10 May 2027; news reports more than 10 million visitors in 2026.",
+      "hours": "\"Открыт с 10:00 до 18:00\", ticket office and entry until 17:15; \"Выходной день - вторник\". Cruiser Aurora branch 11:00-18:00, closed Monday and Tuesday.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mansarda",
+      "kind": "meal",
+      "url": "https://ginza.ru/spb/restaurant/mansarda",
+      "sourceType": "operator's own site (Ginza Project)",
+      "address": "Почтамтская ул., 3–5",
+      "operatingEvidence": "Online table booking and current menus, wine and tea lists; image uploads dated 2026 and footer \"© 2026 Ginza Project\".",
+      "hours": "\"с 12:00 до 01:00 (кухня до 00:15)\"; dress code from 18:00.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Katyusha",
+      "kind": "meal",
+      "url": "https://ginza.ru/spb/restaurant/katyusha",
+      "sourceType": "operator's own site (Ginza Project)",
+      "address": "Невский пр., 22/24",
+      "operatingEvidence": "Main menu dated December 2026 and lunch menu dated August 2026; New Year parties on 18 and 25 December 2026. Menu describes caviar, shchi, blini, syrniki and pies.",
+      "hours": "\"ВС-ЧТ с 12:00 до 23:00, ПТ-СБ с 12:00 до 00:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Terrassa",
+      "kind": "meal",
+      "url": "https://ginza.ru/spb/restaurant/terrassa",
+      "sourceType": "operator's own site (Ginza Project)",
+      "address": "Казанская ул., 3 лит. А",
+      "operatingEvidence": "Main menu dated 3 December 2026, bar menu dated 13 October 2026 and a morning menu; New Year parties on 18, 19 and 25 December 2026.",
+      "hours": "Monday to Friday 11:00-00:00; Saturday and Sunday 12:00-00:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Kazan Cathedral",
+      "kind": "landmark",
+      "url": "https://kazansky-spb.ru/",
+      "sourceType": "operator's own site (cathedral parish)",
+      "address": "Санкт-Петербург, Казанская площадь, д. 2",
+      "operatingEvidence": "News dated 6 December 2026 on the Divine Liturgy; links to the service schedule and visitor rules.",
+      "hours": "not published on the page read",
+      "confidence": "high"
+    },
+    {
+      "name": "Peter the Great Botanical Garden",
+      "kind": "park",
+      "url": "https://botsad-spb.com/ru/kontakty",
+      "sourceType": "official public operator (Komarov Botanical Institute, Russian Academy of Sciences)",
+      "address": "Санкт-Петербург, ул. Профессора Попова, д.2",
+      "operatingEvidence": "Homepage news dated 1 November 2026 on New Year plant tours, and 16 October 2026 on reopening the historic Karpovka entrance; Christmas Fair 2026 listed as current.",
+      "hours": "\"Вт – Вс с 10:00 до 17:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Wolkonsky (Malaya Sadovaya)",
+      "kind": "bakery",
+      "url": "https://wolkonsky.com/spb/address/",
+      "sourceType": "operator's own site",
+      "address": "Малая Садовая, 3/54 (metro Гостиный двор)",
+      "operatingEvidence": "Current St Petersburg branch list; price list dated 01.09.2026 and New Year items on sale from 2 December 2026 (https://wolkonsky.com/), with a breakfast menu category.",
+      "hours": "\"Пн-Чт: 8:00-21:00 Пт-Вс: 8:00-22:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "All-Russian Museum of A. S. Pushkin (Moika 12)",
+      "kind": "museum",
+      "url": "https://www.museumpushkin.ru/",
+      "sourceType": "official public operator (All-Russian Museum of A. S. Pushkin)",
+      "address": "191181, Санкт-Петербург, наб. реки Мойки, д. 12",
+      "operatingEvidence": "Exhibitions \"Анатомия книги\" (until 21 March 2027) and \"Бегство форм\" (until 14 March 2027), plus December 2026 concerts.",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Alexander Nevsky Lavra",
+      "kind": "landmark",
+      "url": "https://lavra.spb.ru/contacts/",
+      "sourceType": "operator's own site (monastery)",
+      "address": "Россия, 191167 Санкт-Петербург, наб. реки Монастырки, дом 1, лит. А",
+      "operatingEvidence": "Homepage news items dated 7-10 December 2026 (https://lavra.spb.ru/).",
+      "hours": "Visiting hours not published; chancery only 10:00-16:00 Monday to Thursday.",
+      "confidence": "high"
+    },
+    {
+      "name": "Palomnik refectory (Alexander Nevsky Lavra)",
+      "kind": "cafe",
+      "url": "https://lavra.spb.ru/refectory-and-tea-room/",
+      "sourceType": "operator's own site (monastery)",
+      "address": "Духовский корпус, Alexander Nevsky Lavra (наб. реки Монастырки, дом 1)",
+      "operatingEvidence": "Publishes daily hours and a menu of lenten Lavra pies (cabbage, potato and mushroom, apple and others), with takeaway; footer © 2026.",
+      "hours": "Daily 9:00-19:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lakhta Center",
+      "kind": "scenic",
+      "url": "https://lakhta.center/visitors/",
+      "sourceType": "operator's own site",
+      "address": "Санкт-Петербург, Высотная ул., 1",
+      "operatingEvidence": "Free exhibition \"Третья природа\" runs 23 October 2026 to 30 April 2027; cloakroom opened 1 September 2026; observation deck tickets on sale.",
+      "hours": "Observation deck \"работает каждый день, кроме понедельника\" (https://lakhta.center/events/afisha/22/); atrium 10:00-20:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Tesla Bar",
+      "kind": "bar",
+      "url": "https://bar-tesla.ru/",
+      "sourceType": "operator's own site",
+      "address": "ул. Рубинштейна 30",
+      "operatingEvidence": "Table booking by phone, VK or Telegram and a current December events listing; footer \"© 2026\".",
+      "hours": "\"с 14:00 до 02:00\", \"Пт - Сб с 14:00 до 04:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hudson Bar",
+      "kind": "bar",
+      "url": "https://hudsonbar.ru/",
+      "sourceType": "operator's own site",
+      "address": "ул. Рубинштейна, 14, Санкт-Петербург",
+      "operatingEvidence": "Online table booking form for 1-10 guests and published hours; no 2026-dated content found.",
+      "hours": "Sunday-Thursday 16:00-02:00; Friday-Saturday 16:00-04:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Grand Hotel Moika 22",
+      "kind": "meal",
+      "url": "https://moika22-stpetersburg.com/en/restaurants/",
+      "sourceType": "operator's own site (\"Official website\")",
+      "address": "Moika River Embankment, 22",
+      "operatingEvidence": "Lists Bellevue panoramic restaurant, Von Witte Bar, Tea Room and Beau Rivage lobby restaurant with breakfast buffet; footer \"© 2026. Hotel «Grand Hotel Moika 22»\".",
+      "hours": "Beau Rivage breakfast buffet \"daily from 7:00 AM\"; other outlets not published.",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Hermitage Museum",
+      "reason": "Official site failed with a certificate error (\"unable to verify the first certificate\"); not bypassed. Not evidence of closure.",
+      "url": "https://www.hermitagemuseum.org/"
+    },
+    {
+      "name": "Mariinsky Theatre",
+      "reason": "Official site returned only a security-check page (\"Проверка безопасности\"); not bypassed.",
+      "url": "https://www.mariinsky.ru/en/"
+    },
+    {
+      "name": "Yusupov Palace",
+      "reason": "Official domain did not resolve (DNS ENOTFOUND) on retry; a rate-limited safety check blocked the first attempt.",
+      "url": "https://www.yusupov-palace.ru/"
+    },
+    {
+      "name": "Leningrad Zoo",
+      "reason": "Official site failed with an expired certificate; not bypassed.",
+      "url": "https://www.spbzoo.ru/"
+    },
+    {
+      "name": "Smolny Cathedral",
+      "reason": "Page tried on the operator's site returned 404; not otherwise checked.",
+      "url": "https://cathedral.ru/ru/smolny/building"
+    },
+    {
+      "name": "Grand Maket Rossiya",
+      "reason": "Official site returned no readable content.",
+      "url": "https://grandmaket.ru/"
+    },
+    {
+      "name": "Russian Vodka Museum",
+      "reason": "Official site returned 404.",
+      "url": "https://www.vodkamuseum.su/"
+    },
+    {
+      "name": "Grand Hotel Europe",
+      "reason": "Official sites returned no readable content.",
+      "url": "https://grandhoteleurope.ru/"
+    },
+    {
+      "name": "Hotel Astoria",
+      "reason": "Operator page refused automated reading (403).",
+      "url": "https://www.roccofortehotels.com/hotels-and-resorts/hotel-astoria/"
+    },
+    {
+      "name": "Four Seasons Lion Palace",
+      "reason": "Operator page refused automated reading (403).",
+      "url": "https://www.fourseasons.com/stpetersburg/"
+    },
+    {
+      "name": "Cococo",
+      "reason": "Domain shows a domain-for-sale page; no restaurant content.",
+      "url": "https://cococo.ru/"
+    },
+    {
+      "name": "Bushe bakery",
+      "reason": "Official site refused the connection (ECONNREFUSED).",
+      "url": "https://www.bushe.ru/"
+    },
+    {
+      "name": "Bulochnye F. Volchek",
+      "reason": "Official domain did not resolve (DNS EAI_AGAIN).",
+      "url": "https://www.volchek.ru/"
+    },
+    {
+      "name": "Sever-Metropol",
+      "reason": "Domain tried did not resolve (DNS ENOTFOUND).",
+      "url": "https://sever.spb.ru/"
+    },
+    {
+      "name": "Stolle",
+      "reason": "Official site has 2026 content but no St Petersburg café address was readable; address pages tried returned 404.",
+      "url": "https://spb.stolle.ru/"
+    },
+    {
+      "name": "Double B coffee",
+      "reason": "Official site gives no St Petersburg addresses (links to a map service only) and no 2026 content.",
+      "url": "https://double-b.ru/"
+    },
+    {
+      "name": "Tsekh 85",
+      "reason": "Domain shows a parked registration notice, no bakery content.",
+      "url": "https://ceh85.ru/"
+    },
+    {
+      "name": "Podpisnye Izdaniya",
+      "reason": "Official site returned HTTP 451.",
+      "url": "https://podpisnie.ru/"
+    },
+    {
+      "name": "El Copitas",
+      "reason": "Official site publishes no address or hours, only a booking link.",
+      "url": "https://www.elcopitasbar.com/"
+    },
+    {
+      "name": "Severyanin",
+      "reason": "No official website found; only directory listings.",
+      "url": ""
+    },
+    {
+      "name": "Russkaya Ryumochnaya No. 1",
+      "reason": "No official website found; only directory listings.",
+      "url": ""
+    },
+    {
+      "name": "Pyshechnaya (Bolshaya Konyushennaya 25)",
+      "reason": "No official website found; only directory listings.",
+      "url": ""
+    },
+    {
+      "name": "The Hat bar",
+      "reason": "No official website found; only directory listings and social media.",
+      "url": ""
+    },
+    {
+      "name": "Bolshe Coffee",
+      "reason": "No official website found; only directory listings.",
+      "url": ""
+    },
+    {
+      "name": "a Russian comfort-food restaurant or bakery stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Nevsky Prospect local table",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Saint Petersburg signature dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided Nevsky Prospect walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Palace Square public viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market or picnic near Vasilievsky Island",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Hermitage Museum",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "a canal-side white-night walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Destination dinner near Vasilievsky Island",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset around Church of the Savior on Spilled Blood",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Nevsky Prospect dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Family-friendly Hermitage Museum",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Easy outing around Palace Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Vasilievsky Island",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Early visit to Hermitage Museum",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Nevsky Prospect cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided Palace Square route",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Palace Square at a quieter hour",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Vasilievsky Island local rhythm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Nevsky Prospect",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Palace Square bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Hermitage Museum",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual lunch near Church of the Savior on Spilled Blood",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local stop around Vasilievsky Island",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Evening table in Nevsky Prospect",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Nevsky Prospect",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Palace Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Peterhof",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Nevsky Prospect",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Palace Square morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Hermitage Museum",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Nevsky Prospect",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Palace Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup near Vasilievsky Island",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "St Isaac's Cathedral",
+        "Church of the Savior on Spilled Blood",
+        "Peterhof Grand Palace",
+        "Russian Museum (Mikhailovsky Palace)"
+      ],
+      "bestFirstTimers": [
+        "Peter and Paul Fortress",
+        "Kazan Cathedral",
+        "Catherine Palace (Tsarskoye Selo)",
+        "St Isaac's Cathedral"
+      ],
+      "bestRestaurants": [
+        "Palkin",
+        "Katyusha",
+        "Mansarda",
+        "Terrassa"
+      ],
+      "bestBudget": [
+        "Palomnik refectory (Alexander Nevsky Lavra)",
+        "Sevkabel Port",
+        "New Holland Island",
+        "Alexander Nevsky Lavra"
+      ],
+      "bestLuxury": [
+        "Grand Hotel Moika 22",
+        "Palkin",
+        "Fabergé Museum",
+        "Mansarda"
+      ],
+      "bestCouples": [
+        "Lakhta Center",
+        "Mansarda",
+        "Summer Garden",
+        "Terrassa"
+      ],
+      "bestKids": [
+        "Central Naval Museum",
+        "Kunstkamera",
+        "Peter the Great Botanical Garden",
+        "Lakhta Center"
+      ],
+      "bestSolo": [
+        "Erarta Museum of Contemporary Art",
+        "All-Russian Museum of A. S. Pushkin (Moika 12)",
+        "Kupetz Eliseevs (Nevsky 56)",
+        "Fabergé Museum"
+      ],
+      "bestUnique": [
+        "Sevkabel Port",
+        "Erarta Museum of Contemporary Art",
+        "Kunstkamera",
+        "Lakhta Center"
+      ],
+      "bestBreakfast": [
+        "Grand Hotel Moika 22",
+        "Terrassa",
+        "Wolkonsky (Malaya Sadovaya)"
+      ],
+      "bestLunch": [
+        "Katyusha",
+        "Palomnik refectory (Alexander Nevsky Lavra)",
+        "Kupetz Eliseevs (Nevsky 56)"
+      ],
+      "bestDinner": [
+        "Palkin",
+        "Mansarda",
+        "Katyusha"
+      ],
+      "bestCocktails": [
+        "Tesla Bar",
+        "Hudson Bar",
+        "Terrassa"
+      ],
+      "bestBakeries": [
+        "Wolkonsky (Malaya Sadovaya)",
+        "Kupetz Eliseevs (Nevsky 56)",
+        "Palomnik refectory (Alexander Nevsky Lavra)"
+      ],
+      "bestCoffee": [
+        "Wolkonsky (Malaya Sadovaya)",
+        "Kupetz Eliseevs (Nevsky 56)"
+      ]
+    },
+    "queries": {
+      "St Isaac's Cathedral": "St Isaac's Cathedral 4 Isaakievskaya Square Saint Petersburg",
+      "Church of the Savior on Spilled Blood": "Church of the Savior on Spilled Blood 2B Griboedov Canal Embankment Saint Petersburg",
+      "Peterhof Grand Palace": "Peterhof Grand Palace 2 Razvodnaya Street Peterhof Saint Petersburg",
+      "Russian Museum (Mikhailovsky Palace)": "Russian Museum Mikhailovsky Palace 4 Inzhenernaya Street Saint Petersburg",
+      "Summer Garden": "Summer Garden Letniy Sad Saint Petersburg",
+      "Peter and Paul Fortress": "Peter and Paul Fortress 3 Petropavlovskaya Krepost Saint Petersburg",
+      "Catherine Palace (Tsarskoye Selo)": "Catherine Palace 7 Sadovaya Street Pushkin Saint Petersburg",
+      "Fabergé Museum": "Fabergé Museum Shuvalov Palace 21 Fontanka Embankment Saint Petersburg",
+      "Kunstkamera": "Kunstkamera 3 Universitetskaya Embankment Saint Petersburg",
+      "New Holland Island": "New Holland Island 2 Admiralteysky Canal Embankment Saint Petersburg",
+      "Erarta Museum of Contemporary Art": "Erarta Museum 2 29th Line Vasilievsky Island Saint Petersburg",
+      "Palkin": "Palkin 47 Nevsky Prospect Saint Petersburg",
+      "Kupetz Eliseevs (Nevsky 56)": "Kupetz Eliseevs 56 Nevsky Prospect Saint Petersburg",
+      "Sevkabel Port": "Sevkabel Port 40 Kozhevennaya Liniya Saint Petersburg",
+      "Central Naval Museum": "Central Naval Museum 69A Bolshaya Morskaya Street Saint Petersburg",
+      "Mansarda": "Mansarda 3-5 Pochtamtskaya Street Saint Petersburg",
+      "Katyusha": "Katyusha 22/24 Nevsky Prospect Saint Petersburg",
+      "Terrassa": "Terrassa 3 Kazanskaya Street Saint Petersburg",
+      "Kazan Cathedral": "Kazan Cathedral 2 Kazanskaya Square Saint Petersburg",
+      "Peter the Great Botanical Garden": "Botanical Garden 2 Professora Popova Street Saint Petersburg",
+      "Wolkonsky (Malaya Sadovaya)": "Wolkonsky 3/54 Malaya Sadovaya Street Saint Petersburg",
+      "All-Russian Museum of A. S. Pushkin (Moika 12)": "Pushkin Museum 12 Moika Embankment Saint Petersburg",
+      "Alexander Nevsky Lavra": "Alexander Nevsky Lavra 1 Monastyrki Embankment Saint Petersburg",
+      "Palomnik refectory (Alexander Nevsky Lavra)": "Palomnik refectory Alexander Nevsky Lavra 1 Monastyrki Embankment Saint Petersburg",
+      "Lakhta Center": "Lakhta Center 1 Vysotnaya Street Saint Petersburg",
+      "Tesla Bar": "Tesla Bar 30 Rubinshteyna Street Saint Petersburg",
+      "Hudson Bar": "Hudson Bar 14 Rubinshteyna Street Saint Petersburg",
+      "Grand Hotel Moika 22": "Grand Hotel Moika 22 22 Moika Embankment Saint Petersburg"
+    },
+    "summary": "Cathedrals, palaces, museums and Peterhof, with breakfast spots, Russian dinners, bakeries and cocktail bars checked against their own websites.",
+    "highlights": [
+      "St Isaac's Cathedral",
+      "Church of the Savior on Spilled Blood",
+      "Peterhof Grand Palace",
+      "Russian Museum (Mikhailovsky Palace)"
+    ],
+    "tip": "Check your own government's current travel advice before booking (the UK FCDO advises against all travel to Russia), then avoid Wednesdays for St Isaac's Cathedral, the Church of the Savior on Spilled Blood and Peter and Paul Cathedral, and Tuesdays for Erarta and the Central Naval Museum.",
+    "toolkit": [
+      {
+        "label": "Travel advice",
+        "value": "Check before booking",
+        "copy": "Several governments advise against travel to Russia, so check your own government's current advice before you book. The UK FCDO page (https://www.gov.uk/foreign-travel-advice/russia), updated 1 December 2026, advises against all travel to Russia and warns that travel insurance could be invalidated if you travel against advice."
+      },
+      {
+        "label": "Closing days",
+        "value": "Wednesdays and Tuesdays",
+        "copy": "St Isaac's Cathedral, the Church of the Savior on Spilled Blood and Peter and Paul Cathedral close on Wednesdays. Erarta and the Central Naval Museum close on Tuesdays, and the Lakhta Center observation deck closes on Mondays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Official sellers only",
+        "copy": "Tsarskoye Selo asks you to buy only at tkt.tzar.ru or its own box offices, and Lakhta Center sells observation deck tickets only on lakhta.center, by bank card. At the Peterhof Grand Palace, online sales are temporarily unavailable and the ticket office runs 10:30 to 17:00."
+      },
+      {
+        "label": "Rules",
+        "value": "Age, ID and dress",
+        "copy": "At Lakhta Center, under-16s must be with an adult, everyone passes a security check, and reduced tickets need a passport plus proof of eligibility. Mansarda applies a dress code from 18:00."
+      }
+    ],
+    "dek": "Check your government's travel advice first, then build your days around the Wednesday closures at the central cathedrals.",
+    "intro": [
+      "This guide covers central Saint Petersburg plus Peterhof and Tsarskoye Selo, with every place checked on its own website on 10 December 2026. Before anything else, check your own government's current travel advice: the UK FCDO page, updated 1 December 2026, advises against all travel to Russia and warns that travel insurance could be invalidated if you travel against advice. The Hermitage, Mariinsky Theatre and Yusupov Palace websites could not be read, so they are not included here. Plan around Wednesdays, when St Isaac's Cathedral, the Church of the Savior on Spilled Blood and Peter and Paul Cathedral are all closed.",
+      "St Isaac's Cathedral and the Church of the Savior on Spilled Blood both open 10:00 to 18:00, with ticket offices closing at 17:30. The Russian Museum's Benois Wing shows Aivazovsky until 10 May 2027 and a tribute to Kandinsky until 15 February 2027. At Peter and Paul Fortress, the Little Romanovs exhibition runs until 19 October 2027, and the cathedral keeps shorter hours on Tuesdays and Saturdays. The Fabergé Museum in the Shuvalov Palace opens every day, 10:00 to 20:45, and its halls close 15 minutes before the museum does.",
+      "Out of town, the Peterhof Grand Palace opens 10:30 to 18:00 with last entry at 17:00, and its entrance and ticket offices are in the Lower Park. Online sales there are temporarily unavailable, so plan to buy at the palace; the exhibition Empress. Line of Life runs until 8 February 2027. Tsarskoye Selo asks you to buy only at tkt.tzar.ru or its own box offices. Its English visitor page, which also carries older 2022 schedule entries, lists the Catherine Palace as closed on Tuesdays and says tickets are timed and named, with ID required.",
+      "For meals, Katyusha on Nevsky Prospect serves blini, shchi and pies from 12:00, Mansarda on Pochtamtskaya Street applies a dress code from 18:00, and Terrassa on Kazanskaya Street offers a morning menu and a bar menu. Wolkonsky on Malaya Sadovaya opens at 8:00 every day, and the Palomnik refectory at Alexander Nevsky Lavra sells lenten pies from 9:00 to 19:00. Erarta and the Central Naval Museum close on Tuesdays, the Botanical Garden opens Tuesday to Sunday, and the Lakhta Center observation deck is closed on Mondays."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with St Isaac's Cathedral and the Church of the Savior on Spilled Blood, both open 10:00 to 18:00 except on Wednesdays."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Wolkonsky on Malaya Sadovaya from 8:00, then see the Aivazovsky exhibition in the Russian Museum's Benois Wing, on until 10 May 2027."
+      ],
+      [
+        "Before booking",
+        "Check your own government's travel advice, since the UK FCDO advises against all travel to Russia, and avoid Wednesdays for the central cathedrals and Tuesdays for Erarta and the Central Naval Museum."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and the UK FCDO advises against all travel to Russia; check your own government's advice. The Hermitage (certificate error), Mariinsky Theatre (security-check page), Yusupov Palace (domain did not resolve), Leningrad Zoo (expired certificate), Grand Hotel Europe and Grand Maket (no readable content), Hotel Astoria and Four Seasons Lion Palace (403) and several bakeries and cafés could not be read; none of these failures is evidence of closure. Weekly hours were not published on the pages read for Kunstkamera, Kazan Cathedral, Alexander Nevsky Lavra, the Pushkin museum and Palkin; the Russian Museum and Summer Garden show only the current day's hours; New Holland Island's only schedule appears to be for summer; Catherine Palace hours come from an English page that also carries 2022 entries; Peterhof Grand Palace closing days were not published. Kupetz Eliseevs and Hudson Bar showed no 2026-dated content, and Palkin, Mansarda, Tesla Bar and Grand Hotel Moika 22 rely mainly on booking tools, menus and a 2026 footer. The web search budget ran out before every candidate could be located.",
+  "injectionLikeText": []
+}

@@ -19880,4 +19880,113 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 15 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Saint Petersburg, Russia: source review of 2026-12-10 (docs/content-research/saint-petersburg-2026-12-10.md).
+  {
+    const cityKey = "Saint Petersburg, Russia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["St Isaac's Cathedral","Church of the Savior on Spilled Blood","Peterhof Grand Palace","Russian Museum (Mikhailovsky Palace)"],
+      bestFirstTimers: ["Peter and Paul Fortress","Kazan Cathedral","Catherine Palace (Tsarskoye Selo)","St Isaac's Cathedral"],
+      bestRestaurants: ["Palkin","Katyusha","Mansarda","Terrassa"],
+      bestBudget: ["Palomnik refectory (Alexander Nevsky Lavra)","Sevkabel Port","New Holland Island","Alexander Nevsky Lavra"],
+      bestLuxury: ["Grand Hotel Moika 22","Palkin","Fabergé Museum","Mansarda"],
+      bestCouples: ["Lakhta Center","Mansarda","Summer Garden","Terrassa"],
+      bestKids: ["Central Naval Museum","Kunstkamera","Peter the Great Botanical Garden","Lakhta Center"],
+      bestSolo: ["Erarta Museum of Contemporary Art","All-Russian Museum of A. S. Pushkin (Moika 12)","Kupetz Eliseevs (Nevsky 56)","Fabergé Museum"],
+      bestUnique: ["Sevkabel Port","Erarta Museum of Contemporary Art","Kunstkamera","Lakhta Center"],
+      bestBreakfast: ["Grand Hotel Moika 22","Terrassa","Wolkonsky (Malaya Sadovaya)"],
+      bestLunch: ["Katyusha","Palomnik refectory (Alexander Nevsky Lavra)","Kupetz Eliseevs (Nevsky 56)"],
+      bestDinner: ["Palkin","Mansarda","Katyusha"],
+      bestCocktails: ["Tesla Bar","Hudson Bar","Terrassa"],
+      bestBakeries: ["Wolkonsky (Malaya Sadovaya)","Kupetz Eliseevs (Nevsky 56)","Palomnik refectory (Alexander Nevsky Lavra)"],
+      bestCoffee: ["Wolkonsky (Malaya Sadovaya)","Kupetz Eliseevs (Nevsky 56)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "St Isaac's Cathedral": "St Isaac's Cathedral 4 Isaakievskaya Square Saint Petersburg",
+      "Church of the Savior on Spilled Blood": "Church of the Savior on Spilled Blood 2B Griboedov Canal Embankment Saint Petersburg",
+      "Peterhof Grand Palace": "Peterhof Grand Palace 2 Razvodnaya Street Peterhof Saint Petersburg",
+      "Russian Museum (Mikhailovsky Palace)": "Russian Museum Mikhailovsky Palace 4 Inzhenernaya Street Saint Petersburg",
+      "Peter and Paul Fortress": "Peter and Paul Fortress 3 Petropavlovskaya Krepost Saint Petersburg",
+      "Kazan Cathedral": "Kazan Cathedral 2 Kazanskaya Square Saint Petersburg",
+      "Catherine Palace (Tsarskoye Selo)": "Catherine Palace 7 Sadovaya Street Pushkin Saint Petersburg",
+      "Palkin": "Palkin 47 Nevsky Prospect Saint Petersburg",
+      "Katyusha": "Katyusha 22/24 Nevsky Prospect Saint Petersburg",
+      "Mansarda": "Mansarda 3-5 Pochtamtskaya Street Saint Petersburg",
+      "Terrassa": "Terrassa 3 Kazanskaya Street Saint Petersburg",
+      "Palomnik refectory (Alexander Nevsky Lavra)": "Palomnik refectory Alexander Nevsky Lavra 1 Monastyrki Embankment Saint Petersburg",
+      "Sevkabel Port": "Sevkabel Port 40 Kozhevennaya Liniya Saint Petersburg",
+      "New Holland Island": "New Holland Island 2 Admiralteysky Canal Embankment Saint Petersburg",
+      "Alexander Nevsky Lavra": "Alexander Nevsky Lavra 1 Monastyrki Embankment Saint Petersburg",
+      "Grand Hotel Moika 22": "Grand Hotel Moika 22 22 Moika Embankment Saint Petersburg",
+      "Fabergé Museum": "Fabergé Museum Shuvalov Palace 21 Fontanka Embankment Saint Petersburg",
+      "Lakhta Center": "Lakhta Center 1 Vysotnaya Street Saint Petersburg",
+      "Summer Garden": "Summer Garden Letniy Sad Saint Petersburg",
+      "Central Naval Museum": "Central Naval Museum 69A Bolshaya Morskaya Street Saint Petersburg",
+      "Kunstkamera": "Kunstkamera 3 Universitetskaya Embankment Saint Petersburg",
+      "Peter the Great Botanical Garden": "Botanical Garden 2 Professora Popova Street Saint Petersburg",
+      "Erarta Museum of Contemporary Art": "Erarta Museum 2 29th Line Vasilievsky Island Saint Petersburg",
+      "All-Russian Museum of A. S. Pushkin (Moika 12)": "Pushkin Museum 12 Moika Embankment Saint Petersburg",
+      "Kupetz Eliseevs (Nevsky 56)": "Kupetz Eliseevs 56 Nevsky Prospect Saint Petersburg",
+      "Wolkonsky (Malaya Sadovaya)": "Wolkonsky 3/54 Malaya Sadovaya Street Saint Petersburg",
+      "Tesla Bar": "Tesla Bar 30 Rubinshteyna Street Saint Petersburg",
+      "Hudson Bar": "Hudson Bar 14 Rubinshteyna Street Saint Petersburg"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Saint Petersburg" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Cathedrals, palaces, museums and Peterhof, with breakfast spots, Russian dinners, bakeries and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["St Isaac's Cathedral","Church of the Savior on Spilled Blood","Peterhof Grand Palace","Russian Museum (Mikhailovsky Palace)"];
+    cityGuide.tip = "Check your own government's current travel advice before booking (the UK FCDO advises against all travel to Russia), then avoid Wednesdays for St Isaac's Cathedral, the Church of the Savior on Spilled Blood and Peter and Paul Cathedral, and Tuesdays for Erarta and the Central Naval Museum.";
+    data.destinationFacts[cityKey] = "Check your own government's current travel advice before booking (the UK FCDO advises against all travel to Russia), then avoid Wednesdays for St Isaac's Cathedral, the Church of the Savior on Spilled Blood and Peter and Paul Cathedral, and Tuesdays for Erarta and the Central Naval Museum.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Cathedrals, palaces, museums and Peterhof, with breakfast spots, Russian dinners, bakeries and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Travel advice",
+        "value": "Check before booking",
+        "copy": "Several governments advise against travel to Russia, so check your own government's current advice before you book. The UK FCDO page (https://www.gov.uk/foreign-travel-advice/russia), updated 1 December 2026, advises against all travel to Russia and warns that travel insurance could be invalidated if you travel against advice."
+      },
+      {
+        "label": "Closing days",
+        "value": "Wednesdays and Tuesdays",
+        "copy": "St Isaac's Cathedral, the Church of the Savior on Spilled Blood and Peter and Paul Cathedral close on Wednesdays. Erarta and the Central Naval Museum close on Tuesdays, and the Lakhta Center observation deck closes on Mondays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Official sellers only",
+        "copy": "Tsarskoye Selo asks you to buy only at tkt.tzar.ru or its own box offices, and Lakhta Center sells observation deck tickets only on lakhta.center, by bank card. At the Peterhof Grand Palace, online sales are temporarily unavailable and the ticket office runs 10:30 to 17:00."
+      },
+      {
+        "label": "Rules",
+        "value": "Age, ID and dress",
+        "copy": "At Lakhta Center, under-16s must be with an adult, everyone passes a security check, and reduced tickets need a passport plus proof of eligibility. Mansarda applies a dress code from 18:00."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Check your government's travel advice first, then build your days around the Wednesday closures at the central cathedrals.",
+      intro: [
+        "This guide covers central Saint Petersburg plus Peterhof and Tsarskoye Selo, with every place checked on its own website on 10 December 2026. Before anything else, check your own government's current travel advice: the UK FCDO page, updated 1 December 2026, advises against all travel to Russia and warns that travel insurance could be invalidated if you travel against advice. The Hermitage, Mariinsky Theatre and Yusupov Palace websites could not be read, so they are not included here. Plan around Wednesdays, when St Isaac's Cathedral, the Church of the Savior on Spilled Blood and Peter and Paul Cathedral are all closed.",
+        "St Isaac's Cathedral and the Church of the Savior on Spilled Blood both open 10:00 to 18:00, with ticket offices closing at 17:30. The Russian Museum's Benois Wing shows Aivazovsky until 10 May 2027 and a tribute to Kandinsky until 15 February 2027. At Peter and Paul Fortress, the Little Romanovs exhibition runs until 19 October 2027, and the cathedral keeps shorter hours on Tuesdays and Saturdays. The Fabergé Museum in the Shuvalov Palace opens every day, 10:00 to 20:45, and its halls close 15 minutes before the museum does.",
+        "Out of town, the Peterhof Grand Palace opens 10:30 to 18:00 with last entry at 17:00, and its entrance and ticket offices are in the Lower Park. Online sales there are temporarily unavailable, so plan to buy at the palace; the exhibition Empress. Line of Life runs until 8 February 2027. Tsarskoye Selo asks you to buy only at tkt.tzar.ru or its own box offices. Its English visitor page, which also carries older 2022 schedule entries, lists the Catherine Palace as closed on Tuesdays and says tickets are timed and named, with ID required.",
+        "For meals, Katyusha on Nevsky Prospect serves blini, shchi and pies from 12:00, Mansarda on Pochtamtskaya Street applies a dress code from 18:00, and Terrassa on Kazanskaya Street offers a morning menu and a bar menu. Wolkonsky on Malaya Sadovaya opens at 8:00 every day, and the Palomnik refectory at Alexander Nevsky Lavra sells lenten pies from 9:00 to 19:00. Erarta and the Central Naval Museum close on Tuesdays, the Botanical Garden opens Tuesday to Sunday, and the Lakhta Center observation deck is closed on Mondays."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with St Isaac's Cathedral and the Church of the Savior on Spilled Blood, both open 10:00 to 18:00 except on Wednesdays."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Wolkonsky on Malaya Sadovaya from 8:00, then see the Aivazovsky exhibition in the Russian Museum's Benois Wing, on until 10 May 2027."
+        ],
+        [
+          "Before booking",
+          "Check your own government's travel advice, since the UK FCDO advises against all travel to Russia, and avoid Wednesdays for the central cathedrals and Tuesdays for Erarta and the Central Naval Museum."
+        ]
+      ],
+      trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
