@@ -1,0 +1,931 @@
+{
+  "city": "Sarajevo, Bosnia and Herzegovina",
+  "checkedOn": "2026-12-06",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Sarajevo City Hall (Vijećnica)",
+      "kind": "landmark",
+      "url": "https://www.vijecnica.ba",
+      "sourceType": "operator's own site",
+      "address": "Brodac 1, Sarajevo",
+      "operatingEvidence": "Dated 2026 news, including a posthumous landscape exhibition by Erdoan Morankić (21.07.2026) and the commemoration of the 34th anniversary of the fire (24.08.2026).",
+      "hours": "\"Svaki dan: 9:00 - 17:00\", \"Osim u vrijeme održavanja događaja\" (except during events)",
+      "confidence": "high"
+    },
+    {
+      "name": "National Museum of Bosnia and Herzegovina",
+      "kind": "museum",
+      "url": "https://www.zemaljskimuzej.ba",
+      "sourceType": "official public institution (Zemaljski muzej BiH)",
+      "address": "Zmaja od Bosne 3, 71000 Sarajevo, BiH",
+      "operatingEvidence": "News dated through 27 November 2026; guest exhibition \"Narona\" opened 20 October 2026 (no end date given). Adults 10 KM, preschool children free.",
+      "hours": "\"Od utorka do petka: 10:00 – 19:00 sati\"; \"Vikendom: 10:00 – 18:00 sati\"; \"Ponedjeljkom Muzej ne radi\" (closed Mondays)",
+      "confidence": "high"
+    },
+    {
+      "name": "Historical Museum of Bosnia and Herzegovina",
+      "kind": "museum",
+      "url": "https://www.muzej.ba",
+      "sourceType": "official public institution (Historijski muzej BiH)",
+      "address": "Zmaja od Bosne 5, 71 000 Sarajevo, Bosna i Hercegovina",
+      "operatingEvidence": "News post dated 06 November about Mario Boccia's exhibition \"Sarajevo 1992-1996. Najduža opsada\", which opened the museum's Museum Month 2026.",
+      "hours": "\"Svakim danom od 09:00 do 19:00\" (daily 9:00–19:00)",
+      "confidence": "high"
+    },
+    {
+      "name": "National Gallery of Bosnia and Herzegovina",
+      "kind": "museum",
+      "url": "https://ugbih.ba/en/visit/information/",
+      "sourceType": "official public institution (Umjetnička galerija BiH)",
+      "address": "Zelenih Beretki 8, Sarajevo",
+      "operatingEvidence": "Homepage lists exhibitions posted 1 December 2026 (\"Ilya and Emilia Kabakov: Between Heaven and Earth 2\") and 11 November 2026 (\"Ivo Šeremet: In the Anniversary Year\"); online tickets via karter.ba. Adults 8 KM, children under 12 free.",
+      "hours": "\"Tuesday to Saturday 10 am – 6 pm\"; closed \"Sundays, Mondays and for the holidays, 1-2 January, 1 March, 1-2 May and 25 November\"",
+      "confidence": "high"
+    },
+    {
+      "name": "War Childhood Museum",
+      "kind": "museum",
+      "url": "https://warchildhood.org/visitor-information/",
+      "sourceType": "operator's own site",
+      "address": "Logavina 32, Sarajevo",
+      "operatingEvidence": "News dated 3 and 4 December 2026; online ticket booking. Adults 15 KM, family pass 35 KM; free entry last Thursday of each month 5–7pm.",
+      "hours": "\"Monday to Sunday: 11am – 7pm\", last entry 6:30 pm; closed January 1, March 1, May 1 and November 25; December 31 open 11am–4pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Gallery 11/07/95",
+      "kind": "museum",
+      "url": "https://galerija110795.ba/information-for-visitors/",
+      "sourceType": "operator's own site",
+      "address": "Trg fra Grge Martića 2/III; 71 000 Sarajevo",
+      "operatingEvidence": "Visitor-information page publishes hours and rules (\"Taking photos is not permitted\"); no dated 2026 text found, so hours are as published on an undated page.",
+      "hours": "\"Mon – Sun: 10 a.m. – 6 p.m.\" (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Gazi Husrev-beg Mosque",
+      "kind": "landmark",
+      "url": "https://vakuf-gazi.ba/bs/posjete",
+      "sourceType": "official operator (Gazi Husrev-begov vakuf)",
+      "address": "Mudželiti veliki 21, Sarajevo, 71000 (info centre: Sarači 8)",
+      "operatingEvidence": "Vakuf site carries news dated to 16 November 2026; visits page sells 5 BAM interior tickets at the info centre and states \"Tokom obavljanja namaza turističke posjete nisu dozvoljene\".",
+      "hours": "Winter tourist visits listed \"do 11:30 (petkom do 11:00)\" (no start time given); summer 09:00–12:30, 14:00–16:00, 17:30–19:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Gazi Husrev-beg Library Museum",
+      "kind": "museum",
+      "url": "https://www.ghb.ba",
+      "sourceType": "operator's own site (Gazi Husrev-begova biblioteka)",
+      "address": "Gazi Husrev-begova 46 (from https://www.ghb.ba/kontakt)",
+      "operatingEvidence": "News dated 03.12.2026 and 27.11.2026; museum ticket \"Cijena ulaznice: 6KM\" with a student discount.",
+      "hours": "Museum: \"Ponedjeljak – Petak od 08:00 do 18:00, Subota od 09:00 do 16:00\" (no Sunday hours listed)",
+      "confidence": "high"
+    },
+    {
+      "name": "Trebević Cable Car",
+      "kind": "scenic",
+      "url": "https://zicara.ba",
+      "sourceType": "operator's own site (JP Sarajevo)",
+      "address": "Hrvatin bb, Sarajevo",
+      "operatingEvidence": "Notices dated 04.11.2026, 03.11.2026 (completed evacuation and rescue drill) and 30.10.2026 (free ticket for blood donors).",
+      "hours": "\"PONEDJELJAK: 12:00-17:00\"; \"OSTALIM DANIMA: 09:00-17:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Svrzo's House (Svrzina kuća)",
+      "kind": "museum",
+      "url": "https://www.muzejsarajeva.ba/kontakt",
+      "sourceType": "official public institution (Muzej Sarajeva)",
+      "address": "Glođina 8, 71000 Sarajevo",
+      "operatingEvidence": "Museum of Sarajevo news dated November (e.g. exhibition opening \"Akvareli koji pamte staro Sarajevo – Zvonimir Dvorniković\", 3 Nov); year not printed beside the dates. Adults 5 KM; combined ticket for all five branches 20 KM.",
+      "hours": "October to May: every day except Sunday 10:00–16:00, Saturday 10:00–15:00; May to October 09:00–17:00, Saturday 10:00–15:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Brusa Bezistan",
+      "kind": "museum",
+      "url": "https://www.muzejsarajeva.ba/kontakt",
+      "sourceType": "official public institution (Muzej Sarajeva)",
+      "address": "Abadžiluk 10, 71000 Sarajevo",
+      "operatingEvidence": "Listed as a current Museum of Sarajevo branch (\"izgradio je 1551. Rustem-paša\"); museum news dated November. Adults 5 KM.",
+      "hours": "October to May: every day except Sunday 10:00–16:00, Saturday 10:00–15:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Despić House (Despića kuća)",
+      "kind": "museum",
+      "url": "https://www.muzejsarajeva.ba/kontakt",
+      "sourceType": "official public institution (Muzej Sarajeva)",
+      "address": "Despićeva 2, 71000 Sarajevo",
+      "operatingEvidence": "Listed as a current Museum of Sarajevo branch (\"Kuća je pripadala imućnoj srpskoj pravoslavnoj porodici Despić\"); museum news dated November.",
+      "hours": "October to May: every day except Sunday 10:00–16:00, Saturday 10:00–15:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Jewish Museum of Bosnia and Herzegovina",
+      "kind": "museum",
+      "url": "https://www.muzejsarajeva.ba/kontakt",
+      "sourceType": "official public institution (Muzej Sarajeva)",
+      "address": "Velika avlija bb, 71000 Sarajevo",
+      "operatingEvidence": "Listed as a Museum of Sarajevo branch \"smješten je u najstarijoj sinagogi u BiH izgrađenoj 1581\"; museum news dated November.",
+      "hours": "October to May: Monday to Friday 10:00–16:00, Sunday 10:00–13:00 (Saturday not listed)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Museum Sarajevo 1878–1918",
+      "kind": "museum",
+      "url": "https://www.muzejsarajeva.ba/kontakt",
+      "sourceType": "official public institution (Muzej Sarajeva)",
+      "address": "Zelenih beretki 1, 71000 Sarajevo",
+      "operatingEvidence": "Listed as a branch housing the permanent exhibition \"Sarajevo 1878-1918\" on Austro-Hungarian Sarajevo; museum news dated November.",
+      "hours": "October to May: every day except Sunday 10:00–16:00, Saturday 10:00–15:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sarajevo Brewery Museum",
+      "kind": "museum",
+      "url": "https://www.sarajevska-pivara.com/muzej/",
+      "sourceType": "operator's own site (Sarajevska pivara d.d.)",
+      "address": "Franjevačka 15, 71 000 Sarajevo (company address on https://www.sarajevska-pivara.com/kontakt)",
+      "operatingEvidence": "Museum page states visiting hours and a 5 KM ticket; site news dated 30 October 2026. Age check on entry to the site.",
+      "hours": "\"od ponedjeljka do subote od 11:00 do 17:30 sati\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "National Theatre Sarajevo",
+      "kind": "landmark",
+      "url": "https://www.nps.ba",
+      "sourceType": "official public institution (Narodno pozorište Sarajevo)",
+      "address": "Obala Kulina bana 9, 71 000 Sarajevo",
+      "operatingEvidence": "December 2026 programme: ballet \"Krcko Oraščić\" on 15, 16, 18, 22 and 23 December 2026; New Year's concert 31 December 2026.",
+      "hours": "Box office on performance days 9:00–11:30 and 15:30–19:30; other working days 9:00–15:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Kibe Mahala",
+      "kind": "meal",
+      "url": "https://www.kibemahala.ba",
+      "sourceType": "operator's own site",
+      "address": "Vrbanjuša 106, 71000 Sarajevo, BiH",
+      "operatingEvidence": "Online reservations (\"Rezervišite svoje mjesto ... putem online rezervacije\"); Bosnian cuisine and lamb cooked on a spit; footer © 2026.",
+      "hours": "\"Ponedeljak - Subota od 11 do 23h\" (Sunday not listed)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Dveri",
+      "kind": "meal",
+      "url": "https://www.dveri.co.ba",
+      "sourceType": "operator's own site",
+      "address": "Prote Bakovića 12, 71 000 Sarajevo",
+      "operatingEvidence": "Site publishes daily hours, reservations and menu links (\"Otvorenih Dveri svaki dan\"); no 2026 date found, photos dated 2015.",
+      "hours": "Monday to Sunday 08:00–23:00 (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Park Prinčeva",
+      "kind": "meal",
+      "url": "https://www.parkprinceva.ba",
+      "sourceType": "operator's own site",
+      "address": "Iza Hrida 7 – Sarajevo",
+      "operatingEvidence": "Phone and WhatsApp reservations (\"Za rezervaciju ... pozovite broj +387 61 222 708\"); footer © 2026.",
+      "hours": "\"Ponedjeljak – Nedjelja / 08:00 – 23:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Avlija",
+      "kind": "meal",
+      "url": "https://www.restoranavlija.com/",
+      "sourceType": "operator's own site",
+      "address": "Sumbul Avde 2, Sarajevo, 71000",
+      "operatingEvidence": "Site publishes hours and a menu section; footer \"© 2026 Restaurant Avlija\".",
+      "hours": "\"Mon - Sat: 8am - 11pm\"; \"Sunday: Closed\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Viennese Café (Hotel Europe)",
+      "kind": "cafe",
+      "url": "https://www.hoteleuropegroup.ba/en/hotel-europe/viennese-cafe/",
+      "sourceType": "operator's own site (Hotel Europe Group)",
+      "address": "Vladislava Skarića 5, Sarajevo 71000 (Hotel Europe, from https://www.hoteleuropegroup.ba/en/contact/)",
+      "operatingEvidence": "Current à la carte and drinks menus (PDF); serves \"expertly brewed coffee\" and \"exquisite desserts from Mozart's patisserie\". Footer 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Fusion (Swissôtel Sarajevo)",
+      "kind": "meal",
+      "url": "https://www.swissotel.com/hotels/sarajevo/",
+      "sourceType": "operator's own site (Accor)",
+      "address": "Vrbanja 1, 71000 Sarajevo",
+      "operatingEvidence": "À la carte restaurant with \"an open kitchen with live show cooking performances\"; page shows guest reviews dated October–November 2026. Hotel states it \"operates as a dry hotel\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Swiss (Swissôtel Sarajevo)",
+      "kind": "cafe",
+      "url": "https://www.swissotel.com/hotels/sarajevo/dining/",
+      "sourceType": "operator's own site (Accor)",
+      "address": "Vrbanja 1, 71000 Sarajevo",
+      "operatingEvidence": "\"an all-day dining concept\" with a \"signature vitality breakfast\"; hotel page shows 2026-dated reviews.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "S One Sky Lounge (Courtyard by Marriott Sarajevo)",
+      "kind": "bar",
+      "url": "https://www.marriott.com/en-us/hotels/sjjcy-courtyard-sarajevo/dining/",
+      "sourceType": "operator's own site (Marriott)",
+      "address": "Skenderija 1, Sarajevo, 71000",
+      "operatingEvidence": "Rooftop lounge with \"a full selection of craft cocktails\" and \"360-degree views of Sarajevo\"; table bookings via the site or +387 33-954-500. Dress code smart casual.",
+      "hours": "Everyday 10:00 AM–12:00 AM",
+      "confidence": "medium"
+    },
+    {
+      "name": "S One Restaurant (Courtyard by Marriott Sarajevo)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/sjjcy-courtyard-sarajevo/dining/",
+      "sourceType": "operator's own site (Marriott)",
+      "address": "Skenderija 1, Sarajevo, 71000",
+      "operatingEvidence": "International cuisine, breakfast available for a fee; bookings via the site or phone. Dress code smart casual.",
+      "hours": "Everyday 6:30 AM–11:00 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Restaurant Sokak (Hotel Hollywood)",
+      "kind": "meal",
+      "url": "https://www.restoransokak.ba",
+      "sourceType": "operator's own site",
+      "address": "Dr. Mustafe Pintola 23, Ilidža, Sarajevo",
+      "operatingEvidence": "Published menu with prices (e.g. \"Bosanski lonac: 15,00\", \"Kljukuša: 11,00\"); hotel site (https://www.hotel-hollywood.ba) links it. No 2026 date on the restaurant page.",
+      "hours": "Monday to Sunday 08:00–00:00 (undated page)",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Tunnel of Hope (Tunel spasa)",
+      "reason": "Official page (Memorijalni centar Sarajevo) gives hours and prices but no street address, only \"Butmirska strana\"; no 2026-dated content (footer © 2024).",
+      "url": "https://www.mcsarajevo.ba/tunel-spasa"
+    },
+    {
+      "name": "Pionirska dolina (Sarajevo Zoo)",
+      "reason": "Operator site (KJKP Park) has no 2026 content; latest hours notice is from June 2024. pionirskadolina.ba did not resolve.",
+      "url": "https://www.park.ba"
+    },
+    {
+      "name": "Vrelo Bosne",
+      "reason": "Park authority page gives no site address, hours or prices and no 2026 notice for Vrelo Bosne.",
+      "url": "https://zppks.ba"
+    },
+    {
+      "name": "Markale market",
+      "reason": "Operator site www.trznice-pijace.ba did not resolve (DNS failure); no official page read.",
+      "url": "https://www.trznice-pijace.ba"
+    },
+    {
+      "name": "Inat Kuća",
+      "reason": "Own domain redirects to a third-party platform page (tipo.ba), not an operator site.",
+      "url": "https://www.inatkuca.ba"
+    },
+    {
+      "name": "Mrkva",
+      "reason": "Official site lists menu but no branch addresses or hours; footer © 2018-2025.",
+      "url": "https://www.mrkva.ba"
+    },
+    {
+      "name": "Baklava Shop (Ćurčiluk veliki)",
+      "reason": "Certificate error on www.baklava-shop.com; not bypassed.",
+      "url": "https://www.baklava-shop.com"
+    },
+    {
+      "name": "Mozzart Patisserie (Hotel Europe Group)",
+      "reason": "Official page gives no address or hours.",
+      "url": "https://www.hoteleuropegroup.ba/en/mozzart-patisserie/"
+    },
+    {
+      "name": "Caffe INN (Hotel Holiday)",
+      "reason": "Official page gives no address or hours.",
+      "url": "https://www.hoteleuropegroup.ba/en/hotel-holiday/caffe-inn/"
+    },
+    {
+      "name": "Butik Badem",
+      "reason": "Site gives only a company address (Lapišnica 9), no shop address or hours.",
+      "url": "https://butikbadem.com/"
+    },
+    {
+      "name": "Hotel Hills Skybar / panoramic restaurant",
+      "reason": "Skybar \"open only for organised corporate party, weddings\"; no public hours.",
+      "url": "https://www.hotelhills.ba"
+    },
+    {
+      "name": "Hotel President",
+      "reason": "No restaurant or bar named; footer © 2019.",
+      "url": "https://www.hotelpresident.ba"
+    },
+    {
+      "name": "Olympic Museum Sarajevo",
+      "reason": "Olympic Committee page gives no address, hours or tickets.",
+      "url": "https://www.okbih.ba"
+    },
+    {
+      "name": "Ars Aevi",
+      "reason": "Site returned only a title; nothing readable.",
+      "url": "https://www.arsaevi.ba"
+    },
+    {
+      "name": "Kawa",
+      "reason": "kawa.ba shows only \"COMING SOON\" titled San Francisco; no Sarajevo details.",
+      "url": "https://www.kawa.ba"
+    },
+    {
+      "name": "Café Lobby Bar (Tarcin Forest Resort)",
+      "reason": "Located at Vilovac, 71240 (Tarčin), outside the city; not used for a Sarajevo city guide.",
+      "url": "https://mgallery.accor.com/en/hotels/B0L6/B002.bar.html"
+    },
+    {
+      "name": "Ćevabdžinica Željo",
+      "reason": "www.zeljo.ba did not resolve; no official site found.",
+      "url": "https://www.zeljo.ba"
+    },
+    {
+      "name": "Ministry of Ćejf",
+      "reason": "No official website found (www.ministryofcejf.com did not resolve); only directory listings.",
+      "url": "https://www.ministryofcejf.com"
+    },
+    {
+      "name": "Klopa",
+      "reason": "www.klopa.ba did not resolve.",
+      "url": "https://www.klopa.ba"
+    },
+    {
+      "name": "Hotel Hecco",
+      "reason": "www.hecco.ba did not resolve.",
+      "url": "https://www.hecco.ba"
+    },
+    {
+      "name": "Hotel Bristol",
+      "reason": "www.hotelbristol.ba did not resolve.",
+      "url": "https://www.hotelbristol.ba"
+    },
+    {
+      "name": "Morića han",
+      "reason": "www.morichan.ba did not resolve.",
+      "url": "https://www.morichan.ba"
+    },
+    {
+      "name": "Žara iz duvara",
+      "reason": "www.zaraizduvara.ba did not resolve.",
+      "url": "https://www.zaraizduvara.ba"
+    },
+    {
+      "name": "Cakum Pakum",
+      "reason": "www.cakumpakum.ba DNS lookup failed (EAI_AGAIN).",
+      "url": "https://www.cakumpakum.ba"
+    },
+    {
+      "name": "To Be or Not To Be",
+      "reason": "www.tobeornottobe.ba did not resolve.",
+      "url": "https://www.tobeornottobe.ba"
+    },
+    {
+      "name": "4 sobe gospođe Safije",
+      "reason": "Guessed domain did not resolve; no official site found.",
+      "url": "https://www.4sobegospodjesafije.ba"
+    },
+    {
+      "name": "Sacred Heart Cathedral",
+      "reason": "www.katedralasarajevo.com did not resolve; no official page read.",
+      "url": "https://www.katedralasarajevo.com"
+    },
+    {
+      "name": "A neighborhood walk in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sarajevo waterfront, park, or main viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or cultural stop in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects Bosnia and Herzegovina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between A neighborhood walk in Sarajevo and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost walk through Your main base in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public park or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around A neighborhood walk in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for A neighborhood walk in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local driver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at A neighborhood walk in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A neighborhood walk in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Sarajevo cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Bosnia and Herzegovina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A neighborhood walk in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A neighborhood walk in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A neighborhood walk in Sarajevo and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Bosnia and Herzegovina near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A neighborhood walk in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Sarajevo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Sarajevo City Hall (Vijećnica)",
+        "Gazi Husrev-beg Mosque",
+        "Trebević Cable Car",
+        "National Museum of Bosnia and Herzegovina"
+      ],
+      "bestFirstTimers": [
+        "Sarajevo City Hall (Vijećnica)",
+        "Gazi Husrev-beg Mosque",
+        "Svrzo's House (Svrzina kuća)",
+        "Historical Museum of Bosnia and Herzegovina"
+      ],
+      "bestRestaurants": [
+        "Kibe Mahala",
+        "Park Prinčeva",
+        "Dveri",
+        "Avlija"
+      ],
+      "bestBudget": [
+        "Svrzo's House (Svrzina kuća)",
+        "Brusa Bezistan",
+        "Jewish Museum of Bosnia and Herzegovina",
+        "Gazi Husrev-beg Mosque"
+      ],
+      "bestLuxury": [
+        "The Fusion (Swissôtel Sarajevo)",
+        "S One Sky Lounge (Courtyard by Marriott Sarajevo)",
+        "Park Prinčeva",
+        "National Theatre Sarajevo"
+      ],
+      "bestCouples": [
+        "Park Prinčeva",
+        "Trebević Cable Car",
+        "National Theatre Sarajevo",
+        "S One Sky Lounge (Courtyard by Marriott Sarajevo)"
+      ],
+      "bestKids": [
+        "War Childhood Museum",
+        "National Museum of Bosnia and Herzegovina",
+        "Trebević Cable Car",
+        "National Gallery of Bosnia and Herzegovina"
+      ],
+      "bestSolo": [
+        "Gallery 11/07/95",
+        "Gazi Husrev-beg Library Museum",
+        "Viennese Café (Hotel Europe)",
+        "Historical Museum of Bosnia and Herzegovina"
+      ],
+      "bestUnique": [
+        "War Childhood Museum",
+        "Sarajevo Brewery Museum",
+        "Gazi Husrev-beg Library Museum",
+        "Despić House (Despića kuća)"
+      ],
+      "bestBreakfast": [
+        "Café Swiss (Swissôtel Sarajevo)",
+        "S One Restaurant (Courtyard by Marriott Sarajevo)",
+        "Dveri",
+        "Avlija"
+      ],
+      "bestLunch": [
+        "Avlija",
+        "Dveri",
+        "Restaurant Sokak (Hotel Hollywood)",
+        "Kibe Mahala"
+      ],
+      "bestDinner": [
+        "Kibe Mahala",
+        "Park Prinčeva",
+        "The Fusion (Swissôtel Sarajevo)",
+        "Restaurant Sokak (Hotel Hollywood)"
+      ],
+      "bestCocktails": [
+        "S One Sky Lounge (Courtyard by Marriott Sarajevo)"
+      ],
+      "bestBakeries": [
+        "Viennese Café (Hotel Europe)"
+      ],
+      "bestCoffee": [
+        "Viennese Café (Hotel Europe)",
+        "Café Swiss (Swissôtel Sarajevo)"
+      ]
+    },
+    "queries": {
+      "Sarajevo City Hall (Vijećnica)": "Vijećnica Brodac 1 Sarajevo",
+      "National Museum of Bosnia and Herzegovina": "Zemaljski muzej Zmaja od Bosne 3 Sarajevo",
+      "Historical Museum of Bosnia and Herzegovina": "Historijski muzej BiH Zmaja od Bosne 5 Sarajevo",
+      "National Gallery of Bosnia and Herzegovina": "Umjetnička galerija BiH Zelenih beretki 8 Sarajevo",
+      "War Childhood Museum": "War Childhood Museum Logavina 32 Sarajevo",
+      "Gallery 11/07/95": "Galerija 11/07/95 Trg fra Grge Martića 2 Sarajevo",
+      "Gazi Husrev-beg Mosque": "Gazi Husrev-begova džamija Mudželiti veliki 21 Sarajevo",
+      "Gazi Husrev-beg Library Museum": "Gazi Husrev-begova biblioteka Gazi Husrev-begova 46 Sarajevo",
+      "Trebević Cable Car": "Trebevićka žičara Hrvatin Sarajevo",
+      "Svrzo's House (Svrzina kuća)": "Svrzina kuća Glođina 8 Sarajevo",
+      "Brusa Bezistan": "Brusa bezistan Abadžiluk 10 Sarajevo",
+      "Despić House (Despića kuća)": "Despića kuća Despićeva 2 Sarajevo",
+      "Jewish Museum of Bosnia and Herzegovina": "Muzej Jevreja BiH Velika avlija Sarajevo",
+      "Museum Sarajevo 1878–1918": "Muzej Sarajevo 1878-1918 Zelenih beretki 1 Sarajevo",
+      "Sarajevo Brewery Museum": "Sarajevska pivara Franjevačka 15 Sarajevo",
+      "National Theatre Sarajevo": "Narodno pozorište Obala Kulina bana 9 Sarajevo",
+      "Kibe Mahala": "Kibe Mahala Vrbanjuša 106 Sarajevo",
+      "Dveri": "Dveri Prote Bakovića 12 Sarajevo",
+      "Park Prinčeva": "Park Prinčeva Iza Hrida 7 Sarajevo",
+      "Avlija": "Restoran Avlija Sumbul Avde 2 Sarajevo",
+      "Viennese Café (Hotel Europe)": "Hotel Europe Vladislava Skarića 5 Sarajevo",
+      "The Fusion (Swissôtel Sarajevo)": "Swissôtel Sarajevo Vrbanja 1 Sarajevo",
+      "Café Swiss (Swissôtel Sarajevo)": "Swissôtel Sarajevo Vrbanja 1 Sarajevo",
+      "S One Sky Lounge (Courtyard by Marriott Sarajevo)": "Courtyard by Marriott Skenderija 1 Sarajevo",
+      "S One Restaurant (Courtyard by Marriott Sarajevo)": "Courtyard by Marriott Skenderija 1 Sarajevo",
+      "Restaurant Sokak (Hotel Hollywood)": "Restoran Sokak Dr. Mustafe Pintola 23 Ilidža Sarajevo"
+    },
+    "summary": "City Hall, mosques, museums and a cable car, with breakfast spots, Bosnian dinners and a rooftop cocktail lounge checked against their own websites.",
+    "highlights": [
+      "Sarajevo City Hall (Vijećnica)",
+      "Gazi Husrev-beg Mosque",
+      "National Museum of Bosnia and Herzegovina",
+      "Trebević Cable Car"
+    ],
+    "tip": "Plan around closing days: the National Museum is closed on Mondays, the National Gallery on Sundays and Mondays, and Svrzo's House, Brusa Bezistan, Despić House and Museum Sarajevo 1878–1918 on Sundays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Sundays",
+        "copy": "The National Museum is closed on Mondays, the National Gallery on Sundays and Mondays, and Svrzo's House, Brusa Bezistan, Despić House and Museum Sarajevo 1878–1918 on Sundays. Avlija is also closed on Sundays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Mostly 5–15 KM",
+        "copy": "The Museum of Sarajevo sells a 20 KM combined ticket for its five branches, including Svrzo's House and the Jewish Museum. The War Childhood Museum charges adults 15 KM, with a 35 KM family pass, and the National Museum charges adults 10 KM."
+      },
+      {
+        "label": "Booking",
+        "value": "Book dinners ahead",
+        "copy": "Kibe Mahala takes online reservations and Park Prinčeva books by phone on +387 61 222 708. The War Childhood Museum asks groups of 10 or more to announce their visit in advance."
+      },
+      {
+        "label": "House rules",
+        "value": "Dress, shoes, bags",
+        "copy": "At Gazi Husrev-beg Mosque you must dress appropriately, remove your shoes in the prayer area and visit only between prayers. The National Gallery sends bags larger than 40×40 cm to the cloakroom, and Gallery 11/07/95 does not permit photos."
+      }
+    ],
+    "dek": "Plan museum days around the Sunday and Monday closures, and book dinners such as Kibe Mahala or Park Prinčeva before you go.",
+    "intro": [
+      "This guide sticks to Sarajevo places whose own websites you can check, starting in the old centre. Sarajevo City Hall (Vijećnica) at Brodac 1 lists daily opening from 9:00 to 17:00, except during events. Nearby, Gazi Husrev-beg Mosque sells 5 BAM interior tickets at its info centre, and its visits page lists winter tourist visits until 11:30 (11:00 on Fridays), with no visits during prayers. The Gazi Husrev-beg Library museum on Gazi Husrev-begova opens Monday to Friday from 8:00 to 18:00 and Saturday from 9:00 to 16:00, for 6 KM.",
+      "The big museums sit along Zmaja od Bosne. The National Museum opens Tuesday to Friday from 10:00 to 19:00 and weekends from 10:00 to 18:00 and is closed on Mondays. Next door, the Historical Museum lists daily hours of 9:00 to 19:00. The National Gallery on Zelenih beretki opens Tuesday to Saturday from 10:00 to 18:00 and is closed on Sundays and Mondays. The War Childhood Museum at Logavina 32 opens daily from 11:00 to 19:00, with shorter hours of 11:00 to 16:00 on 31 December and a closure on 1 January.",
+      "The Museum of Sarajevo runs Svrzo's House, Brusa Bezistan, Despić House and Museum Sarajevo 1878–1918, which from October to May open 10:00 to 16:00 and Saturday 10:00 to 15:00, and close on Sundays. Its fifth branch, the Jewish Museum in a synagogue built in 1581, opens Sundays from 10:00 to 13:00. A 20 KM combined ticket covers all five. For a view, the Trebević Cable Car leaves from Hrvatin bb, from 12:00 on Mondays and 9:00 on other days, until 17:00.,",
+      "For dinner, Kibe Mahala at Vrbanjuša 106 serves Bosnian food and spit-roasted lamb Monday to Saturday from 11:00 to 23:00 and takes online bookings. Park Prinčeva at Iza Hrida 7 opens daily from 8:00 to 23:00 and books by phone. Avlija on Sumbul Avde opens at 8:00 Monday to Saturday and is closed on Sundays. Hotel Europe's Viennese Café serves coffee and desserts from its Mozart patisserie. For cocktails, the S One Sky Lounge at the Courtyard by Marriott opens daily from 10:00 to midnight with 360-degree views; note that Swissôtel Sarajevo is a dry hotel."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at Sarajevo City Hall (Vijećnica), open daily from 9:00 to 17:00 except during events, then visit Gazi Husrev-beg Mosque between prayers."
+      ],
+      [
+        "A slower morning",
+        "Take breakfast at Café Swiss or S One Restaurant, which opens at 6:30, then coffee and Mozart patisserie desserts at Hotel Europe's Viennese Café."
+      ],
+      [
+        "Before booking",
+        "Check closing days: the National Museum is closed on Mondays, the National Gallery on Sundays and Mondays, and Svrzo's House, Brusa Bezistan, Despić House and Museum Sarajevo 1878–1918 on Sundays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The input lists were entirely generic, so every confirmed place was added during review. Several sites did not resolve or could not be read (Markale market operator, Ćevabdžinica Željo, Klopa, Hotel Bristol, Hotel Hecco, Morića han and others), and the Baklava Shop site had a certificate error; none of these failures is evidence of closure. The Tunnel of Hope page lists hours but no address, so it is not included. Hours for Gallery 11/07/95, Dveri and Restaurant Sokak come from undated pages; Museum of Sarajevo news did not print a year beside its dates; and the Viennese Café, The Fusion and Café Swiss publish no hours. The Gazi Husrev-beg Mosque gives only an end time for winter visits. The cocktail and bakery lists are thin because most Sarajevo bars and bakeries checked had no readable official site.",
+  "injectionLikeText": []
+}

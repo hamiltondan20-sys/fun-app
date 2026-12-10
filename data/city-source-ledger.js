@@ -5,6 +5,694 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Sarajevo, Bosnia and Herzegovina": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-06",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The input lists were entirely generic, so every confirmed place was added during review. Several sites did not resolve or could not be read (Markale market operator, Ćevabdžinica Željo, Klopa, Hotel Bristol, Hotel Hecco, Morića han and others), and the Baklava Shop site had a certificate error; none of these failures is evidence of closure. The Tunnel of Hope page lists hours but no address, so it is not included. Hours for Gallery 11/07/95, Dveri and Restaurant Sokak come from undated pages; Museum of Sarajevo news did not print a year beside its dates; and the Viennese Café, The Fusion and Café Swiss publish no hours. The Gazi Husrev-beg Mosque gives only an end time for winter visits. The cocktail and bakery lists are thin because most Sarajevo bars and bakeries checked had no readable official site.",
+    "sourceUrls": [
+      "docs/content-research/sarajevo-2026-12-06.md",
+      "docs/content-research/sarajevo-2026-12-06.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Tunnel of Hope (Tunel spasa)",
+        "url": "https://www.mcsarajevo.ba/tunel-spasa",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page (Memorijalni centar Sarajevo) gives hours and prices but no street address, only \"Butmirska strana\"; no 2026-dated content (footer © 2024)."
+      },
+      {
+        "name": "Pionirska dolina (Sarajevo Zoo)",
+        "url": "https://www.park.ba",
+        "checkedOn": "2026-12-06",
+        "reason": "Operator site (KJKP Park) has no 2026 content; latest hours notice is from June 2024. pionirskadolina.ba did not resolve."
+      },
+      {
+        "name": "Vrelo Bosne",
+        "url": "https://zppks.ba",
+        "checkedOn": "2026-12-06",
+        "reason": "Park authority page gives no site address, hours or prices and no 2026 notice for Vrelo Bosne."
+      },
+      {
+        "name": "Markale market",
+        "url": "https://www.trznice-pijace.ba",
+        "checkedOn": "2026-12-06",
+        "reason": "Operator site www.trznice-pijace.ba did not resolve (DNS failure); no official page read."
+      },
+      {
+        "name": "Inat Kuća",
+        "url": "https://www.inatkuca.ba",
+        "checkedOn": "2026-12-06",
+        "reason": "Own domain redirects to a third-party platform page (tipo.ba), not an operator site."
+      },
+      {
+        "name": "Mrkva",
+        "url": "https://www.mrkva.ba",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site lists menu but no branch addresses or hours; footer © 2018-2025."
+      },
+      {
+        "name": "Baklava Shop (Ćurčiluk veliki)",
+        "url": "https://www.baklava-shop.com",
+        "checkedOn": "2026-12-06",
+        "reason": "Certificate error on www.baklava-shop.com; not bypassed."
+      },
+      {
+        "name": "Mozzart Patisserie (Hotel Europe Group)",
+        "url": "https://www.hoteleuropegroup.ba/en/mozzart-patisserie/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page gives no address or hours."
+      },
+      {
+        "name": "Caffe INN (Hotel Holiday)",
+        "url": "https://www.hoteleuropegroup.ba/en/hotel-holiday/caffe-inn/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official page gives no address or hours."
+      },
+      {
+        "name": "Butik Badem",
+        "url": "https://butikbadem.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "Site gives only a company address (Lapišnica 9), no shop address or hours."
+      },
+      {
+        "name": "Hotel Hills Skybar / panoramic restaurant",
+        "url": "https://www.hotelhills.ba",
+        "checkedOn": "2026-12-06",
+        "reason": "Skybar \"open only for organised corporate party, weddings\"; no public hours."
+      },
+      {
+        "name": "Hotel President",
+        "url": "https://www.hotelpresident.ba",
+        "checkedOn": "2026-12-06",
+        "reason": "No restaurant or bar named; footer © 2019."
+      },
+      {
+        "name": "Olympic Museum Sarajevo",
+        "url": "https://www.okbih.ba",
+        "checkedOn": "2026-12-06",
+        "reason": "Olympic Committee page gives no address, hours or tickets."
+      },
+      {
+        "name": "Ars Aevi",
+        "url": "https://www.arsaevi.ba",
+        "checkedOn": "2026-12-06",
+        "reason": "Site returned only a title; nothing readable."
+      },
+      {
+        "name": "Kawa",
+        "url": "https://www.kawa.ba",
+        "checkedOn": "2026-12-06",
+        "reason": "kawa.ba shows only \"COMING SOON\" titled San Francisco; no Sarajevo details."
+      },
+      {
+        "name": "Café Lobby Bar (Tarcin Forest Resort)",
+        "url": "https://mgallery.accor.com/en/hotels/B0L6/B002.bar.html",
+        "checkedOn": "2026-12-06",
+        "reason": "Located at Vilovac, 71240 (Tarčin), outside the city; not used for a Sarajevo city guide."
+      },
+      {
+        "name": "Ćevabdžinica Željo",
+        "url": "https://www.zeljo.ba",
+        "checkedOn": "2026-12-06",
+        "reason": "www.zeljo.ba did not resolve; no official site found."
+      },
+      {
+        "name": "Ministry of Ćejf",
+        "url": "https://www.ministryofcejf.com",
+        "checkedOn": "2026-12-06",
+        "reason": "No official website found (www.ministryofcejf.com did not resolve); only directory listings."
+      },
+      {
+        "name": "Klopa",
+        "url": "https://www.klopa.ba",
+        "checkedOn": "2026-12-06",
+        "reason": "www.klopa.ba did not resolve."
+      },
+      {
+        "name": "Hotel Hecco",
+        "url": "https://www.hecco.ba",
+        "checkedOn": "2026-12-06",
+        "reason": "www.hecco.ba did not resolve."
+      },
+      {
+        "name": "Hotel Bristol",
+        "url": "https://www.hotelbristol.ba",
+        "checkedOn": "2026-12-06",
+        "reason": "www.hotelbristol.ba did not resolve."
+      },
+      {
+        "name": "Morića han",
+        "url": "https://www.morichan.ba",
+        "checkedOn": "2026-12-06",
+        "reason": "www.morichan.ba did not resolve."
+      },
+      {
+        "name": "Žara iz duvara",
+        "url": "https://www.zaraizduvara.ba",
+        "checkedOn": "2026-12-06",
+        "reason": "www.zaraizduvara.ba did not resolve."
+      },
+      {
+        "name": "Cakum Pakum",
+        "url": "https://www.cakumpakum.ba",
+        "checkedOn": "2026-12-06",
+        "reason": "www.cakumpakum.ba DNS lookup failed (EAI_AGAIN)."
+      },
+      {
+        "name": "To Be or Not To Be",
+        "url": "https://www.tobeornottobe.ba",
+        "checkedOn": "2026-12-06",
+        "reason": "www.tobeornottobe.ba did not resolve."
+      },
+      {
+        "name": "4 sobe gospođe Safije",
+        "url": "https://www.4sobegospodjesafije.ba",
+        "checkedOn": "2026-12-06",
+        "reason": "Guessed domain did not resolve; no official site found."
+      },
+      {
+        "name": "Sacred Heart Cathedral",
+        "url": "https://www.katedralasarajevo.com",
+        "checkedOn": "2026-12-06",
+        "reason": "www.katedralasarajevo.com did not resolve; no official page read."
+      },
+      {
+        "name": "A neighborhood walk in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sarajevo waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Bosnia and Herzegovina",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in Sarajevo and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Sarajevo cafe or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Bosnia and Herzegovina",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in Sarajevo and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Bosnia and Herzegovina near A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Sarajevo",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Sarajevo City Hall (Vijećnica)": {
+        "url": "https://www.vijecnica.ba",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Dated 2026 news, including a posthumous landscape exhibition by Erdoan Morankić (21.07.2026) and the commemoration of the 34th anniversary of the fire (24.08.2026)."
+      },
+      "National Museum of Bosnia and Herzegovina": {
+        "url": "https://www.zemaljskimuzej.ba",
+        "sourceType": "official public institution (Zemaljski muzej BiH)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "News dated through 27 November 2026; guest exhibition \"Narona\" opened 20 October 2026 (no end date given). Adults 10 KM, preschool children free."
+      },
+      "Historical Museum of Bosnia and Herzegovina": {
+        "url": "https://www.muzej.ba",
+        "sourceType": "official public institution (Historijski muzej BiH)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "News post dated 06 November about Mario Boccia's exhibition \"Sarajevo 1992-1996. Najduža opsada\", which opened the museum's Museum Month 2026."
+      },
+      "National Gallery of Bosnia and Herzegovina": {
+        "url": "https://ugbih.ba/en/visit/information/",
+        "sourceType": "official public institution (Umjetnička galerija BiH)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage lists exhibitions posted 1 December 2026 (\"Ilya and Emilia Kabakov: Between Heaven and Earth 2\") and 11 November 2026 (\"Ivo Šeremet: In the Anniversary Year\"); online tickets via karter.ba. Adults 8 KM, children under 12 free."
+      },
+      "War Childhood Museum": {
+        "url": "https://warchildhood.org/visitor-information/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "News dated 3 and 4 December 2026; online ticket booking. Adults 15 KM, family pass 35 KM; free entry last Thursday of each month 5–7pm."
+      },
+      "Gallery 11/07/95": {
+        "url": "https://galerija110795.ba/information-for-visitors/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Visitor-information page publishes hours and rules (\"Taking photos is not permitted\"); no dated 2026 text found, so hours are as published on an undated page."
+      },
+      "Gazi Husrev-beg Mosque": {
+        "url": "https://vakuf-gazi.ba/bs/posjete",
+        "sourceType": "official operator (Gazi Husrev-begov vakuf)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Vakuf site carries news dated to 16 November 2026; visits page sells 5 BAM interior tickets at the info centre and states \"Tokom obavljanja namaza turističke posjete nisu dozvoljene\"."
+      },
+      "Gazi Husrev-beg Library Museum": {
+        "url": "https://www.ghb.ba",
+        "sourceType": "operator's own site (Gazi Husrev-begova biblioteka)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "News dated 03.12.2026 and 27.11.2026; museum ticket \"Cijena ulaznice: 6KM\" with a student discount."
+      },
+      "Trebević Cable Car": {
+        "url": "https://zicara.ba",
+        "sourceType": "operator's own site (JP Sarajevo)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Notices dated 04.11.2026, 03.11.2026 (completed evacuation and rescue drill) and 30.10.2026 (free ticket for blood donors)."
+      },
+      "Svrzo's House (Svrzina kuća)": {
+        "url": "https://www.muzejsarajeva.ba/kontakt",
+        "sourceType": "official public institution (Muzej Sarajeva)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Museum of Sarajevo news dated November (e.g. exhibition opening \"Akvareli koji pamte staro Sarajevo – Zvonimir Dvorniković\", 3 Nov); year not printed beside the dates. Adults 5 KM; combined ticket for all five branches 20 KM."
+      },
+      "Brusa Bezistan": {
+        "url": "https://www.muzejsarajeva.ba/kontakt",
+        "sourceType": "official public institution (Muzej Sarajeva)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed as a current Museum of Sarajevo branch (\"izgradio je 1551. Rustem-paša\"); museum news dated November. Adults 5 KM."
+      },
+      "Despić House (Despića kuća)": {
+        "url": "https://www.muzejsarajeva.ba/kontakt",
+        "sourceType": "official public institution (Muzej Sarajeva)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed as a current Museum of Sarajevo branch (\"Kuća je pripadala imućnoj srpskoj pravoslavnoj porodici Despić\"); museum news dated November."
+      },
+      "Jewish Museum of Bosnia and Herzegovina": {
+        "url": "https://www.muzejsarajeva.ba/kontakt",
+        "sourceType": "official public institution (Muzej Sarajeva)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Listed as a Museum of Sarajevo branch \"smješten je u najstarijoj sinagogi u BiH izgrađenoj 1581\"; museum news dated November."
+      },
+      "Sarajevo Brewery Museum": {
+        "url": "https://www.sarajevska-pivara.com/muzej/",
+        "sourceType": "operator's own site (Sarajevska pivara d.d.)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Museum page states visiting hours and a 5 KM ticket; site news dated 30 October 2026. Age check on entry to the site."
+      },
+      "National Theatre Sarajevo": {
+        "url": "https://www.nps.ba",
+        "sourceType": "official public institution (Narodno pozorište Sarajevo)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "December 2026 programme: ballet \"Krcko Oraščić\" on 15, 16, 18, 22 and 23 December 2026; New Year's concert 31 December 2026."
+      },
+      "Kibe Mahala": {
+        "url": "https://www.kibemahala.ba",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Online reservations (\"Rezervišite svoje mjesto ... putem online rezervacije\"); Bosnian cuisine and lamb cooked on a spit; footer © 2026."
+      },
+      "Dveri": {
+        "url": "https://www.dveri.co.ba",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Site publishes daily hours, reservations and menu links (\"Otvorenih Dveri svaki dan\"); no 2026 date found, photos dated 2015."
+      },
+      "Park Prinčeva": {
+        "url": "https://www.parkprinceva.ba",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Phone and WhatsApp reservations (\"Za rezervaciju ... pozovite broj +387 61 222 708\"); footer © 2026."
+      },
+      "Avlija": {
+        "url": "https://www.restoranavlija.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Site publishes hours and a menu section; footer \"© 2026 Restaurant Avlija\"."
+      },
+      "Viennese Café (Hotel Europe)": {
+        "url": "https://www.hoteleuropegroup.ba/en/hotel-europe/viennese-cafe/",
+        "sourceType": "operator's own site (Hotel Europe Group)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current à la carte and drinks menus (PDF); serves \"expertly brewed coffee\" and \"exquisite desserts from Mozart's patisserie\". Footer 2026."
+      },
+      "The Fusion (Swissôtel Sarajevo)": {
+        "url": "https://www.swissotel.com/hotels/sarajevo/",
+        "sourceType": "operator's own site (Accor)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "À la carte restaurant with \"an open kitchen with live show cooking performances\"; page shows guest reviews dated October–November 2026. Hotel states it \"operates as a dry hotel\"."
+      },
+      "Café Swiss (Swissôtel Sarajevo)": {
+        "url": "https://www.swissotel.com/hotels/sarajevo/dining/",
+        "sourceType": "operator's own site (Accor)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "\"an all-day dining concept\" with a \"signature vitality breakfast\"; hotel page shows 2026-dated reviews."
+      },
+      "S One Sky Lounge (Courtyard by Marriott Sarajevo)": {
+        "url": "https://www.marriott.com/en-us/hotels/sjjcy-courtyard-sarajevo/dining/",
+        "sourceType": "operator's own site (Marriott)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Rooftop lounge with \"a full selection of craft cocktails\" and \"360-degree views of Sarajevo\"; table bookings via the site or +387 33-954-500. Dress code smart casual."
+      },
+      "S One Restaurant (Courtyard by Marriott Sarajevo)": {
+        "url": "https://www.marriott.com/en-us/hotels/sjjcy-courtyard-sarajevo/dining/",
+        "sourceType": "operator's own site (Marriott)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "International cuisine, breakfast available for a fee; bookings via the site or phone. Dress code smart casual."
+      },
+      "Restaurant Sokak (Hotel Hollywood)": {
+        "url": "https://www.restoransokak.ba",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Published menu with prices (e.g. \"Bosanski lonac: 15,00\", \"Kljukuša: 11,00\"); hotel site (https://www.hotel-hollywood.ba) links it. No 2026 date on the restaurant page."
+      }
+    }
+  },
   "Belgrade, Serbia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-06",

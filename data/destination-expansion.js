@@ -18840,4 +18840,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Sarajevo, Bosnia and Herzegovina: source review of 2026-12-06 (docs/content-research/sarajevo-2026-12-06.md).
+  {
+    const cityKey = "Sarajevo, Bosnia and Herzegovina";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Sarajevo City Hall (Vijećnica)","Gazi Husrev-beg Mosque","Trebević Cable Car","National Museum of Bosnia and Herzegovina"],
+      bestFirstTimers: ["Sarajevo City Hall (Vijećnica)","Gazi Husrev-beg Mosque","Svrzo's House (Svrzina kuća)","Historical Museum of Bosnia and Herzegovina"],
+      bestRestaurants: ["Kibe Mahala","Park Prinčeva","Dveri","Avlija"],
+      bestBudget: ["Svrzo's House (Svrzina kuća)","Brusa Bezistan","Jewish Museum of Bosnia and Herzegovina","Gazi Husrev-beg Mosque"],
+      bestLuxury: ["The Fusion (Swissôtel Sarajevo)","S One Sky Lounge (Courtyard by Marriott Sarajevo)","Park Prinčeva","National Theatre Sarajevo"],
+      bestCouples: ["Park Prinčeva","Trebević Cable Car","National Theatre Sarajevo","S One Sky Lounge (Courtyard by Marriott Sarajevo)"],
+      bestKids: ["War Childhood Museum","National Museum of Bosnia and Herzegovina","Trebević Cable Car","National Gallery of Bosnia and Herzegovina"],
+      bestSolo: ["Gallery 11/07/95","Gazi Husrev-beg Library Museum","Viennese Café (Hotel Europe)","Historical Museum of Bosnia and Herzegovina"],
+      bestUnique: ["War Childhood Museum","Sarajevo Brewery Museum","Gazi Husrev-beg Library Museum","Despić House (Despića kuća)"],
+      bestBreakfast: ["Café Swiss (Swissôtel Sarajevo)","S One Restaurant (Courtyard by Marriott Sarajevo)","Dveri","Avlija"],
+      bestLunch: ["Avlija","Dveri","Restaurant Sokak (Hotel Hollywood)","Kibe Mahala"],
+      bestDinner: ["Kibe Mahala","Park Prinčeva","The Fusion (Swissôtel Sarajevo)","Restaurant Sokak (Hotel Hollywood)"],
+      bestCocktails: ["S One Sky Lounge (Courtyard by Marriott Sarajevo)"],
+      bestBakeries: ["Viennese Café (Hotel Europe)"],
+      bestCoffee: ["Viennese Café (Hotel Europe)","Café Swiss (Swissôtel Sarajevo)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Sarajevo City Hall (Vijećnica)": "Vijećnica Brodac 1 Sarajevo",
+      "Gazi Husrev-beg Mosque": "Gazi Husrev-begova džamija Mudželiti veliki 21 Sarajevo",
+      "Trebević Cable Car": "Trebevićka žičara Hrvatin Sarajevo",
+      "National Museum of Bosnia and Herzegovina": "Zemaljski muzej Zmaja od Bosne 3 Sarajevo",
+      "Svrzo's House (Svrzina kuća)": "Svrzina kuća Glođina 8 Sarajevo",
+      "Historical Museum of Bosnia and Herzegovina": "Historijski muzej BiH Zmaja od Bosne 5 Sarajevo",
+      "Kibe Mahala": "Kibe Mahala Vrbanjuša 106 Sarajevo",
+      "Park Prinčeva": "Park Prinčeva Iza Hrida 7 Sarajevo",
+      "Dveri": "Dveri Prote Bakovića 12 Sarajevo",
+      "Avlija": "Restoran Avlija Sumbul Avde 2 Sarajevo",
+      "Brusa Bezistan": "Brusa bezistan Abadžiluk 10 Sarajevo",
+      "Jewish Museum of Bosnia and Herzegovina": "Muzej Jevreja BiH Velika avlija Sarajevo",
+      "The Fusion (Swissôtel Sarajevo)": "Swissôtel Sarajevo Vrbanja 1 Sarajevo",
+      "S One Sky Lounge (Courtyard by Marriott Sarajevo)": "Courtyard by Marriott Skenderija 1 Sarajevo",
+      "National Theatre Sarajevo": "Narodno pozorište Obala Kulina bana 9 Sarajevo",
+      "War Childhood Museum": "War Childhood Museum Logavina 32 Sarajevo",
+      "National Gallery of Bosnia and Herzegovina": "Umjetnička galerija BiH Zelenih beretki 8 Sarajevo",
+      "Gallery 11/07/95": "Galerija 11/07/95 Trg fra Grge Martića 2 Sarajevo",
+      "Gazi Husrev-beg Library Museum": "Gazi Husrev-begova biblioteka Gazi Husrev-begova 46 Sarajevo",
+      "Viennese Café (Hotel Europe)": "Hotel Europe Vladislava Skarića 5 Sarajevo",
+      "Sarajevo Brewery Museum": "Sarajevska pivara Franjevačka 15 Sarajevo",
+      "Despić House (Despića kuća)": "Despića kuća Despićeva 2 Sarajevo",
+      "Café Swiss (Swissôtel Sarajevo)": "Swissôtel Sarajevo Vrbanja 1 Sarajevo",
+      "S One Restaurant (Courtyard by Marriott Sarajevo)": "Courtyard by Marriott Skenderija 1 Sarajevo",
+      "Restaurant Sokak (Hotel Hollywood)": "Restoran Sokak Dr. Mustafe Pintola 23 Ilidža Sarajevo"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Sarajevo" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "City Hall, mosques, museums and a cable car, with breakfast spots, Bosnian dinners and a rooftop cocktail lounge checked against their own websites.";
+    cityGuide.highlights = ["Sarajevo City Hall (Vijećnica)","Gazi Husrev-beg Mosque","National Museum of Bosnia and Herzegovina","Trebević Cable Car"];
+    cityGuide.tip = "Plan around closing days: the National Museum is closed on Mondays, the National Gallery on Sundays and Mondays, and Svrzo's House, Brusa Bezistan, Despić House and Museum Sarajevo 1878–1918 on Sundays.";
+    data.destinationFacts[cityKey] = "Plan around closing days: the National Museum is closed on Mondays, the National Gallery on Sundays and Mondays, and Svrzo's House, Brusa Bezistan, Despić House and Museum Sarajevo 1878–1918 on Sundays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "City Hall, mosques, museums and a cable car, with breakfast spots, Bosnian dinners and a rooftop cocktail lounge checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Sundays",
+        "copy": "The National Museum is closed on Mondays, the National Gallery on Sundays and Mondays, and Svrzo's House, Brusa Bezistan, Despić House and Museum Sarajevo 1878–1918 on Sundays. Avlija is also closed on Sundays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Mostly 5–15 KM",
+        "copy": "The Museum of Sarajevo sells a 20 KM combined ticket for its five branches, including Svrzo's House and the Jewish Museum. The War Childhood Museum charges adults 15 KM, with a 35 KM family pass, and the National Museum charges adults 10 KM."
+      },
+      {
+        "label": "Booking",
+        "value": "Book dinners ahead",
+        "copy": "Kibe Mahala takes online reservations and Park Prinčeva books by phone on +387 61 222 708. The War Childhood Museum asks groups of 10 or more to announce their visit in advance."
+      },
+      {
+        "label": "House rules",
+        "value": "Dress, shoes, bags",
+        "copy": "At Gazi Husrev-beg Mosque you must dress appropriately, remove your shoes in the prayer area and visit only between prayers. The National Gallery sends bags larger than 40×40 cm to the cloakroom, and Gallery 11/07/95 does not permit photos."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan museum days around the Sunday and Monday closures, and book dinners such as Kibe Mahala or Park Prinčeva before you go.",
+      intro: [
+        "This guide sticks to Sarajevo places whose own websites you can check, starting in the old centre. Sarajevo City Hall (Vijećnica) at Brodac 1 lists daily opening from 9:00 to 17:00, except during events. Nearby, Gazi Husrev-beg Mosque sells 5 BAM interior tickets at its info centre, and its visits page lists winter tourist visits until 11:30 (11:00 on Fridays), with no visits during prayers. The Gazi Husrev-beg Library museum on Gazi Husrev-begova opens Monday to Friday from 8:00 to 18:00 and Saturday from 9:00 to 16:00, for 6 KM.",
+        "The big museums sit along Zmaja od Bosne. The National Museum opens Tuesday to Friday from 10:00 to 19:00 and weekends from 10:00 to 18:00 and is closed on Mondays. Next door, the Historical Museum lists daily hours of 9:00 to 19:00. The National Gallery on Zelenih beretki opens Tuesday to Saturday from 10:00 to 18:00 and is closed on Sundays and Mondays. The War Childhood Museum at Logavina 32 opens daily from 11:00 to 19:00, with shorter hours of 11:00 to 16:00 on 31 December and a closure on 1 January.",
+        "The Museum of Sarajevo runs Svrzo's House, Brusa Bezistan, Despić House and Museum Sarajevo 1878–1918, which from October to May open 10:00 to 16:00 and Saturday 10:00 to 15:00, and close on Sundays. Its fifth branch, the Jewish Museum in a synagogue built in 1581, opens Sundays from 10:00 to 13:00. A 20 KM combined ticket covers all five. For a view, the Trebević Cable Car leaves from Hrvatin bb, from 12:00 on Mondays and 9:00 on other days, until 17:00.,",
+        "For dinner, Kibe Mahala at Vrbanjuša 106 serves Bosnian food and spit-roasted lamb Monday to Saturday from 11:00 to 23:00 and takes online bookings. Park Prinčeva at Iza Hrida 7 opens daily from 8:00 to 23:00 and books by phone. Avlija on Sumbul Avde opens at 8:00 Monday to Saturday and is closed on Sundays. Hotel Europe's Viennese Café serves coffee and desserts from its Mozart patisserie. For cocktails, the S One Sky Lounge at the Courtyard by Marriott opens daily from 10:00 to midnight with 360-degree views; note that Swissôtel Sarajevo is a dry hotel."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at Sarajevo City Hall (Vijećnica), open daily from 9:00 to 17:00 except during events, then visit Gazi Husrev-beg Mosque between prayers."
+        ],
+        [
+          "A slower morning",
+          "Take breakfast at Café Swiss or S One Restaurant, which opens at 6:30, then coffee and Mozart patisserie desserts at Hotel Europe's Viennese Café."
+        ],
+        [
+          "Before booking",
+          "Check closing days: the National Museum is closed on Mondays, the National Gallery on Sundays and Mondays, and Svrzo's House, Brusa Bezistan, Despić House and Museum Sarajevo 1878–1918 on Sundays."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
