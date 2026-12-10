@@ -19784,4 +19784,100 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Isfahan, Iran: source review of 2026-12-10 (docs/content-research/isfahan-2026-12-10.md).
+  {
+    const cityKey = "Isfahan, Iran";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Abbasi Hotel","Music Treasury of New Julfa Armenians","Isfahan City Center"],
+      bestFirstTimers: ["Abbasi Hotel","Gaz Nikoomanesh (Naqsh-e Jahan Square)","Music Treasury of New Julfa Armenians"],
+      bestRestaurants: ["Chehel Sotoun Restaurant (Abbasi Hotel)","Firoozeh Restaurant (Chaharbagh Hotel)","Aspatna Restaurant (Chaharbagh Hotel)","Aseman Hotel Revolving Restaurant"],
+      bestBudget: ["Abbasi Hotel Traditional Teahouse","Gaz Nikoomanesh (Naqsh-e Jahan Square)","Isfahan City Center"],
+      bestLuxury: ["Cheshmandaz Rooftop Restaurant (Abbasi Hotel)","Mahtab Rooftop Restaurant (Chaharbagh Hotel)","Firoozeh Restaurant (Chaharbagh Hotel)"],
+      bestCouples: ["Aseman Hotel Revolving Restaurant","Mahtab Rooftop Restaurant (Chaharbagh Hotel)","Cheshmandaz Rooftop Restaurant (Abbasi Hotel)"],
+      bestKids: ["Café Game (Chaharbagh Hotel)","Isfahan City Center"],
+      bestSolo: ["Naghsh-e Jahan Coffee Shop (Abbasi Hotel)","Café Lounge (Chaharbagh Hotel)","Music Treasury of New Julfa Armenians"],
+      bestUnique: ["Aseman Hotel Revolving Restaurant","Abbasi Hotel Traditional Teahouse","Music Treasury of New Julfa Armenians"],
+      bestBreakfast: ["Café Lounge (Chaharbagh Hotel)","Naghsh-e Jahan Coffee Shop (Abbasi Hotel)"],
+      bestLunch: ["Chahar Restaurant (Chaharbagh Hotel)","Chehel Sotoun Restaurant (Abbasi Hotel)","Aseman Hotel Revolving Restaurant"],
+      bestDinner: ["Firoozeh Restaurant (Chaharbagh Hotel)","Aseman Hotel Revolving Restaurant","Mahtab Rooftop Restaurant (Chaharbagh Hotel)","Cheshmandaz Rooftop Restaurant (Abbasi Hotel)"],
+      bestCocktails: [],
+      bestBakeries: ["Gaz Nikoomanesh (Naqsh-e Jahan Square)"],
+      bestCoffee: ["Naghsh-e Jahan Coffee Shop (Abbasi Hotel)","Café Lounge (Chaharbagh Hotel)","Café Game (Chaharbagh Hotel)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Abbasi Hotel": "Abbasi Hotel Amadegah Street Isfahan",
+      "Music Treasury of New Julfa Armenians": "Music Treasury of New Julfa Armenians 57 Hakim Nezami Street Isfahan",
+      "Isfahan City Center": "Isfahan City Center Shahid Dastjerdi Highway Isfahan",
+      "Gaz Nikoomanesh (Naqsh-e Jahan Square)": "Gaz Nikoomanesh 70 Naqsh-e Jahan Square Isfahan",
+      "Chehel Sotoun Restaurant (Abbasi Hotel)": "Abbasi Hotel Chehel Sotoun Restaurant Amadegah Street Isfahan",
+      "Firoozeh Restaurant (Chaharbagh Hotel)": "Chaharbagh Hotel Firoozeh Restaurant Sheikh Bahai Street Isfahan",
+      "Aspatna Restaurant (Chaharbagh Hotel)": "Chaharbagh Hotel Aspatna Restaurant Sheikh Bahai Street Isfahan",
+      "Aseman Hotel Revolving Restaurant": "Aseman Hotel Revolving Restaurant Motahari Street Pol-e Felezi Isfahan",
+      "Abbasi Hotel Traditional Teahouse": "Abbasi Hotel Traditional Teahouse Amadegah Street Isfahan",
+      "Cheshmandaz Rooftop Restaurant (Abbasi Hotel)": "Abbasi Hotel Cheshmandaz Restaurant Amadegah Street Isfahan",
+      "Mahtab Rooftop Restaurant (Chaharbagh Hotel)": "Chaharbagh Hotel Mahtab Restaurant Sheikh Bahai Street Isfahan",
+      "Café Game (Chaharbagh Hotel)": "Chaharbagh Hotel Cafe Game Sheikh Bahai Street Isfahan",
+      "Naghsh-e Jahan Coffee Shop (Abbasi Hotel)": "Abbasi Hotel Naghsh-e Jahan Coffee Shop Amadegah Street Isfahan",
+      "Café Lounge (Chaharbagh Hotel)": "Chaharbagh Hotel Cafe Lounge Sheikh Bahai Street Isfahan",
+      "Chahar Restaurant (Chaharbagh Hotel)": "Chaharbagh Hotel Chahar Restaurant Sheikh Bahai Street Isfahan"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Isfahan" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Hotel restaurants, cafés and a teahouse, an Armenian music museum, a gaz shop and a shopping centre in Isfahan, each checked against its own website; the main public monuments could not be verified.";
+    cityGuide.highlights = ["Abbasi Hotel","Music Treasury of New Julfa Armenians","Aseman Hotel Revolving Restaurant","Isfahan City Center"];
+    cityGuide.tip = "Check your own government's current travel advice before booking, since the UK FCDO advised against all travel to Iran as of 10 December 2026, and note that the only weekly limit published by the places here is the Music Treasury of New Julfa Armenians' public visiting on Thursdays and Fridays under its spring-and-summer schedule.";
+    data.destinationFacts[cityKey] = "Check your own government's current travel advice before booking, since the UK FCDO advised against all travel to Iran as of 10 December 2026, and note that the only weekly limit published by the places here is the Music Treasury of New Julfa Armenians' public visiting on Thursdays and Fridays under its spring-and-summer schedule.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Hotel restaurants, cafés and a teahouse, an Armenian music museum, a gaz shop and a shopping centre in Isfahan, each checked against its own website; the main public monuments could not be verified.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Travel advice",
+        "value": "Check before booking",
+        "copy": "Check your own government's current travel advice before you book anything. The UK FCDO's Iran page (https://www.gov.uk/foreign-travel-advice/iran), still current on 10 December 2026, advises against all travel to Iran."
+      },
+      {
+        "label": "Closing days",
+        "value": "One weekly limit",
+        "copy": "The only weekly limit published by the places here is the Music Treasury of New Julfa Armenians, whose visiting-hours page lists public visits on Thursdays and Fridays under its spring-and-summer schedule. Isfahan City Center's current hours table shows it open every day listed, with most sections running from 10am to midnight."
+      },
+      {
+        "label": "Tables and booking",
+        "value": "Phone ahead",
+        "copy": "Chaharbagh Hotel takes table bookings for its restaurants through its protocol unit on 0913 427 5001, and the Aseman Hotel asks you to call ahead to confirm capacity at its 11th-floor revolving restaurant. The Abbasi Hotel lists reservations 24/7 by phone and online."
+      },
+      {
+        "label": "House rules",
+        "value": "Non-resident hours",
+        "copy": "Chaharbagh Hotel's site says its cafés serve resident guests 24 hours a day but non-residents only from 7am to 11.30pm. The Abbasi Hotel's Traditional Teahouse does not serve in the garden in the cold seasons."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Check your government's travel advice first, then phone ahead for hotel restaurants and confirm museum visiting days before you go.",
+      intro: [
+        "This Isfahan guide covers only places whose own websites could be read in December 2026, so it leans on hotel restaurants, cafés, a museum, a gaz shop and a shopping centre. Before planning anything, check your own government's travel advice: on 10 December 2026 the UK FCDO's Iran page advised against all travel to Iran. The official pages for Naqsh-e Jahan Square, Si-o-se-pol Bridge and Chehel Sotoun could not be reached, and Vank Cathedral's site gives no street address, so none of them is covered here.",
+        "The Abbasi Hotel sits on Amadegah Street, off Chahar Bagh Abbasi. Its English site lists the Restaurant & Coffee Shop as open daily from 8am to 10.30pm, though the Naghsh-e Jahan Coffee Shop page also says 8am to 11pm, so allow for either. The Traditional Teahouse page lists 4.30pm to 10.30pm for teas, herbal infusions and the house reshteh ash, and says the teahouse does not serve in the garden in the cold seasons. The hotel also lists a rooftop restaurant, Cheshmandaz, with a 360-degree view of Isfahan.",
+        "Chaharbagh Hotel, which its contact page places on Sheikh Bahai Street, publishes shared meal times for its restaurants: breakfast from 7am to 10.30am (11am on holidays), lunch from noon to 4.30pm and dinner from 6pm to 11pm. Firoozeh serves an international menu on the mezzanine, Aspatna serves Iranian food, Chahar serves Arabic food and Mahtab is a rooftop garden. You book tables by phone. Its cafés serve non-residents from 7am to 11.30pm, and Café Game adds board and video games. At Pol-e Felezi, the Aseman Hotel's 11th-floor revolving restaurant lists 12.30pm to 11pm.",
+        "In New Julfa, the Music Treasury of New Julfa Armenians at 57 Hakim Nezami Street, run by the Armenian Prelacy of Isfahan, opened to the public in March 2021. The Prelacy's visiting-hours page lists public visits on Thursdays and Fridays under its spring-and-summer schedule, so ask before a winter visit. Gaz Nikoomanesh, which sells pistachio gaz, has a shop at No. 70 Naqsh-e Jahan Square. Isfahan City Center on Shahid Dastjerdi Highway posts a current hours table, with most sections open from 10am to midnight and the amusement park from 4pm to 10pm on most days shown."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Check your own government's travel advice first, then start with tea or a meal at the Abbasi Hotel on Amadegah Street and gaz from Gaz Nikoomanesh on Naqsh-e Jahan Square."
+        ],
+        [
+          "A slower morning",
+          "Chaharbagh Hotel's site lists restaurant breakfast from 7am to 10.30am (11am on holidays), and its cafés open to non-residents at 7am."
+        ],
+        [
+          "Before booking",
+          "Check your own government's travel advice, and note that the only weekly limit published here is the Music Treasury of New Julfa Armenians' public visiting on Thursdays and Fridays under its spring-and-summer schedule."
+        ]
+      ],
+      trust: "All 15 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

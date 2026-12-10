@@ -1,0 +1,587 @@
+{
+  "city": "Isfahan, Iran",
+  "checkedOn": "2026-12-10",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Abbasi Hotel",
+      "kind": "landmark",
+      "url": "https://abbasihotel.ir/en/",
+      "sourceType": "operator's own site",
+      "address": "\"Chahar Bagh Abbasi, Amadegah St. Isfahan\" (Persian pages: \"اصفهان، چهارباغ عباسی، خیابان آمادگاه، مهمانسرای عباسی\")",
+      "operatingEvidence": "Site lists \"Reservations 24/7\" with online and offline booking; its linked booking engine (abbasihotel.crs-booking.com) was serving a 10-11 December 2026 date range. Site says the caravanserai became a hotel \"درسال 1336 شمسی\". No dated 2026 text; footer \"© 2025\".",
+      "hours": "\"Restaurant & Coffee Shop ... Open Daily : 08.00 am - 22.30pm\" (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Chehel Sotoun Restaurant (Abbasi Hotel)",
+      "kind": "meal",
+      "url": "https://abbasihotel.ir/fa/restaurants-fa/",
+      "sourceType": "operator's own site (Abbasi Hotel)",
+      "address": "\"اصفهان، چهارباغ عباسی، خیابان آمادگاه، مهمانسرای عباسی\" (Chahar Bagh Abbasi, Amadegah Street, Abbasi Hotel)",
+      "operatingEvidence": "Listed as \"رستوران چهلستون\" on the hotel's restaurants page; hotel booking engine live for December 2026. Not to be confused with Chehel Sotoun palace.",
+      "hours": "Hotel-wide \"ساعت کاری رستوران ها: از 08:00 الی 22:30\" (restaurant hours 08:00-22:30); no per-restaurant hours (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Naghsh-e Jahan Coffee Shop (Abbasi Hotel)",
+      "kind": "cafe",
+      "url": "https://abbasihotel.ir/fa/facilities-fa/naghsh-i-jahan-coffee-shop-fa/",
+      "sourceType": "operator's own site (Abbasi Hotel)",
+      "address": "\"اصفهان، چهارباغ عباسی، خیابان آمادگاه، مهمانسرای عباسی\"",
+      "operatingEvidence": "Page describes service of \"انواع قهوه، کیک و دسر، گلاسه، بستنی\" plus pizza and fast food; page carries a 2026/10 image upload; hotel booking engine live for December 2026.",
+      "hours": "Body: \"از ساعت 8 الی 23\" (8:00-23:00); header: 8:00-22:30. Conflicting, undated.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Abbasi Hotel Traditional Teahouse",
+      "kind": "cafe",
+      "url": "https://abbasihotel.ir/facilities-fa/traditional-teahouse-fa/",
+      "sourceType": "operator's own site (Abbasi Hotel)",
+      "address": "\"اصفهان، چهارباغ عباسی، خیابان آمادگاه، مهمانسرای عباسی\"; north side of the guesthouse facing the door to the main lobby",
+      "operatingEvidence": "Serves teas, herbal infusions and \"آش رشته مخصوص عباسی\"; notes \"چایخانه در فصول سرد سال در فضای باغ سرویس ندارد\" (no garden service in the cold seasons). Page undated; latest news link 2022; hotel booking live for December 2026.",
+      "hours": "16:30-22:30 daily (\"ساعات کاری چایخانه\", undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cheshmandaz Rooftop Restaurant (Abbasi Hotel)",
+      "kind": "scenic",
+      "url": "https://abbasihotel.ir/fa/restaurants-fa/",
+      "sourceType": "operator's own site (Abbasi Hotel)",
+      "address": "Rooftop of the Abbasi Hotel, \"اصفهان، چهارباغ عباسی، خیابان آمادگاه، مهمانسرای عباسی\"",
+      "operatingEvidence": "Listed as \"چشم انداز\" on the rooftop of the guesthouse with a 360-degree view of Isfahan; its image sits in a 2026/08 upload folder; hotel booking live for December 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Firoozeh Restaurant (Chaharbagh Hotel)",
+      "kind": "meal",
+      "url": "https://chaharbaghhotel.com/restaurant",
+      "sourceType": "operator's own site (Chaharbagh Hotel)",
+      "address": "\"ایران، استان اصفهان، اصفهان، خیابان شیخ بهایی\" (Sheikh Bahai Street, contact page); mezzanine (\"نیم طبقه\")",
+      "operatingEvidence": "International menu, capacity 150; table bookings via the protocol unit on 09134275001; hotel booking engine showing stays to 1405/10/02 (about 23 December 2026).",
+      "hours": "Shared restaurant hours: breakfast 7:00-10:30 (holidays 7:00-11:00), lunch 12:00-16:30, dinner 18:00-23:00 (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Aspatna Restaurant (Chaharbagh Hotel)",
+      "kind": "meal",
+      "url": "https://chaharbaghhotel.com/restaurant",
+      "sourceType": "operator's own site (Chaharbagh Hotel)",
+      "address": "\"ایران، استان اصفهان، اصفهان، خیابان شیخ بهایی\" (Sheikh Bahai Street)",
+      "operatingEvidence": "Described as serving authentic Iranian food; table bookings via 09134275001; hotel booking engine live for December 2026.",
+      "hours": "Shared restaurant hours: breakfast 7:00-10:30, lunch 12:00-16:30, dinner 18:00-23:00 (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Chahar Restaurant (Chaharbagh Hotel)",
+      "kind": "meal",
+      "url": "https://chaharbaghhotel.com/restaurant",
+      "sourceType": "operator's own site (Chaharbagh Hotel)",
+      "address": "\"ایران، استان اصفهان، اصفهان، خیابان شیخ بهایی\" (Sheikh Bahai Street)",
+      "operatingEvidence": "Arabic food, also called a café-restaurant; table bookings via 09134275001; hotel booking engine live for December 2026.",
+      "hours": "Shared restaurant hours: lunch 12:00-16:30, dinner 18:00-23:00 (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mahtab Rooftop Restaurant (Chaharbagh Hotel)",
+      "kind": "scenic",
+      "url": "https://chaharbaghhotel.com/restaurant",
+      "sourceType": "operator's own site (Chaharbagh Hotel)",
+      "address": "Rooftop garden, \"ایران، استان اصفهان، اصفهان، خیابان شیخ بهایی\" (Sheikh Bahai Street)",
+      "operatingEvidence": "\"رستوران مهتاب\" (Moon Light) on the hotel roof as a roof garden, with a linked menu; table bookings via 09134275001; hotel booking engine live for December 2026.",
+      "hours": "Shared restaurant hours: dinner 18:00-23:00 (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Lounge (Chaharbagh Hotel)",
+      "kind": "cafe",
+      "url": "https://chaharbaghhotel.com/coffee-shop",
+      "sourceType": "operator's own site (Chaharbagh Hotel)",
+      "address": "\"ایران، استان اصفهان، اصفهان، خیابان شیخ بهایی\" (Sheikh Bahai Street)",
+      "operatingEvidence": "Serves \"انواع نوشیدنی‌های گرم و سرد، دسرهای لذیذ و میان‌وعده‌های سالم\", coffee and Iranian tea; hotel booking engine live for December 2026.",
+      "hours": "Resident guests \"۲۴ ساعت در روز\"; non-resident guests 7:00-23:30 (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Game (Chaharbagh Hotel)",
+      "kind": "cafe",
+      "url": "https://chaharbaghhotel.com/coffee-shop",
+      "sourceType": "operator's own site (Chaharbagh Hotel)",
+      "address": "\"ایران، استان اصفهان، اصفهان، خیابان شیخ بهایی\" (Sheikh Bahai Street)",
+      "operatingEvidence": "Hot and cold drinks, sweets and snacks, with board games and video games; hotel booking engine live for December 2026.",
+      "hours": "Resident guests 24 hours; non-resident guests 7:00-23:30 (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Aseman Hotel Revolving Restaurant",
+      "kind": "scenic",
+      "url": "https://asemanhotel.com/the-restaurant/",
+      "sourceType": "operator's own site (Aseman Hotel)",
+      "address": "\"اصفهان – پل فلزی نبش خیابان مطهری\" (Pol-e Felezi, corner of Motahari Street); 11th floor",
+      "operatingEvidence": "\"رستوران گردان\" on the 11th floor serving breakfast, lunch and dinner; advises calling ahead to confirm capacity; hotel booking engine (aseman.asemanreserve.com) showing stays to 1405/10/02 (about 23 December 2026).",
+      "hours": "12:30-23:00 (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Isfahan City Center",
+      "kind": "market",
+      "url": "https://www.isfahancitycenter.com/",
+      "sourceType": "operator's own site",
+      "address": "\"اصفهان، بزرگراه شهید دستجردی، مجموعه اصفهان سیتی سنتر\" (Shahid Dastjerdi Highway) — https://www.isfahancitycenter.com/access.php",
+      "operatingEvidence": "Homepage hours table dated 1405/09/20 to 1405/09/25 (about 11-16 December 2026); directory lists cafés, restaurants, a hypermarket, cinema, amusement park and a museum category.",
+      "hours": "Current table: most sections 10:00-24:00 (10:00-01:00 on 1405/09/20); food court 10:00-24:00; amusement park 16:00-22:00 (11:00-23:00 on 1405/09/20); cinema 11:00-24:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Music Treasury of New Julfa Armenians",
+      "kind": "museum",
+      "url": "https://www.vank.ir/fa/خلیفه-گری2/گنجینه-موسیقی.html",
+      "sourceType": "official operator (Prelacy of the Armenians of Isfahan and South Iran, vank.ir)",
+      "address": "\"آدرس: اصفهان، خیابان حکیم نظامی، محله سنگتراشها، پلاک 57\" (57 Hakim Nezami Street, Sangtarashha)",
+      "operatingEvidence": "Opened \"در 1 فروردین 1400 شمسی برای بازدید عموم\"; Prelacy news dated 26 Aban 1405 (about 17 November 2026): \"گنجینه موسیقی ارمنیان جلفای نو ... ثبت ملی شدند\".",
+      "hours": "Visiting-hours page, under \"از فروردین الی شهریور\": \"بازدید عمومی: روز‌های پنجشنبه و جمعه\", 8:30-13:00 and 14:30-17:30. No autumn-winter hours published.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Gaz Nikoomanesh (Naqsh-e Jahan Square)",
+      "kind": "bakery",
+      "url": "https://nikoogaz.com/",
+      "sourceType": "operator's own site",
+      "address": "\"اصفهان، میدان نقش جهان، پلاک 70\" (No. 70 Naqsh-e Jahan Square)",
+      "operatingEvidence": "News post dated 2026/11/21 (30 Aban 1405), \"افتخاری دیگر برای گز نیکومنش\"; online shop with pistachio gaz priced in toman.",
+      "hours": "Shop hours not published; customer support \"7 روز هفته از ساعت 7 الی 21\"",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Naqsh-e Jahan Square",
+      "reason": "Public operators' sites (Isfahan Municipality isfahan.ir; Ministry of Cultural Heritage mcth.ir and isfahan.mcth.ir) refused the connection (ECONNREFUSED); no official page readable. Not evidence of closure.",
+      "url": "https://www.isfahan.ir/"
+    },
+    {
+      "name": "Si-o-se-pol Bridge",
+      "reason": "Isfahan Municipality and Ministry of Cultural Heritage sites refused the connection (ECONNREFUSED); no official page readable. Not evidence of closure.",
+      "url": "https://www.mcth.ir/"
+    },
+    {
+      "name": "Chehel Sotoun",
+      "reason": "Ministry of Cultural Heritage sites (mcth.ir, isfahan.mcth.ir) refused the connection; only news reports of restoration work found, which are not admissible evidence. Not evidence of closure.",
+      "url": "https://isfahan.mcth.ir/"
+    },
+    {
+      "name": "Vank Cathedral",
+      "reason": "Official Prelacy site readable with current Azar 1405 news, but it publishes no street address or exact location for the cathedral (header shows only \"ایران - اصفهان\"); listed hours are for the spring-summer season only.",
+      "url": "https://www.vank.ir/fa/کلیسای-وانک.html"
+    },
+    {
+      "name": "Bethlehem Church",
+      "reason": "Hours on the Prelacy site, but no street address or exact location published.",
+      "url": "https://www.vank.ir/fa/کلیساهای-ارامنه-اصفهان.html"
+    },
+    {
+      "name": "Shahrzad Restaurant",
+      "reason": "Official domain shows only a placeholder: \"وب‌سایت جدید به‌زودی\" (new website coming soon); no address or operating evidence.",
+      "url": "https://www.shahrzad-restaurant.com/"
+    },
+    {
+      "name": "Jarchi Bashi Restaurant",
+      "reason": "Domain did not resolve (DNS EAI_AGAIN).",
+      "url": "https://jarchibashi.com/"
+    },
+    {
+      "name": "Khangostar Restaurant",
+      "reason": "Site returned HTTP 403 Forbidden; not bypassed. Its Isfahan City Center unit appears only in the mall's directory, not its own site.",
+      "url": "https://khangostar.com/"
+    },
+    {
+      "name": "Parsian Kowsar Hotel",
+      "reason": "kowsarhotel.com redirects to a domain-for-sale page; kowsarhotel.ir has a certificate error. No official page readable.",
+      "url": "https://www.kowsarhotel.ir/"
+    },
+    {
+      "name": "Isfahan Music Museum",
+      "reason": "isfahanmusicmuseum.com returned HTTP 520; isfahanmusicmuseum.ir and musicmuseum.ir do not resolve.",
+      "url": "https://www.isfahanmusicmuseum.com/"
+    },
+    {
+      "name": "Isfahan Birds Garden",
+      "reason": "Municipal site refused the connection (ECONNREFUSED).",
+      "url": "https://gardenbirds.isfahan.ir/"
+    },
+    {
+      "name": "Isfahan Aquarium",
+      "reason": "Site returned nothing readable.",
+      "url": "https://www.isfahanaquarium.com/"
+    },
+    {
+      "name": "Dibai House",
+      "reason": "Site returned an empty page.",
+      "url": "https://www.dibaihouse.com/"
+    },
+    {
+      "name": "Armenia Hotel",
+      "reason": "Site refused the connection (ECONNREFUSED).",
+      "url": "https://www.armeniahotel.ir/"
+    },
+    {
+      "name": "Ali Qapu Hotel",
+      "reason": "No official site found; tried domain did not resolve.",
+      "url": "https://www.aliqapuhotel.com/"
+    },
+    {
+      "name": "Piroozi Hotel",
+      "reason": "No official site found; tried domain did not resolve.",
+      "url": "https://www.piroozihotel.com/"
+    },
+    {
+      "name": "Khajou Hotel",
+      "reason": "No official site found; tried domain did not resolve.",
+      "url": "https://www.khajouhotel.com/"
+    },
+    {
+      "name": "Bekhradi Historical House",
+      "reason": "No official site found; tried domain did not resolve.",
+      "url": "https://www.bekhradihouse.com/"
+    },
+    {
+      "name": "Ghasr Monshi Hotel",
+      "reason": "Domain did not resolve (DNS EAI_AGAIN).",
+      "url": "https://www.ghasrmonshi.com/"
+    },
+    {
+      "name": "Gaz Kermani",
+      "reason": "No official site found (tried domain did not resolve); appears only in directories and the Isfahan City Center unit list.",
+      "url": "https://www.gazkermani.com/"
+    },
+    {
+      "name": "Lamiz Coffee (Isfahan)",
+      "reason": "No official site found; tried domain did not resolve.",
+      "url": "https://lamiz.ir/"
+    },
+    {
+      "name": "Isfahan City Center tenant cafés and restaurants (e.g. Fereshte Cafe, Terrace Cafe)",
+      "reason": "Named only in the mall's unit directory, not on their own sites; not confirmed individually.",
+      "url": "https://www.isfahancitycenter.com/searchgama.php?action=searchbycat&unitdetail=3"
+    },
+    {
+      "name": "a Persian courtyard dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Naqsh-e Jahan local table",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Isfahan signature dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided Naqsh-e Jahan walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Jolfa public viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market or picnic near Zayandeh River",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Naqsh-e Jahan Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "an illuminated bridge walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Destination dinner near Zayandeh River",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset around Si-o-se-pol Bridge",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Naqsh-e Jahan dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Family-friendly Naqsh-e Jahan Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Easy outing around Jolfa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Zayandeh River",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Early visit to Naqsh-e Jahan Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Naqsh-e Jahan cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided Jolfa route",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Jolfa at a quieter hour",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Zayandeh River local rhythm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Naqsh-e Jahan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Jolfa bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Naqsh-e Jahan Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "a Persian courtyard lunch",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual lunch near Si-o-se-pol Bridge",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local stop around Zayandeh River",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Evening table in Naqsh-e Jahan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Naqsh-e Jahan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Jolfa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Chehel Sotoun",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Naqsh-e Jahan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Jolfa morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Naqsh-e Jahan Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Naqsh-e Jahan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Jolfa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup near Zayandeh River",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Abbasi Hotel",
+        "Music Treasury of New Julfa Armenians",
+        "Isfahan City Center"
+      ],
+      "bestFirstTimers": [
+        "Abbasi Hotel",
+        "Gaz Nikoomanesh (Naqsh-e Jahan Square)",
+        "Music Treasury of New Julfa Armenians"
+      ],
+      "bestRestaurants": [
+        "Chehel Sotoun Restaurant (Abbasi Hotel)",
+        "Firoozeh Restaurant (Chaharbagh Hotel)",
+        "Aspatna Restaurant (Chaharbagh Hotel)",
+        "Aseman Hotel Revolving Restaurant"
+      ],
+      "bestBudget": [
+        "Abbasi Hotel Traditional Teahouse",
+        "Gaz Nikoomanesh (Naqsh-e Jahan Square)",
+        "Isfahan City Center"
+      ],
+      "bestLuxury": [
+        "Cheshmandaz Rooftop Restaurant (Abbasi Hotel)",
+        "Mahtab Rooftop Restaurant (Chaharbagh Hotel)",
+        "Firoozeh Restaurant (Chaharbagh Hotel)"
+      ],
+      "bestCouples": [
+        "Aseman Hotel Revolving Restaurant",
+        "Mahtab Rooftop Restaurant (Chaharbagh Hotel)",
+        "Cheshmandaz Rooftop Restaurant (Abbasi Hotel)"
+      ],
+      "bestKids": [
+        "Café Game (Chaharbagh Hotel)",
+        "Isfahan City Center"
+      ],
+      "bestSolo": [
+        "Naghsh-e Jahan Coffee Shop (Abbasi Hotel)",
+        "Café Lounge (Chaharbagh Hotel)",
+        "Music Treasury of New Julfa Armenians"
+      ],
+      "bestUnique": [
+        "Aseman Hotel Revolving Restaurant",
+        "Abbasi Hotel Traditional Teahouse",
+        "Music Treasury of New Julfa Armenians"
+      ],
+      "bestBreakfast": [
+        "Café Lounge (Chaharbagh Hotel)",
+        "Naghsh-e Jahan Coffee Shop (Abbasi Hotel)"
+      ],
+      "bestLunch": [
+        "Chahar Restaurant (Chaharbagh Hotel)",
+        "Chehel Sotoun Restaurant (Abbasi Hotel)",
+        "Aseman Hotel Revolving Restaurant"
+      ],
+      "bestDinner": [
+        "Firoozeh Restaurant (Chaharbagh Hotel)",
+        "Aseman Hotel Revolving Restaurant",
+        "Mahtab Rooftop Restaurant (Chaharbagh Hotel)",
+        "Cheshmandaz Rooftop Restaurant (Abbasi Hotel)"
+      ],
+      "bestCocktails": [],
+      "bestBakeries": [
+        "Gaz Nikoomanesh (Naqsh-e Jahan Square)"
+      ],
+      "bestCoffee": [
+        "Naghsh-e Jahan Coffee Shop (Abbasi Hotel)",
+        "Café Lounge (Chaharbagh Hotel)",
+        "Café Game (Chaharbagh Hotel)"
+      ]
+    },
+    "queries": {
+      "Abbasi Hotel": "Abbasi Hotel Amadegah Street Isfahan",
+      "Chehel Sotoun Restaurant (Abbasi Hotel)": "Abbasi Hotel Chehel Sotoun Restaurant Amadegah Street Isfahan",
+      "Naghsh-e Jahan Coffee Shop (Abbasi Hotel)": "Abbasi Hotel Naghsh-e Jahan Coffee Shop Amadegah Street Isfahan",
+      "Abbasi Hotel Traditional Teahouse": "Abbasi Hotel Traditional Teahouse Amadegah Street Isfahan",
+      "Cheshmandaz Rooftop Restaurant (Abbasi Hotel)": "Abbasi Hotel Cheshmandaz Restaurant Amadegah Street Isfahan",
+      "Firoozeh Restaurant (Chaharbagh Hotel)": "Chaharbagh Hotel Firoozeh Restaurant Sheikh Bahai Street Isfahan",
+      "Aspatna Restaurant (Chaharbagh Hotel)": "Chaharbagh Hotel Aspatna Restaurant Sheikh Bahai Street Isfahan",
+      "Chahar Restaurant (Chaharbagh Hotel)": "Chaharbagh Hotel Chahar Restaurant Sheikh Bahai Street Isfahan",
+      "Mahtab Rooftop Restaurant (Chaharbagh Hotel)": "Chaharbagh Hotel Mahtab Restaurant Sheikh Bahai Street Isfahan",
+      "Café Lounge (Chaharbagh Hotel)": "Chaharbagh Hotel Cafe Lounge Sheikh Bahai Street Isfahan",
+      "Café Game (Chaharbagh Hotel)": "Chaharbagh Hotel Cafe Game Sheikh Bahai Street Isfahan",
+      "Aseman Hotel Revolving Restaurant": "Aseman Hotel Revolving Restaurant Motahari Street Pol-e Felezi Isfahan",
+      "Isfahan City Center": "Isfahan City Center Shahid Dastjerdi Highway Isfahan",
+      "Music Treasury of New Julfa Armenians": "Music Treasury of New Julfa Armenians 57 Hakim Nezami Street Isfahan",
+      "Gaz Nikoomanesh (Naqsh-e Jahan Square)": "Gaz Nikoomanesh 70 Naqsh-e Jahan Square Isfahan"
+    },
+    "summary": "Hotel restaurants, cafés and a teahouse, an Armenian music museum, a gaz shop and a shopping centre in Isfahan, each checked against its own website; the main public monuments could not be verified.",
+    "highlights": [
+      "Abbasi Hotel",
+      "Music Treasury of New Julfa Armenians",
+      "Aseman Hotel Revolving Restaurant",
+      "Isfahan City Center"
+    ],
+    "tip": "Check your own government's current travel advice before booking, since the UK FCDO advised against all travel to Iran as of 10 December 2026, and note that the only weekly limit published by the places here is the Music Treasury of New Julfa Armenians' public visiting on Thursdays and Fridays under its spring-and-summer schedule.",
+    "toolkit": [
+      {
+        "label": "Travel advice",
+        "value": "Check before booking",
+        "copy": "Check your own government's current travel advice before you book anything. The UK FCDO's Iran page (https://www.gov.uk/foreign-travel-advice/iran), still current on 10 December 2026, advises against all travel to Iran."
+      },
+      {
+        "label": "Closing days",
+        "value": "One weekly limit",
+        "copy": "The only weekly limit published by the places here is the Music Treasury of New Julfa Armenians, whose visiting-hours page lists public visits on Thursdays and Fridays under its spring-and-summer schedule. Isfahan City Center's current hours table shows it open every day listed, with most sections running from 10am to midnight."
+      },
+      {
+        "label": "Tables and booking",
+        "value": "Phone ahead",
+        "copy": "Chaharbagh Hotel takes table bookings for its restaurants through its protocol unit on 0913 427 5001, and the Aseman Hotel asks you to call ahead to confirm capacity at its 11th-floor revolving restaurant. The Abbasi Hotel lists reservations 24/7 by phone and online."
+      },
+      {
+        "label": "House rules",
+        "value": "Non-resident hours",
+        "copy": "Chaharbagh Hotel's site says its cafés serve resident guests 24 hours a day but non-residents only from 7am to 11.30pm. The Abbasi Hotel's Traditional Teahouse does not serve in the garden in the cold seasons."
+      }
+    ],
+    "dek": "Check your government's travel advice first, then phone ahead for hotel restaurants and confirm museum visiting days before you go.",
+    "intro": [
+      "This Isfahan guide covers only places whose own websites could be read in December 2026, so it leans on hotel restaurants, cafés, a museum, a gaz shop and a shopping centre. Before planning anything, check your own government's travel advice: on 10 December 2026 the UK FCDO's Iran page advised against all travel to Iran. The official pages for Naqsh-e Jahan Square, Si-o-se-pol Bridge and Chehel Sotoun could not be reached, and Vank Cathedral's site gives no street address, so none of them is covered here.",
+      "The Abbasi Hotel sits on Amadegah Street, off Chahar Bagh Abbasi. Its English site lists the Restaurant & Coffee Shop as open daily from 8am to 10.30pm, though the Naghsh-e Jahan Coffee Shop page also says 8am to 11pm, so allow for either. The Traditional Teahouse page lists 4.30pm to 10.30pm for teas, herbal infusions and the house reshteh ash, and says the teahouse does not serve in the garden in the cold seasons. The hotel also lists a rooftop restaurant, Cheshmandaz, with a 360-degree view of Isfahan.",
+      "Chaharbagh Hotel, which its contact page places on Sheikh Bahai Street, publishes shared meal times for its restaurants: breakfast from 7am to 10.30am (11am on holidays), lunch from noon to 4.30pm and dinner from 6pm to 11pm. Firoozeh serves an international menu on the mezzanine, Aspatna serves Iranian food, Chahar serves Arabic food and Mahtab is a rooftop garden. You book tables by phone. Its cafés serve non-residents from 7am to 11.30pm, and Café Game adds board and video games. At Pol-e Felezi, the Aseman Hotel's 11th-floor revolving restaurant lists 12.30pm to 11pm.",
+      "In New Julfa, the Music Treasury of New Julfa Armenians at 57 Hakim Nezami Street, run by the Armenian Prelacy of Isfahan, opened to the public in March 2021. The Prelacy's visiting-hours page lists public visits on Thursdays and Fridays under its spring-and-summer schedule, so ask before a winter visit. Gaz Nikoomanesh, which sells pistachio gaz, has a shop at No. 70 Naqsh-e Jahan Square. Isfahan City Center on Shahid Dastjerdi Highway posts a current hours table, with most sections open from 10am to midnight and the amusement park from 4pm to 10pm on most days shown."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Check your own government's travel advice first, then start with tea or a meal at the Abbasi Hotel on Amadegah Street and gaz from Gaz Nikoomanesh on Naqsh-e Jahan Square."
+      ],
+      [
+        "A slower morning",
+        "Chaharbagh Hotel's site lists restaurant breakfast from 7am to 10.30am (11am on holidays), and its cafés open to non-residents at 7am."
+      ],
+      [
+        "Before booking",
+        "Check your own government's travel advice, and note that the only weekly limit published here is the Music Treasury of New Julfa Armenians' public visiting on Thursdays and Fridays under its spring-and-summer schedule."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Only 15 places across 14 categories could be confirmed: the sites of Isfahan Municipality and the Ministry of Cultural Heritage refused connections, so the main public monuments (Naqsh-e Jahan Square, Si-o-se-pol Bridge, Chehel Sotoun) are absent, and many restaurant, café and hotel sites were unreachable, blocked (Khangostar, HTTP 403), placeholders (Shahrzad) or not found. No bars were confirmed and the cocktails list is empty. Vank Cathedral's official site is live but publishes no street address. Hotel restaurant and café hours (Abbasi, Chaharbagh, Aseman) come from undated pages; the Abbasi Hotel gives two different coffee-shop closing times, and its restaurant pages show only names for Chehel Sotoun Restaurant and Cheshmandaz. Chaharbagh Hotel's contact page gives Sheikh Bahai Street while its about page places it on Chahar Bagh Abbasi Street. The Music Treasury's published hours cover only the spring-and-summer season. Gaz Nikoomanesh publishes no shop hours. Only Isfahan City Center's hours appear on a dated current page. The UK FCDO advises against all travel to Iran.",
+  "injectionLikeText": []
+}

@@ -5,6 +5,419 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Isfahan, Iran": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Only 15 places across 14 categories could be confirmed: the sites of Isfahan Municipality and the Ministry of Cultural Heritage refused connections, so the main public monuments (Naqsh-e Jahan Square, Si-o-se-pol Bridge, Chehel Sotoun) are absent, and many restaurant, café and hotel sites were unreachable, blocked (Khangostar, HTTP 403), placeholders (Shahrzad) or not found. No bars were confirmed and the cocktails list is empty. Vank Cathedral's official site is live but publishes no street address. Hotel restaurant and café hours (Abbasi, Chaharbagh, Aseman) come from undated pages; the Abbasi Hotel gives two different coffee-shop closing times, and its restaurant pages show only names for Chehel Sotoun Restaurant and Cheshmandaz. Chaharbagh Hotel's contact page gives Sheikh Bahai Street while its about page places it on Chahar Bagh Abbasi Street. The Music Treasury's published hours cover only the spring-and-summer season. Gaz Nikoomanesh publishes no shop hours. Only Isfahan City Center's hours appear on a dated current page. The UK FCDO advises against all travel to Iran.",
+    "sourceUrls": [
+      "docs/content-research/isfahan-2026-12-10.md",
+      "docs/content-research/isfahan-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Naqsh-e Jahan Square",
+        "url": "https://www.isfahan.ir/",
+        "checkedOn": "2026-12-10",
+        "reason": "Public operators' sites (Isfahan Municipality isfahan.ir; Ministry of Cultural Heritage mcth.ir and isfahan.mcth.ir) refused the connection (ECONNREFUSED); no official page readable. Not evidence of closure."
+      },
+      {
+        "name": "Si-o-se-pol Bridge",
+        "url": "https://www.mcth.ir/",
+        "checkedOn": "2026-12-10",
+        "reason": "Isfahan Municipality and Ministry of Cultural Heritage sites refused the connection (ECONNREFUSED); no official page readable. Not evidence of closure."
+      },
+      {
+        "name": "Chehel Sotoun",
+        "url": "https://isfahan.mcth.ir/",
+        "checkedOn": "2026-12-10",
+        "reason": "Ministry of Cultural Heritage sites (mcth.ir, isfahan.mcth.ir) refused the connection; only news reports of restoration work found, which are not admissible evidence. Not evidence of closure."
+      },
+      {
+        "name": "Vank Cathedral",
+        "url": "https://www.vank.ir/fa/کلیسای-وانک.html",
+        "checkedOn": "2026-12-10",
+        "reason": "Official Prelacy site readable with current Azar 1405 news, but it publishes no street address or exact location for the cathedral (header shows only \"ایران - اصفهان\"); listed hours are for the spring-summer season only."
+      },
+      {
+        "name": "Bethlehem Church",
+        "url": "https://www.vank.ir/fa/کلیساهای-ارامنه-اصفهان.html",
+        "checkedOn": "2026-12-10",
+        "reason": "Hours on the Prelacy site, but no street address or exact location published."
+      },
+      {
+        "name": "Shahrzad Restaurant",
+        "url": "https://www.shahrzad-restaurant.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official domain shows only a placeholder: \"وب‌سایت جدید به‌زودی\" (new website coming soon); no address or operating evidence."
+      },
+      {
+        "name": "Jarchi Bashi Restaurant",
+        "url": "https://jarchibashi.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Domain did not resolve (DNS EAI_AGAIN)."
+      },
+      {
+        "name": "Khangostar Restaurant",
+        "url": "https://khangostar.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Site returned HTTP 403 Forbidden; not bypassed. Its Isfahan City Center unit appears only in the mall's directory, not its own site."
+      },
+      {
+        "name": "Parsian Kowsar Hotel",
+        "url": "https://www.kowsarhotel.ir/",
+        "checkedOn": "2026-12-10",
+        "reason": "kowsarhotel.com redirects to a domain-for-sale page; kowsarhotel.ir has a certificate error. No official page readable."
+      },
+      {
+        "name": "Isfahan Music Museum",
+        "url": "https://www.isfahanmusicmuseum.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "isfahanmusicmuseum.com returned HTTP 520; isfahanmusicmuseum.ir and musicmuseum.ir do not resolve."
+      },
+      {
+        "name": "Isfahan Birds Garden",
+        "url": "https://gardenbirds.isfahan.ir/",
+        "checkedOn": "2026-12-10",
+        "reason": "Municipal site refused the connection (ECONNREFUSED)."
+      },
+      {
+        "name": "Isfahan Aquarium",
+        "url": "https://www.isfahanaquarium.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Site returned nothing readable."
+      },
+      {
+        "name": "Dibai House",
+        "url": "https://www.dibaihouse.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Site returned an empty page."
+      },
+      {
+        "name": "Armenia Hotel",
+        "url": "https://www.armeniahotel.ir/",
+        "checkedOn": "2026-12-10",
+        "reason": "Site refused the connection (ECONNREFUSED)."
+      },
+      {
+        "name": "Ali Qapu Hotel",
+        "url": "https://www.aliqapuhotel.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "No official site found; tried domain did not resolve."
+      },
+      {
+        "name": "Piroozi Hotel",
+        "url": "https://www.piroozihotel.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "No official site found; tried domain did not resolve."
+      },
+      {
+        "name": "Khajou Hotel",
+        "url": "https://www.khajouhotel.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "No official site found; tried domain did not resolve."
+      },
+      {
+        "name": "Bekhradi Historical House",
+        "url": "https://www.bekhradihouse.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "No official site found; tried domain did not resolve."
+      },
+      {
+        "name": "Ghasr Monshi Hotel",
+        "url": "https://www.ghasrmonshi.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Domain did not resolve (DNS EAI_AGAIN)."
+      },
+      {
+        "name": "Gaz Kermani",
+        "url": "https://www.gazkermani.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "No official site found (tried domain did not resolve); appears only in directories and the Isfahan City Center unit list."
+      },
+      {
+        "name": "Lamiz Coffee (Isfahan)",
+        "url": "https://lamiz.ir/",
+        "checkedOn": "2026-12-10",
+        "reason": "No official site found; tried domain did not resolve."
+      },
+      {
+        "name": "Isfahan City Center tenant cafés and restaurants (e.g. Fereshte Cafe, Terrace Cafe)",
+        "url": "https://www.isfahancitycenter.com/searchgama.php?action=searchbycat&unitdetail=3",
+        "checkedOn": "2026-12-10",
+        "reason": "Named only in the mall's unit directory, not on their own sites; not confirmed individually."
+      },
+      {
+        "name": "a Persian courtyard dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Naqsh-e Jahan local table",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Isfahan signature dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Naqsh-e Jahan walk",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Jolfa public viewpoint",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market or picnic near Zayandeh River",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Naqsh-e Jahan Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "an illuminated bridge walk",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Destination dinner near Zayandeh River",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset around Si-o-se-pol Bridge",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Naqsh-e Jahan dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Family-friendly Naqsh-e Jahan Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Easy outing around Jolfa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Zayandeh River",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Early visit to Naqsh-e Jahan Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Naqsh-e Jahan cafe or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Jolfa route",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Jolfa at a quieter hour",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Zayandeh River local rhythm",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Naqsh-e Jahan",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Jolfa bakery or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Naqsh-e Jahan Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "a Persian courtyard lunch",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual lunch near Si-o-se-pol Bridge",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local stop around Zayandeh River",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Evening table in Naqsh-e Jahan",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Naqsh-e Jahan",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Jolfa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Chehel Sotoun",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Naqsh-e Jahan",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Jolfa morning market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Naqsh-e Jahan Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Naqsh-e Jahan",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Jolfa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup near Zayandeh River",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Abbasi Hotel": {
+        "url": "https://abbasihotel.ir/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site lists \"Reservations 24/7\" with online and offline booking; its linked booking engine (abbasihotel.crs-booking.com) was serving a 10-11 December 2026 date range. Site says the caravanserai became a hotel \"درسال 1336 شمسی\". No dated 2026 text; footer \"© 2025\"."
+      },
+      "Chehel Sotoun Restaurant (Abbasi Hotel)": {
+        "url": "https://abbasihotel.ir/fa/restaurants-fa/",
+        "sourceType": "operator's own site (Abbasi Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listed as \"رستوران چهلستون\" on the hotel's restaurants page; hotel booking engine live for December 2026. Not to be confused with Chehel Sotoun palace."
+      },
+      "Naghsh-e Jahan Coffee Shop (Abbasi Hotel)": {
+        "url": "https://abbasihotel.ir/fa/facilities-fa/naghsh-i-jahan-coffee-shop-fa/",
+        "sourceType": "operator's own site (Abbasi Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Page describes service of \"انواع قهوه، کیک و دسر، گلاسه، بستنی\" plus pizza and fast food; page carries a 2026/10 image upload; hotel booking engine live for December 2026."
+      },
+      "Abbasi Hotel Traditional Teahouse": {
+        "url": "https://abbasihotel.ir/facilities-fa/traditional-teahouse-fa/",
+        "sourceType": "operator's own site (Abbasi Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Serves teas, herbal infusions and \"آش رشته مخصوص عباسی\"; notes \"چایخانه در فصول سرد سال در فضای باغ سرویس ندارد\" (no garden service in the cold seasons). Page undated; latest news link 2022; hotel booking live for December 2026."
+      },
+      "Cheshmandaz Rooftop Restaurant (Abbasi Hotel)": {
+        "url": "https://abbasihotel.ir/fa/restaurants-fa/",
+        "sourceType": "operator's own site (Abbasi Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listed as \"چشم انداز\" on the rooftop of the guesthouse with a 360-degree view of Isfahan; its image sits in a 2026/08 upload folder; hotel booking live for December 2026."
+      },
+      "Firoozeh Restaurant (Chaharbagh Hotel)": {
+        "url": "https://chaharbaghhotel.com/restaurant",
+        "sourceType": "operator's own site (Chaharbagh Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "International menu, capacity 150; table bookings via the protocol unit on 09134275001; hotel booking engine showing stays to 1405/10/02 (about 23 December 2026)."
+      },
+      "Aspatna Restaurant (Chaharbagh Hotel)": {
+        "url": "https://chaharbaghhotel.com/restaurant",
+        "sourceType": "operator's own site (Chaharbagh Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Described as serving authentic Iranian food; table bookings via 09134275001; hotel booking engine live for December 2026."
+      },
+      "Chahar Restaurant (Chaharbagh Hotel)": {
+        "url": "https://chaharbaghhotel.com/restaurant",
+        "sourceType": "operator's own site (Chaharbagh Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Arabic food, also called a café-restaurant; table bookings via 09134275001; hotel booking engine live for December 2026."
+      },
+      "Mahtab Rooftop Restaurant (Chaharbagh Hotel)": {
+        "url": "https://chaharbaghhotel.com/restaurant",
+        "sourceType": "operator's own site (Chaharbagh Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"رستوران مهتاب\" (Moon Light) on the hotel roof as a roof garden, with a linked menu; table bookings via 09134275001; hotel booking engine live for December 2026."
+      },
+      "Café Lounge (Chaharbagh Hotel)": {
+        "url": "https://chaharbaghhotel.com/coffee-shop",
+        "sourceType": "operator's own site (Chaharbagh Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Serves \"انواع نوشیدنی‌های گرم و سرد، دسرهای لذیذ و میان‌وعده‌های سالم\", coffee and Iranian tea; hotel booking engine live for December 2026."
+      },
+      "Café Game (Chaharbagh Hotel)": {
+        "url": "https://chaharbaghhotel.com/coffee-shop",
+        "sourceType": "operator's own site (Chaharbagh Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Hot and cold drinks, sweets and snacks, with board games and video games; hotel booking engine live for December 2026."
+      },
+      "Aseman Hotel Revolving Restaurant": {
+        "url": "https://asemanhotel.com/the-restaurant/",
+        "sourceType": "operator's own site (Aseman Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"رستوران گردان\" on the 11th floor serving breakfast, lunch and dinner; advises calling ahead to confirm capacity; hotel booking engine (aseman.asemanreserve.com) showing stays to 1405/10/02 (about 23 December 2026)."
+      },
+      "Isfahan City Center": {
+        "url": "https://www.isfahancitycenter.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage hours table dated 1405/09/20 to 1405/09/25 (about 11-16 December 2026); directory lists cafés, restaurants, a hypermarket, cinema, amusement park and a museum category."
+      },
+      "Music Treasury of New Julfa Armenians": {
+        "url": "https://www.vank.ir/fa/خلیفه-گری2/گنجینه-موسیقی.html",
+        "sourceType": "official operator (Prelacy of the Armenians of Isfahan and South Iran, vank.ir)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Opened \"در 1 فروردین 1400 شمسی برای بازدید عموم\"; Prelacy news dated 26 Aban 1405 (about 17 November 2026): \"گنجینه موسیقی ارمنیان جلفای نو ... ثبت ملی شدند\"."
+      },
+      "Gaz Nikoomanesh (Naqsh-e Jahan Square)": {
+        "url": "https://nikoogaz.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "News post dated 2026/11/21 (30 Aban 1405), \"افتخاری دیگر برای گز نیکومنش\"; online shop with pistachio gaz priced in toman."
+      }
+    }
+  },
   "Bucharest, Romania": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",
