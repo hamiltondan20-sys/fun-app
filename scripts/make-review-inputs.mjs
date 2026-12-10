@@ -27,6 +27,11 @@ if (next) {
   keys = queue.split(/\r?\n/).map((line) => line.replace(/#.*/, "").trim()).filter(Boolean)
     .filter((key) => !data.citySourceLedger?.[key])
     .filter((key) => !fs.existsSync(path.join(os.tmpdir(), `fa-review-${slugOf(key)}.json`)))
+    // An input written in the last three hours means research is already under way in another session.
+    .filter((key) => {
+      const input = path.join(os.tmpdir(), `fa-review-input-${slugOf(key)}.json`);
+      return !fs.existsSync(input) || Date.now() - fs.statSync(input).mtimeMs > 3 * 60 * 60 * 1000;
+    })
     .slice(0, next);
 }
 for (const key of keys) {
