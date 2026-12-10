@@ -1,0 +1,939 @@
+{
+  "city": "Seattle, United States",
+  "checkedOn": "2026-12-10",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Space Needle",
+      "kind": "landmark",
+      "url": "https://www.spaceneedle.com/plan-your-visit",
+      "sourceType": "operator's own site",
+      "address": "\"400 Broad St.\" \"Seattle, WA 98109\"",
+      "operatingEvidence": "Plan-your-visit page shows current daily hours and timed arrival: \"Arrival times are scheduled in 15 minute increments from open to close\"; footer \"© 2026 Space Needle, LLC\".",
+      "hours": "Mon–Thu 11:00AM–7:00PM; Fri 10:30AM–7:30PM; Sat 9:30AM–8:30PM; Sun 9:30AM–7:30PM (as listed on the current page)",
+      "confidence": "high"
+    },
+    {
+      "name": "Chihuly Garden and Glass",
+      "kind": "museum",
+      "url": "https://www.chihulygardenandglass.com/visit",
+      "sourceType": "operator's own site",
+      "address": "\"305 Harrison St., Seattle, WA\"",
+      "operatingEvidence": "Visit page lists ticket prices (General Admission \"$40 – 45\") and day-by-day adjusted hours for the current week; footer \"© 2026 Center Art LLC\". Gallery 9 (Glasshouse) is sometimes reserved for private events.",
+      "hours": "Current-week listing only (roughly 10 or 11 AM to 4:30–5 PM, varying by day); regular weekly hours not separately published on the page read",
+      "confidence": "high"
+    },
+    {
+      "name": "Pike Place Market",
+      "kind": "market",
+      "url": "https://www.pikeplacemarket.org/",
+      "sourceType": "official market site (Pike Place Market PDA)",
+      "address": "\"85 Pike Street,\" Seattle, WA 98101",
+      "operatingEvidence": "Homepage lists December 2026 events and news posts dated November 22, November 27 and December 1, 2026; the Sip & Savor program is \"extended through the end of 2026\".",
+      "hours": "not published for the market as a whole (individual vendors set their own hours)",
+      "confidence": "high"
+    },
+    {
+      "name": "The Museum of Flight",
+      "kind": "museum",
+      "url": "https://www.museumofflight.org/visit",
+      "sourceType": "operator's own site",
+      "address": "\"9404 East Marginal Way S. Seattle, WA 98108\"",
+      "operatingEvidence": "Visit page: \"Open Daily, 10:00 AM to 5:00 PM\" and closures dated \"Christmas Day (December 25, 2026)\"; \"Admission is FREE from 5:00 PM to 9:00 PM the first Thursday of every month.\"",
+      "hours": "\"Open Daily, 10:00 AM to 5:00 PM\"; Aviation Pavilion aircraft 11:00 AM–4:00 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Seattle Aquarium",
+      "kind": "landmark",
+      "url": "https://www.seattleaquarium.org/visit/",
+      "sourceType": "operator's own site",
+      "address": "\"1483 Alaskan Way, Pier 59 Seattle, WA 98101\"",
+      "operatingEvidence": "Visit page lists dated December 2026 programs (e.g. After Hours on Dec 31, 2026, 21+) and timed entry: tickets can be reserved online for a preferred entry time; re-entry allowed during the visit.",
+      "hours": "\"OPEN DAILY, 9:30 AM – 6 PM\", \"LAST ENTRY AT 5 PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Burke Museum",
+      "kind": "museum",
+      "url": "https://www.burkemuseum.org/visit",
+      "sourceType": "operator's own site (University of Washington museum)",
+      "address": "\"4303 Memorial Way NE\", Seattle, WA",
+      "operatingEvidence": "Visit page gives current hours, ticket prices (general admission $24) and free First Thursdays; \"Monday: CLOSED\"; footer \"©2026 Burke Museum\".",
+      "hours": "Tuesday–Sunday 10 a.m.–5 p.m., last admission 4:30 p.m.; First Thursday 10 a.m.–8 p.m.; closed Mondays",
+      "confidence": "high"
+    },
+    {
+      "name": "Woodland Park Zoo",
+      "kind": "park",
+      "url": "https://www.zoo.org/visit",
+      "sourceType": "operator's own site",
+      "address": "\"5500 Phinney Ave. N., Seattle, WA 98103\"",
+      "operatingEvidence": "Visit page gives hours for \"Sept 8, 2026 – Apr 30, 2027\" and dated maintenance notices (Basecamp Northwest closed December 1–18, 2026); Flamingle and Lorikeet Landing closed \"until further notice\" due to avian influenza.",
+      "hours": "September 8, 2026 to April 30, 2027: open daily 9:30 a.m.–4:00 p.m. (3:00 p.m. on WildLanterns event days)",
+      "confidence": "high"
+    },
+    {
+      "name": "Bill Speidel's Underground Tour",
+      "kind": "landmark",
+      "url": "https://www.undergroundtour.com/",
+      "sourceType": "operator's own site",
+      "address": "\"614 1st Avenue, in Pioneer Square between Cherry and James Street.\"",
+      "operatingEvidence": "Homepage: \"Tours Start On the Hour, Every Day, All Year\" with advance tickets online, by phone or at the counter; holiday schedule for December 24 and 26–31 listed. No 2026-dated content (footer \"© Underground Tour 2025\").",
+      "hours": "Tours hourly 10 am–6 pm daily; \"Closed Thanksgiving Day and Christmas Day\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Canlis",
+      "kind": "meal",
+      "url": "https://www.canlis.com/",
+      "sourceType": "operator's own site",
+      "address": "\"2576 Aurora Ave N, Seattle, WA 98109\"",
+      "operatingEvidence": "Homepage advertises current bookings via Tock: \"Full calendar and NYE tickets available now\".",
+      "hours": "not published as weekly hours on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Matt's in the Market",
+      "kind": "meal",
+      "url": "https://www.mattsinthemarket.com/",
+      "sourceType": "operator's own site",
+      "address": "\"First and Pike, 94 Pike Street, Top Floor, Suite 32, Seattle, WA 98101\"",
+      "operatingEvidence": "Homepage lists current lunch and dinner service hours and an OpenTable \"Make a Reservation\" link; no dated 2026 content.",
+      "hours": "Mon–Sat lunch 11:30am–2:30pm, dinner 5:30pm–10:00pm; Sun lunch 11:30am–2:30pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Campagne",
+      "kind": "meal",
+      "url": "https://www.cafecampagne.com/",
+      "sourceType": "operator's own site",
+      "address": "\"1600 Post Alley, Seattle, Washington 98101\"",
+      "operatingEvidence": "2026 Cafe News post lists holiday service (brunch, L'Apero and dinner) and holiday closures including Christmas Day and New Year's Day.",
+      "hours": "Holiday-period hours only on the page read: brunch 9am–3pm, L'Apero 3pm–6pm, dinner 5pm–9pm; regular weekly hours not published there",
+      "confidence": "high"
+    },
+    {
+      "name": "Lowell's",
+      "kind": "meal",
+      "url": "https://www.eatatlowells.com/visit",
+      "sourceType": "operator's own site",
+      "address": "\"1519 Pike Place • Seattle, Wash. 98101\"",
+      "operatingEvidence": "Visit page gives breakfast and lunch hours and seating rules; reservations \"Sorry, none taken.\" Homepage footer \"© 2026 Lowell's Restaurant & Bar\".",
+      "hours": "Breakfast Mon–Thu 9–11 AM, Fri 8–11 AM, Sat–Sun 8–11:30 AM; lunch Mon–Fri 11:30 AM to close, Sat–Sun noon to close",
+      "confidence": "high"
+    },
+    {
+      "name": "Ivar's Acres of Clams",
+      "kind": "meal",
+      "url": "https://www.ivars.com/acres",
+      "sourceType": "operator's own site",
+      "address": "1001 Alaskan Way, Pier 54, Seattle Waterfront",
+      "operatingEvidence": "Location page lists current hours, daily happy hour 3–6 pm and a \"BOOK NOW\" Tock reservation link; \"our flagship is where it all began in 1938\".",
+      "hours": "\"Sunday - Thursday: 11 am - 8 pm\"; \"Friday & Saturday: 11 am - 9 pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Macrina Bakery (Belltown)",
+      "kind": "bakery",
+      "url": "https://www.macrinabakery.com/all-cafes",
+      "sourceType": "operator's own site",
+      "address": "2408 First Avenue, Seattle, WA 98121",
+      "operatingEvidence": "All Cafés page lists the Belltown Café with current daily hours; footer \"© 2026\".",
+      "hours": "Daily 7 a.m.–5 p.m.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Canon",
+      "kind": "bar",
+      "url": "https://www.canonseattle.com/",
+      "sourceType": "operator's own site",
+      "address": "\"928 12th Ave Seattle, WA 98122\"",
+      "operatingEvidence": "Homepage links a Fall 2026 menu and a November 2026 spirits list; most of the room is for walk-ins, reservations limited, parties of four or fewer; every guest must show ID proving 21+.",
+      "hours": "Wednesday–Sunday from 5pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Zig Zag Café",
+      "kind": "bar",
+      "url": "https://www.zigzagseattle.com/info",
+      "sourceType": "operator's own site",
+      "address": "\"1501 Western Ave.\" (2nd floor of the Madore Building, entered from the Pike St. Hill Climb stairs; per https://www.zigzagseattle.com/map)",
+      "operatingEvidence": "Info page gives current hours, Resy booking link and \"21 and over only- Please bring ID\"; live jazz Sunday–Wednesday 8–10:30pm. No dated 2026 content.",
+      "hours": "\"5pm-12am Seven days a week\"; kitchen orders until 11:00pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Wing Luke Museum",
+      "kind": "museum",
+      "url": "https://www.wingluke.org/visit",
+      "sourceType": "operator's own site",
+      "address": "\"719 South King Street, Seattle, WA 98104\"",
+      "operatingEvidence": "Visit page lists closures on 12/24/26, 12/25/26 and 1/1/27; Historic Hotel Tours free with admission \"on a first-come, first-served basis\" Wednesday–Sunday at 10:30 AM and 3:30 PM.",
+      "hours": "\"Wednesday - Sunday, 10:00 AM - 5:00 PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Pacific Science Center",
+      "kind": "museum",
+      "url": "https://pacificsciencecenter.org/visit/",
+      "sourceType": "operator's own site",
+      "address": "\"200 Sue Bird Court N.\" Seattle, WA 98109",
+      "operatingEvidence": "Visit page: Planetarium and daytime Laser Dome shows included but need free timed tickets; Denny Way entrance closed, use the North Entrance in Seattle Center; footer \"© 2026 Pacific Science Center\".",
+      "hours": "Wednesday–Sunday 10 a.m.–5 p.m.; public courtyard 7 a.m.–11 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "Smith Tower Observatory",
+      "kind": "scenic",
+      "url": "https://www.smithtower.com/",
+      "sourceType": "operator's own site",
+      "address": "506 2nd Ave, Seattle, WA 98104",
+      "operatingEvidence": "Homepage lists observatory hours and tickets (Observatory \"from $10–25\"); \"Observatory hours are subject to change based on private events\"; footer \"© 2026 Smith Tower Company\".",
+      "hours": "Mon–Wed 12PM–7PM; Thu 12PM–8PM; Fri–Sat 12PM–9PM; Sun 12PM–8PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Argosy Cruises",
+      "kind": "scenic",
+      "url": "https://www.argosycruises.com/contact-us/",
+      "sourceType": "operator's own site",
+      "address": "\"1101 Alaskan Way, Pier 55, Suite 201, Seattle, WA 98101\" (ticketing and boarding)",
+      "operatingEvidence": "Homepage sells the 1-hour Seattle Harbor Cruise from Pier 55 and lists a New Year's Eve Cruise on December 31, 2026; operating since 1949.",
+      "hours": "Pier 55 ticketing \"Daily, 10am - last departure\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Piroshky Piroshky (Pike Place)",
+      "kind": "bakery",
+      "url": "https://piroshkybakery.com/",
+      "sourceType": "operator's own site",
+      "address": "\"1908 Pike Place, Pike Place (Seattle), WA 98101\"",
+      "operatingEvidence": "Homepage lists the Pike Place store with a store-hours link; footer \"Copyright © 2026 Piroshky Baking Company, LLC\".",
+      "hours": "not readable (store-hours link not included in the fetched content)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Beecher's Handmade Cheese (Pike Place)",
+      "kind": "market",
+      "url": "https://www.beechershandmadecheese.com/pages/pike-place-market",
+      "sourceType": "operator's own site",
+      "address": "Pike Place Market, 1600 Pike Place, Seattle, WA 98101",
+      "operatingEvidence": "Location page gives daily hours and asks guests to call before holiday visits; footer ©2026.",
+      "hours": "\"Every day: 9AM – 7PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Storyville Coffee (Pike Place)",
+      "kind": "cafe",
+      "url": "https://storyville.com/pages/locations",
+      "sourceType": "operator's own site",
+      "address": "\"94 Pike St #34 Seattle, WA 98101\" (top floor of the Corner Market building)",
+      "operatingEvidence": "Locations page lists current hours including \"CLOSED Tuesday\"; footer \"© 2026 Storyville Coffee\".",
+      "hours": "Fri–Sun 7:59AM–4:00PM; Mon, Wed & Thu 7:59AM–3:00PM; closed Tuesday",
+      "confidence": "high"
+    },
+    {
+      "name": "Bakery Nouveau (Capitol Hill)",
+      "kind": "bakery",
+      "url": "https://www.bakerynouveau.com/",
+      "sourceType": "operator's own site",
+      "address": "\"137 15th Ave E\" \"Seattle WA 98112\"",
+      "operatingEvidence": "Homepage says the holiday shop is open, lists December holiday hours and closures, and panettone available at all three shops.",
+      "hours": "Regular: Wednesday–Sunday 7 AM–5 PM; closed Monday and Tuesday",
+      "confidence": "high"
+    },
+    {
+      "name": "Sea Wolf Bakers",
+      "kind": "bakery",
+      "url": "https://www.seawolfbakers.com/",
+      "sourceType": "operator's own site",
+      "address": "\"3617 Stone Way N, STE 101, Seattle, WA 98103\"",
+      "operatingEvidence": "Homepage: \"OPEN EVERY DAY\", \"7 am to 6 pm\"; links a 2026 subscription launch announcement.",
+      "hours": "\"7 am to 6 pm\" every day",
+      "confidence": "medium"
+    },
+    {
+      "name": "Elliott's Oyster House",
+      "kind": "meal",
+      "url": "https://www.elliottsoysterhouse.com/",
+      "sourceType": "operator's own site",
+      "address": "Pier 56 (1201 Alaskan Way), Seattle",
+      "operatingEvidence": "Homepage lists lunch and dinner hours, an oyster happy hour in the bar and lounge \"through Memorial Day (5/31/27)\", and phone or online reservations.",
+      "hours": "Lunch daily 11 AM–4 PM; dinner Sun–Thu 4–9 PM, Fri–Sat 4–10 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Bathtub Gin & Co.",
+      "kind": "bar",
+      "url": "https://www.bathtubginseattle.com/",
+      "sourceType": "operator's own site",
+      "address": "\"2205 Second Avenue, Seattle, WA 98121\" (entrance via the alley between First and Second Avenues)",
+      "operatingEvidence": "Homepage: \"Open nightly, 5 PM to 2 AM\" and \"Walk ins welcome. 21 and over.\"; footer \"© 2026 Bathtub Gin & Co.\"",
+      "hours": "\"Open nightly, 5 PM to 2 AM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Nordic Museum",
+      "kind": "museum",
+      "url": "https://www.nordicmuseum.org/",
+      "sourceType": "operator's own site",
+      "address": "2655 NW Market Street, Seattle, WA 98107",
+      "operatingEvidence": "Homepage lists the exhibition \"A Ballard Story: Pacific Fishermen\", October 9, 2026 to February 28, 2027, plus the core Nordic Journeys exhibit.",
+      "hours": "\"The museum is open Tuesday through Sunday 10am – 5pm.\" (https://www.nordicmuseum.org/visit)",
+      "confidence": "high"
+    },
+    {
+      "name": "Le Pichet",
+      "kind": "meal",
+      "url": "https://www.lepichetseattle.com/",
+      "sourceType": "operator's own site",
+      "address": "1933 First Avenue, Seattle, Washington 98101",
+      "operatingEvidence": "Homepage posts \"Winter 2026\" hours starting November 2nd and says the restaurant is \"open seven days a week\"; dinner reservations by phone only.",
+      "hours": "Winter 2026 hours: Mon 5pm–9pm; Tue–Thu 11am–9pm; Fri–Sat 10am–10pm; Sun 10am–9pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Espresso Vivace (Broadway)",
+      "kind": "cafe",
+      "url": "https://espressovivace.com/retail/brix/",
+      "sourceType": "operator's own site",
+      "address": "532 Broadway Ave East, Seattle WA 98102",
+      "operatingEvidence": "Brix location page lists regular hours and a holiday schedule for Thanksgiving, Christmas and New Year (Fri, Dec 25 closed); \"Cash not accepted.\"",
+      "hours": "6am–7pm daily",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Seattle Art Museum",
+      "reason": "Official site refused automated reading (HTTP 403); not evidence of closure.",
+      "url": "https://www.seattleartmuseum.org/visit/seattle-art-museum"
+    },
+    {
+      "name": "Kerry Park",
+      "reason": "Seattle Parks page refused automated reading (HTTP 403); not evidence of closure.",
+      "url": "https://www.seattle.gov/parks/allparks/kerry-park"
+    },
+    {
+      "name": "Hiram M. Chittenden (Ballard) Locks",
+      "reason": "U.S. Army Corps of Engineers page refused automated reading (HTTP 403); not evidence of closure.",
+      "url": "https://www.nws.usace.army.mil/Missions/Civil-Works/Locks-and-Dams/Chittenden-Locks/"
+    },
+    {
+      "name": "Washington State Ferries (Seattle–Bainbridge)",
+      "reason": "Route page returned HTTP 404; no official page read.",
+      "url": "https://wsdot.wa.gov/travel/washington-state-ferries/routes-schedules/seattle-bainbridge-island"
+    },
+    {
+      "name": "Museum of Pop Culture (MoPOP)",
+      "reason": "Own site shows a notice reading \"MOPOP is closed\" with no date or reason alongside an \"Open today\" banner; status unclear, so not confirmed.",
+      "url": "https://www.mopop.org/"
+    },
+    {
+      "name": "Seattle Japanese Garden",
+      "reason": "Own site says \"Closed for winter maintenance\" December through February, so it is closed now.",
+      "url": "https://www.seattlejapanesegarden.org/visit"
+    },
+    {
+      "name": "The Pink Door",
+      "reason": "No street address published on the homepage read; hours page returned HTTP 404.",
+      "url": "https://www.thepinkdoor.net/"
+    },
+    {
+      "name": "The Walrus and the Carpenter",
+      "reason": "Fetched pages returned only navigation; no address, hours or operating evidence readable.",
+      "url": "https://www.thewalrusbar.com/"
+    },
+    {
+      "name": "Spinasse",
+      "reason": "Certificate error (hostname does not match certificate); not bypassed.",
+      "url": "https://www.spinasse.com/"
+    },
+    {
+      "name": "Frye Art Museum",
+      "reason": "Connection refused on fetch; not evidence of closure.",
+      "url": "https://www.frye.org/visit"
+    },
+    {
+      "name": "MOHAI (Museum of History & Industry)",
+      "reason": "Fetched visit page was truncated navigation; no address or hours readable.",
+      "url": "https://mohai.org/visit/"
+    },
+    {
+      "name": "Seattle Great Wheel",
+      "reason": "Fetched page returned no readable content.",
+      "url": "https://seattlegreatwheel.com/"
+    },
+    {
+      "name": "Sky View Observatory (Columbia Center)",
+      "reason": "Homepage gives no address or hours; hours and location page returned HTTP 404.",
+      "url": "https://www.skyviewobservatory.com/"
+    },
+    {
+      "name": "Starbucks Reserve Roastery (Seattle)",
+      "reason": "Not listed among Roastery locations on the operator's Reserve site (Chicago, New York, Shanghai, Tokyo, Milano listed); not confirmed.",
+      "url": "https://www.starbucksreserve.com/"
+    },
+    {
+      "name": "Victrola Coffee Roasters",
+      "reason": "Locations page lists cafés but no addresses or hours; branch page returned HTTP 404.",
+      "url": "https://www.victrolacoffee.com/pages/locations"
+    },
+    {
+      "name": "Elm Coffee Roasters",
+      "reason": "Site read shows online shop only; no café address or hours published on pages read.",
+      "url": "https://www.elmcoffeeroasters.com/"
+    },
+    {
+      "name": "Caffe Ladro",
+      "reason": "Locations page returned HTTP 404.",
+      "url": "https://www.caffeladro.com/pages/locations"
+    },
+    {
+      "name": "Café Besalu",
+      "reason": "Domain did not resolve (DNS failure); not evidence of closure.",
+      "url": "https://www.cafebesalu.com/"
+    },
+    {
+      "name": "Tilikum Place Cafe",
+      "reason": "Homepage gives inconsistent hours and no dated or current notice; not confirmed.",
+      "url": "https://www.tilikumplacecafe.com/"
+    },
+    {
+      "name": "Seattle beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A water-based outing near Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-first neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local lunch",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from United States",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Seattle beach or shoreline day and A water-based outing near Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Seattle beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A water-based outing near Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in United States",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Seattle beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Seattle beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Seattle beach or shoreline day and A water-based outing near Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from United States near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Seattle beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Seattle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Space Needle",
+        "Pike Place Market",
+        "Chihuly Garden and Glass",
+        "Seattle Aquarium"
+      ],
+      "bestFirstTimers": [
+        "Space Needle",
+        "Pike Place Market",
+        "Argosy Cruises",
+        "Bill Speidel's Underground Tour"
+      ],
+      "bestRestaurants": [
+        "Canlis",
+        "Matt's in the Market",
+        "Elliott's Oyster House",
+        "Le Pichet"
+      ],
+      "bestBudget": [
+        "Pike Place Market",
+        "Piroshky Piroshky (Pike Place)",
+        "Beecher's Handmade Cheese (Pike Place)",
+        "Burke Museum"
+      ],
+      "bestLuxury": [
+        "Canlis",
+        "Space Needle",
+        "Elliott's Oyster House"
+      ],
+      "bestCouples": [
+        "Chihuly Garden and Glass",
+        "Argosy Cruises",
+        "Café Campagne",
+        "Smith Tower Observatory"
+      ],
+      "bestKids": [
+        "Seattle Aquarium",
+        "Woodland Park Zoo",
+        "Pacific Science Center",
+        "The Museum of Flight"
+      ],
+      "bestSolo": [
+        "Wing Luke Museum",
+        "Nordic Museum",
+        "Burke Museum",
+        "Storyville Coffee (Pike Place)"
+      ],
+      "bestUnique": [
+        "Bill Speidel's Underground Tour",
+        "Smith Tower Observatory",
+        "Wing Luke Museum",
+        "Bathtub Gin & Co."
+      ],
+      "bestBreakfast": [
+        "Lowell's",
+        "Café Campagne",
+        "Macrina Bakery (Belltown)"
+      ],
+      "bestLunch": [
+        "Matt's in the Market",
+        "Ivar's Acres of Clams",
+        "Beecher's Handmade Cheese (Pike Place)",
+        "Elliott's Oyster House"
+      ],
+      "bestDinner": [
+        "Canlis",
+        "Le Pichet",
+        "Elliott's Oyster House",
+        "Ivar's Acres of Clams"
+      ],
+      "bestCocktails": [
+        "Canon",
+        "Zig Zag Café",
+        "Bathtub Gin & Co."
+      ],
+      "bestBakeries": [
+        "Macrina Bakery (Belltown)",
+        "Bakery Nouveau (Capitol Hill)",
+        "Sea Wolf Bakers",
+        "Piroshky Piroshky (Pike Place)"
+      ],
+      "bestCoffee": [
+        "Storyville Coffee (Pike Place)",
+        "Espresso Vivace (Broadway)",
+        "Macrina Bakery (Belltown)"
+      ]
+    },
+    "queries": {
+      "Space Needle": "Space Needle 400 Broad St Seattle",
+      "Chihuly Garden and Glass": "Chihuly Garden and Glass 305 Harrison St Seattle",
+      "Pike Place Market": "Pike Place Market 85 Pike Street Seattle",
+      "The Museum of Flight": "The Museum of Flight 9404 East Marginal Way S Seattle",
+      "Seattle Aquarium": "Seattle Aquarium 1483 Alaskan Way Pier 59 Seattle",
+      "Burke Museum": "Burke Museum 4303 Memorial Way NE Seattle",
+      "Woodland Park Zoo": "Woodland Park Zoo 5500 Phinney Ave N Seattle",
+      "Bill Speidel's Underground Tour": "Bill Speidel's Underground Tour 614 1st Avenue Seattle",
+      "Canlis": "Canlis 2576 Aurora Ave N Seattle",
+      "Matt's in the Market": "Matt's in the Market 94 Pike Street Seattle",
+      "Café Campagne": "Cafe Campagne 1600 Post Alley Seattle",
+      "Lowell's": "Lowell's 1519 Pike Place Seattle",
+      "Ivar's Acres of Clams": "Ivar's Acres of Clams 1001 Alaskan Way Pier 54 Seattle",
+      "Macrina Bakery (Belltown)": "Macrina Bakery 2408 First Avenue Seattle",
+      "Canon": "Canon 928 12th Ave Seattle",
+      "Zig Zag Café": "Zig Zag Cafe 1501 Western Ave Seattle",
+      "Wing Luke Museum": "Wing Luke Museum 719 South King Street Seattle",
+      "Pacific Science Center": "Pacific Science Center 200 Sue Bird Court N Seattle",
+      "Smith Tower Observatory": "Smith Tower 506 2nd Ave Seattle",
+      "Argosy Cruises": "Argosy Cruises 1101 Alaskan Way Pier 55 Seattle",
+      "Piroshky Piroshky (Pike Place)": "Piroshky Piroshky 1908 Pike Place Seattle",
+      "Beecher's Handmade Cheese (Pike Place)": "Beecher's Handmade Cheese 1600 Pike Place Seattle",
+      "Storyville Coffee (Pike Place)": "Storyville Coffee 94 Pike St Seattle",
+      "Bakery Nouveau (Capitol Hill)": "Bakery Nouveau 137 15th Ave E Seattle",
+      "Sea Wolf Bakers": "Sea Wolf Bakers 3617 Stone Way N Seattle",
+      "Elliott's Oyster House": "Elliott's Oyster House 1201 Alaskan Way Pier 56 Seattle",
+      "Bathtub Gin & Co.": "Bathtub Gin & Co 2205 Second Avenue Seattle",
+      "Nordic Museum": "Nordic Museum 2655 NW Market Street Seattle",
+      "Le Pichet": "Le Pichet 1933 First Avenue Seattle",
+      "Espresso Vivace (Broadway)": "Espresso Vivace 532 Broadway Ave East Seattle"
+    },
+    "summary": "Seattle Center sights, waterfront piers, Pike Place Market food stops and neighborhood museums, with breakfast spots, dinners, bakeries, coffee and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Space Needle",
+      "Pike Place Market",
+      "Chihuly Garden and Glass",
+      "Seattle Aquarium"
+    ],
+    "tip": "Plan museum days around closing days: the Burke Museum and Nordic Museum close on Mondays, and the Wing Luke Museum and Pacific Science Center open Wednesday to Sunday only.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays",
+        "copy": "The Burke Museum and Nordic Museum close on Mondays, and the Wing Luke Museum and Pacific Science Center open Wednesday to Sunday only. Storyville Coffee at Pike Place closes on Tuesdays."
+      },
+      {
+        "label": "Timed tickets",
+        "value": "Book an entry slot",
+        "copy": "Space Needle arrival times are scheduled in 15-minute increments, and Seattle Aquarium tickets can be reserved online for an entry time, with last entry at 5 PM. Pacific Science Center planetarium and daytime Laser Dome shows need free timed tickets."
+      },
+      {
+        "label": "Walk-ins and queues",
+        "value": "No-reservation spots",
+        "copy": "Lowell's takes no reservations and seats its counter-service floors first-come, first-served. Canon keeps most of the room for walk-ins with parties of four or fewer, and Bathtub Gin & Co. says walk-ins are welcome."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags and ID",
+        "copy": "The Space Needle allows no large bags, with free bag check for 2 hours. Canon, Zig Zag Café and Bathtub Gin & Co. admit guests 21 and over only, and Canon requires a valid, current ID."
+      }
+    ],
+    "dek": "Book the Space Needle and Seattle Aquarium for a set entry time, keep Pike Place Market for a morning, and save museum visits for Wednesday to Sunday.",
+    "intro": [
+      "Seattle Center and the downtown waterfront hold the main sights you will want on a first visit. At the Space Needle on Broad Street, arrival times are scheduled in 15-minute increments, large bags are not allowed and bag check is free for two hours. Chihuly Garden and Glass sits next door on Harrison Street, though its Glasshouse gallery is sometimes reserved for private events. Down on Pier 59, the Seattle Aquarium is open daily with last entry at 5 PM, and you can reserve an entry time online and re-enter its buildings as often as you like during your visit.",
+      "Pike Place Market is the easiest place to eat your way through a morning. Lowell's, just north of the market clock, serves breakfast daily and takes no reservations, while Café Campagne on Post Alley runs brunch, an afternoon L'Apero and dinner. Beecher's Handmade Cheese is open every day and asks you to call before a holiday visit, Piroshky Piroshky bakes at 1908 Pike Place, and Storyville Coffee pours on the top floor of the Corner Market building but closes on Tuesdays. For a sit-down lunch, Matt's in the Market serves lunch daily from its top-floor room on Pike Street.",
+      "Several of the city's museums keep shorter weeks, so check the day before you go. The Burke Museum and Nordic Museum close on Mondays, and the Wing Luke Museum opens Wednesday to Sunday, with free Historic Hotel Tours at 10:30 AM and 3:30 PM, first come, first served. At the Nordic Museum in Ballard, A Ballard Story: Pacific Fishermen runs until February 28, 2027. The Museum of Flight is open daily and free from 5 PM to 9 PM on the first Thursday of every month, and the Burke Museum is also free on First Thursdays.",
+      "For evenings, the waterfront piers and Capitol Hill bars cover most moods. Argosy Cruises sells tickets at Pier 55 for its one-hour Seattle Harbor Cruise, and Elliott's Oyster House on Pier 56 serves dinner nightly with reservations by phone or online. Canlis on Aurora Avenue takes bookings through Tock, and Le Pichet on First Avenue takes dinner reservations by phone only. For cocktails, Canon on 12th Avenue keeps most of its room for walk-ins, Zig Zag Café sits off the Pike Street Hill Climb, and Bathtub Gin & Co. is entered from an alley off Second Avenue; all three admit guests 21 and over only."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair the Space Needle and Chihuly Garden and Glass at Seattle Center, then head to the Seattle Aquarium on Pier 59 and Pike Place Market."
+      ],
+      [
+        "A slower morning",
+        "Start with breakfast at Lowell's or Café Campagne in Pike Place Market, then coffee at Storyville Coffee, which closes on Tuesdays."
+      ],
+      [
+        "Before booking",
+        "Reserve a Space Needle arrival time and an aquarium entry time online, and remember the Burke Museum and Nordic Museum close on Mondays while the Wing Luke Museum and Pacific Science Center open Wednesday to Sunday only."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Seattle Art Museum, Seattle Parks (Kerry Park) and U.S. Army Corps of Engineers (Ballard Locks) sites refused automated reading (HTTP 403); the Frye Art Museum refused the connection, Spinasse had a certificate error, Café Besalu's domain did not resolve, and the Washington State Ferries, Pink Door hours, Victrola branch, Caffe Ladro and Sky View Observatory pages returned 404s; none of these is evidence of closure. MoPOP's site showed an undated \"MOPOP is closed\" notice next to an \"Open today\" banner, so it was left out. Several places were published only partially: Pike Place Market lists no overall market hours, Piroshky Piroshky's store hours and Canlis's weekly hours were not readable, Chihuly Garden and Glass showed only current-week adjusted hours, Café Campagne showed only holiday-period hours, and Bill Speidel's Underground Tour, Matt's in the Market and Zig Zag Café showed current hours but no 2026-dated content. Woodland Park Zoo reports Flamingle and Lorikeet Landing closed until further notice due to avian influenza.",
+  "injectionLikeText": []
+}

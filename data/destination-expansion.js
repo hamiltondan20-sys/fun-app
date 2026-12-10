@@ -21268,4 +21268,115 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 35 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Seattle, United States: source review of 2026-12-10 (docs/content-research/seattle-2026-12-10.md).
+  {
+    const cityKey = "Seattle, United States";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Space Needle","Pike Place Market","Chihuly Garden and Glass","Seattle Aquarium"],
+      bestFirstTimers: ["Space Needle","Pike Place Market","Argosy Cruises","Bill Speidel's Underground Tour"],
+      bestRestaurants: ["Canlis","Matt's in the Market","Elliott's Oyster House","Le Pichet"],
+      bestBudget: ["Pike Place Market","Piroshky Piroshky (Pike Place)","Beecher's Handmade Cheese (Pike Place)","Burke Museum"],
+      bestLuxury: ["Canlis","Space Needle","Elliott's Oyster House"],
+      bestCouples: ["Chihuly Garden and Glass","Argosy Cruises","Café Campagne","Smith Tower Observatory"],
+      bestKids: ["Seattle Aquarium","Woodland Park Zoo","Pacific Science Center","The Museum of Flight"],
+      bestSolo: ["Wing Luke Museum","Nordic Museum","Burke Museum","Storyville Coffee (Pike Place)"],
+      bestUnique: ["Bill Speidel's Underground Tour","Smith Tower Observatory","Wing Luke Museum","Bathtub Gin & Co."],
+      bestBreakfast: ["Lowell's","Café Campagne","Macrina Bakery (Belltown)"],
+      bestLunch: ["Matt's in the Market","Ivar's Acres of Clams","Beecher's Handmade Cheese (Pike Place)","Elliott's Oyster House"],
+      bestDinner: ["Canlis","Le Pichet","Elliott's Oyster House","Ivar's Acres of Clams"],
+      bestCocktails: ["Canon","Zig Zag Café","Bathtub Gin & Co."],
+      bestBakeries: ["Macrina Bakery (Belltown)","Bakery Nouveau (Capitol Hill)","Sea Wolf Bakers","Piroshky Piroshky (Pike Place)"],
+      bestCoffee: ["Storyville Coffee (Pike Place)","Espresso Vivace (Broadway)","Macrina Bakery (Belltown)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Space Needle": "Space Needle 400 Broad St Seattle",
+      "Pike Place Market": "Pike Place Market 85 Pike Street Seattle",
+      "Chihuly Garden and Glass": "Chihuly Garden and Glass 305 Harrison St Seattle",
+      "Seattle Aquarium": "Seattle Aquarium 1483 Alaskan Way Pier 59 Seattle",
+      "Argosy Cruises": "Argosy Cruises 1101 Alaskan Way Pier 55 Seattle",
+      "Bill Speidel's Underground Tour": "Bill Speidel's Underground Tour 614 1st Avenue Seattle",
+      "Canlis": "Canlis 2576 Aurora Ave N Seattle",
+      "Matt's in the Market": "Matt's in the Market 94 Pike Street Seattle",
+      "Elliott's Oyster House": "Elliott's Oyster House 1201 Alaskan Way Pier 56 Seattle",
+      "Le Pichet": "Le Pichet 1933 First Avenue Seattle",
+      "Piroshky Piroshky (Pike Place)": "Piroshky Piroshky 1908 Pike Place Seattle",
+      "Beecher's Handmade Cheese (Pike Place)": "Beecher's Handmade Cheese 1600 Pike Place Seattle",
+      "Burke Museum": "Burke Museum 4303 Memorial Way NE Seattle",
+      "Café Campagne": "Cafe Campagne 1600 Post Alley Seattle",
+      "Smith Tower Observatory": "Smith Tower 506 2nd Ave Seattle",
+      "Woodland Park Zoo": "Woodland Park Zoo 5500 Phinney Ave N Seattle",
+      "Pacific Science Center": "Pacific Science Center 200 Sue Bird Court N Seattle",
+      "The Museum of Flight": "The Museum of Flight 9404 East Marginal Way S Seattle",
+      "Wing Luke Museum": "Wing Luke Museum 719 South King Street Seattle",
+      "Nordic Museum": "Nordic Museum 2655 NW Market Street Seattle",
+      "Storyville Coffee (Pike Place)": "Storyville Coffee 94 Pike St Seattle",
+      "Bathtub Gin & Co.": "Bathtub Gin & Co 2205 Second Avenue Seattle",
+      "Lowell's": "Lowell's 1519 Pike Place Seattle",
+      "Macrina Bakery (Belltown)": "Macrina Bakery 2408 First Avenue Seattle",
+      "Ivar's Acres of Clams": "Ivar's Acres of Clams 1001 Alaskan Way Pier 54 Seattle",
+      "Canon": "Canon 928 12th Ave Seattle",
+      "Zig Zag Café": "Zig Zag Cafe 1501 Western Ave Seattle",
+      "Bakery Nouveau (Capitol Hill)": "Bakery Nouveau 137 15th Ave E Seattle",
+      "Sea Wolf Bakers": "Sea Wolf Bakers 3617 Stone Way N Seattle",
+      "Espresso Vivace (Broadway)": "Espresso Vivace 532 Broadway Ave East Seattle"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Seattle" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Seattle Center sights, waterfront piers, Pike Place Market food stops and neighborhood museums, with breakfast spots, dinners, bakeries, coffee and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Space Needle","Pike Place Market","Chihuly Garden and Glass","Seattle Aquarium"];
+    cityGuide.tip = "Plan museum days around closing days: the Burke Museum and Nordic Museum close on Mondays, and the Wing Luke Museum and Pacific Science Center open Wednesday to Sunday only.";
+    data.destinationFacts[cityKey] = "Plan museum days around closing days: the Burke Museum and Nordic Museum close on Mondays, and the Wing Luke Museum and Pacific Science Center open Wednesday to Sunday only.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Seattle Center sights, waterfront piers, Pike Place Market food stops and neighborhood museums, with breakfast spots, dinners, bakeries, coffee and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays",
+        "copy": "The Burke Museum and Nordic Museum close on Mondays, and the Wing Luke Museum and Pacific Science Center open Wednesday to Sunday only. Storyville Coffee at Pike Place closes on Tuesdays."
+      },
+      {
+        "label": "Timed tickets",
+        "value": "Book an entry slot",
+        "copy": "Space Needle arrival times are scheduled in 15-minute increments, and Seattle Aquarium tickets can be reserved online for an entry time, with last entry at 5 PM. Pacific Science Center planetarium and daytime Laser Dome shows need free timed tickets."
+      },
+      {
+        "label": "Walk-ins and queues",
+        "value": "No-reservation spots",
+        "copy": "Lowell's takes no reservations and seats its counter-service floors first-come, first-served. Canon keeps most of the room for walk-ins with parties of four or fewer, and Bathtub Gin & Co. says walk-ins are welcome."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags and ID",
+        "copy": "The Space Needle allows no large bags, with free bag check for 2 hours. Canon, Zig Zag Café and Bathtub Gin & Co. admit guests 21 and over only, and Canon requires a valid, current ID."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book the Space Needle and Seattle Aquarium for a set entry time, keep Pike Place Market for a morning, and save museum visits for Wednesday to Sunday.",
+      intro: [
+        "Seattle Center and the downtown waterfront hold the main sights you will want on a first visit. At the Space Needle on Broad Street, arrival times are scheduled in 15-minute increments, large bags are not allowed and bag check is free for two hours. Chihuly Garden and Glass sits next door on Harrison Street, though its Glasshouse gallery is sometimes reserved for private events. Down on Pier 59, the Seattle Aquarium is open daily with last entry at 5 PM, and you can reserve an entry time online and re-enter its buildings as often as you like during your visit.",
+        "Pike Place Market is the easiest place to eat your way through a morning. Lowell's, just north of the market clock, serves breakfast daily and takes no reservations, while Café Campagne on Post Alley runs brunch, an afternoon L'Apero and dinner. Beecher's Handmade Cheese is open every day and asks you to call before a holiday visit, Piroshky Piroshky bakes at 1908 Pike Place, and Storyville Coffee pours on the top floor of the Corner Market building but closes on Tuesdays. For a sit-down lunch, Matt's in the Market serves lunch daily from its top-floor room on Pike Street.",
+        "Several of the city's museums keep shorter weeks, so check the day before you go. The Burke Museum and Nordic Museum close on Mondays, and the Wing Luke Museum opens Wednesday to Sunday, with free Historic Hotel Tours at 10:30 AM and 3:30 PM, first come, first served. At the Nordic Museum in Ballard, A Ballard Story: Pacific Fishermen runs until February 28, 2027. The Museum of Flight is open daily and free from 5 PM to 9 PM on the first Thursday of every month, and the Burke Museum is also free on First Thursdays.",
+        "For evenings, the waterfront piers and Capitol Hill bars cover most moods. Argosy Cruises sells tickets at Pier 55 for its one-hour Seattle Harbor Cruise, and Elliott's Oyster House on Pier 56 serves dinner nightly with reservations by phone or online. Canlis on Aurora Avenue takes bookings through Tock, and Le Pichet on First Avenue takes dinner reservations by phone only. For cocktails, Canon on 12th Avenue keeps most of its room for walk-ins, Zig Zag Café sits off the Pike Street Hill Climb, and Bathtub Gin & Co. is entered from an alley off Second Avenue; all three admit guests 21 and over only."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair the Space Needle and Chihuly Garden and Glass at Seattle Center, then head to the Seattle Aquarium on Pier 59 and Pike Place Market."
+        ],
+        [
+          "A slower morning",
+          "Start with breakfast at Lowell's or Café Campagne in Pike Place Market, then coffee at Storyville Coffee, which closes on Tuesdays."
+        ],
+        [
+          "Before booking",
+          "Reserve a Space Needle arrival time and an aquarium entry time online, and remember the Burke Museum and Nordic Museum close on Mondays while the Wing Luke Museum and Pacific Science Center open Wednesday to Sunday only."
+        ]
+      ],
+      trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

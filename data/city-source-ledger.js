@@ -5,6 +5,676 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Seattle, United States": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Seattle Art Museum, Seattle Parks (Kerry Park) and U.S. Army Corps of Engineers (Ballard Locks) sites refused automated reading (HTTP 403); the Frye Art Museum refused the connection, Spinasse had a certificate error, Café Besalu's domain did not resolve, and the Washington State Ferries, Pink Door hours, Victrola branch, Caffe Ladro and Sky View Observatory pages returned 404s; none of these is evidence of closure. MoPOP's site showed an undated \"MOPOP is closed\" notice next to an \"Open today\" banner, so it was left out. Several places were published only partially: Pike Place Market lists no overall market hours, Piroshky Piroshky's store hours and Canlis's weekly hours were not readable, Chihuly Garden and Glass showed only current-week adjusted hours, Café Campagne showed only holiday-period hours, and Bill Speidel's Underground Tour, Matt's in the Market and Zig Zag Café showed current hours but no 2026-dated content. Woodland Park Zoo reports Flamingle and Lorikeet Landing closed until further notice due to avian influenza.",
+    "sourceUrls": [
+      "docs/content-research/seattle-2026-12-10.md",
+      "docs/content-research/seattle-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Seattle Art Museum",
+        "url": "https://www.seattleartmuseum.org/visit/seattle-art-museum",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site refused automated reading (HTTP 403); not evidence of closure."
+      },
+      {
+        "name": "Kerry Park",
+        "url": "https://www.seattle.gov/parks/allparks/kerry-park",
+        "checkedOn": "2026-12-10",
+        "reason": "Seattle Parks page refused automated reading (HTTP 403); not evidence of closure."
+      },
+      {
+        "name": "Hiram M. Chittenden (Ballard) Locks",
+        "url": "https://www.nws.usace.army.mil/Missions/Civil-Works/Locks-and-Dams/Chittenden-Locks/",
+        "checkedOn": "2026-12-10",
+        "reason": "U.S. Army Corps of Engineers page refused automated reading (HTTP 403); not evidence of closure."
+      },
+      {
+        "name": "Washington State Ferries (Seattle–Bainbridge)",
+        "url": "https://wsdot.wa.gov/travel/washington-state-ferries/routes-schedules/seattle-bainbridge-island",
+        "checkedOn": "2026-12-10",
+        "reason": "Route page returned HTTP 404; no official page read."
+      },
+      {
+        "name": "Museum of Pop Culture (MoPOP)",
+        "url": "https://www.mopop.org/",
+        "checkedOn": "2026-12-10",
+        "reason": "Own site shows a notice reading \"MOPOP is closed\" with no date or reason alongside an \"Open today\" banner; status unclear, so not confirmed."
+      },
+      {
+        "name": "Seattle Japanese Garden",
+        "url": "https://www.seattlejapanesegarden.org/visit",
+        "checkedOn": "2026-12-10",
+        "reason": "Own site says \"Closed for winter maintenance\" December through February, so it is closed now."
+      },
+      {
+        "name": "The Pink Door",
+        "url": "https://www.thepinkdoor.net/",
+        "checkedOn": "2026-12-10",
+        "reason": "No street address published on the homepage read; hours page returned HTTP 404."
+      },
+      {
+        "name": "The Walrus and the Carpenter",
+        "url": "https://www.thewalrusbar.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Fetched pages returned only navigation; no address, hours or operating evidence readable."
+      },
+      {
+        "name": "Spinasse",
+        "url": "https://www.spinasse.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Certificate error (hostname does not match certificate); not bypassed."
+      },
+      {
+        "name": "Frye Art Museum",
+        "url": "https://www.frye.org/visit",
+        "checkedOn": "2026-12-10",
+        "reason": "Connection refused on fetch; not evidence of closure."
+      },
+      {
+        "name": "MOHAI (Museum of History & Industry)",
+        "url": "https://mohai.org/visit/",
+        "checkedOn": "2026-12-10",
+        "reason": "Fetched visit page was truncated navigation; no address or hours readable."
+      },
+      {
+        "name": "Seattle Great Wheel",
+        "url": "https://seattlegreatwheel.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Fetched page returned no readable content."
+      },
+      {
+        "name": "Sky View Observatory (Columbia Center)",
+        "url": "https://www.skyviewobservatory.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Homepage gives no address or hours; hours and location page returned HTTP 404."
+      },
+      {
+        "name": "Starbucks Reserve Roastery (Seattle)",
+        "url": "https://www.starbucksreserve.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Not listed among Roastery locations on the operator's Reserve site (Chicago, New York, Shanghai, Tokyo, Milano listed); not confirmed."
+      },
+      {
+        "name": "Victrola Coffee Roasters",
+        "url": "https://www.victrolacoffee.com/pages/locations",
+        "checkedOn": "2026-12-10",
+        "reason": "Locations page lists cafés but no addresses or hours; branch page returned HTTP 404."
+      },
+      {
+        "name": "Elm Coffee Roasters",
+        "url": "https://www.elmcoffeeroasters.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Site read shows online shop only; no café address or hours published on pages read."
+      },
+      {
+        "name": "Caffe Ladro",
+        "url": "https://www.caffeladro.com/pages/locations",
+        "checkedOn": "2026-12-10",
+        "reason": "Locations page returned HTTP 404."
+      },
+      {
+        "name": "Café Besalu",
+        "url": "https://www.cafebesalu.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Domain did not resolve (DNS failure); not evidence of closure."
+      },
+      {
+        "name": "Tilikum Place Cafe",
+        "url": "https://www.tilikumplacecafe.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Homepage gives inconsistent hours and no dated or current notice; not confirmed."
+      },
+      {
+        "name": "Seattle beach or shoreline day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-first neighborhood walk",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local lunch",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United States",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Seattle beach or shoreline day and A water-based outing near Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Seattle beach or shoreline day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in United States",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Seattle beach or shoreline day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Seattle beach or shoreline day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Seattle beach or shoreline day and A water-based outing near Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United States near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Seattle beach or shoreline day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Seattle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Space Needle": {
+        "url": "https://www.spaceneedle.com/plan-your-visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Plan-your-visit page shows current daily hours and timed arrival: \"Arrival times are scheduled in 15 minute increments from open to close\"; footer \"© 2026 Space Needle, LLC\"."
+      },
+      "Chihuly Garden and Glass": {
+        "url": "https://www.chihulygardenandglass.com/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page lists ticket prices (General Admission \"$40 – 45\") and day-by-day adjusted hours for the current week; footer \"© 2026 Center Art LLC\". Gallery 9 (Glasshouse) is sometimes reserved for private events."
+      },
+      "Pike Place Market": {
+        "url": "https://www.pikeplacemarket.org/",
+        "sourceType": "official market site (Pike Place Market PDA)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage lists December 2026 events and news posts dated November 22, November 27 and December 1, 2026; the Sip & Savor program is \"extended through the end of 2026\"."
+      },
+      "The Museum of Flight": {
+        "url": "https://www.museumofflight.org/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page: \"Open Daily, 10:00 AM to 5:00 PM\" and closures dated \"Christmas Day (December 25, 2026)\"; \"Admission is FREE from 5:00 PM to 9:00 PM the first Thursday of every month.\""
+      },
+      "Seattle Aquarium": {
+        "url": "https://www.seattleaquarium.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page lists dated December 2026 programs (e.g. After Hours on Dec 31, 2026, 21+) and timed entry: tickets can be reserved online for a preferred entry time; re-entry allowed during the visit."
+      },
+      "Burke Museum": {
+        "url": "https://www.burkemuseum.org/visit",
+        "sourceType": "operator's own site (University of Washington museum)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page gives current hours, ticket prices (general admission $24) and free First Thursdays; \"Monday: CLOSED\"; footer \"©2026 Burke Museum\"."
+      },
+      "Woodland Park Zoo": {
+        "url": "https://www.zoo.org/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page gives hours for \"Sept 8, 2026 – Apr 30, 2027\" and dated maintenance notices (Basecamp Northwest closed December 1–18, 2026); Flamingle and Lorikeet Landing closed \"until further notice\" due to avian influenza."
+      },
+      "Bill Speidel's Underground Tour": {
+        "url": "https://www.undergroundtour.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage: \"Tours Start On the Hour, Every Day, All Year\" with advance tickets online, by phone or at the counter; holiday schedule for December 24 and 26–31 listed. No 2026-dated content (footer \"© Underground Tour 2025\")."
+      },
+      "Canlis": {
+        "url": "https://www.canlis.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage advertises current bookings via Tock: \"Full calendar and NYE tickets available now\"."
+      },
+      "Matt's in the Market": {
+        "url": "https://www.mattsinthemarket.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage lists current lunch and dinner service hours and an OpenTable \"Make a Reservation\" link; no dated 2026 content."
+      },
+      "Café Campagne": {
+        "url": "https://www.cafecampagne.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "2026 Cafe News post lists holiday service (brunch, L'Apero and dinner) and holiday closures including Christmas Day and New Year's Day."
+      },
+      "Lowell's": {
+        "url": "https://www.eatatlowells.com/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page gives breakfast and lunch hours and seating rules; reservations \"Sorry, none taken.\" Homepage footer \"© 2026 Lowell's Restaurant & Bar\"."
+      },
+      "Ivar's Acres of Clams": {
+        "url": "https://www.ivars.com/acres",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Location page lists current hours, daily happy hour 3–6 pm and a \"BOOK NOW\" Tock reservation link; \"our flagship is where it all began in 1938\"."
+      },
+      "Macrina Bakery (Belltown)": {
+        "url": "https://www.macrinabakery.com/all-cafes",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "All Cafés page lists the Belltown Café with current daily hours; footer \"© 2026\"."
+      },
+      "Canon": {
+        "url": "https://www.canonseattle.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage links a Fall 2026 menu and a November 2026 spirits list; most of the room is for walk-ins, reservations limited, parties of four or fewer; every guest must show ID proving 21+."
+      },
+      "Zig Zag Café": {
+        "url": "https://www.zigzagseattle.com/info",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Info page gives current hours, Resy booking link and \"21 and over only- Please bring ID\"; live jazz Sunday–Wednesday 8–10:30pm. No dated 2026 content."
+      },
+      "Wing Luke Museum": {
+        "url": "https://www.wingluke.org/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page lists closures on 12/24/26, 12/25/26 and 1/1/27; Historic Hotel Tours free with admission \"on a first-come, first-served basis\" Wednesday–Sunday at 10:30 AM and 3:30 PM."
+      },
+      "Pacific Science Center": {
+        "url": "https://pacificsciencecenter.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page: Planetarium and daytime Laser Dome shows included but need free timed tickets; Denny Way entrance closed, use the North Entrance in Seattle Center; footer \"© 2026 Pacific Science Center\"."
+      },
+      "Smith Tower Observatory": {
+        "url": "https://www.smithtower.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage lists observatory hours and tickets (Observatory \"from $10–25\"); \"Observatory hours are subject to change based on private events\"; footer \"© 2026 Smith Tower Company\"."
+      },
+      "Argosy Cruises": {
+        "url": "https://www.argosycruises.com/contact-us/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage sells the 1-hour Seattle Harbor Cruise from Pier 55 and lists a New Year's Eve Cruise on December 31, 2026; operating since 1949."
+      },
+      "Piroshky Piroshky (Pike Place)": {
+        "url": "https://piroshkybakery.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage lists the Pike Place store with a store-hours link; footer \"Copyright © 2026 Piroshky Baking Company, LLC\"."
+      },
+      "Beecher's Handmade Cheese (Pike Place)": {
+        "url": "https://www.beechershandmadecheese.com/pages/pike-place-market",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Location page gives daily hours and asks guests to call before holiday visits; footer ©2026."
+      },
+      "Storyville Coffee (Pike Place)": {
+        "url": "https://storyville.com/pages/locations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Locations page lists current hours including \"CLOSED Tuesday\"; footer \"© 2026 Storyville Coffee\"."
+      },
+      "Bakery Nouveau (Capitol Hill)": {
+        "url": "https://www.bakerynouveau.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage says the holiday shop is open, lists December holiday hours and closures, and panettone available at all three shops."
+      },
+      "Sea Wolf Bakers": {
+        "url": "https://www.seawolfbakers.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage: \"OPEN EVERY DAY\", \"7 am to 6 pm\"; links a 2026 subscription launch announcement."
+      },
+      "Elliott's Oyster House": {
+        "url": "https://www.elliottsoysterhouse.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage lists lunch and dinner hours, an oyster happy hour in the bar and lounge \"through Memorial Day (5/31/27)\", and phone or online reservations."
+      },
+      "Bathtub Gin & Co.": {
+        "url": "https://www.bathtubginseattle.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage: \"Open nightly, 5 PM to 2 AM\" and \"Walk ins welcome. 21 and over.\"; footer \"© 2026 Bathtub Gin & Co.\""
+      },
+      "Nordic Museum": {
+        "url": "https://www.nordicmuseum.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage lists the exhibition \"A Ballard Story: Pacific Fishermen\", October 9, 2026 to February 28, 2027, plus the core Nordic Journeys exhibit."
+      },
+      "Le Pichet": {
+        "url": "https://www.lepichetseattle.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage posts \"Winter 2026\" hours starting November 2nd and says the restaurant is \"open seven days a week\"; dinner reservations by phone only."
+      },
+      "Espresso Vivace (Broadway)": {
+        "url": "https://espressovivace.com/retail/brix/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Brix location page lists regular hours and a holiday schedule for Thanksgiving, Christmas and New Year (Fri, Dec 25 closed); \"Cash not accepted.\""
+      }
+    }
+  },
   "New Orleans, United States": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",
