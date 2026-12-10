@@ -5,6 +5,654 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Palermo, Italy": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Palermo Cathedral was left out because no readable official page gave its street address (its contact and directions pages timed out). The Villa Igiea and Rinascente pages refused automated reading (HTTP 403), and Pasticceria Costa, Casa Stagnitta, Grand Hotel et des Palmes and Hotel Politeama returned certificate errors, so none of them was checked. No hours are published for Pasticceria Cappello, Ke Palle, Buatta, the Teatro dei Pupi or the Politeama box office. Seven's hours come from its restaurant site, which is dated 2024, and the Museo Salinas hours come from CoopCulture's undated page. The Catacombe dei Cappuccini, I Segreti del Chiostro, the Santa Caterina monastery, Duomo di Monreale, Bisso Bistrot, Le Cattive and the Museo Diocesano show no dated 2026 content beyond their hours. The Museo Diocesano site gives two different sets of hours, and Osteria dei Vespri's Sunday dinner is described as seasonal. Palazzo Reale lists December 2026 changes for the Royal Apartments and chapel, and the Orto Botanico's hours change through the year, so check them before you go.",
+    "sourceUrls": [
+      "docs/content-research/palermo-2026-12-10.md",
+      "docs/content-research/palermo-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Palermo Cathedral",
+        "url": "https://www.cattedrale.palermo.it/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site (cattedrale.palermo.it) shows hours and 2026 notices, but no readable official page gives a street address; the contact and directions pages timed out twice."
+      },
+      {
+        "name": "Ballaro Market",
+        "checkedOn": "2026-12-10",
+        "reason": "No official operator website found to confirm address or operation."
+      },
+      {
+        "name": "Antico Caffè Spinnato",
+        "url": "https://www.spinnato.it/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site spinnato.it lists addresses but no hours and no current content (latest post 2018, footer 2018-2023)."
+      },
+      {
+        "name": "Morettino Lab / Morettino Caffè Palermo",
+        "url": "https://www.morettino.com/morettino-lab/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official pages dated 2024 with no hours and no 2026 operating evidence for either café."
+      },
+      {
+        "name": "Villa Igiea (Florio, Igiea Terrazza Bar)",
+        "url": "https://www.roccofortehotels.com/hotels-and-resorts/villa-igiea/",
+        "checkedOn": "2026-12-10",
+        "reason": "roccofortehotels.com returned HTTP 403 Forbidden; not bypassed."
+      },
+      {
+        "name": "Rinascente Palermo (Il Bar / Le Terrazze del Sole)",
+        "url": "https://www.rinascente.it/it/store/palermo",
+        "checkedOn": "2026-12-10",
+        "reason": "rinascente.it returned HTTP 403 Forbidden; not bypassed."
+      },
+      {
+        "name": "Antica Focacceria San Francesco",
+        "url": "https://www.afsf.it/",
+        "checkedOn": "2026-12-10",
+        "reason": "No official site found; afsf.it did not resolve (DNS not found)."
+      },
+      {
+        "name": "Bar Alba",
+        "url": "https://www.baralba.it/",
+        "checkedOn": "2026-12-10",
+        "reason": "baralba.it did not resolve (DNS not found)."
+      },
+      {
+        "name": "Pasticceria Costa",
+        "url": "https://www.pasticceriacosta.it/",
+        "checkedOn": "2026-12-10",
+        "reason": "Certificate error on pasticceriacosta.it; not bypassed."
+      },
+      {
+        "name": "Casa Stagnitta",
+        "url": "https://www.stagnitta.it/",
+        "checkedOn": "2026-12-10",
+        "reason": "Certificate error on stagnitta.it; not bypassed."
+      },
+      {
+        "name": "Grand Hotel et des Palmes",
+        "url": "https://www.grandhoteletdespalmes.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Certificate error on grandhoteletdespalmes.com; not bypassed."
+      },
+      {
+        "name": "Hotel Politeama rooftop",
+        "url": "https://www.hotelpoliteama.it/",
+        "checkedOn": "2026-12-10",
+        "reason": "Certificate error on hotelpoliteama.it; not bypassed."
+      },
+      {
+        "name": "Bocum Mixology",
+        "url": "https://www.bocum.it/",
+        "checkedOn": "2026-12-10",
+        "reason": "bocum.it gives an address for Maison Bocum only, with no hours or current dated content for the cocktail bar."
+      },
+      {
+        "name": "Antico Stabilimento Balneare di Mondello",
+        "url": "https://www.mondellomare.it/",
+        "checkedOn": "2026-12-10",
+        "reason": "Linked site mondellomare.it is an under-construction placeholder; no official operator page found."
+      },
+      {
+        "name": "Mondello Palace Hotel",
+        "url": "https://www.mondellopalacehotel.it/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site shows only a 'WORK IN PROGRESS' notice."
+      },
+      {
+        "name": "Palazzo Abatellis",
+        "url": "https://www.regione.sicilia.it/la-regione-informa/riaprono-palermo-palazzo-abatellis-palazzo-mirto-l-oratorio-bianchi",
+        "checkedOn": "2026-12-10",
+        "reason": "Only official page found is a 2021 Regione Siciliana press release; no current official page read."
+      },
+      {
+        "name": "Castello della Zisa",
+        "checkedOn": "2026-12-10",
+        "reason": "No official operator page found; only tourism-board documents, which are excluded as evidence."
+      },
+      {
+        "name": "Chiesa della Martorana",
+        "checkedOn": "2026-12-10",
+        "reason": "No official site of the Eparchy or parish found."
+      },
+      {
+        "name": "Oratorio di San Lorenzo",
+        "url": "https://www.amicimuseisiciliani.it/",
+        "checkedOn": "2026-12-10",
+        "reason": "Operator site amicimuseisiciliani.it gives no address or hours; latest dated content is 2025."
+      },
+      {
+        "name": "Pasticceria Oscar",
+        "url": "https://www.pasticceriaoscar.it/",
+        "checkedOn": "2026-12-10",
+        "reason": "pasticceriaoscar.it belongs to a different business in Stezzano (Bergamo), not the Palermo pastry shop."
+      },
+      {
+        "name": "Market breakfast",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Monreale day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Mondello beach afternoon",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "a street-food lunch",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Palermo market or cafe",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Centro Storico",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near Kalsa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in Mondello",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dessert stop in Centro Storico",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost Centro Storico walk",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public viewpoint near Kalsa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around Mondello",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through Mondello",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood market stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Palermo Cathedral",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal in Centro Storico",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored day around Market breakfast",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening in Kalsa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Ballaro Market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Centro Storico evening",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long dinner in Kalsa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic morning near Mondello",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Centro Storico",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Family-friendly Palermo Cathedral",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Easy outing around Kalsa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Mondello",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A hands-on stop near Centro Storico",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic outing with room to move",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A treat everyone can agree on",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Early visit to Palermo Cathedral",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Centro Storico cafe or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Monreale day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or gallery at your own pace",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in Mondello",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of Mondello",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Centro Storico",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Centro Storico",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Kalsa bakery or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Palermo Cathedral",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local pastry to take on the road",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through Mondello",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed brunch near Centro Storico",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual lunch near Ballaro Market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local stop around Mondello",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market lunch in Centro Storico",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quick meal between sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday table in Kalsa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower dinner in Mondello",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty near Centro Storico",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Centro Storico",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Kalsa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Palatine Chapel",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A late drink after dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A rooftop or waterfront evening",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Centro Storico",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Kalsa morning market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Palermo Cathedral",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A fresh bake near Mondello",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A pastry stop between neighborhoods",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Centro Storico",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Kalsa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup near Mondello",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A coffee stop before the first sight",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood cafe break",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view with your morning coffee",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Palazzo Reale and Cappella Palatina": {
+        "url": "https://www.federicosecondo.org/visita/",
+        "sourceType": "official operator (Fondazione Federico II)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page carries December 2026 notices (Royal Apartments schedule, reduced chapel hours, last entry 13:30 on 24 and 31 December); homepage news dated 21 October and 4 December 2026. Tickets EUR 19 Thursday to Monday; on Tuesdays and Wednesdays the Royal Apartments are not included (EUR 15.50)."
+      },
+      "Teatro Massimo": {
+        "url": "https://www.teatromassimo.it/visite-guidate/",
+        "sourceType": "operator's own site (Fondazione Teatro Massimo)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage lists the 2026-2027 season and performances in December 2026 and January 2027; tour page lists OPERART prices valid from 1 July 2026."
+      },
+      "Palazzo Butera": {
+        "url": "https://www.palazzobutera.it/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Hours notice and live ticket shop link (palazzobutera.18tickets.it); Teatro Massimo's own tour page sells an OPERART combined ticket with Palazzo Butera priced for 2026."
+      },
+      "Le Cattive": {
+        "url": "https://www.palazzobutera.it/le-cattive/",
+        "sourceType": "official page of Palazzo Butera",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Palazzo Butera's page describes a caffetteria, takeaway lunch and a seasonal restaurant menu, open on the palazzo's schedule. No dated content."
+      },
+      "Catacombe dei Cappuccini": {
+        "url": "https://www.palermocatacombs.com/visit/opening-hours",
+        "sourceType": "site's own website (catacombepalermo.it / palermocatacombs.com)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Official opening-hours page publishes a current weekly schedule with last-entry times. No dated 2026 content."
+      },
+      "Orto Botanico di Palermo": {
+        "url": "https://www.ortobotanico.unipa.it/orari.html",
+        "sourceType": "official public operator (Università degli Studi di Palermo)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage lists \"Zagara d'autunno 2026\" plant fair on 23-25 October 2026; tariffs page shows prices approved 13/03/2025 (EUR 8 full, EUR 5 reduced, under-6 free)."
+      },
+      "Monastero di Santa Caterina d'Alessandria": {
+        "url": "https://en.monasterosantacaterina.com/",
+        "sourceType": "site's own website",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Official site publishes daily visiting hours and ticket-office access. No dated 2026 content."
+      },
+      "I Segreti del Chiostro": {
+        "url": "https://www.isegretidelchiostro.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Pastry shop in the Santa Caterina monastery; site states \"APERTI TUTTI I GIORNI\" with seasonal hours and sells ricotta cakes, almond biscuits and filled pasticciotti. No dated 2026 content."
+      },
+      "Museo Archeologico Regionale Antonino Salinas": {
+        "url": "https://regione.sicilia.it/la-regione-informa/completati-restauro-riallestimento-museo-salinas-palermo",
+        "sourceType": "official public body (Regione Siciliana)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Regional press release dated 3 November 2026: first and second floors inaugurated after restoration; \"le visite al Salinas andranno sempre prenotate sul sito del gestore dei servizi aggiuntivi\" (CoopCulture)."
+      },
+      "Trattoria al Ferro di Cavallo": {
+        "url": "https://www.ferrodicavallopalermo.it/contatti/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Contact page publishes weekly service hours and the walk-in policy \"non accettiamo prenotazioni\"; site footer \"© Copyright 2026\". Operating since 1944 per the site."
+      },
+      "Osteria dei Vespri": {
+        "url": "https://www.osteriadeivespri.it/contatti/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage lists \"Menu di Natale 2026\" and \"Menu di San Silvestro 2026\" and news dated 21 October 2026; online booking via osteriadeivespri.superbexperience.com."
+      },
+      "Gagini": {
+        "url": "https://www.gaginirestaurant.com/contatti/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "News dated 3 December 2026 (Falstaff special award to chef Tiziana Francoforte) and 5 May 2026 (\"Tiziana Francoforte è la nuova Executive Chef del Gagini\")."
+      },
+      "Pasticceria Cappello (Via Colonna Rotta)": {
+        "url": "https://www.pasticceriacappello.it/contatti/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site takes orders and states \"Non si effettuano ordini per il MERCOLEDI e la DOMENICA\"; footer \"Copyright © 2026\". Sells Sicilian classics, ricotta cannoli and the settestrati cake."
+      },
+      "Palazzo Branciforte": {
+        "url": "https://www.palazzobranciforte.it/",
+        "sourceType": "operator's own site (Fondazione Sicilia)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "2026 events (Panormus 9 May 2026, Notte dei Musei 23 May 2026) and news dated 1 July 2026 on a combined ticket with Teatro Massimo and Villa Zito. Tickets EUR 10 full, EUR 8 reduced, under-18 free."
+      },
+      "Villa Zito": {
+        "url": "https://www.villazito.it/",
+        "sourceType": "operator's own site (Fondazione Sicilia)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Exhibition \"L'arte del corallo in Sicilia 1986 – 2026\", 7 November 2026 to 31 January 2027; integrated ticket with Palazzo Branciforte (EUR 10 / EUR 8)."
+      },
+      "Ke Palle (Via Maqueda)": {
+        "url": "https://www.kepalle.it/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Blog posts dated 31 May, 18 June and 4 August 2026; arancine, panelle, crocchè and cannoli on the menu; reservations in store only."
+      },
+      "Duomo di Monreale": {
+        "url": "https://www.duomomonreale.com/",
+        "sourceType": "official site of the Parrocchia Santa Maria Nuova / Duomo di Monreale",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Parish site publishes weekly visiting hours; footer \"Copyright © 2026 Duomo di Monreale\". No dated 2026 notices."
+      },
+      "Bisso Bistrot (Quattro Canti)": {
+        "url": "https://bissobistrot.it/menu/menu-caffe/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site publishes daily hours, a \"Caffetteria & Bar\" menu plus kitchen and cantina menus, and a booking phone line. No dated text."
+      },
+      "Seven Restaurant (Ambasciatori Hotel)": {
+        "url": "https://www.ambasciatorihotelpalermo.com/",
+        "sourceType": "operator's own site (Ambasciatori Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Hotel news dated 4 December 2026 (Seven Sounds Live Jazz Session, Christmas lunch and New Year's Eve dinner at Seven); rooftop described as \"Mixology e buon cibo tutto in un'unica experience\"."
+      },
+      "Museo Internazionale delle Marionette Antonio Pasqualino": {
+        "url": "https://www.museodellemarionette.it/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "December 2026 Opera dei Pupi show calendar at the museum and 51st Festival di Morgana (5-22 November 2026). Online tickets carry a commission."
+      },
+      "Teatro dei Pupi Santa Rosalia (Figli d'Arte Cuticchio)": {
+        "url": "https://www.figlidartecuticchio.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Exhibition \"Pina Patti Cuticchio, la visione pittorica dello spettacolo\", 8 December 2026 – 6 January 2027. Show calendar linked but no dates readable."
+      },
+      "Teatro Politeama Garibaldi (Orchestra Sinfonica Siciliana)": {
+        "url": "https://www.orchestrasinfonicasiciliana.it/",
+        "sourceType": "operator's own site (Fondazione Orchestra Sinfonica Siciliana)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Concert calendar dated December 2026 to January 2027, including Concerto di Natale 18 December 2026 and Concerto di Capodanno 1 January 2027 at 18:00."
+      },
+      "Buatta Cucina Popolana": {
+        "url": "https://www.buattapalermo.it/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "News post \"GIOVEDÌ DA BUATTA\" dated 26 May 2026; \"Menù Capodanno 2026\"; reservations form on the site."
+      },
+      "Museo Diocesano di Palermo": {
+        "url": "https://www.museodiocesanopa.it/",
+        "sourceType": "operator's own site (Archdiocese of Palermo)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site publishes weekly hours and warns that tickets are sold only online through official sites or authorised box offices; the Cathedral's own site offers a combined ticket with the Museo Diocesano. No dated 2026 content."
+      },
+      "Enoteca Picone": {
+        "url": "https://enotecapicone.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Post dated 9 July 2026, \"Ristrutturazione e nuovo ingresso provvisorio\"; post dated 7 January 2026 \"Ripresa Mescita\" announcing the wine counter's reopening."
+      }
+    }
+  },
   "Orlando, United States": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",

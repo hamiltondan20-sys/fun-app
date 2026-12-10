@@ -6,8 +6,8 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 194.
-- Classifier-passed (published, not fully documented in that format): 63.
+- Source-verified (complete dated evidence format): 195.
+- Classifier-passed (published, not fully documented in that format): 62.
 - Held back: 252.
 - Published destinations: 257; country hubs: 20; sitemap URLs: 286.
 
@@ -371,7 +371,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Oulu, Finland | oulu | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Oxford, United Kingdom | oxford | source-verified | source-checked | 31 | 56 | 15 | 15 | None |
 | Palawan, Philippines | palawan | source-verified | source-checked | 16 | 38 | 13 | 13 | None |
-| Palermo, Italy | palermo | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |
+| Palermo, Italy | palermo | source-verified | source-checked | 25 | 44 | 15 | 15 | None |
 | Palm Springs, United States | palm-springs | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Palma de Mallorca, Spain | palma-de-mallorca | source-verified | source-checked | 20 | 48 | 15 | 15 | None |
 | Pamukkale, Turkey | pamukkale | held-back | not-reviewed | 0 | 4 | 15 | 2 | has 4 named places across 2 categories; needs at least 5 named places across 3 categories |

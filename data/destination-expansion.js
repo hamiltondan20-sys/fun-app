@@ -20410,4 +20410,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 29 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Palermo, Italy: source review of 2026-12-10 (docs/content-research/palermo-2026-12-10.md).
+  {
+    const cityKey = "Palermo, Italy";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Palazzo Reale and Cappella Palatina","Teatro Massimo","Duomo di Monreale","Monastero di Santa Caterina d'Alessandria"],
+      bestFirstTimers: ["Palazzo Reale and Cappella Palatina","Teatro Massimo","Museo Archeologico Regionale Antonino Salinas","Palazzo Butera"],
+      bestRestaurants: ["Osteria dei Vespri","Gagini","Buatta Cucina Popolana","Trattoria al Ferro di Cavallo"],
+      bestBudget: ["Ke Palle (Via Maqueda)","Trattoria al Ferro di Cavallo","Orto Botanico di Palermo","Catacombe dei Cappuccini"],
+      bestLuxury: ["Gagini","Seven Restaurant (Ambasciatori Hotel)","Osteria dei Vespri","Palazzo Branciforte"],
+      bestCouples: ["Seven Restaurant (Ambasciatori Hotel)","Teatro Politeama Garibaldi (Orchestra Sinfonica Siciliana)","Orto Botanico di Palermo","Le Cattive"],
+      bestKids: ["Museo Internazionale delle Marionette Antonio Pasqualino","Teatro dei Pupi Santa Rosalia (Figli d'Arte Cuticchio)","Orto Botanico di Palermo","Teatro Massimo"],
+      bestSolo: ["Museo Archeologico Regionale Antonino Salinas","Villa Zito","Museo Diocesano di Palermo","Palazzo Butera"],
+      bestUnique: ["Catacombe dei Cappuccini","Museo Internazionale delle Marionette Antonio Pasqualino","Teatro dei Pupi Santa Rosalia (Figli d'Arte Cuticchio)","I Segreti del Chiostro"],
+      bestBreakfast: ["Bisso Bistrot (Quattro Canti)","Le Cattive","I Segreti del Chiostro","Pasticceria Cappello (Via Colonna Rotta)"],
+      bestLunch: ["Trattoria al Ferro di Cavallo","Ke Palle (Via Maqueda)","Le Cattive","Osteria dei Vespri"],
+      bestDinner: ["Osteria dei Vespri","Gagini","Buatta Cucina Popolana","Seven Restaurant (Ambasciatori Hotel)"],
+      bestCocktails: ["Seven Restaurant (Ambasciatori Hotel)","Enoteca Picone","Bisso Bistrot (Quattro Canti)"],
+      bestBakeries: ["I Segreti del Chiostro","Pasticceria Cappello (Via Colonna Rotta)"],
+      bestCoffee: ["Bisso Bistrot (Quattro Canti)","Le Cattive"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Palazzo Reale and Cappella Palatina": "Palazzo Reale Cappella Palatina Piazza della Vittoria Palermo",
+      "Teatro Massimo": "Teatro Massimo Piazza Verdi Palermo",
+      "Duomo di Monreale": "Duomo di Monreale Piazza Guglielmo II Monreale",
+      "Monastero di Santa Caterina d'Alessandria": "Monastero di Santa Caterina Piazza Bellini 1 Palermo",
+      "Museo Archeologico Regionale Antonino Salinas": "Museo Salinas Piazza Olivella Palermo",
+      "Palazzo Butera": "Palazzo Butera Via Butera 18 Palermo",
+      "Osteria dei Vespri": "Osteria dei Vespri Piazza Croce dei Vespri 6 Palermo",
+      "Gagini": "Gagini Via Cassari 35 Palermo",
+      "Buatta Cucina Popolana": "Buatta Cucina Popolana Via Vittorio Emanuele 176 Palermo",
+      "Trattoria al Ferro di Cavallo": "Trattoria al Ferro di Cavallo Via Venezia 20 Palermo",
+      "Ke Palle (Via Maqueda)": "Ke Palle Via Maqueda 270 Palermo",
+      "Orto Botanico di Palermo": "Orto Botanico Via Lincoln 2 Palermo",
+      "Catacombe dei Cappuccini": "Catacombe dei Cappuccini Piazza Cappuccini Palermo",
+      "Seven Restaurant (Ambasciatori Hotel)": "Seven Restaurant Ambasciatori Hotel Via Roma 111 Palermo",
+      "Palazzo Branciforte": "Palazzo Branciforte Largo Gae Aulenti 2 Palermo",
+      "Teatro Politeama Garibaldi (Orchestra Sinfonica Siciliana)": "Teatro Politeama Garibaldi Via Turati 2 Palermo",
+      "Le Cattive": "Le Cattive Via Butera 18 Palermo",
+      "Museo Internazionale delle Marionette Antonio Pasqualino": "Museo delle Marionette Piazzetta Antonio Pasqualino 5 Palermo",
+      "Teatro dei Pupi Santa Rosalia (Figli d'Arte Cuticchio)": "Teatro dei Pupi Cuticchio Via Bara all'Olivella 95 Palermo",
+      "Villa Zito": "Villa Zito Via della Libertà 52 Palermo",
+      "Museo Diocesano di Palermo": "Museo Diocesano Via Matteo Bonello 2 Palermo",
+      "I Segreti del Chiostro": "I Segreti del Chiostro Via Discesa dei Giudici 33 Palermo",
+      "Bisso Bistrot (Quattro Canti)": "Bisso Bistrot Via Maqueda 172A Palermo",
+      "Pasticceria Cappello (Via Colonna Rotta)": "Pasticceria Cappello Via Colonna Rotta 68 Palermo",
+      "Enoteca Picone": "Enoteca Picone Via Rosario Riolo 6 Palermo"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Palermo" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Norman palaces, theatres, museums and puppet theatres, with trattorias, pastry shops, cafés and rooftop drinks checked against their own websites.";
+    cityGuide.highlights = ["Palazzo Reale and Cappella Palatina","Teatro Massimo","Museo Archeologico Regionale Antonino Salinas","Duomo di Monreale"];
+    cityGuide.tip = "Plan around Mondays, when Palazzo Branciforte, Villa Zito and Gagini are closed, and Sundays, when Trattoria al Ferro di Cavallo is closed and the Cappella Palatina shuts to visitors from 9:30 to 11:00.";
+    data.destinationFacts[cityKey] = "Plan around Mondays, when Palazzo Branciforte, Villa Zito and Gagini are closed, and Sundays, when Trattoria al Ferro di Cavallo is closed and the Cappella Palatina shuts to visitors from 9:30 to 11:00.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Norman palaces, theatres, museums and puppet theatres, with trattorias, pastry shops, cafés and rooftop drinks checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Sundays",
+        "copy": "Palazzo Branciforte, Villa Zito and Gagini are closed on Mondays, and Trattoria al Ferro di Cavallo is closed on Sundays. Palazzo Reale closes on 25 December and 1 January, and the Cappella Palatina shuts to visitors every Sunday from 9:30 to 11:00."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book ahead",
+        "copy": "Visits to the reopened Museo Salinas must always be booked through CoopCulture, as the Regione Siciliana's notice states. At Palazzo Reale, Tuesday and Wednesday tickets (EUR 15.50) leave out the Royal Apartments, which the EUR 19 ticket includes on other days."
+      },
+      {
+        "label": "Walk-in policies",
+        "value": "Arrive early",
+        "copy": "Trattoria al Ferro di Cavallo takes no reservations, and Ke Palle on Via Maqueda takes bookings only in store. Gagini's last bookable table is at 22:00."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags, pets and ages",
+        "copy": "Palazzo Reale has no luggage storage and admits only guide and pet-therapy dogs. Children under six tour Teatro Massimo free, and under-18s enter Palazzo Branciforte and Villa Zito free."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Start early at Palazzo Reale and Teatro Massimo, book the Museo Salinas in advance, and keep Mondays for sights that stay open.",
+      intro: [
+        "Palermo's Norman palace is the obvious first stop. Fondazione Federico II opens Palazzo Reale and the Cappella Palatina from 8:30 to 16:30 Monday to Saturday and until 12:30 on Sundays and holidays, closes on 25 December and 1 January, and shuts the chapel to visitors every Sunday from 9:30 to 11:00. On Tuesdays and Wednesdays the ticket costs EUR 15.50 and leaves out the Royal Apartments. Teatro Massimo runs guided tours every day from 9:30, with the last tour at 17:20, for EUR 14 or EUR 7 if you are under 26.",
+        "For museums, the Museo Salinas on Piazza Olivella fully reopened in November 2026 after restoration, and the Regione Siciliana says every visit must be booked through CoopCulture. Villa Zito on Via della Libertà shows 'L'arte del corallo in Sicilia 1986 – 2026' from 7 November 2026 to 31 January 2027, and one integrated ticket also covers Palazzo Branciforte. Both are closed on Mondays. In the Kalsa, Palazzo Butera opens Tuesday to Sunday, and its café, Le Cattive, serves coffee and lunch on the same days.",
+        "Palermo also has stranger sights. The Catacombe dei Cappuccini on Piazza Cappuccini publish morning and afternoon visiting slots from Monday to Saturday. The Museo Internazionale delle Marionette, just off Via Butera, has scheduled Opera dei Pupi shows through December 2026, and the Cuticchio family's Teatro dei Pupi shows Pina Patti Cuticchio's stage paintings from 8 December 2026 to 6 January 2027. Up in Monreale, the cathedral's parish lists Sunday visiting hours as afternoon only. Back in town, Santa Caterina's monastery opens every day, and I Segreti del Chiostro sells its convent pastries on the same street, Via Discesa dei Giudici.",
+        "Book ahead for dinner where you can. Trattoria al Ferro di Cavallo takes no reservations and is closed on Sundays, while Osteria dei Vespri closes for Sunday lunch and lists Christmas and New Year's Eve 2026 menus. Gagini serves dinner only, from Tuesday to Sunday, with Tiziana Francoforte as executive chef since May 2026. For a casual meal, try Buatta on Via Vittorio Emanuele, or the arancine at Ke Palle on Via Maqueda. In the evening you can head up to the Seven rooftop on Via Roma, or try the wine counter at Enoteca Picone, which is at a temporary entrance on Via Rosario Riolo while it is renovated."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at Palazzo Reale for the Cappella Palatina, then take a Teatro Massimo tour, which runs every day from 9:30."
+        ],
+        [
+          "A slower morning",
+          "Take coffee at Bisso Bistrot by the Quattro Canti, then walk to Via Discesa dei Giudici for the Santa Caterina monastery and its I Segreti del Chiostro pastries."
+        ],
+        [
+          "Before booking",
+          "Book the Museo Salinas through CoopCulture, avoid Mondays for Palazzo Branciforte, Villa Zito and Gagini, and arrive early at Trattoria al Ferro di Cavallo, which takes no reservations and is closed on Sundays."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
