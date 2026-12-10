@@ -5,6 +5,610 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Mostar, Bosnia and Herzegovina": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Only 18 places could be confirmed, below the 25–35 target, because most Mostar restaurants, cafés and bakeries publish no official website (only review sites or social media), so no bakery was confirmed and the bakeries list is empty. Several sights were confirmed only through the City of Mostar's Mostar Pass site, whose pages are undated; the Old Bridge Museum's hours differ between the Herzegovina Museum (10:00–18:00) and the Mostar Pass page (08:00–16:00), and the Pass page gives the museum's headquarters address, Bajatova 4. Mepas Mall tenant pages give only the mall's general hospitality hours, not venue-specific hours, and Hotel Emen's hours are not stated as restaurant-only. Food House Mostar, Hotel Verso, Hotel Emen and the Herzegovina Museum pages carry no 2026 content. Marriott's page returned HTTP 403, City Hotel's site was under maintenance, and the Franciscan monastery's own site could not be checked because the fetch safety check was rate-limited. The Croatian National Theatre's site listed no upcoming events on the day checked.",
+    "sourceUrls": [
+      "docs/content-research/mostar-2026-12-10.md",
+      "docs/content-research/mostar-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "A neighborhood walk in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Mostar waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Bosnia and Herzegovina",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in Mostar and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Mostar cafe or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Bosnia and Herzegovina",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in Mostar and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Bosnia and Herzegovina near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Mostar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Restoran Labirint (Hotel Bristol)",
+        "url": "https://www.bristol.ba",
+        "checkedOn": "2026-12-10",
+        "reason": "Hotel Bristol's site places it only in \"the heart of the Old Town\" with no exact address; bristol.ba/labirint returned 404"
+      },
+      {
+        "name": "Hotel Bristol restaurant",
+        "url": "https://www.bristol.ba",
+        "checkedOn": "2026-12-10",
+        "reason": "Address published (Mostarskog bataljona bb) but no hours, menu, booking or dated content to show current operation"
+      },
+      {
+        "name": "Hotel Mepas",
+        "url": "https://www.mepas-hotel.ba",
+        "checkedOn": "2026-12-10",
+        "reason": "Confirmed (Kneza Višeslava b.b.; New Year packages 2026-2027) but a hotel, not a guide category; its restaurant is listed as Restoran Prestige. Spa is for hotel guests only"
+      },
+      {
+        "name": "HEPOK winery",
+        "url": "https://hepok.ba/",
+        "checkedOn": "2026-12-10",
+        "reason": "Own site gives address (Bišće polje b.b.) but no visitor hours, tasting information or dated content"
+      },
+      {
+        "name": "Wine & History (Hotel Buna)",
+        "url": "https://www.hotelbuna.com",
+        "checkedOn": "2026-12-10",
+        "reason": "Own site gives no street address or hours; footer dated 2025"
+      },
+      {
+        "name": "Emporia Wine & Dine Hotel / Carski Vinogradi",
+        "url": "https://www.emporia.ba",
+        "checkedOn": "2026-12-10",
+        "reason": "Own site gives no address, venue names, hours or dates"
+      },
+      {
+        "name": "Hotel Mostar restaurant",
+        "url": "https://www.hotel-mostar.ba",
+        "checkedOn": "2026-12-10",
+        "reason": "Own site gives no street address or hours; latest content 2020"
+      },
+      {
+        "name": "City Hotel Mostar",
+        "url": "https://www.city-hotel.ba",
+        "checkedOn": "2026-12-10",
+        "reason": "Site showed a maintenance notice; nothing readable"
+      },
+      {
+        "name": "Mostar Marriott Hotel",
+        "url": "https://www.marriott.com/en-us/hotels/omomc-mostar-marriott-hotel/overview",
+        "checkedOn": "2026-12-10",
+        "reason": "marriott.com returned HTTP 403; not read"
+      },
+      {
+        "name": "Muslibegović House",
+        "url": "https://muslibegovichouse.com",
+        "checkedOn": "2026-12-10",
+        "reason": "Own site shows only navigation and a 2006 footer; no address, hours or current content readable"
+      },
+      {
+        "name": "Blagaj Tekija",
+        "url": "https://blagajtekija.ba",
+        "checkedOn": "2026-12-10",
+        "reason": "blagajtekija.ba redirects to a third-party site (evaktija.com); not an official source"
+      },
+      {
+        "name": "Franciscan Church and Monastery (own site)",
+        "url": "https://franjevci-mostar.info",
+        "checkedOn": "2026-12-10",
+        "reason": "Fetch blocked: domain safety check rate-limited; bell tower confirmed via the city's Mostar Pass page instead"
+      },
+      {
+        "name": "MuM Interpretation Center",
+        "url": "https://muzejhercegovine.com/en/working-hours/",
+        "checkedOn": "2026-12-10",
+        "reason": "Herzegovina Museum lists hours but no separate address for this department"
+      },
+      {
+        "name": "Sunlight Lounge (Mepas Mall)",
+        "url": "https://www.mepas-mall.com/hr/brandovi/sunlight-lounge/",
+        "checkedOn": "2026-12-10",
+        "reason": "A solarium studio, not a bar or café"
+      },
+      {
+        "name": "Mlinar (Mostar)",
+        "url": "https://mlinar.hr/en/stores",
+        "checkedOn": "2026-12-10",
+        "reason": "Chain's site mentions Mostar but its stores page lists no Mostar branch address"
+      },
+      {
+        "name": "Hindin Han",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found; only review and listing sites"
+      },
+      {
+        "name": "Šadrvan",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found; only review and listing sites"
+      },
+      {
+        "name": "Café de Alma",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found; only a social-media page"
+      },
+      {
+        "name": "War Photo Exhibition",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found"
+      },
+      {
+        "name": "Museum of War and Genocide Victims 1992-1995",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found; social media only"
+      },
+      {
+        "name": "Hotel-Restaurant Kriva Ćuprija",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found (guessed domains do not resolve); booking sites only"
+      },
+      {
+        "name": "Old Bridge Jumping Experience (Mostari Diving Club)",
+        "url": "https://pass.mostar.ba/old-bridge-diving-experience/",
+        "checkedOn": "2026-12-10",
+        "reason": "2026-12-10 run: its season on the Mostar Pass page (1 April to 1 October) excludes the current month"
+      }
+    ],
+    "placeSources": {
+      "Stari most (Old Bridge)": {
+        "url": "https://pass.mostar.ba/old-bridge-diving-experience/",
+        "sourceType": "official public operator (City of Mostar, Mostar Pass site; also https://www.mostar.ba/turizam/)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "The City of Mostar tourism page calls the bridge and old town core the country's first protected world heritage monument; the city's Mostar Pass site lists bridge-diving sessions from it \"11:00 AM to 7:00 PM, every working day, from 01/04 to 01/10\"."
+      },
+      "Old Bridge Museum (Tara Tower)": {
+        "url": "https://muzejhercegovine.com/en/working-hours/",
+        "sourceType": "official public operator (Herzegovina Museum); address from https://pass.mostar.ba/the-old-bridge-museum/",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Herzegovina Museum's working-hours page lists the Old Bridge Department with seasonal daily hours; the Mostar Pass page describes a multimedia reconstruction display, in-situ archaeology and a viewing platform."
+      },
+      "Herzegovina Museum (Muzej Hercegovine)": {
+        "url": "https://muzejhercegovine.com/en/working-hours/",
+        "sourceType": "operator's own site (public museum)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current working-hours page lists the Džemal Bijedić Memorial House, Old Bridge Department and MuM Interpretation Center; latest dated news on the site is from 2022."
+      },
+      "Koski Mehmed-Pasha Mosque": {
+        "url": "https://pass.mostar.ba/koski-mehmed-pasha-mosque/",
+        "sourceType": "official public operator (City of Mostar, Mostar Pass site)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Mostar Pass page says the mosque \"is open daily\", that visitors can climb the 30-metre minaret, and that non-Muslim visitors are welcome \"provided they follow basic dress codes and respectful behavior\"."
+      },
+      "Peace Bell Tower (Franciscan Church)": {
+        "url": "https://pass.mostar.ba/mostar-bell-tower-of-peace/",
+        "sourceType": "official public operator (City of Mostar, Mostar Pass site)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Mostar Pass page lists seasonal hours, closed days and that on other days the tower can be opened on request through the Campanile café staff; tower 107 m tall."
+      },
+      "Cathedral of the Holy Trinity": {
+        "url": "https://pass.mostar.ba/cathedral-of-the-holy-trinity-mostar/",
+        "sourceType": "official public operator (City of Mostar, Mostar Pass site)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Mostar Pass page lists visiting hours and says pass holders can access the Cathedral, the Old Church and the museum in the Bishop's Palace."
+      },
+      "Cathedral of Mary, Mother of the Church": {
+        "url": "https://katedrala-mostar.info",
+        "sourceType": "operator's own site (cathedral parish)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Parish site posts dated 2026 items: an Advent homily dated 8 December 2026 and a 24 November 2026 report on blessing a new electronic organ."
+      },
+      "ZIP Line Fortica": {
+        "url": "https://zipline.ba/cjenovnik",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Price list and rules published (large zip line 50 KM, adults 50–110 kg); footer \"Copyright © 2026 Zip Line Fortica\"; booking \"poželjna\" for visitors from outside Mostar."
+      },
+      "Croatian National Theatre Mostar (HNK Mostar)": {
+        "url": "https://www.hnkmostar.ba/kontakt/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site carries an article dated 10 December 2026 and a premiere of \"Nitko nije savršen\" on \"2. prosinca\"; tickets \"Redovita – 10 KM\", concessions 5 KM; \"Sve predstave počinju u 20 sati\". Schedule currently shows no upcoming events."
+      },
+      "Mepas Mall": {
+        "url": "https://www.mepas-mall.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "December programme article dated \"08. 12. 2026\" with workshops and a Shopping Fest prize draw running through December."
+      },
+      "Restoran Prestige (Mepas Mall)": {
+        "url": "https://www.mepas-mall.com/hr/brandovi/restoran-prestige/",
+        "sourceType": "official landlord listing (Mepas Mall / Hotel Mepas)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current mall listing describes traditional and international dishes with an extensive wine list, phone +387 36 445 585; mall site carries December 2026 content."
+      },
+      "Momento Bar (Mepas Mall)": {
+        "url": "https://www.mepas-mall.com/hr/brandovi/kandi-bar/",
+        "sourceType": "official landlord listing (Mepas Mall)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listed as a current hospitality tenant with phone +387 36 445 584 on a mall site carrying December 2026 content."
+      },
+      "CineStar Mostar (Mepas Mall)": {
+        "url": "https://www.mepas-mall.com/hr/brandovi/cinestar/",
+        "sourceType": "official landlord listing (Mepas Mall)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listing gives 5 auditoriums with 700 seats, open 365 days a year, phone +387 36 355 660."
+      },
+      "Hotel Verso Bar & Resto": {
+        "url": "https://www.hotelverso.ba",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Hotel site describes a ground-floor restaurant and aperitif bar with published daily hours; no dated content."
+      },
+      "Food House Mostar": {
+        "url": "https://foodhousemostar.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site has \"Book a Table\" booking and a menu (Bosnian meze platter, shakshuka, vegetarian platter); footer \"© Copyright 2020\"."
+      },
+      "Hotel Emen restaurant": {
+        "url": "https://www.hotel-emen.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Hotel site lists a restaurant and restaurant garden with published hours; no dated content."
+      },
+      "Zrinjevac Park": {
+        "url": "https://www.mostar.ba/advent-u-mostaru-giuliano-veceras-u-21-sat-otvara-glazbeni-program-u-zrinjevcu/",
+        "sourceType": "official public body (City of Mostar)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "City news of 27 November 2026: Advent in Mostar opened in the park; the music programme \"će trajati do 1. siječnja\" and \"Klizalište u parku otvara se 8. prosinca\"."
+      }
+    }
+  },
   "Mombasa, Kenya": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",

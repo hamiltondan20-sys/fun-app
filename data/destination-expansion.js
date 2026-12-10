@@ -19368,4 +19368,102 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 19 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Mostar, Bosnia and Herzegovina: source review of 2026-12-10 (docs/content-research/mostar-2026-12-10.md).
+  {
+    const cityKey = "Mostar, Bosnia and Herzegovina";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Stari most (Old Bridge)","Old Bridge Museum (Tara Tower)","Koski Mehmed-Pasha Mosque","Peace Bell Tower (Franciscan Church)"],
+      bestFirstTimers: ["Stari most (Old Bridge)","Koski Mehmed-Pasha Mosque","Old Bridge Museum (Tara Tower)","Herzegovina Museum (Muzej Hercegovine)"],
+      bestRestaurants: ["Restoran Prestige (Mepas Mall)","Food House Mostar","Hotel Emen restaurant","Hotel Verso Bar & Resto"],
+      bestBudget: ["Zrinjevac Park","Cathedral of Mary, Mother of the Church","Koski Mehmed-Pasha Mosque","Food House Mostar"],
+      bestLuxury: ["Restoran Prestige (Mepas Mall)"],
+      bestCouples: ["Peace Bell Tower (Franciscan Church)","Restoran Prestige (Mepas Mall)","Croatian National Theatre Mostar (HNK Mostar)","Zrinjevac Park"],
+      bestKids: ["CineStar Mostar (Mepas Mall)","ZIP Line Fortica","Zrinjevac Park","Mepas Mall"],
+      bestSolo: ["Herzegovina Museum (Muzej Hercegovine)","Cathedral of the Holy Trinity","Momento Bar (Mepas Mall)","Old Bridge Museum (Tara Tower)"],
+      bestUnique: ["ZIP Line Fortica","Croatian National Theatre Mostar (HNK Mostar)"],
+      bestBreakfast: ["Hotel Verso Bar & Resto","Hotel Emen restaurant","Food House Mostar"],
+      bestLunch: ["Food House Mostar","Hotel Emen restaurant","Restoran Prestige (Mepas Mall)"],
+      bestDinner: ["Restoran Prestige (Mepas Mall)","Food House Mostar","Hotel Verso Bar & Resto"],
+      bestCocktails: ["Hotel Verso Bar & Resto"],
+      bestBakeries: [],
+      bestCoffee: ["Momento Bar (Mepas Mall)","Hotel Verso Bar & Resto"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Stari most (Old Bridge)": "Stari most Mostar",
+      "Old Bridge Museum (Tara Tower)": "Old Bridge Museum Tara Tower Stari most Mostar",
+      "Koski Mehmed-Pasha Mosque": "Koski Mehmed-Pasha Mosque Mala Tepa Mostar",
+      "Peace Bell Tower (Franciscan Church)": "Franciscan Church bell tower Franjevačka 1 Mostar",
+      "Herzegovina Museum (Muzej Hercegovine)": "Muzej Hercegovine Bajatova 4 Mostar",
+      "Restoran Prestige (Mepas Mall)": "Restoran Prestige Mepas Mall Kardinala Stepinca Mostar",
+      "Food House Mostar": "Food House Mostar Rade Bitange 12 Mostar",
+      "Hotel Emen restaurant": "Hotel Emen Onešćukova 32 Mostar",
+      "Hotel Verso Bar & Resto": "Hotel Verso Hrvatskih branitelja Mostar",
+      "Zrinjevac Park": "Park Zrinjevac Šetnica Nikole Šubića Zrinskog Mostar",
+      "Cathedral of Mary, Mother of the Church": "Katedrala Marije Majke Crkve Nadbiskupa Čule 5 Mostar",
+      "Croatian National Theatre Mostar (HNK Mostar)": "Hrvatski dom hercega Stjepana Kosače Kneza Domagoja Mostar",
+      "CineStar Mostar (Mepas Mall)": "CineStar Mepas Mall Kardinala Stepinca Mostar",
+      "ZIP Line Fortica": "ZIP Line Fortica Tekija 73A Mostar",
+      "Mepas Mall": "Mepas Mall Kardinala Stepinca Mostar",
+      "Cathedral of the Holy Trinity": "Cathedral of the Holy Trinity Konak 7 Mostar",
+      "Momento Bar (Mepas Mall)": "Momento Bar Mepas Mall Kardinala Stepinca Mostar"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Mostar" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Old Bridge sights, museums, a mosque, cathedrals, a zip line and Mepas Mall dining, with breakfast, dinner and coffee stops checked against their own websites or the City of Mostar.";
+    cityGuide.highlights = ["Stari most (Old Bridge)","Old Bridge Museum (Tara Tower)","Koski Mehmed-Pasha Mosque","Peace Bell Tower (Franciscan Church)"];
+    cityGuide.tip = "Mepas Mall's shops close on Sundays while its cafés and restaurants open daily 07:00–23:00, and the Mostar Pass site lists the Peace Bell Tower as closed 24–26 December.";
+    data.destinationFacts[cityKey] = "Mepas Mall's shops close on Sundays while its cafés and restaurants open daily 07:00–23:00, and the Mostar Pass site lists the Peace Bell Tower as closed 24–26 December.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Old Bridge sights, museums, a mosque, cathedrals, a zip line and Mepas Mall dining, with breakfast, dinner and coffee stops checked against their own websites or the City of Mostar.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Sundays and holidays",
+        "copy": "Mepas Mall's shops close on Sundays, while its hospitality venues such as Restoran Prestige and Momento Bar open daily 07:00–23:00. The Mostar Pass site lists the Peace Bell Tower as closed 24–26 December, 18–20 April and for ten days of collective leave in January."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Mostar Pass and theatre",
+        "copy": "The city's Mostar Pass covers the Old Bridge Museum, Koski Mehmed-Pasha Mosque, the Peace Bell Tower, and the Cathedral of the Holy Trinity. Croatian National Theatre Mostar tickets cost 10 KM (5 KM concessions), reserved by phone on working days 10:00–16:00."
+      },
+      {
+        "label": "Seasonal access",
+        "value": "By arrangement off-season",
+        "copy": "The Herzegovina Museum's hours page says the Old Bridge Museum opens daily from 1 April to 1 November and by arrangement otherwise. ZIP Line Fortica runs only at weekends, 10:00–17:00, during winter time if the weather allows, and recommends booking if you are coming from outside Mostar."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress and weight limits",
+        "copy": "The Mostar Pass site says Koski Mehmed-Pasha Mosque welcomes non-Muslim visitors who follow basic dress codes and respectful behaviour. ZIP Line Fortica's large line is for adults of 50–110 kg, with parental consent needed for minors."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan around the seasons: several Old Town sights keep set hours only in spring and summer and open by arrangement or on request at other times.",
+      intro: [
+        "This guide centres on Mostar's Old Town and the streets around it, using only details published by each place or by the public body that runs it. Stari most is the anchor. According to the Herzegovina Museum, the Old Bridge Museum in the Tara Tower opens daily 10:00–18:00 from 1 April to 1 November, and by arrangement outside that period, so you should contact the museum before a winter visit.",
+        "Koski Mehmed-Pasha Mosque on Mala Tepa is listed by the Mostar Pass site as open daily, 09:00–16:00 from 1 October to 1 April and 09:00–20:00 from 1 April to 1 October, with times that may shift around religious services. You can climb its 30-metre minaret, and basic dress codes apply. Across the river, the 107-metre Peace Bell Tower beside the Franciscan church at Franjevačka 1 keeps set hours Monday to Saturday from 15 April to 15 October; the same site lists it as closed 24–26 December and for ten days of collective leave in January.",
+        "The Mostar Pass site gives the Cathedral of the Holy Trinity on Konak hours of 10:00–18:00 on weekdays and 12:00–18:00 at weekends, while the Cathedral of Mary, Mother of the Church, on Nadbiskupa Čule posts current parish news. With its Kneza Domagoja building under construction, the Croatian National Theatre performs at HDHS Kosača; shows start at 20:00 unless stated otherwise, tickets are 10 KM (5 KM concessions), and you reserve by phone on working days. Above town, ZIP Line Fortica on Tekija runs only at weekends during winter time, weather permitting.",
+        "For meals, Mepas Mall on Kardinala Stepinca opens its shops Monday to Saturday 09:00–21:00 and closes them on Sundays, while its hospitality venues, including Restoran Prestige on level 4 and Momento Bar on level 0, open daily 07:00–23:00. Hotel Verso's website lists its ground-floor Bar & Resto as open 07:00–23:00 every day, and Food House Mostar on Rade Bitange lists 09:00–22:30 daily, with dishes such as shakshuka and a Bosnian meze platter. Until 1 January, the city says bands play each evening in Zrinjevac Park as part of Advent in Mostar."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at Stari most and the Old Bridge Museum, then cross to Koski Mehmed-Pasha Mosque, which the Mostar Pass site lists as open daily."
+        ],
+        [
+          "A slower morning",
+          "Hotel Verso's Bar & Resto opens at 07:00 every day and Food House Mostar at 09:00, before you walk on to Zrinjevac Park."
+        ],
+        [
+          "Before booking",
+          "Check closing days: Mepas Mall's shops close on Sundays and the Peace Bell Tower is closed 24–26 December."
+        ]
+      ],
+      trust: "All 17 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
