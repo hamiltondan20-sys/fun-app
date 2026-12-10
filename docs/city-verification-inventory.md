@@ -6,8 +6,8 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 200.
-- Classifier-passed (published, not fully documented in that format): 60.
+- Source-verified (complete dated evidence format): 201.
+- Classifier-passed (published, not fully documented in that format): 59.
 - Held back: 249.
 - Published destinations: 260; country hubs: 20; sitemap URLs: 289.
 
@@ -433,7 +433,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | San Sebastian, Spain | san-sebastian | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Santa Marta, Colombia | santa-marta | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Santiago, Chile | santiago | source-verified | source-checked | 25 | 55 | 15 | 15 | None |
-| Santorini, Greece | santorini | classifier-passed | not-reviewed | 0 | 5 | 15 | 3 | None |
+| Santorini, Greece | santorini | source-verified | source-checked | 25 | 48 | 15 | 15 | None |
 | Sao Paulo, Brazil | sao-paulo | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
 | Sapa, Vietnam | sapa | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Sapporo, Japan | sapporo | source-verified | source-checked | 29 | 42 | 15 | 14 | None |

@@ -21046,4 +21046,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 29 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Santorini, Greece: source review of 2026-12-10 (docs/content-research/santorini-2026-12-10.md).
+  {
+    const cityKey = "Santorini, Greece";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Archaeological Site of Akrotiri","Museum of Prehistoric Thera","Santorini Cable Car","Archaeological Museum of Thera"],
+      bestFirstTimers: ["Archaeological Site of Akrotiri","Santorini Cable Car","Museum of Prehistoric Thera","Santo Wines"],
+      bestRestaurants: ["Selene","Rizes Gastro Taverna","Metaxi Mas","Aktaion"],
+      bestBudget: ["Collection of Icons and Ecclesiastical Relics of Pyrgos","Museum of Prehistoric Thera","Ilios Bakery"],
+      bestLuxury: ["Selene","Caldera Yachting","Santorini Sailing"],
+      bestCouples: ["Caldera Yachting","Santo Wines","Pyrgos Restaurant","PK Cocktail Bar"],
+      bestKids: ["Santorini Cable Car","Museum of Prehistoric Thera","Estate Argyros","Ilios Bakery"],
+      bestSolo: ["Archaeological Museum of Thera","Koutsoyannopoulos Wine Museum","Collection of Icons and Ecclesiastical Relics of Pyrgos","V Lounge"],
+      bestUnique: ["Koutsoyannopoulos Wine Museum","Caldera Yachting","Hatzidakis Winery","Vassaltis Vineyards"],
+      bestBreakfast: ["V Lounge","Ilios Bakery"],
+      bestLunch: ["Rizes Gastro Taverna","To Psaraki","Artemis Karamolegos Winery","Cave of Nikolas"],
+      bestDinner: ["Selene","Metaxi Mas","Kokkalo","Raki"],
+      bestCocktails: ["PK Cocktail Bar","V Lounge","Pyrgos Restaurant","Rizes Gastro Taverna"],
+      bestBakeries: ["Ilios Bakery"],
+      bestCoffee: ["V Lounge"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Archaeological Site of Akrotiri": "Archaeological Site of Akrotiri Akrotiri Santorini",
+      "Museum of Prehistoric Thera": "Museum of Prehistoric Thera Fira Santorini",
+      "Santorini Cable Car": "Santorini Cable Car Fira Santorini",
+      "Archaeological Museum of Thera": "Archaeological Museum of Thera Fira Santorini",
+      "Santo Wines": "Santo Wines Pyrgos Santorini",
+      "Selene": "Selene restaurant Fira Santorini",
+      "Rizes Gastro Taverna": "Rizes Gastro Taverna Caldera Fira Santorini",
+      "Metaxi Mas": "Metaxi Mas Agios Charalambos Exo Gonia Santorini",
+      "Aktaion": "Aktaion Restaurant Firostefani Santorini",
+      "Collection of Icons and Ecclesiastical Relics of Pyrgos": "Collection of Icons and Ecclesiastical Relics Agia Triada Kasteli Pyrgos Santorini",
+      "Ilios Bakery": "Ilios Bakery Imerovigli 25 Santorini",
+      "Caldera Yachting": "Caldera Yachting Fira Santorini",
+      "Santorini Sailing": "Santorini Sailing Agios Gerasimos Firostefani Santorini",
+      "Pyrgos Restaurant": "Pyrgos Restaurant Pyrgos Santorini",
+      "PK Cocktail Bar": "PK Cocktail Bar Ipapantis Fira Santorini",
+      "Estate Argyros": "Estate Argyros Episkopi Gonia Santorini",
+      "Koutsoyannopoulos Wine Museum": "Koutsoyannopoulos Wine Museum Vothonas Santorini",
+      "V Lounge": "V Lounge Ipapantis Walkway Fira Santorini",
+      "Hatzidakis Winery": "Hatzidakis Winery Pyrgos Kallistis Santorini",
+      "Vassaltis Vineyards": "Vassaltis Vineyards Vourvoulos Santorini",
+      "To Psaraki": "To Psaraki Vlychada Marina Santorini",
+      "Artemis Karamolegos Winery": "Artemis Karamolegos Winery Exo Gonia Santorini",
+      "Cave of Nikolas": "Cave of Nikolas Akrotiri Santorini",
+      "Kokkalo": "Kokkalo 25th March Street Fira Santorini",
+      "Raki": "Raki Megalochori Santorini"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Santorini" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Prehistoric sites, museums, wineries and a winter caldera cruise, with breakfast, lunch, dinner, cocktail, bakery and coffee stops checked against their own websites.";
+    cityGuide.highlights = ["Archaeological Site of Akrotiri","Museum of Prehistoric Thera","Santorini Cable Car","Santo Wines"];
+    cityGuide.tip = "Plan museum days around closing days: the Archaeological Site of Akrotiri, the Museum of Prehistoric Thera and the Collection of Icons in Pyrgos close on Tuesday, and the Archaeological Museum of Thera closes on Monday.";
+    data.destinationFacts[cityKey] = "Plan museum days around closing days: the Archaeological Site of Akrotiri, the Museum of Prehistoric Thera and the Collection of Icons in Pyrgos close on Tuesday, and the Archaeological Museum of Thera closes on Monday.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Prehistoric sites, museums, wineries and a winter caldera cruise, with breakfast, lunch, dinner, cocktail, bakery and coffee stops checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Tuesday and Monday",
+        "copy": "The Archaeological Site of Akrotiri, the Museum of Prehistoric Thera and the Collection of Icons in Pyrgos close on Tuesday, and the Archaeological Museum of Thera closes on Monday. Hatzidakis Winery lists visits from Tuesday to Saturday only."
+      },
+      {
+        "label": "Winter season",
+        "value": "Many venues close",
+        "copy": "Many Santorini venues close for winter: Ancient Thera is closed from 1 December to 28 February, and the Santorini Brewing Company says it is closed until 1 February 2027. Ammoudi Fish Tavern and Gavalas Winery publish April to October seasons only."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book ahead",
+        "copy": "Akrotiri costs €20 (reduced €10) and sells e-tickets online, while Hatzidakis Winery runs tours and tastings by appointment only. PK Cocktail Bar takes no same-day online reservations but says walk-ins are welcome."
+      },
+      {
+        "label": "Rules",
+        "value": "Tastings and age",
+        "copy": "At Estate Argyros, children are welcome but must be supervised, and under-18s cannot drink unless a parent consents. The Koutsoyannopoulos Wine Museum can only be visited as part of a wine tasting."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Come in winter with a plan: check each site's closing day and book tastings and cruises ahead, because many venues close until spring.",
+      intro: [
+        "Santorini is quieter in winter and many venues close until spring, so this guide keeps to places whose own websites show them operating. Start in Fira, where the Museum of Prehistoric Thera opens from 08:30 to 15:30 every day except Tuesday, and the Archaeological Museum of Thera keeps the same daytime hours but closes on Monday. The Santorini Cable Car links Fira with the old port below; its undated timetable page lists only short morning and afternoon service from 1 December to 28 February, with extra trips only if maintenance allows.",
+        "The Archaeological Site of Akrotiri, on the southwestern coast, follows winter hours from 1 November to 31 March: 08:30 to 15:30, closed on Tuesday, with last admission 20 minutes before closing. A full ticket costs €20 and you can buy an e-ticket online. In Pyrgos, the Collection of Icons and Ecclesiastical Relics, housed in the church of Agia Triada, costs €5 and also closes on Tuesday. Ancient Thera, by contrast, is closed from 1 December to 28 February, according to the Ephorate of Antiquities of the Cyclades.",
+        "Wine is the island's other draw. Santo Wines in Pyrgos says its Wine Tourism Center is open all year round, and Estate Argyros in Episkopi Gonia stays open all year except on national holidays, with booking recommended. Hatzidakis Winery says it operates year-round and runs tastings by appointment only. At Vothonas, the Koutsoyannopoulos Wine Museum can only be visited as part of a wine tasting. On the water, Caldera Yachting runs a five-hour Panorama Winter Cruise from Vlychada, leaving at 12:00 and returning after sunset, and may change or cancel the route in bad weather.",
+        "For food and drink, V Lounge on the Ipapantis walkway in Fira serves breakfast and coffee and lists daily hours of 08:00 to 01:00, while PK Cocktail Bar nearby publishes winter hours of 15:00 to 23:00 and keeps a sheltered level open all year. Rizes Gastro Taverna, opposite the cathedral in Fira, serves lunch and dinner from noon, and Selene takes online reservations for dinner, with last orders at 22:00. Ilios Bakery in Imerovigli says it is open 24/7 all year round."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair the Museum of Prehistoric Thera in Fira with the Archaeological Site of Akrotiri on any day but Tuesday, or see the Archaeological Museum of Thera on any day but Monday."
+        ],
+        [
+          "A slower morning",
+          "Start with breakfast and coffee at V Lounge in Fira, which lists daily opening from 08:00, then head to Santo Wines in Pyrgos, which says it is open all year round."
+        ],
+        [
+          "Before booking",
+          "Check winter schedules first, because many venues close for winter, the cable car's timetable lists only short service windows from 1 December to 28 February, and Hatzidakis Winery tastings are by appointment only."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

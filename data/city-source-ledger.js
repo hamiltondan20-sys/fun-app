@@ -5,6 +5,572 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Santorini, Greece": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and cruise details do not guarantee availability, and many Santorini venues close for winter. Several confirmed places publish only a village-level address (for example Pyrgos, Firostefani, Megalochori, Akrotiri) or, for the Ephorate's sites and the cable car, map coordinates from the official directions link. Some hours come from undated or older pages and are attributed as such: the cable car timetable, the Koutsoyannopoulos Wine Museum and Hatzidakis Winery pages are undated, To Psaraki's page refers to 2025 and Cave of Nikolas shows a 2024 copyright; Metaxi Mas, Raki, Artemis Karamolegos Winery and Santorini Sailing show no 2026-dated content. Selene, Pyrgos Restaurant, Santorini Sailing and several restaurants do not say whether they open in winter. Sites that could not be read: odysseus.culture.gr (connection refused, so the Ephorate of Antiquities of the Cyclades site was used), Venetsanos Winery, Phyllon and Mikel Coffee (certificate errors), Koo Club (parse error), the Nomikos Foundation (DNS error), Argo (CAPTCHA, not attempted); Aktaion's contact page returned 403 on a second fetch, so its hours come from the first read. No bakery or coffee shop other than Ilios Bakery and V Lounge, and no venue in Perissa, could be confirmed on an official site.",
+    "sourceUrls": [
+      "docs/content-research/santorini-2026-12-10.md",
+      "docs/content-research/santorini-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Oia",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place (village; no single operator)"
+      },
+      {
+        "name": "Fira caldera",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "a cliffside Greek dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Oia local table",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Santorini signature dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Oia walk",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fira public viewpoint",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market or picnic near Perissa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Oia",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "a caldera boat day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place (replaced by Caldera Yachting and Santorini Sailing)"
+      },
+      {
+        "name": "Destination dinner near Perissa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset around Fira caldera",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Oia dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Family-friendly Oia",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Easy outing around Fira",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Perissa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Early visit to Oia",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Oia cafe or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Fira route",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fira at a quieter hour",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Perissa local rhythm",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Oia",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fira bakery or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Oia",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "a cliffside Greek lunch",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual lunch near Fira caldera",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local stop around Perissa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Evening table in Oia",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Oia",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Fira",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Akrotiri",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Oia",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fira morning market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Oia",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Oia",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Fira",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup near Perissa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Ancient Thera",
+        "url": "https://cyclades.culture.gov.gr/en/location/the-archaeological-site-of-ancient-thera/",
+        "checkedOn": "2026-12-10",
+        "reason": "Closed now: Ephorate page shows \"1 December – 28 February · in effect now\" and \"Closed throughout this period\" (visits only by arrangement with the Ephorate)."
+      },
+      {
+        "name": "Santorini Brewing Company",
+        "url": "https://www.santorinibrewingcompany.gr/contact",
+        "checkedOn": "2026-12-10",
+        "reason": "Closed now: own site says \"We will be closed from December 1st until February 1st, 2027\" (Greek version gives 1 November as the start)."
+      },
+      {
+        "name": "Tomato Industrial Museum",
+        "url": "https://www.tomatomuseum.gr/en/",
+        "checkedOn": "2026-12-10",
+        "reason": "Seasonal: own site gives \"Tuesday – Sunday, April – November, 10:00-18:00\"; no December opening."
+      },
+      {
+        "name": "Gavalas Winery",
+        "url": "https://www.gavalaswines.gr/wine-tasting",
+        "checkedOn": "2026-12-10",
+        "reason": "Seasonal: own site gives \"APRIL - OCTOBER : 11.00 - 19.00\" only; no winter opening."
+      },
+      {
+        "name": "Domaine Sigalas",
+        "url": "https://sigalas-wine.com/en/contact/",
+        "checkedOn": "2026-12-10",
+        "reason": "Own contact page publishes only 2026 season hours starting \"15 Μαρτίου\" (15 March); no winter opening stated, so treated as closed until spring."
+      },
+      {
+        "name": "Ammoudi Fish Tavern",
+        "url": "https://www.ammoudisantorini.com",
+        "checkedOn": "2026-12-10",
+        "reason": "Seasonal: own site says \"Opening period: April - October\"."
+      },
+      {
+        "name": "1800-Floga (Oia)",
+        "url": "https://www.oia-1800.com",
+        "checkedOn": "2026-12-10",
+        "reason": "Seasonal: own site says \"daily from April to October\"."
+      },
+      {
+        "name": "Melitini (Oia)",
+        "url": "https://www.melitinioia.com",
+        "checkedOn": "2026-12-10",
+        "reason": "Closed now: site says \"See you in April 2027!\" (domain not independently confirmed as official)."
+      },
+      {
+        "name": "Galini Cafe (Firostefani)",
+        "url": "https://domesresorts.com/helestiahotelsantorini/",
+        "checkedOn": "2026-12-10",
+        "reason": "Former hotel café; site now redirects to Domes Helestia, which says \"We look forward to welcoming you from 24 March 2027\"."
+      },
+      {
+        "name": "Medieval castle-city of Skaros",
+        "url": "https://cyclades.culture.gov.gr/en/location/the-medieval-castle-city-of-skaros-thera/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official page has no visiting hours, access or current-operation information."
+      },
+      {
+        "name": "Three-aisled basilica of Agia Irini (Perissa)",
+        "url": "https://cyclades.culture.gov.gr/en/location/the-three-aisled-basilica-of-agia-irini-in-perissa-thera/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official page has no hours, tickets or coordinates."
+      },
+      {
+        "name": "Church of Panagia Episkopi",
+        "url": "https://cyclades.culture.gov.gr/en/location/the-church-of-panagia-episkopi-thera/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official page has no hours, tickets or coordinates."
+      },
+      {
+        "name": "Castle of Agios Nikolaos (Oia)",
+        "url": "https://cyclades.culture.gov.gr/en/location/the-castle-of-agios-nikolaos-or-epano-meria-of-thera/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official page has no hours or visit information."
+      },
+      {
+        "name": "Venetsanos Winery",
+        "url": "https://www.venetsanoswinery.com",
+        "checkedOn": "2026-12-10",
+        "reason": "Certificate error on www.venetsanoswinery.com (host not in certificate); bare domain has no address or hours, © 2019."
+      },
+      {
+        "name": "Megaro Gyzi",
+        "url": "https://www.megarogyzi.gr",
+        "checkedOn": "2026-12-10",
+        "reason": "Official domain redirects to http and shows unrelated content; no usable official site."
+      },
+      {
+        "name": "Lignos Folklore Museum",
+        "checkedOn": "2026-12-10",
+        "reason": "No official site found (domain now an unrelated blog)."
+      },
+      {
+        "name": "Naval Maritime Museum (Oia)",
+        "checkedOn": "2026-12-10",
+        "reason": "No official site found."
+      },
+      {
+        "name": "Petros M. Nomikos Conference Centre",
+        "url": "https://nomikosfoundation.gr",
+        "checkedOn": "2026-12-10",
+        "reason": "nomikosfoundation.gr failed with a DNS error (EAI_AGAIN) twice."
+      },
+      {
+        "name": "Orthodox Metropolitan Cathedral (Fira)",
+        "checkedOn": "2026-12-10",
+        "reason": "Holy Metropolis site did not resolve (ENOTFOUND); no other official page found."
+      },
+      {
+        "name": "Monastery of Prophet Elias",
+        "checkedOn": "2026-12-10",
+        "reason": "No official site found."
+      },
+      {
+        "name": "Nea Kameni volcano",
+        "checkedOn": "2026-12-10",
+        "reason": "No official public operator or ticket page found; only resellers."
+      },
+      {
+        "name": "Atlantis Books",
+        "url": "https://www.atlantisbooks.org/",
+        "checkedOn": "2026-12-10",
+        "reason": "Latest hours note is from winter 2024 and copyright 2004–2019; no current operating evidence."
+      },
+      {
+        "name": "Lucky's Souvlakis, Zotos Family Pastry, Svoronos Bakery, Pelican Kipos, Lotza, Kantouni, Taverna Lava, Santa Irini Bakery, Harinero, Grigoris Bakery, Franco's Bar, Tango",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found (only directories, aggregators or social media)."
+      },
+      {
+        "name": "Argo (Kontochori)",
+        "url": "https://www.argo-restaurant-santorini.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Site shows an image CAPTCHA (not attempted); newest menu dated 2017."
+      },
+      {
+        "name": "Naoussa (Fira)",
+        "url": "https://naoussa.restaurant",
+        "checkedOn": "2026-12-10",
+        "reason": "Site redirects to an http parked page; not followed."
+      },
+      {
+        "name": "Erotokritos Cretan Bakery",
+        "url": "https://erotokritos-santorini.gr/en/",
+        "checkedOn": "2026-12-10",
+        "reason": "Contact page shows template placeholder text (\"Avenue 234, New York - US\"); no Santorini address."
+      },
+      {
+        "name": "Koo Club",
+        "url": "https://www.kooclub.gr",
+        "checkedOn": "2026-12-10",
+        "reason": "Fetch failed: \"Parse Error: Expected HTTP/, RTSP/ or ICE/\"."
+      },
+      {
+        "name": "Coffee Island (Fira)",
+        "url": "https://www.coffeeisland.gr/en/stores/index/159-cyclades",
+        "checkedOn": "2026-12-10",
+        "reason": "Official Cyclades store list shows no Santorini branch."
+      },
+      {
+        "name": "Mikel Coffee (Santorini)",
+        "url": "https://www.mikelcoffee.com/en/stores",
+        "checkedOn": "2026-12-10",
+        "reason": "Certificate error (\"unable to verify the first certificate\"); not bypassed."
+      },
+      {
+        "name": "Phyllon (Oia)",
+        "url": "https://www.phyllon.gr",
+        "checkedOn": "2026-12-10",
+        "reason": "Certificate error (certificate issued for netlify.app); not bypassed."
+      },
+      {
+        "name": "Feggera (Megalochori)",
+        "url": "https://www.feggera.gr",
+        "checkedOn": "2026-12-10",
+        "reason": "No address or hours on own site."
+      },
+      {
+        "name": "Forty One (Perivolos)",
+        "url": "https://forty-one.site/en/home-2/",
+        "checkedOn": "2026-12-10",
+        "reason": "No address, hours or season on own site."
+      },
+      {
+        "name": "Suites of the Gods (Megalochori)",
+        "url": "https://www.suitesofthegods.com",
+        "checkedOn": "2026-12-10",
+        "reason": "No hours, season or current-operation evidence."
+      },
+      {
+        "name": "Theoxenia Hotel (Fira)",
+        "url": "https://www.theoxenia.net",
+        "checkedOn": "2026-12-10",
+        "reason": "Breakfast for hotel guests only; no current-dated content."
+      },
+      {
+        "name": "Athina Luxury Suites / Esperisma (Fira)",
+        "url": "https://www.athinasuites.com",
+        "checkedOn": "2026-12-10",
+        "reason": "No year-round or current-hours statement on own site; restaurant has no own site."
+      },
+      {
+        "name": "Boutari Santorini",
+        "url": "https://boutari.gr",
+        "checkedOn": "2026-12-10",
+        "reason": "boutari.gr has no Santorini winery page."
+      },
+      {
+        "name": "Catholic Cathedral of St John the Baptist (Fira)",
+        "checkedOn": "2026-12-10",
+        "reason": "No official site found."
+      }
+    ],
+    "placeSources": {
+      "Archaeological Site of Akrotiri": {
+        "url": "https://cyclades.culture.gov.gr/en/location/the-archaeological-site-of-akrotiri-of-thera/",
+        "sourceType": "official public operator (Ephorate of Antiquities of the Cyclades, Ministry of Culture)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Winter schedule \"1 November – 31 March\" marked \"in effect now\"; e-tickets sold online (\"Buy e-ticket\"). Full ticket €20, reduced €10."
+      },
+      "Museum of Prehistoric Thera": {
+        "url": "https://cyclades.culture.gov.gr/en/location/the-museum-of-prehistoric-thera/",
+        "sourceType": "official public operator (Ephorate of Antiquities of the Cyclades, Ministry of Culture); address also on https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c191",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Winter hours marked \"in effect now\"; Ministry museum page \"last updated 17/07/2026\" lists free admission on \"the first and third Sundays of each month from 1 November to 31 March\"."
+      },
+      "Archaeological Museum of Thera": {
+        "url": "https://cyclades.culture.gov.gr/en/location/the-archaeological-museum-of-thira/",
+        "sourceType": "official public operator (Ephorate of Antiquities of the Cyclades, Ministry of Culture)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Winter schedule \"1 November – 31 March\" marked \"in effect now\"; tickets €10, reduced €5."
+      },
+      "Santorini Cable Car": {
+        "url": "https://www.scc.gr/timetable.htm",
+        "sourceType": "operator's own site (Loula and Evangelos Nomikos Foundation)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Timetable page (undated) lists a 1/12–28/2 schedule \"FROM 07:30 TILL 09:00 & FROM 15:00 TILL 16:00\", \"EVERY 30'\", with special trips in between \"IF THE MAINTENANCE PROGRESS OF THE CABLE CAR ALLOWS\"; \"Timetables are subject to change without notice\"."
+      },
+      "Santo Wines": {
+        "url": "https://www.santowines.gr/",
+        "sourceType": "operator's own site (Santo Wines cooperative)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "News dated 22 June 2026 (\"International Distinction for Santo Wines\") and 9 April 2026; the Wine Tourism Center \"is open all year round to welcome visitors\"; online booking."
+      },
+      "Estate Argyros": {
+        "url": "https://estateargyros.com/faq/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "FAQ: \"Estate Argyros stays open all year round except on National Holidays\"; reservation \"recommended\" but not required; tours listed with booking; © 2026 footer."
+      },
+      "Koutsoyannopoulos Wine Museum": {
+        "url": "https://kwm.gr/book-your-wine-experience/wine-museum",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Booking page invites you to \"Reserve a ticket today!\" and publishes November–March hours; \"The Wine Museum can only be visited as part of the Wine Tasting experience.\""
+      },
+      "Hatzidakis Winery": {
+        "url": "https://www.hatzidakiswines.gr/en/visit-us/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "FAQ says the winery \"operates year-round, including during the winter months\"; tours and tastings \"by appointment only\". Newest dated news is from 2021."
+      },
+      "Artemis Karamolegos Winery": {
+        "url": "https://www.artemiskaramolegos-winery.com/book-now/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Book Now page offers tastings, cellar tours, food and wine pairing, the Aroma Avlis Restaurant and cooking classes, with reservations by email or phone. Footer © 2024; no 2026 content."
+      },
+      "Vassaltis Vineyards": {
+        "url": "https://vassaltis.com/visit-2/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Book now\" / \"BOOK SANTORINI\" tasting links; \"Copyright 2026 © Vassaltis Vineyards\"."
+      },
+      "PK Cocktail Bar": {
+        "url": "https://pkbar.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Winter opening hours published; the mid level is \"open all year round\" and \"sheltered and cosy during the winter months\"; drinks \"from €4 - €19\"; © 2026."
+      },
+      "V Lounge": {
+        "url": "https://www.santorini-vlounge.com/",
+        "sourceType": "operator's own site (Panorama hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"2026 @ Panorama V Lounge\"; day and evening menus; \"international breakfast favorites and expertly brewed coffee\" including eggs benedict and pancakes."
+      },
+      "Selene": {
+        "url": "https://www.selene.gr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Michelin Guide 2026 listing; dinner menus dated June 2026 and wine lists dated May 2026; online reservations via i-host."
+      },
+      "Rizes Gastro Taverna": {
+        "url": "https://rizessantorini.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "FNL Best Restaurant Awards 2026 badge; OpenTable booking; parties over 12 asked to use the contact page."
+      },
+      "Kokkalo": {
+        "url": "https://kokkalosantorini.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Menu and \"Reservations: +30 22860 25407\"; \"After 12 years in Fira\". No dated text."
+      },
+      "Aktaion": {
+        "url": "https://www.aktaionsantorini.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Menu file \"aktaionsantorini-menu-2026.pdf\"; reservations by phone +30 22860 22336 and form; \"Take-Away Also Available\"; \"since 1922\"."
+      },
+      "Pyrgos Restaurant": {
+        "url": "https://www.pyrgos-santorini.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "© 2026; post looking ahead to \"the celebrations waiting for us in 2027\"; i-host booking; cocktail list."
+      },
+      "Ilios Bakery": {
+        "url": "https://iliosbakery.gr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Ilios Bakery is open 24/7 all year round\"; online ordering and delivery; menu file dated 2025. Footer \"Copyright 2023\"."
+      },
+      "Metaxi Mas": {
+        "url": "https://santorini-metaximas.gr/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Menu on the site; reservations by phone \"from 12:00 to 23:00\". No 2026-dated content."
+      },
+      "To Psaraki": {
+        "url": "https://www.topsaraki.gr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Reservations by phone and email; page text refers to 2025 (\"In 2025, dining is about experience and trust\")."
+      },
+      "Raki": {
+        "url": "https://www.rakisantorini.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Menu page and \"Κράτηση 2286081724\" (bookings by phone). No dated text."
+      },
+      "Cave of Nikolas": {
+        "url": "https://www.nikolascave.gr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Online reservation page (\"Make a Reservation\"); footer \"2024 Copyright\"."
+      },
+      "Collection of Icons and Ecclesiastical Relics of Pyrgos": {
+        "url": "https://cyclades.culture.gov.gr/en/location/the-collection-of-icons-and-ecclesiastical-relics-of-pyrgos-inthera/",
+        "sourceType": "official public operator (Ephorate of Antiquities of the Cyclades, Ministry of Culture)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Winter season (1 November – 31 March) marked \"in effect now\"; tickets €5, reduced €3; phone +30 2286034487."
+      },
+      "Santorini Sailing": {
+        "url": "https://www.santorinisailing.com/",
+        "sourceType": "operator's own site (GNTO-licensed boat operator)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Group tours run daily on all vessels for both day and sunset itinerary\"; online booking; \"GNTO License Number (Μ.Η.Τ.Ε): 1167E60000870601\". Footer ©2025; winter operation not stated."
+      },
+      "Caldera Yachting": {
+        "url": "https://calderayachting.gr/cruises/semi-private-cruises/semi-private-caldera-panorama-winter-cruise/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Panorama Winter Cruise page: \"Cruise route from Vlychada and back: 5 Hours (12:00 - after the sunset)\", hotel transfers, meal and open bar with hot drinks; \"OFFERS 2026\" in navigation; the company may \"modify the route of the tour or cancel it due to inclement weather\"."
+      }
+    }
+  },
   "Philadelphia, United States": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",
