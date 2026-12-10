@@ -18946,4 +18946,112 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Sofia, Bulgaria: source review of 2026-12-06 (docs/content-research/sofia-2026-12-06.md).
+  {
+    const cityKey = "Sofia, Bulgaria";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["National Museum of History","Boyana Church","Kvadrat 500","Sofia Synagogue"],
+      bestFirstTimers: ["The Palace (National Gallery)","Museum of Christian Art","National Archaeological Museum","Kvadrat 500"],
+      bestRestaurants: ["Hadzhidraganovite Kashti","MOMA Bulgarian Food & Wine","Manastirska Magernitsa","Shades of Red, Grand Hotel Sofia"],
+      bestBudget: ["Sofia Arsenal – Museum of Contemporary Art","National Archaeological Museum","Dabov Specialty Coffee (Lyuben Karavelov 58)","Fabrika Daga"],
+      bestLuxury: ["Shades of Red, Grand Hotel Sofia","Lobby Bar, Grand Hotel Sofia","Sense Rooftop Bar","Sofia Opera and Ballet"],
+      bestCouples: ["Sense Rooftop Bar","Sofia Opera and Ballet","Ivan Vazov National Theatre","Hadzhidraganovite Kashti"],
+      bestKids: ["Sofia Zoo","National Museum of Natural History","National Museum of History"],
+      bestSolo: ["Museum of Art from the Socialist Period","Museum for History of Sofia","Dabov Specialty Coffee (Lyuben Karavelov 58)","National Palace of Culture"],
+      bestUnique: ["Museum of Art from the Socialist Period","Raketa Rakia Bar","Boyana Church","Sofia Arsenal – Museum of Contemporary Art"],
+      bestBreakfast: ["Fabrika Daga","Grand Café, Grand Hotel Sofia"],
+      bestLunch: ["Shtastlivetsa (Vitosha 27)","Manastirska Magernitsa","Fabrika Daga","MOMA Bulgarian Food & Wine"],
+      bestDinner: ["Hadzhidraganovite Kashti","MOMA Bulgarian Food & Wine","Shades of Red, Grand Hotel Sofia","Raketa Rakia Bar"],
+      bestCocktails: ["Sense Rooftop Bar","Lobby Bar, Grand Hotel Sofia","Raketa Rakia Bar"],
+      bestBakeries: ["Nedelya (Vitosha 98)","Fabrika Daga","Grand Café, Grand Hotel Sofia"],
+      bestCoffee: ["Dabov Specialty Coffee (Lyuben Karavelov 58)","Fabrika Daga","Grand Café, Grand Hotel Sofia"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "National Museum of History": "National Museum of History 16 Vitoshko Lale Sofia",
+      "Boyana Church": "Boyana Church 3 Boyansko Ezero Street Sofia",
+      "Kvadrat 500": "Kvadrat 500 1 19th February Street Sofia",
+      "Sofia Synagogue": "Sofia Synagogue 16 Exarch Joseph Street Sofia",
+      "The Palace (National Gallery)": "National Gallery The Palace 1 Knyaz Alexander I Square Sofia",
+      "Museum of Christian Art": "Museum of Christian Art 8 Sveti Aleksandar Nevski Square Sofia",
+      "National Archaeological Museum": "National Archaeological Museum 2 Saborna Street Sofia",
+      "Hadzhidraganovite Kashti": "Hadzhidraganovite Kashti 75 Kozloduy Street Sofia",
+      "MOMA Bulgarian Food & Wine": "MOMA Bulgarian Food and Wine 28 Solunska Street Sofia",
+      "Manastirska Magernitsa": "Manastirska Magernitsa 67 Han Asparuh Street Sofia",
+      "Shades of Red, Grand Hotel Sofia": "Grand Hotel Sofia Shades of Red 1 Gurko Street Sofia",
+      "Sofia Arsenal – Museum of Contemporary Art": "Sofia Arsenal Museum of Contemporary Art 2 Cherni Vrah Boulevard Sofia",
+      "Dabov Specialty Coffee (Lyuben Karavelov 58)": "Dabov Specialty Coffee 58 Lyuben Karavelov Street Sofia",
+      "Fabrika Daga": "Fabrika Daga 13V Sheynovo Street Sofia",
+      "Lobby Bar, Grand Hotel Sofia": "Grand Hotel Sofia Lobby Bar 1 Gurko Street Sofia",
+      "Sense Rooftop Bar": "Sense Hotel Rooftop Bar 16 Tsar Osvoboditel Boulevard Sofia",
+      "Sofia Opera and Ballet": "Sofia Opera and Ballet 30 Knyaz Aleksandar Dondukov Boulevard Sofia",
+      "Ivan Vazov National Theatre": "Ivan Vazov National Theatre 5 Dyakon Ignatiy Street Sofia",
+      "Sofia Zoo": "Sofia Zoo 1 Srebarna Street Sofia",
+      "National Museum of Natural History": "National Museum of Natural History 1 Tsar Osvoboditel Boulevard Sofia",
+      "Museum of Art from the Socialist Period": "Museum of Socialist Art 7 Luchezar Stanchev Street Sofia",
+      "Museum for History of Sofia": "Museum for History of Sofia 1 Banski Square Sofia",
+      "National Palace of Culture": "National Palace of Culture 1 Bulgaria Square Sofia",
+      "Raketa Rakia Bar": "Raketa Rakia Bar 17 Yanko Sakazov Boulevard Sofia",
+      "Grand Café, Grand Hotel Sofia": "Grand Hotel Sofia Grand Cafe 1 Gurko Street Sofia",
+      "Shtastlivetsa (Vitosha 27)": "Shtastlivetsa 27 Vitosha Boulevard Sofia",
+      "Nedelya (Vitosha 98)": "Nedelya 98 Vitosha Boulevard Sofia"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Sofia" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "National Gallery branches, history and archaeology museums, Boyana Church, the opera and theatre, with Bulgarian restaurants, cafés, a patisserie and bars checked against their own websites.";
+    cityGuide.highlights = ["National Museum of History","Kvadrat 500","National Archaeological Museum","Boyana Church"];
+    cityGuide.tip = "Every National Gallery branch, including Kvadrat 500, The Palace and the Museum of Art from the Socialist Period, closes on Mondays, as does the National Archaeological Museum from November to April, so spend a Monday at the National Museum of History, which has no weekly day off.";
+    data.destinationFacts[cityKey] = "Every National Gallery branch, including Kvadrat 500, The Palace and the Museum of Art from the Socialist Period, closes on Mondays, as does the National Archaeological Museum from November to April, so spend a Monday at the National Museum of History, which has no weekly day off.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "National Gallery branches, history and archaeology museums, Boyana Church, the opera and theatre, with Bulgarian restaurants, cafés, a patisserie and bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays",
+        "copy": "National Gallery branches open Tuesday to Sunday, 10 a.m. to 6 p.m., and the National Archaeological Museum closes on Mondays from November to April. The National Museum of History has no weekly day off but closes on 24 and 25 December, 1 January and Easter Sunday."
+      },
+      {
+        "label": "Tickets",
+        "value": "€2 Thursdays",
+        "copy": "Every Thursday, tickets at all National Gallery branches cost €2, and combined tickets link The Palace, Kvadrat 500 and the Museum of Christian Art. The National Archaeological Museum is free for everyone on the last Sunday of each month."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve ahead",
+        "copy": "Hadzhidraganovite Kashti takes bookings by phone or online form, and MOMA Bulgarian Food & Wine offers online table booking. National Gallery guided tours cost €40 and must be booked in advance."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress code",
+        "copy": "Sense Rooftop Bar asks for smart casual after 6 p.m. and bars shorts, sportswear and flip-flops in the evening, and Shades of Red at Grand Hotel Sofia is smart casual. Sofia Synagogue asks anyone attending services to contact its office at least three days ahead."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan museum days for Tuesday to Sunday, use Thursday's €2 gallery tickets, and book dinner and evening performances ahead.",
+      intro: [
+        "Sofia's National Gallery runs several branches close together in the centre. Kvadrat 500 is at 1, 19th February St., the Museum of Christian Art is on St Alexander Nevsky Square, and The Palace is on Knyaz Alexander I Square. All open Tuesday to Sunday from 10 a.m. to 6 p.m., the ticket office closes at 5:30 p.m., and every Thursday tickets cost €2. At The Palace, Kiril Tsonev's \"From Drawing to Painting\" runs until 14 March 2027, and the gallery's Zahari Zograph immersive exhibition continues to 30 January 2027.",
+        "A short walk away, the National Archaeological Museum at 2 Saborna St. opens 10:00 to 17:00 from November to April and closes on Mondays in those months. Its temporary exhibition \"Forgotten Deities\" runs until 17 January 2027, and entry is free for everyone on the last Sunday of each month. South of the centre, the National Museum of History at 16 Vitoshko Lale has no weekly day off; from October to March it opens 9:30 to 18:00, with the ticket desk closing at 17:15. Boyana Church, at 3 Boyansko Ezero St., is run as part of the same museum.",
+        "For an evening out, Sofia Opera and Ballet sits on Knyaz Aleksandar Dondukov Blvd, with its box office at 1 Vrabcha St., and the Ivan Vazov National Theatre stages \"The Physics of Sorrow\", based on Georgi Gospodinov's novel, from 16 December 2026 to 7 February 2027. For Bulgarian cooking, Hadzhidraganovite Kashti at 75 Kozloduy St. says on its website that live folklore music plays from 20:00 to 23:00 every day except Tuesday. MOMA Bulgarian Food & Wine at 28 Solunska St. takes online bookings, and Raketa Rakia Bar on Yanko Sakazov Blvd lists its own house rakias.",
+        "Mornings can start at Fabrika Daga on Sheynovo St., which opens at 8:00 on weekdays and 9:00 at weekends and serves brunch, cakes and specialty coffee. Dabov Specialty Coffee's first venue is at 58 Lyuben Karavelov St., and the Grand Café at Grand Hotel Sofia serves coffee and pastries from 8:00 to 20:00. With children, Sofia Zoo opens every day; from November to March its ticket office runs 8:30 to 16:30. For a drink with a view, you'll find Sense Rooftop Bar at 16 Tsar Osvoboditel Blvd, where smart casual applies after 6 p.m."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair Kvadrat 500 and the Museum of Christian Art around St Alexander Nevsky Square on any day but Monday, then walk to the National Archaeological Museum on Saborna St."
+        ],
+        [
+          "A slower morning",
+          "Start with brunch at Fabrika Daga or coffee at Dabov's Lyuben Karavelov venue, then take in the National Museum of History, which has no weekly day off."
+        ],
+        [
+          "Before booking",
+          "National Gallery branches close on Mondays and charge €2 on Thursdays, the National Archaeological Museum closes on Mondays from November to April, and the opera and theatre sell dated tickets that can sell out."
+        ]
+      ],
+      trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

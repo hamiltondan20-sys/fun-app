@@ -5,6 +5,260 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Sofia, Bulgaria": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-06",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Some pages show no dated content: Boyana Church's contact page (footer 2024) lists hours but its weekly closing day was unreadable because of garbled text; Hadzhidraganovite Kashti and MOMA show 2024 footers; Sense Rooftop Bar's and Nedelya's hours come from undated pages. No hours were published for MOMA, Shtastlivetsa (Vitosha 27), Raketa Rakia Bar or Dabov Specialty Coffee, and the Museum for History of Sofia published only a summer 2026 hours notice. The Sofia Opera and Ballet programme shows December dates without a year. Hilton Sofia's bar page refused automated reading (403), the National Museum Earth and Man site did not respond, and several National Gallery and Shtastlivetsa pages needed retries after rate limiting (429). The Central Sofia Market Hall's site gives no address or hours, so it is not included.",
+    "sourceUrls": [
+      "docs/content-research/sofia-2026-12-06.md",
+      "docs/content-research/sofia-2026-12-06.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "A neighborhood walk in Sofia",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sofia waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Sofia",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Sofia",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "All other input entries (e.g. \"A dinner that reflects Bulgaria\", \"Morning cafe near Your main base in Sofia\", \"Sunset drinks near Your main base in Sofia\", \"Local bakery near Your main base in Sofia\")",
+        "checkedOn": "2026-12-06",
+        "reason": "generic, not a place; every entry in the input lists is a placeholder"
+      },
+      {
+        "name": "Central Sofia Market Hall (Централни хали)",
+        "url": "https://sofia-hali.bg/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site (Kaufland Bulgaria) gives no street address or opening hours, only \"в сърцето на София\""
+      },
+      {
+        "name": "Vitosha Nature Park",
+        "url": "https://www.park-vitosha.org/",
+        "checkedOn": "2026-12-06",
+        "reason": "Official site gives only the directorate's office address (ул. Антим І №17), not a visitor location; no dated 2026 access notice"
+      },
+      {
+        "name": "Hadjidraganov's Cellars",
+        "url": "https://www.hadjidraganovite.com/",
+        "checkedOn": "2026-12-06",
+        "reason": "No official website found (guessed domain does not resolve; only listing sites)"
+      },
+      {
+        "name": "Regale Bar & Terrace (Hilton Sofia)",
+        "url": "https://www.hilton.com/en/hotels/sofhihi-hilton-sofia/dining/regale-bar-and-terrace/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch refused: HTTP 403 Forbidden"
+      },
+      {
+        "name": "National Museum Earth and Man",
+        "url": "https://www.earthandman.org/",
+        "checkedOn": "2026-12-06",
+        "reason": "Fetch failed: site did not answer within 30 seconds"
+      },
+      {
+        "name": "Made in Home",
+        "checkedOn": "2026-12-06",
+        "reason": "No official website found; only listing sites"
+      },
+      {
+        "name": "Alexander Nevsky Cathedral",
+        "checkedOn": "2026-12-06",
+        "reason": "No official visitor page with address and hours found"
+      },
+      {
+        "name": "Skaptobara",
+        "url": "https://skaptobara.bg/",
+        "checkedOn": "2026-12-06",
+        "reason": "Guessed official domain does not resolve; no official site found"
+      }
+    ],
+    "placeSources": {
+      "National Museum of History": {
+        "url": "https://historymuseum.org/prices-and-working-time/",
+        "sourceType": "official public operator (National Museum of History)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage news dated 2026: \"На 16.12.2026 г. Национален исторически музей ще бъдe затворен за посетители\"; footer \"Copyright © 2026\". Prices page lists individual tickets at \"9,00 €\"."
+      },
+      "Boyana Church": {
+        "url": "https://www.boyanachurch.org/contacten.htm",
+        "sourceType": "operator's own site (branch of the National Museum of History)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Contact page publishes visiting hours and ticket-sale times and refers visitors to the National Museum of History's site; the National Museum of History's 2026 site links to a Boyana Church section. Page footer is dated 2024."
+      },
+      "Kvadrat 500": {
+        "url": "https://nationalgallery.bg/visiting/kvadrat-500/",
+        "sourceType": "official public operator (National Gallery)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current exhibitions include Hristo Simeonov \"Between Matter and Antimatter\" (28/10/2026–31/12/2026) and the Zahari Zograph immersive exhibition (10/12/2025–30/01/2027). Individual ticket €10; \"Every Thursday\" tickets in all branches cost €2."
+      },
+      "The Palace (National Gallery)": {
+        "url": "https://nationalgallery.bg/visiting/the-palace/",
+        "sourceType": "official public operator (National Gallery)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Gallery homepage lists Kiril Tsonev: \"From Drawing to Painting\" at The Palace, 26/11/2026–14/03/2027. Individual ticket €8; guided tour €40 with advance booking."
+      },
+      "Museum of Christian Art": {
+        "url": "https://nationalgallery.bg/visiting/museum-of-christian-art/",
+        "sourceType": "official public operator (National Gallery)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current visiting page with euro ticket prices (standard €10, Thursdays €2) and combined tickets with The Palace and Kvadrat 500; National Gallery site carries 2026 exhibition listings."
+      },
+      "Sofia Arsenal – Museum of Contemporary Art": {
+        "url": "https://nationalgallery.bg/visiting/sofia-arsenal-museum-of-contemporary-art/",
+        "sourceType": "official public operator (National Gallery)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Gallery homepage listed \"Architecture: (The) Possible Art\" at Sofia Arsenal, 29/10/2026–06/12/2026. Individual ticket €4."
+      },
+      "Museum of Art from the Socialist Period": {
+        "url": "https://nationalgallery.bg/visiting/museum-of-socialist-period/",
+        "sourceType": "official public operator (National Gallery)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current visiting page with euro prices (individual €8, Thursdays €2, guided tour €40) on the National Gallery site, which lists 2026 exhibitions."
+      },
+      "National Archaeological Museum": {
+        "url": "https://naim.bg/bg/content/category/300/80/",
+        "sourceType": "official public operator (National Archaeological Institute with Museum, Bulgarian Academy of Sciences)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage lists the temporary exhibition \"Забравените божества\" (07.08.2026–17.01.2027) and a public lecture on 1 December 2026. Adult ticket \"6 евро\"; free \"Всяка последна неделя от месеца\"."
+      },
+      "Museum for History of Sofia": {
+        "url": "https://www.sofiahistorymuseum.bg/en",
+        "sourceType": "official public operator (Sofia Municipality museum)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Notice dated 10/08/2026 on exhibition hours for 11 August–5 September 2026, and a July 2026 exhibition listing. No autumn or winter notice found."
+      },
+      "National Museum of Natural History": {
+        "url": "https://www.nmnhs.com/",
+        "sourceType": "official public operator (Bulgarian Academy of Sciences)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage carries autumn 2026 news (expeditions, conferences) and \"© 2026 National Museum of Natural History\", plus an online ticket link."
+      },
+      "Sofia Zoo": {
+        "url": "https://www.zoosofia.eu/",
+        "sourceType": "official public operator (Sofia Zoo)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage news items dated November 2026 and a published winter timetable."
+      },
+      "Sofia Synagogue": {
+        "url": "https://www.sofiasynagogue.com/en/contacts/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current visiting page with euro ticket prices for the museum exhibition \"The Niche\" (individual €10, includes audio guide and photo permission); footer \"Copyright © 2026 Sofia Synagogue\"."
+      },
+      "Sofia Opera and Ballet": {
+        "url": "https://www.operasofia.bg/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Programme lists December performances with ticketing, including Madama Butterfly (11.12) and Carmen (16.12), both marked \"Sold out\" (year not printed)."
+      },
+      "Ivan Vazov National Theatre": {
+        "url": "https://www.nationaltheatre.bg/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "News dated 02 December 2026; December programme with tickets, including \"The Physics of Sorrow\" on the Main stage from 16 December to 07 February."
+      },
+      "National Palace of Culture": {
+        "url": "https://ndk.bg/en/contacts/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Homepage programme lists events from 6 December onward, including concerts, cinema and the Sofia International Book Fair."
+      },
+      "Hadzhidraganovite Kashti": {
+        "url": "https://kashtite.com/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Site publishes hours, a reservation phone and online reservation form, and live folklore music \"from 20:00 to 23:00\" every day except Tuesday. Footer dated 2024."
+      },
+      "MOMA Bulgarian Food & Wine": {
+        "url": "https://moma-restaurant.com/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Site offers online table booking (\"a fast and easy way to make your reservation\"). Footer dated 2024."
+      },
+      "Manastirska Magernitsa": {
+        "url": "https://magernitsa.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Site publishes \"Работно време\" and a booking phone (089 994 9400, also on Viber and WhatsApp)."
+      },
+      "Shtastlivetsa (Vitosha 27)": {
+        "url": "https://www.shtastliveca.com/bg/shtastlivetsa-sofiya-bul-vitosha.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Branch page with a \"Резервирай\" link to online reservations; footer \"© 2026 Вимар ООД\"."
+      },
+      "Shades of Red, Grand Hotel Sofia": {
+        "url": "https://www.grandhotelsofia.bg/luxury-restaurants-sofia/shades-of-red-restaurant-sofia/",
+        "sourceType": "operator's own site (Grand Hotel Sofia)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Promotes \"Taste our new Menu\" (menu file named 2026) and a New Year's Eve gala to \"Celebrate the beginning of 2027\" at Shades of Red; dress code \"smart casual\"."
+      },
+      "Lobby Bar, Grand Hotel Sofia": {
+        "url": "https://www.grandhotelsofia.bg/luxury-restaurants-sofia/lobby-bar-private-lounge/",
+        "sourceType": "operator's own site (Grand Hotel Sofia)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current hotel site (\"© 2004-2026 Grand Hotel Sofia\") describes it as \"The ideal place to enjoy coffee or a drink in cozy ambience\" with published hours."
+      },
+      "Grand Café, Grand Hotel Sofia": {
+        "url": "https://www.grandhotelsofia.bg/luxury-restaurants-sofia/grand-cafe-sofia/",
+        "sourceType": "operator's own site (Grand Hotel Sofia)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Links a 2026 menu (new_grand_cafe_menu_2026-euro.pdf) and offers \"delights from our extensive pastry menu\" and \"a leisurely cup of coffee\"."
+      },
+      "Sense Rooftop Bar": {
+        "url": "https://www.sensehotel.com/en/rooftop-bar.html",
+        "sourceType": "operator's own site (Sense Hotel Sofia)",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Page publishes hours, a reservation line (+359 (0) 884 544 108) and an evening dress code (\"after 6:00PM smart casual\"). No dated content."
+      },
+      "Raketa Rakia Bar": {
+        "url": "https://raketarakiabar.bg/contacts/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Site lists a \"Телефон за резервации\" (+359 2 444 61 11), house rakias and the homemade \"Raketa\" sausage; footer \"© РАКЕТА РАКИЯ БАР 2026\"."
+      },
+      "Fabrika Daga": {
+        "url": "https://www.fabrikadaga.bg/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Current menu with brunch (eggs benedict, avocado toast, mekitsi), cakes and muffins, specialty coffee and a weekday lunch menu; footer \"© 2026 Фабрика Дъга\"."
+      },
+      "Dabov Specialty Coffee (Lyuben Karavelov 58)": {
+        "url": "https://dabov.coffee/venues",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Venues page lists seven Sofia venues, the newest \"от 10.10.2026\"; roaster founded in 2008."
+      },
+      "Nedelya (Vitosha 98)": {
+        "url": "https://nedelya.com/page/sladkarnici",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-06",
+        "operatingEvidence": "Shop list gives the branch, its phone (0885600826) and hours; site sells a Christmas cake range."
+      }
+    }
+  },
   "Sarajevo, Bosnia and Herzegovina": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-06",

@@ -1,0 +1,519 @@
+{
+  "city": "Sofia, Bulgaria",
+  "checkedOn": "2026-12-06",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "National Museum of History",
+      "kind": "museum",
+      "url": "https://historymuseum.org/prices-and-working-time/",
+      "sourceType": "official public operator (National Museum of History)",
+      "address": "ул. „Витошко лале“ 16, София 1618, БЪЛГАРИЯ (from https://historymuseum.org/как-да-ни-намерите/)",
+      "operatingEvidence": "Homepage news dated 2026: \"На 16.12.2026 г. Национален исторически музей ще бъдe затворен за посетители\"; footer \"Copyright © 2026\". Prices page lists individual tickets at \"9,00 €\".",
+      "hours": "Winter (01.10–31.03): \"09:30 –18:00 ч. (каса до 17:15 ч.)\"; summer (01.04–30.09) 09:30–19:00 (ticket desk to 18:15); no weekly day off; closed \"1 януари, Великден (неделя), 24 и 25 декември\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Boyana Church",
+      "kind": "landmark",
+      "url": "https://www.boyanachurch.org/contacten.htm",
+      "sourceType": "operator's own site (branch of the National Museum of History)",
+      "address": "\"3 Boyansko Ezero Str.\" \"Sofia 1616\"",
+      "operatingEvidence": "Contact page publishes visiting hours and ticket-sale times and refers visitors to the National Museum of History's site; the National Museum of History's 2026 site links to a Boyana Church section. Page footer is dated 2024.",
+      "hours": "As published on the contact page (footer © 2024): 01.11–31.03 \"9.00 a.m.–5.30 p.m. (Ticket sale till 5.00 p.m.)\"; 01.04–31.10 \"9.30 a.m.–6.00 p.m. (Ticket sale till 5.30 p.m.)\". Weekly closing day not readable (garbled text).",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kvadrat 500",
+      "kind": "museum",
+      "url": "https://nationalgallery.bg/visiting/kvadrat-500/",
+      "sourceType": "official public operator (National Gallery)",
+      "address": "\"1, 19th February St., St Alexander Nevsky Sq., 1000 Sofia\"",
+      "operatingEvidence": "Current exhibitions include Hristo Simeonov \"Between Matter and Antimatter\" (28/10/2026–31/12/2026) and the Zahari Zograph immersive exhibition (10/12/2025–30/01/2027). Individual ticket €10; \"Every Thursday\" tickets in all branches cost €2.",
+      "hours": "\"Tuesday to Sunday\" 10 a.m.–6 p.m., ticket office closes 5:30 p.m.; closed Mondays, official Bulgarian holidays, Christmas, New Year's Day and Easter.",
+      "confidence": "high"
+    },
+    {
+      "name": "The Palace (National Gallery)",
+      "kind": "museum",
+      "url": "https://nationalgallery.bg/visiting/the-palace/",
+      "sourceType": "official public operator (National Gallery)",
+      "address": "\"1, Knyaz Alexander I Sq., 1000 Sofia\"",
+      "operatingEvidence": "Gallery homepage lists Kiril Tsonev: \"From Drawing to Painting\" at The Palace, 26/11/2026–14/03/2027. Individual ticket €8; guided tour €40 with advance booking.",
+      "hours": "\"Tuesday to Sunday: 10 a.m. – 6 p.m.\", ticket office closes 5:30 p.m.; closed Mondays, official Bulgarian holidays, Christmas, New Year's Day and Easter.",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum of Christian Art",
+      "kind": "museum",
+      "url": "https://nationalgallery.bg/visiting/museum-of-christian-art/",
+      "sourceType": "official public operator (National Gallery)",
+      "address": "\"St Alexander Nevsky Sq., 1000 Sofia\" (homepage: pl. \"Sveti Aleksandar Nevski\" 8)",
+      "operatingEvidence": "Current visiting page with euro ticket prices (standard €10, Thursdays €2) and combined tickets with The Palace and Kvadrat 500; National Gallery site carries 2026 exhibition listings.",
+      "hours": "\"Tuesday to Sunday – 10 a.m. – 6 p.m.\", ticket office closes 5:30 p.m.; closed Mondays, Bulgarian public holidays, Christmas Day, New Year's Day and Easter.",
+      "confidence": "high"
+    },
+    {
+      "name": "Sofia Arsenal – Museum of Contemporary Art",
+      "kind": "museum",
+      "url": "https://nationalgallery.bg/visiting/sofia-arsenal-museum-of-contemporary-art/",
+      "sourceType": "official public operator (National Gallery)",
+      "address": "\"2, Cherni Vrah Blvd., 1421 Sofia\"",
+      "operatingEvidence": "Gallery homepage listed \"Architecture: (The) Possible Art\" at Sofia Arsenal, 29/10/2026–06/12/2026. Individual ticket €4.",
+      "hours": "\"Tuesday to Sunday – 10 a.m. – 6 p.m.\", ticket office closes 5:30 p.m.; closed Mondays, official Bulgarian holidays, Christmas, New Year's Day and Easter.",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum of Art from the Socialist Period",
+      "kind": "museum",
+      "url": "https://nationalgallery.bg/visiting/museum-of-socialist-period/",
+      "sourceType": "official public operator (National Gallery)",
+      "address": "\"7 Luchezar Stanchev St., 1756 Sofia\"",
+      "operatingEvidence": "Current visiting page with euro prices (individual €8, Thursdays €2, guided tour €40) on the National Gallery site, which lists 2026 exhibitions.",
+      "hours": "\"Tuesday to Sunday – 10 a.m. – 6 p.m.\", ticket office closes 5:30 p.m.; closed Mondays, official Bulgarian holidays, Christmas, New Year's Day and Easter.",
+      "confidence": "high"
+    },
+    {
+      "name": "National Archaeological Museum",
+      "kind": "museum",
+      "url": "https://naim.bg/bg/content/category/300/80/",
+      "sourceType": "official public operator (National Archaeological Institute with Museum, Bulgarian Academy of Sciences)",
+      "address": "\"2 Saborna St., 1000 Sofia Bulgaria\" (map link on https://naim.bg/bg/content/category/700/35/)",
+      "operatingEvidence": "Homepage lists the temporary exhibition \"Забравените божества\" (07.08.2026–17.01.2027) and a public lecture on 1 December 2026. Adult ticket \"6 евро\"; free \"Всяка последна неделя от месеца\".",
+      "hours": "November–April \"10-17 ч.; почивен ден: понеделник\"; May–October \"10-18 ч.; без почивен ден\"; closed 25 December and 1 January.",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum for History of Sofia",
+      "kind": "museum",
+      "url": "https://www.sofiahistorymuseum.bg/en",
+      "sourceType": "official public operator (Sofia Municipality museum)",
+      "address": "\"1 Banski Square\"",
+      "operatingEvidence": "Notice dated 10/08/2026 on exhibition hours for 11 August–5 September 2026, and a July 2026 exhibition listing. No autumn or winter notice found.",
+      "hours": "Current hours not published; the latest notice covered only 11 August–5 September 2026 (9:00 a.m.–3:00 p.m., Tuesday to Sunday).",
+      "confidence": "medium"
+    },
+    {
+      "name": "National Museum of Natural History",
+      "kind": "museum",
+      "url": "https://www.nmnhs.com/",
+      "sourceType": "official public operator (Bulgarian Academy of Sciences)",
+      "address": "\"1 Tsar Osvoboditel Blvd, 1000 Sofia, Bulgaria\"",
+      "operatingEvidence": "Homepage carries autumn 2026 news (expeditions, conferences) and \"© 2026 National Museum of Natural History\", plus an online ticket link.",
+      "hours": "Monday to Sunday 10:00–18:00, last admission 17:30; closed 1 January, 3 March, Eastern Easter and 25 December.",
+      "confidence": "high"
+    },
+    {
+      "name": "Sofia Zoo",
+      "kind": "park",
+      "url": "https://www.zoosofia.eu/",
+      "sourceType": "official public operator (Sofia Zoo)",
+      "address": "ул. \"Сребърна\" 1, кв. „Хладилника\", ПК 67 София 1407 България",
+      "operatingEvidence": "Homepage news items dated November 2026 and a published winter timetable.",
+      "hours": "November to March: ticket office 8:30–16:30, visitors may stay until 17:00, animal halls 9:00–16:30; open every day including national holidays.",
+      "confidence": "high"
+    },
+    {
+      "name": "Sofia Synagogue",
+      "kind": "landmark",
+      "url": "https://www.sofiasynagogue.com/en/contacts/",
+      "sourceType": "operator's own site",
+      "address": "\"Central Sofia Synagogue / Exarch Joseph Street 16 / 1000 Sofia Center, Sofia / Bulgaria\"",
+      "operatingEvidence": "Current visiting page with euro ticket prices for the museum exhibition \"The Niche\" (individual €10, includes audio guide and photo permission); footer \"Copyright © 2026 Sofia Synagogue\".",
+      "hours": "Sunday–Thursday 09:00–17:00; Friday 09:00–15:00; closed to visitors on Bulgarian national holidays and Jewish holidays.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sofia Opera and Ballet",
+      "kind": "landmark",
+      "url": "https://www.operasofia.bg/en",
+      "sourceType": "operator's own site",
+      "address": "\"Sofia 1000, 30 \"Knyaz Aleksandar Dondukov\" Blvd\"; box office \"Sofia 1000, 1 Vrabcha Str.\"",
+      "operatingEvidence": "Programme lists December performances with ticketing, including Madama Butterfly (11.12) and Carmen (16.12), both marked \"Sold out\" (year not printed).",
+      "hours": "Box office (contacts page): \"Monday – Sunday: 09:00 AM – 2:00 PM and 2:30 PM – 7:30 PM\"; \"Saturday and Sunday: 10:00 AM - 2:00 PM and 2:30 PM - 7:30 PM\".",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ivan Vazov National Theatre",
+      "kind": "landmark",
+      "url": "https://www.nationaltheatre.bg/en",
+      "sourceType": "operator's own site",
+      "address": "\"5 Dyakon Ignatiy Str., Sofia 1000\"",
+      "operatingEvidence": "News dated 02 December 2026; December programme with tickets, including \"The Physics of Sorrow\" on the Main stage from 16 December to 07 February.",
+      "hours": "Box office \"Monday - Friday: 9:30 – 19:30 h\", \"Saturday - Sunday: 11:30 – 19:30 h\".",
+      "confidence": "high"
+    },
+    {
+      "name": "National Palace of Culture",
+      "kind": "landmark",
+      "url": "https://ndk.bg/en/contacts/",
+      "sourceType": "operator's own site",
+      "address": "\"National Palace of Culture 1 Bulgaria Square 1414 Sofia, Bulgaria\"",
+      "operatingEvidence": "Homepage programme lists events from 6 December onward, including concerts, cinema and the Sofia International Book Fair.",
+      "hours": "Working hours weekdays 9:00–20:00, weekends 10:00–20:00; Ticket Center +359 2 916 63 00.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hadzhidraganovite Kashti",
+      "kind": "meal",
+      "url": "https://kashtite.com/en/",
+      "sourceType": "operator's own site",
+      "address": "\"Sofia, 75 Kozloduy St., next to the intersection with Maria Luisa Blvd.\"",
+      "operatingEvidence": "Site publishes hours, a reservation phone and online reservation form, and live folklore music \"from 20:00 to 23:00\" every day except Tuesday. Footer dated 2024.",
+      "hours": "As published (footer 2024): \"Every day from 11:30 a.m. to 11:30 p.m.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "MOMA Bulgarian Food & Wine",
+      "kind": "meal",
+      "url": "https://moma-restaurant.com/en/",
+      "sourceType": "operator's own site",
+      "address": "\"Sofia, Solunska str. 28\"",
+      "operatingEvidence": "Site offers online table booking (\"a fast and easy way to make your reservation\"). Footer dated 2024.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Manastirska Magernitsa",
+      "kind": "meal",
+      "url": "https://magernitsa.com/",
+      "sourceType": "operator's own site",
+      "address": "\"ул. „Хан Аспарух“ 67, 1000 София център, София\"",
+      "operatingEvidence": "Site publishes \"Работно време\" and a booking phone (089 994 9400, also on Viber and WhatsApp).",
+      "hours": "As published on the site (no dated notice): every day 12:00–23:00.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Shtastlivetsa (Vitosha 27)",
+      "kind": "meal",
+      "url": "https://www.shtastliveca.com/bg/shtastlivetsa-sofiya-bul-vitosha.html",
+      "sourceType": "operator's own site",
+      "address": "бул. \"Витоша\" 27, София",
+      "operatingEvidence": "Branch page with a \"Резервирай\" link to online reservations; footer \"© 2026 Вимар ООД\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Shades of Red, Grand Hotel Sofia",
+      "kind": "meal",
+      "url": "https://www.grandhotelsofia.bg/luxury-restaurants-sofia/shades-of-red-restaurant-sofia/",
+      "sourceType": "operator's own site (Grand Hotel Sofia)",
+      "address": "Grand Hotel Sofia, \"1 Gurko Street, 1000 Sofia, Bulgaria\"",
+      "operatingEvidence": "Promotes \"Taste our new Menu\" (menu file named 2026) and a New Year's Eve gala to \"Celebrate the beginning of 2027\" at Shades of Red; dress code \"smart casual\".",
+      "hours": "\"12:00 – 11:00 PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Lobby Bar, Grand Hotel Sofia",
+      "kind": "bar",
+      "url": "https://www.grandhotelsofia.bg/luxury-restaurants-sofia/lobby-bar-private-lounge/",
+      "sourceType": "operator's own site (Grand Hotel Sofia)",
+      "address": "Grand Hotel Sofia, \"1 Gurko Street, 1000 Sofia, Bulgaria\"",
+      "operatingEvidence": "Current hotel site (\"© 2004-2026 Grand Hotel Sofia\") describes it as \"The ideal place to enjoy coffee or a drink in cozy ambience\" with published hours.",
+      "hours": "\"7:00 AM - 11:00 PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Grand Café, Grand Hotel Sofia",
+      "kind": "cafe",
+      "url": "https://www.grandhotelsofia.bg/luxury-restaurants-sofia/grand-cafe-sofia/",
+      "sourceType": "operator's own site (Grand Hotel Sofia)",
+      "address": "Grand Hotel Sofia, \"1 Gurko Street, 1000 Sofia, Bulgaria\"",
+      "operatingEvidence": "Links a 2026 menu (new_grand_cafe_menu_2026-euro.pdf) and offers \"delights from our extensive pastry menu\" and \"a leisurely cup of coffee\".",
+      "hours": "8:00 AM – 8:00 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Sense Rooftop Bar",
+      "kind": "bar",
+      "url": "https://www.sensehotel.com/en/rooftop-bar.html",
+      "sourceType": "operator's own site (Sense Hotel Sofia)",
+      "address": "\"16 TSAR OSVOBODITEL BVLD, SOFIA 1000, BULGARIA\"",
+      "operatingEvidence": "Page publishes hours, a reservation line (+359 (0) 884 544 108) and an evening dress code (\"after 6:00PM smart casual\"). No dated content.",
+      "hours": "As published (undated page): Wednesday to Saturday 10:00 AM–2:00 AM; Sunday to Tuesday 10:00 AM–1:00 AM.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Raketa Rakia Bar",
+      "kind": "bar",
+      "url": "https://raketarakiabar.bg/contacts/",
+      "sourceType": "operator's own site",
+      "address": "\"бул. Янко Сакъзов №17, София, България\"",
+      "operatingEvidence": "Site lists a \"Телефон за резервации\" (+359 2 444 61 11), house rakias and the homemade \"Raketa\" sausage; footer \"© РАКЕТА РАКИЯ БАР 2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Fabrika Daga",
+      "kind": "cafe",
+      "url": "https://www.fabrikadaga.bg/",
+      "sourceType": "operator's own site",
+      "address": "ул. Шейново 13В, 1504 София",
+      "operatingEvidence": "Current menu with brunch (eggs benedict, avocado toast, mekitsi), cakes and muffins, specialty coffee and a weekday lunch menu; footer \"© 2026 Фабрика Дъга\".",
+      "hours": "Mon–Fri 8:00–20:00; Sat–Sun 9:00–20:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Dabov Specialty Coffee (Lyuben Karavelov 58)",
+      "kind": "cafe",
+      "url": "https://dabov.coffee/venues",
+      "sourceType": "operator's own site",
+      "address": "\"ул. Любен Каравелов 58\", Sofia (described as \"първият обект\")",
+      "operatingEvidence": "Venues page lists seven Sofia venues, the newest \"от 10.10.2026\"; roaster founded in 2008.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Nedelya (Vitosha 98)",
+      "kind": "bakery",
+      "url": "https://nedelya.com/page/sladkarnici",
+      "sourceType": "operator's own site",
+      "address": "\"бул. Витоша 98\" (НДК shop)",
+      "operatingEvidence": "Shop list gives the branch, its phone (0885600826) and hours; site sells a Christmas cake range.",
+      "hours": "\"пон–нед 10:00–21:00\" (undated shop list)",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "A neighborhood walk in Sofia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sofia waterfront, park, or main viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or cultural stop in Sofia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Sofia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "All other input entries (e.g. \"A dinner that reflects Bulgaria\", \"Morning cafe near Your main base in Sofia\", \"Sunset drinks near Your main base in Sofia\", \"Local bakery near Your main base in Sofia\")",
+      "reason": "generic, not a place; every entry in the input lists is a placeholder",
+      "url": ""
+    },
+    {
+      "name": "Central Sofia Market Hall (Централни хали)",
+      "reason": "Official site (Kaufland Bulgaria) gives no street address or opening hours, only \"в сърцето на София\"",
+      "url": "https://sofia-hali.bg/"
+    },
+    {
+      "name": "Vitosha Nature Park",
+      "reason": "Official site gives only the directorate's office address (ул. Антим І №17), not a visitor location; no dated 2026 access notice",
+      "url": "https://www.park-vitosha.org/"
+    },
+    {
+      "name": "Hadjidraganov's Cellars",
+      "reason": "No official website found (guessed domain does not resolve; only listing sites)",
+      "url": "https://www.hadjidraganovite.com/"
+    },
+    {
+      "name": "Regale Bar & Terrace (Hilton Sofia)",
+      "reason": "Fetch refused: HTTP 403 Forbidden",
+      "url": "https://www.hilton.com/en/hotels/sofhihi-hilton-sofia/dining/regale-bar-and-terrace/"
+    },
+    {
+      "name": "National Museum Earth and Man",
+      "reason": "Fetch failed: site did not answer within 30 seconds",
+      "url": "https://www.earthandman.org/"
+    },
+    {
+      "name": "Made in Home",
+      "reason": "No official website found; only listing sites",
+      "url": ""
+    },
+    {
+      "name": "Alexander Nevsky Cathedral",
+      "reason": "No official visitor page with address and hours found",
+      "url": ""
+    },
+    {
+      "name": "Skaptobara",
+      "reason": "Guessed official domain does not resolve; no official site found",
+      "url": "https://skaptobara.bg/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "National Museum of History",
+        "Boyana Church",
+        "Kvadrat 500",
+        "Sofia Synagogue"
+      ],
+      "bestFirstTimers": [
+        "The Palace (National Gallery)",
+        "Museum of Christian Art",
+        "National Archaeological Museum",
+        "Kvadrat 500"
+      ],
+      "bestRestaurants": [
+        "Hadzhidraganovite Kashti",
+        "MOMA Bulgarian Food & Wine",
+        "Manastirska Magernitsa",
+        "Shades of Red, Grand Hotel Sofia"
+      ],
+      "bestBudget": [
+        "Sofia Arsenal – Museum of Contemporary Art",
+        "National Archaeological Museum",
+        "Dabov Specialty Coffee (Lyuben Karavelov 58)",
+        "Fabrika Daga"
+      ],
+      "bestLuxury": [
+        "Shades of Red, Grand Hotel Sofia",
+        "Lobby Bar, Grand Hotel Sofia",
+        "Sense Rooftop Bar",
+        "Sofia Opera and Ballet"
+      ],
+      "bestCouples": [
+        "Sense Rooftop Bar",
+        "Sofia Opera and Ballet",
+        "Ivan Vazov National Theatre",
+        "Hadzhidraganovite Kashti"
+      ],
+      "bestKids": [
+        "Sofia Zoo",
+        "National Museum of Natural History",
+        "National Museum of History"
+      ],
+      "bestSolo": [
+        "Museum of Art from the Socialist Period",
+        "Museum for History of Sofia",
+        "Dabov Specialty Coffee (Lyuben Karavelov 58)",
+        "National Palace of Culture"
+      ],
+      "bestUnique": [
+        "Museum of Art from the Socialist Period",
+        "Raketa Rakia Bar",
+        "Boyana Church",
+        "Sofia Arsenal – Museum of Contemporary Art"
+      ],
+      "bestBreakfast": [
+        "Fabrika Daga",
+        "Grand Café, Grand Hotel Sofia"
+      ],
+      "bestLunch": [
+        "Shtastlivetsa (Vitosha 27)",
+        "Manastirska Magernitsa",
+        "Fabrika Daga",
+        "MOMA Bulgarian Food & Wine"
+      ],
+      "bestDinner": [
+        "Hadzhidraganovite Kashti",
+        "MOMA Bulgarian Food & Wine",
+        "Shades of Red, Grand Hotel Sofia",
+        "Raketa Rakia Bar"
+      ],
+      "bestCocktails": [
+        "Sense Rooftop Bar",
+        "Lobby Bar, Grand Hotel Sofia",
+        "Raketa Rakia Bar"
+      ],
+      "bestBakeries": [
+        "Nedelya (Vitosha 98)",
+        "Fabrika Daga",
+        "Grand Café, Grand Hotel Sofia"
+      ],
+      "bestCoffee": [
+        "Dabov Specialty Coffee (Lyuben Karavelov 58)",
+        "Fabrika Daga",
+        "Grand Café, Grand Hotel Sofia"
+      ]
+    },
+    "queries": {
+      "National Museum of History": "National Museum of History 16 Vitoshko Lale Sofia",
+      "Boyana Church": "Boyana Church 3 Boyansko Ezero Street Sofia",
+      "Kvadrat 500": "Kvadrat 500 1 19th February Street Sofia",
+      "The Palace (National Gallery)": "National Gallery The Palace 1 Knyaz Alexander I Square Sofia",
+      "Museum of Christian Art": "Museum of Christian Art 8 Sveti Aleksandar Nevski Square Sofia",
+      "Sofia Arsenal – Museum of Contemporary Art": "Sofia Arsenal Museum of Contemporary Art 2 Cherni Vrah Boulevard Sofia",
+      "Museum of Art from the Socialist Period": "Museum of Socialist Art 7 Luchezar Stanchev Street Sofia",
+      "National Archaeological Museum": "National Archaeological Museum 2 Saborna Street Sofia",
+      "Museum for History of Sofia": "Museum for History of Sofia 1 Banski Square Sofia",
+      "National Museum of Natural History": "National Museum of Natural History 1 Tsar Osvoboditel Boulevard Sofia",
+      "Sofia Zoo": "Sofia Zoo 1 Srebarna Street Sofia",
+      "Sofia Synagogue": "Sofia Synagogue 16 Exarch Joseph Street Sofia",
+      "Sofia Opera and Ballet": "Sofia Opera and Ballet 30 Knyaz Aleksandar Dondukov Boulevard Sofia",
+      "Ivan Vazov National Theatre": "Ivan Vazov National Theatre 5 Dyakon Ignatiy Street Sofia",
+      "National Palace of Culture": "National Palace of Culture 1 Bulgaria Square Sofia",
+      "Hadzhidraganovite Kashti": "Hadzhidraganovite Kashti 75 Kozloduy Street Sofia",
+      "MOMA Bulgarian Food & Wine": "MOMA Bulgarian Food and Wine 28 Solunska Street Sofia",
+      "Manastirska Magernitsa": "Manastirska Magernitsa 67 Han Asparuh Street Sofia",
+      "Shtastlivetsa (Vitosha 27)": "Shtastlivetsa 27 Vitosha Boulevard Sofia",
+      "Shades of Red, Grand Hotel Sofia": "Grand Hotel Sofia Shades of Red 1 Gurko Street Sofia",
+      "Lobby Bar, Grand Hotel Sofia": "Grand Hotel Sofia Lobby Bar 1 Gurko Street Sofia",
+      "Grand Café, Grand Hotel Sofia": "Grand Hotel Sofia Grand Cafe 1 Gurko Street Sofia",
+      "Sense Rooftop Bar": "Sense Hotel Rooftop Bar 16 Tsar Osvoboditel Boulevard Sofia",
+      "Raketa Rakia Bar": "Raketa Rakia Bar 17 Yanko Sakazov Boulevard Sofia",
+      "Fabrika Daga": "Fabrika Daga 13V Sheynovo Street Sofia",
+      "Dabov Specialty Coffee (Lyuben Karavelov 58)": "Dabov Specialty Coffee 58 Lyuben Karavelov Street Sofia",
+      "Nedelya (Vitosha 98)": "Nedelya 98 Vitosha Boulevard Sofia"
+    },
+    "summary": "National Gallery branches, history and archaeology museums, Boyana Church, the opera and theatre, with Bulgarian restaurants, cafés, a patisserie and bars checked against their own websites.",
+    "highlights": [
+      "National Museum of History",
+      "Kvadrat 500",
+      "National Archaeological Museum",
+      "Boyana Church"
+    ],
+    "tip": "Every National Gallery branch, including Kvadrat 500, The Palace and the Museum of Art from the Socialist Period, closes on Mondays, as does the National Archaeological Museum from November to April, so spend a Monday at the National Museum of History, which has no weekly day off.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays",
+        "copy": "National Gallery branches open Tuesday to Sunday, 10 a.m. to 6 p.m., and the National Archaeological Museum closes on Mondays from November to April. The National Museum of History has no weekly day off but closes on 24 and 25 December, 1 January and Easter Sunday."
+      },
+      {
+        "label": "Tickets",
+        "value": "€2 Thursdays",
+        "copy": "Every Thursday, tickets at all National Gallery branches cost €2, and combined tickets link The Palace, Kvadrat 500 and the Museum of Christian Art. The National Archaeological Museum is free for everyone on the last Sunday of each month."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve ahead",
+        "copy": "Hadzhidraganovite Kashti takes bookings by phone or online form, and MOMA Bulgarian Food & Wine offers online table booking. National Gallery guided tours cost €40 and must be booked in advance."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress code",
+        "copy": "Sense Rooftop Bar asks for smart casual after 6 p.m. and bars shorts, sportswear and flip-flops in the evening, and Shades of Red at Grand Hotel Sofia is smart casual. Sofia Synagogue asks anyone attending services to contact its office at least three days ahead."
+      }
+    ],
+    "dek": "Plan museum days for Tuesday to Sunday, use Thursday's €2 gallery tickets, and book dinner and evening performances ahead.",
+    "intro": [
+      "Sofia's National Gallery runs several branches close together in the centre. Kvadrat 500 is at 1, 19th February St., the Museum of Christian Art is on St Alexander Nevsky Square, and The Palace is on Knyaz Alexander I Square. All open Tuesday to Sunday from 10 a.m. to 6 p.m., the ticket office closes at 5:30 p.m., and every Thursday tickets cost €2. At The Palace, Kiril Tsonev's \"From Drawing to Painting\" runs until 14 March 2027, and the gallery's Zahari Zograph immersive exhibition continues to 30 January 2027.",
+      "A short walk away, the National Archaeological Museum at 2 Saborna St. opens 10:00 to 17:00 from November to April and closes on Mondays in those months. Its temporary exhibition \"Forgotten Deities\" runs until 17 January 2027, and entry is free for everyone on the last Sunday of each month. South of the centre, the National Museum of History at 16 Vitoshko Lale has no weekly day off; from October to March it opens 9:30 to 18:00, with the ticket desk closing at 17:15. Boyana Church, at 3 Boyansko Ezero St., is run as part of the same museum.",
+      "For an evening out, Sofia Opera and Ballet sits on Knyaz Aleksandar Dondukov Blvd, with its box office at 1 Vrabcha St., and the Ivan Vazov National Theatre stages \"The Physics of Sorrow\", based on Georgi Gospodinov's novel, from 16 December 2026 to 7 February 2027. For Bulgarian cooking, Hadzhidraganovite Kashti at 75 Kozloduy St. says on its website that live folklore music plays from 20:00 to 23:00 every day except Tuesday. MOMA Bulgarian Food & Wine at 28 Solunska St. takes online bookings, and Raketa Rakia Bar on Yanko Sakazov Blvd lists its own house rakias.",
+      "Mornings can start at Fabrika Daga on Sheynovo St., which opens at 8:00 on weekdays and 9:00 at weekends and serves brunch, cakes and specialty coffee. Dabov Specialty Coffee's first venue is at 58 Lyuben Karavelov St., and the Grand Café at Grand Hotel Sofia serves coffee and pastries from 8:00 to 20:00. With children, Sofia Zoo opens every day; from November to March its ticket office runs 8:30 to 16:30. For a drink with a view, you'll find Sense Rooftop Bar at 16 Tsar Osvoboditel Blvd, where smart casual applies after 6 p.m."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair Kvadrat 500 and the Museum of Christian Art around St Alexander Nevsky Square on any day but Monday, then walk to the National Archaeological Museum on Saborna St."
+      ],
+      [
+        "A slower morning",
+        "Start with brunch at Fabrika Daga or coffee at Dabov's Lyuben Karavelov venue, then take in the National Museum of History, which has no weekly day off."
+      ],
+      [
+        "Before booking",
+        "National Gallery branches close on Mondays and charge €2 on Thursdays, the National Archaeological Museum closes on Mondays from November to April, and the opera and theatre sell dated tickets that can sell out."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Some pages show no dated content: Boyana Church's contact page (footer 2024) lists hours but its weekly closing day was unreadable because of garbled text; Hadzhidraganovite Kashti and MOMA show 2024 footers; Sense Rooftop Bar's and Nedelya's hours come from undated pages. No hours were published for MOMA, Shtastlivetsa (Vitosha 27), Raketa Rakia Bar or Dabov Specialty Coffee, and the Museum for History of Sofia published only a summer 2026 hours notice. The Sofia Opera and Ballet programme shows December dates without a year. Hilton Sofia's bar page refused automated reading (403), the National Museum Earth and Man site did not respond, and several National Gallery and Shtastlivetsa pages needed retries after rate limiting (429). The Central Sofia Market Hall's site gives no address or hours, so it is not included.",
+  "injectionLikeText": []
+}
