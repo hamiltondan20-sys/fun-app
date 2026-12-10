@@ -5,6 +5,642 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Windhoek, Namibia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The input lists were entirely generic, so all confirmed places were added as gaps. Hours for Joe's Beerhouse and The Stellenbosch Wine Bar & Bistro come from pages last dated 2024 and 2022 and may have changed. Many hotel restaurants and bars (Leo's at the Castle, Garden Terrace, The Wine Cellar, Stratos, Dunes, Mirage, Drift Coffee Bar, Tappers, The Olive Restaurant, The Weinberg) publish no opening hours, and the National Theatre of Namibia publishes only its administration office address. No dedicated bakery could be confirmed on an official site, so the bakeries list holds only the Craft Centre restaurant for its cakes. Hilton Windhoek and the Goethe-Institut refused automated reading (HTTP 403); the Grove Mall site returned 503; the Okapuka and City of Windhoek parks pages returned 404; Daan Viljoen's operator site had an SSL error; NBRI, N.I.C.E. and Butcher Block domains did not resolve. The Wecke & Voigts and Camelthorn Brewing domains now show unrelated content. None of these failures is evidence of closure.",
+    "sourceUrls": [
+      "docs/content-research/windhoek-2026-12-10.md",
+      "docs/content-research/windhoek-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Skybar (Hilton Windhoek)",
+        "url": "https://www.hilton.com/en/hotels/wdhhihi-hilton-windhoek/dining/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official Hilton dining page returned HTTP 403; not bypassed."
+      },
+      {
+        "name": "Goethe-Institut Namibia",
+        "url": "https://www.goethe.de/ins/na/en/ueb/kon.html",
+        "checkedOn": "2026-12-10",
+        "reason": "Official contact page returned HTTP 403; not bypassed."
+      },
+      {
+        "name": "Wecke & Voigts Kaffee-Bar",
+        "url": "https://www.weckevoigtsretail.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Kaffee-bar page 404; the listed domain now serves unrelated online-gambling content, so no official evidence."
+      },
+      {
+        "name": "Camelthorn Brewing",
+        "url": "https://www.camelthornbrewing.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Domain now serves an unrelated blog; no taproom address or hours."
+      },
+      {
+        "name": "Hotel Thule (sundowner terrace)",
+        "url": "https://www.hotel-thule.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "No official site found; hotel-thule.com does not resolve. Only booking sites found."
+      },
+      {
+        "name": "Penduka",
+        "url": "https://www.penduka.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site gives an address but no hours and nothing dated after 2023; no current operating evidence."
+      },
+      {
+        "name": "GocheGanas",
+        "url": "https://www.gocheganas.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site gives no address or exact location, only 'near Windhoek'."
+      },
+      {
+        "name": "Okapuka Safari Lodge",
+        "url": "https://www.okapuka.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site returned HTTP 404."
+      },
+      {
+        "name": "Daan Viljoen Game Park",
+        "url": "https://www.nwr.com.na/resorts/daan-viljoen-game-park/",
+        "checkedOn": "2026-12-10",
+        "reason": "NWR page gives no address, gate hours or fees; operator site sunkarros.com failed with an SSL error; nwrnamibia.com is a booking agent."
+      },
+      {
+        "name": "Independence Memorial Museum",
+        "checkedOn": "2026-12-10",
+        "reason": "No operator or ministry page found; only directory and tourism-portal listings with conflicting hours."
+      },
+      {
+        "name": "National Museum of Namibia (Owela)",
+        "checkedOn": "2026-12-10",
+        "reason": "No official site found; status unclear."
+      },
+      {
+        "name": "Xwama Traditional Restaurant",
+        "url": "https://www.xwama.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site gives no street address or hours."
+      },
+      {
+        "name": "Zoo Park",
+        "url": "https://windhoekcc.org.na/citi_citizen_info-cemetaries.php",
+        "checkedOn": "2026-12-10",
+        "reason": "City of Windhoek parks page returned HTTP 404."
+      },
+      {
+        "name": "Christuskirche",
+        "checkedOn": "2026-12-10",
+        "reason": "No official parish or church page found; only tourism and reference listings."
+      },
+      {
+        "name": "Heroes' Acre",
+        "checkedOn": "2026-12-10",
+        "reason": "No official operator page found."
+      },
+      {
+        "name": "The Grove Mall of Namibia",
+        "url": "https://www.thegrovemallofnamibia.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site returned HTTP 503."
+      },
+      {
+        "name": "Mountain Eagle Spur",
+        "url": "https://spursteakranches.com/na/restaurant/international/windhoek/southern-industrial-area/mountain-eagle-spur",
+        "checkedOn": "2026-12-10",
+        "reason": "Official branch page shows no address or trading hours."
+      },
+      {
+        "name": "National Botanic Garden of Namibia",
+        "url": "https://www.nbri.org.na/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official NBRI domain did not resolve (DNS failure)."
+      },
+      {
+        "name": "N.I.C.E. (Namibian Institute of Culinary Education)",
+        "url": "https://www.nice.com.na/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official domain did not resolve (DNS failure)."
+      },
+      {
+        "name": "Butcher Block (Am Weinberg Estate)",
+        "url": "https://www.butcherblock.com.na/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official domain did not resolve (DNS failure)."
+      },
+      {
+        "name": "Photizo Patisserie",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found; only news coverage."
+      },
+      {
+        "name": "De Luca's Pizzeria and Whiskey Bar (Mövenpick Hotel Windhoek)",
+        "url": "https://movenpick.accor.com/en/africa/namibia/windhoek/movenpick-hotel-windhoek/restaurants/de-lucas-pizzeria.html",
+        "checkedOn": "2026-12-10",
+        "reason": "Outlet pages returned HTTP 404; no hours or details readable."
+      },
+      {
+        "name": "A scenic viewpoint near Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A guided nature or wildlife outing",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A landscape experience shaped by the weather",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy outdoor walk near Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local village or cultural stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day outdoors",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional meal near Your main base in Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge, village, or trailhead dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Namibia",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A simple lunch between outdoor stops",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A warm drink after a day outside",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A meal with a view of the landscape",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short trail or viewpoint near Your main base in Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Low-cost time outdoors near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A picnic or simple local meal",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public lookout or scenic drive",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure nature day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private guide for A scenic viewpoint near Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A comfortable stay near Your main base in Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special landscape outing",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between outdoor highlights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge or scenic stay near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A guided nature or wildlife outing",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first outdoor stop near Your main base in Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly nature outing",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A wildlife or landscape experience",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early outdoor start near Your main base in Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet scenic break in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal after the day's main outing",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon outdoors",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Namibia",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A scenic viewpoint near Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A scenic viewpoint near Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A scenic viewpoint near Windhoek and A guided nature or wildlife outing",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Namibia near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A scenic viewpoint near Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Windhoek",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "National Art Gallery of Namibia": {
+        "url": "https://nagn.org.na/",
+        "sourceType": "official public operator (National Art Gallery of Namibia)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "The site publishes weekly hours, and its 2026 archive (https://nagn.org.na/2026/) carries a post dated 18 November 2026 and the \"2025/2026 Bank Windhoek Triennial Art Competition\"."
+      },
+      "Parliament of the Republic of Namibia": {
+        "url": "https://www.parliament.na/visitors/",
+        "sourceType": "official public body (Parliament of the Republic of Namibia)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visitor page describes tours of about one to one and a half hours including both Chambers, with walk-ins accepted 09:00-16:00; site lists \"Bid Awards July 2026\" and a \"© 2026\" footer."
+      },
+      "Namibia Craft Centre": {
+        "url": "https://www.namibiacraftcentre.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current site with weekly and public-holiday hours and an on-site restaurant; footer \"Copyright © 2026 Namibia Craft Centre\"."
+      },
+      "Craft Centre restaurant (Namibia Craft Centre)": {
+        "url": "https://www.namibiacraftcentre.com/",
+        "sourceType": "operator's own site (Namibia Craft Centre, Eat section)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "The Eat section describes cakes, salads, chicken, fish and meat dishes, large muffins and a \"signature apple crumble and cheesecake\"; site footer © 2026."
+      },
+      "Namibia Scientific Society": {
+        "url": "https://www.namscience.com/library",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage news dated 26 and 27 November 2026 (\"Astro News December 2026\"); library page footer \"© Copyright 2026\"."
+      },
+      "National Theatre of Namibia": {
+        "url": "https://www.ntn.org.na/contact",
+        "sourceType": "official public operator (National Theatre of Namibia)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Blog post dated 19.11.2026 lists a production on stage in Windhoek in early December; theatre address published only as the administration office."
+      },
+      "Joe's Beerhouse": {
+        "url": "https://www.joesbeerhouse.com/book-a-table/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Live online table booking; booking page says \"Bookings can be done telephonically or online!\" and that sharing tables is \"common practice\". Site footer is dated 2024."
+      },
+      "The Stellenbosch Wine Bar & Bistro": {
+        "url": "https://www.thestellenboschwinebar.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Hours notice and voucher sales on its site; latest date on the page is \"© 2022\", so details may be older."
+      },
+      "Leo's at the Castle": {
+        "url": "https://heinitzburg.com/restaurants/leos-at-the-castle",
+        "sourceType": "operator's own site (Heinitzburg Boutique Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Restaurant page with menu link describes fine dining with panoramic views and exclusive hire for 30 to 55 guests; footer \"© 2026\"."
+      },
+      "Garden Terrace (Heinitzburg)": {
+        "url": "https://heinitzburg.com/restaurants",
+        "sourceType": "operator's own site (Heinitzburg Boutique Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Restaurants page lists panoramic views, seasonal dishes and \"sundowner cocktails\", with private events up to 150 guests; footer © 2026."
+      },
+      "The Wine Cellar (Heinitzburg)": {
+        "url": "https://heinitzburg.com/restaurants",
+        "sourceType": "operator's own site (Heinitzburg Boutique Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Restaurants page describes South African wines with gourmet bites for tastings, private dinners and pairings; footer © 2026."
+      },
+      "Kokerboom Restaurant (Windhoek Country Club Resort)": {
+        "url": "https://www.legacyhotels.co.za/windhoek-country-club-resort/hotel/kokerboom-summer-menu",
+        "sourceType": "operator's own site (Legacy Hotels)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current summer menu page with stated hours; links \"Website Terms and Conditions_2026\"."
+      },
+      "Tappers Cocktail Lounge and Bar (Windhoek Country Club Resort)": {
+        "url": "https://www.legacyhotels.co.za/windhoek-country-club-resort",
+        "sourceType": "operator's own site (Legacy Hotels)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listed among the resort's five venues on a page with a live booking widget showing December 2026 dates."
+      },
+      "Stratos Restaurant & Bar (Avani Windhoek)": {
+        "url": "https://minorhotels.com/en/destinations/namibia/windhoek/avani-windhoek-hotel-and-casino",
+        "sourceType": "operator's own site (Minor Hotels)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Hotel page describes Stratos \"on the 15th floor\" with à la carte dishes, cocktails by the pool and city views; footer \"© 2026 MINOR HOTELS\"."
+      },
+      "Dunes (Avani Windhoek)": {
+        "url": "https://minorhotels.com/en/destinations/namibia/windhoek/avani-windhoek-hotel-and-casino",
+        "sourceType": "operator's own site (Minor Hotels)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Described as \"an all-day international buffet\" with dishes cooked to order; footer © 2026."
+      },
+      "Mirage (Mövenpick Hotel Windhoek)": {
+        "url": "https://movenpick.accor.com/en/africa/namibia/windhoek/movenpick-hotel-windhoek/restaurants/mirage.html",
+        "sourceType": "operator's own site (Accor / Mövenpick)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Restaurant page with reservation contact; page assets dated 2026-04-13."
+      },
+      "Drift Coffee Bar (Mövenpick Hotel Windhoek)": {
+        "url": "https://movenpick.accor.com/en/africa/namibia/windhoek/movenpick-hotel-windhoek/restaurants/drift-coffee-bar.html",
+        "sourceType": "operator's own site (Accor / Mövenpick)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Page describes \"freshly brewed coffees and teas\" and a sunset snack menu; page assets dated 2026."
+      },
+      "The Olive Restaurant": {
+        "url": "https://www.theolive-namibia.com/",
+        "sourceType": "operator's own site (The Olive Exclusive All Suite Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Hotel site names \"The Olive Restaurant\" with online booking; footer \"© Copyright 2026\"."
+      },
+      "Protea Hotel Windhoek Fürstenhof Restaurant": {
+        "url": "https://www.marriott.com/en-us/hotels/wdhfr-protea-hotel-windhoek-furstenhof/dining",
+        "sourceType": "operator's own site (Marriott)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Dining page: bistro-style restaurant with bar serving a breakfast buffet, light lunch and à la carte dinner, \"Dress Code: Casual\"; footer © 2026."
+      },
+      "The Weinberg Windhoek": {
+        "url": "https://gondwana-collection.com/accommodation/the-weinberg?LodgeName=THE%20WEINBERG&hsLang=en",
+        "sourceType": "operator's own site (Gondwana Collection)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Page lists transfer routes for \"01 November 2026 - 31 October 2027\" and describes fine dining, café-style meals and a Sky Lounge with light meals and drinks; the hotel assists with dinner bookings."
+      },
+      "Slowtown Coffee (Independence Avenue)": {
+        "url": "https://www.slowtowncoffee.com/ourstores/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Store list with branch hours; site footer \"© 2026\" and uploads dated 2026."
+      },
+      "Slowtown Coffee (Grove Mall)": {
+        "url": "https://www.slowtowncoffee.com/ourstores/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Store list with branch hours; site footer \"© 2026\"."
+      },
+      "Bootlegger (Windhoek CBD)": {
+        "url": "https://ourcafes.bootlegger.coffee/FoodDrink-FNBWindhoekParksideHeadOffice-BootleggerXSWindhoekCBD",
+        "sourceType": "operator's own site (Bootlegger Coffee Company store locator)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Store page with weekly hours and customer reviews dated as recently as 4 November 2026."
+      }
+    }
+  },
   "Rotorua, New Zealand": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",

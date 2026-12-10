@@ -1,0 +1,894 @@
+{
+  "city": "Windhoek, Namibia",
+  "checkedOn": "2026-12-10",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "National Art Gallery of Namibia",
+      "kind": "museum",
+      "url": "https://nagn.org.na/",
+      "sourceType": "official public operator (National Art Gallery of Namibia)",
+      "address": "Corner of Robert Mugabe Avenue and John Meinert Street, Windhoek",
+      "operatingEvidence": "The site publishes weekly hours, and its 2026 archive (https://nagn.org.na/2026/) carries a post dated 18 November 2026 and the \"2025/2026 Bank Windhoek Triennial Art Competition\".",
+      "hours": "Mondays \"14H00 - 17H00\"; Tuesdays to Fridays \"08H00 - 17H00\"; Saturdays \"09H00 - 14H00\"; Sundays \"Closed\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Parliament of the Republic of Namibia",
+      "kind": "landmark",
+      "url": "https://www.parliament.na/visitors/",
+      "sourceType": "official public body (Parliament of the Republic of Namibia)",
+      "address": "Parliament Building, 14A Love Street, Windhoek",
+      "operatingEvidence": "Visitor page describes tours of about one to one and a half hours including both Chambers, with walk-ins accepted 09:00-16:00; site lists \"Bid Awards July 2026\" and a \"© 2026\" footer.",
+      "hours": "Business hours Monday to Friday, excluding public holidays: \"09:00 to 12:00\" and \"14:00 to 16:00\"; walk-in tours 09:00-16:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Namibia Craft Centre",
+      "kind": "market",
+      "url": "https://www.namibiacraftcentre.com/",
+      "sourceType": "operator's own site",
+      "address": "40 Tal Street, Old Breweries Complex, Windhoek",
+      "operatingEvidence": "Current site with weekly and public-holiday hours and an on-site restaurant; footer \"Copyright © 2026 Namibia Craft Centre\".",
+      "hours": "Monday to Friday 09:00-17:30; Saturday 09:00-16:00; Sunday 09:00-15:00; public holidays 09:00-13:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Craft Centre restaurant (Namibia Craft Centre)",
+      "kind": "cafe",
+      "url": "https://www.namibiacraftcentre.com/",
+      "sourceType": "operator's own site (Namibia Craft Centre, Eat section)",
+      "address": "40 Tal Street, Old Breweries Complex, Windhoek",
+      "operatingEvidence": "The Eat section describes cakes, salads, chicken, fish and meat dishes, large muffins and a \"signature apple crumble and cheesecake\"; site footer © 2026.",
+      "hours": "not published separately (centre hours above)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Namibia Scientific Society",
+      "kind": "museum",
+      "url": "https://www.namscience.com/library",
+      "sourceType": "operator's own site",
+      "address": "110 Robert Mugabe Avenue, Windhoek",
+      "operatingEvidence": "Homepage news dated 26 and 27 November 2026 (\"Astro News December 2026\"); library page footer \"© Copyright 2026\".",
+      "hours": "Library: \"on working days between 08:00 – 13:00 and 14:00 - 17:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "National Theatre of Namibia",
+      "kind": "landmark",
+      "url": "https://www.ntn.org.na/contact",
+      "sourceType": "official public operator (National Theatre of Namibia)",
+      "address": "12 John Meinert Street, Windhoek (administration office, as published)",
+      "operatingEvidence": "Blog post dated 19.11.2026 lists a production on stage in Windhoek in early December; theatre address published only as the administration office.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Joe's Beerhouse",
+      "kind": "meal",
+      "url": "https://www.joesbeerhouse.com/book-a-table/",
+      "sourceType": "operator's own site",
+      "address": "160 Nelson Mandela Avenue, Windhoek",
+      "operatingEvidence": "Live online table booking; booking page says \"Bookings can be done telephonically or online!\" and that sharing tables is \"common practice\". Site footer is dated 2024.",
+      "hours": "\"Monday - Sunday | 12pm - 9pm\" (from a page last dated 2024)",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Stellenbosch Wine Bar & Bistro",
+      "kind": "meal",
+      "url": "https://www.thestellenboschwinebar.com/",
+      "sourceType": "operator's own site",
+      "address": "Shop 25, Bougain Villas, 78 Sam Nujoma Drive, Windhoek",
+      "operatingEvidence": "Hours notice and voucher sales on its site; latest date on the page is \"© 2022\", so details may be older.",
+      "hours": "\"Open Mon-Sat 12:00 - 22:00\"; \"Closed on Sunday\" (from a page last dated 2022)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Leo's at the Castle",
+      "kind": "meal",
+      "url": "https://heinitzburg.com/restaurants/leos-at-the-castle",
+      "sourceType": "operator's own site (Heinitzburg Boutique Hotel)",
+      "address": "22 Heinitzburg Street, Windhoek",
+      "operatingEvidence": "Restaurant page with menu link describes fine dining with panoramic views and exclusive hire for 30 to 55 guests; footer \"© 2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Garden Terrace (Heinitzburg)",
+      "kind": "bar",
+      "url": "https://heinitzburg.com/restaurants",
+      "sourceType": "operator's own site (Heinitzburg Boutique Hotel)",
+      "address": "22 Heinitzburg Street, Windhoek",
+      "operatingEvidence": "Restaurants page lists panoramic views, seasonal dishes and \"sundowner cocktails\", with private events up to 150 guests; footer © 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Wine Cellar (Heinitzburg)",
+      "kind": "bar",
+      "url": "https://heinitzburg.com/restaurants",
+      "sourceType": "operator's own site (Heinitzburg Boutique Hotel)",
+      "address": "22 Heinitzburg Street, Windhoek",
+      "operatingEvidence": "Restaurants page describes South African wines with gourmet bites for tastings, private dinners and pairings; footer © 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kokerboom Restaurant (Windhoek Country Club Resort)",
+      "kind": "meal",
+      "url": "https://www.legacyhotels.co.za/windhoek-country-club-resort/hotel/kokerboom-summer-menu",
+      "sourceType": "operator's own site (Legacy Hotels)",
+      "address": "Windhoek Country Club Resort, Golf Road, B1, Windhoek",
+      "operatingEvidence": "Current summer menu page with stated hours; links \"Website Terms and Conditions_2026\".",
+      "hours": "\"Monday - Sunday 07:00 - 22:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Tappers Cocktail Lounge and Bar (Windhoek Country Club Resort)",
+      "kind": "bar",
+      "url": "https://www.legacyhotels.co.za/windhoek-country-club-resort",
+      "sourceType": "operator's own site (Legacy Hotels)",
+      "address": "Windhoek Country Club Resort, Golf Road, B1, Windhoek",
+      "operatingEvidence": "Listed among the resort's five venues on a page with a live booking widget showing December 2026 dates.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Stratos Restaurant & Bar (Avani Windhoek)",
+      "kind": "bar",
+      "url": "https://minorhotels.com/en/destinations/namibia/windhoek/avani-windhoek-hotel-and-casino",
+      "sourceType": "operator's own site (Minor Hotels)",
+      "address": "129 Independence Avenue, Gustav Voigts Centre, Windhoek",
+      "operatingEvidence": "Hotel page describes Stratos \"on the 15th floor\" with à la carte dishes, cocktails by the pool and city views; footer \"© 2026 MINOR HOTELS\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Dunes (Avani Windhoek)",
+      "kind": "meal",
+      "url": "https://minorhotels.com/en/destinations/namibia/windhoek/avani-windhoek-hotel-and-casino",
+      "sourceType": "operator's own site (Minor Hotels)",
+      "address": "129 Independence Avenue, Gustav Voigts Centre, Windhoek",
+      "operatingEvidence": "Described as \"an all-day international buffet\" with dishes cooked to order; footer © 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mirage (Mövenpick Hotel Windhoek)",
+      "kind": "meal",
+      "url": "https://movenpick.accor.com/en/africa/namibia/windhoek/movenpick-hotel-windhoek/restaurants/mirage.html",
+      "sourceType": "operator's own site (Accor / Mövenpick)",
+      "address": "Corner of Auas and Aviation Road, Windhoek",
+      "operatingEvidence": "Restaurant page with reservation contact; page assets dated 2026-04-13.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Drift Coffee Bar (Mövenpick Hotel Windhoek)",
+      "kind": "cafe",
+      "url": "https://movenpick.accor.com/en/africa/namibia/windhoek/movenpick-hotel-windhoek/restaurants/drift-coffee-bar.html",
+      "sourceType": "operator's own site (Accor / Mövenpick)",
+      "address": "Corner of Auas and Aviation Road, Windhoek",
+      "operatingEvidence": "Page describes \"freshly brewed coffees and teas\" and a sunset snack menu; page assets dated 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Olive Restaurant",
+      "kind": "meal",
+      "url": "https://www.theolive-namibia.com/",
+      "sourceType": "operator's own site (The Olive Exclusive All Suite Hotel)",
+      "address": "The Olive Exclusive All Suite Hotel, 22 Promenaden Road, Windhoek",
+      "operatingEvidence": "Hotel site names \"The Olive Restaurant\" with online booking; footer \"© Copyright 2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Protea Hotel Windhoek Fürstenhof Restaurant",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/wdhfr-protea-hotel-windhoek-furstenhof/dining",
+      "sourceType": "operator's own site (Marriott)",
+      "address": "4 Dr. Frans Indongo Street, Windhoek",
+      "operatingEvidence": "Dining page: bistro-style restaurant with bar serving a breakfast buffet, light lunch and à la carte dinner, \"Dress Code: Casual\"; footer © 2026.",
+      "hours": "\"Open for breakfast, lunch and dinner\" (no times published)",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Weinberg Windhoek",
+      "kind": "meal",
+      "url": "https://gondwana-collection.com/accommodation/the-weinberg?LodgeName=THE%20WEINBERG&hsLang=en",
+      "sourceType": "operator's own site (Gondwana Collection)",
+      "address": "13 Jan Jonker Road, Windhoek",
+      "operatingEvidence": "Page lists transfer routes for \"01 November 2026 - 31 October 2027\" and describes fine dining, café-style meals and a Sky Lounge with light meals and drinks; the hotel assists with dinner bookings.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Slowtown Coffee (Independence Avenue)",
+      "kind": "cafe",
+      "url": "https://www.slowtowncoffee.com/ourstores/",
+      "sourceType": "operator's own site",
+      "address": "Independence Ave 130 – FNB Building, Windhoek",
+      "operatingEvidence": "Store list with branch hours; site footer \"© 2026\" and uploads dated 2026.",
+      "hours": "\"Monday – Friday 7:00 – 17:00\"; \"Saturday – Sunday Closed\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Slowtown Coffee (Grove Mall)",
+      "kind": "cafe",
+      "url": "https://www.slowtowncoffee.com/ourstores/",
+      "sourceType": "operator's own site",
+      "address": "Grove Mall, Chasie Street, Windhoek",
+      "operatingEvidence": "Store list with branch hours; site footer \"© 2026\".",
+      "hours": "\"Monday – Saturday 7:00 – 19:00\"; \"Sunday 7:30 – 17:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Slowtown Coffee (Maerua Mall)",
+      "kind": "cafe",
+      "url": "https://www.slowtowncoffee.com/ourstores/",
+      "sourceType": "operator's own site",
+      "address": "Maerua Mall, Jan Jonker Street, Windhoek",
+      "operatingEvidence": "Store list with branch hours; site footer \"© 2026\".",
+      "hours": "\"Monday – Friday 7:30 – 18:00\"; \"Saturday 7:30 – 17:00\"; \"Sunday 9:00 – 15:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Bootlegger (Windhoek CBD)",
+      "kind": "cafe",
+      "url": "https://ourcafes.bootlegger.coffee/FoodDrink-FNBWindhoekParksideHeadOffice-BootleggerXSWindhoekCBD",
+      "sourceType": "operator's own site (Bootlegger Coffee Company store locator)",
+      "address": "Shop 2, FNB Windhoek Parkside Head Office, 130 Independence Avenue, Windhoek",
+      "operatingEvidence": "Store page with weekly hours and customer reviews dated as recently as 4 November 2026.",
+      "hours": "Monday to Friday 6:30-16:00; Saturday 7:00-14:00; Sunday 8:00-13:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Bootlegger (The Grove Mall)",
+      "kind": "cafe",
+      "url": "https://ourcafes.bootlegger.coffee/FoodDrink-FNBWindhoekParksideHeadOffice-BootleggerXSWindhoekCBD",
+      "sourceType": "operator's own site (Bootlegger Coffee Company store locator)",
+      "address": "Shop 470, The Grove Mall of Namibia, 10 Chasie Street, Windhoek",
+      "operatingEvidence": "Listed as a Windhoek branch with hours on the current store locator (reviews on the page dated 2026).",
+      "hours": "\"07:00 AM - 05:00 PM\" (days not specified)",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Skybar (Hilton Windhoek)",
+      "reason": "Official Hilton dining page returned HTTP 403; not bypassed.",
+      "url": "https://www.hilton.com/en/hotels/wdhhihi-hilton-windhoek/dining/"
+    },
+    {
+      "name": "Goethe-Institut Namibia",
+      "reason": "Official contact page returned HTTP 403; not bypassed.",
+      "url": "https://www.goethe.de/ins/na/en/ueb/kon.html"
+    },
+    {
+      "name": "Wecke & Voigts Kaffee-Bar",
+      "reason": "Kaffee-bar page 404; the listed domain now serves unrelated online-gambling content, so no official evidence.",
+      "url": "https://www.weckevoigtsretail.com/"
+    },
+    {
+      "name": "Camelthorn Brewing",
+      "reason": "Domain now serves an unrelated blog; no taproom address or hours.",
+      "url": "https://www.camelthornbrewing.com/"
+    },
+    {
+      "name": "Hotel Thule (sundowner terrace)",
+      "reason": "No official site found; hotel-thule.com does not resolve. Only booking sites found.",
+      "url": "https://www.hotel-thule.com/"
+    },
+    {
+      "name": "Penduka",
+      "reason": "Official site gives an address but no hours and nothing dated after 2023; no current operating evidence.",
+      "url": "https://www.penduka.com/"
+    },
+    {
+      "name": "GocheGanas",
+      "reason": "Official site gives no address or exact location, only 'near Windhoek'.",
+      "url": "https://www.gocheganas.com/"
+    },
+    {
+      "name": "Okapuka Safari Lodge",
+      "reason": "Official site returned HTTP 404.",
+      "url": "https://www.okapuka.com/"
+    },
+    {
+      "name": "Daan Viljoen Game Park",
+      "reason": "NWR page gives no address, gate hours or fees; operator site sunkarros.com failed with an SSL error; nwrnamibia.com is a booking agent.",
+      "url": "https://www.nwr.com.na/resorts/daan-viljoen-game-park/"
+    },
+    {
+      "name": "Independence Memorial Museum",
+      "reason": "No operator or ministry page found; only directory and tourism-portal listings with conflicting hours.",
+      "url": ""
+    },
+    {
+      "name": "National Museum of Namibia (Owela)",
+      "reason": "No official site found; status unclear.",
+      "url": ""
+    },
+    {
+      "name": "Xwama Traditional Restaurant",
+      "reason": "Official site gives no street address or hours.",
+      "url": "https://www.xwama.com/"
+    },
+    {
+      "name": "Zoo Park",
+      "reason": "City of Windhoek parks page returned HTTP 404.",
+      "url": "https://windhoekcc.org.na/citi_citizen_info-cemetaries.php"
+    },
+    {
+      "name": "Christuskirche",
+      "reason": "No official parish or church page found; only tourism and reference listings.",
+      "url": ""
+    },
+    {
+      "name": "Heroes' Acre",
+      "reason": "No official operator page found.",
+      "url": ""
+    },
+    {
+      "name": "The Grove Mall of Namibia",
+      "reason": "Official site returned HTTP 503.",
+      "url": "https://www.thegrovemallofnamibia.com/"
+    },
+    {
+      "name": "Mountain Eagle Spur",
+      "reason": "Official branch page shows no address or trading hours.",
+      "url": "https://spursteakranches.com/na/restaurant/international/windhoek/southern-industrial-area/mountain-eagle-spur"
+    },
+    {
+      "name": "National Botanic Garden of Namibia",
+      "reason": "Official NBRI domain did not resolve (DNS failure).",
+      "url": "https://www.nbri.org.na/"
+    },
+    {
+      "name": "N.I.C.E. (Namibian Institute of Culinary Education)",
+      "reason": "Official domain did not resolve (DNS failure).",
+      "url": "https://www.nice.com.na/"
+    },
+    {
+      "name": "Butcher Block (Am Weinberg Estate)",
+      "reason": "Official domain did not resolve (DNS failure).",
+      "url": "https://www.butcherblock.com.na/"
+    },
+    {
+      "name": "Photizo Patisserie",
+      "reason": "No official website found; only news coverage.",
+      "url": ""
+    },
+    {
+      "name": "De Luca's Pizzeria and Whiskey Bar (Mövenpick Hotel Windhoek)",
+      "reason": "Outlet pages returned HTTP 404; no hours or details readable.",
+      "url": "https://movenpick.accor.com/en/africa/namibia/windhoek/movenpick-hotel-windhoek/restaurants/de-lucas-pizzeria.html"
+    },
+    {
+      "name": "A scenic viewpoint near Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A landscape experience shaped by the weather",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy outdoor walk near Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local village or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional meal near Your main base in Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge, village, or trailhead dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Namibia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A simple lunch between outdoor stops",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A warm drink after a day outside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A meal with a view of the landscape",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short trail or viewpoint near Your main base in Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Low-cost time outdoors near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A picnic or simple local meal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public lookout or scenic drive",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure nature day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private guide for A scenic viewpoint near Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A comfortable stay near Your main base in Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between outdoor highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge or scenic stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first outdoor stop near Your main base in Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly nature outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A wildlife or landscape experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early outdoor start near Your main base in Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet scenic break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal after the day's main outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Namibia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A scenic viewpoint near Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A scenic viewpoint near Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A scenic viewpoint near Windhoek and A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Namibia near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A scenic viewpoint near Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Windhoek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "National Art Gallery of Namibia",
+        "Parliament of the Republic of Namibia",
+        "Namibia Craft Centre",
+        "National Theatre of Namibia"
+      ],
+      "bestFirstTimers": [
+        "National Art Gallery of Namibia",
+        "Parliament of the Republic of Namibia",
+        "Namibia Craft Centre",
+        "Joe's Beerhouse"
+      ],
+      "bestRestaurants": [
+        "Leo's at the Castle",
+        "Joe's Beerhouse",
+        "The Stellenbosch Wine Bar & Bistro",
+        "The Olive Restaurant"
+      ],
+      "bestBudget": [
+        "Namibia Craft Centre",
+        "Parliament of the Republic of Namibia",
+        "Slowtown Coffee (Independence Avenue)",
+        "Bootlegger (Windhoek CBD)"
+      ],
+      "bestLuxury": [
+        "Leo's at the Castle",
+        "The Olive Restaurant",
+        "The Weinberg Windhoek",
+        "The Wine Cellar (Heinitzburg)"
+      ],
+      "bestCouples": [
+        "Garden Terrace (Heinitzburg)",
+        "Leo's at the Castle",
+        "The Stellenbosch Wine Bar & Bistro",
+        "Stratos Restaurant & Bar (Avani Windhoek)"
+      ],
+      "bestKids": [
+        "Namibia Craft Centre",
+        "Kokerboom Restaurant (Windhoek Country Club Resort)",
+        "Dunes (Avani Windhoek)"
+      ],
+      "bestSolo": [
+        "Namibia Scientific Society",
+        "National Art Gallery of Namibia",
+        "Bootlegger (Windhoek CBD)",
+        "Drift Coffee Bar (Mövenpick Hotel Windhoek)"
+      ],
+      "bestUnique": [
+        "Namibia Scientific Society",
+        "National Theatre of Namibia",
+        "Parliament of the Republic of Namibia",
+        "The Wine Cellar (Heinitzburg)"
+      ],
+      "bestBreakfast": [
+        "Bootlegger (Windhoek CBD)",
+        "Kokerboom Restaurant (Windhoek Country Club Resort)",
+        "Protea Hotel Windhoek Fürstenhof Restaurant",
+        "Slowtown Coffee (Grove Mall)"
+      ],
+      "bestLunch": [
+        "Craft Centre restaurant (Namibia Craft Centre)",
+        "Mirage (Mövenpick Hotel Windhoek)",
+        "Protea Hotel Windhoek Fürstenhof Restaurant",
+        "The Stellenbosch Wine Bar & Bistro"
+      ],
+      "bestDinner": [
+        "Leo's at the Castle",
+        "Joe's Beerhouse",
+        "Mirage (Mövenpick Hotel Windhoek)",
+        "The Stellenbosch Wine Bar & Bistro"
+      ],
+      "bestCocktails": [
+        "Garden Terrace (Heinitzburg)",
+        "Stratos Restaurant & Bar (Avani Windhoek)",
+        "Tappers Cocktail Lounge and Bar (Windhoek Country Club Resort)",
+        "The Weinberg Windhoek"
+      ],
+      "bestBakeries": [
+        "Craft Centre restaurant (Namibia Craft Centre)"
+      ],
+      "bestCoffee": [
+        "Slowtown Coffee (Independence Avenue)",
+        "Slowtown Coffee (Grove Mall)",
+        "Bootlegger (Windhoek CBD)",
+        "Drift Coffee Bar (Mövenpick Hotel Windhoek)"
+      ]
+    },
+    "queries": {
+      "National Art Gallery of Namibia": "National Art Gallery of Namibia Robert Mugabe Avenue John Meinert Street Windhoek",
+      "Parliament of the Republic of Namibia": "Parliament of the Republic of Namibia 14A Love Street Windhoek",
+      "Namibia Craft Centre": "Namibia Craft Centre 40 Tal Street Windhoek",
+      "Craft Centre restaurant (Namibia Craft Centre)": "Namibia Craft Centre restaurant 40 Tal Street Windhoek",
+      "Namibia Scientific Society": "Namibia Scientific Society 110 Robert Mugabe Avenue Windhoek",
+      "National Theatre of Namibia": "National Theatre of Namibia 12 John Meinert Street Windhoek",
+      "Joe's Beerhouse": "Joe's Beerhouse 160 Nelson Mandela Avenue Windhoek",
+      "The Stellenbosch Wine Bar & Bistro": "The Stellenbosch Wine Bar & Bistro 78 Sam Nujoma Drive Windhoek",
+      "Leo's at the Castle": "Leo's at the Castle 22 Heinitzburg Street Windhoek",
+      "Garden Terrace (Heinitzburg)": "Heinitzburg Garden Terrace 22 Heinitzburg Street Windhoek",
+      "The Wine Cellar (Heinitzburg)": "Heinitzburg Wine Cellar 22 Heinitzburg Street Windhoek",
+      "Kokerboom Restaurant (Windhoek Country Club Resort)": "Kokerboom Restaurant Windhoek Country Club Resort Golf Road Windhoek",
+      "Tappers Cocktail Lounge and Bar (Windhoek Country Club Resort)": "Tappers Cocktail Lounge Windhoek Country Club Resort Golf Road Windhoek",
+      "Stratos Restaurant & Bar (Avani Windhoek)": "Stratos Restaurant Avani Windhoek 129 Independence Avenue Windhoek",
+      "Dunes (Avani Windhoek)": "Dunes Avani Windhoek 129 Independence Avenue Windhoek",
+      "Mirage (Mövenpick Hotel Windhoek)": "Mirage Mövenpick Hotel Windhoek Auas Road Aviation Road Windhoek",
+      "Drift Coffee Bar (Mövenpick Hotel Windhoek)": "Drift Coffee Bar Mövenpick Hotel Windhoek Auas Road Aviation Road Windhoek",
+      "The Olive Restaurant": "The Olive Restaurant 22 Promenaden Road Windhoek",
+      "Protea Hotel Windhoek Fürstenhof Restaurant": "Protea Hotel Fürstenhof 4 Dr. Frans Indongo Street Windhoek",
+      "The Weinberg Windhoek": "The Weinberg 13 Jan Jonker Road Windhoek",
+      "Slowtown Coffee (Independence Avenue)": "Slowtown Coffee FNB Building 130 Independence Avenue Windhoek",
+      "Slowtown Coffee (Grove Mall)": "Slowtown Coffee Grove Mall Chasie Street Windhoek",
+      "Slowtown Coffee (Maerua Mall)": "Slowtown Coffee Maerua Mall Jan Jonker Street Windhoek",
+      "Bootlegger (Windhoek CBD)": "Bootlegger FNB Parkside 130 Independence Avenue Windhoek",
+      "Bootlegger (The Grove Mall)": "Bootlegger The Grove Mall 10 Chasie Street Windhoek"
+    },
+    "summary": "Galleries, Parliament tours and craft shopping, with coffee stops, hotel restaurants and terrace and rooftop bars checked against their own websites.",
+    "highlights": [
+      "National Art Gallery of Namibia",
+      "Parliament of the Republic of Namibia",
+      "Namibia Craft Centre",
+      "Namibia Scientific Society"
+    ],
+    "tip": "The National Art Gallery of Namibia is closed on Sundays and opens only from 14:00 on Mondays, and Parliament tours run on weekdays only, so keep Sunday for the Namibia Craft Centre, cafés and hotel terraces.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Gallery closed Sundays",
+        "copy": "The National Art Gallery of Namibia is closed on Sundays and opens only from 14:00 on Mondays. Slowtown Coffee (Independence Avenue) is closed on Saturdays and Sundays, while its Grove Mall branch opens daily."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Parliament tours on weekdays",
+        "copy": "Parliament of the Republic of Namibia accepts booked tours or unscheduled visits between 09:00 and 16:00 on weekdays, excluding public holidays. To meet an MP, book at least two weeks ahead."
+      },
+      {
+        "label": "Walk-ins and groups",
+        "value": "Shared tables at Joe's",
+        "copy": "Joe's Beerhouse takes bookings by phone or online and says sharing tables with other guests is common practice. For groups larger than 20 it strongly advises a set menu."
+      },
+      {
+        "label": "Rules",
+        "value": "Small bags only at Parliament",
+        "copy": "Parliament's public gallery allows handbags and small bags only after security checks, so leave excess bags in your car. Weapons are prohibited and cameras are allowed."
+      }
+    ],
+    "dek": "Plan gallery and Parliament visits for weekdays, and keep Sunday for the Craft Centre, cafés and hotel terraces.",
+    "intro": [
+      "Windhoek is a compact capital, and every place in this guide was checked on its own website. For a first look at the city's art, start at the National Art Gallery of Namibia on the corner of Robert Mugabe Avenue and John Meinert Street. It opens Tuesday to Friday from 08:00 to 17:00 and Saturday from 09:00 to 14:00, keeps short Monday hours from 14:00 and is closed on Sundays. Nearby, the Namibia Scientific Society at 110 Robert Mugabe Avenue runs a library whose staff are available on working days from 08:00 to 13:00 and 14:00 to 17:00.",
+      "You can tour the Parliament of the Republic of Namibia at 14A Love Street. Its visitor page says tours take about one to one and a half hours and include the chambers of both Houses, and you can book ahead or arrive unscheduled between 09:00 and 16:00 on weekdays, excluding public holidays. Watching debates is free and needs no booking, but leave excess bags in your car, because only handbags and small bags are allowed after security checks. For crafts, the Namibia Craft Centre at 40 Tal Street, in the Old Breweries Complex, opens every day, with shorter hours on Sundays and public holidays.",
+      "For coffee, Slowtown Coffee's Independence Avenue branch in the FNB Building opens on weekdays only, while its Grove Mall branch on Chasie Street opens every day. Bootlegger in the FNB Windhoek Parkside building at 130 Independence Avenue opens from 06:30 on weekdays and also trades on weekend mornings. At lunch, the Craft Centre restaurant serves salads and fish and meat dishes alongside cakes, large muffins and a signature apple crumble. Kokerboom Restaurant at Windhoek Country Club Resort on Golf Road lists daily hours from 07:00 to 22:00.",
+      "For dinner with a view, Heinitzburg Boutique Hotel at 22 Heinitzburg Street runs Leo's at the Castle for fine dining and the Garden Terrace for sundowner cocktails. Stratos Restaurant & Bar sits on the 15th floor of Avani Windhoek Hotel & Casino at 129 Independence Avenue. Joe's Beerhouse at 160 Nelson Mandela Avenue says sharing tables is common practice, and its site, last dated 2024, gives daily hours of 12:00 to 21:00. An older page for The Stellenbosch Wine Bar & Bistro on Sam Nujoma Drive says it is closed on Sundays."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair the National Art Gallery of Namibia, which is closed on Sundays and opens only in the afternoon on Mondays, with a weekday Parliament tour and a browse at the Namibia Craft Centre on Tal Street."
+      ],
+      [
+        "A slower morning",
+        "Start with coffee at Bootlegger (Windhoek CBD), open from 06:30 on weekdays, or at Slowtown Coffee (Grove Mall), which also opens on Sundays."
+      ],
+      [
+        "Before booking",
+        "Parliament tours run on weekdays only, the National Art Gallery of Namibia is closed on Sundays, and Joe's Beerhouse advises a set menu for groups larger than 20."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The input lists were entirely generic, so all confirmed places were added as gaps. Hours for Joe's Beerhouse and The Stellenbosch Wine Bar & Bistro come from pages last dated 2024 and 2022 and may have changed. Many hotel restaurants and bars (Leo's at the Castle, Garden Terrace, The Wine Cellar, Stratos, Dunes, Mirage, Drift Coffee Bar, Tappers, The Olive Restaurant, The Weinberg) publish no opening hours, and the National Theatre of Namibia publishes only its administration office address. No dedicated bakery could be confirmed on an official site, so the bakeries list holds only the Craft Centre restaurant for its cakes. Hilton Windhoek and the Goethe-Institut refused automated reading (HTTP 403); the Grove Mall site returned 503; the Okapuka and City of Windhoek parks pages returned 404; Daan Viljoen's operator site had an SSL error; NBRI, N.I.C.E. and Butcher Block domains did not resolve. The Wecke & Voigts and Camelthorn Brewing domains now show unrelated content. None of these failures is evidence of closure.",
+  "injectionLikeText": []
+}

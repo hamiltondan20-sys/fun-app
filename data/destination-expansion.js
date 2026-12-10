@@ -19164,4 +19164,108 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 29 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Windhoek, Namibia: source review of 2026-12-10 (docs/content-research/windhoek-2026-12-10.md).
+  {
+    const cityKey = "Windhoek, Namibia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["National Art Gallery of Namibia","Parliament of the Republic of Namibia","Namibia Craft Centre","National Theatre of Namibia"],
+      bestFirstTimers: ["National Art Gallery of Namibia","Parliament of the Republic of Namibia","Namibia Craft Centre","Joe's Beerhouse"],
+      bestRestaurants: ["Leo's at the Castle","Joe's Beerhouse","The Stellenbosch Wine Bar & Bistro","The Olive Restaurant"],
+      bestBudget: ["Namibia Craft Centre","Parliament of the Republic of Namibia","Slowtown Coffee (Independence Avenue)","Bootlegger (Windhoek CBD)"],
+      bestLuxury: ["Leo's at the Castle","The Olive Restaurant","The Weinberg Windhoek","The Wine Cellar (Heinitzburg)"],
+      bestCouples: ["Garden Terrace (Heinitzburg)","Leo's at the Castle","The Stellenbosch Wine Bar & Bistro","Stratos Restaurant & Bar (Avani Windhoek)"],
+      bestKids: ["Namibia Craft Centre","Kokerboom Restaurant (Windhoek Country Club Resort)","Dunes (Avani Windhoek)"],
+      bestSolo: ["Namibia Scientific Society","National Art Gallery of Namibia","Bootlegger (Windhoek CBD)","Drift Coffee Bar (Mövenpick Hotel Windhoek)"],
+      bestUnique: ["Namibia Scientific Society","National Theatre of Namibia","Parliament of the Republic of Namibia","The Wine Cellar (Heinitzburg)"],
+      bestBreakfast: ["Bootlegger (Windhoek CBD)","Kokerboom Restaurant (Windhoek Country Club Resort)","Protea Hotel Windhoek Fürstenhof Restaurant","Slowtown Coffee (Grove Mall)"],
+      bestLunch: ["Craft Centre restaurant (Namibia Craft Centre)","Mirage (Mövenpick Hotel Windhoek)","Protea Hotel Windhoek Fürstenhof Restaurant","The Stellenbosch Wine Bar & Bistro"],
+      bestDinner: ["Leo's at the Castle","Joe's Beerhouse","Mirage (Mövenpick Hotel Windhoek)","The Stellenbosch Wine Bar & Bistro"],
+      bestCocktails: ["Garden Terrace (Heinitzburg)","Stratos Restaurant & Bar (Avani Windhoek)","Tappers Cocktail Lounge and Bar (Windhoek Country Club Resort)","The Weinberg Windhoek"],
+      bestBakeries: ["Craft Centre restaurant (Namibia Craft Centre)"],
+      bestCoffee: ["Slowtown Coffee (Independence Avenue)","Slowtown Coffee (Grove Mall)","Bootlegger (Windhoek CBD)","Drift Coffee Bar (Mövenpick Hotel Windhoek)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "National Art Gallery of Namibia": "National Art Gallery of Namibia Robert Mugabe Avenue John Meinert Street Windhoek",
+      "Parliament of the Republic of Namibia": "Parliament of the Republic of Namibia 14A Love Street Windhoek",
+      "Namibia Craft Centre": "Namibia Craft Centre 40 Tal Street Windhoek",
+      "National Theatre of Namibia": "National Theatre of Namibia 12 John Meinert Street Windhoek",
+      "Joe's Beerhouse": "Joe's Beerhouse 160 Nelson Mandela Avenue Windhoek",
+      "Leo's at the Castle": "Leo's at the Castle 22 Heinitzburg Street Windhoek",
+      "The Stellenbosch Wine Bar & Bistro": "The Stellenbosch Wine Bar & Bistro 78 Sam Nujoma Drive Windhoek",
+      "The Olive Restaurant": "The Olive Restaurant 22 Promenaden Road Windhoek",
+      "Slowtown Coffee (Independence Avenue)": "Slowtown Coffee FNB Building 130 Independence Avenue Windhoek",
+      "Bootlegger (Windhoek CBD)": "Bootlegger FNB Parkside 130 Independence Avenue Windhoek",
+      "The Weinberg Windhoek": "The Weinberg 13 Jan Jonker Road Windhoek",
+      "The Wine Cellar (Heinitzburg)": "Heinitzburg Wine Cellar 22 Heinitzburg Street Windhoek",
+      "Garden Terrace (Heinitzburg)": "Heinitzburg Garden Terrace 22 Heinitzburg Street Windhoek",
+      "Stratos Restaurant & Bar (Avani Windhoek)": "Stratos Restaurant Avani Windhoek 129 Independence Avenue Windhoek",
+      "Kokerboom Restaurant (Windhoek Country Club Resort)": "Kokerboom Restaurant Windhoek Country Club Resort Golf Road Windhoek",
+      "Dunes (Avani Windhoek)": "Dunes Avani Windhoek 129 Independence Avenue Windhoek",
+      "Namibia Scientific Society": "Namibia Scientific Society 110 Robert Mugabe Avenue Windhoek",
+      "Drift Coffee Bar (Mövenpick Hotel Windhoek)": "Drift Coffee Bar Mövenpick Hotel Windhoek Auas Road Aviation Road Windhoek",
+      "Protea Hotel Windhoek Fürstenhof Restaurant": "Protea Hotel Fürstenhof 4 Dr. Frans Indongo Street Windhoek",
+      "Slowtown Coffee (Grove Mall)": "Slowtown Coffee Grove Mall Chasie Street Windhoek",
+      "Craft Centre restaurant (Namibia Craft Centre)": "Namibia Craft Centre restaurant 40 Tal Street Windhoek",
+      "Mirage (Mövenpick Hotel Windhoek)": "Mirage Mövenpick Hotel Windhoek Auas Road Aviation Road Windhoek",
+      "Tappers Cocktail Lounge and Bar (Windhoek Country Club Resort)": "Tappers Cocktail Lounge Windhoek Country Club Resort Golf Road Windhoek"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Windhoek" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Galleries, Parliament tours and craft shopping, with coffee stops, hotel restaurants and terrace and rooftop bars checked against their own websites.";
+    cityGuide.highlights = ["National Art Gallery of Namibia","Parliament of the Republic of Namibia","Namibia Craft Centre","Namibia Scientific Society"];
+    cityGuide.tip = "The National Art Gallery of Namibia is closed on Sundays and opens only from 14:00 on Mondays, and Parliament tours run on weekdays only, so keep Sunday for the Namibia Craft Centre, cafés and hotel terraces.";
+    data.destinationFacts[cityKey] = "The National Art Gallery of Namibia is closed on Sundays and opens only from 14:00 on Mondays, and Parliament tours run on weekdays only, so keep Sunday for the Namibia Craft Centre, cafés and hotel terraces.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Galleries, Parliament tours and craft shopping, with coffee stops, hotel restaurants and terrace and rooftop bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Gallery closed Sundays",
+        "copy": "The National Art Gallery of Namibia is closed on Sundays and opens only from 14:00 on Mondays. Slowtown Coffee (Independence Avenue) is closed on Saturdays and Sundays, while its Grove Mall branch opens daily."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Parliament tours on weekdays",
+        "copy": "Parliament of the Republic of Namibia accepts booked tours or unscheduled visits between 09:00 and 16:00 on weekdays, excluding public holidays. To meet an MP, book at least two weeks ahead."
+      },
+      {
+        "label": "Walk-ins and groups",
+        "value": "Shared tables at Joe's",
+        "copy": "Joe's Beerhouse takes bookings by phone or online and says sharing tables with other guests is common practice. For groups larger than 20 it strongly advises a set menu."
+      },
+      {
+        "label": "Rules",
+        "value": "Small bags only at Parliament",
+        "copy": "Parliament's public gallery allows handbags and small bags only after security checks, so leave excess bags in your car. Weapons are prohibited and cameras are allowed."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan gallery and Parliament visits for weekdays, and keep Sunday for the Craft Centre, cafés and hotel terraces.",
+      intro: [
+        "Windhoek is a compact capital, and every place in this guide was checked on its own website. For a first look at the city's art, start at the National Art Gallery of Namibia on the corner of Robert Mugabe Avenue and John Meinert Street. It opens Tuesday to Friday from 08:00 to 17:00 and Saturday from 09:00 to 14:00, keeps short Monday hours from 14:00 and is closed on Sundays. Nearby, the Namibia Scientific Society at 110 Robert Mugabe Avenue runs a library whose staff are available on working days from 08:00 to 13:00 and 14:00 to 17:00.",
+        "You can tour the Parliament of the Republic of Namibia at 14A Love Street. Its visitor page says tours take about one to one and a half hours and include the chambers of both Houses, and you can book ahead or arrive unscheduled between 09:00 and 16:00 on weekdays, excluding public holidays. Watching debates is free and needs no booking, but leave excess bags in your car, because only handbags and small bags are allowed after security checks. For crafts, the Namibia Craft Centre at 40 Tal Street, in the Old Breweries Complex, opens every day, with shorter hours on Sundays and public holidays.",
+        "For coffee, Slowtown Coffee's Independence Avenue branch in the FNB Building opens on weekdays only, while its Grove Mall branch on Chasie Street opens every day. Bootlegger in the FNB Windhoek Parkside building at 130 Independence Avenue opens from 06:30 on weekdays and also trades on weekend mornings. At lunch, the Craft Centre restaurant serves salads and fish and meat dishes alongside cakes, large muffins and a signature apple crumble. Kokerboom Restaurant at Windhoek Country Club Resort on Golf Road lists daily hours from 07:00 to 22:00.",
+        "For dinner with a view, Heinitzburg Boutique Hotel at 22 Heinitzburg Street runs Leo's at the Castle for fine dining and the Garden Terrace for sundowner cocktails. Stratos Restaurant & Bar sits on the 15th floor of Avani Windhoek Hotel & Casino at 129 Independence Avenue. Joe's Beerhouse at 160 Nelson Mandela Avenue says sharing tables is common practice, and its site, last dated 2024, gives daily hours of 12:00 to 21:00. An older page for The Stellenbosch Wine Bar & Bistro on Sam Nujoma Drive says it is closed on Sundays."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair the National Art Gallery of Namibia, which is closed on Sundays and opens only in the afternoon on Mondays, with a weekday Parliament tour and a browse at the Namibia Craft Centre on Tal Street."
+        ],
+        [
+          "A slower morning",
+          "Start with coffee at Bootlegger (Windhoek CBD), open from 06:30 on weekdays, or at Slowtown Coffee (Grove Mall), which also opens on Sundays."
+        ],
+        [
+          "Before booking",
+          "Parliament tours run on weekdays only, the National Art Gallery of Namibia is closed on Sundays, and Joe's Beerhouse advises a set menu for groups larger than 20."
+        ]
+      ],
+      trust: "All 23 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
