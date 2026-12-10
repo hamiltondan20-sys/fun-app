@@ -5,6 +5,646 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "New Orleans, United States": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Café Du Monde and Spitfire Coffee could not be read because of certificate errors, St. Louis Cathedral refused automated reading (403), and the Ruby Slipper locations page did not load its addresses; none of these is evidence of closure. Some places were published only partially: Dong Phuong Bakery shows no opening hours, Steamboat Natchez gives no regular departure times, City Park says only \"Open Daily\", Preservation Hall lists box office hours as \"Coming Soon\", and Mardi Gras World's ticket buttons did not link to a working page. Sazerac House gives two different opening times (10 am and 11am), and the French Market gives two closing times for its flea market. The Cabildo and Presbytère close on Mondays during the summer season. The Pharmacy Museum lists holiday closures (December 23rd–28th and December 31st–January 5th) without a year, and Elizabeth's will close on Wednesday, December 16 for a holiday party.",
+    "sourceUrls": [
+      "docs/content-research/new-orleans-2026-12-10.md",
+      "docs/content-research/new-orleans-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Café Du Monde (French Market)",
+        "url": "https://www.cafedumonde.com/locations/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site has a certificate error (hostname not in certificate); not bypassed. Not evidence of closure."
+      },
+      {
+        "name": "St. Louis Cathedral",
+        "url": "https://www.stlouiscathedral.org/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site returned HTTP 403 Forbidden to automated reading."
+      },
+      {
+        "name": "The Ruby Slipper Cafe",
+        "url": "https://rubybrunch.com/locations/",
+        "checkedOn": "2026-12-10",
+        "reason": "Locations page showed only a 'Loading...' placeholder; no address or hours readable."
+      },
+      {
+        "name": "Morning Call (City Park)",
+        "url": "https://www.morningcallcoffeestand.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Former domain redirects to a domain-for-sale page; no official page found. Not treated as evidence of closure."
+      },
+      {
+        "name": "Spitfire Coffee",
+        "url": "https://www.spitfirecoffee.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site has a certificate error; not bypassed."
+      },
+      {
+        "name": "French Truck Coffee",
+        "url": "https://frenchtruckcoffee.com/pages/locations",
+        "checkedOn": "2026-12-10",
+        "reason": "Own site lists no cafe addresses or hours; locations sit on a third-party ordering platform."
+      },
+      {
+        "name": "Mother's Restaurant",
+        "url": "https://www.mothersrestaurant.net/",
+        "checkedOn": "2026-12-10",
+        "reason": "Own site gives no street address (only phone and a map link)."
+      },
+      {
+        "name": "Arnaud's French 75 Bar",
+        "url": "https://www.arnaudsrestaurant.com/french-75/",
+        "checkedOn": "2026-12-10",
+        "reason": "Page shows conflicting hours and a '© 2024' footer; no current notice found."
+      },
+      {
+        "name": "Jean Lafitte National Historical Park, French Quarter site",
+        "url": "https://www.nps.gov/jela/planyourvisit/french-quarter-site.htm",
+        "checkedOn": "2026-12-10",
+        "reason": "Page last updated August 29, 2025 with no hours published; same building as the Jazz NHP visitor center, which is confirmed."
+      },
+      {
+        "name": "New Orleans historic center or old town",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in New Orleans",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-first neighborhood walk",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local lunch",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market in Your main base in New Orleans",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-focused walk through A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature dinner from United States",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tasting or cooking experience",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided market walk in Your main base in New Orleans",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-cost local meal in A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free neighborhood wandering",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A casual cafe stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in New Orleans",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private food walk or cooking class",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for a day trip",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in New Orleans",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from New Orleans",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in New Orleans",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly market walk",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food hall everyone can browse",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short neighborhood walk",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure afternoon",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to New Orleans historic center or old town",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in New Orleans market or cafe",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided food walk through A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class or tasting",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of New Orleans",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in United States",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in New Orleans",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of New Orleans historic center or old town",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in New Orleans",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before New Orleans historic center or old town",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in New Orleans",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between New Orleans historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in New Orleans",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United States near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in New Orleans",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in New Orleans",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before New Orleans historic center or old town",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in New Orleans",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "The National WWII Museum": {
+        "url": "https://www.nationalww2museum.org/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage lists dated events such as \"12/12/2026\" Army-Navy Game Watch Party and special exhibits \"Drawn to Combat: Bill Mauldin and the Art of War\" marked \"ON DISPLAY NOW\". Visit page sells advance tickets."
+      },
+      "New Orleans Museum of Art (NOMA)": {
+        "url": "https://noma.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page carries \"Letter from the Director: NOMA Magazine, Fall 2026\" and \"Announcing the 2026–27 Creative Assembly Cohort\", with current admission prices."
+      },
+      "The Cabildo (Louisiana State Museum)": {
+        "url": "https://louisianastatemuseum.org/museum/cabildo",
+        "sourceType": "official public operator (Louisiana State Museum)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current exhibitions include \"Gálvez and Louisiana in the American Revolution\" (March 8, 2026 to May 15, 2027) and \"Sportsman's Paradise\" (November 5, 2026 to September 24, 2028)."
+      },
+      "The Presbytère (Louisiana State Museum)": {
+        "url": "https://louisianastatemuseum.org/museum/presbytere",
+        "sourceType": "official public operator (Louisiana State Museum)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Exhibition \"Origins of New Orleans Black Carnival Society: The Story of the Illinois Clubs\" runs January 29, 2026 to May 15, 2027, alongside permanent Mardi Gras and Katrina exhibits."
+      },
+      "The Historic New Orleans Collection": {
+        "url": "https://www.hnoc.org/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current exhibitions include \"Bunny Matthews: His Life, Art, and Obsessions\" (September 18, 2026 to May 9, 2027) and \"American Revolution: The Augmented Exhibition\" (to January 17, 2027). \"Admission is free, but tickets are required.\""
+      },
+      "Ogden Museum of Southern Art": {
+        "url": "https://ogdenmuseum.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current exhibitions listed include \"Currents 2026: A New Orleans Photo Alliance Members Showcase\" and \"The Dream is the Truth\", with current admission prices."
+      },
+      "New Orleans Jazz National Historical Park Visitor Center": {
+        "url": "https://www.nps.gov/jazz/planyourvisit/hours.htm",
+        "sourceType": "official public operator (National Park Service)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Hours page \"Last updated: October 14, 2026\" lists current visitor center hours; no closure alerts on the page."
+      },
+      "New Orleans Pharmacy Museum": {
+        "url": "https://www.pharmacymuseum.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage publishes hours, ticket prices and online booking for guided tours (\"Guided Tours MUST be booked online in advance\"), with 2027 events listed."
+      },
+      "Sazerac House": {
+        "url": "https://www.sazerachouse.com/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page takes advance ticket bookings (\"we recommend that you book your tickets in advance\") and shows an \"Open Today\" banner."
+      },
+      "Mardi Gras World": {
+        "url": "https://www.mardigrasworld.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage states current opening hours and closures, offers tours, group booking and team-building activities; footer \"Copyright © 2026\"."
+      },
+      "Preservation Hall": {
+        "url": "https://www.preservationhall.com/calendar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Online calendar lists December 2026 shows with \"Reserve Now\" links, some marked \"Sold Out\"; homepage \"Live New Orleans Music Nightly\"."
+      },
+      "Steamboat Natchez": {
+        "url": "https://www.steamboatnatchez.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Holiday Party Package runs \"November 19, 2026 to January 2, 2027\"; online booking with fares from \"USD $65.00\" (lunch cruise) to \"USD $107.50\" (dinner cruise)."
+      },
+      "French Market": {
+        "url": "https://www.frenchmarket.org/",
+        "sourceType": "official public operator (French Market Corporation)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site publishes current market hours and no closure notices; footer \"2017–2026\"."
+      },
+      "St. Roch Market": {
+        "url": "https://www.strochmarket.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage lists current vendors (e.g. Laksa, Dolma, Chef Charles Bistreaux) and opening hours."
+      },
+      "City Park": {
+        "url": "https://neworleanscitypark.org/",
+        "sourceType": "operator's own site (City Park Conservancy)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Celebration in the Oaks runs \"November 27, 2026, through January 1, 2027\"; footer \"Copyright © 2026 City Park Conservancy\"."
+      },
+      "Audubon Zoo": {
+        "url": "https://www.audubonnatureinstitute.org/zoo",
+        "sourceType": "operator's own site (Audubon Nature Institute)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Holidays at Audubon runs November 27, 2026 to January 3, 2027; card-only payment \"As of October 1, 2026\"; Reptile Encounter and Wings of the World closed for the Odenheimer renovation until early 2027."
+      },
+      "Audubon Aquarium": {
+        "url": "https://www.audubonnatureinstitute.org/aquarium",
+        "sourceType": "operator's own site (Audubon Nature Institute)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Audubon Aquarium and Insectarium are fully cashless as of October 1, 2026\"; Military Appreciation offer dated November 4, 2026."
+      },
+      "Commander's Palace": {
+        "url": "https://www.commanderspalace.com/about",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage offers a Réveillon menu \"now through 12/23\" (menu file named 2026) and reservations via Tock."
+      },
+      "Brennan's": {
+        "url": "https://www.brennansneworleans.com/about",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage: \"Celebrating 80 Years in 2026!\"; online reservations, which \"open up 60 days in advance\"."
+      },
+      "Galatoire's": {
+        "url": "https://www.galatoires.com/faq",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "FAQ publishes current hours, dress code and Resy reservations; \"Bar 33 is available for walk-ins\"."
+      },
+      "Antoine's": {
+        "url": "https://www.antoines.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Holiday gift card promotion running through December 31st; hours published for the restaurant and its Hermes Bar."
+      },
+      "Dooky Chase's Restaurant": {
+        "url": "https://www.dookychaserestaurants.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage publishes current lunch and dinner hours and a lunch menu; footer \"© 2026 Dooky Chase's Restaurant\"."
+      },
+      "Willie Mae's Scotch House (Baronne Street)": {
+        "url": "https://www.williemaesnola.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage publishes current hours for this Warehouse District location; footer \"©1957-2026\"."
+      },
+      "Parkway Bakery & Tavern": {
+        "url": "https://www.parkwaypoorboys.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage publishes current weekly hours with no closure notice."
+      },
+      "Central Grocery and Deli": {
+        "url": "https://www.centralgrocery.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage hours notice, no closure notice; footer \"Copyright © 2026 Central Grocery and Deli\"."
+      },
+      "Elizabeth's": {
+        "url": "https://www.elizabethsrestaurantnola.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current holiday notice: \"We will be closed Weds, Dec. 16th for our Holiday Party and Dec. 25th for Christmas Day\" (Wednesday 16 December matches 2026)."
+      },
+      "Napoleon House": {
+        "url": "https://www.napoleonhouse.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage hours notice and menu (Muffuletta \"A Napoleon House Signature\", Pimm's Cup \"A Napoleon House Original\"); \"Reservations not available.\""
+      },
+      "Carousel Bar & Lounge (Hotel Monteleone)": {
+        "url": "https://www.hotelmonteleone.com/dining/carousel-bar-lounge/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Links a December 2026 Entertainment Schedule and lists upcoming acts (e.g. Lena Prima & Band, Dec 12); \"live music seven nights a week\"."
+      },
+      "Cure": {
+        "url": "https://curenola.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage publishes current hours and takes bookings (\"Book your Cure reservation on Resy\")."
+      },
+      "Willa Jean": {
+        "url": "https://www.willajean.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage publishes daily hours and a weekday \"Golden Hour\" offer (Monday–Thursday 7–9am), describing pastries, breakfast and brunch."
+      },
+      "Haydel's Bakery": {
+        "url": "https://haydelsbakery.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage publishes current bakery hours and king cake shipping; footer \"©2026 Haydel's Bakery\"."
+      },
+      "Dong Phuong Bakery": {
+        "url": "https://www.dpbakery.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage offers a restaurant menu, a bakery ordering site and local pickup; past notice \"We are closed Feb 17-24\" for Mardi Gras."
+      },
+      "Gracious Bakery (St. Charles Avenue)": {
+        "url": "https://www.graciousbakery.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage publishes current hours for its Garden District and Uptown bakeries, with no closure notice."
+      },
+      "Congregation Coffee (Uptown)": {
+        "url": "https://www.congregationcoffee.com/pages/community",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Locations page: \"Now Pouring Uptown\" with hours; footer \"© 2026, Congregation Coffee\"."
+      },
+      "Cafe Beignet (Royal Street)": {
+        "url": "https://www.cafebeignet.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage publishes current hours for each branch; footer \"Copyright © 2026 Cafe Beignet New Orleans\"."
+      }
+    }
+  },
   "Santorini, Greece": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",

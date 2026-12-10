@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 201.
+- Source-verified (complete dated evidence format): 202.
 - Classifier-passed (published, not fully documented in that format): 59.
-- Held back: 249.
-- Published destinations: 260; country hubs: 20; sitemap URLs: 289.
+- Held back: 248.
+- Published destinations: 261; country hubs: 20; sitemap URLs: 290.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -349,7 +349,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Naxos, Greece | naxos | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Nazare, Portugal | nazare | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Nepal Himalayas, Nepal | nepal-himalayas | held-back | not-reviewed | 0 | 3 | 15 | 3 | has 3 named places across 3 categories; needs at least 5 named places across 3 categories |
-| New Orleans, United States | new-orleans | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| New Orleans, United States | new-orleans | source-verified | source-checked | 35 | 52 | 15 | 15 | None |
 | New York, United States | new-york-city | source-verified | source-checked | 30 | 57 | 15 | 15 | None |
 | New Zealand, New Zealand | new-zealand | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |
 | Nha Trang, Vietnam | nha-trang | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |

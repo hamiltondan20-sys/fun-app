@@ -21152,4 +21152,120 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // New Orleans, United States: source review of 2026-12-10 (docs/content-research/new-orleans-2026-12-10.md).
+  {
+    const cityKey = "New Orleans, United States";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["The National WWII Museum","The Cabildo (Louisiana State Museum)","French Market","City Park"],
+      bestFirstTimers: ["The Cabildo (Louisiana State Museum)","The Presbytère (Louisiana State Museum)","Preservation Hall","Steamboat Natchez"],
+      bestRestaurants: ["Commander's Palace","Galatoire's","Antoine's","Dooky Chase's Restaurant"],
+      bestBudget: ["The Historic New Orleans Collection","New Orleans Jazz National Historical Park Visitor Center","French Market","St. Roch Market"],
+      bestLuxury: ["Commander's Palace","Brennan's","Antoine's","Steamboat Natchez"],
+      bestCouples: ["New Orleans Museum of Art (NOMA)","Carousel Bar & Lounge (Hotel Monteleone)","Steamboat Natchez","Preservation Hall"],
+      bestKids: ["Audubon Zoo","Audubon Aquarium","Mardi Gras World","City Park"],
+      bestSolo: ["Ogden Museum of Southern Art","The Historic New Orleans Collection","New Orleans Pharmacy Museum","Napoleon House"],
+      bestUnique: ["Mardi Gras World","New Orleans Pharmacy Museum","Sazerac House","New Orleans Jazz National Historical Park Visitor Center"],
+      bestBreakfast: ["Brennan's","Elizabeth's","Willa Jean","St. Roch Market"],
+      bestLunch: ["Parkway Bakery & Tavern","Central Grocery and Deli","Willie Mae's Scotch House (Baronne Street)","Dooky Chase's Restaurant"],
+      bestDinner: ["Commander's Palace","Antoine's","Galatoire's","Willie Mae's Scotch House (Baronne Street)"],
+      bestCocktails: ["Carousel Bar & Lounge (Hotel Monteleone)","Cure","Napoleon House","Sazerac House"],
+      bestBakeries: ["Haydel's Bakery","Dong Phuong Bakery","Gracious Bakery (St. Charles Avenue)","Willa Jean"],
+      bestCoffee: ["Congregation Coffee (Uptown)","Cafe Beignet (Royal Street)","Gracious Bakery (St. Charles Avenue)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "The National WWII Museum": "The National WWII Museum 525 Andrew Higgins Boulevard New Orleans",
+      "The Cabildo (Louisiana State Museum)": "The Cabildo 701 Chartres Street New Orleans",
+      "French Market": "French Market 1008 North Peters Street New Orleans",
+      "City Park": "City Park 1 Palm Drive New Orleans",
+      "The Presbytère (Louisiana State Museum)": "The Presbytere 751 Chartres Street New Orleans",
+      "Preservation Hall": "Preservation Hall 726 Saint Peter Street New Orleans",
+      "Steamboat Natchez": "Steamboat Natchez 400 Toulouse Street New Orleans",
+      "Commander's Palace": "Commander's Palace 1403 Washington Avenue New Orleans",
+      "Galatoire's": "Galatoire's 209 Bourbon Street New Orleans",
+      "Antoine's": "Antoine's 713 Saint Louis Street New Orleans",
+      "Dooky Chase's Restaurant": "Dooky Chase's Restaurant 2301 Orleans Avenue New Orleans",
+      "The Historic New Orleans Collection": "The Historic New Orleans Collection 520 Royal Street New Orleans",
+      "New Orleans Jazz National Historical Park Visitor Center": "New Orleans Jazz National Historical Park 419 Decatur Street New Orleans",
+      "St. Roch Market": "St. Roch Market 2381 St. Claude Avenue New Orleans",
+      "Brennan's": "Brennan's 417 Royal Street New Orleans",
+      "New Orleans Museum of Art (NOMA)": "New Orleans Museum of Art One Collins Diboll Circle New Orleans",
+      "Carousel Bar & Lounge (Hotel Monteleone)": "Carousel Bar Hotel Monteleone 214 Royal Street New Orleans",
+      "Audubon Zoo": "Audubon Zoo 6500 Magazine Street New Orleans",
+      "Audubon Aquarium": "Audubon Aquarium 1 Canal Street New Orleans",
+      "Mardi Gras World": "Mardi Gras World 1380 Port of New Orleans Place New Orleans",
+      "Ogden Museum of Southern Art": "Ogden Museum of Southern Art 925 Camp Street New Orleans",
+      "New Orleans Pharmacy Museum": "New Orleans Pharmacy Museum 514 Chartres Street New Orleans",
+      "Napoleon House": "Napoleon House 500 Chartres Street New Orleans",
+      "Sazerac House": "Sazerac House 101 Magazine Street New Orleans",
+      "Elizabeth's": "Elizabeth's 601 Gallier Street New Orleans",
+      "Willa Jean": "Willa Jean 611 O'Keefe Avenue New Orleans",
+      "Parkway Bakery & Tavern": "Parkway Bakery & Tavern 538 Hagan Avenue New Orleans",
+      "Central Grocery and Deli": "Central Grocery and Deli 923 Decatur Street New Orleans",
+      "Willie Mae's Scotch House (Baronne Street)": "Willie Mae's Scotch House 898 Baronne Street New Orleans",
+      "Cure": "Cure 4905 Freret Street New Orleans",
+      "Haydel's Bakery": "Haydel's Bakery 4037 Jefferson Highway New Orleans",
+      "Dong Phuong Bakery": "Dong Phuong Bakery 14207 Chef Menteur Highway New Orleans",
+      "Gracious Bakery (St. Charles Avenue)": "Gracious Bakery 2854 St. Charles Avenue New Orleans",
+      "Congregation Coffee (Uptown)": "Congregation Coffee 900 Jefferson Avenue New Orleans",
+      "Cafe Beignet (Royal Street)": "Cafe Beignet 334 Royal Street New Orleans"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "New Orleans" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "French Quarter museums, the WWII Museum, City Park and Audubon, with breakfast spots, old-line dinners, cocktail bars, bakeries and coffee checked against their own websites.";
+    cityGuide.highlights = ["The National WWII Museum","The Cabildo (Louisiana State Museum)","Preservation Hall","New Orleans Museum of Art (NOMA)"];
+    cityGuide.tip = "Plan around Mondays: NOMA, Galatoire's and the New Orleans Pharmacy Museum all close that day, while The National WWII Museum opens daily from 9 a.m. to 5 p.m.";
+    data.destinationFacts[cityKey] = "Plan around Mondays: NOMA, Galatoire's and the New Orleans Pharmacy Museum all close that day, while The National WWII Museum opens daily from 9 a.m. to 5 p.m.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "French Quarter museums, the WWII Museum, City Park and Audubon, with breakfast spots, old-line dinners, cocktail bars, bakeries and coffee checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays",
+        "copy": "NOMA, Galatoire's and the New Orleans Pharmacy Museum close on Mondays. Willie Mae's Scotch House closes on Tuesdays, and Haydel's Bakery closes on Sundays and Mondays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book ahead",
+        "copy": "Brennan's opens reservations 60 days in advance and says it books up almost immediately, and the Pharmacy Museum's guided tours must be booked online in advance. The Historic New Orleans Collection is free, but tickets are required."
+      },
+      {
+        "label": "Walk-ins and payment",
+        "value": "No reservations",
+        "copy": "Napoleon House does not take reservations, and Galatoire's Bar 33 is available for walk-ins. Audubon Zoo and Audubon Aquarium have been cashless since October 1, 2026."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress codes and ages",
+        "copy": "Commander's Palace asks for business attire, and Galatoire's requires jackets for gentlemen after 5 p.m. and all day Sunday in its main dining rooms. The Carousel Bar is 21+ after 6 p.m., and every bag goes through security at The National WWII Museum."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Check each place's closing day before you set your route, because several museums, restaurants and bakeries here close on Mondays or Tuesdays.",
+      intro: [
+        "Start in the French Quarter, where the Louisiana State Museum runs the Cabildo at 701 Chartres Street and the Presbytère at 751 Chartres Street. Both list hours of 9 a.m. to 4 p.m. daily, with last tickets at 3:30 p.m. At the Cabildo, Gálvez and Louisiana in the American Revolution runs until May 15, 2027. The Presbytère's exhibition on the Illinois Clubs of Black Carnival also runs until May 15, 2027. A few blocks away, The Historic New Orleans Collection at 520 Royal Street is free, but you need a ticket. Its Bunny Matthews exhibition runs until May 9, 2027.",
+        "Beyond the Quarter, The National WWII Museum opens daily from 9 a.m. to 5 p.m. Everyone passes a security checkpoint, and only small backpacks and purses go into the galleries. Drawn to Combat: Bill Mauldin and the Art of War is listed as on display now. Ogden Museum of Southern Art at 925 Camp Street opens daily from 10 a.m. to 5 p.m. In City Park, NOMA closes on Mondays, but its sculpture garden is free seven days a week. Celebration in the Oaks runs in the park until January 1, 2027, and Holidays at Audubon runs at Audubon Zoo until January 3, 2027.",
+        "Book the old-line dining rooms early. Brennan's, celebrating 80 years in 2026, opens reservations 60 days in advance. Commander's Palace serves jazz brunch on Saturday and Sunday and asks for business attire. Galatoire's closes on Mondays and requires jackets for gentlemen after 5 p.m. and all day Sunday in its main dining rooms, though Bar 33 takes walk-ins. For something simpler, Napoleon House takes no reservations and calls its muffuletta a signature and its Pimm's Cup an original. Willie Mae's Scotch House now serves from 898 Baronne Street and closes on Tuesdays.",
+        "For evenings, Preservation Hall at 726 Saint Peter Street sells seats through its online calendar. The Carousel Bar at Hotel Monteleone opens daily from 11 a.m. to midnight with live music seven nights a week, but it is 21+ after 6 p.m. At Sazerac House, 101 Magazine Street, visitors of any age are welcome, but you must be 21 or older for tastings, and advance tickets are recommended. Mornings are easy too: Elizabeth's serves daily from 8 a.m. to 2:30 p.m., and Willa Jean bakes from 7 a.m. to 3 p.m. every day."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with the Cabildo and Presbytère on Chartres Street, then add The National WWII Museum, which opens daily from 9 a.m. to 5 p.m."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Elizabeth's or Brennan's, then walk the free NOMA sculpture garden in City Park, keeping in mind that the museum itself closes on Mondays."
+        ],
+        [
+          "Before booking",
+          "Reserve Brennan's up to 60 days ahead, and skip Mondays for NOMA, Galatoire's and the New Orleans Pharmacy Museum, which all close that day."
+        ]
+      ],
+      trust: "All 35 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
