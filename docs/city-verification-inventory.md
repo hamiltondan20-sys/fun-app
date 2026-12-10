@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 187.
+- Source-verified (complete dated evidence format): 188.
 - Classifier-passed (published, not fully documented in that format): 68.
-- Held back: 254.
-- Published destinations: 255; country hubs: 20; sitemap URLs: 284.
+- Held back: 253.
+- Published destinations: 256; country hubs: 20; sitemap URLs: 285.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -103,7 +103,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Bristol, United Kingdom | bristol | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Bruges, Belgium | bruges | source-verified | source-checked | 27 | 55 | 15 | 15 | None |
 | Brussels, Belgium | brussels | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
-| Bucharest, Romania | bucharest | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Bucharest, Romania | bucharest | source-verified | source-checked | 25 | 36 | 15 | 14 | None |
 | Budapest, Hungary | budapest | source-verified | source-checked | 28 | 53 | 15 | 15 | None |
 | Buenos Aires, Argentina | buenos-aires | source-verified | source-checked | 24 | 52 | 15 | 15 | None |
 | Bukhara, Uzbekistan | bukhara | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |

@@ -5,6 +5,741 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Bucharest, Romania": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several sites could not be read: the Palace of the Parliament and the National Military Museum refused connections, the Romanian Athenaeum and Cotroceni National Museum had certificate errors, the Grigore Antipa museum redirects to an http-only page, Cărturești and Lacrimi și Sfinți returned 403, MNAC and the parks administration returned no readable text, and the National Theatre returned 503. The Village Museum's hours page was an unreadable file, so its hours are not given. Hours for French Bakery come from a shops page with a 2021 footer, and hours for City Grill (Covaci), the Hanu' Berarilor branches and Suțu Palace come from undated pages. Balada, Corso Brasserie, The English Bar, both Beans & Dots branches, Mogoșoaia Palace, the Children's Museum and the National Museum of Romanian Literature publish no readable hours. MARe's site shows conflicting opening days in one banner; the Tuesday closure is the one repeated in its About section and FAQ.",
+    "sourceUrls": [
+      "docs/content-research/bucharest-2026-12-10.md",
+      "docs/content-research/bucharest-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "A neighborhood walk in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Bucharest waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Romania",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in Bucharest and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Bucharest cafe or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Romania",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in Bucharest and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Romania near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Bucharest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Palace of the Parliament",
+        "url": "https://cic.cdep.ro/en",
+        "checkedOn": "2026-12-10",
+        "reason": "official site refused the connection (ECONNREFUSED); not checked"
+      },
+      {
+        "name": "Romanian Athenaeum (George Enescu Philharmonic)",
+        "url": "https://www.fge.org.ro/en/",
+        "checkedOn": "2026-12-10",
+        "reason": "certificate error (hostname does not match certificate); not bypassed"
+      },
+      {
+        "name": "Grigore Antipa National Museum of Natural History",
+        "url": "https://www.antipa.ro/en/",
+        "checkedOn": "2026-12-10",
+        "reason": "https URL redirects to an http-only page; not read"
+      },
+      {
+        "name": "Cotroceni National Museum",
+        "url": "https://www.muzeulcotroceni.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "certificate error ('unable to verify the first certificate'); not bypassed"
+      },
+      {
+        "name": "National Museum of Contemporary Art (MNAC)",
+        "url": "https://www.mnac.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "page returned no readable content beyond its title"
+      },
+      {
+        "name": "Stavropoleos Monastery",
+        "url": "https://stavropoleos.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site shows December 2026 services and daily 8:00-19:00 hours but no street address (contact page holds placeholder text)"
+      },
+      {
+        "name": "Cărturești Carusel",
+        "url": "https://carturesti.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "HTTP 403 on official site"
+      },
+      {
+        "name": "Lacrimi și Sfinți",
+        "url": "https://www.lacrimisisfinti.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "HTTP 403 on official site"
+      },
+      {
+        "name": "Hanu' lui Manuc",
+        "url": "https://www.hanulluimanuc.ro/contact/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site gives an address (Str. Franceza nr. 62) but no hours, booking or 2026 content"
+      },
+      {
+        "name": "Kaiamo",
+        "url": "https://kaiamo.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "domain tried does not belong to the restaurant"
+      },
+      {
+        "name": "Casa Ceaușescu (Spring Palace)",
+        "url": "https://casaceausescu.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site gives Tuesday-Sunday 10.00-17.00 hours but no address and no 2026 content"
+      },
+      {
+        "name": "George Enescu National Museum (Cantacuzino Palace)",
+        "url": "https://www.georgeenescu.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site says consolidation and restoration work on the Cantacuzino Palace is ongoing"
+      },
+      {
+        "name": "Origo",
+        "url": "https://origocoffee.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site lists no café address or hours; contact page 404"
+      },
+      {
+        "name": "Energiea",
+        "url": "https://www.energiea.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "page gives 'Str. Ion Brezoianu, nr.4' but no city, hours or 2026 content"
+      },
+      {
+        "name": "Fix Me a Drink",
+        "url": "https://www.fixmeadrink.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site unreachable (DNS failure / connection refused)"
+      },
+      {
+        "name": "NOR Sky Casual Restaurant",
+        "url": "https://nor.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site unreachable (DNS failure)"
+      },
+      {
+        "name": "The Marmorosch (The Vault bar)",
+        "url": "https://www.themarmorosch.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site unreachable (DNS failure)"
+      },
+      {
+        "name": "Bob Coffee Lab",
+        "url": "https://www.bobcoffeelab.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site unreachable (DNS failure)"
+      },
+      {
+        "name": "Steam Coffee Roasters",
+        "url": "https://www.steamcoffee.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site unreachable (DNS failure)"
+      },
+      {
+        "name": "TED'S Coffee Co",
+        "url": "https://tedscoffee.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site unreachable (DNS failure)"
+      },
+      {
+        "name": "Brutăria Miez",
+        "url": "https://miez.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "domain tried is a domain-sale page"
+      },
+      {
+        "name": "Nomad Skybar",
+        "url": "https://www.nomad.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "domain tried is a domain-sale page"
+      },
+      {
+        "name": "M60",
+        "url": "https://m60.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "domain tried is not the café"
+      },
+      {
+        "name": "Linea / Closer to the Moon",
+        "url": "https://www.linea.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "no official site found; linea.ro belongs to another business"
+      },
+      {
+        "name": "18 Lounge",
+        "url": "https://www.18lounge.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "page returned only a title, no address or hours"
+      },
+      {
+        "name": "Mace by Joseph Hadad",
+        "url": "https://mace.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "domain tried is unrelated"
+      },
+      {
+        "name": "Simbio",
+        "url": "https://simbio.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "https URL redirects to an http page; not read"
+      },
+      {
+        "name": "PAUL (Bucharest bakeries)",
+        "url": "https://www.paul.ro/ro/our-shops",
+        "checkedOn": "2026-12-10",
+        "reason": "official site has 2026 content but branch addresses load only via a store finder; no branch address read"
+      },
+      {
+        "name": "5 to go (Bucharest cafés)",
+        "url": "https://fivetogo.ro/locatii/",
+        "checkedOn": "2026-12-10",
+        "reason": "locations load dynamically; no branch address read"
+      },
+      {
+        "name": "National Theatre Bucharest",
+        "url": "https://www.tnb.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "HTTP 503"
+      },
+      {
+        "name": "National Military Museum",
+        "url": "https://www.muzeulmilitar.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site refused the connection"
+      },
+      {
+        "name": "Romanian National Opera Bucharest",
+        "url": "https://www.operanb.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "page read gave an address and programme that could not be matched with certainty to the opera house; not used"
+      },
+      {
+        "name": "King Michael I Park / Cișmigiu Garden",
+        "url": "https://www.alpab.ro/",
+        "checkedOn": "2026-12-10",
+        "reason": "parks administration site returned no readable content"
+      },
+      {
+        "name": "Bucharest Zoo",
+        "checkedOn": "2026-12-10",
+        "reason": "no official site found to read"
+      },
+      {
+        "name": "Theodor Pallady Museum and K.H. Zambaccian Museum",
+        "url": "https://www.mnar.arts.ro/en",
+        "checkedOn": "2026-12-10",
+        "reason": "National Museum of Art of Romania states both are closed for technical reasons, no end date"
+      }
+    ],
+    "placeSources": {
+      "National Museum of Art of Romania": {
+        "url": "https://www.mnar.arts.ro/en",
+        "sourceType": "official public operator (National Museum of Art of Romania)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current exhibitions 'Celebrating The Met' ('25 September 2026 – 31 January 2027') and 'Brâncuși. The Syndrome' ('extended until 14 March 2027!'); El Greco guided tours scheduled weekly from 9 December 2026."
+      },
+      "National Village Museum Dimitrie Gusti": {
+        "url": "https://muzeul-satului.ro/en/",
+        "sourceType": "official public operator (National Village Museum)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Home page lists November and December 2026 events, including a Saint Nicholas Day fair and the 'Florile dalbe' Christmas and New Year traditions festival."
+      },
+      "National History Museum of Romania": {
+        "url": "https://www.mnir.ro/",
+        "sourceType": "official public operator (National History Museum of Romania)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Page announces opening on Tuesday, 1 December 2026 with free entry; online tickets via Eventim; current temporary exhibitions listed, e.g. 'SUA – România. Istorie, diplomație și drumul spre democrație'."
+      },
+      "National Museum of the Romanian Peasant": {
+        "url": "https://www.mntr.ro/",
+        "sourceType": "official public operator (National Museum of the Romanian Peasant)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site header dated 'joi, 10 decembrie 2026' with that day's cinema screenings ('BUDDY' at 18:00); cinema tickets 32 lei full price."
+      },
+      "MARe – Museum of Recent Art": {
+        "url": "https://mare.ro/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current exhibition 'Residual visions' (Carte blanche: Nicolae Comănescu), 26.11.2026 to 31.01.2027; online tickets at tickets.mare.ro."
+      },
+      "Mogoșoaia Palace": {
+        "url": "https://www.palatebrancovenesti.ro/",
+        "sourceType": "official public operator (Brâncoveanu palaces cultural centre)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Exhibition 'Oglinzile realității' on view until 3 January 2027; events on 19 December 2026; online palace ticket booking ('REZERVA BILET ONLINE PALAT')."
+      },
+      "National Museum of Romanian Literature": {
+        "url": "https://www.mnlr.ro/",
+        "sourceType": "official public operator (National Museum of Romanian Literature)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Events listed for 11 December 2026 (book launch, 17:00) and 12 December 2026 (poetry workshop at the Nicolae Crețulescu site)."
+      },
+      "Dimitrie Brândză Botanical Garden": {
+        "url": "https://unibuc.ro/cercetare/statiuni-de-cercetare/gradina-botanica-dimitrie-brandza/?lang=en",
+        "sourceType": "official public operator (University of Bucharest)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "University page publishes seasonal hours, ticket prices and an online ticket link (events.unibuc.ro); no garden-specific 2026 notice."
+      },
+      "Children's Museum (ARCUB)": {
+        "url": "https://arcub.ro/",
+        "sourceType": "official public operator (ARCUB, Bucharest cultural centre)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "ARCUB lists the Children's Museum programme 'Magia Crăciunului' (14 November to 23 December, year not stated) and an ARCUB volunteer programme running 21 September 2026 to 30 September 2027."
+      },
+      "Suțu Palace (Bucharest Municipality Museum)": {
+        "url": "https://www.muzeulbucurestiului.ro/palatul-sutu",
+        "sourceType": "official public operator (Bucharest Municipality Museum)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Page lists the permanent exhibition 'Timpul Orașului' and the exhibition 'Lumea cetăților dacice: oameni, eroi și zei'; the museum home page carries 2026 exhibition banners. Exhibition dates not stated."
+      },
+      "Caru' cu Bere": {
+        "url": "https://www.carucubere.ro/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site carries a 'New Year's Eve 2026' banner, online and phone reservations, and breakfast, student and seniors menus."
+      },
+      "Casa Doina": {
+        "url": "https://www.casadoina.ro/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "2026 events listed (e.g. 'Săptămâna Grecească', 12-16 October 2026, now concluded); Christmas and Revelion 2027 menu pages linked; online and phone booking."
+      },
+      "Zexe": {
+        "url": "https://www.zexe.ro/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "'Coșuri de Sărbători Zexe 2026' holiday baskets with 'Comenzi până pe 16 decembrie'; booking via Ontopo or 0732.232.424."
+      },
+      "Vacamuuu (Calea Floreasca)": {
+        "url": "https://www.vacamuuurestaurant.ro/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Full menu ('New Menu 2.0') PDF uploaded October 2026; 'Book a table' link."
+      },
+      "JORJ (InterContinental Athénée Palace)": {
+        "url": "https://atheneepalace.intercontinental.com/dining/jorj-restaurant/",
+        "sourceType": "operator's own site (InterContinental Athénée Palace)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Food menu dated October 2026 ('EN-Menu-Jorj-food-oct-2026.pdf'); booking via SevenRooms or +40 731 305 777."
+      },
+      "The English Bar (InterContinental Athénée Palace)": {
+        "url": "https://atheneepalace.intercontinental.com/dining/jorj-restaurant/",
+        "sourceType": "operator's own site (InterContinental Athénée Palace)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listed among the hotel's dining venues on a page with October 2026 menus and a 'Festive Season 2026' page."
+      },
+      "Sky Lounge & Bar (Grand Hotel Bucharest)": {
+        "url": "https://www.grandhotelbucharest.ro/",
+        "sourceType": "operator's own site (Grand Hotel Bucharest)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Hotel site '© 2026 Grand Hotel Bucharest' with a 'Season 2026' Christmas parties section; Sky Lounge booking through iaLoc."
+      },
+      "Balada (Grand Hotel Bucharest)": {
+        "url": "https://www.grandhotelbucharest.ro/",
+        "sourceType": "operator's own site (Grand Hotel Bucharest)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listed on the 2026 hotel site as modern Romanian cooking; booking by phone +40 723 399 217."
+      },
+      "Corso Brasserie (Grand Hotel Bucharest)": {
+        "url": "https://www.grandhotelbucharest.ro/",
+        "sourceType": "operator's own site (Grand Hotel Bucharest)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listed on the 2026 hotel site as an Italian trattoria with a terrace on Bălcescu Boulevard; booking through iaLoc."
+      },
+      "Hanu' Berarilor (Casa Elena Lupescu)": {
+        "url": "https://hanuberarilor.ro/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Brand site lists dated posts including 'Meniu de Sărbători' (7 December 2026) and 'Revelion 2027' (11 November 2026)."
+      },
+      "Hanu' Berarilor (Casa Oprea Soare)": {
+        "url": "https://hanuberarilor.ro/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Brand site lists dated posts including 'Meniu de Sărbători' (7 December 2026) and 'Revelion 2027' (11 November 2026)."
+      },
+      "City Grill (Covaci)": {
+        "url": "https://www.citygrill.ro/restaurante/city-grill-covaci/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Group site lists 2026 promotions (e.g. 'MENIU DE PRÂNZ', 3 February 2026) and an 'Oferte Crăciun 2026' page; online booking link."
+      },
+      "Beans & Dots (Mântuleasa)": {
+        "url": "https://www.beansanddots.ro/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site '© 2026 Beans&Dots' with a February 2026 product launch and an event dated Monday, November 9; a December coffee recommendation (Volcan Azul Caturra)."
+      },
+      "Beans & Dots (Cișmigiu)": {
+        "url": "https://www.beansanddots.ro/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listed as a branch on the 2026 site ('© 2026 Beans&Dots')."
+      },
+      "French Bakery (Calea Victoriei)": {
+        "url": "https://www.frenchbakery.ro/shops/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Shops page lists the branch with opening hours; no dated 2026 content (footer '© Copyright 2013-2021')."
+      }
+    }
+  },
   "Moscow, Russia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",

@@ -19678,4 +19678,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Bucharest, Romania: source review of 2026-12-10 (docs/content-research/bucharest-2026-12-10.md).
+  {
+    const cityKey = "Bucharest, Romania";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["National Museum of Art of Romania","National Village Museum Dimitrie Gusti","National History Museum of Romania","Mogoșoaia Palace"],
+      bestFirstTimers: ["National Museum of Art of Romania","National History Museum of Romania","Caru' cu Bere","Suțu Palace (Bucharest Municipality Museum)"],
+      bestRestaurants: ["Casa Doina","Zexe","JORJ (InterContinental Athénée Palace)","Caru' cu Bere"],
+      bestBudget: ["Dimitrie Brândză Botanical Garden","City Grill (Covaci)","Hanu' Berarilor (Casa Oprea Soare)","National Museum of the Romanian Peasant"],
+      bestLuxury: ["JORJ (InterContinental Athénée Palace)","Sky Lounge & Bar (Grand Hotel Bucharest)","The English Bar (InterContinental Athénée Palace)","Balada (Grand Hotel Bucharest)"],
+      bestCouples: ["Sky Lounge & Bar (Grand Hotel Bucharest)","Casa Doina","Mogoșoaia Palace","MARe – Museum of Recent Art"],
+      bestKids: ["Children's Museum (ARCUB)","National Village Museum Dimitrie Gusti","Dimitrie Brândză Botanical Garden"],
+      bestSolo: ["MARe – Museum of Recent Art","National Museum of Romanian Literature","Beans & Dots (Mântuleasa)","National Museum of the Romanian Peasant"],
+      bestUnique: ["National Museum of the Romanian Peasant","MARe – Museum of Recent Art","National Village Museum Dimitrie Gusti","Suțu Palace (Bucharest Municipality Museum)"],
+      bestBreakfast: ["JORJ (InterContinental Athénée Palace)","Hanu' Berarilor (Casa Elena Lupescu)","Vacamuuu (Calea Floreasca)","Caru' cu Bere"],
+      bestLunch: ["City Grill (Covaci)","Corso Brasserie (Grand Hotel Bucharest)","Zexe","Hanu' Berarilor (Casa Oprea Soare)"],
+      bestDinner: ["Zexe","Casa Doina","Vacamuuu (Calea Floreasca)","Balada (Grand Hotel Bucharest)"],
+      bestCocktails: ["Sky Lounge & Bar (Grand Hotel Bucharest)","The English Bar (InterContinental Athénée Palace)"],
+      bestBakeries: ["French Bakery (Calea Victoriei)"],
+      bestCoffee: ["Beans & Dots (Mântuleasa)","Beans & Dots (Cișmigiu)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "National Museum of Art of Romania": "National Museum of Art of Romania Calea Victoriei 49-53 Bucharest",
+      "National Village Museum Dimitrie Gusti": "National Village Museum Dimitrie Gusti Soseaua Kiseleff 28-30 Bucharest",
+      "National History Museum of Romania": "National History Museum of Romania Calea Victoriei 12 Bucharest",
+      "Mogoșoaia Palace": "Mogosoaia Palace Strada Valea Parcului 1 Mogosoaia",
+      "Caru' cu Bere": "Caru' cu Bere Strada Stavropoleos 5 Bucharest",
+      "Suțu Palace (Bucharest Municipality Museum)": "Palatul Sutu Bulevardul I.C. Bratianu 2 Bucharest",
+      "Casa Doina": "Casa Doina Soseaua Kiseleff 4 Bucharest",
+      "Zexe": "Zexe Bulevardul Aviatorilor 40 Bucharest",
+      "JORJ (InterContinental Athénée Palace)": "JORJ InterContinental Athenee Palace Strada Episcopiei 1-3 Bucharest",
+      "Dimitrie Brândză Botanical Garden": "Gradina Botanica Dimitrie Brandza Soseaua Cotroceni 32 Bucharest",
+      "City Grill (Covaci)": "City Grill Covaci Strada Covaci 19 Bucharest",
+      "Hanu' Berarilor (Casa Oprea Soare)": "Hanu' Berarilor Casa Oprea Soare Strada Poenaru Bordea 2 Bucharest",
+      "National Museum of the Romanian Peasant": "National Museum of the Romanian Peasant Soseaua Kiseleff 3 Bucharest",
+      "Sky Lounge & Bar (Grand Hotel Bucharest)": "Sky Lounge Grand Hotel Bucharest Bulevardul Nicolae Balcescu 4 Bucharest",
+      "The English Bar (InterContinental Athénée Palace)": "The English Bar Athenee Palace Strada Episcopiei 1-3 Bucharest",
+      "Balada (Grand Hotel Bucharest)": "Balada Grand Hotel Bucharest Bulevardul Nicolae Balcescu 4 Bucharest",
+      "MARe – Museum of Recent Art": "MARe Museum of Recent Art Bulevardul Primaverii 15 Bucharest",
+      "Children's Museum (ARCUB)": "Muzeul Copiilor ARCUB Bulevardul Decebal 11 Bucharest",
+      "National Museum of Romanian Literature": "National Museum of Romanian Literature Calea Grivitei 64-66 Bucharest",
+      "Beans & Dots (Mântuleasa)": "Beans & Dots Strada Mantuleasa 22 Bucharest",
+      "Hanu' Berarilor (Casa Elena Lupescu)": "Hanu' Berarilor Casa Elena Lupescu Bulevardul Pache Protopopescu 51 Bucharest",
+      "Vacamuuu (Calea Floreasca)": "Vacamuuu Calea Floreasca 111 Bucharest",
+      "Corso Brasserie (Grand Hotel Bucharest)": "Corso Brasserie Grand Hotel Bucharest Bulevardul Nicolae Balcescu 4 Bucharest",
+      "French Bakery (Calea Victoriei)": "French Bakery Calea Victoriei 134 Bucharest",
+      "Beans & Dots (Cișmigiu)": "Beans & Dots Strada Ion Brezoianu 23-25 Bucharest"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Bucharest" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "National museums, a palace, a botanical garden, Romanian and hotel restaurants, cafés, a bakery and a rooftop bar in Bucharest, checked against their own websites.";
+    cityGuide.highlights = ["National Museum of Art of Romania","National Village Museum Dimitrie Gusti","National History Museum of Romania","MARe – Museum of Recent Art"];
+    cityGuide.tip = "Plan museum visits for Wednesday to Sunday: the National Museum of Art of Romania, the National History Museum of Romania and the National Museum of the Romanian Peasant close on Mondays and Tuesdays, while MARe closes on Tuesdays.";
+    data.destinationFacts[cityKey] = "Plan museum visits for Wednesday to Sunday: the National Museum of Art of Romania, the National History Museum of Romania and the National Museum of the Romanian Peasant close on Mondays and Tuesdays, while MARe closes on Tuesdays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "National museums, a palace, a botanical garden, Romanian and hotel restaurants, cafés, a bakery and a rooftop bar in Bucharest, checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays at the big museums",
+        "copy": "The National Museum of Art of Romania, the National History Museum of Romania and the National Museum of the Romanian Peasant are closed on Mondays and Tuesdays. MARe – Museum of Recent Art closes on Tuesdays and opens the other six days."
+      },
+      {
+        "label": "Tickets",
+        "value": "Free days and online sales",
+        "copy": "The National Museum of Art of Romania is free on the first Wednesday of each month, and the National History Museum of Romania sells tickets online through Eventim. MARe sells tickets at tickets.mare.ro and offers free Monday entry to under-25s until the end of 2026."
+      },
+      {
+        "label": "Booking",
+        "value": "Guided tours need 7 days' notice",
+        "copy": "At the National Museum of Art of Romania, visits without a guide need no reservation, but guided tours must be booked by email at least 7 days ahead. Caru' cu Bere and Casa Doina both take reservations online or by phone."
+      },
+      {
+        "label": "Entry rules",
+        "value": "Watch last-entry times",
+        "copy": "The National History Museum of Romania admits visitors until 16:15 and the National Museum of the Romanian Peasant until 17:00, while the National Museum of Art of Romania's last entry is 1 hour before closing. At the Dimitrie Brândză Botanical Garden, children under 7 enter free."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Put the big museums on Wednesday to Sunday, and save Monday for MARe or a long Romanian lunch.",
+      intro: [
+        "You can build a first Bucharest visit around the museums on Calea Victoriei and Șoseaua Kiseleff, but plan around closing days. The National Museum of Art of Romania, the National History Museum of Romania and the National Museum of the Romanian Peasant all list Mondays and Tuesdays as closed, and the Suțu Palace page lists visiting hours only from Wednesday to Sunday. MARe – Museum of Recent Art on Primăverii Boulevard closes on Tuesdays instead, so a Monday can still include a gallery.",
+        "At the National Museum of Art of Romania, Calea Victoriei 49-53, 'Brâncuși. The Syndrome' has been extended until 14 March 2027, and 'Celebrating The Met', drawn from the Metropolitan Museum of Art's gift to the Muzeul Textilelor, runs until 31 January 2027 in the Gallery of Oriental Art. Entry is free on the first Wednesday of each month. The museum also states that its European Decorative Art Gallery is closed for technical reasons, with no end date given. At MARe, 'Residual visions', a carte blanche for Nicolae Comănescu, runs until 31 January 2027.",
+        "For meals, Caru' cu Bere on Stavropoleos Street lists opening from 10:00 to midnight every day and takes reservations online or by phone. Casa Doina on Șoseaua Kiseleff lists 11:00 to 23:00 daily and sits close to the Peasant Museum and the Village Museum. Zexe on Aviatorilor Boulevard opens at noon on most days but at 14:00 on Tuesdays. For an early start, JORJ at the InterContinental Athénée Palace serves breakfast from 6:30, and Vacamuuu on Calea Floreasca serves weekend breakfast from 10:00 to 13:00.",
+        "For a slower day, the Dimitrie Brândză Botanical Garden at Șoseaua Cotroceni 32 opens its outdoor spaces from 09:00 to 17:00 between 16 October and 15 March, and its greenhouses open on Tuesday, Thursday and Friday plus weekends, with tickets sold online. Just outside the city, Mogoșoaia Palace sells palace tickets online, and its exhibition 'Oglinzile realității' is on view until 3 January 2027. In the evening, the Sky Lounge & Bar on the 21st floor of the Grand Hotel Bucharest lists Wednesday to Sunday, 17:00 to midnight."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the National Museum of Art of Romania or the National History Museum of Romania on Calea Victoriei on any day from Wednesday to Sunday, then eat at Caru' cu Bere on Stavropoleos Street."
+        ],
+        [
+          "A slower morning",
+          "Take breakfast at JORJ from 6:30, then head to the Dimitrie Brândză Botanical Garden, whose outdoor spaces open at 09:00 between 16 October and 15 March."
+        ],
+        [
+          "Before booking",
+          "Book guided tours at the National Museum of Art of Romania at least 7 days ahead by email, and save Monday for MARe and Tuesday for the Botanical Garden greenhouses, since the larger museums close on both days."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
