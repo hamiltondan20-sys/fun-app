@@ -6,8 +6,8 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 183.
-- Classifier-passed (published, not fully documented in that format): 71.
+- Source-verified (complete dated evidence format): 184.
+- Classifier-passed (published, not fully documented in that format): 70.
 - Held back: 255.
 - Published destinations: 254; country hubs: 20; sitemap URLs: 283.
 
@@ -322,7 +322,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Milan, Italy | milan | source-verified | source-checked | 28 | 62 | 15 | 15 | None |
 | Milford Sound, New Zealand | milford-sound | held-back | not-reviewed | 0 | 4 | 15 | 4 | has 4 named places across 4 categories; needs at least 5 named places across 3 categories |
 | Milos, Greece | milos | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Mombasa, Kenya | mombasa | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |
+| Mombasa, Kenya | mombasa | source-verified | source-checked | 19 | 32 | 15 | 14 | None |
 | Montego Bay, Jamaica | montego-bay | source-verified | source-checked | 19 | 41 | 15 | 15 | None |
 | Montpellier, France | montpellier | held-back | ready-for-content-draft | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
 | Montreal, Canada | montreal | source-verified | source-checked | 25 | 53 | 15 | 15 | None |

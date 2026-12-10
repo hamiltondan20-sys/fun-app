@@ -1,0 +1,465 @@
+{
+  "city": "Mombasa, Kenya",
+  "checkedOn": "2026-12-10",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Fort Jesus Museum",
+      "kind": "museum",
+      "url": "https://museums.or.ke/fort-jesus-museum/",
+      "sourceType": "official public operator (National Museums of Kenya)",
+      "address": "P.O. Box 82412-80100, Nkrumah Rd, Mombasa",
+      "operatingEvidence": "NMK's site carries an 'Our New Rates 2026' link and an April 2026 notice on 'Revision of Heritage Facilities Admission Fees'. The museum page lists galleries of finds from Fort Jesus, Gede and Manda, art exhibitions for emerging artists and 'a weekly sound and light show'.",
+      "hours": "Fort page: not published. NMK rates page (https://museums.or.ke/our-rates/), general for its museums: 'Monday to Sunday: 8:30 a.m.–5:30 p.m.', 'All year round including public holidays and weekends'. Payment 'NO CASH', via eCitizen.",
+      "confidence": "high"
+    },
+    {
+      "name": "Mombasa Butterfly House",
+      "kind": "museum",
+      "url": "https://museums.or.ke/fort-jesus-museum/",
+      "sourceType": "official public operator (National Museums of Kenya)",
+      "address": "At Fort Jesus Museum, Nkrumah Rd, Mombasa (listed on the Fort Jesus Museum page; postal address P.O. Box 82412-80100)",
+      "operatingEvidence": "Listed on NMK's Fort Jesus Museum page as a live exhibit of tropical butterflies with information on coastal biodiversity; NMK's site carries 2026 rate notices.",
+      "hours": "not published separately",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tamarind Dhow",
+      "kind": "meal",
+      "url": "https://tamarind.co.ke/tamarind-dhow",
+      "sourceType": "operator's own site (Tamarind Group)",
+      "address": "'moored on Tudor Creek at the Tamarind jetty in Mkomani' (map link: Cement Silos Road, Mkomani, Mombasa)",
+      "operatingEvidence": "Seafood dinner on a restored traditional boat on Tudor Creek with live music; live SevenRooms booking. 'Reservations are recommended, particularly for sunset seating and during peak coastal tourism season.'",
+      "hours": "Business hours 'daily, 11 AM to 11 PM'; sailing times not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Wild Waters Kenya",
+      "kind": "park",
+      "url": "https://www.wildwaterskenya.com/",
+      "sourceType": "operator's own site",
+      "address": "'Links Road, Nyali, Mombasa 80100, Kenya'",
+      "operatingEvidence": "Current ticket prices (KSh 1,800 resident / 2,000 non-resident swimmer and slider, 400 non-swimmer) and blog guides dated May 2026. Rules page: 'Children under the age of 13 must be accompanied by a supervising adult at all times'; 'Outside food, beverages, and glass containers are not permitted'.",
+      "hours": "Tuesday to Sunday, 10:00 AM to 6:00 PM; Mondays open only 'during Kenyan School Holiday periods and Public Holidays'",
+      "confidence": "high"
+    },
+    {
+      "name": "Serena Beach Resort & Spa (The Fountain Restaurant)",
+      "kind": "meal",
+      "url": "https://www.serenahotels.com/serena-beach/dining",
+      "sourceType": "operator's own site (Serena Hotels)",
+      "address": "'Shanzu Beach Homes, Serena Rd, Mombasa, Kenya'",
+      "operatingEvidence": "All-day dining with local and international buffets and Swahili banquets; the dining page links a 'Festive Beach Offer' booking for 23-24 December 2026.",
+      "hours": "Breakfast 7:00-10:00 a.m.; lunch 12:30-2:30 p.m.; dinner 7:30-10:00 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "Serena Beach Resort & Spa (The Jahazi Grill)",
+      "kind": "meal",
+      "url": "https://www.serenahotels.com/serena-beach/dining",
+      "sourceType": "operator's own site (Serena Hotels)",
+      "address": "'Shanzu Beach Homes, Serena Rd, Mombasa, Kenya'",
+      "operatingEvidence": "Seafood, coastal and international cuisine with vegetarian options; resort booking live with December 2026 dates.",
+      "hours": "Lunch 12:30-2:30 p.m.; dinner 7:30-10:00 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "Serena Beach Resort & Spa (Sokoni)",
+      "kind": "meal",
+      "url": "https://www.serenahotels.com/serena-beach/dining",
+      "sourceType": "operator's own site (Serena Hotels)",
+      "address": "'Shanzu Beach Homes, Serena Rd, Mombasa, Kenya'",
+      "operatingEvidence": "Brasserie-style light bites, pizzas and Swahili specialities; resort booking live with December 2026 dates.",
+      "hours": "12:30-10:00 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "Serena Beach Resort & Spa (The Lounge)",
+      "kind": "cafe",
+      "url": "https://www.serenahotels.com/serena-beach/dining",
+      "sourceType": "operator's own site (Serena Hotels)",
+      "address": "'Shanzu Beach Homes, Serena Rd, Mombasa, Kenya'",
+      "operatingEvidence": "Swahili teas, coffees, local beers and light refreshments; resort booking live with December 2026 dates.",
+      "hours": "10:00 a.m.-10:00 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "Serena Beach Resort & Spa (Makuti Thrills)",
+      "kind": "bakery",
+      "url": "https://www.serenahotels.com/serena-beach/dining",
+      "sourceType": "operator's own site (Serena Hotels)",
+      "address": "'Shanzu Beach Homes, Serena Rd, Mombasa, Kenya'",
+      "operatingEvidence": "Ice creams, gateaux and cool drinks; listed on the current dining page.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Serena Beach Resort & Spa (Nyota Bar & Terrace)",
+      "kind": "bar",
+      "url": "https://www.serenahotels.com/serena-beach/dining",
+      "sourceType": "operator's own site (Serena Hotels)",
+      "address": "'Shanzu Beach Homes, Serena Rd, Mombasa, Kenya'",
+      "operatingEvidence": "Rooftop cocktails, beers, wines and whiskies; resort booking live with December 2026 dates.",
+      "hours": "4:00 p.m.-midnight",
+      "confidence": "high"
+    },
+    {
+      "name": "Serena Beach Resort & Spa (Mkungu Beach Bar)",
+      "kind": "bar",
+      "url": "https://www.serenahotels.com/serena-beach/dining",
+      "sourceType": "operator's own site (Serena Hotels)",
+      "address": "'Shanzu Beach Homes, Serena Rd, Mombasa, Kenya'",
+      "operatingEvidence": "Light bites, beverages and signature cocktails on the beach; resort booking live with December 2026 dates.",
+      "hours": "3:30 p.m.-midnight",
+      "confidence": "high"
+    },
+    {
+      "name": "English Point Marina (Margherita)",
+      "kind": "bar",
+      "url": "https://www.englishpoint.co.ke/home/wine-dine/",
+      "sourceType": "operator's own site (English Point Marina)",
+      "address": "'English Point Marina, 80100 Mombasa, Kenya'",
+      "operatingEvidence": "Deck lounge 'overlooking the old town and Fort Jesus' with international beers, cocktails and a barbecue grill; reservations via reservations@marinaenglishpoint.com. Site footer reads 2023, so no dated 2026 content.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "English Point Marina (Karahi)",
+      "kind": "meal",
+      "url": "https://www.englishpoint.co.ke/home/wine-dine/",
+      "sourceType": "operator's own site (English Point Marina)",
+      "address": "'English Point Marina, 80100 Mombasa, Kenya'",
+      "operatingEvidence": "Authentic Awadhi (Indian) cuisine; 'Book Now' link and reservations contacts published. No dated 2026 content.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "English Point Marina (Masa)",
+      "kind": "meal",
+      "url": "https://www.englishpoint.co.ke/home/wine-dine/",
+      "sourceType": "operator's own site (English Point Marina)",
+      "address": "'English Point Marina, 80100 Mombasa, Kenya'",
+      "operatingEvidence": "Pan-Asian restaurant specialising in Japanese and Oriental cuisine; reservations contacts published. No dated 2026 content.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "English Point Marina (Sunset)",
+      "kind": "meal",
+      "url": "https://www.englishpoint.co.ke/home/wine-dine/",
+      "sourceType": "operator's own site (English Point Marina)",
+      "address": "'English Point Marina, 80100 Mombasa, Kenya'",
+      "operatingEvidence": "Boardwalk restaurant serving wood-fired pizzas and traditional pasta; reservations contacts published. No dated 2026 content.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mugshot Café (Links Arcade)",
+      "kind": "cafe",
+      "url": "https://www.mugshot.co.ke/",
+      "sourceType": "operator's own site",
+      "address": "'Links Arcade, Links Rd, Mombasa' (page title: Nyali, Mombasa)",
+      "operatingEvidence": "Coffee shop with a live online ordering page, gift cards and WhatsApp contact. No dated 2026 content seen.",
+      "hours": "7 am to 11 pm, every day (as listed on the site)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ali Barbour's Cave Restaurant",
+      "kind": "meal",
+      "url": "https://www.alibarbours.com/",
+      "sourceType": "operator's own site",
+      "address": "'Off Diani Beach Road, Diani Beach, Kwale County, 80401, Kenya'",
+      "operatingEvidence": "Online reservation form with two seatings (5:30-8:00 PM and 8:30-11:00 PM); minimum two courses including a main; children under 6 not admitted, under 12 not at the 8:30 PM seating. No 2026-dated content.",
+      "hours": "'Mon – Sun: 05.30 pm – 11:00 pm' (site, undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Colobus Conservation",
+      "kind": "park",
+      "url": "https://www.colobusconservation.org/",
+      "sourceType": "operator's own site",
+      "address": "Diani Beach Road, Diani, Kenya",
+      "operatingEvidence": "Primate conservation centre with published visiting hours and a 24-hour phone line; no 2026-dated content or tour prices read.",
+      "hours": "'Monday – Saturday: 8.00 am – 4.00 pm' (site, undated); Sunday not listed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Leopard Beach Resort & Spa (Saffron Restaurant)",
+      "kind": "meal",
+      "url": "https://www.leopardbeachresort.com/",
+      "sourceType": "operator's own site",
+      "address": "'P.O. Box 34, 80400, Diani Beach Road, South Coast, Kenya'",
+      "operatingEvidence": "Resort site lists Saffron Restaurant among its current outlets, with '© 2026 Leopard Beach Resort & Spa'. No outlet hours.",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Old Town",
+      "reason": "district, not a single operator; no official operator page read",
+      "url": ""
+    },
+    {
+      "name": "Diani Beach",
+      "reason": "public beach, no official operator page read",
+      "url": ""
+    },
+    {
+      "name": "Fort Jesus history walk; Dhow sunset; Diani beach day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "All remaining input entries (e.g. 'a Swahili seafood meal', 'Mombasa market or cafe', 'Coffee near Old Town', 'Private guide for Fort Jesus', 'Nyali morning market')",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Mombasa Marine National Park",
+      "reason": "Kenya Wildlife Service page failed with a certificate error ('unable to verify the first certificate'); not bypassed",
+      "url": "https://www.kws.go.ke/mombasa-marine-national-park-reserve"
+    },
+    {
+      "name": "Haller Park",
+      "reason": "presumed official domain did not resolve (DNS ENOTFOUND); no other official page found",
+      "url": "https://www.hallerpark.co.ke/"
+    },
+    {
+      "name": "Mamba Village",
+      "reason": "site read describes Mamba Village Kajulu, Kisumu, not Mombasa",
+      "url": "https://www.mambavillage.com/"
+    },
+    {
+      "name": "Sarova Whitesands Beach Resort",
+      "reason": "site returned HTTP 403",
+      "url": "https://www.sarovahotels.com/whitesands-mombasa/"
+    },
+    {
+      "name": "Artcaffe (Mombasa)",
+      "reason": "site failed with an SSL error",
+      "url": "https://www.artcaffe.co.ke/"
+    },
+    {
+      "name": "Java House (Nyali)",
+      "reason": "official site names 'Nyali' and 'Nyali Links Road' but gives no branch address; locations page 404",
+      "url": "https://www.javahouseafrica.com/"
+    },
+    {
+      "name": "Jahazi Coffee House",
+      "reason": "domain did not resolve (DNS ENOTFOUND)",
+      "url": "https://www.jahazicoffeehouse.com/"
+    },
+    {
+      "name": "Shehnai Restaurant",
+      "reason": "page carries unrelated gambling links (possibly compromised) and no 2026 content (footer 2024); not relied on",
+      "url": "https://shehnai.ke/"
+    },
+    {
+      "name": "Bombolulu Workshops and Cultural Centre",
+      "reason": "official page returned HTTP 404",
+      "url": "https://www.apdk.org/bombolulu-workshops-and-cultural-centre/"
+    },
+    {
+      "name": "PrideInn Paradise Beach Resort & Spa",
+      "reason": "group site gives no street address; property page 404",
+      "url": "https://prideinnhotels.com/"
+    },
+    {
+      "name": "Nomad Beach Resort (Diani)",
+      "reason": "no exact address on site ('Diani Beach'); outlets not named",
+      "url": "https://nomad-beach-resort.com/"
+    },
+    {
+      "name": "Diamonds Leisure Beach & Golf Resort (Diani)",
+      "reason": "no address published on the page read",
+      "url": "https://leisurebeachgolfresort.diamondsresorts.com/restaurants-bars/diani-restaurant"
+    },
+    {
+      "name": "Swahili Beach (Diani)",
+      "reason": "no outlets, hours or 2026 content on page read",
+      "url": "https://www.swahilibeach.com/"
+    },
+    {
+      "name": "Severin Sea Lodge",
+      "reason": "connection refused",
+      "url": "https://www.severin-kenya.com/"
+    },
+    {
+      "name": "Almanara (Diani)",
+      "reason": "domain did not resolve (DNS ENOTFOUND)",
+      "url": "https://www.almanaradiani.com/"
+    },
+    {
+      "name": "Forty Thieves Beach Bar (Diani)",
+      "reason": "domain did not resolve (DNS ENOTFOUND)",
+      "url": "https://www.fortythievesbeachbar.com/"
+    },
+    {
+      "name": "Leonardo's (Diani)",
+      "reason": "fetch safety check rate-limited; not read",
+      "url": "https://www.leonardos-restaurant-diani.com/"
+    },
+    {
+      "name": "Tamarind Mombasa",
+      "reason": "2026-12-10 run: restaurant page gives no street address or exact location, only that it overlooks the old town",
+      "url": "https://tamarind.co.ke/locations/tamarind-mombasa"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Fort Jesus Museum",
+        "Mombasa Butterfly House",
+        "Tamarind Dhow",
+        "Colobus Conservation"
+      ],
+      "bestFirstTimers": [
+        "Fort Jesus Museum",
+        "Tamarind Dhow",
+        "English Point Marina (Margherita)",
+        "Serena Beach Resort & Spa (The Fountain Restaurant)"
+      ],
+      "bestRestaurants": [
+        "Ali Barbour's Cave Restaurant",
+        "Serena Beach Resort & Spa (The Jahazi Grill)",
+        "English Point Marina (Masa)"
+      ],
+      "bestBudget": [
+        "Fort Jesus Museum",
+        "Mugshot Café (Links Arcade)",
+        "English Point Marina (Sunset)"
+      ],
+      "bestLuxury": [
+        "Tamarind Dhow",
+        "Serena Beach Resort & Spa (Nyota Bar & Terrace)",
+        "Ali Barbour's Cave Restaurant",
+        "Leopard Beach Resort & Spa (Saffron Restaurant)"
+      ],
+      "bestCouples": [
+        "Tamarind Dhow",
+        "Ali Barbour's Cave Restaurant",
+        "Serena Beach Resort & Spa (Mkungu Beach Bar)",
+        "English Point Marina (Margherita)"
+      ],
+      "bestKids": [
+        "Wild Waters Kenya",
+        "Mombasa Butterfly House",
+        "Colobus Conservation",
+        "Serena Beach Resort & Spa (Makuti Thrills)"
+      ],
+      "bestSolo": [
+        "Fort Jesus Museum",
+        "Mugshot Café (Links Arcade)",
+        "Serena Beach Resort & Spa (The Lounge)"
+      ],
+      "bestUnique": [
+        "Tamarind Dhow",
+        "Ali Barbour's Cave Restaurant",
+        "Colobus Conservation",
+        "Mombasa Butterfly House"
+      ],
+      "bestBreakfast": [
+        "Serena Beach Resort & Spa (The Fountain Restaurant)",
+        "Mugshot Café (Links Arcade)"
+      ],
+      "bestLunch": [
+        "Serena Beach Resort & Spa (Sokoni)",
+        "English Point Marina (Karahi)",
+        "English Point Marina (Sunset)"
+      ],
+      "bestDinner": [
+        "Tamarind Dhow",
+        "Ali Barbour's Cave Restaurant",
+        "Serena Beach Resort & Spa (The Jahazi Grill)",
+        "English Point Marina (Masa)"
+      ],
+      "bestCocktails": [
+        "Serena Beach Resort & Spa (Nyota Bar & Terrace)",
+        "Serena Beach Resort & Spa (Mkungu Beach Bar)",
+        "English Point Marina (Margherita)"
+      ],
+      "bestBakeries": [
+        "Serena Beach Resort & Spa (Makuti Thrills)"
+      ],
+      "bestCoffee": [
+        "Mugshot Café (Links Arcade)",
+        "Serena Beach Resort & Spa (The Lounge)"
+      ]
+    },
+    "queries": {
+      "Fort Jesus Museum": "Fort Jesus Museum Nkrumah Road Mombasa",
+      "Mombasa Butterfly House": "Mombasa Butterfly House Fort Jesus Nkrumah Road Mombasa",
+      "Tamarind Dhow": "Tamarind Dhow Cement Silos Road Mkomani Mombasa",
+      "Wild Waters Kenya": "Wild Waters Kenya Links Road Nyali Mombasa",
+      "Serena Beach Resort & Spa (The Fountain Restaurant)": "Serena Beach Resort & Spa Serena Road Shanzu Mombasa",
+      "Serena Beach Resort & Spa (The Jahazi Grill)": "Serena Beach Resort & Spa Serena Road Shanzu Mombasa",
+      "Serena Beach Resort & Spa (Sokoni)": "Serena Beach Resort & Spa Serena Road Shanzu Mombasa",
+      "Serena Beach Resort & Spa (The Lounge)": "Serena Beach Resort & Spa Serena Road Shanzu Mombasa",
+      "Serena Beach Resort & Spa (Makuti Thrills)": "Serena Beach Resort & Spa Serena Road Shanzu Mombasa",
+      "Serena Beach Resort & Spa (Nyota Bar & Terrace)": "Serena Beach Resort & Spa Serena Road Shanzu Mombasa",
+      "Serena Beach Resort & Spa (Mkungu Beach Bar)": "Serena Beach Resort & Spa Serena Road Shanzu Mombasa",
+      "English Point Marina (Margherita)": "English Point Marina Mombasa",
+      "English Point Marina (Karahi)": "English Point Marina Mombasa",
+      "English Point Marina (Masa)": "English Point Marina Mombasa",
+      "English Point Marina (Sunset)": "English Point Marina Mombasa",
+      "Mugshot Café (Links Arcade)": "Mugshot Cafe Links Arcade Links Road Nyali Mombasa",
+      "Ali Barbour's Cave Restaurant": "Ali Barbour's Cave Restaurant Diani Beach Road Diani",
+      "Colobus Conservation": "Colobus Conservation Diani Beach Road Diani",
+      "Leopard Beach Resort & Spa (Saffron Restaurant)": "Leopard Beach Resort & Spa Diani Beach Road Diani"
+    },
+    "summary": "Fort Jesus, creek dining, Nyali and Shanzu coffee, bars and family outings, plus a Diani evening, checked against their own websites.",
+    "highlights": [
+      "Fort Jesus Museum",
+      "Tamarind Dhow",
+      "Wild Waters Kenya",
+      "Colobus Conservation"
+    ],
+    "tip": "Wild Waters Kenya is closed on Mondays except in Kenyan school holidays and on public holidays, while National Museums of Kenya lists its museums as open daily and takes no cash at Fort Jesus, so pay through eCitizen.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Wild Waters: Mondays",
+        "copy": "Wild Waters Kenya opens Tuesday to Sunday, 10:00 AM to 6:00 PM, and on Mondays only in Kenyan school holidays and on public holidays. National Museums of Kenya lists its museums, including Fort Jesus, as open Monday to Sunday, 8:30 a.m. to 5:30 p.m., all year."
+      },
+      {
+        "label": "Tickets",
+        "value": "No cash at Fort Jesus",
+        "copy": "National Museums of Kenya says 'NO CASH': tickets for Fort Jesus Museum are paid through eCitizen at the entrance desk, under rates revised in 2026. Night tours need a group of at least 10 and advance booking."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinners",
+        "copy": "Tamarind Dhow recommends booking for sunset seating. Ali Barbour's Cave Restaurant runs two evening seatings, 5:30 and 8:30 PM, with a two-course minimum."
+      },
+      {
+        "label": "Age rules",
+        "value": "Check before bringing kids",
+        "copy": "Ali Barbour's admits no children under 6, and none under 12 at the 8:30 PM seating. At Wild Waters Kenya, children under 13 must be accompanied by a supervising adult and outside food is not allowed."
+      }
+    ],
+    "dek": "Plan Fort Jesus for a weekday morning, keep Monday free of Wild Waters, and book any creek or cave dinner ahead.",
+    "intro": [
+      "Mombasa's anchor sight is Fort Jesus Museum on Nkrumah Road, run by National Museums of Kenya. Its galleries hold finds from digs at Fort Jesus, Gede and Manda, and the fort also stages art exhibitions for emerging artists and a weekly sound and light show. The same page lists the Mombasa Butterfly House, a live display of tropical butterflies with notes on coastal biodiversity. National Museums of Kenya gives general hours of 8:30 a.m. to 5:30 p.m., Monday to Sunday, all year, and says it takes no cash, so you pay through eCitizen.",
+      "For an evening on the water, Tamarind Dhow is a restored traditional boat moored at the Tamarind jetty in Mkomani on Tudor Creek, serving seafood with live music; Tamarind recommends booking for sunset seating. Across the water, English Point Marina has four venues, including Margherita, a deck lounge looking towards the old town and Fort Jesus, and Masa for Japanese dishes.",
+      "North of the island, Nyali and Shanzu suit slower mornings. Mugshot Café on Links Road lists opening from 7 am to 11 pm every day, and Serena Beach Resort & Spa in Shanzu serves breakfast at The Fountain Restaurant from 7:00 to 10:00 a.m. Later, The Lounge there pours Swahili teas and coffees, and the rooftop Nyota Bar & Terrace serves cocktails from 4:00 p.m. With children, Wild Waters Kenya on Links Road opens Tuesday to Sunday, 10:00 AM to 6:00 PM, and under-13s must be accompanied by an adult.",
+      "If you head south to Diani, Ali Barbour's Cave Restaurant serves dinner in two seatings, at 5:30 and 8:30 PM, with a two-course minimum; its site admits no children under 6, and none under 12 at the later seating. Colobus Conservation on Diani Beach Road lists visiting hours of 8.00 am to 4.00 pm, Monday to Saturday, on its site. Leopard Beach Resort & Spa, also on Diani Beach Road, lists Saffron among its restaurants. Hours for these Diani spots come from undated pages, so check them before you travel."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at Fort Jesus Museum, open daily 8:30 a.m. to 5:30 p.m. according to National Museums of Kenya, then book Tamarind Dhow for a sunset seating on Tudor Creek."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Serena Beach Resort & Spa's Fountain Restaurant from 7:00 a.m. or coffee at Mugshot Café on Links Road, which lists a 7 am opening."
+      ],
+      [
+        "Before booking",
+        "Wild Waters Kenya is closed on Mondays outside Kenyan school holidays and public holidays, and Ali Barbour's admits no children under 6."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Only 20 places could be confirmed, below the 25-35 target, because many Mombasa venues have no readable official site: Kenya Wildlife Service (Mombasa Marine National Park) gave a certificate error, Sarova Whitesands returned 403, Artcaffe had an SSL error, Severin Sea Lodge refused the connection, the domains tried for Haller Park, Jahazi Coffee House, Almanara and Forty Thieves did not resolve, Bombolulu's page returned 404, and Leonardo's could not be read because of a rate limit. Fort Jesus hours are NMK's general museum hours, not a fort-specific listing, and the 2026 fee PDF could not be read. English Point Marina (site footer 2023), Ali Barbour's, Colobus Conservation, Mugshot Café and Leopard Beach show no dated 2026 content, so their hours are as published on undated pages. Tamarind Mombasa's street location comes from the group's Tamarind Dhow page map link. Several outlet hours (English Point Marina, Leopard Beach, Makuti Thrills) are not published. Bakery coverage is thin: only Serena's Makuti Thrills (gateaux) was confirmed.",
+  "injectionLikeText": []
+}

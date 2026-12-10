@@ -5,6 +5,264 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Mombasa, Kenya": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Only 20 places could be confirmed, below the 25-35 target, because many Mombasa venues have no readable official site: Kenya Wildlife Service (Mombasa Marine National Park) gave a certificate error, Sarova Whitesands returned 403, Artcaffe had an SSL error, Severin Sea Lodge refused the connection, the domains tried for Haller Park, Jahazi Coffee House, Almanara and Forty Thieves did not resolve, Bombolulu's page returned 404, and Leonardo's could not be read because of a rate limit. Fort Jesus hours are NMK's general museum hours, not a fort-specific listing, and the 2026 fee PDF could not be read. English Point Marina (site footer 2023), Ali Barbour's, Colobus Conservation, Mugshot Café and Leopard Beach show no dated 2026 content, so their hours are as published on undated pages. Tamarind Mombasa's street location comes from the group's Tamarind Dhow page map link. Several outlet hours (English Point Marina, Leopard Beach, Makuti Thrills) are not published. Bakery coverage is thin: only Serena's Makuti Thrills (gateaux) was confirmed.",
+    "sourceUrls": [
+      "docs/content-research/mombasa-2026-12-10.md",
+      "docs/content-research/mombasa-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Old Town",
+        "checkedOn": "2026-12-10",
+        "reason": "district, not a single operator; no official operator page read"
+      },
+      {
+        "name": "Diani Beach",
+        "checkedOn": "2026-12-10",
+        "reason": "public beach, no official operator page read"
+      },
+      {
+        "name": "Fort Jesus history walk; Dhow sunset; Diani beach day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "All remaining input entries (e.g. 'a Swahili seafood meal', 'Mombasa market or cafe', 'Coffee near Old Town', 'Private guide for Fort Jesus', 'Nyali morning market')",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Mombasa Marine National Park",
+        "url": "https://www.kws.go.ke/mombasa-marine-national-park-reserve",
+        "checkedOn": "2026-12-10",
+        "reason": "Kenya Wildlife Service page failed with a certificate error ('unable to verify the first certificate'); not bypassed"
+      },
+      {
+        "name": "Haller Park",
+        "url": "https://www.hallerpark.co.ke/",
+        "checkedOn": "2026-12-10",
+        "reason": "presumed official domain did not resolve (DNS ENOTFOUND); no other official page found"
+      },
+      {
+        "name": "Mamba Village",
+        "url": "https://www.mambavillage.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "site read describes Mamba Village Kajulu, Kisumu, not Mombasa"
+      },
+      {
+        "name": "Sarova Whitesands Beach Resort",
+        "url": "https://www.sarovahotels.com/whitesands-mombasa/",
+        "checkedOn": "2026-12-10",
+        "reason": "site returned HTTP 403"
+      },
+      {
+        "name": "Artcaffe (Mombasa)",
+        "url": "https://www.artcaffe.co.ke/",
+        "checkedOn": "2026-12-10",
+        "reason": "site failed with an SSL error"
+      },
+      {
+        "name": "Java House (Nyali)",
+        "url": "https://www.javahouseafrica.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site names 'Nyali' and 'Nyali Links Road' but gives no branch address; locations page 404"
+      },
+      {
+        "name": "Jahazi Coffee House",
+        "url": "https://www.jahazicoffeehouse.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "domain did not resolve (DNS ENOTFOUND)"
+      },
+      {
+        "name": "Shehnai Restaurant",
+        "url": "https://shehnai.ke/",
+        "checkedOn": "2026-12-10",
+        "reason": "page carries unrelated gambling links (possibly compromised) and no 2026 content (footer 2024); not relied on"
+      },
+      {
+        "name": "Bombolulu Workshops and Cultural Centre",
+        "url": "https://www.apdk.org/bombolulu-workshops-and-cultural-centre/",
+        "checkedOn": "2026-12-10",
+        "reason": "official page returned HTTP 404"
+      },
+      {
+        "name": "PrideInn Paradise Beach Resort & Spa",
+        "url": "https://prideinnhotels.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "group site gives no street address; property page 404"
+      },
+      {
+        "name": "Nomad Beach Resort (Diani)",
+        "url": "https://nomad-beach-resort.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "no exact address on site ('Diani Beach'); outlets not named"
+      },
+      {
+        "name": "Diamonds Leisure Beach & Golf Resort (Diani)",
+        "url": "https://leisurebeachgolfresort.diamondsresorts.com/restaurants-bars/diani-restaurant",
+        "checkedOn": "2026-12-10",
+        "reason": "no address published on the page read"
+      },
+      {
+        "name": "Swahili Beach (Diani)",
+        "url": "https://www.swahilibeach.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "no outlets, hours or 2026 content on page read"
+      },
+      {
+        "name": "Severin Sea Lodge",
+        "url": "https://www.severin-kenya.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "connection refused"
+      },
+      {
+        "name": "Almanara (Diani)",
+        "url": "https://www.almanaradiani.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "domain did not resolve (DNS ENOTFOUND)"
+      },
+      {
+        "name": "Forty Thieves Beach Bar (Diani)",
+        "url": "https://www.fortythievesbeachbar.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "domain did not resolve (DNS ENOTFOUND)"
+      },
+      {
+        "name": "Leonardo's (Diani)",
+        "url": "https://www.leonardos-restaurant-diani.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "fetch safety check rate-limited; not read"
+      },
+      {
+        "name": "Tamarind Mombasa",
+        "url": "https://tamarind.co.ke/locations/tamarind-mombasa",
+        "checkedOn": "2026-12-10",
+        "reason": "2026-12-10 run: restaurant page gives no street address or exact location, only that it overlooks the old town"
+      }
+    ],
+    "placeSources": {
+      "Fort Jesus Museum": {
+        "url": "https://museums.or.ke/fort-jesus-museum/",
+        "sourceType": "official public operator (National Museums of Kenya)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "NMK's site carries an 'Our New Rates 2026' link and an April 2026 notice on 'Revision of Heritage Facilities Admission Fees'. The museum page lists galleries of finds from Fort Jesus, Gede and Manda, art exhibitions for emerging artists and 'a weekly sound and light show'."
+      },
+      "Mombasa Butterfly House": {
+        "url": "https://museums.or.ke/fort-jesus-museum/",
+        "sourceType": "official public operator (National Museums of Kenya)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listed on NMK's Fort Jesus Museum page as a live exhibit of tropical butterflies with information on coastal biodiversity; NMK's site carries 2026 rate notices."
+      },
+      "Tamarind Dhow": {
+        "url": "https://tamarind.co.ke/tamarind-dhow",
+        "sourceType": "operator's own site (Tamarind Group)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Seafood dinner on a restored traditional boat on Tudor Creek with live music; live SevenRooms booking. 'Reservations are recommended, particularly for sunset seating and during peak coastal tourism season.'"
+      },
+      "Wild Waters Kenya": {
+        "url": "https://www.wildwaterskenya.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current ticket prices (KSh 1,800 resident / 2,000 non-resident swimmer and slider, 400 non-swimmer) and blog guides dated May 2026. Rules page: 'Children under the age of 13 must be accompanied by a supervising adult at all times'; 'Outside food, beverages, and glass containers are not permitted'."
+      },
+      "Serena Beach Resort & Spa (The Fountain Restaurant)": {
+        "url": "https://www.serenahotels.com/serena-beach/dining",
+        "sourceType": "operator's own site (Serena Hotels)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "All-day dining with local and international buffets and Swahili banquets; the dining page links a 'Festive Beach Offer' booking for 23-24 December 2026."
+      },
+      "Serena Beach Resort & Spa (The Jahazi Grill)": {
+        "url": "https://www.serenahotels.com/serena-beach/dining",
+        "sourceType": "operator's own site (Serena Hotels)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Seafood, coastal and international cuisine with vegetarian options; resort booking live with December 2026 dates."
+      },
+      "Serena Beach Resort & Spa (Sokoni)": {
+        "url": "https://www.serenahotels.com/serena-beach/dining",
+        "sourceType": "operator's own site (Serena Hotels)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Brasserie-style light bites, pizzas and Swahili specialities; resort booking live with December 2026 dates."
+      },
+      "Serena Beach Resort & Spa (The Lounge)": {
+        "url": "https://www.serenahotels.com/serena-beach/dining",
+        "sourceType": "operator's own site (Serena Hotels)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Swahili teas, coffees, local beers and light refreshments; resort booking live with December 2026 dates."
+      },
+      "Serena Beach Resort & Spa (Makuti Thrills)": {
+        "url": "https://www.serenahotels.com/serena-beach/dining",
+        "sourceType": "operator's own site (Serena Hotels)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Ice creams, gateaux and cool drinks; listed on the current dining page."
+      },
+      "Serena Beach Resort & Spa (Nyota Bar & Terrace)": {
+        "url": "https://www.serenahotels.com/serena-beach/dining",
+        "sourceType": "operator's own site (Serena Hotels)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Rooftop cocktails, beers, wines and whiskies; resort booking live with December 2026 dates."
+      },
+      "Serena Beach Resort & Spa (Mkungu Beach Bar)": {
+        "url": "https://www.serenahotels.com/serena-beach/dining",
+        "sourceType": "operator's own site (Serena Hotels)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Light bites, beverages and signature cocktails on the beach; resort booking live with December 2026 dates."
+      },
+      "English Point Marina (Margherita)": {
+        "url": "https://www.englishpoint.co.ke/home/wine-dine/",
+        "sourceType": "operator's own site (English Point Marina)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Deck lounge 'overlooking the old town and Fort Jesus' with international beers, cocktails and a barbecue grill; reservations via reservations@marinaenglishpoint.com. Site footer reads 2023, so no dated 2026 content."
+      },
+      "English Point Marina (Karahi)": {
+        "url": "https://www.englishpoint.co.ke/home/wine-dine/",
+        "sourceType": "operator's own site (English Point Marina)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Authentic Awadhi (Indian) cuisine; 'Book Now' link and reservations contacts published. No dated 2026 content."
+      },
+      "English Point Marina (Masa)": {
+        "url": "https://www.englishpoint.co.ke/home/wine-dine/",
+        "sourceType": "operator's own site (English Point Marina)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Pan-Asian restaurant specialising in Japanese and Oriental cuisine; reservations contacts published. No dated 2026 content."
+      },
+      "English Point Marina (Sunset)": {
+        "url": "https://www.englishpoint.co.ke/home/wine-dine/",
+        "sourceType": "operator's own site (English Point Marina)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Boardwalk restaurant serving wood-fired pizzas and traditional pasta; reservations contacts published. No dated 2026 content."
+      },
+      "Mugshot Café (Links Arcade)": {
+        "url": "https://www.mugshot.co.ke/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Coffee shop with a live online ordering page, gift cards and WhatsApp contact. No dated 2026 content seen."
+      },
+      "Ali Barbour's Cave Restaurant": {
+        "url": "https://www.alibarbours.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Online reservation form with two seatings (5:30-8:00 PM and 8:30-11:00 PM); minimum two courses including a main; children under 6 not admitted, under 12 not at the 8:30 PM seating. No 2026-dated content."
+      },
+      "Colobus Conservation": {
+        "url": "https://www.colobusconservation.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Primate conservation centre with published visiting hours and a 24-hour phone line; no 2026-dated content or tour prices read."
+      },
+      "Leopard Beach Resort & Spa (Saffron Restaurant)": {
+        "url": "https://www.leopardbeachresort.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Resort site lists Saffron Restaurant among its current outlets, with '© 2026 Leopard Beach Resort & Spa'. No outlet hours."
+      }
+    }
+  },
   "Windhoek, Namibia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",

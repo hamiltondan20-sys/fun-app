@@ -19268,4 +19268,104 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 23 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Mombasa, Kenya: source review of 2026-12-10 (docs/content-research/mombasa-2026-12-10.md).
+  {
+    const cityKey = "Mombasa, Kenya";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Fort Jesus Museum","Mombasa Butterfly House","Tamarind Dhow","Colobus Conservation"],
+      bestFirstTimers: ["Fort Jesus Museum","Tamarind Dhow","English Point Marina (Margherita)","Serena Beach Resort & Spa (The Fountain Restaurant)"],
+      bestRestaurants: ["Ali Barbour's Cave Restaurant","Serena Beach Resort & Spa (The Jahazi Grill)","English Point Marina (Masa)"],
+      bestBudget: ["Fort Jesus Museum","Mugshot Café (Links Arcade)","English Point Marina (Sunset)"],
+      bestLuxury: ["Tamarind Dhow","Serena Beach Resort & Spa (Nyota Bar & Terrace)","Ali Barbour's Cave Restaurant","Leopard Beach Resort & Spa (Saffron Restaurant)"],
+      bestCouples: ["Tamarind Dhow","Ali Barbour's Cave Restaurant","Serena Beach Resort & Spa (Mkungu Beach Bar)","English Point Marina (Margherita)"],
+      bestKids: ["Wild Waters Kenya","Mombasa Butterfly House","Colobus Conservation","Serena Beach Resort & Spa (Makuti Thrills)"],
+      bestSolo: ["Fort Jesus Museum","Mugshot Café (Links Arcade)","Serena Beach Resort & Spa (The Lounge)"],
+      bestUnique: ["Tamarind Dhow","Ali Barbour's Cave Restaurant","Colobus Conservation","Mombasa Butterfly House"],
+      bestBreakfast: ["Serena Beach Resort & Spa (The Fountain Restaurant)","Mugshot Café (Links Arcade)"],
+      bestLunch: ["Serena Beach Resort & Spa (Sokoni)","English Point Marina (Karahi)","English Point Marina (Sunset)"],
+      bestDinner: ["Tamarind Dhow","Ali Barbour's Cave Restaurant","Serena Beach Resort & Spa (The Jahazi Grill)","English Point Marina (Masa)"],
+      bestCocktails: ["Serena Beach Resort & Spa (Nyota Bar & Terrace)","Serena Beach Resort & Spa (Mkungu Beach Bar)","English Point Marina (Margherita)"],
+      bestBakeries: ["Serena Beach Resort & Spa (Makuti Thrills)"],
+      bestCoffee: ["Mugshot Café (Links Arcade)","Serena Beach Resort & Spa (The Lounge)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Fort Jesus Museum": "Fort Jesus Museum Nkrumah Road Mombasa",
+      "Mombasa Butterfly House": "Mombasa Butterfly House Fort Jesus Nkrumah Road Mombasa",
+      "Tamarind Dhow": "Tamarind Dhow Cement Silos Road Mkomani Mombasa",
+      "Colobus Conservation": "Colobus Conservation Diani Beach Road Diani",
+      "English Point Marina (Margherita)": "English Point Marina Mombasa",
+      "Serena Beach Resort & Spa (The Fountain Restaurant)": "Serena Beach Resort & Spa Serena Road Shanzu Mombasa",
+      "Ali Barbour's Cave Restaurant": "Ali Barbour's Cave Restaurant Diani Beach Road Diani",
+      "Serena Beach Resort & Spa (The Jahazi Grill)": "Serena Beach Resort & Spa Serena Road Shanzu Mombasa",
+      "English Point Marina (Masa)": "English Point Marina Mombasa",
+      "Mugshot Café (Links Arcade)": "Mugshot Cafe Links Arcade Links Road Nyali Mombasa",
+      "English Point Marina (Sunset)": "English Point Marina Mombasa",
+      "Serena Beach Resort & Spa (Nyota Bar & Terrace)": "Serena Beach Resort & Spa Serena Road Shanzu Mombasa",
+      "Leopard Beach Resort & Spa (Saffron Restaurant)": "Leopard Beach Resort & Spa Diani Beach Road Diani",
+      "Serena Beach Resort & Spa (Mkungu Beach Bar)": "Serena Beach Resort & Spa Serena Road Shanzu Mombasa",
+      "Wild Waters Kenya": "Wild Waters Kenya Links Road Nyali Mombasa",
+      "Serena Beach Resort & Spa (Makuti Thrills)": "Serena Beach Resort & Spa Serena Road Shanzu Mombasa",
+      "Serena Beach Resort & Spa (The Lounge)": "Serena Beach Resort & Spa Serena Road Shanzu Mombasa",
+      "Serena Beach Resort & Spa (Sokoni)": "Serena Beach Resort & Spa Serena Road Shanzu Mombasa",
+      "English Point Marina (Karahi)": "English Point Marina Mombasa"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Mombasa" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Fort Jesus, creek dining, Nyali and Shanzu coffee, bars and family outings, plus a Diani evening, checked against their own websites.";
+    cityGuide.highlights = ["Fort Jesus Museum","Tamarind Dhow","Wild Waters Kenya","Colobus Conservation"];
+    cityGuide.tip = "Wild Waters Kenya is closed on Mondays except in Kenyan school holidays and on public holidays, while National Museums of Kenya lists its museums as open daily and takes no cash at Fort Jesus, so pay through eCitizen.";
+    data.destinationFacts[cityKey] = "Wild Waters Kenya is closed on Mondays except in Kenyan school holidays and on public holidays, while National Museums of Kenya lists its museums as open daily and takes no cash at Fort Jesus, so pay through eCitizen.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Fort Jesus, creek dining, Nyali and Shanzu coffee, bars and family outings, plus a Diani evening, checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Wild Waters: Mondays",
+        "copy": "Wild Waters Kenya opens Tuesday to Sunday, 10:00 AM to 6:00 PM, and on Mondays only in Kenyan school holidays and on public holidays. National Museums of Kenya lists its museums, including Fort Jesus, as open Monday to Sunday, 8:30 a.m. to 5:30 p.m., all year."
+      },
+      {
+        "label": "Tickets",
+        "value": "No cash at Fort Jesus",
+        "copy": "National Museums of Kenya says 'NO CASH': tickets for Fort Jesus Museum are paid through eCitizen at the entrance desk, under rates revised in 2026. Night tours need a group of at least 10 and advance booking."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinners",
+        "copy": "Tamarind Dhow recommends booking for sunset seating. Ali Barbour's Cave Restaurant runs two evening seatings, 5:30 and 8:30 PM, with a two-course minimum."
+      },
+      {
+        "label": "Age rules",
+        "value": "Check before bringing kids",
+        "copy": "Ali Barbour's admits no children under 6, and none under 12 at the 8:30 PM seating. At Wild Waters Kenya, children under 13 must be accompanied by a supervising adult and outside food is not allowed."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan Fort Jesus for a weekday morning, keep Monday free of Wild Waters, and book any creek or cave dinner ahead.",
+      intro: [
+        "Mombasa's anchor sight is Fort Jesus Museum on Nkrumah Road, run by National Museums of Kenya. Its galleries hold finds from digs at Fort Jesus, Gede and Manda, and the fort also stages art exhibitions for emerging artists and a weekly sound and light show. The same page lists the Mombasa Butterfly House, a live display of tropical butterflies with notes on coastal biodiversity. National Museums of Kenya gives general hours of 8:30 a.m. to 5:30 p.m., Monday to Sunday, all year, and says it takes no cash, so you pay through eCitizen.",
+        "For an evening on the water, Tamarind Dhow is a restored traditional boat moored at the Tamarind jetty in Mkomani on Tudor Creek, serving seafood with live music; Tamarind recommends booking for sunset seating. Across the water, English Point Marina has four venues, including Margherita, a deck lounge looking towards the old town and Fort Jesus, and Masa for Japanese dishes.",
+        "North of the island, Nyali and Shanzu suit slower mornings. Mugshot Café on Links Road lists opening from 7 am to 11 pm every day, and Serena Beach Resort & Spa in Shanzu serves breakfast at The Fountain Restaurant from 7:00 to 10:00 a.m. Later, The Lounge there pours Swahili teas and coffees, and the rooftop Nyota Bar & Terrace serves cocktails from 4:00 p.m. With children, Wild Waters Kenya on Links Road opens Tuesday to Sunday, 10:00 AM to 6:00 PM, and under-13s must be accompanied by an adult.",
+        "If you head south to Diani, Ali Barbour's Cave Restaurant serves dinner in two seatings, at 5:30 and 8:30 PM, with a two-course minimum; its site admits no children under 6, and none under 12 at the later seating. Colobus Conservation on Diani Beach Road lists visiting hours of 8.00 am to 4.00 pm, Monday to Saturday, on its site. Leopard Beach Resort & Spa, also on Diani Beach Road, lists Saffron among its restaurants. Hours for these Diani spots come from undated pages, so check them before you travel."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at Fort Jesus Museum, open daily 8:30 a.m. to 5:30 p.m. according to National Museums of Kenya, then book Tamarind Dhow for a sunset seating on Tudor Creek."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Serena Beach Resort & Spa's Fountain Restaurant from 7:00 a.m. or coffee at Mugshot Café on Links Road, which lists a 7 am opening."
+        ],
+        [
+          "Before booking",
+          "Wild Waters Kenya is closed on Mondays outside Kenyan school holidays and public holidays, and Ali Barbour's admits no children under 6."
+        ]
+      ],
+      trust: "All 19 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
