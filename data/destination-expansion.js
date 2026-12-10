@@ -19572,4 +19572,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Moscow, Russia: source review of 2026-12-10 (docs/content-research/moscow-2026-12-10.md).
+  {
+    const cityKey = "Moscow, Russia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Moscow Kremlin Museums","St Basil's Cathedral","State Historical Museum","Pushkin State Museum of Fine Arts (Main Building)"],
+      bestFirstTimers: ["Moscow Kremlin Museums","State Historical Museum","St Basil's Cathedral","GUM"],
+      bestRestaurants: ["Dr. Zhivago","Turandot","Twins Garden","White Rabbit"],
+      bestBudget: ["Hermitage Garden","Chambers of the Romanov Boyars","Marina Tsvetaeva House Museum","Kuskovo Estate Museum"],
+      bestLuxury: ["White Rabbit","Twins Garden","Turandot","Panorama360"],
+      bestCouples: ["Panorama360","Tsaritsyno Museum-Reserve","Hermitage Garden","White Rabbit"],
+      bestKids: ["Museum of Cosmonautics","Moscow Planetarium","Tsaritsyno Museum-Reserve","Museum of the Patriotic War of 1812"],
+      bestSolo: ["Garage Museum of Contemporary Art","Pushkin Museum Gallery of New Art","Jewish Museum and Tolerance Center","Marina Tsvetaeva House Museum"],
+      bestUnique: ["Garage Museum of Contemporary Art","Jewish Museum and Tolerance Center","Kuskovo Estate Museum","Panorama360"],
+      bestBreakfast: ["Coffeemania (Bolshaya Nikitskaya)","Wolkonsky (Bolshaya Sadovaya)","Dr. Zhivago"],
+      bestLunch: ["GUM","Coffeemania (Bolshaya Nikitskaya)","Wolkonsky (Bolshaya Sadovaya)"],
+      bestDinner: ["Dr. Zhivago","Turandot","Twins Garden","White Rabbit"],
+      bestCocktails: ["Noor Bar","White Rabbit"],
+      bestBakeries: ["Wolkonsky (Bolshaya Sadovaya)"],
+      bestCoffee: ["Coffeemania (Bolshaya Nikitskaya)","Surf Coffee × Bove","Wolkonsky (Bolshaya Sadovaya)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Moscow Kremlin Museums": "Moscow Kremlin Museums Alexander Garden Kutafiya Tower Moscow",
+      "St Basil's Cathedral": "St Basil's Cathedral Red Square 7 Moscow",
+      "State Historical Museum": "State Historical Museum Red Square 1 Moscow",
+      "Pushkin State Museum of Fine Arts (Main Building)": "Pushkin State Museum of Fine Arts Volkhonka 12 Moscow",
+      "GUM": "GUM Red Square 3 Moscow",
+      "Dr. Zhivago": "Dr. Zhivago Mokhovaya 15/1 Moscow",
+      "Turandot": "Turandot Tverskoy Boulevard 26 Moscow",
+      "Twins Garden": "Twins Garden Strastnoy Boulevard 8A Moscow",
+      "White Rabbit": "White Rabbit Smolenskaya Square 3 Moscow",
+      "Hermitage Garden": "Hermitage Garden Karetny Ryad 3 Moscow",
+      "Chambers of the Romanov Boyars": "Chambers of the Romanov Boyars Varvarka Street 10 Moscow",
+      "Marina Tsvetaeva House Museum": "Marina Tsvetaeva House Museum Borisoglebsky Lane 6 Moscow",
+      "Kuskovo Estate Museum": "Kuskovo Estate Museum Yunosti 2 Moscow",
+      "Panorama360": "Panorama360 Federation Tower Presnenskaya Embankment 12 Moscow",
+      "Tsaritsyno Museum-Reserve": "Tsaritsyno Museum-Reserve Dolskaya 1 Moscow",
+      "Museum of Cosmonautics": "Museum of Cosmonautics Prospekt Mira 111 Moscow",
+      "Moscow Planetarium": "Moscow Planetarium Sadovaya-Kudrinskaya 5 Moscow",
+      "Museum of the Patriotic War of 1812": "Museum of the Patriotic War of 1812 Revolution Square 2/3 Moscow",
+      "Garage Museum of Contemporary Art": "Garage Museum of Contemporary Art Krymsky Val 9/32 Moscow",
+      "Pushkin Museum Gallery of New Art": "Pushkin Museum Gallery of New Art Volkhonka 14 Moscow",
+      "Jewish Museum and Tolerance Center": "Jewish Museum and Tolerance Center Obraztsova 11 Moscow",
+      "Coffeemania (Bolshaya Nikitskaya)": "Coffeemania Bolshaya Nikitskaya 13 Moscow",
+      "Wolkonsky (Bolshaya Sadovaya)": "Wolkonsky Bolshaya Sadovaya 2/46 Moscow",
+      "Noor Bar": "Noor Bar Tverskaya 23/12 Moscow",
+      "Surf Coffee × Bove": "Surf Coffee Bove Akademika Sakharova 7 Moscow"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Moscow" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Kremlin and Red Square museums, estate museums, contemporary art and dinner, bakery, coffee and cocktail stops, each checked against its own website, with a note to check government travel advice first.";
+    cityGuide.highlights = ["Moscow Kremlin Museums","St Basil's Cathedral","State Historical Museum","Pushkin State Museum of Fine Arts (Main Building)"];
+    cityGuide.tip = "Check your own government's current travel advice before you book (the UK FCDO advises against all travel to Russia), then plan around closing days: the Kremlin museums close on Thursdays, the Pushkin Museum on Mondays and the Planetarium on Tuesdays.";
+    data.destinationFacts[cityKey] = "Check your own government's current travel advice before you book (the UK FCDO advises against all travel to Russia), then plan around closing days: the Kremlin museums close on Thursdays, the Pushkin Museum on Mondays and the Planetarium on Tuesdays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Kremlin and Red Square museums, estate museums, contemporary art and dinner, bakery, coffee and cocktail stops, each checked against its own website, with a note to check government travel advice first.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Travel advice",
+        "value": "Check your government's advice first",
+        "copy": "The UK FCDO Russia page (https://www.gov.uk/foreign-travel-advice/russia), updated 1 December 2026, says the FCDO \"advises against all travel to Russia\" and warns that travel insurance may be invalidated if you travel against its advice. Check your own government's current advice before booking anything in this guide."
+      },
+      {
+        "label": "Closing days",
+        "value": "Thu Kremlin, Mon Pushkin, Tue Planetarium",
+        "copy": "The Moscow Kremlin Museums close on Thursdays, the Pushkin Museum's Volkhonka buildings on Mondays and the Moscow Planetarium on Tuesdays. The Jewish Museum and Tolerance Center closes on Fridays and Jewish holidays, and Kuskovo on Mondays and Tuesdays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Official sellers only",
+        "copy": "The Kremlin sells tickets on tickets.kreml.ru or at the Alexander Garden ticket office, and asks you to exchange vouchers at least 45 minutes before your session. Panorama360 says its tickets are sold only on pnr360.ru or at the box office on floor -2 of the Federation Tower."
+      },
+      {
+        "label": "Dress and age rules",
+        "value": "Smart casual for dinner",
+        "copy": "White Rabbit asks for elegant-casual dress without sportswear and does not recommend visits by children under 6 after 18:00. Twins Garden is smart casual with no sportswear or shorts, and has no children's menu."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Check your government's travel advice first, then build each day around the closing days of the Kremlin (Thursday), the Pushkin Museum (Monday) and the Planetarium (Tuesday).",
+      intro: [
+        "Before you plan anything, check your own government's current travel advice. The UK FCDO page, updated 1 December 2026, says the FCDO advises against all travel to Russia and warns that insurance may be invalidated if you go against that advice. If you do travel, everything below was checked only against each place's own website. Treat it as a reading of what those sites published on 10 December 2026, not a guarantee that a visit is possible.",
+        "Red Square holds the State Historical Museum at number 1, St Basil's Cathedral at number 7 and GUM at number 3, which says it opens daily from 10:00 to 22:00. The Historical Museum's 'At the Imperial Table' exhibition runs from 2 December 2026 to 29 March 2027. Next door, the Moscow Kremlin Museums close on Thursdays. You buy tickets online or at the Alexander Garden office, enter the territory through the Kutafiya Tower and exchange vouchers at least 45 minutes before your session. The Kremlin warns access may be limited from 20 December 2026 to 10 January 2027.",
+        "The Pushkin Museum on Volkhonka closes on Mondays and stays open until 21:00 from Thursday to Saturday; 'Marquise de Pompadour: Triumph of Rococo' runs to 14 March 2027. Garage on Krymsky Val is open daily from 11:00 to 22:00, with 'The Space of Print' showing until 14 February 2027. For a quieter day, Kuskovo opens Wednesday to Sunday, Tsaritsyno's museum closes on Mondays, and the Marina Tsvetaeva House Museum stays open to 21:00 on Thursdays. With children, the Museum of Cosmonautics and the Planetarium, closed Tuesdays, suit a cold afternoon.",
+        "For food, Coffeemania on Bolshaya Nikitskaya is listed as open 24 hours, and Wolkonsky on Bolshaya Sadovaya bakes from 8:00 daily. Twins Garden on Strastnoy Boulevard opens 12:00 to midnight, holds set-menu tables for three hours and asks for smart casual dress. White Rabbit, on the 16th floor at Smolenskaya Square, takes a 10,000 ₽ per person deposit if you want a specific table. Dr. Zhivago at the National Hotel and Turandot on Tverskoy Boulevard take bookings online. Noor Bar on Tverskaya says entry is free and limited only by capacity."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair the Moscow Kremlin Museums, closed on Thursdays, with the State Historical Museum and St Basil's Cathedral on Red Square."
+        ],
+        [
+          "A slower morning",
+          "Start at Coffeemania on Bolshaya Nikitskaya or Wolkonsky on Bolshaya Sadovaya, then walk to the Pushkin Museum, closed on Mondays."
+        ],
+        [
+          "Before booking",
+          "Check your own government's travel advice (the UK FCDO advises against all travel to Russia) and note that the Kremlin museums close on Thursdays."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

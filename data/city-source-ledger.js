@@ -5,6 +5,473 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Moscow, Russia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and the UK FCDO advises against all travel to Russia. Several official sites could not be read: the Tretyakov Gallery returned no readable content, Zaryadye Park timed out, the Bolshoi returned 401, the Museum of Moscow returned 403, Moscow Zoo and Depo had certificate errors, and Gorky Park, Danilovsky Market, Novodevichy Convent, the Multimedia Art Museum, Usachevsky Market, the Apothecary Garden and Sixty did not resolve. The State Historical Museum, St Basil's, the 1812 Museum and the Romanov Chambers showed only the day's hours, so their weekly schedules and closing days were not readable. Hours were not published for Turandot, Hermitage Garden or Surf Coffee × Bove, and Dr. Zhivago published only a technical break. The Kremlin page gave no street address, only the Alexander Garden ticket office and tower entrances. White Rabbit, Noor Bar and the Museum of Cosmonautics had no clearly 2026-dated text beyond footers or undated events, so they are marked medium confidence. The Museum of Cosmonautics' English page carries a 2014 copyright; its hours were taken from the current Russian homepage.",
+    "sourceUrls": [
+      "docs/content-research/moscow-2026-12-10.md",
+      "docs/content-research/moscow-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Red Square",
+        "checkedOn": "2026-12-10",
+        "reason": "public square with no operator website; covered through the confirmed sites on it (State Historical Museum, St Basil's Cathedral, GUM)"
+      },
+      {
+        "name": "Kremlin",
+        "url": "https://www.kreml.ru/en/",
+        "checkedOn": "2026-12-10",
+        "reason": "covered by the confirmed entry Moscow Kremlin Museums"
+      },
+      {
+        "name": "Tretyakov Gallery",
+        "url": "https://www.tretyakovgallery.ru/en/",
+        "checkedOn": "2026-12-10",
+        "reason": "fetch returned only the page title, no readable content (home, visitors and schedule pages)"
+      },
+      {
+        "name": "Zaryadye Park",
+        "url": "https://www.zaryadyepark.ru/en/",
+        "checkedOn": "2026-12-10",
+        "reason": "connection timed out / refused (two attempts)"
+      },
+      {
+        "name": "Bolshoi Theatre",
+        "url": "https://bolshoi.ru/en",
+        "checkedOn": "2026-12-10",
+        "reason": "site returned HTTP 401 Unauthorized"
+      },
+      {
+        "name": "Moscow Zoo",
+        "url": "https://moscowzoo.ru/",
+        "checkedOn": "2026-12-10",
+        "reason": "certificate error (unable to verify the first certificate)"
+      },
+      {
+        "name": "Gorky Park",
+        "url": "https://park-gorkogo.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "safety check rate-limited, then domain did not resolve (ENOTFOUND)"
+      },
+      {
+        "name": "Danilovsky Market",
+        "url": "https://danilovsky.market/",
+        "checkedOn": "2026-12-10",
+        "reason": "domain did not resolve (ENOTFOUND)"
+      },
+      {
+        "name": "Depo food mall",
+        "url": "https://depo.moscow/",
+        "checkedOn": "2026-12-10",
+        "reason": "certificate has expired"
+      },
+      {
+        "name": "Museum of Moscow",
+        "url": "https://mosmuseum.ru/",
+        "checkedOn": "2026-12-10",
+        "reason": "site returned HTTP 403 Forbidden"
+      },
+      {
+        "name": "Café Pushkin",
+        "url": "https://cafe-pushkin.ru/",
+        "checkedOn": "2026-12-10",
+        "reason": "address appears only inside a map link, not in page text; hours text ambiguous (\"Круглосуточно\" with \"работаем с четверга по воскресенье\")"
+      },
+      {
+        "name": "Stolovaya No. 57 (GUM)",
+        "url": "https://gum.ru/",
+        "checkedOn": "2026-12-10",
+        "reason": "listed on gum.ru but no own page found (gum.ru/restaurants/ returned 404); no separate hours"
+      },
+      {
+        "name": "VDNKh",
+        "url": "https://vdnh.ru/contacts/",
+        "checkedOn": "2026-12-10",
+        "reason": "address and territory hours not readable on home or contacts page (content truncated); English page 404"
+      },
+      {
+        "name": "Ostankino TV Tower",
+        "url": "https://www.tvtower.ru/",
+        "checkedOn": "2026-12-10",
+        "reason": "address and entry rules read, but no observation deck hours and no dated current content; excursions page 404"
+      },
+      {
+        "name": "Double B coffee",
+        "url": "https://www.double-b.ru/",
+        "checkedOn": "2026-12-10",
+        "reason": "no branch addresses or hours on site (only map links); copyright 2012-2025"
+      },
+      {
+        "name": "Mendeleev bar",
+        "url": "https://mendeleevbar.ru/",
+        "checkedOn": "2026-12-10",
+        "reason": "page shows only an address plus unrelated casino links; cannot be treated as the bar's official site"
+      },
+      {
+        "name": "Khleb Nasushchny bakery",
+        "url": "https://hlebnasushny.ru/",
+        "checkedOn": "2026-12-10",
+        "reason": "domain is a catering site with no bakery branches"
+      },
+      {
+        "name": "Novodevichy Convent",
+        "url": "https://novodev.info/",
+        "checkedOn": "2026-12-10",
+        "reason": "domain did not resolve (ENOTFOUND); not listed on the State Historical Museum branch page"
+      },
+      {
+        "name": "Multimedia Art Museum",
+        "url": "https://mamm-mos.ru/",
+        "checkedOn": "2026-12-10",
+        "reason": "domain did not resolve (ENOTFOUND)"
+      },
+      {
+        "name": "Usachevsky Market",
+        "url": "https://www.usachevka.ru/",
+        "checkedOn": "2026-12-10",
+        "reason": "domain did not resolve (ENOTFOUND)"
+      },
+      {
+        "name": "Apothecary Garden (Aptekarsky Ogorod)",
+        "url": "https://hortus.ru/",
+        "checkedOn": "2026-12-10",
+        "reason": "DNS lookup failed (EAI_AGAIN)"
+      },
+      {
+        "name": "Sixty",
+        "url": "https://sixty.ginza.ru/",
+        "checkedOn": "2026-12-10",
+        "reason": "domain did not resolve (ENOTFOUND)"
+      },
+      {
+        "name": "a Russian restaurant or market stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Red Square local table",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Moscow signature dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Red Square walk",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Arbat public viewpoint",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market or picnic near Patriarch Ponds",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Red Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "an evening walk through Red Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Destination dinner near Patriarch Ponds",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset around Kremlin",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Red Square dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Family-friendly Red Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Easy outing around Arbat",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Patriarch Ponds",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Early visit to Red Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Red Square cafe or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Arbat route",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Arbat at a quieter hour",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Patriarch Ponds local rhythm",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Red Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Arbat bakery or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Red Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual lunch near Kremlin",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local stop around Patriarch Ponds",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Evening table in Red Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Red Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Arbat",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Tretyakov Gallery",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Red Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Arbat morning market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Red Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Red Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Arbat",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup near Patriarch Ponds",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Moscow Kremlin Museums": {
+        "url": "https://www.kreml.ru/en/",
+        "sourceType": "official public operator (Moscow Kremlin Museums)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Dated 2026 news, e.g. 12 Nov 2026 opening of the James Bruce exhibition; notice that Kremlin territory access may be limited from 20 December 2026 to 10 January 2027 for children's New Year performances; 31 December and 7 January listed as days off."
+      },
+      "State Historical Museum": {
+        "url": "https://shm.ru/",
+        "sourceType": "official public operator (State Historical Museum)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current exhibitions include 'На императорском столе. Царская трапеза' (2 December 2026 – 29 March 2027) and 'Народы России. Адыги (Черкесы)' (11 November 2026 – 15 February 2027)."
+      },
+      "St Basil's Cathedral": {
+        "url": "https://shm.ru/museum/",
+        "sourceType": "official public operator (State Historical Museum)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listed as a current branch of the State Historical Museum with the day's opening hours on its live branch page, alongside the museum's 2026 exhibition programme."
+      },
+      "Museum of the Patriotic War of 1812": {
+        "url": "https://shm.ru/museum/",
+        "sourceType": "official public operator (State Historical Museum)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listed as a current State Historical Museum branch with the day's opening hours on the live branch page."
+      },
+      "Chambers of the Romanov Boyars": {
+        "url": "https://shm.ru/museum/",
+        "sourceType": "official public operator (State Historical Museum)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listed as a current State Historical Museum branch with the day's opening hours on the live branch page."
+      },
+      "Pushkin State Museum of Fine Arts (Main Building)": {
+        "url": "https://pushkinmuseum.art/visitors/opening_hours/",
+        "sourceType": "official public operator (Pushkin State Museum of Fine Arts)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current exhibitions include 'Marquise de Pompadour: Triumph of Rococo' (01.12.2026–14.03.2027) and 'Japonism in Russian colour prints' (08.12.2026–28.02.2027)."
+      },
+      "Pushkin Museum Gallery of New Art": {
+        "url": "https://pushkinmuseum.art/",
+        "sourceType": "official public operator (Pushkin State Museum of Fine Arts)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current exhibition 'Gustave Fayet and Russian Collectors' (09.10.2026–28.02.2027); 'Art About Food' announced for 22.12.2026–28.03.2027."
+      },
+      "Garage Museum of Contemporary Art": {
+        "url": "https://garagemca.org/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current exhibitions 'The Space of Print' (26 Aug 2026 – 14 Feb 2027) and 'Video Games by Afrah Shafiq' (15 Sep 2026 – 14 Feb 2027)."
+      },
+      "Tsaritsyno Museum-Reserve": {
+        "url": "https://tsaritsyno-museum.ru/en/",
+        "sourceType": "official public operator (Tsaritsyno State Museum-Reserve)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Exhibitions page lists 'Ненаивное наивное' running to 7 February 2027 and 'Хочется праздника!' running to 28 February 2027 (https://tsaritsyno-museum.ru/events/exhibitions/)."
+      },
+      "Kuskovo Estate Museum": {
+        "url": "https://kuskovo.ru/",
+        "sourceType": "official public operator (Kuskovo Estate Museum)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current exhibitions include 'Кусковская ботаника' (22 Jul 2026 – 18 Apr 2027) and 'Граф С.Д. Шереметев: страницы жизни' (15 Jul 2026 – 27 Jun 2027)."
+      },
+      "Jewish Museum and Tolerance Center": {
+        "url": "https://www.jewish-museum.ru/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Lists a 2026 research-grant contest running 16.11.2026–15.02.2027 alongside current visiting hours."
+      },
+      "Museum of Cosmonautics": {
+        "url": "https://kosmo-museum.ru/",
+        "sourceType": "official public operator (Memorial Museum of Cosmonautics)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Russian homepage footer reads \"© ММК, 2014 - 2026\" and gives the next free visit under Moscow Museum Week as \"17 декабря\" (year not stated). The English page (https://kosmo-museum.ru/?locale=en) carries a 2014 copyright."
+      },
+      "Moscow Planetarium": {
+        "url": "https://www.planetarium-moscow.ru/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "News items dated 20–26 November and 9 December 2026, including a December 2026 astronomy forecast and sign-ups for winter 2027 programmes."
+      },
+      "Panorama360": {
+        "url": "https://pnr360.ru/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Live online ticket sales with prices from 1,000 ₽; copyright \"2017—2026\"; burger restaurant «360» at 327 m with menu."
+      },
+      "GUM": {
+        "url": "https://gum.ru/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "News dated 29.11.2026 on the opening of GUM-Katok's 21st season on Red Square; 10.12.2026 item with Gastronom No. 1; cafés listed include Столовая № 57 and Bosco Cafe."
+      },
+      "Coffeemania (Bolshaya Nikitskaya)": {
+        "url": "https://coffeemania.ru/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Winter menu dated \"С 8 декабря 2026 по 10 января 2027\"; flagship reopening news dated 29.11.2026; menu section «Утро в «Кофемании»»."
+      },
+      "Dr. Zhivago": {
+        "url": "https://drzhivago.ru/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Online booking at drzhivago.ru/booking/, a breakfast menu, and a banner for \"Новогодняя ночь 2027\"."
+      },
+      "Turandot": {
+        "url": "https://turandot-palace.ru/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Footer \"© 2026 Ресторан «Турандот»\", a \"Новый год 2027\" banner and a table-booking page."
+      },
+      "White Rabbit": {
+        "url": "https://whiterabbitmoscow.ru/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current booking rules (table choice with 10,000 ₽ per person deposit, bookings held 15 minutes) and a New Year's Eve link; footer reads \"© White Rabbit 2025\" (no 2026-dated text)."
+      },
+      "Twins Garden": {
+        "url": "https://twinsgarden.ru/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Menu labelled \"МЕНЮ - 2026\"; booking form with confirmation by an administrator; set menus hold the table for 3 hours."
+      },
+      "Wolkonsky (Bolshaya Sadovaya)": {
+        "url": "https://wolkonsky.com/address/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "New Year range dated \"с 02.12.2026\", with further items on sale from 16.12.2026 and 23.12.2026; price list dated 01.09.2026 (https://wolkonsky.com/)."
+      },
+      "Noor Bar": {
+        "url": "https://noorbar.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Booking form (\"наш менеджер свяжется с вами в течение 60 минут\") and an event listing including a 12 December anniversary event (year not stated)."
+      },
+      "Marina Tsvetaeva House Museum": {
+        "url": "https://dommuseum.ru/",
+        "sourceType": "official public operator (GBUK of Moscow)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current exhibitions 'Нездешний вечер' (07.10.2026–28.03.2027) and 'Места моей души' (28.08.2026–27.05.2027)."
+      },
+      "Hermitage Garden": {
+        "url": "https://mosgorsad.ru/",
+        "sourceType": "official public operator (Moscow Department of Culture garden)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "News items dated 30 November 2026 and 2026 photo reports such as «Парковая симфония» - 2026."
+      },
+      "Surf Coffee × Bove": {
+        "url": "https://surfcoffee.ru/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listed as a current Moscow spot on the chain's site, whose footer shows 2026."
+      }
+    }
+  },
   "Samarkand, Uzbekistan": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",

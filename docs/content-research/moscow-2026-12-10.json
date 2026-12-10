@@ -1,0 +1,705 @@
+{
+  "city": "Moscow, Russia",
+  "checkedOn": "2026-12-10",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Moscow Kremlin Museums",
+      "kind": "landmark",
+      "url": "https://www.kreml.ru/en/",
+      "sourceType": "official public operator (Moscow Kremlin Museums)",
+      "address": "Ticket office and visitor centre in the Alexander Garden; entry to the Kremlin territory through the Kutafiya Tower, to the Armoury Chamber through the Borovitskaya Tower (no street address published on the page read)",
+      "operatingEvidence": "Dated 2026 news, e.g. 12 Nov 2026 opening of the James Bruce exhibition; notice that Kremlin territory access may be limited from 20 December 2026 to 10 January 2027 for children's New Year performances; 31 December and 7 January listed as days off.",
+      "hours": "Cathedral Square museums 10:00–17:00; Armoury Chamber 10:00–18:00; ticket office 09:30–16:30; closed Thursdays. Ivan the Great Bell Tower, the 'Kremlin Park' route and the Archaeological Museum temporarily closed; K5 under reconstruction.",
+      "confidence": "medium"
+    },
+    {
+      "name": "State Historical Museum",
+      "kind": "museum",
+      "url": "https://shm.ru/",
+      "sourceType": "official public operator (State Historical Museum)",
+      "address": "109012, Moscow, Red Square, 1",
+      "operatingEvidence": "Current exhibitions include 'На императорском столе. Царская трапеза' (2 December 2026 – 29 March 2027) and 'Народы России. Адыги (Черкесы)' (11 November 2026 – 15 February 2027).",
+      "hours": "Shown as 10:00–21:00 on the site on 10 December 2026 (single-day display, weekly schedule not readable); ticket office and entry close one hour before closing.",
+      "confidence": "high"
+    },
+    {
+      "name": "St Basil's Cathedral",
+      "kind": "landmark",
+      "url": "https://shm.ru/museum/",
+      "sourceType": "official public operator (State Historical Museum)",
+      "address": "109012, Moscow, Red Square, 7",
+      "operatingEvidence": "Listed as a current branch of the State Historical Museum with the day's opening hours on its live branch page, alongside the museum's 2026 exhibition programme.",
+      "hours": "Shown as 11:00–17:00 on the site on 10 December 2026 (single-day display); entry closes one hour before closing.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Museum of the Patriotic War of 1812",
+      "kind": "museum",
+      "url": "https://shm.ru/museum/",
+      "sourceType": "official public operator (State Historical Museum)",
+      "address": "Revolution Square, 2/3, Moscow, 109012",
+      "operatingEvidence": "Listed as a current State Historical Museum branch with the day's opening hours on the live branch page.",
+      "hours": "Shown as 10:00–21:00 on the site on 10 December 2026 (single-day display); entry closes one hour before closing.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Chambers of the Romanov Boyars",
+      "kind": "museum",
+      "url": "https://shm.ru/museum/",
+      "sourceType": "official public operator (State Historical Museum)",
+      "address": "Varvarka Street, 10, Moscow, 109012",
+      "operatingEvidence": "Listed as a current State Historical Museum branch with the day's opening hours on the live branch page.",
+      "hours": "Shown as 10:00–18:00 on the site on 10 December 2026 (single-day display); entry closes one hour before closing.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pushkin State Museum of Fine Arts (Main Building)",
+      "kind": "museum",
+      "url": "https://pushkinmuseum.art/visitors/opening_hours/",
+      "sourceType": "official public operator (Pushkin State Museum of Fine Arts)",
+      "address": "Volkhonka, 12",
+      "operatingEvidence": "Current exhibitions include 'Marquise de Pompadour: Triumph of Rococo' (01.12.2026–14.03.2027) and 'Japonism in Russian colour prints' (08.12.2026–28.02.2027).",
+      "hours": "Tue–Wed 11:00–20:00; Thu–Fri 11:00–21:00; Sat 10:00–21:00; Sun 10:00–20:00; Monday closed.",
+      "confidence": "high"
+    },
+    {
+      "name": "Pushkin Museum Gallery of New Art",
+      "kind": "museum",
+      "url": "https://pushkinmuseum.art/",
+      "sourceType": "official public operator (Pushkin State Museum of Fine Arts)",
+      "address": "Volkhonka, 14",
+      "operatingEvidence": "Current exhibition 'Gustave Fayet and Russian Collectors' (09.10.2026–28.02.2027); 'Art About Food' announced for 22.12.2026–28.03.2027.",
+      "hours": "Same as Main Building: Tue–Wed 11:00–20:00; Thu–Fri 11:00–21:00; Sat 10:00–21:00; Sun 10:00–20:00; Monday closed.",
+      "confidence": "high"
+    },
+    {
+      "name": "Garage Museum of Contemporary Art",
+      "kind": "museum",
+      "url": "https://garagemca.org/en",
+      "sourceType": "operator's own site",
+      "address": "9/32 Krymsky Val st., 119049, Moscow, Russia",
+      "operatingEvidence": "Current exhibitions 'The Space of Print' (26 Aug 2026 – 14 Feb 2027) and 'Video Games by Afrah Shafiq' (15 Sep 2026 – 14 Feb 2027).",
+      "hours": "\"Open daily, 11:00–22:00\"; ticket office closes 30 minutes before closing.",
+      "confidence": "high"
+    },
+    {
+      "name": "Tsaritsyno Museum-Reserve",
+      "kind": "museum",
+      "url": "https://tsaritsyno-museum.ru/en/",
+      "sourceType": "official public operator (Tsaritsyno State Museum-Reserve)",
+      "address": "115569, Moscow, ul. Dolskaya, d. 1",
+      "operatingEvidence": "Exhibitions page lists 'Ненаивное наивное' running to 7 February 2027 and 'Хочется праздника!' running to 28 February 2027 (https://tsaritsyno-museum.ru/events/exhibitions/).",
+      "hours": "Museum Tue–Thu and Sun 10:00–18:00, Fri–Sat 10:00–20:00, closed Monday; greenhouses closed Monday and Tuesday; park daily 06:00–24:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Kuskovo Estate Museum",
+      "kind": "museum",
+      "url": "https://kuskovo.ru/",
+      "sourceType": "official public operator (Kuskovo Estate Museum)",
+      "address": "Moscow, ulitsa Yunosti, house 2",
+      "operatingEvidence": "Current exhibitions include 'Кусковская ботаника' (22 Jul 2026 – 18 Apr 2027) and 'Граф С.Д. Шереметев: страницы жизни' (15 Jul 2026 – 27 Jun 2027).",
+      "hours": "Wednesday to Sunday: palace and grotto 10:00–16:00, park pavilions and park ensemble 10:00–18:00; closed Monday and Tuesday, and the last Wednesday of each month (sanitary day).",
+      "confidence": "high"
+    },
+    {
+      "name": "Jewish Museum and Tolerance Center",
+      "kind": "museum",
+      "url": "https://www.jewish-museum.ru/en/",
+      "sourceType": "operator's own site",
+      "address": "Moscow, Obraztsova Street 11, bldg. 1A (entrance from Novosushchevsky Lane), 127055",
+      "operatingEvidence": "Lists a 2026 research-grant contest running 16.11.2026–15.02.2027 alongside current visiting hours.",
+      "hours": "Sunday to Thursday noon–10 p.m. (last entry 9 p.m.); Saturday 6 p.m.–11 p.m.; closed Friday and Jewish holidays.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Museum of Cosmonautics",
+      "kind": "museum",
+      "url": "https://kosmo-museum.ru/",
+      "sourceType": "official public operator (Memorial Museum of Cosmonautics)",
+      "address": "Проспект Мира, 111, Moscow (\"111 Prospekt Mira, VDNKh subway station\")",
+      "operatingEvidence": "Russian homepage footer reads \"© ММК, 2014 - 2026\" and gives the next free visit under Moscow Museum Week as \"17 декабря\" (year not stated). The English page (https://kosmo-museum.ru/?locale=en) carries a 2014 copyright.",
+      "hours": "Mon, Tue, Wed, Fri, Sun 10:00–19:00; Thu, Sat 10:00–21:00 (from the current Russian homepage).",
+      "confidence": "medium"
+    },
+    {
+      "name": "Moscow Planetarium",
+      "kind": "museum",
+      "url": "https://www.planetarium-moscow.ru/",
+      "sourceType": "operator's own site",
+      "address": "123242, Россия, Москва, Садовая-Кудринская ул., 5 стр.1",
+      "operatingEvidence": "News items dated 20–26 November and 9 December 2026, including a December 2026 astronomy forecast and sign-ups for winter 2027 programmes.",
+      "hours": "Daily 10:00–21:00 except Tuesday, \"Вторник – технический день\" (https://www.planetarium-moscow.ru/contacts).",
+      "confidence": "high"
+    },
+    {
+      "name": "Panorama360",
+      "kind": "scenic",
+      "url": "https://pnr360.ru/",
+      "sourceType": "operator's own site",
+      "address": "Пресненская набережная, 12, Комплекс Москва-Сити, Башня «Федерация», Восток",
+      "operatingEvidence": "Live online ticket sales with prices from 1,000 ₽; copyright \"2017—2026\"; burger restaurant «360» at 327 m with menu.",
+      "hours": "Deck section: Mon–Thu 11:00–21:00, Fri 11:00–22:00, Sat 10:00–22:00, Sun 10:00–21:00 (header separately says daily 10:00–22:00).",
+      "confidence": "medium"
+    },
+    {
+      "name": "GUM",
+      "kind": "market",
+      "url": "https://gum.ru/",
+      "sourceType": "operator's own site",
+      "address": "109012 Moscow, Krasnaya Ploshchad, 3",
+      "operatingEvidence": "News dated 29.11.2026 on the opening of GUM-Katok's 21st season on Red Square; 10.12.2026 item with Gastronom No. 1; cafés listed include Столовая № 57 and Bosco Cafe.",
+      "hours": "\"ГУМ работает ежедневно с 10:00 до 22:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Coffeemania (Bolshaya Nikitskaya)",
+      "kind": "cafe",
+      "url": "https://coffeemania.ru/",
+      "sourceType": "operator's own site",
+      "address": "ул. Большая Никитская, д. 13",
+      "operatingEvidence": "Winter menu dated \"С 8 декабря 2026 по 10 января 2027\"; flagship reopening news dated 29.11.2026; menu section «Утро в «Кофемании»».",
+      "hours": "Open 24 hours (Nikitskaya branch).",
+      "confidence": "high"
+    },
+    {
+      "name": "Dr. Zhivago",
+      "kind": "meal",
+      "url": "https://drzhivago.ru/",
+      "sourceType": "operator's own site",
+      "address": "Ул. Моховая, 15/1, гостиница «Националь», 1 этаж",
+      "operatingEvidence": "Online booking at drzhivago.ru/booking/, a breakfast menu, and a banner for \"Новогодняя ночь 2027\".",
+      "hours": "Full hours not published; technical break 5:00–7:00 on Saturdays, Sundays and Mondays.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Turandot",
+      "kind": "meal",
+      "url": "https://turandot-palace.ru/",
+      "sourceType": "operator's own site",
+      "address": "Москва, Тверской бульвар, 26",
+      "operatingEvidence": "Footer \"© 2026 Ресторан «Турандот»\", a \"Новый год 2027\" banner and a table-booking page.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "White Rabbit",
+      "kind": "meal",
+      "url": "https://whiterabbitmoscow.ru/",
+      "sourceType": "operator's own site",
+      "address": "Москва, Смоленская площадь, дом 3, 16 этаж",
+      "operatingEvidence": "Current booking rules (table choice with 10,000 ₽ per person deposit, bookings held 15 minutes) and a New Year's Eve link; footer reads \"© White Rabbit 2025\" (no 2026-dated text).",
+      "hours": "12:00–00:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Twins Garden",
+      "kind": "meal",
+      "url": "https://twinsgarden.ru/",
+      "sourceType": "operator's own site",
+      "address": "МОСКВА, СТРАСТНОЙ БУЛЬВАР, 8А",
+      "operatingEvidence": "Menu labelled \"МЕНЮ - 2026\"; booking form with confirmation by an administrator; set menus hold the table for 3 hours.",
+      "hours": "\"ежедневно, 12:00–00:00\"; last order 22:30 (set menus), 23:00 (à la carte).",
+      "confidence": "high"
+    },
+    {
+      "name": "Wolkonsky (Bolshaya Sadovaya)",
+      "kind": "bakery",
+      "url": "https://wolkonsky.com/address/",
+      "sourceType": "operator's own site",
+      "address": "Bolshaya Sadovaya, 2/46, bldg 1 (Mayakovskaya)",
+      "operatingEvidence": "New Year range dated \"с 02.12.2026\", with further items on sale from 16.12.2026 and 23.12.2026; price list dated 01.09.2026 (https://wolkonsky.com/).",
+      "hours": "Mon–Sun 8:00–22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Noor Bar",
+      "kind": "bar",
+      "url": "https://noorbar.com/",
+      "sourceType": "operator's own site",
+      "address": "125 009 Москва, ул.Тверская., 23/12 (https://noorbar.com/contacts)",
+      "operatingEvidence": "Booking form (\"наш менеджер свяжется с вами в течение 60 минут\") and an event listing including a 12 December anniversary event (year not stated).",
+      "hours": "\"Открыт каждый день с 10:00 до 3:00 в будни и до 6:00 в выходные\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Marina Tsvetaeva House Museum",
+      "kind": "museum",
+      "url": "https://dommuseum.ru/",
+      "sourceType": "official public operator (GBUK of Moscow)",
+      "address": "121069, Moscow, Borisoglebsky per., 6, bldg. 1",
+      "operatingEvidence": "Current exhibitions 'Нездешний вечер' (07.10.2026–28.03.2027) and 'Места моей души' (28.08.2026–27.05.2027).",
+      "hours": "Tue–Sun 12:00–19:00; Thursday 12:00–21:00; Monday closed.",
+      "confidence": "high"
+    },
+    {
+      "name": "Hermitage Garden",
+      "kind": "park",
+      "url": "https://mosgorsad.ru/",
+      "sourceType": "official public operator (Moscow Department of Culture garden)",
+      "address": "Москва, Каретный ряд, 3",
+      "operatingEvidence": "News items dated 30 November 2026 and 2026 photo reports such as «Парковая симфония» - 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Surf Coffee × Bove",
+      "kind": "cafe",
+      "url": "https://surfcoffee.ru/",
+      "sourceType": "operator's own site",
+      "address": "Москва, Академика Сахарова, 7",
+      "operatingEvidence": "Listed as a current Moscow spot on the chain's site, whose footer shows 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Red Square",
+      "reason": "public square with no operator website; covered through the confirmed sites on it (State Historical Museum, St Basil's Cathedral, GUM)",
+      "url": ""
+    },
+    {
+      "name": "Kremlin",
+      "reason": "covered by the confirmed entry Moscow Kremlin Museums",
+      "url": "https://www.kreml.ru/en/"
+    },
+    {
+      "name": "Tretyakov Gallery",
+      "reason": "fetch returned only the page title, no readable content (home, visitors and schedule pages)",
+      "url": "https://www.tretyakovgallery.ru/en/"
+    },
+    {
+      "name": "Zaryadye Park",
+      "reason": "connection timed out / refused (two attempts)",
+      "url": "https://www.zaryadyepark.ru/en/"
+    },
+    {
+      "name": "Bolshoi Theatre",
+      "reason": "site returned HTTP 401 Unauthorized",
+      "url": "https://bolshoi.ru/en"
+    },
+    {
+      "name": "Moscow Zoo",
+      "reason": "certificate error (unable to verify the first certificate)",
+      "url": "https://moscowzoo.ru/"
+    },
+    {
+      "name": "Gorky Park",
+      "reason": "safety check rate-limited, then domain did not resolve (ENOTFOUND)",
+      "url": "https://park-gorkogo.com/"
+    },
+    {
+      "name": "Danilovsky Market",
+      "reason": "domain did not resolve (ENOTFOUND)",
+      "url": "https://danilovsky.market/"
+    },
+    {
+      "name": "Depo food mall",
+      "reason": "certificate has expired",
+      "url": "https://depo.moscow/"
+    },
+    {
+      "name": "Museum of Moscow",
+      "reason": "site returned HTTP 403 Forbidden",
+      "url": "https://mosmuseum.ru/"
+    },
+    {
+      "name": "Café Pushkin",
+      "reason": "address appears only inside a map link, not in page text; hours text ambiguous (\"Круглосуточно\" with \"работаем с четверга по воскресенье\")",
+      "url": "https://cafe-pushkin.ru/"
+    },
+    {
+      "name": "Stolovaya No. 57 (GUM)",
+      "reason": "listed on gum.ru but no own page found (gum.ru/restaurants/ returned 404); no separate hours",
+      "url": "https://gum.ru/"
+    },
+    {
+      "name": "VDNKh",
+      "reason": "address and territory hours not readable on home or contacts page (content truncated); English page 404",
+      "url": "https://vdnh.ru/contacts/"
+    },
+    {
+      "name": "Ostankino TV Tower",
+      "reason": "address and entry rules read, but no observation deck hours and no dated current content; excursions page 404",
+      "url": "https://www.tvtower.ru/"
+    },
+    {
+      "name": "Double B coffee",
+      "reason": "no branch addresses or hours on site (only map links); copyright 2012-2025",
+      "url": "https://www.double-b.ru/"
+    },
+    {
+      "name": "Mendeleev bar",
+      "reason": "page shows only an address plus unrelated casino links; cannot be treated as the bar's official site",
+      "url": "https://mendeleevbar.ru/"
+    },
+    {
+      "name": "Khleb Nasushchny bakery",
+      "reason": "domain is a catering site with no bakery branches",
+      "url": "https://hlebnasushny.ru/"
+    },
+    {
+      "name": "Novodevichy Convent",
+      "reason": "domain did not resolve (ENOTFOUND); not listed on the State Historical Museum branch page",
+      "url": "https://novodev.info/"
+    },
+    {
+      "name": "Multimedia Art Museum",
+      "reason": "domain did not resolve (ENOTFOUND)",
+      "url": "https://mamm-mos.ru/"
+    },
+    {
+      "name": "Usachevsky Market",
+      "reason": "domain did not resolve (ENOTFOUND)",
+      "url": "https://www.usachevka.ru/"
+    },
+    {
+      "name": "Apothecary Garden (Aptekarsky Ogorod)",
+      "reason": "DNS lookup failed (EAI_AGAIN)",
+      "url": "https://hortus.ru/"
+    },
+    {
+      "name": "Sixty",
+      "reason": "domain did not resolve (ENOTFOUND)",
+      "url": "https://sixty.ginza.ru/"
+    },
+    {
+      "name": "a Russian restaurant or market stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Red Square local table",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Moscow signature dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided Red Square walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Arbat public viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market or picnic near Patriarch Ponds",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Red Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "an evening walk through Red Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Destination dinner near Patriarch Ponds",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset around Kremlin",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Red Square dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Family-friendly Red Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Easy outing around Arbat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Patriarch Ponds",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Early visit to Red Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Red Square cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided Arbat route",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Arbat at a quieter hour",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Patriarch Ponds local rhythm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Red Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Arbat bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Red Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual lunch near Kremlin",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local stop around Patriarch Ponds",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Evening table in Red Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Red Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Arbat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Tretyakov Gallery",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Red Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Arbat morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Red Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Red Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Arbat",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup near Patriarch Ponds",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Moscow Kremlin Museums",
+        "St Basil's Cathedral",
+        "State Historical Museum",
+        "Pushkin State Museum of Fine Arts (Main Building)"
+      ],
+      "bestFirstTimers": [
+        "Moscow Kremlin Museums",
+        "State Historical Museum",
+        "St Basil's Cathedral",
+        "GUM"
+      ],
+      "bestRestaurants": [
+        "Dr. Zhivago",
+        "Turandot",
+        "Twins Garden",
+        "White Rabbit"
+      ],
+      "bestBudget": [
+        "Hermitage Garden",
+        "Chambers of the Romanov Boyars",
+        "Marina Tsvetaeva House Museum",
+        "Kuskovo Estate Museum"
+      ],
+      "bestLuxury": [
+        "White Rabbit",
+        "Twins Garden",
+        "Turandot",
+        "Panorama360"
+      ],
+      "bestCouples": [
+        "Panorama360",
+        "Tsaritsyno Museum-Reserve",
+        "Hermitage Garden",
+        "White Rabbit"
+      ],
+      "bestKids": [
+        "Museum of Cosmonautics",
+        "Moscow Planetarium",
+        "Tsaritsyno Museum-Reserve",
+        "Museum of the Patriotic War of 1812"
+      ],
+      "bestSolo": [
+        "Garage Museum of Contemporary Art",
+        "Pushkin Museum Gallery of New Art",
+        "Jewish Museum and Tolerance Center",
+        "Marina Tsvetaeva House Museum"
+      ],
+      "bestUnique": [
+        "Garage Museum of Contemporary Art",
+        "Jewish Museum and Tolerance Center",
+        "Kuskovo Estate Museum",
+        "Panorama360"
+      ],
+      "bestBreakfast": [
+        "Coffeemania (Bolshaya Nikitskaya)",
+        "Wolkonsky (Bolshaya Sadovaya)",
+        "Dr. Zhivago"
+      ],
+      "bestLunch": [
+        "GUM",
+        "Coffeemania (Bolshaya Nikitskaya)",
+        "Wolkonsky (Bolshaya Sadovaya)"
+      ],
+      "bestDinner": [
+        "Dr. Zhivago",
+        "Turandot",
+        "Twins Garden",
+        "White Rabbit"
+      ],
+      "bestCocktails": [
+        "Noor Bar",
+        "White Rabbit"
+      ],
+      "bestBakeries": [
+        "Wolkonsky (Bolshaya Sadovaya)"
+      ],
+      "bestCoffee": [
+        "Coffeemania (Bolshaya Nikitskaya)",
+        "Surf Coffee × Bove",
+        "Wolkonsky (Bolshaya Sadovaya)"
+      ]
+    },
+    "queries": {
+      "Moscow Kremlin Museums": "Moscow Kremlin Museums Alexander Garden Kutafiya Tower Moscow",
+      "State Historical Museum": "State Historical Museum Red Square 1 Moscow",
+      "St Basil's Cathedral": "St Basil's Cathedral Red Square 7 Moscow",
+      "Museum of the Patriotic War of 1812": "Museum of the Patriotic War of 1812 Revolution Square 2/3 Moscow",
+      "Chambers of the Romanov Boyars": "Chambers of the Romanov Boyars Varvarka Street 10 Moscow",
+      "Pushkin State Museum of Fine Arts (Main Building)": "Pushkin State Museum of Fine Arts Volkhonka 12 Moscow",
+      "Pushkin Museum Gallery of New Art": "Pushkin Museum Gallery of New Art Volkhonka 14 Moscow",
+      "Garage Museum of Contemporary Art": "Garage Museum of Contemporary Art Krymsky Val 9/32 Moscow",
+      "Tsaritsyno Museum-Reserve": "Tsaritsyno Museum-Reserve Dolskaya 1 Moscow",
+      "Kuskovo Estate Museum": "Kuskovo Estate Museum Yunosti 2 Moscow",
+      "Jewish Museum and Tolerance Center": "Jewish Museum and Tolerance Center Obraztsova 11 Moscow",
+      "Museum of Cosmonautics": "Museum of Cosmonautics Prospekt Mira 111 Moscow",
+      "Moscow Planetarium": "Moscow Planetarium Sadovaya-Kudrinskaya 5 Moscow",
+      "Panorama360": "Panorama360 Federation Tower Presnenskaya Embankment 12 Moscow",
+      "GUM": "GUM Red Square 3 Moscow",
+      "Coffeemania (Bolshaya Nikitskaya)": "Coffeemania Bolshaya Nikitskaya 13 Moscow",
+      "Dr. Zhivago": "Dr. Zhivago Mokhovaya 15/1 Moscow",
+      "Turandot": "Turandot Tverskoy Boulevard 26 Moscow",
+      "White Rabbit": "White Rabbit Smolenskaya Square 3 Moscow",
+      "Twins Garden": "Twins Garden Strastnoy Boulevard 8A Moscow",
+      "Wolkonsky (Bolshaya Sadovaya)": "Wolkonsky Bolshaya Sadovaya 2/46 Moscow",
+      "Noor Bar": "Noor Bar Tverskaya 23/12 Moscow",
+      "Marina Tsvetaeva House Museum": "Marina Tsvetaeva House Museum Borisoglebsky Lane 6 Moscow",
+      "Hermitage Garden": "Hermitage Garden Karetny Ryad 3 Moscow",
+      "Surf Coffee × Bove": "Surf Coffee Bove Akademika Sakharova 7 Moscow"
+    },
+    "summary": "Kremlin and Red Square museums, estate museums, contemporary art and dinner, bakery, coffee and cocktail stops, each checked against its own website, with a note to check government travel advice first.",
+    "highlights": [
+      "Moscow Kremlin Museums",
+      "St Basil's Cathedral",
+      "State Historical Museum",
+      "Pushkin State Museum of Fine Arts (Main Building)"
+    ],
+    "tip": "Check your own government's current travel advice before you book (the UK FCDO advises against all travel to Russia), then plan around closing days: the Kremlin museums close on Thursdays, the Pushkin Museum on Mondays and the Planetarium on Tuesdays.",
+    "toolkit": [
+      {
+        "label": "Travel advice",
+        "value": "Check your government's advice first",
+        "copy": "The UK FCDO Russia page (https://www.gov.uk/foreign-travel-advice/russia), updated 1 December 2026, says the FCDO \"advises against all travel to Russia\" and warns that travel insurance may be invalidated if you travel against its advice. Check your own government's current advice before booking anything in this guide."
+      },
+      {
+        "label": "Closing days",
+        "value": "Thu Kremlin, Mon Pushkin, Tue Planetarium",
+        "copy": "The Moscow Kremlin Museums close on Thursdays, the Pushkin Museum's Volkhonka buildings on Mondays and the Moscow Planetarium on Tuesdays. The Jewish Museum and Tolerance Center closes on Fridays and Jewish holidays, and Kuskovo on Mondays and Tuesdays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Official sellers only",
+        "copy": "The Kremlin sells tickets on tickets.kreml.ru or at the Alexander Garden ticket office, and asks you to exchange vouchers at least 45 minutes before your session. Panorama360 says its tickets are sold only on pnr360.ru or at the box office on floor -2 of the Federation Tower."
+      },
+      {
+        "label": "Dress and age rules",
+        "value": "Smart casual for dinner",
+        "copy": "White Rabbit asks for elegant-casual dress without sportswear and does not recommend visits by children under 6 after 18:00. Twins Garden is smart casual with no sportswear or shorts, and has no children's menu."
+      }
+    ],
+    "dek": "Check your government's travel advice first, then build each day around the closing days of the Kremlin (Thursday), the Pushkin Museum (Monday) and the Planetarium (Tuesday).",
+    "intro": [
+      "Before you plan anything, check your own government's current travel advice. The UK FCDO page, updated 1 December 2026, says the FCDO advises against all travel to Russia and warns that insurance may be invalidated if you go against that advice. If you do travel, everything below was checked only against each place's own website. Treat it as a reading of what those sites published on 10 December 2026, not a guarantee that a visit is possible.",
+      "Red Square holds the State Historical Museum at number 1, St Basil's Cathedral at number 7 and GUM at number 3, which says it opens daily from 10:00 to 22:00. The Historical Museum's 'At the Imperial Table' exhibition runs from 2 December 2026 to 29 March 2027. Next door, the Moscow Kremlin Museums close on Thursdays. You buy tickets online or at the Alexander Garden office, enter the territory through the Kutafiya Tower and exchange vouchers at least 45 minutes before your session. The Kremlin warns access may be limited from 20 December 2026 to 10 January 2027.",
+      "The Pushkin Museum on Volkhonka closes on Mondays and stays open until 21:00 from Thursday to Saturday; 'Marquise de Pompadour: Triumph of Rococo' runs to 14 March 2027. Garage on Krymsky Val is open daily from 11:00 to 22:00, with 'The Space of Print' showing until 14 February 2027. For a quieter day, Kuskovo opens Wednesday to Sunday, Tsaritsyno's museum closes on Mondays, and the Marina Tsvetaeva House Museum stays open to 21:00 on Thursdays. With children, the Museum of Cosmonautics and the Planetarium, closed Tuesdays, suit a cold afternoon.",
+      "For food, Coffeemania on Bolshaya Nikitskaya is listed as open 24 hours, and Wolkonsky on Bolshaya Sadovaya bakes from 8:00 daily. Twins Garden on Strastnoy Boulevard opens 12:00 to midnight, holds set-menu tables for three hours and asks for smart casual dress. White Rabbit, on the 16th floor at Smolenskaya Square, takes a 10,000 ₽ per person deposit if you want a specific table. Dr. Zhivago at the National Hotel and Turandot on Tverskoy Boulevard take bookings online. Noor Bar on Tverskaya says entry is free and limited only by capacity."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair the Moscow Kremlin Museums, closed on Thursdays, with the State Historical Museum and St Basil's Cathedral on Red Square."
+      ],
+      [
+        "A slower morning",
+        "Start at Coffeemania on Bolshaya Nikitskaya or Wolkonsky on Bolshaya Sadovaya, then walk to the Pushkin Museum, closed on Mondays."
+      ],
+      [
+        "Before booking",
+        "Check your own government's travel advice (the UK FCDO advises against all travel to Russia) and note that the Kremlin museums close on Thursdays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and the UK FCDO advises against all travel to Russia. Several official sites could not be read: the Tretyakov Gallery returned no readable content, Zaryadye Park timed out, the Bolshoi returned 401, the Museum of Moscow returned 403, Moscow Zoo and Depo had certificate errors, and Gorky Park, Danilovsky Market, Novodevichy Convent, the Multimedia Art Museum, Usachevsky Market, the Apothecary Garden and Sixty did not resolve. The State Historical Museum, St Basil's, the 1812 Museum and the Romanov Chambers showed only the day's hours, so their weekly schedules and closing days were not readable. Hours were not published for Turandot, Hermitage Garden or Surf Coffee × Bove, and Dr. Zhivago published only a technical break. The Kremlin page gave no street address, only the Alexander Garden ticket office and tower entrances. White Rabbit, Noor Bar and the Museum of Cosmonautics had no clearly 2026-dated text beyond footers or undated events, so they are marked medium confidence. The Museum of Cosmonautics' English page carries a 2014 copyright; its hours were taken from the current Russian homepage.",
+  "injectionLikeText": []
+}

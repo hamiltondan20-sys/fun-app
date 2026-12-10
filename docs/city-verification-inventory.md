@@ -6,8 +6,8 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 186.
-- Classifier-passed (published, not fully documented in that format): 69.
+- Source-verified (complete dated evidence format): 187.
+- Classifier-passed (published, not fully documented in that format): 68.
 - Held back: 254.
 - Published destinations: 255; country hubs: 20; sitemap URLs: 284.
 
@@ -326,7 +326,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Montego Bay, Jamaica | montego-bay | source-verified | source-checked | 19 | 41 | 15 | 15 | None |
 | Montpellier, France | montpellier | held-back | ready-for-content-draft | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
 | Montreal, Canada | montreal | source-verified | source-checked | 25 | 53 | 15 | 15 | None |
-| Moscow, Russia | moscow | classifier-passed | not-reviewed | 0 | 8 | 15 | 4 | None |
+| Moscow, Russia | moscow | source-verified | source-checked | 25 | 49 | 15 | 15 | None |
 | Moshi, Tanzania | moshi | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Mostar, Bosnia and Herzegovina | mostar | source-verified | source-checked | 17 | 38 | 14 | 14 | None |
 | Mount Fuji, Japan | mount-fuji | classifier-passed | not-reviewed | 0 | 8 | 15 | 4 | None |
