@@ -5,6 +5,652 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "San Diego, United States": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Cabrillo National Monument hours come from a National Park Service page last updated November 26, 2025, and no 2026-dated notice was found there. Several places (Mingei International Museum, Japanese Friendship Garden, Café 222, Breakfast Republic, Sugar & Scribe, Tuna Harbor Dockside Market, Addison, Prager Brothers) published hours or booking details but no year-dated content, so they are rated medium; hours were not published for Hotel del Coronado, George's at the Cove, Addison, the Maritime Museum (gift shop only), Prager Brothers' Hillcrest shop or the Balboa Park Visitors Center. Torrey Pines State Natural Reserve is excluded because California State Parks lists it as closed. Polite Provisions, False Idol, Ironside Fish & Oyster, Born and Raised and Noble Experiment refused automated reading (HTTP 429); Raised by Wolves did not resolve; Liberty Public Market and Extraordinary Desserts returned no readable content; Museum of Us returned 404. None of these failures is evidence of closure.",
+    "sourceUrls": [
+      "docs/content-research/san-diego-2026-12-10.md",
+      "docs/content-research/san-diego-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Torrey Pines State Natural Reserve",
+        "url": "https://www.parks.ca.gov/?page_id=657",
+        "checkedOn": "2026-12-10",
+        "reason": "Official California State Parks page (checked 12/10/2026) lists the reserve as Closed: \"The Reserve will be closed to all visitors\" from Sept. 22 (news release 9/18/26); beach lots and Extension trails stated to remain open."
+      },
+      {
+        "name": "Polite Provisions",
+        "url": "https://www.politeprovisions.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Fetch refused: HTTP 429 Too Many Requests; not bypassed."
+      },
+      {
+        "name": "False Idol",
+        "url": "https://www.falseidoltiki.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Fetch refused: HTTP 429 Too Many Requests; not bypassed."
+      },
+      {
+        "name": "Ironside Fish & Oyster",
+        "url": "https://www.ironsidefishandoyster.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Fetch refused: HTTP 429 Too Many Requests; not bypassed."
+      },
+      {
+        "name": "Born and Raised",
+        "url": "https://www.bornandraisedsteak.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Fetch refused: HTTP 429 Too Many Requests; not bypassed."
+      },
+      {
+        "name": "Noble Experiment",
+        "url": "https://www.nobleexperimentsd.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Fetch refused: HTTP 429 Too Many Requests; not bypassed."
+      },
+      {
+        "name": "Raised by Wolves",
+        "url": "https://www.raisedbywolves.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Fetch failed: domain did not resolve (ENOTFOUND); not evidence of closure."
+      },
+      {
+        "name": "Liberty Public Market",
+        "url": "https://www.libertypublicmarket.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Page returned nothing readable."
+      },
+      {
+        "name": "Extraordinary Desserts",
+        "url": "https://www.extraordinarydesserts.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Page returned only a title; no address or hours readable."
+      },
+      {
+        "name": "Hodad's",
+        "url": "https://www.hodadies.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Homepage shows no address or hours; locations page returned 404."
+      },
+      {
+        "name": "Cesarina",
+        "url": "https://www.cesarinarestaurant.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Own site gives only nearby parking addresses (\"across the street from us, at 4154 Voltaire St\"), not the restaurant's own address."
+      },
+      {
+        "name": "Flagship Cruises & Events",
+        "url": "https://www.flagshipsd.com/cruises/harbor-tours",
+        "checkedOn": "2026-12-10",
+        "reason": "Pages read show harbor tour times but no departure address or dock."
+      },
+      {
+        "name": "Fairweather",
+        "url": "https://www.fairweatherbar.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Page lists \"Open 24 hours\" every day but also says hours vary; inconsistent and no current dated content."
+      },
+      {
+        "name": "Museum of Us",
+        "url": "https://museumofus.org/visit/",
+        "checkedOn": "2026-12-10",
+        "reason": "Visit page returned 404; not evidence of closure."
+      },
+      {
+        "name": "San Diego beach or shoreline day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-first neighborhood walk",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local lunch",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United States",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between San Diego beach or shoreline day and A water-based outing near San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for San Diego beach or shoreline day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in United States",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of San Diego beach or shoreline day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before San Diego beach or shoreline day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between San Diego beach or shoreline day and A water-based outing near San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United States near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before San Diego beach or shoreline day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in San Diego",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "USS Midway Museum": {
+        "url": "https://www.midway.org/contact/contact-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage lists 2026 events such as \"Jingle Jets 2026\" and holiday early-closure notices; tickets page: \"Buy tickets online and save $2 off the door prices.\" Adults (13+) $39 online, $41 at the door."
+      },
+      "San Diego Zoo": {
+        "url": "https://zoo.sandiegozoo.org/visit",
+        "sourceType": "operator's own site (San Diego Zoo Wildlife Alliance)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page shows hours for dates in December 2026 and says paid parking began January 5, 2026: \"Parking is $16 per vehicle, per day\"."
+      },
+      "Cabrillo National Monument": {
+        "url": "https://www.nps.gov/cabr/planyourvisit/hours.htm",
+        "sourceType": "official public operator (National Park Service)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "NPS basic-info page notes \"the road to the tidepools may close temporarily when parking is full\"; no 2026-dated content found, so hours are attributed to a page last updated November 26, 2025."
+      },
+      "The San Diego Museum of Art": {
+        "url": "https://www.sdmart.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current exhibition \"Cecil Beaton's Fashionable World\" runs July 11, 2026–January 10, 2027; 2026 holiday closures listed. Adults $25 (SDMA only)."
+      },
+      "Maritime Museum of San Diego": {
+        "url": "https://sdmaritime.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage lists \"Mandatory orientation December 9, 2026\" for volunteer training and holiday events aboard Star of India; \"©2026 Maritime Museum of San Diego.\""
+      },
+      "Birch Aquarium at Scripps": {
+        "url": "https://aquarium.ucsd.edu/visit",
+        "sourceType": "official public operator (UC San Diego)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page links an October 2026 map and lists online ticket prices (Adult $34.95 online vs $39.95 walk-up); \"© 2026 Regents of the University of California.\""
+      },
+      "Fleet Science Center": {
+        "url": "https://www.fleetscience.org/hours-admission",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site carries December 2026 blog posts and a current film/exhibit schedule; Fleet Experience adults (13+) $29.95."
+      },
+      "San Diego Natural History Museum": {
+        "url": "https://www.sdnhm.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Exhibitions page: \"Washed Ashore: Art to Save the Sea\" \"On view through February 2027\"; online tickets \"may be purchased up to one month in advance.\""
+      },
+      "Old Town San Diego State Historic Park": {
+        "url": "https://www.parks.ca.gov/?page_id=663",
+        "sourceType": "official public operator (California State Parks)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Page last checked 12/10/2026; October 1, 2026 news release on a Día de los Muertos celebration; historic walking tours scheduled."
+      },
+      "Mingei International Museum": {
+        "url": "https://www.mingei.org/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page publishes current hours and admission: Entry Level free, Exhibitions Level adults $15, \"free on the third Tuesday of every month\". No 2026-dated content seen."
+      },
+      "Japanese Friendship Garden": {
+        "url": "https://www.niwa.org/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page publishes hours and admission (\"General $16\"); no year-dated content seen."
+      },
+      "Balboa Park Visitors Center": {
+        "url": "https://www.balboapark.org/visit/",
+        "sourceType": "official park site (balboapark.org)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"General tours are offered Tuesdays and Thursdays at 11 AM,\" led by Forever Balboa Park Visitors Center staff and volunteers; no 2026-dated content seen."
+      },
+      "Seaport Village": {
+        "url": "https://www.seaportvillage.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current December events listed, e.g. \"Surfin' Santa Photos: Nov 28 to Dec 31\"."
+      },
+      "Hotel del Coronado": {
+        "url": "https://www.hoteldel.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Homepage cites \"The World's Greatest Places of 2026\" (TIME) and current holiday offers (Skating by the Sea, Victorian Tea in the Crown Room); venues include Babcock & Story Bar and Serẽa."
+      },
+      "Café 222": {
+        "url": "https://www.cafe222.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site publishes current service: \"We serve breakfast all day, everyday\"; menus linked. No year-dated content seen."
+      },
+      "Breakfast Republic (East Village)": {
+        "url": "https://www.breakfastrepublic.com/locations/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Locations page lists the East Village branch with current hours; no year-dated text seen."
+      },
+      "Sugar & Scribe (La Jolla)": {
+        "url": "https://www.sugarandscribe.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site publishes current hours and last-seating time; no year-dated content seen."
+      },
+      "Bread & Cie (Hillcrest)": {
+        "url": "https://www.breadandcie.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Holiday products menu linked; \"Copyright © 2026 - Bread & Cie.\""
+      },
+      "Prager Brothers (Hillcrest)": {
+        "url": "https://www.pragerbrothers.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site lists the Hillcrest retail shop as a pickup location for online bread and pastry orders."
+      },
+      "Bird Rock Coffee Roasters (Bird Rock)": {
+        "url": "https://www.birdrockcoffee.com/pages/locations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Locations page lists the original Bird Rock cafe with hours; current holiday sale banner; \"© 2026, Bird Rock Coffee Roasters\"."
+      },
+      "Pappalecco (Little Italy)": {
+        "url": "https://www.pappalecco.com/locations/san-diego-ca/little-italy",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Branch page lists hours and online ordering; \"© Pappalecco 2026\"."
+      },
+      "Little Italy Mercato": {
+        "url": "https://www.littleitalysd.com/mercato/",
+        "sourceType": "official operator (Little Italy Association)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Market page publishes weekly schedule; \"©2026 Little Italy Association.\""
+      },
+      "Tuna Harbor Dockside Market": {
+        "url": "https://thdocksidemarket.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site publishes its weekly opening; no year-dated content seen."
+      },
+      "Point Loma Seafoods": {
+        "url": "https://www.pointlomaseafoods.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Menu PDF date-stamped \"4.16.26\"; online ordering; \"Copyright © 2026 Point Loma Seafoods.\""
+      },
+      "Oscar's Mexican Seafood (Pacific Beach)": {
+        "url": "https://www.oscarsmexicanseafood.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site lists \"2026 San Diego Magazine Best Restaurants Winner\" and a 2026 Discover Pacific Beach award."
+      },
+      "George's at the Cove": {
+        "url": "https://www.georgesatthecove.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current Lunch, Dinner and Christmas menus; Tock reservations: \"We only accept a limited amount of online reservations.\" \"Copyright ©2026\"."
+      },
+      "The Marine Room": {
+        "url": "https://www.marineroom.com/",
+        "sourceType": "operator's own site (La Jolla Beach & Tennis Club)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "OpenTable booking link; \"La Jolla Beach & Tennis Club, Inc. © 2026.\""
+      },
+      "Juniper & Ivy": {
+        "url": "https://www.juniperandivy.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Reservations strongly encouraged; \"Bar seating is available on a first-come first-serve basis.\" \"© 2026 Juniper & Ivy.\""
+      },
+      "Kettner Exchange": {
+        "url": "https://www.kettnerexchange.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "New Year's Eve event for \"Thursday, December 31\" to \"Ring in 2027\"; \"© 2026 SDCM.\""
+      },
+      "Mister A's": {
+        "url": "https://www.asrestaurant.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Page last modified 2026-11-01; holiday cocktail and Christmas menus; OpenTable reservations."
+      },
+      "Addison": {
+        "url": "https://www.addisondelmar.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site carries a live reservation form (date, time, party size); no year-dated content seen."
+      }
+    }
+  },
   "Lhasa, China": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",

@@ -1,0 +1,925 @@
+{
+  "city": "San Diego, United States",
+  "checkedOn": "2026-12-10",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "USS Midway Museum",
+      "kind": "museum",
+      "url": "https://www.midway.org/contact/contact-us",
+      "sourceType": "operator's own site",
+      "address": "910 N. Harbor Drive San Diego, CA 92101",
+      "operatingEvidence": "Homepage lists 2026 events such as \"Jingle Jets 2026\" and holiday early-closure notices; tickets page: \"Buy tickets online and save $2 off the door prices.\" Adults (13+) $39 online, $41 at the door.",
+      "hours": "\"Monday–Sunday, 10:00 a.m. – 5:00 p.m.\" Last admission 4:00 p.m.; closed Thanksgiving and Christmas Day.",
+      "confidence": "high"
+    },
+    {
+      "name": "San Diego Zoo",
+      "kind": "park",
+      "url": "https://zoo.sandiegozoo.org/visit",
+      "sourceType": "operator's own site (San Diego Zoo Wildlife Alliance)",
+      "address": "2920 Zoo Drive, San Diego, CA 92101",
+      "operatingEvidence": "Visit page shows hours for dates in December 2026 and says paid parking began January 5, 2026: \"Parking is $16 per vehicle, per day\".",
+      "hours": "Date-specific; the page shows \"9:00 am – 5:00 pm\" for December 2–17, 2026 via a date selector.",
+      "confidence": "high"
+    },
+    {
+      "name": "Cabrillo National Monument",
+      "kind": "landmark",
+      "url": "https://www.nps.gov/cabr/planyourvisit/hours.htm",
+      "sourceType": "official public operator (National Park Service)",
+      "address": "1800 Cabrillo Memorial Drive, San Diego, CA 92106-3601",
+      "operatingEvidence": "NPS basic-info page notes \"the road to the tidepools may close temporarily when parking is full\"; no 2026-dated content found, so hours are attributed to a page last updated November 26, 2025.",
+      "hours": "Per NPS page last updated November 26, 2025: park \"open daily from 9:00 AM to 5:00 PM\"; visitor center 10:00 AM–4:00 PM weekdays, 10:00 AM–5:00 PM weekends; \"CLOSED on Thanksgiving Day and Christmas Day.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "The San Diego Museum of Art",
+      "kind": "museum",
+      "url": "https://www.sdmart.org/visit/",
+      "sourceType": "operator's own site",
+      "address": "1450 El Prado, Balboa Park, San Diego, CA 92101",
+      "operatingEvidence": "Current exhibition \"Cecil Beaton's Fashionable World\" runs July 11, 2026–January 10, 2027; 2026 holiday closures listed. Adults $25 (SDMA only).",
+      "hours": "\"10:00AM - 5:00PM\" Monday, Tuesday, Thursday, Friday, Saturday; \"12:00PM - 5:00PM\" Sunday; closed Wednesday.",
+      "confidence": "high"
+    },
+    {
+      "name": "Maritime Museum of San Diego",
+      "kind": "museum",
+      "url": "https://sdmaritime.org/",
+      "sourceType": "operator's own site",
+      "address": "1492 N Harbor Dr, San Diego CA, 92101",
+      "operatingEvidence": "Homepage lists \"Mandatory orientation December 9, 2026\" for volunteer training and holiday events aboard Star of India; \"©2026 Maritime Museum of San Diego.\"",
+      "hours": "Museum hours not published on pages read; gift shop aboard Berkeley \"Open daily 10:00 a.m.–4:00 p.m.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Birch Aquarium at Scripps",
+      "kind": "museum",
+      "url": "https://aquarium.ucsd.edu/visit",
+      "sourceType": "official public operator (UC San Diego)",
+      "address": "2300 Expedition Way, La Jolla, CA 92037",
+      "operatingEvidence": "Visit page links an October 2026 map and lists online ticket prices (Adult $34.95 online vs $39.95 walk-up); \"© 2026 Regents of the University of California.\"",
+      "hours": "\"We're open daily at 9 a.m.\"; closing times vary by season; \"Last entry is one hour prior to closing\"; \"Closed Thanksgiving, Christmas and New Year's days.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Fleet Science Center",
+      "kind": "museum",
+      "url": "https://www.fleetscience.org/hours-admission",
+      "sourceType": "operator's own site",
+      "address": "1875 El Prado, San Diego, CA 92101",
+      "operatingEvidence": "Site carries December 2026 blog posts and a current film/exhibit schedule; Fleet Experience adults (13+) $29.95.",
+      "hours": "\"Daily 10 a.m.–5 p.m.\"; \"Closed: Thanksgiving and Christmas Day\"",
+      "confidence": "high"
+    },
+    {
+      "name": "San Diego Natural History Museum",
+      "kind": "museum",
+      "url": "https://www.sdnhm.org/visit/",
+      "sourceType": "operator's own site",
+      "address": "1788 El Prado, Balboa Park, San Diego, CA 92101",
+      "operatingEvidence": "Exhibitions page: \"Washed Ashore: Art to Save the Sea\" \"On view through February 2027\"; online tickets \"may be purchased up to one month in advance.\"",
+      "hours": "\"10 AM–5 PM Daily\"; open until 11 PM on Fridays for Nat at Night; \"Closed Thanksgiving Day and Christmas Day.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Old Town San Diego State Historic Park",
+      "kind": "landmark",
+      "url": "https://www.parks.ca.gov/?page_id=663",
+      "sourceType": "official public operator (California State Parks)",
+      "address": "4002 Wallace St, San Diego, CA 92110",
+      "operatingEvidence": "Page last checked 12/10/2026; October 1, 2026 news release on a Día de los Muertos celebration; historic walking tours scheduled.",
+      "hours": "Visitor information center and select museums open daily 10 a.m.–5 p.m.; museums closed Thanksgiving and Christmas.",
+      "confidence": "high"
+    },
+    {
+      "name": "Mingei International Museum",
+      "kind": "museum",
+      "url": "https://www.mingei.org/visit",
+      "sourceType": "operator's own site",
+      "address": "1439 El Prado, San Diego, CA 92101",
+      "operatingEvidence": "Visit page publishes current hours and admission: Entry Level free, Exhibitions Level adults $15, \"free on the third Tuesday of every month\". No 2026-dated content seen.",
+      "hours": "Closed Mondays; Tuesday–Thursday, Saturday, Sunday 10am–5pm; Friday 10am–8pm; CRAFT CAFÉ daily 8:30am–5pm.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Japanese Friendship Garden",
+      "kind": "park",
+      "url": "https://www.niwa.org/visit",
+      "sourceType": "operator's own site",
+      "address": "2215 Pan American Road. E., San Diego, CA 92101",
+      "operatingEvidence": "Visit page publishes hours and admission (\"General $16\"); no year-dated content seen.",
+      "hours": "\"Daily 10:00 AM - 6:00 PM\"; \"Last admission 5:00 PM\"; lower garden closes 30 minutes before closing.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Balboa Park Visitors Center",
+      "kind": "park",
+      "url": "https://www.balboapark.org/visit/",
+      "sourceType": "official park site (balboapark.org)",
+      "address": "1549 El Prado San Diego, CA 92101",
+      "operatingEvidence": "\"General tours are offered Tuesdays and Thursdays at 11 AM,\" led by Forever Balboa Park Visitors Center staff and volunteers; no 2026-dated content seen.",
+      "hours": "Not published on the page read; holiday tour cancellations noted for Thanksgiving, Christmas Day and New Year's Day.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Seaport Village",
+      "kind": "market",
+      "url": "https://www.seaportvillage.com/",
+      "sourceType": "operator's own site",
+      "address": "849 West Harbor Drive San Diego, CA 92101",
+      "operatingEvidence": "Current December events listed, e.g. \"Surfin' Santa Photos: Nov 28 to Dec 31\".",
+      "hours": "\"Open Daily: 10am-9pm\"; \"Hours may vary by business.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Hotel del Coronado",
+      "kind": "landmark",
+      "url": "https://www.hoteldel.com/",
+      "sourceType": "operator's own site",
+      "address": "1500 Orange Ave., Coronado, CA 92118",
+      "operatingEvidence": "Homepage cites \"The World's Greatest Places of 2026\" (TIME) and current holiday offers (Skating by the Sea, Victorian Tea in the Crown Room); venues include Babcock & Story Bar and Serẽa.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Café 222",
+      "kind": "meal",
+      "url": "https://www.cafe222.com/",
+      "sourceType": "operator's own site",
+      "address": "222 Island Ave, San Diego, CA 92101",
+      "operatingEvidence": "Site publishes current service: \"We serve breakfast all day, everyday\"; menus linked. No year-dated content seen.",
+      "hours": "\"6:30 am - 1:30 pm\" daily; \"Lunch starts at 11 am.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Breakfast Republic (East Village)",
+      "kind": "meal",
+      "url": "https://www.breakfastrepublic.com/locations/",
+      "sourceType": "operator's own site",
+      "address": "707 G Street, San Diego, CA 92101",
+      "operatingEvidence": "Locations page lists the East Village branch with current hours; no year-dated text seen.",
+      "hours": "\"OPEN DAILY: 7AM - 3PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sugar & Scribe (La Jolla)",
+      "kind": "bakery",
+      "url": "https://www.sugarandscribe.com/",
+      "sourceType": "operator's own site",
+      "address": "7660 Fay Avenue, Suite I, La Jolla, CA, 92037",
+      "operatingEvidence": "Site publishes current hours and last-seating time; no year-dated content seen.",
+      "hours": "\"Open Daily 7AM – 2:15PM Last Seating: 2:00PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bread & Cie (Hillcrest)",
+      "kind": "bakery",
+      "url": "https://www.breadandcie.com/",
+      "sourceType": "operator's own site",
+      "address": "350 University Avenue, San Diego, CA 92103",
+      "operatingEvidence": "Holiday products menu linked; \"Copyright © 2026 - Bread & Cie.\"",
+      "hours": "\"Mon thru Fri 7:30am – 4:00pm\" and \"Sat & Sun 7:30am – 4:00pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Prager Brothers (Hillcrest)",
+      "kind": "bakery",
+      "url": "https://www.pragerbrothers.com/",
+      "sourceType": "operator's own site",
+      "address": "1252 University Ave. San Diego, CA 92103",
+      "operatingEvidence": "Site lists the Hillcrest retail shop as a pickup location for online bread and pastry orders.",
+      "hours": "not published for the San Diego shop",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bird Rock Coffee Roasters (Bird Rock)",
+      "kind": "cafe",
+      "url": "https://www.birdrockcoffee.com/pages/locations",
+      "sourceType": "operator's own site",
+      "address": "5627 La Jolla Blvd La Jolla, Ca 92037",
+      "operatingEvidence": "Locations page lists the original Bird Rock cafe with hours; current holiday sale banner; \"© 2026, Bird Rock Coffee Roasters\".",
+      "hours": "\"Mon - Thurs | 6:30am - 4:00pm\"; \"Fri - Sun | 6:00am - 5:00pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Pappalecco (Little Italy)",
+      "kind": "cafe",
+      "url": "https://www.pappalecco.com/locations/san-diego-ca/little-italy",
+      "sourceType": "operator's own site",
+      "address": "1602 State Street San Diego, CA 92101",
+      "operatingEvidence": "Branch page lists hours and online ordering; \"© Pappalecco 2026\".",
+      "hours": "\"Mon to Thu: 7:00am – 9:30pm\"; \"Fri: 7:00am – 10:00pm\"; \"Sat: 7:30am – 10:00pm\"; \"Sun: 7:30am – 9:30pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Little Italy Mercato",
+      "kind": "market",
+      "url": "https://www.littleitalysd.com/mercato/",
+      "sourceType": "official operator (Little Italy Association)",
+      "address": "\"West Date Street from west of Kettner Blvd to Front Street\" (Saturday); \"Kettner Blvd to State Street\" (Wednesday), San Diego",
+      "operatingEvidence": "Market page publishes weekly schedule; \"©2026 Little Italy Association.\"",
+      "hours": "\"EVERY SATURDAY FROM 8:00AM TO 2:00PM\"; \"Every WEDNESDAY from 9:30am to 1:30PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Tuna Harbor Dockside Market",
+      "kind": "market",
+      "url": "https://thdocksidemarket.com/",
+      "sourceType": "operator's own site",
+      "address": "598 Harbor Lane San Diego, CA 92101",
+      "operatingEvidence": "Site publishes its weekly opening; no year-dated content seen.",
+      "hours": "\"Open on Saturdays from 8am until 1 PM or until sold out\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Point Loma Seafoods",
+      "kind": "meal",
+      "url": "https://www.pointlomaseafoods.com/",
+      "sourceType": "operator's own site",
+      "address": "2805 Emerson St. San Diego, CA 92106",
+      "operatingEvidence": "Menu PDF date-stamped \"4.16.26\"; online ordering; \"Copyright © 2026 Point Loma Seafoods.\"",
+      "hours": "\"Mon-Thurs 10:00 am - 6:30 pm\"; \"Fri-Sun 10:00 am - 7 pm\"; \"Hours vary seasonally.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Oscar's Mexican Seafood (Pacific Beach)",
+      "kind": "meal",
+      "url": "https://www.oscarsmexicanseafood.com/",
+      "sourceType": "operator's own site",
+      "address": "746 Emerald Street San Diego, CA 92109",
+      "operatingEvidence": "Site lists \"2026 San Diego Magazine Best Restaurants Winner\" and a 2026 Discover Pacific Beach award.",
+      "hours": "Sunday–Thursday 8 am–9 pm; Friday–Saturday 8 am–10 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "George's at the Cove",
+      "kind": "meal",
+      "url": "https://www.georgesatthecove.com/",
+      "sourceType": "operator's own site",
+      "address": "1250 Prospect Street, La Jolla, CA 92037",
+      "operatingEvidence": "Current Lunch, Dinner and Christmas menus; Tock reservations: \"We only accept a limited amount of online reservations.\" \"Copyright ©2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Marine Room",
+      "kind": "meal",
+      "url": "https://www.marineroom.com/",
+      "sourceType": "operator's own site (La Jolla Beach & Tennis Club)",
+      "address": "1950 Spindrift Drive, La Jolla, California 92037",
+      "operatingEvidence": "OpenTable booking link; \"La Jolla Beach & Tennis Club, Inc. © 2026.\"",
+      "hours": "\"Wednesday – Sunday | 4:30 PM – 9:00 PM\"; \"closed for service on Mondays and Tuesdays.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Juniper & Ivy",
+      "kind": "meal",
+      "url": "https://www.juniperandivy.com/",
+      "sourceType": "operator's own site",
+      "address": "2228 Kettner Boulevard, San Diego, California 92101",
+      "operatingEvidence": "Reservations strongly encouraged; \"Bar seating is available on a first-come first-serve basis.\" \"© 2026 Juniper & Ivy.\"",
+      "hours": "\"Sunday - Thursday: 5:00 PM - 9:00 PM\"; \"Friday - Saturday: 5:00 PM - 10:00 PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kettner Exchange",
+      "kind": "bar",
+      "url": "https://www.kettnerexchange.com/",
+      "sourceType": "operator's own site",
+      "address": "2001 Kettner Blvd, San Diego, CA",
+      "operatingEvidence": "New Year's Eve event for \"Thursday, December 31\" to \"Ring in 2027\"; \"© 2026 SDCM.\"",
+      "hours": "\"Monday – Saturday: 5 pm - Late\"; \"Sunday: 11 am - 12 am\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Mister A's",
+      "kind": "meal",
+      "url": "https://www.asrestaurant.com/",
+      "sourceType": "operator's own site",
+      "address": "2550 Fifth Ave., 12th Floor, San Diego, CA 92103",
+      "operatingEvidence": "Page last modified 2026-11-01; holiday cocktail and Christmas menus; OpenTable reservations.",
+      "hours": "Lunch Wed–Fri 11:00 AM–1:30 PM; brunch Sat–Sun 10:00 AM–1:30 PM; dinner Sun–Thu 5:00–8:30 PM, Fri–Sat 5:00–8:45 PM; bar Sun–Thu 3:30–10:00 PM, Fri–Sat 3:30–11:00 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Addison",
+      "kind": "meal",
+      "url": "https://www.addisondelmar.com/",
+      "sourceType": "operator's own site",
+      "address": "5200 Grand Del Mar Way, San Diego, CA 92130",
+      "operatingEvidence": "Site carries a live reservation form (date, time, party size); no year-dated content seen.",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Torrey Pines State Natural Reserve",
+      "reason": "Official California State Parks page (checked 12/10/2026) lists the reserve as Closed: \"The Reserve will be closed to all visitors\" from Sept. 22 (news release 9/18/26); beach lots and Extension trails stated to remain open.",
+      "url": "https://www.parks.ca.gov/?page_id=657"
+    },
+    {
+      "name": "Polite Provisions",
+      "reason": "Fetch refused: HTTP 429 Too Many Requests; not bypassed.",
+      "url": "https://www.politeprovisions.com/"
+    },
+    {
+      "name": "False Idol",
+      "reason": "Fetch refused: HTTP 429 Too Many Requests; not bypassed.",
+      "url": "https://www.falseidoltiki.com/"
+    },
+    {
+      "name": "Ironside Fish & Oyster",
+      "reason": "Fetch refused: HTTP 429 Too Many Requests; not bypassed.",
+      "url": "https://www.ironsidefishandoyster.com/"
+    },
+    {
+      "name": "Born and Raised",
+      "reason": "Fetch refused: HTTP 429 Too Many Requests; not bypassed.",
+      "url": "https://www.bornandraisedsteak.com/"
+    },
+    {
+      "name": "Noble Experiment",
+      "reason": "Fetch refused: HTTP 429 Too Many Requests; not bypassed.",
+      "url": "https://www.nobleexperimentsd.com/"
+    },
+    {
+      "name": "Raised by Wolves",
+      "reason": "Fetch failed: domain did not resolve (ENOTFOUND); not evidence of closure.",
+      "url": "https://www.raisedbywolves.com/"
+    },
+    {
+      "name": "Liberty Public Market",
+      "reason": "Page returned nothing readable.",
+      "url": "https://www.libertypublicmarket.com/"
+    },
+    {
+      "name": "Extraordinary Desserts",
+      "reason": "Page returned only a title; no address or hours readable.",
+      "url": "https://www.extraordinarydesserts.com/"
+    },
+    {
+      "name": "Hodad's",
+      "reason": "Homepage shows no address or hours; locations page returned 404.",
+      "url": "https://www.hodadies.com/"
+    },
+    {
+      "name": "Cesarina",
+      "reason": "Own site gives only nearby parking addresses (\"across the street from us, at 4154 Voltaire St\"), not the restaurant's own address.",
+      "url": "https://www.cesarinarestaurant.com/"
+    },
+    {
+      "name": "Flagship Cruises & Events",
+      "reason": "Pages read show harbor tour times but no departure address or dock.",
+      "url": "https://www.flagshipsd.com/cruises/harbor-tours"
+    },
+    {
+      "name": "Fairweather",
+      "reason": "Page lists \"Open 24 hours\" every day but also says hours vary; inconsistent and no current dated content.",
+      "url": "https://www.fairweatherbar.com/"
+    },
+    {
+      "name": "Museum of Us",
+      "reason": "Visit page returned 404; not evidence of closure.",
+      "url": "https://museumofus.org/visit/"
+    },
+    {
+      "name": "San Diego beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A water-based outing near San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-first neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local lunch",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from United States",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between San Diego beach or shoreline day and A water-based outing near San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for San Diego beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A water-based outing near San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in United States",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of San Diego beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before San Diego beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between San Diego beach or shoreline day and A water-based outing near San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from United States near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before San Diego beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in San Diego",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "USS Midway Museum",
+        "San Diego Zoo",
+        "Cabrillo National Monument",
+        "Old Town San Diego State Historic Park"
+      ],
+      "bestFirstTimers": [
+        "USS Midway Museum",
+        "Balboa Park Visitors Center",
+        "Seaport Village",
+        "Hotel del Coronado"
+      ],
+      "bestRestaurants": [
+        "Juniper & Ivy",
+        "George's at the Cove",
+        "Mister A's",
+        "Kettner Exchange"
+      ],
+      "bestBudget": [
+        "Little Italy Mercato",
+        "Tuna Harbor Dockside Market",
+        "Point Loma Seafoods",
+        "Cabrillo National Monument"
+      ],
+      "bestLuxury": [
+        "Addison",
+        "The Marine Room",
+        "George's at the Cove",
+        "Hotel del Coronado"
+      ],
+      "bestCouples": [
+        "The Marine Room",
+        "Mister A's",
+        "Hotel del Coronado",
+        "Japanese Friendship Garden"
+      ],
+      "bestKids": [
+        "San Diego Zoo",
+        "Birch Aquarium at Scripps",
+        "Fleet Science Center",
+        "San Diego Natural History Museum"
+      ],
+      "bestSolo": [
+        "The San Diego Museum of Art",
+        "Mingei International Museum",
+        "Maritime Museum of San Diego",
+        "Japanese Friendship Garden"
+      ],
+      "bestUnique": [
+        "Maritime Museum of San Diego",
+        "Tuna Harbor Dockside Market",
+        "Mingei International Museum",
+        "Old Town San Diego State Historic Park"
+      ],
+      "bestBreakfast": [
+        "Café 222",
+        "Breakfast Republic (East Village)",
+        "Sugar & Scribe (La Jolla)",
+        "Bread & Cie (Hillcrest)"
+      ],
+      "bestLunch": [
+        "Point Loma Seafoods",
+        "Oscar's Mexican Seafood (Pacific Beach)",
+        "Little Italy Mercato",
+        "Mister A's"
+      ],
+      "bestDinner": [
+        "Juniper & Ivy",
+        "The Marine Room",
+        "Kettner Exchange",
+        "George's at the Cove"
+      ],
+      "bestCocktails": [
+        "Mister A's",
+        "Kettner Exchange",
+        "Hotel del Coronado"
+      ],
+      "bestBakeries": [
+        "Bread & Cie (Hillcrest)",
+        "Prager Brothers (Hillcrest)",
+        "Sugar & Scribe (La Jolla)"
+      ],
+      "bestCoffee": [
+        "Bird Rock Coffee Roasters (Bird Rock)",
+        "Pappalecco (Little Italy)"
+      ]
+    },
+    "queries": {
+      "USS Midway Museum": "USS Midway Museum 910 N. Harbor Drive San Diego",
+      "San Diego Zoo": "San Diego Zoo 2920 Zoo Drive San Diego",
+      "Cabrillo National Monument": "Cabrillo National Monument 1800 Cabrillo Memorial Drive San Diego",
+      "The San Diego Museum of Art": "The San Diego Museum of Art 1450 El Prado San Diego",
+      "Maritime Museum of San Diego": "Maritime Museum of San Diego 1492 N Harbor Dr San Diego",
+      "Birch Aquarium at Scripps": "Birch Aquarium at Scripps 2300 Expedition Way La Jolla San Diego",
+      "Fleet Science Center": "Fleet Science Center 1875 El Prado San Diego",
+      "San Diego Natural History Museum": "San Diego Natural History Museum 1788 El Prado San Diego",
+      "Old Town San Diego State Historic Park": "Old Town San Diego State Historic Park 4002 Wallace St San Diego",
+      "Mingei International Museum": "Mingei International Museum 1439 El Prado San Diego",
+      "Japanese Friendship Garden": "Japanese Friendship Garden 2215 Pan American Road East San Diego",
+      "Balboa Park Visitors Center": "Balboa Park Visitors Center 1549 El Prado San Diego",
+      "Seaport Village": "Seaport Village 849 West Harbor Drive San Diego",
+      "Hotel del Coronado": "Hotel del Coronado 1500 Orange Ave Coronado",
+      "Café 222": "Café 222 222 Island Ave San Diego",
+      "Breakfast Republic (East Village)": "Breakfast Republic 707 G Street San Diego",
+      "Sugar & Scribe (La Jolla)": "Sugar & Scribe 7660 Fay Avenue La Jolla San Diego",
+      "Bread & Cie (Hillcrest)": "Bread & Cie 350 University Avenue San Diego",
+      "Prager Brothers (Hillcrest)": "Prager Brothers 1252 University Ave San Diego",
+      "Bird Rock Coffee Roasters (Bird Rock)": "Bird Rock Coffee Roasters 5627 La Jolla Blvd La Jolla San Diego",
+      "Pappalecco (Little Italy)": "Pappalecco 1602 State Street San Diego",
+      "Little Italy Mercato": "Little Italy Mercato West Date Street San Diego",
+      "Tuna Harbor Dockside Market": "Tuna Harbor Dockside Market 598 Harbor Lane San Diego",
+      "Point Loma Seafoods": "Point Loma Seafoods 2805 Emerson St San Diego",
+      "Oscar's Mexican Seafood (Pacific Beach)": "Oscar's Mexican Seafood 746 Emerald Street San Diego",
+      "George's at the Cove": "George's at the Cove 1250 Prospect Street La Jolla San Diego",
+      "The Marine Room": "The Marine Room 1950 Spindrift Drive La Jolla San Diego",
+      "Juniper & Ivy": "Juniper & Ivy 2228 Kettner Boulevard San Diego",
+      "Kettner Exchange": "Kettner Exchange 2001 Kettner Blvd San Diego",
+      "Mister A's": "Mister A's 2550 Fifth Ave San Diego",
+      "Addison": "Addison 5200 Grand Del Mar Way San Diego"
+    },
+    "summary": "Waterfront museums, Balboa Park, Old Town and the La Jolla coast, with breakfast spots, seafood counters, markets, dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "USS Midway Museum",
+      "San Diego Zoo",
+      "The San Diego Museum of Art",
+      "Cabrillo National Monument"
+    ],
+    "tip": "The San Diego Museum of Art is closed on Wednesdays and The Marine Room is closed for service on Mondays and Tuesdays, so plan Balboa Park and La Jolla dinners around those days.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Wednesdays; Mondays and Tuesdays",
+        "copy": "The San Diego Museum of Art is closed on Wednesdays, and The Marine Room is closed for service on Mondays and Tuesdays. USS Midway Museum, Fleet Science Center and San Diego Natural History Museum list daily opening and close on Thanksgiving and Christmas Day."
+      },
+      {
+        "label": "Tickets",
+        "value": "Buy online",
+        "copy": "USS Midway Museum takes $2 off door prices when you buy online, and Birch Aquarium at Scripps sells lower-priced tickets online only. San Diego Natural History Museum sells online tickets up to one month in advance."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Bar seats and markets",
+        "copy": "Juniper & Ivy strongly encourages reservations but keeps bar seating first-come, first-served, and George's at the Cove accepts only a limited number of online reservations. Tuna Harbor Dockside Market opens Saturdays from 8 a.m. until 1 p.m. or until sold out."
+      },
+      {
+        "label": "Rules and parking",
+        "value": "Height limits, paid parking",
+        "copy": "USS Midway Museum's flight simulators require riders to be at least 42 inches tall with an adult or 48 inches alone. San Diego Zoo has charged $16 per vehicle per day for parking since January 5, 2026."
+      }
+    ],
+    "dek": "Check museum closing days and book dinner first, then give each day one area: the downtown waterfront, Balboa Park or the La Jolla coast.",
+    "intro": [
+      "This guide covers San Diego's downtown waterfront, Balboa Park, Old Town, Point Loma and La Jolla. On the bay, USS Midway Museum at 910 N. Harbor Drive opens Monday to Sunday from 10 a.m. to 5 p.m., with last admission at 4 p.m., and you save $2 on door prices by buying online. The Maritime Museum of San Diego at 1492 N Harbor Dr keeps its collection of historic ships, Seaport Village lists daily 10 a.m. to 9 p.m. opening with hours varying by business, and Tuna Harbor Dockside Market opens on Saturdays from 8 a.m. until 1 p.m. or until sold out.",
+      "In Balboa Park, the San Diego Zoo at 2920 Zoo Drive has charged for parking since January 5, 2026, at $16 per vehicle per day, and its hours vary by date. Along El Prado, The San Diego Museum of Art is closed on Wednesdays and shows Cecil Beaton's Fashionable World until January 10, 2027. The San Diego Natural History Museum opens daily from 10 a.m. to 5 p.m., stays open until 11 p.m. on Fridays for Nat at Night, and has Washed Ashore: Art to Save the Sea on view through February 2027. Fleet Science Center at 1875 El Prado also opens daily from 10 a.m. to 5 p.m.",
+      "Beyond downtown, Old Town San Diego State Historic Park lists its visitor information center and select museums as open daily from 10 a.m. to 5 p.m. Birch Aquarium at Scripps in La Jolla opens daily at 9 a.m., with closing times that vary by season and last entry an hour before closing. At Cabrillo National Monument on Point Loma, a National Park Service page last updated in November 2025 gave park hours of 9 a.m. to 5 p.m. daily, and the park warns that the tidepool road may close temporarily on weekends, holidays and good low tides when parking is full.",
+      "For food, Café 222 at 222 Island Ave serves breakfast all day from 6:30 a.m. to 1:30 p.m., and the Little Italy Mercato runs Saturdays from 8 a.m. to 2 p.m. and Wednesdays from 9:30 a.m. to 1:30 p.m. Juniper & Ivy strongly encourages reservations but keeps its bar seats first-come, first-served, while George's at the Cove takes only a limited number of online reservations. The Marine Room in La Jolla is closed for service on Mondays and Tuesdays, and the bar at Mister A's, on the 12th floor at 2550 Fifth Ave., opens daily from 3:30 p.m."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair USS Midway Museum on the waterfront with a Balboa Park day at the San Diego Zoo and the El Prado museums, remembering The San Diego Museum of Art is closed on Wednesdays."
+      ],
+      [
+        "A slower morning",
+        "Start with breakfast at Café 222 or Sugar & Scribe (La Jolla), then browse the Little Italy Mercato, which runs Saturdays from 8 a.m. to 2 p.m."
+      ],
+      [
+        "Before booking",
+        "Reserve ahead for Juniper & Ivy or The Marine Room, noting The Marine Room is closed for service on Mondays and Tuesdays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Cabrillo National Monument hours come from a National Park Service page last updated November 26, 2025, and no 2026-dated notice was found there. Several places (Mingei International Museum, Japanese Friendship Garden, Café 222, Breakfast Republic, Sugar & Scribe, Tuna Harbor Dockside Market, Addison, Prager Brothers) published hours or booking details but no year-dated content, so they are rated medium; hours were not published for Hotel del Coronado, George's at the Cove, Addison, the Maritime Museum (gift shop only), Prager Brothers' Hillcrest shop or the Balboa Park Visitors Center. Torrey Pines State Natural Reserve is excluded because California State Parks lists it as closed. Polite Provisions, False Idol, Ironside Fish & Oyster, Born and Raised and Noble Experiment refused automated reading (HTTP 429); Raised by Wolves did not resolve; Liberty Public Market and Extraordinary Desserts returned no readable content; Museum of Us returned 404. None of these failures is evidence of closure.",
+  "injectionLikeText": []
+}

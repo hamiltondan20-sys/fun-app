@@ -20606,4 +20606,116 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 9 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // San Diego, United States: source review of 2026-12-10 (docs/content-research/san-diego-2026-12-10.md).
+  {
+    const cityKey = "San Diego, United States";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["USS Midway Museum","San Diego Zoo","Cabrillo National Monument","Old Town San Diego State Historic Park"],
+      bestFirstTimers: ["USS Midway Museum","Balboa Park Visitors Center","Seaport Village","Hotel del Coronado"],
+      bestRestaurants: ["Juniper & Ivy","George's at the Cove","Mister A's","Kettner Exchange"],
+      bestBudget: ["Little Italy Mercato","Tuna Harbor Dockside Market","Point Loma Seafoods","Cabrillo National Monument"],
+      bestLuxury: ["Addison","The Marine Room","George's at the Cove","Hotel del Coronado"],
+      bestCouples: ["The Marine Room","Mister A's","Hotel del Coronado","Japanese Friendship Garden"],
+      bestKids: ["San Diego Zoo","Birch Aquarium at Scripps","Fleet Science Center","San Diego Natural History Museum"],
+      bestSolo: ["The San Diego Museum of Art","Mingei International Museum","Maritime Museum of San Diego","Japanese Friendship Garden"],
+      bestUnique: ["Maritime Museum of San Diego","Tuna Harbor Dockside Market","Mingei International Museum","Old Town San Diego State Historic Park"],
+      bestBreakfast: ["Café 222","Breakfast Republic (East Village)","Sugar & Scribe (La Jolla)","Bread & Cie (Hillcrest)"],
+      bestLunch: ["Point Loma Seafoods","Oscar's Mexican Seafood (Pacific Beach)","Little Italy Mercato","Mister A's"],
+      bestDinner: ["Juniper & Ivy","The Marine Room","Kettner Exchange","George's at the Cove"],
+      bestCocktails: ["Mister A's","Kettner Exchange","Hotel del Coronado"],
+      bestBakeries: ["Bread & Cie (Hillcrest)","Prager Brothers (Hillcrest)","Sugar & Scribe (La Jolla)"],
+      bestCoffee: ["Bird Rock Coffee Roasters (Bird Rock)","Pappalecco (Little Italy)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "USS Midway Museum": "USS Midway Museum 910 N. Harbor Drive San Diego",
+      "San Diego Zoo": "San Diego Zoo 2920 Zoo Drive San Diego",
+      "Cabrillo National Monument": "Cabrillo National Monument 1800 Cabrillo Memorial Drive San Diego",
+      "Old Town San Diego State Historic Park": "Old Town San Diego State Historic Park 4002 Wallace St San Diego",
+      "Balboa Park Visitors Center": "Balboa Park Visitors Center 1549 El Prado San Diego",
+      "Seaport Village": "Seaport Village 849 West Harbor Drive San Diego",
+      "Hotel del Coronado": "Hotel del Coronado 1500 Orange Ave Coronado",
+      "Juniper & Ivy": "Juniper & Ivy 2228 Kettner Boulevard San Diego",
+      "George's at the Cove": "George's at the Cove 1250 Prospect Street La Jolla San Diego",
+      "Mister A's": "Mister A's 2550 Fifth Ave San Diego",
+      "Kettner Exchange": "Kettner Exchange 2001 Kettner Blvd San Diego",
+      "Little Italy Mercato": "Little Italy Mercato West Date Street San Diego",
+      "Tuna Harbor Dockside Market": "Tuna Harbor Dockside Market 598 Harbor Lane San Diego",
+      "Point Loma Seafoods": "Point Loma Seafoods 2805 Emerson St San Diego",
+      "Addison": "Addison 5200 Grand Del Mar Way San Diego",
+      "The Marine Room": "The Marine Room 1950 Spindrift Drive La Jolla San Diego",
+      "Japanese Friendship Garden": "Japanese Friendship Garden 2215 Pan American Road East San Diego",
+      "Birch Aquarium at Scripps": "Birch Aquarium at Scripps 2300 Expedition Way La Jolla San Diego",
+      "Fleet Science Center": "Fleet Science Center 1875 El Prado San Diego",
+      "San Diego Natural History Museum": "San Diego Natural History Museum 1788 El Prado San Diego",
+      "The San Diego Museum of Art": "The San Diego Museum of Art 1450 El Prado San Diego",
+      "Mingei International Museum": "Mingei International Museum 1439 El Prado San Diego",
+      "Maritime Museum of San Diego": "Maritime Museum of San Diego 1492 N Harbor Dr San Diego",
+      "Café 222": "Café 222 222 Island Ave San Diego",
+      "Breakfast Republic (East Village)": "Breakfast Republic 707 G Street San Diego",
+      "Sugar & Scribe (La Jolla)": "Sugar & Scribe 7660 Fay Avenue La Jolla San Diego",
+      "Bread & Cie (Hillcrest)": "Bread & Cie 350 University Avenue San Diego",
+      "Oscar's Mexican Seafood (Pacific Beach)": "Oscar's Mexican Seafood 746 Emerald Street San Diego",
+      "Prager Brothers (Hillcrest)": "Prager Brothers 1252 University Ave San Diego",
+      "Bird Rock Coffee Roasters (Bird Rock)": "Bird Rock Coffee Roasters 5627 La Jolla Blvd La Jolla San Diego",
+      "Pappalecco (Little Italy)": "Pappalecco 1602 State Street San Diego"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "San Diego" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Waterfront museums, Balboa Park, Old Town and the La Jolla coast, with breakfast spots, seafood counters, markets, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["USS Midway Museum","San Diego Zoo","The San Diego Museum of Art","Cabrillo National Monument"];
+    cityGuide.tip = "The San Diego Museum of Art is closed on Wednesdays and The Marine Room is closed for service on Mondays and Tuesdays, so plan Balboa Park and La Jolla dinners around those days.";
+    data.destinationFacts[cityKey] = "The San Diego Museum of Art is closed on Wednesdays and The Marine Room is closed for service on Mondays and Tuesdays, so plan Balboa Park and La Jolla dinners around those days.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Waterfront museums, Balboa Park, Old Town and the La Jolla coast, with breakfast spots, seafood counters, markets, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Wednesdays; Mondays and Tuesdays",
+        "copy": "The San Diego Museum of Art is closed on Wednesdays, and The Marine Room is closed for service on Mondays and Tuesdays. USS Midway Museum, Fleet Science Center and San Diego Natural History Museum list daily opening and close on Thanksgiving and Christmas Day."
+      },
+      {
+        "label": "Tickets",
+        "value": "Buy online",
+        "copy": "USS Midway Museum takes $2 off door prices when you buy online, and Birch Aquarium at Scripps sells lower-priced tickets online only. San Diego Natural History Museum sells online tickets up to one month in advance."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Bar seats and markets",
+        "copy": "Juniper & Ivy strongly encourages reservations but keeps bar seating first-come, first-served, and George's at the Cove accepts only a limited number of online reservations. Tuna Harbor Dockside Market opens Saturdays from 8 a.m. until 1 p.m. or until sold out."
+      },
+      {
+        "label": "Rules and parking",
+        "value": "Height limits, paid parking",
+        "copy": "USS Midway Museum's flight simulators require riders to be at least 42 inches tall with an adult or 48 inches alone. San Diego Zoo has charged $16 per vehicle per day for parking since January 5, 2026."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Check museum closing days and book dinner first, then give each day one area: the downtown waterfront, Balboa Park or the La Jolla coast.",
+      intro: [
+        "This guide covers San Diego's downtown waterfront, Balboa Park, Old Town, Point Loma and La Jolla. On the bay, USS Midway Museum at 910 N. Harbor Drive opens Monday to Sunday from 10 a.m. to 5 p.m., with last admission at 4 p.m., and you save $2 on door prices by buying online. The Maritime Museum of San Diego at 1492 N Harbor Dr keeps its collection of historic ships, Seaport Village lists daily 10 a.m. to 9 p.m. opening with hours varying by business, and Tuna Harbor Dockside Market opens on Saturdays from 8 a.m. until 1 p.m. or until sold out.",
+        "In Balboa Park, the San Diego Zoo at 2920 Zoo Drive has charged for parking since January 5, 2026, at $16 per vehicle per day, and its hours vary by date. Along El Prado, The San Diego Museum of Art is closed on Wednesdays and shows Cecil Beaton's Fashionable World until January 10, 2027. The San Diego Natural History Museum opens daily from 10 a.m. to 5 p.m., stays open until 11 p.m. on Fridays for Nat at Night, and has Washed Ashore: Art to Save the Sea on view through February 2027. Fleet Science Center at 1875 El Prado also opens daily from 10 a.m. to 5 p.m.",
+        "Beyond downtown, Old Town San Diego State Historic Park lists its visitor information center and select museums as open daily from 10 a.m. to 5 p.m. Birch Aquarium at Scripps in La Jolla opens daily at 9 a.m., with closing times that vary by season and last entry an hour before closing. At Cabrillo National Monument on Point Loma, a National Park Service page last updated in November 2025 gave park hours of 9 a.m. to 5 p.m. daily, and the park warns that the tidepool road may close temporarily on weekends, holidays and good low tides when parking is full.",
+        "For food, Café 222 at 222 Island Ave serves breakfast all day from 6:30 a.m. to 1:30 p.m., and the Little Italy Mercato runs Saturdays from 8 a.m. to 2 p.m. and Wednesdays from 9:30 a.m. to 1:30 p.m. Juniper & Ivy strongly encourages reservations but keeps its bar seats first-come, first-served, while George's at the Cove takes only a limited number of online reservations. The Marine Room in La Jolla is closed for service on Mondays and Tuesdays, and the bar at Mister A's, on the 12th floor at 2550 Fifth Ave., opens daily from 3:30 p.m."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair USS Midway Museum on the waterfront with a Balboa Park day at the San Diego Zoo and the El Prado museums, remembering The San Diego Museum of Art is closed on Wednesdays."
+        ],
+        [
+          "A slower morning",
+          "Start with breakfast at Café 222 or Sugar & Scribe (La Jolla), then browse the Little Italy Mercato, which runs Saturdays from 8 a.m. to 2 p.m."
+        ],
+        [
+          "Before booking",
+          "Reserve ahead for Juniper & Ivy or The Marine Room, noting The Marine Room is closed for service on Mondays and Tuesdays."
+        ]
+      ],
+      trust: "All 31 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
