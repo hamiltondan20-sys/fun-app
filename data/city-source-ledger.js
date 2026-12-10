@@ -5,6 +5,259 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Philadelphia, United States": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Museum of the American Revolution site refused automated reading (HTTP 403), the City Hall page tried returned 404, and no official sites were found for The Ranstead Room or Sam's Morning Glory Diner. The Franklin Institute is closed for maintenance on the review date and Elfreth's Alley Museum is closed for the season, so both were left out. Weekly hours were not published on the pages read for Please Touch Museum and Termini Bros.; Friday Saturday Sunday publishes days but not times; the Philadelphia Zoo publishes only hours valid through December 31; John's Roast Pork gives a street corner rather than a number. Several restaurants, bars and cafés showed current hours or booking but no dated 2026 content, so they are marked medium confidence.",
+    "sourceUrls": [
+      "docs/content-research/philadelphia-2026-12-10.md",
+      "docs/content-research/philadelphia-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "All 78 input entries (e.g. \"Philadelphia historic center or old town\", \"A market breakfast in Philadelphia\", \"A signature dinner from United States\")",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "The Franklin Institute",
+        "url": "https://www.fi.edu/",
+        "checkedOn": "2026-12-10",
+        "reason": "Own site says it is closed now: \"The Franklin Institute will be closed December 7-11 for scheduled maintenance\" (reopens December 12)."
+      },
+      {
+        "name": "Elfreth's Alley Museum",
+        "url": "https://www.elfrethsalley.org/visit",
+        "checkedOn": "2026-12-10",
+        "reason": "Closed for the season: \"now CLOSED for the 2026 season. We will reopen again on April 2, 2027.\""
+      },
+      {
+        "name": "Museum of the American Revolution",
+        "url": "https://www.amrevmuseum.org/visit",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site returned HTTP 403 Forbidden to automated fetch; not bypassed."
+      },
+      {
+        "name": "Metropolitan Bakery (Rittenhouse)",
+        "url": "https://www.metropolitanbakery.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Own site says it is \"closing the Rittenhouse Square retail location as of March 15th\"; no retail address or hours published."
+      },
+      {
+        "name": "Federal Donuts",
+        "url": "https://www.federaldonuts.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Home page lists no branch address or hours; locations page not read."
+      },
+      {
+        "name": "The Ranstead Room",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found; only third-party listings."
+      },
+      {
+        "name": "Sam's Morning Glory Diner",
+        "checkedOn": "2026-12-10",
+        "reason": "No verifiable official website found; only social media and third-party listings."
+      },
+      {
+        "name": "City Hall tower tour",
+        "url": "https://www.phila.gov/departments/city-hall/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official page URL tried returned HTTP 404."
+      },
+      {
+        "name": "Machine Shop Boulangerie",
+        "url": "https://www.machineshopboulangerie.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Domain tried did not resolve (DNS failure); official site not confirmed."
+      },
+      {
+        "name": "franklinbar.com (old domain)",
+        "url": "https://www.franklinbar.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Redirects to a domain sale page; the bar was confirmed instead on thefranklinbar.com."
+      }
+    ],
+    "placeSources": {
+      "Independence Hall": {
+        "url": "https://www.nps.gov/inde/planyourvisit/independencehall.htm",
+        "sourceType": "official public operator (National Park Service, Independence National Historical Park)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Page \"Last updated: November 30, 2026\"; tours \"every 20 minutes (tickets required)\" via recreation.gov with \"a $1.00 per ticket handling fee\"; starting December 26, 2026 the open house runs 9 am to 5 pm with no tickets required."
+      },
+      "Liberty Bell Center": {
+        "url": "https://www.nps.gov/inde/planyourvisit/libertybellcenter.htm",
+        "sourceType": "official public operator (National Park Service, Independence National Historical Park)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Page last updated January 20, 2026; \"NO tickets are required\", entry first-come, first-served, free; all visitors and belongings screened."
+      },
+      "Philadelphia Museum of Art": {
+        "url": "https://philamuseum.org/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current exhibitions: \"Marcel Duchamp\" through January 31, 2027; \"Make Her Mark\" through May 16, 2027; \"A Nation of Artists\" through July 5, 2027."
+      },
+      "Rodin Museum": {
+        "url": "https://www.philamuseum.org/rodin-museum/",
+        "sourceType": "official public operator (Philadelphia Museum of Art)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Exhibition \"Rodin's Hands\" runs \"Through January 3, 2027\"; \"Kicking Silk: France-Lise McGurn at the Rodin\" opens February 27, 2027. Suggested admission adults $15, youths and children free."
+      },
+      "Barnes Foundation": {
+        "url": "https://www.barnesfoundation.org/plan-your-visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Plan-your-visit page with current hours, tours (\"must be requested at least four days in advance\") and Garden Restaurant (\"Reservations are strongly encouraged\"); 2026 menu files linked."
+      },
+      "Eastern State Penitentiary": {
+        "url": "https://www.easternstate.org/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current visit page: \"Tickets are available online or at the door, subject to availability\"; guide-led tours bookable by date and time; \"©2026\"."
+      },
+      "Mütter Museum": {
+        "url": "https://www.muttermuseum.org/visit",
+        "sourceType": "operator's own site (College of Physicians of Philadelphia)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Ticketing live; \"Pre-purchased tickets are highly recommended for weekend visitation\" with \"a limited capacity of 50 guests per half hour\"; \"© 2026\"."
+      },
+      "Penn Museum": {
+        "url": "https://www.penn.museum/",
+        "sourceType": "operator's own site (University of Pennsylvania Museum)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Egypt Galleries: Life and Afterlife\" listed as \"Opening December 12, 2026\", included with admission; header shows \"Open today 10 am – 5 pm\"."
+      },
+      "Please Touch Museum": {
+        "url": "https://www.pleasetouchmuseum.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"PAW Patrol: Adventure Play\" \"Open Oct. 7, 2026 to Jan. 3, 2027\"; December events listed; \"open today from 9 AM to 4:30 PM\"."
+      },
+      "Philadelphia's Magic Gardens": {
+        "url": "https://www.phillymagicgardens.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page with ticket sales and a \"The Gardens After Dark\" event link; \"Copyright © 2026\"."
+      },
+      "Christ Church": {
+        "url": "https://www.christchurchphila.org/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page lists tour prices (adult guided $10, self-guided $5, combo church and Burial Ground $8) and \"© 2026 Christ Church\"."
+      },
+      "Philadelphia Zoo": {
+        "url": "https://www.philadelphiazoo.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "News dated December 1 and 2, 2026; \"General admission requires an advance online reservation\"; LumiNature on select nights."
+      },
+      "Reading Terminal Market": {
+        "url": "https://readingterminalmarket.org/",
+        "sourceType": "operator's own site (not-for-profit market corporation)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"2026 Holiday Guide\" and a December 10, 2026 news item about the Party for the Market returning February 20."
+      },
+      "Di Bruno Bros. (Italian Market)": {
+        "url": "https://www.dibruno.com/locations/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Locations page with current store hours and a live holiday promotion."
+      },
+      "Zahav": {
+        "url": "https://www.zahavrestaurant.com/reservations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Reservations \"released 4 weeks to-the-day, at 11 am ET\"; \"4-course tasting menu ... at $90 per person\"; notice of a private-event closure on Saturday, December 12th."
+      },
+      "Vetri Cucina": {
+        "url": "https://www.vetricucina.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Booking open via phone and OpenTable; \"Reservations are recommended.\" No dated content found."
+      },
+      "Friday Saturday Sunday": {
+        "url": "https://www.fridaysaturdaysunday.com/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Reservations for the entire month open on the first of the month prior at 10am via OpenTable\"; dining room on the second floor with no elevator."
+      },
+      "Parc": {
+        "url": "https://www.parc-restaurant.com/",
+        "sourceType": "operator's own site (Starr Restaurants)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current menus and booking link; \"Copyright © 2026 Starr Restaurants\"."
+      },
+      "Barclay Prime": {
+        "url": "https://www.barclayprime.com/",
+        "sourceType": "operator's own site (Starr Restaurants)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Booking via Resy; wine list PDF uploaded November 2026."
+      },
+      "Sabrina's Café (Art Museum)": {
+        "url": "https://www.sabrinascafe.com/location/sabrinas-cafe-art-museum/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current menus; home page \"WINTER SPECIALS ARE HERE!\" and a \"Happy New Year 2026\" post; described as a \"cozy, BYOB eatery\"."
+      },
+      "Dalessandro's Steaks": {
+        "url": "https://www.dalessandros.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current weekly hours published; no dated text found."
+      },
+      "John's Roast Pork": {
+        "url": "https://www.johnsroastpork.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current hours and online ordering link; no dated text found."
+      },
+      "The Franklin Bar": {
+        "url": "https://www.thefranklinbar.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Online reservation form live; current hours published. No dated text found."
+      },
+      "Village Whiskey": {
+        "url": "https://www.villagewhiskey.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Table booking tool live; current gift card offer; \"©2026\"."
+      },
+      "Termini Bros. Bakery (South 8th Street)": {
+        "url": "https://www.termini.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"The 2026 Christmas Ornament and T-Shirt are now available!\"; pickup orders need 24 hours' notice."
+      },
+      "Isgro Pastries": {
+        "url": "https://www.isgropastries.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current weekly hours published; no dated text found."
+      },
+      "La Colombe (Rittenhouse Square)": {
+        "url": "https://www.lacolombe.com/pages/cafes",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current café list with hours; no dated text found."
+      },
+      "Elixr Coffee (Sydenham)": {
+        "url": "https://www.elixrcoffee.com/pages/about-us-and-locations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current locations page with hours; order-ahead service promoted on home page."
+      },
+      "Reanimator Coffee (Fishtown)": {
+        "url": "https://www.reanimatorcoffee.com/pages/locations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current locations page with hours for six cafés; no dated text found."
+      }
+    }
+  },
   "Surfers Paradise, Australia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",

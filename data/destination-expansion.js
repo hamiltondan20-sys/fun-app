@@ -20936,4 +20936,114 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Philadelphia, United States: source review of 2026-12-10 (docs/content-research/philadelphia-2026-12-10.md).
+  {
+    const cityKey = "Philadelphia, United States";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Independence Hall","Liberty Bell Center","Philadelphia Museum of Art","Eastern State Penitentiary"],
+      bestFirstTimers: ["Independence Hall","Liberty Bell Center","Reading Terminal Market","Barnes Foundation"],
+      bestRestaurants: ["Zahav","Vetri Cucina","Friday Saturday Sunday","Parc"],
+      bestBudget: ["Liberty Bell Center","Reading Terminal Market","John's Roast Pork","Di Bruno Bros. (Italian Market)"],
+      bestLuxury: ["Vetri Cucina","Barclay Prime","Zahav","Barnes Foundation"],
+      bestCouples: ["Rodin Museum","Friday Saturday Sunday","The Franklin Bar","Philadelphia's Magic Gardens"],
+      bestKids: ["Please Touch Museum","Philadelphia Zoo","Penn Museum","Reading Terminal Market"],
+      bestSolo: ["Mütter Museum","Christ Church","Elixr Coffee (Sydenham)","Penn Museum"],
+      bestUnique: ["Mütter Museum","Eastern State Penitentiary","Philadelphia's Magic Gardens","Di Bruno Bros. (Italian Market)"],
+      bestBreakfast: ["Sabrina's Café (Art Museum)","Parc","Reading Terminal Market"],
+      bestLunch: ["Dalessandro's Steaks","John's Roast Pork","Reading Terminal Market","Village Whiskey"],
+      bestDinner: ["Zahav","Vetri Cucina","Barclay Prime","Friday Saturday Sunday"],
+      bestCocktails: ["The Franklin Bar","Village Whiskey"],
+      bestBakeries: ["Termini Bros. Bakery (South 8th Street)","Isgro Pastries"],
+      bestCoffee: ["La Colombe (Rittenhouse Square)","Elixr Coffee (Sydenham)","Reanimator Coffee (Fishtown)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Independence Hall": "Independence Hall 520 Chestnut Street Philadelphia",
+      "Liberty Bell Center": "Liberty Bell Center 526 Market Street Philadelphia",
+      "Philadelphia Museum of Art": "Philadelphia Museum of Art 2600 Benjamin Franklin Parkway Philadelphia",
+      "Eastern State Penitentiary": "Eastern State Penitentiary 2027 Fairmount Avenue Philadelphia",
+      "Reading Terminal Market": "Reading Terminal Market 1136 Arch Street Philadelphia",
+      "Barnes Foundation": "Barnes Foundation 2025 Benjamin Franklin Parkway Philadelphia",
+      "Zahav": "Zahav 237 St James Place Philadelphia",
+      "Vetri Cucina": "Vetri Cucina 1312 Spruce Street Philadelphia",
+      "Friday Saturday Sunday": "Friday Saturday Sunday 261 South 21st Street Philadelphia",
+      "Parc": "Parc 227 S 18th Street Philadelphia",
+      "John's Roast Pork": "John's Roast Pork Weccacoe Avenue and Snyder Avenue Philadelphia",
+      "Di Bruno Bros. (Italian Market)": "Di Bruno Bros 930 S 9th Street Philadelphia",
+      "Barclay Prime": "Barclay Prime 237 S 18th Street Philadelphia",
+      "Rodin Museum": "Rodin Museum 2151 Benjamin Franklin Parkway Philadelphia",
+      "The Franklin Bar": "The Franklin Bar 1715 Rittenhouse Square Philadelphia",
+      "Philadelphia's Magic Gardens": "Philadelphia's Magic Gardens 1020 South Street Philadelphia",
+      "Please Touch Museum": "Please Touch Museum 4231 Avenue of the Republic Philadelphia",
+      "Philadelphia Zoo": "Philadelphia Zoo 3400 W Girard Avenue Philadelphia",
+      "Penn Museum": "Penn Museum 3260 South Street Philadelphia",
+      "Mütter Museum": "Mutter Museum 19 S 22nd Street Philadelphia",
+      "Christ Church": "Christ Church 20 N American Street Philadelphia",
+      "Elixr Coffee (Sydenham)": "Elixr Coffee 207 S Sydenham Street Philadelphia",
+      "Sabrina's Café (Art Museum)": "Sabrina's Cafe 1804 Callowhill Street Philadelphia",
+      "Dalessandro's Steaks": "Dalessandro's Steaks 600 Wendover Street Philadelphia",
+      "Village Whiskey": "Village Whiskey 118 S 20th Street Philadelphia",
+      "Termini Bros. Bakery (South 8th Street)": "Termini Bros Bakery 1523 South 8th Street Philadelphia",
+      "Isgro Pastries": "Isgro Pastries 1009 Christian Street Philadelphia",
+      "La Colombe (Rittenhouse Square)": "La Colombe 130 South 19th Street Philadelphia",
+      "Reanimator Coffee (Fishtown)": "Reanimator Coffee 1523 E Susquehanna Avenue Philadelphia"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Philadelphia" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Independence Park landmarks, Parkway museums and markets, with breakfast spots, dinners, cocktail bars, bakeries and coffee checked against their own websites.";
+    cityGuide.highlights = ["Independence Hall","Liberty Bell Center","Philadelphia Museum of Art","Eastern State Penitentiary"];
+    cityGuide.tip = "Avoid planning a museum day on a Tuesday: the Philadelphia Museum of Art, Eastern State Penitentiary and Philadelphia's Magic Gardens all list Tuesday as closed, and the Barnes Foundation publishes opening hours only for Thursday to Monday.";
+    data.destinationFacts[cityKey] = "Avoid planning a museum day on a Tuesday: the Philadelphia Museum of Art, Eastern State Penitentiary and Philadelphia's Magic Gardens all list Tuesday as closed, and the Barnes Foundation publishes opening hours only for Thursday to Monday.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Independence Park landmarks, Parkway museums and markets, with breakfast spots, dinners, cocktail bars, bakeries and coffee checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Tuesday is the gap",
+        "copy": "The Philadelphia Museum of Art is closed Tuesday and Wednesday, Eastern State Penitentiary and Philadelphia's Magic Gardens are closed Tuesday, and the Barnes Foundation lists hours only Thursday to Monday. The Penn Museum lists opening Tuesday through Sunday."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book the busy ones",
+        "copy": "Zahav releases reservations four weeks to the day at 11 am ET and does not honor third-party bookings, while Friday Saturday Sunday opens a whole month of tables on the first of the month prior at 10am. The Philadelphia Zoo requires an advance online reservation for general admission."
+      },
+      {
+        "label": "Walk-in policies",
+        "value": "Free and first come",
+        "copy": "The Liberty Bell Center needs no tickets and admits visitors first-come, first-served. The Mütter Museum admits 50 guests per half hour and highly recommends pre-purchased tickets for weekends."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags and ages",
+        "copy": "Independence Hall and the Liberty Bell Center screen every visitor and bag and allow no open food or drink containers, and the Barnes Foundation stows bags larger than 12 x 10 inches in free lockers. Eastern State Penitentiary says it is not recommended for children under seven."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Anchor your days around the Independence Park sights and the Parkway museums, then check each museum's closing days before fixing your schedule.",
+      intro: [
+        "Philadelphia's founding sites sit within a short walk of each other in Independence National Historical Park. The National Park Service runs Independence Hall on Chestnut Street, where tours run every 20 minutes on ticketed periods, booked through recreation.gov with a $1.00 handling fee; its page says that from December 26, 2026, the open house runs without tickets. Across the lawn, the Liberty Bell Center on Market Street is free, open daily and needs no tickets, though you pass through security screening. Christ Church, two blocks east on American Street, offers guided and self-guided tours of the church and its separate Burial Ground.",
+        "The Benjamin Franklin Parkway holds the big art collections. The Philadelphia Museum of Art opens late on Fridays and is closed Tuesday and Wednesday; its Marcel Duchamp exhibition runs through January 31, 2027, and A Nation of Artists through July 5, 2027. The Rodin Museum nearby keeps a suggested admission and opens Friday through Monday, with Rodin's Hands on through January 3, 2027. The Barnes Foundation lists hours Thursday to Monday and inspects all bags. Eastern State Penitentiary, a short walk up Fairmount Avenue, is closed Tuesdays and sells tickets online or at the door.",
+        "For something stranger, the Mütter Museum on South 22nd Street limits entry to 50 guests per half hour, and Philadelphia's Magic Gardens on South Street opens Wednesday to Monday. West of the Schuylkill, the Penn Museum lists its new Egypt Galleries: Life and Afterlife as opening December 12, 2026. With children, the Please Touch Museum in Memorial Hall runs PAW Patrol: Adventure Play until January 3, 2027, and the Philadelphia Zoo on Girard Avenue asks you to reserve general admission online in advance.",
+        "Reading Terminal Market on Arch Street is open daily 8AM to 6PM and makes an easy breakfast or lunch stop. Sabrina's Café near the Art Museum serves breakfast daily and is BYOB, while Parc on Rittenhouse Square serves weekday breakfast and weekend brunch. For dinner, Zahav offers a four-course tasting menu at $90 per person, Vetri Cucina serves dinner every day from 5PM, and Friday Saturday Sunday opens Wednesday to Sunday. Finish at The Franklin Bar on Rittenhouse Square, or pick up pastries at Termini Bros. on South 8th Street or Isgro Pastries, which closes Mondays."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Liberty Bell Center, which needs no tickets, then book an Independence Hall tour through recreation.gov and spend another day on the Parkway museums."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Sabrina's Café near the Art Museum or browse Reading Terminal Market, which opens daily at 8AM, before an unhurried museum visit."
+        ],
+        [
+          "Before booking",
+          "Avoid Tuesday for museums, since the Philadelphia Museum of Art, Eastern State Penitentiary and Philadelphia's Magic Gardens all close that day, and note Zahav releases tables four weeks ahead at 11 am ET."
+        ]
+      ],
+      trust: "All 29 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

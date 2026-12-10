@@ -1,0 +1,526 @@
+{
+  "city": "Philadelphia, United States",
+  "checkedOn": "2026-12-10",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Independence Hall",
+      "kind": "landmark",
+      "url": "https://www.nps.gov/inde/planyourvisit/independencehall.htm",
+      "sourceType": "official public operator (National Park Service, Independence National Historical Park)",
+      "address": "520 Chestnut Street (Chestnut Street between 5th and 6th Streets)",
+      "operatingEvidence": "Page \"Last updated: November 30, 2026\"; tours \"every 20 minutes (tickets required)\" via recreation.gov with \"a $1.00 per ticket handling fee\"; starting December 26, 2026 the open house runs 9 am to 5 pm with no tickets required.",
+      "hours": "\"9 am–10:30 am: Open house (no tickets required)\"; \"10:40 am–4:40 pm: Tours every 20 minutes (tickets required)\"; from December 26, 2026 open house 9 am–5 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Liberty Bell Center",
+      "kind": "landmark",
+      "url": "https://www.nps.gov/inde/planyourvisit/libertybellcenter.htm",
+      "sourceType": "official public operator (National Park Service, Independence National Historical Park)",
+      "address": "526 Market Street",
+      "operatingEvidence": "Page last updated January 20, 2026; \"NO tickets are required\", entry first-come, first-served, free; all visitors and belongings screened.",
+      "hours": "\"Open daily 9 am–5 pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Philadelphia Museum of Art",
+      "kind": "museum",
+      "url": "https://philamuseum.org/visit",
+      "sourceType": "operator's own site",
+      "address": "2600 Benjamin Franklin Parkway, Philadelphia, PA 19130",
+      "operatingEvidence": "Current exhibitions: \"Marcel Duchamp\" through January 31, 2027; \"Make Her Mark\" through May 16, 2027; \"A Nation of Artists\" through July 5, 2027.",
+      "hours": "Mon 10am-5pm; Tue Closed; Wed Closed; Thu 10am-5pm; Fri 10am-8:45pm; Sat-Sun 10am-5pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Rodin Museum",
+      "kind": "museum",
+      "url": "https://www.philamuseum.org/rodin-museum/",
+      "sourceType": "official public operator (Philadelphia Museum of Art)",
+      "address": "2151 Benjamin Franklin Parkway Philadelphia, PA 19130",
+      "operatingEvidence": "Exhibition \"Rodin's Hands\" runs \"Through January 3, 2027\"; \"Kicking Silk: France-Lise McGurn at the Rodin\" opens February 27, 2027. Suggested admission adults $15, youths and children free.",
+      "hours": "Mon and Fri-Sun 10am-5pm; closed Tuesday, Wednesday and Thursday",
+      "confidence": "high"
+    },
+    {
+      "name": "Barnes Foundation",
+      "kind": "museum",
+      "url": "https://www.barnesfoundation.org/plan-your-visit",
+      "sourceType": "operator's own site",
+      "address": "2025 Benjamin Franklin Parkway / Philadelphia, PA 19130",
+      "operatingEvidence": "Plan-your-visit page with current hours, tours (\"must be requested at least four days in advance\") and Garden Restaurant (\"Reservations are strongly encouraged\"); 2026 menu files linked.",
+      "hours": "\"Thu–Mon: 11am – 5pm\"; \"Closed July 4, Thanksgiving, and Christmas\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Eastern State Penitentiary",
+      "kind": "landmark",
+      "url": "https://www.easternstate.org/visit",
+      "sourceType": "operator's own site",
+      "address": "2027 Fairmount Avenue, Philadelphia, PA, 19130",
+      "operatingEvidence": "Current visit page: \"Tickets are available online or at the door, subject to availability\"; guide-led tours bookable by date and time; \"©2026\".",
+      "hours": "\"Open Wednesday through Monday, 10:00 a.m. to 5:00 p.m. Closed Tuesdays.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Mütter Museum",
+      "kind": "museum",
+      "url": "https://www.muttermuseum.org/visit",
+      "sourceType": "operator's own site (College of Physicians of Philadelphia)",
+      "address": "19 S 22nd Street Philadelphia, PA 19103",
+      "operatingEvidence": "Ticketing live; \"Pre-purchased tickets are highly recommended for weekend visitation\" with \"a limited capacity of 50 guests per half hour\"; \"© 2026\".",
+      "hours": "\"Open Wednesday–Monday, 10 a.m.–5 p.m.\"; closed Thanksgiving Day, Christmas Eve, Christmas Day and New Year's Day",
+      "confidence": "high"
+    },
+    {
+      "name": "Penn Museum",
+      "kind": "museum",
+      "url": "https://www.penn.museum/",
+      "sourceType": "operator's own site (University of Pennsylvania Museum)",
+      "address": "3260 South Street Philadelphia, PA 19104",
+      "operatingEvidence": "\"Egypt Galleries: Life and Afterlife\" listed as \"Opening December 12, 2026\", included with admission; header shows \"Open today 10 am – 5 pm\".",
+      "hours": "\"Open Tuesday through Sunday: 10:00 am – 5:00 pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Please Touch Museum",
+      "kind": "museum",
+      "url": "https://www.pleasetouchmuseum.org/",
+      "sourceType": "operator's own site",
+      "address": "Memorial Hall, 4231 Avenue of the Republic, Philadelphia, PA 19131",
+      "operatingEvidence": "\"PAW Patrol: Adventure Play\" \"Open Oct. 7, 2026 to Jan. 3, 2027\"; December events listed; \"open today from 9 AM to 4:30 PM\".",
+      "hours": "Weekly hours not published on the page read (only that day's hours)",
+      "confidence": "high"
+    },
+    {
+      "name": "Philadelphia's Magic Gardens",
+      "kind": "museum",
+      "url": "https://www.phillymagicgardens.org/visit/",
+      "sourceType": "operator's own site",
+      "address": "1020 South Street Philadelphia, PA 19147",
+      "operatingEvidence": "Visit page with ticket sales and a \"The Gardens After Dark\" event link; \"Copyright © 2026\".",
+      "hours": "\"Open Wednesday-Monday, 11:00 AM – 6:00 PM\"; \"CLOSED on Tuesdays\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Christ Church",
+      "kind": "landmark",
+      "url": "https://www.christchurchphila.org/visit",
+      "sourceType": "operator's own site",
+      "address": "20 N. American Street (On 2nd, above Market Street), Philadelphia, PA 19106; Burial Ground at N 5th and Arch Streets",
+      "operatingEvidence": "Visit page lists tour prices (adult guided $10, self-guided $5, combo church and Burial Ground $8) and \"© 2026 Christ Church\".",
+      "hours": "Church \"Every day 11 AM – 5 PM\" (Sunday 9:45–11 AM then 11:30 AM–5 PM); Burial Ground every day 11 AM–5 PM, closed in January and February, Easter Sunday, Thanksgiving Day and Christmas Day",
+      "confidence": "high"
+    },
+    {
+      "name": "Philadelphia Zoo",
+      "kind": "park",
+      "url": "https://www.philadelphiazoo.org/visit/",
+      "sourceType": "operator's own site",
+      "address": "3400 W. Girard Avenue, Philadelphia, PA 19104",
+      "operatingEvidence": "News dated December 1 and 2, 2026; \"General admission requires an advance online reservation\"; LumiNature on select nights.",
+      "hours": "Only current-period hours published: \"Open Thursday through Monday from 9:30 AM to 3 PM\" \"Through December 31\"; closed December 24, 25 and January 1",
+      "confidence": "high"
+    },
+    {
+      "name": "Reading Terminal Market",
+      "kind": "market",
+      "url": "https://readingterminalmarket.org/",
+      "sourceType": "operator's own site (not-for-profit market corporation)",
+      "address": "1136 Arch Street, #400, Philadelphia, PA",
+      "operatingEvidence": "\"2026 Holiday Guide\" and a December 10, 2026 news item about the Party for the Market returning February 20.",
+      "hours": "\"Open Daily, 8AM - 6PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Di Bruno Bros. (Italian Market)",
+      "kind": "market",
+      "url": "https://www.dibruno.com/locations/",
+      "sourceType": "operator's own site",
+      "address": "930 S. 9th Street, Philadelphia, PA 19147",
+      "operatingEvidence": "Locations page with current store hours and a live holiday promotion.",
+      "hours": "\"Mon - Sun 9:00 am – 6:00 pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zahav",
+      "kind": "meal",
+      "url": "https://www.zahavrestaurant.com/reservations",
+      "sourceType": "operator's own site",
+      "address": "237 St James Pl, Philadelphia, PA 19106 (from https://www.zahavrestaurant.com/contact)",
+      "operatingEvidence": "Reservations \"released 4 weeks to-the-day, at 11 am ET\"; \"4-course tasting menu ... at $90 per person\"; notice of a private-event closure on Saturday, December 12th.",
+      "hours": "\"reservations Monday - Saturday nights, with our first seating at 5pm and our last at 9:30pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Vetri Cucina",
+      "kind": "meal",
+      "url": "https://www.vetricucina.com/",
+      "sourceType": "operator's own site",
+      "address": "1312 Spruce Street, Philadelphia, Pennsylvania",
+      "operatingEvidence": "Booking open via phone and OpenTable; \"Reservations are recommended.\" No dated content found.",
+      "hours": "\"Dinner everyday starting at 5PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Friday Saturday Sunday",
+      "kind": "meal",
+      "url": "https://www.fridaysaturdaysunday.com/visit",
+      "sourceType": "operator's own site",
+      "address": "261 South 21st Street, Philadelphia, PA 19103",
+      "operatingEvidence": "\"Reservations for the entire month open on the first of the month prior at 10am via OpenTable\"; dining room on the second floor with no elevator.",
+      "hours": "\"Wednesday-Sunday\" (times not published)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Parc",
+      "kind": "meal",
+      "url": "https://www.parc-restaurant.com/",
+      "sourceType": "operator's own site (Starr Restaurants)",
+      "address": "227 S. 18th Street / Philadelphia, PA 19103",
+      "operatingEvidence": "Current menus and booking link; \"Copyright © 2026 Starr Restaurants\".",
+      "hours": "Breakfast \"Monday-Friday 8-11am\"; Lunch \"Monday-Friday 11am-3pm\"; Brunch \"Saturday & Sunday 9:30am-3pm\"; Dinner \"Sunday – Thursday 5-10pm\", \"Friday & Saturday 5-11pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Barclay Prime",
+      "kind": "meal",
+      "url": "https://www.barclayprime.com/",
+      "sourceType": "operator's own site (Starr Restaurants)",
+      "address": "237 S. 18th Street, Philadelphia, PA 19103",
+      "operatingEvidence": "Booking via Resy; wine list PDF uploaded November 2026.",
+      "hours": "Sunday-Thursday 5-10pm; Friday & Saturday 5-11pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Sabrina's Café (Art Museum)",
+      "kind": "meal",
+      "url": "https://www.sabrinascafe.com/location/sabrinas-cafe-art-museum/",
+      "sourceType": "operator's own site",
+      "address": "1804 Callowhill St, Philadelphia, PA 19130",
+      "operatingEvidence": "Current menus; home page \"WINTER SPECIALS ARE HERE!\" and a \"Happy New Year 2026\" post; described as a \"cozy, BYOB eatery\".",
+      "hours": "\"Monday - Sunday\" \"8am - 3pm\"; \"Thanksgiving & Christmas Day - Closed\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Dalessandro's Steaks",
+      "kind": "meal",
+      "url": "https://www.dalessandros.com/",
+      "sourceType": "operator's own site",
+      "address": "600 Wendover Street, Philadelphia, PA 19128",
+      "operatingEvidence": "Current weekly hours published; no dated text found.",
+      "hours": "\"Mon to Thu: 11:00 am – 10:00 pm\"; \"Fri & Sat: 11:00 am – 11:00 pm\"; \"Sun: 11:00 am – 9:00 pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "John's Roast Pork",
+      "kind": "meal",
+      "url": "https://www.johnsroastpork.com/",
+      "sourceType": "operator's own site",
+      "address": "\"on the corner of Weccacoe and Snyder Avenue\" (exact corner; no street number published)",
+      "operatingEvidence": "Current hours and online ordering link; no dated text found.",
+      "hours": "\"OPEN TUESDAY – SATURDAY from 10 AM – 5 PM\"; \"MONDAY CLOSED\", \"SUNDAY CLOSED\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Franklin Bar",
+      "kind": "bar",
+      "url": "https://www.thefranklinbar.com/",
+      "sourceType": "operator's own site",
+      "address": "1715 Rittenhouse Square, Philadelphia, PA 19103",
+      "operatingEvidence": "Online reservation form live; current hours published. No dated text found.",
+      "hours": "Sunday - Thursday \"5 pm - 12 am\"; Friday - Saturday \"5 pm - 2 am\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Village Whiskey",
+      "kind": "bar",
+      "url": "https://www.villagewhiskey.com/",
+      "sourceType": "operator's own site",
+      "address": "118 S 20th Street Philadelphia, PA 19103",
+      "operatingEvidence": "Table booking tool live; current gift card offer; \"©2026\".",
+      "hours": "Monday-Sunday 11:30 a.m.-10 p.m.; happy hour Sunday-Friday 4-6 p.m.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Termini Bros. Bakery (South 8th Street)",
+      "kind": "bakery",
+      "url": "https://www.termini.com/",
+      "sourceType": "operator's own site",
+      "address": "1523 South 8th Street, Philadelphia, PA 19147",
+      "operatingEvidence": "\"The 2026 Christmas Ornament and T-Shirt are now available!\"; pickup orders need 24 hours' notice.",
+      "hours": "not published on the page read",
+      "confidence": "high"
+    },
+    {
+      "name": "Isgro Pastries",
+      "kind": "bakery",
+      "url": "https://www.isgropastries.com/",
+      "sourceType": "operator's own site",
+      "address": "1009 Christian Street Philadelphia, PA 19147",
+      "operatingEvidence": "Current weekly hours published; no dated text found.",
+      "hours": "\"MON: Closed\"; \"TUE: 8am to 4pm\"; \"wed-sat: 8am to 6pm\"; \"sun: 8am to 4pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Colombe (Rittenhouse Square)",
+      "kind": "cafe",
+      "url": "https://www.lacolombe.com/pages/cafes",
+      "sourceType": "operator's own site",
+      "address": "130 South 19th Street, Philadelphia, PA 19103",
+      "operatingEvidence": "Current café list with hours; no dated text found.",
+      "hours": "6:00am to 7:00pm daily",
+      "confidence": "medium"
+    },
+    {
+      "name": "Elixr Coffee (Sydenham)",
+      "kind": "cafe",
+      "url": "https://www.elixrcoffee.com/pages/about-us-and-locations",
+      "sourceType": "operator's own site",
+      "address": "207 S. Sydenham St, Philadelphia, PA 19102",
+      "operatingEvidence": "Current locations page with hours; order-ahead service promoted on home page.",
+      "hours": "Every day, 7am–7pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Reanimator Coffee (Fishtown)",
+      "kind": "cafe",
+      "url": "https://www.reanimatorcoffee.com/pages/locations",
+      "sourceType": "operator's own site",
+      "address": "1523 E Susquehanna Ave",
+      "operatingEvidence": "Current locations page with hours for six cafés; no dated text found.",
+      "hours": "\"Mon–Fri 7am–3pm · Sat–Sun 8am–3pm\"",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "All 78 input entries (e.g. \"Philadelphia historic center or old town\", \"A market breakfast in Philadelphia\", \"A signature dinner from United States\")",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "The Franklin Institute",
+      "reason": "Own site says it is closed now: \"The Franklin Institute will be closed December 7-11 for scheduled maintenance\" (reopens December 12).",
+      "url": "https://www.fi.edu/"
+    },
+    {
+      "name": "Elfreth's Alley Museum",
+      "reason": "Closed for the season: \"now CLOSED for the 2026 season. We will reopen again on April 2, 2027.\"",
+      "url": "https://www.elfrethsalley.org/visit"
+    },
+    {
+      "name": "Museum of the American Revolution",
+      "reason": "Official site returned HTTP 403 Forbidden to automated fetch; not bypassed.",
+      "url": "https://www.amrevmuseum.org/visit"
+    },
+    {
+      "name": "Metropolitan Bakery (Rittenhouse)",
+      "reason": "Own site says it is \"closing the Rittenhouse Square retail location as of March 15th\"; no retail address or hours published.",
+      "url": "https://www.metropolitanbakery.com/"
+    },
+    {
+      "name": "Federal Donuts",
+      "reason": "Home page lists no branch address or hours; locations page not read.",
+      "url": "https://www.federaldonuts.com/"
+    },
+    {
+      "name": "The Ranstead Room",
+      "reason": "No official website found; only third-party listings.",
+      "url": ""
+    },
+    {
+      "name": "Sam's Morning Glory Diner",
+      "reason": "No verifiable official website found; only social media and third-party listings.",
+      "url": ""
+    },
+    {
+      "name": "City Hall tower tour",
+      "reason": "Official page URL tried returned HTTP 404.",
+      "url": "https://www.phila.gov/departments/city-hall/"
+    },
+    {
+      "name": "Machine Shop Boulangerie",
+      "reason": "Domain tried did not resolve (DNS failure); official site not confirmed.",
+      "url": "https://www.machineshopboulangerie.com/"
+    },
+    {
+      "name": "franklinbar.com (old domain)",
+      "reason": "Redirects to a domain sale page; the bar was confirmed instead on thefranklinbar.com.",
+      "url": "https://www.franklinbar.com/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Independence Hall",
+        "Liberty Bell Center",
+        "Philadelphia Museum of Art",
+        "Eastern State Penitentiary"
+      ],
+      "bestFirstTimers": [
+        "Independence Hall",
+        "Liberty Bell Center",
+        "Reading Terminal Market",
+        "Barnes Foundation"
+      ],
+      "bestRestaurants": [
+        "Zahav",
+        "Vetri Cucina",
+        "Friday Saturday Sunday",
+        "Parc"
+      ],
+      "bestBudget": [
+        "Liberty Bell Center",
+        "Reading Terminal Market",
+        "John's Roast Pork",
+        "Di Bruno Bros. (Italian Market)"
+      ],
+      "bestLuxury": [
+        "Vetri Cucina",
+        "Barclay Prime",
+        "Zahav",
+        "Barnes Foundation"
+      ],
+      "bestCouples": [
+        "Rodin Museum",
+        "Friday Saturday Sunday",
+        "The Franklin Bar",
+        "Philadelphia's Magic Gardens"
+      ],
+      "bestKids": [
+        "Please Touch Museum",
+        "Philadelphia Zoo",
+        "Penn Museum",
+        "Reading Terminal Market"
+      ],
+      "bestSolo": [
+        "Mütter Museum",
+        "Christ Church",
+        "Elixr Coffee (Sydenham)",
+        "Penn Museum"
+      ],
+      "bestUnique": [
+        "Mütter Museum",
+        "Eastern State Penitentiary",
+        "Philadelphia's Magic Gardens",
+        "Di Bruno Bros. (Italian Market)"
+      ],
+      "bestBreakfast": [
+        "Sabrina's Café (Art Museum)",
+        "Parc",
+        "Reading Terminal Market"
+      ],
+      "bestLunch": [
+        "Dalessandro's Steaks",
+        "John's Roast Pork",
+        "Reading Terminal Market",
+        "Village Whiskey"
+      ],
+      "bestDinner": [
+        "Zahav",
+        "Vetri Cucina",
+        "Barclay Prime",
+        "Friday Saturday Sunday"
+      ],
+      "bestCocktails": [
+        "The Franklin Bar",
+        "Village Whiskey"
+      ],
+      "bestBakeries": [
+        "Termini Bros. Bakery (South 8th Street)",
+        "Isgro Pastries"
+      ],
+      "bestCoffee": [
+        "La Colombe (Rittenhouse Square)",
+        "Elixr Coffee (Sydenham)",
+        "Reanimator Coffee (Fishtown)"
+      ]
+    },
+    "queries": {
+      "Independence Hall": "Independence Hall 520 Chestnut Street Philadelphia",
+      "Liberty Bell Center": "Liberty Bell Center 526 Market Street Philadelphia",
+      "Philadelphia Museum of Art": "Philadelphia Museum of Art 2600 Benjamin Franklin Parkway Philadelphia",
+      "Rodin Museum": "Rodin Museum 2151 Benjamin Franklin Parkway Philadelphia",
+      "Barnes Foundation": "Barnes Foundation 2025 Benjamin Franklin Parkway Philadelphia",
+      "Eastern State Penitentiary": "Eastern State Penitentiary 2027 Fairmount Avenue Philadelphia",
+      "Mütter Museum": "Mutter Museum 19 S 22nd Street Philadelphia",
+      "Penn Museum": "Penn Museum 3260 South Street Philadelphia",
+      "Please Touch Museum": "Please Touch Museum 4231 Avenue of the Republic Philadelphia",
+      "Philadelphia's Magic Gardens": "Philadelphia's Magic Gardens 1020 South Street Philadelphia",
+      "Christ Church": "Christ Church 20 N American Street Philadelphia",
+      "Philadelphia Zoo": "Philadelphia Zoo 3400 W Girard Avenue Philadelphia",
+      "Reading Terminal Market": "Reading Terminal Market 1136 Arch Street Philadelphia",
+      "Di Bruno Bros. (Italian Market)": "Di Bruno Bros 930 S 9th Street Philadelphia",
+      "Zahav": "Zahav 237 St James Place Philadelphia",
+      "Vetri Cucina": "Vetri Cucina 1312 Spruce Street Philadelphia",
+      "Friday Saturday Sunday": "Friday Saturday Sunday 261 South 21st Street Philadelphia",
+      "Parc": "Parc 227 S 18th Street Philadelphia",
+      "Barclay Prime": "Barclay Prime 237 S 18th Street Philadelphia",
+      "Sabrina's Café (Art Museum)": "Sabrina's Cafe 1804 Callowhill Street Philadelphia",
+      "Dalessandro's Steaks": "Dalessandro's Steaks 600 Wendover Street Philadelphia",
+      "John's Roast Pork": "John's Roast Pork Weccacoe Avenue and Snyder Avenue Philadelphia",
+      "The Franklin Bar": "The Franklin Bar 1715 Rittenhouse Square Philadelphia",
+      "Village Whiskey": "Village Whiskey 118 S 20th Street Philadelphia",
+      "Termini Bros. Bakery (South 8th Street)": "Termini Bros Bakery 1523 South 8th Street Philadelphia",
+      "Isgro Pastries": "Isgro Pastries 1009 Christian Street Philadelphia",
+      "La Colombe (Rittenhouse Square)": "La Colombe 130 South 19th Street Philadelphia",
+      "Elixr Coffee (Sydenham)": "Elixr Coffee 207 S Sydenham Street Philadelphia",
+      "Reanimator Coffee (Fishtown)": "Reanimator Coffee 1523 E Susquehanna Avenue Philadelphia"
+    },
+    "summary": "Independence Park landmarks, Parkway museums and markets, with breakfast spots, dinners, cocktail bars, bakeries and coffee checked against their own websites.",
+    "highlights": [
+      "Independence Hall",
+      "Liberty Bell Center",
+      "Philadelphia Museum of Art",
+      "Eastern State Penitentiary"
+    ],
+    "tip": "Avoid planning a museum day on a Tuesday: the Philadelphia Museum of Art, Eastern State Penitentiary and Philadelphia's Magic Gardens all list Tuesday as closed, and the Barnes Foundation publishes opening hours only for Thursday to Monday.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Tuesday is the gap",
+        "copy": "The Philadelphia Museum of Art is closed Tuesday and Wednesday, Eastern State Penitentiary and Philadelphia's Magic Gardens are closed Tuesday, and the Barnes Foundation lists hours only Thursday to Monday. The Penn Museum lists opening Tuesday through Sunday."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book the busy ones",
+        "copy": "Zahav releases reservations four weeks to the day at 11 am ET and does not honor third-party bookings, while Friday Saturday Sunday opens a whole month of tables on the first of the month prior at 10am. The Philadelphia Zoo requires an advance online reservation for general admission."
+      },
+      {
+        "label": "Walk-in policies",
+        "value": "Free and first come",
+        "copy": "The Liberty Bell Center needs no tickets and admits visitors first-come, first-served. The Mütter Museum admits 50 guests per half hour and highly recommends pre-purchased tickets for weekends."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags and ages",
+        "copy": "Independence Hall and the Liberty Bell Center screen every visitor and bag and allow no open food or drink containers, and the Barnes Foundation stows bags larger than 12 x 10 inches in free lockers. Eastern State Penitentiary says it is not recommended for children under seven."
+      }
+    ],
+    "dek": "Anchor your days around the Independence Park sights and the Parkway museums, then check each museum's closing days before fixing your schedule.",
+    "intro": [
+      "Philadelphia's founding sites sit within a short walk of each other in Independence National Historical Park. The National Park Service runs Independence Hall on Chestnut Street, where tours run every 20 minutes on ticketed periods, booked through recreation.gov with a $1.00 handling fee; its page says that from December 26, 2026, the open house runs without tickets. Across the lawn, the Liberty Bell Center on Market Street is free, open daily and needs no tickets, though you pass through security screening. Christ Church, two blocks east on American Street, offers guided and self-guided tours of the church and its separate Burial Ground.",
+      "The Benjamin Franklin Parkway holds the big art collections. The Philadelphia Museum of Art opens late on Fridays and is closed Tuesday and Wednesday; its Marcel Duchamp exhibition runs through January 31, 2027, and A Nation of Artists through July 5, 2027. The Rodin Museum nearby keeps a suggested admission and opens Friday through Monday, with Rodin's Hands on through January 3, 2027. The Barnes Foundation lists hours Thursday to Monday and inspects all bags. Eastern State Penitentiary, a short walk up Fairmount Avenue, is closed Tuesdays and sells tickets online or at the door.",
+      "For something stranger, the Mütter Museum on South 22nd Street limits entry to 50 guests per half hour, and Philadelphia's Magic Gardens on South Street opens Wednesday to Monday. West of the Schuylkill, the Penn Museum lists its new Egypt Galleries: Life and Afterlife as opening December 12, 2026. With children, the Please Touch Museum in Memorial Hall runs PAW Patrol: Adventure Play until January 3, 2027, and the Philadelphia Zoo on Girard Avenue asks you to reserve general admission online in advance.",
+      "Reading Terminal Market on Arch Street is open daily 8AM to 6PM and makes an easy breakfast or lunch stop. Sabrina's Café near the Art Museum serves breakfast daily and is BYOB, while Parc on Rittenhouse Square serves weekday breakfast and weekend brunch. For dinner, Zahav offers a four-course tasting menu at $90 per person, Vetri Cucina serves dinner every day from 5PM, and Friday Saturday Sunday opens Wednesday to Sunday. Finish at The Franklin Bar on Rittenhouse Square, or pick up pastries at Termini Bros. on South 8th Street or Isgro Pastries, which closes Mondays."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the Liberty Bell Center, which needs no tickets, then book an Independence Hall tour through recreation.gov and spend another day on the Parkway museums."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Sabrina's Café near the Art Museum or browse Reading Terminal Market, which opens daily at 8AM, before an unhurried museum visit."
+      ],
+      [
+        "Before booking",
+        "Avoid Tuesday for museums, since the Philadelphia Museum of Art, Eastern State Penitentiary and Philadelphia's Magic Gardens all close that day, and note Zahav releases tables four weeks ahead at 11 am ET."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Museum of the American Revolution site refused automated reading (HTTP 403), the City Hall page tried returned 404, and no official sites were found for The Ranstead Room or Sam's Morning Glory Diner. The Franklin Institute is closed for maintenance on the review date and Elfreth's Alley Museum is closed for the season, so both were left out. Weekly hours were not published on the pages read for Please Touch Museum and Termini Bros.; Friday Saturday Sunday publishes days but not times; the Philadelphia Zoo publishes only hours valid through December 31; John's Roast Pork gives a street corner rather than a number. Several restaurants, bars and cafés showed current hours or booking but no dated 2026 content, so they are marked medium confidence.",
+  "injectionLikeText": []
+}

@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 199.
+- Source-verified (complete dated evidence format): 200.
 - Classifier-passed (published, not fully documented in that format): 60.
-- Held back: 250.
-- Published destinations: 259; country hubs: 20; sitemap URLs: 288.
+- Held back: 249.
+- Published destinations: 260; country hubs: 20; sitemap URLs: 289.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -384,7 +384,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Pattaya, Thailand | pattaya | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Perth, Australia | perth | source-verified | source-checked | 28 | 56 | 15 | 15 | None |
 | Petra, Jordan | petra | classifier-passed | not-reviewed | 0 | 6 | 15 | 4 | None |
-| Philadelphia, United States | philadelphia | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Philadelphia, United States | philadelphia | source-verified | source-checked | 29 | 53 | 15 | 15 | None |
 | Phoenix, United States | phoenix | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Phong Nha Caves, Vietnam | phong-nha-caves | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |
 | Phu Quoc, Vietnam | phu-quoc | classifier-passed | not-reviewed | 0 | 5 | 15 | 3 | None |
