@@ -1,0 +1,714 @@
+{
+  "city": "Surfers Paradise, Australia",
+  "checkedOn": "2026-12-10",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "SkyPoint Observation Deck",
+      "kind": "scenic",
+      "url": "https://www.skypoint.com.au/visit",
+      "sourceType": "operator's own site",
+      "address": "\"Corner of Clifford St & Surfers Paradise Blvd, Surfers Paradise, Gold Coast\" (Level 77, Q1 Building)",
+      "operatingEvidence": "Visit page publishes a dated December/January schedule and event closures (weekdays match 2026); notes that during private events the deck \"including Bistro+Bar, is closed to the general public\". \"Last entry tickets are sold 30 minutes prior to the closure\".",
+      "hours": "7-23 December 7:30am-9:00pm (last entry 8:30pm) except event days; 24 December 7:30am-7:00pm; 25 December closed; 26-30 December 7:00am-10:00pm; 31 December 7:00am-3:30pm; 1-7 January 7:00am-10:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Surfers Paradise Beach",
+      "kind": "scenic",
+      "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Gold-Coast-beaches/Beach-locations/Surfers-Paradise",
+      "sourceType": "official public operator (City of Gold Coast)",
+      "address": "Tower 34 \"The Esplanade / Cavill Avenue\"; Tower 35 \"The Esplanade / Elkhorn Avenue\"; Tower 36 \"The Esplanade / Staghorn Avenue\"",
+      "operatingEvidence": "Council page (footer \"© 2026 City of Gold Coast\") says lifeguards patrol 8am to 5pm daily, all year, and \"Make sure you swim in the patrolled area between the red and yellow flags.\" Dogs prohibited within 200 metres of flagged areas.",
+      "hours": "Lifeguard patrols 8am-5pm daily, all year",
+      "confidence": "high"
+    },
+    {
+      "name": "Surfers Paradise Beachfront Markets",
+      "kind": "market",
+      "url": "https://www.whatsongoldcoast.au/All-events/Surfers-Paradise-Beachfront-Markets",
+      "sourceType": "official public events calendar linked to City of Gold Coast (organiser contact Goodwill Projects); also on the council's Surfers Paradise beach page",
+      "address": "\"Surfers Paradise Beachfront Markets, The Esplanade, Surfers Paradise, QLD 4217\"",
+      "operatingEvidence": "Listing says \"every Wednesday, Friday and Saturday from 4pm to 9pm\" and lists 2026 dates through 30 December; describes \"a free, family-friendly outdoor shopping experience\".",
+      "hours": "Wednesday, Friday and Saturday 4pm-9pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "HOTA Gallery",
+      "kind": "museum",
+      "url": "https://hota.com.au/contact",
+      "sourceType": "operator's own site (HOTA, Home of the Arts)",
+      "address": "\"135 Bundall Road, Surfers Paradise QLD 4217\"",
+      "operatingEvidence": "Contact page lists gallery hours; hota.com.au lists the exhibition Brickman Wonders of the World, \"Sat 5 Dec - Sun 2 May\" (no year given; weekdays match 2026-27), \"more than 45 LEGO brick masterpieces\".",
+      "hours": "Daily 10:00am-4:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Palette (HOTA)",
+      "kind": "meal",
+      "url": "https://hota.com.au/dining/palette",
+      "sourceType": "operator's own site (HOTA)",
+      "address": "\"Ground Level, HOTA Gallery, 135 Bundall Road, Surfers Paradise, QLD 4217\"",
+      "operatingEvidence": "Booking via OpenTable; \"Bookings are recommended\", walk-ins \"subject to availability\". Five- or nine-course tasting menus inspired by the current gallery exhibition; Sunday high tea listed \"Sun 9 Aug - Sun 27 Dec\" (Sundays in 2026).",
+      "hours": "Wednesday-Saturday, lunch 11:30am-2:30pm, dinner from 5:00pm; closed Sunday, Monday and Tuesday",
+      "confidence": "high"
+    },
+    {
+      "name": "The Exhibitionist Bar (HOTA)",
+      "kind": "bar",
+      "url": "https://hota.com.au/contact",
+      "sourceType": "operator's own site (HOTA)",
+      "address": "\"135 Bundall Road, Surfers Paradise QLD 4217\" (HOTA Gallery)",
+      "operatingEvidence": "HOTA contact page lists current bar hours alongside the gallery's current programme.",
+      "hours": "Sunday-Tuesday 10:00am-4:00pm; Wednesday-Saturday 10:00am-10:00pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "HOTA Cafe",
+      "kind": "cafe",
+      "url": "https://hota.com.au/contact",
+      "sourceType": "operator's own site (HOTA)",
+      "address": "\"135 Bundall Road, Surfers Paradise QLD 4217\"",
+      "operatingEvidence": "HOTA contact page lists cafe hours.",
+      "hours": "Monday-Friday 8:30am-3:30pm; Sunday 11:00am-3:30pm; Saturday shown as \"3:30am\" (apparent typo)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Aquaduck (Surfers Paradise)",
+      "kind": "landmark",
+      "url": "https://www.aquaduck.com.au/",
+      "sourceType": "operator's own site",
+      "address": "\"Corner of Cavill Ave & Ferny Ave, Surfers Paradise QLD 4217\"",
+      "operatingEvidence": "Online booking via Rezdy; Gold Coast prices \"Adult $65, Child $49, Senior $53, Family $185\"; site shows reviews dated 30 November to 9 December 2026.",
+      "hours": "1-hour tours at 9:15am, 9:45am, 10:30am, 11:00am, 11:45am, 12:15pm, 1:45pm, 2:15pm, 3:00pm, 3:30pm, 4:15pm, 4:45pm; extra 5:30pm and 6:00pm in peak periods",
+      "confidence": "high"
+    },
+    {
+      "name": "Paradise Jet Boating",
+      "kind": "landmark",
+      "url": "https://www.paradisejetboating.com.au/",
+      "sourceType": "operator's own site",
+      "address": "\"58 Cavill Avenue, Surfers Paradise, QLD, 4217\"",
+      "operatingEvidence": "\"Our Jet Boat rides run everyday from 9am - 4pm\"; bookings required in advance; footer \"2026 Tours & Attractions Group\" and reviews dated December 2026.",
+      "hours": "Rides daily 9am-4pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Get Wet Surf School",
+      "kind": "landmark",
+      "url": "https://getwetsurf.com/about-us/locations/",
+      "sourceType": "operator's own site",
+      "address": "\"The Surf Shack, is located behind the Seaway Cafe in Doug Jennings Park, Seaworld Drive, Main Beach\"",
+      "operatingEvidence": "Site offers online bookings \"24/7\"; FAQ: \"Children's only lessons are held for children from 6-12 Years\", under-6s need a private lesson, and \"We do not cancel lessons if it is raining.\" No 2026-dated content seen (copyright 2021-2023).",
+      "hours": "Office \"usually attended from 7:30am to 3:30pm, seven days a week\"; lesson times not published on pages read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Surfers Paradise Surf Life Saving Club",
+      "kind": "meal",
+      "url": "https://www.surfersparadiseslsc.com.au/",
+      "sourceType": "operator's own site",
+      "address": "\"Cnr Hanlan St & The Esplanade, Surfers Paradise QLD 4217\"",
+      "operatingEvidence": "Bistro serving breakfast, lunch and dinner with beach views, plus bar; Melbourne Cup 2026 and NYE 2026 events listed via TryBooking.",
+      "hours": "Bistro and bar hours not published; gaming room \"open daily from 10am until midnight\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cali Beach",
+      "kind": "bar",
+      "url": "https://www.calibeach.com.au/",
+      "sourceType": "operator's own site",
+      "address": "\"21a Elkhorn Ave, Surfers Paradise\"",
+      "operatingEvidence": "Events listed from Friday 11 December 2026 to Sunday 20 December 2026 and a New Year's Eve 2026 page; Cocktail Terrace and Ocean View Garden Bar take reservations through SevenRooms.",
+      "hours": "Monday-Thursday \"Open 24 Hours\"; Friday 5pm-1am; Saturday 12pm-1am; Sunday 12pm-11pm (public holidays vary)",
+      "confidence": "high"
+    },
+    {
+      "name": "Bumbles Cafe",
+      "kind": "cafe",
+      "url": "https://www.bumblescafe.com.au/",
+      "sourceType": "operator's own site",
+      "address": "\"19-21 River Drive, Budds Beach\", Surfers Paradise QLD 4217",
+      "operatingEvidence": "Site lists hours and \"Breakfast and Lunch, Coffee, Tea, Delicious Cakes & Pastries\"; licensed from 10am. Latest date on site is 2024 copyright, so hours are not confirmed as current.",
+      "hours": "Monday-Friday 6:30am-2:30pm; Saturday-Sunday 6:30am-3pm (as listed on a page last dated 2024)",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Island Rooftop",
+      "kind": "bar",
+      "url": "https://www.theislandgoldcoast.com.au",
+      "sourceType": "operator's own site (The Island Gold Coast)",
+      "address": "\"3128 Surfers Paradise Blvd, Surfers Paradise, Queensland 4217\"",
+      "operatingEvidence": "Hotel site lists rooftop cocktail bar hours and SevenRooms table booking; footer \"Copyright © 2026\".",
+      "hours": "Thursday 4pm-late; Friday, Saturday and Sunday 11am-late (other days not listed)",
+      "confidence": "high"
+    },
+    {
+      "name": "Goldie's (The Island)",
+      "kind": "meal",
+      "url": "https://theislandgoldcoast.com.au/goldies/",
+      "sourceType": "operator's own site (The Island Gold Coast)",
+      "address": "\"3128 Surfers Paradise Blvd, Surfers Paradise, Queensland 4217\"",
+      "operatingEvidence": "\"Monday to Sunday: 7:00am - late\"; burgers, seafood, steaks and wood-oven pizzas; SevenRooms booking; footer \"COPYRIGHT © 2026\".",
+      "hours": "Daily 7:00am-late; breakfast daily 7:00am-10:30am; lunch and dinner Monday-Thursday 11:30am-3pm and 5pm-9pm, Friday-Sunday 11:30am-9:30pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Broadbeach Beach",
+      "kind": "scenic",
+      "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Gold-Coast-beaches/Beach-locations/Broadbeach",
+      "sourceType": "official public operator (City of Gold Coast)",
+      "address": "Tower 29 \"Australia Avenue\"; Tower 30 \"Chelsea Avenue\"; Tower 31 \"Wharf Road\", Broadbeach",
+      "operatingEvidence": "Council page (\"© 2026\") lists patrol towers and times; facilities include toilets, barbecues, playgrounds and beach showers along the Oceanway.",
+      "hours": "Towers 30 and 31: 8am-5pm daily, all year; Tower 29: 8am-5pm daily from September to April and in school holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Main Beach",
+      "kind": "scenic",
+      "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Gold-Coast-beaches/Beach-locations/Main-Beach",
+      "sourceType": "official public operator (City of Gold Coast)",
+      "address": "Tower 39 \"Breaker Street\"; Tower 40 \"Macarthur Parade\" near Southport Surf Life Saving Club, Main Beach",
+      "operatingEvidence": "Council page (\"© 2026\") lists both towers patrolled 8am to 5pm every day of the year; parklands with barbecues, playgrounds and showers.",
+      "hours": "Lifeguard patrols 8am-5pm daily, all year",
+      "confidence": "high"
+    },
+    {
+      "name": "Le Bon Choix (Pacific Fair)",
+      "kind": "bakery",
+      "url": "https://www.pacificfair.com.au/stores-services/le-bon-choix",
+      "sourceType": "official shopping-centre store page (Pacific Fair); brand site lebonchoixbakery.com.au also read",
+      "address": "\"Level 1\" of Pacific Fair, \"Hooker Boulevard, Broadbeach, QLD 4218\"",
+      "operatingEvidence": "Store page lists daily hours; brand site (\"Copyright © 2026\", images dated 2026-10-14) lists croissants, pain au chocolat, almond croissant $8.50, rye and sourdough olive loaves.",
+      "hours": "8:00am-5:30pm daily, Thursday to 8:30pm (Pacific Fair store page, undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Paradox Coffee Roasters (Broadbeach)",
+      "kind": "cafe",
+      "url": "https://www.paradoxroasters.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Paradox Coffee Roasters Cafe Broadbeach\", \"4 Charles Ave, Broadbeach, Gold Coast QLD 4218\"",
+      "operatingEvidence": "Roaster's site lists the Broadbeach cafe and a current Christmas order notice (\"Order by 20 December for Christmas delivery\"); Christmas 2026 promotion image.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pacific Fair",
+      "kind": "market",
+      "url": "https://www.pacificfair.com.au/",
+      "sourceType": "operator's own site",
+      "address": "\"Hooker Boulevard, Broadbeach, QLD 4218\"",
+      "operatingEvidence": "Home page shows \"Open 9AM - 7PM\" for the day of the check and \"extended hours from 18 December until Christmas Eve\".",
+      "hours": "Same-day hours shown as 9am-7pm; standard weekly hours not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kurrawa Surf Club",
+      "kind": "meal",
+      "url": "https://www.kurrawasurf.com.au/",
+      "sourceType": "operator's own site",
+      "address": "\"Beachside\" Old Burleigh Road, Broadbeach QLD 4218",
+      "operatingEvidence": "Site lists bistro, pizzeria and Tower 28 Cafe hours, NowBookIt booking link, and an \"Annual Report 2026\".",
+      "hours": "Tower 28 Cafe Monday-Friday 6am-2pm, Saturday-Sunday 6am-3pm; bistro lunch 11:30am-2:30pm, dinner 5:30pm-8:30pm; pizzeria 11:30am-9pm; bar 10am-midnight",
+      "confidence": "high"
+    },
+    {
+      "name": "Citrique (JW Marriott Gold Coast)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/oolsp-jw-marriott-gold-coast-resort-and-spa/dining",
+      "sourceType": "operator's own site (Marriott)",
+      "address": "\"158 Ferny Avenue, Surfers Paradise, Queensland, Australia, 4217\"",
+      "operatingEvidence": "Dining page lists hours, SevenRooms booking, \"Smart casual\" dress code, and \"awarded an Australian Good Food Guide Chef Hat 2023 - 2026\".",
+      "hours": "Monday-Saturday 6:30am-10:30am and 5:30pm-9:00pm; Sunday 6:30am-10:30am and 12:00pm-2:30pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Chapter & Verse Bar and Lounge (JW Marriott Gold Coast)",
+      "kind": "bar",
+      "url": "https://www.marriott.com/en-us/hotels/oolsp-jw-marriott-gold-coast-resort-and-spa/dining",
+      "sourceType": "operator's own site (Marriott)",
+      "address": "\"158 Ferny Avenue, Surfers Paradise, Queensland, Australia, 4217\"",
+      "operatingEvidence": "Dining page (copyright 1996-2026) lists daily hours and SevenRooms booking.",
+      "hours": "Daily 11:00am-11:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Misono Japanese (JW Marriott Gold Coast)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/oolsp-jw-marriott-gold-coast-resort-and-spa/dining",
+      "sourceType": "operator's own site (Marriott)",
+      "address": "\"158 Ferny Avenue, Surfers Paradise, Queensland, Australia, 4217\"",
+      "operatingEvidence": "Dining page (copyright 1996-2026) lists hours and SevenRooms booking.",
+      "hours": "Tuesday-Sunday 5:00pm-8:30pm; closed Mondays",
+      "confidence": "high"
+    },
+    {
+      "name": "T'ang Court (The Langham, Gold Coast)",
+      "kind": "meal",
+      "url": "https://www.langhamhotels.com/en/the-langham/gold-coast/dine",
+      "sourceType": "operator's own site (Langham Hotels)",
+      "address": "\"38 Old Burleigh Road, Surfers Paradise QLD 4217, Australia\"",
+      "operatingEvidence": "Langham dining page offers online reservations via SevenRooms for this Cantonese restaurant. No 2026-dated content on the page.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "26 & Sunny (The Langham, Gold Coast)",
+      "kind": "cafe",
+      "url": "https://www.langhamhotels.com/en/the-langham/gold-coast/dine",
+      "sourceType": "operator's own site (Langham Hotels)",
+      "address": "\"38 Old Burleigh Road, Surfers Paradise QLD 4217, Australia\"",
+      "operatingEvidence": "Langham dining page lists the venue with daily hours; the page carries no 2026 date (latest dated item is a September 2025 image folder).",
+      "hours": "\"6am - 3pm, daily\" (as listed on an undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cascade Gardens",
+      "kind": "park",
+      "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Parks-gardens-reserves/Park-Finder/Cascade-Gardens",
+      "sourceType": "official public operator (City of Gold Coast)",
+      "address": "\"Cascade Gardens, 2690 Gold Coast Highway, Broadbeach 4218\"",
+      "operatingEvidence": "Council park-finder page (\"© 2026 City of Gold Coast\") lists barbecues, liberty swing, playground and toilets; \"Dogs must be walked on leash unless otherwise signed\"; no closure notice.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Federation Walk Coastal Reserve",
+      "kind": "park",
+      "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Parks-gardens-reserves/Park-Finder/Federation-Walk-Coastal-Reserve",
+      "sourceType": "official public operator (City of Gold Coast)",
+      "address": "\"Federation Walk Coastal Reserve, Seaworld Drive, Main Beach 4217\"",
+      "operatingEvidence": "Council page (\"© 2026\") describes the reserve \"Stretching from Philip Park near Sea World to the Seaway on The Spit\", with walking tracks used for bushwalking, birdwatching, running and bike riding; no closure notice.",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Burleigh Heads",
+      "reason": "Outside the requested scope (Surfers Paradise, Broadbeach and Main Beach); covered by the Gold Coast guide",
+      "url": ""
+    },
+    {
+      "name": "Gold Coast hinterland",
+      "reason": "Outside the requested scope; covered by the Gold Coast guide",
+      "url": ""
+    },
+    {
+      "name": "a casual beachside dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Surfers Paradise local table",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Surfers Paradise signature dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided Surfers Paradise walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Burleigh Heads public viewpoint",
+      "reason": "generic, not a place (and outside scope)",
+      "url": ""
+    },
+    {
+      "name": "Market or picnic near Hinterland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Surfers Paradise Beach",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "a beginner surf lesson",
+      "reason": "generic, not a place (replaced by Get Wet Surf School)",
+      "url": ""
+    },
+    {
+      "name": "Destination dinner near Hinterland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset around Burleigh Heads",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Surfers Paradise dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Family-friendly Surfers Paradise Beach",
+      "reason": "generic, not a place (Surfers Paradise Beach confirmed separately)",
+      "url": ""
+    },
+    {
+      "name": "Easy outing around Burleigh Heads",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Hinterland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Early visit to Surfers Paradise Beach",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Surfers Paradise cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided Burleigh Heads route",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Burleigh Heads at a quieter hour",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Hinterland local rhythm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Surfers Paradise",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Burleigh Heads bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Surfers Paradise Beach",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "a casual beachside lunch",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual lunch near Burleigh Heads",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local stop around Hinterland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Evening table in Surfers Paradise",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Surfers Paradise",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Burleigh Heads",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Gold Coast hinterland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Surfers Paradise",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Burleigh Heads morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Surfers Paradise Beach",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Surfers Paradise",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Burleigh Heads",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup near Hinterland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sea World (Main Beach)",
+      "reason": "Official site returned HTTP 403 Forbidden to automated fetch; not bypassed",
+      "url": "https://seaworld.com.au/"
+    },
+    {
+      "name": "Infinity Attraction (Surfers Paradise)",
+      "reason": "Official domain did not resolve (DNS ENOTFOUND); could not be read",
+      "url": "https://www.infinitygoldcoast.com.au/"
+    },
+    {
+      "name": "The Star Gold Coast (Kiyomi, Nineteen, Garden Kitchen & Bar)",
+      "reason": "Official pages returned only a title and skip link to automated fetch; no address, hours or booking text readable",
+      "url": "https://www.star.com.au/goldcoast/restaurants/kiyomi"
+    },
+    {
+      "name": "Black Coffee Lyrics",
+      "reason": "Official domain failed to resolve (DNS EAI_AGAIN) on two attempts",
+      "url": "https://www.blackcoffeelyrics.com.au/"
+    },
+    {
+      "name": "Mamasan Broadbeach",
+      "reason": "Official domain failed to resolve (DNS EAI_AGAIN)",
+      "url": "https://www.mamasanbroadbeach.com.au/"
+    },
+    {
+      "name": "Moo Moo The Wine Bar + Grill (Broadbeach)",
+      "reason": "Home page readable but showed no address, hours or booking details",
+      "url": "https://www.moomoorestaurant.com/"
+    },
+    {
+      "name": "Social Eating House + Bar (Broadbeach)",
+      "reason": "Official site lists hours (daily lunch 12-3pm, dinner from 5pm) but no street address on the home or contact pages",
+      "url": "https://www.socialeatinghouse.com.au/contact/"
+    },
+    {
+      "name": "Marina Mirage (Main Beach)",
+      "reason": "Own site gives address (74 Seaworld Drive) but lists no trading hours or venues and links news (12/03/2026) that demolition of the centre has begun for redevelopment",
+      "url": "https://www.marinamirage.com.au/"
+    },
+    {
+      "name": "Peter's Fish Market (Main Beach)",
+      "reason": "Guessed official domain did not resolve (DNS ENOTFOUND); no official page found",
+      "url": "https://www.peterfishmarket.com.au/"
+    },
+    {
+      "name": "Uni's Bakehouse (Surfers Paradise)",
+      "reason": "Guessed official domain did not resolve; no official page found",
+      "url": "https://www.unisbakehouse.com.au/"
+    },
+    {
+      "name": "Mr French Pastries (Broadbeach)",
+      "reason": "Guessed official domain did not resolve; no official page found",
+      "url": "https://www.mrfrenchpastries.com.au/"
+    },
+    {
+      "name": "Dipcro Pastry (Main Beach)",
+      "reason": "Guessed official domain did not resolve; no official page found",
+      "url": "https://www.dipcro.com.au/"
+    },
+    {
+      "name": "Akoya (The Langham, Gold Coast)",
+      "reason": "Not used to keep the list focused; Langham page offers SevenRooms booking but no hours",
+      "url": "https://www.langhamhotels.com/en/the-langham/gold-coast/dine"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "SkyPoint Observation Deck",
+        "Surfers Paradise Beach",
+        "HOTA Gallery",
+        "Surfers Paradise Beachfront Markets"
+      ],
+      "bestFirstTimers": [
+        "SkyPoint Observation Deck",
+        "Surfers Paradise Beach",
+        "Aquaduck (Surfers Paradise)",
+        "Surfers Paradise Surf Life Saving Club"
+      ],
+      "bestRestaurants": [
+        "Citrique (JW Marriott Gold Coast)",
+        "Palette (HOTA)",
+        "T'ang Court (The Langham, Gold Coast)",
+        "Goldie's (The Island)"
+      ],
+      "bestBudget": [
+        "Surfers Paradise Beachfront Markets",
+        "Broadbeach Beach",
+        "Cascade Gardens",
+        "Pacific Fair"
+      ],
+      "bestLuxury": [
+        "Citrique (JW Marriott Gold Coast)",
+        "T'ang Court (The Langham, Gold Coast)",
+        "Misono Japanese (JW Marriott Gold Coast)",
+        "Palette (HOTA)"
+      ],
+      "bestCouples": [
+        "The Island Rooftop",
+        "Palette (HOTA)",
+        "SkyPoint Observation Deck",
+        "Chapter & Verse Bar and Lounge (JW Marriott Gold Coast)"
+      ],
+      "bestKids": [
+        "Aquaduck (Surfers Paradise)",
+        "Cascade Gardens",
+        "Paradise Jet Boating",
+        "Get Wet Surf School"
+      ],
+      "bestSolo": [
+        "HOTA Gallery",
+        "Federation Walk Coastal Reserve",
+        "Main Beach",
+        "Paradox Coffee Roasters (Broadbeach)"
+      ],
+      "bestUnique": [
+        "Aquaduck (Surfers Paradise)",
+        "Paradise Jet Boating",
+        "Get Wet Surf School",
+        "Cali Beach"
+      ],
+      "bestBreakfast": [
+        "Goldie's (The Island)",
+        "Bumbles Cafe",
+        "Kurrawa Surf Club",
+        "26 & Sunny (The Langham, Gold Coast)"
+      ],
+      "bestLunch": [
+        "Surfers Paradise Surf Life Saving Club",
+        "HOTA Cafe",
+        "Kurrawa Surf Club",
+        "Palette (HOTA)"
+      ],
+      "bestDinner": [
+        "Citrique (JW Marriott Gold Coast)",
+        "Misono Japanese (JW Marriott Gold Coast)",
+        "Goldie's (The Island)",
+        "Surfers Paradise Surf Life Saving Club"
+      ],
+      "bestCocktails": [
+        "The Island Rooftop",
+        "The Exhibitionist Bar (HOTA)",
+        "Cali Beach",
+        "Chapter & Verse Bar and Lounge (JW Marriott Gold Coast)"
+      ],
+      "bestBakeries": [
+        "Le Bon Choix (Pacific Fair)",
+        "Bumbles Cafe"
+      ],
+      "bestCoffee": [
+        "Paradox Coffee Roasters (Broadbeach)",
+        "HOTA Cafe",
+        "Kurrawa Surf Club",
+        "26 & Sunny (The Langham, Gold Coast)"
+      ]
+    },
+    "queries": {
+      "SkyPoint Observation Deck": "SkyPoint Observation Deck Clifford St and Surfers Paradise Blvd Surfers Paradise",
+      "Surfers Paradise Beach": "Surfers Paradise Beach The Esplanade Cavill Avenue Surfers Paradise",
+      "Surfers Paradise Beachfront Markets": "Surfers Paradise Beachfront Markets The Esplanade Surfers Paradise",
+      "HOTA Gallery": "HOTA Gallery 135 Bundall Road Surfers Paradise",
+      "Palette (HOTA)": "Palette HOTA Gallery 135 Bundall Road Surfers Paradise",
+      "The Exhibitionist Bar (HOTA)": "The Exhibitionist Bar HOTA 135 Bundall Road Surfers Paradise",
+      "HOTA Cafe": "HOTA Cafe 135 Bundall Road Surfers Paradise",
+      "Aquaduck (Surfers Paradise)": "Aquaduck Cavill Ave and Ferny Ave Surfers Paradise",
+      "Paradise Jet Boating": "Paradise Jet Boating 58 Cavill Avenue Surfers Paradise",
+      "Get Wet Surf School": "Get Wet Surf School Doug Jennings Park Seaworld Drive Main Beach",
+      "Surfers Paradise Surf Life Saving Club": "Surfers Paradise Surf Life Saving Club Hanlan St and The Esplanade Surfers Paradise",
+      "Cali Beach": "Cali Beach 21a Elkhorn Ave Surfers Paradise",
+      "Bumbles Cafe": "Bumbles Cafe 19-21 River Drive Surfers Paradise",
+      "The Island Rooftop": "The Island Rooftop 3128 Surfers Paradise Blvd Surfers Paradise",
+      "Goldie's (The Island)": "Goldie's The Island 3128 Surfers Paradise Blvd Surfers Paradise",
+      "Broadbeach Beach": "Broadbeach Beach Chelsea Avenue Broadbeach",
+      "Main Beach": "Main Beach Breaker Street Main Beach Gold Coast",
+      "Le Bon Choix (Pacific Fair)": "Le Bon Choix Pacific Fair Hooker Boulevard Broadbeach",
+      "Paradox Coffee Roasters (Broadbeach)": "Paradox Coffee Roasters 4 Charles Ave Broadbeach",
+      "Pacific Fair": "Pacific Fair Hooker Boulevard Broadbeach",
+      "Kurrawa Surf Club": "Kurrawa Surf Club Old Burleigh Road Broadbeach",
+      "Citrique (JW Marriott Gold Coast)": "Citrique JW Marriott 158 Ferny Avenue Surfers Paradise",
+      "Chapter & Verse Bar and Lounge (JW Marriott Gold Coast)": "Chapter & Verse JW Marriott 158 Ferny Avenue Surfers Paradise",
+      "Misono Japanese (JW Marriott Gold Coast)": "Misono JW Marriott 158 Ferny Avenue Surfers Paradise",
+      "T'ang Court (The Langham, Gold Coast)": "T'ang Court The Langham 38 Old Burleigh Road Surfers Paradise",
+      "26 & Sunny (The Langham, Gold Coast)": "26 & Sunny The Langham 38 Old Burleigh Road Surfers Paradise",
+      "Cascade Gardens": "Cascade Gardens 2690 Gold Coast Highway Broadbeach",
+      "Federation Walk Coastal Reserve": "Federation Walk Coastal Reserve Seaworld Drive Main Beach"
+    },
+    "summary": "Patrolled beaches, the SkyPoint deck, HOTA's gallery and water tours in Surfers Paradise, Broadbeach and Main Beach, with breakfast cafes, hotel dining and cocktail bars checked against their own websites.",
+    "highlights": [
+      "SkyPoint Observation Deck",
+      "Surfers Paradise Beach",
+      "HOTA Gallery",
+      "Main Beach"
+    ],
+    "tip": "Palette at HOTA is closed Sunday to Tuesday, Misono at the JW Marriott is closed on Mondays and SkyPoint is closed on 25 December, so plan those around your dates.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Palette Sun-Tue, Misono Mon, SkyPoint 25 December",
+        "copy": "Palette at HOTA is closed Sunday to Tuesday and Misono at the JW Marriott is closed on Mondays. SkyPoint is closed on 25 December and also closes to the public during private events."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book ahead for rides and set menus",
+        "copy": "Paradise Jet Boating requires bookings in advance for its daily 9am to 4pm rides, and Aquaduck sells its one-hour tours online from $49 for a child. SkyPoint sells last-entry tickets 30 minutes before closing."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Some tables held, many booked",
+        "copy": "Palette recommends bookings and takes walk-ins subject to availability. Citrique, Misono, Chapter & Verse, The Island Rooftop and Goldie's all take reservations through SevenRooms."
+      },
+      {
+        "label": "Rules",
+        "value": "Flags, dogs, dress code",
+        "copy": "City of Gold Coast asks you to swim between the red and yellow flags, and dogs are prohibited within 200 metres of flagged swimming areas at Surfers Paradise, Broadbeach and Main Beach. Citrique's dress code is smart casual."
+      }
+    ],
+    "dek": "Swim between the flags in the morning, book Palette or the JW Marriott restaurants ahead, and save SkyPoint for an evening visit.",
+    "intro": [
+      "This guide covers Surfers Paradise and its immediate neighbours, Broadbeach to the south and Main Beach to the north. On Surfers Paradise Beach, City of Gold Coast lifeguards patrol from towers at Cavill, Elkhorn and Staghorn avenues from 8am to 5pm every day of the year, and the council asks you to swim between the red and yellow flags. Above the beach, SkyPoint Observation Deck sits on Level 77 of the Q1 building. It is closed on 25 December and shuts to the public during private events.",
+      "Getting on the water starts on Cavill Avenue. Aquaduck leaves from the corner of Cavill and Ferny avenues on one-hour tours from 9:15am, priced at $65 for an adult and $49 for a child. Paradise Jet Boating departs from 58 Cavill Avenue, runs rides every day from 9am to 4pm and requires you to book in advance. For a first surf lesson, Get Wet Surf School teaches at The Spit from its Surf Shack in Doug Jennings Park, Main Beach; its site, last dated before 2026, says children-only lessons are for ages 6 to 12 and that rain does not cancel a lesson.",
+      "At 135 Bundall Road, HOTA Gallery opens daily from 10am to 4pm, and its listing for Brickman Wonders of the World, more than 45 LEGO brick models, runs from Saturday 5 December to Sunday 2 May. Palette, on the gallery's ground level, serves five- or nine-course tasting menus inspired by the current exhibition, opening Wednesday to Saturday and closed Sunday to Tuesday. At the JW Marriott on Ferny Avenue, Citrique lists an Australian Good Food Guide Chef Hat for 2023 to 2026 and a smart-casual dress code, while Misono is closed on Mondays.",
+      "For an evening drink, The Island Rooftop at 3128 Surfers Paradise Boulevard opens from 4pm on Thursday and from 11am Friday to Sunday, and Goldie's downstairs serves breakfast daily from 7am to 10:30am. Cali Beach on Elkhorn Avenue takes Cocktail Terrace bookings through SevenRooms and lists events through December 2026. In Broadbeach, Kurrawa Surf Club's Tower 28 Cafe opens at 6am, Le Bon Choix sells croissants on Level 1 of Pacific Fair, and Cascade Gardens on the Gold Coast Highway has a playground, barbecues and a liberty swing."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Swim between the flags at Surfers Paradise Beach, patrolled 8am to 5pm daily, then see the coast from SkyPoint on Level 77 of Q1."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Goldie's from 7am or Kurrawa Surf Club's Tower 28 Cafe from 6am, then walk Federation Walk Coastal Reserve on The Spit."
+      ],
+      [
+        "Before booking",
+        "Palette at HOTA is closed Sunday to Tuesday, Misono at the JW Marriott is closed on Mondays and SkyPoint is closed on 25 December."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and SkyPoint and HOTA change hours for events. Sea World's site refused automated reading (HTTP 403) and The Star Gold Coast's pages (including Kiyomi) returned no readable text, so neither is included; Infinity Attraction, Black Coffee Lyrics and Mamasan Broadbeach could not be reached (DNS failures). Hours for Bumbles Cafe, Get Wet Surf School's office, 26 & Sunny and Le Bon Choix come from pages with no 2026 date and may have changed. Bistro hours for Surfers Paradise Surf Life Saving Club, hours for Paradox Coffee Roasters, T'ang Court and the council parks, and Get Wet Surf School lesson times were not published on the pages read. HOTA's exhibition dates are given without a year; the weekdays match 2026-27.",
+  "injectionLikeText": []
+}

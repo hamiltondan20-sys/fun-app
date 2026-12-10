@@ -5,6 +5,453 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Surfers Paradise, Australia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and SkyPoint and HOTA change hours for events. Sea World's site refused automated reading (HTTP 403) and The Star Gold Coast's pages (including Kiyomi) returned no readable text, so neither is included; Infinity Attraction, Black Coffee Lyrics and Mamasan Broadbeach could not be reached (DNS failures). Hours for Bumbles Cafe, Get Wet Surf School's office, 26 & Sunny and Le Bon Choix come from pages with no 2026 date and may have changed. Bistro hours for Surfers Paradise Surf Life Saving Club, hours for Paradox Coffee Roasters, T'ang Court and the council parks, and Get Wet Surf School lesson times were not published on the pages read. HOTA's exhibition dates are given without a year; the weekdays match 2026-27.",
+    "sourceUrls": [
+      "docs/content-research/surfers-paradise-2026-12-10.md",
+      "docs/content-research/surfers-paradise-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Burleigh Heads",
+        "checkedOn": "2026-12-10",
+        "reason": "Outside the requested scope (Surfers Paradise, Broadbeach and Main Beach); covered by the Gold Coast guide"
+      },
+      {
+        "name": "Gold Coast hinterland",
+        "checkedOn": "2026-12-10",
+        "reason": "Outside the requested scope; covered by the Gold Coast guide"
+      },
+      {
+        "name": "a casual beachside dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Surfers Paradise local table",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Surfers Paradise signature dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Surfers Paradise walk",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Burleigh Heads public viewpoint",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place (and outside scope)"
+      },
+      {
+        "name": "Market or picnic near Hinterland",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Surfers Paradise Beach",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "a beginner surf lesson",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place (replaced by Get Wet Surf School)"
+      },
+      {
+        "name": "Destination dinner near Hinterland",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset around Burleigh Heads",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Surfers Paradise dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Family-friendly Surfers Paradise Beach",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place (Surfers Paradise Beach confirmed separately)"
+      },
+      {
+        "name": "Easy outing around Burleigh Heads",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Hinterland",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Early visit to Surfers Paradise Beach",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Surfers Paradise cafe or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Burleigh Heads route",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Burleigh Heads at a quieter hour",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Hinterland local rhythm",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Surfers Paradise",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Burleigh Heads bakery or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Surfers Paradise Beach",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "a casual beachside lunch",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual lunch near Burleigh Heads",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local stop around Hinterland",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Evening table in Surfers Paradise",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Surfers Paradise",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Burleigh Heads",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Gold Coast hinterland",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Surfers Paradise",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Burleigh Heads morning market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Surfers Paradise Beach",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Surfers Paradise",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Burleigh Heads",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup near Hinterland",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sea World (Main Beach)",
+        "url": "https://seaworld.com.au/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site returned HTTP 403 Forbidden to automated fetch; not bypassed"
+      },
+      {
+        "name": "Infinity Attraction (Surfers Paradise)",
+        "url": "https://www.infinitygoldcoast.com.au/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official domain did not resolve (DNS ENOTFOUND); could not be read"
+      },
+      {
+        "name": "The Star Gold Coast (Kiyomi, Nineteen, Garden Kitchen & Bar)",
+        "url": "https://www.star.com.au/goldcoast/restaurants/kiyomi",
+        "checkedOn": "2026-12-10",
+        "reason": "Official pages returned only a title and skip link to automated fetch; no address, hours or booking text readable"
+      },
+      {
+        "name": "Black Coffee Lyrics",
+        "url": "https://www.blackcoffeelyrics.com.au/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official domain failed to resolve (DNS EAI_AGAIN) on two attempts"
+      },
+      {
+        "name": "Mamasan Broadbeach",
+        "url": "https://www.mamasanbroadbeach.com.au/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official domain failed to resolve (DNS EAI_AGAIN)"
+      },
+      {
+        "name": "Moo Moo The Wine Bar + Grill (Broadbeach)",
+        "url": "https://www.moomoorestaurant.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Home page readable but showed no address, hours or booking details"
+      },
+      {
+        "name": "Social Eating House + Bar (Broadbeach)",
+        "url": "https://www.socialeatinghouse.com.au/contact/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site lists hours (daily lunch 12-3pm, dinner from 5pm) but no street address on the home or contact pages"
+      },
+      {
+        "name": "Marina Mirage (Main Beach)",
+        "url": "https://www.marinamirage.com.au/",
+        "checkedOn": "2026-12-10",
+        "reason": "Own site gives address (74 Seaworld Drive) but lists no trading hours or venues and links news (12/03/2026) that demolition of the centre has begun for redevelopment"
+      },
+      {
+        "name": "Peter's Fish Market (Main Beach)",
+        "url": "https://www.peterfishmarket.com.au/",
+        "checkedOn": "2026-12-10",
+        "reason": "Guessed official domain did not resolve (DNS ENOTFOUND); no official page found"
+      },
+      {
+        "name": "Uni's Bakehouse (Surfers Paradise)",
+        "url": "https://www.unisbakehouse.com.au/",
+        "checkedOn": "2026-12-10",
+        "reason": "Guessed official domain did not resolve; no official page found"
+      },
+      {
+        "name": "Mr French Pastries (Broadbeach)",
+        "url": "https://www.mrfrenchpastries.com.au/",
+        "checkedOn": "2026-12-10",
+        "reason": "Guessed official domain did not resolve; no official page found"
+      },
+      {
+        "name": "Dipcro Pastry (Main Beach)",
+        "url": "https://www.dipcro.com.au/",
+        "checkedOn": "2026-12-10",
+        "reason": "Guessed official domain did not resolve; no official page found"
+      },
+      {
+        "name": "Akoya (The Langham, Gold Coast)",
+        "url": "https://www.langhamhotels.com/en/the-langham/gold-coast/dine",
+        "checkedOn": "2026-12-10",
+        "reason": "Not used to keep the list focused; Langham page offers SevenRooms booking but no hours"
+      }
+    ],
+    "placeSources": {
+      "SkyPoint Observation Deck": {
+        "url": "https://www.skypoint.com.au/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Visit page publishes a dated December/January schedule and event closures (weekdays match 2026); notes that during private events the deck \"including Bistro+Bar, is closed to the general public\". \"Last entry tickets are sold 30 minutes prior to the closure\"."
+      },
+      "Surfers Paradise Beach": {
+        "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Gold-Coast-beaches/Beach-locations/Surfers-Paradise",
+        "sourceType": "official public operator (City of Gold Coast)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Council page (footer \"© 2026 City of Gold Coast\") says lifeguards patrol 8am to 5pm daily, all year, and \"Make sure you swim in the patrolled area between the red and yellow flags.\" Dogs prohibited within 200 metres of flagged areas."
+      },
+      "Surfers Paradise Beachfront Markets": {
+        "url": "https://www.whatsongoldcoast.au/All-events/Surfers-Paradise-Beachfront-Markets",
+        "sourceType": "official public events calendar linked to City of Gold Coast (organiser contact Goodwill Projects); also on the council's Surfers Paradise beach page",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listing says \"every Wednesday, Friday and Saturday from 4pm to 9pm\" and lists 2026 dates through 30 December; describes \"a free, family-friendly outdoor shopping experience\"."
+      },
+      "HOTA Gallery": {
+        "url": "https://hota.com.au/contact",
+        "sourceType": "operator's own site (HOTA, Home of the Arts)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Contact page lists gallery hours; hota.com.au lists the exhibition Brickman Wonders of the World, \"Sat 5 Dec - Sun 2 May\" (no year given; weekdays match 2026-27), \"more than 45 LEGO brick masterpieces\"."
+      },
+      "Palette (HOTA)": {
+        "url": "https://hota.com.au/dining/palette",
+        "sourceType": "operator's own site (HOTA)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Booking via OpenTable; \"Bookings are recommended\", walk-ins \"subject to availability\". Five- or nine-course tasting menus inspired by the current gallery exhibition; Sunday high tea listed \"Sun 9 Aug - Sun 27 Dec\" (Sundays in 2026)."
+      },
+      "The Exhibitionist Bar (HOTA)": {
+        "url": "https://hota.com.au/contact",
+        "sourceType": "operator's own site (HOTA)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "HOTA contact page lists current bar hours alongside the gallery's current programme."
+      },
+      "HOTA Cafe": {
+        "url": "https://hota.com.au/contact",
+        "sourceType": "operator's own site (HOTA)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "HOTA contact page lists cafe hours."
+      },
+      "Aquaduck (Surfers Paradise)": {
+        "url": "https://www.aquaduck.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Online booking via Rezdy; Gold Coast prices \"Adult $65, Child $49, Senior $53, Family $185\"; site shows reviews dated 30 November to 9 December 2026."
+      },
+      "Paradise Jet Boating": {
+        "url": "https://www.paradisejetboating.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Our Jet Boat rides run everyday from 9am - 4pm\"; bookings required in advance; footer \"2026 Tours & Attractions Group\" and reviews dated December 2026."
+      },
+      "Get Wet Surf School": {
+        "url": "https://getwetsurf.com/about-us/locations/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site offers online bookings \"24/7\"; FAQ: \"Children's only lessons are held for children from 6-12 Years\", under-6s need a private lesson, and \"We do not cancel lessons if it is raining.\" No 2026-dated content seen (copyright 2021-2023)."
+      },
+      "Surfers Paradise Surf Life Saving Club": {
+        "url": "https://www.surfersparadiseslsc.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Bistro serving breakfast, lunch and dinner with beach views, plus bar; Melbourne Cup 2026 and NYE 2026 events listed via TryBooking."
+      },
+      "Cali Beach": {
+        "url": "https://www.calibeach.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Events listed from Friday 11 December 2026 to Sunday 20 December 2026 and a New Year's Eve 2026 page; Cocktail Terrace and Ocean View Garden Bar take reservations through SevenRooms."
+      },
+      "Bumbles Cafe": {
+        "url": "https://www.bumblescafe.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site lists hours and \"Breakfast and Lunch, Coffee, Tea, Delicious Cakes & Pastries\"; licensed from 10am. Latest date on site is 2024 copyright, so hours are not confirmed as current."
+      },
+      "The Island Rooftop": {
+        "url": "https://www.theislandgoldcoast.com.au",
+        "sourceType": "operator's own site (The Island Gold Coast)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Hotel site lists rooftop cocktail bar hours and SevenRooms table booking; footer \"Copyright © 2026\"."
+      },
+      "Goldie's (The Island)": {
+        "url": "https://theislandgoldcoast.com.au/goldies/",
+        "sourceType": "operator's own site (The Island Gold Coast)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Monday to Sunday: 7:00am - late\"; burgers, seafood, steaks and wood-oven pizzas; SevenRooms booking; footer \"COPYRIGHT © 2026\"."
+      },
+      "Broadbeach Beach": {
+        "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Gold-Coast-beaches/Beach-locations/Broadbeach",
+        "sourceType": "official public operator (City of Gold Coast)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Council page (\"© 2026\") lists patrol towers and times; facilities include toilets, barbecues, playgrounds and beach showers along the Oceanway."
+      },
+      "Main Beach": {
+        "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Gold-Coast-beaches/Beach-locations/Main-Beach",
+        "sourceType": "official public operator (City of Gold Coast)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Council page (\"© 2026\") lists both towers patrolled 8am to 5pm every day of the year; parklands with barbecues, playgrounds and showers."
+      },
+      "Le Bon Choix (Pacific Fair)": {
+        "url": "https://www.pacificfair.com.au/stores-services/le-bon-choix",
+        "sourceType": "official shopping-centre store page (Pacific Fair); brand site lebonchoixbakery.com.au also read",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Store page lists daily hours; brand site (\"Copyright © 2026\", images dated 2026-10-14) lists croissants, pain au chocolat, almond croissant $8.50, rye and sourdough olive loaves."
+      },
+      "Paradox Coffee Roasters (Broadbeach)": {
+        "url": "https://www.paradoxroasters.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Roaster's site lists the Broadbeach cafe and a current Christmas order notice (\"Order by 20 December for Christmas delivery\"); Christmas 2026 promotion image."
+      },
+      "Pacific Fair": {
+        "url": "https://www.pacificfair.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Home page shows \"Open 9AM - 7PM\" for the day of the check and \"extended hours from 18 December until Christmas Eve\"."
+      },
+      "Kurrawa Surf Club": {
+        "url": "https://www.kurrawasurf.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site lists bistro, pizzeria and Tower 28 Cafe hours, NowBookIt booking link, and an \"Annual Report 2026\"."
+      },
+      "Citrique (JW Marriott Gold Coast)": {
+        "url": "https://www.marriott.com/en-us/hotels/oolsp-jw-marriott-gold-coast-resort-and-spa/dining",
+        "sourceType": "operator's own site (Marriott)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Dining page lists hours, SevenRooms booking, \"Smart casual\" dress code, and \"awarded an Australian Good Food Guide Chef Hat 2023 - 2026\"."
+      },
+      "Chapter & Verse Bar and Lounge (JW Marriott Gold Coast)": {
+        "url": "https://www.marriott.com/en-us/hotels/oolsp-jw-marriott-gold-coast-resort-and-spa/dining",
+        "sourceType": "operator's own site (Marriott)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Dining page (copyright 1996-2026) lists daily hours and SevenRooms booking."
+      },
+      "Misono Japanese (JW Marriott Gold Coast)": {
+        "url": "https://www.marriott.com/en-us/hotels/oolsp-jw-marriott-gold-coast-resort-and-spa/dining",
+        "sourceType": "operator's own site (Marriott)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Dining page (copyright 1996-2026) lists hours and SevenRooms booking."
+      },
+      "T'ang Court (The Langham, Gold Coast)": {
+        "url": "https://www.langhamhotels.com/en/the-langham/gold-coast/dine",
+        "sourceType": "operator's own site (Langham Hotels)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Langham dining page offers online reservations via SevenRooms for this Cantonese restaurant. No 2026-dated content on the page."
+      },
+      "26 & Sunny (The Langham, Gold Coast)": {
+        "url": "https://www.langhamhotels.com/en/the-langham/gold-coast/dine",
+        "sourceType": "operator's own site (Langham Hotels)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Langham dining page lists the venue with daily hours; the page carries no 2026 date (latest dated item is a September 2025 image folder)."
+      },
+      "Cascade Gardens": {
+        "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Parks-gardens-reserves/Park-Finder/Cascade-Gardens",
+        "sourceType": "official public operator (City of Gold Coast)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Council park-finder page (\"© 2026 City of Gold Coast\") lists barbecues, liberty swing, playground and toilets; \"Dogs must be walked on leash unless otherwise signed\"; no closure notice."
+      },
+      "Federation Walk Coastal Reserve": {
+        "url": "https://www.goldcoast.qld.gov.au/Things-to-do/Parks-gardens-reserves/Park-Finder/Federation-Walk-Coastal-Reserve",
+        "sourceType": "official public operator (City of Gold Coast)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Council page (\"© 2026\") describes the reserve \"Stretching from Philip Park near Sea World to the Seaway on The Spit\", with walking tracks used for bushwalking, birdwatching, running and bike riding; no closure notice."
+      }
+    }
+  },
   "Washington, D.C., United States": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",

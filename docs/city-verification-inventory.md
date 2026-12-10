@@ -6,8 +6,8 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 198.
-- Classifier-passed (published, not fully documented in that format): 61.
+- Source-verified (complete dated evidence format): 199.
+- Classifier-passed (published, not fully documented in that format): 60.
 - Held back: 250.
 - Published destinations: 259; country hubs: 20; sitemap URLs: 288.
 
@@ -468,7 +468,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Strasbourg, France | strasbourg | source-verified | source-checked | 28 | 43 | 15 | 15 | None |
 | Stuttgart, Germany | stuttgart | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
 | Surabaya, Indonesia | surabaya | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Surfers Paradise, Australia | surfers-paradise | classifier-passed | not-reviewed | 0 | 6 | 15 | 4 | None |
+| Surfers Paradise, Australia | surfers-paradise | source-verified | source-checked | 28 | 46 | 15 | 15 | None |
 | Suva, Fiji | suva | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Suzhou, China | suzhou | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Sydney, Australia | sydney | source-verified | source-checked | 25 | 48 | 15 | 15 | None |

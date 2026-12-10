@@ -20827,4 +20827,113 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Surfers Paradise, Australia: source review of 2026-12-10 (docs/content-research/surfers-paradise-2026-12-10.md).
+  {
+    const cityKey = "Surfers Paradise, Australia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["SkyPoint Observation Deck","Surfers Paradise Beach","HOTA Gallery","Surfers Paradise Beachfront Markets"],
+      bestFirstTimers: ["SkyPoint Observation Deck","Surfers Paradise Beach","Aquaduck (Surfers Paradise)","Surfers Paradise Surf Life Saving Club"],
+      bestRestaurants: ["Citrique (JW Marriott Gold Coast)","Palette (HOTA)","T'ang Court (The Langham, Gold Coast)","Goldie's (The Island)"],
+      bestBudget: ["Surfers Paradise Beachfront Markets","Broadbeach Beach","Cascade Gardens","Pacific Fair"],
+      bestLuxury: ["Citrique (JW Marriott Gold Coast)","T'ang Court (The Langham, Gold Coast)","Misono Japanese (JW Marriott Gold Coast)","Palette (HOTA)"],
+      bestCouples: ["The Island Rooftop","Palette (HOTA)","SkyPoint Observation Deck","Chapter & Verse Bar and Lounge (JW Marriott Gold Coast)"],
+      bestKids: ["Aquaduck (Surfers Paradise)","Cascade Gardens","Paradise Jet Boating","Get Wet Surf School"],
+      bestSolo: ["HOTA Gallery","Federation Walk Coastal Reserve","Main Beach","Paradox Coffee Roasters (Broadbeach)"],
+      bestUnique: ["Aquaduck (Surfers Paradise)","Paradise Jet Boating","Get Wet Surf School","Cali Beach"],
+      bestBreakfast: ["Goldie's (The Island)","Bumbles Cafe","Kurrawa Surf Club","26 & Sunny (The Langham, Gold Coast)"],
+      bestLunch: ["Surfers Paradise Surf Life Saving Club","HOTA Cafe","Kurrawa Surf Club","Palette (HOTA)"],
+      bestDinner: ["Citrique (JW Marriott Gold Coast)","Misono Japanese (JW Marriott Gold Coast)","Goldie's (The Island)","Surfers Paradise Surf Life Saving Club"],
+      bestCocktails: ["The Island Rooftop","The Exhibitionist Bar (HOTA)","Cali Beach","Chapter & Verse Bar and Lounge (JW Marriott Gold Coast)"],
+      bestBakeries: ["Le Bon Choix (Pacific Fair)","Bumbles Cafe"],
+      bestCoffee: ["Paradox Coffee Roasters (Broadbeach)","HOTA Cafe","Kurrawa Surf Club","26 & Sunny (The Langham, Gold Coast)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "SkyPoint Observation Deck": "SkyPoint Observation Deck Clifford St and Surfers Paradise Blvd Surfers Paradise",
+      "Surfers Paradise Beach": "Surfers Paradise Beach The Esplanade Cavill Avenue Surfers Paradise",
+      "HOTA Gallery": "HOTA Gallery 135 Bundall Road Surfers Paradise",
+      "Surfers Paradise Beachfront Markets": "Surfers Paradise Beachfront Markets The Esplanade Surfers Paradise",
+      "Aquaduck (Surfers Paradise)": "Aquaduck Cavill Ave and Ferny Ave Surfers Paradise",
+      "Surfers Paradise Surf Life Saving Club": "Surfers Paradise Surf Life Saving Club Hanlan St and The Esplanade Surfers Paradise",
+      "Citrique (JW Marriott Gold Coast)": "Citrique JW Marriott 158 Ferny Avenue Surfers Paradise",
+      "Palette (HOTA)": "Palette HOTA Gallery 135 Bundall Road Surfers Paradise",
+      "T'ang Court (The Langham, Gold Coast)": "T'ang Court The Langham 38 Old Burleigh Road Surfers Paradise",
+      "Goldie's (The Island)": "Goldie's The Island 3128 Surfers Paradise Blvd Surfers Paradise",
+      "Broadbeach Beach": "Broadbeach Beach Chelsea Avenue Broadbeach",
+      "Cascade Gardens": "Cascade Gardens 2690 Gold Coast Highway Broadbeach",
+      "Pacific Fair": "Pacific Fair Hooker Boulevard Broadbeach",
+      "Misono Japanese (JW Marriott Gold Coast)": "Misono JW Marriott 158 Ferny Avenue Surfers Paradise",
+      "The Island Rooftop": "The Island Rooftop 3128 Surfers Paradise Blvd Surfers Paradise",
+      "Chapter & Verse Bar and Lounge (JW Marriott Gold Coast)": "Chapter & Verse JW Marriott 158 Ferny Avenue Surfers Paradise",
+      "Paradise Jet Boating": "Paradise Jet Boating 58 Cavill Avenue Surfers Paradise",
+      "Get Wet Surf School": "Get Wet Surf School Doug Jennings Park Seaworld Drive Main Beach",
+      "Federation Walk Coastal Reserve": "Federation Walk Coastal Reserve Seaworld Drive Main Beach",
+      "Main Beach": "Main Beach Breaker Street Main Beach Gold Coast",
+      "Paradox Coffee Roasters (Broadbeach)": "Paradox Coffee Roasters 4 Charles Ave Broadbeach",
+      "Cali Beach": "Cali Beach 21a Elkhorn Ave Surfers Paradise",
+      "Bumbles Cafe": "Bumbles Cafe 19-21 River Drive Surfers Paradise",
+      "Kurrawa Surf Club": "Kurrawa Surf Club Old Burleigh Road Broadbeach",
+      "26 & Sunny (The Langham, Gold Coast)": "26 & Sunny The Langham 38 Old Burleigh Road Surfers Paradise",
+      "HOTA Cafe": "HOTA Cafe 135 Bundall Road Surfers Paradise",
+      "The Exhibitionist Bar (HOTA)": "The Exhibitionist Bar HOTA 135 Bundall Road Surfers Paradise",
+      "Le Bon Choix (Pacific Fair)": "Le Bon Choix Pacific Fair Hooker Boulevard Broadbeach"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Surfers Paradise" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Patrolled beaches, the SkyPoint deck, HOTA's gallery and water tours in Surfers Paradise, Broadbeach and Main Beach, with breakfast cafes, hotel dining and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["SkyPoint Observation Deck","Surfers Paradise Beach","HOTA Gallery","Main Beach"];
+    cityGuide.tip = "Palette at HOTA is closed Sunday to Tuesday, Misono at the JW Marriott is closed on Mondays and SkyPoint is closed on 25 December, so plan those around your dates.";
+    data.destinationFacts[cityKey] = "Palette at HOTA is closed Sunday to Tuesday, Misono at the JW Marriott is closed on Mondays and SkyPoint is closed on 25 December, so plan those around your dates.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Patrolled beaches, the SkyPoint deck, HOTA's gallery and water tours in Surfers Paradise, Broadbeach and Main Beach, with breakfast cafes, hotel dining and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Palette Sun-Tue, Misono Mon, SkyPoint 25 December",
+        "copy": "Palette at HOTA is closed Sunday to Tuesday and Misono at the JW Marriott is closed on Mondays. SkyPoint is closed on 25 December and also closes to the public during private events."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book ahead for rides and set menus",
+        "copy": "Paradise Jet Boating requires bookings in advance for its daily 9am to 4pm rides, and Aquaduck sells its one-hour tours online from $49 for a child. SkyPoint sells last-entry tickets 30 minutes before closing."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Some tables held, many booked",
+        "copy": "Palette recommends bookings and takes walk-ins subject to availability. Citrique, Misono, Chapter & Verse, The Island Rooftop and Goldie's all take reservations through SevenRooms."
+      },
+      {
+        "label": "Rules",
+        "value": "Flags, dogs, dress code",
+        "copy": "City of Gold Coast asks you to swim between the red and yellow flags, and dogs are prohibited within 200 metres of flagged swimming areas at Surfers Paradise, Broadbeach and Main Beach. Citrique's dress code is smart casual."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Swim between the flags in the morning, book Palette or the JW Marriott restaurants ahead, and save SkyPoint for an evening visit.",
+      intro: [
+        "This guide covers Surfers Paradise and its immediate neighbours, Broadbeach to the south and Main Beach to the north. On Surfers Paradise Beach, City of Gold Coast lifeguards patrol from towers at Cavill, Elkhorn and Staghorn avenues from 8am to 5pm every day of the year, and the council asks you to swim between the red and yellow flags. Above the beach, SkyPoint Observation Deck sits on Level 77 of the Q1 building. It is closed on 25 December and shuts to the public during private events.",
+        "Getting on the water starts on Cavill Avenue. Aquaduck leaves from the corner of Cavill and Ferny avenues on one-hour tours from 9:15am, priced at $65 for an adult and $49 for a child. Paradise Jet Boating departs from 58 Cavill Avenue, runs rides every day from 9am to 4pm and requires you to book in advance. For a first surf lesson, Get Wet Surf School teaches at The Spit from its Surf Shack in Doug Jennings Park, Main Beach; its site, last dated before 2026, says children-only lessons are for ages 6 to 12 and that rain does not cancel a lesson.",
+        "At 135 Bundall Road, HOTA Gallery opens daily from 10am to 4pm, and its listing for Brickman Wonders of the World, more than 45 LEGO brick models, runs from Saturday 5 December to Sunday 2 May. Palette, on the gallery's ground level, serves five- or nine-course tasting menus inspired by the current exhibition, opening Wednesday to Saturday and closed Sunday to Tuesday. At the JW Marriott on Ferny Avenue, Citrique lists an Australian Good Food Guide Chef Hat for 2023 to 2026 and a smart-casual dress code, while Misono is closed on Mondays.",
+        "For an evening drink, The Island Rooftop at 3128 Surfers Paradise Boulevard opens from 4pm on Thursday and from 11am Friday to Sunday, and Goldie's downstairs serves breakfast daily from 7am to 10:30am. Cali Beach on Elkhorn Avenue takes Cocktail Terrace bookings through SevenRooms and lists events through December 2026. In Broadbeach, Kurrawa Surf Club's Tower 28 Cafe opens at 6am, Le Bon Choix sells croissants on Level 1 of Pacific Fair, and Cascade Gardens on the Gold Coast Highway has a playground, barbecues and a liberty swing."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Swim between the flags at Surfers Paradise Beach, patrolled 8am to 5pm daily, then see the coast from SkyPoint on Level 77 of Q1."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Goldie's from 7am or Kurrawa Surf Club's Tower 28 Cafe from 6am, then walk Federation Walk Coastal Reserve on The Spit."
+        ],
+        [
+          "Before booking",
+          "Palette at HOTA is closed Sunday to Tuesday, Misono at the JW Marriott is closed on Mondays and SkyPoint is closed on 25 December."
+        ]
+      ],
+      trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
