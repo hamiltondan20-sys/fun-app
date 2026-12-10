@@ -6,8 +6,8 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 191.
-- Classifier-passed (published, not fully documented in that format): 66.
+- Source-verified (complete dated evidence format): 192.
+- Classifier-passed (published, not fully documented in that format): 65.
 - Held back: 252.
 - Published destinations: 257; country hubs: 20; sitemap URLs: 286.
 
@@ -264,7 +264,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Khiva, Uzbekistan | khiva | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Kigali, Rwanda | kigali | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
 | Kilimanjaro, Tanzania | kilimanjaro | held-back | not-reviewed | 0 | 4 | 15 | 2 | has 4 named places across 2 categories; needs at least 5 named places across 3 categories |
-| Killarney, Ireland | killarney | classifier-passed | not-reviewed | 0 | 11 | 15 | 5 | None |
+| Killarney, Ireland | killarney | source-verified | source-checked | 23 | 53 | 15 | 15 | None |
 | Kobe, Japan | kobe | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Koh Phi Phi, Thailand | koh-phi-phi | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Koh Samui, Thailand | koh-samui | held-back | not-reviewed | 0 | 4 | 15 | 2 | has 4 named places across 2 categories; needs at least 5 named places across 3 categories |

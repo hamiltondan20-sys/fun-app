@@ -5,6 +5,667 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Killarney, Ireland": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Hours for Lir Cafe, Bake Killarney and Mug & Bean come from undated or older pages (Lir's latest post is dated 2025), and the Muckross Garden Restaurant page shows only an undated holiday schedule. Opening hours were not published for Vendricks, Arbour, Browne's Bar, Ross Castle Boat Tours, Gap of Dunloe Tours or Muckross Abbey, and Kate Kearney's Cottage gives no off-season hours. Ross Castle and The Europe Hotel & Resort are closed for the season. Sites that could not be read: Celtic Whiskey Bar (403), Cahernane House (403), Killarney Royal (403), The Lake Hotel (connection refused), Lily of Killarney (expired certificate), and Quinlan's, Jam, Petit Delice and Pig's Lane (domains did not resolve).",
+    "sourceUrls": [
+      "docs/content-research/killarney-2026-12-10.md",
+      "docs/content-research/killarney-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Gap of Dunloe",
+        "checkedOn": "2026-12-10",
+        "reason": "Natural mountain pass with no operator page giving an address; covered through Gap of Dunloe Tours, Ross Castle Boat Tours and Kate Kearney's Cottage."
+      },
+      {
+        "name": "Celtic Whiskey Bar & Larder",
+        "url": "https://www.celticwhiskeybar.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site returned HTTP 403 to automated fetch; not bypassed."
+      },
+      {
+        "name": "Bricín",
+        "url": "https://www.bricin.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "bricin.com redirects to a domain-sale page; no official site found."
+      },
+      {
+        "name": "Quinlan's Seafood Bar (Killarney)",
+        "url": "https://www.quinlanseafood.ie/",
+        "checkedOn": "2026-12-10",
+        "reason": "quinlanseafood.ie did not resolve (DNS failure); not evidence of closure."
+      },
+      {
+        "name": "Murphy's of Killarney",
+        "url": "https://www.murphysofkillarney.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site shows address but no 2026 content or current hours (latest date 2024)."
+      },
+      {
+        "name": "Murphy's Ice Cream (37 Main Street)",
+        "url": "https://murphysicecream.ie/pages/killarney",
+        "checkedOn": "2026-12-10",
+        "reason": "Branch page gives address but no hours or dated content; operating status not shown."
+      },
+      {
+        "name": "Killarney Lakes Distillery (formerly Killarney Brewing)",
+        "url": "https://killarneylakesdistillery.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Own site says it opens in spring 2027; not yet operating."
+      },
+      {
+        "name": "Treyvaud's",
+        "url": "https://www.treyvaudsrestaurant.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Own site shows only an address and a 2015 footer; no current hours, menu or 2026 content."
+      },
+      {
+        "name": "The Malton",
+        "url": "https://www.themalton.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "themalton.com now serves an unrelated travel-content website, not the hotel."
+      },
+      {
+        "name": "The Lake Hotel",
+        "url": "https://www.lakehotel.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Connection refused on fetch; not evidence of closure."
+      },
+      {
+        "name": "Cahernane House Hotel",
+        "url": "https://www.cahernane.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site returned HTTP 403 to automated fetch; not bypassed."
+      },
+      {
+        "name": "Killarney Royal Hotel",
+        "url": "https://www.killarneyroyal.ie/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site returned HTTP 403 to automated fetch; not bypassed."
+      },
+      {
+        "name": "Jam (Killarney)",
+        "url": "https://www.jam.ie/",
+        "checkedOn": "2026-12-10",
+        "reason": "jam.ie did not resolve (DNS failure); not evidence of closure."
+      },
+      {
+        "name": "Lily of Killarney Watercoach",
+        "url": "https://www.lilyofkillarney.ie/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site has an expired certificate; not bypassed."
+      },
+      {
+        "name": "Petit Delice",
+        "url": "https://www.petitdelice.ie/",
+        "checkedOn": "2026-12-10",
+        "reason": "petitdelice.ie did not resolve (DNS failure); no other official site found."
+      },
+      {
+        "name": "Pig's Lane",
+        "url": "https://www.pigslane.ie/",
+        "checkedOn": "2026-12-10",
+        "reason": "pigslane.ie did not resolve (DNS failure); not evidence of closure."
+      },
+      {
+        "name": "O'Connor's Traditional Pub",
+        "url": "https://www.oconnorstraditionalpub.ie/",
+        "checkedOn": "2026-12-10",
+        "reason": "Own domain did not resolve; named only as a tour pick-up point."
+      },
+      {
+        "name": "Hilliard's",
+        "url": "https://www.hilliards.ie/",
+        "checkedOn": "2026-12-10",
+        "reason": "hilliards.ie returned no readable content."
+      },
+      {
+        "name": "Killarney Rent a Bike",
+        "url": "https://www.killarneyrentabike.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Own site shows no current addresses or hours; latest notice covers winter 2024-25 only."
+      },
+      {
+        "name": "Torc Waterfall",
+        "url": "https://www.nationalparks.ie/killarney/things-to-do/",
+        "checkedOn": "2026-12-10",
+        "reason": "NPWS page mentions it only as a walk destination with no address or exact location published."
+      },
+      {
+        "name": "Curds 'N Whey",
+        "checkedOn": "2026-12-10",
+        "reason": "No official site found; only tourism-board listings."
+      },
+      {
+        "name": "Marguerite's Coffee Shop & Restaurant",
+        "checkedOn": "2026-12-10",
+        "reason": "No official site found; only tourism-board listings."
+      },
+      {
+        "name": "Jaunting car or bike ride",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lakeside sunset",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "a hearty pub meal",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Killarney market or cafe",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Town Centre",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near Muckross",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in Lakeshore",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dessert stop in Town Centre",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost Town Centre walk",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public viewpoint near Muckross",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around Lakeshore",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through Lakeshore",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood market stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Killarney National Park",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal in Town Centre",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored day around Jaunting car or bike ride",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening in Muckross",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Muckross House",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Town Centre evening",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long dinner in Muckross",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic morning near Lakeshore",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Town Centre",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Family-friendly Killarney National Park",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Easy outing around Muckross",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Lakeshore",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A hands-on stop near Town Centre",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic outing with room to move",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A treat everyone can agree on",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Early visit to Killarney National Park",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Town Centre cafe or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Gap of Dunloe",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or gallery at your own pace",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in Lakeshore",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of Lakeshore",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Town Centre",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Town Centre",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Muckross bakery or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Killarney National Park",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local pastry to take on the road",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through Lakeshore",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed brunch near Town Centre",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual lunch near Muckross House",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local stop around Lakeshore",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market lunch in Town Centre",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quick meal between sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday table in Muckross",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower dinner in Lakeshore",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty near Town Centre",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Town Centre",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Muckross",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Ross Castle",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A late drink after dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A rooftop or waterfront evening",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Town Centre",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Muckross morning market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Killarney National Park",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A fresh bake near Lakeshore",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A pastry stop between neighborhoods",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Town Centre",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Muckross",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup near Lakeshore",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A coffee stop before the first sight",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood cafe break",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view with your morning coffee",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Ross Castle",
+        "url": "https://heritageireland.ie/places-to-visit/ross-castle/",
+        "checkedOn": "2026-12-10",
+        "reason": "closed today by its own official page (seasonal closure); left out under the closed-today rule"
+      },
+      {
+        "name": "Muckross Traditional Farms",
+        "url": "https://muckross-house.ie/plan-your-visit/",
+        "checkedOn": "2026-12-10",
+        "reason": "closed today by its own official page (seasonal closure); left out under the closed-today rule"
+      },
+      {
+        "name": "The Europe Hotel & Resort",
+        "url": "https://www.theeurope.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "closed today by its own official page (seasonal closure); left out under the closed-today rule"
+      }
+    ],
+    "placeSources": {
+      "Killarney National Park": {
+        "url": "https://www.nationalparks.ie/killarney/",
+        "sourceType": "official public operator (National Parks & Wildlife Service)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "NPWS park site carries 2026 news (2 October 2026 exhibition notice; 24 July 2026 fire danger notice). Rules: dogs \"must stay on the lead\", drones \"not permitted\", \"We can't allow fires of any kind in our national parks\"; jaunting cars need a permit for commercial use."
+      },
+      "Muckross House": {
+        "url": "https://muckross-house.ie/plan-your-visit/",
+        "sourceType": "operator's own site (Trustees of Muckross House)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Plan-your-visit page lists 2026 opening times and 2026 admission (adult house €9, joint €18). \"Admission to the House is by self-guided tour only\"; \"no charge for Killarney National Park or Muckross Gardens\". Events page lists talks in November and December 2026."
+      },
+      "Muckross Garden Restaurant": {
+        "url": "https://muckross-house.ie/muckross-garden-restaurant/",
+        "sourceType": "operator's own site (Trustees of Muckross House)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "170-seat self-service restaurant; hot buffet lunch \"served daily between noon and 3pm\" and an on-site bakery with gateaux and desserts. The page's holiday schedule is undated (weekdays match 2024-25), so current hours are not confirmed."
+      },
+      "Muckross Abbey": {
+        "url": "https://heritageireland.ie/unguided-sites/muckross-franciscan-friary/",
+        "sourceType": "official public operator (Office of Public Works; access note from NPWS nationalparks.ie)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "NPWS things-to-do page (current site): \"Muckross Abbey is open to the public\". OPW lists it as an unguided National Monument in state guardianship."
+      },
+      "St Mary's Cathedral": {
+        "url": "https://www.killarneyparish.com/",
+        "sourceType": "operator's own site (Killarney Parish)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Parish site lists a current Mass schedule and a live webcam; footer \"© Killarney Parish 2026\"."
+      },
+      "Killarney Lake Tours": {
+        "url": "https://www.killarneylaketours.ie/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Live online booking (Rezgo) for the Waterbus Tour on \"M.V Pride of the Lakes\" (adult €15), combination and jaunting car tours; covered boats heated for \"year-round trips\"."
+      },
+      "Ross Castle Boat Tours": {
+        "url": "https://rosscastleboattours.ie/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"A family run business offering traditional boat tours on the Lakes of Killarney\"; online booking for Innisfallen Island, Meeting of the Waters, and one-way Gap of Dunloe (\"90 minute boat tour through the three Lakes\") trips."
+      },
+      "Gap of Dunloe Tours": {
+        "url": "https://www.gapofdunloetours.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Live FareHarbor booking for the full-day tour by bus to the Gap of Dunloe with \"a breathtaking boatride through the Lakes of Killarney\"; footer \"Copyright © 2026\"."
+      },
+      "Kate Kearney's Cottage": {
+        "url": "https://www.katekearneyscottage.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Our Bar is open and serving food 7 days a week from noon each day in season\"; restaurant takes group bookings; footer \"Copyright © 2026\". Off-season visitors are advised to call ahead."
+      },
+      "The Peregrine at The Killarney Park": {
+        "url": "https://www.killarneyparkhotel.ie/dine/the-peregrine",
+        "sourceType": "operator's own site (The Killarney Park Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Online table reservations; \"Breakfast Served Daily from 7.00am to 10:30am\"; afternoon tea \"First Sunday of every Month\" (classic €50). Footer \"© 2026\"."
+      },
+      "The Garden Bar at The Killarney Park": {
+        "url": "https://www.killarneyparkhotel.ie/dine/the-garden-bar",
+        "sourceType": "operator's own site (The Killarney Park Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Open 7 Days a Week\" with \"All Day Dining\"; links a \"Cocktail Menu 2026\" and 2026 drinks menu."
+      },
+      "The Lake Room at Aghadoe Heights": {
+        "url": "https://www.aghadoeheights.com/",
+        "sourceType": "operator's own site (Aghadoe Heights Hotel & Spa)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Dinner served Friday & Saturday from 6:00pm- 9pm\"; Sunday lunch 1pm–3pm; access guide labelled \"Updates MAY-2026\"."
+      },
+      "Vendricks": {
+        "url": "https://www.vendricks.ie/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Led by Head Chef Gary Fitzgerald, 2026 Irish Restaurant Awards Munster Winner for Best Chef\"; \"BOOK A TABLE NOW\" (OpenTable) and phone (064) 663 6710."
+      },
+      "Lir Cafe": {
+        "url": "https://www.lircafe.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Coffee shop and handmade chocolates (\"Each one is hand crafted\"); site shows hours, latest post dated 2025-05-26 and footer 2023, so hours are from an older page."
+      },
+      "Bake Killarney": {
+        "url": "https://bake-killarney.pages.dev/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Your go-to bakery for custom cakes, cupcakes and delicious coffee\"; \"Takeaway also available in-store\". No dated content."
+      },
+      "Mug & Bean": {
+        "url": "https://sites.google.com/view/mugandbean/home",
+        "sourceType": "operator's own site (Google Sites page)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "All-day breakfast menu (full Irish, pancakes, crepes) and Java Republic coffee; latest date on page is a 2025 review; notes \"seasonal changes may apply\"."
+      },
+      "Arbour at Great Southern Killarney": {
+        "url": "https://www.greatsouthernkillarney.com/dining/arbour",
+        "sourceType": "operator's own site (Great Southern Killarney)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Online table booking; menu link \"Arbour-Dine-in-Killarney-Menu-2026.pdf\". Afternoon tea in the hotel \"Served from 1pm to 3pm on Wednesday to Sunday\"."
+      },
+      "Browne's Bar at Great Southern Killarney": {
+        "url": "https://www.greatsouthernkillarney.com/dining/brownes-bar",
+        "sourceType": "operator's own site (Great Southern Killarney)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Serves \"classic cocktails and Kerry-inspired libations\" and \"a full-day bar menu\"; drinks and bar menus linked from 2026 upload folders. \"Junior guests are always welcome\"."
+      },
+      "Café du Parc at Killarney Plaza": {
+        "url": "https://www.killarneyplaza.com/dining/",
+        "sourceType": "operator's own site (Killarney Plaza Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"a vibrant day-to-night bar and restaurant\" with breakfast, brunch and evening \"seasonal cocktails\"; hotel site has 2026 uploads and live booking."
+      },
+      "The Tan Yard at Killarney Plaza": {
+        "url": "https://www.killarneyplaza.com/dining/",
+        "sourceType": "operator's own site (Killarney Plaza Hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Seasonal, locally sourced menu: \"Our thoughtfully curated menu is a tribute to the land\"; listed hours on the hotel's dining page."
+      },
+      "Monk's Lounge at Muckross Park Hotel": {
+        "url": "https://www.muckrosspark.com/dining/",
+        "sourceType": "operator's own site (Muckross Park Hotel & Spa)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"À la carte lunch, cocktails, and one of Killarney's memorable Afternoon Tea experiences\"; afternoon tea €49, book at least 24 hours ahead, seatings Saturday or Sunday at 13:00 or 15:00. Footer \"© ... 2026\"."
+      },
+      "Colgans at Muckross Park Hotel": {
+        "url": "https://www.muckrosspark.com/dining/provenance-and-pours/",
+        "sourceType": "operator's own site (Muckross Park Hotel & Spa)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Fireside pub that \"typically opens from 15:00 daily\", dinner from 15:00, \"walk-ins are welcome off-peak\"; live traditional music on selected nights."
+      },
+      "The Yew Tree at Muckross Park Hotel": {
+        "url": "https://www.muckrosspark.com/dining/yew-tree/",
+        "sourceType": "operator's own site (Muckross Park Hotel & Spa)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "2 AA Rosettes; online reservations; dress code \"Smart Casual\"; cancellations inside 24 hours charged €40 per person."
+      }
+    }
+  },
   "Kotor, Montenegro": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",

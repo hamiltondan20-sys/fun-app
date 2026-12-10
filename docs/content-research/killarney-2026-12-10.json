@@ -1,0 +1,889 @@
+{
+  "city": "Killarney, Ireland",
+  "checkedOn": "2026-12-10",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Killarney National Park",
+      "kind": "park",
+      "url": "https://www.nationalparks.ie/killarney/",
+      "sourceType": "official public operator (National Parks & Wildlife Service)",
+      "address": "Visitor centre: \"Killarney House & Gardens, Muckross Road, Killarney, V93 HE3C\"",
+      "operatingEvidence": "NPWS park site carries 2026 news (2 October 2026 exhibition notice; 24 July 2026 fire danger notice). Rules: dogs \"must stay on the lead\", drones \"not permitted\", \"We can't allow fires of any kind in our national parks\"; jaunting cars need a permit for commercial use.",
+      "hours": "Visitor Centre \"9:15am–5:15pm\" (things-to-do page); park grounds hours not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Muckross House",
+      "kind": "museum",
+      "url": "https://muckross-house.ie/plan-your-visit/",
+      "sourceType": "operator's own site (Trustees of Muckross House)",
+      "address": "\"Muckross House, Gardens & Traditional Farms, The National Park, Killarney, Co Kerry, Ireland\"; \"about 6km (3.6 miles) from Killarney town centre on the N71 Kenmare road\"",
+      "operatingEvidence": "Plan-your-visit page lists 2026 opening times and 2026 admission (adult house €9, joint €18). \"Admission to the House is by self-guided tour only\"; \"no charge for Killarney National Park or Muckross Gardens\". Events page lists talks in November and December 2026.",
+      "hours": "2026: January–March 9:15am–5:30pm (last admission 4pm); April–June 9:15am–6pm (last admission 4:40pm); July–August 9:15am–7pm (last admission 5:40pm); September–October 9:15am–6pm (last admission 4:40pm); November–December 9:15am–5:30pm (last admission 4pm)",
+      "confidence": "high"
+    },
+    {
+      "name": "Muckross Garden Restaurant",
+      "kind": "meal",
+      "url": "https://muckross-house.ie/muckross-garden-restaurant/",
+      "sourceType": "operator's own site (Trustees of Muckross House)",
+      "address": "In \"Muckross House, Gardens & Traditional Farms, The National Park, Killarney, Co Kerry\"",
+      "operatingEvidence": "170-seat self-service restaurant; hot buffet lunch \"served daily between noon and 3pm\" and an on-site bakery with gateaux and desserts. The page's holiday schedule is undated (weekdays match 2024-25), so current hours are not confirmed.",
+      "hours": "Lunch \"served daily between noon and 3pm\" per an undated restaurant page; full opening hours not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Muckross Abbey",
+      "kind": "landmark",
+      "url": "https://heritageireland.ie/unguided-sites/muckross-franciscan-friary/",
+      "sourceType": "official public operator (Office of Public Works; access note from NPWS nationalparks.ie)",
+      "address": "Muckross, Co. Kerry; official map coordinates 52.0261718, -9.4947933; NPWS: \"just a short walk from the car park on the N71\"",
+      "operatingEvidence": "NPWS things-to-do page (current site): \"Muckross Abbey is open to the public\". OPW lists it as an unguided National Monument in state guardianship.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "St Mary's Cathedral",
+      "kind": "landmark",
+      "url": "https://www.killarneyparish.com/",
+      "sourceType": "operator's own site (Killarney Parish)",
+      "address": "\"The Presbytery, New Street, Killarney, Co Kerry\" (Cathedral of Our Lady of the Assumption, New Street)",
+      "operatingEvidence": "Parish site lists a current Mass schedule and a live webcam; footer \"© Killarney Parish 2026\".",
+      "hours": "Mass: Monday–Saturday 10.30am and 6.15pm; Sunday 8am, 10.30am and 12 noon; visiting hours not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Killarney Lake Tours",
+      "kind": "scenic",
+      "url": "https://www.killarneylaketours.ie/",
+      "sourceType": "operator's own site",
+      "address": "Lake cruise: \"Ross Castle, Killarney, Co. Kerry, V93 V304\"; jaunting car tour: \"Scotts Hotel, Scotts Street, Killarney, Co. Kerry, V93 FY7A\"",
+      "operatingEvidence": "Live online booking (Rezgo) for the Waterbus Tour on \"M.V Pride of the Lakes\" (adult €15), combination and jaunting car tours; covered boats heated for \"year-round trips\".",
+      "hours": "Waterbus departs 11am to 4pm; jaunting car tours 9am to 4pm; combination 10am to 3pm (no season dates stated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ross Castle Boat Tours",
+      "kind": "scenic",
+      "url": "https://rosscastleboattours.ie/",
+      "sourceType": "operator's own site",
+      "address": "\"Ross Castle Boat Tours, Reen Pier, Ross Castle, Killarney, Co. Kerry\"",
+      "operatingEvidence": "\"A family run business offering traditional boat tours on the Lakes of Killarney\"; online booking for Innisfallen Island, Meeting of the Waters, and one-way Gap of Dunloe (\"90 minute boat tour through the three Lakes\") trips.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Gap of Dunloe Tours",
+      "kind": "scenic",
+      "url": "https://www.gapofdunloetours.com/",
+      "sourceType": "operator's own site",
+      "address": "Departs from \"O'Connor's Traditional Pub, 7 High St., Killarney, Co. Kerry\"",
+      "operatingEvidence": "Live FareHarbor booking for the full-day tour by bus to the Gap of Dunloe with \"a breathtaking boatride through the Lakes of Killarney\"; footer \"Copyright © 2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kate Kearney's Cottage",
+      "kind": "meal",
+      "url": "https://www.katekearneyscottage.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Gap of Dunloe, Beaufort, Killarney, Co. Kerry\"",
+      "operatingEvidence": "\"Our Bar is open and serving food 7 days a week from noon each day in season\"; restaurant takes group bookings; footer \"Copyright © 2026\". Off-season visitors are advised to call ahead.",
+      "hours": "Bar food from noon daily in season; off-season hours not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Peregrine at The Killarney Park",
+      "kind": "meal",
+      "url": "https://www.killarneyparkhotel.ie/dine/the-peregrine",
+      "sourceType": "operator's own site (The Killarney Park Hotel)",
+      "address": "\"Town Centre, Killarney, Co. Kerry, V93 CF30, Ireland\"",
+      "operatingEvidence": "Online table reservations; \"Breakfast Served Daily from 7.00am to 10:30am\"; afternoon tea \"First Sunday of every Month\" (classic €50). Footer \"© 2026\".",
+      "hours": "Breakfast daily 7.00am–10:30am; dinner Wednesday to Sunday from 6pm, last sitting 9pm",
+      "confidence": "high"
+    },
+    {
+      "name": "The Garden Bar at The Killarney Park",
+      "kind": "bar",
+      "url": "https://www.killarneyparkhotel.ie/dine/the-garden-bar",
+      "sourceType": "operator's own site (The Killarney Park Hotel)",
+      "address": "\"Town Centre, Killarney, Co. Kerry, V93 CF30, Ireland\"",
+      "operatingEvidence": "\"Open 7 Days a Week\" with \"All Day Dining\"; links a \"Cocktail Menu 2026\" and 2026 drinks menu.",
+      "hours": "Open 7 days a week; times not published",
+      "confidence": "high"
+    },
+    {
+      "name": "The Lake Room at Aghadoe Heights",
+      "kind": "meal",
+      "url": "https://www.aghadoeheights.com/",
+      "sourceType": "operator's own site (Aghadoe Heights Hotel & Spa)",
+      "address": "\"Lakes of Killarney, Killarney, Co. Kerry, Ireland V93 DH59\"",
+      "operatingEvidence": "\"Dinner served Friday & Saturday from 6:00pm- 9pm\"; Sunday lunch 1pm–3pm; access guide labelled \"Updates MAY-2026\".",
+      "hours": "Dinner Friday & Saturday 6:00pm–9pm; Sunday lunch 1pm–3pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Vendricks",
+      "kind": "meal",
+      "url": "https://www.vendricks.ie/",
+      "sourceType": "operator's own site",
+      "address": "\"3/4 The Courtyard, Fairhill, Killarney, Co. Kerry, Ireland V93 TO42\"",
+      "operatingEvidence": "\"Led by Head Chef Gary Fitzgerald, 2026 Irish Restaurant Awards Munster Winner for Best Chef\"; \"BOOK A TABLE NOW\" (OpenTable) and phone (064) 663 6710.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lir Cafe",
+      "kind": "cafe",
+      "url": "https://www.lircafe.com/",
+      "sourceType": "operator's own site",
+      "address": "\"6 Kenmare Place, Killarney, Co. Kerry. V93 WP79\"",
+      "operatingEvidence": "Coffee shop and handmade chocolates (\"Each one is hand crafted\"); site shows hours, latest post dated 2025-05-26 and footer 2023, so hours are from an older page.",
+      "hours": "\"Mon-Fri: 7:00am – 6:00pm\", \"Sat & Sun: 7:00am - 6:00pm\" (as published on a page last dated 2025)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bake Killarney",
+      "kind": "bakery",
+      "url": "https://bake-killarney.pages.dev/",
+      "sourceType": "operator's own site",
+      "address": "\"The Enterprise Centre, St Mary's Rd, Killarney\"",
+      "operatingEvidence": "\"Your go-to bakery for custom cakes, cupcakes and delicious coffee\"; \"Takeaway also available in-store\". No dated content.",
+      "hours": "Tuesday to Saturday 8:30am–4:00pm, closed Sunday and Monday (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mug & Bean",
+      "kind": "cafe",
+      "url": "https://sites.google.com/view/mugandbean/home",
+      "sourceType": "operator's own site (Google Sites page)",
+      "address": "\"10 Beech Road, Killarney, Co. Kerry, Ireland\"",
+      "operatingEvidence": "All-day breakfast menu (full Irish, pancakes, crepes) and Java Republic coffee; latest date on page is a 2025 review; notes \"seasonal changes may apply\".",
+      "hours": "Monday to Sunday 8:00am–4:00pm (undated page; seasonal changes may apply)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Arbour at Great Southern Killarney",
+      "kind": "meal",
+      "url": "https://www.greatsouthernkillarney.com/dining/arbour",
+      "sourceType": "operator's own site (Great Southern Killarney)",
+      "address": "\"Great Southern Killarney, East Avenue Road, Town Centre, Killarney, Co. Kerry, V93 R866\"",
+      "operatingEvidence": "Online table booking; menu link \"Arbour-Dine-in-Killarney-Menu-2026.pdf\". Afternoon tea in the hotel \"Served from 1pm to 3pm on Wednesday to Sunday\".",
+      "hours": "Arbour hours not published; afternoon tea Wednesday to Sunday 1pm–3pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Browne's Bar at Great Southern Killarney",
+      "kind": "bar",
+      "url": "https://www.greatsouthernkillarney.com/dining/brownes-bar",
+      "sourceType": "operator's own site (Great Southern Killarney)",
+      "address": "\"Great Southern Killarney, East Avenue Road, Town Centre, Killarney, Co. Kerry, V93 R866\"",
+      "operatingEvidence": "Serves \"classic cocktails and Kerry-inspired libations\" and \"a full-day bar menu\"; drinks and bar menus linked from 2026 upload folders. \"Junior guests are always welcome\".",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Café du Parc at Killarney Plaza",
+      "kind": "cafe",
+      "url": "https://www.killarneyplaza.com/dining/",
+      "sourceType": "operator's own site (Killarney Plaza Hotel)",
+      "address": "\"Killarney Town Centre, Co. Kerry, V93 X3VW\"",
+      "operatingEvidence": "\"a vibrant day-to-night bar and restaurant\" with breakfast, brunch and evening \"seasonal cocktails\"; hotel site has 2026 uploads and live booking.",
+      "hours": "Daily from 9:00am until late; breakfast weekdays 9:00am–12:00pm; lunch 12:00pm–5:00pm; dinner 5:00pm–9:30pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Tan Yard at Killarney Plaza",
+      "kind": "meal",
+      "url": "https://www.killarneyplaza.com/dining/",
+      "sourceType": "operator's own site (Killarney Plaza Hotel)",
+      "address": "\"Killarney Town Centre, Co. Kerry, V93 X3VW\"",
+      "operatingEvidence": "Seasonal, locally sourced menu: \"Our thoughtfully curated menu is a tribute to the land\"; listed hours on the hotel's dining page.",
+      "hours": "Daily 5:00pm–9:30pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Monk's Lounge at Muckross Park Hotel",
+      "kind": "bar",
+      "url": "https://www.muckrosspark.com/dining/",
+      "sourceType": "operator's own site (Muckross Park Hotel & Spa)",
+      "address": "\"Muckross, Killarney, Co. Kerry, V93 NH 5W, Ireland\"",
+      "operatingEvidence": "\"À la carte lunch, cocktails, and one of Killarney's memorable Afternoon Tea experiences\"; afternoon tea €49, book at least 24 hours ahead, seatings Saturday or Sunday at 13:00 or 15:00. Footer \"© ... 2026\".",
+      "hours": "Lounge hours not published; afternoon tea Saturday and Sunday at 13:00 or 15:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Colgans at Muckross Park Hotel",
+      "kind": "bar",
+      "url": "https://www.muckrosspark.com/dining/provenance-and-pours/",
+      "sourceType": "operator's own site (Muckross Park Hotel & Spa)",
+      "address": "\"Muckross, Killarney, Co. Kerry, V93 NH 5W, Ireland\"",
+      "operatingEvidence": "Fireside pub that \"typically opens from 15:00 daily\", dinner from 15:00, \"walk-ins are welcome off-peak\"; live traditional music on selected nights.",
+      "hours": "Typically from 15:00 daily",
+      "confidence": "high"
+    },
+    {
+      "name": "The Yew Tree at Muckross Park Hotel",
+      "kind": "meal",
+      "url": "https://www.muckrosspark.com/dining/yew-tree/",
+      "sourceType": "operator's own site (Muckross Park Hotel & Spa)",
+      "address": "\"Muckross, Killarney, Co. Kerry, V93 NH 5W, Ireland\"",
+      "operatingEvidence": "2 AA Rosettes; online reservations; dress code \"Smart Casual\"; cancellations inside 24 hours charged €40 per person.",
+      "hours": "\"Tuesday – Saturday (6 pm – 9.30 pm). Closed Sunday & Monday.\"",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Gap of Dunloe",
+      "reason": "Natural mountain pass with no operator page giving an address; covered through Gap of Dunloe Tours, Ross Castle Boat Tours and Kate Kearney's Cottage.",
+      "url": ""
+    },
+    {
+      "name": "Celtic Whiskey Bar & Larder",
+      "reason": "Official site returned HTTP 403 to automated fetch; not bypassed.",
+      "url": "https://www.celticwhiskeybar.com/"
+    },
+    {
+      "name": "Bricín",
+      "reason": "bricin.com redirects to a domain-sale page; no official site found.",
+      "url": "https://www.bricin.com/"
+    },
+    {
+      "name": "Quinlan's Seafood Bar (Killarney)",
+      "reason": "quinlanseafood.ie did not resolve (DNS failure); not evidence of closure.",
+      "url": "https://www.quinlanseafood.ie/"
+    },
+    {
+      "name": "Murphy's of Killarney",
+      "reason": "Official site shows address but no 2026 content or current hours (latest date 2024).",
+      "url": "https://www.murphysofkillarney.com/"
+    },
+    {
+      "name": "Murphy's Ice Cream (37 Main Street)",
+      "reason": "Branch page gives address but no hours or dated content; operating status not shown.",
+      "url": "https://murphysicecream.ie/pages/killarney"
+    },
+    {
+      "name": "Killarney Lakes Distillery (formerly Killarney Brewing)",
+      "reason": "Own site says it opens in spring 2027; not yet operating.",
+      "url": "https://killarneylakesdistillery.com/"
+    },
+    {
+      "name": "Treyvaud's",
+      "reason": "Own site shows only an address and a 2015 footer; no current hours, menu or 2026 content.",
+      "url": "https://www.treyvaudsrestaurant.com/"
+    },
+    {
+      "name": "The Malton",
+      "reason": "themalton.com now serves an unrelated travel-content website, not the hotel.",
+      "url": "https://www.themalton.com/"
+    },
+    {
+      "name": "The Lake Hotel",
+      "reason": "Connection refused on fetch; not evidence of closure.",
+      "url": "https://www.lakehotel.com/"
+    },
+    {
+      "name": "Cahernane House Hotel",
+      "reason": "Official site returned HTTP 403 to automated fetch; not bypassed.",
+      "url": "https://www.cahernane.com/"
+    },
+    {
+      "name": "Killarney Royal Hotel",
+      "reason": "Official site returned HTTP 403 to automated fetch; not bypassed.",
+      "url": "https://www.killarneyroyal.ie/"
+    },
+    {
+      "name": "Jam (Killarney)",
+      "reason": "jam.ie did not resolve (DNS failure); not evidence of closure.",
+      "url": "https://www.jam.ie/"
+    },
+    {
+      "name": "Lily of Killarney Watercoach",
+      "reason": "Official site has an expired certificate; not bypassed.",
+      "url": "https://www.lilyofkillarney.ie/"
+    },
+    {
+      "name": "Petit Delice",
+      "reason": "petitdelice.ie did not resolve (DNS failure); no other official site found.",
+      "url": "https://www.petitdelice.ie/"
+    },
+    {
+      "name": "Pig's Lane",
+      "reason": "pigslane.ie did not resolve (DNS failure); not evidence of closure.",
+      "url": "https://www.pigslane.ie/"
+    },
+    {
+      "name": "O'Connor's Traditional Pub",
+      "reason": "Own domain did not resolve; named only as a tour pick-up point.",
+      "url": "https://www.oconnorstraditionalpub.ie/"
+    },
+    {
+      "name": "Hilliard's",
+      "reason": "hilliards.ie returned no readable content.",
+      "url": "https://www.hilliards.ie/"
+    },
+    {
+      "name": "Killarney Rent a Bike",
+      "reason": "Own site shows no current addresses or hours; latest notice covers winter 2024-25 only.",
+      "url": "https://www.killarneyrentabike.com/"
+    },
+    {
+      "name": "Torc Waterfall",
+      "reason": "NPWS page mentions it only as a walk destination with no address or exact location published.",
+      "url": "https://www.nationalparks.ie/killarney/things-to-do/"
+    },
+    {
+      "name": "Curds 'N Whey",
+      "reason": "No official site found; only tourism-board listings.",
+      "url": ""
+    },
+    {
+      "name": "Marguerite's Coffee Shop & Restaurant",
+      "reason": "No official site found; only tourism-board listings.",
+      "url": ""
+    },
+    {
+      "name": "Jaunting car or bike ride",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lakeside sunset",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "a hearty pub meal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Killarney market or cafe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Town Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe near Muckross",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in Lakeshore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dessert stop in Town Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost Town Centre walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public viewpoint near Muckross",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around Lakeshore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through Lakeshore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood market stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Killarney National Park",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal in Town Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored day around Jaunting car or bike ride",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening in Muckross",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Muckross House",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Town Centre evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long dinner in Muckross",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic morning near Lakeshore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Town Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Family-friendly Killarney National Park",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Easy outing around Muckross",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Lakeshore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A hands-on stop near Town Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic outing with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A treat everyone can agree on",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Early visit to Killarney National Park",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Town Centre cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided Gap of Dunloe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or gallery at your own pace",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in Lakeshore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of Lakeshore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Town Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Town Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Muckross bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Killarney National Park",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local pastry to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through Lakeshore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed brunch near Town Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual lunch near Muckross House",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local stop around Lakeshore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market lunch in Town Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quick meal between sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday table in Muckross",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower dinner in Lakeshore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty near Town Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Town Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Muckross",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Ross Castle",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A late drink after dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A rooftop or waterfront evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Town Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Muckross morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Killarney National Park",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A fresh bake near Lakeshore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A pastry stop between neighborhoods",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Town Centre",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Muckross",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup near Lakeshore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A coffee stop before the first sight",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood cafe break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view with your morning coffee",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Ross Castle",
+      "reason": "closed today by its own official page (seasonal closure); left out under the closed-today rule",
+      "url": "https://heritageireland.ie/places-to-visit/ross-castle/"
+    },
+    {
+      "name": "Muckross Traditional Farms",
+      "reason": "closed today by its own official page (seasonal closure); left out under the closed-today rule",
+      "url": "https://muckross-house.ie/plan-your-visit/"
+    },
+    {
+      "name": "The Europe Hotel & Resort",
+      "reason": "closed today by its own official page (seasonal closure); left out under the closed-today rule",
+      "url": "https://www.theeurope.com/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Killarney National Park",
+        "Muckross House",
+        "Muckross Abbey"
+      ],
+      "bestFirstTimers": [
+        "Muckross House",
+        "Killarney National Park",
+        "Killarney Lake Tours",
+        "St Mary's Cathedral"
+      ],
+      "bestRestaurants": [
+        "Vendricks",
+        "The Yew Tree at Muckross Park Hotel",
+        "Arbour at Great Southern Killarney",
+        "The Tan Yard at Killarney Plaza"
+      ],
+      "bestBudget": [
+        "Muckross Abbey",
+        "Killarney National Park",
+        "Mug & Bean",
+        "Muckross Garden Restaurant"
+      ],
+      "bestLuxury": [
+        "The Lake Room at Aghadoe Heights",
+        "The Yew Tree at Muckross Park Hotel",
+        "The Peregrine at The Killarney Park"
+      ],
+      "bestCouples": [
+        "The Lake Room at Aghadoe Heights",
+        "Ross Castle Boat Tours",
+        "Browne's Bar at Great Southern Killarney",
+        "Monk's Lounge at Muckross Park Hotel"
+      ],
+      "bestKids": [
+        "Killarney Lake Tours",
+        "Muckross Garden Restaurant",
+        "Colgans at Muckross Park Hotel"
+      ],
+      "bestSolo": [
+        "Gap of Dunloe Tours",
+        "Muckross Abbey",
+        "Lir Cafe",
+        "The Garden Bar at The Killarney Park"
+      ],
+      "bestUnique": [
+        "Gap of Dunloe Tours",
+        "Kate Kearney's Cottage",
+        "Ross Castle Boat Tours"
+      ],
+      "bestBreakfast": [
+        "The Peregrine at The Killarney Park",
+        "Mug & Bean",
+        "Café du Parc at Killarney Plaza"
+      ],
+      "bestLunch": [
+        "Muckross Garden Restaurant",
+        "Kate Kearney's Cottage",
+        "Monk's Lounge at Muckross Park Hotel",
+        "The Garden Bar at The Killarney Park"
+      ],
+      "bestDinner": [
+        "The Yew Tree at Muckross Park Hotel",
+        "Vendricks",
+        "The Tan Yard at Killarney Plaza",
+        "Colgans at Muckross Park Hotel"
+      ],
+      "bestCocktails": [
+        "Browne's Bar at Great Southern Killarney",
+        "The Garden Bar at The Killarney Park",
+        "Monk's Lounge at Muckross Park Hotel",
+        "Café du Parc at Killarney Plaza"
+      ],
+      "bestBakeries": [
+        "Bake Killarney",
+        "Muckross Garden Restaurant"
+      ],
+      "bestCoffee": [
+        "Lir Cafe",
+        "Mug & Bean",
+        "Bake Killarney",
+        "Café du Parc at Killarney Plaza"
+      ]
+    },
+    "queries": {
+      "Killarney National Park": "Killarney National Park Killarney House Muckross Road Killarney",
+      "Muckross House": "Muckross House N71 Kenmare Road Killarney",
+      "Muckross Garden Restaurant": "Muckross Garden Restaurant Muckross House N71 Killarney",
+      "Muckross Abbey": "Muckross Abbey N71 Muckross Killarney",
+      "St Mary's Cathedral": "St Mary's Cathedral New Street Killarney",
+      "Killarney Lake Tours": "Killarney Lake Tours Ross Castle Ross Road Killarney",
+      "Ross Castle Boat Tours": "Ross Castle Boat Tours Reen Pier Ross Castle Killarney",
+      "Gap of Dunloe Tours": "Gap of Dunloe Tours O'Connor's 7 High Street Killarney",
+      "Kate Kearney's Cottage": "Kate Kearney's Cottage Gap of Dunloe Beaufort Killarney",
+      "The Peregrine at The Killarney Park": "The Peregrine The Killarney Park Hotel Town Centre Killarney V93 CF30",
+      "The Garden Bar at The Killarney Park": "The Garden Bar The Killarney Park Hotel Town Centre Killarney V93 CF30",
+      "The Lake Room at Aghadoe Heights": "The Lake Room Aghadoe Heights Hotel Lakes of Killarney Killarney V93 DH59",
+      "Vendricks": "Vendricks 3/4 The Courtyard Fairhill Killarney",
+      "Lir Cafe": "Lir Cafe 6 Kenmare Place Killarney",
+      "Bake Killarney": "Bake Killarney The Enterprise Centre St Mary's Road Killarney",
+      "Mug & Bean": "Mug & Bean 10 Beech Road Killarney",
+      "Arbour at Great Southern Killarney": "Arbour Great Southern Killarney East Avenue Road Killarney",
+      "Browne's Bar at Great Southern Killarney": "Browne's Bar Great Southern Killarney East Avenue Road Killarney",
+      "Café du Parc at Killarney Plaza": "Café du Parc Killarney Plaza Hotel Town Centre Killarney V93 X3VW",
+      "The Tan Yard at Killarney Plaza": "The Tan Yard Killarney Plaza Hotel Town Centre Killarney V93 X3VW",
+      "Monk's Lounge at Muckross Park Hotel": "Monk's Lounge Muckross Park Hotel Muckross Road Killarney",
+      "Colgans at Muckross Park Hotel": "Colgans Muckross Park Hotel Muckross Road Killarney",
+      "The Yew Tree at Muckross Park Hotel": "The Yew Tree Muckross Park Hotel Muckross Road Killarney"
+    },
+    "summary": "Muckross House, the national park, lake boats and Gap of Dunloe tours, with breakfast cafés, hotel dining rooms and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Muckross House",
+      "Killarney National Park",
+      "Muckross Abbey",
+      "Killarney Lake Tours"
+    ],
+    "tip": "Give Muckross House a full day, with last admission at 4pm, and book dinner around each dining room's opening nights, since The Yew Tree is closed Sunday and Monday and The Lake Room serves dinner on Friday and Saturday only.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Check dinner nights",
+        "copy": "The Yew Tree at Muckross Park Hotel is closed Sunday and Monday, The Peregrine serves dinner Wednesday to Sunday, and The Lake Room at Aghadoe Heights serves dinner on Friday and Saturday only."
+      },
+      {
+        "label": "Tickets",
+        "value": "Pay on arrival",
+        "copy": "Muckross House is self-guided with an adult ticket of €9, and the gardens and national park are free."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve ahead",
+        "copy": "Afternoon tea in Monk's Lounge at Muckross Park Hotel must be booked at least 24 hours ahead, and The Yew Tree charges €40 per person for cancellations inside 24 hours. Colgans welcomes walk-ins off-peak."
+      },
+      {
+        "label": "Rules",
+        "value": "Dogs, bags, dress",
+        "copy": "In Killarney National Park dogs must stay on a lead and drones and fires are not allowed. Muckross House admits no animals except guide dogs, bags must be carried to the front, and The Yew Tree's dress code is smart casual."
+      }
+    ],
+    "dek": "Base yourself in town, give Muckross House and the national park a full day, and book dinner around each dining room's opening nights.",
+    "intro": [
+      "Killarney sits on the edge of Killarney National Park, run by the National Parks and Wildlife Service, whose visitor centre is at Killarney House & Gardens on Muckross Road. The park's own pages say dogs are welcome on a lead, drones and fires are not permitted, and jaunting cars need a permit. About 6km out on the N71 Kenmare road, Muckross House takes last admission at 4pm; check its page for the current season's hours. Visits are self-guided, and there is no charge for the gardens.",
+      "Muckross Abbey, a National Monument in state guardianship, is open to the public a short walk from the car park on the N71.",
+      "On the water, Killarney Lake Tours runs the M.V. Pride of the Lakes waterbus from Ross Castle, with departures listed from 11am to 4pm, plus jaunting car tours from Scotts Hotel; its covered boats are heated for year-round trips. Ross Castle Boat Tours, a family business, leaves from Reen Pier for Innisfallen Island and one-way trips toward the Gap of Dunloe. Gap of Dunloe Tours collects you from O'Connor's on High Street, and Kate Kearney's Cottage at the Gap serves bar food from noon daily in season.",
+      "For dinner, The Yew Tree at Muckross Park Hotel holds 2 AA Rosettes and serves Tuesday to Saturday, 6pm to 9:30pm, while The Peregrine at The Killarney Park serves dinner Wednesday to Sunday and breakfast daily from 7am. The Lake Room at Aghadoe Heights serves dinner on Friday and Saturday only. In town, afternoon tea at Great Southern Killarney runs Wednesday to Sunday, 1pm to 3pm, and the head chef at Vendricks was named Best Chef in Munster at the 2026 Irish Restaurant Awards."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Spend a day at Muckross House, then walk to Muckross Abbey or take the Killarney Lake Tours waterbus from the Ross Castle pier."
+      ],
+      [
+        "A slower morning",
+        "Start with breakfast at The Peregrine, served daily from 7am, or at Café du Parc on weekdays from 9am, before a coffee at Mug & Bean."
+      ],
+      [
+        "Before booking",
+        "The Yew Tree is closed Sunday and Monday, The Lake Room serves dinner Friday and Saturday only."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Hours for Lir Cafe, Bake Killarney and Mug & Bean come from undated or older pages (Lir's latest post is dated 2025), and the Muckross Garden Restaurant page shows only an undated holiday schedule. Opening hours were not published for Vendricks, Arbour, Browne's Bar, Ross Castle Boat Tours, Gap of Dunloe Tours or Muckross Abbey, and Kate Kearney's Cottage gives no off-season hours. Ross Castle and The Europe Hotel & Resort are closed for the season. Sites that could not be read: Celtic Whiskey Bar (403), Cahernane House (403), Killarney Royal (403), The Lake Hotel (connection refused), Lily of Killarney (expired certificate), and Quinlan's, Jam, Petit Delice and Pig's Lane (domains did not resolve).",
+  "injectionLikeText": []
+}

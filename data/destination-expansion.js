@@ -20090,4 +20090,108 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 20 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Killarney, Ireland: source review of 2026-12-10 (docs/content-research/killarney-2026-12-10.md).
+  {
+    const cityKey = "Killarney, Ireland";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Killarney National Park","Muckross House","Muckross Abbey"],
+      bestFirstTimers: ["Muckross House","Killarney National Park","Killarney Lake Tours","St Mary's Cathedral"],
+      bestRestaurants: ["Vendricks","The Yew Tree at Muckross Park Hotel","Arbour at Great Southern Killarney","The Tan Yard at Killarney Plaza"],
+      bestBudget: ["Muckross Abbey","Killarney National Park","Mug & Bean","Muckross Garden Restaurant"],
+      bestLuxury: ["The Lake Room at Aghadoe Heights","The Yew Tree at Muckross Park Hotel","The Peregrine at The Killarney Park"],
+      bestCouples: ["The Lake Room at Aghadoe Heights","Ross Castle Boat Tours","Browne's Bar at Great Southern Killarney","Monk's Lounge at Muckross Park Hotel"],
+      bestKids: ["Killarney Lake Tours","Muckross Garden Restaurant","Colgans at Muckross Park Hotel"],
+      bestSolo: ["Gap of Dunloe Tours","Muckross Abbey","Lir Cafe","The Garden Bar at The Killarney Park"],
+      bestUnique: ["Gap of Dunloe Tours","Kate Kearney's Cottage","Ross Castle Boat Tours"],
+      bestBreakfast: ["The Peregrine at The Killarney Park","Mug & Bean","Café du Parc at Killarney Plaza"],
+      bestLunch: ["Muckross Garden Restaurant","Kate Kearney's Cottage","Monk's Lounge at Muckross Park Hotel","The Garden Bar at The Killarney Park"],
+      bestDinner: ["The Yew Tree at Muckross Park Hotel","Vendricks","The Tan Yard at Killarney Plaza","Colgans at Muckross Park Hotel"],
+      bestCocktails: ["Browne's Bar at Great Southern Killarney","The Garden Bar at The Killarney Park","Monk's Lounge at Muckross Park Hotel","Café du Parc at Killarney Plaza"],
+      bestBakeries: ["Bake Killarney","Muckross Garden Restaurant"],
+      bestCoffee: ["Lir Cafe","Mug & Bean","Bake Killarney","Café du Parc at Killarney Plaza"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Killarney National Park": "Killarney National Park Killarney House Muckross Road Killarney",
+      "Muckross House": "Muckross House N71 Kenmare Road Killarney",
+      "Muckross Abbey": "Muckross Abbey N71 Muckross Killarney",
+      "Killarney Lake Tours": "Killarney Lake Tours Ross Castle Ross Road Killarney",
+      "St Mary's Cathedral": "St Mary's Cathedral New Street Killarney",
+      "Vendricks": "Vendricks 3/4 The Courtyard Fairhill Killarney",
+      "The Yew Tree at Muckross Park Hotel": "The Yew Tree Muckross Park Hotel Muckross Road Killarney",
+      "Arbour at Great Southern Killarney": "Arbour Great Southern Killarney East Avenue Road Killarney",
+      "The Tan Yard at Killarney Plaza": "The Tan Yard Killarney Plaza Hotel Town Centre Killarney V93 X3VW",
+      "Mug & Bean": "Mug & Bean 10 Beech Road Killarney",
+      "Muckross Garden Restaurant": "Muckross Garden Restaurant Muckross House N71 Killarney",
+      "The Lake Room at Aghadoe Heights": "The Lake Room Aghadoe Heights Hotel Lakes of Killarney Killarney V93 DH59",
+      "The Peregrine at The Killarney Park": "The Peregrine The Killarney Park Hotel Town Centre Killarney V93 CF30",
+      "Ross Castle Boat Tours": "Ross Castle Boat Tours Reen Pier Ross Castle Killarney",
+      "Browne's Bar at Great Southern Killarney": "Browne's Bar Great Southern Killarney East Avenue Road Killarney",
+      "Monk's Lounge at Muckross Park Hotel": "Monk's Lounge Muckross Park Hotel Muckross Road Killarney",
+      "Colgans at Muckross Park Hotel": "Colgans Muckross Park Hotel Muckross Road Killarney",
+      "Gap of Dunloe Tours": "Gap of Dunloe Tours O'Connor's 7 High Street Killarney",
+      "Lir Cafe": "Lir Cafe 6 Kenmare Place Killarney",
+      "The Garden Bar at The Killarney Park": "The Garden Bar The Killarney Park Hotel Town Centre Killarney V93 CF30",
+      "Kate Kearney's Cottage": "Kate Kearney's Cottage Gap of Dunloe Beaufort Killarney",
+      "Café du Parc at Killarney Plaza": "Café du Parc Killarney Plaza Hotel Town Centre Killarney V93 X3VW",
+      "Bake Killarney": "Bake Killarney The Enterprise Centre St Mary's Road Killarney"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Killarney" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Muckross House, the national park, lake boats and Gap of Dunloe tours, with breakfast cafés, hotel dining rooms and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Muckross House","Killarney National Park","Muckross Abbey","Killarney Lake Tours"];
+    cityGuide.tip = "Give Muckross House a full day, with last admission at 4pm, and book dinner around each dining room's opening nights, since The Yew Tree is closed Sunday and Monday and The Lake Room serves dinner on Friday and Saturday only.";
+    data.destinationFacts[cityKey] = "Give Muckross House a full day, with last admission at 4pm, and book dinner around each dining room's opening nights, since The Yew Tree is closed Sunday and Monday and The Lake Room serves dinner on Friday and Saturday only.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Muckross House, the national park, lake boats and Gap of Dunloe tours, with breakfast cafés, hotel dining rooms and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check dinner nights",
+        "copy": "The Yew Tree at Muckross Park Hotel is closed Sunday and Monday, The Peregrine serves dinner Wednesday to Sunday, and The Lake Room at Aghadoe Heights serves dinner on Friday and Saturday only."
+      },
+      {
+        "label": "Tickets",
+        "value": "Pay on arrival",
+        "copy": "Muckross House is self-guided with an adult ticket of €9, and the gardens and national park are free."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve ahead",
+        "copy": "Afternoon tea in Monk's Lounge at Muckross Park Hotel must be booked at least 24 hours ahead, and The Yew Tree charges €40 per person for cancellations inside 24 hours. Colgans welcomes walk-ins off-peak."
+      },
+      {
+        "label": "Rules",
+        "value": "Dogs, bags, dress",
+        "copy": "In Killarney National Park dogs must stay on a lead and drones and fires are not allowed. Muckross House admits no animals except guide dogs, bags must be carried to the front, and The Yew Tree's dress code is smart casual."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Base yourself in town, give Muckross House and the national park a full day, and book dinner around each dining room's opening nights.",
+      intro: [
+        "Killarney sits on the edge of Killarney National Park, run by the National Parks and Wildlife Service, whose visitor centre is at Killarney House & Gardens on Muckross Road. The park's own pages say dogs are welcome on a lead, drones and fires are not permitted, and jaunting cars need a permit. About 6km out on the N71 Kenmare road, Muckross House takes last admission at 4pm; check its page for the current season's hours. Visits are self-guided, and there is no charge for the gardens.",
+        "Muckross Abbey, a National Monument in state guardianship, is open to the public a short walk from the car park on the N71.",
+        "On the water, Killarney Lake Tours runs the M.V. Pride of the Lakes waterbus from Ross Castle, with departures listed from 11am to 4pm, plus jaunting car tours from Scotts Hotel; its covered boats are heated for year-round trips. Ross Castle Boat Tours, a family business, leaves from Reen Pier for Innisfallen Island and one-way trips toward the Gap of Dunloe. Gap of Dunloe Tours collects you from O'Connor's on High Street, and Kate Kearney's Cottage at the Gap serves bar food from noon daily in season.",
+        "For dinner, The Yew Tree at Muckross Park Hotel holds 2 AA Rosettes and serves Tuesday to Saturday, 6pm to 9:30pm, while The Peregrine at The Killarney Park serves dinner Wednesday to Sunday and breakfast daily from 7am. The Lake Room at Aghadoe Heights serves dinner on Friday and Saturday only. In town, afternoon tea at Great Southern Killarney runs Wednesday to Sunday, 1pm to 3pm, and the head chef at Vendricks was named Best Chef in Munster at the 2026 Irish Restaurant Awards."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Spend a day at Muckross House, then walk to Muckross Abbey or take the Killarney Lake Tours waterbus from the Ross Castle pier."
+        ],
+        [
+          "A slower morning",
+          "Start with breakfast at The Peregrine, served daily from 7am, or at Café du Parc on weekdays from 9am, before a coffee at Mug & Bean."
+        ],
+        [
+          "Before booking",
+          "The Yew Tree is closed Sunday and Monday, The Lake Room serves dinner Friday and Saturday only."
+        ]
+      ],
+      trust: "All 23 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
