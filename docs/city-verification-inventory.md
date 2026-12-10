@@ -6,8 +6,8 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 195.
-- Classifier-passed (published, not fully documented in that format): 62.
+- Source-verified (complete dated evidence format): 196.
+- Classifier-passed (published, not fully documented in that format): 61.
 - Held back: 252.
 - Published destinations: 257; country hubs: 20; sitemap URLs: 286.
 
@@ -283,7 +283,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Lausanne, Switzerland | lausanne | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Leipzig, Germany | leipzig | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
 | Lena Pillars, Russia | lena-pillars | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |
-| Lhasa, China | lhasa | classifier-passed | not-reviewed | 0 | 8 | 15 | 4 | None |
+| Lhasa, China | lhasa | source-verified | source-checked | 9 | 16 | 13 | 7 | None |
 | Lille, France | lille | held-back | ready-for-content-draft | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
 | Lima, Peru | lima | source-verified | source-checked | 25 | 53 | 15 | 15 | None |
 | Lisbon, Portugal | lisbon | source-verified | source-checked | 15 | 39 | 15 | 15 | None |

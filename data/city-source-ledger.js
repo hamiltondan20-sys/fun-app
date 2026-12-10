@@ -5,6 +5,326 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Lhasa, China": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Official sources for Lhasa are scarce: the Potala Palace, Norbulingka and Tibet Museum have no readable own websites (potalapalace.cn refused the connection; tibetmuseum.cn failed with a TLS error), so their facts come from notices signed by each site's own management body and republished on the Xizang Department of Culture and Tourism site, and their street addresses come from the department's 2021 A-grade scenic area register. The Potala Palace's winter last-entry time comes from its November 2025 notice and was not found in a later one. The St. Regis Lhasa Resort's and Hawthorn by Wyndham Lhasa Chengguan's pages show dining hours but no dated notice beyond a 2026 copyright line, so confirm with the hotels. Marriott later refused further fetches (403), and Shangri-La, IHG and Hilton refused automated reading; these were not retried through other URLs, which would bypass the refusal. The Tibet Natural Science Museum's location is published only as between Jiangsu Avenue and Zangda Road (no street number), and its hours notice is carried with a newspaper source line; the Tibet Yak Museum's own pages read give no hours. The Tibet Travel Permit and licensed-guide requirement is stated from general knowledge: no current official Chinese government or Tibet tourism page stating it could be read (Lhasa government pages on the subject returned 404; a 2004 Chinese Embassy in Austria page mentions an entry confirmation letter for foreigners but not guides), so confirm it with your licensed travel agency. No bakery or café could be confirmed, so those lists are empty; the Jokhang Temple and Barkhor are left out for lack of an operator page.",
+    "sourceUrls": [
+      "docs/content-research/lhasa-2026-12-10.md",
+      "docs/content-research/lhasa-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Jokhang Temple",
+        "checkedOn": "2026-12-10",
+        "reason": "No page from the temple's operator could be found or read; current hours and booking rules appear only in tourism-office guides (拉萨文旅), which are not accepted as evidence, and the newest operator-attributed hours found were for winter 2025-26."
+      },
+      {
+        "name": "Barkhor Street",
+        "checkedOn": "2026-12-10",
+        "reason": "No official operator page found; street, not a single operated venue with published current information."
+      },
+      {
+        "name": "Sera Monastery",
+        "checkedOn": "2026-12-10",
+        "reason": "Only a tourism-office guide (拉萨文旅, July 2026) mentions it; no operator page found."
+      },
+      {
+        "name": "Drepung Monastery",
+        "checkedOn": "2026-12-10",
+        "reason": "Address is in the 2021 register, but current operation appears only in a tourism-office guide; no operator page found."
+      },
+      {
+        "name": "Tibet Art Museum",
+        "checkedOn": "2026-12-10",
+        "reason": "Only a general location (\"堆龙德庆区环城路\") in a tourism-office article and news coverage of 2026 exhibitions; no notice from the museum itself with a current exhibition or hours found."
+      },
+      {
+        "name": "Lhasa Wanda Plaza",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website or page found; only trade-news coverage."
+      },
+      {
+        "name": "Shangri-La Lhasa (Shang Palace, Altitude, Shambala)",
+        "url": "https://www.shangri-la.com/lhasa/shangrila/dining",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site returned HTTP 403 Forbidden to automated reading; not bypassed."
+      },
+      {
+        "name": "InterContinental Lhasa Paradise",
+        "url": "https://www.ihg.com/intercontinental/hotels/us/en/lhasa/lxaha/hoteldetail/dining",
+        "checkedOn": "2026-12-10",
+        "reason": "Official IHG site returned HTTP 403 Forbidden to automated reading; not bypassed."
+      },
+      {
+        "name": "Hampton by Hilton Lhasa Najin Road",
+        "url": "https://www.hilton.com/en/hotels/lxatthx-hampton-lhasa-najin-road/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official Hilton site returned HTTP 403 Forbidden to automated reading; not bypassed."
+      },
+      {
+        "name": "Four Points by Sheraton Lhasa",
+        "url": "https://www.marriott.com/hotels/travel/lxafp-four-points-lhasa/",
+        "checkedOn": "2026-12-10",
+        "reason": "Marriott dining URL returned 404 and the hotel page returned HTTP 403 Forbidden; not bypassed."
+      },
+      {
+        "name": "Songtsam Lhasa Linka",
+        "url": "https://www.songtsam.com/hotel/7",
+        "checkedOn": "2026-12-10",
+        "reason": "Own site gives an address (\"西藏自治区拉萨市次角林文化创意产业园区\") and lists Chinese/Tibetan and Western restaurants, but shows no dated 2026 content, hours, booking or other current-operation evidence."
+      },
+      {
+        "name": "Kyichu Hotel",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found; only agency and booking listings."
+      },
+      {
+        "name": "Brahmaputra Grand Hotel",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found; only agency and booking listings."
+      },
+      {
+        "name": "House of Shambhala",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found; only booking listings."
+      },
+      {
+        "name": "a Tibetan noodle or tea-house dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Potala Palace local table",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lhasa signature dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Potala Palace walk",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Barkhor public viewpoint",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market or picnic near Norbulingka",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Potala Palace",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "an early Barkhor walk",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Destination dinner near Norbulingka",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset around Jokhang Temple",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Potala Palace dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Family-friendly Potala Palace",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Easy outing around Barkhor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Norbulingka",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Early visit to Potala Palace",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Potala Palace cafe or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Barkhor route",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Barkhor at a quieter hour",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Norbulingka local rhythm",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Potala Palace",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Barkhor bakery or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Potala Palace",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "a Tibetan noodle or tea-house lunch",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual lunch near Jokhang Temple",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local stop around Norbulingka",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Evening table in Potala Palace",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Potala Palace",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Barkhor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Barkhor Street",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Potala Palace",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Barkhor morning market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Potala Palace",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Potala Palace",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Barkhor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup near Norbulingka",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Potala Palace": {
+        "url": "https://wlt.xizang.gov.cn/xwzx_69/tzgg/202604/t20260424_536658.html",
+        "sourceType": "official public operator (Xizang Autonomous Region Potala Palace Management Office notices, republished on the regional government site wlt.xizang.gov.cn); address from the regional A-grade scenic area register",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Management Office notice dated 23 April 2026 sets 2026 peak-season operation (1 May to 31 October), prices for Line 1 and Line 2, and booking \"请提前十天登录\" the 布达拉宫票务预订系统 or the 布达拉宫官方 WeChat account. Notice of 24 June 2026 (https://wlt.xizang.gov.cn/xccx/lytg/202606/t20260625_547054.html) paused the Monday closure only from 1 July to 15 September 2026 and requires \"提前完成线上实名预约\"."
+      },
+      "Norbulingka": {
+        "url": "https://wlt.xizang.gov.cn/xccx/lytg/202610/t20261013_562429.html",
+        "sourceType": "official public operator (罗布林卡管理处 notice, republished on the regional government site wlt.xizang.gov.cn); address from the regional A-grade scenic area register",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Notice signed by the Norbulingka Management Office on 12 October 2026: \"将于2026年10月15日起实行第九轮“冬游西藏”免票活动\", free entry to 15 March 2027; foreign tour groups present passports and related documents (copies) at the ticket window; the office has never authorized any website or third-party platform to sell tickets or guiding services."
+      },
+      "Tibet Museum": {
+        "url": "https://wlt.xizang.gov.cn/xccx/lytg/202609/t20260920_559836.html",
+        "sourceType": "official public operator (西藏博物馆 notices, republished on the regional government site wlt.xizang.gov.cn); address from the regional A-grade scenic area register",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Museum notice signed 19 September 2026: \"从2026年11月1日至2027年4月30日西藏博物馆将实行冬季开放时间\". Museum notice of 25 March 2026 (https://wlt.xizang.gov.cn/xccx/lytg/202603/t20260327_531698.html): free admission, individual booking up to 7 days ahead on the 西藏博物馆 WeChat account or with ID at the north-gate ticket centre, groups 3 days ahead."
+      },
+      "Yan Ting (The St. Regis Lhasa Resort)": {
+        "url": "https://www.marriott.com/en-us/hotels/lxaxr-the-st-regis-lhasa-resort/dining/",
+        "sourceType": "operator's own site (Marriott)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current dining page lists Yan Ting as a Chinese restaurant (Cantonese, with Sichuanese, Hunanese and local dishes) with daily hours; the only dated content is the \"© 1996 – 2026\" footer."
+      },
+      "Social (The St. Regis Lhasa Resort)": {
+        "url": "https://www.marriott.com/en-us/hotels/lxaxr-the-st-regis-lhasa-resort/dining/",
+        "sourceType": "operator's own site (Marriott)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current dining page lists Social as International (Asian and Chinese fusion) with daily hours, and says breakfast (buffet, hot and continental) is offered for a fee; the only dated content is the \"© 1996 – 2026\" footer."
+      },
+      "Tubo Bar (The St. Regis Lhasa Resort)": {
+        "url": "https://www.marriott.com/en-us/hotels/lxaxr-the-st-regis-lhasa-resort/dining/",
+        "sourceType": "operator's own site (Marriott)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current dining page lists Tubo Bar as a rooftop bar on the 6th floor with daily hours; the only dated content is the \"© 1996 – 2026\" footer."
+      },
+      "Tibet Yak Museum": {
+        "url": "https://wlt.xizang.gov.cn/xwzx_69/tzgg/202605/t20260514_540176.html",
+        "sourceType": "official public operator (西藏牦牛博物馆 notice, republished on the regional government site wlt.xizang.gov.cn); address from the regional A-grade scenic area register",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Museum notice published 14 May 2026 announcing its International Museum Day public event \"2026年5月17日上午11点\", with exhibition openings, and \"欢迎社会各界人士参加\"."
+      },
+      "Tibet Natural Science Museum": {
+        "url": "https://wlt.xizang.gov.cn/xwzx_69/xydt/202601/t20260109_518380.html",
+        "sourceType": "official public operator (西藏自然科学博物馆 notice, republished on the regional government site wlt.xizang.gov.cn); location from the Xizang Party Committee portal",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Museum notice of 9 January 2026: temporary exhibition \"万马驰骋—从自然到文明\" ran 1 January to 30 March 2026, \"面向公众免费展出\". Hours notice of January 2026 on xizang.gov.cn (https://www.xizang.gov.cn/zmhd/hygq/202601/t20260116_519270.html) is attributed to the museum but carried with a newspaper (西藏商报) source line."
+      },
+      "All-Day Dining Restaurant (Hawthorn by Wyndham Lhasa Chengguan)": {
+        "url": "https://www.wyndhamhotels.com/hawthorn-extended-stay/lhasa-city-china/hawthorn-lhasa-chengguan/overview",
+        "sourceType": "operator's own site (Wyndham Hotels & Resorts)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current hotel page lists the All-Day Dining Restaurant serving \"Xiang specialties, classic Chinese cuisine, and Western favorites\" with meal-period hours and \"a buffet breakfast of Chinese and Western cuisine\"; only dated content is the \"©2026\" footer."
+      }
+    }
+  },
   "Palermo, Italy": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",

@@ -20516,4 +20516,94 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Lhasa, China: source review of 2026-12-10 (docs/content-research/lhasa-2026-12-10.md).
+  {
+    const cityKey = "Lhasa, China";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Potala Palace","Norbulingka","Tibet Museum","Tibet Yak Museum"],
+      bestFirstTimers: ["Potala Palace","Tibet Museum"],
+      bestRestaurants: ["Yan Ting (The St. Regis Lhasa Resort)","Social (The St. Regis Lhasa Resort)","All-Day Dining Restaurant (Hawthorn by Wyndham Lhasa Chengguan)"],
+      bestBudget: ["Tibet Museum","Norbulingka"],
+      bestLuxury: ["Yan Ting (The St. Regis Lhasa Resort)","Tubo Bar (The St. Regis Lhasa Resort)"],
+      bestCouples: ["Tubo Bar (The St. Regis Lhasa Resort)","Norbulingka"],
+      bestKids: ["Tibet Natural Science Museum","Tibet Museum","Norbulingka"],
+      bestSolo: ["Tibet Museum","Tibet Yak Museum","Social (The St. Regis Lhasa Resort)"],
+      bestUnique: ["Tibet Yak Museum","Norbulingka","Tubo Bar (The St. Regis Lhasa Resort)"],
+      bestBreakfast: ["Social (The St. Regis Lhasa Resort)","All-Day Dining Restaurant (Hawthorn by Wyndham Lhasa Chengguan)"],
+      bestLunch: ["Yan Ting (The St. Regis Lhasa Resort)","Social (The St. Regis Lhasa Resort)","All-Day Dining Restaurant (Hawthorn by Wyndham Lhasa Chengguan)"],
+      bestDinner: ["Yan Ting (The St. Regis Lhasa Resort)","Social (The St. Regis Lhasa Resort)","All-Day Dining Restaurant (Hawthorn by Wyndham Lhasa Chengguan)"],
+      bestCocktails: ["Tubo Bar (The St. Regis Lhasa Resort)"],
+      bestBakeries: [],
+      bestCoffee: []
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Potala Palace": "Potala Palace 35 Gongqian Lane Beijing Middle Road Lhasa",
+      "Norbulingka": "Norbulingka 21 Norbulingka Road Lhasa",
+      "Tibet Museum": "Tibet Museum 19 Norbulingka Road Lhasa",
+      "Tibet Yak Museum": "Tibet Yak Museum 16 Chagu Avenue Liuwu New District Lhasa",
+      "Yan Ting (The St. Regis Lhasa Resort)": "Yan Ting St. Regis Lhasa Resort 22 Jiangsu Road Lhasa",
+      "Social (The St. Regis Lhasa Resort)": "Social St. Regis Lhasa Resort 22 Jiangsu Road Lhasa",
+      "All-Day Dining Restaurant (Hawthorn by Wyndham Lhasa Chengguan)": "Hawthorn by Wyndham Lhasa Chengguan 78 Niangre Road Lhasa",
+      "Tubo Bar (The St. Regis Lhasa Resort)": "Tubo Bar St. Regis Lhasa Resort 22 Jiangsu Road Lhasa",
+      "Tibet Natural Science Museum": "Tibet Natural Science Museum Jiangsu Avenue Zangda Road Lhasa"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Lhasa" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "The Potala Palace, Norbulingka and three museums, plus hotel restaurants for breakfast, lunch and dinner and a rooftop bar, checked against their operators' own notices and pages.";
+    cityGuide.highlights = ["Potala Palace","Norbulingka","Tibet Museum","Tubo Bar (The St. Regis Lhasa Resort)"];
+    cityGuide.tip = "Foreign visitors to Tibet need a Tibet Travel Permit and must travel with a licensed guide, and the Potala Palace, which is closed on Mondays except national statutory holidays, asks you to book ten days ahead through its official booking system.";
+    data.destinationFacts[cityKey] = "Foreign visitors to Tibet need a Tibet Travel Permit and must travel with a licensed guide, and the Potala Palace, which is closed on Mondays except national statutory holidays, asks you to book ten days ahead through its official booking system.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "The Potala Palace, Norbulingka and three museums, plus hotel restaurants for breakfast, lunch and dinner and a rooftop bar, checked against their operators' own notices and pages.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Permit and guide",
+        "value": "Tibet Travel Permit + licensed guide",
+        "copy": "Foreign visitors to Tibet need a Tibet Travel Permit and must travel with a licensed guide, so arrange both with a licensed travel agency before you book the Potala Palace or Norbulingka. Norbulingka's October 2026 notice says foreign tour groups show passports and related documents (copies) at the ticket window."
+      },
+      {
+        "label": "Closing days",
+        "value": "Potala Palace: Mondays",
+        "copy": "The Potala Palace is closed on Mondays except national statutory holidays, a rule in force since 1 December 2025 that was paused only from 1 July to 15 September 2026. The Tibet Museum's and Norbulingka's own notices did not state a closing day, so check their WeChat accounts before a Monday visit."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Real-name, book ahead",
+        "copy": "The Potala Palace's April 2026 notice asks you to book ten days ahead through the 布达拉宫票务预订系统 or the 布达拉宫官方 WeChat account, and its Management Office requires real-name online booking. The Tibet Museum is free, with individual bookings up to 7 days ahead on its WeChat account or with ID at the north-gate ticket centre."
+      },
+      {
+        "label": "Entry times",
+        "value": "Last entry mid-afternoon",
+        "copy": "The Tibet Museum runs winter hours from 1 November 2026 to 30 April 2027, 10:00 to 17:30 with last entry at 16:30, and Norbulingka is open 9:30 to 18:00 with admission stopping at 17:00 during its free-entry period to 15 March 2027. The Potala Palace's November 2025 notice set last entry at 15:20 from 1 November to 30 April."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book the Potala Palace about ten days ahead and avoid Mondays, then fill the rest of your Lhasa days with free entry at Norbulingka and the Tibet Museum.",
+      intro: [
+        "The Potala Palace stands on the summit of Red Hill off Beijing Middle Road, and its Management Office runs visits through real-name online booking. Its April 2026 notice asks you to book ten days ahead through the 布达拉宫票务预订系统 mini program or the 布达拉宫官方 WeChat account, with two routes, Line 1 and Line 2. The palace is closed on Mondays except national statutory holidays, a rule in force since 1 December 2025 that was paused only from 1 July to 15 September 2026. Its November 2025 notice set last entry at 15:20 between 1 November and 30 April.",
+        "Norbulingka, at No. 21 Norbulingka Road, and the Tibet Museum, at No. 19, sit on the same street. Norbulingka's Management Office has made entry free from 15 October 2026 to 15 March 2027, with the park open 9:30 to 18:00 and admission stopping at 17:00. Bring valid ID or your booking QR code, and note that the office says it has never authorized any website or third-party platform to sell its tickets or guiding services. The Tibet Museum is free and on winter hours from 1 November 2026 to 30 April 2027, open 10:00 to 17:30 with last entry at 16:30.",
+        "For the museum, you can book individually up to 7 days ahead on the 西藏博物馆 WeChat account, or in person at the north-gate ticket centre with ID; groups need 3 days' notice. For meals and drinks, The St. Regis Lhasa Resort at No. 22 Jiangsu Road lists three outlets on its own pages: Social, serving international dishes from 6:30 AM to 11:00 PM daily, Yan Ting, a Chinese restaurant with Cantonese, Sichuanese, Hunanese and local dishes open for lunch and dinner, and Tubo Bar, a rooftop bar on the sixth floor open from 11:00 AM to midnight.",
+        "Sort out access before anything else. Foreign visitors to Tibet need a Tibet Travel Permit and must travel with a licensed guide, so plan your bookings around the itinerary your licensed agency arranges. Two more museums publish their own notices: the Tibet Yak Museum, at No. 16 Chagu Avenue in Liuwu New District, and the Tibet Natural Science Museum, between Jiangsu Avenue and Zangda Road. For breakfast, the All-Day Dining Restaurant at Hawthorn by Wyndham Lhasa Chengguan, No. 78 Niangre Road, lists a Chinese and Western buffet from 7:00 to 9:30."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Book the Potala Palace about ten days ahead and remember it is closed on Mondays except national statutory holidays, then add the free Tibet Museum on Norbulingka Road."
+        ],
+        [
+          "A slower morning",
+          "Social at The St. Regis Lhasa Resort opens at 6:30 AM daily, and Norbulingka opens at 9:30 with free entry until 15 March 2027."
+        ],
+        [
+          "Before booking",
+          "Arrange your Tibet Travel Permit and licensed guide first, since the Potala Palace requires real-name booking and Norbulingka's notice asks foreign tour groups to show passports at the ticket window."
+        ]
+      ],
+      trust: "All 9 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
