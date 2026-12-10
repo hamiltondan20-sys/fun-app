@@ -1,0 +1,740 @@
+{
+  "city": "Orlando, United States",
+  "checkedOn": "2026-12-10",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Universal Studios Florida",
+      "kind": "landmark",
+      "url": "https://www.universalorlando.com/web/en/us/theme-parks/universal-studios-florida",
+      "sourceType": "operator's own site (Universal Orlando Resort); address from https://www.universalorlando.com/web/en/us/faqs/park-information",
+      "address": "Parking for Universal Studios Florida, Universal Islands of Adventure, Universal Volcano Bay and Universal CityWalk: \"6000 Universal Boulevard, Orlando, FL 32819\"",
+      "operatingEvidence": "Holidays at Universal runs \"Nov. 14, 2026–Jan. 3, 2027\"; park hours section on the Epic Universe page dated December 10, 2026 lists Universal Studios Florida open that day.",
+      "hours": "Vary by day and season (\"theme park hours, which vary by day and season\"); on December 10, 2026: 10:00 AM - 7:00 PM.",
+      "confidence": "high"
+    },
+    {
+      "name": "Universal Islands of Adventure",
+      "kind": "landmark",
+      "url": "https://www.universalorlando.com/web/en/us/theme-parks/epic-universe",
+      "sourceType": "operator's own site (Universal Orlando Resort); address from https://www.universalorlando.com/web/en/us/faqs/park-information",
+      "address": "Parking: \"6000 Universal Boulevard, Orlando, FL 32819\"",
+      "operatingEvidence": "Park hours section dated December 10, 2026 lists Universal Islands of Adventure 9:00 AM - 7:00 PM with early park admission at 8:00 AM; the homepage lists The Grinch & Friends Character Breakfast on select dates Nov. 14, 2026 to Jan. 3, 2027 (separate Islands of Adventure admission required).",
+      "hours": "Vary by day and season; on December 10, 2026: 9:00 AM - 7:00 PM, early park admission 8:00 AM.",
+      "confidence": "high"
+    },
+    {
+      "name": "Universal Epic Universe",
+      "kind": "landmark",
+      "url": "https://www.universalorlando.com/web/en/us/theme-parks/epic-universe",
+      "sourceType": "operator's own site (Universal Orlando Resort); address from https://www.universalorlando.com/web/en/us/faqs/park-information",
+      "address": "\"1001 Epic Boulevard, Orlando, FL 32819\"",
+      "operatingEvidence": "\"Five Immersive Worlds. One Amazing Theme Park.\"; park hours section dated December 10, 2026; Universal's media site reports new annual and season passes including Epic Universe access (December 1, 2026).",
+      "hours": "Vary by day and season; on December 10, 2026: 10:00 AM - 8:00 PM, early park admission 9:00 AM.",
+      "confidence": "high"
+    },
+    {
+      "name": "Lake Eola Park",
+      "kind": "park",
+      "url": "https://www.orlando.gov/Parks-the-Environment/Directory/Lake-Eola-Park",
+      "sourceType": "official public operator (City of Orlando)",
+      "address": "512 East Washington Street, Orlando, FL 32801",
+      "operatingEvidence": "City page lists December 2026 holiday events in the park (Eola Wonderland Christmas Tree Show, holiday movies on the East Lawn) and current swan boat rentals.",
+      "hours": "Park open daily 6:00 AM to 11:59 PM; swan boats Tuesday to Sunday 10 a.m. to 7 p.m., closed Mondays (\"Hours are limited\").",
+      "confidence": "high"
+    },
+    {
+      "name": "Harry P. Leu Gardens",
+      "kind": "park",
+      "url": "https://www.leugardens.org/",
+      "sourceType": "operator's own site",
+      "address": "1920 North Forest Avenue, Orlando, Florida 32803",
+      "operatingEvidence": "Events dated December 2026 to February 2027 (Dazzling Nights, Free Day & Story Time on January 4, 2027); \"Dazzling Nights tickets are on sale now!\" The Historic Leu House Museum is \"temporarily closed\".",
+      "hours": "Open daily 9 a.m. to 4 p.m.; \"Last entry is one hour before closing.\" Closed to daytime admission on Christmas Day.",
+      "confidence": "high"
+    },
+    {
+      "name": "Orlando Museum of Art",
+      "kind": "museum",
+      "url": "https://omart.org/",
+      "sourceType": "operator's own site",
+      "address": "2416 N. Mills Ave., Orlando, FL 32803",
+      "operatingEvidence": "Current exhibitions listed as \"On View Now\": Hello, Sophie!: The Artwork of Sophie Blackall and Floridiana: Material Culture from the Sunshine State; on-site discounted adult and senior admission $10.",
+      "hours": "Tuesday to Friday 10am to 4pm; Saturday and Sunday 12 to 4pm; \"Mondays & Holidays: Closed\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Mennello Museum of American Art",
+      "kind": "museum",
+      "url": "https://www.mennellomuseum.org/",
+      "sourceType": "operator's own site",
+      "address": "900 E. Princeton Street, Orlando, FL 32803",
+      "operatingEvidence": "Isamu Noguchi: Metal the Mirror \"(August 28, 2026 - February 28, 2027)\"; Free Family Funday on the second Sunday of each month; adults $8, children under 6 free.",
+      "hours": "Tuesday to Saturday 10:30 a.m. to 4:30 p.m.; Sunday 12 p.m. to 4:30 p.m.; closed Mondays and major holidays.",
+      "confidence": "high"
+    },
+    {
+      "name": "Orlando Science Center",
+      "kind": "museum",
+      "url": "https://www.osc.org/",
+      "sourceType": "operator's own site",
+      "address": "777 E. Princeton St. Orlando, Florida 32803",
+      "operatingEvidence": "Current programming listed (Dinos In Lights, holiday laser light shows, Extreme Sports \"Now Open\"); online ticket sales; footer \"COPYRIGHT 2026\".",
+      "hours": "Only the day's hours shown (\"10:00am - 5:00pm\"); weekly hours not published on the page read.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Orange County Regional History Center",
+      "kind": "museum",
+      "url": "https://www.thehistorycenter.org/",
+      "sourceType": "official public operator (Orange County and the Historical Society of Central Florida)",
+      "address": "65 E. Central Blvd., Orlando, Florida 32801",
+      "operatingEvidence": "Events dated December 2026 (Holidays in Heritage Square, Free Access Day) and blog posts from November 2026; exhibition \"By Heart and By Hand\" listed.",
+      "hours": "Monday to Saturday 10am to 5pm; Sunday noon to 5pm.",
+      "confidence": "high"
+    },
+    {
+      "name": "Rollins Museum of Art",
+      "kind": "museum",
+      "url": "https://www.rollins.edu/cornell-fine-arts-museum/",
+      "sourceType": "official public operator (Rollins College)",
+      "address": "1000 Holt Avenue, #2765, Winter Park, FL 32789",
+      "operatingEvidence": "Free admission; exhibitions including Visions of the City (September 11, 2026 to January 3, 2027) and The House that Freedoms Built (July 24, 2026 to January 3, 2027); new facility under construction with a 2028 opening.",
+      "hours": "Tuesday, Wednesday, Friday 9 a.m. to 4 p.m.; Thursday 9 a.m. to 7 p.m.; Saturday 11 a.m. to 4 p.m.; Sunday 12 p.m. to 4 p.m.; \"Closed Mondays, holidays, and during installations.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Scenic Boat Tour (Winter Park)",
+      "kind": "scenic",
+      "url": "https://www.scenicboattours.com/",
+      "sourceType": "operator's own site",
+      "address": "312 East Morse Blvd. Winter Park, FL 32789",
+      "operatingEvidence": "\"Tours Leave Every Hour from 10am-4pm\"; \"All tours are first come first serve\"; adults $20, children (2-11) $10; footer dated 2026.",
+      "hours": "Monday to Sunday 10:00 a.m. to 4:00 p.m.; \"Last Tour Leaves At 4:00 p.m.\"; \"Closed Christmas Day.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "SeaWorld Orlando",
+      "kind": "landmark",
+      "url": "https://seaworld.com/orlando/",
+      "sourceType": "operator's own site",
+      "address": "SeaWorld Orlando, 7007 Sea World Drive, Orlando, FL 32821",
+      "operatingEvidence": "Christmas Celebration on select dates through January 4, 2027; Passport to Thrills November 18 to December 31, 2026.",
+      "hours": "Daily hours vary; page showed \"Open today 10:00 AM to 6:00 PM\" with weekly hours on a separate page.",
+      "confidence": "high"
+    },
+    {
+      "name": "ICON Park",
+      "kind": "landmark",
+      "url": "https://www.iconparkorlando.com/",
+      "sourceType": "operator's own site",
+      "address": "8375 International Drive, Orlando, FL 32819",
+      "operatingEvidence": "Current holiday events listed (Snow at The Park, Movies on The Lawn); The Wheel is a 20-minute ride with general admission \"starting at $29.99 per adult\".",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Alfond Inn",
+      "kind": "landmark",
+      "url": "https://www.thealfondinn.com/",
+      "sourceType": "operator's own site",
+      "address": "300 East New England Avenue Winter Park, FL 32789",
+      "operatingEvidence": "\"DECEMBER 13 - 25, 2026 AT THE ALFOND INN\" for the 12 Days of Alfond holiday gatherings; 2026 awards listed; Rollins Museum of Art lists \"Art at The Alfond Inn\" as ongoing.",
+      "hours": "not published (hotel)",
+      "confidence": "high"
+    },
+    {
+      "name": "East End Market",
+      "kind": "market",
+      "url": "https://www.eastendmkt.com/",
+      "sourceType": "operator's own site",
+      "address": "3201 Corrine Drive, Orlando, FL 32803",
+      "operatingEvidence": "Market hall hours and current merchant list (Gideon's Bakehouse, Lineage Coffee Roasting, Domu and others); 2026 dates are inferred from weekday/date pairs on event posts, so the page itself is not explicitly dated.",
+      "hours": "Monday to Thursday 8am to 7pm; Friday and Saturday 8am to 9pm; Sunday 8am to 6pm; \"Individual merchant hours may vary.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Winter Park Farmers' Market",
+      "kind": "market",
+      "url": "https://cityofwinterpark.org/departments/parks-recreation/farmers-market/",
+      "sourceType": "official public operator (City of Winter Park)",
+      "address": "Central Park West Meadow, \"located at the corner of New York Avenue & Morse Boulevard\", Winter Park (contact: 150 North New York Avenue, Winter Park, Florida 32789)",
+      "operatingEvidence": "City page describes the weekly Saturday market and notes it \"temporarily relocates from the West Meadow to the Seven Oaks Park\" a few times a year; footer \"© 2026 City of Winter Park\".",
+      "hours": "Every Saturday \"from 8 a.m. to 1 p.m.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Gideon's Bakehouse (East End Market)",
+      "kind": "bakery",
+      "url": "https://www.gideonsbakehouse.com/",
+      "sourceType": "operator's own site",
+      "address": "3201 Corrine Dr, Orlando, FL 32803",
+      "operatingEvidence": "In-store sales are \"first come, first serve\" with a seven-cookie limit; next-day preorders for pickup at East End Market; footer \"© 2026\". The Disney Springs shop (no address published) does not accept preorders.",
+      "hours": "East End Market 10a to 7p, seven days a week, \"Closed on Major Holidays.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Sister Honey's",
+      "kind": "bakery",
+      "url": "https://www.sisterhoneys.com/",
+      "sourceType": "operator's own site",
+      "address": "247 E Michigan St., Orlando, FL 32806",
+      "operatingEvidence": "Published weekly hours; footer \"© 2026 Sister Honey's\". No other dated content.",
+      "hours": "Tuesday to Saturday 11am to 6pm; Sunday & Monday closed.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Valhalla Bakery (Orlando)",
+      "kind": "bakery",
+      "url": "https://www.valhallabakery.com/",
+      "sourceType": "operator's own site",
+      "address": "5565 Old Cheney Hwy, Orlando, FL 32807",
+      "operatingEvidence": "Banner \"Order Your Holiday Pies & Treats!\" linking to a 2026 holiday pies page; footer \"© 2026, Valhalla Bakery\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Glass Knife (Park Avenue)",
+      "kind": "bakery",
+      "url": "https://www.theglassknife.com/",
+      "sourceType": "operator's own site",
+      "address": "212 N Park Avenue, Winter Park, FL 32789",
+      "operatingEvidence": "Serves breakfast, brunch and lunch daily with brunch listed \"ALL DAY\"; current holiday cake preorder offer; footer \"© 2026\".",
+      "hours": "Sunday to Thursday 8am to 9pm; Friday and Saturday 8am to 10pm; weekend brunch 8am to 4pm.",
+      "confidence": "high"
+    },
+    {
+      "name": "Lineage Coffee Roasting (East End Market)",
+      "kind": "cafe",
+      "url": "https://www.lineageroasting.com/",
+      "sourceType": "operator's own site",
+      "address": "East End Market: 3201 Corrine Dr, Orlando, FL",
+      "operatingEvidence": "Three cafés listed with hours (East End Market, Mills/50, UCF); footer \"© 2026 Lineage Coffee Roasting\"; also listed on East End Market's merchant list.",
+      "hours": "East End Market: Monday to Saturday 8a to 7p; Sunday 8a to 6p.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Foxtail Coffee (Winter Park)",
+      "kind": "cafe",
+      "url": "https://www.foxtailcoffee.com/locations/foxtail-coffee-winter-park",
+      "sourceType": "operator's own site",
+      "address": "1282 N Orange Ave, Winter Park, FL 32789",
+      "operatingEvidence": "Branch page with daily hours; main site shows Fall 2026 drink promotions and new 2026 openings.",
+      "hours": "\"6:00AM - 9:00PM DAILY\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The Courtesy",
+      "kind": "bar",
+      "url": "https://www.thecourtesybar.com/",
+      "sourceType": "operator's own site",
+      "address": "1288 N Orange Avenue, Winter Park, FL 32789",
+      "operatingEvidence": "\"10th Annual Miracle on Orange\" holiday pop-up; holiday hours published through January 2, 2027; \"Now Booking 2027 Classes\". \"The Courtesy is a 21+ bar\"; reservations recommended for parties of 4-8, walk-ins welcome.",
+      "hours": "Holiday hours through January 2, 2027: bar Monday 6pm to 12am, Tuesday to Thursday 4pm to 12am, Friday and Saturday 4pm to 1am, Sunday 3pm to 10pm; Christmas Eve and Christmas Day opens 7pm, kitchen closed.",
+      "confidence": "high"
+    },
+    {
+      "name": "Aku Aku Tiki Bar",
+      "kind": "bar",
+      "url": "https://www.akuakutiki.com/",
+      "sourceType": "operator's own site",
+      "address": "431 East Central Blvd, Orlando, FL 32801",
+      "operatingEvidence": "Site publishes address and weekly hours with no closure notice; the only date on the page is \"© 2020\", so current operation is not confirmed by dated content.",
+      "hours": "As published on its site (undated page, copyright 2020): Monday to Saturday 4 PM to 2 AM; Sunday 12 PM to 2 AM.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kadence",
+      "kind": "meal",
+      "url": "https://www.kadenceorlando.com/",
+      "sourceType": "operator's own site",
+      "address": "1809 Winter Park Road Orlando, FL, 32803",
+      "operatingEvidence": "\"RESERVATIONS are required and are currently available until January 31st\" via Tock; \"all tickets sales are final but fully transferable.\"",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kres Chophouse",
+      "kind": "meal",
+      "url": "https://www.kresrestaurant.com/",
+      "sourceType": "operator's own site",
+      "address": "17 W Church St, Orlando, FL 32801",
+      "operatingEvidence": "Published hours and OpenTable reservation link; site carries a 2026 OpenTable Top 100 Romantic Restaurants badge.",
+      "hours": "Monday to Friday 11:30 a.m. to 11:30 p.m.; Saturday 5:00 p.m. to 11:30 p.m.; Sunday 5:00 p.m. to 10:30 p.m.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Raglan Road",
+      "kind": "meal",
+      "url": "https://www.raglanroad.com/contact-us/",
+      "sourceType": "operator's own site",
+      "address": "1640 E Buena Vista Drive, Disney Springs The Landing, Lake Buena Vista, Florida 32830",
+      "operatingEvidence": "\"Raglan Road is open daily\"; \"Reservations are strongly recommended\" and \"specific tables cannot be requested or reserved\"; free daily Irish music and dance; footer \"© 2026\".",
+      "hours": "Open daily from 11am Monday to Friday and from 10am Saturday and Sunday; closing times not published.",
+      "confidence": "high"
+    },
+    {
+      "name": "Pig Floyd's Urban Barbakoa",
+      "kind": "meal",
+      "url": "https://www.pigfloyds.com/",
+      "sourceType": "operator's own site",
+      "address": "1050 N Mills Ave, Orlando, FL 32803",
+      "operatingEvidence": "Site publishes weekly hours and happy hour with no closure notice; no dated 2026 content.",
+      "hours": "As published on its site (undated): Monday to Thursday 11am to 10pm; Friday and Saturday 11am to 11pm; Sunday 11am to 9pm; happy hour Monday to Friday 4 to 7pm.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hunger Street Tacos",
+      "kind": "meal",
+      "url": "https://www.hungerstreettacos.com/",
+      "sourceType": "operator's own site",
+      "address": "2103 W Fairbanks Ave, Winter Park, FL 32789",
+      "operatingEvidence": "Site publishes weekly hours with no closure notice; no dated 2026 content.",
+      "hours": "As published on its site (undated): Monday to Saturday 11:30 AM to 8:00 PM; Sunday closed.",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Walt Disney World",
+      "reason": "current operation shown on official Disney pages (Disney Parks Blog posts dated December 2026; Disney World press room), but no official page read states a park street address or exact location: /destinations/ park pages and /calendars/ return only a title or nothing, FAQ directions pages give only 'southwest of Orlando, off Interstate 4' and I-4 exit numbers, and fact sheets found give no addresses. Addresses seen only in a 2018 planDisney panelist answer ('not reviewed or approved by Disney') and in search-engine summaries, which are not accepted as evidence",
+      "url": "https://disneyworld.disney.go.com/faq/directions-parking/best-driving-routes-to-disney-world-within-florida/"
+    },
+    {
+      "name": "Magic Kingdom",
+      "reason": "no official page read states its address: park page returns only its title (90 characters); FAQ only says I-4 Exit 64 serves Magic Kingdom",
+      "url": "https://disneyworld.disney.go.com/destinations/magic-kingdom/"
+    },
+    {
+      "name": "Animal Kingdom",
+      "reason": "no official page read states its address; Disney press room lists current media kits (Bluey's Wild World at Conservation Station) but no location beyond I-4 Exit 65",
+      "url": "https://disneyexperiences.com/disneyworld-press/"
+    },
+    {
+      "name": "EPCOT",
+      "reason": "no official page read states its address: park page returns only its title; FAQ only says I-4 Exit 67 serves Epcot",
+      "url": "https://disneyworld.disney.go.com/destinations/epcot/"
+    },
+    {
+      "name": "Disney's Hollywood Studios",
+      "reason": "no official page read states its address; press room lists The Magic of Disney Animation (opened Sept. 14, 2026) but no location beyond I-4 Exit 65",
+      "url": "https://disneyexperiences.com/disneyworld-press/"
+    },
+    {
+      "name": "Universal Volcano Bay",
+      "reason": "official park hours section dated December 10, 2026 shows \"Closed for Season\" with no reopening date on the pages read",
+      "url": "https://www.universalorlando.com/web/en/us/theme-parks/epic-universe"
+    },
+    {
+      "name": "Victoria & Albert's",
+      "reason": "victoria-alberts.com redirects to Disney World page, which returned only its title to automated fetch",
+      "url": "https://disneyworld.disney.go.com/dining/victoria-and-alberts-overview/"
+    },
+    {
+      "name": "Topolino's Terrace",
+      "reason": "Disney World site not readable by automated fetch; not retried",
+      "url": "https://disneyworld.disney.go.com/"
+    },
+    {
+      "name": "Trader Sam's Grog Grotto",
+      "reason": "Disney World site not readable by automated fetch; not retried",
+      "url": "https://disneyworld.disney.go.com/"
+    },
+    {
+      "name": "Disney Springs",
+      "reason": "official site returned no readable content",
+      "url": "https://www.disneysprings.com/"
+    },
+    {
+      "name": "Universal Orlando",
+      "reason": "resort name, not a single place; its theme parks are confirmed individually (Universal Studios Florida, Universal Islands of Adventure, Universal Epic Universe)",
+      "url": "https://www.universalorlando.com/web/en/us"
+    },
+    {
+      "name": "Se7en Bites",
+      "reason": "official site shows address but no hours and no current dated content (footer 2018); dedicated hours page returned 404",
+      "url": "https://www.se7enbites.com/"
+    },
+    {
+      "name": "The Ravenous Pig",
+      "reason": "official site returned HTTP 403 to automated fetch",
+      "url": "https://www.theravenouspig.com/"
+    },
+    {
+      "name": "Briarpatch",
+      "reason": "official domain redirects to an unrelated website; no readable official page",
+      "url": "https://www.briarpatchrestaurant.com/"
+    },
+    {
+      "name": "Prato",
+      "reason": "official domain did not resolve (DNS failure)",
+      "url": "https://www.prato-wp.com/"
+    },
+    {
+      "name": "Bull & Bear",
+      "reason": "Waldorf Astoria Orlando dining page returned HTTP 403",
+      "url": "https://www.hilton.com/en/hotels/orlwawa-waldorf-astoria-orlando/dining/"
+    },
+    {
+      "name": "Mathers Social Gathering",
+      "reason": "official domain tried did not resolve (DNS failure)",
+      "url": "https://www.matherssocialgathering.com/"
+    },
+    {
+      "name": "Buttermilk Bakery",
+      "reason": "official domain tried did not resolve (DNS failure)",
+      "url": "https://www.buttermilkbakery.com/"
+    },
+    {
+      "name": "Craft & Common",
+      "reason": "addresses appear only in ordering-link URLs; no hours or dated content on the page",
+      "url": "https://www.craftandcommon.com/"
+    },
+    {
+      "name": "Axum Coffee",
+      "reason": "official site names its Winter Garden cafe but publishes no street address or hours on the page read",
+      "url": "https://www.axumcoffee.com/"
+    },
+    {
+      "name": "Charles Hosmer Morse Museum of American Art",
+      "reason": "official site returned HTTP 403 to automated fetch",
+      "url": "https://www.morsemuseum.org/"
+    },
+    {
+      "name": "Gatorland",
+      "reason": "official site returned only its title to automated fetch",
+      "url": "https://www.gatorland.com/"
+    },
+    {
+      "name": "Domu",
+      "reason": "official site returned no readable content",
+      "url": "https://www.domufl.com/"
+    },
+    {
+      "name": "Winter Park Biscuit Co.",
+      "reason": "official domain tried did not resolve (DNS failure)",
+      "url": "https://www.winterparkbiscuit.com/"
+    },
+    {
+      "name": "CREDO Coffee Roasters",
+      "reason": "official site lists no physical cafe address",
+      "url": "https://credocoffeeroasters.com/"
+    },
+    {
+      "name": "Hanson's Shoe Repair",
+      "reason": "official domain redirects to a social media page, which is not accepted as evidence",
+      "url": "https://www.hansonsshoerepair.com/"
+    },
+    {
+      "name": "Hamilton's Kitchen",
+      "reason": "official site returned HTTP 403 to automated fetch",
+      "url": "https://www.hamiltonskitchen.com/"
+    },
+    {
+      "name": "Hillstone (Winter Park)",
+      "reason": "certificate error on official site; not bypassed",
+      "url": "https://www.hillstone.com/locations/hillstone-winter-park/"
+    },
+    {
+      "name": "SOCO",
+      "reason": "connection to official site timed out / refused",
+      "url": "https://www.socorestaurant.com/"
+    },
+    {
+      "name": "Reyes Mezcaleria",
+      "reason": "official domain tried did not resolve (DNS failure)",
+      "url": "https://www.reyesmezcaleria.com/"
+    },
+    {
+      "name": "Luke's Kitchen and Bar",
+      "reason": "official domain tried did not resolve (DNS failure)",
+      "url": "https://www.lukesorlando.com/"
+    },
+    {
+      "name": "Christner's Prime Steak & Lobster",
+      "reason": "official domain tried did not resolve (DNS failure)",
+      "url": "https://www.christners.com/"
+    },
+    {
+      "name": "Wells' Built Museum",
+      "reason": "official domain tried did not resolve (DNS failure)",
+      "url": "https://www.wellsbuiltmuseum.org/"
+    },
+    {
+      "name": "Dr. Phillips Center for the Performing Arts",
+      "reason": "official site failed with too many redirects",
+      "url": "https://www.drphillipscenter.org/"
+    },
+    {
+      "name": "Lake Eola area",
+      "reason": "generic, not a place (covered by confirmed Lake Eola Park)",
+      "url": ""
+    },
+    {
+      "name": "Lake Eola afternoon",
+      "reason": "generic, not a place (covered by confirmed Lake Eola Park)",
+      "url": ""
+    },
+    {
+      "name": "Winter Park boat tour",
+      "reason": "generic, not a place (covered by confirmed Scenic Boat Tour (Winter Park))",
+      "url": ""
+    },
+    {
+      "name": "SeaWorld-style easy day",
+      "reason": "generic, not a place (SeaWorld Orlando checked separately)",
+      "url": ""
+    },
+    {
+      "name": "Resort pool day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Disney Springs wandering",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "VIP park experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "High-end resort stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Signature tasting dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Resort spa and dinner day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Epcot evening",
+      "reason": "generic, not a place (EPCOT listed separately)",
+      "url": ""
+    },
+    {
+      "name": "Cocktails at a luxury property",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and Disney Springs morning",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "One park focus day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Resort lounge night",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "One Universal day",
+      "reason": "generic, not a place (Universal parks confirmed individually)",
+      "url": ""
+    },
+    {
+      "name": "Protected rest time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Kennedy-area add-on planning",
+      "reason": "generic, not a place (and outside Orlando)",
+      "url": ""
+    },
+    {
+      "name": "Resort-hopping night",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Disney Springs grazing",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Universal Epic Universe",
+        "Universal Islands of Adventure",
+        "SeaWorld Orlando",
+        "Lake Eola Park"
+      ],
+      "bestFirstTimers": [
+        "Universal Studios Florida",
+        "Lake Eola Park",
+        "Orlando Museum of Art",
+        "Scenic Boat Tour (Winter Park)"
+      ],
+      "bestRestaurants": [
+        "Kadence",
+        "Kres Chophouse",
+        "Raglan Road",
+        "Pig Floyd's Urban Barbakoa"
+      ],
+      "bestBudget": [
+        "Rollins Museum of Art",
+        "Winter Park Farmers' Market",
+        "Hunger Street Tacos",
+        "Lake Eola Park"
+      ],
+      "bestLuxury": [
+        "Kadence",
+        "The Alfond Inn",
+        "Kres Chophouse"
+      ],
+      "bestCouples": [
+        "Kres Chophouse",
+        "The Courtesy",
+        "Scenic Boat Tour (Winter Park)",
+        "The Alfond Inn"
+      ],
+      "bestKids": [
+        "Universal Islands of Adventure",
+        "Orlando Science Center",
+        "SeaWorld Orlando",
+        "Harry P. Leu Gardens"
+      ],
+      "bestSolo": [
+        "Orange County Regional History Center",
+        "Rollins Museum of Art",
+        "Lineage Coffee Roasting (East End Market)",
+        "Mennello Museum of American Art"
+      ],
+      "bestUnique": [
+        "Scenic Boat Tour (Winter Park)",
+        "Aku Aku Tiki Bar",
+        "Kadence",
+        "ICON Park"
+      ],
+      "bestBreakfast": [
+        "The Glass Knife (Park Avenue)",
+        "Foxtail Coffee (Winter Park)",
+        "Winter Park Farmers' Market"
+      ],
+      "bestLunch": [
+        "Hunger Street Tacos",
+        "Pig Floyd's Urban Barbakoa",
+        "East End Market",
+        "Raglan Road"
+      ],
+      "bestDinner": [
+        "Kadence",
+        "Kres Chophouse",
+        "Raglan Road"
+      ],
+      "bestCocktails": [
+        "The Courtesy",
+        "Aku Aku Tiki Bar"
+      ],
+      "bestBakeries": [
+        "Gideon's Bakehouse (East End Market)",
+        "Sister Honey's",
+        "Valhalla Bakery (Orlando)",
+        "The Glass Knife (Park Avenue)"
+      ],
+      "bestCoffee": [
+        "Lineage Coffee Roasting (East End Market)",
+        "Foxtail Coffee (Winter Park)"
+      ]
+    },
+    "queries": {
+      "Universal Studios Florida": "Universal Studios Florida 6000 Universal Boulevard Orlando",
+      "Universal Islands of Adventure": "Universal Islands of Adventure 6000 Universal Boulevard Orlando",
+      "Universal Epic Universe": "Universal Epic Universe 1001 Epic Boulevard Orlando",
+      "Lake Eola Park": "Lake Eola Park 512 East Washington Street Orlando",
+      "Harry P. Leu Gardens": "Harry P. Leu Gardens 1920 North Forest Avenue Orlando",
+      "Orlando Museum of Art": "Orlando Museum of Art 2416 N Mills Ave Orlando",
+      "Mennello Museum of American Art": "Mennello Museum of American Art 900 E Princeton Street Orlando",
+      "Orlando Science Center": "Orlando Science Center 777 E Princeton St Orlando",
+      "Orange County Regional History Center": "Orange County Regional History Center 65 E Central Blvd Orlando",
+      "Rollins Museum of Art": "Rollins Museum of Art 1000 Holt Avenue Winter Park",
+      "Scenic Boat Tour (Winter Park)": "Scenic Boat Tour 312 East Morse Blvd Winter Park",
+      "SeaWorld Orlando": "SeaWorld Orlando 7007 Sea World Drive Orlando",
+      "ICON Park": "ICON Park 8375 International Drive Orlando",
+      "The Alfond Inn": "The Alfond Inn 300 East New England Avenue Winter Park",
+      "East End Market": "East End Market 3201 Corrine Drive Orlando",
+      "Winter Park Farmers' Market": "Winter Park Farmers' Market Central Park West Meadow New York Avenue Morse Boulevard Winter Park",
+      "Gideon's Bakehouse (East End Market)": "Gideon's Bakehouse 3201 Corrine Dr Orlando",
+      "Sister Honey's": "Sister Honey's 247 E Michigan St Orlando",
+      "Valhalla Bakery (Orlando)": "Valhalla Bakery 5565 Old Cheney Hwy Orlando",
+      "The Glass Knife (Park Avenue)": "The Glass Knife 212 N Park Avenue Winter Park",
+      "Lineage Coffee Roasting (East End Market)": "Lineage Coffee Roasting 3201 Corrine Dr Orlando",
+      "Foxtail Coffee (Winter Park)": "Foxtail Coffee 1282 N Orange Ave Winter Park",
+      "The Courtesy": "The Courtesy 1288 N Orange Avenue Winter Park",
+      "Aku Aku Tiki Bar": "Aku Aku Tiki Bar 431 East Central Blvd Orlando",
+      "Kadence": "Kadence 1809 Winter Park Road Orlando",
+      "Kres Chophouse": "Kres Chophouse 17 W Church St Orlando",
+      "Raglan Road": "Raglan Road 1640 E Buena Vista Drive Lake Buena Vista",
+      "Pig Floyd's Urban Barbakoa": "Pig Floyd's Urban Barbakoa 1050 N Mills Ave Orlando",
+      "Hunger Street Tacos": "Hunger Street Tacos 2103 W Fairbanks Ave Winter Park"
+    },
+    "summary": "Universal's three Orlando theme parks, SeaWorld, museums, gardens and lakeside parks, with bakeries, coffee, dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Universal Epic Universe",
+      "Lake Eola Park",
+      "Harry P. Leu Gardens",
+      "Mennello Museum of American Art"
+    ],
+    "tip": "Avoid Mondays for museums: the Orlando Museum of Art, the Mennello Museum of American Art and the Rollins Museum of Art are all closed on Mondays, and Lake Eola Park's swan boats don't run on Mondays either.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays",
+        "copy": "The Orlando Museum of Art, the Mennello Museum of American Art and the Rollins Museum of Art are closed on Mondays and holidays, and Lake Eola Park's swan boats run Tuesday to Sunday only. Sister Honey's is closed Sunday and Monday, and Hunger Street Tacos is closed Sunday."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book dinners ahead",
+        "copy": "Kadence says reservations are required through Tock, with ticket sales final but transferable. Raglan Road strongly recommends reservations but says specific tables cannot be requested."
+      },
+      {
+        "label": "Walk-ins and queues",
+        "value": "First come, first served",
+        "copy": "The Scenic Boat Tour in Winter Park leaves every hour from 10am to 4pm on a first-come, first-served basis, at $20 for adults and $10 for children aged 2 to 11. Gideon's Bakehouse at East End Market sells first come, first served with a seven-cookie limit, and takes next-day preorders there."
+      },
+      {
+        "label": "Rules",
+        "value": "21+ and last entry",
+        "copy": "The Courtesy is a 21+ bar that welcomes walk-ins and recommends reservations for parties of 4 to 8. At Harry P. Leu Gardens, last entry is one hour before the 4 p.m. closing."
+      }
+    ],
+    "dek": "Do downtown and the museum row along Princeton Street from Tuesday to Sunday, keep Winter Park for a slower day, and book dinners at Kadence and Raglan Road ahead.",
+    "intro": [
+      "This guide covers Orlando and neighbouring Winter Park through places whose own websites we could read. Universal Studios Florida and Universal Islands of Adventure share parking at 6000 Universal Boulevard, while Universal Epic Universe has its own entrance at 1001 Epic Boulevard. Universal says park hours vary by day and season, and Holidays at Universal runs from November 14, 2026 to January 3, 2027. Walt Disney World's pages didn't give a park address we could read, so its parks aren't covered. Downtown, Lake Eola Park at 512 East Washington Street is open daily from 6:00 AM to 11:59 PM, with swan boats from Tuesday to Sunday.",
+      "Several museums cluster north of downtown. The Mennello Museum of American Art is showing Isamu Noguchi: Metal the Mirror from August 28, 2026 to February 28, 2027, charges $8 for adults and holds a Free Family Funday on the second Sunday of each month. The Orlando Museum of Art has Hello, Sophie!: The Artwork of Sophie Blackall on view, and the Orlando Science Center sits on the same Princeton Street stretch. In Winter Park, the Rollins Museum of Art is free, stays open until 7 p.m. on Thursdays, and has several exhibitions running until January 3, 2027.",
+      "For time outdoors, Harry P. Leu Gardens opens daily from 9 a.m. to 4 p.m., with last entry an hour before closing, and says its camellias bloom from December to March. In Winter Park, the Scenic Boat Tour leaves every hour from 10am to 4pm on a first-come, first-served basis, and is closed on Christmas Day. The city's farmers' market runs every Saturday from 8 a.m. to 1 p.m. in Central Park's West Meadow. SeaWorld Orlando's Christmas Celebration runs on select dates through January 4, 2027.",
+      "East End Market on Corrine Drive groups Gideon's Bakehouse, which sells first come, first served with a seven-cookie limit, and Lineage Coffee Roasting under one roof. The Glass Knife on Park Avenue serves brunch all day. For dinner, Kadence requires reservations through Tock, and Raglan Road in Disney Springs strongly recommends booking and has free Irish music and dance every day. The Courtesy in Winter Park is a 21+ cocktail bar that welcomes walk-ins and has holiday hours running through January 2, 2027."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Give one day to Universal Studios Florida or Universal Epic Universe, then spend the next at Lake Eola Park and the Orlando Museum of Art on any day except Monday."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at The Glass Knife on Park Avenue, then take the hourly Scenic Boat Tour from East Morse Boulevard in Winter Park."
+      ],
+      [
+        "Before booking",
+        "Kadence requires reservations through Tock and Raglan Road strongly recommends them, while the Scenic Boat Tour and Gideon's Bakehouse are first come, first served."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Walt Disney World's park pages (including Magic Kingdom, EPCOT and Victoria & Albert's) returned only page titles, and none of its readable pages (FAQs, press room, Disney Parks Blog, fact sheets) stated a park address, so the four Disney parks are not covered. Disney Springs, Gatorland and Domu returned no readable content. Universal's park addresses are the parking addresses on its FAQ page, and its hours were read for one date only (they vary by day and season); Universal Volcano Bay showed \"Closed for Season\" and is not included. Press-kit downloads were not opened. The Ravenous Pig, the Morse Museum, Hamilton's Kitchen and the Waldorf Astoria (Bull & Bear) refused automated reading; several other domains did not resolve, and Hillstone had a certificate error. Hours for Aku Aku Tiki Bar, Pig Floyd's Urban Barbakoa and Hunger Street Tacos come from undated pages (Aku Aku's is marked 2020); Orlando Science Center showed only the day's hours; Kadence, ICON Park, Valhalla Bakery and The Alfond Inn publish no hours on the pages read; Raglan Road gives opening but not closing times. East End Market's 2026 dates were inferred from weekday and date pairs. In two fetches (The Courtesy and CREDO Coffee Roasters) the page summariser mentioned text aimed at an AI assistant, but verbatim re-reads found none, so nothing is quoted.",
+  "injectionLikeText": []
+}

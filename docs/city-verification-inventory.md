@@ -6,8 +6,8 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 193.
-- Classifier-passed (published, not fully documented in that format): 64.
+- Source-verified (complete dated evidence format): 194.
+- Classifier-passed (published, not fully documented in that format): 63.
 - Held back: 252.
 - Published destinations: 257; country hubs: 20; sitemap URLs: 286.
 
@@ -364,7 +364,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Oaxaca City, Mexico | oaxaca-city | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
 | Okinawa, Japan | okinawa | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Oklahoma City, United States | oklahoma-city | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Orlando, United States | orlando | classifier-passed | not-reviewed | 0 | 24 | 15 | 10 | None |
+| Orlando, United States | orlando | source-verified | source-checked | 29 | 48 | 15 | 15 | None |
 | Osaka, Japan | osaka | source-verified | source-checked | 26 | 35 | 15 | 14 | None |
 | Oslo, Norway | oslo | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Ottawa, Canada | ottawa | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |

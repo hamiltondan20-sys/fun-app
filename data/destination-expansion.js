@@ -20300,4 +20300,114 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Orlando, United States: source review of 2026-12-10 (docs/content-research/orlando-2026-12-10.md).
+  {
+    const cityKey = "Orlando, United States";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Universal Epic Universe","Universal Islands of Adventure","SeaWorld Orlando","Lake Eola Park"],
+      bestFirstTimers: ["Universal Studios Florida","Lake Eola Park","Orlando Museum of Art","Scenic Boat Tour (Winter Park)"],
+      bestRestaurants: ["Kadence","Kres Chophouse","Raglan Road","Pig Floyd's Urban Barbakoa"],
+      bestBudget: ["Rollins Museum of Art","Winter Park Farmers' Market","Hunger Street Tacos","Lake Eola Park"],
+      bestLuxury: ["Kadence","The Alfond Inn","Kres Chophouse"],
+      bestCouples: ["Kres Chophouse","The Courtesy","Scenic Boat Tour (Winter Park)","The Alfond Inn"],
+      bestKids: ["Universal Islands of Adventure","Orlando Science Center","SeaWorld Orlando","Harry P. Leu Gardens"],
+      bestSolo: ["Orange County Regional History Center","Rollins Museum of Art","Lineage Coffee Roasting (East End Market)","Mennello Museum of American Art"],
+      bestUnique: ["Scenic Boat Tour (Winter Park)","Aku Aku Tiki Bar","Kadence","ICON Park"],
+      bestBreakfast: ["The Glass Knife (Park Avenue)","Foxtail Coffee (Winter Park)","Winter Park Farmers' Market"],
+      bestLunch: ["Hunger Street Tacos","Pig Floyd's Urban Barbakoa","East End Market","Raglan Road"],
+      bestDinner: ["Kadence","Kres Chophouse","Raglan Road"],
+      bestCocktails: ["The Courtesy","Aku Aku Tiki Bar"],
+      bestBakeries: ["Gideon's Bakehouse (East End Market)","Sister Honey's","Valhalla Bakery (Orlando)","The Glass Knife (Park Avenue)"],
+      bestCoffee: ["Lineage Coffee Roasting (East End Market)","Foxtail Coffee (Winter Park)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Universal Epic Universe": "Universal Epic Universe 1001 Epic Boulevard Orlando",
+      "Universal Islands of Adventure": "Universal Islands of Adventure 6000 Universal Boulevard Orlando",
+      "SeaWorld Orlando": "SeaWorld Orlando 7007 Sea World Drive Orlando",
+      "Lake Eola Park": "Lake Eola Park 512 East Washington Street Orlando",
+      "Universal Studios Florida": "Universal Studios Florida 6000 Universal Boulevard Orlando",
+      "Orlando Museum of Art": "Orlando Museum of Art 2416 N Mills Ave Orlando",
+      "Scenic Boat Tour (Winter Park)": "Scenic Boat Tour 312 East Morse Blvd Winter Park",
+      "Kadence": "Kadence 1809 Winter Park Road Orlando",
+      "Kres Chophouse": "Kres Chophouse 17 W Church St Orlando",
+      "Raglan Road": "Raglan Road 1640 E Buena Vista Drive Lake Buena Vista",
+      "Pig Floyd's Urban Barbakoa": "Pig Floyd's Urban Barbakoa 1050 N Mills Ave Orlando",
+      "Rollins Museum of Art": "Rollins Museum of Art 1000 Holt Avenue Winter Park",
+      "Winter Park Farmers' Market": "Winter Park Farmers' Market Central Park West Meadow New York Avenue Morse Boulevard Winter Park",
+      "Hunger Street Tacos": "Hunger Street Tacos 2103 W Fairbanks Ave Winter Park",
+      "The Alfond Inn": "The Alfond Inn 300 East New England Avenue Winter Park",
+      "The Courtesy": "The Courtesy 1288 N Orange Avenue Winter Park",
+      "Orlando Science Center": "Orlando Science Center 777 E Princeton St Orlando",
+      "Harry P. Leu Gardens": "Harry P. Leu Gardens 1920 North Forest Avenue Orlando",
+      "Orange County Regional History Center": "Orange County Regional History Center 65 E Central Blvd Orlando",
+      "Lineage Coffee Roasting (East End Market)": "Lineage Coffee Roasting 3201 Corrine Dr Orlando",
+      "Mennello Museum of American Art": "Mennello Museum of American Art 900 E Princeton Street Orlando",
+      "Aku Aku Tiki Bar": "Aku Aku Tiki Bar 431 East Central Blvd Orlando",
+      "ICON Park": "ICON Park 8375 International Drive Orlando",
+      "The Glass Knife (Park Avenue)": "The Glass Knife 212 N Park Avenue Winter Park",
+      "Foxtail Coffee (Winter Park)": "Foxtail Coffee 1282 N Orange Ave Winter Park",
+      "East End Market": "East End Market 3201 Corrine Drive Orlando",
+      "Gideon's Bakehouse (East End Market)": "Gideon's Bakehouse 3201 Corrine Dr Orlando",
+      "Sister Honey's": "Sister Honey's 247 E Michigan St Orlando",
+      "Valhalla Bakery (Orlando)": "Valhalla Bakery 5565 Old Cheney Hwy Orlando"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Orlando" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Universal's three Orlando theme parks, SeaWorld, museums, gardens and lakeside parks, with bakeries, coffee, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Universal Epic Universe","Lake Eola Park","Harry P. Leu Gardens","Mennello Museum of American Art"];
+    cityGuide.tip = "Avoid Mondays for museums: the Orlando Museum of Art, the Mennello Museum of American Art and the Rollins Museum of Art are all closed on Mondays, and Lake Eola Park's swan boats don't run on Mondays either.";
+    data.destinationFacts[cityKey] = "Avoid Mondays for museums: the Orlando Museum of Art, the Mennello Museum of American Art and the Rollins Museum of Art are all closed on Mondays, and Lake Eola Park's swan boats don't run on Mondays either.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Universal's three Orlando theme parks, SeaWorld, museums, gardens and lakeside parks, with bakeries, coffee, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays",
+        "copy": "The Orlando Museum of Art, the Mennello Museum of American Art and the Rollins Museum of Art are closed on Mondays and holidays, and Lake Eola Park's swan boats run Tuesday to Sunday only. Sister Honey's is closed Sunday and Monday, and Hunger Street Tacos is closed Sunday."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book dinners ahead",
+        "copy": "Kadence says reservations are required through Tock, with ticket sales final but transferable. Raglan Road strongly recommends reservations but says specific tables cannot be requested."
+      },
+      {
+        "label": "Walk-ins and queues",
+        "value": "First come, first served",
+        "copy": "The Scenic Boat Tour in Winter Park leaves every hour from 10am to 4pm on a first-come, first-served basis, at $20 for adults and $10 for children aged 2 to 11. Gideon's Bakehouse at East End Market sells first come, first served with a seven-cookie limit, and takes next-day preorders there."
+      },
+      {
+        "label": "Rules",
+        "value": "21+ and last entry",
+        "copy": "The Courtesy is a 21+ bar that welcomes walk-ins and recommends reservations for parties of 4 to 8. At Harry P. Leu Gardens, last entry is one hour before the 4 p.m. closing."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Do downtown and the museum row along Princeton Street from Tuesday to Sunday, keep Winter Park for a slower day, and book dinners at Kadence and Raglan Road ahead.",
+      intro: [
+        "This guide covers Orlando and neighbouring Winter Park through places whose own websites we could read. Universal Studios Florida and Universal Islands of Adventure share parking at 6000 Universal Boulevard, while Universal Epic Universe has its own entrance at 1001 Epic Boulevard. Universal says park hours vary by day and season, and Holidays at Universal runs from November 14, 2026 to January 3, 2027. Walt Disney World's pages didn't give a park address we could read, so its parks aren't covered. Downtown, Lake Eola Park at 512 East Washington Street is open daily from 6:00 AM to 11:59 PM, with swan boats from Tuesday to Sunday.",
+        "Several museums cluster north of downtown. The Mennello Museum of American Art is showing Isamu Noguchi: Metal the Mirror from August 28, 2026 to February 28, 2027, charges $8 for adults and holds a Free Family Funday on the second Sunday of each month. The Orlando Museum of Art has Hello, Sophie!: The Artwork of Sophie Blackall on view, and the Orlando Science Center sits on the same Princeton Street stretch. In Winter Park, the Rollins Museum of Art is free, stays open until 7 p.m. on Thursdays, and has several exhibitions running until January 3, 2027.",
+        "For time outdoors, Harry P. Leu Gardens opens daily from 9 a.m. to 4 p.m., with last entry an hour before closing, and says its camellias bloom from December to March. In Winter Park, the Scenic Boat Tour leaves every hour from 10am to 4pm on a first-come, first-served basis, and is closed on Christmas Day. The city's farmers' market runs every Saturday from 8 a.m. to 1 p.m. in Central Park's West Meadow. SeaWorld Orlando's Christmas Celebration runs on select dates through January 4, 2027.",
+        "East End Market on Corrine Drive groups Gideon's Bakehouse, which sells first come, first served with a seven-cookie limit, and Lineage Coffee Roasting under one roof. The Glass Knife on Park Avenue serves brunch all day. For dinner, Kadence requires reservations through Tock, and Raglan Road in Disney Springs strongly recommends booking and has free Irish music and dance every day. The Courtesy in Winter Park is a 21+ cocktail bar that welcomes walk-ins and has holiday hours running through January 2, 2027."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Give one day to Universal Studios Florida or Universal Epic Universe, then spend the next at Lake Eola Park and the Orlando Museum of Art on any day except Monday."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at The Glass Knife on Park Avenue, then take the hourly Scenic Boat Tour from East Morse Boulevard in Winter Park."
+        ],
+        [
+          "Before booking",
+          "Kadence requires reservations through Tock and Raglan Road strongly recommends them, while the Scenic Boat Tour and Gideon's Bakehouse are first come, first served."
+        ]
+      ],
+      trust: "All 29 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

@@ -5,6 +5,500 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Orlando, United States": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Walt Disney World's park pages (including Magic Kingdom, EPCOT and Victoria & Albert's) returned only page titles, and none of its readable pages (FAQs, press room, Disney Parks Blog, fact sheets) stated a park address, so the four Disney parks are not covered. Disney Springs, Gatorland and Domu returned no readable content. Universal's park addresses are the parking addresses on its FAQ page, and its hours were read for one date only (they vary by day and season); Universal Volcano Bay showed \"Closed for Season\" and is not included. Press-kit downloads were not opened. The Ravenous Pig, the Morse Museum, Hamilton's Kitchen and the Waldorf Astoria (Bull & Bear) refused automated reading; several other domains did not resolve, and Hillstone had a certificate error. Hours for Aku Aku Tiki Bar, Pig Floyd's Urban Barbakoa and Hunger Street Tacos come from undated pages (Aku Aku's is marked 2020); Orlando Science Center showed only the day's hours; Kadence, ICON Park, Valhalla Bakery and The Alfond Inn publish no hours on the pages read; Raglan Road gives opening but not closing times. East End Market's 2026 dates were inferred from weekday and date pairs. In two fetches (The Courtesy and CREDO Coffee Roasters) the page summariser mentioned text aimed at an AI assistant, but verbatim re-reads found none, so nothing is quoted.",
+    "sourceUrls": [
+      "docs/content-research/orlando-2026-12-10.md",
+      "docs/content-research/orlando-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Walt Disney World",
+        "url": "https://disneyworld.disney.go.com/faq/directions-parking/best-driving-routes-to-disney-world-within-florida/",
+        "checkedOn": "2026-12-10",
+        "reason": "current operation shown on official Disney pages (Disney Parks Blog posts dated December 2026; Disney World press room), but no official page read states a park street address or exact location: /destinations/ park pages and /calendars/ return only a title or nothing, FAQ directions pages give only 'southwest of Orlando, off Interstate 4' and I-4 exit numbers, and fact sheets found give no addresses. Addresses seen only in a 2018 planDisney panelist answer ('not reviewed or approved by Disney') and in search-engine summaries, which are not accepted as evidence"
+      },
+      {
+        "name": "Magic Kingdom",
+        "url": "https://disneyworld.disney.go.com/destinations/magic-kingdom/",
+        "checkedOn": "2026-12-10",
+        "reason": "no official page read states its address: park page returns only its title (90 characters); FAQ only says I-4 Exit 64 serves Magic Kingdom"
+      },
+      {
+        "name": "Animal Kingdom",
+        "url": "https://disneyexperiences.com/disneyworld-press/",
+        "checkedOn": "2026-12-10",
+        "reason": "no official page read states its address; Disney press room lists current media kits (Bluey's Wild World at Conservation Station) but no location beyond I-4 Exit 65"
+      },
+      {
+        "name": "EPCOT",
+        "url": "https://disneyworld.disney.go.com/destinations/epcot/",
+        "checkedOn": "2026-12-10",
+        "reason": "no official page read states its address: park page returns only its title; FAQ only says I-4 Exit 67 serves Epcot"
+      },
+      {
+        "name": "Disney's Hollywood Studios",
+        "url": "https://disneyexperiences.com/disneyworld-press/",
+        "checkedOn": "2026-12-10",
+        "reason": "no official page read states its address; press room lists The Magic of Disney Animation (opened Sept. 14, 2026) but no location beyond I-4 Exit 65"
+      },
+      {
+        "name": "Universal Volcano Bay",
+        "url": "https://www.universalorlando.com/web/en/us/theme-parks/epic-universe",
+        "checkedOn": "2026-12-10",
+        "reason": "official park hours section dated December 10, 2026 shows \"Closed for Season\" with no reopening date on the pages read"
+      },
+      {
+        "name": "Victoria & Albert's",
+        "url": "https://disneyworld.disney.go.com/dining/victoria-and-alberts-overview/",
+        "checkedOn": "2026-12-10",
+        "reason": "victoria-alberts.com redirects to Disney World page, which returned only its title to automated fetch"
+      },
+      {
+        "name": "Topolino's Terrace",
+        "url": "https://disneyworld.disney.go.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Disney World site not readable by automated fetch; not retried"
+      },
+      {
+        "name": "Trader Sam's Grog Grotto",
+        "url": "https://disneyworld.disney.go.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Disney World site not readable by automated fetch; not retried"
+      },
+      {
+        "name": "Disney Springs",
+        "url": "https://www.disneysprings.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site returned no readable content"
+      },
+      {
+        "name": "Universal Orlando",
+        "url": "https://www.universalorlando.com/web/en/us",
+        "checkedOn": "2026-12-10",
+        "reason": "resort name, not a single place; its theme parks are confirmed individually (Universal Studios Florida, Universal Islands of Adventure, Universal Epic Universe)"
+      },
+      {
+        "name": "Se7en Bites",
+        "url": "https://www.se7enbites.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site shows address but no hours and no current dated content (footer 2018); dedicated hours page returned 404"
+      },
+      {
+        "name": "The Ravenous Pig",
+        "url": "https://www.theravenouspig.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site returned HTTP 403 to automated fetch"
+      },
+      {
+        "name": "Briarpatch",
+        "url": "https://www.briarpatchrestaurant.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official domain redirects to an unrelated website; no readable official page"
+      },
+      {
+        "name": "Prato",
+        "url": "https://www.prato-wp.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "Bull & Bear",
+        "url": "https://www.hilton.com/en/hotels/orlwawa-waldorf-astoria-orlando/dining/",
+        "checkedOn": "2026-12-10",
+        "reason": "Waldorf Astoria Orlando dining page returned HTTP 403"
+      },
+      {
+        "name": "Mathers Social Gathering",
+        "url": "https://www.matherssocialgathering.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official domain tried did not resolve (DNS failure)"
+      },
+      {
+        "name": "Buttermilk Bakery",
+        "url": "https://www.buttermilkbakery.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official domain tried did not resolve (DNS failure)"
+      },
+      {
+        "name": "Craft & Common",
+        "url": "https://www.craftandcommon.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "addresses appear only in ordering-link URLs; no hours or dated content on the page"
+      },
+      {
+        "name": "Axum Coffee",
+        "url": "https://www.axumcoffee.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site names its Winter Garden cafe but publishes no street address or hours on the page read"
+      },
+      {
+        "name": "Charles Hosmer Morse Museum of American Art",
+        "url": "https://www.morsemuseum.org/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site returned HTTP 403 to automated fetch"
+      },
+      {
+        "name": "Gatorland",
+        "url": "https://www.gatorland.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site returned only its title to automated fetch"
+      },
+      {
+        "name": "Domu",
+        "url": "https://www.domufl.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site returned no readable content"
+      },
+      {
+        "name": "Winter Park Biscuit Co.",
+        "url": "https://www.winterparkbiscuit.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official domain tried did not resolve (DNS failure)"
+      },
+      {
+        "name": "CREDO Coffee Roasters",
+        "url": "https://credocoffeeroasters.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site lists no physical cafe address"
+      },
+      {
+        "name": "Hanson's Shoe Repair",
+        "url": "https://www.hansonsshoerepair.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official domain redirects to a social media page, which is not accepted as evidence"
+      },
+      {
+        "name": "Hamilton's Kitchen",
+        "url": "https://www.hamiltonskitchen.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site returned HTTP 403 to automated fetch"
+      },
+      {
+        "name": "Hillstone (Winter Park)",
+        "url": "https://www.hillstone.com/locations/hillstone-winter-park/",
+        "checkedOn": "2026-12-10",
+        "reason": "certificate error on official site; not bypassed"
+      },
+      {
+        "name": "SOCO",
+        "url": "https://www.socorestaurant.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "connection to official site timed out / refused"
+      },
+      {
+        "name": "Reyes Mezcaleria",
+        "url": "https://www.reyesmezcaleria.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official domain tried did not resolve (DNS failure)"
+      },
+      {
+        "name": "Luke's Kitchen and Bar",
+        "url": "https://www.lukesorlando.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official domain tried did not resolve (DNS failure)"
+      },
+      {
+        "name": "Christner's Prime Steak & Lobster",
+        "url": "https://www.christners.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official domain tried did not resolve (DNS failure)"
+      },
+      {
+        "name": "Wells' Built Museum",
+        "url": "https://www.wellsbuiltmuseum.org/",
+        "checkedOn": "2026-12-10",
+        "reason": "official domain tried did not resolve (DNS failure)"
+      },
+      {
+        "name": "Dr. Phillips Center for the Performing Arts",
+        "url": "https://www.drphillipscenter.org/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site failed with too many redirects"
+      },
+      {
+        "name": "Lake Eola area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place (covered by confirmed Lake Eola Park)"
+      },
+      {
+        "name": "Lake Eola afternoon",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place (covered by confirmed Lake Eola Park)"
+      },
+      {
+        "name": "Winter Park boat tour",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place (covered by confirmed Scenic Boat Tour (Winter Park))"
+      },
+      {
+        "name": "SeaWorld-style easy day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place (SeaWorld Orlando checked separately)"
+      },
+      {
+        "name": "Resort pool day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Disney Springs wandering",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "VIP park experience",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "High-end resort stay",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Signature tasting dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Resort spa and dinner day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Epcot evening",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place (EPCOT listed separately)"
+      },
+      {
+        "name": "Cocktails at a luxury property",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and Disney Springs morning",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "One park focus day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Resort lounge night",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "One Universal day",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place (Universal parks confirmed individually)"
+      },
+      {
+        "name": "Protected rest time",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Kennedy-area add-on planning",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place (and outside Orlando)"
+      },
+      {
+        "name": "Resort-hopping night",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Disney Springs grazing",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Universal Studios Florida": {
+        "url": "https://www.universalorlando.com/web/en/us/theme-parks/universal-studios-florida",
+        "sourceType": "operator's own site (Universal Orlando Resort); address from https://www.universalorlando.com/web/en/us/faqs/park-information",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Holidays at Universal runs \"Nov. 14, 2026–Jan. 3, 2027\"; park hours section on the Epic Universe page dated December 10, 2026 lists Universal Studios Florida open that day."
+      },
+      "Universal Islands of Adventure": {
+        "url": "https://www.universalorlando.com/web/en/us/theme-parks/epic-universe",
+        "sourceType": "operator's own site (Universal Orlando Resort); address from https://www.universalorlando.com/web/en/us/faqs/park-information",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Park hours section dated December 10, 2026 lists Universal Islands of Adventure 9:00 AM - 7:00 PM with early park admission at 8:00 AM; the homepage lists The Grinch & Friends Character Breakfast on select dates Nov. 14, 2026 to Jan. 3, 2027 (separate Islands of Adventure admission required)."
+      },
+      "Universal Epic Universe": {
+        "url": "https://www.universalorlando.com/web/en/us/theme-parks/epic-universe",
+        "sourceType": "operator's own site (Universal Orlando Resort); address from https://www.universalorlando.com/web/en/us/faqs/park-information",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Five Immersive Worlds. One Amazing Theme Park.\"; park hours section dated December 10, 2026; Universal's media site reports new annual and season passes including Epic Universe access (December 1, 2026)."
+      },
+      "Lake Eola Park": {
+        "url": "https://www.orlando.gov/Parks-the-Environment/Directory/Lake-Eola-Park",
+        "sourceType": "official public operator (City of Orlando)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "City page lists December 2026 holiday events in the park (Eola Wonderland Christmas Tree Show, holiday movies on the East Lawn) and current swan boat rentals."
+      },
+      "Harry P. Leu Gardens": {
+        "url": "https://www.leugardens.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Events dated December 2026 to February 2027 (Dazzling Nights, Free Day & Story Time on January 4, 2027); \"Dazzling Nights tickets are on sale now!\" The Historic Leu House Museum is \"temporarily closed\"."
+      },
+      "Orlando Museum of Art": {
+        "url": "https://omart.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current exhibitions listed as \"On View Now\": Hello, Sophie!: The Artwork of Sophie Blackall and Floridiana: Material Culture from the Sunshine State; on-site discounted adult and senior admission $10."
+      },
+      "Mennello Museum of American Art": {
+        "url": "https://www.mennellomuseum.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Isamu Noguchi: Metal the Mirror \"(August 28, 2026 - February 28, 2027)\"; Free Family Funday on the second Sunday of each month; adults $8, children under 6 free."
+      },
+      "Orlando Science Center": {
+        "url": "https://www.osc.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current programming listed (Dinos In Lights, holiday laser light shows, Extreme Sports \"Now Open\"); online ticket sales; footer \"COPYRIGHT 2026\"."
+      },
+      "Orange County Regional History Center": {
+        "url": "https://www.thehistorycenter.org/",
+        "sourceType": "official public operator (Orange County and the Historical Society of Central Florida)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Events dated December 2026 (Holidays in Heritage Square, Free Access Day) and blog posts from November 2026; exhibition \"By Heart and By Hand\" listed."
+      },
+      "Rollins Museum of Art": {
+        "url": "https://www.rollins.edu/cornell-fine-arts-museum/",
+        "sourceType": "official public operator (Rollins College)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Free admission; exhibitions including Visions of the City (September 11, 2026 to January 3, 2027) and The House that Freedoms Built (July 24, 2026 to January 3, 2027); new facility under construction with a 2028 opening."
+      },
+      "Scenic Boat Tour (Winter Park)": {
+        "url": "https://www.scenicboattours.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Tours Leave Every Hour from 10am-4pm\"; \"All tours are first come first serve\"; adults $20, children (2-11) $10; footer dated 2026."
+      },
+      "SeaWorld Orlando": {
+        "url": "https://seaworld.com/orlando/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Christmas Celebration on select dates through January 4, 2027; Passport to Thrills November 18 to December 31, 2026."
+      },
+      "ICON Park": {
+        "url": "https://www.iconparkorlando.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current holiday events listed (Snow at The Park, Movies on The Lawn); The Wheel is a 20-minute ride with general admission \"starting at $29.99 per adult\"."
+      },
+      "The Alfond Inn": {
+        "url": "https://www.thealfondinn.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"DECEMBER 13 - 25, 2026 AT THE ALFOND INN\" for the 12 Days of Alfond holiday gatherings; 2026 awards listed; Rollins Museum of Art lists \"Art at The Alfond Inn\" as ongoing."
+      },
+      "East End Market": {
+        "url": "https://www.eastendmkt.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Market hall hours and current merchant list (Gideon's Bakehouse, Lineage Coffee Roasting, Domu and others); 2026 dates are inferred from weekday/date pairs on event posts, so the page itself is not explicitly dated."
+      },
+      "Winter Park Farmers' Market": {
+        "url": "https://cityofwinterpark.org/departments/parks-recreation/farmers-market/",
+        "sourceType": "official public operator (City of Winter Park)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "City page describes the weekly Saturday market and notes it \"temporarily relocates from the West Meadow to the Seven Oaks Park\" a few times a year; footer \"© 2026 City of Winter Park\"."
+      },
+      "Gideon's Bakehouse (East End Market)": {
+        "url": "https://www.gideonsbakehouse.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "In-store sales are \"first come, first serve\" with a seven-cookie limit; next-day preorders for pickup at East End Market; footer \"© 2026\". The Disney Springs shop (no address published) does not accept preorders."
+      },
+      "Sister Honey's": {
+        "url": "https://www.sisterhoneys.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Published weekly hours; footer \"© 2026 Sister Honey's\". No other dated content."
+      },
+      "Valhalla Bakery (Orlando)": {
+        "url": "https://www.valhallabakery.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Banner \"Order Your Holiday Pies & Treats!\" linking to a 2026 holiday pies page; footer \"© 2026, Valhalla Bakery\"."
+      },
+      "The Glass Knife (Park Avenue)": {
+        "url": "https://www.theglassknife.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Serves breakfast, brunch and lunch daily with brunch listed \"ALL DAY\"; current holiday cake preorder offer; footer \"© 2026\"."
+      },
+      "Lineage Coffee Roasting (East End Market)": {
+        "url": "https://www.lineageroasting.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Three cafés listed with hours (East End Market, Mills/50, UCF); footer \"© 2026 Lineage Coffee Roasting\"; also listed on East End Market's merchant list."
+      },
+      "Foxtail Coffee (Winter Park)": {
+        "url": "https://www.foxtailcoffee.com/locations/foxtail-coffee-winter-park",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Branch page with daily hours; main site shows Fall 2026 drink promotions and new 2026 openings."
+      },
+      "The Courtesy": {
+        "url": "https://www.thecourtesybar.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"10th Annual Miracle on Orange\" holiday pop-up; holiday hours published through January 2, 2027; \"Now Booking 2027 Classes\". \"The Courtesy is a 21+ bar\"; reservations recommended for parties of 4-8, walk-ins welcome."
+      },
+      "Aku Aku Tiki Bar": {
+        "url": "https://www.akuakutiki.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site publishes address and weekly hours with no closure notice; the only date on the page is \"© 2020\", so current operation is not confirmed by dated content."
+      },
+      "Kadence": {
+        "url": "https://www.kadenceorlando.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"RESERVATIONS are required and are currently available until January 31st\" via Tock; \"all tickets sales are final but fully transferable.\""
+      },
+      "Kres Chophouse": {
+        "url": "https://www.kresrestaurant.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Published hours and OpenTable reservation link; site carries a 2026 OpenTable Top 100 Romantic Restaurants badge."
+      },
+      "Raglan Road": {
+        "url": "https://www.raglanroad.com/contact-us/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Raglan Road is open daily\"; \"Reservations are strongly recommended\" and \"specific tables cannot be requested or reserved\"; free daily Irish music and dance; footer \"© 2026\"."
+      },
+      "Pig Floyd's Urban Barbakoa": {
+        "url": "https://www.pigfloyds.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site publishes weekly hours and happy hour with no closure notice; no dated 2026 content."
+      },
+      "Hunger Street Tacos": {
+        "url": "https://www.hungerstreettacos.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site publishes weekly hours with no closure notice; no dated 2026 content."
+      }
+    }
+  },
   "Sharm El Sheikh, Egypt": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",
