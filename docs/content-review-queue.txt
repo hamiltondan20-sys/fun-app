@@ -123,7 +123,6 @@ Orlando, United States
 # (a source review is what lets those publish).
 Lhasa, China
 Santorini, Greece
-Mykonos, Greece
 Surfers Paradise, Australia
 Washington, D.C., United States
 San Diego, United States
@@ -376,3 +375,5 @@ Solovetsky Islands, Russia
 Stone Forest, China
 Terracotta Army, China
 Volcanoes National Park, Rwanda
+# Deferred 2026-12-10: in winter only 7 Mykonos places had official sites showing them open (8 needed). Retry from April.
+Mykonos, Greece
