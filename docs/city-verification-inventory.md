@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 190.
+- Source-verified (complete dated evidence format): 191.
 - Classifier-passed (published, not fully documented in that format): 66.
-- Held back: 253.
-- Published destinations: 256; country hubs: 20; sitemap URLs: 285.
+- Held back: 252.
+- Published destinations: 257; country hubs: 20; sitemap URLs: 286.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -270,7 +270,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Koh Samui, Thailand | koh-samui | held-back | not-reviewed | 0 | 4 | 15 | 2 | has 4 named places across 2 categories; needs at least 5 named places across 3 categories |
 | Kolkata, India | kolkata | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Komodo, Indonesia | komodo | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Kotor, Montenegro | kotor | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Kotor, Montenegro | kotor | source-verified | source-checked | 20 | 33 | 14 | 14 | None |
 | Krabi, Thailand | krabi | source-verified | source-checked | 24 | 28 | 15 | 12 | None |
 | Krakow, Poland | krakow | source-verified | source-checked | 26 | 52 | 15 | 15 | None |
 | Kruger National Park, South Africa | kruger-national-park | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |

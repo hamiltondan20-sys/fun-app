@@ -1,0 +1,872 @@
+{
+  "city": "Kotor, Montenegro",
+  "checkedOn": "2026-12-10",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Maritime Museum of Montenegro",
+      "kind": "museum",
+      "url": "https://www.museummaritimum.com/english/",
+      "sourceType": "operator's own site",
+      "address": "\"Square of Bokeljske Mornarice 391 Kotor\"",
+      "operatingEvidence": "The museum's own site publishes working hours and an after-hours contact number. The page is undated and shows no 2026 notices or exhibitions.",
+      "hours": "From the museum's undated hours page: \"WORKING DAYS SUMMER 09-18h\", \"WINTER 09-15h\", \"SATURDAY AND HOLIDAYS 09-13h\"; season dates not given.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cathedral of Saint Tryphon",
+      "kind": "landmark",
+      "url": "https://www.kotorskabiskupija.me/kotor-katedrala/",
+      "sourceType": "official public operator (Roman Catholic Diocese of Kotor)",
+      "address": "Cathedral page: \"Smještena je na jednom od glavnih kotorskih trgova\" (on one of Kotor's main squares); the diocese's chancery on the same square: \"Trg sv. Tripuna 336, 85330 Kotor, Crna Gora\".",
+      "operatingEvidence": "Diocesan news dated 5 December 2026 reports an Advent concert held in the \"katedrali bazilici sv. Tripuna\" on 29 November. The diocese's winter Sunday Mass schedule, dated 30 November 2026, lists Kotor \"10:30 (Sv. Tripun)\".",
+      "hours": "Sunday Mass 10:30 (winter schedule dated 30 November 2026); visiting hours and tickets not published.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Church of Our Lady of Health",
+      "kind": "scenic",
+      "url": "https://www.kotorskabiskupija.me/kotorsko-zavjetno-svetiste-gospe-od-zdravlja/",
+      "sourceType": "official public operator (Roman Catholic Diocese of Kotor)",
+      "address": "On St John's hill above Kotor, \"negdje na pola puta ka kotorskoj tvrđavi\" (about halfway up to the Kotor fortress); \"Do ovog svetišta vodi 520 stepenica\" (520 steps lead to the shrine).",
+      "operatingEvidence": "The diocese's shrine page (footer \"© 2026 Kotorska biskupija\") describes the church as an active votive shrine, celebrated as Our Lady of Health on 21 November with a votive celebration every 16 May, and says thousands of visitors come in summer.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Gallery of Solidarity",
+      "kind": "museum",
+      "url": "https://muzejikotor.me/en/home/gallery-of-solidarity/",
+      "sourceType": "official public operator (MPI Muzeji Kotor)",
+      "address": "\"ground floor of the Pima Palace in Flour Square, in Kotor Old Town\"; contacts page: \"Palata Pima, Kotor\"",
+      "operatingEvidence": "The gallery holds \"more than 400 works of art\" in the Pima Palace; hours and ticket are on the museum body's admission page headed \"Admission fees for 2024\". No current exhibition or 2026 content found.",
+      "hours": "From the 2024 admission page (internally inconsistent): October 15 to May 15 \"Monday - Friday from 9.00 am to 4.00 pm\" while also listed as closed every Monday; May 15 to October 15 \"Tuesday - Sunday from 10.00 am to 4.00 pm\"; closed all of January, Orthodox Easter and May 1.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Perast Museum",
+      "kind": "museum",
+      "url": "https://muzejikotor.me/en/admission-fees-and-renting/",
+      "sourceType": "official public operator (MPI Muzeji Kotor)",
+      "address": "Contacts page: \"Obala Marka Martinovića, Perast\"; museum page: housed in the \"Representative Bujović Palace, built in the 17th century\".",
+      "operatingEvidence": "MPI Muzeji Kotor publishes seasonal hours and fees (individual \"8,00€\") on an admission page headed \"Admission fees for 2024\"; no 2026 content found.",
+      "hours": "From the 2024 admission page: October 15 to April 15 \"Tuesday - Sunday from 10.00 am to 4.00 pm\"; April 15 to October 15 \"Tuesday - Sunday from 8.00 am to 8.00 pm\"; closed every Monday, throughout January, Orthodox Easter, May 1st, and November 13th and 14th.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Our Lady of the Rocks",
+      "kind": "landmark",
+      "url": "https://www.kotorskabiskupija.me/gospa-od-skrpjela/",
+      "sourceType": "official public operator (Roman Catholic Diocese of Kotor)",
+      "address": "Artificial island \"u središtu Bokokotorskog zaljeva, pred samim gradom Perastom\" (in the bay, directly in front of Perast).",
+      "operatingEvidence": "The diocese lists it among its shrines with a named administrator, \"don Ante Dragobratović\", and describes its lapidarium and votive collections; footer \"© 2026 Kotorska biskupija\". No visiting hours or prices published.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Roman Mosaics (Risan)",
+      "kind": "museum",
+      "url": "https://muzejikotor.me/en/home/roman-mosaics/",
+      "sourceType": "official public operator (MPI Muzeji Kotor)",
+      "address": "Pjescina, Risan: the villa sits \"at the start of the old Risan – Grahovo road\"; contacts page: \"Risan\".",
+      "operatingEvidence": "A 790 m2 Roman villa site with 2nd-century AD floor mosaics; hours and \"6,00€\" admission are on the museum body's page headed \"Admission fees for 2024\". No 2026 content found.",
+      "hours": "From the 2024 admission page: all year \"Tuesday - Sunday from 10.00 am to 4.00 pm\"; closed every Monday, throughout January, Orthodox Easter, May 1st, and November 13th and 14th.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Konoba Scala Santa",
+      "kind": "meal",
+      "url": "https://konobascalasanta.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Stari Grad Kotor, Trg od Salate\", \"85330, Montenegro\"",
+      "operatingEvidence": "Own site lists daily hours and links to a menu, wine list and \"Rezervacije\" booking page. No dated 2026 content (image paths from 2025).",
+      "hours": "\"Restoran: 9:00 – 23:00\"; \"Kuhinja: 12:00 – 22:00\" (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Restaurant Galion",
+      "kind": "meal",
+      "url": "https://www.galion.me/",
+      "sourceType": "operator's own site",
+      "address": "\"Šuranj bb, Kotor, Montenegro\"",
+      "operatingEvidence": "Own site offers \"Book a table\" links and describes \"a gourmet dining experience with a focus on Mediterranean cuisine\"; Hotel Vardar's site, which carries 2026 offers, links to it and gives hotel guests a 10% discount. No dated 2026 content on Galion's own page.",
+      "hours": "\"Every Day 12:00 – 21:00\" (undated page); its Open Terrace \"truly comes alive from April to November\".",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hotel Vardar terrace",
+      "kind": "bar",
+      "url": "https://hotelvardar.com/en/",
+      "sourceType": "operator's own site",
+      "address": "\"Trg od Oruzja, Kotor 85330, Montenegro\"",
+      "operatingEvidence": "\"Selected dishes, cocktails and other drinks are served on the hotel's terrace.\" The site lists current offers including \"Offer for March 8 – Women's Day 2026\" and \"Romantic package for Valentine's Day 2026\".",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurant Conte",
+      "kind": "meal",
+      "url": "https://hotelconte.me/restaurant",
+      "sourceType": "operator's own site",
+      "address": "\"Obala Kapetana Marka Martinovića BB 85336 Perast, Crna Gora\"",
+      "operatingEvidence": "Restaurant page with à la carte and beverage menus and a booking rule: \"same-day reservations for the hotel and restaurant are accepted only via phone.\" Footer \"© 2026 Hotel Conte\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Palazzo Radomiri",
+      "kind": "landmark",
+      "url": "https://www.palazzoradomiri.com/offer_winter_2026.html",
+      "sourceType": "operator's own site (hotel)",
+      "address": "Contact page (https://www.palazzoradomiri.com/contact.html): \"Dobrota 220 Kotor 85330 Montenegro\"",
+      "operatingEvidence": "Current \"Early-Bird Offer for Longer Stays in Boka Bay\" for stays from mid-April through October, booked before March 15; \"Breakfast is included with every stay\" and the package adds a five o'clock coffee or tea on the terrace.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Jetty 1 and Historic Crane",
+      "kind": "scenic",
+      "url": "https://portomontenegro.com/blog/attractions/jetty-1-and-historic-crane-2/",
+      "sourceType": "operator's own site (Porto Montenegro)",
+      "address": "\"At the heart of Porto Montenegro's superyacht marina\", Adriatic Marinas, Blaza Jovanovica No 1, Tivat 85320",
+      "operatingEvidence": "Jetty 1, \"with its iconic red and white historic crane\", \"can accommodate the largest yachts afloat, with berths up to 180m\"; page images dated 2026/06 and footer \"Porto Montenegro © 2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Al Posto Giusto",
+      "kind": "meal",
+      "url": "https://portomontenegro.com/dining/al-posto-giusto/",
+      "sourceType": "official public operator (Porto Montenegro dining directory)",
+      "address": "\"Rezidencije Ozana\", Porto Montenegro (Blaza Jovanovica No 1, Tivat 85320)",
+      "operatingEvidence": "Current Porto Montenegro listing (footer \"© 2026\") for Italian wood-fired pizzas, risotto, pasta, fish and meat dishes with daily hours.",
+      "hours": "\"Monday – Sunday: 7am – 1am\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Bokka Modern",
+      "kind": "meal",
+      "url": "https://portomontenegro.com/dining/bokka-modern/",
+      "sourceType": "official public operator (Porto Montenegro dining directory)",
+      "address": "\"Teuta Residences\", Porto Montenegro, Tivat (dining directory)",
+      "operatingEvidence": "Listing published 2026-06-07: \"Nestled on the picturesque waterfront, Bokka Restaurant offers an unparalleled dining experience\".",
+      "hours": "Dining directory: Monday to Sunday, 8:30 AM to 11:30 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Crush Wine Station",
+      "kind": "bar",
+      "url": "https://portomontenegro.com/dining/crush-wine-station/",
+      "sourceType": "official public operator (Porto Montenegro dining directory)",
+      "address": "\"Teuta Residences\", Porto Montenegro, Tivat (dining directory)",
+      "operatingEvidence": "Listing published 2026-06-07 for a wine venue serving regional and international wines by the bottle and glass.",
+      "hours": "Dining directory: Monday to Sunday, 10:00 AM to 12:00 AM",
+      "confidence": "high"
+    },
+    {
+      "name": "Kafeterija (Ksenija Residences)",
+      "kind": "cafe",
+      "url": "https://portomontenegro.com/dining/kafeterija/",
+      "sourceType": "official public operator (Porto Montenegro dining directory)",
+      "address": "\"Ksenija Residences\", Porto Montenegro, Blaza Jovanovica No 1, Tivat 85320",
+      "operatingEvidence": "Specialty coffee with 15 coffee types served \"Every morning from 7am\", plus healthy breakfast items, sandwiches and brioches; page images dated 2026/05 to 2026/07.",
+      "hours": "\"Monday – Sunday: 7am – 12am\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Kafeterija Micro Lot (Strada Navale)",
+      "kind": "cafe",
+      "url": "https://www.portomontenegro.com/shop-and-dine/kafeterija-micro-lot/",
+      "sourceType": "official public operator (Porto Montenegro dining directory)",
+      "address": "\"Strada Navale\", Porto Montenegro, Blaza Jovanovica No 1, Tivat 85320",
+      "operatingEvidence": "Serves \"selected high-quality coffee with unique flavor profiles\" from Micro Lot beans \"rated 85+ in tastings\" and \"an exclusive food offering tailored to the coastal region\"; footer \"© 2026\".",
+      "hours": "\"Monday – Sunday: 7am – 11pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Piazza (Boka Place)",
+      "kind": "meal",
+      "url": "https://portomontenegro.com/dining/piazza/",
+      "sourceType": "official public operator (Porto Montenegro dining directory)",
+      "address": "\"Boka Place\", Porto Montenegro, Blaza Jovanovica No 1, Tivat 85320",
+      "operatingEvidence": "A \"family-friendly place\" serving \"pizzas, pastas, risottos, fresh salads, and homemade desserts\"; current listing with 2026 footer.",
+      "hours": "\"Monday – Sunday: 8am – 12pm\" (as published; conflicts with its description of evening family dinners)",
+      "confidence": "medium"
+    },
+    {
+      "name": "One (Porto Montenegro)",
+      "kind": "meal",
+      "url": "https://www.portomontenegro.com/shop-and-dine/one/",
+      "sourceType": "official public operator (Porto Montenegro dining directory)",
+      "address": "\"located next to Porto Montenegro's glamourous Jetty 1\", Tivat",
+      "operatingEvidence": "Listing published 2026-06-07 and modified 2026-07-22.",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Regent Porto Montenegro (Murano, Library Bar, Gourmet Corner)",
+      "reason": "Official IHG page returned HTTP 403 (refuses automated reading); not checked further.",
+      "url": "https://www.ihg.com/regent/hotels/gb/en/porto-montenegro/tivpm/hoteldetail/dining"
+    },
+    {
+      "name": "Hyatt Regency Kotor Bay Resort",
+      "reason": "Official page returned HTTP 403.",
+      "url": "https://www.hyatt.com/hyatt-regency/en-US/tivrk-hyatt-regency-kotor-bay-resort"
+    },
+    {
+      "name": "Iberostar Selection Kotor Bay",
+      "reason": "Official page returned HTTP 403.",
+      "url": "https://www.iberostar.com/en/hotels/kotor/iberostar-selection-kotor-bay/"
+    },
+    {
+      "name": "Kotor Cable Car",
+      "reason": "Official site banner reads \"CLOSED until spring 2027\" with no exact reopening date.",
+      "url": "https://www.kotorcablecar.me/"
+    },
+    {
+      "name": "Hotel Forza Mare (Dobrota)",
+      "reason": "Site redirects to forzagroup.me; the fetch safety check for that domain was rate-limited, so the page could not be read.",
+      "url": "https://forzagroup.me/"
+    },
+    {
+      "name": "Kotor City Walls and St John Fortress",
+      "reason": "No official page with tickets, hours or operator details found; the Municipality of Kotor homepage has no visitor information for the walls.",
+      "url": "https://www.kotor.me/"
+    },
+    {
+      "name": "D'LIRIO Porto Montenegro",
+      "reason": "Official listing gives location only as \"Tivat\"; no exact location.",
+      "url": "https://portomontenegro.com/dining/dlirio-montenegro/"
+    },
+    {
+      "name": "Babi Gourmet & Bar",
+      "reason": "Official listing gives location only as \"Tivat\" plus the marina's general address; no exact venue location.",
+      "url": "https://portomontenegro.com/dining/babi-gourmet-bar/"
+    },
+    {
+      "name": "AURA Beach & Restaurant",
+      "reason": "Official listing gives location only as \"Tivat\"; no hours.",
+      "url": "https://portomontenegro.com/dining/aura-beach-restaurant/"
+    },
+    {
+      "name": "Ma Cherie Boka",
+      "reason": "Official listing gives no location or hours.",
+      "url": "https://portomontenegro.com/dining/ma-cherie-2/"
+    },
+    {
+      "name": "Goddo",
+      "reason": "Official listing gives no location or hours.",
+      "url": "https://portomontenegro.com/dining/goddo/"
+    },
+    {
+      "name": "Moritz Eis",
+      "reason": "Official listing says only \"on the waterfront promenade\"; no exact location or hours.",
+      "url": "https://portomontenegro.com/dining/moritz-eis/"
+    },
+    {
+      "name": "Marea by Moments",
+      "reason": "Official listing gives no location or hours.",
+      "url": "https://portomontenegro.com/dining/marea-by-moments/"
+    },
+    {
+      "name": "Caffè Vergnano (Porto Montenegro)",
+      "reason": "Official page returned HTTP 404.",
+      "url": "https://www.portomontenegro.com/shop-and-dine/caffe-vergnano/"
+    },
+    {
+      "name": "Restaurant Palazzo (Dobrota)",
+      "reason": "Own site shows no address, hours or dated content.",
+      "url": "https://www.restaurantpalazzo.com/"
+    },
+    {
+      "name": "Astoria Kotor",
+      "reason": "Group site lists the hotel but gives no address or venue hours; not confirmed.",
+      "url": "https://www.astoriamontenegro.com/"
+    },
+    {
+      "name": "Hotel Hippocampus (Kotor)",
+      "reason": "Domain redirects to a domain-sale page; no official site readable.",
+      "url": "https://www.hotelhippocampus.com/"
+    },
+    {
+      "name": "Hotel Cattaro (Kotor)",
+      "reason": "Candidate domain did not resolve; no official page read.",
+      "url": "https://www.hotelcattaro.com/"
+    },
+    {
+      "name": "Konoba Ćatovića Mlini (Morinj)",
+      "reason": "No official website found in search results.",
+      "url": ""
+    },
+    {
+      "name": "Hotel Splendido (Prčanj)",
+      "reason": "No official website found in search results.",
+      "url": ""
+    },
+    {
+      "name": "MonteBay Perla / Bokafina (Prčanj)",
+      "reason": "No official website found in search results.",
+      "url": ""
+    },
+    {
+      "name": "Huma Kotor Bay (Dobrota)",
+      "reason": "No official website found in search results.",
+      "url": ""
+    },
+    {
+      "name": "Restoran Bastion (Kotor)",
+      "reason": "No official website found in search results.",
+      "url": ""
+    },
+    {
+      "name": "Cats Museum (Kotor)",
+      "reason": "No official website found in search results.",
+      "url": ""
+    },
+    {
+      "name": "Buća-Luković Museum & Gallery (Tivat)",
+      "reason": "No official website found in search results.",
+      "url": ""
+    },
+    {
+      "name": "Kotor bakeries (Pekara Vrmac, Patisserie by Wine House, Senso Bakery)",
+      "reason": "No official website found; web search budget was exhausted before further candidates could be checked.",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood walk in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Kotor waterfront, park, or main viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or cultural stop in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects Montenegro",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between A neighborhood walk in Kotor and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost walk through Your main base in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public park or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around A neighborhood walk in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for A neighborhood walk in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local driver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at A neighborhood walk in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A neighborhood walk in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Kotor cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Montenegro",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A neighborhood walk in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A neighborhood walk in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A neighborhood walk in Kotor and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Montenegro near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A neighborhood walk in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Kotor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "The Nitrox Pub",
+      "reason": "closed today by its own official page (seasonal winter closure); left out under the closed-today rule",
+      "url": "https://www.thenitroxpub.com/"
+    },
+    {
+      "name": "Naval Heritage Museum",
+      "reason": "closed today by its own official page (seasonal winter closure); left out under the closed-today rule",
+      "url": "https://portomontenegro.com/attractions-events/naval-heritage-museum-attraction/"
+    },
+    {
+      "name": "Submarine Heroj",
+      "reason": "closed today by its own official page (seasonal winter closure); left out under the closed-today rule",
+      "url": "https://portomontenegro.com/blog/attractions/the-submarine-heroj/"
+    },
+    {
+      "name": "Lapidarium (Church of St. Michael)",
+      "reason": "closed today by its own official page (seasonal winter closure); left out under the closed-today rule",
+      "url": "https://muzejikotor.me/en/home/lapidarium/"
+    },
+    {
+      "name": "Saint Paul's Church",
+      "reason": "closed today by its own official page (seasonal winter closure); left out under the closed-today rule",
+      "url": "https://muzejikotor.me/en/home/saint-pauls-church/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Cathedral of Saint Tryphon",
+        "Church of Our Lady of Health",
+        "Our Lady of the Rocks",
+        "Maritime Museum of Montenegro"
+      ],
+      "bestFirstTimers": [
+        "Cathedral of Saint Tryphon",
+        "Church of Our Lady of Health",
+        "Maritime Museum of Montenegro",
+        "Jetty 1 and Historic Crane"
+      ],
+      "bestRestaurants": [
+        "Restaurant Galion",
+        "Konoba Scala Santa",
+        "Restaurant Conte",
+        "Bokka Modern"
+      ],
+      "bestBudget": [
+        "Church of Our Lady of Health",
+        "Roman Mosaics (Risan)",
+        "Gallery of Solidarity"
+      ],
+      "bestLuxury": [
+        "Palazzo Radomiri",
+        "Bokka Modern",
+        "One (Porto Montenegro)"
+      ],
+      "bestCouples": [
+        "Restaurant Conte",
+        "Palazzo Radomiri",
+        "Restaurant Galion",
+        "Hotel Vardar terrace"
+      ],
+      "bestKids": [
+        "Piazza (Boka Place)",
+        "Jetty 1 and Historic Crane"
+      ],
+      "bestSolo": [
+        "Perast Museum",
+        "Kafeterija Micro Lot (Strada Navale)"
+      ],
+      "bestUnique": [
+        "Roman Mosaics (Risan)"
+      ],
+      "bestBreakfast": [
+        "Kafeterija (Ksenija Residences)",
+        "Kafeterija Micro Lot (Strada Navale)"
+      ],
+      "bestLunch": [
+        "Al Posto Giusto",
+        "Konoba Scala Santa",
+        "Piazza (Boka Place)"
+      ],
+      "bestDinner": [
+        "Restaurant Galion",
+        "Restaurant Conte",
+        "Konoba Scala Santa",
+        "One (Porto Montenegro)"
+      ],
+      "bestCocktails": [
+        "Hotel Vardar terrace",
+        "Crush Wine Station"
+      ],
+      "bestBakeries": [],
+      "bestCoffee": [
+        "Kafeterija (Ksenija Residences)",
+        "Kafeterija Micro Lot (Strada Navale)"
+      ]
+    },
+    "queries": {
+      "Maritime Museum of Montenegro": "Maritime Museum of Montenegro Trg Bokeljske mornarice 391 Kotor",
+      "Cathedral of Saint Tryphon": "Cathedral of Saint Tryphon Trg sv. Tripuna Kotor",
+      "Church of Our Lady of Health": "Church of Our Lady of Health St John's hill Kotor",
+      "Gallery of Solidarity": "Gallery of Solidarity Pima Palace Flour Square Kotor",
+      "Perast Museum": "Perast Museum Obala Marka Martinovića Perast",
+      "Our Lady of the Rocks": "Our Lady of the Rocks island Perast",
+      "Roman Mosaics (Risan)": "Roman Mosaics Pjescina Risan",
+      "Konoba Scala Santa": "Konoba Scala Santa Trg od Salate Kotor",
+      "Restaurant Galion": "Restaurant Galion Šuranj Kotor",
+      "Hotel Vardar terrace": "Hotel Vardar Trg od Oružja Kotor",
+      "Restaurant Conte": "Restaurant Conte Obala Kapetana Marka Martinovića Perast",
+      "Palazzo Radomiri": "Palazzo Radomiri Dobrota 220 Kotor",
+      "Jetty 1 and Historic Crane": "Jetty 1 Porto Montenegro Blaza Jovanovica 1 Tivat",
+      "Al Posto Giusto": "Al Posto Giusto Rezidencije Ozana Porto Montenegro Tivat",
+      "Bokka Modern": "Bokka Modern Teuta Residences Porto Montenegro Tivat",
+      "Crush Wine Station": "Crush Wine Station Teuta Residences Porto Montenegro Tivat",
+      "Kafeterija (Ksenija Residences)": "Kafeterija Ksenija Residences Porto Montenegro Tivat",
+      "Kafeterija Micro Lot (Strada Navale)": "Kafeterija Micro Lot Strada Navale Porto Montenegro Tivat",
+      "Piazza (Boka Place)": "Piazza Boka Place Porto Montenegro Tivat",
+      "One (Porto Montenegro)": "One Jetty 1 Porto Montenegro Tivat"
+    },
+    "summary": "Kotor's Old Town, Perast, Risan, Dobrota and Porto Montenegro in Tivat: churches, museums, restaurants, cafés and bars checked against their own websites.",
+    "highlights": [
+      "Cathedral of Saint Tryphon",
+      "Our Lady of the Rocks",
+      "Perast Museum",
+      "Maritime Museum of Montenegro"
+    ],
+    "tip": "Check closing days before you go: the Perast Museum and the Roman Mosaics close every Monday and throughout January, and several other Bay of Kotor museums and bars close for the winter.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and January",
+        "copy": "MPI Muzeji Kotor's admission page (headed with 2024 fees) says the Perast Museum and the Roman Mosaics close every Monday and throughout January. They also close on Orthodox Easter, 1 May and 13–14 November."
+      },
+      {
+        "label": "Seasonal closures",
+        "value": "Winter breaks",
+        "copy": "Several smaller museums and bars around the bay close for the winter, so check a site's own page before you travel out to it."
+      },
+      {
+        "label": "Tickets",
+        "value": "€15 combined",
+        "copy": "MPI Muzeji Kotor's 2024 admission page lists a €15 combined ticket covering five MPI Muzeji Kotor sites, including the Roman Mosaics, Perast Museum and Gallery of Solidarity; the Perast Museum alone is €8. Photography at these sites needs special approval."
+      },
+      {
+        "label": "Booking",
+        "value": "Phone for same day",
+        "copy": "Restaurant Conte in Perast accepts same-day reservations only by phone, not through its contact form. Konoba Scala Santa and Restaurant Galion link to table bookings from their own sites."
+      }
+    ],
+    "dek": "Build each day around opening seasons, because several museums and bars around the Bay of Kotor close on Mondays or for winter.",
+    "intro": [
+      "This guide covers Kotor's walled Old Town and nearby Bay of Kotor stops in Perast, Dobrota, Risan and Tivat's Porto Montenegro. Inside the walls, the Cathedral of Saint Tryphon is a working church: the Diocese of Kotor's winter schedule, dated 30 November 2026, lists Sunday Mass there at 10:30. The Maritime Museum of Montenegro is on the Square of Bokeljske Mornarice; its undated hours page gives 09:00 to 15:00 on winter working days and 09:00 to 13:00 on Saturdays and holidays. Above town, you reach the Church of Our Lady of Health by 520 steps, about halfway up to the fortress.",
+      "MPI Muzeji Kotor runs several smaller sites, and its admission page, headed with 2024 fees, sets the rhythm. The Perast Museum, in the Bujović Palace on Obala Marka Martinovića, and the Roman Mosaics at Risan open Tuesday to Sunday and close every Monday and throughout January. A €15 combined ticket covers five sites, and photography needs special approval. Off Perast, the diocese lists Our Lady of the Rocks among its shrines but publishes no visiting hours.",
+      "For meals in Kotor, Konoba Scala Santa on Trg od Salate lists kitchen hours of 12:00 to 22:00, and Restaurant Galion at Šuranj lists daily hours of 12:00 to 21:00, with a terrace it says comes alive from April to November; neither page is dated. In Perast, Restaurant Conte takes same-day reservations only by phone. For a drink, Hotel Vardar on Trg od Oružja serves cocktails on its terrace, and Crush Wine Station at Teuta Residences in Porto Montenegro is another stop for a drink.",
+      "Porto Montenegro in Tivat fills a slower day. Kafeterija at Ksenija Residences serves coffee from 7am daily, Bokka Modern and Crush Wine Station sit at Teuta Residences, and Piazza at Boka Place calls itself a family-friendly place. Jetty 1, with its red and white historic crane, takes yachts with berths up to 180m."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start inside Kotor's walls at the Cathedral of Saint Tryphon and the Maritime Museum of Montenegro, then climb the 520 steps to the Church of Our Lady of Health."
+      ],
+      [
+        "A slower morning",
+        "Take a 7am coffee at Kafeterija in Porto Montenegro, or head to the Perast Museum, which is closed every Monday and throughout January."
+      ],
+      [
+        "Before booking",
+        "Check seasons first: the Perast Museum and the Roman Mosaics close every Monday and throughout January, and some smaller museums and bars around the bay close for the winter."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. MPI Muzeji Kotor's hours and fees (Perast Museum, Roman Mosaics, Gallery of Solidarity, Lapidarium, Saint Paul's Church) come from a page headed \"Admission fees for 2024\", and its Gallery of Solidarity winter hours contradict its Monday closure. The Maritime Museum of Montenegro, Konoba Scala Santa and Restaurant Galion publish hours on undated pages. The Cathedral of Saint Tryphon, Our Lady of the Rocks and the Church of Our Lady of Health publish no visiting hours or ticket prices; the cathedral's listed address is the diocesan chancery on the same square. Piazza's published hours (8am to 12pm) conflict with its own description, and One's page shows no hours. The Regent Porto Montenegro, Hyatt Regency Kotor Bay and Iberostar Kotor Bay pages refused automated reading (HTTP 403); Forza Mare's site could not be checked because the fetch safety check was rate-limited; the Kotor Cable Car is closed until spring 2027 with no exact date. No bakery with an official website could be confirmed before the search budget ran out, so the bakeries list is empty. The Naval Heritage Museum and The Nitrox Pub were seasonally closed on the check date.",
+  "injectionLikeText": []
+}

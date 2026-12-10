@@ -5,6 +5,680 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Kotor, Montenegro": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. MPI Muzeji Kotor's hours and fees (Perast Museum, Roman Mosaics, Gallery of Solidarity, Lapidarium, Saint Paul's Church) come from a page headed \"Admission fees for 2024\", and its Gallery of Solidarity winter hours contradict its Monday closure. The Maritime Museum of Montenegro, Konoba Scala Santa and Restaurant Galion publish hours on undated pages. The Cathedral of Saint Tryphon, Our Lady of the Rocks and the Church of Our Lady of Health publish no visiting hours or ticket prices; the cathedral's listed address is the diocesan chancery on the same square. Piazza's published hours (8am to 12pm) conflict with its own description, and One's page shows no hours. The Regent Porto Montenegro, Hyatt Regency Kotor Bay and Iberostar Kotor Bay pages refused automated reading (HTTP 403); Forza Mare's site could not be checked because the fetch safety check was rate-limited; the Kotor Cable Car is closed until spring 2027 with no exact date. No bakery with an official website could be confirmed before the search budget ran out, so the bakeries list is empty. The Naval Heritage Museum and The Nitrox Pub were seasonally closed on the check date.",
+    "sourceUrls": [
+      "docs/content-research/kotor-2026-12-10.md",
+      "docs/content-research/kotor-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Regent Porto Montenegro (Murano, Library Bar, Gourmet Corner)",
+        "url": "https://www.ihg.com/regent/hotels/gb/en/porto-montenegro/tivpm/hoteldetail/dining",
+        "checkedOn": "2026-12-10",
+        "reason": "Official IHG page returned HTTP 403 (refuses automated reading); not checked further."
+      },
+      {
+        "name": "Hyatt Regency Kotor Bay Resort",
+        "url": "https://www.hyatt.com/hyatt-regency/en-US/tivrk-hyatt-regency-kotor-bay-resort",
+        "checkedOn": "2026-12-10",
+        "reason": "Official page returned HTTP 403."
+      },
+      {
+        "name": "Iberostar Selection Kotor Bay",
+        "url": "https://www.iberostar.com/en/hotels/kotor/iberostar-selection-kotor-bay/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official page returned HTTP 403."
+      },
+      {
+        "name": "Kotor Cable Car",
+        "url": "https://www.kotorcablecar.me/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site banner reads \"CLOSED until spring 2027\" with no exact reopening date."
+      },
+      {
+        "name": "Hotel Forza Mare (Dobrota)",
+        "url": "https://forzagroup.me/",
+        "checkedOn": "2026-12-10",
+        "reason": "Site redirects to forzagroup.me; the fetch safety check for that domain was rate-limited, so the page could not be read."
+      },
+      {
+        "name": "Kotor City Walls and St John Fortress",
+        "url": "https://www.kotor.me/",
+        "checkedOn": "2026-12-10",
+        "reason": "No official page with tickets, hours or operator details found; the Municipality of Kotor homepage has no visitor information for the walls."
+      },
+      {
+        "name": "D'LIRIO Porto Montenegro",
+        "url": "https://portomontenegro.com/dining/dlirio-montenegro/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official listing gives location only as \"Tivat\"; no exact location."
+      },
+      {
+        "name": "Babi Gourmet & Bar",
+        "url": "https://portomontenegro.com/dining/babi-gourmet-bar/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official listing gives location only as \"Tivat\" plus the marina's general address; no exact venue location."
+      },
+      {
+        "name": "AURA Beach & Restaurant",
+        "url": "https://portomontenegro.com/dining/aura-beach-restaurant/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official listing gives location only as \"Tivat\"; no hours."
+      },
+      {
+        "name": "Ma Cherie Boka",
+        "url": "https://portomontenegro.com/dining/ma-cherie-2/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official listing gives no location or hours."
+      },
+      {
+        "name": "Goddo",
+        "url": "https://portomontenegro.com/dining/goddo/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official listing gives no location or hours."
+      },
+      {
+        "name": "Moritz Eis",
+        "url": "https://portomontenegro.com/dining/moritz-eis/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official listing says only \"on the waterfront promenade\"; no exact location or hours."
+      },
+      {
+        "name": "Marea by Moments",
+        "url": "https://portomontenegro.com/dining/marea-by-moments/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official listing gives no location or hours."
+      },
+      {
+        "name": "Caffè Vergnano (Porto Montenegro)",
+        "url": "https://www.portomontenegro.com/shop-and-dine/caffe-vergnano/",
+        "checkedOn": "2026-12-10",
+        "reason": "Official page returned HTTP 404."
+      },
+      {
+        "name": "Restaurant Palazzo (Dobrota)",
+        "url": "https://www.restaurantpalazzo.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Own site shows no address, hours or dated content."
+      },
+      {
+        "name": "Astoria Kotor",
+        "url": "https://www.astoriamontenegro.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Group site lists the hotel but gives no address or venue hours; not confirmed."
+      },
+      {
+        "name": "Hotel Hippocampus (Kotor)",
+        "url": "https://www.hotelhippocampus.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Domain redirects to a domain-sale page; no official site readable."
+      },
+      {
+        "name": "Hotel Cattaro (Kotor)",
+        "url": "https://www.hotelcattaro.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "Candidate domain did not resolve; no official page read."
+      },
+      {
+        "name": "Konoba Ćatovića Mlini (Morinj)",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found in search results."
+      },
+      {
+        "name": "Hotel Splendido (Prčanj)",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found in search results."
+      },
+      {
+        "name": "MonteBay Perla / Bokafina (Prčanj)",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found in search results."
+      },
+      {
+        "name": "Huma Kotor Bay (Dobrota)",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found in search results."
+      },
+      {
+        "name": "Restoran Bastion (Kotor)",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found in search results."
+      },
+      {
+        "name": "Cats Museum (Kotor)",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found in search results."
+      },
+      {
+        "name": "Buća-Luković Museum & Gallery (Tivat)",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found in search results."
+      },
+      {
+        "name": "Kotor bakeries (Pekara Vrmac, Patisserie by Wine House, Senso Bakery)",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found; web search budget was exhausted before further candidates could be checked."
+      },
+      {
+        "name": "A neighborhood walk in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Kotor waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Montenegro",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in Kotor and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Kotor cafe or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Montenegro",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in Kotor and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Montenegro near A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Kotor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "The Nitrox Pub",
+        "url": "https://www.thenitroxpub.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "closed today by its own official page (seasonal winter closure); left out under the closed-today rule"
+      },
+      {
+        "name": "Naval Heritage Museum",
+        "url": "https://portomontenegro.com/attractions-events/naval-heritage-museum-attraction/",
+        "checkedOn": "2026-12-10",
+        "reason": "closed today by its own official page (seasonal winter closure); left out under the closed-today rule"
+      },
+      {
+        "name": "Submarine Heroj",
+        "url": "https://portomontenegro.com/blog/attractions/the-submarine-heroj/",
+        "checkedOn": "2026-12-10",
+        "reason": "closed today by its own official page (seasonal winter closure); left out under the closed-today rule"
+      },
+      {
+        "name": "Lapidarium (Church of St. Michael)",
+        "url": "https://muzejikotor.me/en/home/lapidarium/",
+        "checkedOn": "2026-12-10",
+        "reason": "closed today by its own official page (seasonal winter closure); left out under the closed-today rule"
+      },
+      {
+        "name": "Saint Paul's Church",
+        "url": "https://muzejikotor.me/en/home/saint-pauls-church/",
+        "checkedOn": "2026-12-10",
+        "reason": "closed today by its own official page (seasonal winter closure); left out under the closed-today rule"
+      }
+    ],
+    "placeSources": {
+      "Maritime Museum of Montenegro": {
+        "url": "https://www.museummaritimum.com/english/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "The museum's own site publishes working hours and an after-hours contact number. The page is undated and shows no 2026 notices or exhibitions."
+      },
+      "Cathedral of Saint Tryphon": {
+        "url": "https://www.kotorskabiskupija.me/kotor-katedrala/",
+        "sourceType": "official public operator (Roman Catholic Diocese of Kotor)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Diocesan news dated 5 December 2026 reports an Advent concert held in the \"katedrali bazilici sv. Tripuna\" on 29 November. The diocese's winter Sunday Mass schedule, dated 30 November 2026, lists Kotor \"10:30 (Sv. Tripun)\"."
+      },
+      "Church of Our Lady of Health": {
+        "url": "https://www.kotorskabiskupija.me/kotorsko-zavjetno-svetiste-gospe-od-zdravlja/",
+        "sourceType": "official public operator (Roman Catholic Diocese of Kotor)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "The diocese's shrine page (footer \"© 2026 Kotorska biskupija\") describes the church as an active votive shrine, celebrated as Our Lady of Health on 21 November with a votive celebration every 16 May, and says thousands of visitors come in summer."
+      },
+      "Gallery of Solidarity": {
+        "url": "https://muzejikotor.me/en/home/gallery-of-solidarity/",
+        "sourceType": "official public operator (MPI Muzeji Kotor)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "The gallery holds \"more than 400 works of art\" in the Pima Palace; hours and ticket are on the museum body's admission page headed \"Admission fees for 2024\". No current exhibition or 2026 content found."
+      },
+      "Perast Museum": {
+        "url": "https://muzejikotor.me/en/admission-fees-and-renting/",
+        "sourceType": "official public operator (MPI Muzeji Kotor)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "MPI Muzeji Kotor publishes seasonal hours and fees (individual \"8,00€\") on an admission page headed \"Admission fees for 2024\"; no 2026 content found."
+      },
+      "Our Lady of the Rocks": {
+        "url": "https://www.kotorskabiskupija.me/gospa-od-skrpjela/",
+        "sourceType": "official public operator (Roman Catholic Diocese of Kotor)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "The diocese lists it among its shrines with a named administrator, \"don Ante Dragobratović\", and describes its lapidarium and votive collections; footer \"© 2026 Kotorska biskupija\". No visiting hours or prices published."
+      },
+      "Roman Mosaics (Risan)": {
+        "url": "https://muzejikotor.me/en/home/roman-mosaics/",
+        "sourceType": "official public operator (MPI Muzeji Kotor)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "A 790 m2 Roman villa site with 2nd-century AD floor mosaics; hours and \"6,00€\" admission are on the museum body's page headed \"Admission fees for 2024\". No 2026 content found."
+      },
+      "Konoba Scala Santa": {
+        "url": "https://konobascalasanta.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Own site lists daily hours and links to a menu, wine list and \"Rezervacije\" booking page. No dated 2026 content (image paths from 2025)."
+      },
+      "Restaurant Galion": {
+        "url": "https://www.galion.me/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Own site offers \"Book a table\" links and describes \"a gourmet dining experience with a focus on Mediterranean cuisine\"; Hotel Vardar's site, which carries 2026 offers, links to it and gives hotel guests a 10% discount. No dated 2026 content on Galion's own page."
+      },
+      "Hotel Vardar terrace": {
+        "url": "https://hotelvardar.com/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Selected dishes, cocktails and other drinks are served on the hotel's terrace.\" The site lists current offers including \"Offer for March 8 – Women's Day 2026\" and \"Romantic package for Valentine's Day 2026\"."
+      },
+      "Restaurant Conte": {
+        "url": "https://hotelconte.me/restaurant",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Restaurant page with à la carte and beverage menus and a booking rule: \"same-day reservations for the hotel and restaurant are accepted only via phone.\" Footer \"© 2026 Hotel Conte\"."
+      },
+      "Palazzo Radomiri": {
+        "url": "https://www.palazzoradomiri.com/offer_winter_2026.html",
+        "sourceType": "operator's own site (hotel)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current \"Early-Bird Offer for Longer Stays in Boka Bay\" for stays from mid-April through October, booked before March 15; \"Breakfast is included with every stay\" and the package adds a five o'clock coffee or tea on the terrace."
+      },
+      "Jetty 1 and Historic Crane": {
+        "url": "https://portomontenegro.com/blog/attractions/jetty-1-and-historic-crane-2/",
+        "sourceType": "operator's own site (Porto Montenegro)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Jetty 1, \"with its iconic red and white historic crane\", \"can accommodate the largest yachts afloat, with berths up to 180m\"; page images dated 2026/06 and footer \"Porto Montenegro © 2026\"."
+      },
+      "Al Posto Giusto": {
+        "url": "https://portomontenegro.com/dining/al-posto-giusto/",
+        "sourceType": "official public operator (Porto Montenegro dining directory)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current Porto Montenegro listing (footer \"© 2026\") for Italian wood-fired pizzas, risotto, pasta, fish and meat dishes with daily hours."
+      },
+      "Bokka Modern": {
+        "url": "https://portomontenegro.com/dining/bokka-modern/",
+        "sourceType": "official public operator (Porto Montenegro dining directory)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listing published 2026-06-07: \"Nestled on the picturesque waterfront, Bokka Restaurant offers an unparalleled dining experience\"."
+      },
+      "Crush Wine Station": {
+        "url": "https://portomontenegro.com/dining/crush-wine-station/",
+        "sourceType": "official public operator (Porto Montenegro dining directory)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listing published 2026-06-07 for a wine venue serving regional and international wines by the bottle and glass."
+      },
+      "Kafeterija (Ksenija Residences)": {
+        "url": "https://portomontenegro.com/dining/kafeterija/",
+        "sourceType": "official public operator (Porto Montenegro dining directory)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Specialty coffee with 15 coffee types served \"Every morning from 7am\", plus healthy breakfast items, sandwiches and brioches; page images dated 2026/05 to 2026/07."
+      },
+      "Kafeterija Micro Lot (Strada Navale)": {
+        "url": "https://www.portomontenegro.com/shop-and-dine/kafeterija-micro-lot/",
+        "sourceType": "official public operator (Porto Montenegro dining directory)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Serves \"selected high-quality coffee with unique flavor profiles\" from Micro Lot beans \"rated 85+ in tastings\" and \"an exclusive food offering tailored to the coastal region\"; footer \"© 2026\"."
+      },
+      "Piazza (Boka Place)": {
+        "url": "https://portomontenegro.com/dining/piazza/",
+        "sourceType": "official public operator (Porto Montenegro dining directory)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "A \"family-friendly place\" serving \"pizzas, pastas, risottos, fresh salads, and homemade desserts\"; current listing with 2026 footer."
+      },
+      "One (Porto Montenegro)": {
+        "url": "https://www.portomontenegro.com/shop-and-dine/one/",
+        "sourceType": "official public operator (Porto Montenegro dining directory)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listing published 2026-06-07 and modified 2026-07-22."
+      }
+    }
+  },
   "Saint Petersburg, Russia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",

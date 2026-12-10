@@ -19989,4 +19989,105 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Kotor, Montenegro: source review of 2026-12-10 (docs/content-research/kotor-2026-12-10.md).
+  {
+    const cityKey = "Kotor, Montenegro";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Cathedral of Saint Tryphon","Church of Our Lady of Health","Our Lady of the Rocks","Maritime Museum of Montenegro"],
+      bestFirstTimers: ["Cathedral of Saint Tryphon","Church of Our Lady of Health","Maritime Museum of Montenegro","Jetty 1 and Historic Crane"],
+      bestRestaurants: ["Restaurant Galion","Konoba Scala Santa","Restaurant Conte","Bokka Modern"],
+      bestBudget: ["Church of Our Lady of Health","Roman Mosaics (Risan)","Gallery of Solidarity"],
+      bestLuxury: ["Palazzo Radomiri","Bokka Modern","One (Porto Montenegro)"],
+      bestCouples: ["Restaurant Conte","Palazzo Radomiri","Restaurant Galion","Hotel Vardar terrace"],
+      bestKids: ["Piazza (Boka Place)","Jetty 1 and Historic Crane"],
+      bestSolo: ["Perast Museum","Kafeterija Micro Lot (Strada Navale)"],
+      bestUnique: ["Roman Mosaics (Risan)"],
+      bestBreakfast: ["Kafeterija (Ksenija Residences)","Kafeterija Micro Lot (Strada Navale)"],
+      bestLunch: ["Al Posto Giusto","Konoba Scala Santa","Piazza (Boka Place)"],
+      bestDinner: ["Restaurant Galion","Restaurant Conte","Konoba Scala Santa","One (Porto Montenegro)"],
+      bestCocktails: ["Hotel Vardar terrace","Crush Wine Station"],
+      bestBakeries: [],
+      bestCoffee: ["Kafeterija (Ksenija Residences)","Kafeterija Micro Lot (Strada Navale)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Cathedral of Saint Tryphon": "Cathedral of Saint Tryphon Trg sv. Tripuna Kotor",
+      "Church of Our Lady of Health": "Church of Our Lady of Health St John's hill Kotor",
+      "Our Lady of the Rocks": "Our Lady of the Rocks island Perast",
+      "Maritime Museum of Montenegro": "Maritime Museum of Montenegro Trg Bokeljske mornarice 391 Kotor",
+      "Jetty 1 and Historic Crane": "Jetty 1 Porto Montenegro Blaza Jovanovica 1 Tivat",
+      "Restaurant Galion": "Restaurant Galion Šuranj Kotor",
+      "Konoba Scala Santa": "Konoba Scala Santa Trg od Salate Kotor",
+      "Restaurant Conte": "Restaurant Conte Obala Kapetana Marka Martinovića Perast",
+      "Bokka Modern": "Bokka Modern Teuta Residences Porto Montenegro Tivat",
+      "Roman Mosaics (Risan)": "Roman Mosaics Pjescina Risan",
+      "Gallery of Solidarity": "Gallery of Solidarity Pima Palace Flour Square Kotor",
+      "Palazzo Radomiri": "Palazzo Radomiri Dobrota 220 Kotor",
+      "One (Porto Montenegro)": "One Jetty 1 Porto Montenegro Tivat",
+      "Hotel Vardar terrace": "Hotel Vardar Trg od Oružja Kotor",
+      "Piazza (Boka Place)": "Piazza Boka Place Porto Montenegro Tivat",
+      "Perast Museum": "Perast Museum Obala Marka Martinovića Perast",
+      "Kafeterija Micro Lot (Strada Navale)": "Kafeterija Micro Lot Strada Navale Porto Montenegro Tivat",
+      "Kafeterija (Ksenija Residences)": "Kafeterija Ksenija Residences Porto Montenegro Tivat",
+      "Al Posto Giusto": "Al Posto Giusto Rezidencije Ozana Porto Montenegro Tivat",
+      "Crush Wine Station": "Crush Wine Station Teuta Residences Porto Montenegro Tivat"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Kotor" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Kotor's Old Town, Perast, Risan, Dobrota and Porto Montenegro in Tivat: churches, museums, restaurants, cafés and bars checked against their own websites.";
+    cityGuide.highlights = ["Cathedral of Saint Tryphon","Our Lady of the Rocks","Perast Museum","Maritime Museum of Montenegro"];
+    cityGuide.tip = "Check closing days before you go: the Perast Museum and the Roman Mosaics close every Monday and throughout January, and several other Bay of Kotor museums and bars close for the winter.";
+    data.destinationFacts[cityKey] = "Check closing days before you go: the Perast Museum and the Roman Mosaics close every Monday and throughout January, and several other Bay of Kotor museums and bars close for the winter.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Kotor's Old Town, Perast, Risan, Dobrota and Porto Montenegro in Tivat: churches, museums, restaurants, cafés and bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and January",
+        "copy": "MPI Muzeji Kotor's admission page (headed with 2024 fees) says the Perast Museum and the Roman Mosaics close every Monday and throughout January. They also close on Orthodox Easter, 1 May and 13–14 November."
+      },
+      {
+        "label": "Seasonal closures",
+        "value": "Winter breaks",
+        "copy": "Several smaller museums and bars around the bay close for the winter, so check a site's own page before you travel out to it."
+      },
+      {
+        "label": "Tickets",
+        "value": "€15 combined",
+        "copy": "MPI Muzeji Kotor's 2024 admission page lists a €15 combined ticket covering five MPI Muzeji Kotor sites, including the Roman Mosaics, Perast Museum and Gallery of Solidarity; the Perast Museum alone is €8. Photography at these sites needs special approval."
+      },
+      {
+        "label": "Booking",
+        "value": "Phone for same day",
+        "copy": "Restaurant Conte in Perast accepts same-day reservations only by phone, not through its contact form. Konoba Scala Santa and Restaurant Galion link to table bookings from their own sites."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Build each day around opening seasons, because several museums and bars around the Bay of Kotor close on Mondays or for winter.",
+      intro: [
+        "This guide covers Kotor's walled Old Town and nearby Bay of Kotor stops in Perast, Dobrota, Risan and Tivat's Porto Montenegro. Inside the walls, the Cathedral of Saint Tryphon is a working church: the Diocese of Kotor's winter schedule, dated 30 November 2026, lists Sunday Mass there at 10:30. The Maritime Museum of Montenegro is on the Square of Bokeljske Mornarice; its undated hours page gives 09:00 to 15:00 on winter working days and 09:00 to 13:00 on Saturdays and holidays. Above town, you reach the Church of Our Lady of Health by 520 steps, about halfway up to the fortress.",
+        "MPI Muzeji Kotor runs several smaller sites, and its admission page, headed with 2024 fees, sets the rhythm. The Perast Museum, in the Bujović Palace on Obala Marka Martinovića, and the Roman Mosaics at Risan open Tuesday to Sunday and close every Monday and throughout January. A €15 combined ticket covers five sites, and photography needs special approval. Off Perast, the diocese lists Our Lady of the Rocks among its shrines but publishes no visiting hours.",
+        "For meals in Kotor, Konoba Scala Santa on Trg od Salate lists kitchen hours of 12:00 to 22:00, and Restaurant Galion at Šuranj lists daily hours of 12:00 to 21:00, with a terrace it says comes alive from April to November; neither page is dated. In Perast, Restaurant Conte takes same-day reservations only by phone. For a drink, Hotel Vardar on Trg od Oružja serves cocktails on its terrace, and Crush Wine Station at Teuta Residences in Porto Montenegro is another stop for a drink.",
+        "Porto Montenegro in Tivat fills a slower day. Kafeterija at Ksenija Residences serves coffee from 7am daily, Bokka Modern and Crush Wine Station sit at Teuta Residences, and Piazza at Boka Place calls itself a family-friendly place. Jetty 1, with its red and white historic crane, takes yachts with berths up to 180m."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start inside Kotor's walls at the Cathedral of Saint Tryphon and the Maritime Museum of Montenegro, then climb the 520 steps to the Church of Our Lady of Health."
+        ],
+        [
+          "A slower morning",
+          "Take a 7am coffee at Kafeterija in Porto Montenegro, or head to the Perast Museum, which is closed every Monday and throughout January."
+        ],
+        [
+          "Before booking",
+          "Check seasons first: the Perast Museum and the Roman Mosaics close every Monday and throughout January, and some smaller museums and bars around the bay close for the winter."
+        ]
+      ],
+      trust: "All 20 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
