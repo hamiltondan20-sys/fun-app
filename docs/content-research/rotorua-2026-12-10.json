@@ -1,0 +1,929 @@
+{
+  "city": "Rotorua, New Zealand",
+  "checkedOn": "2026-12-10",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Te Puia",
+      "kind": "landmark",
+      "url": "https://www.tepuia.com/",
+      "sourceType": "operator's own site",
+      "address": "Hemo Rd, Tihiotonga, Rotorua 3010, Bay of Plenty, New Zealand",
+      "operatingEvidence": "Day and night experiences bookable online; seasonal Christmas hākari promoted (\"Indulge in a kai hākari this Kirihimete\"); \"© 2026 Te Puia\". Asks you to \"check-in 15 minutes prior to your scheduled tour departure time.\"",
+      "hours": "Tour times not published; contact page lists Āhua Gallery \"Monday to Sunday 09:00am - 5:30 pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Pātaka Kai Restaurant (Te Puia)",
+      "kind": "meal",
+      "url": "https://www.tepuia.com/contact-us/",
+      "sourceType": "operator's own site (Te Puia)",
+      "address": "Hemo Rd, Tihiotonga, Rotorua 3010 (Te Puia)",
+      "operatingEvidence": "Described as a restaurant, bar and café serving hāngī buffet lunches and dinners; current contact page lists its hours; © 2026.",
+      "hours": "\"Monday to Sunday 09:00am - 8:45pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Wai-O-Tapu Thermal Wonderland",
+      "kind": "scenic",
+      "url": "https://www.waiotapu.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "201 Waiotapu Loop Road, RD 3, Rotorua 3073, NZ",
+      "operatingEvidence": "Online booking (\"BOOK HERE\"); \"Lady Knox geyser presentation 10.15am daily, arrive by 9.45am\"; cashless; \"closed on Christmas Day\". Latest dated item is ©2025.",
+      "hours": "\"open seven days a week, 8:30am - 4:30pm, with the final admission at 3pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Redwoods Treewalk",
+      "kind": "park",
+      "url": "https://www.treewalk.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "1 Long Mile Road/Tītokorangi Drive (access off Tarawera Road), Whakarewarewa, Rotorua, 3010",
+      "operatingEvidence": "\"From 01 Sept 2026, all nighttime guests can book a specific date and time for entry\"; \"New Zealand Tourism Awards 2026 Winner\"; tickets on sale (Treewalk adults $45, children $28; Altitude $145, ages 8+).",
+      "hours": "Not published on home page; \"Nightlights are turned on from sunset\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Waimangu Volcanic Valley",
+      "kind": "scenic",
+      "url": "https://www.waimangu.co.nz/contact/",
+      "sourceType": "operator's own site",
+      "address": "587 Waimangu Road, Rotorua",
+      "operatingEvidence": "Blog posts dated 11/11/2026; \"we strongly recommend booking in advance\", especially for summer cruises; Full Waimangu Experience \"From NZD $135\"; cashless.",
+      "hours": "\"8:30am – 5:00pm (Last Entry 3pm)\"; \"Open 7 days a week including public holidays\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Whakarewarewa Living Māori Village",
+      "kind": "landmark",
+      "url": "https://www.whakarewarewa.com/",
+      "sourceType": "operator's own site",
+      "address": "17 Tryon Street, Rotorua, New Zealand",
+      "operatingEvidence": "Current prices and Book Now links (Guided Village Tour adult $55.00); \"First Village Tour departs at 9.00am\", \"Last Village Tour departs at 3.00pm\"; closed Christmas Eve and Christmas Day.",
+      "hours": "Header: \"open 7 days from 8.30am to 4pm\"; footer: \"Admissions open daily 8.30 am to 3.30 pm\" (the page conflicts)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Polynesian Spa",
+      "kind": "landmark",
+      "url": "https://www.polynesianspa.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "1000 Hinemoa Street, Rotorua, New Zealand",
+      "operatingEvidence": "Online pool and spa booking; promo \"Available until 31 October 2026\"; \"Polynesian Spa © 2026\". Pavilion Pools \"12+ Years\"; Family Pools \"Children under 5 are free.\"",
+      "hours": "not published (linked page not readable)",
+      "confidence": "high"
+    },
+    {
+      "name": "88Ra Café (Polynesian Spa)",
+      "kind": "cafe",
+      "url": "https://www.polynesianspa.co.nz/",
+      "sourceType": "operator's own site (Polynesian Spa)",
+      "address": "1000 Hinemoa Street, Rotorua (Polynesian Spa)",
+      "operatingEvidence": "Described as serving \"freshly squeezed juices, smoothies, gelato and a great range of food\" and \"Open to the public\"; site © 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hell's Gate",
+      "kind": "scenic",
+      "url": "https://www.hellsgate.co.nz/contact",
+      "sourceType": "operator's own site",
+      "address": "351 State Highway 30, Tikitere, Rotorua, New Zealand",
+      "operatingEvidence": "\"YES, WE'RE OPEN!\"; Rezdy booking for three experiences; \"Copyright © 2026 Hell's Gate Ltd.\"; \"OPEN EVERYDAY, EXCEPT CHRISTMAS.\"",
+      "hours": "\"Open daily from 10:00am – 9:00pm.\" Last entry: Geothermal Walk 5:30pm, Mud Bath & Spas 7:30pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Mitai Māori Village",
+      "kind": "landmark",
+      "url": "https://www.mitai.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "196 Fairy Springs Road, Fairy Springs, Rotorua, North Island 3015, NZ",
+      "operatingEvidence": "Bookable via FareHarbor with current prices (Authentic Hāngi Dinner Experience NZ$188.34, about 3 hours); FAQ recommends advance booking on weekends, holidays and peak seasons. No dated 2026 text.",
+      "hours": "not published (start times not listed)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Agrodome",
+      "kind": "landmark",
+      "url": "https://www.agrodome.co.nz/",
+      "sourceType": "operator's own site (Ngāi Tahu Tourism)",
+      "address": "141 Western Road Ngongotaha, Rotorua, New Zealand",
+      "operatingEvidence": "Book Now links; Farm Experience priced Adult $68, Child $35, Family $169 on /farm-show; \"© Ngāi Tahu Tourism 2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lakeland Queen",
+      "kind": "scenic",
+      "url": "https://www.lakelandqueen.com/",
+      "sourceType": "operator's own site",
+      "address": "3 Lakefront Drive, Rotorua Lakefront, New Zealand",
+      "operatingEvidence": "Home page shows \"Next cruise: Saturday 12th December 1:00 pm\"; booking page: 60-minute cruise on Lake Rotorua, \"$79 Adult | $39.5 Child (4-14 years)\", regular cruises Saturdays and Sundays.",
+      "hours": "Weekend cruises; departure times not listed beyond the next sailing",
+      "confidence": "high"
+    },
+    {
+      "name": "Secret Spot Hot Tubs (Rotorua)",
+      "kind": "park",
+      "url": "https://www.secretspot.nz/",
+      "sourceType": "operator's own site",
+      "address": "Mountain Bike Car Park, 13/33 Waipa State Mill Road, Rotorua, NZ",
+      "operatingEvidence": "Online Rezdy booking; \"© 2026 Secret Spot Hot Tubs®\"; on-site café and bar; \"closed Christmas Eve from 4pm and Christmas Day.\"",
+      "hours": "\"Open 7 days, 9am-10pm (saunas from 10am)\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Paradise Valley Springs",
+      "kind": "park",
+      "url": "https://www.paradisev.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "467 Paradise Valley Road, Rotorua 3072, New Zealand",
+      "operatingEvidence": "\"Open every day of the year, last entry 5:00pm\"; lion feeding \"2:30pm Daily\"; \"Copyright © Paradise Valley Springs 2026\".",
+      "hours": "\"Open daily 8am – dark (last entry 5pm)\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Velocity Valley",
+      "kind": "park",
+      "url": "https://www.velocityvalley.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "1335 Paradise Valley Road, Ngongotaha, Rotorua 3040, New Zealand",
+      "operatingEvidence": "\"BLACKFRI26 ends Sunday 29th November 2026\" promotion; passes on sale.",
+      "hours": "\"Current Opening Hours\": \"9am – 4pm | Monday to Friday\", \"9am – 5pm | Saturday and Sunday\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Atticus Finch",
+      "kind": "bar",
+      "url": "https://www.atticusfinch.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "1106 Tutanekai St, Eat Streat, Rotorua New Zealand",
+      "operatingEvidence": "\"Book Online\" and group bookings; lunch, dinner and cocktail menus; \"seasonal cocktails crafted from scratch\"; footer 2026.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Mac's Steakhouse (Rotorua)",
+      "kind": "meal",
+      "url": "https://www.macssteakhouse.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "1110 Tutanekai Street 3010 Rotorua, New Zealand",
+      "operatingEvidence": "\"BOOK NOW\" online booking; Rotorua lunch, dinner and kids menus with \"Today's Speciality\". No dated 2026 text.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ambrosia",
+      "kind": "meal",
+      "url": "https://www.ambrosiarotorua.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "1096 Tutanekai Street, Rotorua",
+      "operatingEvidence": "\"BOOK A TABLE\" reservations, menus page, weekly specials including \"$15 Selected Cocktails (5-7pm)\" on Wednesdays. No dated 2026 text.",
+      "hours": "\"Mon, Wed–Fri: 11am – Late\"; \"Tue, Sat–Sun: 9am – Late\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Urbano Bistro",
+      "kind": "meal",
+      "url": "https://www.urbanobistro.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "289 Fenton Street, Glenholme, Rotorua 3010",
+      "operatingEvidence": "Breakfast-and-lunch, dinner and beverage menus linked (file named \"2026-Nov-Urbano-Dinner-Menu.pdf\"); online table reservations.",
+      "hours": "Monday to Saturday \"9am - 9pm\", Sunday \"9am - 3pm\"; \"Brunch ends at 3pm\"; \"Dinner service starts at 5:30pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Pig & Whistle",
+      "kind": "bar",
+      "url": "https://www.pigandwhistle.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "1182 Tutanekai Street, Rotorua 3010 (corner of Haupapa and Tutanekai Street)",
+      "operatingEvidence": "\"Full menu available from 11.30am, 7 days\"; \"Make a Reservation\" link. No dated 2026 text.",
+      "hours": "Mon–Wed and Sun 11:30am - 10:30pm; Thu 11:30am - 11:00pm; Fri–Sat 11:30am - late",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Regent Room (Regent of Rotorua)",
+      "kind": "meal",
+      "url": "https://www.regentrotorua.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "1191 Pukaki Street, Rotorua, New Zealand",
+      "operatingEvidence": "Restaurant \"open seven days a week\"; guest reviews dated \"September 2026\" and \"April 2026\"; © 2026.",
+      "hours": "\"open seven days a week\" (times not published)",
+      "confidence": "high"
+    },
+    {
+      "name": "Solitaire Lodge",
+      "kind": "meal",
+      "url": "https://www.solitairelodge.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "16 Ronald Road Lake Tarawera RD5 Rotorua 3076",
+      "operatingEvidence": "\"awarded a Key in the 2025 and 2026 MICHELIN Guide\"; 2026-27 season activities guide; \"Five course evening meal (wine matches extra)\" with daily changing menus.",
+      "hours": "not published (lodge dining for staying guests)",
+      "confidence": "high"
+    },
+    {
+      "name": "Okere Falls Store",
+      "kind": "cafe",
+      "url": "https://www.okerefallsstore.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "757a State Highway 33, Okere Falls, Rotorua, New Zealand",
+      "operatingEvidence": "\"New Season - New Hours!!!\"; \"Open every Friday + Saturday Evening from Labour Day Weekend\"; beer garden with \"15 taps\" and a freshly baked cake cabinet.",
+      "hours": "\"Sunday – Thursday 7am-4pm\"; \"Friday (Burger Night) 7am-8pm\"; \"Saturday (Dinner in the Falls) 7am-8pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mr Wolf Eatery",
+      "kind": "cafe",
+      "url": "https://www.okerefallsstore.co.nz/",
+      "sourceType": "operator's own site (Okere Falls Store)",
+      "address": "1167 Fenton Street in the Destination Rotorua Building (under the Clock Tower)",
+      "operatingEvidence": "Listed by Okere Falls Store with current hours and a Labour Day weekend opening note.",
+      "hours": "\"Monday thru Sunday – 8am to 2pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Third Place Cafe",
+      "kind": "cafe",
+      "url": "https://thirdplacecafe.nz/",
+      "sourceType": "operator's own site",
+      "address": "35 Lake Road, Rotorua, New Zealand",
+      "operatingEvidence": "Menu PDF named \"third-place-cafe-menu-december-25\"; hours posted. Copyright line still reads 2023.",
+      "hours": "\"Monday to Sunday 7.30am - 3.00pm | Closed on Public Holidays\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Capers",
+      "kind": "cafe",
+      "url": "https://www.capers.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "1181 Eruera St, Rotorua",
+      "operatingEvidence": "All Day Breakfast Menu and Lunch + Dinner menus linked. No dated 2026 text.",
+      "hours": "\"Open 7:00am – 7:00pm\", \"7 days\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Fat Dog Cafe",
+      "kind": "cafe",
+      "url": "https://www.fatdogcafe.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "1161 Arawa Street, Rotorua, NZ, 3010",
+      "operatingEvidence": "\"PACK Loyalty $10 Meal Deals (November)\" incl. \"$10 Brioche French Toast with Maple & Cream\"; full menu linked.",
+      "hours": "\"Monday to Friday 7am-3pmish\"; \"Saturday & Sunday 8am-3pmish\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Boasters at Eleven Eighty",
+      "kind": "cafe",
+      "url": "https://www.boasters.co.nz/",
+      "sourceType": "operator's own site (Boasters Coffee Roasters)",
+      "address": "1180 Haupapa Street, Rotorua 3010",
+      "operatingEvidence": "\"Crankworx is coming in 2026!\"; \"Boasters Coffee Roasters © 2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ciabatta Bakery",
+      "kind": "bakery",
+      "url": "https://www.ciabattabakery.co.nz/",
+      "sourceType": "operator's own site",
+      "address": "38 White Street, Rotorua",
+      "operatingEvidence": "\"Ciabatta Bakery © 2026 - 38 White Street, Rotorua\"; \"Kitchen closed 2:30pm Tuesday-Friday.\"",
+      "hours": "Full hours not published; \"Kitchen closed 2:30pm Tuesday-Friday\"",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Rainbow Springs",
+      "reason": "fetch failed: certificate has expired (not bypassed)",
+      "url": "https://www.rainbowsprings.co.nz/"
+    },
+    {
+      "name": "Skyline Rotorua",
+      "reason": "site refused automated reading (HTTP 403)",
+      "url": "https://www.skyline.co.nz/en/rotorua/"
+    },
+    {
+      "name": "Rotorua Canopy Tours",
+      "reason": "site refused automated reading (HTTP 403)",
+      "url": "https://www.canopytours.co.nz/"
+    },
+    {
+      "name": "Rotorua Museum",
+      "reason": "official site: \"currently closed for earthquake strengthening\"; works \"expected to be complete between 2027 and 2028\"",
+      "url": "https://www.rotoruamuseum.co.nz/"
+    },
+    {
+      "name": "Te Pā Tū (formerly Tamaki Māori Village)",
+      "reason": "official page gives no address (only \"Return transport from central Rotorua\")",
+      "url": "https://te-pa-tu.com/"
+    },
+    {
+      "name": "Brew Craft Beer Pub",
+      "reason": "official page shows no street address and no dated operating content",
+      "url": "https://www.brewpub.co.nz/"
+    },
+    {
+      "name": "Rotorua Night Market",
+      "reason": "Rotorua Lakes Council page refused automated reading (HTTP 403)",
+      "url": "https://www.rotorualakescouncil.nz/our-city/markets/nightmarket"
+    },
+    {
+      "name": "Kuirau Park",
+      "reason": "Rotorua Lakes Council page refused automated reading (HTTP 403)",
+      "url": "https://www.rotorualakescouncil.nz/our-city/parksandreserves/parkreserves/kuirau-park"
+    },
+    {
+      "name": "Redwoods Forest (Whakarewarewa Forest)",
+      "reason": "redwoods.co.nz names no operator and its hours page returned 404; council pages refused automated reading (403). Forest experience covered by Redwoods Treewalk",
+      "url": "https://www.redwoods.co.nz/"
+    },
+    {
+      "name": "Blue Baths",
+      "reason": "fetch failed: certificate has expired (not bypassed)",
+      "url": "https://bluebaths.co.nz/"
+    },
+    {
+      "name": "OGO Rotorua",
+      "reason": "fetch failed: certificate hostname mismatch (not bypassed)",
+      "url": "https://www.ogo.co.nz/"
+    },
+    {
+      "name": "Terrace Kitchen",
+      "reason": "official domain did not resolve (DNS failure)",
+      "url": "https://www.terracekitchen.co.nz/"
+    },
+    {
+      "name": "Bistro 1284",
+      "reason": "official domain did not resolve (DNS failure)",
+      "url": "https://www.bistro1284.co.nz/"
+    },
+    {
+      "name": "Abracadabra Cafe Bar",
+      "reason": "official domain did not resolve (DNS failure)",
+      "url": "https://www.abracadabracafe.com/"
+    },
+    {
+      "name": "Lady Janes Ice Cream Parlour",
+      "reason": "no official site found (guessed domain did not resolve)",
+      "url": "https://www.ladyjanes.co.nz/"
+    },
+    {
+      "name": "Guidough's",
+      "reason": "no official site found (guessed domain did not resolve); only directory listings",
+      "url": "https://www.guidoughs.co.nz/"
+    },
+    {
+      "name": "Patrick's Boutique Bakery",
+      "reason": "no official site found; only tourism-board and directory listings",
+      "url": ""
+    },
+    {
+      "name": "Number 8 Wire",
+      "reason": "no official site found (guessed domain did not resolve); only booking-aggregator listings",
+      "url": "https://www.number8wire.nz/"
+    },
+    {
+      "name": "Redwoods night walk",
+      "reason": "not a distinct place; covered by Redwoods Treewalk (Nightlights)",
+      "url": ""
+    },
+    {
+      "name": "Lake Rotorua outing",
+      "reason": "generic, not a place (covered by Lakeland Queen)",
+      "url": ""
+    },
+    {
+      "name": "Geothermal valley",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "a hangi or local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Rotorua market or cafe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Rotorua Lakeside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe near Redwoods",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in Whakarewarewa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dessert stop in Rotorua Lakeside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost Rotorua Lakeside walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public viewpoint near Redwoods",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around Whakarewarewa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through Whakarewarewa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood market stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Te Puia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal in Rotorua Lakeside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored day around Redwoods night walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening in Redwoods",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Redwoods Forest",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Rotorua Lakeside evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long dinner in Redwoods",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic morning near Whakarewarewa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Rotorua Lakeside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Family-friendly Te Puia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Easy outing around Redwoods",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Whakarewarewa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A hands-on stop near Rotorua Lakeside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic outing with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A treat everyone can agree on",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Early visit to Te Puia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Rotorua Lakeside cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided Geothermal valley",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or gallery at your own pace",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in Whakarewarewa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of Whakarewarewa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Rotorua Lakeside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Rotorua Lakeside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Redwoods bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Te Puia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local pastry to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through Whakarewarewa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed brunch near Rotorua Lakeside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual lunch near Redwoods Forest",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local stop around Whakarewarewa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market lunch in Rotorua Lakeside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quick meal between sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday table in Redwoods",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower dinner in Whakarewarewa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty near Rotorua Lakeside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Rotorua Lakeside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Redwoods",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Wai-O-Tapu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A late drink after dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A rooftop or waterfront evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Rotorua Lakeside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Redwoods morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Te Puia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A fresh bake near Whakarewarewa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A pastry stop between neighborhoods",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Rotorua Lakeside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Redwoods",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup near Whakarewarewa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A coffee stop before the first sight",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood cafe break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view with your morning coffee",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Te Puia",
+        "Wai-O-Tapu Thermal Wonderland",
+        "Waimangu Volcanic Valley",
+        "Redwoods Treewalk"
+      ],
+      "bestFirstTimers": [
+        "Te Puia",
+        "Wai-O-Tapu Thermal Wonderland",
+        "Whakarewarewa Living Māori Village",
+        "Polynesian Spa"
+      ],
+      "bestRestaurants": [
+        "Atticus Finch",
+        "Urbano Bistro",
+        "The Regent Room (Regent of Rotorua)",
+        "Mac's Steakhouse (Rotorua)"
+      ],
+      "bestBudget": [
+        "Whakarewarewa Living Māori Village",
+        "Fat Dog Cafe",
+        "Third Place Cafe",
+        "Okere Falls Store"
+      ],
+      "bestLuxury": [
+        "Solitaire Lodge",
+        "Polynesian Spa",
+        "The Regent Room (Regent of Rotorua)",
+        "Secret Spot Hot Tubs (Rotorua)"
+      ],
+      "bestCouples": [
+        "Secret Spot Hot Tubs (Rotorua)",
+        "Redwoods Treewalk",
+        "Lakeland Queen",
+        "Atticus Finch"
+      ],
+      "bestKids": [
+        "Paradise Valley Springs",
+        "Agrodome",
+        "Velocity Valley",
+        "Redwoods Treewalk"
+      ],
+      "bestSolo": [
+        "Waimangu Volcanic Valley",
+        "Hell's Gate",
+        "Boasters at Eleven Eighty",
+        "Mitai Māori Village"
+      ],
+      "bestUnique": [
+        "Hell's Gate",
+        "Mitai Māori Village",
+        "Lakeland Queen",
+        "Velocity Valley"
+      ],
+      "bestBreakfast": [
+        "Capers",
+        "Fat Dog Cafe",
+        "Urbano Bistro",
+        "Mr Wolf Eatery"
+      ],
+      "bestLunch": [
+        "Pātaka Kai Restaurant (Te Puia)",
+        "Third Place Cafe",
+        "Okere Falls Store",
+        "Ciabatta Bakery"
+      ],
+      "bestDinner": [
+        "Mitai Māori Village",
+        "Mac's Steakhouse (Rotorua)",
+        "Ambrosia",
+        "Pātaka Kai Restaurant (Te Puia)"
+      ],
+      "bestCocktails": [
+        "Atticus Finch",
+        "Ambrosia",
+        "Pig & Whistle",
+        "Secret Spot Hot Tubs (Rotorua)"
+      ],
+      "bestBakeries": [
+        "Ciabatta Bakery"
+      ],
+      "bestCoffee": [
+        "Boasters at Eleven Eighty",
+        "Third Place Cafe",
+        "Fat Dog Cafe",
+        "88Ra Café (Polynesian Spa)"
+      ]
+    },
+    "queries": {
+      "Te Puia": "Te Puia Hemo Road Rotorua",
+      "Pātaka Kai Restaurant (Te Puia)": "Pātaka Kai Te Puia Hemo Road Rotorua",
+      "Wai-O-Tapu Thermal Wonderland": "Wai-O-Tapu Thermal Wonderland 201 Waiotapu Loop Road Rotorua",
+      "Redwoods Treewalk": "Redwoods Treewalk 1 Long Mile Road Rotorua",
+      "Waimangu Volcanic Valley": "Waimangu Volcanic Valley 587 Waimangu Road Rotorua",
+      "Whakarewarewa Living Māori Village": "Whakarewarewa Living Maori Village 17 Tryon Street Rotorua",
+      "Polynesian Spa": "Polynesian Spa 1000 Hinemoa Street Rotorua",
+      "88Ra Café (Polynesian Spa)": "88Ra Cafe Polynesian Spa 1000 Hinemoa Street Rotorua",
+      "Hell's Gate": "Hell's Gate 351 State Highway 30 Tikitere Rotorua",
+      "Mitai Māori Village": "Mitai Maori Village 196 Fairy Springs Road Rotorua",
+      "Agrodome": "Agrodome 141 Western Road Ngongotaha Rotorua",
+      "Lakeland Queen": "Lakeland Queen 3 Lakefront Drive Rotorua",
+      "Secret Spot Hot Tubs (Rotorua)": "Secret Spot Hot Tubs 33 Waipa State Mill Road Rotorua",
+      "Paradise Valley Springs": "Paradise Valley Springs 467 Paradise Valley Road Rotorua",
+      "Velocity Valley": "Velocity Valley 1335 Paradise Valley Road Ngongotaha Rotorua",
+      "Atticus Finch": "Atticus Finch 1106 Tutanekai Street Rotorua",
+      "Mac's Steakhouse (Rotorua)": "Mac's Steakhouse 1110 Tutanekai Street Rotorua",
+      "Ambrosia": "Ambrosia 1096 Tutanekai Street Rotorua",
+      "Urbano Bistro": "Urbano Bistro 289 Fenton Street Rotorua",
+      "Pig & Whistle": "Pig & Whistle 1182 Tutanekai Street Rotorua",
+      "The Regent Room (Regent of Rotorua)": "Regent of Rotorua 1191 Pukaki Street Rotorua",
+      "Solitaire Lodge": "Solitaire Lodge 16 Ronald Road Lake Tarawera Rotorua",
+      "Okere Falls Store": "Okere Falls Store 757a State Highway 33 Okere Falls Rotorua",
+      "Mr Wolf Eatery": "Mr Wolf Eatery 1167 Fenton Street Rotorua",
+      "Third Place Cafe": "Third Place Cafe 35 Lake Road Rotorua",
+      "Capers": "Capers 1181 Eruera Street Rotorua",
+      "Fat Dog Cafe": "Fat Dog Cafe 1161 Arawa Street Rotorua",
+      "Boasters at Eleven Eighty": "Boasters at Eleven Eighty 1180 Haupapa Street Rotorua",
+      "Ciabatta Bakery": "Ciabatta Bakery 38 White Street Rotorua"
+    },
+    "summary": "Geothermal parks, Māori cultural villages, forest walks and hot pools, with breakfast cafés, dinners, cocktail bars and a bakery checked against their own websites.",
+    "highlights": [
+      "Te Puia",
+      "Wai-O-Tapu Thermal Wonderland",
+      "Waimangu Volcanic Valley",
+      "Redwoods Treewalk"
+    ],
+    "tip": "Final admission is 3pm at both Wai-O-Tapu and Waimangu, and Wai-O-Tapu and Hell's Gate close on Christmas Day while Whakarewarewa Living Māori Village closes on 24 and 25 December.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Christmas closures",
+        "copy": "Wai-O-Tapu and Hell's Gate close on Christmas Day, Whakarewarewa Living Māori Village closes on 24 and 25 December, and Secret Spot closes from 4pm on Christmas Eve and all of Christmas Day. Waimangu says it is open seven days a week including public holidays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book ahead",
+        "copy": "Waimangu strongly recommends booking in advance, especially for summer cruises, and Mitai recommends booking ahead for weekends, holidays and peak seasons. Redwoods Treewalk lets night-time guests book a specific entry date and time."
+      },
+      {
+        "label": "Arrival and payment",
+        "value": "Arrive early, pay by card",
+        "copy": "Wai-O-Tapu asks you to arrive by 9.45am for its 10.15am Lady Knox Geyser presentation, and both Wai-O-Tapu and Waimangu are cashless. Te Puia asks you to check in 15 minutes before your tour departs."
+      },
+      {
+        "label": "Age rules",
+        "value": "Check age limits",
+        "copy": "Polynesian Spa's Pavilion Pools are for ages 12 and over, and children under 5 are free in its Family Pools. Redwoods Altitude is sold for ages 8 and over, and Secret Spot describes itself as an adults-focused experience."
+      }
+    ],
+    "dek": "Plan geothermal parks for the morning, since several stop admitting visitors at 3pm, and save hot pools and hāngī dinners for the evening.",
+    "intro": [
+      "Rotorua's geothermal parks run to fixed daily schedules, so it pays to plan around them. At Wai-O-Tapu Thermal Wonderland the Lady Knox Geyser presentation starts at 10.15am daily, and you are asked to arrive by 9.45am; its website lists opening seven days from 8.30am to 4.30pm, with final admission at 3pm. Waimangu Volcanic Valley, on Waimangu Road, opens from 8.30am to 5pm with last entry at 3pm, every day including public holidays, and recommends booking ahead. Both sites are cashless, so bring a card.",
+      "In the city, Te Puia on Hemo Road runs guided day and night experiences through its geothermal valley, including the Pōhutu Geyser, alongside the New Zealand Māori Arts and Crafts Institute and a Kiwi Conservation Centre; you should check in 15 minutes before your tour. Its Pātaka Kai restaurant, bar and café lists hours of 9am to 8.45pm daily. On Tryon Street, Whakarewarewa Living Māori Village runs guided village tours from 9am, with the last departure at 3pm, and closes on 24 and 25 December.",
+      "For the outdoors, Redwoods Treewalk on Long Mile Road switches on its Nightlights from sunset, and since 1 September 2026 night-time guests can book a specific entry date and time. Secret Spot Hot Tubs, at the mountain-bike car park on Waipa State Mill Road, is open from 9am to 10pm daily and recommends booking for weekends and evenings. Polynesian Spa on Hinemoa Street keeps its Pavilion Pools for ages 12 and over, while Hell's Gate at Tikitere is open from 10am to 9pm, with last mud bath entry at 7.30pm.",
+      "Several dinner options sit on Tutanekai Street. Atticus Finch serves seasonal cocktails crafted from scratch and takes online bookings, Mac's Steakhouse and Ambrosia both take table reservations, and the Pig & Whistle, on the corner of Haupapa Street, says on its website that its full menu is served from 11.30am, seven days. For mornings, Capers on Eruera Street lists an all-day breakfast menu and a 7am opening on its website, while Ciabatta Bakery on White Street notes that its kitchen closes at 2.30pm from Tuesday to Friday."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair Te Puia's geothermal valley with Wai-O-Tapu's 10.15am Lady Knox Geyser presentation, arriving by 9.45am."
+      ],
+      [
+        "A slower morning",
+        "Start with breakfast at Capers or Fat Dog Cafe, then walk among the trees on the Redwoods Treewalk."
+      ],
+      [
+        "Before booking",
+        "Wai-O-Tapu and Hell's Gate close on Christmas Day and Whakarewarewa Living Māori Village on 24 and 25 December. Waimangu and Secret Spot recommend booking ahead."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Skyline Rotorua, Rotorua Canopy Tours and the Rotorua Lakes Council pages (Night Market, Kuirau Park) refused automated reading; Rainbow Springs and the Blue Baths had expired certificates and OGO a certificate mismatch, so none of these could be checked. Rotorua Museum is closed for earthquake strengthening. Opening hours were not published or readable for Te Puia's tours, Polynesian Spa, Mitai, Agrodome, Atticus Finch, Mac's Steakhouse, the Regent Room, Boasters and Ciabatta Bakery; Whakarewarewa's page gives two conflicting admission times; Third Place Cafe's site still carries a 2023 copyright line, and Mac's Steakhouse, Ambrosia, Pig & Whistle and Capers show no dated 2026 content, so their hours are as published on their sites and are not independently confirmed as current.",
+  "injectionLikeText": []
+}

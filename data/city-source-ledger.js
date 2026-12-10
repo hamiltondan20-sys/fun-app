@@ -5,6 +5,668 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Rotorua, New Zealand": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Skyline Rotorua, Rotorua Canopy Tours and the Rotorua Lakes Council pages (Night Market, Kuirau Park) refused automated reading; Rainbow Springs and the Blue Baths had expired certificates and OGO a certificate mismatch, so none of these could be checked. Rotorua Museum is closed for earthquake strengthening. Opening hours were not published or readable for Te Puia's tours, Polynesian Spa, Mitai, Agrodome, Atticus Finch, Mac's Steakhouse, the Regent Room, Boasters and Ciabatta Bakery; Whakarewarewa's page gives two conflicting admission times; Third Place Cafe's site still carries a 2023 copyright line, and Mac's Steakhouse, Ambrosia, Pig & Whistle and Capers show no dated 2026 content, so their hours are as published on their sites and are not independently confirmed as current.",
+    "sourceUrls": [
+      "docs/content-research/rotorua-2026-12-10.md",
+      "docs/content-research/rotorua-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Rainbow Springs",
+        "url": "https://www.rainbowsprings.co.nz/",
+        "checkedOn": "2026-12-10",
+        "reason": "fetch failed: certificate has expired (not bypassed)"
+      },
+      {
+        "name": "Skyline Rotorua",
+        "url": "https://www.skyline.co.nz/en/rotorua/",
+        "checkedOn": "2026-12-10",
+        "reason": "site refused automated reading (HTTP 403)"
+      },
+      {
+        "name": "Rotorua Canopy Tours",
+        "url": "https://www.canopytours.co.nz/",
+        "checkedOn": "2026-12-10",
+        "reason": "site refused automated reading (HTTP 403)"
+      },
+      {
+        "name": "Rotorua Museum",
+        "url": "https://www.rotoruamuseum.co.nz/",
+        "checkedOn": "2026-12-10",
+        "reason": "official site: \"currently closed for earthquake strengthening\"; works \"expected to be complete between 2027 and 2028\""
+      },
+      {
+        "name": "Te Pā Tū (formerly Tamaki Māori Village)",
+        "url": "https://te-pa-tu.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official page gives no address (only \"Return transport from central Rotorua\")"
+      },
+      {
+        "name": "Brew Craft Beer Pub",
+        "url": "https://www.brewpub.co.nz/",
+        "checkedOn": "2026-12-10",
+        "reason": "official page shows no street address and no dated operating content"
+      },
+      {
+        "name": "Rotorua Night Market",
+        "url": "https://www.rotorualakescouncil.nz/our-city/markets/nightmarket",
+        "checkedOn": "2026-12-10",
+        "reason": "Rotorua Lakes Council page refused automated reading (HTTP 403)"
+      },
+      {
+        "name": "Kuirau Park",
+        "url": "https://www.rotorualakescouncil.nz/our-city/parksandreserves/parkreserves/kuirau-park",
+        "checkedOn": "2026-12-10",
+        "reason": "Rotorua Lakes Council page refused automated reading (HTTP 403)"
+      },
+      {
+        "name": "Redwoods Forest (Whakarewarewa Forest)",
+        "url": "https://www.redwoods.co.nz/",
+        "checkedOn": "2026-12-10",
+        "reason": "redwoods.co.nz names no operator and its hours page returned 404; council pages refused automated reading (403). Forest experience covered by Redwoods Treewalk"
+      },
+      {
+        "name": "Blue Baths",
+        "url": "https://bluebaths.co.nz/",
+        "checkedOn": "2026-12-10",
+        "reason": "fetch failed: certificate has expired (not bypassed)"
+      },
+      {
+        "name": "OGO Rotorua",
+        "url": "https://www.ogo.co.nz/",
+        "checkedOn": "2026-12-10",
+        "reason": "fetch failed: certificate hostname mismatch (not bypassed)"
+      },
+      {
+        "name": "Terrace Kitchen",
+        "url": "https://www.terracekitchen.co.nz/",
+        "checkedOn": "2026-12-10",
+        "reason": "official domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "Bistro 1284",
+        "url": "https://www.bistro1284.co.nz/",
+        "checkedOn": "2026-12-10",
+        "reason": "official domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "Abracadabra Cafe Bar",
+        "url": "https://www.abracadabracafe.com/",
+        "checkedOn": "2026-12-10",
+        "reason": "official domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "Lady Janes Ice Cream Parlour",
+        "url": "https://www.ladyjanes.co.nz/",
+        "checkedOn": "2026-12-10",
+        "reason": "no official site found (guessed domain did not resolve)"
+      },
+      {
+        "name": "Guidough's",
+        "url": "https://www.guidoughs.co.nz/",
+        "checkedOn": "2026-12-10",
+        "reason": "no official site found (guessed domain did not resolve); only directory listings"
+      },
+      {
+        "name": "Patrick's Boutique Bakery",
+        "checkedOn": "2026-12-10",
+        "reason": "no official site found; only tourism-board and directory listings"
+      },
+      {
+        "name": "Number 8 Wire",
+        "url": "https://www.number8wire.nz/",
+        "checkedOn": "2026-12-10",
+        "reason": "no official site found (guessed domain did not resolve); only booking-aggregator listings"
+      },
+      {
+        "name": "Redwoods night walk",
+        "checkedOn": "2026-12-10",
+        "reason": "not a distinct place; covered by Redwoods Treewalk (Nightlights)"
+      },
+      {
+        "name": "Lake Rotorua outing",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place (covered by Lakeland Queen)"
+      },
+      {
+        "name": "Geothermal valley",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "a hangi or local dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Rotorua market or cafe",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Rotorua Lakeside",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near Redwoods",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in Whakarewarewa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dessert stop in Rotorua Lakeside",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost Rotorua Lakeside walk",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public viewpoint near Redwoods",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around Whakarewarewa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through Whakarewarewa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood market stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Te Puia",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal in Rotorua Lakeside",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored day around Redwoods night walk",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening in Redwoods",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Redwoods Forest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Rotorua Lakeside evening",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long dinner in Redwoods",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic morning near Whakarewarewa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Rotorua Lakeside",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Family-friendly Te Puia",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Easy outing around Redwoods",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Whakarewarewa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A hands-on stop near Rotorua Lakeside",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic outing with room to move",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A treat everyone can agree on",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Early visit to Te Puia",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Rotorua Lakeside cafe or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Geothermal valley",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or gallery at your own pace",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in Whakarewarewa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of Whakarewarewa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Rotorua Lakeside",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Rotorua Lakeside",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Redwoods bakery or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Te Puia",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local pastry to take on the road",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through Whakarewarewa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed brunch near Rotorua Lakeside",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual lunch near Redwoods Forest",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local stop around Whakarewarewa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market lunch in Rotorua Lakeside",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quick meal between sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday table in Redwoods",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower dinner in Whakarewarewa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty near Rotorua Lakeside",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Rotorua Lakeside",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Redwoods",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Wai-O-Tapu",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A late drink after dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A rooftop or waterfront evening",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Rotorua Lakeside",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Redwoods morning market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Te Puia",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A fresh bake near Whakarewarewa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A pastry stop between neighborhoods",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Rotorua Lakeside",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Redwoods",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup near Whakarewarewa",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A coffee stop before the first sight",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood cafe break",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view with your morning coffee",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Te Puia": {
+        "url": "https://www.tepuia.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Day and night experiences bookable online; seasonal Christmas hākari promoted (\"Indulge in a kai hākari this Kirihimete\"); \"© 2026 Te Puia\". Asks you to \"check-in 15 minutes prior to your scheduled tour departure time.\""
+      },
+      "Pātaka Kai Restaurant (Te Puia)": {
+        "url": "https://www.tepuia.com/contact-us/",
+        "sourceType": "operator's own site (Te Puia)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Described as a restaurant, bar and café serving hāngī buffet lunches and dinners; current contact page lists its hours; © 2026."
+      },
+      "Wai-O-Tapu Thermal Wonderland": {
+        "url": "https://www.waiotapu.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Online booking (\"BOOK HERE\"); \"Lady Knox geyser presentation 10.15am daily, arrive by 9.45am\"; cashless; \"closed on Christmas Day\". Latest dated item is ©2025."
+      },
+      "Redwoods Treewalk": {
+        "url": "https://www.treewalk.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"From 01 Sept 2026, all nighttime guests can book a specific date and time for entry\"; \"New Zealand Tourism Awards 2026 Winner\"; tickets on sale (Treewalk adults $45, children $28; Altitude $145, ages 8+)."
+      },
+      "Waimangu Volcanic Valley": {
+        "url": "https://www.waimangu.co.nz/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Blog posts dated 11/11/2026; \"we strongly recommend booking in advance\", especially for summer cruises; Full Waimangu Experience \"From NZD $135\"; cashless."
+      },
+      "Whakarewarewa Living Māori Village": {
+        "url": "https://www.whakarewarewa.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Current prices and Book Now links (Guided Village Tour adult $55.00); \"First Village Tour departs at 9.00am\", \"Last Village Tour departs at 3.00pm\"; closed Christmas Eve and Christmas Day."
+      },
+      "Polynesian Spa": {
+        "url": "https://www.polynesianspa.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Online pool and spa booking; promo \"Available until 31 October 2026\"; \"Polynesian Spa © 2026\". Pavilion Pools \"12+ Years\"; Family Pools \"Children under 5 are free.\""
+      },
+      "88Ra Café (Polynesian Spa)": {
+        "url": "https://www.polynesianspa.co.nz/",
+        "sourceType": "operator's own site (Polynesian Spa)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Described as serving \"freshly squeezed juices, smoothies, gelato and a great range of food\" and \"Open to the public\"; site © 2026."
+      },
+      "Hell's Gate": {
+        "url": "https://www.hellsgate.co.nz/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"YES, WE'RE OPEN!\"; Rezdy booking for three experiences; \"Copyright © 2026 Hell's Gate Ltd.\"; \"OPEN EVERYDAY, EXCEPT CHRISTMAS.\""
+      },
+      "Mitai Māori Village": {
+        "url": "https://www.mitai.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Bookable via FareHarbor with current prices (Authentic Hāngi Dinner Experience NZ$188.34, about 3 hours); FAQ recommends advance booking on weekends, holidays and peak seasons. No dated 2026 text."
+      },
+      "Agrodome": {
+        "url": "https://www.agrodome.co.nz/",
+        "sourceType": "operator's own site (Ngāi Tahu Tourism)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Book Now links; Farm Experience priced Adult $68, Child $35, Family $169 on /farm-show; \"© Ngāi Tahu Tourism 2026\"."
+      },
+      "Lakeland Queen": {
+        "url": "https://www.lakelandqueen.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Home page shows \"Next cruise: Saturday 12th December 1:00 pm\"; booking page: 60-minute cruise on Lake Rotorua, \"$79 Adult | $39.5 Child (4-14 years)\", regular cruises Saturdays and Sundays."
+      },
+      "Secret Spot Hot Tubs (Rotorua)": {
+        "url": "https://www.secretspot.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Online Rezdy booking; \"© 2026 Secret Spot Hot Tubs®\"; on-site café and bar; \"closed Christmas Eve from 4pm and Christmas Day.\""
+      },
+      "Paradise Valley Springs": {
+        "url": "https://www.paradisev.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Open every day of the year, last entry 5:00pm\"; lion feeding \"2:30pm Daily\"; \"Copyright © Paradise Valley Springs 2026\"."
+      },
+      "Velocity Valley": {
+        "url": "https://www.velocityvalley.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"BLACKFRI26 ends Sunday 29th November 2026\" promotion; passes on sale."
+      },
+      "Atticus Finch": {
+        "url": "https://www.atticusfinch.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Book Online\" and group bookings; lunch, dinner and cocktail menus; \"seasonal cocktails crafted from scratch\"; footer 2026."
+      },
+      "Mac's Steakhouse (Rotorua)": {
+        "url": "https://www.macssteakhouse.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"BOOK NOW\" online booking; Rotorua lunch, dinner and kids menus with \"Today's Speciality\". No dated 2026 text."
+      },
+      "Ambrosia": {
+        "url": "https://www.ambrosiarotorua.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"BOOK A TABLE\" reservations, menus page, weekly specials including \"$15 Selected Cocktails (5-7pm)\" on Wednesdays. No dated 2026 text."
+      },
+      "Urbano Bistro": {
+        "url": "https://www.urbanobistro.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Breakfast-and-lunch, dinner and beverage menus linked (file named \"2026-Nov-Urbano-Dinner-Menu.pdf\"); online table reservations."
+      },
+      "Pig & Whistle": {
+        "url": "https://www.pigandwhistle.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Full menu available from 11.30am, 7 days\"; \"Make a Reservation\" link. No dated 2026 text."
+      },
+      "The Regent Room (Regent of Rotorua)": {
+        "url": "https://www.regentrotorua.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Restaurant \"open seven days a week\"; guest reviews dated \"September 2026\" and \"April 2026\"; © 2026."
+      },
+      "Solitaire Lodge": {
+        "url": "https://www.solitairelodge.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"awarded a Key in the 2025 and 2026 MICHELIN Guide\"; 2026-27 season activities guide; \"Five course evening meal (wine matches extra)\" with daily changing menus."
+      },
+      "Okere Falls Store": {
+        "url": "https://www.okerefallsstore.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"New Season - New Hours!!!\"; \"Open every Friday + Saturday Evening from Labour Day Weekend\"; beer garden with \"15 taps\" and a freshly baked cake cabinet."
+      },
+      "Mr Wolf Eatery": {
+        "url": "https://www.okerefallsstore.co.nz/",
+        "sourceType": "operator's own site (Okere Falls Store)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listed by Okere Falls Store with current hours and a Labour Day weekend opening note."
+      },
+      "Third Place Cafe": {
+        "url": "https://thirdplacecafe.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Menu PDF named \"third-place-cafe-menu-december-25\"; hours posted. Copyright line still reads 2023."
+      },
+      "Capers": {
+        "url": "https://www.capers.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "All Day Breakfast Menu and Lunch + Dinner menus linked. No dated 2026 text."
+      },
+      "Fat Dog Cafe": {
+        "url": "https://www.fatdogcafe.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"PACK Loyalty $10 Meal Deals (November)\" incl. \"$10 Brioche French Toast with Maple & Cream\"; full menu linked."
+      },
+      "Boasters at Eleven Eighty": {
+        "url": "https://www.boasters.co.nz/",
+        "sourceType": "operator's own site (Boasters Coffee Roasters)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Crankworx is coming in 2026!\"; \"Boasters Coffee Roasters © 2026\"."
+      },
+      "Ciabatta Bakery": {
+        "url": "https://www.ciabattabakery.co.nz/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Ciabatta Bakery © 2026 - 38 White Street, Rotorua\"; \"Kitchen closed 2:30pm Tuesday-Friday.\""
+      }
+    }
+  },
   "Sofia, Bulgaria": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-06",

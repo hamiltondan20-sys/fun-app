@@ -6,8 +6,8 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 181.
-- Classifier-passed (published, not fully documented in that format): 72.
+- Source-verified (complete dated evidence format): 182.
+- Classifier-passed (published, not fully documented in that format): 71.
 - Held back: 256.
 - Published destinations: 253; country hubs: 20; sitemap URLs: 282.
 
@@ -416,7 +416,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Riyadh, Saudi Arabia | riyadh | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Rome, Italy | rome | source-verified | source-checked | 18 | 35 | 14 | 13 | None |
 | Roseau, Dominica | roseau | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Rotorua, New Zealand | rotorua | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |
+| Rotorua, New Zealand | rotorua | source-verified | source-checked | 29 | 54 | 15 | 15 | None |
 | Rotterdam, Netherlands | rotterdam | source-verified | source-checked | 25 | 51 | 15 | 15 | None |
 | Rovaniemi, Finland | rovaniemi | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Sahara Desert, Morocco | sahara-desert | held-back | not-reviewed | 0 | 4 | 15 | 2 | has 4 named places across 2 categories; needs at least 5 named places across 3 categories |

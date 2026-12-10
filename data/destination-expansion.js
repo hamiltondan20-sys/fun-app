@@ -19054,4 +19054,114 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 6, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Rotorua, New Zealand: source review of 2026-12-10 (docs/content-research/rotorua-2026-12-10.md).
+  {
+    const cityKey = "Rotorua, New Zealand";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Te Puia","Wai-O-Tapu Thermal Wonderland","Waimangu Volcanic Valley","Redwoods Treewalk"],
+      bestFirstTimers: ["Te Puia","Wai-O-Tapu Thermal Wonderland","Whakarewarewa Living Māori Village","Polynesian Spa"],
+      bestRestaurants: ["Atticus Finch","Urbano Bistro","The Regent Room (Regent of Rotorua)","Mac's Steakhouse (Rotorua)"],
+      bestBudget: ["Whakarewarewa Living Māori Village","Fat Dog Cafe","Third Place Cafe","Okere Falls Store"],
+      bestLuxury: ["Solitaire Lodge","Polynesian Spa","The Regent Room (Regent of Rotorua)","Secret Spot Hot Tubs (Rotorua)"],
+      bestCouples: ["Secret Spot Hot Tubs (Rotorua)","Redwoods Treewalk","Lakeland Queen","Atticus Finch"],
+      bestKids: ["Paradise Valley Springs","Agrodome","Velocity Valley","Redwoods Treewalk"],
+      bestSolo: ["Waimangu Volcanic Valley","Hell's Gate","Boasters at Eleven Eighty","Mitai Māori Village"],
+      bestUnique: ["Hell's Gate","Mitai Māori Village","Lakeland Queen","Velocity Valley"],
+      bestBreakfast: ["Capers","Fat Dog Cafe","Urbano Bistro","Mr Wolf Eatery"],
+      bestLunch: ["Pātaka Kai Restaurant (Te Puia)","Third Place Cafe","Okere Falls Store","Ciabatta Bakery"],
+      bestDinner: ["Mitai Māori Village","Mac's Steakhouse (Rotorua)","Ambrosia","Pātaka Kai Restaurant (Te Puia)"],
+      bestCocktails: ["Atticus Finch","Ambrosia","Pig & Whistle","Secret Spot Hot Tubs (Rotorua)"],
+      bestBakeries: ["Ciabatta Bakery"],
+      bestCoffee: ["Boasters at Eleven Eighty","Third Place Cafe","Fat Dog Cafe","88Ra Café (Polynesian Spa)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Te Puia": "Te Puia Hemo Road Rotorua",
+      "Wai-O-Tapu Thermal Wonderland": "Wai-O-Tapu Thermal Wonderland 201 Waiotapu Loop Road Rotorua",
+      "Waimangu Volcanic Valley": "Waimangu Volcanic Valley 587 Waimangu Road Rotorua",
+      "Redwoods Treewalk": "Redwoods Treewalk 1 Long Mile Road Rotorua",
+      "Whakarewarewa Living Māori Village": "Whakarewarewa Living Maori Village 17 Tryon Street Rotorua",
+      "Polynesian Spa": "Polynesian Spa 1000 Hinemoa Street Rotorua",
+      "Atticus Finch": "Atticus Finch 1106 Tutanekai Street Rotorua",
+      "Urbano Bistro": "Urbano Bistro 289 Fenton Street Rotorua",
+      "The Regent Room (Regent of Rotorua)": "Regent of Rotorua 1191 Pukaki Street Rotorua",
+      "Mac's Steakhouse (Rotorua)": "Mac's Steakhouse 1110 Tutanekai Street Rotorua",
+      "Fat Dog Cafe": "Fat Dog Cafe 1161 Arawa Street Rotorua",
+      "Third Place Cafe": "Third Place Cafe 35 Lake Road Rotorua",
+      "Okere Falls Store": "Okere Falls Store 757a State Highway 33 Okere Falls Rotorua",
+      "Solitaire Lodge": "Solitaire Lodge 16 Ronald Road Lake Tarawera Rotorua",
+      "Secret Spot Hot Tubs (Rotorua)": "Secret Spot Hot Tubs 33 Waipa State Mill Road Rotorua",
+      "Lakeland Queen": "Lakeland Queen 3 Lakefront Drive Rotorua",
+      "Paradise Valley Springs": "Paradise Valley Springs 467 Paradise Valley Road Rotorua",
+      "Agrodome": "Agrodome 141 Western Road Ngongotaha Rotorua",
+      "Velocity Valley": "Velocity Valley 1335 Paradise Valley Road Ngongotaha Rotorua",
+      "Hell's Gate": "Hell's Gate 351 State Highway 30 Tikitere Rotorua",
+      "Boasters at Eleven Eighty": "Boasters at Eleven Eighty 1180 Haupapa Street Rotorua",
+      "Mitai Māori Village": "Mitai Maori Village 196 Fairy Springs Road Rotorua",
+      "Capers": "Capers 1181 Eruera Street Rotorua",
+      "Mr Wolf Eatery": "Mr Wolf Eatery 1167 Fenton Street Rotorua",
+      "Pātaka Kai Restaurant (Te Puia)": "Pātaka Kai Te Puia Hemo Road Rotorua",
+      "Ciabatta Bakery": "Ciabatta Bakery 38 White Street Rotorua",
+      "Ambrosia": "Ambrosia 1096 Tutanekai Street Rotorua",
+      "Pig & Whistle": "Pig & Whistle 1182 Tutanekai Street Rotorua",
+      "88Ra Café (Polynesian Spa)": "88Ra Cafe Polynesian Spa 1000 Hinemoa Street Rotorua"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Rotorua" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Geothermal parks, Māori cultural villages, forest walks and hot pools, with breakfast cafés, dinners, cocktail bars and a bakery checked against their own websites.";
+    cityGuide.highlights = ["Te Puia","Wai-O-Tapu Thermal Wonderland","Waimangu Volcanic Valley","Redwoods Treewalk"];
+    cityGuide.tip = "Final admission is 3pm at both Wai-O-Tapu and Waimangu, and Wai-O-Tapu and Hell's Gate close on Christmas Day while Whakarewarewa Living Māori Village closes on 24 and 25 December.";
+    data.destinationFacts[cityKey] = "Final admission is 3pm at both Wai-O-Tapu and Waimangu, and Wai-O-Tapu and Hell's Gate close on Christmas Day while Whakarewarewa Living Māori Village closes on 24 and 25 December.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Geothermal parks, Māori cultural villages, forest walks and hot pools, with breakfast cafés, dinners, cocktail bars and a bakery checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Christmas closures",
+        "copy": "Wai-O-Tapu and Hell's Gate close on Christmas Day, Whakarewarewa Living Māori Village closes on 24 and 25 December, and Secret Spot closes from 4pm on Christmas Eve and all of Christmas Day. Waimangu says it is open seven days a week including public holidays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book ahead",
+        "copy": "Waimangu strongly recommends booking in advance, especially for summer cruises, and Mitai recommends booking ahead for weekends, holidays and peak seasons. Redwoods Treewalk lets night-time guests book a specific entry date and time."
+      },
+      {
+        "label": "Arrival and payment",
+        "value": "Arrive early, pay by card",
+        "copy": "Wai-O-Tapu asks you to arrive by 9.45am for its 10.15am Lady Knox Geyser presentation, and both Wai-O-Tapu and Waimangu are cashless. Te Puia asks you to check in 15 minutes before your tour departs."
+      },
+      {
+        "label": "Age rules",
+        "value": "Check age limits",
+        "copy": "Polynesian Spa's Pavilion Pools are for ages 12 and over, and children under 5 are free in its Family Pools. Redwoods Altitude is sold for ages 8 and over, and Secret Spot describes itself as an adults-focused experience."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan geothermal parks for the morning, since several stop admitting visitors at 3pm, and save hot pools and hāngī dinners for the evening.",
+      intro: [
+        "Rotorua's geothermal parks run to fixed daily schedules, so it pays to plan around them. At Wai-O-Tapu Thermal Wonderland the Lady Knox Geyser presentation starts at 10.15am daily, and you are asked to arrive by 9.45am; its website lists opening seven days from 8.30am to 4.30pm, with final admission at 3pm. Waimangu Volcanic Valley, on Waimangu Road, opens from 8.30am to 5pm with last entry at 3pm, every day including public holidays, and recommends booking ahead. Both sites are cashless, so bring a card.",
+        "In the city, Te Puia on Hemo Road runs guided day and night experiences through its geothermal valley, including the Pōhutu Geyser, alongside the New Zealand Māori Arts and Crafts Institute and a Kiwi Conservation Centre; you should check in 15 minutes before your tour. Its Pātaka Kai restaurant, bar and café lists hours of 9am to 8.45pm daily. On Tryon Street, Whakarewarewa Living Māori Village runs guided village tours from 9am, with the last departure at 3pm, and closes on 24 and 25 December.",
+        "For the outdoors, Redwoods Treewalk on Long Mile Road switches on its Nightlights from sunset, and since 1 September 2026 night-time guests can book a specific entry date and time. Secret Spot Hot Tubs, at the mountain-bike car park on Waipa State Mill Road, is open from 9am to 10pm daily and recommends booking for weekends and evenings. Polynesian Spa on Hinemoa Street keeps its Pavilion Pools for ages 12 and over, while Hell's Gate at Tikitere is open from 10am to 9pm, with last mud bath entry at 7.30pm.",
+        "Several dinner options sit on Tutanekai Street. Atticus Finch serves seasonal cocktails crafted from scratch and takes online bookings, Mac's Steakhouse and Ambrosia both take table reservations, and the Pig & Whistle, on the corner of Haupapa Street, says on its website that its full menu is served from 11.30am, seven days. For mornings, Capers on Eruera Street lists an all-day breakfast menu and a 7am opening on its website, while Ciabatta Bakery on White Street notes that its kitchen closes at 2.30pm from Tuesday to Friday."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair Te Puia's geothermal valley with Wai-O-Tapu's 10.15am Lady Knox Geyser presentation, arriving by 9.45am."
+        ],
+        [
+          "A slower morning",
+          "Start with breakfast at Capers or Fat Dog Cafe, then walk among the trees on the Redwoods Treewalk."
+        ],
+        [
+          "Before booking",
+          "Wai-O-Tapu and Hell's Gate close on Christmas Day and Whakarewarewa Living Māori Village on 24 and 25 December. Waimangu and Secret Spot recommend booking ahead."
+        ]
+      ],
+      trust: "All 29 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
