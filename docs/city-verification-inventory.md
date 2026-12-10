@@ -6,8 +6,8 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 192.
-- Classifier-passed (published, not fully documented in that format): 65.
+- Source-verified (complete dated evidence format): 193.
+- Classifier-passed (published, not fully documented in that format): 64.
 - Held back: 252.
 - Published destinations: 257; country hubs: 20; sitemap URLs: 286.
 
@@ -449,7 +449,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Seville, Spain | seville | source-verified | source-checked | 26 | 45 | 15 | 15 | None |
 | Shanghai, China | shanghai | source-verified | source-checked | 25 | 41 | 15 | 15 | None |
 | Sharjah, United Arab Emirates | sharjah | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Sharm El Sheikh, Egypt | sharm-el-sheikh | classifier-passed | not-reviewed | 0 | 5 | 15 | 3 | None |
+| Sharm El Sheikh, Egypt | sharm-el-sheikh | source-verified | source-checked | 25 | 31 | 15 | 13 | None |
 | Shenzhen, China | shenzhen | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Siargao, Philippines | siargao | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Sicily, Italy | sicily | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |

@@ -20194,4 +20194,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 23 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Sharm El Sheikh, Egypt: source review of 2026-12-10 (docs/content-research/sharm-el-sheikh-2026-12-10.md).
+  {
+    const cityKey = "Sharm El Sheikh, Egypt";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Ras Mohammed National Park","SOHO Square","Pickalbatros Aqua Park Resort","Emperor Divers (Marina Sharm Hotel)"],
+      bestFirstTimers: ["Ras Mohammed National Park","Red Sea Diving College","Camel Dive Club & Boutique Hotel","Hard Rock Cafe Sharm el Sheikh"],
+      bestRestaurants: ["Rangoli (Mövenpick Resort Sharm El Sheikh)","Pomodoro (Camel Dive Club)","El Kababgy (Mövenpick Resort Sharm El Sheikh)","Hard Rock Cafe Sharm el Sheikh"],
+      bestBudget: ["Vanilla Café (Camel Dive Club)","Ras Mohammed National Park","Beach Bar (Mövenpick Resort Sharm El Sheikh)"],
+      bestLuxury: ["Pickalbatros Palace Resort","Baron Palms Sharm El Sheikh","Steigenberger Alcazar","Pickalbatros Royal Grand Resort"],
+      bestCouples: ["Pickalbatros Royal Grand Resort","Baron Palms Sharm El Sheikh","Horizon Cocktail Bar & Lounge (Mövenpick Resort Sharm El Sheikh)","Camel Rooftop"],
+      bestKids: ["Pickalbatros Aqua Park Resort","Pickalbatros Aqua Blu Neverland Resort","Zeno Café (Mövenpick Resort Sharm El Sheikh)","SOHO Square"],
+      bestSolo: ["Emperor Divers (Marina Sharm Hotel)","Red Sea Diving College","Moods Bar & Lobby (Mövenpick Resort Sharm El Sheikh)","Vanilla Café (Camel Dive Club)"],
+      bestUnique: ["Pickalbatros Laguna Vista Hotel","Pickalbatros Golf Beach Resort","SOHO Square","Ras Mohammed National Park"],
+      bestBreakfast: ["Liwa Restaurant (Mövenpick Resort Sharm El Sheikh)","Bakery Station (Pickalbatros Aqua Blu Neverland Resort)"],
+      bestLunch: ["Pomodoro (Camel Dive Club)","Hard Rock Cafe Sharm el Sheikh","Vanilla Café (Camel Dive Club)"],
+      bestDinner: ["Rangoli (Mövenpick Resort Sharm El Sheikh)","El Kababgy (Mövenpick Resort Sharm El Sheikh)","Pomodoro (Camel Dive Club)","Liwa Restaurant (Mövenpick Resort Sharm El Sheikh)"],
+      bestCocktails: ["Horizon Cocktail Bar & Lounge (Mövenpick Resort Sharm El Sheikh)","Camel Rooftop","Hard Rock Cafe Sharm el Sheikh","Beach Bar (Mövenpick Resort Sharm El Sheikh)"],
+      bestBakeries: ["Bakery Station (Pickalbatros Aqua Blu Neverland Resort)"],
+      bestCoffee: ["Moods Bar & Lobby (Mövenpick Resort Sharm El Sheikh)","Vanilla Café (Camel Dive Club)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Ras Mohammed National Park": "Ras Mohammed National Park South Sinai Sharm El Sheikh",
+      "SOHO Square": "SOHO Square Savoy Resort White Knight Beach Sharm El Sheikh",
+      "Pickalbatros Aqua Park Resort": "Pickalbatros Aqua Park Resort Om El Seed Cliff Sharm El Sheikh",
+      "Emperor Divers (Marina Sharm Hotel)": "Emperor Divers Marina Sharm Hotel Naama Bay Sharm El Sheikh",
+      "Red Sea Diving College": "Red Sea Diving College Sultana Building Naama Bay Sharm El Sheikh",
+      "Camel Dive Club & Boutique Hotel": "Camel Dive Club Naama Bay Sharm El Sheikh",
+      "Hard Rock Cafe Sharm el Sheikh": "Hard Rock Cafe Naama Bay opposite Tropitel Naama Bay Sharm El Sheikh",
+      "Rangoli (Mövenpick Resort Sharm El Sheikh)": "Rangoli Movenpick Resort Naama Bay Sharm El Sheikh",
+      "Pomodoro (Camel Dive Club)": "Pomodoro Camel Dive Club Naama Bay Sharm El Sheikh",
+      "El Kababgy (Mövenpick Resort Sharm El Sheikh)": "El Kababgy Movenpick Resort Naama Bay Sharm El Sheikh",
+      "Vanilla Café (Camel Dive Club)": "Vanilla Cafe Camel Dive Club Naama Bay Sharm El Sheikh",
+      "Beach Bar (Mövenpick Resort Sharm El Sheikh)": "Beach Bar Movenpick Resort Naama Bay Sharm El Sheikh",
+      "Pickalbatros Palace Resort": "Pickalbatros Palace Resort Ras Nasrani Bay Montazah Sharm El Sheikh",
+      "Baron Palms Sharm El Sheikh": "Baron Palms Ras Nasrani Bay Sharm El Sheikh",
+      "Steigenberger Alcazar": "Steigenberger Alcazar Nabq Bay Sharm El Sheikh",
+      "Pickalbatros Royal Grand Resort": "Pickalbatros Royal Grand Resort Hadaba Om El Seed Sharm El Sheikh",
+      "Horizon Cocktail Bar & Lounge (Mövenpick Resort Sharm El Sheikh)": "Horizon Cocktail Bar Movenpick Resort Naama Bay Sharm El Sheikh",
+      "Camel Rooftop": "Camel Rooftop Camel Dive Club Naama Bay Sharm El Sheikh",
+      "Pickalbatros Aqua Blu Neverland Resort": "Pickalbatros Aqua Blu Resort Hadabet Om El Seid Sharm El Sheikh",
+      "Zeno Café (Mövenpick Resort Sharm El Sheikh)": "Zeno Cafe Movenpick Resort Naama Bay Sharm El Sheikh",
+      "Moods Bar & Lobby (Mövenpick Resort Sharm El Sheikh)": "Moods Bar Movenpick Resort Naama Bay Sharm El Sheikh",
+      "Pickalbatros Laguna Vista Hotel": "Pickalbatros Laguna Vista Hotel Nabq Bay Sharm El Sheikh",
+      "Pickalbatros Golf Beach Resort": "Pickalbatros Golf Beach Resort Um Marikha Bay Sharm El Sheikh",
+      "Liwa Restaurant (Mövenpick Resort Sharm El Sheikh)": "Liwa Restaurant Movenpick Resort Naama Bay Sharm El Sheikh",
+      "Bakery Station (Pickalbatros Aqua Blu Neverland Resort)": "Bakery Station Pickalbatros Aqua Blu Resort Hadabet Om El Seid Sharm El Sheikh"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Sharm El Sheikh" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Reefs, dive centres, aqua parks and resort restaurants, with Naama Bay breakfasts, dinners, cocktail bars and cafés checked against their own websites.";
+    cityGuide.highlights = ["Ras Mohammed National Park","Emperor Divers (Marina Sharm Hotel)","Pickalbatros Aqua Park Resort","SOHO Square"];
+    cityGuide.tip = "None of the pages checked publishes a weekly closing day, so plan around stated hours instead: Hard Rock Cafe Sharm el Sheikh opens 12pm to 2am and Red Sea Diving College 8am to 6pm, both Monday to Sunday.";
+    data.destinationFacts[cityKey] = "None of the pages checked publishes a weekly closing day, so plan around stated hours instead: Hard Rock Cafe Sharm el Sheikh opens 12pm to 2am and Red Sea Diving College 8am to 6pm, both Monday to Sunday.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Reefs, dive centres, aqua parks and resort restaurants, with Naama Bay breakfasts, dinners, cocktail bars and cafés checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "None published",
+        "copy": "None of the pages checked lists a weekly closing day. Hard Rock Cafe Sharm el Sheikh lists 12pm to 2am and Red Sea Diving College 8am to 6pm, both Monday to Sunday."
+      },
+      {
+        "label": "Park fees",
+        "value": "Check on arrival",
+        "copy": "The Egyptian Environmental Affairs Agency's fee page lists US$5 per foreign visitor for Nabq and Ras Mohammed, doubles fees after sunset and exempts children under seven. It also says Ministerial Decision No. 360 of 2025 postpones enforcement of the fees at Ras Mohammed."
+      },
+      {
+        "label": "Walk-in policy",
+        "value": "Open to non-guests",
+        "copy": "Camel Dive Club says Pomodoro, Camel Rooftop and Vanilla Café are open to non-guests, with 10% off for hotel guests. At the Mövenpick Resort, El Kababgy and Rangoli take reservations by the hotel's phone and email."
+      },
+      {
+        "label": "Age rules",
+        "value": "16+ resorts",
+        "copy": "Pickalbatros Royal Grand Resort is for adults 16+ and couples only, and Baron Palms Sharm El Sheikh describes itself as an adults-only boutique hotel (16+). Camel Dive Club says children 12 and under need a private guide on snorkelling trips if their parents dive separately."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Base yourself in Naama Bay for walk-in dive centres, cafés and bars, and check Ras Mohammed's park fee before you go.",
+      intro: [
+        "Sharm El Sheikh sits on the southern tip of the Sinai Peninsula, and this guide leans towards the sea. The Egyptian Environmental Affairs Agency places Ras Mohammed National Park where the Gulf of Suez meets the Gulf of Aqaba. It was declared in 1983 and covers 778.2 km² of coral reef, mangrove and mountain. The agency's fee page lists US$5 per foreign visitor, doubles fees after sunset and exempts children under seven. It also notes that Ministerial Decision No. 360 of 2025 postpones fee enforcement at Ras Mohammed, so confirm the charge when you book a boat.",
+        "Naama Bay is the easiest base for getting into the water. Emperor Divers works from the Marina Sharm Hotel on the bay's southern corner, a two-minute walk from the jetty, and its own page calls the summer fish schooling at Ras Mohammed \"truly world class.\" Red Sea Diving College, in the Sultana Building, lists hours of 8am to 6pm, Monday to Sunday. Camel Dive Club & Boutique Hotel, in the centre of the bay, already sells dive-and-stay packages for January to March 2027, and its snorkelling page caps groups at six per guide.",
+        "Camel Dive Club opens its three outlets to non-guests: Pomodoro for handmade pasta, pizza and seafood, Camel Rooftop for evening drinks over the bay, and Vanilla Café for gelato, coffee and juices. Hard Rock Cafe Sharm el Sheikh, opposite the Tropitel Na'ama Bay Hotel, publishes 2026 menus, opens 12pm to 2am daily and runs a 4pm to 6pm happy hour. At the Mövenpick Resort, Liwa Restaurant serves breakfast, Rangoli cooks tandoor dishes at dinner on an open terrace, and Horizon Cocktail Bar & Lounge looks out over Naama Bay.",
+        "Further out, the Pickalbatros resorts are built around activities. Pickalbatros Aqua Park Resort on Om El Seed Cliff has separate adult and kids aqua parks, Pickalbatros Aqua Blu Neverland Resort in Second Sharm lists 55 slides for children, Laguna Vista in Nabq Bay has a surf pool, and Golf Beach Resort at Um Marikha Bay has an 18-hole championship course. Pickalbatros Royal Grand Resort and Baron Palms Sharm El Sheikh take adults 16+ only. SOHO Square, in the Savoy Resort on White Knight Beach, lists an ice rink, a dancing fountain and a kids area."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start in Naama Bay with a boat day from Emperor Divers or Red Sea Diving College, then plan Ras Mohammed National Park, checking its park fee first."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Liwa Restaurant in the Mövenpick Resort, then take coffee and gelato at Vanilla Café; none of the pages checked publishes a weekly closing day."
+        ],
+        [
+          "Before booking",
+          "Pickalbatros Royal Grand Resort and Baron Palms Sharm El Sheikh are for adults 16+, and El Kababgy and Rangoli take reservations by phone or email."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

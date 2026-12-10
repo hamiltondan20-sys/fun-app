@@ -1,0 +1,894 @@
+{
+  "city": "Sharm El Sheikh, Egypt",
+  "checkedOn": "2026-12-10",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Ras Mohammed National Park",
+      "kind": "park",
+      "url": "https://www.eeaa.gov.eg/Topics/85/36/65/Details",
+      "sourceType": "official public operator (Egyptian Environmental Affairs Agency)",
+      "address": "South Sinai Governorate, \"where the Gulf of Suez meets the Gulf of Aqaba\" (EEAA protectorates page)",
+      "operatingEvidence": "EEAA lists it as a national park declared in 1983, 778.2 km². The fee page (https://www.eeaa.gov.eg/Topics/85/36/66/Details) lists \"Foreign individual: 5 USD\" for Nabq and Ras Mohammed and cites Ministerial Decision No. 360 of 2025, which postpones fee enforcement for Ras Mohammed; fees double after sunset; children under seven exempt.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hard Rock Cafe Sharm el Sheikh",
+      "kind": "meal",
+      "url": "https://cafe.hardrock.com/sharm-el-sheikh/",
+      "sourceType": "operator's own site",
+      "address": "\"located in the center of Naama Bay\", \"opposite to Tropitel Na'ama Bay Hotel\"",
+      "operatingEvidence": "Menus posted as \"SSH_Eats_menu_2026.pdf\" and \"SSH_Drink_menu_2026.pdf\"; \"Happy 2 Hours\" daily 4pm-6pm; new kids menu.",
+      "hours": "Restaurant 12:00pm-2:00am, Monday-Sunday; Rock Shop 10:00am-2:00am",
+      "confidence": "high"
+    },
+    {
+      "name": "Emperor Divers (Marina Sharm Hotel)",
+      "kind": "scenic",
+      "url": "https://emperordivers.com/new-home-in-sharm",
+      "sourceType": "operator's own site",
+      "address": "\"Marina Sharm Hotel (formerly Helnan Marina Sharm Hotel), on the southern corner of Na'ama Bay\"",
+      "operatingEvidence": "Page modified 28 October 2026; jetty \"a two-minute walk\" away; boats Shorouk and Marcus; calls the summer schooling at Ras Mohammed \"truly world class\". Main site carries blog posts dated December 2026.",
+      "hours": "not published (Egypt phone line 8am-8pm CET)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Red Sea Diving College",
+      "kind": "scenic",
+      "url": "https://www.redseacollege.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Sultana Building, Naama Bay, PO Box 67, Sharm El Sheikh, South Sinai, Egypt\"",
+      "operatingEvidence": "Guest reviews dated 24 November to 3 December 2026 shown on the site; price list and booking pages live.",
+      "hours": "\"Mon - Sun 8.00am - 6.00pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Camel Dive Club & Boutique Hotel",
+      "kind": "scenic",
+      "url": "https://www.cameldive.com/hotel",
+      "sourceType": "operator's own site",
+      "address": "\"Centre of Na'ama Bay, Sharm El Sheikh, Egypt\"",
+      "operatingEvidence": "Dive-and-stay offer \"Valid for stays 2 January - 15 March 2027\" from EUR 535; snorkelling page caps groups at six per guide and says \"children 12 and under need a private guide\" if parents dive separately (page footer 2024).",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pomodoro (Camel Dive Club)",
+      "kind": "meal",
+      "url": "https://www.cameldive.com/food-and-drinks/",
+      "sourceType": "operator's own site",
+      "address": "Camel Dive Club, \"Centre of Na'ama Bay, Sharm El Sheikh\"",
+      "operatingEvidence": "Italian-inspired menu of handmade pasta, pizza, seafood and grills; \"works well for anything from a relaxed lunch to an easy dinner after diving\"; open to non-guests. Hotel booking offers run into 2027.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Camel Rooftop",
+      "kind": "bar",
+      "url": "https://www.cameldive.com/food-and-drinks/",
+      "sourceType": "operator's own site",
+      "address": "Camel Dive Club, \"Centre of Na'ama Bay, Sharm El Sheikh\"",
+      "operatingEvidence": "Evening drinks and casual food with open views over Naama Bay; indoor bar shows major sports games; open to non-guests.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Vanilla Café (Camel Dive Club)",
+      "kind": "cafe",
+      "url": "https://www.cameldive.com/food-and-drinks/",
+      "sourceType": "operator's own site",
+      "address": "Camel Dive Club, \"Centre of Na'ama Bay, Sharm El Sheikh\"",
+      "operatingEvidence": "\"relaxed outdoor café in central Naama Bay\" serving gelato, coffee, fresh juices and light bites; open to non-guests.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Horizon Cocktail Bar & Lounge (Mövenpick Resort Sharm El Sheikh)",
+      "kind": "bar",
+      "url": "https://movenpick.accor.com/en/hotels/sharm-el-sheikh/B4L5/restaurants/B001.html",
+      "sourceType": "operator's own site (Mövenpick / Accor)",
+      "address": "\"Naama Bay, 46619 Sharm El Sheikh, Egypt\"",
+      "operatingEvidence": "Cocktails with views of Naama Bay, soft music and sports on TV; live resort booking via Accor.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Rangoli (Mövenpick Resort Sharm El Sheikh)",
+      "kind": "meal",
+      "url": "https://movenpick.accor.com/en/hotels/sharm-el-sheikh/B4L5/restaurants/R002.html",
+      "sourceType": "operator's own site (Mövenpick / Accor)",
+      "address": "\"Naama Bay, 46619 South Sinai, Sharm El Sheikh, Egypt\"",
+      "operatingEvidence": "Open-terrace Indian restaurant over Naama Bay with tandoor meat and seafood: \"Savour the creations of our Indian Chef during dinner.\" Reservations by hotel phone/email.",
+      "hours": "not published (dinner)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Liwa Restaurant (Mövenpick Resort Sharm El Sheikh)",
+      "kind": "meal",
+      "url": "https://movenpick.accor.com/en/hotels/sharm-el-sheikh/B4L5/restaurants/R001.html",
+      "sourceType": "operator's own site (Mövenpick / Accor)",
+      "address": "\"Naama Bay, 46619 Sharm El Sheikh, South Sinai, Egypt\"",
+      "operatingEvidence": "Buffet restaurant serving breakfast and a dinner buffet with a Red Sea view; live resort booking via Accor.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Moods Bar & Lobby (Mövenpick Resort Sharm El Sheikh)",
+      "kind": "cafe",
+      "url": "https://movenpick.accor.com/en/hotels/sharm-el-sheikh/B4L5/restaurants/B004.html",
+      "sourceType": "operator's own site (Mövenpick / Accor)",
+      "address": "\"Naama Bay, 46619, Sharm El Sheikh, Egypt\"",
+      "operatingEvidence": "Arabesque-style lobby lounge for \"a coffee, a drink, or a glass of champagne\", free Wi-Fi.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "El Kababgy (Mövenpick Resort Sharm El Sheikh)",
+      "kind": "meal",
+      "url": "https://movenpick.accor.com/en/africa/egypt/sharm-el-sheikh/resort-sharm-el-sheikh/restaurants/el-kababgy.html",
+      "sourceType": "operator's own site (Mövenpick / Accor)",
+      "address": "\"46619, SHARM EL SHEIKH, Egypt\" (Naama Bay)",
+      "operatingEvidence": "A la carte oriental restaurant with live bread making; dinner service; \"Call us and book a table today.\"",
+      "hours": "not published (dinner)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zeno Café (Mövenpick Resort Sharm El Sheikh)",
+      "kind": "cafe",
+      "url": "https://movenpick.accor.com/en/africa/egypt/sharm-el-sheikh/resort-sharm-el-sheikh/restaurants/zeno-cafe.html",
+      "sourceType": "operator's own site (Mövenpick / Accor)",
+      "address": "\"Naama Bay, 46619, Sharm El Sheikh, Egypt\"",
+      "operatingEvidence": "Appetisers, drinks and shisha with daily themed nights; \"children's animation from 8.30 pm to 9.00 pm followed by another show until 10.00 pm.\"",
+      "hours": "not published (evening shows as quoted)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Beach Bar (Mövenpick Resort Sharm El Sheikh)",
+      "kind": "bar",
+      "url": "https://movenpick.accor.com/en/hotels/sharm-el-sheikh/B4L5/restaurants/B005.html",
+      "sourceType": "operator's own site (Mövenpick / Accor)",
+      "address": "\"Naama Bay, 46619, Sharm El Sheikh, Egypt\"",
+      "operatingEvidence": "\"fun and casual beachside bar\" with daily drink specials and Red Sea views; page says it opens daily.",
+      "hours": "open daily (times not published)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pickalbatros Aqua Park Resort",
+      "kind": "landmark",
+      "url": "https://www.pickalbatros.com/aqua-park-resort-sharm-el-sheikh",
+      "sourceType": "operator's own site",
+      "address": "\"Om El Seed Cliff, 8762505, Sharm El Sheikh South Sinai, Egypt\"",
+      "operatingEvidence": "Live availability booking; Adults Aqua Park with \"35 thrilling water games and 4 adrenaline-filled Aqua Park slides\" plus a Kids Aqua Park; 8 bars.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pickalbatros Aqua Blu Neverland Resort",
+      "kind": "landmark",
+      "url": "https://www.pickalbatros.com/aqua-blu-resort-sharm-el-sheikh",
+      "sourceType": "operator's own site",
+      "address": "\"V854+RV, Second Sharm Al Shiekh, South Sinai Governorate, Egypt\" / \"Hadabet Om El Seid, Sharm El Sheikh\"",
+      "operatingEvidence": "Live availability booking; Kids Aqua Park with \"55 fun-filled Aqua Park slides designed for children\"; 8 restaurants and 12 bars.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bakery Station (Pickalbatros Aqua Blu Neverland Resort)",
+      "kind": "bakery",
+      "url": "https://www.pickalbatros.com/aqua-blu-resort-sharm-el-sheikh/restaurants-bars/bakery-station",
+      "sourceType": "operator's own site",
+      "address": "\"Hadabet Om El Seid, Sharm El Sheikh, South Sinai, Egypt\"",
+      "operatingEvidence": "\"warm pastries, flaky croissants, soft breads, and delicious desserts made daily\"; resort bookable online. Access for non-guests not stated.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pickalbatros Laguna Vista Hotel",
+      "kind": "landmark",
+      "url": "https://www.pickalbatros.com/laguna-vista-hotel-sharm-el-sheikh",
+      "sourceType": "operator's own site",
+      "address": "\"Nabq Bay, Qesm Sharm El-Sheikh, South Sinai Governorate, Egypt\"",
+      "operatingEvidence": "Live availability booking; surf pool offering \"an authentic taste of ocean surfing\" and an adults-only aqua park.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pickalbatros Golf Beach Resort",
+      "kind": "landmark",
+      "url": "https://www.pickalbatros.com/golf-beach-resort",
+      "sourceType": "operator's own site",
+      "address": "\"6619, Um Marikha Bay, Sharm El Sheikh, South Sinai, Golf Beach Resort, EGYPT\"",
+      "operatingEvidence": "Live availability booking; \"the premier 18-hole championship course in Sharm El Sheikh\" (resort's own claim); Sunset Bar.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pickalbatros Royal Grand Resort",
+      "kind": "landmark",
+      "url": "https://www.pickalbatros.com/royal-grand-resort-sharm-el-sheikh",
+      "sourceType": "operator's own site",
+      "address": "\"Hadaba, Box 116 Om El Seed, Sharm El Sheikh\"",
+      "operatingEvidence": "Live availability booking; for \"adults 16+ and couples only\"; Soprano Restaurant and Lobby Bar named.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pickalbatros Palace Resort",
+      "kind": "landmark",
+      "url": "https://www.pickalbatros.com/palace-resort-sharm-el-sheikh",
+      "sourceType": "operator's own site",
+      "address": "\"Montazah Area, Ras Nasrani Bay P.O. 421, South Sinai Governorate 46627, Egypt\"",
+      "operatingEvidence": "Live availability booking; 7 restaurants and 7 bars including Concerto Bar.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Baron Palms Sharm El Sheikh",
+      "kind": "landmark",
+      "url": "https://baronhotels.com/baron-palms-sharm-el-sheikh/",
+      "sourceType": "operator's own site",
+      "address": "\"P.C. 46619, Ras Nasrani Bay, Sharm el-Sheikh, Egypt\"",
+      "operatingEvidence": "\"Adults-Only Boutique Hotel (16+)\" 80 m from a 600 m private beach; Tiran World Class Cuisine and Rendezvous Lobby Bar & Piano Lounge; listed on the group site last modified 25 August 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Steigenberger Alcazar",
+      "kind": "landmark",
+      "url": "https://hrewards.com/en/steigenberger-alcazar-el-sheikh",
+      "sourceType": "operator's own site (H World / hrewards)",
+      "address": "\"Nabq Bay South Sinai Sharm El Sheikh\"",
+      "operatingEvidence": "Live booking page; two main restaurants, five a la carte restaurants, lobby, pool and beach bars; \"15 minutes from Sharm El Sheikh International Airport\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "SOHO Square",
+      "kind": "landmark",
+      "url": "https://www.soho-sharm.com/",
+      "sourceType": "operator's own site",
+      "address": "\"located at the heart of the Savoy Resort on White Knight Beach\"",
+      "operatingEvidence": "Lists Soho House restaurant, Fontana Bar, Ice Rink, Tennis Center, Kids Area, Dancing Fountain and VR, plus bowling; latest dated post 24 September 2025 (no 2026 items).",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Sharm El Sheikh Museum",
+      "reason": "Official Ministry page gives no address or exact location (only \"South Sinai\") and has no 2025/2026 content",
+      "url": "https://egymonuments.gov.eg/museums/sharm-al-sheikh-museum/"
+    },
+    {
+      "name": "Nabq Protected Area",
+      "reason": "EEAA page gives only \"South Sinai Governorate, about 500 km from Cairo\", no exact location",
+      "url": "https://www.eeaa.gov.eg/Topics/85/36/65/Details"
+    },
+    {
+      "name": "Four Seasons Resort Sharm El Sheikh (dining)",
+      "reason": "HTTP 403, site refuses automated reading",
+      "url": "https://www.fourseasons.com/sharmelsheikh/dining/"
+    },
+    {
+      "name": "Rixos Sharm El Sheikh",
+      "reason": "HTTP 403, site refuses automated reading",
+      "url": "https://www.rixos.com/en/hotel-resort/rixos-sharm-el-sheikh-adults-only-18"
+    },
+    {
+      "name": "Hyatt Regency Sharm El Sheikh",
+      "reason": "HTTP 403, site refuses automated reading",
+      "url": "https://www.hyatt.com/hyatt-regency/en-US/sharm-hyatt-regency-sharm-el-sheikh-resort/dining"
+    },
+    {
+      "name": "Hilton Sharks Bay Resort",
+      "reason": "HTTP 403, site refuses automated reading",
+      "url": "https://www.hilton.com/en/hotels/sshsbhi-hilton-sharks-bay-resort/dining/"
+    },
+    {
+      "name": "Sharm El Sheikh Marriott Resort",
+      "reason": "Fetch refused (404 with Retry-After); not readable",
+      "url": "https://www.marriott.com/en-us/hotels/sshmc-sharm-el-sheikh-marriott-resort/dining/"
+    },
+    {
+      "name": "Sunrise Resorts (Sharm properties)",
+      "reason": "HTTP 403, site refuses automated reading",
+      "url": "https://www.sunrise-resorts.com/"
+    },
+    {
+      "name": "Savoy Sharm El Sheikh",
+      "reason": "Certificate error (hostname mismatch); not bypassed",
+      "url": "https://savoy-sharm.com/soho-square/entertainment/activities"
+    },
+    {
+      "name": "Little Buddha Sharm El Sheikh",
+      "reason": "Official site returned only a \"please wait\" bot-check page; Buddha-Bar group page has location but no hours or current content",
+      "url": "https://www.littlebuddha-eg.com/"
+    },
+    {
+      "name": "Stella Di Mare (Sharm)",
+      "reason": "Certificate expired; not bypassed",
+      "url": "https://www.stelladimarehotels.com/"
+    },
+    {
+      "name": "Cleopatra Luxury Resort Sharm",
+      "reason": "Connection refused; nothing readable",
+      "url": "https://www.cleopatraluxuryresort.com/sharm"
+    },
+    {
+      "name": "Ghazala Hotels (Naama Bay)",
+      "reason": "Domain did not resolve; nothing readable",
+      "url": "https://www.ghazalahotels.com/"
+    },
+    {
+      "name": "Baron Resort Sharm El Sheikh",
+      "reason": "Official page gives only \"P.O Box 236\" and \"Ras Nasrani\", no exact address; no current content",
+      "url": "https://baronhotels.com/baron-resort-sharm-el-sheikh/"
+    },
+    {
+      "name": "Domina Coral Bay",
+      "reason": "Only a P.O. box address and no current content or named outlets",
+      "url": "https://www.dominacoralbay.com/"
+    },
+    {
+      "name": "Oonas Dive Club",
+      "reason": "Location given only as \"on the beach in Na'ama Bay\"; no exact address",
+      "url": "https://www.oonasdiveclub.com/"
+    },
+    {
+      "name": "Sinai Divers",
+      "reason": "Based in Dahab, outside Sharm El Sheikh",
+      "url": "https://www.sinaidivers.com/"
+    },
+    {
+      "name": "Cilantro (Sharm branches)",
+      "reason": "Branches published only through an embedded Google map; no address on the official site",
+      "url": "https://cilantro.cafe/"
+    },
+    {
+      "name": "Jaz Hotels (Sharm properties)",
+      "reason": "Group page names hotels but gives no address or property pages",
+      "url": "https://www.jazhotels.com/destinations/sharm-el-sheikh"
+    },
+    {
+      "name": "Naama Bay",
+      "reason": "district, not a single operated place (used as location for confirmed places)",
+      "url": ""
+    },
+    {
+      "name": "Red Sea reefs",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Reef snorkeling",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Ras Mohammed boat day",
+      "reason": "generic, not a place (park confirmed as Ras Mohammed National Park)",
+      "url": ""
+    },
+    {
+      "name": "Desert evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "a seafood dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sharm El Sheikh market or cafe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Naama Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe near Sharks Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in Nabq Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dessert stop in Naama Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost Naama Bay walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public viewpoint near Sharks Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around Nabq Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through Nabq Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood market stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Ras Mohammed",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal in Naama Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored day around Reef snorkeling",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening in Sharks Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Naama Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Naama Bay evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long dinner in Sharks Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic morning near Nabq Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Naama Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Family-friendly Ras Mohammed",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Easy outing around Sharks Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Nabq Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A hands-on stop near Naama Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic outing with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A treat everyone can agree on",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Early visit to Ras Mohammed",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Naama Bay cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided Ras Mohammed boat day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or gallery at your own pace",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in Nabq Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of Nabq Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Naama Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Naama Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sharks Bay bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Ras Mohammed",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local pastry to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through Nabq Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed brunch near Naama Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual lunch near Naama Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local stop around Nabq Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market lunch in Naama Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quick meal between sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday table in Sharks Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower dinner in Nabq Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty near Naama Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Naama Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Sharks Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Red Sea reefs",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A late drink after dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A rooftop or waterfront evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Naama Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sharks Bay morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Ras Mohammed",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A fresh bake near Nabq Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A pastry stop between neighborhoods",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Naama Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Sharks Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup near Nabq Bay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A coffee stop before the first sight",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood cafe break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view with your morning coffee",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Ras Mohammed National Park",
+        "SOHO Square",
+        "Pickalbatros Aqua Park Resort",
+        "Emperor Divers (Marina Sharm Hotel)"
+      ],
+      "bestFirstTimers": [
+        "Ras Mohammed National Park",
+        "Red Sea Diving College",
+        "Camel Dive Club & Boutique Hotel",
+        "Hard Rock Cafe Sharm el Sheikh"
+      ],
+      "bestRestaurants": [
+        "Rangoli (Mövenpick Resort Sharm El Sheikh)",
+        "Pomodoro (Camel Dive Club)",
+        "El Kababgy (Mövenpick Resort Sharm El Sheikh)",
+        "Hard Rock Cafe Sharm el Sheikh"
+      ],
+      "bestBudget": [
+        "Vanilla Café (Camel Dive Club)",
+        "Ras Mohammed National Park",
+        "Beach Bar (Mövenpick Resort Sharm El Sheikh)"
+      ],
+      "bestLuxury": [
+        "Pickalbatros Palace Resort",
+        "Baron Palms Sharm El Sheikh",
+        "Steigenberger Alcazar",
+        "Pickalbatros Royal Grand Resort"
+      ],
+      "bestCouples": [
+        "Pickalbatros Royal Grand Resort",
+        "Baron Palms Sharm El Sheikh",
+        "Horizon Cocktail Bar & Lounge (Mövenpick Resort Sharm El Sheikh)",
+        "Camel Rooftop"
+      ],
+      "bestKids": [
+        "Pickalbatros Aqua Park Resort",
+        "Pickalbatros Aqua Blu Neverland Resort",
+        "Zeno Café (Mövenpick Resort Sharm El Sheikh)",
+        "SOHO Square"
+      ],
+      "bestSolo": [
+        "Emperor Divers (Marina Sharm Hotel)",
+        "Red Sea Diving College",
+        "Moods Bar & Lobby (Mövenpick Resort Sharm El Sheikh)",
+        "Vanilla Café (Camel Dive Club)"
+      ],
+      "bestUnique": [
+        "Pickalbatros Laguna Vista Hotel",
+        "Pickalbatros Golf Beach Resort",
+        "SOHO Square",
+        "Ras Mohammed National Park"
+      ],
+      "bestBreakfast": [
+        "Liwa Restaurant (Mövenpick Resort Sharm El Sheikh)",
+        "Bakery Station (Pickalbatros Aqua Blu Neverland Resort)"
+      ],
+      "bestLunch": [
+        "Pomodoro (Camel Dive Club)",
+        "Hard Rock Cafe Sharm el Sheikh",
+        "Vanilla Café (Camel Dive Club)"
+      ],
+      "bestDinner": [
+        "Rangoli (Mövenpick Resort Sharm El Sheikh)",
+        "El Kababgy (Mövenpick Resort Sharm El Sheikh)",
+        "Pomodoro (Camel Dive Club)",
+        "Liwa Restaurant (Mövenpick Resort Sharm El Sheikh)"
+      ],
+      "bestCocktails": [
+        "Horizon Cocktail Bar & Lounge (Mövenpick Resort Sharm El Sheikh)",
+        "Camel Rooftop",
+        "Hard Rock Cafe Sharm el Sheikh",
+        "Beach Bar (Mövenpick Resort Sharm El Sheikh)"
+      ],
+      "bestBakeries": [
+        "Bakery Station (Pickalbatros Aqua Blu Neverland Resort)"
+      ],
+      "bestCoffee": [
+        "Moods Bar & Lobby (Mövenpick Resort Sharm El Sheikh)",
+        "Vanilla Café (Camel Dive Club)"
+      ]
+    },
+    "queries": {
+      "Ras Mohammed National Park": "Ras Mohammed National Park South Sinai Sharm El Sheikh",
+      "Hard Rock Cafe Sharm el Sheikh": "Hard Rock Cafe Naama Bay opposite Tropitel Naama Bay Sharm El Sheikh",
+      "Emperor Divers (Marina Sharm Hotel)": "Emperor Divers Marina Sharm Hotel Naama Bay Sharm El Sheikh",
+      "Red Sea Diving College": "Red Sea Diving College Sultana Building Naama Bay Sharm El Sheikh",
+      "Camel Dive Club & Boutique Hotel": "Camel Dive Club Naama Bay Sharm El Sheikh",
+      "Pomodoro (Camel Dive Club)": "Pomodoro Camel Dive Club Naama Bay Sharm El Sheikh",
+      "Camel Rooftop": "Camel Rooftop Camel Dive Club Naama Bay Sharm El Sheikh",
+      "Vanilla Café (Camel Dive Club)": "Vanilla Cafe Camel Dive Club Naama Bay Sharm El Sheikh",
+      "Horizon Cocktail Bar & Lounge (Mövenpick Resort Sharm El Sheikh)": "Horizon Cocktail Bar Movenpick Resort Naama Bay Sharm El Sheikh",
+      "Rangoli (Mövenpick Resort Sharm El Sheikh)": "Rangoli Movenpick Resort Naama Bay Sharm El Sheikh",
+      "Liwa Restaurant (Mövenpick Resort Sharm El Sheikh)": "Liwa Restaurant Movenpick Resort Naama Bay Sharm El Sheikh",
+      "Moods Bar & Lobby (Mövenpick Resort Sharm El Sheikh)": "Moods Bar Movenpick Resort Naama Bay Sharm El Sheikh",
+      "El Kababgy (Mövenpick Resort Sharm El Sheikh)": "El Kababgy Movenpick Resort Naama Bay Sharm El Sheikh",
+      "Zeno Café (Mövenpick Resort Sharm El Sheikh)": "Zeno Cafe Movenpick Resort Naama Bay Sharm El Sheikh",
+      "Beach Bar (Mövenpick Resort Sharm El Sheikh)": "Beach Bar Movenpick Resort Naama Bay Sharm El Sheikh",
+      "Pickalbatros Aqua Park Resort": "Pickalbatros Aqua Park Resort Om El Seed Cliff Sharm El Sheikh",
+      "Pickalbatros Aqua Blu Neverland Resort": "Pickalbatros Aqua Blu Resort Hadabet Om El Seid Sharm El Sheikh",
+      "Bakery Station (Pickalbatros Aqua Blu Neverland Resort)": "Bakery Station Pickalbatros Aqua Blu Resort Hadabet Om El Seid Sharm El Sheikh",
+      "Pickalbatros Laguna Vista Hotel": "Pickalbatros Laguna Vista Hotel Nabq Bay Sharm El Sheikh",
+      "Pickalbatros Golf Beach Resort": "Pickalbatros Golf Beach Resort Um Marikha Bay Sharm El Sheikh",
+      "Pickalbatros Royal Grand Resort": "Pickalbatros Royal Grand Resort Hadaba Om El Seed Sharm El Sheikh",
+      "Pickalbatros Palace Resort": "Pickalbatros Palace Resort Ras Nasrani Bay Montazah Sharm El Sheikh",
+      "Baron Palms Sharm El Sheikh": "Baron Palms Ras Nasrani Bay Sharm El Sheikh",
+      "Steigenberger Alcazar": "Steigenberger Alcazar Nabq Bay Sharm El Sheikh",
+      "SOHO Square": "SOHO Square Savoy Resort White Knight Beach Sharm El Sheikh"
+    },
+    "summary": "Reefs, dive centres, aqua parks and resort restaurants, with Naama Bay breakfasts, dinners, cocktail bars and cafés checked against their own websites.",
+    "highlights": [
+      "Ras Mohammed National Park",
+      "Emperor Divers (Marina Sharm Hotel)",
+      "Pickalbatros Aqua Park Resort",
+      "SOHO Square"
+    ],
+    "tip": "None of the pages checked publishes a weekly closing day, so plan around stated hours instead: Hard Rock Cafe Sharm el Sheikh opens 12pm to 2am and Red Sea Diving College 8am to 6pm, both Monday to Sunday.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "None published",
+        "copy": "None of the pages checked lists a weekly closing day. Hard Rock Cafe Sharm el Sheikh lists 12pm to 2am and Red Sea Diving College 8am to 6pm, both Monday to Sunday."
+      },
+      {
+        "label": "Park fees",
+        "value": "Check on arrival",
+        "copy": "The Egyptian Environmental Affairs Agency's fee page lists US$5 per foreign visitor for Nabq and Ras Mohammed, doubles fees after sunset and exempts children under seven. It also says Ministerial Decision No. 360 of 2025 postpones enforcement of the fees at Ras Mohammed."
+      },
+      {
+        "label": "Walk-in policy",
+        "value": "Open to non-guests",
+        "copy": "Camel Dive Club says Pomodoro, Camel Rooftop and Vanilla Café are open to non-guests, with 10% off for hotel guests. At the Mövenpick Resort, El Kababgy and Rangoli take reservations by the hotel's phone and email."
+      },
+      {
+        "label": "Age rules",
+        "value": "16+ resorts",
+        "copy": "Pickalbatros Royal Grand Resort is for adults 16+ and couples only, and Baron Palms Sharm El Sheikh describes itself as an adults-only boutique hotel (16+). Camel Dive Club says children 12 and under need a private guide on snorkelling trips if their parents dive separately."
+      }
+    ],
+    "dek": "Base yourself in Naama Bay for walk-in dive centres, cafés and bars, and check Ras Mohammed's park fee before you go.",
+    "intro": [
+      "Sharm El Sheikh sits on the southern tip of the Sinai Peninsula, and this guide leans towards the sea. The Egyptian Environmental Affairs Agency places Ras Mohammed National Park where the Gulf of Suez meets the Gulf of Aqaba. It was declared in 1983 and covers 778.2 km² of coral reef, mangrove and mountain. The agency's fee page lists US$5 per foreign visitor, doubles fees after sunset and exempts children under seven. It also notes that Ministerial Decision No. 360 of 2025 postpones fee enforcement at Ras Mohammed, so confirm the charge when you book a boat.",
+      "Naama Bay is the easiest base for getting into the water. Emperor Divers works from the Marina Sharm Hotel on the bay's southern corner, a two-minute walk from the jetty, and its own page calls the summer fish schooling at Ras Mohammed \"truly world class.\" Red Sea Diving College, in the Sultana Building, lists hours of 8am to 6pm, Monday to Sunday. Camel Dive Club & Boutique Hotel, in the centre of the bay, already sells dive-and-stay packages for January to March 2027, and its snorkelling page caps groups at six per guide.",
+      "Camel Dive Club opens its three outlets to non-guests: Pomodoro for handmade pasta, pizza and seafood, Camel Rooftop for evening drinks over the bay, and Vanilla Café for gelato, coffee and juices. Hard Rock Cafe Sharm el Sheikh, opposite the Tropitel Na'ama Bay Hotel, publishes 2026 menus, opens 12pm to 2am daily and runs a 4pm to 6pm happy hour. At the Mövenpick Resort, Liwa Restaurant serves breakfast, Rangoli cooks tandoor dishes at dinner on an open terrace, and Horizon Cocktail Bar & Lounge looks out over Naama Bay.",
+      "Further out, the Pickalbatros resorts are built around activities. Pickalbatros Aqua Park Resort on Om El Seed Cliff has separate adult and kids aqua parks, Pickalbatros Aqua Blu Neverland Resort in Second Sharm lists 55 slides for children, Laguna Vista in Nabq Bay has a surf pool, and Golf Beach Resort at Um Marikha Bay has an 18-hole championship course. Pickalbatros Royal Grand Resort and Baron Palms Sharm El Sheikh take adults 16+ only. SOHO Square, in the Savoy Resort on White Knight Beach, lists an ice rink, a dancing fountain and a kids area."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start in Naama Bay with a boat day from Emperor Divers or Red Sea Diving College, then plan Ras Mohammed National Park, checking its park fee first."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Liwa Restaurant in the Mövenpick Resort, then take coffee and gelato at Vanilla Café; none of the pages checked publishes a weekly closing day."
+      ],
+      [
+        "Before booking",
+        "Pickalbatros Royal Grand Resort and Baron Palms Sharm El Sheikh are for adults 16+, and El Kababgy and Rangoli take reservations by phone or email."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Most resort and restaurant pages (Mövenpick, Pickalbatros, Baron, Steigenberger, Camel Dive Club) carry no dated 2026 content; they are confirmed on live booking engines and published outlet pages, and most publish no opening hours. Camel Dive Club's snorkelling page and SOHO Square's site show 2024 and 2025 dates respectively. Locations for Camel Dive Club, Hard Rock Cafe and the Mövenpick outlets are published only as Naama Bay positions, not street addresses. Access to Bakery Station for non-guests is not stated. Ras Mohammed fees are under review on the EEAA site. Sites that could not be read: Four Seasons, Rixos, Hyatt Regency, Hilton Sharks Bay, Marriott and Sunrise (refused automated reading), Savoy and Stella Di Mare (certificate errors), Little Buddha (bot-check page), Cleopatra Luxury Resort and Ghazala (no connection). Sharm El Sheikh Museum and Nabq Protected Area were left out because their official pages publish no exact location.",
+  "injectionLikeText": []
+}
