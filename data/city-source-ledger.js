@@ -5,6 +5,619 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Samarkand, Uzbekistan": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-10",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Samarkand State Museum-Reserve site (samarkandmuseum.uz) returned HTTP 500 on every attempt, so Gur-e-Amir, Bibi-Khanym, Shah-i-Zinda, the Afrasiab Museum and the Ulugbek Observatory could not be checked; this is not evidence of closure. hilton.com and ihg.com returned HTTP 403, so Hilton outlets were checked on the Silk Road Samarkand site instead. The Registan ticket page (tickets.registon.uz) showed no readable prices, and a Registan notice dated 21 November 2025 gave different hours (08:00 to 22:00) and paused the light and laser shows; the seasonal hours used here come from the current registon.uz page. Silk Road Samarkand gives one complex address rather than per-venue street addresses, and some of its pages disagree on hours (Buyuk Samarkand, Rubaiy and the tandoor bakery). Opening hours were not published for the Eternal City, the Rowing Canal boats or Majnuntol Teahouse, and the boats' season is not stated. Platan's page has no dated 2026 content. Siab Bazaar, El Merosi, the Khovrenko winery and the Meros paper mill had no usable official page.",
+    "sourceUrls": [
+      "docs/content-research/samarkand-2026-12-10.md",
+      "docs/content-research/samarkand-2026-12-10.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Registan Square",
+        "url": "https://registon.uz/",
+        "checkedOn": "2026-12-10",
+        "reason": "Confirmed under its operator's name, Registan Ensemble."
+      },
+      {
+        "name": "Registan after sunset",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place (covered by Registan Ensemble)."
+      },
+      {
+        "name": "Gur-e-Amir",
+        "url": "https://samarkandmuseum.uz/en",
+        "checkedOn": "2026-12-10",
+        "reason": "Operator site (Samarkand State Museum-Reserve, samarkandmuseum.uz) returned HTTP 500 on every attempt; no other official page found. Not evidence of closure."
+      },
+      {
+        "name": "Bibi-Khanym Mosque",
+        "url": "https://samarkandmuseum.uz/en",
+        "checkedOn": "2026-12-10",
+        "reason": "Operator site samarkandmuseum.uz returned HTTP 500; no other official page found. Not evidence of closure."
+      },
+      {
+        "name": "Shah-i-Zinda",
+        "url": "https://samarkandmuseum.uz/en",
+        "checkedOn": "2026-12-10",
+        "reason": "Input entry \"Shah-i-Zinda morning\". Operator site samarkandmuseum.uz returned HTTP 500; no other official page found. Not evidence of closure."
+      },
+      {
+        "name": "Afrasiab Museum",
+        "url": "https://samarkandmuseum.uz/en",
+        "checkedOn": "2026-12-10",
+        "reason": "Gap candidate. Operator site samarkandmuseum.uz returned HTTP 500; only a tourism-board news item found, which is not accepted evidence."
+      },
+      {
+        "name": "Ulugbek Observatory",
+        "url": "https://samarkandmuseum.uz/en",
+        "checkedOn": "2026-12-10",
+        "reason": "Gap candidate. Operator site samarkandmuseum.uz returned HTTP 500; only a tourism-board news item found, which is not accepted evidence."
+      },
+      {
+        "name": "Siab Bazaar",
+        "checkedOn": "2026-12-10",
+        "reason": "No official operator website found; only travel guides, maps and Wikipedia."
+      },
+      {
+        "name": "El Merosi Theatre of Historical Costume",
+        "url": "https://elmerosi.uz/index.php/ru/about",
+        "checkedOn": "2026-12-10",
+        "reason": "Official site gives the address (\"Ул. Алишера Навои,27\") but no current operating evidence: no 2026 content, and the sessions page returned HTTP 404."
+      },
+      {
+        "name": "Teahouse \"Manzara\"",
+        "url": "https://www.silkroad-samarkand.com/restaurants/haykhona-plov/",
+        "checkedOn": "2026-12-10",
+        "reason": "Operator page says it \"is open during the high season\" without stating dates; not confirmed as open now."
+      },
+      {
+        "name": "Silk Road Samarkand Musical Fountain",
+        "url": "https://www.silkroad-samarkand.com/recreation/muzykalnyy-fontan-feeriya-vody-sveta-i-muzyki/",
+        "checkedOn": "2026-12-10",
+        "reason": "Operator page says the show runs daily \"except during the winter season\"; not running at the time of review."
+      },
+      {
+        "name": "Khovrenko Winery Museum of Winemaking",
+        "checkedOn": "2026-12-10",
+        "reason": "No official operator website found."
+      },
+      {
+        "name": "Meros Paper Mill (Konigil)",
+        "url": "https://meros.uz/en/object/fabrika-meros-i-samarkandskaya-bumaga",
+        "checkedOn": "2026-12-10",
+        "reason": "No operator website found; meros.uz page names no operator, gives no address and is a 2017 article."
+      },
+      {
+        "name": "Hilton Samarkand Regency (hilton.com dining page)",
+        "url": "https://www.hilton.com/en/hotels/skdsrhi-hilton-samarkand-regency/dining/",
+        "checkedOn": "2026-12-10",
+        "reason": "hilton.com returned HTTP 403; the hotel's outlets were checked on the Silk Road Samarkand site instead."
+      },
+      {
+        "name": "Crowne Plaza Samarkand",
+        "url": "https://www.ihg.com/crowneplaza/hotels/us/en/samarkand/skdss/hoteldetail/dining",
+        "checkedOn": "2026-12-10",
+        "reason": "ihg.com returned HTTP 403."
+      },
+      {
+        "name": "Karimbek",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found."
+      },
+      {
+        "name": "Bibikhanum Teahouse",
+        "checkedOn": "2026-12-10",
+        "reason": "No official website found."
+      },
+      {
+        "name": "plov and a market meal",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Samarkand market or cafe",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Registan",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near Old City",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in University district",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dessert stop in Registan",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost Registan walk",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public viewpoint near Old City",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around University district",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through University district",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood market stop",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Registan Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal in Registan",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored day around Registan after sunset",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening in Old City",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Gur-e-Amir",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Registan evening",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long dinner in Old City",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic morning near University district",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Registan",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Family-friendly Registan Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Easy outing around Old City",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near University district",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A hands-on stop near Registan",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic outing with room to move",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A treat everyone can agree on",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Early visit to Registan Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Registan cafe or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Siab Bazaar",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or gallery at your own pace",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in University district",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of University district",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Registan",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Registan",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Old City bakery or market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Registan Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local pastry to take on the road",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through University district",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed brunch near Registan",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual lunch near Gur-e-Amir",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local stop around University district",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market lunch in Registan",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quick meal between sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday table in Old City",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower dinner in University district",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty near Registan",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Registan",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Old City",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Bibi-Khanym Mosque",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A late drink after dinner",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A rooftop or waterfront evening",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Registan",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Old City morning market",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Registan Square",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A fresh bake near University district",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A pastry stop between neighborhoods",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Registan",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Old City",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup near University district",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A coffee stop before the first sight",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood cafe break",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view with your morning coffee",
+        "checkedOn": "2026-12-10",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Registan Ensemble": {
+        "url": "https://registon.uz/",
+        "sourceType": "official public operator (Registan Ensemble Directorate, registon.uz)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Site footer \"© 2026 Дирекция Ансамбля Регистан\"; news dated 15-11-2026 (Samarkand Marathon) and 20-10-2026. Tickets sold online at https://tickets.registon.uz (ticket page not readable)."
+      },
+      "Eternal City": {
+        "url": "https://www.silkroad-samarkand.com/resort/eternal-city/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Operator page (footer \"Silk Road Samarkand © 2026\") describes \"a unique ethnographic park featuring an Amphitheater that rotates 360 degrees in just 60 seconds\", more than 50 workshops, and master classes by pre-booking; street performers in the warm months."
+      },
+      "Rowing Canal boat rides": {
+        "url": "https://www.silkroad-samarkand.com/recreation/nezabyvaemye-progulki-po-grebnomu-kanalu_/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Book a boat for a leisurely ride with friends or family\"; online booking at https://boats.silkroad-samarkand.com/ or +998 94 670 01 01. Fleet of 6 eight-seat boats, one 30-seat boat and two 20-seat VIP boats."
+      },
+      "The Buyuk Samarkand Restaurant": {
+        "url": "https://www.silkroad-samarkand.com/restaurants/buyuk/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Uzbek and traditional Eastern dishes; \"accommodates up to 400 people\"; table booking by phone (+998 55 705 55 55)."
+      },
+      "The Afrosiyob Restaurant": {
+        "url": "https://www.silkroad-samarkand.com/restaurants/siab/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Themed restaurant of national Uzbek cuisine\"; \"Book your table\" by phone."
+      },
+      "Rubaiy": {
+        "url": "https://www.silkroad-samarkand.com/restaurants/chaykhana-chay/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Listed as a traditional Uzbek tea house in the Eternal City; capacity 20; \"Book your table\" by phone."
+      },
+      "Eternal City Tandoor Bakery": {
+        "url": "https://www.silkroad-samarkand.com/restaurants/tandyr/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Samarkand bread baked in our tandoors\" and samsa; \"Book your table\" by phone; footer \"© 2026\"."
+      },
+      "\"Olot Somsa\" Tea House": {
+        "url": "https://www.silkroad-samarkand.com/restaurants/olot-somsa-tea-house/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"a cafe where you can try the delicious Bukhara-style olot samsa\" plus à la carte dishes; booking by phone or email."
+      },
+      "\"Majnuntol\" Teahouse": {
+        "url": "https://www.silkroad-samarkand.com/restaurants/majnuntol-teahouse/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Serves \"freshly baked Samarkand \"Osiyo\" bread, juicy shashlik, hearty jiz-biz, and fragrant herbal tea\" on open-air tapchans and gazebos over the water; booking by phone."
+      },
+      "Sky Bar": {
+        "url": "https://www.silkroad-samarkand.com/restaurants/sky-bar/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Craft cocktails and live music; jazz evenings \"every Friday, starting at 8:00 PM\" on a page dated 06.07.2026 (https://www.silkroad-samarkand.com/specials/live-music-and-jazz/)."
+      },
+      "The Seasons Restaurant": {
+        "url": "https://www.silkroad-samarkand.com/restaurants/seasons/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Breakfast buffet of international and national dishes; booking by phone."
+      },
+      "The El Sabor Meat Restaurant": {
+        "url": "https://www.silkroad-samarkand.com/restaurants/meat-restaurant-el-sabor/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Charcoal-cooked meat from an open kitchen and a selected wine collection; table booking by phone."
+      },
+      "Hilton Samarkand Regency lobby bar": {
+        "url": "https://www.silkroad-samarkand.com/restaurants/lobby-bar-samarkand-regency-amir-temur/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"a rich choice of desserts made in-house\" with \"hot and cold drinks\" and cocktails; booking by phone."
+      },
+      "Li Bai Lounge Bar": {
+        "url": "https://www.silkroad-samarkand.com/restaurants/li-bai/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Panoramic lounge bar with show programmes and DJ sets; tables booked by phone."
+      },
+      "Ming Lounge": {
+        "url": "https://www.silkroad-samarkand.com/restaurants/ming-lounge/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Enjoy craft cocktails and drinks from a unique collection\"; booking by phone."
+      },
+      "The Gourmet Market Restaurant": {
+        "url": "https://www.silkroad-samarkand.com/restaurants/gourmet-market/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Restaurant for breakfast\" with a morning buffet; 134 seats indoors plus a 240-seat terrace; booking by phone."
+      },
+      "The Ipak Fusion Restaurant": {
+        "url": "https://www.silkroad-samarkand.com/restaurants/the-ipak-fusion-restaurant/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Pan-Asian and European cooking, \"a modern author's interpretation\"; booking by phone."
+      },
+      "Silk & Spice — Restaurant & Bar": {
+        "url": "https://www.silkroad-samarkand.com/restaurants/silk-spice-restaurant-bar-en/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Contemporary Uzbek cooking; bar with \"a wide selection of beverages and desserts\"; reservations by phone."
+      },
+      "Khmelnov (Savitsky Plaza)": {
+        "url": "https://www.silkroad-samarkand.com/restaurants/trattoria-savitsky-en/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "\"Italian restaurant; breakfast and dinner venue\" with pasta, pizza and desserts; booking by phone."
+      },
+      "Lia Lounge Bar": {
+        "url": "https://www.silkroad-samarkand.com/restaurants/lia-lounge-bar-en/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Freshly brewed coffee, premium teas, signature cocktails, light snacks and desserts; booking by phone."
+      },
+      "The Sumalak Restaurant": {
+        "url": "https://www.silkroad-samarkand.com/restaurants/sumalak/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Healthy-diet menu; signature dish sumalak, made from sprouted wheat; booking by phone or email."
+      },
+      "The Khamsa Restaurant": {
+        "url": "https://www.silkroad-samarkand.com/restaurants/khamsa/",
+        "sourceType": "operator's own site (Silk Road Samarkand)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Breakfast buffet with fresh pastries, then à la carte lunch and dinner; up to 100 guests; booking by phone."
+      },
+      "Platan": {
+        "url": "https://platan-hotel.uz/dining.html",
+        "sourceType": "operator's own site (Platan hotel complex)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "European and Asian menu (farm chicken, marbled beef steak); reservations by WhatsApp form, confirmed only after the restaurant replies. No dated 2026 content seen."
+      },
+      "Safia (Mirzo Ulugbek Street)": {
+        "url": "https://safiabakery.uz/uz/locations",
+        "sourceType": "operator's own site (Safia)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Branch list on the chain's site; homepage carries 2026 promotions (coffee subscription July 2026, autumn chocolate puff pastry September 2026)."
+      },
+      "Safia (Orzu Mahmudov Street)": {
+        "url": "https://safiabakery.uz/uz/locations",
+        "sourceType": "operator's own site (Safia)",
+        "checkedOn": "2026-12-10",
+        "operatingEvidence": "Branch list on the chain's site; homepage carries 2026 promotions (coffee subscription July 2026, autumn chocolate puff pastry September 2026)."
+      }
+    }
+  },
   "Mostar, Bosnia and Herzegovina": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",

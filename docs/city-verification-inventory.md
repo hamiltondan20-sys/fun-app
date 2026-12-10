@@ -6,8 +6,8 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 185.
-- Classifier-passed (published, not fully documented in that format): 70.
+- Source-verified (complete dated evidence format): 186.
+- Classifier-passed (published, not fully documented in that format): 69.
 - Held back: 254.
 - Published destinations: 255; country hubs: 20; sitemap URLs: 284.
 
@@ -425,7 +425,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Salta, Argentina | salta | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Salvador, Brazil | salvador | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Salzburg, Austria | salzburg | source-verified | source-checked | 30 | 51 | 15 | 15 | None |
-| Samarkand, Uzbekistan | samarkand | classifier-passed | not-reviewed | 0 | 11 | 15 | 5 | None |
+| Samarkand, Uzbekistan | samarkand | source-verified | source-checked | 25 | 47 | 15 | 15 | None |
 | San Diego, United States | san-diego | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | San Francisco, United States | san-francisco | source-verified | source-checked | 31 | 50 | 15 | 15 | None |
 | San Juan, Puerto Rico | san-juan | source-verified | source-checked | 26 | 35 | 15 | 14 | None |

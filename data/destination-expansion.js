@@ -19466,4 +19466,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 17 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Samarkand, Uzbekistan: source review of 2026-12-10 (docs/content-research/samarkand-2026-12-10.md).
+  {
+    const cityKey = "Samarkand, Uzbekistan";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Registan Ensemble","Eternal City","Rowing Canal boat rides"],
+      bestFirstTimers: ["Registan Ensemble","Eternal City","The Afrosiyob Restaurant","Safia (Mirzo Ulugbek Street)"],
+      bestRestaurants: ["Platan","The El Sabor Meat Restaurant","Silk & Spice — Restaurant & Bar","The Ipak Fusion Restaurant"],
+      bestBudget: ["Safia (Orzu Mahmudov Street)","\"Olot Somsa\" Tea House","Eternal City Tandoor Bakery","\"Majnuntol\" Teahouse"],
+      bestLuxury: ["The El Sabor Meat Restaurant","Li Bai Lounge Bar","Ming Lounge","The Seasons Restaurant"],
+      bestCouples: ["Rowing Canal boat rides","Sky Bar","Platan","Li Bai Lounge Bar"],
+      bestKids: ["Eternal City","\"Olot Somsa\" Tea House","Safia (Orzu Mahmudov Street)","The Sumalak Restaurant"],
+      bestSolo: ["Registan Ensemble","Lia Lounge Bar","Rubaiy","Hilton Samarkand Regency lobby bar"],
+      bestUnique: ["Eternal City","\"Majnuntol\" Teahouse","Rubaiy","The Sumalak Restaurant"],
+      bestBreakfast: ["The Seasons Restaurant","The Gourmet Market Restaurant","The Khamsa Restaurant","Khmelnov (Savitsky Plaza)"],
+      bestLunch: ["Silk & Spice — Restaurant & Bar","The Afrosiyob Restaurant","The Buyuk Samarkand Restaurant","The Khamsa Restaurant"],
+      bestDinner: ["Platan","The Buyuk Samarkand Restaurant","Khmelnov (Savitsky Plaza)","The Ipak Fusion Restaurant"],
+      bestCocktails: ["Sky Bar","Li Bai Lounge Bar","Ming Lounge","Lia Lounge Bar"],
+      bestBakeries: ["Eternal City Tandoor Bakery","Safia (Mirzo Ulugbek Street)","Safia (Orzu Mahmudov Street)"],
+      bestCoffee: ["Lia Lounge Bar","Hilton Samarkand Regency lobby bar","Safia (Mirzo Ulugbek Street)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Registan Ensemble": "Registan Ensemble Registan Square Samarkand",
+      "Eternal City": "Eternal City Silk Road Samarkand Rowing Canal Konigil Samarkand",
+      "Rowing Canal boat rides": "Rowing Canal Silk Road Samarkand Konigil Samarkand",
+      "The Afrosiyob Restaurant": "Afrosiyob Restaurant Eternal City Rowing Canal Konigil Samarkand",
+      "Safia (Mirzo Ulugbek Street)": "Safia 16A Mirzo Ulugbek Street Samarkand",
+      "Platan": "Platan 2 Pushkin Street Samarkand",
+      "The El Sabor Meat Restaurant": "El Sabor Hilton Samarkand Regency Rowing Canal Konigil Samarkand",
+      "Silk & Spice — Restaurant & Bar": "Silk & Spice Lia! by Minyoun Stars of Ulugbek Rowing Canal Konigil Samarkand",
+      "The Ipak Fusion Restaurant": "Ipak Fusion Silk Road by Minyoun Rowing Canal Konigil Samarkand",
+      "Safia (Orzu Mahmudov Street)": "Safia 13 Orzu Mahmudov Street Samarkand",
+      "\"Olot Somsa\" Tea House": "Olot Somsa Tea House Silk Road Samarkand Rowing Canal Konigil Samarkand",
+      "Eternal City Tandoor Bakery": "Tandoor Bakery Eternal City Rowing Canal Konigil Samarkand",
+      "\"Majnuntol\" Teahouse": "Majnuntol Teahouse Eternal City Rowing Canal Konigil Samarkand",
+      "Li Bai Lounge Bar": "Li Bai Lounge Bar Silk Road by Minyoun Rowing Canal Konigil Samarkand",
+      "Ming Lounge": "Ming Lounge Silk Road by Minyoun Rowing Canal Konigil Samarkand",
+      "The Seasons Restaurant": "The Seasons Restaurant Hilton Samarkand Regency Rowing Canal Konigil Samarkand",
+      "Sky Bar": "Sky Bar Hilton Samarkand Regency Rowing Canal Konigil Samarkand",
+      "The Sumalak Restaurant": "Sumalak Restaurant Wellness Park Hotel Bactria Rowing Canal Konigil Samarkand",
+      "Lia Lounge Bar": "Lia Lounge Bar Lia! by Minyoun Stars of Ulugbek Rowing Canal Konigil Samarkand",
+      "Rubaiy": "Rubaiy tea house Eternal City Rowing Canal Konigil Samarkand",
+      "Hilton Samarkand Regency lobby bar": "Hilton Samarkand Regency Rowing Canal Konigil Samarkand",
+      "The Gourmet Market Restaurant": "Gourmet Market Silk Road by Minyoun Rowing Canal Konigil Samarkand",
+      "The Khamsa Restaurant": "Khamsa Restaurant Hilton Garden Inn Samarkand Afrosiyob Rowing Canal Konigil Samarkand",
+      "Khmelnov (Savitsky Plaza)": "Khmelnov Savitsky Plaza Rowing Canal Konigil Samarkand",
+      "The Buyuk Samarkand Restaurant": "Buyuk Samarkand Restaurant Eternal City Rowing Canal Konigil Samarkand"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Samarkand" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "The Registan Ensemble, the Eternal City and Rowing Canal at Silk Road Samarkand, and city-centre and resort restaurants, bakeries, breakfast rooms and bars, checked against their own websites.";
+    cityGuide.highlights = ["Registan Ensemble","Eternal City","Rowing Canal boat rides","Li Bai Lounge Bar"];
+    cityGuide.tip = "The Registan Ensemble is open every day (08:00 to 20:00 from 20 November to 20 February), but Sky Bar is closed on Mondays and Tuesdays, so save a rooftop evening for another night, such as its Friday jazz from 8:00 pm.";
+    data.destinationFacts[cityKey] = "The Registan Ensemble is open every day (08:00 to 20:00 from 20 November to 20 February), but Sky Bar is closed on Mondays and Tuesdays, so save a rooftop evening for another night, such as its Friday jazz from 8:00 pm.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "The Registan Ensemble, the Eternal City and Rowing Canal at Silk Road Samarkand, and city-centre and resort restaurants, bakeries, breakfast rooms and bars, checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Registan daily; Sky Bar shut Mon and Tue",
+        "copy": "The Registan Ensemble says it works without days off. Sky Bar on the 20th floor of Hilton Samarkand Regency is closed on Mondays and Tuesdays, while Li Bai Lounge Bar opens daily."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Registan tickets online",
+        "copy": "The Registan Ensemble Directorate sells tickets online at tickets.registon.uz. Rowing Canal boats can be booked at boats.silkroad-samarkand.com or on +998 94 670 01 01."
+      },
+      {
+        "label": "Table reservations",
+        "value": "Phone or WhatsApp",
+        "copy": "Silk Road Samarkand restaurants and bars, including Sky Bar, El Sabor and Silk & Spice, take table bookings on +998 55 705 55 55. Platan takes requests through a WhatsApp form and confirms only after it replies."
+      },
+      {
+        "label": "Seasonal hours",
+        "value": "Registan winter hours",
+        "copy": "From 20 November to 20 February the Registan Ensemble opens 08:00 to 20:00; from 20 February to 20 November it opens 07:00 to midnight. Eternal City master classes need booking ahead, and its street performers appear in the warm months."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Spend a morning at the Registan, then head out to the Silk Road Samarkand complex, about 20 minutes by car, for the Eternal City and an evening on the 20th floor.",
+      intro: [
+        "This guide covers Samarkand through places whose own websites we could read: the Registan Ensemble in the city centre, the Silk Road Samarkand resort on the Rowing Canal in the Konigil area, and a handful of city restaurants and bakeries. The Registan Ensemble Directorate says the square works without days off. From 20 November to 20 February it opens 08:00 to 20:00, and from 20 February to 20 November it opens 07:00 to midnight. You can buy tickets online through tickets.registon.uz. Gur-e-Amir, Bibi-Khanym and Shah-i-Zinda are not included because the museum-reserve website could not be read.",
+        "Silk Road Samarkand says it is about 20 minutes by car from the historic centre. Its Eternal City is an ethnographic park with craft streets, more than 50 workshops for woodcarving, ceramics, papermaking and carpets, and an amphitheatre that the operator says rotates 360 degrees in 60 seconds. Master classes need booking ahead, and street performers appear in the warm months. You can also book a boat on the 2.2-kilometre Rowing Canal online or by phone. Inside the Eternal City, the Afrosiyob Restaurant serves themed Uzbek cooking daily from 11:00 am to 11:00 pm, and a tandoor bakery sells Samarkand bread and samsa.",
+        "For a slower morning, The Seasons at Hilton Samarkand Regency and The Gourmet Market at Silk Road by Minyoun both serve breakfast buffets from 7:00 to 11:00 am. The Khamsa at Hilton Garden Inn Samarkand Afrosiyob adds fresh pastries to its buffet. In the city, Safia on Mirzo Ulugbek Street lists round-the-clock hours, and its Orzu Mahmudov Street branch opens 08:00 to midnight. Platan, at 2 Pushkin Street, opens daily from 10:00 to 01:00 with a European and Asian menu. It takes booking requests through WhatsApp and confirms a table only after it replies, so send yours early.",
+        "Evenings centre on the resort towers. Sky Bar, on the 20th floor of Hilton Samarkand Regency, opens 5:00 pm to 2:00 am, is closed on Mondays and Tuesdays, and holds jazz every Friday from 8:00 pm. Li Bai Lounge Bar, on the 20th floor of Silk Road by Minyoun, opens daily from 18:00 to 02:00 and stays open until 03:00 on Fridays and Saturdays. Ming Lounge and Lia Lounge Bar are open around the clock. For dinner, El Sabor cooks meat over charcoal from noon to 11:00 pm, and Silk & Spice serves contemporary Uzbek dishes."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Registan Ensemble, which is open every day, then take the 20-minute drive to the Eternal City at Silk Road Samarkand."
+        ],
+        [
+          "A slower morning",
+          "Take the 7:00 to 11:00 am breakfast buffet at The Seasons or The Gourmet Market, or pick up a pastry at Safia on Mirzo Ulugbek Street."
+        ],
+        [
+          "Before booking",
+          "Sky Bar is closed on Mondays and Tuesdays, Registan opens every day, and Silk Road Samarkand tables are booked on +998 55 705 55 55."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

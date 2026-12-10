@@ -1,0 +1,865 @@
+{
+  "city": "Samarkand, Uzbekistan",
+  "checkedOn": "2026-12-10",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Registan Ensemble",
+      "kind": "landmark",
+      "url": "https://registon.uz/",
+      "sourceType": "official public operator (Registan Ensemble Directorate, registon.uz)",
+      "address": "\"город Самарканд, Площадь Регистан, медресе Тилля-Кари\" (Registan Square, Tilla-Kari Madrasa, Samarkand)",
+      "operatingEvidence": "Site footer \"© 2026 Дирекция Ансамбля Регистан\"; news dated 15-11-2026 (Samarkand Marathon) and 20-10-2026. Tickets sold online at https://tickets.registon.uz (ticket page not readable).",
+      "hours": "\"Ансамбль Регистан работает без выходных\" (open every day). 20 November to 20 February: \"с 08-00 до 20-00 часов\"; 20 February to 20 November: \"с 07-00 до 24-00 часов\". An older notice dated 21 November 2025 gave 08:00-22:00 and said the light-sound and 3D laser shows were paused for equipment repair.",
+      "confidence": "high"
+    },
+    {
+      "name": "Eternal City",
+      "kind": "landmark",
+      "url": "https://www.silkroad-samarkand.com/resort/eternal-city/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "\"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "Operator page (footer \"Silk Road Samarkand © 2026\") describes \"a unique ethnographic park featuring an Amphitheater that rotates 360 degrees in just 60 seconds\", more than 50 workshops, and master classes by pre-booking; street performers in the warm months.",
+      "hours": "not published for the park as a whole",
+      "confidence": "high"
+    },
+    {
+      "name": "Rowing Canal boat rides",
+      "kind": "scenic",
+      "url": "https://www.silkroad-samarkand.com/recreation/nezabyvaemye-progulki-po-grebnomu-kanalu_/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "\"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "\"Book a boat for a leisurely ride with friends or family\"; online booking at https://boats.silkroad-samarkand.com/ or +998 94 670 01 01. Fleet of 6 eight-seat boats, one 30-seat boat and two 20-seat VIP boats.",
+      "hours": "not published; season not stated",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Buyuk Samarkand Restaurant",
+      "kind": "meal",
+      "url": "https://www.silkroad-samarkand.com/restaurants/buyuk/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "Eternal City, \"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "Uzbek and traditional Eastern dishes; \"accommodates up to 400 people\"; table booking by phone (+998 55 705 55 55).",
+      "hours": "Own page: \"daily from 11:00 am to 11:00 pm\" (the Eternal City page gives 11:00 am to midnight)",
+      "confidence": "high"
+    },
+    {
+      "name": "The Afrosiyob Restaurant",
+      "kind": "meal",
+      "url": "https://www.silkroad-samarkand.com/restaurants/siab/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "Eternal City, \"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "\"Themed restaurant of national Uzbek cuisine\"; \"Book your table\" by phone.",
+      "hours": "Every day, 11:00 am to 11:00 pm (own page)",
+      "confidence": "high"
+    },
+    {
+      "name": "Rubaiy",
+      "kind": "cafe",
+      "url": "https://www.silkroad-samarkand.com/restaurants/chaykhana-chay/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "Eternal City, \"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "Listed as a traditional Uzbek tea house in the Eternal City; capacity 20; \"Book your table\" by phone.",
+      "hours": "Own page: \"Working hours: 11:00 am - 11:00 pm\" (the Eternal City page gives 8:00 am to 8:00 pm)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Eternal City Tandoor Bakery",
+      "kind": "bakery",
+      "url": "https://www.silkroad-samarkand.com/restaurants/tandyr/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "Eternal City, \"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "\"Samarkand bread baked in our tandoors\" and samsa; \"Book your table\" by phone; footer \"© 2026\".",
+      "hours": "Own page: \"9.00 am - 10.00 pm\" (the Eternal City page gives 8:00 am to 8:00 pm)",
+      "confidence": "high"
+    },
+    {
+      "name": "\"Olot Somsa\" Tea House",
+      "kind": "meal",
+      "url": "https://www.silkroad-samarkand.com/restaurants/olot-somsa-tea-house/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "\"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\" (Eternal City)",
+      "operatingEvidence": "\"a cafe where you can try the delicious Bukhara-style olot samsa\" plus à la carte dishes; booking by phone or email.",
+      "hours": "10:00 am to 10:00 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "\"Majnuntol\" Teahouse",
+      "kind": "meal",
+      "url": "https://www.silkroad-samarkand.com/restaurants/majnuntol-teahouse/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "Eternal City, \"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "Serves \"freshly baked Samarkand \"Osiyo\" bread, juicy shashlik, hearty jiz-biz, and fragrant herbal tea\" on open-air tapchans and gazebos over the water; booking by phone.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sky Bar",
+      "kind": "bar",
+      "url": "https://www.silkroad-samarkand.com/restaurants/sky-bar/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "20th floor, Hilton Samarkand Regency, \"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "Craft cocktails and live music; jazz evenings \"every Friday, starting at 8:00 PM\" on a page dated 06.07.2026 (https://www.silkroad-samarkand.com/specials/live-music-and-jazz/).",
+      "hours": "\"open from 5:00 pm to 2:00 am\"; closed Mondays and Tuesdays",
+      "confidence": "high"
+    },
+    {
+      "name": "The Seasons Restaurant",
+      "kind": "meal",
+      "url": "https://www.silkroad-samarkand.com/restaurants/seasons/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "1st floor, Hilton Samarkand Regency, \"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "Breakfast buffet of international and national dishes; booking by phone.",
+      "hours": "Daily, \"from 7:00 am to 11:00 am\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The El Sabor Meat Restaurant",
+      "kind": "meal",
+      "url": "https://www.silkroad-samarkand.com/restaurants/meat-restaurant-el-sabor/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "Hilton Samarkand Regency (page says both \"ground floor\" and \"1st floor\"), \"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "Charcoal-cooked meat from an open kitchen and a selected wine collection; table booking by phone.",
+      "hours": "\"daily from 12:00 pm to 11:00 pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Hilton Samarkand Regency lobby bar",
+      "kind": "cafe",
+      "url": "https://www.silkroad-samarkand.com/restaurants/lobby-bar-samarkand-regency-amir-temur/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "1st floor, Hilton Samarkand Regency, \"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "\"a rich choice of desserts made in-house\" with \"hot and cold drinks\" and cocktails; booking by phone.",
+      "hours": "\"24/7\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Li Bai Lounge Bar",
+      "kind": "bar",
+      "url": "https://www.silkroad-samarkand.com/restaurants/li-bai/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "20th floor, Silk Road by Minyoun, \"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "Panoramic lounge bar with show programmes and DJ sets; tables booked by phone.",
+      "hours": "Daily 18:00 to 02:00; Fridays and Saturdays until 03:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Ming Lounge",
+      "kind": "bar",
+      "url": "https://www.silkroad-samarkand.com/restaurants/ming-lounge/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "1st floor, Silk Road by Minyoun, \"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "\"Enjoy craft cocktails and drinks from a unique collection\"; booking by phone.",
+      "hours": "\"24/7\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The Gourmet Market Restaurant",
+      "kind": "meal",
+      "url": "https://www.silkroad-samarkand.com/restaurants/gourmet-market/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "1st floor, Silk Road by Minyoun, \"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "\"Restaurant for breakfast\" with a morning buffet; 134 seats indoors plus a 240-seat terrace; booking by phone.",
+      "hours": "\"daily from 7:00 am to 11:00 am\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The Ipak Fusion Restaurant",
+      "kind": "meal",
+      "url": "https://www.silkroad-samarkand.com/restaurants/the-ipak-fusion-restaurant/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "1st floor, Silk Road by Minyoun, \"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "Pan-Asian and European cooking, \"a modern author's interpretation\"; booking by phone.",
+      "hours": "Every day, 11:00 am to 11:00 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Silk & Spice — Restaurant & Bar",
+      "kind": "meal",
+      "url": "https://www.silkroad-samarkand.com/restaurants/silk-spice-restaurant-bar-en/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "Ground floor, Lia! by Minyoun Stars of Ulugbek, \"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "Contemporary Uzbek cooking; bar with \"a wide selection of beverages and desserts\"; reservations by phone.",
+      "hours": "Lunch 11:00 am to 3:00 pm; dinner 5:00 pm to 11:00 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Khmelnov (Savitsky Plaza)",
+      "kind": "meal",
+      "url": "https://www.silkroad-samarkand.com/restaurants/trattoria-savitsky-en/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "Ground floor, Savitsky Plaza, \"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "\"Italian restaurant; breakfast and dinner venue\" with pasta, pizza and desserts; booking by phone.",
+      "hours": "Breakfast Monday to Friday 7:00-10:30 am, Saturday and Sunday 7:00-11:00 am; dinner 6:00-10:30 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Lia Lounge Bar",
+      "kind": "bar",
+      "url": "https://www.silkroad-samarkand.com/restaurants/lia-lounge-bar-en/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "Ground floor, Lia! by Minyoun Stars of Ulugbek, \"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "Freshly brewed coffee, premium teas, signature cocktails, light snacks and desserts; booking by phone.",
+      "hours": "Open 24 hours daily",
+      "confidence": "high"
+    },
+    {
+      "name": "The Sumalak Restaurant",
+      "kind": "meal",
+      "url": "https://www.silkroad-samarkand.com/restaurants/sumalak/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "1st floor, Wellness Park Hotel Bactria, \"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "Healthy-diet menu; signature dish sumalak, made from sprouted wheat; booking by phone or email.",
+      "hours": "Breakfast daily 7:00-11:00 am; \"From 12:00 pm to 11:00 pm the restaurant serves à la carte menu\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The Khamsa Restaurant",
+      "kind": "meal",
+      "url": "https://www.silkroad-samarkand.com/restaurants/khamsa/",
+      "sourceType": "operator's own site (Silk Road Samarkand)",
+      "address": "Ground floor, Hilton Garden Inn Samarkand Afrosiyob, \"Rowing canal, Konigil massif, Samarkand, 140319, Uzbekistan\"",
+      "operatingEvidence": "Breakfast buffet with fresh pastries, then à la carte lunch and dinner; up to 100 guests; booking by phone.",
+      "hours": "\"Buffet breakfast: daily, 7:00 am–11:00 am\"; à la carte 12:00 pm to midnight",
+      "confidence": "high"
+    },
+    {
+      "name": "Platan",
+      "kind": "meal",
+      "url": "https://platan-hotel.uz/dining.html",
+      "sourceType": "operator's own site (Platan hotel complex)",
+      "address": "2 Pushkin Street, Samarkand",
+      "operatingEvidence": "European and Asian menu (farm chicken, marbled beef steak); reservations by WhatsApp form, confirmed only after the restaurant replies. No dated 2026 content seen.",
+      "hours": "\"Open daily 10:00 — 01:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Safia (Mirzo Ulugbek Street)",
+      "kind": "bakery",
+      "url": "https://safiabakery.uz/uz/locations",
+      "sourceType": "operator's own site (Safia)",
+      "address": "\"Самарканд, улица Мирзо Улугбека, 16А\" (branch \"Самарканд (Мироншох)\")",
+      "operatingEvidence": "Branch list on the chain's site; homepage carries 2026 promotions (coffee subscription July 2026, autumn chocolate puff pastry September 2026).",
+      "hours": "\"00:00 – 23:59\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Safia (Orzu Mahmudov Street)",
+      "kind": "bakery",
+      "url": "https://safiabakery.uz/uz/locations",
+      "sourceType": "operator's own site (Safia)",
+      "address": "\"Самарканд, улица Орзу Махмудова, 13\" (branch \"Самарканд Фудстрид\")",
+      "operatingEvidence": "Branch list on the chain's site; homepage carries 2026 promotions (coffee subscription July 2026, autumn chocolate puff pastry September 2026).",
+      "hours": "\"08:00 – 24:00\"",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Registan Square",
+      "reason": "Confirmed under its operator's name, Registan Ensemble.",
+      "url": "https://registon.uz/"
+    },
+    {
+      "name": "Registan after sunset",
+      "reason": "generic, not a place (covered by Registan Ensemble).",
+      "url": ""
+    },
+    {
+      "name": "Gur-e-Amir",
+      "reason": "Operator site (Samarkand State Museum-Reserve, samarkandmuseum.uz) returned HTTP 500 on every attempt; no other official page found. Not evidence of closure.",
+      "url": "https://samarkandmuseum.uz/en"
+    },
+    {
+      "name": "Bibi-Khanym Mosque",
+      "reason": "Operator site samarkandmuseum.uz returned HTTP 500; no other official page found. Not evidence of closure.",
+      "url": "https://samarkandmuseum.uz/en"
+    },
+    {
+      "name": "Shah-i-Zinda",
+      "reason": "Input entry \"Shah-i-Zinda morning\". Operator site samarkandmuseum.uz returned HTTP 500; no other official page found. Not evidence of closure.",
+      "url": "https://samarkandmuseum.uz/en"
+    },
+    {
+      "name": "Afrasiab Museum",
+      "reason": "Gap candidate. Operator site samarkandmuseum.uz returned HTTP 500; only a tourism-board news item found, which is not accepted evidence.",
+      "url": "https://samarkandmuseum.uz/en"
+    },
+    {
+      "name": "Ulugbek Observatory",
+      "reason": "Gap candidate. Operator site samarkandmuseum.uz returned HTTP 500; only a tourism-board news item found, which is not accepted evidence.",
+      "url": "https://samarkandmuseum.uz/en"
+    },
+    {
+      "name": "Siab Bazaar",
+      "reason": "No official operator website found; only travel guides, maps and Wikipedia.",
+      "url": ""
+    },
+    {
+      "name": "El Merosi Theatre of Historical Costume",
+      "reason": "Official site gives the address (\"Ул. Алишера Навои,27\") but no current operating evidence: no 2026 content, and the sessions page returned HTTP 404.",
+      "url": "https://elmerosi.uz/index.php/ru/about"
+    },
+    {
+      "name": "Teahouse \"Manzara\"",
+      "reason": "Operator page says it \"is open during the high season\" without stating dates; not confirmed as open now.",
+      "url": "https://www.silkroad-samarkand.com/restaurants/haykhona-plov/"
+    },
+    {
+      "name": "Silk Road Samarkand Musical Fountain",
+      "reason": "Operator page says the show runs daily \"except during the winter season\"; not running at the time of review.",
+      "url": "https://www.silkroad-samarkand.com/recreation/muzykalnyy-fontan-feeriya-vody-sveta-i-muzyki/"
+    },
+    {
+      "name": "Khovrenko Winery Museum of Winemaking",
+      "reason": "No official operator website found.",
+      "url": ""
+    },
+    {
+      "name": "Meros Paper Mill (Konigil)",
+      "reason": "No operator website found; meros.uz page names no operator, gives no address and is a 2017 article.",
+      "url": "https://meros.uz/en/object/fabrika-meros-i-samarkandskaya-bumaga"
+    },
+    {
+      "name": "Hilton Samarkand Regency (hilton.com dining page)",
+      "reason": "hilton.com returned HTTP 403; the hotel's outlets were checked on the Silk Road Samarkand site instead.",
+      "url": "https://www.hilton.com/en/hotels/skdsrhi-hilton-samarkand-regency/dining/"
+    },
+    {
+      "name": "Crowne Plaza Samarkand",
+      "reason": "ihg.com returned HTTP 403.",
+      "url": "https://www.ihg.com/crowneplaza/hotels/us/en/samarkand/skdss/hoteldetail/dining"
+    },
+    {
+      "name": "Karimbek",
+      "reason": "No official website found.",
+      "url": ""
+    },
+    {
+      "name": "Bibikhanum Teahouse",
+      "reason": "No official website found.",
+      "url": ""
+    },
+    {
+      "name": "plov and a market meal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Samarkand market or cafe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Registan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe near Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in University district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dessert stop in Registan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost Registan walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public viewpoint near Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around University district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through University district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood market stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Registan Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal in Registan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored day around Registan after sunset",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening in Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Gur-e-Amir",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Registan evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long dinner in Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic morning near University district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Registan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Family-friendly Registan Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Easy outing around Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near University district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A hands-on stop near Registan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic outing with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A treat everyone can agree on",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Early visit to Registan Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Registan cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided Siab Bazaar",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or gallery at your own pace",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in University district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of University district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Registan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Registan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Old City bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Registan Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local pastry to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through University district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed brunch near Registan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual lunch near Gur-e-Amir",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local stop around University district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market lunch in Registan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quick meal between sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday table in Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower dinner in University district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty near Registan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Registan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Bibi-Khanym Mosque",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A late drink after dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A rooftop or waterfront evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Registan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Old City morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Registan Square",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A fresh bake near University district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A pastry stop between neighborhoods",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Registan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup near University district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A coffee stop before the first sight",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood cafe break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view with your morning coffee",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Registan Ensemble",
+        "Eternal City",
+        "Rowing Canal boat rides"
+      ],
+      "bestFirstTimers": [
+        "Registan Ensemble",
+        "Eternal City",
+        "The Afrosiyob Restaurant",
+        "Safia (Mirzo Ulugbek Street)"
+      ],
+      "bestRestaurants": [
+        "Platan",
+        "The El Sabor Meat Restaurant",
+        "Silk & Spice — Restaurant & Bar",
+        "The Ipak Fusion Restaurant"
+      ],
+      "bestBudget": [
+        "Safia (Orzu Mahmudov Street)",
+        "\"Olot Somsa\" Tea House",
+        "Eternal City Tandoor Bakery",
+        "\"Majnuntol\" Teahouse"
+      ],
+      "bestLuxury": [
+        "The El Sabor Meat Restaurant",
+        "Li Bai Lounge Bar",
+        "Ming Lounge",
+        "The Seasons Restaurant"
+      ],
+      "bestCouples": [
+        "Rowing Canal boat rides",
+        "Sky Bar",
+        "Platan",
+        "Li Bai Lounge Bar"
+      ],
+      "bestKids": [
+        "Eternal City",
+        "\"Olot Somsa\" Tea House",
+        "Safia (Orzu Mahmudov Street)",
+        "The Sumalak Restaurant"
+      ],
+      "bestSolo": [
+        "Registan Ensemble",
+        "Lia Lounge Bar",
+        "Rubaiy",
+        "Hilton Samarkand Regency lobby bar"
+      ],
+      "bestUnique": [
+        "Eternal City",
+        "\"Majnuntol\" Teahouse",
+        "Rubaiy",
+        "The Sumalak Restaurant"
+      ],
+      "bestBreakfast": [
+        "The Seasons Restaurant",
+        "The Gourmet Market Restaurant",
+        "The Khamsa Restaurant",
+        "Khmelnov (Savitsky Plaza)"
+      ],
+      "bestLunch": [
+        "Silk & Spice — Restaurant & Bar",
+        "The Afrosiyob Restaurant",
+        "The Buyuk Samarkand Restaurant",
+        "The Khamsa Restaurant"
+      ],
+      "bestDinner": [
+        "Platan",
+        "The Buyuk Samarkand Restaurant",
+        "Khmelnov (Savitsky Plaza)",
+        "The Ipak Fusion Restaurant"
+      ],
+      "bestCocktails": [
+        "Sky Bar",
+        "Li Bai Lounge Bar",
+        "Ming Lounge",
+        "Lia Lounge Bar"
+      ],
+      "bestBakeries": [
+        "Eternal City Tandoor Bakery",
+        "Safia (Mirzo Ulugbek Street)",
+        "Safia (Orzu Mahmudov Street)"
+      ],
+      "bestCoffee": [
+        "Lia Lounge Bar",
+        "Hilton Samarkand Regency lobby bar",
+        "Safia (Mirzo Ulugbek Street)"
+      ]
+    },
+    "queries": {
+      "Registan Ensemble": "Registan Ensemble Registan Square Samarkand",
+      "Eternal City": "Eternal City Silk Road Samarkand Rowing Canal Konigil Samarkand",
+      "Rowing Canal boat rides": "Rowing Canal Silk Road Samarkand Konigil Samarkand",
+      "The Buyuk Samarkand Restaurant": "Buyuk Samarkand Restaurant Eternal City Rowing Canal Konigil Samarkand",
+      "The Afrosiyob Restaurant": "Afrosiyob Restaurant Eternal City Rowing Canal Konigil Samarkand",
+      "Rubaiy": "Rubaiy tea house Eternal City Rowing Canal Konigil Samarkand",
+      "Eternal City Tandoor Bakery": "Tandoor Bakery Eternal City Rowing Canal Konigil Samarkand",
+      "\"Olot Somsa\" Tea House": "Olot Somsa Tea House Silk Road Samarkand Rowing Canal Konigil Samarkand",
+      "\"Majnuntol\" Teahouse": "Majnuntol Teahouse Eternal City Rowing Canal Konigil Samarkand",
+      "Sky Bar": "Sky Bar Hilton Samarkand Regency Rowing Canal Konigil Samarkand",
+      "The Seasons Restaurant": "The Seasons Restaurant Hilton Samarkand Regency Rowing Canal Konigil Samarkand",
+      "The El Sabor Meat Restaurant": "El Sabor Hilton Samarkand Regency Rowing Canal Konigil Samarkand",
+      "Hilton Samarkand Regency lobby bar": "Hilton Samarkand Regency Rowing Canal Konigil Samarkand",
+      "Li Bai Lounge Bar": "Li Bai Lounge Bar Silk Road by Minyoun Rowing Canal Konigil Samarkand",
+      "Ming Lounge": "Ming Lounge Silk Road by Minyoun Rowing Canal Konigil Samarkand",
+      "The Gourmet Market Restaurant": "Gourmet Market Silk Road by Minyoun Rowing Canal Konigil Samarkand",
+      "The Ipak Fusion Restaurant": "Ipak Fusion Silk Road by Minyoun Rowing Canal Konigil Samarkand",
+      "Silk & Spice — Restaurant & Bar": "Silk & Spice Lia! by Minyoun Stars of Ulugbek Rowing Canal Konigil Samarkand",
+      "Khmelnov (Savitsky Plaza)": "Khmelnov Savitsky Plaza Rowing Canal Konigil Samarkand",
+      "Lia Lounge Bar": "Lia Lounge Bar Lia! by Minyoun Stars of Ulugbek Rowing Canal Konigil Samarkand",
+      "The Sumalak Restaurant": "Sumalak Restaurant Wellness Park Hotel Bactria Rowing Canal Konigil Samarkand",
+      "The Khamsa Restaurant": "Khamsa Restaurant Hilton Garden Inn Samarkand Afrosiyob Rowing Canal Konigil Samarkand",
+      "Platan": "Platan 2 Pushkin Street Samarkand",
+      "Safia (Mirzo Ulugbek Street)": "Safia 16A Mirzo Ulugbek Street Samarkand",
+      "Safia (Orzu Mahmudov Street)": "Safia 13 Orzu Mahmudov Street Samarkand"
+    },
+    "summary": "The Registan Ensemble, the Eternal City and Rowing Canal at Silk Road Samarkand, and city-centre and resort restaurants, bakeries, breakfast rooms and bars, checked against their own websites.",
+    "highlights": [
+      "Registan Ensemble",
+      "Eternal City",
+      "Rowing Canal boat rides",
+      "Li Bai Lounge Bar"
+    ],
+    "tip": "The Registan Ensemble is open every day (08:00 to 20:00 from 20 November to 20 February), but Sky Bar is closed on Mondays and Tuesdays, so save a rooftop evening for another night, such as its Friday jazz from 8:00 pm.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Registan daily; Sky Bar shut Mon and Tue",
+        "copy": "The Registan Ensemble says it works without days off. Sky Bar on the 20th floor of Hilton Samarkand Regency is closed on Mondays and Tuesdays, while Li Bai Lounge Bar opens daily."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Registan tickets online",
+        "copy": "The Registan Ensemble Directorate sells tickets online at tickets.registon.uz. Rowing Canal boats can be booked at boats.silkroad-samarkand.com or on +998 94 670 01 01."
+      },
+      {
+        "label": "Table reservations",
+        "value": "Phone or WhatsApp",
+        "copy": "Silk Road Samarkand restaurants and bars, including Sky Bar, El Sabor and Silk & Spice, take table bookings on +998 55 705 55 55. Platan takes requests through a WhatsApp form and confirms only after it replies."
+      },
+      {
+        "label": "Seasonal hours",
+        "value": "Registan winter hours",
+        "copy": "From 20 November to 20 February the Registan Ensemble opens 08:00 to 20:00; from 20 February to 20 November it opens 07:00 to midnight. Eternal City master classes need booking ahead, and its street performers appear in the warm months."
+      }
+    ],
+    "dek": "Spend a morning at the Registan, then head out to the Silk Road Samarkand complex, about 20 minutes by car, for the Eternal City and an evening on the 20th floor.",
+    "intro": [
+      "This guide covers Samarkand through places whose own websites we could read: the Registan Ensemble in the city centre, the Silk Road Samarkand resort on the Rowing Canal in the Konigil area, and a handful of city restaurants and bakeries. The Registan Ensemble Directorate says the square works without days off. From 20 November to 20 February it opens 08:00 to 20:00, and from 20 February to 20 November it opens 07:00 to midnight. You can buy tickets online through tickets.registon.uz. Gur-e-Amir, Bibi-Khanym and Shah-i-Zinda are not included because the museum-reserve website could not be read.",
+      "Silk Road Samarkand says it is about 20 minutes by car from the historic centre. Its Eternal City is an ethnographic park with craft streets, more than 50 workshops for woodcarving, ceramics, papermaking and carpets, and an amphitheatre that the operator says rotates 360 degrees in 60 seconds. Master classes need booking ahead, and street performers appear in the warm months. You can also book a boat on the 2.2-kilometre Rowing Canal online or by phone. Inside the Eternal City, the Afrosiyob Restaurant serves themed Uzbek cooking daily from 11:00 am to 11:00 pm, and a tandoor bakery sells Samarkand bread and samsa.",
+      "For a slower morning, The Seasons at Hilton Samarkand Regency and The Gourmet Market at Silk Road by Minyoun both serve breakfast buffets from 7:00 to 11:00 am. The Khamsa at Hilton Garden Inn Samarkand Afrosiyob adds fresh pastries to its buffet. In the city, Safia on Mirzo Ulugbek Street lists round-the-clock hours, and its Orzu Mahmudov Street branch opens 08:00 to midnight. Platan, at 2 Pushkin Street, opens daily from 10:00 to 01:00 with a European and Asian menu. It takes booking requests through WhatsApp and confirms a table only after it replies, so send yours early.",
+      "Evenings centre on the resort towers. Sky Bar, on the 20th floor of Hilton Samarkand Regency, opens 5:00 pm to 2:00 am, is closed on Mondays and Tuesdays, and holds jazz every Friday from 8:00 pm. Li Bai Lounge Bar, on the 20th floor of Silk Road by Minyoun, opens daily from 18:00 to 02:00 and stays open until 03:00 on Fridays and Saturdays. Ming Lounge and Lia Lounge Bar are open around the clock. For dinner, El Sabor cooks meat over charcoal from noon to 11:00 pm, and Silk & Spice serves contemporary Uzbek dishes."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the Registan Ensemble, which is open every day, then take the 20-minute drive to the Eternal City at Silk Road Samarkand."
+      ],
+      [
+        "A slower morning",
+        "Take the 7:00 to 11:00 am breakfast buffet at The Seasons or The Gourmet Market, or pick up a pastry at Safia on Mirzo Ulugbek Street."
+      ],
+      [
+        "Before booking",
+        "Sky Bar is closed on Mondays and Tuesdays, Registan opens every day, and Silk Road Samarkand tables are booked on +998 55 705 55 55."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Samarkand State Museum-Reserve site (samarkandmuseum.uz) returned HTTP 500 on every attempt, so Gur-e-Amir, Bibi-Khanym, Shah-i-Zinda, the Afrasiab Museum and the Ulugbek Observatory could not be checked; this is not evidence of closure. hilton.com and ihg.com returned HTTP 403, so Hilton outlets were checked on the Silk Road Samarkand site instead. The Registan ticket page (tickets.registon.uz) showed no readable prices, and a Registan notice dated 21 November 2025 gave different hours (08:00 to 22:00) and paused the light and laser shows; the seasonal hours used here come from the current registon.uz page. Silk Road Samarkand gives one complex address rather than per-venue street addresses, and some of its pages disagree on hours (Buyuk Samarkand, Rubaiy and the tandoor bakery). Opening hours were not published for the Eternal City, the Rowing Canal boats or Majnuntol Teahouse, and the boats' season is not stated. Platan's page has no dated 2026 content. Siab Bazaar, El Merosi, the Khovrenko winery and the Meros paper mill had no usable official page.",
+  "injectionLikeText": []
+}
