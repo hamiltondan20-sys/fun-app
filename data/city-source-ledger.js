@@ -84434,12 +84434,6 @@ window.HB_DATA.citySourceLedger = {
         "checkedOn": "2026-10-27",
         "operatingEvidence": "\"We are open Tuesday to Sunday each week from mid-February to 3 January 2027\"; prices apply \"from 2nd September 2026\"; tickets bookable online or at the ticket office."
       },
-      "Beckford's Tower": {
-        "url": "https://beckfordstower.org.uk/",
-        "sourceType": "operator's own site",
-        "checkedOn": "2026-10-27",
-        "operatingEvidence": "Dated 2026 opening periods published, including \"31 October to 13 December 2026\"; \"AABC Conservation Awards 2026 – Finalist\"."
-      },
       "Jane Austen Centre": {
         "url": "https://www.janeausten.co.uk/",
         "sourceType": "operator's own site",

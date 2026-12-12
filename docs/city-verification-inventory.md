@@ -76,7 +76,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Bangkok, Thailand | bangkok | source-verified | source-checked | 26 | 36 | 15 | 14 | None |
 | Barcelona, Spain | barcelona | source-verified | source-checked | 24 | 46 | 15 | 15 | None |
 | Bariloche, Argentina | bariloche | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Bath, United Kingdom | bath | source-verified | source-checked | 27 | 54 | 15 | 15 | None |
+| Bath, United Kingdom | bath | source-verified | source-checked | 26 | 54 | 15 | 15 | None |
 | Beijing, China | beijing | source-verified | source-checked | 26 | 43 | 15 | 15 | None |
 | Belfast, United Kingdom | belfast | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Belgrade, Serbia | belgrade | source-verified | source-checked | 30 | 46 | 15 | 15 | None |
