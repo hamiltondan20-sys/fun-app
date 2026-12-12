@@ -21378,4 +21378,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 10, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Oslo, Norway: source review of 2026-12-11 (docs/content-research/oslo-2026-12-11.md).
+  {
+    const cityKey = "Oslo, Norway";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["MUNCH","Nasjonalmuseet","Norsk Folkemuseum","Ekebergparken"],
+      bestFirstTimers: ["MUNCH","Nasjonalmuseet","Fram Museum","Nobel Peace Center"],
+      bestRestaurants: ["Engebret Café","Grand Café","Theatercaféen","Kontrast"],
+      bestBudget: ["Ekebergparken","MUNCH","Mathallen Oslo","Vippa"],
+      bestLuxury: ["Maaemo","Grand Café","Theatercaféen"],
+      bestCouples: ["Frognerseteren","Ekebergrestauranten","Himkok","Astrup Fearnley Museet"],
+      bestKids: ["Norsk Teknisk Museum","Kon-Tiki Museum","Fram Museum","Natural History Museum (Botanical Garden)"],
+      bestSolo: ["Tim Wendelboe","Nasjonalmuseet","Astrup Fearnley Museet","Mathallen Oslo"],
+      bestUnique: ["Norwegian Maritime Museum","Ekebergparken","Torggata Botaniske","Nobel Peace Center"],
+      bestBreakfast: ["Grand Café","Åpent Bakeri (Inkognito Terrasse)"],
+      bestLunch: ["Engebret Café","Mathallen Oslo","Vippa","Theatercaféen"],
+      bestDinner: ["Maaemo","Kontrast","Engebret Café","Ekebergrestauranten"],
+      bestCocktails: ["Himkok","Torggata Botaniske"],
+      bestBakeries: ["Åpent Bakeri (Inkognito Terrasse)"],
+      bestCoffee: ["Tim Wendelboe","Supreme Roastworks (Thorvald Meyers gate)","Kaffebrenneriet (Karl Johans gate 24)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "MUNCH": "MUNCH Edvard Munchs plass 1 Oslo",
+      "Nasjonalmuseet": "Nasjonalmuseet Brynjulf Bulls plass 3 Oslo",
+      "Norsk Folkemuseum": "Norsk Folkemuseum Museumsveien 10 Oslo",
+      "Ekebergparken": "Ekebergparken Kongsveien 23 Oslo",
+      "Fram Museum": "Fram Museum Bygdøynesveien 39 Oslo",
+      "Nobel Peace Center": "Nobel Peace Center Brynjulf Bulls plass 1 Oslo",
+      "Engebret Café": "Engebret Café Bankplassen 1 Oslo",
+      "Grand Café": "Grand Café Karl Johans gate 31 Oslo",
+      "Theatercaféen": "Theatercaféen Stortingsgata 24-26 Oslo",
+      "Kontrast": "Kontrast Maridalsveien 15 Oslo",
+      "Mathallen Oslo": "Mathallen Oslo Vulkan 5 Oslo",
+      "Vippa": "Vippa Akershusstranda 25 Oslo",
+      "Maaemo": "Maaemo Dronning Eufemias gate 23 Oslo",
+      "Frognerseteren": "Frognerseteren Holmenkollveien 200 Oslo",
+      "Ekebergrestauranten": "Ekebergrestauranten Kongsveien 15 Oslo",
+      "Himkok": "Himkok Storgata 27 Oslo",
+      "Astrup Fearnley Museet": "Astrup Fearnley Museet Strandpromenaden 2 Oslo",
+      "Norsk Teknisk Museum": "Norsk Teknisk Museum Kjelsåsveien 143 Oslo",
+      "Kon-Tiki Museum": "Kon-Tiki Museum Bygdøynesveien 36 Oslo",
+      "Natural History Museum (Botanical Garden)": "Natural History Museum Sars' gate 1 Oslo",
+      "Tim Wendelboe": "Tim Wendelboe Grüners gate 1 Oslo",
+      "Norwegian Maritime Museum": "Norwegian Maritime Museum Bygdøynesveien 37 Oslo",
+      "Torggata Botaniske": "Torggata Botaniske Torggata 17B Oslo",
+      "Åpent Bakeri (Inkognito Terrasse)": "Åpent Bakeri Inkognito Terrasse 1 Oslo",
+      "Supreme Roastworks (Thorvald Meyers gate)": "Supreme Roastworks Thorvald Meyers gate 18 Oslo",
+      "Kaffebrenneriet (Karl Johans gate 24)": "Kaffebrenneriet Karl Johans gate 24 Oslo"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Oslo" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Art and history museums, the Bygdøy collections, a sculpture park, food halls, restaurants, cocktail bars, a bakery and coffee bars in Oslo, each checked against its own website.";
+    cityGuide.highlights = ["MUNCH","Nasjonalmuseet","Norsk Folkemuseum","Fram Museum"];
+    cityGuide.tip = "Norsk Folkemuseum, the Norwegian Maritime Museum, Astrup Fearnley Museet, the Nobel Peace Center, Norsk Teknisk Museum and Mathallen Oslo are closed on Mondays, while Engebret Café and Grand Café are closed on Sundays, so plan Bygdøy and those meals around those days.";
+    data.destinationFacts[cityKey] = "Norsk Folkemuseum, the Norwegian Maritime Museum, Astrup Fearnley Museet, the Nobel Peace Center, Norsk Teknisk Museum and Mathallen Oslo are closed on Mondays, while Engebret Café and Grand Café are closed on Sundays, so plan Bygdøy and those meals around those days.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Art and history museums, the Bygdøy collections, a sculpture park, food halls, restaurants, cocktail bars, a bakery and coffee bars in Oslo, each checked against its own website.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Sundays",
+        "copy": "Norsk Folkemuseum, the Norwegian Maritime Museum, Astrup Fearnley Museet, the Nobel Peace Center, Norsk Teknisk Museum and Mathallen Oslo are closed on Mondays. Engebret Café and Grand Café are closed on Sundays."
+      },
+      {
+        "label": "Timed tickets",
+        "value": "Book MUNCH ahead",
+        "copy": "MUNCH asks you to buy timed entrance tickets in advance; adults pay 220 NOK and under-18s go free. Entry is free on the first Wednesday of each month from 18:00 to 21:00, except in July, August and September."
+      },
+      {
+        "label": "Restaurant booking",
+        "value": "Plan ahead",
+        "copy": "Maaemo releases tables on the 1st of each month at 12:00 CET, two months ahead of the date you want. Engebret Café takes December 2026 reservations by email only, and Theatercaféen books online for parties of up to 8."
+      },
+      {
+        "label": "Bags and walk-ins",
+        "value": "Check the rules",
+        "copy": "MUNCH lockers take hand luggage up to 55x40x23 cm, and backpacks, liquids and umbrellas are not allowed in its exhibition halls. Himkok takes no bookings and has no dress code; groups of fewer than nine can simply walk in."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book MUNCH's timed tickets and any Maaemo table early, and save Mondays for places that stay open, such as MUNCH and the Fram Museum.",
+      intro: [
+        "Oslo's central museums are the backbone of this guide. At MUNCH, on Edvard Munchs plass in Bjørvika, you are asked to buy timed entrance tickets in advance; it opens 10–18 from Sunday to Tuesday and 10–21 from Wednesday to Saturday. Lockers take hand luggage only, and backpacks, liquids and umbrellas stay out of the exhibition halls. Nasjonalmuseet on Brynjulf Bulls plass lists three current shows: an Artemisia Gentileschi exhibition until 7 February 2027, Adrián Villar Rojas's The End of Imagination until 7 March 2027, and Metis. Ole Jørgen Ness until 29 March 2027.",
+        "On the Bygdøy peninsula, Norsk Folkemuseum on Museumsveien opens Tuesday to Sunday, 11.00–16.00, and is closed on Mondays; its guided Stave Church and Hove Farmhouse tours are included with admission. The Norwegian Maritime Museum at Bygdøynesveien 37 keeps the same Tuesday-to-Sunday, 11:00–16:00 pattern, though its Café FJORD is closed for building works until 15 January 2027. The Fram Museum says it is open every day, 10:00–17:00, and the Kon-Tiki Museum's site gives 10:00–17:00 from September to April.",
+        "Back by the fjord, Astrup Fearnley Museet at Strandpromenaden 2 is closed on Mondays and open until 19:00 on Thursdays, with Pushwagner running from 29 November 2026 to 11 April 2027. The Nobel Peace Center lists (IN)JUSTICE as opening on 12 December 2026 and running until 21 November 2027, and its hours for September to December 2026 show it closed on Mondays and open until 20:00 on Wednesdays. With children, Norsk Teknisk Museum at Kjelsåsveien 143 is closed on Mondays, and Ekebergparken's sculpture park is open 24 hours with free entry.",
+        "For food, Engebret Café at Bankplassen 1 is closed on Sundays and takes December 2026 reservations by email only. Grand Café on Karl Johans gate serves breakfast and is also closed on Sundays. Maaemo releases tables on the 1st of each month at 12:00 CET, two months ahead. Himkok on Storgata takes no bookings, so groups of fewer than nine can walk in. For coffee, Tim Wendelboe's espresso bar is at Grüners gate 1, and Åpent Bakeri on Inkognito Terrasse opens at 07:30 on weekdays."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with MUNCH and Nasjonalmuseet in the centre, then give a day to Bygdøy for Norsk Folkemuseum, the Fram Museum and the Kon-Tiki Museum."
+        ],
+        [
+          "A slower morning",
+          "Begin at Åpent Bakeri on Inkognito Terrasse or Tim Wendelboe on Grüners gate, then walk Ekebergparken's sculpture park, which is open 24 hours with free entry."
+        ],
+        [
+          "Before booking",
+          "Norsk Folkemuseum, the Norwegian Maritime Museum, Astrup Fearnley Museet, the Nobel Peace Center, Norsk Teknisk Museum and Mathallen Oslo are closed on Mondays, while Engebret Café and Grand Café are closed on Sundays."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 11, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

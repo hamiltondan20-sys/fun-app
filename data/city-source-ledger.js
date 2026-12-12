@@ -5,6 +5,611 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Oslo, Norway": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-11",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and holiday hours around Christmas and New Year differ from the weekly hours given. Sites that could not be read: Fuglen (expired certificate), Deichman Bjørvika (403), the Royal Palace (429), Pipervika (domain did not resolve) and Akershus Fortress (404); the Oslo Opera House, Holmenkollen Ski Museum, Vigeland Museum and Oslo City Hall were left out because no street address could be read on their official pages. Published only partially: Nasjonalmuseet, Maaemo, Kontrast and Kaffebrenneriet (Karl Johans gate 24) show no weekly hours on the pages read; the Natural History Museum's hours page returned 404 and only the garden's 07:00 opening was read; Supreme Roastworks lists hours for its pickup location rather than the café; Vippa shows two conflicting weekly schedules; Kon-Tiki Museum's hours are undated and Frognerseteren's page carries a 2025 copyright with Christmas hours that name no year, so their hours are attributed to those pages; Ekebergrestauranten both says it is closed from 20 December to 4 January and that it is open on New Year's Eve; the Nobel Peace Center's pages gave different dates for building work affecting its second floor.",
+    "sourceUrls": [
+      "docs/content-research/oslo-2026-12-11.md",
+      "docs/content-research/oslo-2026-12-11.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "A scenic viewpoint near Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A guided nature or wildlife outing",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A landscape experience shaped by the weather",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy outdoor walk near Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local village or cultural stop",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day outdoors",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional meal near Your main base in Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge, village, or trailhead dinner",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Norway",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A simple lunch between outdoor stops",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A warm drink after a day outside",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A meal with a view of the landscape",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short trail or viewpoint near Your main base in Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Low-cost time outdoors near A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A picnic or simple local meal",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public lookout or scenic drive",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure nature day",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private guide for A scenic viewpoint near Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A comfortable stay near Your main base in Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special landscape outing",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between outdoor highlights",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge or scenic stay near A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A guided nature or wildlife outing",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first outdoor stop near Your main base in Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly nature outing",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A wildlife or landscape experience",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early outdoor start near Your main base in Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk near A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet scenic break in A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal after the day's main outing",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon outdoors",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Norway",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A scenic viewpoint near Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A scenic viewpoint near Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A scenic viewpoint near Oslo and A guided nature or wildlife outing",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Norway near A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A scenic viewpoint near Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Oslo",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fuglen",
+        "url": "https://www.fuglen.com/",
+        "checkedOn": "2026-12-11",
+        "reason": "Fetch failed: certificate has expired. Not bypassed; not evidence of closure."
+      },
+      {
+        "name": "Deichman Bjørvika",
+        "url": "https://www.deichman.no/bibliotekene/bj%C3%B8rvika",
+        "checkedOn": "2026-12-11",
+        "reason": "Fetch refused: HTTP 403 Forbidden. Not bypassed."
+      },
+      {
+        "name": "Royal Palace (Slottet)",
+        "url": "https://www.kongehuset.no/artikkel.html?tid=27648",
+        "checkedOn": "2026-12-11",
+        "reason": "Fetch refused: HTTP 429 Too Many Requests. Not retried."
+      },
+      {
+        "name": "Oslo Opera House",
+        "url": "https://operaen.no/en/",
+        "checkedOn": "2026-12-11",
+        "reason": "Homepage read but shows no street address or opening hours; practical-information, visitor and contact pages returned HTTP 404."
+      },
+      {
+        "name": "Holmenkollen Ski Museum & Tower",
+        "url": "https://holmenkollen.com/en/",
+        "checkedOn": "2026-12-11",
+        "reason": "Current hours and 2026 news read, but no street address on the page; contact and visit pages returned HTTP 404."
+      },
+      {
+        "name": "Vigeland Museum and Vigeland Park",
+        "url": "https://vigeland.museum.no/en",
+        "checkedOn": "2026-12-11",
+        "reason": "Homepage shows current exhibitions but no street address; visit, opening-hours and contact pages returned HTTP 404."
+      },
+      {
+        "name": "Oslo City Hall (Rådhuset)",
+        "url": "https://www.oslo.kommune.no/radhuset/radhusets-apningstider/",
+        "checkedOn": "2026-12-11",
+        "reason": "Official pages give hours (Monday-Saturday 09:00-16:00) and tour rules but no street address on any page read."
+      },
+      {
+        "name": "Akershus Fortress",
+        "url": "https://www.forsvarsbygg.no/no/festningene/finn-din-festning/akershus-festning/",
+        "checkedOn": "2026-12-11",
+        "reason": "Official Forsvarsbygg page returned HTTP 404."
+      },
+      {
+        "name": "Baker Hansen",
+        "url": "https://bakerhansen.no/",
+        "checkedOn": "2026-12-11",
+        "reason": "Homepage lists only the head office in Østerås, no central Oslo branch address; stores page returned HTTP 404."
+      },
+      {
+        "name": "Lysverket",
+        "url": "https://www.lysverket.no/",
+        "checkedOn": "2026-12-11",
+        "reason": "Official site gives \"Rasmus Meyers allé 9, 5015 Bergen\": in Bergen, not Oslo."
+      },
+      {
+        "name": "Hoff bakery",
+        "url": "https://hoff.no/",
+        "checkedOn": "2026-12-11",
+        "reason": "Domain belongs to HOFF SA, a potato products company in Gjøvik; no official bakery site found."
+      },
+      {
+        "name": "Hrimnir Ramen",
+        "url": "https://www.hrimnir.no/",
+        "checkedOn": "2026-12-11",
+        "reason": "Domain belongs to an Icelandic horse club, not the restaurant; no official site found."
+      },
+      {
+        "name": "Pipervika",
+        "url": "https://pipervika.no/",
+        "checkedOn": "2026-12-11",
+        "reason": "Fetch failed: domain did not resolve (ENOTFOUND). Not evidence of closure."
+      }
+    ],
+    "placeSources": {
+      "MUNCH": {
+        "url": "https://munch.no/en/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Visit page sells timed tickets: timed entrance tickets should be bought in advance; adults 220 NOK, children 0-17 free. \"Free admission on the first Wednesday of each month 18:00-21:00\" (not July, August or September)."
+      },
+      "Nasjonalmuseet": {
+        "url": "https://www.nasjonalmuseet.no/en/visit/",
+        "sourceType": "official public operator (National Museum of Art, Architecture and Design)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Current exhibitions listed: Artemisia Gentileschi \"8 October 2026–7 February 2027\"; Adrián Villar Rojas, \"The End of Imagination\", \"19 November 2026–7 March 2027\"; \"Metis. Ole Jørgen Ness\", \"3 December 2026–29 March 2027\"."
+      },
+      "Norsk Folkemuseum": {
+        "url": "https://www.norskfolkemuseum.no/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Lists \"Norsk Folkemuseum Christmas Fair 2026\" (12-13 December) and guided Stave Church and Hove Farmhouse tours \"included with your admission\"."
+      },
+      "Fram Museum": {
+        "url": "https://frammuseum.no/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Visit page states \"The museum is open every day, 10:00–17:00\"; footer \"Copyright © 2026 The Fram Museum\". No dated 2026 notices."
+      },
+      "Kon-Tiki Museum": {
+        "url": "https://www.kon-tiki.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Homepage announces \"Ny utstilling åpnet!\" (new exhibition opened, undated) and links to \"Kjøp billett\" online ticket sales. No 2026 date on the page."
+      },
+      "Norwegian Maritime Museum": {
+        "url": "https://www.marmuseum.no/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Museum hours published; its Café FJORD is \"Temporarily closed until 15 January 2027 due to building works\" (museum itself not stated as closed)."
+      },
+      "Astrup Fearnley Museet": {
+        "url": "https://www.afmuseet.no/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Current exhibitions: Material Shifts \"13 Nov. 2026 to 28 Feb. 2027\"; Pushwagner \"29 Nov. 2026 to 11 Apr. 2027\"; Astrup Fearnley Collection \"29 Nov. 2026 to 11 Apr. 2027\"."
+      },
+      "Nobel Peace Center": {
+        "url": "https://www.nobelpeacecenter.org/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "(IN)JUSTICE exhibition \"Opens 12 December\", listed until 21 Nov 2027; Nobel Peace Walk tours dated 9-11 Dec 2026. Hours page (https://www.nobelpeacecenter.org/en/visit/opening-hours) gives hours for \"1 Sept – 31 Dec 2026\"."
+      },
+      "Norsk Teknisk Museum": {
+        "url": "https://www.tekniskmuseum.no/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Lists Gingerbread City in Oslo (Dec 1-20) and a Christmas programme; opening-hours page (https://www.tekniskmuseum.no/en/opening-hours) gives \"Christmas 2026\" hours."
+      },
+      "Natural History Museum (Botanical Garden)": {
+        "url": "https://www.nhm.uio.no/english/",
+        "sourceType": "official public operator (University of Oslo)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "States \"the garden opens at 7:00 AM year-round\" and lists current exhibitions (Herbarium, \"We are in it now\", Evolution of Life); \"The greenhouses the Palm House and the Victoria House are temporarily closed.\""
+      },
+      "Ekebergparken": {
+        "url": "https://ekebergparken.com/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Sculpture park \"Open 24 hours with free entry\"; December events listed including Light Walk (12 December) and free Ganzfeld & Skyspace tours on Sundays."
+      },
+      "Ekebergrestauranten": {
+        "url": "https://www.ekebergrestauranten.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "\"Reserver\" booking link; Christmas notice: \"stengt fra og med 20. des kl. 15.00 til og med 4. januar\"; menus \"tilpasses jevnlig sesongen\"."
+      },
+      "Mathallen Oslo": {
+        "url": "https://mathallenoslo.no/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Current event listings (champagne by the glass Fri 11, pizza course, children's Christmas workshop Sat 12) and a link to its 2026 Christmas party page."
+      },
+      "Vippa": {
+        "url": "https://vippa.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Dated events \"JULEBORD PÅ VIPPA\" (1 November 2026) and \"Oslos Supermarked X Vippa\" (5 December 2026)."
+      },
+      "Engebret Café": {
+        "url": "https://engebret-cafe.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Publishes November and December 2026 lunch and two dinner seatings; online booking unavailable for those months, reservations by email only (post@engebret-cafe.no); Christmas lunch and menu listed."
+      },
+      "Grand Café": {
+        "url": "https://www.grandcafeoslo.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Christmas notices: restaurant closed 23-27 December, open 12:00-18:00 on 28-30 December, closed 1-4 January; Christmas breakfast \"Må forhåndsbookes\"."
+      },
+      "Theatercaféen": {
+        "url": "https://www.theatercafeen.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "\"Julen 2026\" page linked; Christmas dishes served from early November through 24 December; online booking for parties of up to 8."
+      },
+      "Maaemo": {
+        "url": "https://maaemo.no/information",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Booking via Tock: \"We release reservations on the 1st of each month at 12:00PM CET (mid day), two months ahead of the desired booking.\" Seasonal tasting menu 5 900 NOK per guest."
+      },
+      "Kontrast": {
+        "url": "https://www.restaurant-kontrast.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Homepage carries a live \"Reserve\" booking link and booking contact booking@restaurant-kontrast.no; no dated notices."
+      },
+      "Frognerseteren": {
+        "url": "https://www.frognerseteren.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Online booking and published Christmas hours (no year stated); Advent Sundays are family Christmas buffet only. Page copyright 2025."
+      },
+      "Himkok": {
+        "url": "https://himkok.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "\"Menyen 2026\" heading; \"Ingen bestilling, ingen dresscode. Bare døra i Storgata.\" and \"Er dere færre enn ni, er det bare å komme innom.\""
+      },
+      "Torggata Botaniske": {
+        "url": "https://www.torggatabotaniske.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Weekly hours published; \"Bordreservasjoner for grupper med mat!\" No dated 2026 notice."
+      },
+      "Åpent Bakeri (Inkognito Terrasse)": {
+        "url": "https://apentbakeri.no/inkognito-terrasse/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Branch page gives Christmas hours (24 Dec 08:00-13:00; 25-26 Dec and 1 Jan closed); homepage takes lussekatter orders by Thursday 10 December for pickup 13 or 14 December."
+      },
+      "Tim Wendelboe": {
+        "url": "https://timwendelboe.no/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Homepage (https://timwendelboe.no/) shows \"Christmas Edition Coffees 2026\" and \"Order here by 16 Dec - 12:00pm\"."
+      },
+      "Supreme Roastworks (Thorvald Meyers gate)": {
+        "url": "https://srw.no/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Two Oslo locations listed (Grünerløkka and Stranden 67, Aker Brygge) with weekly hours; only 2026 reference is the copyright line."
+      },
+      "Kaffebrenneriet (Karl Johans gate 24)": {
+        "url": "https://www.kaffebrenneriet.no/finn-butikk",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Store finder lists the branch; homepage (https://www.kaffebrenneriet.no/) sells current Christmas coffees (Julekaffe, Julenatt) and cakes to order for pickup in store."
+      }
+    }
+  },
   "Seattle, United States": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-10",

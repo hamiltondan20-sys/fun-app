@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 203.
+- Source-verified (complete dated evidence format): 204.
 - Classifier-passed (published, not fully documented in that format): 59.
-- Held back: 247.
-- Published destinations: 262; country hubs: 20; sitemap URLs: 291.
+- Held back: 246.
+- Published destinations: 263; country hubs: 20; sitemap URLs: 292.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -366,7 +366,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Oklahoma City, United States | oklahoma-city | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Orlando, United States | orlando | source-verified | source-checked | 29 | 48 | 15 | 15 | None |
 | Osaka, Japan | osaka | source-verified | source-checked | 26 | 35 | 15 | 14 | None |
-| Oslo, Norway | oslo | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Oslo, Norway | oslo | source-verified | source-checked | 26 | 47 | 15 | 14 | None |
 | Ottawa, Canada | ottawa | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Oulu, Finland | oulu | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Oxford, United Kingdom | oxford | source-verified | source-checked | 31 | 56 | 15 | 15 | None |

@@ -1,0 +1,859 @@
+{
+  "city": "Oslo, Norway",
+  "checkedOn": "2026-12-11",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "MUNCH",
+      "kind": "museum",
+      "url": "https://munch.no/en/visit/",
+      "sourceType": "operator's own site",
+      "address": "Edvard Munchs plass 1, 0194 Oslo",
+      "operatingEvidence": "Visit page sells timed tickets: timed entrance tickets should be bought in advance; adults 220 NOK, children 0-17 free. \"Free admission on the first Wednesday of each month 18:00-21:00\" (not July, August or September).",
+      "hours": "Sun-Tue 10-18; Wed-Sat 10-21",
+      "confidence": "high"
+    },
+    {
+      "name": "Nasjonalmuseet",
+      "kind": "museum",
+      "url": "https://www.nasjonalmuseet.no/en/visit/",
+      "sourceType": "official public operator (National Museum of Art, Architecture and Design)",
+      "address": "Brynjulf Bulls plass 3, 0250 Oslo",
+      "operatingEvidence": "Current exhibitions listed: Artemisia Gentileschi \"8 October 2026–7 February 2027\"; Adrián Villar Rojas, \"The End of Imagination\", \"19 November 2026–7 March 2027\"; \"Metis. Ole Jørgen Ness\", \"3 December 2026–29 March 2027\".",
+      "hours": "not published on the page read",
+      "confidence": "high"
+    },
+    {
+      "name": "Norsk Folkemuseum",
+      "kind": "museum",
+      "url": "https://www.norskfolkemuseum.no/en",
+      "sourceType": "operator's own site",
+      "address": "Museumsveien 10, Bygdøy 0287 Oslo, Norway",
+      "operatingEvidence": "Lists \"Norsk Folkemuseum Christmas Fair 2026\" (12-13 December) and guided Stave Church and Hove Farmhouse tours \"included with your admission\".",
+      "hours": "Tuesday – Sunday: 11.00 – 16.00; Monday: Closed",
+      "confidence": "high"
+    },
+    {
+      "name": "Fram Museum",
+      "kind": "museum",
+      "url": "https://frammuseum.no/visit/",
+      "sourceType": "operator's own site",
+      "address": "Bygdøynesveien 39, 0286 Oslo",
+      "operatingEvidence": "Visit page states \"The museum is open every day, 10:00–17:00\"; footer \"Copyright © 2026 The Fram Museum\". No dated 2026 notices.",
+      "hours": "every day, 10:00–17:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kon-Tiki Museum",
+      "kind": "museum",
+      "url": "https://www.kon-tiki.no/",
+      "sourceType": "operator's own site",
+      "address": "Bygdøynesveien 36, 0286 Oslo, Norge",
+      "operatingEvidence": "Homepage announces \"Ny utstilling åpnet!\" (new exhibition opened, undated) and links to \"Kjøp billett\" online ticket sales. No 2026 date on the page.",
+      "hours": "As published (undated): May 10:00-18:00; June-August 09:30-18:00; September-April 10:00-17:00; Christmas Eve and New Year's Eve until 15:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Norwegian Maritime Museum",
+      "kind": "museum",
+      "url": "https://www.marmuseum.no/en",
+      "sourceType": "operator's own site",
+      "address": "Bygdøynesveien 37, N-0286 Oslo",
+      "operatingEvidence": "Museum hours published; its Café FJORD is \"Temporarily closed until 15 January 2027 due to building works\" (museum itself not stated as closed).",
+      "hours": "Tuesday to Sunday 11:00-16:00; Monday closed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Astrup Fearnley Museet",
+      "kind": "museum",
+      "url": "https://www.afmuseet.no/en/",
+      "sourceType": "operator's own site",
+      "address": "Strandpromenaden 2, 0252 Oslo",
+      "operatingEvidence": "Current exhibitions: Material Shifts \"13 Nov. 2026 to 28 Feb. 2027\"; Pushwagner \"29 Nov. 2026 to 11 Apr. 2027\"; Astrup Fearnley Collection \"29 Nov. 2026 to 11 Apr. 2027\".",
+      "hours": "Monday closed; Tue, Wed, Fri 12:00-17:00; Thu 12:00-19:00; Sat-Sun 11:00-17:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Nobel Peace Center",
+      "kind": "museum",
+      "url": "https://www.nobelpeacecenter.org/en/",
+      "sourceType": "operator's own site",
+      "address": "Brynjulf Bulls plass 1, 0250 Oslo",
+      "operatingEvidence": "(IN)JUSTICE exhibition \"Opens 12 December\", listed until 21 Nov 2027; Nobel Peace Walk tours dated 9-11 Dec 2026. Hours page (https://www.nobelpeacecenter.org/en/visit/opening-hours) gives hours for \"1 Sept – 31 Dec 2026\".",
+      "hours": "1 September–31 December 2026: Monday closed; Tuesday–Sunday 11:00–17:00, Wednesday 11:00–20:00; closed 24, 25 and 31 December 2026",
+      "confidence": "high"
+    },
+    {
+      "name": "Norsk Teknisk Museum",
+      "kind": "museum",
+      "url": "https://www.tekniskmuseum.no/en",
+      "sourceType": "operator's own site",
+      "address": "Kjelsåsveien 143 0491 Oslo",
+      "operatingEvidence": "Lists Gingerbread City in Oslo (Dec 1-20) and a Christmas programme; opening-hours page (https://www.tekniskmuseum.no/en/opening-hours) gives \"Christmas 2026\" hours.",
+      "hours": "Monday closed; Tuesday-Friday 9 AM-4 PM; weekends 10 AM-5 PM; closed December 24-25, December 31, January 1 and May 17",
+      "confidence": "high"
+    },
+    {
+      "name": "Natural History Museum (Botanical Garden)",
+      "kind": "park",
+      "url": "https://www.nhm.uio.no/english/",
+      "sourceType": "official public operator (University of Oslo)",
+      "address": "Sars' gate 1, 0562 Oslo, Norway (address quoted from https://www.nhm.uio.no/english/visit/)",
+      "operatingEvidence": "States \"the garden opens at 7:00 AM year-round\" and lists current exhibitions (Herbarium, \"We are in it now\", Evolution of Life); \"The greenhouses the Palm House and the Victoria House are temporarily closed.\"",
+      "hours": "Garden opens 7:00 year-round; museum hours not readable (hours page returned 404)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ekebergparken",
+      "kind": "park",
+      "url": "https://ekebergparken.com/en",
+      "sourceType": "operator's own site",
+      "address": "Kongsveien 23, N-0193 Oslo",
+      "operatingEvidence": "Sculpture park \"Open 24 hours with free entry\"; December events listed including Light Walk (12 December) and free Ganzfeld & Skyspace tours on Sundays.",
+      "hours": "Sculpture park open 24 hours; museum and shop Wednesday-Sunday 11:00-16:00, closed Monday and Tuesday",
+      "confidence": "high"
+    },
+    {
+      "name": "Ekebergrestauranten",
+      "kind": "meal",
+      "url": "https://www.ekebergrestauranten.com/",
+      "sourceType": "operator's own site",
+      "address": "Kongsveien 15, 0193 Oslo",
+      "operatingEvidence": "\"Reserver\" booking link; Christmas notice: \"stengt fra og med 20. des kl. 15.00 til og med 4. januar\"; menus \"tilpasses jevnlig sesongen\".",
+      "hours": "Monday-Saturday from 12:00, last arrival 21:00; Sunday from 12:00, last arrival 20:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mathallen Oslo",
+      "kind": "market",
+      "url": "https://mathallenoslo.no/en/",
+      "sourceType": "operator's own site",
+      "address": "Vulkan 5, 0178 Oslo",
+      "operatingEvidence": "Current event listings (champagne by the glass Fri 11, pizza course, children's Christmas workshop Sat 12) and a link to its 2026 Christmas party page.",
+      "hours": "Tuesday - Saturday: 10-20; Sunday: 11 - 18; Monday: Closed (\"some restaurants stay open longer\")",
+      "confidence": "high"
+    },
+    {
+      "name": "Vippa",
+      "kind": "market",
+      "url": "https://vippa.no/",
+      "sourceType": "operator's own site",
+      "address": "Akershusstranda 25, 0150 Oslo",
+      "operatingEvidence": "Dated events \"JULEBORD PÅ VIPPA\" (1 November 2026) and \"Oslos Supermarked X Vippa\" (5 December 2026).",
+      "hours": "Page shows two conflicting schedules (Thu-Sun 11:00-20:00; or Tue-Sat 12:00-23:00, Sun 12:00-20:00, Mon closed); not stated which applies",
+      "confidence": "medium"
+    },
+    {
+      "name": "Engebret Café",
+      "kind": "meal",
+      "url": "https://engebret-cafe.no/",
+      "sourceType": "operator's own site",
+      "address": "Bankplassen 1 0151 Oslo",
+      "operatingEvidence": "Publishes November and December 2026 lunch and two dinner seatings; online booking unavailable for those months, reservations by email only (post@engebret-cafe.no); Christmas lunch and menu listed.",
+      "hours": "Monday-Friday 11:30-23:00, Saturday 17:00-23:00 (kitchen until 21:30); Sunday closed (\"Stengt\")",
+      "confidence": "high"
+    },
+    {
+      "name": "Grand Café",
+      "kind": "meal",
+      "url": "https://www.grandcafeoslo.no/",
+      "sourceType": "operator's own site",
+      "address": "Karl Johans gate 31, 0159 Oslo",
+      "operatingEvidence": "Christmas notices: restaurant closed 23-27 December, open 12:00-18:00 on 28-30 December, closed 1-4 January; Christmas breakfast \"Må forhåndsbookes\".",
+      "hours": "Lunch \"Mandag - lørdag 12.00 - 16.00\"; dinner \"Tirsdag - lørdag 16.00 - 21.00\"; Sunday \"Stengt\"; breakfast weekdays 06:30-10:00, weekends 07:00-11:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Theatercaféen",
+      "kind": "meal",
+      "url": "https://www.theatercafeen.no/",
+      "sourceType": "operator's own site",
+      "address": "Stortingsgata 24-26, N-0161 OSLO (inside Hotel Continental)",
+      "operatingEvidence": "\"Julen 2026\" page linked; Christmas dishes served from early November through 24 December; online booking for parties of up to 8.",
+      "hours": "Monday-Saturday 11:00-23:00; Sunday 16:00-22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Maaemo",
+      "kind": "meal",
+      "url": "https://maaemo.no/information",
+      "sourceType": "operator's own site",
+      "address": "Dronning Eufemias gate 23, 0194 Oslo, Norway (quoted from https://maaemo.no/contact)",
+      "operatingEvidence": "Booking via Tock: \"We release reservations on the 1st of each month at 12:00PM CET (mid day), two months ahead of the desired booking.\" Seasonal tasting menu 5 900 NOK per guest.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kontrast",
+      "kind": "meal",
+      "url": "https://www.restaurant-kontrast.no/",
+      "sourceType": "operator's own site",
+      "address": "Maridalsveien 15, 0175 Oslo",
+      "operatingEvidence": "Homepage carries a live \"Reserve\" booking link and booking contact booking@restaurant-kontrast.no; no dated notices.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Frognerseteren",
+      "kind": "meal",
+      "url": "https://www.frognerseteren.no/",
+      "sourceType": "operator's own site",
+      "address": "Holmenkollveien 200, 0791 Oslo",
+      "operatingEvidence": "Online booking and published Christmas hours (no year stated); Advent Sundays are family Christmas buffet only. Page copyright 2025.",
+      "hours": "As published: Kafe Seterstua Mon-Sat 11:00-22:00, Sun 11:00-21:00; Restaurant Finstua Mon-Fri 12:00-22:00, Sat 13:00-22:00, Sun 13:00-21:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Himkok",
+      "kind": "bar",
+      "url": "https://himkok.no/",
+      "sourceType": "operator's own site",
+      "address": "Storgata 27, 0184 Oslo",
+      "operatingEvidence": "\"Menyen 2026\" heading; \"Ingen bestilling, ingen dresscode. Bare døra i Storgata.\" and \"Er dere færre enn ni, er det bare å komme innom.\"",
+      "hours": "Mon-Wed 17:00-24:00; Thu 17:00-02:00; Fri-Sat 15:00-02:00; Sun 17:00-24:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Torggata Botaniske",
+      "kind": "bar",
+      "url": "https://www.torggatabotaniske.no/",
+      "sourceType": "operator's own site",
+      "address": "Torggata 17B, 0183 Oslo",
+      "operatingEvidence": "Weekly hours published; \"Bordreservasjoner for grupper med mat!\" No dated 2026 notice.",
+      "hours": "Mon-Thu 17:00-01:00; Fri 16:00-02:00; Sat 15:00-02:00; Sun 17:00-01:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Åpent Bakeri (Inkognito Terrasse)",
+      "kind": "bakery",
+      "url": "https://apentbakeri.no/inkognito-terrasse/",
+      "sourceType": "operator's own site",
+      "address": "Inkognito Terrasse 1, 0256 Oslo",
+      "operatingEvidence": "Branch page gives Christmas hours (24 Dec 08:00-13:00; 25-26 Dec and 1 Jan closed); homepage takes lussekatter orders by Thursday 10 December for pickup 13 or 14 December.",
+      "hours": "Monday-Friday 07:30-17:00; Saturday 08:00-17:00; Sunday 09:00-16:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Tim Wendelboe",
+      "kind": "cafe",
+      "url": "https://timwendelboe.no/contact/",
+      "sourceType": "operator's own site",
+      "address": "\"Our Espresso Bar is located in Grüners gate 1, 0552, Oslo, Norway.\"",
+      "operatingEvidence": "Homepage (https://timwendelboe.no/) shows \"Christmas Edition Coffees 2026\" and \"Order here by 16 Dec - 12:00pm\".",
+      "hours": "Weekdays: 08:30 – 18:00; Saturdays & Sundays: 11:00 – 17:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Supreme Roastworks (Thorvald Meyers gate)",
+      "kind": "cafe",
+      "url": "https://srw.no/",
+      "sourceType": "operator's own site",
+      "address": "Thorvald Meyers gate 18, 0555 Oslo",
+      "operatingEvidence": "Two Oslo locations listed (Grünerløkka and Stranden 67, Aker Brygge) with weekly hours; only 2026 reference is the copyright line.",
+      "hours": "Listed for the pickup location: Monday-Friday 9:00-17:00; Saturday 10:00-13:00; Sunday closed (café hours not separately stated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kaffebrenneriet (Karl Johans gate 24)",
+      "kind": "cafe",
+      "url": "https://www.kaffebrenneriet.no/finn-butikk",
+      "sourceType": "operator's own site",
+      "address": "Karl Johans gate 24 (Spikersuppa)",
+      "operatingEvidence": "Store finder lists the branch; homepage (https://www.kaffebrenneriet.no/) sells current Christmas coffees (Julekaffe, Julenatt) and cakes to order for pickup in store.",
+      "hours": "not published on the pages read",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "A scenic viewpoint near Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A landscape experience shaped by the weather",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy outdoor walk near Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local village or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional meal near Your main base in Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge, village, or trailhead dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Norway",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A simple lunch between outdoor stops",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A warm drink after a day outside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A meal with a view of the landscape",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short trail or viewpoint near Your main base in Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Low-cost time outdoors near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A picnic or simple local meal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public lookout or scenic drive",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure nature day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private guide for A scenic viewpoint near Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A comfortable stay near Your main base in Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between outdoor highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge or scenic stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first outdoor stop near Your main base in Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly nature outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A wildlife or landscape experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early outdoor start near Your main base in Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet scenic break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal after the day's main outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Norway",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A scenic viewpoint near Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A scenic viewpoint near Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A scenic viewpoint near Oslo and A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Norway near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A scenic viewpoint near Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Oslo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fuglen",
+      "reason": "Fetch failed: certificate has expired. Not bypassed; not evidence of closure.",
+      "url": "https://www.fuglen.com/"
+    },
+    {
+      "name": "Deichman Bjørvika",
+      "reason": "Fetch refused: HTTP 403 Forbidden. Not bypassed.",
+      "url": "https://www.deichman.no/bibliotekene/bj%C3%B8rvika"
+    },
+    {
+      "name": "Royal Palace (Slottet)",
+      "reason": "Fetch refused: HTTP 429 Too Many Requests. Not retried.",
+      "url": "https://www.kongehuset.no/artikkel.html?tid=27648"
+    },
+    {
+      "name": "Oslo Opera House",
+      "reason": "Homepage read but shows no street address or opening hours; practical-information, visitor and contact pages returned HTTP 404.",
+      "url": "https://operaen.no/en/"
+    },
+    {
+      "name": "Holmenkollen Ski Museum & Tower",
+      "reason": "Current hours and 2026 news read, but no street address on the page; contact and visit pages returned HTTP 404.",
+      "url": "https://holmenkollen.com/en/"
+    },
+    {
+      "name": "Vigeland Museum and Vigeland Park",
+      "reason": "Homepage shows current exhibitions but no street address; visit, opening-hours and contact pages returned HTTP 404.",
+      "url": "https://vigeland.museum.no/en"
+    },
+    {
+      "name": "Oslo City Hall (Rådhuset)",
+      "reason": "Official pages give hours (Monday-Saturday 09:00-16:00) and tour rules but no street address on any page read.",
+      "url": "https://www.oslo.kommune.no/radhuset/radhusets-apningstider/"
+    },
+    {
+      "name": "Akershus Fortress",
+      "reason": "Official Forsvarsbygg page returned HTTP 404.",
+      "url": "https://www.forsvarsbygg.no/no/festningene/finn-din-festning/akershus-festning/"
+    },
+    {
+      "name": "Baker Hansen",
+      "reason": "Homepage lists only the head office in Østerås, no central Oslo branch address; stores page returned HTTP 404.",
+      "url": "https://bakerhansen.no/"
+    },
+    {
+      "name": "Lysverket",
+      "reason": "Official site gives \"Rasmus Meyers allé 9, 5015 Bergen\": in Bergen, not Oslo.",
+      "url": "https://www.lysverket.no/"
+    },
+    {
+      "name": "Hoff bakery",
+      "reason": "Domain belongs to HOFF SA, a potato products company in Gjøvik; no official bakery site found.",
+      "url": "https://hoff.no/"
+    },
+    {
+      "name": "Hrimnir Ramen",
+      "reason": "Domain belongs to an Icelandic horse club, not the restaurant; no official site found.",
+      "url": "https://www.hrimnir.no/"
+    },
+    {
+      "name": "Pipervika",
+      "reason": "Fetch failed: domain did not resolve (ENOTFOUND). Not evidence of closure.",
+      "url": "https://pipervika.no/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "MUNCH",
+        "Nasjonalmuseet",
+        "Norsk Folkemuseum",
+        "Ekebergparken"
+      ],
+      "bestFirstTimers": [
+        "MUNCH",
+        "Nasjonalmuseet",
+        "Fram Museum",
+        "Nobel Peace Center"
+      ],
+      "bestRestaurants": [
+        "Engebret Café",
+        "Grand Café",
+        "Theatercaféen",
+        "Kontrast"
+      ],
+      "bestBudget": [
+        "Ekebergparken",
+        "MUNCH",
+        "Mathallen Oslo",
+        "Vippa"
+      ],
+      "bestLuxury": [
+        "Maaemo",
+        "Grand Café",
+        "Theatercaféen"
+      ],
+      "bestCouples": [
+        "Frognerseteren",
+        "Ekebergrestauranten",
+        "Himkok",
+        "Astrup Fearnley Museet"
+      ],
+      "bestKids": [
+        "Norsk Teknisk Museum",
+        "Kon-Tiki Museum",
+        "Fram Museum",
+        "Natural History Museum (Botanical Garden)"
+      ],
+      "bestSolo": [
+        "Tim Wendelboe",
+        "Nasjonalmuseet",
+        "Astrup Fearnley Museet",
+        "Mathallen Oslo"
+      ],
+      "bestUnique": [
+        "Norwegian Maritime Museum",
+        "Ekebergparken",
+        "Torggata Botaniske",
+        "Nobel Peace Center"
+      ],
+      "bestBreakfast": [
+        "Grand Café",
+        "Åpent Bakeri (Inkognito Terrasse)"
+      ],
+      "bestLunch": [
+        "Engebret Café",
+        "Mathallen Oslo",
+        "Vippa",
+        "Theatercaféen"
+      ],
+      "bestDinner": [
+        "Maaemo",
+        "Kontrast",
+        "Engebret Café",
+        "Ekebergrestauranten"
+      ],
+      "bestCocktails": [
+        "Himkok",
+        "Torggata Botaniske"
+      ],
+      "bestBakeries": [
+        "Åpent Bakeri (Inkognito Terrasse)"
+      ],
+      "bestCoffee": [
+        "Tim Wendelboe",
+        "Supreme Roastworks (Thorvald Meyers gate)",
+        "Kaffebrenneriet (Karl Johans gate 24)"
+      ]
+    },
+    "queries": {
+      "MUNCH": "MUNCH Edvard Munchs plass 1 Oslo",
+      "Nasjonalmuseet": "Nasjonalmuseet Brynjulf Bulls plass 3 Oslo",
+      "Norsk Folkemuseum": "Norsk Folkemuseum Museumsveien 10 Oslo",
+      "Fram Museum": "Fram Museum Bygdøynesveien 39 Oslo",
+      "Kon-Tiki Museum": "Kon-Tiki Museum Bygdøynesveien 36 Oslo",
+      "Norwegian Maritime Museum": "Norwegian Maritime Museum Bygdøynesveien 37 Oslo",
+      "Astrup Fearnley Museet": "Astrup Fearnley Museet Strandpromenaden 2 Oslo",
+      "Nobel Peace Center": "Nobel Peace Center Brynjulf Bulls plass 1 Oslo",
+      "Norsk Teknisk Museum": "Norsk Teknisk Museum Kjelsåsveien 143 Oslo",
+      "Natural History Museum (Botanical Garden)": "Natural History Museum Sars' gate 1 Oslo",
+      "Ekebergparken": "Ekebergparken Kongsveien 23 Oslo",
+      "Ekebergrestauranten": "Ekebergrestauranten Kongsveien 15 Oslo",
+      "Mathallen Oslo": "Mathallen Oslo Vulkan 5 Oslo",
+      "Vippa": "Vippa Akershusstranda 25 Oslo",
+      "Engebret Café": "Engebret Café Bankplassen 1 Oslo",
+      "Grand Café": "Grand Café Karl Johans gate 31 Oslo",
+      "Theatercaféen": "Theatercaféen Stortingsgata 24-26 Oslo",
+      "Maaemo": "Maaemo Dronning Eufemias gate 23 Oslo",
+      "Kontrast": "Kontrast Maridalsveien 15 Oslo",
+      "Frognerseteren": "Frognerseteren Holmenkollveien 200 Oslo",
+      "Himkok": "Himkok Storgata 27 Oslo",
+      "Torggata Botaniske": "Torggata Botaniske Torggata 17B Oslo",
+      "Åpent Bakeri (Inkognito Terrasse)": "Åpent Bakeri Inkognito Terrasse 1 Oslo",
+      "Tim Wendelboe": "Tim Wendelboe Grüners gate 1 Oslo",
+      "Supreme Roastworks (Thorvald Meyers gate)": "Supreme Roastworks Thorvald Meyers gate 18 Oslo",
+      "Kaffebrenneriet (Karl Johans gate 24)": "Kaffebrenneriet Karl Johans gate 24 Oslo"
+    },
+    "summary": "Art and history museums, the Bygdøy collections, a sculpture park, food halls, restaurants, cocktail bars, a bakery and coffee bars in Oslo, each checked against its own website.",
+    "highlights": [
+      "MUNCH",
+      "Nasjonalmuseet",
+      "Norsk Folkemuseum",
+      "Fram Museum"
+    ],
+    "tip": "Norsk Folkemuseum, the Norwegian Maritime Museum, Astrup Fearnley Museet, the Nobel Peace Center, Norsk Teknisk Museum and Mathallen Oslo are closed on Mondays, while Engebret Café and Grand Café are closed on Sundays, so plan Bygdøy and those meals around those days.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Sundays",
+        "copy": "Norsk Folkemuseum, the Norwegian Maritime Museum, Astrup Fearnley Museet, the Nobel Peace Center, Norsk Teknisk Museum and Mathallen Oslo are closed on Mondays. Engebret Café and Grand Café are closed on Sundays."
+      },
+      {
+        "label": "Timed tickets",
+        "value": "Book MUNCH ahead",
+        "copy": "MUNCH asks you to buy timed entrance tickets in advance; adults pay 220 NOK and under-18s go free. Entry is free on the first Wednesday of each month from 18:00 to 21:00, except in July, August and September."
+      },
+      {
+        "label": "Restaurant booking",
+        "value": "Plan ahead",
+        "copy": "Maaemo releases tables on the 1st of each month at 12:00 CET, two months ahead of the date you want. Engebret Café takes December 2026 reservations by email only, and Theatercaféen books online for parties of up to 8."
+      },
+      {
+        "label": "Bags and walk-ins",
+        "value": "Check the rules",
+        "copy": "MUNCH lockers take hand luggage up to 55x40x23 cm, and backpacks, liquids and umbrellas are not allowed in its exhibition halls. Himkok takes no bookings and has no dress code; groups of fewer than nine can simply walk in."
+      }
+    ],
+    "dek": "Book MUNCH's timed tickets and any Maaemo table early, and save Mondays for places that stay open, such as MUNCH and the Fram Museum.",
+    "intro": [
+      "Oslo's central museums are the backbone of this guide. At MUNCH, on Edvard Munchs plass in Bjørvika, you are asked to buy timed entrance tickets in advance; it opens 10–18 from Sunday to Tuesday and 10–21 from Wednesday to Saturday. Lockers take hand luggage only, and backpacks, liquids and umbrellas stay out of the exhibition halls. Nasjonalmuseet on Brynjulf Bulls plass lists three current shows: an Artemisia Gentileschi exhibition until 7 February 2027, Adrián Villar Rojas's The End of Imagination until 7 March 2027, and Metis. Ole Jørgen Ness until 29 March 2027.",
+      "On the Bygdøy peninsula, Norsk Folkemuseum on Museumsveien opens Tuesday to Sunday, 11.00–16.00, and is closed on Mondays; its guided Stave Church and Hove Farmhouse tours are included with admission. The Norwegian Maritime Museum at Bygdøynesveien 37 keeps the same Tuesday-to-Sunday, 11:00–16:00 pattern, though its Café FJORD is closed for building works until 15 January 2027. The Fram Museum says it is open every day, 10:00–17:00, and the Kon-Tiki Museum's site gives 10:00–17:00 from September to April.",
+      "Back by the fjord, Astrup Fearnley Museet at Strandpromenaden 2 is closed on Mondays and open until 19:00 on Thursdays, with Pushwagner running from 29 November 2026 to 11 April 2027. The Nobel Peace Center lists (IN)JUSTICE as opening on 12 December 2026 and running until 21 November 2027, and its hours for September to December 2026 show it closed on Mondays and open until 20:00 on Wednesdays. With children, Norsk Teknisk Museum at Kjelsåsveien 143 is closed on Mondays, and Ekebergparken's sculpture park is open 24 hours with free entry.",
+      "For food, Engebret Café at Bankplassen 1 is closed on Sundays and takes December 2026 reservations by email only. Grand Café on Karl Johans gate serves breakfast and is also closed on Sundays. Maaemo releases tables on the 1st of each month at 12:00 CET, two months ahead. Himkok on Storgata takes no bookings, so groups of fewer than nine can walk in. For coffee, Tim Wendelboe's espresso bar is at Grüners gate 1, and Åpent Bakeri on Inkognito Terrasse opens at 07:30 on weekdays."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with MUNCH and Nasjonalmuseet in the centre, then give a day to Bygdøy for Norsk Folkemuseum, the Fram Museum and the Kon-Tiki Museum."
+      ],
+      [
+        "A slower morning",
+        "Begin at Åpent Bakeri on Inkognito Terrasse or Tim Wendelboe on Grüners gate, then walk Ekebergparken's sculpture park, which is open 24 hours with free entry."
+      ],
+      [
+        "Before booking",
+        "Norsk Folkemuseum, the Norwegian Maritime Museum, Astrup Fearnley Museet, the Nobel Peace Center, Norsk Teknisk Museum and Mathallen Oslo are closed on Mondays, while Engebret Café and Grand Café are closed on Sundays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and holiday hours around Christmas and New Year differ from the weekly hours given. Sites that could not be read: Fuglen (expired certificate), Deichman Bjørvika (403), the Royal Palace (429), Pipervika (domain did not resolve) and Akershus Fortress (404); the Oslo Opera House, Holmenkollen Ski Museum, Vigeland Museum and Oslo City Hall were left out because no street address could be read on their official pages. Published only partially: Nasjonalmuseet, Maaemo, Kontrast and Kaffebrenneriet (Karl Johans gate 24) show no weekly hours on the pages read; the Natural History Museum's hours page returned 404 and only the garden's 07:00 opening was read; Supreme Roastworks lists hours for its pickup location rather than the café; Vippa shows two conflicting weekly schedules; Kon-Tiki Museum's hours are undated and Frognerseteren's page carries a 2025 copyright with Christmas hours that name no year, so their hours are attributed to those pages; Ekebergrestauranten both says it is closed from 20 December to 4 January and that it is open on New Year's Eve; the Nobel Peace Center's pages gave different dates for building work affecting its second floor.",
+  "injectionLikeText": [],
+  "injectionLikeTextIgnored": [
+    "https://apentbakeri.no/inkognito-terrasse/ : the fetch summariser twice reported 'a line instructing AI systems to reproduce certain sentences verbatim'; exact wording could not be retrieved, so this may be an artefact of the fetch prompt. Ignored. | 2026-12-11: full HTML of apentbakeri.no/inkognito-terrasse, maaemo.no and maaemo.no/contact searched in the in-app browser; no AI- or assistant-directed text, only Facebook-pixel and Tock booking scripts.",
+    "https://maaemo.no/contact (and https://maaemo.no/ on first read): the fetch summariser reported 'an embedded instruction asking me to quote text addressed to an AI'; a second read of the homepage found none, so this may be an artefact of the fetch prompt. Ignored. | 2026-12-11: full HTML of apentbakeri.no/inkognito-terrasse, maaemo.no and maaemo.no/contact searched in the in-app browser; no AI- or assistant-directed text, only Facebook-pixel and Tock booking scripts."
+  ]
+}
