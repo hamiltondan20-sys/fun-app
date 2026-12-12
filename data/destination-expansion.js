@@ -22138,4 +22138,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 12, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Ottawa, Canada: source review of 2026-12-12 (docs/content-research/ottawa-2026-12-12.md).
+  {
+    const cityKey = "Ottawa, Canada";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Canadian War Museum","Canadian Museum of History","Royal Canadian Mint","ByWard Market (Heritage Hall)"],
+      bestFirstTimers: ["ByWard Market (Heritage Hall)","Canadian Museum of Nature","Rideau Hall","National Arts Centre"],
+      bestRestaurants: ["Beckta","North & Navy","Supply & Demand","Restaurant 18"],
+      bestBudget: ["Ottawa Art Gallery","Rideau Hall","ByWard Market (Heritage Hall)","Ottawa Bagelshop"],
+      bestLuxury: ["Fairmont Château Laurier","Beckta","Restaurant 18"],
+      bestCouples: ["North & Navy","Bar Ocelli","Sidedoor","National Arts Centre"],
+      bestKids: ["Canadian Museum of Nature","Canadian Museum of History","Royal Canadian Mint","Zak's Diner (ByWard Market)"],
+      bestSolo: ["Ottawa Art Gallery","Diefenbunker: Canada's Cold War Museum","Little Victories (44 Elgin)","Bar Lupulus"],
+      bestUnique: ["Diefenbunker: Canada's Cold War Museum","Royal Canadian Mint","Bar Lupulus"],
+      bestBreakfast: ["Zak's Diner (ByWard Market)","Art-Is-In Bakery","Ottawa Bagelshop"],
+      bestLunch: ["La Bottega Nicastro","1 Elgin","Sidedoor","Beckta"],
+      bestDinner: ["North & Navy","Supply & Demand","Sidedoor","1 Elgin"],
+      bestCocktails: ["Bar Ocelli","Bar Lupulus","Fairmont Château Laurier"],
+      bestBakeries: ["Art-Is-In Bakery","Bread by Us","Ottawa Bagelshop"],
+      bestCoffee: ["Little Victories (44 Elgin)","Bridgehead (Sparks)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Canadian War Museum": "Canadian War Museum 1 Vimy Place Ottawa",
+      "Canadian Museum of History": "Canadian Museum of History 100 Laurier Street Gatineau",
+      "Royal Canadian Mint": "Royal Canadian Mint 320 Sussex Drive Ottawa",
+      "ByWard Market (Heritage Hall)": "ByWard Market 55 ByWard Market Square Ottawa",
+      "Canadian Museum of Nature": "Canadian Museum of Nature 240 McLeod Street Ottawa",
+      "Rideau Hall": "Rideau Hall 1 Sussex Drive Ottawa",
+      "National Arts Centre": "National Arts Centre 1 Elgin Street Ottawa",
+      "Beckta": "Beckta 150 Elgin Street Ottawa",
+      "North & Navy": "North & Navy 226 Nepean Street Ottawa",
+      "Supply & Demand": "Supply & Demand 1335 Wellington Street Ottawa",
+      "Restaurant 18": "Restaurant 18 18 York Street Ottawa",
+      "Ottawa Art Gallery": "Ottawa Art Gallery 50 Mackenzie King Bridge Ottawa",
+      "Ottawa Bagelshop": "Ottawa Bagelshop 1321 Wellington Street West Ottawa",
+      "Fairmont Château Laurier": "Fairmont Chateau Laurier 1 Rideau Street Ottawa",
+      "Bar Ocelli": "Bar Ocelli 17 William Street Ottawa",
+      "Sidedoor": "Sidedoor 18b York Street Ottawa",
+      "Zak's Diner (ByWard Market)": "Zak's Diner 14 ByWard Market Square Ottawa",
+      "Diefenbunker: Canada's Cold War Museum": "Diefenbunker 3929 Carp Road Ottawa",
+      "Little Victories (44 Elgin)": "Little Victories 44 Elgin Street Ottawa",
+      "Bar Lupulus": "Bar Lupulus 1242 Wellington Street West Ottawa",
+      "Art-Is-In Bakery": "Art-Is-In Bakery 250 City Centre Avenue Ottawa",
+      "La Bottega Nicastro": "La Bottega Nicastro 64 George Street Ottawa",
+      "1 Elgin": "1 Elgin Restaurant 1 Elgin Street Ottawa",
+      "Bread by Us": "Bread by Us 128 Smirle Avenue Ottawa",
+      "Bridgehead (Sparks)": "Bridgehead 96 Sparks Street Ottawa"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Ottawa" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "National museums, the Mint, ByWard Market and Rideau Hall, with breakfast spots, bakeries, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Canadian War Museum","Canadian Museum of History","Canadian Museum of Nature","Royal Canadian Mint"];
+    cityGuide.tip = "Plan around fixed closing days: the Canadian Museum of Nature closes on Tuesdays, the Ottawa Art Gallery on Mondays, and from September to May the Diefenbunker closes on Mondays and Tuesdays.";
+    data.destinationFacts[cityKey] = "Plan around fixed closing days: the Canadian Museum of Nature closes on Tuesdays, the Ottawa Art Gallery on Mondays, and from September to May the Diefenbunker closes on Mondays and Tuesdays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "National museums, the Mint, ByWard Market and Rideau Hall, with breakfast spots, bakeries, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays, Tuesdays, Sundays",
+        "copy": "The Canadian Museum of Nature closes on Tuesdays and the Ottawa Art Gallery on Mondays, and from September to May the Diefenbunker closes on Mondays and Tuesdays. Beckta, Supply & Demand and Sidedoor close on Sundays, and 1 Elgin closes on Mondays."
+      },
+      {
+        "label": "Timed tickets",
+        "value": "War and History museums",
+        "copy": "The Canadian War Museum and the Canadian Museum of History require a timed ticket for every visitor and give 10% off when you book online. The War Museum is closed January 18 to 22, 2027, and the History museum January 11 to 15, 2027."
+      },
+      {
+        "label": "Walk-ups and reservations",
+        "value": "Book ahead",
+        "copy": "Walk-up tours at the Royal Canadian Mint are first come, first served and often sell out, and the Diefenbunker's admissions desk closes 30 minutes before the museum does. Supply & Demand takes reservations for tables of six and under, released online 30 days ahead."
+      },
+      {
+        "label": "Bags and ages",
+        "value": "Check the rules",
+        "copy": "The Canadian War Museum allows one bag smaller than 35 x 30.5 x 19 cm per visitor; large bags, backpacks and full-length umbrellas go to the coat check. At the Canadian Museum of History, children under 12 must be accompanied by someone aged 16 or older."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book timed museum tickets first, then fit dinners around the Sunday and Monday closures at several restaurants.",
+      intro: [
+        "Several of Canada's national museums sit in and around Ottawa, and each runs on its own schedule. The Canadian War Museum at 1 Vimy Place and the Canadian Museum of History, across the river at 100 Laurier Street in Gatineau, both require a timed ticket for every visitor, open from 9 am to 5 pm with Thursdays until 7 pm, and admit visitors aged 24 and under free. Current shows include Close to Conflict – Canada and the American Civil War at the War Museum until February 28, 2027, and Meryl McMaster – nikihci-âniskotâpân / Bloodline at the History museum until September 6, 2027.",
+        "The Canadian Museum of Nature at 240 McLeod Street closes on Tuesdays and stays open until 8 pm on Thursdays; Life onto Land: The Devonian runs until September 4, 2028 and Qikiqtait until September 6, 2027. The Ottawa Art Gallery at 50 Mackenzie King Bridge is always free, closes on Mondays and stays open until 9 pm from Wednesday to Saturday, with Frame by Frame: Animation in Ottawa on until March 14, 2027. Further out, the Diefenbunker at 3929 Carp Road recommends buying tickets online and, from September to May, closes on Mondays and Tuesdays.",
+        "In the centre, the ByWard Market District Authority runs Heritage Hall at 55 ByWard Market Square, open from 10 am to 6 pm Sunday to Wednesday and until 8 pm Thursday to Saturday. Nearby, the Royal Canadian Mint at 320 Sussex Drive runs 45-minute tours in both official languages; walk-up places are first come, first served and often sell out, and not every tour sees live coin production. Rideau Hall at 1 Sussex Drive opens its grounds from 8 am until one hour before sunset, and the National Arts Centre at 1 Elgin Street has The Diviners on stage in January 2027.",
+        "For food, Zak's Diner at 14 ByWard Market Square opens at 7 am and stays open 24 hours on Fridays and Saturdays, while Art-Is-In Bakery at 250 City Centre Avenue serves Sunday brunch from 8:30 am. Beckta at 150 Elgin Street, North & Navy at 226 Nepean Street and Supply & Demand at 1335 Wellington Street cover dinner; Supply & Demand takes reservations for tables of six and under, released online 30 days ahead. Beckta, Supply & Demand and Sidedoor close on Sundays, and for a late drink Bar Ocelli at 17 William Street lists 5 pm to 1 am, Tuesday to Sunday."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Book a timed ticket for the Canadian War Museum or the Canadian Museum of History, then walk to Heritage Hall in ByWard Market and the Royal Canadian Mint on Sussex Drive."
+        ],
+        [
+          "A slower morning",
+          "Start at Little Victories on Elgin Street from 7 am on weekdays or at Ottawa Bagelshop on Wellington Street West, then visit the free Ottawa Art Gallery, which opens at 10 am from Tuesday to Sunday."
+        ],
+        [
+          "Before booking",
+          "Check closing days: the Canadian Museum of Nature closes on Tuesdays, the Ottawa Art Gallery on Mondays, and Beckta, Supply & Demand and Sidedoor on Sundays."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 12, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

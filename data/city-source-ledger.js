@@ -5,6 +5,700 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Ottawa, Canada": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-12",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The National Gallery of Canada, the Ingenium museums (Aviation and Space, Science and Technology), the Parliament of Canada visit and ticketing sites, Notre-Dame Cathedral Basilica and the Andaz Ottawa dining page refused automated reading (HTTP 403); Bytown Museum, Kettleman's, Le Moulin de Provence and Elgin Street Diner refused connections; Riviera, Wilf & Ada's and Nordik Spa-Nature did not resolve. None of these failures is evidence of closure. Hours were not readable for Bridgehead (Sparks), the National Arts Centre box office or the Fairmont Château Laurier restaurants, and Bar Lupulus states only that it opens seven days a week. Restaurant 18, Sidedoor, Bread by Us, Bar Ocelli and Rideau Hall published current hours but no dated content, so they are marked medium confidence. The Rideau Canal lockstations are closed for the season and the Skateway had no current-season notice.",
+    "sourceUrls": [
+      "docs/content-research/ottawa-2026-12-12.md",
+      "docs/content-research/ottawa-2026-12-12.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "National Gallery of Canada",
+        "url": "https://www.gallery.ca/visit",
+        "checkedOn": "2026-12-12",
+        "reason": "official site returned HTTP 403 to automated fetch; not bypassed"
+      },
+      {
+        "name": "Canada Aviation and Space Museum",
+        "url": "https://ingeniumcanada.org/aviation/visit",
+        "checkedOn": "2026-12-12",
+        "reason": "official site (Ingenium) returned HTTP 403; not bypassed"
+      },
+      {
+        "name": "Canada Science and Technology Museum",
+        "url": "https://ingeniumcanada.org/scitech/visit",
+        "checkedOn": "2026-12-12",
+        "reason": "official site (Ingenium) returned HTTP 403; not bypassed"
+      },
+      {
+        "name": "Parliament of Canada (guided tours)",
+        "url": "https://visitez.parl.ca/sites/Visit/default/en_CA",
+        "checkedOn": "2026-12-12",
+        "reason": "official visit and ticketing sites returned HTTP 403; not bypassed"
+      },
+      {
+        "name": "Notre-Dame Cathedral Basilica",
+        "url": "https://www.notredameottawa.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "official site returned HTTP 403; not bypassed"
+      },
+      {
+        "name": "Copper Spirits & Sights (Andaz Ottawa ByWard Market)",
+        "url": "https://www.hyatt.com/andaz/en-US/yowaz-andaz-ottawa-byward-market/dining",
+        "checkedOn": "2026-12-12",
+        "reason": "operator's dining page returned HTTP 403; not bypassed"
+      },
+      {
+        "name": "Bytown Museum",
+        "url": "https://bytownmuseum.com/visit/",
+        "checkedOn": "2026-12-12",
+        "reason": "connection refused; site not readable"
+      },
+      {
+        "name": "Kettleman's Bagel Co.",
+        "url": "https://kettlemansbagel.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "connection refused; site not readable"
+      },
+      {
+        "name": "Le Moulin de Provence",
+        "url": "https://www.moulindeprovence.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "connection refused; site not readable"
+      },
+      {
+        "name": "Elgin Street Diner",
+        "url": "https://www.elginstreetdiner.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "connection refused; site not readable"
+      },
+      {
+        "name": "Riviera",
+        "url": "https://www.rivieraottawa.ca/",
+        "checkedOn": "2026-12-12",
+        "reason": "domain did not resolve (DNS failure); not evidence of closure"
+      },
+      {
+        "name": "Wilf & Ada's",
+        "url": "https://www.wilfandadas.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "domain did not resolve (DNS failure); not evidence of closure"
+      },
+      {
+        "name": "Nordik Spa-Nature",
+        "url": "https://www.nordikspanature.com/en",
+        "checkedOn": "2026-12-12",
+        "reason": "domain did not resolve (DNS failure); not evidence of closure"
+      },
+      {
+        "name": "Laurier House National Historic Site",
+        "url": "https://parks.canada.ca/lhn-nhs/on/laurier",
+        "checkedOn": "2026-12-12",
+        "reason": "official page: \"Closed as of September 8, 2026 and reopening in May 2027\""
+      },
+      {
+        "name": "Rideau Canal National Historic Site",
+        "url": "https://parks.canada.ca/lhn-nhs/on/rideau",
+        "checkedOn": "2026-12-12",
+        "reason": "Parks Canada: \"lockstations have closed for the season\"; closed to the public mid-October to mid-May"
+      },
+      {
+        "name": "Rideau Canal Skateway",
+        "url": "https://ncc-ccn.gc.ca/rideau-canal-skateway",
+        "checkedOn": "2026-12-12",
+        "reason": "NCC page has no 2026-2027 season notice; opening is weather-dependent; no current operating evidence"
+      },
+      {
+        "name": "Major's Hill Park",
+        "url": "https://ncc-ccn.gc.ca/places/majors-hill-park",
+        "checkedOn": "2026-12-12",
+        "reason": "NCC page gives only seasonal washroom hours; no current operating evidence"
+      },
+      {
+        "name": "Gatineau Park",
+        "url": "https://ncc-ccn.gc.ca/places/gatineau-park",
+        "checkedOn": "2026-12-12",
+        "reason": "NCC page read gave no address or hours for the visitor centre"
+      },
+      {
+        "name": "Ottawa Farmers' Market (Lansdowne)",
+        "url": "https://www.ottawafarmersmarket.ca/",
+        "checkedOn": "2026-12-12",
+        "reason": "official page gives \"Horticulture Building\" but no street address"
+      },
+      {
+        "name": "Maverick's Donuts",
+        "url": "https://www.mavericksdonuts.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "official site lists no store addresses or hours in readable text"
+      },
+      {
+        "name": "SconeWitch",
+        "url": "https://www.sconewitch.ca/pages/store-locator",
+        "checkedOn": "2026-12-12",
+        "reason": "store locator did not load (third-party widget); no address readable"
+      },
+      {
+        "name": "Wild Oat Bakery",
+        "url": "https://www.wildoat.ca/",
+        "checkedOn": "2026-12-12",
+        "reason": "address and hours shown but no current dated content (footer \"© 2016\"); not enough operating evidence"
+      },
+      {
+        "name": "Atelier",
+        "url": "https://www.atelierrestaurant.ca/",
+        "checkedOn": "2026-12-12",
+        "reason": "no address or hours in readable portion of the official page"
+      },
+      {
+        "name": "Play Food & Wine",
+        "url": "https://www.playfood.ca/",
+        "checkedOn": "2026-12-12",
+        "reason": "official page returned no readable content"
+      },
+      {
+        "name": "Paul's Boat Lines",
+        "url": "https://www.paulsboatcruises.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "domain fetched shows unrelated blog content, not an operator page"
+      },
+      {
+        "name": "Shawarma Palace",
+        "url": "https://www.shawarmapalace.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "domain redirects to a domain-for-sale page; no official site found"
+      },
+      {
+        "name": "Happy Goat Coffee",
+        "url": "https://www.happygoatcoffee.com/pages/locations",
+        "checkedOn": "2026-12-12",
+        "reason": "locations page returned HTTP 404"
+      },
+      {
+        "name": "BeaverTails (ByWard Market)",
+        "url": "https://www.beavertails.com/en/locations/",
+        "checkedOn": "2026-12-12",
+        "reason": "locations page returned HTTP 404"
+      },
+      {
+        "name": "A riverfront or canal walk in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterside lunch in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or ferry ride",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Ottawa historic center or old town",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Canada",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A riverfront or canal walk in Ottawa and A waterside lunch in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for A riverfront or canal walk in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A waterside lunch in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Canada",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A riverfront or canal walk in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A riverfront or canal walk in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A riverfront or canal walk in Ottawa and A waterside lunch in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Canada near A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A riverfront or canal walk in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Ottawa",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Canadian War Museum": {
+        "url": "https://www.warmuseum.ca/plan-your-visit",
+        "sourceType": "official public operator (Canadian Museum of History corporation)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Hours published \"until March 31, 2027\" with dated exceptions including \"Jan. 18 to Jan. 22, 2027: Closed\"; exhibitions page lists \"Close to Conflict – Canada and the American Civil War\" \"Until Feb. 28, 2027\". \"Everyone visiting the Museum requires a timed ticket\"."
+      },
+      "Canadian Museum of History": {
+        "url": "https://www.historymuseum.ca/plan-your-visit",
+        "sourceType": "official public operator (Canadian Museum of History corporation)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Hours published until March 31, 2027 with \"Jan. 11, 2027\" to \"Jan. 15, 2027: Closed\"; exhibitions page lists \"Meryl McMaster – nikihci-âniskotâpân / Bloodline\" \"Until Sept. 6, 2027\". Timed tickets required for everyone."
+      },
+      "Canadian Museum of Nature": {
+        "url": "https://nature.ca/en/visit-us/",
+        "sourceType": "official public operator (Canadian Museum of Nature)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "What's On lists \"Life onto Land: The Devonian\" \"Dec 19 2025 to Sep 4 2028\" and \"Qikiqtait\" \"Sep 26 2025 to Sep 6 2027\"; site showed \"Open today\" \"Dec 12\"."
+      },
+      "Ottawa Art Gallery": {
+        "url": "https://oaggao.ca/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "\"OAG is always FREE\"; exhibitions page lists \"Frame by Frame: Animation in Ottawa: September 19, 2026 - March 14, 2027\" and \"Memory Palace: October 24, 2026 - February 7, 2027\"."
+      },
+      "Diefenbunker: Canada's Cold War Museum": {
+        "url": "https://diefenbunker.ca/plan-your-visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Holiday schedule published through \"January 1, 2027: Closed\"; \"We highly recommend buying your tickets online in advance\"; \"The admissions desk closes 30 minutes before the museum closes.\""
+      },
+      "Royal Canadian Mint": {
+        "url": "https://www.mint.ca/en/visit-the-mint/ottawa-mint",
+        "sourceType": "operator's own site (federal Crown corporation)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Dated holiday hours for December 2026; \"Online tour bookings are currently open for dates through the end of December.\" 45-minute tours in both official languages; \"Walk‑up tours are first‑come, first‑served and often sell out\"."
+      },
+      "ByWard Market (Heritage Hall)": {
+        "url": "https://www.byward-market.com/",
+        "sourceType": "official public operator (ByWard Market District Authority)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "\"Holiday Season 2026\" listed Nov 19, 2026 to Jan 1, 2027; footer \"© 2026 BMDA\"; 200th anniversary banner."
+      },
+      "Rideau Hall": {
+        "url": "https://www.gg.ca/en/visit-us/rideau-hall/plan-your-visit",
+        "sourceType": "official public operator (Office of the Secretary to the Governor General)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Current visit page: \"You are welcome to visit the residence and workplace of the governor general and the grounds year-round\"; grounds hours published. No 2026-dated notice."
+      },
+      "National Arts Centre": {
+        "url": "https://nac-cna.ca/en/visit/directions",
+        "sourceType": "operator's own site (federal Crown corporation)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "2026-2027 season page lists \"The Diviners\" in \"January 2027\" and \"The Book of Mormon\" in \"March 2027\"; footer \"©2026 National Arts Centre\"."
+      },
+      "1 Elgin": {
+        "url": "https://nac-cna.ca/en/1elgin/hours",
+        "sourceType": "operator's own site (National Arts Centre)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Holiday notice: \"We will be be closed on December 24 and 25\"; lists a Resident Chef event \"Jan 27, 2027\"; online reservations linked."
+      },
+      "Beckta": {
+        "url": "https://www.beckta.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Live reservation widget showing dates Dec 12 to Jan 2; \"This Week\" hours; footer \"Copyright (c) 2026 Beckta dining & wine\"."
+      },
+      "North & Navy": {
+        "url": "https://www.northandnavy.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Wine list dated \"May 2026\" (PDF \"wine-list-May-15-2026.pdf\"); \"Please reserve on Opentable or give us a call\"."
+      },
+      "Supply & Demand": {
+        "url": "https://supplyanddemandfoods.ca/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Site assets uploaded \"/2026/10/\" and \"© Supply & Demand 2026\"; Resy booking live; \"Reservations are welcomed for tables of 6 and under\"; \"Online reservations are only made available 30 days in advance.\""
+      },
+      "Restaurant 18": {
+        "url": "https://www.restaurant18.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Weekly hours and live Resy booking link (pre-filled date 2026-11-22); phone (613) 244-1188. No other dated content."
+      },
+      "Sidedoor": {
+        "url": "https://www.sidedoorrestaurant.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Weekly hours published with \"BOOK YOUR TABLE\" link to Resy. No dated content found."
+      },
+      "Zak's Diner (ByWard Market)": {
+        "url": "https://www.zaksdiner.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "\"In 2026, Zak's turns 40\"; current Santa brunch schedule for December."
+      },
+      "La Bottega Nicastro": {
+        "url": "https://www.labottega.ca/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "\"Copyright © 2026 La BOTTEGA Nicastro\"; Christmas Shopping Party \"Tuesday December 15th\" listed; online deli and grocery ordering."
+      },
+      "Art-Is-In Bakery": {
+        "url": "https://www.artisinbakery.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Weekly hours published; \"© 2026 Art-Is-In Bakery\"; \"We are closed on statutory holidays.\""
+      },
+      "Ottawa Bagelshop": {
+        "url": "https://www.ottawabagelshop.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Weekly hours published; \"© 2026, Ottawa Bagelshop and Deli\"."
+      },
+      "Bread by Us": {
+        "url": "https://www.breadbyus.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Store hours published on the current site. No dated content found."
+      },
+      "Little Victories (44 Elgin)": {
+        "url": "https://www.lvcoffee.ca/pages/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Visit page lists three cafés with hours; online shop live; footer \"© 2026\"."
+      },
+      "Bridgehead (Sparks)": {
+        "url": "https://www.bridgehead.ca/pages/locations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Listed on the current store locator; footer \"© 2026 - Bridgehead\". Branch hours not shown in readable text."
+      },
+      "Bar Ocelli": {
+        "url": "https://www.barocelli.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Hours published; reservations handled via OpenTable (\"please message us on OpenTable\"). No dated content found."
+      },
+      "Bar Lupulus": {
+        "url": "https://barlupulus.ca/pages/contact-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Home page: \"Open ... 7 days a week\"; cocktail and dinner menus and a reservations page linked; footer \"barlupulus © 2026\"."
+      },
+      "Fairmont Château Laurier": {
+        "url": "https://www.fairmont.com/en/hotels/ottawa/fairmont-chateau-laurier.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Offers with \"Booking Dates: October 15, 2026 - March 30, 2027\"; dining page names Zoe's, Zoe's Lounge and \"Afternoon Tea in Zoe's\"; Émilie's Terrace \"Now closed for the season\"."
+      }
+    }
+  },
   "Warsaw, Poland": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-12",

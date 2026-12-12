@@ -1,0 +1,926 @@
+{
+  "city": "Ottawa, Canada",
+  "checkedOn": "2026-12-12",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Canadian War Museum",
+      "kind": "museum",
+      "url": "https://www.warmuseum.ca/plan-your-visit",
+      "sourceType": "official public operator (Canadian Museum of History corporation)",
+      "address": "\"1 Vimy Place, Ottawa, ON K1A 0M8\"",
+      "operatingEvidence": "Hours published \"until March 31, 2027\" with dated exceptions including \"Jan. 18 to Jan. 22, 2027: Closed\"; exhibitions page lists \"Close to Conflict – Canada and the American Civil War\" \"Until Feb. 28, 2027\". \"Everyone visiting the Museum requires a timed ticket\".",
+      "hours": "9 am to 5 pm daily, Thursdays until 7 pm (until March 31, 2027); free Thursdays 5 to 7 pm and for ages 24 and under",
+      "confidence": "high"
+    },
+    {
+      "name": "Canadian Museum of History",
+      "kind": "museum",
+      "url": "https://www.historymuseum.ca/plan-your-visit",
+      "sourceType": "official public operator (Canadian Museum of History corporation)",
+      "address": "\"100 Laurier Street, Gatineau, Quebec K1A 0M8\"",
+      "operatingEvidence": "Hours published until March 31, 2027 with \"Jan. 11, 2027\" to \"Jan. 15, 2027: Closed\"; exhibitions page lists \"Meryl McMaster – nikihci-âniskotâpân / Bloodline\" \"Until Sept. 6, 2027\". Timed tickets required for everyone.",
+      "hours": "9 am to 5 pm daily, Thursdays 9 am to 7 pm (until March 31, 2027)",
+      "confidence": "high"
+    },
+    {
+      "name": "Canadian Museum of Nature",
+      "kind": "museum",
+      "url": "https://nature.ca/en/visit-us/",
+      "sourceType": "official public operator (Canadian Museum of Nature)",
+      "address": "\"240 McLeod Street (corner of Metcalfe Street), Ottawa, Ontario, Canada (K2P 2R1)\"",
+      "operatingEvidence": "What's On lists \"Life onto Land: The Devonian\" \"Dec 19 2025 to Sep 4 2028\" and \"Qikiqtait\" \"Sep 26 2025 to Sep 6 2027\"; site showed \"Open today\" \"Dec 12\".",
+      "hours": "Mon, Wed, Fri, Sat, Sun 9:30 am to 4 pm; Thu 9:30 am to 8 pm; Tuesday closed",
+      "confidence": "high"
+    },
+    {
+      "name": "Ottawa Art Gallery",
+      "kind": "museum",
+      "url": "https://oaggao.ca/visit/",
+      "sourceType": "operator's own site",
+      "address": "\"50 Mackenzie King Bridge, Ottawa, ON, K1N 0C5\"",
+      "operatingEvidence": "\"OAG is always FREE\"; exhibitions page lists \"Frame by Frame: Animation in Ottawa: September 19, 2026 - March 14, 2027\" and \"Memory Palace: October 24, 2026 - February 7, 2027\".",
+      "hours": "Tue 10 am – 6 pm; Wed–Sat 10 am – 9 pm; Sun 10 am – 6 pm; Closed Monday",
+      "confidence": "high"
+    },
+    {
+      "name": "Diefenbunker: Canada's Cold War Museum",
+      "kind": "museum",
+      "url": "https://diefenbunker.ca/plan-your-visit/",
+      "sourceType": "operator's own site",
+      "address": "\"3929 Carp Road, Ottawa, Ontario K0A 1L0\"",
+      "operatingEvidence": "Holiday schedule published through \"January 1, 2027: Closed\"; \"We highly recommend buying your tickets online in advance\"; \"The admissions desk closes 30 minutes before the museum closes.\"",
+      "hours": "September – May: Wed–Fri 10 am – 4 pm, Sat–Sun 10 am – 3 pm, Mon–Tue closed; June – August: open 7 days/week; closed statutory holidays unless listed",
+      "confidence": "high"
+    },
+    {
+      "name": "Royal Canadian Mint",
+      "kind": "landmark",
+      "url": "https://www.mint.ca/en/visit-the-mint/ottawa-mint",
+      "sourceType": "operator's own site (federal Crown corporation)",
+      "address": "\"320 Sussex Drive, Ottawa, Ontario K1A 0G8\"",
+      "operatingEvidence": "Dated holiday hours for December 2026; \"Online tour bookings are currently open for dates through the end of December.\" 45-minute tours in both official languages; \"Walk‑up tours are first‑come, first‑served and often sell out\".",
+      "hours": "Boutique: summer (Victoria Day to Labour Day) 7 days 10 am – 5 pm; winter (Labour Day to Victoria Day) Tuesday to Sunday 10 am – 5 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "ByWard Market (Heritage Hall)",
+      "kind": "market",
+      "url": "https://www.byward-market.com/",
+      "sourceType": "official public operator (ByWard Market District Authority)",
+      "address": "\"55 Byward Market Square, Ottawa, ON K1N 9C3\"",
+      "operatingEvidence": "\"Holiday Season 2026\" listed Nov 19, 2026 to Jan 1, 2027; footer \"© 2026 BMDA\"; 200th anniversary banner.",
+      "hours": "Heritage Hall: Sunday to Wednesday 10 a.m. to 6 p.m.; Thursday to Saturday 10 a.m. to 8 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "Rideau Hall",
+      "kind": "landmark",
+      "url": "https://www.gg.ca/en/visit-us/rideau-hall/plan-your-visit",
+      "sourceType": "official public operator (Office of the Secretary to the Governor General)",
+      "address": "\"Rideau Hall, 1 Sussex Drive, Ottawa, Ontario K1A 0A1\"",
+      "operatingEvidence": "Current visit page: \"You are welcome to visit the residence and workplace of the governor general and the grounds year-round\"; grounds hours published. No 2026-dated notice.",
+      "hours": "\"The grounds are open from 8 a.m. to one hour before sunset\" (subject to change)",
+      "confidence": "medium"
+    },
+    {
+      "name": "National Arts Centre",
+      "kind": "landmark",
+      "url": "https://nac-cna.ca/en/visit/directions",
+      "sourceType": "operator's own site (federal Crown corporation)",
+      "address": "\"The National Arts Centre is located at 1 Elgin Street.\"",
+      "operatingEvidence": "2026-2027 season page lists \"The Diviners\" in \"January 2027\" and \"The Book of Mormon\" in \"March 2027\"; footer \"©2026 National Arts Centre\".",
+      "hours": "not published on pages read (box office hours on a separate page)",
+      "confidence": "high"
+    },
+    {
+      "name": "1 Elgin",
+      "kind": "meal",
+      "url": "https://nac-cna.ca/en/1elgin/hours",
+      "sourceType": "operator's own site (National Arts Centre)",
+      "address": "\"1 Elgin Restaurant, 1 Elgin Street\"",
+      "operatingEvidence": "Holiday notice: \"We will be be closed on December 24 and 25\"; lists a Resident Chef event \"Jan 27, 2027\"; online reservations linked.",
+      "hours": "Regular schedule: Tue–Fri 11:30 am – 2 pm and 5 pm – 9 pm; Sat 5 pm – 9 pm; Monday and Sunday closed (a second, seasonal schedule is also shown)",
+      "confidence": "high"
+    },
+    {
+      "name": "Beckta",
+      "kind": "meal",
+      "url": "https://www.beckta.com/",
+      "sourceType": "operator's own site",
+      "address": "\"150 Elgin St.\" Ottawa",
+      "operatingEvidence": "Live reservation widget showing dates Dec 12 to Jan 2; \"This Week\" hours; footer \"Copyright (c) 2026 Beckta dining & wine\".",
+      "hours": "\"This Week\": Mon–Thu 11:30 am – 1:30 pm and 4 pm – 9 pm; Fri 11:30 am – 1:30 pm and 4 pm – 10 pm; Sat 5 pm – 10 pm; Sunday closed. A-la-carte and tasting menus \"from 5:00pm Monday to Saturday\"",
+      "confidence": "high"
+    },
+    {
+      "name": "North & Navy",
+      "kind": "meal",
+      "url": "https://www.northandnavy.com/",
+      "sourceType": "operator's own site",
+      "address": "\"226 Nepean Street in downtown Ottawa\"",
+      "operatingEvidence": "Wine list dated \"May 2026\" (PDF \"wine-list-May-15-2026.pdf\"); \"Please reserve on Opentable or give us a call\".",
+      "hours": "\"Dining - Monday to Saturday 5pm - 10pm\"; Bacaro bar only 5 – 7 pm and 9 – 10 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Supply & Demand",
+      "kind": "meal",
+      "url": "https://supplyanddemandfoods.ca/contact/",
+      "sourceType": "operator's own site",
+      "address": "\"1335 Wellington Street, Ottawa, Ontario K1Y 3B6\"",
+      "operatingEvidence": "Site assets uploaded \"/2026/10/\" and \"© Supply & Demand 2026\"; Resy booking live; \"Reservations are welcomed for tables of 6 and under\"; \"Online reservations are only made available 30 days in advance.\"",
+      "hours": "Dinner Monday to Saturday 5:00PM – 10:00PM; closed Sundays and all holiday Mondays",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurant 18",
+      "kind": "meal",
+      "url": "https://www.restaurant18.com/",
+      "sourceType": "operator's own site",
+      "address": "\"18 York St, Byward Market Ottawa, ON K1N 5T5\"",
+      "operatingEvidence": "Weekly hours and live Resy booking link (pre-filled date 2026-11-22); phone (613) 244-1188. No other dated content.",
+      "hours": "Sun–Thu 4:30 PM to 10:00 PM; Fri–Sat 4:30 PM to 11:00 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sidedoor",
+      "kind": "meal",
+      "url": "https://www.sidedoorrestaurant.com/",
+      "sourceType": "operator's own site",
+      "address": "\"18b York Street, Ottawa, ON\"",
+      "operatingEvidence": "Weekly hours published with \"BOOK YOUR TABLE\" link to Resy. No dated content found.",
+      "hours": "Mon–Tue 4 pm – 10:30 pm; Wed–Thu 11:30 am – 10:30 pm; Fri–Sat 11:30 am – 11 pm; Sunday closed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zak's Diner (ByWard Market)",
+      "kind": "meal",
+      "url": "https://www.zaksdiner.com/",
+      "sourceType": "operator's own site",
+      "address": "\"14 ByWard Market Square, Ottawa, ON, K1N 7A1\"",
+      "operatingEvidence": "\"In 2026, Zak's turns 40\"; current Santa brunch schedule for December.",
+      "hours": "Sunday to Wednesday 7am – 11pm; Thursday 7am – 12am; Fri & Sat open 24 hours",
+      "confidence": "high"
+    },
+    {
+      "name": "La Bottega Nicastro",
+      "kind": "market",
+      "url": "https://www.labottega.ca/",
+      "sourceType": "operator's own site",
+      "address": "\"64 George Street, Ottawa, Ontario, K1N 5V9\"",
+      "operatingEvidence": "\"Copyright © 2026 La BOTTEGA Nicastro\"; Christmas Shopping Party \"Tuesday December 15th\" listed; online deli and grocery ordering.",
+      "hours": "Mon–Thu 9am – 6pm; Fri 9am – 8pm; Sat 9am – 6pm; Sun 10am – 5pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Art-Is-In Bakery",
+      "kind": "bakery",
+      "url": "https://www.artisinbakery.com/",
+      "sourceType": "operator's own site",
+      "address": "\"250 City Centre Ave. Unit 112, Ottawa, ON K1R 6K7\"",
+      "operatingEvidence": "Weekly hours published; \"© 2026 Art-Is-In Bakery\"; \"We are closed on statutory holidays.\"",
+      "hours": "Mon–Wed 8:30am – 3pm; Thu–Fri 8:30am – 9pm; Sat 8:30am – 8:30pm; Sun (brunch) 8:30am – 3pm; closed statutory holidays",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ottawa Bagelshop",
+      "kind": "bakery",
+      "url": "https://www.ottawabagelshop.com/",
+      "sourceType": "operator's own site",
+      "address": "\"1321 Wellington St. W, Ottawa\"",
+      "operatingEvidence": "Weekly hours published; \"© 2026, Ottawa Bagelshop and Deli\".",
+      "hours": "Mon – Sat 7am – 5pm; Sun 7am – 4pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bread by Us",
+      "kind": "bakery",
+      "url": "https://www.breadbyus.com/",
+      "sourceType": "operator's own site",
+      "address": "\"128 Smirle Ave. Ottawa, ON\"",
+      "operatingEvidence": "Store hours published on the current site. No dated content found.",
+      "hours": "Mon 8am – 4pm; Tue–Fri 8am – 5pm; Sat 9am – 4pm; Sunday closed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Little Victories (44 Elgin)",
+      "kind": "cafe",
+      "url": "https://www.lvcoffee.ca/pages/visit",
+      "sourceType": "operator's own site",
+      "address": "\"44 Elgin St, Ottawa, ON K1P 1C7\"",
+      "operatingEvidence": "Visit page lists three cafés with hours; online shop live; footer \"© 2026\".",
+      "hours": "Monday to Friday 7am – 6pm; weekends 8am – 6pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bridgehead (Sparks)",
+      "kind": "cafe",
+      "url": "https://www.bridgehead.ca/pages/locations",
+      "sourceType": "operator's own site",
+      "address": "\"96 Sparks St\"",
+      "operatingEvidence": "Listed on the current store locator; footer \"© 2026 - Bridgehead\". Branch hours not shown in readable text.",
+      "hours": "not published in readable text",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bar Ocelli",
+      "kind": "bar",
+      "url": "https://www.barocelli.com/",
+      "sourceType": "operator's own site",
+      "address": "\"17 William Street Ottawa, ON K1N 9B7\"",
+      "operatingEvidence": "Hours published; reservations handled via OpenTable (\"please message us on OpenTable\"). No dated content found.",
+      "hours": "Tuesday – Sunday 5pm – 1am",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bar Lupulus",
+      "kind": "bar",
+      "url": "https://barlupulus.ca/pages/contact-us",
+      "sourceType": "operator's own site",
+      "address": "\"1242 Wellington St. West Ottawa, ON K1Y 3A4\"",
+      "operatingEvidence": "Home page: \"Open ... 7 days a week\"; cocktail and dinner menus and a reservations page linked; footer \"barlupulus © 2026\".",
+      "hours": "\"7 days a week\" (times not published)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Fairmont Château Laurier",
+      "kind": "landmark",
+      "url": "https://www.fairmont.com/en/hotels/ottawa/fairmont-chateau-laurier.html",
+      "sourceType": "operator's own site",
+      "address": "\"1 Rideau Street, Ottawa, Ontario K1N 8S7\"",
+      "operatingEvidence": "Offers with \"Booking Dates: October 15, 2026 - March 30, 2027\"; dining page names Zoe's, Zoe's Lounge and \"Afternoon Tea in Zoe's\"; Émilie's Terrace \"Now closed for the season\".",
+      "hours": "Check-in 4:00 p.m., check-out 12:00 p.m.; restaurant hours not published in readable text",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "National Gallery of Canada",
+      "reason": "official site returned HTTP 403 to automated fetch; not bypassed",
+      "url": "https://www.gallery.ca/visit"
+    },
+    {
+      "name": "Canada Aviation and Space Museum",
+      "reason": "official site (Ingenium) returned HTTP 403; not bypassed",
+      "url": "https://ingeniumcanada.org/aviation/visit"
+    },
+    {
+      "name": "Canada Science and Technology Museum",
+      "reason": "official site (Ingenium) returned HTTP 403; not bypassed",
+      "url": "https://ingeniumcanada.org/scitech/visit"
+    },
+    {
+      "name": "Parliament of Canada (guided tours)",
+      "reason": "official visit and ticketing sites returned HTTP 403; not bypassed",
+      "url": "https://visitez.parl.ca/sites/Visit/default/en_CA"
+    },
+    {
+      "name": "Notre-Dame Cathedral Basilica",
+      "reason": "official site returned HTTP 403; not bypassed",
+      "url": "https://www.notredameottawa.com/"
+    },
+    {
+      "name": "Copper Spirits & Sights (Andaz Ottawa ByWard Market)",
+      "reason": "operator's dining page returned HTTP 403; not bypassed",
+      "url": "https://www.hyatt.com/andaz/en-US/yowaz-andaz-ottawa-byward-market/dining"
+    },
+    {
+      "name": "Bytown Museum",
+      "reason": "connection refused; site not readable",
+      "url": "https://bytownmuseum.com/visit/"
+    },
+    {
+      "name": "Kettleman's Bagel Co.",
+      "reason": "connection refused; site not readable",
+      "url": "https://kettlemansbagel.com/"
+    },
+    {
+      "name": "Le Moulin de Provence",
+      "reason": "connection refused; site not readable",
+      "url": "https://www.moulindeprovence.com/"
+    },
+    {
+      "name": "Elgin Street Diner",
+      "reason": "connection refused; site not readable",
+      "url": "https://www.elginstreetdiner.com/"
+    },
+    {
+      "name": "Riviera",
+      "reason": "domain did not resolve (DNS failure); not evidence of closure",
+      "url": "https://www.rivieraottawa.ca/"
+    },
+    {
+      "name": "Wilf & Ada's",
+      "reason": "domain did not resolve (DNS failure); not evidence of closure",
+      "url": "https://www.wilfandadas.com/"
+    },
+    {
+      "name": "Nordik Spa-Nature",
+      "reason": "domain did not resolve (DNS failure); not evidence of closure",
+      "url": "https://www.nordikspanature.com/en"
+    },
+    {
+      "name": "Laurier House National Historic Site",
+      "reason": "official page: \"Closed as of September 8, 2026 and reopening in May 2027\"",
+      "url": "https://parks.canada.ca/lhn-nhs/on/laurier"
+    },
+    {
+      "name": "Rideau Canal National Historic Site",
+      "reason": "Parks Canada: \"lockstations have closed for the season\"; closed to the public mid-October to mid-May",
+      "url": "https://parks.canada.ca/lhn-nhs/on/rideau"
+    },
+    {
+      "name": "Rideau Canal Skateway",
+      "reason": "NCC page has no 2026-2027 season notice; opening is weather-dependent; no current operating evidence",
+      "url": "https://ncc-ccn.gc.ca/rideau-canal-skateway"
+    },
+    {
+      "name": "Major's Hill Park",
+      "reason": "NCC page gives only seasonal washroom hours; no current operating evidence",
+      "url": "https://ncc-ccn.gc.ca/places/majors-hill-park"
+    },
+    {
+      "name": "Gatineau Park",
+      "reason": "NCC page read gave no address or hours for the visitor centre",
+      "url": "https://ncc-ccn.gc.ca/places/gatineau-park"
+    },
+    {
+      "name": "Ottawa Farmers' Market (Lansdowne)",
+      "reason": "official page gives \"Horticulture Building\" but no street address",
+      "url": "https://www.ottawafarmersmarket.ca/"
+    },
+    {
+      "name": "Maverick's Donuts",
+      "reason": "official site lists no store addresses or hours in readable text",
+      "url": "https://www.mavericksdonuts.com/"
+    },
+    {
+      "name": "SconeWitch",
+      "reason": "store locator did not load (third-party widget); no address readable",
+      "url": "https://www.sconewitch.ca/pages/store-locator"
+    },
+    {
+      "name": "Wild Oat Bakery",
+      "reason": "address and hours shown but no current dated content (footer \"© 2016\"); not enough operating evidence",
+      "url": "https://www.wildoat.ca/"
+    },
+    {
+      "name": "Atelier",
+      "reason": "no address or hours in readable portion of the official page",
+      "url": "https://www.atelierrestaurant.ca/"
+    },
+    {
+      "name": "Play Food & Wine",
+      "reason": "official page returned no readable content",
+      "url": "https://www.playfood.ca/"
+    },
+    {
+      "name": "Paul's Boat Lines",
+      "reason": "domain fetched shows unrelated blog content, not an operator page",
+      "url": "https://www.paulsboatcruises.com/"
+    },
+    {
+      "name": "Shawarma Palace",
+      "reason": "domain redirects to a domain-for-sale page; no official site found",
+      "url": "https://www.shawarmapalace.com/"
+    },
+    {
+      "name": "Happy Goat Coffee",
+      "reason": "locations page returned HTTP 404",
+      "url": "https://www.happygoatcoffee.com/pages/locations"
+    },
+    {
+      "name": "BeaverTails (ByWard Market)",
+      "reason": "locations page returned HTTP 404",
+      "url": "https://www.beavertails.com/en/locations/"
+    },
+    {
+      "name": "A riverfront or canal walk in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterside lunch in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or ferry ride",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Ottawa historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Canada",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between A riverfront or canal walk in Ottawa and A waterside lunch in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for A riverfront or canal walk in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A waterside lunch in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Canada",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A riverfront or canal walk in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A riverfront or canal walk in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A riverfront or canal walk in Ottawa and A waterside lunch in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Canada near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A riverfront or canal walk in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Ottawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Canadian War Museum",
+        "Canadian Museum of History",
+        "Royal Canadian Mint",
+        "ByWard Market (Heritage Hall)"
+      ],
+      "bestFirstTimers": [
+        "ByWard Market (Heritage Hall)",
+        "Canadian Museum of Nature",
+        "Rideau Hall",
+        "National Arts Centre"
+      ],
+      "bestRestaurants": [
+        "Beckta",
+        "North & Navy",
+        "Supply & Demand",
+        "Restaurant 18"
+      ],
+      "bestBudget": [
+        "Ottawa Art Gallery",
+        "Rideau Hall",
+        "ByWard Market (Heritage Hall)",
+        "Ottawa Bagelshop"
+      ],
+      "bestLuxury": [
+        "Fairmont Château Laurier",
+        "Beckta",
+        "Restaurant 18"
+      ],
+      "bestCouples": [
+        "North & Navy",
+        "Bar Ocelli",
+        "Sidedoor",
+        "National Arts Centre"
+      ],
+      "bestKids": [
+        "Canadian Museum of Nature",
+        "Canadian Museum of History",
+        "Royal Canadian Mint",
+        "Zak's Diner (ByWard Market)"
+      ],
+      "bestSolo": [
+        "Ottawa Art Gallery",
+        "Diefenbunker: Canada's Cold War Museum",
+        "Little Victories (44 Elgin)",
+        "Bar Lupulus"
+      ],
+      "bestUnique": [
+        "Diefenbunker: Canada's Cold War Museum",
+        "Royal Canadian Mint",
+        "Bar Lupulus"
+      ],
+      "bestBreakfast": [
+        "Zak's Diner (ByWard Market)",
+        "Art-Is-In Bakery",
+        "Ottawa Bagelshop"
+      ],
+      "bestLunch": [
+        "La Bottega Nicastro",
+        "1 Elgin",
+        "Sidedoor",
+        "Beckta"
+      ],
+      "bestDinner": [
+        "North & Navy",
+        "Supply & Demand",
+        "Sidedoor",
+        "1 Elgin"
+      ],
+      "bestCocktails": [
+        "Bar Ocelli",
+        "Bar Lupulus",
+        "Fairmont Château Laurier"
+      ],
+      "bestBakeries": [
+        "Art-Is-In Bakery",
+        "Bread by Us",
+        "Ottawa Bagelshop"
+      ],
+      "bestCoffee": [
+        "Little Victories (44 Elgin)",
+        "Bridgehead (Sparks)"
+      ]
+    },
+    "queries": {
+      "Canadian War Museum": "Canadian War Museum 1 Vimy Place Ottawa",
+      "Canadian Museum of History": "Canadian Museum of History 100 Laurier Street Gatineau",
+      "Canadian Museum of Nature": "Canadian Museum of Nature 240 McLeod Street Ottawa",
+      "Ottawa Art Gallery": "Ottawa Art Gallery 50 Mackenzie King Bridge Ottawa",
+      "Diefenbunker: Canada's Cold War Museum": "Diefenbunker 3929 Carp Road Ottawa",
+      "Royal Canadian Mint": "Royal Canadian Mint 320 Sussex Drive Ottawa",
+      "ByWard Market (Heritage Hall)": "ByWard Market 55 ByWard Market Square Ottawa",
+      "Rideau Hall": "Rideau Hall 1 Sussex Drive Ottawa",
+      "National Arts Centre": "National Arts Centre 1 Elgin Street Ottawa",
+      "1 Elgin": "1 Elgin Restaurant 1 Elgin Street Ottawa",
+      "Beckta": "Beckta 150 Elgin Street Ottawa",
+      "North & Navy": "North & Navy 226 Nepean Street Ottawa",
+      "Supply & Demand": "Supply & Demand 1335 Wellington Street Ottawa",
+      "Restaurant 18": "Restaurant 18 18 York Street Ottawa",
+      "Sidedoor": "Sidedoor 18b York Street Ottawa",
+      "Zak's Diner (ByWard Market)": "Zak's Diner 14 ByWard Market Square Ottawa",
+      "La Bottega Nicastro": "La Bottega Nicastro 64 George Street Ottawa",
+      "Art-Is-In Bakery": "Art-Is-In Bakery 250 City Centre Avenue Ottawa",
+      "Ottawa Bagelshop": "Ottawa Bagelshop 1321 Wellington Street West Ottawa",
+      "Bread by Us": "Bread by Us 128 Smirle Avenue Ottawa",
+      "Little Victories (44 Elgin)": "Little Victories 44 Elgin Street Ottawa",
+      "Bridgehead (Sparks)": "Bridgehead 96 Sparks Street Ottawa",
+      "Bar Ocelli": "Bar Ocelli 17 William Street Ottawa",
+      "Bar Lupulus": "Bar Lupulus 1242 Wellington Street West Ottawa",
+      "Fairmont Château Laurier": "Fairmont Chateau Laurier 1 Rideau Street Ottawa"
+    },
+    "summary": "National museums, the Mint, ByWard Market and Rideau Hall, with breakfast spots, bakeries, dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Canadian War Museum",
+      "Canadian Museum of History",
+      "Canadian Museum of Nature",
+      "Royal Canadian Mint"
+    ],
+    "tip": "Plan around fixed closing days: the Canadian Museum of Nature closes on Tuesdays, the Ottawa Art Gallery on Mondays, and from September to May the Diefenbunker closes on Mondays and Tuesdays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays, Tuesdays, Sundays",
+        "copy": "The Canadian Museum of Nature closes on Tuesdays and the Ottawa Art Gallery on Mondays, and from September to May the Diefenbunker closes on Mondays and Tuesdays. Beckta, Supply & Demand and Sidedoor close on Sundays, and 1 Elgin closes on Mondays."
+      },
+      {
+        "label": "Timed tickets",
+        "value": "War and History museums",
+        "copy": "The Canadian War Museum and the Canadian Museum of History require a timed ticket for every visitor and give 10% off when you book online. The War Museum is closed January 18 to 22, 2027, and the History museum January 11 to 15, 2027."
+      },
+      {
+        "label": "Walk-ups and reservations",
+        "value": "Book ahead",
+        "copy": "Walk-up tours at the Royal Canadian Mint are first come, first served and often sell out, and the Diefenbunker's admissions desk closes 30 minutes before the museum does. Supply & Demand takes reservations for tables of six and under, released online 30 days ahead."
+      },
+      {
+        "label": "Bags and ages",
+        "value": "Check the rules",
+        "copy": "The Canadian War Museum allows one bag smaller than 35 x 30.5 x 19 cm per visitor; large bags, backpacks and full-length umbrellas go to the coat check. At the Canadian Museum of History, children under 12 must be accompanied by someone aged 16 or older."
+      }
+    ],
+    "dek": "Book timed museum tickets first, then fit dinners around the Sunday and Monday closures at several restaurants.",
+    "intro": [
+      "Several of Canada's national museums sit in and around Ottawa, and each runs on its own schedule. The Canadian War Museum at 1 Vimy Place and the Canadian Museum of History, across the river at 100 Laurier Street in Gatineau, both require a timed ticket for every visitor, open from 9 am to 5 pm with Thursdays until 7 pm, and admit visitors aged 24 and under free. Current shows include Close to Conflict – Canada and the American Civil War at the War Museum until February 28, 2027, and Meryl McMaster – nikihci-âniskotâpân / Bloodline at the History museum until September 6, 2027.",
+      "The Canadian Museum of Nature at 240 McLeod Street closes on Tuesdays and stays open until 8 pm on Thursdays; Life onto Land: The Devonian runs until September 4, 2028 and Qikiqtait until September 6, 2027. The Ottawa Art Gallery at 50 Mackenzie King Bridge is always free, closes on Mondays and stays open until 9 pm from Wednesday to Saturday, with Frame by Frame: Animation in Ottawa on until March 14, 2027. Further out, the Diefenbunker at 3929 Carp Road recommends buying tickets online and, from September to May, closes on Mondays and Tuesdays.",
+      "In the centre, the ByWard Market District Authority runs Heritage Hall at 55 ByWard Market Square, open from 10 am to 6 pm Sunday to Wednesday and until 8 pm Thursday to Saturday. Nearby, the Royal Canadian Mint at 320 Sussex Drive runs 45-minute tours in both official languages; walk-up places are first come, first served and often sell out, and not every tour sees live coin production. Rideau Hall at 1 Sussex Drive opens its grounds from 8 am until one hour before sunset, and the National Arts Centre at 1 Elgin Street has The Diviners on stage in January 2027.",
+      "For food, Zak's Diner at 14 ByWard Market Square opens at 7 am and stays open 24 hours on Fridays and Saturdays, while Art-Is-In Bakery at 250 City Centre Avenue serves Sunday brunch from 8:30 am. Beckta at 150 Elgin Street, North & Navy at 226 Nepean Street and Supply & Demand at 1335 Wellington Street cover dinner; Supply & Demand takes reservations for tables of six and under, released online 30 days ahead. Beckta, Supply & Demand and Sidedoor close on Sundays, and for a late drink Bar Ocelli at 17 William Street lists 5 pm to 1 am, Tuesday to Sunday."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Book a timed ticket for the Canadian War Museum or the Canadian Museum of History, then walk to Heritage Hall in ByWard Market and the Royal Canadian Mint on Sussex Drive."
+      ],
+      [
+        "A slower morning",
+        "Start at Little Victories on Elgin Street from 7 am on weekdays or at Ottawa Bagelshop on Wellington Street West, then visit the free Ottawa Art Gallery, which opens at 10 am from Tuesday to Sunday."
+      ],
+      [
+        "Before booking",
+        "Check closing days: the Canadian Museum of Nature closes on Tuesdays, the Ottawa Art Gallery on Mondays, and Beckta, Supply & Demand and Sidedoor on Sundays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The National Gallery of Canada, the Ingenium museums (Aviation and Space, Science and Technology), the Parliament of Canada visit and ticketing sites, Notre-Dame Cathedral Basilica and the Andaz Ottawa dining page refused automated reading (HTTP 403); Bytown Museum, Kettleman's, Le Moulin de Provence and Elgin Street Diner refused connections; Riviera, Wilf & Ada's and Nordik Spa-Nature did not resolve. None of these failures is evidence of closure. Hours were not readable for Bridgehead (Sparks), the National Arts Centre box office or the Fairmont Château Laurier restaurants, and Bar Lupulus states only that it opens seven days a week. Restaurant 18, Sidedoor, Bread by Us, Bar Ocelli and Rideau Hall published current hours but no dated content, so they are marked medium confidence. The Rideau Canal lockstations are closed for the season and the Skateway had no current-season notice.",
+  "injectionLikeText": []
+}
