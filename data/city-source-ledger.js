@@ -5,6 +5,677 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Warsaw, Poland": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-12",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several official sites could not be read: POLIN Museum, Zoni, Hotel Bristol and HAYB returned HTTP 403; Kita Koguta, Lukullus, Bez Gwiazdek, Elektrownia Powiśle and chopin.museum had certificate or SSL errors; Woda Ognista, Elixir by Dom Wódki, Opasły Tom and Warmut did not resolve; Concept 13 and PIW PAW refused connections; the Marriott dining page returned 404; Dom Wódki, Nolita and the Chopin Museum page returned no readable content. None of these failures is evidence of closure. Opening hours were not published for Bułkę Przez Bibułkę and Coffeedesk; hours for U Fukiera, the Museum of Warsaw and the National Museum in Warsaw come from undated pages; the Museum of Warsaw does not state a Monday closure; and the Coffeedesk address comes from a location list on its site rather than a branch page. Warsaw Zoo and Ministerstwo Kawy were left out because their pages showed no current dated content.",
+    "sourceUrls": [
+      "docs/content-research/warsaw-2026-12-12.md",
+      "docs/content-research/warsaw-2026-12-12.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "POLIN Museum of the History of Polish Jews",
+        "url": "https://polin.pl/en",
+        "checkedOn": "2026-12-12",
+        "reason": "official site refused automated reading (HTTP 403)"
+      },
+      {
+        "name": "Fryderyk Chopin Museum",
+        "url": "https://muzeum.nifc.pl/en",
+        "checkedOn": "2026-12-12",
+        "reason": "official NIFC page returned no readable content; chopin.museum had a certificate error"
+      },
+      {
+        "name": "Warsaw Zoo",
+        "url": "https://www.zoo.waw.pl/",
+        "checkedOn": "2026-12-12",
+        "reason": "official page shows only 2018-dated content; no current notice, so current operation not confirmed from the page"
+      },
+      {
+        "name": "Kita Koguta",
+        "url": "https://www.kitakoguta.pl/",
+        "checkedOn": "2026-12-12",
+        "reason": "certificate error on official site; not bypassed"
+      },
+      {
+        "name": "Woda Ognista",
+        "url": "https://www.wodaognista.pl/",
+        "checkedOn": "2026-12-12",
+        "reason": "official domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "Dom Wódki",
+        "url": "https://www.domwodki.pl/",
+        "checkedOn": "2026-12-12",
+        "reason": "official page returned no readable content"
+      },
+      {
+        "name": "Elixir by Dom Wódki",
+        "url": "https://www.elixirbydomwodki.pl/",
+        "checkedOn": "2026-12-12",
+        "reason": "official domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "Nolita",
+        "url": "https://www.nolita.pl/",
+        "checkedOn": "2026-12-12",
+        "reason": "official page returned no readable content beyond its title"
+      },
+      {
+        "name": "Zoni",
+        "url": "https://zoni.pl/",
+        "checkedOn": "2026-12-12",
+        "reason": "official site refused automated reading (HTTP 403)"
+      },
+      {
+        "name": "Opasły Tom",
+        "url": "https://www.opaslytom.pl/",
+        "checkedOn": "2026-12-12",
+        "reason": "official domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "Lukullus",
+        "url": "https://www.lukullus.com.pl/",
+        "checkedOn": "2026-12-12",
+        "reason": "self-signed certificate on official site; not bypassed"
+      },
+      {
+        "name": "Hotel Bristol (Café Bristol)",
+        "url": "https://www.hotelbristolwarsaw.pl/",
+        "checkedOn": "2026-12-12",
+        "reason": "official site refused automated reading (HTTP 403)"
+      },
+      {
+        "name": "Concept 13",
+        "url": "https://www.concept13.pl/",
+        "checkedOn": "2026-12-12",
+        "reason": "connection refused by official site"
+      },
+      {
+        "name": "Bez Gwiazdek",
+        "url": "https://www.bezgwiazdek.pl/",
+        "checkedOn": "2026-12-12",
+        "reason": "SSL error on official site; not bypassed"
+      },
+      {
+        "name": "Elektrownia Powiśle",
+        "url": "https://elektrowniapowisle.pl/",
+        "checkedOn": "2026-12-12",
+        "reason": "certificate error on official site; not bypassed"
+      },
+      {
+        "name": "HAYB",
+        "url": "https://hayb.pl/",
+        "checkedOn": "2026-12-12",
+        "reason": "official site refused automated reading (HTTP 403)"
+      },
+      {
+        "name": "Warmut",
+        "url": "https://warmut.pl/",
+        "checkedOn": "2026-12-12",
+        "reason": "official domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "PIW PAW",
+        "url": "https://www.piwpaw.pl/",
+        "checkedOn": "2026-12-12",
+        "reason": "connection refused by official site"
+      },
+      {
+        "name": "Panorama Bar & Lounge (Warsaw Marriott)",
+        "url": "https://www.marriott.com/en-us/hotels/wawpl-warsaw-marriott-hotel/dining/",
+        "checkedOn": "2026-12-12",
+        "reason": "official page returned HTTP 404"
+      },
+      {
+        "name": "Ministerstwo Kawy",
+        "url": "https://ministerstwokawy.pl/",
+        "checkedOn": "2026-12-12",
+        "reason": "addresses published but hours block appears to be template text (US phone, example email) and no current dated content; operation not confirmed"
+      },
+      {
+        "name": "Bar Prasowy",
+        "url": "https://www.prasowy.pl/",
+        "checkedOn": "2026-12-12",
+        "reason": "prasowy.pl is not the bar's site (unrelated blog); no official page found"
+      },
+      {
+        "name": "Cophi",
+        "url": "https://cophi.pl/",
+        "checkedOn": "2026-12-12",
+        "reason": "domain redirects to an online coffee shop (cafelito.pl) with no Warsaw café details"
+      },
+      {
+        "name": "A local market in Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood food walk",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal from Poland",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cooking or tasting experience",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market in Your main base in Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-focused walk through A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature dinner from Poland",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tasting or cooking experience",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided market walk in Your main base in Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-cost local meal in A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free neighborhood wandering",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near A flexible day-trip area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A casual cafe stop",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private food walk or cooking class",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A neighborhood food walk",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for a day trip",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A neighborhood food walk",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly market walk",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food hall everyone can browse",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short neighborhood walk",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure afternoon",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A local market in Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Warsaw market or cafe",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided food walk through A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class or tasting",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Poland",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A local market in Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A local market in Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A local market in Warsaw and A neighborhood food walk",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Poland near A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A local market in Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Warsaw",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Royal Castle in Warsaw": {
+        "url": "https://www.zamek-krolewski.pl/en/godziny-otwarcia-i-ceny-biletow",
+        "sourceType": "official public operator (The Royal Castle in Warsaw - Museum)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Home page lists \"The Secret Chambers of Poland's Communist Regime 02/10/2026 - 17/01/2027\"; hours page gives 2026/2027 winter closure of the Upper Garden and audioguide prices from 1 February 2027. Wednesdays: \"free admission, special route applies\", individual visits only, no reservations, limited free tickets collected on the day."
+      },
+      "Wilanów Palace": {
+        "url": "https://www.wilanow-palac.pl/en/opening-hours",
+        "sourceType": "official public operator (Museum of King Jan III's Palace at Wilanów)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Home page lists palace tours on 12, 13, 19 and 20 December 2026; opening-hours page states the palace is closed from 21 December 2026 to 31 January 2027 and that palace tickets are limited and sold first come, first served."
+      },
+      "Warsaw Rising Museum": {
+        "url": "https://www.1944.pl/en",
+        "sourceType": "official public operator (Warsaw Rising Museum)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Home page has 2026 news (exhibition in Nagasaki \"opened on 1 July 2026\") and online ticket sales; \"single ticket: 35 PLN\"."
+      },
+      "Royal Łazienki Museum": {
+        "url": "https://www.lazienki-krolewskie.pl/en/zwiedzanie/godziny-otwarcia",
+        "sourceType": "official public operator (Royal Łazienki Museum)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Hours page notes the Old Orangery is closed on 12 December 2026 from 14.00 to 15.00; home page lists \"Heliograms in the Solomon Room\" (12 September 2025 - 31 January 2027). Fridays: \"admission free, only individual visits, no reservations.\""
+      },
+      "Copernicus Science Centre": {
+        "url": "https://www.kopernik.org.pl/en/visit/opening-hours",
+        "sourceType": "official public operator (Copernicus Science Centre)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Hours page (updated 2026-07-26) lists closure dates for December 2026 and through 2027; \"we sell tickets online all the time – when you arrive at Copernicus, their number can be limited.\""
+      },
+      "Palace of Culture and Science Viewing Terrace": {
+        "url": "https://pkin.pl/en/",
+        "sourceType": "operator's own site (Pałac Kultury i Nauki)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Home page notes parking restrictions \"from 5 November 2026 to 16 January 2027\" for the Christmas Market and sells terrace tickets online."
+      },
+      "Museum of Warsaw": {
+        "url": "https://muzeumwarszawy.pl/en/",
+        "sourceType": "official public operator (Museum of Warsaw)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Home page lists current exhibitions including the temporary \"Ambiguous. Phenomena of Warsaw\" and \"The Things of Warsaw\", with a ticket purchase link."
+      },
+      "Zachęta – National Gallery of Art": {
+        "url": "https://zacheta.art.pl/en/wizyta",
+        "sourceType": "official public operator (Zachęta – National Gallery of Art)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Home page lists \"Susan Hiller. Lost and Found, 30.10.2026 – 31.01.2027\" and \"Tobias Zielony. How to see in the dark?, 27.11.2026 – 14.02.2027\"."
+      },
+      "Neon Muzeum": {
+        "url": "https://neonmuzeum.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Posts dated 28.09.2026 (\"100 Years of Neon in Warsaw\") and 15.07.2026; tickets \"28 zł Normalny\", free under 6, sold at the museum box office."
+      },
+      "National Museum in Warsaw": {
+        "url": "https://mnw.pl/en/visit",
+        "sourceType": "official public operator (National Museum in Warsaw)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Home page lists 2026 exhibitions and a news item dated 3 July 2026 extending an Olga Boznańska display to 3 January 2027."
+      },
+      "Museum of Modern Art in Warsaw": {
+        "url": "https://artmuseum.pl/en/visit",
+        "sourceType": "official public operator (Museum of Modern Art in Warsaw)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Home page lists \"SCULPTURE BEYOND THE SOLID, 16.10.2026–14.03.2027\" and \"EDWARD DWURNIK: PRIDE AND SHAME, 31.07.2026–14.03.2027\"; visit page gives hours \"effective from July 1, 2026\"."
+      },
+      "Polish Vodka Museum": {
+        "url": "https://muzeumpolskiejwodki.pl/en/tours-and-tasting/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Home page events calendar headed \"December 2026\"; online ticket sales. \"Each tour takes place in the company of a guide\"; late ticket holders \"will not be admitted to the tour.\""
+      },
+      "¾ Koneser Cocktail Bar": {
+        "url": "https://muzeumpolskiejwodki.pl/en/tours-and-tasting/",
+        "sourceType": "operator's own site (Polish Vodka Museum)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Museum site lists the bar's opening hours alongside the museum's and describes its \"original offerings\"."
+      },
+      "Hala Koszyki": {
+        "url": "https://koszyki.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Events listed \"19 grudnia | godz. 20:00\" (carol concert) and New Year's Eve \"Od 31 grudnia do 1 stycznia 2027\"; venues include Bibimbar, Sobremesa Tapas Bar and Semolino Ristorante."
+      },
+      "Food Town (Fabryka Norblina)": {
+        "url": "https://fabrykanorblina.pl/food-town-w-fabryce-norblina/",
+        "sourceType": "operator's own site (Fabryka Norblina)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Page gives current hours, \"24 unikatowymi konceptami kulinarnymi\" and five bars (Old Shaker, Gimlet, Amaro Mio, Pandan, Wine District); home page carries a December events news item and \"© 2026\"."
+      },
+      "U Fukiera": {
+        "url": "https://www.ufukiera.pl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Online table booking (\"Zarezerwuj stolik\") and a priced menu, e.g. \"Sezonowa beza\" 39.00 PLN; no dated content found."
+      },
+      "Stary Dom": {
+        "url": "https://www.restauracjastarydom.pl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Christmas Eve orders: \"Zamówienia przyjmujemy do 18 grudnia 2026 r.\"; priced menu (Rosół 33 zł, Golonka 79 zł)."
+      },
+      "Charlotte (Plac Zbawiciela)": {
+        "url": "https://bistrocharlotte.com/pl/lokale/charlotte-plac-zbawiciela-warszawa/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Priced breakfast menu (French breakfast 18 zł); \"Śniadania serwujemy do zamknięcia.\" Walk-ins until 16:00; outdoor tables not reservable; Christmas meetings menu uploaded 2026/10."
+      },
+      "Charlotte Menora (Próżna)": {
+        "url": "https://bistrocharlotte.com/pl/lokale/charlotte-menora-prozna-warszawa/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "\"Charlotte Menora wzorowana jest na tradycyjnej, żydowskiej piekarni\"; menu with bagels, challah and rugelach and a reservation form."
+      },
+      "Charlotte Bouillon (Nowy Świat)": {
+        "url": "https://bistrocharlotte.com/pl/lokale/charlotte-bouillon-nowy-swiat-warszawa/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "\"Charlotte Bouillon to pierwszy tego typu bar w Warszawie – klasyczny i przystępny cenowo\"; broths and breakfast served until closing; \"Do godziny 16.00 zapraszamy bez rezerwacji.\""
+      },
+      "Piekarnia Charlotte (Bielany)": {
+        "url": "https://bistrocharlotte.com/pl/lokale/piekarnia-na-bielanach/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Bakes bread and pastries \"dla wszystkich lokali Charlotte w Warszawie\", with a counter selling bread directly from early morning."
+      },
+      "Blikle Cukiernia (Nowy Świat)": {
+        "url": "https://www.blikle.pl/kontakt",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Home page features seasonal products available from 21 November (\"Tort makowy\", \"Piernik ze śliwką\") and pączki: \"Nasze kultowe pączki wciąż zachwycają klasyką\"."
+      },
+      "Pijalnia Czekolady E.Wedel (Szpitalna)": {
+        "url": "https://www.wedelpijalnie.pl/lokale",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Holiday hours published (\"24.12: 9:00-14:00\", \"31.12: 9:00- 16:00\"); menu includes drinking chocolates, coffees and a winter menu."
+      },
+      "Europejski Grill (Raffles Europejski)": {
+        "url": "https://www.raffles.com/warsaw/dining/europejski-grill/",
+        "sourceType": "operator's own site (Raffles Europejski Warsaw)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "\"Christmas at the Polish Table: From 1 December to 7 January\"; online reservations; \"its own terrace offering a fine view of Piłsudski Square.\""
+      },
+      "Long Bar (Raffles Europejski)": {
+        "url": "https://www.raffles.com/warsaw/dining/long-bar/",
+        "sourceType": "operator's own site (Raffles Europejski Warsaw)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "\"Sling Wednesdays\" \"Every Wednesday from 8pm\" with live music; reservations by phone and email."
+      },
+      "Bułkę Przez Bibułkę (Zgoda)": {
+        "url": "https://bulkeprzezbibulke.pl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "\"Śniadania przez cały dzień\"; BreakfastWeek specials listed for the Żurawia, Zgoda and Zwycięzców locations; \"Copyright 2026\"."
+      },
+      "Bar Studio": {
+        "url": "https://barstudio.pl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Hours and drinks offer published (\"alkoholi w wersjach klasycznych i autorskich\"); page references a 2027 calendar (\"Tygodnik 2027\")."
+      },
+      "Coffeedesk (Wilcza)": {
+        "url": "https://kawiarnia.coffeedesk.pl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Café site lists Warsaw locations and December events (a LEGO exhibition \"od 6 do 13 grudnia\"); images uploaded 2026/12."
+      }
+    }
+  },
   "Geneva, Switzerland": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-12",

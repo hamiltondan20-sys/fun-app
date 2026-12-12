@@ -22029,4 +22029,113 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 12, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Warsaw, Poland: source review of 2026-12-12 (docs/content-research/warsaw-2026-12-12.md).
+  {
+    const cityKey = "Warsaw, Poland";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Royal Castle in Warsaw","Royal Łazienki Museum","Wilanów Palace","Palace of Culture and Science Viewing Terrace"],
+      bestFirstTimers: ["Royal Castle in Warsaw","Warsaw Rising Museum","Museum of Warsaw","Palace of Culture and Science Viewing Terrace"],
+      bestRestaurants: ["U Fukiera","Stary Dom","Europejski Grill (Raffles Europejski)","Charlotte Bouillon (Nowy Świat)"],
+      bestBudget: ["Charlotte Bouillon (Nowy Świat)","Hala Koszyki","Zachęta – National Gallery of Art","National Museum in Warsaw"],
+      bestLuxury: ["Europejski Grill (Raffles Europejski)","Long Bar (Raffles Europejski)","Wilanów Palace"],
+      bestCouples: ["Royal Łazienki Museum","U Fukiera","Long Bar (Raffles Europejski)","Palace of Culture and Science Viewing Terrace"],
+      bestKids: ["Copernicus Science Centre","Royal Łazienki Museum","Neon Muzeum","Pijalnia Czekolady E.Wedel (Szpitalna)"],
+      bestSolo: ["Museum of Modern Art in Warsaw","Zachęta – National Gallery of Art","Coffeedesk (Wilcza)","Bar Studio"],
+      bestUnique: ["Neon Muzeum","Polish Vodka Museum","Charlotte Menora (Próżna)"],
+      bestBreakfast: ["Charlotte (Plac Zbawiciela)","Bułkę Przez Bibułkę (Zgoda)","Europejski Grill (Raffles Europejski)","Charlotte Menora (Próżna)"],
+      bestLunch: ["Hala Koszyki","Food Town (Fabryka Norblina)","Charlotte Bouillon (Nowy Świat)","Stary Dom"],
+      bestDinner: ["Stary Dom","U Fukiera","Europejski Grill (Raffles Europejski)"],
+      bestCocktails: ["Long Bar (Raffles Europejski)","¾ Koneser Cocktail Bar","Bar Studio","Food Town (Fabryka Norblina)"],
+      bestBakeries: ["Piekarnia Charlotte (Bielany)","Blikle Cukiernia (Nowy Świat)","Charlotte Menora (Próżna)"],
+      bestCoffee: ["Coffeedesk (Wilcza)","Pijalnia Czekolady E.Wedel (Szpitalna)","Charlotte (Plac Zbawiciela)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Royal Castle in Warsaw": "Royal Castle in Warsaw Plac Zamkowy 4 Warsaw",
+      "Royal Łazienki Museum": "Royal Łazienki Museum Agrykola 1 Warsaw",
+      "Wilanów Palace": "Wilanów Palace Stanisława Kostki Potockiego 10/16 Warsaw",
+      "Palace of Culture and Science Viewing Terrace": "Palace of Culture and Science Plac Defilad 1 Warsaw",
+      "Warsaw Rising Museum": "Warsaw Rising Museum Grzybowska 79 Warsaw",
+      "Museum of Warsaw": "Museum of Warsaw Rynek Starego Miasta 42 Warsaw",
+      "U Fukiera": "U Fukiera Rynek Starego Miasta 27 Warsaw",
+      "Stary Dom": "Stary Dom Puławska 104/106 Warsaw",
+      "Europejski Grill (Raffles Europejski)": "Europejski Grill Krakowskie Przedmieście 13 Warsaw",
+      "Charlotte Bouillon (Nowy Świat)": "Charlotte Bouillon Nowy Świat 6/12 Warsaw",
+      "Hala Koszyki": "Hala Koszyki Koszykowa 63 Warsaw",
+      "Zachęta – National Gallery of Art": "Zachęta National Gallery of Art Plac Małachowskiego 3 Warsaw",
+      "National Museum in Warsaw": "National Museum in Warsaw Aleje Jerozolimskie 3 Warsaw",
+      "Long Bar (Raffles Europejski)": "Long Bar Raffles Europejski Krakowskie Przedmieście 13 Warsaw",
+      "Copernicus Science Centre": "Copernicus Science Centre Wybrzeże Kościuszkowskie 20 Warsaw",
+      "Neon Muzeum": "Neon Muzeum Plac Defilad 1 Warsaw",
+      "Pijalnia Czekolady E.Wedel (Szpitalna)": "Pijalnia Czekolady E.Wedel Szpitalna 8 Warsaw",
+      "Museum of Modern Art in Warsaw": "Museum of Modern Art Marszałkowska 103 Warsaw",
+      "Coffeedesk (Wilcza)": "Coffeedesk Wilcza 42 Warsaw",
+      "Bar Studio": "Bar Studio Plac Defilad 1 Warsaw",
+      "Polish Vodka Museum": "Polish Vodka Museum Plac Konesera 1 Warsaw",
+      "Charlotte Menora (Próżna)": "Charlotte Menora Próżna 7 Warsaw",
+      "Charlotte (Plac Zbawiciela)": "Charlotte Aleja Wyzwolenia 18 Warsaw",
+      "Bułkę Przez Bibułkę (Zgoda)": "Bułkę Przez Bibułkę Zgoda 3 Warsaw",
+      "Food Town (Fabryka Norblina)": "Food Town Fabryka Norblina Żelazna 51/53 Warsaw",
+      "¾ Koneser Cocktail Bar": "3/4 Koneser Bar Plac Konesera 1 Warsaw",
+      "Piekarnia Charlotte (Bielany)": "Piekarnia Charlotte Przy Agorze 15 Warsaw",
+      "Blikle Cukiernia (Nowy Świat)": "Blikle Nowy Świat 33 Warsaw"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Warsaw" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Royal residences, museums, food halls and bistros, with breakfast spots, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Royal Castle in Warsaw","Royal Łazienki Museum","Wilanów Palace","Warsaw Rising Museum"];
+    cityGuide.tip = "Plan around closing days: the Royal Castle in Warsaw, the National Museum in Warsaw and the Museum of Modern Art in Warsaw close on Mondays, while Wilanów Palace and the Warsaw Rising Museum close on Tuesdays.";
+    data.destinationFacts[cityKey] = "Plan around closing days: the Royal Castle in Warsaw, the National Museum in Warsaw and the Museum of Modern Art in Warsaw close on Mondays, while Wilanów Palace and the Warsaw Rising Museum close on Tuesdays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Royal residences, museums, food halls and bistros, with breakfast spots, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays",
+        "copy": "The Royal Castle in Warsaw, the Royal Łazienki Museum buildings, the National Museum in Warsaw, the Museum of Modern Art in Warsaw and the Polish Vodka Museum close on Mondays. Wilanów Palace and the Warsaw Rising Museum close on Tuesdays, and Wilanów Palace is also closed from 21 December 2026 to 31 January 2027."
+      },
+      {
+        "label": "Free days",
+        "value": "Tue, Wed, Thu, Fri",
+        "copy": "The National Museum in Warsaw's permanent galleries are free on Tuesdays, the Royal Castle in Warsaw offers a free special route on Wednesdays with limited same-day tickets and no reservations, and Zachęta – National Gallery of Art is free on Thursdays. The Royal Łazienki Museum is free on Fridays for individual visits without reservations, and its gardens are free every day."
+      },
+      {
+        "label": "Tickets",
+        "value": "Book ahead",
+        "copy": "Copernicus Science Centre sells tickets online and warns that numbers can be limited when you arrive. Polish Vodka Museum tours always run with a guide, online ticket holders should be at reception 15 minutes early, and latecomers are not admitted."
+      },
+      {
+        "label": "Walk-ins and rules",
+        "value": "Check before you go",
+        "copy": "The Charlotte bistros take walk-ins until 16:00 and do not reserve outdoor tables. Zachęta – National Gallery of Art asks you to leave rucksacks and large bags in the cloakroom or lockers, and the Museum of Modern Art in Warsaw admits children under 13 only with an adult."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Build each day around the Monday and Tuesday museum closures, and use the free-admission days to see more for less.",
+      intro: [
+        "Warsaw's Old Town is a compact place to start. The Royal Castle in Warsaw on Plac Zamkowy is closed on Mondays, and on Wednesdays a special route is free, with limited tickets collected at the ticket office on the day and no reservations. Its exhibition The Secret Chambers of Poland's Communist Regime runs until 17 January 2027. On the Old Town Market Square, the Museum of Warsaw publishes permanent-exhibition hours from Tuesday to Sunday, with a later Thursday opening until 7PM, and U Fukiera lists daily opening from noon and takes table bookings online.",
+        "South of the centre, the Royal Łazienki Museum gardens are open daily from 6.00 to 21.00 with free entry, while the Palace on the Isle and the other buildings close on Mondays and are free on Fridays for individual visits without reservations. Nicolas Grospierre's Heliograms in the Solomon Room runs there until 31 January 2027. Further south, Wilanów Palace closes on Tuesdays, and its opening-hours page says the palace is closed from 21 December 2026 to 31 January 2027, while the park follows its own published hours. If you are planning a winter visit, check before you travel.",
+        "For twentieth-century history, the Warsaw Rising Museum on Grzybowska is closed on Tuesdays and opens at 8.00 on other weekdays; a single ticket is 35 PLN. The National Museum in Warsaw closes on Mondays and admits you free to its permanent galleries on Tuesdays. Zachęta – National Gallery of Art opens Tuesday to Sunday from noon, is free on Thursdays, and shows Susan Hiller. Lost and Found until 31 January 2027. The Museum of Modern Art in Warsaw on Marszałkowska, also closed on Mondays, has Sculpture Beyond the Solid until 14 March 2027 and cheaper tickets after 6 PM.",
+        "For food, the Charlotte bistros take walk-ins until 16:00 and serve breakfast until closing; Charlotte Menora on Próżna is modelled on a traditional Jewish bakery. Hala Koszyki on Koszykowa opens from 08:00 daily with counters such as Bibimbar and Sobremesa Tapas Bar, and Food Town at Fabryka Norblina gathers 24 food concepts and five bars. In the evening, the Long Bar at Raffles Europejski hosts Sling Wednesdays from 8pm, and the ¾ Koneser Cocktail Bar sits inside the Polish Vodka Museum, where tours always run with a guide and both close on Mondays."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Royal Castle in Warsaw on any day but Monday, then head to the Warsaw Rising Museum on any day but Tuesday."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Charlotte on Plac Zbawiciela, where it is served until closing, then walk the Royal Łazienki Museum gardens, open daily from 6.00."
+        ],
+        [
+          "Before booking",
+          "Wilanów Palace is closed on Tuesdays and from 21 December 2026 to 31 January 2027, and Polish Vodka Museum tours run only with a guide, so book ahead and arrive 15 minutes early."
+        ]
+      ],
+      trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 12, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

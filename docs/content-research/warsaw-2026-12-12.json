@@ -1,0 +1,926 @@
+{
+  "city": "Warsaw, Poland",
+  "checkedOn": "2026-12-12",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Royal Castle in Warsaw",
+      "kind": "museum",
+      "url": "https://www.zamek-krolewski.pl/en/godziny-otwarcia-i-ceny-biletow",
+      "sourceType": "official public operator (The Royal Castle in Warsaw - Museum)",
+      "address": "\"Plac Zamkowy 4, 00-277 Warszawa\" (contact page https://zamek-krolewski.pl/strona/kontakt/572-dane-teleadresowe)",
+      "operatingEvidence": "Home page lists \"The Secret Chambers of Poland's Communist Regime 02/10/2026 - 17/01/2027\"; hours page gives 2026/2027 winter closure of the Upper Garden and audioguide prices from 1 February 2027. Wednesdays: \"free admission, special route applies\", individual visits only, no reservations, limited free tickets collected on the day.",
+      "hours": "Museum Route, Castle Route, Kubicki Arcades: Tuesday-Sunday 10 AM-5 PM (last entry 3:30 PM; Wednesday last entry 4 PM); closed Monday.",
+      "confidence": "high"
+    },
+    {
+      "name": "Wilanów Palace",
+      "kind": "museum",
+      "url": "https://www.wilanow-palac.pl/en/opening-hours",
+      "sourceType": "official public operator (Museum of King Jan III's Palace at Wilanów)",
+      "address": "\"Stanisława Kostki Potockiego 10/16 Street\", 02-958 Warsaw",
+      "operatingEvidence": "Home page lists palace tours on 12, 13, 19 and 20 December 2026; opening-hours page states the palace is closed from 21 December 2026 to 31 January 2027 and that palace tickets are limited and sold first come, first served.",
+      "hours": "Palace: Monday, Wednesday-Sunday 10:00-16:00 (last entry 15:00), closed Tuesdays; closed 21 December 2026-31 January 2027. Park and courtyard: 9:00-16:00 from 17 October to 31 December 2026.",
+      "confidence": "high"
+    },
+    {
+      "name": "Warsaw Rising Museum",
+      "kind": "museum",
+      "url": "https://www.1944.pl/en",
+      "sourceType": "official public operator (Warsaw Rising Museum)",
+      "address": "\"Grzybowska 79\" / \"Warsaw 00-844\"",
+      "operatingEvidence": "Home page has 2026 news (exhibition in Nagasaki \"opened on 1 July 2026\") and online ticket sales; \"single ticket: 35 PLN\".",
+      "hours": "Mon. 08.00-18.00; Tue. closed; Wed.-Fri. 08.00-18.00; Sat.-Sun. 10.00-18.00",
+      "confidence": "high"
+    },
+    {
+      "name": "Royal Łazienki Museum",
+      "kind": "park",
+      "url": "https://www.lazienki-krolewskie.pl/en/zwiedzanie/godziny-otwarcia",
+      "sourceType": "official public operator (Royal Łazienki Museum)",
+      "address": "\"ul. Agrykola 1\" \"00-460 Warsaw\" (contact page)",
+      "operatingEvidence": "Hours page notes the Old Orangery is closed on 12 December 2026 from 14.00 to 15.00; home page lists \"Heliograms in the Solomon Room\" (12 September 2025 - 31 January 2027). Fridays: \"admission free, only individual visits, no reservations.\"",
+      "hours": "Gardens: \"Monday to Sunday from 6.00 to 21.00 (free entrance)\". Palace on the Isle, 1 October-30 April: Tuesday-Wednesday 9.00-16.00, Thursday-Saturday 10.00-18.00, Sunday 10.00-16.00; buildings closed Mondays.",
+      "confidence": "high"
+    },
+    {
+      "name": "Copernicus Science Centre",
+      "kind": "museum",
+      "url": "https://www.kopernik.org.pl/en/visit/opening-hours",
+      "sourceType": "official public operator (Copernicus Science Centre)",
+      "address": "\"20 Wybrzeże Kościuszkowskie st., 00-390 Warszawa\" (contact page)",
+      "operatingEvidence": "Hours page (updated 2026-07-26) lists closure dates for December 2026 and through 2027; \"we sell tickets online all the time – when you arrive at Copernicus, their number can be limited.\"",
+      "hours": "Exhibitions: Mon-Thu 9:00-18:00; Fri 9:00-20:00; Sat-Sun 9:00-19:00. No regular weekly closing day; specific closure dates published.",
+      "confidence": "high"
+    },
+    {
+      "name": "Palace of Culture and Science Viewing Terrace",
+      "kind": "scenic",
+      "url": "https://pkin.pl/en/",
+      "sourceType": "operator's own site (Pałac Kultury i Nauki)",
+      "address": "\"Plac Defilad 1, 00-901 Warszawa\" (contact page https://pkin.pl/en/kontakt/)",
+      "operatingEvidence": "Home page notes parking restrictions \"from 5 November 2026 to 16 January 2027\" for the Christmas Market and sells terrace tickets online.",
+      "hours": "Viewing Terrace: \"Every day 10 a.m. to 8 p.m.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum of Warsaw",
+      "kind": "museum",
+      "url": "https://muzeumwarszawy.pl/en/",
+      "sourceType": "official public operator (Museum of Warsaw)",
+      "address": "\"Old Town Market Square 28-42, 00-272 Warsaw\" (Polish footer: \"Rynek Starego Miasta 42\")",
+      "operatingEvidence": "Home page lists current exhibitions including the temporary \"Ambiguous. Phenomena of Warsaw\" and \"The Things of Warsaw\", with a ticket purchase link.",
+      "hours": "Permanent exhibition (as published, undated): \"Tuesday, Wednesday, Friday 9AM–5PM\"; \"Thursday 9AM–7PM\"; \"Saturday, Sunday 11AM–6PM\". Monday not listed.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zachęta – National Gallery of Art",
+      "kind": "museum",
+      "url": "https://zacheta.art.pl/en/wizyta",
+      "sourceType": "official public operator (Zachęta – National Gallery of Art)",
+      "address": "\"pl. Małachowskiego 3, 00-916 Warsaw, Poland\"",
+      "operatingEvidence": "Home page lists \"Susan Hiller. Lost and Found, 30.10.2026 – 31.01.2027\" and \"Tobias Zielony. How to see in the dark?, 27.11.2026 – 14.02.2027\".",
+      "hours": "\"Tuesday – Sunday 12–8 p.m.\" (ticket office closes 7:30 p.m.); \"Thursday – free admission\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Neon Muzeum",
+      "kind": "museum",
+      "url": "https://neonmuzeum.org/",
+      "sourceType": "operator's own site",
+      "address": "\"Plac Defilad 1\", \"00-901 Warszawa\"; \"Wejście Główne od ul. Marszałkowskiej. 4 piętro\"",
+      "operatingEvidence": "Posts dated 28.09.2026 (\"100 Years of Neon in Warsaw\") and 15.07.2026; tickets \"28 zł Normalny\", free under 6, sold at the museum box office.",
+      "hours": "Monday-Thursday and Sunday 11:00-18:00; Friday-Saturday 11:00-19:00",
+      "confidence": "high"
+    },
+    {
+      "name": "National Museum in Warsaw",
+      "kind": "museum",
+      "url": "https://mnw.pl/en/visit",
+      "sourceType": "official public operator (National Museum in Warsaw)",
+      "address": "\"Al. Jerozolimskie 3, Warsaw 00-495\"",
+      "operatingEvidence": "Home page lists 2026 exhibitions and a news item dated 3 July 2026 extending an Olga Boznańska display to 3 January 2027.",
+      "hours": "Monday closed; Tuesday 10 AM-6 PM (\"free admission to permanent galleries\"); Wednesday, Thursday, Saturday, Sunday 10 AM-6 PM; Friday 10 AM-8 PM (visit page, undated).",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum of Modern Art in Warsaw",
+      "kind": "museum",
+      "url": "https://artmuseum.pl/en/visit",
+      "sourceType": "official public operator (Museum of Modern Art in Warsaw)",
+      "address": "\"Marszałkowska 103\", \"00-110 Warsaw\"",
+      "operatingEvidence": "Home page lists \"SCULPTURE BEYOND THE SOLID, 16.10.2026–14.03.2027\" and \"EDWARD DWURNIK: PRIDE AND SHAME, 31.07.2026–14.03.2027\"; visit page gives hours \"effective from July 1, 2026\".",
+      "hours": "Monday closed; Tuesday-Thursday 11:00-19:00; Friday 11:00-20:00; Saturday 11:00-19:00; Sunday 11:00-18:00; last admission 30 minutes before closing.",
+      "confidence": "high"
+    },
+    {
+      "name": "Polish Vodka Museum",
+      "kind": "museum",
+      "url": "https://muzeumpolskiejwodki.pl/en/tours-and-tasting/",
+      "sourceType": "operator's own site",
+      "address": "\"Centrum Praskie Koneser Plac Konesera 1 03-736 Warszawa\"",
+      "operatingEvidence": "Home page events calendar headed \"December 2026\"; online ticket sales. \"Each tour takes place in the company of a guide\"; late ticket holders \"will not be admitted to the tour.\"",
+      "hours": "Monday closed; Tuesday-Thursday 12:00-20:00; Friday-Saturday 12:00-21:00; Sunday 12:00-20:00",
+      "confidence": "high"
+    },
+    {
+      "name": "¾ Koneser Cocktail Bar",
+      "kind": "bar",
+      "url": "https://muzeumpolskiejwodki.pl/en/tours-and-tasting/",
+      "sourceType": "operator's own site (Polish Vodka Museum)",
+      "address": "\"Plac Konesera 1, 03-736 Warszawa\"; \"hidden in the Polish Vodka Museum building\" (https://muzeumpolskiejwodki.pl/visit-our-bars/?lang=en)",
+      "operatingEvidence": "Museum site lists the bar's opening hours alongside the museum's and describes its \"original offerings\".",
+      "hours": "Tue-Thu 16:00-23:00, Fri-Sat 15:00-01:00, Sun 15:00-22:00, closed Monday",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hala Koszyki",
+      "kind": "market",
+      "url": "https://koszyki.com/",
+      "sourceType": "operator's own site",
+      "address": "\"ul. Koszykowa 63, Warszawa\"",
+      "operatingEvidence": "Events listed \"19 grudnia | godz. 20:00\" (carol concert) and New Year's Eve \"Od 31 grudnia do 1 stycznia 2027\"; venues include Bibimbar, Sobremesa Tapas Bar and Semolino Ristorante.",
+      "hours": "Monday-Tuesday 08:00-23:00; Wednesday-Thursday 08:00-00:00; Friday-Saturday 08:00-01:00; Sunday 08:00-23:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Food Town (Fabryka Norblina)",
+      "kind": "market",
+      "url": "https://fabrykanorblina.pl/food-town-w-fabryce-norblina/",
+      "sourceType": "operator's own site (Fabryka Norblina)",
+      "address": "Budynek \"Galwan\", Poziom 0; \"ul. Żelazna 51/53 00-841 Warszawa\"",
+      "operatingEvidence": "Page gives current hours, \"24 unikatowymi konceptami kulinarnymi\" and five bars (Old Shaker, Gimlet, Amaro Mio, Pandan, Wine District); home page carries a December events news item and \"© 2026\".",
+      "hours": "Monday-Thursday 09:00-23:00; Friday 09:00-01:00; Saturday 10:00-01:00; Sunday 10:00-22:00; \"Bary są czynne godzinę dłużej\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "U Fukiera",
+      "kind": "meal",
+      "url": "https://www.ufukiera.pl/",
+      "sourceType": "operator's own site",
+      "address": "\"Rynek Starego Miasta 27\" \"00-272 Warszawa\"",
+      "operatingEvidence": "Online table booking (\"Zarezerwuj stolik\") and a priced menu, e.g. \"Sezonowa beza\" 39.00 PLN; no dated content found.",
+      "hours": "Monday-Thursday 12:00-23:00; Friday-Saturday 12:00-23:30; Sunday 12:00-23:00 (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Stary Dom",
+      "kind": "meal",
+      "url": "https://www.restauracjastarydom.pl/",
+      "sourceType": "operator's own site",
+      "address": "\"Puławska 104/106, 02-620 Warszawa\"",
+      "operatingEvidence": "Christmas Eve orders: \"Zamówienia przyjmujemy do 18 grudnia 2026 r.\"; priced menu (Rosół 33 zł, Golonka 79 zł).",
+      "hours": "Monday-Sunday 12:00-23:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Charlotte (Plac Zbawiciela)",
+      "kind": "meal",
+      "url": "https://bistrocharlotte.com/pl/lokale/charlotte-plac-zbawiciela-warszawa/",
+      "sourceType": "operator's own site",
+      "address": "\"Al. Wyzwolenia 18\" / \"00-549 Warszawa\"",
+      "operatingEvidence": "Priced breakfast menu (French breakfast 18 zł); \"Śniadania serwujemy do zamknięcia.\" Walk-ins until 16:00; outdoor tables not reservable; Christmas meetings menu uploaded 2026/10.",
+      "hours": "Monday-Thursday 7.00-0.00; Friday 7.00-1.00; Saturday 8.00-1.00; Sunday 8.00-22.00",
+      "confidence": "high"
+    },
+    {
+      "name": "Charlotte Menora (Próżna)",
+      "kind": "cafe",
+      "url": "https://bistrocharlotte.com/pl/lokale/charlotte-menora-prozna-warszawa/",
+      "sourceType": "operator's own site",
+      "address": "\"ul. Próżna 7 00-107 Warszawa\"",
+      "operatingEvidence": "\"Charlotte Menora wzorowana jest na tradycyjnej, żydowskiej piekarni\"; menu with bagels, challah and rugelach and a reservation form.",
+      "hours": "Monday-Thursday 7:00-0:00; Friday 7:00-1:00; Saturday 8:00-1:00; Sunday 8:00-22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Charlotte Bouillon (Nowy Świat)",
+      "kind": "meal",
+      "url": "https://bistrocharlotte.com/pl/lokale/charlotte-bouillon-nowy-swiat-warszawa/",
+      "sourceType": "operator's own site",
+      "address": "ul. Nowy Świat 6/12, 00-400 Warszawa",
+      "operatingEvidence": "\"Charlotte Bouillon to pierwszy tego typu bar w Warszawie – klasyczny i przystępny cenowo\"; broths and breakfast served until closing; \"Do godziny 16.00 zapraszamy bez rezerwacji.\"",
+      "hours": "Monday-Thursday 7:00-0:00; Friday 7:00-1:00; Saturday 8:00-1:00; Sunday 8:00-22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Piekarnia Charlotte (Bielany)",
+      "kind": "bakery",
+      "url": "https://bistrocharlotte.com/pl/lokale/piekarnia-na-bielanach/",
+      "sourceType": "operator's own site",
+      "address": "\"ul. Przy Agorze 15, 01-960 Warszawa\"",
+      "operatingEvidence": "Bakes bread and pastries \"dla wszystkich lokali Charlotte w Warszawie\", with a counter selling bread directly from early morning.",
+      "hours": "\"pn–nd: 4:00–15:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Blikle Cukiernia (Nowy Świat)",
+      "kind": "bakery",
+      "url": "https://www.blikle.pl/kontakt",
+      "sourceType": "operator's own site",
+      "address": "\"ul. Nowy Świat 33, Warszawa\"",
+      "operatingEvidence": "Home page features seasonal products available from 21 November (\"Tort makowy\", \"Piernik ze śliwką\") and pączki: \"Nasze kultowe pączki wciąż zachwycają klasyką\".",
+      "hours": "\"pon. – ndz. 9:00-21:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pijalnia Czekolady E.Wedel (Szpitalna)",
+      "kind": "cafe",
+      "url": "https://www.wedelpijalnie.pl/lokale",
+      "sourceType": "operator's own site",
+      "address": "\"Ul. Szpitalna 8 00 - 031 Warszawa\"",
+      "operatingEvidence": "Holiday hours published (\"24.12: 9:00-14:00\", \"31.12: 9:00- 16:00\"); menu includes drinking chocolates, coffees and a winter menu.",
+      "hours": "Monday-Saturday 09:00-22:00; Sunday 09:00-21:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Europejski Grill (Raffles Europejski)",
+      "kind": "meal",
+      "url": "https://www.raffles.com/warsaw/dining/europejski-grill/",
+      "sourceType": "operator's own site (Raffles Europejski Warsaw)",
+      "address": "Krakowskie Przedmieście 13, 00-071 Warsaw, Poland (https://www.raffles.com/warsaw/dining/)",
+      "operatingEvidence": "\"Christmas at the Polish Table: From 1 December to 7 January\"; online reservations; \"its own terrace offering a fine view of Piłsudski Square.\"",
+      "hours": "Breakfast Monday-Friday 07.00-10.30, Saturday-Sunday 07.30-11.30; lunch Monday-Friday 12.00-16.00, Saturday-Sunday 13.00-16.00; dinner daily 17.30-22.00",
+      "confidence": "high"
+    },
+    {
+      "name": "Long Bar (Raffles Europejski)",
+      "kind": "bar",
+      "url": "https://www.raffles.com/warsaw/dining/long-bar/",
+      "sourceType": "operator's own site (Raffles Europejski Warsaw)",
+      "address": "Krakowskie Przedmieście 13, 00-071 Warsaw, Poland (https://www.raffles.com/warsaw/dining/)",
+      "operatingEvidence": "\"Sling Wednesdays\" \"Every Wednesday from 8pm\" with live music; reservations by phone and email.",
+      "hours": "Monday-Thursday 12:00-01:00; Friday-Saturday 12:00-02:00; Sunday 12:00-00:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Bułkę Przez Bibułkę (Zgoda)",
+      "kind": "cafe",
+      "url": "https://bulkeprzezbibulke.pl/",
+      "sourceType": "operator's own site",
+      "address": "\"Zgoda 3\" (\"Warszawa Śródmieście\")",
+      "operatingEvidence": "\"Śniadania przez cały dzień\"; BreakfastWeek specials listed for the Żurawia, Zgoda and Zwycięzców locations; \"Copyright 2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bar Studio",
+      "kind": "bar",
+      "url": "https://barstudio.pl/",
+      "sourceType": "operator's own site",
+      "address": "\"Plac Defilad 1, Teatr Studio\" \"Warszawa\"",
+      "operatingEvidence": "Hours and drinks offer published (\"alkoholi w wersjach klasycznych i autorskich\"); page references a 2027 calendar (\"Tygodnik 2027\").",
+      "hours": "\"nd–czw 9:00–24:00\"; \"pt–sob 9:00–4:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Coffeedesk (Wilcza)",
+      "kind": "cafe",
+      "url": "https://kawiarnia.coffeedesk.pl/",
+      "sourceType": "operator's own site",
+      "address": "\"Wilcza 42\" (listed in the site's location list: \"Wilcza 42 | Próżna 7 | Tamka 2 | Pańska 97 | Nowy Świat 6/12\")",
+      "operatingEvidence": "Café site lists Warsaw locations and December events (a LEGO exhibition \"od 6 do 13 grudnia\"); images uploaded 2026/12.",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "POLIN Museum of the History of Polish Jews",
+      "reason": "official site refused automated reading (HTTP 403)",
+      "url": "https://polin.pl/en"
+    },
+    {
+      "name": "Fryderyk Chopin Museum",
+      "reason": "official NIFC page returned no readable content; chopin.museum had a certificate error",
+      "url": "https://muzeum.nifc.pl/en"
+    },
+    {
+      "name": "Warsaw Zoo",
+      "reason": "official page shows only 2018-dated content; no current notice, so current operation not confirmed from the page",
+      "url": "https://www.zoo.waw.pl/"
+    },
+    {
+      "name": "Kita Koguta",
+      "reason": "certificate error on official site; not bypassed",
+      "url": "https://www.kitakoguta.pl/"
+    },
+    {
+      "name": "Woda Ognista",
+      "reason": "official domain did not resolve (DNS failure)",
+      "url": "https://www.wodaognista.pl/"
+    },
+    {
+      "name": "Dom Wódki",
+      "reason": "official page returned no readable content",
+      "url": "https://www.domwodki.pl/"
+    },
+    {
+      "name": "Elixir by Dom Wódki",
+      "reason": "official domain did not resolve (DNS failure)",
+      "url": "https://www.elixirbydomwodki.pl/"
+    },
+    {
+      "name": "Nolita",
+      "reason": "official page returned no readable content beyond its title",
+      "url": "https://www.nolita.pl/"
+    },
+    {
+      "name": "Zoni",
+      "reason": "official site refused automated reading (HTTP 403)",
+      "url": "https://zoni.pl/"
+    },
+    {
+      "name": "Opasły Tom",
+      "reason": "official domain did not resolve (DNS failure)",
+      "url": "https://www.opaslytom.pl/"
+    },
+    {
+      "name": "Lukullus",
+      "reason": "self-signed certificate on official site; not bypassed",
+      "url": "https://www.lukullus.com.pl/"
+    },
+    {
+      "name": "Hotel Bristol (Café Bristol)",
+      "reason": "official site refused automated reading (HTTP 403)",
+      "url": "https://www.hotelbristolwarsaw.pl/"
+    },
+    {
+      "name": "Concept 13",
+      "reason": "connection refused by official site",
+      "url": "https://www.concept13.pl/"
+    },
+    {
+      "name": "Bez Gwiazdek",
+      "reason": "SSL error on official site; not bypassed",
+      "url": "https://www.bezgwiazdek.pl/"
+    },
+    {
+      "name": "Elektrownia Powiśle",
+      "reason": "certificate error on official site; not bypassed",
+      "url": "https://elektrowniapowisle.pl/"
+    },
+    {
+      "name": "HAYB",
+      "reason": "official site refused automated reading (HTTP 403)",
+      "url": "https://hayb.pl/"
+    },
+    {
+      "name": "Warmut",
+      "reason": "official domain did not resolve (DNS failure)",
+      "url": "https://warmut.pl/"
+    },
+    {
+      "name": "PIW PAW",
+      "reason": "connection refused by official site",
+      "url": "https://www.piwpaw.pl/"
+    },
+    {
+      "name": "Panorama Bar & Lounge (Warsaw Marriott)",
+      "reason": "official page returned HTTP 404",
+      "url": "https://www.marriott.com/en-us/hotels/wawpl-warsaw-marriott-hotel/dining/"
+    },
+    {
+      "name": "Ministerstwo Kawy",
+      "reason": "addresses published but hours block appears to be template text (US phone, example email) and no current dated content; operation not confirmed",
+      "url": "https://ministerstwokawy.pl/"
+    },
+    {
+      "name": "Bar Prasowy",
+      "reason": "prasowy.pl is not the bar's site (unrelated blog); no official page found",
+      "url": "https://www.prasowy.pl/"
+    },
+    {
+      "name": "Cophi",
+      "reason": "domain redirects to an online coffee shop (cafelito.pl) with no Warsaw café details",
+      "url": "https://cophi.pl/"
+    },
+    {
+      "name": "A local market in Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal from Poland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cooking or tasting experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market in Your main base in Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-focused walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature dinner from Poland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tasting or cooking experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided market walk in Your main base in Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-cost local meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free neighborhood wandering",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A casual cafe stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private food walk or cooking class",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for a day trip",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly market walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A local market in Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Warsaw market or cafe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided food walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class or tasting",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Poland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A local market in Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A local market in Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A local market in Warsaw and A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Poland near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A local market in Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Warsaw",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Royal Castle in Warsaw",
+        "Royal Łazienki Museum",
+        "Wilanów Palace",
+        "Palace of Culture and Science Viewing Terrace"
+      ],
+      "bestFirstTimers": [
+        "Royal Castle in Warsaw",
+        "Warsaw Rising Museum",
+        "Museum of Warsaw",
+        "Palace of Culture and Science Viewing Terrace"
+      ],
+      "bestRestaurants": [
+        "U Fukiera",
+        "Stary Dom",
+        "Europejski Grill (Raffles Europejski)",
+        "Charlotte Bouillon (Nowy Świat)"
+      ],
+      "bestBudget": [
+        "Charlotte Bouillon (Nowy Świat)",
+        "Hala Koszyki",
+        "Zachęta – National Gallery of Art",
+        "National Museum in Warsaw"
+      ],
+      "bestLuxury": [
+        "Europejski Grill (Raffles Europejski)",
+        "Long Bar (Raffles Europejski)",
+        "Wilanów Palace"
+      ],
+      "bestCouples": [
+        "Royal Łazienki Museum",
+        "U Fukiera",
+        "Long Bar (Raffles Europejski)",
+        "Palace of Culture and Science Viewing Terrace"
+      ],
+      "bestKids": [
+        "Copernicus Science Centre",
+        "Royal Łazienki Museum",
+        "Neon Muzeum",
+        "Pijalnia Czekolady E.Wedel (Szpitalna)"
+      ],
+      "bestSolo": [
+        "Museum of Modern Art in Warsaw",
+        "Zachęta – National Gallery of Art",
+        "Coffeedesk (Wilcza)",
+        "Bar Studio"
+      ],
+      "bestUnique": [
+        "Neon Muzeum",
+        "Polish Vodka Museum",
+        "Charlotte Menora (Próżna)"
+      ],
+      "bestBreakfast": [
+        "Charlotte (Plac Zbawiciela)",
+        "Bułkę Przez Bibułkę (Zgoda)",
+        "Europejski Grill (Raffles Europejski)",
+        "Charlotte Menora (Próżna)"
+      ],
+      "bestLunch": [
+        "Hala Koszyki",
+        "Food Town (Fabryka Norblina)",
+        "Charlotte Bouillon (Nowy Świat)",
+        "Stary Dom"
+      ],
+      "bestDinner": [
+        "Stary Dom",
+        "U Fukiera",
+        "Europejski Grill (Raffles Europejski)"
+      ],
+      "bestCocktails": [
+        "Long Bar (Raffles Europejski)",
+        "¾ Koneser Cocktail Bar",
+        "Bar Studio",
+        "Food Town (Fabryka Norblina)"
+      ],
+      "bestBakeries": [
+        "Piekarnia Charlotte (Bielany)",
+        "Blikle Cukiernia (Nowy Świat)",
+        "Charlotte Menora (Próżna)"
+      ],
+      "bestCoffee": [
+        "Coffeedesk (Wilcza)",
+        "Pijalnia Czekolady E.Wedel (Szpitalna)",
+        "Charlotte (Plac Zbawiciela)"
+      ]
+    },
+    "queries": {
+      "Royal Castle in Warsaw": "Royal Castle in Warsaw Plac Zamkowy 4 Warsaw",
+      "Wilanów Palace": "Wilanów Palace Stanisława Kostki Potockiego 10/16 Warsaw",
+      "Warsaw Rising Museum": "Warsaw Rising Museum Grzybowska 79 Warsaw",
+      "Royal Łazienki Museum": "Royal Łazienki Museum Agrykola 1 Warsaw",
+      "Copernicus Science Centre": "Copernicus Science Centre Wybrzeże Kościuszkowskie 20 Warsaw",
+      "Palace of Culture and Science Viewing Terrace": "Palace of Culture and Science Plac Defilad 1 Warsaw",
+      "Museum of Warsaw": "Museum of Warsaw Rynek Starego Miasta 42 Warsaw",
+      "Zachęta – National Gallery of Art": "Zachęta National Gallery of Art Plac Małachowskiego 3 Warsaw",
+      "Neon Muzeum": "Neon Muzeum Plac Defilad 1 Warsaw",
+      "National Museum in Warsaw": "National Museum in Warsaw Aleje Jerozolimskie 3 Warsaw",
+      "Museum of Modern Art in Warsaw": "Museum of Modern Art Marszałkowska 103 Warsaw",
+      "Polish Vodka Museum": "Polish Vodka Museum Plac Konesera 1 Warsaw",
+      "¾ Koneser Cocktail Bar": "3/4 Koneser Bar Plac Konesera 1 Warsaw",
+      "Hala Koszyki": "Hala Koszyki Koszykowa 63 Warsaw",
+      "Food Town (Fabryka Norblina)": "Food Town Fabryka Norblina Żelazna 51/53 Warsaw",
+      "U Fukiera": "U Fukiera Rynek Starego Miasta 27 Warsaw",
+      "Stary Dom": "Stary Dom Puławska 104/106 Warsaw",
+      "Charlotte (Plac Zbawiciela)": "Charlotte Aleja Wyzwolenia 18 Warsaw",
+      "Charlotte Menora (Próżna)": "Charlotte Menora Próżna 7 Warsaw",
+      "Charlotte Bouillon (Nowy Świat)": "Charlotte Bouillon Nowy Świat 6/12 Warsaw",
+      "Piekarnia Charlotte (Bielany)": "Piekarnia Charlotte Przy Agorze 15 Warsaw",
+      "Blikle Cukiernia (Nowy Świat)": "Blikle Nowy Świat 33 Warsaw",
+      "Pijalnia Czekolady E.Wedel (Szpitalna)": "Pijalnia Czekolady E.Wedel Szpitalna 8 Warsaw",
+      "Europejski Grill (Raffles Europejski)": "Europejski Grill Krakowskie Przedmieście 13 Warsaw",
+      "Long Bar (Raffles Europejski)": "Long Bar Raffles Europejski Krakowskie Przedmieście 13 Warsaw",
+      "Bułkę Przez Bibułkę (Zgoda)": "Bułkę Przez Bibułkę Zgoda 3 Warsaw",
+      "Bar Studio": "Bar Studio Plac Defilad 1 Warsaw",
+      "Coffeedesk (Wilcza)": "Coffeedesk Wilcza 42 Warsaw"
+    },
+    "summary": "Royal residences, museums, food halls and bistros, with breakfast spots, dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Royal Castle in Warsaw",
+      "Royal Łazienki Museum",
+      "Wilanów Palace",
+      "Warsaw Rising Museum"
+    ],
+    "tip": "Plan around closing days: the Royal Castle in Warsaw, the National Museum in Warsaw and the Museum of Modern Art in Warsaw close on Mondays, while Wilanów Palace and the Warsaw Rising Museum close on Tuesdays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays",
+        "copy": "The Royal Castle in Warsaw, the Royal Łazienki Museum buildings, the National Museum in Warsaw, the Museum of Modern Art in Warsaw and the Polish Vodka Museum close on Mondays. Wilanów Palace and the Warsaw Rising Museum close on Tuesdays, and Wilanów Palace is also closed from 21 December 2026 to 31 January 2027."
+      },
+      {
+        "label": "Free days",
+        "value": "Tue, Wed, Thu, Fri",
+        "copy": "The National Museum in Warsaw's permanent galleries are free on Tuesdays, the Royal Castle in Warsaw offers a free special route on Wednesdays with limited same-day tickets and no reservations, and Zachęta – National Gallery of Art is free on Thursdays. The Royal Łazienki Museum is free on Fridays for individual visits without reservations, and its gardens are free every day."
+      },
+      {
+        "label": "Tickets",
+        "value": "Book ahead",
+        "copy": "Copernicus Science Centre sells tickets online and warns that numbers can be limited when you arrive. Polish Vodka Museum tours always run with a guide, online ticket holders should be at reception 15 minutes early, and latecomers are not admitted."
+      },
+      {
+        "label": "Walk-ins and rules",
+        "value": "Check before you go",
+        "copy": "The Charlotte bistros take walk-ins until 16:00 and do not reserve outdoor tables. Zachęta – National Gallery of Art asks you to leave rucksacks and large bags in the cloakroom or lockers, and the Museum of Modern Art in Warsaw admits children under 13 only with an adult."
+      }
+    ],
+    "dek": "Build each day around the Monday and Tuesday museum closures, and use the free-admission days to see more for less.",
+    "intro": [
+      "Warsaw's Old Town is a compact place to start. The Royal Castle in Warsaw on Plac Zamkowy is closed on Mondays, and on Wednesdays a special route is free, with limited tickets collected at the ticket office on the day and no reservations. Its exhibition The Secret Chambers of Poland's Communist Regime runs until 17 January 2027. On the Old Town Market Square, the Museum of Warsaw publishes permanent-exhibition hours from Tuesday to Sunday, with a later Thursday opening until 7PM, and U Fukiera lists daily opening from noon and takes table bookings online.",
+      "South of the centre, the Royal Łazienki Museum gardens are open daily from 6.00 to 21.00 with free entry, while the Palace on the Isle and the other buildings close on Mondays and are free on Fridays for individual visits without reservations. Nicolas Grospierre's Heliograms in the Solomon Room runs there until 31 January 2027. Further south, Wilanów Palace closes on Tuesdays, and its opening-hours page says the palace is closed from 21 December 2026 to 31 January 2027, while the park follows its own published hours. If you are planning a winter visit, check before you travel.",
+      "For twentieth-century history, the Warsaw Rising Museum on Grzybowska is closed on Tuesdays and opens at 8.00 on other weekdays; a single ticket is 35 PLN. The National Museum in Warsaw closes on Mondays and admits you free to its permanent galleries on Tuesdays. Zachęta – National Gallery of Art opens Tuesday to Sunday from noon, is free on Thursdays, and shows Susan Hiller. Lost and Found until 31 January 2027. The Museum of Modern Art in Warsaw on Marszałkowska, also closed on Mondays, has Sculpture Beyond the Solid until 14 March 2027 and cheaper tickets after 6 PM.",
+      "For food, the Charlotte bistros take walk-ins until 16:00 and serve breakfast until closing; Charlotte Menora on Próżna is modelled on a traditional Jewish bakery. Hala Koszyki on Koszykowa opens from 08:00 daily with counters such as Bibimbar and Sobremesa Tapas Bar, and Food Town at Fabryka Norblina gathers 24 food concepts and five bars. In the evening, the Long Bar at Raffles Europejski hosts Sling Wednesdays from 8pm, and the ¾ Koneser Cocktail Bar sits inside the Polish Vodka Museum, where tours always run with a guide and both close on Mondays."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the Royal Castle in Warsaw on any day but Monday, then head to the Warsaw Rising Museum on any day but Tuesday."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Charlotte on Plac Zbawiciela, where it is served until closing, then walk the Royal Łazienki Museum gardens, open daily from 6.00."
+      ],
+      [
+        "Before booking",
+        "Wilanów Palace is closed on Tuesdays and from 21 December 2026 to 31 January 2027, and Polish Vodka Museum tours run only with a guide, so book ahead and arrive 15 minutes early."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several official sites could not be read: POLIN Museum, Zoni, Hotel Bristol and HAYB returned HTTP 403; Kita Koguta, Lukullus, Bez Gwiazdek, Elektrownia Powiśle and chopin.museum had certificate or SSL errors; Woda Ognista, Elixir by Dom Wódki, Opasły Tom and Warmut did not resolve; Concept 13 and PIW PAW refused connections; the Marriott dining page returned 404; Dom Wódki, Nolita and the Chopin Museum page returned no readable content. None of these failures is evidence of closure. Opening hours were not published for Bułkę Przez Bibułkę and Coffeedesk; hours for U Fukiera, the Museum of Warsaw and the National Museum in Warsaw come from undated pages; the Museum of Warsaw does not state a Monday closure; and the Coffeedesk address comes from a location list on its site rather than a branch page. Warsaw Zoo and Ministerstwo Kawy were left out because their pages showed no current dated content.",
+  "injectionLikeText": []
+}

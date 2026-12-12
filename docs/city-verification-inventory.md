@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 209.
+- Source-verified (complete dated evidence format): 210.
 - Classifier-passed (published, not fully documented in that format): 59.
-- Held back: 241.
-- Published destinations: 268; country hubs: 20; sitemap URLs: 297.
+- Held back: 240.
+- Published destinations: 269; country hubs: 20; sitemap URLs: 298.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -518,7 +518,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Vitoria-Gasteiz, Spain | vitoria-gasteiz | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Volcanoes National Park, Rwanda | volcanoes-national-park | held-back | not-reviewed | 0 | 4 | 15 | 4 | has 4 named places across 4 categories; needs at least 5 named places across 3 categories |
 | Wanaka, New Zealand | wanaka | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Warsaw, Poland | warsaw | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
+| Warsaw, Poland | warsaw | source-verified | source-checked | 28 | 42 | 15 | 15 | None |
 | Washington, D.C., United States | washington | source-verified | source-checked | 28 | 52 | 15 | 15 | None |
 | Wellington, New Zealand | wellington | source-verified | source-checked | 26 | 53 | 15 | 15 | None |
 | Whistler, Canada | whistler | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
