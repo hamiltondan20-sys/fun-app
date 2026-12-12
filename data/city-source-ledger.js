@@ -5,6 +5,361 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Ho Chi Minh City, Vietnam": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-12",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Independence Palace's homepage carries a notice, readable only as an image, that its first floor is closed from 07:00 to 17:00 on 13 December 2026; it was left out of the copy because it passes tomorrow. The Museum of History's hours come from a homepage whose footer still reads © 2018, though it carries December 2026 news. L'Usine's hours come from a locations page with no 2026 date. Dam Sen Park's contact section gives slightly different hours from its main listing. No opening hours were published for Saigon Saigon Rooftop Bar, the Rex Rooftop Garden Bar, Chill Skybar, Social Club Rooftop Bar, La Brasserie or Katinat. Katinat's 91 Đồng Khởi address is labelled 'Representative Store', and Quán Bụi's page does not cleanly pair branch names with addresses. Could not be read: War Remnants Museum (title only), Saigon Skydeck (connection refused), the HBSO/Opera House site (expired certificate), Cu Chi Tunnels, The Workshop Coffee, Pasteur Street Brewing, Okkio Caffe, Highlands Coffee, Annam Gourmet, Phúc Long, Cục Gạch Quán, Hum Vegetarian, Bếp Mẹ Ỉn, Tous les Jours and Saigon Coffee Roastery.",
+    "sourceUrls": [
+      "docs/content-research/ho-chi-minh-city-2026-12-12.md",
+      "docs/content-research/ho-chi-minh-city-2026-12-12.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Ben Thanh area; District 1 food streets; Cafe apartment visit; District 3 architecture walk; Mekong day trip",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "All bestRestaurants, bestBudget, bestLuxury, bestCouples, bestKids, bestSolo, bestUnique entries other than War Remnants Museum (e.g. 'Banh mi breakfast', 'A rooftop dinner', 'Private guide for War Remnants Museum')",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "All bestBreakfast, bestLunch, bestDinner, bestCocktails, bestBakeries, bestCoffee input entries (e.g. 'Morning cafe near District 1', 'Sunset drinks near District 1', 'Local bakery near District 1')",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "War Remnants Museum",
+        "url": "https://baotangchungtichchientranh.vn/",
+        "checkedOn": "2026-12-12",
+        "reason": "Official site returns only a page title, with no readable address, hours or news (homepage, /en and /vi/gioi-thieu tried). Not evidence of closure."
+      },
+      {
+        "name": "Saigon Skydeck (Bitexco Financial Tower)",
+        "url": "https://www.saigonskydeck.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "saigonskydeck.com redirects to a non-https URL; the https version refused the connection (ECONNREFUSED)."
+      },
+      {
+        "name": "Landmark 81 SkyView",
+        "url": "https://landmark81skyview.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "landmark81skyview.com is an Indonesian-language page giving approximate prices ('mulai sekitar 300.000 VND'); could not establish it as the operator's own site."
+      },
+      {
+        "name": "Saigon Opera House / A O Show",
+        "url": "https://luneproduction.com/ao-show/",
+        "checkedOn": "2026-12-12",
+        "reason": "hbso.org.vn has an expired certificate; Lune Production's pages list A O Show 'From Date 14/12/2026' at Saigon Opera House but publish no venue street address."
+      },
+      {
+        "name": "Saigon Waterbus",
+        "url": "https://saigonwaterbus.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "Official site shows no 2026-dated content (copyright 2022); timetable is only in an image."
+      },
+      {
+        "name": "Cu Chi Tunnels",
+        "url": "https://diadaocuchi.com.vn/",
+        "checkedOn": "2026-12-12",
+        "reason": "Official site refused the connection (ECONNREFUSED)."
+      },
+      {
+        "name": "The Factory Contemporary Arts Centre",
+        "url": "https://factoryartscentre.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "Site states 'There are no upcoming events'; newest news is from January 2022, so no current operating evidence."
+      },
+      {
+        "name": "Ho Chi Minh City Museum of Fine Arts",
+        "checkedOn": "2026-12-12",
+        "reason": "No official website found; only press and travel pages."
+      },
+      {
+        "name": "Ben Thanh Market",
+        "checkedOn": "2026-12-12",
+        "reason": "No official management-board website found."
+      },
+      {
+        "name": "Notre Dame Cathedral Basilica of Saigon",
+        "checkedOn": "2026-12-12",
+        "reason": "No official operator page found to confirm visiting arrangements."
+      },
+      {
+        "name": "Golden Dragon Water Puppet Theatre",
+        "checkedOn": "2026-12-12",
+        "reason": "No official website found; only resellers."
+      },
+      {
+        "name": "Phở Hòa Pasteur",
+        "checkedOn": "2026-12-12",
+        "reason": "No official website found; only guide listings."
+      },
+      {
+        "name": "Bánh mì Huỳnh Hoa",
+        "checkedOn": "2026-12-12",
+        "reason": "No official website found."
+      },
+      {
+        "name": "Cục Gạch Quán",
+        "url": "https://www.cucgachquan.com.vn/",
+        "checkedOn": "2026-12-12",
+        "reason": "Domain not found (ENOTFOUND)."
+      },
+      {
+        "name": "Hum Vegetarian",
+        "url": "https://hum-vegetarian.vn/",
+        "checkedOn": "2026-12-12",
+        "reason": "Domain not found (ENOTFOUND)."
+      },
+      {
+        "name": "Bếp Mẹ Ỉn",
+        "url": "https://www.bepmein.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "Connection refused (ECONNREFUSED)."
+      },
+      {
+        "name": "Pizza 4P's (Bến Thành / Lê Thánh Tôn)",
+        "url": "https://pizza4ps.com/vn/location/",
+        "checkedOn": "2026-12-12",
+        "reason": "Location page names branches but publishes no addresses or hours."
+      },
+      {
+        "name": "Pasteur Street Brewing Company",
+        "url": "https://pasteurstreet.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "SSL error (WRONG_VERSION_NUMBER)."
+      },
+      {
+        "name": "The Workshop Coffee",
+        "url": "https://www.theworkshopcoffee.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "Connection closed on two attempts (Socket is closed)."
+      },
+      {
+        "name": "Okkio Caffe",
+        "url": "https://okkiocaffe.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "Page exceeded the readable size limit; nothing readable."
+      },
+      {
+        "name": "Saigon Coffee Roastery",
+        "url": "https://www.saigoncoffeeroastery.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "Domain not found (ENOTFOUND)."
+      },
+      {
+        "name": "Cộng Cà Phê",
+        "url": "https://congcaphe.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "Homepage lists only the Hanoi head office; store-list page returned 404."
+      },
+      {
+        "name": "Trung Nguyên Legend",
+        "url": "https://trungnguyenlegend.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "Only a corporate office address; no 2026-dated content (footer © 2018)."
+      },
+      {
+        "name": "Phúc Long Coffee & Tea",
+        "url": "https://phuclong.com.vn/",
+        "checkedOn": "2026-12-12",
+        "reason": "Page returned only a title; nothing readable."
+      },
+      {
+        "name": "Highlands Coffee",
+        "url": "https://www.highlandscoffee.com.vn/",
+        "checkedOn": "2026-12-12",
+        "reason": "HTTP 403 Forbidden."
+      },
+      {
+        "name": "Runam",
+        "url": "https://runam.vn/",
+        "checkedOn": "2026-12-12",
+        "reason": "No Ho Chi Minh City store addresses published on the homepage."
+      },
+      {
+        "name": "Annam Gourmet",
+        "url": "https://shop.annam-gourmet.com/",
+        "checkedOn": "2026-12-12",
+        "reason": "HTTP 403 Forbidden."
+      },
+      {
+        "name": "Tous les Jours",
+        "url": "https://www.touslesjours.com.vn/",
+        "checkedOn": "2026-12-12",
+        "reason": "Domain not found / connection refused."
+      },
+      {
+        "name": "ABC Bakery",
+        "url": "https://www.abcbakery.com.vn/vi/info/lien-he.html",
+        "checkedOn": "2026-12-12",
+        "reason": "No store addresses published on homepage or contact page."
+      }
+    ],
+    "placeSources": {
+      "Independence Palace": {
+        "url": "https://dinhdoclap.gov.vn/",
+        "sourceType": "official public operator (Hội trường Thống Nhất)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "News page lists items dated 24/11/2026 and an exhibition opening, \"Từ bản vẽ đến biểu tượng\", on 29/10/2026. A December 2026 notice image says the first floor is closed 07:00–17:00 on 13 December 2026 while \"all other areas remain open\". Online tickets at ticket.dinhdoclap.gov.vn."
+      },
+      "Ho Chi Minh City Museum": {
+        "url": "https://hcmc-museum.edu.vn/",
+        "sourceType": "official public museum site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "News dated 13/11/2026; a thematic room \"Thành Phố Hồ Chí Minh – 50 năm vinh dự, tự hào mang tên Bác\" opened 13/07/2026; a notice on adjusted admission fees \"Áp dụng từ ngày 01/10/2026\". \"MUA VÉ TRỰC TUYẾN\" online tickets."
+      },
+      "Ho Chi Minh City Museum of History": {
+        "url": "https://www.baotanglichsutphcm.com.vn/ban-tin",
+        "sourceType": "official public museum site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "News page lists a photo exhibition \"Giao điểm Việt Nam\" dated 08/12/2026 and the opening of \"Đất, Màu và Sơn - Di sản nghệ thuật phương Nam\" dated 30/11/2026, plus an admission-fee change notice dated 17/09/2026."
+      },
+      "Saigon Zoo and Botanical Gardens": {
+        "url": "https://saigonzoo.vn/",
+        "sourceType": "operator's own site (Thảo Cầm Viên Sài Gòn)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Homepage announces a contest awards ceremony \"ngày 30/8/2026\" and lists a \"Báo cáo tài chính quý III năm 2026\"."
+      },
+      "Dam Sen Park": {
+        "url": "https://damsenpark.vn/",
+        "sourceType": "operator's own site (Phu Tho Tourist)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Homepage publishes a current price list (visit ticket 160,000 VND adults over 1.4 m, 100,000 VND children 1–1.4 m; children under 1 m free with an adult) and weekly hours; no dated 2026 item was readable."
+      },
+      "Anan Saigon": {
+        "url": "https://www.anansaigon.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Current tasting menus (Saigon Tasting Menu US$115; Chef Peter's Tasting Menu US$145) with 5:30pm or 8:30pm seatings booked by email; Michelin 2026 logo uploaded June 2026."
+      },
+      "Propaganda Saigon": {
+        "url": "https://www.propagandabistros.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Footer \"Copyright © 2026 Propaganda Vietnamese Bistro\"; images uploaded November 2026; daily hours and last-order times published."
+      },
+      "Quán Bụi (Ngô Văn Năm)": {
+        "url": "https://www.quan-bui.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "News post of 11 December 2026 on the Gourmet Vietnam Awards 2026; Heritage branch opening reported 13 July 2026."
+      },
+      "Quán Bụi Garden (Thảo Điền)": {
+        "url": "https://www.quan-bui.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Same site as above, with 2026 news dated 28 November and 11 December 2026. Branch headings and addresses are not cleanly paired on the page."
+      },
+      "Hoa Túc (Hai Bà Trưng)": {
+        "url": "https://hoatuc.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Current cooking class programme (market visit with a chef, hands-on class, street food tour) and images uploaded April and June 2026."
+      },
+      "The Deck Saigon": {
+        "url": "https://thedecksaigon.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Live TableCheck reservation link, weekly DJ programme and footer \"Copyright © 2026 TheDeckSaigon\"."
+      },
+      "Café Cardinal": {
+        "url": "https://www.thereveriesaigon.com/restaurants-bars/cafe-cardinal/",
+        "sourceType": "operator's own site (The Reverie Saigon)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Festive 2026 offers with dates, e.g. \"The Fairies Afternoon Tea\" 18/11/2026 – 03/01/2027; online booking."
+      },
+      "Long Triều": {
+        "url": "https://www.thereveriesaigon.com/restaurants-bars/long-trieu/",
+        "sourceType": "operator's own site (The Reverie Saigon)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Michelin Star listed for 2024, 2025 and 2026; à la carte menu PDF labelled 2026; holiday set menu for 24, 25 and 31 December 2026 and 1 January 2027."
+      },
+      "Lys": {
+        "url": "https://www.thereveriesaigon.com/restaurants-bars/lys-saigon/",
+        "sourceType": "operator's own site (The Reverie Saigon)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "\"Contemporary French Restaurant\"; Festive Season 2026 promotion and © 2026 footer."
+      },
+      "Whisky Bar (The Reverie Saigon)": {
+        "url": "https://www.thereveriesaigon.com/restaurants-bars/whisky-bar/",
+        "sourceType": "operator's own site (The Reverie Saigon)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Page images uploaded December 2026; Festive Season 2026 link."
+      },
+      "The Reverie Boutique": {
+        "url": "https://www.thereveriesaigon.com/restaurants-bars/the-reverie-boutique-2/",
+        "sourceType": "operator's own site (The Reverie Saigon)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "\"Magic Pastry Workshop\" 23/11/2026 – 04/01/2027; daily 40% off pastries from 17:00 to 19:30; \"oven-fresh pastries, cakes\" and coffee."
+      },
+      "M Bar (Hotel Majestic Saigon)": {
+        "url": "https://www.majesticsaigon.com/our-restaurant-bar/m-bar/",
+        "sourceType": "operator's own site (Hotel Majestic Saigon)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Drink list file dated October 2026 (\"161026\"); live bands \"nightly at 8:00pm\"."
+      },
+      "Catinat Lounge (Hotel Majestic Saigon)": {
+        "url": "https://www.majesticsaigon.com/our-restaurant-bar/catinat-lounge/",
+        "sourceType": "operator's own site (Hotel Majestic Saigon)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Afternoon tea menu uploaded May 2026 and drink list October 2026; serves \"a la carte breakfast, lunch, and dinner\"."
+      },
+      "Saigon Saigon Rooftop Bar": {
+        "url": "https://www.caravellehotel.com/wining-dining/",
+        "sourceType": "operator's own site (Caravelle Saigon)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Hotel site carries a Festive Season 2026 post dated 30 November 2026 and December dining offers; bar listed among current outlets."
+      },
+      "Rooftop Garden Bar (Rex Hotel)": {
+        "url": "https://www.rexhotelsaigon.com/dining/rooftop-garden-bar/",
+        "sourceType": "operator's own site (Rex Hotel Saigon)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Hotel homepage carries news banners uploaded November 2026 and New Year 2027 event links. The bar page describes its \"Five O'Clock Follies\" history and sunset cocktails."
+      },
+      "Chill Skybar": {
+        "url": "https://www.chillsaigon.com/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Homepage features an event image uploaded October 2026 and a \"RESERVE YOUR SPOT HERE\" booking button."
+      },
+      "Social Club Rooftop Bar (Hotel des Arts Saigon)": {
+        "url": "https://www.hoteldesartssaigon.com/",
+        "sourceType": "operator's own site (Hotel des Arts Saigon)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "\"Symphonie de Cristal – Festive Season 2026\" and \"Year End Party Package 2026\" on the hotel site; bar described with signature cocktails at sunset."
+      },
+      "La Brasserie (Hotel Nikko Saigon)": {
+        "url": "https://www.hotelnikkosaigon.com.vn/",
+        "sourceType": "operator's own site (Hotel Nikko Saigon)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "\"La Brasserie offers wide international buffet stations for breakfast and dinner\"; hotel 15th Anniversary package \"Nov 02 - Dec 15, 2026\"."
+      },
+      "L'Usine (Saigon Centre)": {
+        "url": "https://www.lusinespace.com/locations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Locations page lists current daily hours and last-order rule; the site shows no 2026-dated item (footer © 2018)."
+      },
+      "Katinat (91 Đồng Khởi)": {
+        "url": "https://katinat.vn/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "News dated 29/01/2026, 09/02/2026 (Tết 2026 operating schedule) and 16/04/2026."
+      },
+      "Maison Marou (Calmette)": {
+        "url": "https://maisonmarou.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Christmas gifts \"NOW AVAILABLE ONLINE & AT STORES UNTIL 29 DEC\"; footer \"© Maison Marou 2026\"; croissants, pain au chocolat and cakes listed."
+      }
+    }
+  },
   "Ottawa, Canada": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-12",

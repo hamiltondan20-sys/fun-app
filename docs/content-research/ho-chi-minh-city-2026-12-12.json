@@ -1,0 +1,605 @@
+{
+  "city": "Ho Chi Minh City, Vietnam",
+  "checkedOn": "2026-12-12",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Independence Palace",
+      "kind": "landmark",
+      "url": "https://dinhdoclap.gov.vn/",
+      "sourceType": "official public operator (Hội trường Thống Nhất)",
+      "address": "135 Nam Kỳ Khởi Nghĩa, P. Bến Thành, Tp. Hồ Chí Minh",
+      "operatingEvidence": "News page lists items dated 24/11/2026 and an exhibition opening, \"Từ bản vẽ đến biểu tượng\", on 29/10/2026. A December 2026 notice image says the first floor is closed 07:00–17:00 on 13 December 2026 while \"all other areas remain open\". Online tickets at ticket.dinhdoclap.gov.vn.",
+      "hours": "\"Thứ 2 – Chủ nhật\", \"07:00 – 18:00\" (open every day including holidays unless a separate notice says otherwise). Tickets: adults 80.000 đ, students/seniors 40.000 đ, children 6–under 16 20.000 đ.",
+      "confidence": "high"
+    },
+    {
+      "name": "Ho Chi Minh City Museum",
+      "kind": "museum",
+      "url": "https://hcmc-museum.edu.vn/",
+      "sourceType": "official public museum site",
+      "address": "Số 65 Lý Tự Trọng, phường Sài Gòn, Thành phố Hồ Chí Minh",
+      "operatingEvidence": "News dated 13/11/2026; a thematic room \"Thành Phố Hồ Chí Minh – 50 năm vinh dự, tự hào mang tên Bác\" opened 13/07/2026; a notice on adjusted admission fees \"Áp dụng từ ngày 01/10/2026\". \"MUA VÉ TRỰC TUYẾN\" online tickets.",
+      "hours": "\"8h00 đến 17h\", \"Từ thứ 2 đến chủ nhật\" \"(kể cả ngày Lễ, Tết)\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Ho Chi Minh City Museum of History",
+      "kind": "museum",
+      "url": "https://www.baotanglichsutphcm.com.vn/ban-tin",
+      "sourceType": "official public museum site",
+      "address": "Số 2, Nguyễn Bỉnh Khiêm, Phường Bến Nghé, Quận 1, Thành phố Hồ Chí Minh",
+      "operatingEvidence": "News page lists a photo exhibition \"Giao điểm Việt Nam\" dated 08/12/2026 and the opening of \"Đất, Màu và Sơn - Di sản nghệ thuật phương Nam\" dated 30/11/2026, plus an admission-fee change notice dated 17/09/2026.",
+      "hours": "Homepage (footer © 2018, but carrying the December 2026 headlines): \"Sáng: 8:00 - 11:30\", \"Chiều: 13:00 - 17:00\", Tuesday–Sunday, \"Thứ hai đóng cửa\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Saigon Zoo and Botanical Gardens",
+      "kind": "park",
+      "url": "https://saigonzoo.vn/",
+      "sourceType": "operator's own site (Thảo Cầm Viên Sài Gòn)",
+      "address": "02 Nguyễn Bỉnh Khiêm, phường Sài Gòn, TPHCM",
+      "operatingEvidence": "Homepage announces a contest awards ceremony \"ngày 30/8/2026\" and lists a \"Báo cáo tài chính quý III năm 2026\".",
+      "hours": "\"T2 - CN/ 7:00AM - 6:30PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Dam Sen Park",
+      "kind": "park",
+      "url": "https://damsenpark.vn/",
+      "sourceType": "operator's own site (Phu Tho Tourist)",
+      "address": "3 Hòa Bình, phường 3, quận 11 (main gates also at 1A Lạc Long Quân)",
+      "operatingEvidence": "Homepage publishes a current price list (visit ticket 160,000 VND adults over 1.4 m, 100,000 VND children 1–1.4 m; children under 1 m free with an adult) and weekly hours; no dated 2026 item was readable.",
+      "hours": "Park: Mon–Thu 7:30–18:00; Fri–Sun 7:30–20:00 (the contact section lists slightly different times).",
+      "confidence": "medium"
+    },
+    {
+      "name": "Anan Saigon",
+      "kind": "meal",
+      "url": "https://www.anansaigon.com/",
+      "sourceType": "operator's own site",
+      "address": "89 Ton That Dam, D1, HCMC",
+      "operatingEvidence": "Current tasting menus (Saigon Tasting Menu US$115; Chef Peter's Tasting Menu US$145) with 5:30pm or 8:30pm seatings booked by email; Michelin 2026 logo uploaded June 2026.",
+      "hours": "\"Open for dinner only from 5PM Tuesday to Sunday. Closed Mondays.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Propaganda Saigon",
+      "kind": "meal",
+      "url": "https://www.propagandabistros.com/",
+      "sourceType": "operator's own site",
+      "address": "21 Han Thuyen, District 1",
+      "operatingEvidence": "Footer \"Copyright © 2026 Propaganda Vietnamese Bistro\"; images uploaded November 2026; daily hours and last-order times published.",
+      "hours": "\"365 DAYS: 7:30 am – 11:00 pm\"; last food order 22:00 Sun–Thu, 22:30 Fri–Sat.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Quán Bụi (Ngô Văn Năm)",
+      "kind": "meal",
+      "url": "https://www.quan-bui.com/",
+      "sourceType": "operator's own site",
+      "address": "\"19 Ngo Van Nam, Ben Nghe Ward, District 1, Ho Chi Minh city\" (listed as Original in the Locations section)",
+      "operatingEvidence": "News post of 11 December 2026 on the Gourmet Vietnam Awards 2026; Heritage branch opening reported 13 July 2026.",
+      "hours": "07:00–23:00 daily",
+      "confidence": "medium"
+    },
+    {
+      "name": "Quán Bụi Garden (Thảo Điền)",
+      "kind": "meal",
+      "url": "https://www.quan-bui.com/",
+      "sourceType": "operator's own site",
+      "address": "\"55 Ngo Quang Huy, Thao Dien Ward, Thu Duc city\" (Locations section; elsewhere given as 55A–55B Ngo Quang Huy)",
+      "operatingEvidence": "Same site as above, with 2026 news dated 28 November and 11 December 2026. Branch headings and addresses are not cleanly paired on the page.",
+      "hours": "07:30–23:00 daily",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hoa Túc (Hai Bà Trưng)",
+      "kind": "meal",
+      "url": "https://hoatuc.com/",
+      "sourceType": "operator's own site",
+      "address": "74/7 Hai Bà Trưng, Sài Gòn Ward",
+      "operatingEvidence": "Current cooking class programme (market visit with a chef, hands-on class, street food tour) and images uploaded April and June 2026.",
+      "hours": "\"11AM to 10PM, Monday to Sunday\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Deck Saigon",
+      "kind": "meal",
+      "url": "https://thedecksaigon.com/",
+      "sourceType": "operator's own site",
+      "address": "38 Nguyen U Di Street, An Khanh Ward, Ho Chi Minh City",
+      "operatingEvidence": "Live TableCheck reservation link, weekly DJ programme and footer \"Copyright © 2026 TheDeckSaigon\".",
+      "hours": "Restaurant \"8AM – Late Daily\"; bar weekdays 4PM – late, weekends 12PM – late; weekend brunch.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Cardinal",
+      "kind": "meal",
+      "url": "https://www.thereveriesaigon.com/restaurants-bars/cafe-cardinal/",
+      "sourceType": "operator's own site (The Reverie Saigon)",
+      "address": "6th Floor, The Reverie Saigon, Times Square Building, 22–36 Nguyen Hue Boulevard & 57–69F Dong Khoi Street, Sai Gon Ward",
+      "operatingEvidence": "Festive 2026 offers with dates, e.g. \"The Fairies Afternoon Tea\" 18/11/2026 – 03/01/2027; online booking.",
+      "hours": "Breakfast 6:30–10:30 (weekends until 11:00); lunch 11:30–14:30; afternoon tea 14:00–17:00; dinner 18:00–22:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Long Triều",
+      "kind": "meal",
+      "url": "https://www.thereveriesaigon.com/restaurants-bars/long-trieu/",
+      "sourceType": "operator's own site (The Reverie Saigon)",
+      "address": "4th Floor, Times Square Building, 22–36 Nguyen Hue Boulevard",
+      "operatingEvidence": "Michelin Star listed for 2024, 2025 and 2026; à la carte menu PDF labelled 2026; holiday set menu for 24, 25 and 31 December 2026 and 1 January 2027.",
+      "hours": "Lunch 11:00–14:00 (from 10:00 at weekends); dinner 18:00–22:00. \"Elegant attire or smart casual is required.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Lys",
+      "kind": "meal",
+      "url": "https://www.thereveriesaigon.com/restaurants-bars/lys-saigon/",
+      "sourceType": "operator's own site (The Reverie Saigon)",
+      "address": "B1 & Level 1, Times Square, 57–69F Dong Khoi Street",
+      "operatingEvidence": "\"Contemporary French Restaurant\"; Festive Season 2026 promotion and © 2026 footer.",
+      "hours": "\"Mon – Sat | 18:00 – 23:00\"; last seating 8:30 PM. Dress code: \"Elegant attire for all guests\"; no jeans, sportswear, caps or sandals.",
+      "confidence": "high"
+    },
+    {
+      "name": "Whisky Bar (The Reverie Saigon)",
+      "kind": "bar",
+      "url": "https://www.thereveriesaigon.com/restaurants-bars/whisky-bar/",
+      "sourceType": "operator's own site (The Reverie Saigon)",
+      "address": "\"8th Floor | Times Square Building\", 22–36 Nguyen Hue Boulevard",
+      "operatingEvidence": "Page images uploaded December 2026; Festive Season 2026 link.",
+      "hours": "14:00 – 23:00. Dress code: \"Elegant attire for all guests\"; gentlemen need closed-toe shoes, long trousers and collared shirts.",
+      "confidence": "high"
+    },
+    {
+      "name": "The Reverie Boutique",
+      "kind": "bakery",
+      "url": "https://www.thereveriesaigon.com/restaurants-bars/the-reverie-boutique-2/",
+      "sourceType": "operator's own site (The Reverie Saigon)",
+      "address": "Times Square Building, 22–36 Nguyen Hue Boulevard & 57–69F Dong Khoi Street",
+      "operatingEvidence": "\"Magic Pastry Workshop\" 23/11/2026 – 04/01/2027; daily 40% off pastries from 17:00 to 19:30; \"oven-fresh pastries, cakes\" and coffee.",
+      "hours": "Level 1 Monday–Sunday 10:00–19:30; Level 2 Monday–Saturday 7:00–19:30.",
+      "confidence": "high"
+    },
+    {
+      "name": "M Bar (Hotel Majestic Saigon)",
+      "kind": "bar",
+      "url": "https://www.majesticsaigon.com/our-restaurant-bar/m-bar/",
+      "sourceType": "operator's own site (Hotel Majestic Saigon)",
+      "address": "8th Floor, New Wing, Hotel Majestic Saigon, 01 Dong Khoi Street, Saigon Ward",
+      "operatingEvidence": "Drink list file dated October 2026 (\"161026\"); live bands \"nightly at 8:00pm\".",
+      "hours": "Daily 3:00pm – 12:00am",
+      "confidence": "high"
+    },
+    {
+      "name": "Catinat Lounge (Hotel Majestic Saigon)",
+      "kind": "cafe",
+      "url": "https://www.majesticsaigon.com/our-restaurant-bar/catinat-lounge/",
+      "sourceType": "operator's own site (Hotel Majestic Saigon)",
+      "address": "Hotel Majestic Saigon, 01 Dong Khoi Street, Saigon Ward (floor not stated)",
+      "operatingEvidence": "Afternoon tea menu uploaded May 2026 and drink list October 2026; serves \"a la carte breakfast, lunch, and dinner\".",
+      "hours": "\"Daily 7:00am – 22:00pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Saigon Saigon Rooftop Bar",
+      "kind": "bar",
+      "url": "https://www.caravellehotel.com/wining-dining/",
+      "sourceType": "operator's own site (Caravelle Saigon)",
+      "address": "\"on the 10th floor of Caravelle Saigon\", 19-23 Lam Son Square, Sai Gon Ward",
+      "operatingEvidence": "Hotel site carries a Festive Season 2026 post dated 30 November 2026 and December dining offers; bar listed among current outlets.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Rooftop Garden Bar (Rex Hotel)",
+      "kind": "bar",
+      "url": "https://www.rexhotelsaigon.com/dining/rooftop-garden-bar/",
+      "sourceType": "operator's own site (Rex Hotel Saigon)",
+      "address": "141 Nguyen Hue, Sai Gon Ward, Ho Chi Minh City",
+      "operatingEvidence": "Hotel homepage carries news banners uploaded November 2026 and New Year 2027 event links. The bar page describes its \"Five O'Clock Follies\" history and sunset cocktails.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Chill Skybar",
+      "kind": "bar",
+      "url": "https://www.chillsaigon.com/contact",
+      "sourceType": "operator's own site",
+      "address": "\"Rooftop, Level 26, AB Tower, 76A Le Lai, District 1, HCMC, Vietnam\"",
+      "operatingEvidence": "Homepage features an event image uploaded October 2026 and a \"RESERVE YOUR SPOT HERE\" booking button.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Social Club Rooftop Bar (Hotel des Arts Saigon)",
+      "kind": "bar",
+      "url": "https://www.hoteldesartssaigon.com/",
+      "sourceType": "operator's own site (Hotel des Arts Saigon)",
+      "address": "24th floor, Hotel des Arts Saigon, 76-78 Nguyen Thi Minh Khai, Xuan Hoa Ward",
+      "operatingEvidence": "\"Symphonie de Cristal – Festive Season 2026\" and \"Year End Party Package 2026\" on the hotel site; bar described with signature cocktails at sunset.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Brasserie (Hotel Nikko Saigon)",
+      "kind": "meal",
+      "url": "https://www.hotelnikkosaigon.com.vn/",
+      "sourceType": "operator's own site (Hotel Nikko Saigon)",
+      "address": "235 Nguyen Van Cu Street, Cau Ong Lanh Ward",
+      "operatingEvidence": "\"La Brasserie offers wide international buffet stations for breakfast and dinner\"; hotel 15th Anniversary package \"Nov 02 - Dec 15, 2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "L'Usine (Saigon Centre)",
+      "kind": "cafe",
+      "url": "https://www.lusinespace.com/locations",
+      "sourceType": "operator's own site",
+      "address": "\"Level 5 - 10 Saigon Centre, 65 Le Loi, D.1, HCMC\"",
+      "operatingEvidence": "Locations page lists current daily hours and last-order rule; the site shows no 2026-dated item (footer © 2018).",
+      "hours": "\"Open Daily 10:00 am - 9:30 pm\" (from a locations page with a 2018 copyright footer)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Katinat (91 Đồng Khởi)",
+      "kind": "cafe",
+      "url": "https://katinat.vn/",
+      "sourceType": "operator's own site",
+      "address": "\"Representative Store: 91 Đồng Khởi, Bến Nghé, Quận 1, Thành Phố Hồ Chí Minh\"",
+      "operatingEvidence": "News dated 29/01/2026, 09/02/2026 (Tết 2026 operating schedule) and 16/04/2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Maison Marou (Calmette)",
+      "kind": "bakery",
+      "url": "https://maisonmarou.com/",
+      "sourceType": "operator's own site",
+      "address": "\"167 – 169 Calmette ST, D1, HCMC\"",
+      "operatingEvidence": "Christmas gifts \"NOW AVAILABLE ONLINE & AT STORES UNTIL 29 DEC\"; footer \"© Maison Marou 2026\"; croissants, pain au chocolat and cakes listed.",
+      "hours": "\"MON-THU 9AM – 10:00PM\", \"FRI-SUN 9AM – 10:30PM\"",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Ben Thanh area; District 1 food streets; Cafe apartment visit; District 3 architecture walk; Mekong day trip",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "All bestRestaurants, bestBudget, bestLuxury, bestCouples, bestKids, bestSolo, bestUnique entries other than War Remnants Museum (e.g. 'Banh mi breakfast', 'A rooftop dinner', 'Private guide for War Remnants Museum')",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "All bestBreakfast, bestLunch, bestDinner, bestCocktails, bestBakeries, bestCoffee input entries (e.g. 'Morning cafe near District 1', 'Sunset drinks near District 1', 'Local bakery near District 1')",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "War Remnants Museum",
+      "reason": "Official site returns only a page title, with no readable address, hours or news (homepage, /en and /vi/gioi-thieu tried). Not evidence of closure.",
+      "url": "https://baotangchungtichchientranh.vn/"
+    },
+    {
+      "name": "Saigon Skydeck (Bitexco Financial Tower)",
+      "reason": "saigonskydeck.com redirects to a non-https URL; the https version refused the connection (ECONNREFUSED).",
+      "url": "https://www.saigonskydeck.com/"
+    },
+    {
+      "name": "Landmark 81 SkyView",
+      "reason": "landmark81skyview.com is an Indonesian-language page giving approximate prices ('mulai sekitar 300.000 VND'); could not establish it as the operator's own site.",
+      "url": "https://landmark81skyview.com/"
+    },
+    {
+      "name": "Saigon Opera House / A O Show",
+      "reason": "hbso.org.vn has an expired certificate; Lune Production's pages list A O Show 'From Date 14/12/2026' at Saigon Opera House but publish no venue street address.",
+      "url": "https://luneproduction.com/ao-show/"
+    },
+    {
+      "name": "Saigon Waterbus",
+      "reason": "Official site shows no 2026-dated content (copyright 2022); timetable is only in an image.",
+      "url": "https://saigonwaterbus.com/"
+    },
+    {
+      "name": "Cu Chi Tunnels",
+      "reason": "Official site refused the connection (ECONNREFUSED).",
+      "url": "https://diadaocuchi.com.vn/"
+    },
+    {
+      "name": "The Factory Contemporary Arts Centre",
+      "reason": "Site states 'There are no upcoming events'; newest news is from January 2022, so no current operating evidence.",
+      "url": "https://factoryartscentre.com/"
+    },
+    {
+      "name": "Ho Chi Minh City Museum of Fine Arts",
+      "reason": "No official website found; only press and travel pages.",
+      "url": ""
+    },
+    {
+      "name": "Ben Thanh Market",
+      "reason": "No official management-board website found.",
+      "url": ""
+    },
+    {
+      "name": "Notre Dame Cathedral Basilica of Saigon",
+      "reason": "No official operator page found to confirm visiting arrangements.",
+      "url": ""
+    },
+    {
+      "name": "Golden Dragon Water Puppet Theatre",
+      "reason": "No official website found; only resellers.",
+      "url": ""
+    },
+    {
+      "name": "Phở Hòa Pasteur",
+      "reason": "No official website found; only guide listings.",
+      "url": ""
+    },
+    {
+      "name": "Bánh mì Huỳnh Hoa",
+      "reason": "No official website found.",
+      "url": ""
+    },
+    {
+      "name": "Cục Gạch Quán",
+      "reason": "Domain not found (ENOTFOUND).",
+      "url": "https://www.cucgachquan.com.vn/"
+    },
+    {
+      "name": "Hum Vegetarian",
+      "reason": "Domain not found (ENOTFOUND).",
+      "url": "https://hum-vegetarian.vn/"
+    },
+    {
+      "name": "Bếp Mẹ Ỉn",
+      "reason": "Connection refused (ECONNREFUSED).",
+      "url": "https://www.bepmein.com/"
+    },
+    {
+      "name": "Pizza 4P's (Bến Thành / Lê Thánh Tôn)",
+      "reason": "Location page names branches but publishes no addresses or hours.",
+      "url": "https://pizza4ps.com/vn/location/"
+    },
+    {
+      "name": "Pasteur Street Brewing Company",
+      "reason": "SSL error (WRONG_VERSION_NUMBER).",
+      "url": "https://pasteurstreet.com/"
+    },
+    {
+      "name": "The Workshop Coffee",
+      "reason": "Connection closed on two attempts (Socket is closed).",
+      "url": "https://www.theworkshopcoffee.com/"
+    },
+    {
+      "name": "Okkio Caffe",
+      "reason": "Page exceeded the readable size limit; nothing readable.",
+      "url": "https://okkiocaffe.com/"
+    },
+    {
+      "name": "Saigon Coffee Roastery",
+      "reason": "Domain not found (ENOTFOUND).",
+      "url": "https://www.saigoncoffeeroastery.com/"
+    },
+    {
+      "name": "Cộng Cà Phê",
+      "reason": "Homepage lists only the Hanoi head office; store-list page returned 404.",
+      "url": "https://congcaphe.com/"
+    },
+    {
+      "name": "Trung Nguyên Legend",
+      "reason": "Only a corporate office address; no 2026-dated content (footer © 2018).",
+      "url": "https://trungnguyenlegend.com/"
+    },
+    {
+      "name": "Phúc Long Coffee & Tea",
+      "reason": "Page returned only a title; nothing readable.",
+      "url": "https://phuclong.com.vn/"
+    },
+    {
+      "name": "Highlands Coffee",
+      "reason": "HTTP 403 Forbidden.",
+      "url": "https://www.highlandscoffee.com.vn/"
+    },
+    {
+      "name": "Runam",
+      "reason": "No Ho Chi Minh City store addresses published on the homepage.",
+      "url": "https://runam.vn/"
+    },
+    {
+      "name": "Annam Gourmet",
+      "reason": "HTTP 403 Forbidden.",
+      "url": "https://shop.annam-gourmet.com/"
+    },
+    {
+      "name": "Tous les Jours",
+      "reason": "Domain not found / connection refused.",
+      "url": "https://www.touslesjours.com.vn/"
+    },
+    {
+      "name": "ABC Bakery",
+      "reason": "No store addresses published on homepage or contact page.",
+      "url": "https://www.abcbakery.com.vn/vi/info/lien-he.html"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Independence Palace",
+        "Ho Chi Minh City Museum",
+        "Ho Chi Minh City Museum of History",
+        "Saigon Zoo and Botanical Gardens"
+      ],
+      "bestFirstTimers": [
+        "Independence Palace",
+        "Ho Chi Minh City Museum",
+        "Propaganda Saigon",
+        "Rooftop Garden Bar (Rex Hotel)"
+      ],
+      "bestRestaurants": [
+        "Anan Saigon",
+        "Long Triều",
+        "Hoa Túc (Hai Bà Trưng)",
+        "Quán Bụi (Ngô Văn Năm)"
+      ],
+      "bestBudget": [
+        "Saigon Zoo and Botanical Gardens",
+        "Ho Chi Minh City Museum of History",
+        "Quán Bụi (Ngô Văn Năm)",
+        "Katinat (91 Đồng Khởi)"
+      ],
+      "bestLuxury": [
+        "Lys",
+        "Long Triều",
+        "Anan Saigon",
+        "Whisky Bar (The Reverie Saigon)"
+      ],
+      "bestCouples": [
+        "Saigon Saigon Rooftop Bar",
+        "Lys",
+        "M Bar (Hotel Majestic Saigon)",
+        "The Deck Saigon"
+      ],
+      "bestKids": [
+        "Dam Sen Park",
+        "Saigon Zoo and Botanical Gardens",
+        "Ho Chi Minh City Museum",
+        "Maison Marou (Calmette)"
+      ],
+      "bestSolo": [
+        "Ho Chi Minh City Museum of History",
+        "L'Usine (Saigon Centre)",
+        "Catinat Lounge (Hotel Majestic Saigon)",
+        "Propaganda Saigon"
+      ],
+      "bestUnique": [
+        "Hoa Túc (Hai Bà Trưng)",
+        "Rooftop Garden Bar (Rex Hotel)",
+        "Whisky Bar (The Reverie Saigon)",
+        "Chill Skybar"
+      ],
+      "bestBreakfast": [
+        "Café Cardinal",
+        "La Brasserie (Hotel Nikko Saigon)",
+        "Quán Bụi Garden (Thảo Điền)",
+        "Propaganda Saigon"
+      ],
+      "bestLunch": [
+        "Long Triều",
+        "Hoa Túc (Hai Bà Trưng)",
+        "Quán Bụi Garden (Thảo Điền)",
+        "The Deck Saigon"
+      ],
+      "bestDinner": [
+        "Anan Saigon",
+        "Lys",
+        "Long Triều",
+        "The Deck Saigon"
+      ],
+      "bestCocktails": [
+        "Chill Skybar",
+        "Social Club Rooftop Bar (Hotel des Arts Saigon)",
+        "M Bar (Hotel Majestic Saigon)",
+        "Saigon Saigon Rooftop Bar"
+      ],
+      "bestBakeries": [
+        "Maison Marou (Calmette)",
+        "The Reverie Boutique"
+      ],
+      "bestCoffee": [
+        "L'Usine (Saigon Centre)",
+        "Katinat (91 Đồng Khởi)",
+        "Catinat Lounge (Hotel Majestic Saigon)",
+        "The Reverie Boutique"
+      ]
+    },
+    "queries": {
+      "Independence Palace": "Independence Palace 135 Nam Ky Khoi Nghia Ho Chi Minh City",
+      "Ho Chi Minh City Museum": "Ho Chi Minh City Museum 65 Ly Tu Trong Ho Chi Minh City",
+      "Ho Chi Minh City Museum of History": "Museum of History 2 Nguyen Binh Khiem Ho Chi Minh City",
+      "Saigon Zoo and Botanical Gardens": "Saigon Zoo and Botanical Gardens 2 Nguyen Binh Khiem Ho Chi Minh City",
+      "Dam Sen Park": "Dam Sen Park 3 Hoa Binh Ho Chi Minh City",
+      "Anan Saigon": "Anan Saigon 89 Ton That Dam Ho Chi Minh City",
+      "Propaganda Saigon": "Propaganda 21 Han Thuyen Ho Chi Minh City",
+      "Quán Bụi (Ngô Văn Năm)": "Quan Bui 19 Ngo Van Nam Ho Chi Minh City",
+      "Quán Bụi Garden (Thảo Điền)": "Quan Bui Garden 55 Ngo Quang Huy Thao Dien Ho Chi Minh City",
+      "Hoa Túc (Hai Bà Trưng)": "Hoa Tuc 74/7 Hai Ba Trung Ho Chi Minh City",
+      "The Deck Saigon": "The Deck Saigon 38 Nguyen U Di Ho Chi Minh City",
+      "Café Cardinal": "Cafe Cardinal The Reverie Saigon 22-36 Nguyen Hue Ho Chi Minh City",
+      "Long Triều": "Long Trieu The Reverie Saigon 22-36 Nguyen Hue Ho Chi Minh City",
+      "Lys": "Lys Times Square 57-69F Dong Khoi Ho Chi Minh City",
+      "Whisky Bar (The Reverie Saigon)": "Whisky Bar The Reverie Saigon 22-36 Nguyen Hue Ho Chi Minh City",
+      "The Reverie Boutique": "The Reverie Boutique 22-36 Nguyen Hue Ho Chi Minh City",
+      "M Bar (Hotel Majestic Saigon)": "M Bar Hotel Majestic Saigon 1 Dong Khoi Ho Chi Minh City",
+      "Catinat Lounge (Hotel Majestic Saigon)": "Catinat Lounge Hotel Majestic Saigon 1 Dong Khoi Ho Chi Minh City",
+      "Saigon Saigon Rooftop Bar": "Saigon Saigon Rooftop Bar Caravelle 19-23 Lam Son Square Ho Chi Minh City",
+      "Rooftop Garden Bar (Rex Hotel)": "Rex Hotel Rooftop Garden Bar 141 Nguyen Hue Ho Chi Minh City",
+      "Chill Skybar": "Chill Skybar AB Tower 76A Le Lai Ho Chi Minh City",
+      "Social Club Rooftop Bar (Hotel des Arts Saigon)": "Social Club Rooftop Bar Hotel des Arts 76-78 Nguyen Thi Minh Khai Ho Chi Minh City",
+      "La Brasserie (Hotel Nikko Saigon)": "La Brasserie Hotel Nikko Saigon 235 Nguyen Van Cu Ho Chi Minh City",
+      "L'Usine (Saigon Centre)": "L'Usine Saigon Centre 65 Le Loi Ho Chi Minh City",
+      "Katinat (91 Đồng Khởi)": "Katinat 91 Dong Khoi Ho Chi Minh City",
+      "Maison Marou (Calmette)": "Maison Marou 167-169 Calmette Ho Chi Minh City"
+    },
+    "summary": "Palaces, city museums, the zoo and gardens, with breakfasts, dinners, rooftop bars, bakeries and cafés checked against their own websites.",
+    "highlights": [
+      "Independence Palace",
+      "Ho Chi Minh City Museum",
+      "Ho Chi Minh City Museum of History",
+      "Saigon Zoo and Botanical Gardens"
+    ],
+    "tip": "Avoid Mondays for the Museum of History and Anan Saigon, which are both closed that day, and note that Lys opens Monday to Saturday only.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Sundays",
+        "copy": "The Ho Chi Minh City Museum of History and Anan Saigon are closed on Mondays, and Lys opens Monday to Saturday only. Independence Palace and the Ho Chi Minh City Museum list opening every day, including holidays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Book palace tickets online",
+        "copy": "Independence Palace sells tickets online and lists adult entry at 80.000 đ, with reduced prices for students, seniors and children aged 6 to under 16. The Ho Chi Minh City Museum also sells tickets online and changed its admission fees from 1 October 2026."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinners ahead",
+        "copy": "Anan Saigon takes tasting-menu bookings by email for 5:30pm or 8:30pm seatings and suggests booking about two weeks ahead. The Deck Saigon and Café Cardinal take online reservations."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress codes and ages",
+        "copy": "Lys and the Whisky Bar at The Reverie Saigon ask for elegant attire, with closed-toe shoes, long trousers and collared shirts for men, and Long Triều requires smart casual. Anan Saigon does not accommodate children under 12."
+      }
+    ],
+    "dek": "Plan your museum days around Monday closures, book Anan Saigon or Lys well before you arrive, and save the rooftop bars for evenings.",
+    "intro": [
+      "This Ho Chi Minh City guide is built around District 1's palaces and museums. Independence Palace on Nam Kỳ Khởi Nghĩa opens every day from 07:00 to 18:00, and you can book tickets online, with adult entry at 80.000 đ. A few blocks away, the Ho Chi Minh City Museum at 65 Lý Tự Trọng opens daily from 8:00 to 17:00, including holidays. In July 2026 it opened a thematic room on the city's 50 years under its current name.",
+      "The Ho Chi Minh City Museum of History sits at 2 Nguyễn Bỉnh Khiêm, sharing the address with Saigon Zoo and Botanical Gardens. The museum's homepage gives two sessions, 8:00 to 11:30 and 13:00 to 17:00, from Tuesday to Sunday, and it is closed on Mondays. The zoo lists daily opening from 7:00 to 18:30. If you are travelling with children, Dam Sen Park in District 11 publishes later weekend hours, and children under 1 m enter free with an adult.",
+      "For a slower morning, you can have breakfast at Café Cardinal on the sixth floor of The Reverie Saigon, or at Propaganda on Hàn Thuyên, which opens at 7:30 every day. Quán Bụi opens at 7:00 on Ngô Văn Năm and has a garden branch in Thảo Điền. For coffee and pastries, Maison Marou on Calmette sells croissants and cakes. The Reverie Boutique runs a Magic Pastry Workshop until 4 January 2027 and discounts its pastries from 17:00 each day.",
+      "For dinner, Anan Saigon serves tasting menus from Tuesday to Sunday, while Long Triều lists a Michelin star for 2026 and serves dim sum at lunch and dinner. Lys, a contemporary French restaurant, takes its last seating at 8:30 PM. After dinner, you can drink at M Bar at Hotel Majestic Saigon, where live bands play nightly from 8:00pm. Other rooftop options include Saigon Saigon on the Caravelle's tenth floor, Chill Skybar on Level 26 of AB Tower and the Rex Hotel's Rooftop Garden Bar."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with Independence Palace, open daily from 07:00 to 18:00, then walk to the Ho Chi Minh City Museum on Lý Tự Trọng."
+      ],
+      [
+        "A slower morning",
+        "Breakfast at Café Cardinal or Propaganda, then visit the Museum of History and the zoo on any day except Monday, when the museum is closed."
+      ],
+      [
+        "Before booking",
+        "Email Anan Saigon about two weeks ahead, remember it is closed on Mondays, and pack long trousers and closed-toe shoes for Lys and the Whisky Bar."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Independence Palace's homepage carries a notice, readable only as an image, that its first floor is closed from 07:00 to 17:00 on 13 December 2026; it was left out of the copy because it passes tomorrow. The Museum of History's hours come from a homepage whose footer still reads © 2018, though it carries December 2026 news. L'Usine's hours come from a locations page with no 2026 date. Dam Sen Park's contact section gives slightly different hours from its main listing. No opening hours were published for Saigon Saigon Rooftop Bar, the Rex Rooftop Garden Bar, Chill Skybar, Social Club Rooftop Bar, La Brasserie or Katinat. Katinat's 91 Đồng Khởi address is labelled 'Representative Store', and Quán Bụi's page does not cleanly pair branch names with addresses. Could not be read: War Remnants Museum (title only), Saigon Skydeck (connection refused), the HBSO/Opera House site (expired certificate), Cu Chi Tunnels, The Workshop Coffee, Pasteur Street Brewing, Okkio Caffe, Highlands Coffee, Annam Gourmet, Phúc Long, Cục Gạch Quán, Hum Vegetarian, Bếp Mẹ Ỉn, Tous les Jours and Saigon Coffee Roastery.",
+  "injectionLikeText": [],
+  "injectionLikeTextIgnored": [
+    "rexhotelsaigon.com: a first WebFetch read reported 'a note addressed to AI' but could not quote it; a second, targeted read found no text addressed to an AI anywhere on the page. Likely a false flag; not verified in a browser. | 2026-12-12: checked the full HTML of https://www.rexhotelsaigon.com/dining/rooftop-garden-bar/ in the in-app browser for AI, assistant, LLM, instruction and agent text: no matches. False flag."
+  ]
+}

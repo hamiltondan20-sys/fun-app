@@ -22244,4 +22244,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 12, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Ho Chi Minh City, Vietnam: source review of 2026-12-12 (docs/content-research/ho-chi-minh-city-2026-12-12.md).
+  {
+    const cityKey = "Ho Chi Minh City, Vietnam";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Independence Palace","Ho Chi Minh City Museum","Ho Chi Minh City Museum of History","Saigon Zoo and Botanical Gardens"],
+      bestFirstTimers: ["Independence Palace","Ho Chi Minh City Museum","Propaganda Saigon","Rooftop Garden Bar (Rex Hotel)"],
+      bestRestaurants: ["Anan Saigon","Long Triều","Hoa Túc (Hai Bà Trưng)","Quán Bụi (Ngô Văn Năm)"],
+      bestBudget: ["Saigon Zoo and Botanical Gardens","Ho Chi Minh City Museum of History","Quán Bụi (Ngô Văn Năm)","Katinat (91 Đồng Khởi)"],
+      bestLuxury: ["Lys","Long Triều","Anan Saigon","Whisky Bar (The Reverie Saigon)"],
+      bestCouples: ["Saigon Saigon Rooftop Bar","Lys","M Bar (Hotel Majestic Saigon)","The Deck Saigon"],
+      bestKids: ["Dam Sen Park","Saigon Zoo and Botanical Gardens","Ho Chi Minh City Museum","Maison Marou (Calmette)"],
+      bestSolo: ["Ho Chi Minh City Museum of History","L'Usine (Saigon Centre)","Catinat Lounge (Hotel Majestic Saigon)","Propaganda Saigon"],
+      bestUnique: ["Hoa Túc (Hai Bà Trưng)","Rooftop Garden Bar (Rex Hotel)","Whisky Bar (The Reverie Saigon)","Chill Skybar"],
+      bestBreakfast: ["Café Cardinal","La Brasserie (Hotel Nikko Saigon)","Quán Bụi Garden (Thảo Điền)","Propaganda Saigon"],
+      bestLunch: ["Long Triều","Hoa Túc (Hai Bà Trưng)","Quán Bụi Garden (Thảo Điền)","The Deck Saigon"],
+      bestDinner: ["Anan Saigon","Lys","Long Triều","The Deck Saigon"],
+      bestCocktails: ["Chill Skybar","Social Club Rooftop Bar (Hotel des Arts Saigon)","M Bar (Hotel Majestic Saigon)","Saigon Saigon Rooftop Bar"],
+      bestBakeries: ["Maison Marou (Calmette)","The Reverie Boutique"],
+      bestCoffee: ["L'Usine (Saigon Centre)","Katinat (91 Đồng Khởi)","Catinat Lounge (Hotel Majestic Saigon)","The Reverie Boutique"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Independence Palace": "Independence Palace 135 Nam Ky Khoi Nghia Ho Chi Minh City",
+      "Ho Chi Minh City Museum": "Ho Chi Minh City Museum 65 Ly Tu Trong Ho Chi Minh City",
+      "Ho Chi Minh City Museum of History": "Museum of History 2 Nguyen Binh Khiem Ho Chi Minh City",
+      "Saigon Zoo and Botanical Gardens": "Saigon Zoo and Botanical Gardens 2 Nguyen Binh Khiem Ho Chi Minh City",
+      "Propaganda Saigon": "Propaganda 21 Han Thuyen Ho Chi Minh City",
+      "Rooftop Garden Bar (Rex Hotel)": "Rex Hotel Rooftop Garden Bar 141 Nguyen Hue Ho Chi Minh City",
+      "Anan Saigon": "Anan Saigon 89 Ton That Dam Ho Chi Minh City",
+      "Long Triều": "Long Trieu The Reverie Saigon 22-36 Nguyen Hue Ho Chi Minh City",
+      "Hoa Túc (Hai Bà Trưng)": "Hoa Tuc 74/7 Hai Ba Trung Ho Chi Minh City",
+      "Quán Bụi (Ngô Văn Năm)": "Quan Bui 19 Ngo Van Nam Ho Chi Minh City",
+      "Katinat (91 Đồng Khởi)": "Katinat 91 Dong Khoi Ho Chi Minh City",
+      "Lys": "Lys Times Square 57-69F Dong Khoi Ho Chi Minh City",
+      "Whisky Bar (The Reverie Saigon)": "Whisky Bar The Reverie Saigon 22-36 Nguyen Hue Ho Chi Minh City",
+      "Saigon Saigon Rooftop Bar": "Saigon Saigon Rooftop Bar Caravelle 19-23 Lam Son Square Ho Chi Minh City",
+      "M Bar (Hotel Majestic Saigon)": "M Bar Hotel Majestic Saigon 1 Dong Khoi Ho Chi Minh City",
+      "The Deck Saigon": "The Deck Saigon 38 Nguyen U Di Ho Chi Minh City",
+      "Dam Sen Park": "Dam Sen Park 3 Hoa Binh Ho Chi Minh City",
+      "Maison Marou (Calmette)": "Maison Marou 167-169 Calmette Ho Chi Minh City",
+      "L'Usine (Saigon Centre)": "L'Usine Saigon Centre 65 Le Loi Ho Chi Minh City",
+      "Catinat Lounge (Hotel Majestic Saigon)": "Catinat Lounge Hotel Majestic Saigon 1 Dong Khoi Ho Chi Minh City",
+      "Chill Skybar": "Chill Skybar AB Tower 76A Le Lai Ho Chi Minh City",
+      "Café Cardinal": "Cafe Cardinal The Reverie Saigon 22-36 Nguyen Hue Ho Chi Minh City",
+      "La Brasserie (Hotel Nikko Saigon)": "La Brasserie Hotel Nikko Saigon 235 Nguyen Van Cu Ho Chi Minh City",
+      "Quán Bụi Garden (Thảo Điền)": "Quan Bui Garden 55 Ngo Quang Huy Thao Dien Ho Chi Minh City",
+      "Social Club Rooftop Bar (Hotel des Arts Saigon)": "Social Club Rooftop Bar Hotel des Arts 76-78 Nguyen Thi Minh Khai Ho Chi Minh City",
+      "The Reverie Boutique": "The Reverie Boutique 22-36 Nguyen Hue Ho Chi Minh City"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Ho Chi Minh City" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Palaces, city museums, the zoo and gardens, with breakfasts, dinners, rooftop bars, bakeries and cafés checked against their own websites.";
+    cityGuide.highlights = ["Independence Palace","Ho Chi Minh City Museum","Ho Chi Minh City Museum of History","Saigon Zoo and Botanical Gardens"];
+    cityGuide.tip = "Avoid Mondays for the Museum of History and Anan Saigon, which are both closed that day, and note that Lys opens Monday to Saturday only.";
+    data.destinationFacts[cityKey] = "Avoid Mondays for the Museum of History and Anan Saigon, which are both closed that day, and note that Lys opens Monday to Saturday only.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Palaces, city museums, the zoo and gardens, with breakfasts, dinners, rooftop bars, bakeries and cafés checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Sundays",
+        "copy": "The Ho Chi Minh City Museum of History and Anan Saigon are closed on Mondays, and Lys opens Monday to Saturday only. Independence Palace and the Ho Chi Minh City Museum list opening every day, including holidays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Book palace tickets online",
+        "copy": "Independence Palace sells tickets online and lists adult entry at 80.000 đ, with reduced prices for students, seniors and children aged 6 to under 16. The Ho Chi Minh City Museum also sells tickets online and changed its admission fees from 1 October 2026."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinners ahead",
+        "copy": "Anan Saigon takes tasting-menu bookings by email for 5:30pm or 8:30pm seatings and suggests booking about two weeks ahead. The Deck Saigon and Café Cardinal take online reservations."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress codes and ages",
+        "copy": "Lys and the Whisky Bar at The Reverie Saigon ask for elegant attire, with closed-toe shoes, long trousers and collared shirts for men, and Long Triều requires smart casual. Anan Saigon does not accommodate children under 12."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan your museum days around Monday closures, book Anan Saigon or Lys well before you arrive, and save the rooftop bars for evenings.",
+      intro: [
+        "This Ho Chi Minh City guide is built around District 1's palaces and museums. Independence Palace on Nam Kỳ Khởi Nghĩa opens every day from 07:00 to 18:00, and you can book tickets online, with adult entry at 80.000 đ. A few blocks away, the Ho Chi Minh City Museum at 65 Lý Tự Trọng opens daily from 8:00 to 17:00, including holidays. In July 2026 it opened a thematic room on the city's 50 years under its current name.",
+        "The Ho Chi Minh City Museum of History sits at 2 Nguyễn Bỉnh Khiêm, sharing the address with Saigon Zoo and Botanical Gardens. The museum's homepage gives two sessions, 8:00 to 11:30 and 13:00 to 17:00, from Tuesday to Sunday, and it is closed on Mondays. The zoo lists daily opening from 7:00 to 18:30. If you are travelling with children, Dam Sen Park in District 11 publishes later weekend hours, and children under 1 m enter free with an adult.",
+        "For a slower morning, you can have breakfast at Café Cardinal on the sixth floor of The Reverie Saigon, or at Propaganda on Hàn Thuyên, which opens at 7:30 every day. Quán Bụi opens at 7:00 on Ngô Văn Năm and has a garden branch in Thảo Điền. For coffee and pastries, Maison Marou on Calmette sells croissants and cakes. The Reverie Boutique runs a Magic Pastry Workshop until 4 January 2027 and discounts its pastries from 17:00 each day.",
+        "For dinner, Anan Saigon serves tasting menus from Tuesday to Sunday, while Long Triều lists a Michelin star for 2026 and serves dim sum at lunch and dinner. Lys, a contemporary French restaurant, takes its last seating at 8:30 PM. After dinner, you can drink at M Bar at Hotel Majestic Saigon, where live bands play nightly from 8:00pm. Other rooftop options include Saigon Saigon on the Caravelle's tenth floor, Chill Skybar on Level 26 of AB Tower and the Rex Hotel's Rooftop Garden Bar."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with Independence Palace, open daily from 07:00 to 18:00, then walk to the Ho Chi Minh City Museum on Lý Tự Trọng."
+        ],
+        [
+          "A slower morning",
+          "Breakfast at Café Cardinal or Propaganda, then visit the Museum of History and the zoo on any day except Monday, when the museum is closed."
+        ],
+        [
+          "Before booking",
+          "Email Anan Saigon about two weeks ahead, remember it is closed on Mondays, and pack long trousers and closed-toe shoes for Lys and the Whisky Bar."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 12, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
