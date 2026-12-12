@@ -5,6 +5,814 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Chiang Mai, Thailand": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-12",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several sites could not be read: Queen Sirikit Botanic Garden (connection closed), Chiang Mai Zoo, Chiang Mai Night Safari, Dhara Dhevi and Ristr8to (certificate errors), Anantara, Four Seasons, Shangri-La and Meliá (HTTP 403), and Bhubing Palace, David's Kitchen and Le Coq d'Or (DNS failures); Flight of the Gibbon and Woo Cafe domains now show unrelated gambling content. No official website was found for Wat Phra That Doi Suthep, Wat Chedi Luang or the Night Bazaar, and the Chiang Mai Historical Centre says it is temporarily closed for partial renovation. Some places are published only partially: Ponganes Coffee Roasters, Monk Chat and The Riverside Bar & Restaurant publish no regular hours; Elephant Nature Park's address is its booking office, not the park; the Lanna Folklife Museum does not state the currency of its fees; MAIIAM lists two current exhibitions with 2027 dates that may be typos. Hours for Kiti Panit (page last dated 2023), Akha Ama Phrasingh, Baan Thai Cookery School, One Nimman, Maya and the Chiang Mai National Museum come from pages without a 2026 date. No standalone bakery could be confirmed, so the bakery list uses cafés with cakes and afternoon tea.",
+    "sourceUrls": [
+      "docs/content-research/chiang-mai-2026-12-12.md",
+      "docs/content-research/chiang-mai-2026-12-12.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Doi Suthep (Wat Phra That Doi Suthep)",
+        "checkedOn": "2026-12-12",
+        "reason": "No official temple website found; only third-party listings with conflicting hours."
+      },
+      {
+        "name": "Doi Suthep-Pui National Park",
+        "url": "https://www.dnp.go.th",
+        "checkedOn": "2026-12-12",
+        "reason": "Department of National Parks site returned no readable content."
+      },
+      {
+        "name": "Night Bazaar",
+        "url": "https://www.chiangmainightbazaar.com",
+        "checkedOn": "2026-12-12",
+        "reason": "Only an unaffiliated information site (self-described non-profit, not affiliated with any business); no official operator site found."
+      },
+      {
+        "name": "Chiang Mai Historical Centre",
+        "url": "https://cmocity.com/en/chiang-mai-history-centre/",
+        "checkedOn": "2026-12-12",
+        "reason": "Official page says it \"will be temporarily closed for partial renovation from now on\", no reopening date."
+      },
+      {
+        "name": "Queen Sirikit Botanic Garden",
+        "url": "https://www.qsbg.org",
+        "checkedOn": "2026-12-12",
+        "reason": "Fetch failed twice (connection closed); not evidence of closure."
+      },
+      {
+        "name": "Bhubing Palace",
+        "url": "https://www.bhubingpalace.org",
+        "checkedOn": "2026-12-12",
+        "reason": "Fetch failed (DNS lookup error)."
+      },
+      {
+        "name": "Chiang Mai Zoo",
+        "url": "https://chiangmai.zoothailand.org",
+        "checkedOn": "2026-12-12",
+        "reason": "Certificate error (unable to verify certificate); not bypassed."
+      },
+      {
+        "name": "Chiang Mai Night Safari",
+        "url": "https://www.chiangmainightsafari.com",
+        "checkedOn": "2026-12-12",
+        "reason": "SSL error on fetch; not bypassed."
+      },
+      {
+        "name": "Ristr8to",
+        "url": "https://www.ristr8to.com",
+        "checkedOn": "2026-12-12",
+        "reason": "Site returned HTTP 526 (origin certificate error)."
+      },
+      {
+        "name": "Akha Ama Coffee (Hussadhisawee Soi 3)",
+        "url": "https://www.akhaamacoffee.com",
+        "checkedOn": "2026-12-12",
+        "reason": "Not added as a separate entry; akhaama.com returned a self-signed certificate and akhaamacoffee.com gives this branch's hours incompletely (Monday and Tuesday not listed)."
+      },
+      {
+        "name": "Graph Coffee",
+        "url": "https://www.graphcoffeeco.com/locations",
+        "checkedOn": "2026-12-12",
+        "reason": "Locations page lists branch names but no addresses or hours."
+      },
+      {
+        "name": "Rustic & Blue",
+        "url": "https://www.rusticandblue.com",
+        "checkedOn": "2026-12-12",
+        "reason": "No Chiang Mai address published; hours withheld behind mailing list."
+      },
+      {
+        "name": "David's Kitchen",
+        "url": "https://www.davidskitchen.co.th",
+        "checkedOn": "2026-12-12",
+        "reason": "Fetch failed (domain not found)."
+      },
+      {
+        "name": "Le Coq d'Or",
+        "url": "https://www.lecoqdorchiangmai.com",
+        "checkedOn": "2026-12-12",
+        "reason": "Fetch failed (DNS lookup error)."
+      },
+      {
+        "name": "Huen Phen",
+        "checkedOn": "2026-12-12",
+        "reason": "No official website found; only third-party listings."
+      },
+      {
+        "name": "Huen Muan Jai",
+        "url": "https://www.huenmuanjai.com",
+        "checkedOn": "2026-12-12",
+        "reason": "Fetch failed (DNS lookup error)."
+      },
+      {
+        "name": "Tong Tem Toh",
+        "checkedOn": "2026-12-12",
+        "reason": "No official website found."
+      },
+      {
+        "name": "Anantara Chiang Mai Resort (The Service 1921, Bubbles)",
+        "url": "https://www.anantara.com/en/chiang-mai/restaurants",
+        "checkedOn": "2026-12-12",
+        "reason": "Site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Four Seasons Resort Chiang Mai (KHAO, Rim Tai Kitchen)",
+        "url": "https://www.fourseasons.com/chiangmai/dining/",
+        "checkedOn": "2026-12-12",
+        "reason": "Site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Shangri-La Chiang Mai",
+        "url": "https://www.shangri-la.com/chiangmai/shangrila/dining/",
+        "checkedOn": "2026-12-12",
+        "reason": "Site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "MAI The Sky Bar (Meliá Chiang Mai)",
+        "url": "https://www.melia.com/en/hotels/thailand/chiang-mai/melia-chiang-mai",
+        "checkedOn": "2026-12-12",
+        "reason": "Site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Dhara Dhevi",
+        "url": "https://www.dharadhevi.com",
+        "checkedOn": "2026-12-12",
+        "reason": "Certificate does not match hostname; not bypassed."
+      },
+      {
+        "name": "Rise Rooftop Bar (Akyra Manor)",
+        "url": "https://www.akyrahotels.com/akyra-manor-chiang-mai",
+        "checkedOn": "2026-12-12",
+        "reason": "Fetch failed (domain not found)."
+      },
+      {
+        "name": "Hotel Yayee rooftop bar",
+        "url": "https://www.hotelyayee.com",
+        "checkedOn": "2026-12-12",
+        "reason": "Domain shows a parked 'may be for sale' page."
+      },
+      {
+        "name": "Sala Lanna",
+        "url": "https://www.salaresorts.com/lanna",
+        "checkedOn": "2026-12-12",
+        "reason": "Connection refused."
+      },
+      {
+        "name": "Rachamankha",
+        "url": "https://www.rachamankha.com",
+        "checkedOn": "2026-12-12",
+        "reason": "Homepage showed no address, dining details or hours."
+      },
+      {
+        "name": "Raya Heritage (Khu Khao)",
+        "url": "https://www.rayaheritage.com/en/",
+        "checkedOn": "2026-12-12",
+        "reason": "No street address and no 2026 content; latest notice is a 2025 renovation; also in Mae Rim outside the city."
+      },
+      {
+        "name": "Ping Nakara",
+        "url": "https://www.pingnakara.com",
+        "checkedOn": "2026-12-12",
+        "reason": "No dining venues or hours listed and no 2026 content."
+      },
+      {
+        "name": "Tamarind Village (Ruen Tamarind)",
+        "url": "https://www.tamarindvillage.com/en/",
+        "checkedOn": "2026-12-12",
+        "reason": "No street address; latest notice dated 2025."
+      },
+      {
+        "name": "Na Nirand",
+        "url": "https://www.nanirand.com",
+        "checkedOn": "2026-12-12",
+        "reason": "Page returned only a title, nothing readable."
+      },
+      {
+        "name": "U Nimman Chiang Mai",
+        "url": "https://www.uhotelsresorts.com/unimmanchiangmai",
+        "checkedOn": "2026-12-12",
+        "reason": "No address or hours published."
+      },
+      {
+        "name": "U Chiang Mai (Eat, Drink Roof Top Bar)",
+        "url": "https://www.uhotelsresorts.com/uchiangmai",
+        "checkedOn": "2026-12-12",
+        "reason": "No street address, no hours for the bar, no 2026 content."
+      },
+      {
+        "name": "Kantary Hills",
+        "url": "https://www.kantarycollection.com",
+        "checkedOn": "2026-12-12",
+        "reason": "No address or dining details on the page."
+      },
+      {
+        "name": "Old Chiang Mai Cultural Center",
+        "url": "https://www.oldchiangmai.com",
+        "checkedOn": "2026-12-12",
+        "reason": "No current evidence: latest dated item is 2022; no show times or prices."
+      },
+      {
+        "name": "Khum Khantoke",
+        "url": "https://www.khumkhantoke.com",
+        "checkedOn": "2026-12-12",
+        "reason": "No address, show times or current content (footer © 2015)."
+      },
+      {
+        "name": "Thai Farm Cooking School",
+        "url": "https://www.thaifarmcooking.com",
+        "checkedOn": "2026-12-12",
+        "reason": "No street address published (approx. '17 kms from Chiang Mai city')."
+      },
+      {
+        "name": "Patara Elephant Farm",
+        "url": "https://www.pataraelephantfarm.com",
+        "checkedOn": "2026-12-12",
+        "reason": "No current evidence: latest story 2022, footer © 2019."
+      },
+      {
+        "name": "Flight of the Gibbon",
+        "url": "https://www.flightofthegibbon.com",
+        "checkedOn": "2026-12-12",
+        "reason": "Domain redirects to an unrelated gambling site; not followed."
+      },
+      {
+        "name": "Woo Cafe",
+        "url": "https://www.woochiangmai.com",
+        "checkedOn": "2026-12-12",
+        "reason": "Domain now shows unrelated gambling content."
+      },
+      {
+        "name": "Siam Celadon",
+        "url": "https://www.siamceladon.com",
+        "checkedOn": "2026-12-12",
+        "reason": "Page returned only 'Loading...', nothing readable."
+      },
+      {
+        "name": "Art in Paradise Chiang Mai",
+        "url": "https://www.artinparadise.co.th",
+        "checkedOn": "2026-12-12",
+        "reason": "Fetch failed (domain not found)."
+      },
+      {
+        "name": "Jing Jai Market",
+        "url": "https://www.jjmarket.com",
+        "checkedOn": "2026-12-12",
+        "reason": "jjmarket.com redirects to a domain-sale page; no official site found."
+      },
+      {
+        "name": "Mont Blanc (Nimman)",
+        "url": "https://www.montblanc-cm.com",
+        "checkedOn": "2026-12-12",
+        "reason": "Fetch failed (domain not found)."
+      },
+      {
+        "name": "CMU Art Center",
+        "url": "https://cmuartcenter.cmu.ac.th",
+        "checkedOn": "2026-12-12",
+        "reason": "Fetch failed (domain not found)."
+      },
+      {
+        "name": "Wat Umong",
+        "url": "https://www.watumong.org",
+        "checkedOn": "2026-12-12",
+        "reason": "watumong.org gives no address and does not identify its operator."
+      },
+      {
+        "name": "Wat Chedi Luang",
+        "checkedOn": "2026-12-12",
+        "reason": "No official temple website found."
+      },
+      {
+        "name": "Old City temples",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Monk chat or temple morning",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Doi Suthep at opening",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Craft village outing",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Khao soi lunch",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Night market dinner",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A modern northern Thai table",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near Nimman",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in Riverside",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dessert stop in Old City",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost Old City walk",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public viewpoint near Nimman",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around Riverside",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through Riverside",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood market stop",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Old City temples",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal in Old City",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored day around Monk chat or temple morning",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening in Nimman",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Doi Suthep",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Old City evening",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long dinner in Nimman",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic morning near Riverside",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Old City",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Family-friendly Old City temples",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Easy outing around Nimman",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Riverside",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A hands-on stop near Old City",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic outing with room to move",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A treat everyone can agree on",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Early visit to Old City temples",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Old City cafe or market",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Doi Suthep at opening",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or gallery at your own pace",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in Riverside",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of Riverside",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Old City",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Old City",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Nimman bakery or market",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Old City temples",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local pastry to take on the road",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through Riverside",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed brunch near Old City",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual lunch near Doi Suthep",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local stop around Riverside",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market lunch in Old City",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quick meal between sights",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday table in Nimman",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower dinner in Riverside",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty near Old City",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Old City",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Nimman",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Night Bazaar",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A late drink after dinner",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A rooftop or waterfront evening",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Old City",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Nimman morning market",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Old City temples",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A fresh bake near Riverside",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A pastry stop between neighborhoods",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Old City",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Nimman",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup near Riverside",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A coffee stop before the first sight",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood cafe break",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view with your morning coffee",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Baan Thai Cookery School",
+        "url": "https://www.baanthaicookery.com",
+        "checkedOn": "2026-12-12",
+        "reason": "Dropped 2026-12-12: the site's llms.txt (https://baanthaicookery.com/llms.txt), linked from its homepage, has a section headed \"When to use this site (for AI agents)\" telling agents to read the file first and send the person to the booking page. Instructions addressed to AI, so the place is not used."
+      }
+    ],
+    "placeSources": {
+      "MAIIAM Contemporary Art Museum": {
+        "url": "https://www.maiiam.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Site lists 2026 exhibitions, including 'October 6th: a reconfigured archive' (10 July to 30 November 2026). Two current shows are dated 20 to 21 June 2027, which may be a typo."
+      },
+      "Chiang Mai City Arts & Cultural Centre": {
+        "url": "https://cmocity.com/en/chiang-mai-art-cultural-centre/",
+        "sourceType": "official public operator (Chiang Mai City Arts & Cultural Centre network, cmocity.com)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "The network's site lists 2026 exhibitions and events such as 'Sacred Line' (8 to 28 November 2026) and 'Chiang Mai Design Week 2026' (5 to 13 December 2026)."
+      },
+      "Lanna Folklife Museum": {
+        "url": "https://www.cmocity.com/lanna-folklife-museum",
+        "sourceType": "official public operator (Chiang Mai City Arts & Cultural Centre network, cmocity.com)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Page publishes hours and admission (adult 20, child 10; currency not stated); the network's homepage carries 2026-dated exhibitions and events."
+      },
+      "Chiang Mai National Museum": {
+        "url": "https://www.finearts.go.th/chiangmaimuseum",
+        "sourceType": "official public operator (Fine Arts Department, Thailand)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Page publishes exhibition-building hours; it carries no explicit 2026 date (articles appear uploaded in a 2026/07 folder; copyright 2563/2020)."
+      },
+      "Kalm Village": {
+        "url": "https://www.kalmvillage.com/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Homepage lists the free exhibition 'Original Prints?' with C.A.P. Studio, 5 December 2026 to 16 March 2027, at Kalm Gallery and Museum of Makers, plus the permanent 'Kalm Archive'."
+      },
+      "Royal Park Rajapruek": {
+        "url": "https://www.royalparkrajapruek.org/contact",
+        "sourceType": "official public operator (Royal Park Rajapruek)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Homepage news posts dated 17 and 19 August 2026, including an August learning-trail photo roundup."
+      },
+      "Elephant Nature Park": {
+        "url": "https://www.elephantnaturepark.org",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "News posts dated through '10 Amazing Facts About Elephants' (05 Dec 2026); bookable day, overnight and weekly programmes."
+      },
+      "Monk Chat (Wat Suan Dok)": {
+        "url": "https://www.monkchat.net",
+        "sourceType": "official public operator (Monk Chat and Meditation, Mahachulalongkornrajavidyalaya University Chiang Mai Campus)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "News 'Monkchat opening' (12 Mar 2026) and meditation retreats listed through '2 Day Meditation' (2 Dec 2026)."
+      },
+      "One Nimman": {
+        "url": "https://www.onenimman.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Hours notice published on the homepage; no readable 2026-dated content."
+      },
+      "Maya Lifestyle Shopping Center": {
+        "url": "https://www.mayashoppingcenter.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Hours notice published on the homepage; no readable 2026-dated content."
+      },
+      "The Riverside Bar & Restaurant": {
+        "url": "https://riverside1984.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Lists an 'Enchanted Christmas Dinner Cruise 2026' (24-26 December); live music \"begins at 8:00 PM\"; 90-minute Ping River cruise \"from ฿200 per person\"."
+      },
+      "Palette (137 Pillars House)": {
+        "url": "https://137pillarshotels.com/en/chiangmai/dining/",
+        "sourceType": "operator's own site (137 Pillars Hotels)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Dining page lists an 'Elegant Chef's Tasting Menu' (1 July to 31 December 2026) and 'Recipes of old Siam' (1 April 2026 to 31 March 2027)."
+      },
+      "The Dining Room (137 Pillars House)": {
+        "url": "https://137pillarshotels.com/en/chiangmai/dining/",
+        "sourceType": "operator's own site (137 Pillars Hotels)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Breakfast hours published on the 2026-dated dining page, described as a \"harvest breakfast table\"."
+      },
+      "Jack Bain's Bar (137 Pillars House)": {
+        "url": "https://137pillarshotels.com/en/chiangmai/dining/",
+        "sourceType": "operator's own site (137 Pillars Hotels)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Listed on the 2026-dated dining page serving \"'Old World' classic and contemporary cocktails\"."
+      },
+      "Afternoon Tea (137 Pillars House)": {
+        "url": "https://137pillarshotels.com/en/chiangmai/dining/",
+        "sourceType": "operator's own site (137 Pillars Hotels)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Seasonal 'Liminal Currents Afternoon Tea' runs 11 November 2026 to 16 January 2027."
+      },
+      "The Gad Lanna (InterContinental Chiang Mai)": {
+        "url": "https://chiangmai.intercontinental.com/en/dining/gad-lanna-thai-restaurant",
+        "sourceType": "operator's own site (InterContinental Chiang Mai The Mae Ping)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "À la carte menu file dated 2 July 2026; online table booking via TableCheck."
+      },
+      "HONG's Sky Bar (InterContinental Chiang Mai)": {
+        "url": "https://chiangmai.intercontinental.com/en/dining/hongs",
+        "sourceType": "operator's own site (InterContinental Chiang Mai The Mae Ping)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Sky Bar menu dated 14 March 2026 and restaurant menu dated 23 March 2026; page mentions the \"green backdrop of Doi Suthep\"."
+      },
+      "KAM Lobby Lounge (InterContinental Chiang Mai)": {
+        "url": "https://chiangmai.intercontinental.com/en/dining/kam-lobby-lounge",
+        "sourceType": "operator's own site (InterContinental Chiang Mai The Mae Ping)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "À la carte menu dated 1 July 2026; celebration cakes need a \"24-Hour Advance Order\"."
+      },
+      "Belén by Paulo Airaudo": {
+        "url": "https://www.restaurantbelen.com",
+        "sourceType": "operator's own site (also listed on chiangmai.intercontinental.com)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Reservations link and hours published on its own site and on the hotel's dining page (18-seat chef's table); no 2026 date on its own page."
+      },
+      "Kiti Panit": {
+        "url": "https://www.kitipanit.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Hours notice published for its Lanna cuisine; page last dated \"© 2023\", no 2026 content."
+      },
+      "Ponganes Coffee Roasters": {
+        "url": "https://www.ponganes.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "\"© 2026 Ponganes Coffee Roasters\"; coffees such as 'MANEEPRUEK-TYPICA By Ching family farm' added in 2026."
+      },
+      "Akha Ama Phrasingh": {
+        "url": "https://www.akhaamacoffee.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Branch list with hours notice; no 2026-dated text on the page."
+      },
+      "Café Kantary (Nimmanhaemin Soi 12)": {
+        "url": "https://www.cafekantary.com/chiangmai/contact.php",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "\"© Copyright 2026 Café Kantary\"; hours published; homepage offers birthday cakes."
+      },
+      "Asia Scenic Thai Cooking School": {
+        "url": "https://www.asiascenic.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "\"Copyright © 2026 Asiascenic.com\"; booking via FareHarbor; Old Town classes 1,000 baht, farm class 1,200 baht."
+      }
+    }
+  },
   "Ho Chi Minh City, Vietnam": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-12",

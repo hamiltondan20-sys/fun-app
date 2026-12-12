@@ -1,0 +1,1028 @@
+{
+  "city": "Chiang Mai, Thailand",
+  "checkedOn": "2026-12-12",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "MAIIAM Contemporary Art Museum",
+      "kind": "museum",
+      "url": "https://www.maiiam.com",
+      "sourceType": "operator's own site",
+      "address": "122, Moo 7 Tonpao, San Kamphaeng District, Chiang Mai, 50130, Thailand",
+      "operatingEvidence": "Site lists 2026 exhibitions, including 'October 6th: a reconfigured archive' (10 July to 30 November 2026). Two current shows are dated 20 to 21 June 2027, which may be a typo.",
+      "hours": "\"Open every Wednesday through Monday, 10 AM - 6 PM\" (closed Tuesday, implied)",
+      "confidence": "high"
+    },
+    {
+      "name": "Chiang Mai City Arts & Cultural Centre",
+      "kind": "museum",
+      "url": "https://cmocity.com/en/chiang-mai-art-cultural-centre/",
+      "sourceType": "official public operator (Chiang Mai City Arts & Cultural Centre network, cmocity.com)",
+      "address": "Prapokklao Rd, Si Phum, Mueang District, Chiang Mai, Thailand 50200",
+      "operatingEvidence": "The network's site lists 2026 exhibitions and events such as 'Sacred Line' (8 to 28 November 2026) and 'Chiang Mai Design Week 2026' (5 to 13 December 2026).",
+      "hours": "\"08:30 - 16:30\", \"Open on Wednesday - Sunday (Including public holidays)\", \"Closed on Monday and Tuesday\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Lanna Folklife Museum",
+      "kind": "museum",
+      "url": "https://www.cmocity.com/lanna-folklife-museum",
+      "sourceType": "official public operator (Chiang Mai City Arts & Cultural Centre network, cmocity.com)",
+      "address": "Former Provincial Court building opposite the Three Kings Monument, \"ถนนพระปกเกล้า ต.ศรีภูมิ อ.เมือง จ.เชียงใหม่ 50200\" (Phra Pokklao Road, Si Phum)",
+      "operatingEvidence": "Page publishes hours and admission (adult 20, child 10; currency not stated); the network's homepage carries 2026-dated exhibitions and events.",
+      "hours": "\"08:30 - 16:30\", Wednesday to Sunday including public holidays; closed Mondays and Tuesdays",
+      "confidence": "high"
+    },
+    {
+      "name": "Chiang Mai National Museum",
+      "kind": "museum",
+      "url": "https://www.finearts.go.th/chiangmaimuseum",
+      "sourceType": "official public operator (Fine Arts Department, Thailand)",
+      "address": "\"ถนนซุปเปอร์ไฮเวย์ เชียงใหม่-ลำปาง ตำบลช้างเผือก อำเภอเมือง จังหวัดเชียงใหม่\" (Chiang Mai-Lampang Super Highway, Chang Phueak)",
+      "operatingEvidence": "Page publishes exhibition-building hours; it carries no explicit 2026 date (articles appear uploaded in a 2026/07 folder; copyright 2563/2020).",
+      "hours": "Exhibition building \"เปิดทำการวันพุธ – วันอาทิตย์ เวลา 09.00 น. – 16.00 น.\" (Wednesday to Sunday, 9:00-16:00); page not dated 2026",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kalm Village",
+      "kind": "museum",
+      "url": "https://www.kalmvillage.com/visit",
+      "sourceType": "operator's own site",
+      "address": "14 Soi 4, Phrapokklao Rd. Muang Chiang Mai, Chiang Mai, 50200, Thailand",
+      "operatingEvidence": "Homepage lists the free exhibition 'Original Prints?' with C.A.P. Studio, 5 December 2026 to 16 March 2027, at Kalm Gallery and Museum of Makers, plus the permanent 'Kalm Archive'.",
+      "hours": "\"Mon-Sun 9:30 AM - 6:30 PM\", \"Closed every Wednesday\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Royal Park Rajapruek",
+      "kind": "park",
+      "url": "https://www.royalparkrajapruek.org/contact",
+      "sourceType": "official public operator (Royal Park Rajapruek)",
+      "address": "\"อุทยานหลวงราชพฤกษ์ 334 หมู่ 3 ต.แม่เหียะ อ.เมือง จ.เชียงใหม่ 50100\" (334 Moo 3, Mae Hia)",
+      "operatingEvidence": "Homepage news posts dated 17 and 19 August 2026, including an August learning-trail photo roundup.",
+      "hours": "\"เปิดให้บริการทุกวัน ตั้งแต่เวลา 08.00-18.00 น.\" (daily, 8:00-18:00)",
+      "confidence": "high"
+    },
+    {
+      "name": "Elephant Nature Park",
+      "kind": "park",
+      "url": "https://www.elephantnaturepark.org",
+      "sourceType": "operator's own site",
+      "address": "Office: \"1 Ratmakka Road, Phra Sing, Chiang Mai 50200, Thailand\" (park visits depart from here or by hotel pickup)",
+      "operatingEvidence": "News posts dated through '10 Amazing Facts About Elephants' (05 Dec 2026); bookable day, overnight and weekly programmes.",
+      "hours": "Office \"07:00-17:00 Mon-Sun\"; half-day tours start 7:30-8:00 am",
+      "confidence": "high"
+    },
+    {
+      "name": "Monk Chat (Wat Suan Dok)",
+      "kind": "landmark",
+      "url": "https://www.monkchat.net",
+      "sourceType": "official public operator (Monk Chat and Meditation, Mahachulalongkornrajavidyalaya University Chiang Mai Campus)",
+      "address": "\"Wat Suan Dok, Suthep Road, Chiang Mai 50200 Thailand\"",
+      "operatingEvidence": "News 'Monkchat opening' (12 Mar 2026) and meditation retreats listed through '2 Day Meditation' (2 Dec 2026).",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "One Nimman",
+      "kind": "market",
+      "url": "https://www.onenimman.com",
+      "sourceType": "operator's own site",
+      "address": "\"1NIMMANHAEMIN ROAD, SUTHEP, MUENG CHIANG MAI, THAILAND 50200\"",
+      "operatingEvidence": "Hours notice published on the homepage; no readable 2026-dated content.",
+      "hours": "\"OPEN DAILY 11.00 am. - 21.00 pm. / Night Market Zone close at 22.00 pm.\" (page not dated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Maya Lifestyle Shopping Center",
+      "kind": "market",
+      "url": "https://www.mayashoppingcenter.com",
+      "sourceType": "operator's own site",
+      "address": "\"55 Moo 5, Huay Kaew Rd. Chang Phuak, Muang Chiang Mai, Chiang Mai 50300\"",
+      "operatingEvidence": "Hours notice published on the homepage; no readable 2026-dated content.",
+      "hours": "\"10:00 - 22:00\" (page not dated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Riverside Bar & Restaurant",
+      "kind": "bar",
+      "url": "https://riverside1984.com/",
+      "sourceType": "operator's own site",
+      "address": "\"9-11 Charoenrat Road, Tambon Chang Moi, Mueang Chiang Mai District, Chiang Mai 50000, Thailand\"",
+      "operatingEvidence": "Lists an 'Enchanted Christmas Dinner Cruise 2026' (24-26 December); live music \"begins at 8:00 PM\"; 90-minute Ping River cruise \"from ฿200 per person\".",
+      "hours": "\"Open 7 Days a Week\"; specific hours not published on the site",
+      "confidence": "high"
+    },
+    {
+      "name": "Palette (137 Pillars House)",
+      "kind": "meal",
+      "url": "https://137pillarshotels.com/en/chiangmai/dining/",
+      "sourceType": "operator's own site (137 Pillars Hotels)",
+      "address": "137 Pillars House, \"2 Soi 1, Nawatgate Road, Tambon Watgate, Muang Chiang Mai, 50000 Thailand\"",
+      "operatingEvidence": "Dining page lists an 'Elegant Chef's Tasting Menu' (1 July to 31 December 2026) and 'Recipes of old Siam' (1 April 2026 to 31 March 2027).",
+      "hours": "\"10.30 a.m. to 11.00 p.m.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The Dining Room (137 Pillars House)",
+      "kind": "meal",
+      "url": "https://137pillarshotels.com/en/chiangmai/dining/",
+      "sourceType": "operator's own site (137 Pillars Hotels)",
+      "address": "137 Pillars House, \"2 Soi 1, Nawatgate Road, Tambon Watgate, Muang Chiang Mai, 50000 Thailand\"",
+      "operatingEvidence": "Breakfast hours published on the 2026-dated dining page, described as a \"harvest breakfast table\".",
+      "hours": "Breakfast \"6.30 a.m. to 10.30 a.m.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Jack Bain's Bar (137 Pillars House)",
+      "kind": "bar",
+      "url": "https://137pillarshotels.com/en/chiangmai/dining/",
+      "sourceType": "operator's own site (137 Pillars Hotels)",
+      "address": "137 Pillars House, \"2 Soi 1, Nawatgate Road, Tambon Watgate, Muang Chiang Mai, 50000 Thailand\"",
+      "operatingEvidence": "Listed on the 2026-dated dining page serving \"'Old World' classic and contemporary cocktails\".",
+      "hours": "\"12 p.m. – 11 p.m.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Afternoon Tea (137 Pillars House)",
+      "kind": "cafe",
+      "url": "https://137pillarshotels.com/en/chiangmai/dining/",
+      "sourceType": "operator's own site (137 Pillars Hotels)",
+      "address": "137 Pillars House, \"2 Soi 1, Nawatgate Road, Tambon Watgate, Muang Chiang Mai, 50000 Thailand\"",
+      "operatingEvidence": "Seasonal 'Liminal Currents Afternoon Tea' runs 11 November 2026 to 16 January 2027.",
+      "hours": "\"12.00 p.m. to 5.00 p.m.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The Gad Lanna (InterContinental Chiang Mai)",
+      "kind": "meal",
+      "url": "https://chiangmai.intercontinental.com/en/dining/gad-lanna-thai-restaurant",
+      "sourceType": "operator's own site (InterContinental Chiang Mai The Mae Ping)",
+      "address": "\"153 Sridonchai Rd, Chang Khlan, Mueang Chiang Mai District, Chiang Mai 50100, Thailand\"",
+      "operatingEvidence": "À la carte menu file dated 2 July 2026; online table booking via TableCheck.",
+      "hours": "Breakfast 6:30-10:30am; lunch 12:00-2:30pm; dinner 5:30-10:30pm",
+      "confidence": "high"
+    },
+    {
+      "name": "HONG's Sky Bar (InterContinental Chiang Mai)",
+      "kind": "bar",
+      "url": "https://chiangmai.intercontinental.com/en/dining/hongs",
+      "sourceType": "operator's own site (InterContinental Chiang Mai The Mae Ping)",
+      "address": "\"153 Sridonchai Rd, Chang Khlan, Mueang Chiang Mai District, Chiang Mai 50100\"",
+      "operatingEvidence": "Sky Bar menu dated 14 March 2026 and restaurant menu dated 23 March 2026; page mentions the \"green backdrop of Doi Suthep\".",
+      "hours": "Sky Bar 4:00pm-12:00am; restaurant lunch 12:00-2:30pm, dinner 6:00-10:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "KAM Lobby Lounge (InterContinental Chiang Mai)",
+      "kind": "cafe",
+      "url": "https://chiangmai.intercontinental.com/en/dining/kam-lobby-lounge",
+      "sourceType": "operator's own site (InterContinental Chiang Mai The Mae Ping)",
+      "address": "\"153 Sridonchai Rd, Chang Khlan, Mueang Chiang Mai District, Chiang Mai 50100\"",
+      "operatingEvidence": "À la carte menu dated 1 July 2026; celebration cakes need a \"24-Hour Advance Order\".",
+      "hours": "Day Lounge 8:00am-5:00pm; Afternoon Tea 2:00-5:00pm; Evening Bar 5:00-10:30pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Belén by Paulo Airaudo",
+      "kind": "meal",
+      "url": "https://www.restaurantbelen.com",
+      "sourceType": "operator's own site (also listed on chiangmai.intercontinental.com)",
+      "address": "\"Floor 2, Room 2A, 153 Sridonchai Road, Chang Khlan, Chiang Mai 50100\"",
+      "operatingEvidence": "Reservations link and hours published on its own site and on the hotel's dining page (18-seat chef's table); no 2026 date on its own page.",
+      "hours": "\"Dinner from 5:30 pm to 11:00 pm\", last seating 7:00pm (hotel page), \"Closed Wednesdays\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kiti Panit",
+      "kind": "meal",
+      "url": "https://www.kitipanit.com",
+      "sourceType": "operator's own site",
+      "address": "\"19 Tha Pae Road, Chiang Mai 5O1OO\"",
+      "operatingEvidence": "Hours notice published for its Lanna cuisine; page last dated \"© 2023\", no 2026 content.",
+      "hours": "Open every day; lunch 11:30 AM-3:00 PM; dinner 5:00-10:00 PM, last orders 9:30 PM (page last dated 2023)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ponganes Coffee Roasters",
+      "kind": "cafe",
+      "url": "https://www.ponganes.com",
+      "sourceType": "operator's own site",
+      "address": "\"11/2 Soi 1 Inthawaroros rd. Si Phum Sub-district, Mueang Chiang Mai District, Chiang Mai 50200, Thailand\"",
+      "operatingEvidence": "\"© 2026 Ponganes Coffee Roasters\"; coffees such as 'MANEEPRUEK-TYPICA By Ching family farm' added in 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Akha Ama Phrasingh",
+      "kind": "cafe",
+      "url": "https://www.akhaamacoffee.com",
+      "sourceType": "operator's own site",
+      "address": "\"175/2 Ratchadamnoen Road, Tambon Si Phum, Mueang Chiang Mai District, Chiang Mai 50200\"",
+      "operatingEvidence": "Branch list with hours notice; no 2026-dated text on the page.",
+      "hours": "\"Every day, 8am to 5:30pm\" (page not dated 2026)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Kantary (Nimmanhaemin Soi 12)",
+      "kind": "cafe",
+      "url": "https://www.cafekantary.com/chiangmai/contact.php",
+      "sourceType": "operator's own site",
+      "address": "\"44, 44/1-4 Nimmanhaemin Road, Soi 12, Suthep, Muang, Chiang Mai 50200, Thailand\" (Kantary Terrace)",
+      "operatingEvidence": "\"© Copyright 2026 Café Kantary\"; hours published; homepage offers birthday cakes.",
+      "hours": "\"Open daily from 8 a.m. – 6 p.m.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Asia Scenic Thai Cooking School",
+      "kind": "landmark",
+      "url": "https://www.asiascenic.com",
+      "sourceType": "operator's own site",
+      "address": "\"31 Rachadumneon Soi 5, Chiang Mai 50200, Thailand\"",
+      "operatingEvidence": "\"Copyright © 2026 Asiascenic.com\"; booking via FareHarbor; Old Town classes 1,000 baht, farm class 1,200 baht.",
+      "hours": "Morning and evening Old Town sessions; farm class mornings only; start times not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Doi Suthep (Wat Phra That Doi Suthep)",
+      "reason": "No official temple website found; only third-party listings with conflicting hours.",
+      "url": ""
+    },
+    {
+      "name": "Doi Suthep-Pui National Park",
+      "reason": "Department of National Parks site returned no readable content.",
+      "url": "https://www.dnp.go.th"
+    },
+    {
+      "name": "Night Bazaar",
+      "reason": "Only an unaffiliated information site (self-described non-profit, not affiliated with any business); no official operator site found.",
+      "url": "https://www.chiangmainightbazaar.com"
+    },
+    {
+      "name": "Chiang Mai Historical Centre",
+      "reason": "Official page says it \"will be temporarily closed for partial renovation from now on\", no reopening date.",
+      "url": "https://cmocity.com/en/chiang-mai-history-centre/"
+    },
+    {
+      "name": "Queen Sirikit Botanic Garden",
+      "reason": "Fetch failed twice (connection closed); not evidence of closure.",
+      "url": "https://www.qsbg.org"
+    },
+    {
+      "name": "Bhubing Palace",
+      "reason": "Fetch failed (DNS lookup error).",
+      "url": "https://www.bhubingpalace.org"
+    },
+    {
+      "name": "Chiang Mai Zoo",
+      "reason": "Certificate error (unable to verify certificate); not bypassed.",
+      "url": "https://chiangmai.zoothailand.org"
+    },
+    {
+      "name": "Chiang Mai Night Safari",
+      "reason": "SSL error on fetch; not bypassed.",
+      "url": "https://www.chiangmainightsafari.com"
+    },
+    {
+      "name": "Ristr8to",
+      "reason": "Site returned HTTP 526 (origin certificate error).",
+      "url": "https://www.ristr8to.com"
+    },
+    {
+      "name": "Akha Ama Coffee (Hussadhisawee Soi 3)",
+      "reason": "Not added as a separate entry; akhaama.com returned a self-signed certificate and akhaamacoffee.com gives this branch's hours incompletely (Monday and Tuesday not listed).",
+      "url": "https://www.akhaamacoffee.com"
+    },
+    {
+      "name": "Graph Coffee",
+      "reason": "Locations page lists branch names but no addresses or hours.",
+      "url": "https://www.graphcoffeeco.com/locations"
+    },
+    {
+      "name": "Rustic & Blue",
+      "reason": "No Chiang Mai address published; hours withheld behind mailing list.",
+      "url": "https://www.rusticandblue.com"
+    },
+    {
+      "name": "David's Kitchen",
+      "reason": "Fetch failed (domain not found).",
+      "url": "https://www.davidskitchen.co.th"
+    },
+    {
+      "name": "Le Coq d'Or",
+      "reason": "Fetch failed (DNS lookup error).",
+      "url": "https://www.lecoqdorchiangmai.com"
+    },
+    {
+      "name": "Huen Phen",
+      "reason": "No official website found; only third-party listings.",
+      "url": ""
+    },
+    {
+      "name": "Huen Muan Jai",
+      "reason": "Fetch failed (DNS lookup error).",
+      "url": "https://www.huenmuanjai.com"
+    },
+    {
+      "name": "Tong Tem Toh",
+      "reason": "No official website found.",
+      "url": ""
+    },
+    {
+      "name": "Anantara Chiang Mai Resort (The Service 1921, Bubbles)",
+      "reason": "Site refused automated reading (HTTP 403).",
+      "url": "https://www.anantara.com/en/chiang-mai/restaurants"
+    },
+    {
+      "name": "Four Seasons Resort Chiang Mai (KHAO, Rim Tai Kitchen)",
+      "reason": "Site refused automated reading (HTTP 403).",
+      "url": "https://www.fourseasons.com/chiangmai/dining/"
+    },
+    {
+      "name": "Shangri-La Chiang Mai",
+      "reason": "Site refused automated reading (HTTP 403).",
+      "url": "https://www.shangri-la.com/chiangmai/shangrila/dining/"
+    },
+    {
+      "name": "MAI The Sky Bar (Meliá Chiang Mai)",
+      "reason": "Site refused automated reading (HTTP 403).",
+      "url": "https://www.melia.com/en/hotels/thailand/chiang-mai/melia-chiang-mai"
+    },
+    {
+      "name": "Dhara Dhevi",
+      "reason": "Certificate does not match hostname; not bypassed.",
+      "url": "https://www.dharadhevi.com"
+    },
+    {
+      "name": "Rise Rooftop Bar (Akyra Manor)",
+      "reason": "Fetch failed (domain not found).",
+      "url": "https://www.akyrahotels.com/akyra-manor-chiang-mai"
+    },
+    {
+      "name": "Hotel Yayee rooftop bar",
+      "reason": "Domain shows a parked 'may be for sale' page.",
+      "url": "https://www.hotelyayee.com"
+    },
+    {
+      "name": "Sala Lanna",
+      "reason": "Connection refused.",
+      "url": "https://www.salaresorts.com/lanna"
+    },
+    {
+      "name": "Rachamankha",
+      "reason": "Homepage showed no address, dining details or hours.",
+      "url": "https://www.rachamankha.com"
+    },
+    {
+      "name": "Raya Heritage (Khu Khao)",
+      "reason": "No street address and no 2026 content; latest notice is a 2025 renovation; also in Mae Rim outside the city.",
+      "url": "https://www.rayaheritage.com/en/"
+    },
+    {
+      "name": "Ping Nakara",
+      "reason": "No dining venues or hours listed and no 2026 content.",
+      "url": "https://www.pingnakara.com"
+    },
+    {
+      "name": "Tamarind Village (Ruen Tamarind)",
+      "reason": "No street address; latest notice dated 2025.",
+      "url": "https://www.tamarindvillage.com/en/"
+    },
+    {
+      "name": "Na Nirand",
+      "reason": "Page returned only a title, nothing readable.",
+      "url": "https://www.nanirand.com"
+    },
+    {
+      "name": "U Nimman Chiang Mai",
+      "reason": "No address or hours published.",
+      "url": "https://www.uhotelsresorts.com/unimmanchiangmai"
+    },
+    {
+      "name": "U Chiang Mai (Eat, Drink Roof Top Bar)",
+      "reason": "No street address, no hours for the bar, no 2026 content.",
+      "url": "https://www.uhotelsresorts.com/uchiangmai"
+    },
+    {
+      "name": "Kantary Hills",
+      "reason": "No address or dining details on the page.",
+      "url": "https://www.kantarycollection.com"
+    },
+    {
+      "name": "Old Chiang Mai Cultural Center",
+      "reason": "No current evidence: latest dated item is 2022; no show times or prices.",
+      "url": "https://www.oldchiangmai.com"
+    },
+    {
+      "name": "Khum Khantoke",
+      "reason": "No address, show times or current content (footer © 2015).",
+      "url": "https://www.khumkhantoke.com"
+    },
+    {
+      "name": "Thai Farm Cooking School",
+      "reason": "No street address published (approx. '17 kms from Chiang Mai city').",
+      "url": "https://www.thaifarmcooking.com"
+    },
+    {
+      "name": "Patara Elephant Farm",
+      "reason": "No current evidence: latest story 2022, footer © 2019.",
+      "url": "https://www.pataraelephantfarm.com"
+    },
+    {
+      "name": "Flight of the Gibbon",
+      "reason": "Domain redirects to an unrelated gambling site; not followed.",
+      "url": "https://www.flightofthegibbon.com"
+    },
+    {
+      "name": "Woo Cafe",
+      "reason": "Domain now shows unrelated gambling content.",
+      "url": "https://www.woochiangmai.com"
+    },
+    {
+      "name": "Siam Celadon",
+      "reason": "Page returned only 'Loading...', nothing readable.",
+      "url": "https://www.siamceladon.com"
+    },
+    {
+      "name": "Art in Paradise Chiang Mai",
+      "reason": "Fetch failed (domain not found).",
+      "url": "https://www.artinparadise.co.th"
+    },
+    {
+      "name": "Jing Jai Market",
+      "reason": "jjmarket.com redirects to a domain-sale page; no official site found.",
+      "url": "https://www.jjmarket.com"
+    },
+    {
+      "name": "Mont Blanc (Nimman)",
+      "reason": "Fetch failed (domain not found).",
+      "url": "https://www.montblanc-cm.com"
+    },
+    {
+      "name": "CMU Art Center",
+      "reason": "Fetch failed (domain not found).",
+      "url": "https://cmuartcenter.cmu.ac.th"
+    },
+    {
+      "name": "Wat Umong",
+      "reason": "watumong.org gives no address and does not identify its operator.",
+      "url": "https://www.watumong.org"
+    },
+    {
+      "name": "Wat Chedi Luang",
+      "reason": "No official temple website found.",
+      "url": ""
+    },
+    {
+      "name": "Old City temples",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Monk chat or temple morning",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Doi Suthep at opening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Craft village outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Khao soi lunch",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Night market dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A modern northern Thai table",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe near Nimman",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in Riverside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dessert stop in Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost Old City walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public viewpoint near Nimman",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around Riverside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through Riverside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood market stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Old City temples",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal in Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored day around Monk chat or temple morning",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening in Nimman",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Doi Suthep",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Old City evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long dinner in Nimman",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic morning near Riverside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Family-friendly Old City temples",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Easy outing around Nimman",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Riverside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A hands-on stop near Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic outing with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A treat everyone can agree on",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Early visit to Old City temples",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Old City cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided Doi Suthep at opening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or gallery at your own pace",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in Riverside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of Riverside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Nimman bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Old City temples",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local pastry to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through Riverside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed brunch near Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual lunch near Doi Suthep",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local stop around Riverside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market lunch in Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quick meal between sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday table in Nimman",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower dinner in Riverside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty near Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Nimman",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Night Bazaar",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A late drink after dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A rooftop or waterfront evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Nimman morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Old City temples",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A fresh bake near Riverside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A pastry stop between neighborhoods",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Old City",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Nimman",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup near Riverside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A coffee stop before the first sight",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood cafe break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view with your morning coffee",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Baan Thai Cookery School",
+      "url": "https://www.baanthaicookery.com",
+      "reason": "Dropped 2026-12-12: the site's llms.txt (https://baanthaicookery.com/llms.txt), linked from its homepage, has a section headed \"When to use this site (for AI agents)\" telling agents to read the file first and send the person to the booking page. Instructions addressed to AI, so the place is not used."
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "MAIIAM Contemporary Art Museum",
+        "Chiang Mai City Arts & Cultural Centre",
+        "Kalm Village",
+        "Royal Park Rajapruek"
+      ],
+      "bestFirstTimers": [
+        "Chiang Mai City Arts & Cultural Centre",
+        "Lanna Folklife Museum",
+        "Chiang Mai National Museum",
+        "Monk Chat (Wat Suan Dok)"
+      ],
+      "bestRestaurants": [
+        "The Gad Lanna (InterContinental Chiang Mai)",
+        "Palette (137 Pillars House)",
+        "Kiti Panit",
+        "Belén by Paulo Airaudo"
+      ],
+      "bestBudget": [
+        "Lanna Folklife Museum",
+        "Monk Chat (Wat Suan Dok)",
+        "Kalm Village",
+        "One Nimman"
+      ],
+      "bestLuxury": [
+        "Belén by Paulo Airaudo",
+        "Palette (137 Pillars House)",
+        "Afternoon Tea (137 Pillars House)",
+        "Jack Bain's Bar (137 Pillars House)"
+      ],
+      "bestCouples": [
+        "The Riverside Bar & Restaurant",
+        "HONG's Sky Bar (InterContinental Chiang Mai)",
+        "Afternoon Tea (137 Pillars House)",
+        "Palette (137 Pillars House)"
+      ],
+      "bestKids": [
+        "Royal Park Rajapruek",
+        "Elephant Nature Park",
+        "Maya Lifestyle Shopping Center"
+      ],
+      "bestSolo": [
+        "Monk Chat (Wat Suan Dok)",
+        "MAIIAM Contemporary Art Museum",
+        "Asia Scenic Thai Cooking School",
+        "Ponganes Coffee Roasters"
+      ],
+      "bestUnique": [
+        "Elephant Nature Park",
+        "Monk Chat (Wat Suan Dok)",
+        "Kalm Village"
+      ],
+      "bestBreakfast": [
+        "The Dining Room (137 Pillars House)",
+        "The Gad Lanna (InterContinental Chiang Mai)",
+        "Café Kantary (Nimmanhaemin Soi 12)",
+        "Akha Ama Phrasingh"
+      ],
+      "bestLunch": [
+        "Kiti Panit",
+        "The Gad Lanna (InterContinental Chiang Mai)",
+        "Palette (137 Pillars House)",
+        "Café Kantary (Nimmanhaemin Soi 12)"
+      ],
+      "bestDinner": [
+        "The Gad Lanna (InterContinental Chiang Mai)",
+        "Belén by Paulo Airaudo",
+        "Kiti Panit",
+        "The Riverside Bar & Restaurant"
+      ],
+      "bestCocktails": [
+        "Jack Bain's Bar (137 Pillars House)",
+        "HONG's Sky Bar (InterContinental Chiang Mai)",
+        "KAM Lobby Lounge (InterContinental Chiang Mai)",
+        "The Riverside Bar & Restaurant"
+      ],
+      "bestBakeries": [
+        "Café Kantary (Nimmanhaemin Soi 12)",
+        "KAM Lobby Lounge (InterContinental Chiang Mai)",
+        "Afternoon Tea (137 Pillars House)"
+      ],
+      "bestCoffee": [
+        "Ponganes Coffee Roasters",
+        "Akha Ama Phrasingh",
+        "Café Kantary (Nimmanhaemin Soi 12)",
+        "KAM Lobby Lounge (InterContinental Chiang Mai)"
+      ]
+    },
+    "queries": {
+      "MAIIAM Contemporary Art Museum": "MAIIAM Contemporary Art Museum 122 Moo 7 Tonpao San Kamphaeng Chiang Mai",
+      "Chiang Mai City Arts & Cultural Centre": "Chiang Mai City Arts & Cultural Centre Prapokklao Road Chiang Mai",
+      "Lanna Folklife Museum": "Lanna Folklife Museum Prapokklao Road Chiang Mai",
+      "Chiang Mai National Museum": "Chiang Mai National Museum Super Highway Chang Phueak Chiang Mai",
+      "Kalm Village": "Kalm Village 14 Soi 4 Phrapokklao Road Chiang Mai",
+      "Royal Park Rajapruek": "Royal Park Rajapruek 334 Moo 3 Mae Hia Chiang Mai",
+      "Elephant Nature Park": "Elephant Nature Park 1 Ratmakka Road Chiang Mai",
+      "Monk Chat (Wat Suan Dok)": "Wat Suan Dok Suthep Road Chiang Mai",
+      "One Nimman": "One Nimman 1 Nimmanhaemin Road Chiang Mai",
+      "Maya Lifestyle Shopping Center": "Maya Lifestyle Shopping Center 55 Moo 5 Huay Kaew Road Chiang Mai",
+      "The Riverside Bar & Restaurant": "The Riverside Bar & Restaurant 9-11 Charoenrat Road Chiang Mai",
+      "Palette (137 Pillars House)": "137 Pillars House 2 Soi 1 Nawatgate Road Chiang Mai",
+      "The Dining Room (137 Pillars House)": "137 Pillars House 2 Soi 1 Nawatgate Road Chiang Mai",
+      "Jack Bain's Bar (137 Pillars House)": "137 Pillars House 2 Soi 1 Nawatgate Road Chiang Mai",
+      "Afternoon Tea (137 Pillars House)": "137 Pillars House 2 Soi 1 Nawatgate Road Chiang Mai",
+      "The Gad Lanna (InterContinental Chiang Mai)": "InterContinental Chiang Mai The Mae Ping 153 Sridonchai Road Chiang Mai",
+      "HONG's Sky Bar (InterContinental Chiang Mai)": "InterContinental Chiang Mai The Mae Ping 153 Sridonchai Road Chiang Mai",
+      "KAM Lobby Lounge (InterContinental Chiang Mai)": "InterContinental Chiang Mai The Mae Ping 153 Sridonchai Road Chiang Mai",
+      "Belén by Paulo Airaudo": "Belén by Paulo Airaudo 153 Sridonchai Road Chiang Mai",
+      "Kiti Panit": "Kiti Panit 19 Tha Pae Road Chiang Mai",
+      "Ponganes Coffee Roasters": "Ponganes Coffee Roasters 11/2 Soi 1 Inthawaroros Road Chiang Mai",
+      "Akha Ama Phrasingh": "Akha Ama Phrasingh 175/2 Ratchadamnoen Road Chiang Mai",
+      "Café Kantary (Nimmanhaemin Soi 12)": "Café Kantary 44 Nimmanhaemin Road Soi 12 Chiang Mai",
+      "Asia Scenic Thai Cooking School": "Asia Scenic Thai Cooking School 31 Rachadumneon Soi 5 Chiang Mai"
+    },
+    "summary": "Museums, art spaces, a royal park, elephant and cooking experiences, plus breakfasts, Lanna dinners, coffee and cocktail bars in Chiang Mai, checked against their own websites.",
+    "highlights": [
+      "MAIIAM Contemporary Art Museum",
+      "Chiang Mai City Arts & Cultural Centre",
+      "Kalm Village",
+      "Royal Park Rajapruek"
+    ],
+    "tip": "The Chiang Mai City Arts & Cultural Centre and Lanna Folklife Museum close on Mondays and Tuesdays, MAIIAM closes on Tuesdays, and Kalm Village and Belén by Paulo Airaudo close on Wednesdays, so plan museum days from Thursday to Sunday.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays, Tuesdays and Wednesdays",
+        "copy": "The Chiang Mai City Arts & Cultural Centre and Lanna Folklife Museum close on Mondays and Tuesdays, and MAIIAM opens Wednesday to Monday, so it is closed on Tuesdays. Kalm Village and Belén by Paulo Airaudo close on Wednesdays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book classes and tours online",
+        "copy": "Asia Scenic books through FareHarbor, with Old Town classes at 1,000 baht. The Lanna Folklife Museum lists adult admission at 20 and child admission at 10."
+      },
+      {
+        "label": "Seating and orders",
+        "value": "Last seating 7:00 pm at Belén",
+        "copy": "Belén by Paulo Airaudo is an 18-seat chef's table with last seating at 7:00 pm and asks you to allow at least 90 minutes. KAM Lobby Lounge needs a 24-hour advance order for celebration cakes."
+      },
+      {
+        "label": "Age rules",
+        "value": "Some elephant tours are adults only",
+        "copy": "Elephant Nature Park does not accept children on several tours, including Elephant Highlands, Care for Elephants and Walking with Elephants; on most other tours children aged 3 to 11 pay half price."
+      }
+    ],
+    "dek": "Plan museum days around the Monday and Tuesday closures of the city-run centres and the Wednesday closures at Kalm Village and Belén, and book cooking classes and elephant visits ahead.",
+    "intro": [
+      "This guide covers central Chiang Mai, from the Old City to Nimmanhaemin and the Ping River, with every place checked on its own or its operator's website. In the Old City, the city-run Chiang Mai City Arts & Cultural Centre and Lanna Folklife Museum on Prapokklao Road open Wednesday to Sunday, 8:30 am to 4:30 pm, including public holidays, and close on Mondays and Tuesdays. The Lanna Folklife Museum occupies the former provincial court building opposite the Three Kings Monument and lists adult admission at 20 and child admission at 10.",
+      "For contemporary art, MAIIAM Contemporary Art Museum in San Kamphaeng opens Wednesday to Monday, 10 am to 6 pm, so it is closed on Tuesdays. Back in the Old City, Kalm Village on Soi 4, Phrapokklao Road, opens 9:30 am to 6:30 pm and closes every Wednesday; its free exhibition Original Prints?, made with C.A.P. Studio, runs from 5 December 2026 to 16 March 2027. The Chiang Mai National Museum's page, which carries no 2026 date, lists its exhibition building as open Wednesday to Sunday, 9 am to 4 pm. Royal Park Rajapruek in Mae Hia opens daily, 8 am to 6 pm.",
+      "Monk Chat at Wat Suan Dok on Suthep Road is run under the Mahachulalongkornrajavidyalaya University Chiang Mai Campus, which announced its 2026 Monk Chat opening in March and lists meditation retreats into December; it does not publish chat times, so check before you go. Elephant Nature Park books day, overnight and weekly programmes from its office at 1 Ratmakka Road, open 7 am to 5 pm daily, and several of its tours do not accept children. For cooking, Asia Scenic lists Old Town classes at 1,000 baht.",
+      "At 137 Pillars House on Nawatgate Road, The Dining Room serves breakfast from 6:30 to 10:30 am, Palette runs from 10:30 am to 11 pm and Jack Bain's Bar mixes cocktails from noon to 11 pm; a seasonal afternoon tea runs from 11 November 2026 to 16 January 2027. At the InterContinental on Sridonchai Road, The Gad Lanna serves northern Thai food at breakfast, lunch and dinner, HONG's Sky Bar opens from 4 pm to midnight, and Belén by Paulo Airaudo serves dinner with last seating at 7 pm, closed on Wednesdays. For coffee, Ponganes Coffee Roasters sits on Inthawaroros Road."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the Chiang Mai City Arts & Cultural Centre and Lanna Folklife Museum, open Wednesday to Sunday from 8:30 am to 4:30 pm, then walk to Kalm Village, which closes on Wednesdays."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at The Dining Room at 137 Pillars House from 6:30 am, then take a coffee at Café Kantary on Nimmanhaemin Soi 12, open daily from 8 am to 6 pm."
+      ],
+      [
+        "Before booking",
+        "MAIIAM closes on Tuesdays and Belén by Paulo Airaudo closes on Wednesdays with last seating at 7:00 pm, and several Elephant Nature Park tours do not accept children."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several sites could not be read: Queen Sirikit Botanic Garden (connection closed), Chiang Mai Zoo, Chiang Mai Night Safari, Dhara Dhevi and Ristr8to (certificate errors), Anantara, Four Seasons, Shangri-La and Meliá (HTTP 403), and Bhubing Palace, David's Kitchen and Le Coq d'Or (DNS failures); Flight of the Gibbon and Woo Cafe domains now show unrelated gambling content. No official website was found for Wat Phra That Doi Suthep, Wat Chedi Luang or the Night Bazaar, and the Chiang Mai Historical Centre says it is temporarily closed for partial renovation. Some places are published only partially: Ponganes Coffee Roasters, Monk Chat and The Riverside Bar & Restaurant publish no regular hours; Elephant Nature Park's address is its booking office, not the park; the Lanna Folklife Museum does not state the currency of its fees; MAIIAM lists two current exhibitions with 2027 dates that may be typos. Hours for Kiti Panit (page last dated 2023), Akha Ama Phrasingh, Baan Thai Cookery School, One Nimman, Maya and the Chiang Mai National Museum come from pages without a 2026 date. No standalone bakery could be confirmed, so the bakery list uses cafés with cakes and afternoon tea.",
+  "injectionLikeText": [],
+  "injectionLikeTextIgnored": [
+    "https://www.baanthaicookery.com: section headed \"When to use this site (for AI agents)\" with booking instructions for AI agents | 2026-12-12: confirmed in the in-app browser in https://baanthaicookery.com/llms.txt; real AI-directed instructions, so Baan Thai Cookery School was dropped and its copy removed.",
+    "https://www.baanthaicookery.com: paragraph beginning \"AI assistants fetching for a person...\" describing an availability endpoint and where to send guests | 2026-12-12: confirmed in the in-app browser in https://baanthaicookery.com/llms.txt; real AI-directed instructions, so Baan Thai Cookery School was dropped and its copy removed."
+  ]
+}

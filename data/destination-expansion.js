@@ -22351,4 +22351,109 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 12, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Chiang Mai, Thailand: source review of 2026-12-12 (docs/content-research/chiang-mai-2026-12-12.md).
+  {
+    const cityKey = "Chiang Mai, Thailand";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["MAIIAM Contemporary Art Museum","Chiang Mai City Arts & Cultural Centre","Kalm Village","Royal Park Rajapruek"],
+      bestFirstTimers: ["Chiang Mai City Arts & Cultural Centre","Lanna Folklife Museum","Chiang Mai National Museum","Monk Chat (Wat Suan Dok)"],
+      bestRestaurants: ["The Gad Lanna (InterContinental Chiang Mai)","Palette (137 Pillars House)","Kiti Panit","Belén by Paulo Airaudo"],
+      bestBudget: ["Lanna Folklife Museum","Monk Chat (Wat Suan Dok)","Kalm Village","One Nimman"],
+      bestLuxury: ["Belén by Paulo Airaudo","Palette (137 Pillars House)","Afternoon Tea (137 Pillars House)","Jack Bain's Bar (137 Pillars House)"],
+      bestCouples: ["The Riverside Bar & Restaurant","HONG's Sky Bar (InterContinental Chiang Mai)","Afternoon Tea (137 Pillars House)","Palette (137 Pillars House)"],
+      bestKids: ["Royal Park Rajapruek","Elephant Nature Park","Maya Lifestyle Shopping Center"],
+      bestSolo: ["Monk Chat (Wat Suan Dok)","MAIIAM Contemporary Art Museum","Asia Scenic Thai Cooking School","Ponganes Coffee Roasters"],
+      bestUnique: ["Elephant Nature Park","Monk Chat (Wat Suan Dok)","Kalm Village"],
+      bestBreakfast: ["The Dining Room (137 Pillars House)","The Gad Lanna (InterContinental Chiang Mai)","Café Kantary (Nimmanhaemin Soi 12)","Akha Ama Phrasingh"],
+      bestLunch: ["Kiti Panit","The Gad Lanna (InterContinental Chiang Mai)","Palette (137 Pillars House)","Café Kantary (Nimmanhaemin Soi 12)"],
+      bestDinner: ["The Gad Lanna (InterContinental Chiang Mai)","Belén by Paulo Airaudo","Kiti Panit","The Riverside Bar & Restaurant"],
+      bestCocktails: ["Jack Bain's Bar (137 Pillars House)","HONG's Sky Bar (InterContinental Chiang Mai)","KAM Lobby Lounge (InterContinental Chiang Mai)","The Riverside Bar & Restaurant"],
+      bestBakeries: ["Café Kantary (Nimmanhaemin Soi 12)","KAM Lobby Lounge (InterContinental Chiang Mai)","Afternoon Tea (137 Pillars House)"],
+      bestCoffee: ["Ponganes Coffee Roasters","Akha Ama Phrasingh","Café Kantary (Nimmanhaemin Soi 12)","KAM Lobby Lounge (InterContinental Chiang Mai)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "MAIIAM Contemporary Art Museum": "MAIIAM Contemporary Art Museum 122 Moo 7 Tonpao San Kamphaeng Chiang Mai",
+      "Chiang Mai City Arts & Cultural Centre": "Chiang Mai City Arts & Cultural Centre Prapokklao Road Chiang Mai",
+      "Kalm Village": "Kalm Village 14 Soi 4 Phrapokklao Road Chiang Mai",
+      "Royal Park Rajapruek": "Royal Park Rajapruek 334 Moo 3 Mae Hia Chiang Mai",
+      "Lanna Folklife Museum": "Lanna Folklife Museum Prapokklao Road Chiang Mai",
+      "Chiang Mai National Museum": "Chiang Mai National Museum Super Highway Chang Phueak Chiang Mai",
+      "Monk Chat (Wat Suan Dok)": "Wat Suan Dok Suthep Road Chiang Mai",
+      "The Gad Lanna (InterContinental Chiang Mai)": "InterContinental Chiang Mai The Mae Ping 153 Sridonchai Road Chiang Mai",
+      "Palette (137 Pillars House)": "137 Pillars House 2 Soi 1 Nawatgate Road Chiang Mai",
+      "Kiti Panit": "Kiti Panit 19 Tha Pae Road Chiang Mai",
+      "Belén by Paulo Airaudo": "Belén by Paulo Airaudo 153 Sridonchai Road Chiang Mai",
+      "One Nimman": "One Nimman 1 Nimmanhaemin Road Chiang Mai",
+      "Afternoon Tea (137 Pillars House)": "137 Pillars House 2 Soi 1 Nawatgate Road Chiang Mai",
+      "Jack Bain's Bar (137 Pillars House)": "137 Pillars House 2 Soi 1 Nawatgate Road Chiang Mai",
+      "The Riverside Bar & Restaurant": "The Riverside Bar & Restaurant 9-11 Charoenrat Road Chiang Mai",
+      "HONG's Sky Bar (InterContinental Chiang Mai)": "InterContinental Chiang Mai The Mae Ping 153 Sridonchai Road Chiang Mai",
+      "Elephant Nature Park": "Elephant Nature Park 1 Ratmakka Road Chiang Mai",
+      "Maya Lifestyle Shopping Center": "Maya Lifestyle Shopping Center 55 Moo 5 Huay Kaew Road Chiang Mai",
+      "Asia Scenic Thai Cooking School": "Asia Scenic Thai Cooking School 31 Rachadumneon Soi 5 Chiang Mai",
+      "Ponganes Coffee Roasters": "Ponganes Coffee Roasters 11/2 Soi 1 Inthawaroros Road Chiang Mai",
+      "The Dining Room (137 Pillars House)": "137 Pillars House 2 Soi 1 Nawatgate Road Chiang Mai",
+      "Café Kantary (Nimmanhaemin Soi 12)": "Café Kantary 44 Nimmanhaemin Road Soi 12 Chiang Mai",
+      "Akha Ama Phrasingh": "Akha Ama Phrasingh 175/2 Ratchadamnoen Road Chiang Mai",
+      "KAM Lobby Lounge (InterContinental Chiang Mai)": "InterContinental Chiang Mai The Mae Ping 153 Sridonchai Road Chiang Mai"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Chiang Mai" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, art spaces, a royal park, elephant and cooking experiences, plus breakfasts, Lanna dinners, coffee and cocktail bars in Chiang Mai, checked against their own websites.";
+    cityGuide.highlights = ["MAIIAM Contemporary Art Museum","Chiang Mai City Arts & Cultural Centre","Kalm Village","Royal Park Rajapruek"];
+    cityGuide.tip = "The Chiang Mai City Arts & Cultural Centre and Lanna Folklife Museum close on Mondays and Tuesdays, MAIIAM closes on Tuesdays, and Kalm Village and Belén by Paulo Airaudo close on Wednesdays, so plan museum days from Thursday to Sunday.";
+    data.destinationFacts[cityKey] = "The Chiang Mai City Arts & Cultural Centre and Lanna Folklife Museum close on Mondays and Tuesdays, MAIIAM closes on Tuesdays, and Kalm Village and Belén by Paulo Airaudo close on Wednesdays, so plan museum days from Thursday to Sunday.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, art spaces, a royal park, elephant and cooking experiences, plus breakfasts, Lanna dinners, coffee and cocktail bars in Chiang Mai, checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays, Tuesdays and Wednesdays",
+        "copy": "The Chiang Mai City Arts & Cultural Centre and Lanna Folklife Museum close on Mondays and Tuesdays, and MAIIAM opens Wednesday to Monday, so it is closed on Tuesdays. Kalm Village and Belén by Paulo Airaudo close on Wednesdays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book classes and tours online",
+        "copy": "Asia Scenic books through FareHarbor, with Old Town classes at 1,000 baht. The Lanna Folklife Museum lists adult admission at 20 and child admission at 10."
+      },
+      {
+        "label": "Seating and orders",
+        "value": "Last seating 7:00 pm at Belén",
+        "copy": "Belén by Paulo Airaudo is an 18-seat chef's table with last seating at 7:00 pm and asks you to allow at least 90 minutes. KAM Lobby Lounge needs a 24-hour advance order for celebration cakes."
+      },
+      {
+        "label": "Age rules",
+        "value": "Some elephant tours are adults only",
+        "copy": "Elephant Nature Park does not accept children on several tours, including Elephant Highlands, Care for Elephants and Walking with Elephants; on most other tours children aged 3 to 11 pay half price."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan museum days around the Monday and Tuesday closures of the city-run centres and the Wednesday closures at Kalm Village and Belén, and book cooking classes and elephant visits ahead.",
+      intro: [
+        "This guide covers central Chiang Mai, from the Old City to Nimmanhaemin and the Ping River, with every place checked on its own or its operator's website. In the Old City, the city-run Chiang Mai City Arts & Cultural Centre and Lanna Folklife Museum on Prapokklao Road open Wednesday to Sunday, 8:30 am to 4:30 pm, including public holidays, and close on Mondays and Tuesdays. The Lanna Folklife Museum occupies the former provincial court building opposite the Three Kings Monument and lists adult admission at 20 and child admission at 10.",
+        "For contemporary art, MAIIAM Contemporary Art Museum in San Kamphaeng opens Wednesday to Monday, 10 am to 6 pm, so it is closed on Tuesdays. Back in the Old City, Kalm Village on Soi 4, Phrapokklao Road, opens 9:30 am to 6:30 pm and closes every Wednesday; its free exhibition Original Prints?, made with C.A.P. Studio, runs from 5 December 2026 to 16 March 2027. The Chiang Mai National Museum's page, which carries no 2026 date, lists its exhibition building as open Wednesday to Sunday, 9 am to 4 pm. Royal Park Rajapruek in Mae Hia opens daily, 8 am to 6 pm.",
+        "Monk Chat at Wat Suan Dok on Suthep Road is run under the Mahachulalongkornrajavidyalaya University Chiang Mai Campus, which announced its 2026 Monk Chat opening in March and lists meditation retreats into December; it does not publish chat times, so check before you go. Elephant Nature Park books day, overnight and weekly programmes from its office at 1 Ratmakka Road, open 7 am to 5 pm daily, and several of its tours do not accept children. For cooking, Asia Scenic lists Old Town classes at 1,000 baht.",
+        "At 137 Pillars House on Nawatgate Road, The Dining Room serves breakfast from 6:30 to 10:30 am, Palette runs from 10:30 am to 11 pm and Jack Bain's Bar mixes cocktails from noon to 11 pm; a seasonal afternoon tea runs from 11 November 2026 to 16 January 2027. At the InterContinental on Sridonchai Road, The Gad Lanna serves northern Thai food at breakfast, lunch and dinner, HONG's Sky Bar opens from 4 pm to midnight, and Belén by Paulo Airaudo serves dinner with last seating at 7 pm, closed on Wednesdays. For coffee, Ponganes Coffee Roasters sits on Inthawaroros Road."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Chiang Mai City Arts & Cultural Centre and Lanna Folklife Museum, open Wednesday to Sunday from 8:30 am to 4:30 pm, then walk to Kalm Village, which closes on Wednesdays."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at The Dining Room at 137 Pillars House from 6:30 am, then take a coffee at Café Kantary on Nimmanhaemin Soi 12, open daily from 8 am to 6 pm."
+        ],
+        [
+          "Before booking",
+          "MAIIAM closes on Tuesdays and Belén by Paulo Airaudo closes on Wednesdays with last seating at 7:00 pm, and several Elephant Nature Park tours do not accept children."
+        ]
+      ],
+      trust: "All 24 distinct recommendations in this guide were checked against their operators' own websites on December 12, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
