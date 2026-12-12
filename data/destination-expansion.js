@@ -21593,4 +21593,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 11, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Brussels, Belgium: source review of 2026-12-11 (docs/content-research/brussels-2026-12-11.md).
+  {
+    const cityKey = "Brussels, Belgium";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Atomium","Magritte Museum","Comics Art Museum","Art & History Museum"],
+      bestFirstTimers: ["Atomium","Magritte Museum","Maison Dandoy (Rue au Beurre)","À la Mort Subite"],
+      bestRestaurants: ["Aux Armes de Bruxelles","Les Brigittines","Noordzee Mer du Nord","Le Cercle des Voyageurs"],
+      bestBudget: ["House of European History","Noordzee Mer du Nord","Zennebar (Brasserie de la Senne)","Botanique"],
+      bestLuxury: ["Wittamer (Grand Sablon)","Aux Armes de Bruxelles","Les Brigittines"],
+      bestCouples: ["Atomium","L'Archiduc","Les Brigittines","Magritte Museum"],
+      bestKids: ["Museum of Natural Sciences","Train World","Choco-Story Brussels","Comics Art Museum"],
+      bestSolo: ["MOK Coffee (Dansaert)","KBR museum","Musical Instruments Museum (MIM)","Cinéma Galeries"],
+      bestUnique: ["Brasserie Cantillon","Coudenberg Palace","Cinéma Galeries","Autoworld"],
+      bestBreakfast: ["Le Pain Quotidien (Sablon)","MOK Coffee (Dansaert)"],
+      bestLunch: ["Noordzee Mer du Nord","Les Brigittines","Le Cercle des Voyageurs"],
+      bestDinner: ["Aux Armes de Bruxelles","Les Brigittines","Le Cercle des Voyageurs"],
+      bestCocktails: ["L'Archiduc","Aux Armes de Bruxelles"],
+      bestBakeries: ["Maison Dandoy (Rue au Beurre)","Wittamer (Grand Sablon)","Le Pain Quotidien (Sablon)"],
+      bestCoffee: ["MOK Coffee (Dansaert)","Le Pain Quotidien (Sablon)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Atomium": "Atomium Place de l'Atomium 1 Brussels",
+      "Magritte Museum": "Magritte Museum Place Royale 2 Brussels",
+      "Comics Art Museum": "Comics Art Museum Rue des Sables 20 Brussels",
+      "Art & History Museum": "Art & History Museum Parc du Cinquantenaire 10 Brussels",
+      "Maison Dandoy (Rue au Beurre)": "Maison Dandoy Rue au Beurre 31 Brussels",
+      "À la Mort Subite": "A la Mort Subite Rue Montagne aux Herbes Potagères 7 Brussels",
+      "Aux Armes de Bruxelles": "Aux Armes de Bruxelles Rue des Bouchers 13 Brussels",
+      "Les Brigittines": "Les Brigittines Place de la Chapelle 5 Brussels",
+      "Noordzee Mer du Nord": "Noordzee Mer du Nord Rue Sainte-Catherine 45 Brussels",
+      "Le Cercle des Voyageurs": "Le Cercle des Voyageurs Rue des Grands Carmes 18 Brussels",
+      "House of European History": "House of European History Rue Belliard 135 Brussels",
+      "Zennebar (Brasserie de la Senne)": "Brasserie de la Senne Drève Anna Boch 19 Brussels",
+      "Botanique": "Botanique Rue Royale 236 Brussels",
+      "Wittamer (Grand Sablon)": "Wittamer Place du Grand Sablon 12 Brussels",
+      "L'Archiduc": "L'Archiduc Rue Antoine Dansaert 6 Brussels",
+      "Museum of Natural Sciences": "Museum of Natural Sciences Rue Vautier 29 Brussels",
+      "Train World": "Train World Place Princesse Elisabeth 5 Schaerbeek Brussels",
+      "Choco-Story Brussels": "Choco-Story Brussels Rue de l'Etuve 41 Brussels",
+      "MOK Coffee (Dansaert)": "MOK Coffee Rue Antoine Dansaert 196 Brussels",
+      "KBR museum": "KBR museum Mont des Arts 28 Brussels",
+      "Musical Instruments Museum (MIM)": "Musical Instruments Museum Rue Montagne de la Cour 2 Brussels",
+      "Cinéma Galeries": "Cinéma Galeries Galerie de la Reine 28 Brussels",
+      "Brasserie Cantillon": "Brasserie Cantillon Rue Gheude 56 Brussels",
+      "Coudenberg Palace": "Coudenberg Palace Place des Palais 7 Brussels",
+      "Autoworld": "Autoworld Parc du Cinquantenaire 11 Brussels",
+      "Le Pain Quotidien (Sablon)": "Le Pain Quotidien Rue des Sablons 11 Brussels"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Brussels" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, landmarks and Sablon pastry shops, with breakfast cafés, lunches, dinners and late bars checked against their own websites.";
+    cityGuide.highlights = ["Atomium","Magritte Museum","Comics Art Museum","Art & History Museum"];
+    cityGuide.tip = "The Magritte Museum, Art & History Museum, Train World and KBR museum all close on Mondays, so build a Monday around the Atomium, which opens daily, or the House of European History, which opens at 1 pm on Mondays.";
+    data.destinationFacts[cityKey] = "The Magritte Museum, Art & History Museum, Train World and KBR museum all close on Mondays, so build a Monday around the Atomium, which opens daily, or the House of European History, which opens at 1 pm on Mondays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, landmarks and Sablon pastry shops, with breakfast cafés, lunches, dinners and late bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and midweek",
+        "copy": "The Magritte Museum, Art & History Museum, Train World and KBR museum close on Mondays, and the Comics Art Museum does too outside July and August. Brasserie Cantillon closes on Wednesdays, Sundays and public holidays, and Les Brigittines closes at weekends."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "On site at the Atomium",
+        "copy": "The Atomium's site says tickets are exceptionally sold only at its on-site ticket office, and it closes for maintenance from 18 January to 5 February 2027. The Comics Art Museum says no reservation is needed, and the House of European History is free, with booking required for groups of 10 or more."
+      },
+      {
+        "label": "Last entry",
+        "value": "Earlier than closing",
+        "copy": "Train World's last admission is at 3:30 pm and the Atomium's last entry is at 5:30 pm. Magritte Museum ticket offices close at 4:30 pm on weekdays and 5:30 pm at weekends, and walk-in visitors use the main entrance at Rue de la Régence 3."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags and dogs",
+        "copy": "The Royal Museums of Fine Arts accept suitcases in their cloakrooms only if they are smaller than 55x50x35 cm. Brasserie Cantillon does not allow dogs in the brewery."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan Mondays with care: several major museums close that day, while the Atomium opens daily and the bars run late.",
+      intro: [
+        "Brussels rewards a plan built around opening days. The Atomium at Place de l'Atomium opens every day from 10 am to 6 pm, with last entry at 5:30 pm, but its upper-sphere Panorama level is temporarily inaccessible and tickets are, exceptionally, sold only at the on-site ticket office. It also closes for annual maintenance from 18 January to 5 February 2027. In the centre, the Magritte Museum on Place Royale and the Comics Art Museum on Rue des Sables both close on Mondays, although the comics museum opens on most Mondays in July and August.",
+        "Several current exhibitions run well into 2027. The Comics Art Museum has Mangatopia until 17 May 2027 and Lucky Luke rides again! until 12 September 2027. At the Art & History Museum in Cinquantenaire Park, Inuit – Impressions of the Canadian Far North runs until 18 April 2027, while the Antiquities wing is closed for renovation. The Museum of Natural Sciences shows Animazing until 29 August 2027, and Train World in Schaerbeek has Fashion & Trains until the same date, with last admission at 3:30 pm. Nearby Autoworld opens 75 Years of Ferrari in Belgium on 19 December 2026, running to 28 February 2027.",
+        "For something sweet, Maison Dandoy's shop at Rue au Beurre 31 lists daily hours of 10 am to 9 pm, and Wittamer on Place du Grand Sablon says it is open seven days a week, with hours varying by shop. Le Pain Quotidien on Rue des Sablons opens at 8 am every day, and MOK Coffee on Rue Antoine Dansaert opens at 8 am on weekdays. For lunch, the Noordzee Mer du Nord fish bar on Sint-Katelijnestraat serves from 11 am Tuesday to Sunday. Les Brigittines on Place de la Chapelle opens Monday to Friday only and closes on public holidays.",
+        "Evenings can run late. L'Archiduc on Rue Antoine Dansaert opens every day from 4 pm to 5 am, with jazz sets on Saturday and Sunday from 5 pm, though it closes on Christmas Eve. À la Mort Subite is open Monday to Saturday from 11 am to midnight and lists Sunday as closed. Aux Armes de Bruxelles on Rue des Bouchers serves from noon daily except Monday, when it opens at 6 pm, and it is closed on the evening of 31 December. To see where lambic is made, Brasserie Cantillon on Rue Gheude closes on Wednesdays, Sundays and public holidays."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Atomium, which opens daily, and save the Magritte Museum and Comics Art Museum for a day other than Monday."
+        ],
+        [
+          "A slower morning",
+          "Le Pain Quotidien on Rue des Sablons opens at 8 am every day, and MOK Coffee on Rue Antoine Dansaert opens at 8 am on weekdays."
+        ],
+        [
+          "Before booking",
+          "Check closing days: the Magritte Museum, Art & History Museum, Train World and KBR museum close on Mondays, Brasserie Cantillon closes on Wednesdays and Sundays, and the Atomium closes from 18 January to 5 February 2027."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 11, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

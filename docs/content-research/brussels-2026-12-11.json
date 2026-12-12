@@ -1,0 +1,935 @@
+{
+  "city": "Brussels, Belgium",
+  "checkedOn": "2026-12-11",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Atomium",
+      "kind": "landmark",
+      "url": "https://atomium.be/atomium-opening_hours",
+      "sourceType": "operator's own site",
+      "address": "Place de l'Atomium 1 - Atomiumplein 1, 1020 Brussels, Belgium",
+      "operatingEvidence": "Hours page lists exceptions for \"December 24 and 31, 2026\" and a closure from 18 January to 5 February 2027 \"for the annual maintenance\". Home page: the Panorama level \"is temporarily inaccessible\"; tickets \"available on site only, at the Atomium ticket office\".",
+      "hours": "\"open every day from 10 am to 6 pm\"; last entry 5:30 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Comics Art Museum",
+      "kind": "museum",
+      "url": "https://www.comicscenter.net/en/home",
+      "sourceType": "operator's own site",
+      "address": "Rue des Sables 20, 1000 Brussels",
+      "operatingEvidence": "Current exhibitions Mangatopia (16.10.26 to 17.05.27) and Lucky Luke rides again! (11.12.26 to 12.09.27); news dated 3 September 2026.",
+      "hours": "\"Open from Tuesday to Sunday from 10 am to 6pm (last admission: 5pm)\"; closed Mondays except July and August; closed 25 December and 1 January",
+      "confidence": "high"
+    },
+    {
+      "name": "Magritte Museum",
+      "kind": "museum",
+      "url": "https://fine-arts-museum.be/en/visit/planning-my-visit/opening-hours",
+      "sourceType": "official public operator (Royal Museums of Fine Arts of Belgium)",
+      "address": "Place royale / Koningsplein 2 – 1000 Brussels",
+      "operatingEvidence": "Current hours page with ticket-office times and exceptions; home page lists current exhibitions such as \"Jean Brusselmans\" and a September 2026 news item on joining the museum pass.",
+      "hours": "Tuesday to Friday 10:00-17:00; weekends 11:00-18:00; \"Closed Mondays and January 1st, 1 May, 17 June, 1 & 11 November, 25 December\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Musical Instruments Museum (MIM)",
+      "kind": "museum",
+      "url": "https://www.mim.be/en",
+      "sourceType": "official public operator (Royal Museums of Art and History)",
+      "address": "rue Montagne de la Cour 2 - 1000 Bruxelles",
+      "operatingEvidence": "Concert listings dated 12.12.2026, 13.12.2026 and 15.12.2026; museum restaurant listed as \"temporary closed\".",
+      "hours": "not published (practical information page returned 403)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Art & History Museum",
+      "kind": "museum",
+      "url": "https://www.artandhistory.museum/en/practical-information",
+      "sourceType": "official public operator (Royal Museums of Art and History)",
+      "address": "Cinquantenaire Park 10 - 1000 Brussels",
+      "operatingEvidence": "Exhibitions Inuit – Impressions of the Canadian Far North (16 October 2026 to 18 April 2027) and Pétermonostora (12 November 2026 to 11 April 2027); Antiquities wing closed for renovation, no reopening date.",
+      "hours": "Tuesday to Friday 9:30 a.m. – 5:00 p.m.; weekends and public holidays 10:00 a.m. – 5:00 p.m.; \"Closed on Mondays, January 1, May 1, November 1 and 11, and December 25.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum of Natural Sciences",
+      "kind": "museum",
+      "url": "https://www.naturalsciences.be/en/museum",
+      "sourceType": "official public operator (Royal Belgian Institute of Natural Sciences)",
+      "address": "Vautierstreet 29, 1000 Brussels",
+      "operatingEvidence": "Temporary exhibition Animazing \"16.10.26 → 29.08.27\"; permanent Dinosaur Gallery listed.",
+      "hours": "\"Tue - Fri\" \"9:30 - 17:00\"; \"Sat - Sun\" \"10:00 - 18:00\" (no Monday hours listed)",
+      "confidence": "high"
+    },
+    {
+      "name": "Autoworld",
+      "kind": "museum",
+      "url": "https://www.autoworld.be/en",
+      "sourceType": "operator's own site",
+      "address": "Parc du Cinquantenaire 11, 1000 Brussels, Belgium",
+      "operatingEvidence": "Upcoming exhibition \"75 Years of Ferrari in Belgium - A Love Story\" from 19 December 2026 to 28 February 2027; page shows \"Today open from 10h00 - 18h00\".",
+      "hours": "not published as weekly hours (same-day notice only: \"Today open from 10h00 - 18h00\")",
+      "confidence": "high"
+    },
+    {
+      "name": "Train World",
+      "kind": "museum",
+      "url": "https://www.trainworld.be/en/visitor-information",
+      "sourceType": "operator's own site (SNCB-NMBS)",
+      "address": "Prinses Elisabethplein 5, 1030 Schaarbeek",
+      "operatingEvidence": "Exhibition Fashion & Trains \"18/09/26 - 29/08/27\"; notice that the Salle des Pas Perdus is closed on 04/12/2026.",
+      "hours": "Monday closed; Tuesday to Sunday \"from 10:00 AM to 5:00 PM\", \"Last admission 3:30 PM\"; closed 25 December and 1 January",
+      "confidence": "high"
+    },
+    {
+      "name": "BELvue Museum",
+      "kind": "museum",
+      "url": "https://www.belvue.be/en/info",
+      "sourceType": "operator's own site (King Baudouin Foundation)",
+      "address": "Place des Palais, 7, 1000 Brussels",
+      "operatingEvidence": "Current practical page with hours for 24 and 31 December and a combined ticket with the Coudenberg Palace.",
+      "hours": "Tuesday to Friday 09:30-17:00; Saturday and Sunday 10:00-18:00; closed \"Monday (except groups), 1/01, 21/07 & 25/12\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Coudenberg Palace",
+      "kind": "landmark",
+      "url": "https://www.coudenberg.brussels/en",
+      "sourceType": "operator's own site",
+      "address": "Place des Palais 7, 1000 Brussels",
+      "operatingEvidence": "Sixth Coudenberg Sound Box Fest with a concert dated 13 Dec 2026; Christmas holiday children's activities; footer \"© 2026\".",
+      "hours": "\"Tuesday to Friday: 9.30 to 17.00\"; \"Weekend + July and August: 10.00 to 18.00\"; closed \"January 1st, July 21st and December 25\"",
+      "confidence": "high"
+    },
+    {
+      "name": "House of European History",
+      "kind": "museum",
+      "url": "https://historia.europa.eu/en",
+      "sourceType": "official public operator (European Parliament)",
+      "address": "135 rue Belliard/straat, 1000 Brussels, Belgium",
+      "operatingEvidence": "News dated 18 and 23 November 2026; \"Entrance is free. Booking required for groups of 10+\".",
+      "hours": "\"Mondays 13.00-18.00 | Tuesday - Friday 09.00-18.00* | Saturday - Sunday 10.00-18.00\"; last entry 17.30; closed \"1 January | 1 May | 1 November | 24, 25 & 31 December\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Choco-Story Brussels",
+      "kind": "museum",
+      "url": "https://www.choco-story-brussels.be/",
+      "sourceType": "operator's own site",
+      "address": "Rue de l'étuve 41 Stoofstraat - Bruxelles 1000 Brussel",
+      "operatingEvidence": "Current hours notice \"Ouvert tous les jours entre 10h et 18h\" and a praline-making demonstration included in the visit; no 2026-dated item seen.",
+      "hours": "\"Ouvert tous les jours entre 10h et 18h\"; \"Dernière entrée 17H\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cinéma Galeries",
+      "kind": "landmark",
+      "url": "https://www.galeries.be/en",
+      "sourceType": "operator's own site",
+      "address": "Koninginnegalerij 28, 1000 Brussel",
+      "operatingEvidence": "Screenings listed for 14 to 30 December and releases dated 23 December 2026 and January to April 2027; \"Purchased tickets are non-refundable.\"",
+      "hours": "Box office \"Monday > Sunday – 11am > 9pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Botanique",
+      "kind": "landmark",
+      "url": "https://www.botanique.be/en",
+      "sourceType": "official public operator (Centre Culturel de la Fédération Wallonie-Bruxelles)",
+      "address": "Rue Royale 236, Koningsstraat 1210, Bruxelles - Brussel, Belgium",
+      "operatingEvidence": "Exhibition Un équilibre temporaire from 13 Dec 2026 to 07 Mar 2027; concerts listed from December 2026 to April 2027.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "KBR museum",
+      "kind": "museum",
+      "url": "https://www.kbr.be/en/",
+      "sourceType": "official public operator (KBR, Royal Library of Belgium)",
+      "address": "Public entrance: Mont des Arts 28, 1000 Brussels (https://www.kbr.be/en/how-to-get-here/)",
+      "operatingEvidence": "Agenda items dated 12.12.2026, 18.12.2026 and 19.02.2027.",
+      "hours": "\"The KBR museum is open every day (except Monday) from 10 a.m. to 5 p.m.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Aux Armes de Bruxelles",
+      "kind": "meal",
+      "url": "https://www.auxarmesdebruxelles.com/",
+      "sourceType": "operator's own site",
+      "address": "Beenhouwersstraat 13, 1000 Brussel",
+      "operatingEvidence": "Story headed \"... tot chef Cédric Callenaere in 2026\"; notice \"Op donderdagavond 31 december is ons restaurant uitzonderlijk gesloten\"; menu suggestions renewed every six weeks with seasonal cocktails.",
+      "hours": "Monday 18u – 22u30; Tuesday to Sunday 12u – 22u30",
+      "confidence": "high"
+    },
+    {
+      "name": "Les Brigittines",
+      "kind": "meal",
+      "url": "https://www.lesbrigittines.com/",
+      "sourceType": "operator's own site",
+      "address": "5, Place de la Chapelle, 1000 Bruxelles",
+      "operatingEvidence": "\"Lunch des Brigittines\" at 38 € served \"du lundi 7 au vendredi 11 décembre\" (weekdays matching December 2026); online reservations.",
+      "hours": "\"12h » 14h - 19h » 22h\"; \"Fermé le samedi et le dimanche ainsi que les jours fériés\"; no à la carte on Friday evening",
+      "confidence": "medium"
+    },
+    {
+      "name": "Noordzee Mer du Nord",
+      "kind": "meal",
+      "url": "https://www.noordzeemerdunord.be/",
+      "sourceType": "operator's own site",
+      "address": "Sint-Katelijnestraat 45, 1000 Brussel, België",
+      "operatingEvidence": "Maatjesfestival 28.06.2026 and an end-of-year menu; notice of changed hours \"In het tweede deel van december\".",
+      "hours": "Fishbar \"Di – Zon van 11.00 tot 18.30\", closed Mondays; fish shop Tue–Fri 8.00–18.00, Sat 8.00–17.00",
+      "confidence": "high"
+    },
+    {
+      "name": "Le Cercle des Voyageurs",
+      "kind": "meal",
+      "url": "https://www.lecercledesvoyageurs.com/",
+      "sourceType": "operator's own site",
+      "address": "Rue des Grands Carmes 18, 1000 Bruxelles",
+      "operatingEvidence": "\"Nous sommes ouverts pour les fêtes\"; footer \"© Le Cercle des Voyageurs 2026\".",
+      "hours": "Monday to Sunday \"11:00 - 00:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "À la Mort Subite",
+      "kind": "bar",
+      "url": "https://www.alamortsubite.com/",
+      "sourceType": "operator's own site",
+      "address": "Rue Montagne aux Herbes Potagères 7, 1000 Bruxelles",
+      "operatingEvidence": "Banner \"MARCHE DE NOËL PLAISIR D'HIVER 2026\" announcing exceptional Sunday openings (dates not given); footer \"© à la mort subite 2026\".",
+      "hours": "Monday to Saturday \"11:00 - 00:00\"; Sunday \"Fermé\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Brasserie Cantillon",
+      "kind": "bar",
+      "url": "https://www.cantillon.be/",
+      "sourceType": "operator's own site",
+      "address": "rue Gheude 56 - 1070 Bruxelles",
+      "operatingEvidence": "\"FERMETURE ANNUELLE EN 2026 DU LUNDI 27 JUILLET AU SAMEDI 01 AOUT INCLUS\" and 2026–2027 holiday dates listed.",
+      "hours": "\"Lundi, mardi, jeudi, vendredi, samedi : 10h-16h (magasin ouvert jusque 17h)\"; \"Fermé mercredi, dimanche et jours fériés\"",
+      "confidence": "high"
+    },
+    {
+      "name": "L'Archiduc",
+      "kind": "bar",
+      "url": "https://archiduc.com/",
+      "sourceType": "operator's own site",
+      "address": "Rue Antoine Dansaert 6, 1000 Brussels",
+      "operatingEvidence": "News post \"BIRTHE live at L'Archiduc, Brussels, 6 November 2026\"; weekend jazz sets from 5 pm.",
+      "hours": "\"open every day, from 4pm to 5am\"; closed on Christmas Eve",
+      "confidence": "high"
+    },
+    {
+      "name": "Zennebar (Brasserie de la Senne)",
+      "kind": "bar",
+      "url": "https://www.brasseriedelasenne.be/",
+      "sourceType": "operator's own site",
+      "address": "Drève Anna Boch 19-21, 1000 Bruxelles",
+      "operatingEvidence": "Current hours for bar, shop and warehouse published; no 2026-dated item seen.",
+      "hours": "\"Le bar est ouvert du mardi au vendredi de 16h à 23h\" (weekend hours also listed)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Wittamer (Grand Sablon)",
+      "kind": "bakery",
+      "url": "https://www.wittamer.com/",
+      "sourceType": "operator's own site",
+      "address": "Place du Grand Sablon, 12, 1000 Bruxelles",
+      "operatingEvidence": "Catalogue \"Autumn / Winter 2026-2027\" and an end-of-year collection; footer \"© copyright wittamer.com - 2026\".",
+      "hours": "\"Ouvert 7/7 horaires selon chaque boutique\" (Sablon hours not shown)",
+      "confidence": "high"
+    },
+    {
+      "name": "Le Pain Quotidien (Sablon)",
+      "kind": "cafe",
+      "url": "https://www.lepainquotidien.com/be/en/stores/sablon",
+      "sourceType": "operator's own site",
+      "address": "Rue des Sablons 11, 1000 Brussels (store list at https://www.lepainquotidien.com/be/en/locations)",
+      "operatingEvidence": "Store page lists holiday hours for 24/12/2026 (08:00 until 16:00); click and collect offered.",
+      "hours": "Monday to Sunday \"08:00 until 17:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "MOK Coffee (Dansaert)",
+      "kind": "cafe",
+      "url": "https://www.mokcoffee.be/",
+      "sourceType": "operator's own site",
+      "address": "Antoine Dansaertstraat 196, 1000 Brussels",
+      "operatingEvidence": "Shop lists a \"WINTER 26-27\" Costa Rica coffee; café hours published.",
+      "hours": "Monday to Friday 08:00–18:00; Saturday and Sunday 10:00–18:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Maison Dandoy (Rue au Beurre)",
+      "kind": "bakery",
+      "url": "https://maisondandoy.com/boutiques?lang=en",
+      "sourceType": "operator's own site",
+      "address": "Rue au Beurre, 31 1000 Brussels",
+      "operatingEvidence": "Boutique page lists 2026 pop-up dates (\"From 23 November 2026 to 31 December 2026\"); home page: gift boxes \"collect in store from 18 December\".",
+      "hours": "\"Monday to Sunday 10:00am - 9:00pm (non-stop)\"",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Brussels City Museum / GardeRobe MannekenPis",
+      "reason": "official site returned HTTP 403 to automated fetch",
+      "url": "https://www.brusselscitymuseum.brussels/en"
+    },
+    {
+      "name": "Horta Museum",
+      "reason": "official pages returned only a title and placeholder image; no address or hours readable",
+      "url": "https://www.hortamuseum.be/en"
+    },
+    {
+      "name": "Mini-Europe",
+      "reason": "official site gives only \"Bruparck – 1020 Laeken\", no street address",
+      "url": "https://www.minieurope.com/en"
+    },
+    {
+      "name": "Cathedral of St Michael and St Gudula",
+      "reason": "site shows no address or hours and carries links to unrelated casino sites; not treated as reliable",
+      "url": "https://www.cathedralestmichel.be/"
+    },
+    {
+      "name": "Parlamentarium",
+      "reason": "TLS error on fetch",
+      "url": "https://www.parlamentarium.eu/"
+    },
+    {
+      "name": "Comme chez Soi",
+      "reason": "domain did not resolve (ENOTFOUND)",
+      "url": "https://www.comme-chez-soi.be/"
+    },
+    {
+      "name": "Chez Léon (Rue des Bouchers)",
+      "reason": "homepage header contains a hidden code-like string performing a DNS lookup to an unrelated domain; held back pending a manual check",
+      "url": "https://www.chezleon.be/"
+    },
+    {
+      "name": "Delirium Café",
+      "reason": "official site gives only \"Impasse de la Fidélité\" with no number, no hours, footer dated 2018",
+      "url": "https://www.deliriumvillage.com/"
+    },
+    {
+      "name": "Moeder Lambic",
+      "reason": "domain did not resolve (ENOTFOUND)",
+      "url": "https://www.moederlambic.com/"
+    },
+    {
+      "name": "Hotel Amigo bars and restaurant",
+      "reason": "official page returned HTTP 403",
+      "url": "https://www.roccofortehotels.com/hotels-and-resorts/hotel-amigo/restaurants-and-bars/"
+    },
+    {
+      "name": "Fritland",
+      "reason": "connection reset on fetch",
+      "url": "https://www.fritland.be/"
+    },
+    {
+      "name": "Maison Antoine",
+      "reason": "connection reset on fetch",
+      "url": "https://www.maisonantoine.be/"
+    },
+    {
+      "name": "Restaurant Vincent",
+      "reason": "connection reset on fetch",
+      "url": "https://www.restaurantvincent.com/"
+    },
+    {
+      "name": "Belga Queen",
+      "reason": "official domain redirects to an unrelated food blog (foodblog.be)",
+      "url": "https://www.belgaqueen.be/"
+    },
+    {
+      "name": "Pierre Marcolini (Grand Sablon)",
+      "reason": "fetched page lists no Brussels boutique address; footer dated 2022",
+      "url": "https://www.marcolini.com/"
+    },
+    {
+      "name": "Neuhaus (Galerie de la Reine)",
+      "reason": "store locator showed no store details",
+      "url": "https://www.neuhauschocolates.com/en_BE/stores"
+    },
+    {
+      "name": "OR Coffee",
+      "reason": "official site lists no Brussels coffee bar address",
+      "url": "https://www.orcoffee.be/"
+    },
+    {
+      "name": "Hortense",
+      "reason": "domain did not resolve (ENOTFOUND)",
+      "url": "https://www.hortense.bar/"
+    },
+    {
+      "name": "Nüetnigenough",
+      "reason": "page returned only a title; no address or hours readable",
+      "url": "https://www.nuetnigenough.be/"
+    },
+    {
+      "name": "La Quincaillerie",
+      "reason": "domain did not resolve (ENOTFOUND)",
+      "url": "https://www.laquincaillerie.be/"
+    },
+    {
+      "name": "Brasserie Ploegmans",
+      "reason": "page returned only \"Document sans titre\"; nothing readable",
+      "url": "https://www.ploegmans.be/"
+    },
+    {
+      "name": "Bon Bon",
+      "reason": "official site returned HTTP 403",
+      "url": "https://www.bon-bon.be/"
+    },
+    {
+      "name": "Brussels Beer Project (Dansaert)",
+      "reason": "homepage names the taproom without address; taproom page returned 404",
+      "url": "https://www.beerproject.be/"
+    },
+    {
+      "name": "Gare Maritime food market (Tour & Taxis)",
+      "reason": "site gives a Tour & Taxis address but no current food market details or hours",
+      "url": "https://www.tour-taxis.com/en"
+    },
+    {
+      "name": "Parc du Cinquantenaire",
+      "reason": "official Brussels Environment page not found (404); no official current page read",
+      "url": "https://environnement.brussels/citoyen/lieux/parcs-et-jardins/parc-du-cinquantenaire"
+    },
+    {
+      "name": "Marché du Midi",
+      "reason": "official City of Brussels page returned 404",
+      "url": "https://www.bruxelles.be/marche-du-midi"
+    },
+    {
+      "name": "Winter Wonders (Plaisirs d'Hiver)",
+      "reason": "seasonal event ending in early January, not a lasting place; not checked further",
+      "url": "https://www.winterwonders.be/en"
+    },
+    {
+      "name": "A local market in Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal from Belgium",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cooking or tasting experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market in Your main base in Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-focused walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature dinner from Belgium",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tasting or cooking experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided market walk in Your main base in Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-cost local meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free neighborhood wandering",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A casual cafe stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private food walk or cooking class",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for a day trip",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly market walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A local market in Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Brussels market or cafe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided food walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class or tasting",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Belgium",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A local market in Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A local market in Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A local market in Brussels and A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Belgium near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A local market in Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Brussels",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Atomium",
+        "Magritte Museum",
+        "Comics Art Museum",
+        "Art & History Museum"
+      ],
+      "bestFirstTimers": [
+        "Atomium",
+        "Magritte Museum",
+        "Maison Dandoy (Rue au Beurre)",
+        "À la Mort Subite"
+      ],
+      "bestRestaurants": [
+        "Aux Armes de Bruxelles",
+        "Les Brigittines",
+        "Noordzee Mer du Nord",
+        "Le Cercle des Voyageurs"
+      ],
+      "bestBudget": [
+        "House of European History",
+        "Noordzee Mer du Nord",
+        "Zennebar (Brasserie de la Senne)",
+        "Botanique"
+      ],
+      "bestLuxury": [
+        "Wittamer (Grand Sablon)",
+        "Aux Armes de Bruxelles",
+        "Les Brigittines"
+      ],
+      "bestCouples": [
+        "Atomium",
+        "L'Archiduc",
+        "Les Brigittines",
+        "Magritte Museum"
+      ],
+      "bestKids": [
+        "Museum of Natural Sciences",
+        "Train World",
+        "Choco-Story Brussels",
+        "Comics Art Museum"
+      ],
+      "bestSolo": [
+        "MOK Coffee (Dansaert)",
+        "KBR museum",
+        "Musical Instruments Museum (MIM)",
+        "Cinéma Galeries"
+      ],
+      "bestUnique": [
+        "Brasserie Cantillon",
+        "Coudenberg Palace",
+        "Cinéma Galeries",
+        "Autoworld"
+      ],
+      "bestBreakfast": [
+        "Le Pain Quotidien (Sablon)",
+        "MOK Coffee (Dansaert)"
+      ],
+      "bestLunch": [
+        "Noordzee Mer du Nord",
+        "Les Brigittines",
+        "Le Cercle des Voyageurs"
+      ],
+      "bestDinner": [
+        "Aux Armes de Bruxelles",
+        "Les Brigittines",
+        "Le Cercle des Voyageurs"
+      ],
+      "bestCocktails": [
+        "L'Archiduc",
+        "Aux Armes de Bruxelles"
+      ],
+      "bestBakeries": [
+        "Maison Dandoy (Rue au Beurre)",
+        "Wittamer (Grand Sablon)",
+        "Le Pain Quotidien (Sablon)"
+      ],
+      "bestCoffee": [
+        "MOK Coffee (Dansaert)",
+        "Le Pain Quotidien (Sablon)"
+      ]
+    },
+    "queries": {
+      "Atomium": "Atomium Place de l'Atomium 1 Brussels",
+      "Comics Art Museum": "Comics Art Museum Rue des Sables 20 Brussels",
+      "Magritte Museum": "Magritte Museum Place Royale 2 Brussels",
+      "Musical Instruments Museum (MIM)": "Musical Instruments Museum Rue Montagne de la Cour 2 Brussels",
+      "Art & History Museum": "Art & History Museum Parc du Cinquantenaire 10 Brussels",
+      "Museum of Natural Sciences": "Museum of Natural Sciences Rue Vautier 29 Brussels",
+      "Autoworld": "Autoworld Parc du Cinquantenaire 11 Brussels",
+      "Train World": "Train World Place Princesse Elisabeth 5 Schaerbeek Brussels",
+      "BELvue Museum": "BELvue Museum Place des Palais 7 Brussels",
+      "Coudenberg Palace": "Coudenberg Palace Place des Palais 7 Brussels",
+      "House of European History": "House of European History Rue Belliard 135 Brussels",
+      "Choco-Story Brussels": "Choco-Story Brussels Rue de l'Etuve 41 Brussels",
+      "Cinéma Galeries": "Cinéma Galeries Galerie de la Reine 28 Brussels",
+      "Botanique": "Botanique Rue Royale 236 Brussels",
+      "KBR museum": "KBR museum Mont des Arts 28 Brussels",
+      "Aux Armes de Bruxelles": "Aux Armes de Bruxelles Rue des Bouchers 13 Brussels",
+      "Les Brigittines": "Les Brigittines Place de la Chapelle 5 Brussels",
+      "Noordzee Mer du Nord": "Noordzee Mer du Nord Rue Sainte-Catherine 45 Brussels",
+      "Le Cercle des Voyageurs": "Le Cercle des Voyageurs Rue des Grands Carmes 18 Brussels",
+      "À la Mort Subite": "A la Mort Subite Rue Montagne aux Herbes Potagères 7 Brussels",
+      "Brasserie Cantillon": "Brasserie Cantillon Rue Gheude 56 Brussels",
+      "L'Archiduc": "L'Archiduc Rue Antoine Dansaert 6 Brussels",
+      "Zennebar (Brasserie de la Senne)": "Brasserie de la Senne Drève Anna Boch 19 Brussels",
+      "Wittamer (Grand Sablon)": "Wittamer Place du Grand Sablon 12 Brussels",
+      "Le Pain Quotidien (Sablon)": "Le Pain Quotidien Rue des Sablons 11 Brussels",
+      "MOK Coffee (Dansaert)": "MOK Coffee Rue Antoine Dansaert 196 Brussels",
+      "Maison Dandoy (Rue au Beurre)": "Maison Dandoy Rue au Beurre 31 Brussels"
+    },
+    "summary": "Museums, landmarks and Sablon pastry shops, with breakfast cafés, lunches, dinners and late bars checked against their own websites.",
+    "highlights": [
+      "Atomium",
+      "Magritte Museum",
+      "Comics Art Museum",
+      "Art & History Museum"
+    ],
+    "tip": "The Magritte Museum, Art & History Museum, Train World and KBR museum all close on Mondays, so build a Monday around the Atomium, which opens daily, or the House of European History, which opens at 1 pm on Mondays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and midweek",
+        "copy": "The Magritte Museum, Art & History Museum, Train World and KBR museum close on Mondays, and the Comics Art Museum does too outside July and August. Brasserie Cantillon closes on Wednesdays, Sundays and public holidays, and Les Brigittines closes at weekends."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "On site at the Atomium",
+        "copy": "The Atomium's site says tickets are exceptionally sold only at its on-site ticket office, and it closes for maintenance from 18 January to 5 February 2027. The Comics Art Museum says no reservation is needed, and the House of European History is free, with booking required for groups of 10 or more."
+      },
+      {
+        "label": "Last entry",
+        "value": "Earlier than closing",
+        "copy": "Train World's last admission is at 3:30 pm and the Atomium's last entry is at 5:30 pm. Magritte Museum ticket offices close at 4:30 pm on weekdays and 5:30 pm at weekends, and walk-in visitors use the main entrance at Rue de la Régence 3."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags and dogs",
+        "copy": "The Royal Museums of Fine Arts accept suitcases in their cloakrooms only if they are smaller than 55x50x35 cm. Brasserie Cantillon does not allow dogs in the brewery."
+      }
+    ],
+    "dek": "Plan Mondays with care: several major museums close that day, while the Atomium opens daily and the bars run late.",
+    "intro": [
+      "Brussels rewards a plan built around opening days. The Atomium at Place de l'Atomium opens every day from 10 am to 6 pm, with last entry at 5:30 pm, but its upper-sphere Panorama level is temporarily inaccessible and tickets are, exceptionally, sold only at the on-site ticket office. It also closes for annual maintenance from 18 January to 5 February 2027. In the centre, the Magritte Museum on Place Royale and the Comics Art Museum on Rue des Sables both close on Mondays, although the comics museum opens on most Mondays in July and August.",
+      "Several current exhibitions run well into 2027. The Comics Art Museum has Mangatopia until 17 May 2027 and Lucky Luke rides again! until 12 September 2027. At the Art & History Museum in Cinquantenaire Park, Inuit – Impressions of the Canadian Far North runs until 18 April 2027, while the Antiquities wing is closed for renovation. The Museum of Natural Sciences shows Animazing until 29 August 2027, and Train World in Schaerbeek has Fashion & Trains until the same date, with last admission at 3:30 pm. Nearby Autoworld opens 75 Years of Ferrari in Belgium on 19 December 2026, running to 28 February 2027.",
+      "For something sweet, Maison Dandoy's shop at Rue au Beurre 31 lists daily hours of 10 am to 9 pm, and Wittamer on Place du Grand Sablon says it is open seven days a week, with hours varying by shop. Le Pain Quotidien on Rue des Sablons opens at 8 am every day, and MOK Coffee on Rue Antoine Dansaert opens at 8 am on weekdays. For lunch, the Noordzee Mer du Nord fish bar on Sint-Katelijnestraat serves from 11 am Tuesday to Sunday. Les Brigittines on Place de la Chapelle opens Monday to Friday only and closes on public holidays.",
+      "Evenings can run late. L'Archiduc on Rue Antoine Dansaert opens every day from 4 pm to 5 am, with jazz sets on Saturday and Sunday from 5 pm, though it closes on Christmas Eve. À la Mort Subite is open Monday to Saturday from 11 am to midnight and lists Sunday as closed. Aux Armes de Bruxelles on Rue des Bouchers serves from noon daily except Monday, when it opens at 6 pm, and it is closed on the evening of 31 December. To see where lambic is made, Brasserie Cantillon on Rue Gheude closes on Wednesdays, Sundays and public holidays."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the Atomium, which opens daily, and save the Magritte Museum and Comics Art Museum for a day other than Monday."
+      ],
+      [
+        "A slower morning",
+        "Le Pain Quotidien on Rue des Sablons opens at 8 am every day, and MOK Coffee on Rue Antoine Dansaert opens at 8 am on weekdays."
+      ],
+      [
+        "Before booking",
+        "Check closing days: the Magritte Museum, Art & History Museum, Train World and KBR museum close on Mondays, Brasserie Cantillon closes on Wednesdays and Sundays, and the Atomium closes from 18 January to 5 February 2027."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. No park or food market could be confirmed: the official Brussels Environment page for Parc du Cinquantenaire and the City of Brussels page for Marché du Midi were not found. Sites that could not be read include the Brussels City Museum, Bon Bon and Hotel Amigo (HTTP 403), the Parlamentarium (TLS error), Fritland, Maison Antoine and Restaurant Vincent (connection reset), and Comme chez Soi, Moeder Lambic, Hortense and La Quincaillerie (domains did not resolve); the Horta Museum, Nüetnigenough and Brasserie Ploegmans returned blank pages. Partial information: the MIM's hours could not be read (practical page 403) and its restaurant is listed as temporarily closed; Autoworld publishes only a same-day hours notice; Botanique publishes no visitor hours; Wittamer does not show Sablon shop hours; the Museum of Natural Sciences lists no Monday hours without stating a closing day; Noordzee Mer du Nord announces changed hours in the second half of December; À la Mort Subite announces exceptional Sunday openings during the Christmas market without dates; the Art & History Museum's Asia and Americas galleries were closed until 13 December 2026. Choco-Story Brussels, Zennebar and Le Cercle des Voyageurs show current hours but no dated 2026 programme.",
+  "injectionLikeText": []
+}

@@ -5,6 +5,695 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Brussels, Belgium": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-11",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. No park or food market could be confirmed: the official Brussels Environment page for Parc du Cinquantenaire and the City of Brussels page for Marché du Midi were not found. Sites that could not be read include the Brussels City Museum, Bon Bon and Hotel Amigo (HTTP 403), the Parlamentarium (TLS error), Fritland, Maison Antoine and Restaurant Vincent (connection reset), and Comme chez Soi, Moeder Lambic, Hortense and La Quincaillerie (domains did not resolve); the Horta Museum, Nüetnigenough and Brasserie Ploegmans returned blank pages. Partial information: the MIM's hours could not be read (practical page 403) and its restaurant is listed as temporarily closed; Autoworld publishes only a same-day hours notice; Botanique publishes no visitor hours; Wittamer does not show Sablon shop hours; the Museum of Natural Sciences lists no Monday hours without stating a closing day; Noordzee Mer du Nord announces changed hours in the second half of December; À la Mort Subite announces exceptional Sunday openings during the Christmas market without dates; the Art & History Museum's Asia and Americas galleries were closed until 13 December 2026. Choco-Story Brussels, Zennebar and Le Cercle des Voyageurs show current hours but no dated 2026 programme.",
+    "sourceUrls": [
+      "docs/content-research/brussels-2026-12-11.md",
+      "docs/content-research/brussels-2026-12-11.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Brussels City Museum / GardeRobe MannekenPis",
+        "url": "https://www.brusselscitymuseum.brussels/en",
+        "checkedOn": "2026-12-11",
+        "reason": "official site returned HTTP 403 to automated fetch"
+      },
+      {
+        "name": "Horta Museum",
+        "url": "https://www.hortamuseum.be/en",
+        "checkedOn": "2026-12-11",
+        "reason": "official pages returned only a title and placeholder image; no address or hours readable"
+      },
+      {
+        "name": "Mini-Europe",
+        "url": "https://www.minieurope.com/en",
+        "checkedOn": "2026-12-11",
+        "reason": "official site gives only \"Bruparck – 1020 Laeken\", no street address"
+      },
+      {
+        "name": "Cathedral of St Michael and St Gudula",
+        "url": "https://www.cathedralestmichel.be/",
+        "checkedOn": "2026-12-11",
+        "reason": "site shows no address or hours and carries links to unrelated casino sites; not treated as reliable"
+      },
+      {
+        "name": "Parlamentarium",
+        "url": "https://www.parlamentarium.eu/",
+        "checkedOn": "2026-12-11",
+        "reason": "TLS error on fetch"
+      },
+      {
+        "name": "Comme chez Soi",
+        "url": "https://www.comme-chez-soi.be/",
+        "checkedOn": "2026-12-11",
+        "reason": "domain did not resolve (ENOTFOUND)"
+      },
+      {
+        "name": "Chez Léon (Rue des Bouchers)",
+        "url": "https://www.chezleon.be/",
+        "checkedOn": "2026-12-11",
+        "reason": "homepage header contains a hidden code-like string performing a DNS lookup to an unrelated domain; held back pending a manual check"
+      },
+      {
+        "name": "Delirium Café",
+        "url": "https://www.deliriumvillage.com/",
+        "checkedOn": "2026-12-11",
+        "reason": "official site gives only \"Impasse de la Fidélité\" with no number, no hours, footer dated 2018"
+      },
+      {
+        "name": "Moeder Lambic",
+        "url": "https://www.moederlambic.com/",
+        "checkedOn": "2026-12-11",
+        "reason": "domain did not resolve (ENOTFOUND)"
+      },
+      {
+        "name": "Hotel Amigo bars and restaurant",
+        "url": "https://www.roccofortehotels.com/hotels-and-resorts/hotel-amigo/restaurants-and-bars/",
+        "checkedOn": "2026-12-11",
+        "reason": "official page returned HTTP 403"
+      },
+      {
+        "name": "Fritland",
+        "url": "https://www.fritland.be/",
+        "checkedOn": "2026-12-11",
+        "reason": "connection reset on fetch"
+      },
+      {
+        "name": "Maison Antoine",
+        "url": "https://www.maisonantoine.be/",
+        "checkedOn": "2026-12-11",
+        "reason": "connection reset on fetch"
+      },
+      {
+        "name": "Restaurant Vincent",
+        "url": "https://www.restaurantvincent.com/",
+        "checkedOn": "2026-12-11",
+        "reason": "connection reset on fetch"
+      },
+      {
+        "name": "Belga Queen",
+        "url": "https://www.belgaqueen.be/",
+        "checkedOn": "2026-12-11",
+        "reason": "official domain redirects to an unrelated food blog (foodblog.be)"
+      },
+      {
+        "name": "Pierre Marcolini (Grand Sablon)",
+        "url": "https://www.marcolini.com/",
+        "checkedOn": "2026-12-11",
+        "reason": "fetched page lists no Brussels boutique address; footer dated 2022"
+      },
+      {
+        "name": "Neuhaus (Galerie de la Reine)",
+        "url": "https://www.neuhauschocolates.com/en_BE/stores",
+        "checkedOn": "2026-12-11",
+        "reason": "store locator showed no store details"
+      },
+      {
+        "name": "OR Coffee",
+        "url": "https://www.orcoffee.be/",
+        "checkedOn": "2026-12-11",
+        "reason": "official site lists no Brussels coffee bar address"
+      },
+      {
+        "name": "Hortense",
+        "url": "https://www.hortense.bar/",
+        "checkedOn": "2026-12-11",
+        "reason": "domain did not resolve (ENOTFOUND)"
+      },
+      {
+        "name": "Nüetnigenough",
+        "url": "https://www.nuetnigenough.be/",
+        "checkedOn": "2026-12-11",
+        "reason": "page returned only a title; no address or hours readable"
+      },
+      {
+        "name": "La Quincaillerie",
+        "url": "https://www.laquincaillerie.be/",
+        "checkedOn": "2026-12-11",
+        "reason": "domain did not resolve (ENOTFOUND)"
+      },
+      {
+        "name": "Brasserie Ploegmans",
+        "url": "https://www.ploegmans.be/",
+        "checkedOn": "2026-12-11",
+        "reason": "page returned only \"Document sans titre\"; nothing readable"
+      },
+      {
+        "name": "Bon Bon",
+        "url": "https://www.bon-bon.be/",
+        "checkedOn": "2026-12-11",
+        "reason": "official site returned HTTP 403"
+      },
+      {
+        "name": "Brussels Beer Project (Dansaert)",
+        "url": "https://www.beerproject.be/",
+        "checkedOn": "2026-12-11",
+        "reason": "homepage names the taproom without address; taproom page returned 404"
+      },
+      {
+        "name": "Gare Maritime food market (Tour & Taxis)",
+        "url": "https://www.tour-taxis.com/en",
+        "checkedOn": "2026-12-11",
+        "reason": "site gives a Tour & Taxis address but no current food market details or hours"
+      },
+      {
+        "name": "Parc du Cinquantenaire",
+        "url": "https://environnement.brussels/citoyen/lieux/parcs-et-jardins/parc-du-cinquantenaire",
+        "checkedOn": "2026-12-11",
+        "reason": "official Brussels Environment page not found (404); no official current page read"
+      },
+      {
+        "name": "Marché du Midi",
+        "url": "https://www.bruxelles.be/marche-du-midi",
+        "checkedOn": "2026-12-11",
+        "reason": "official City of Brussels page returned 404"
+      },
+      {
+        "name": "Winter Wonders (Plaisirs d'Hiver)",
+        "url": "https://www.winterwonders.be/en",
+        "checkedOn": "2026-12-11",
+        "reason": "seasonal event ending in early January, not a lasting place; not checked further"
+      },
+      {
+        "name": "A local market in Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood food walk",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal from Belgium",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cooking or tasting experience",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market in Your main base in Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-focused walk through A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature dinner from Belgium",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tasting or cooking experience",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided market walk in Your main base in Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-cost local meal in A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free neighborhood wandering",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A casual cafe stop",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private food walk or cooking class",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A neighborhood food walk",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for a day trip",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A neighborhood food walk",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly market walk",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food hall everyone can browse",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short neighborhood walk",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure afternoon",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A local market in Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Brussels market or cafe",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided food walk through A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class or tasting",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Belgium",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A local market in Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A local market in Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A local market in Brussels and A neighborhood food walk",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Belgium near A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A local market in Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Brussels",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Atomium": {
+        "url": "https://atomium.be/atomium-opening_hours",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Hours page lists exceptions for \"December 24 and 31, 2026\" and a closure from 18 January to 5 February 2027 \"for the annual maintenance\". Home page: the Panorama level \"is temporarily inaccessible\"; tickets \"available on site only, at the Atomium ticket office\"."
+      },
+      "Comics Art Museum": {
+        "url": "https://www.comicscenter.net/en/home",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Current exhibitions Mangatopia (16.10.26 to 17.05.27) and Lucky Luke rides again! (11.12.26 to 12.09.27); news dated 3 September 2026."
+      },
+      "Magritte Museum": {
+        "url": "https://fine-arts-museum.be/en/visit/planning-my-visit/opening-hours",
+        "sourceType": "official public operator (Royal Museums of Fine Arts of Belgium)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Current hours page with ticket-office times and exceptions; home page lists current exhibitions such as \"Jean Brusselmans\" and a September 2026 news item on joining the museum pass."
+      },
+      "Musical Instruments Museum (MIM)": {
+        "url": "https://www.mim.be/en",
+        "sourceType": "official public operator (Royal Museums of Art and History)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Concert listings dated 12.12.2026, 13.12.2026 and 15.12.2026; museum restaurant listed as \"temporary closed\"."
+      },
+      "Art & History Museum": {
+        "url": "https://www.artandhistory.museum/en/practical-information",
+        "sourceType": "official public operator (Royal Museums of Art and History)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Exhibitions Inuit – Impressions of the Canadian Far North (16 October 2026 to 18 April 2027) and Pétermonostora (12 November 2026 to 11 April 2027); Antiquities wing closed for renovation, no reopening date."
+      },
+      "Museum of Natural Sciences": {
+        "url": "https://www.naturalsciences.be/en/museum",
+        "sourceType": "official public operator (Royal Belgian Institute of Natural Sciences)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Temporary exhibition Animazing \"16.10.26 → 29.08.27\"; permanent Dinosaur Gallery listed."
+      },
+      "Autoworld": {
+        "url": "https://www.autoworld.be/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Upcoming exhibition \"75 Years of Ferrari in Belgium - A Love Story\" from 19 December 2026 to 28 February 2027; page shows \"Today open from 10h00 - 18h00\"."
+      },
+      "Train World": {
+        "url": "https://www.trainworld.be/en/visitor-information",
+        "sourceType": "operator's own site (SNCB-NMBS)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Exhibition Fashion & Trains \"18/09/26 - 29/08/27\"; notice that the Salle des Pas Perdus is closed on 04/12/2026."
+      },
+      "Coudenberg Palace": {
+        "url": "https://www.coudenberg.brussels/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Sixth Coudenberg Sound Box Fest with a concert dated 13 Dec 2026; Christmas holiday children's activities; footer \"© 2026\"."
+      },
+      "House of European History": {
+        "url": "https://historia.europa.eu/en",
+        "sourceType": "official public operator (European Parliament)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "News dated 18 and 23 November 2026; \"Entrance is free. Booking required for groups of 10+\"."
+      },
+      "Choco-Story Brussels": {
+        "url": "https://www.choco-story-brussels.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Current hours notice \"Ouvert tous les jours entre 10h et 18h\" and a praline-making demonstration included in the visit; no 2026-dated item seen."
+      },
+      "Cinéma Galeries": {
+        "url": "https://www.galeries.be/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Screenings listed for 14 to 30 December and releases dated 23 December 2026 and January to April 2027; \"Purchased tickets are non-refundable.\""
+      },
+      "Botanique": {
+        "url": "https://www.botanique.be/en",
+        "sourceType": "official public operator (Centre Culturel de la Fédération Wallonie-Bruxelles)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Exhibition Un équilibre temporaire from 13 Dec 2026 to 07 Mar 2027; concerts listed from December 2026 to April 2027."
+      },
+      "KBR museum": {
+        "url": "https://www.kbr.be/en/",
+        "sourceType": "official public operator (KBR, Royal Library of Belgium)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Agenda items dated 12.12.2026, 18.12.2026 and 19.02.2027."
+      },
+      "Aux Armes de Bruxelles": {
+        "url": "https://www.auxarmesdebruxelles.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Story headed \"... tot chef Cédric Callenaere in 2026\"; notice \"Op donderdagavond 31 december is ons restaurant uitzonderlijk gesloten\"; menu suggestions renewed every six weeks with seasonal cocktails."
+      },
+      "Les Brigittines": {
+        "url": "https://www.lesbrigittines.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "\"Lunch des Brigittines\" at 38 € served \"du lundi 7 au vendredi 11 décembre\" (weekdays matching December 2026); online reservations."
+      },
+      "Noordzee Mer du Nord": {
+        "url": "https://www.noordzeemerdunord.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Maatjesfestival 28.06.2026 and an end-of-year menu; notice of changed hours \"In het tweede deel van december\"."
+      },
+      "Le Cercle des Voyageurs": {
+        "url": "https://www.lecercledesvoyageurs.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "\"Nous sommes ouverts pour les fêtes\"; footer \"© Le Cercle des Voyageurs 2026\"."
+      },
+      "À la Mort Subite": {
+        "url": "https://www.alamortsubite.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Banner \"MARCHE DE NOËL PLAISIR D'HIVER 2026\" announcing exceptional Sunday openings (dates not given); footer \"© à la mort subite 2026\"."
+      },
+      "Brasserie Cantillon": {
+        "url": "https://www.cantillon.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "\"FERMETURE ANNUELLE EN 2026 DU LUNDI 27 JUILLET AU SAMEDI 01 AOUT INCLUS\" and 2026–2027 holiday dates listed."
+      },
+      "L'Archiduc": {
+        "url": "https://archiduc.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "News post \"BIRTHE live at L'Archiduc, Brussels, 6 November 2026\"; weekend jazz sets from 5 pm."
+      },
+      "Zennebar (Brasserie de la Senne)": {
+        "url": "https://www.brasseriedelasenne.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Current hours for bar, shop and warehouse published; no 2026-dated item seen."
+      },
+      "Wittamer (Grand Sablon)": {
+        "url": "https://www.wittamer.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Catalogue \"Autumn / Winter 2026-2027\" and an end-of-year collection; footer \"© copyright wittamer.com - 2026\"."
+      },
+      "Le Pain Quotidien (Sablon)": {
+        "url": "https://www.lepainquotidien.com/be/en/stores/sablon",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Store page lists holiday hours for 24/12/2026 (08:00 until 16:00); click and collect offered."
+      },
+      "MOK Coffee (Dansaert)": {
+        "url": "https://www.mokcoffee.be/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Shop lists a \"WINTER 26-27\" Costa Rica coffee; café hours published."
+      },
+      "Maison Dandoy (Rue au Beurre)": {
+        "url": "https://maisondandoy.com/boutiques?lang=en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Boutique page lists 2026 pop-up dates (\"From 23 November 2026 to 31 December 2026\"); home page: gift boxes \"collect in store from 18 December\"."
+      }
+    }
+  },
   "Valencia, Spain": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-11",
