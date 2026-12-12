@@ -1,0 +1,879 @@
+{
+  "city": "Valencia, Spain",
+  "checkedOn": "2026-12-11",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Catedral de Valencia",
+      "kind": "landmark",
+      "url": "https://www.catedraldevalencia.es/",
+      "sourceType": "operator's own site (Cathedral chapter)",
+      "address": "C/ Barchilla, 1, (46003) Valencia, España (acceso por la Puerta de los Hierros)",
+      "operatingEvidence": "News dated 9 Dec 2026 ('El Arzobispo preside la misa solemne de la Inmaculada en la Catedral') and 23 Nov 2026; current visiting timetable published.",
+      "hours": "Winter period, cultural visit: Monday to Friday 10:30-18:30, Saturday 10:30-17:30, Sunday 14:00-17:30 (last entry 17:30 weekdays, 16:30 weekends). Ticket prices not on the page read.",
+      "confidence": "high"
+    },
+    {
+      "name": "IVAM",
+      "kind": "museum",
+      "url": "https://www.ivam.es/es/",
+      "sourceType": "official public operator (Institut Valencià d'Art Modern)",
+      "address": "Guillem de Castro, 118, 46003 València",
+      "operatingEvidence": "Current exhibitions including 'Regina de Miguel. Un mundo turbiamente vivo' (28 Oct 2026 - 11 Apr 2027) and 'La mujer en la obra de Julio González' (27 Mar 2026 - 13 Jun 2027).",
+      "hours": "'De martes a domingo de 10:00 a 19:00 horas.' 'Lunes cerrado.'",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo de Bellas Artes de Valencia",
+      "kind": "museum",
+      "url": "https://museobellasartesvalencia.gva.es/es/",
+      "sourceType": "official public operator (Generalitat Valenciana)",
+      "address": "C/ San Pío V, 9, 46010 VALENCIA (from https://museobellasartesvalencia.gva.es/es/informacion-practica)",
+      "operatingEvidence": "Current exhibition 'Magdalena. Ni santa ni pecadora' (29 Oct 2026 - 14 Feb 2027); news item dated 6 Oct 2026. 'Entrada gratuita'.",
+      "hours": "Hours page (undated): Tuesday to Sunday 10:00-20:00, closed Mondays and on 1 January and 25 December.",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo Nacional de Cerámica González Martí",
+      "kind": "museum",
+      "url": "https://www.cultura.gob.es/mnceramica/home.html",
+      "sourceType": "official public operator (Ministerio de Cultura)",
+      "address": "c/ Poeta Querol, 2, 46002 Valencia",
+      "operatingEvidence": "'Educación 2026-2027' programme and 2026 acquisitions page; notice that some rooms 'podrían estar cerradas al público por motivos de falta de personal de vigilancia'.",
+      "hours": "not published on the page read",
+      "confidence": "high"
+    },
+    {
+      "name": "La Lonja de la Seda",
+      "kind": "landmark",
+      "url": "https://www.valencia.es/cas/cultura/museos-y-monumentos/-/content/lonja",
+      "sourceType": "official public operator (Ajuntament de València)",
+      "address": "Pza del Mercado s/n, Valencia",
+      "operatingEvidence": "City museums page with 2026 visitor and education catalogues (dated 04092026) and current prices: individual entry 2 euros, free on Sundays and public holidays.",
+      "hours": "16 Oct - 14 Mar: Tuesday to Saturday 10:00-18:00; Monday, Sunday and holidays 10:00-15:00. 15 Mar - 15 Oct: Tuesday to Saturday 10:00-19:00. Closed 1 Jan, 1 May, 25 Dec; afternoon closure 24 and 31 Dec. (The city's separate Infociudad page gives Monday to Saturday 10:00-19:00, Sundays and holidays 10:00-14:00, and also lists 6 Jan as closed.)",
+      "confidence": "high"
+    },
+    {
+      "name": "Torres de Serranos",
+      "kind": "landmark",
+      "url": "https://www.valencia.es/cas/cultura/museos-y-monumentos/-/content/torres-de-serranos",
+      "sourceType": "official public operator (Ajuntament de València)",
+      "address": "Pza de los Fueros, Valencia",
+      "operatingEvidence": "City museums page with 2026 education catalogues and current prices: 2 euros, free on Sundays and public holidays, 6-euro three-day bono.",
+      "hours": "16 Oct - 14 Mar: Tuesday to Saturday 10:00-18:00, Sundays and holidays 10:00-15:00. 15 Mar - 15 Oct: Tuesday to Saturday 10:00-19:00. Closed 1 Jan, 1 May, 25 Dec; afternoon closure 24 and 31 Dec.",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo Fallero",
+      "kind": "museum",
+      "url": "https://www.valencia.es/cas/cultura/museos-y-monumentos/-/content/museo-fallero",
+      "sourceType": "official public operator (Ajuntament de València)",
+      "address": "Montolivet, 4, 46006 València",
+      "operatingEvidence": "City museums page with 2026 guided-visit and education catalogues; free on Sundays and public holidays; audioguide 1 euro.",
+      "hours": "Tuesday to Saturday 10:00-19:00 (last individual entry 18:00); Sundays and holidays 10:00-14:00. Closed every Monday and on 1 Jan, 6 Jan, 1 May and 25 Dec.",
+      "confidence": "high"
+    },
+    {
+      "name": "Bioparc Valencia",
+      "kind": "park",
+      "url": "https://www.bioparcvalencia.es/",
+      "sourceType": "operator's own site",
+      "address": "Av. Pío Baroja, 3, Campanar, 46015 València, Valencia (from https://www.bioparcvalencia.es/como-llegar/)",
+      "operatingEvidence": "News dated 4 Nov - 10 Dec 2026 and the 'BIOnadal' offer 'Del 1 de diciembre 2026 al 6 de enero 2027'; online ticket sales.",
+      "hours": "Agenda page: 'Abrimos todos los días del año'; 'Acceso: hasta una hora antes del cierre'. Daily times not readable (calendar showed 'error api').",
+      "confidence": "high"
+    },
+    {
+      "name": "Oceanogràfic",
+      "kind": "museum",
+      "url": "https://www.oceanografic.org/contacto/",
+      "sourceType": "operator's own site",
+      "address": "Carrer d'Eduardo Primo Yúfera, 1, 46013 Valencia - España",
+      "operatingEvidence": "'Abierto todo el año, de lunes a domingo'; online ticket booking ('Reserva tu entrada'); footer '2026 © Oceanogràfic'.",
+      "hours": "Daily times not published on the pages read.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Jardí Botànic de la Universitat de València",
+      "kind": "park",
+      "url": "https://www.jardibotanic.org/",
+      "sourceType": "official public operator (Universitat de València)",
+      "address": "C/ Quart 80 46008 València",
+      "operatingEvidence": "Weekend guided tours 'JULIOL 2026 - DESEMBRE 2027' and December 2026 concerts and workshops.",
+      "hours": "not published on the page read (hours page returned 404)",
+      "confidence": "high"
+    },
+    {
+      "name": "Parque Gulliver",
+      "kind": "park",
+      "url": "https://www.valencia.es/es/-/infociudad-instalaciones-jard%C3%8Dn-del-turia-parque-gulliver-tram-xii-",
+      "sourceType": "official public operator (Ajuntament de València, Infociudad)",
+      "address": "JARDÍ DEL TURIA (TRAM XII), s/n, 46009, València",
+      "operatingEvidence": "Undated city listing with month-by-month hours and 'Entrada gratuita al jardín del Turia y al Parque Gulliver'; closed on the first Tuesday of each month and when the figure is wet or there is a weather alert.",
+      "hours": "Undated city listing: January, February, November and December 10:00-17:30; March and October 10:00-19:00; April, May, June and September 10:00-20:00; July and August 10:00-13:30 and 17:30-21:00.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Racó de l'Olla Interpretation Centre (Albufera)",
+      "kind": "scenic",
+      "url": "https://www.valencia.es/es/-/infociudad-centro-de-interpretaci%C3%93n-rac%C3%93-de-l-olla-parque-natural-de-la-albufera",
+      "sourceType": "official public body (Ajuntament de València, Infociudad)",
+      "address": "CTRA. DEL PALMAR, s/n, 46012 València",
+      "operatingEvidence": "Undated city listing with daily hours and 'Información y reservas: 96.386.80.50'.",
+      "hours": "Undated city listing: 'de lunes a domingo de 9:00 a 14:00 horas'; closed '1 y 6 de enero, 24, 25 y 31 de diciembre'.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mercado Central",
+      "kind": "market",
+      "url": "https://www.mercadocentralvalencia.es/",
+      "sourceType": "operator's own site (vendors' association)",
+      "address": "PLAÇA CIUTAT DE BRUGES, S/N, 46001 VALÈNCIA",
+      "operatingEvidence": "Hours notice and a 2026 transparency section; Central Bar's site reports on 26 Nov 2026 that it is expanding inside the market.",
+      "hours": "'De lunes a sábado de 7.30 a 15.00h'",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mercado de Colón",
+      "kind": "market",
+      "url": "https://www.mercadocolon.es/",
+      "sourceType": "operator's own site",
+      "address": "Calle Jorge Juan 19, 46004 Valencia",
+      "operatingEvidence": "Event 'Villancicos - Coros de los colegios', '14 - 23 diciembre 2026'; directory of current cafés, restaurants and horchaterías.",
+      "hours": "'Lunes a jueves de 07:30am a 2:00am'; 'Viernes y sábado de 07:30am a 3:00am'; 'Domingo de 07:30am a 2:00am'",
+      "confidence": "high"
+    },
+    {
+      "name": "Central Bar (Mercado Central)",
+      "kind": "meal",
+      "url": "https://www.centralbar.es/",
+      "sourceType": "operator's own site",
+      "address": "'Central Bar está dentro del Mercado Central de Valencia, en la Plaça de la Ciutat de Bruges, Valencia.'",
+      "operatingEvidence": "News dated 26 Nov 2026 that Central Bar 'triplica su capacidad'; current daily suggestions with prices; no reservations, first come first served.",
+      "hours": "Monday to Saturday 9:00-15:00; closed Sundays and public holidays.",
+      "confidence": "high"
+    },
+    {
+      "name": "Ricard Camarena Restaurant",
+      "kind": "meal",
+      "url": "https://ricardcamarena.com/",
+      "sourceType": "operator's own site (Arrop Grup Gastronòmic)",
+      "address": "Avenida de Burjassot 54, Bombas Gens Centre d'Arts Digitals, 46009 Valencia",
+      "operatingEvidence": "News that it 'revalida sus dos Estrellas MICHELIN por novena edición consecutiva' (Nov 2026); online booking; menus Experience 250 euros, Recorrido 220 euros, Menú Carta 195 euros, drinks not included.",
+      "hours": "Lunch Friday and Saturday 13:30-15:00; dinner Tuesday to Saturday 20:00-21:30; closed Sundays and Mondays.",
+      "confidence": "high"
+    },
+    {
+      "name": "Canalla Bistro",
+      "kind": "meal",
+      "url": "https://canallabistro.com/",
+      "sourceType": "operator's own site",
+      "address": "Maestro Jose Serrano, 5, 46005, Valencia",
+      "operatingEvidence": "Christmas home-cooking boxes and a New Year's Eve booking promotion; reservations via its website, Google, TheFork or OpenTable; walk-ins welcome, 15-minute courtesy time.",
+      "hours": "not published on the page read",
+      "confidence": "high"
+    },
+    {
+      "name": "Habitual (Mercado de Colón)",
+      "kind": "meal",
+      "url": "https://ricardcamarena.com/",
+      "sourceType": "operator's own group site (Arrop Grup Gastronòmic); habitual.es returned HTTP 468",
+      "address": "C/ Jorge Juan, 19, Mercado de Colón (planta inferior), 46004 Valencia",
+      "operatingEvidence": "Listed on the group's site dated '12.12.26' with a booking link (habitual.es/reserva); also listed in Mercado de Colón's current restaurant directory.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Casa Montaña",
+      "kind": "meal",
+      "url": "https://www.emilianobodega.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle José Benlliure, 69 46011 Valencia",
+      "operatingEvidence": "Grant notice under 'Ayudas para mejorar el posicionamiento del sector turístico para el año 2026' for 'una experiencia gastronómica singular en Casa Montaña'; booking link.",
+      "hours": "not published on the page read",
+      "confidence": "high"
+    },
+    {
+      "name": "La Pepica",
+      "kind": "meal",
+      "url": "https://www.lapepica.com/",
+      "sourceType": "operator's own site",
+      "address": "Avenida Neptuno nº 6 46011 VALENCIA",
+      "operatingEvidence": "Bookings 'solo' by phone or online form; rice dishes take at least 45 minutes after ordering; footer 'LA PEPICA © 2026'.",
+      "hours": "'Lunes - viernes: 13:00h - 16:00h y 19:30h - 23:00h'; 'Sábados - domingos: 12:30h - 16:00h y 19:30h - 23:00h'",
+      "confidence": "medium"
+    },
+    {
+      "name": "Casa Carmela",
+      "kind": "meal",
+      "url": "https://www.casa-carmela.com/",
+      "sourceType": "operator's own site",
+      "address": "Carrer d'Isabel de Villena, 155, Valencia 46011",
+      "operatingEvidence": "Booking by phone, email and online form; 'Toda reserva que no haya sido confirmada por el restaurante no tendrá validez.' No 2026 date seen.",
+      "hours": "'Lunes a sábado de 13.00 a 16.00'; 'Domingos cerrado' (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hotel Las Arenas (Restaurante Sorolla)",
+      "kind": "meal",
+      "url": "https://www.hotelvalencialasarenas.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle Eugenia Viñes, 22-24 46011 Valencia",
+      "operatingEvidence": "'Christmas 2026 brochure' and a booking link with 01/12/2026 check-in; Restaurante Sorolla listed among the hotel's venues.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Hotel Las Arenas (Lobby Bar y terraza)",
+      "kind": "bar",
+      "url": "https://www.hotelvalencialasarenas.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle Eugenia Viñes, 22-24 46011 Valencia",
+      "operatingEvidence": "'Christmas 2026 brochure' on the hotel site; 'Lobby Bar y terraza' listed among its venues.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Atenea Sky",
+      "kind": "bar",
+      "url": "https://ateneasky.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle Moratín, 12, 46002, València, España",
+      "operatingEvidence": "Ticket button 'COMPRAR ENTRADAS 5.12.26' for La Flama Flamenco and a 'Navidad 2026' link; DJ sets and nightly sushi.",
+      "hours": "Inconsistent on the page: 'Todos los días 10:30-1:30' and, in the footer, 'Todos los días 12:00-1:30'.",
+      "confidence": "high"
+    },
+    {
+      "name": "Café de las Horas",
+      "kind": "cafe",
+      "url": "https://www.cafedelashoras.com/",
+      "sourceType": "operator's own site",
+      "address": "C/ Conde de Almodóvar, 1, Valencia",
+      "operatingEvidence": "Current menu (breakfasts until 12:00, cakes, coffees, Agua de Valencia, cocktails); 'No aceptamos reservas'; footer '© 2026 Café de Las Horas'.",
+      "hours": "Every day 10:00-01:30",
+      "confidence": "medium"
+    },
+    {
+      "name": "Horchatería Santa Catalina",
+      "kind": "cafe",
+      "url": "https://www.horchateriasantacatalina.com/",
+      "sourceType": "operator's own site",
+      "address": "Plaza Santa Catalina, 6, 46001 Valencia",
+      "operatingEvidence": "Hours notice and menu: horchata with fartons, chocolate with churros, 'bollería variada', coffee. No 2026 date seen.",
+      "hours": "'Abierto todos los dias | 08:15 - 21:30'",
+      "confidence": "medium"
+    },
+    {
+      "name": "Federal Café (Valencia)",
+      "kind": "cafe",
+      "url": "https://www.federalcafe.es/federalvalencia",
+      "sourceType": "operator's own site",
+      "address": "C/ de l'Ambaixador Vich, 15, Ciutat Vella / 46002/ València",
+      "operatingEvidence": "Brunch and specialty coffee; current menu files named 'carta-26fw' (autumn/winter 2026).",
+      "hours": "'Lunes a Viernes de 9-19h (Cocina de 9-16.30h)'; 'Sábado y Domingo de 9-20h (Cocina de 9-19h)'",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "City of Arts and Sciences",
+      "reason": "Official site refused a secure connection: certificate error 'unable to verify the first certificate'. Not bypassed; Oceanogràfic confirmed separately on its own site.",
+      "url": "https://www.cac.es/es/"
+    },
+    {
+      "name": "Turia Gardens",
+      "reason": "No official page for the garden as a whole was read; Parque Gulliver (Tram XII) confirmed instead from the city's listing.",
+      "url": ""
+    },
+    {
+      "name": "Malvarrosa Beach",
+      "reason": "Beach with no operator page checked; not confirmed.",
+      "url": ""
+    },
+    {
+      "name": "Mercat del Cabanyal",
+      "reason": "No current operating evidence: own site's latest dated items are from 2022-2023, and its address (C/ Martí Grajales, 4) and hours (7:00-14:30) differ from the city listing (Justo Vilar, s/n; 7.30-15.00).",
+      "url": "https://www.mercadocabanyal.es/"
+    },
+    {
+      "name": "Horchatería El Siglo",
+      "reason": "No official site found; tried domain did not resolve (ENOTFOUND).",
+      "url": "https://www.horchateriaelsiglo.com/"
+    },
+    {
+      "name": "Bluebell Coffee",
+      "reason": "Tried domain is parked and for sale; no official site found.",
+      "url": "https://www.bluebellcoffee.com/"
+    },
+    {
+      "name": "Café Madrid",
+      "reason": "No own website found; MYR Hoteles site refused connection (ECONNREFUSED).",
+      "url": "https://www.myrhoteles.com/"
+    },
+    {
+      "name": "La Más Bonita (Patacona / Ruzafa)",
+      "reason": "Branch pages give addresses (Paseo Marítimo de la Patacona, 11, Alboraya; Calle Cádiz, 61) but no hours or current operating evidence.",
+      "url": "https://www.lamasbonita.es/es/restaurantes/patacona"
+    },
+    {
+      "name": "Museo de Historia de Valencia",
+      "reason": "City museum page returned HTTP 404.",
+      "url": "https://www.valencia.es/cas/cultura/museos-y-monumentos/-/content/museo-de-historia-de-valencia"
+    },
+    {
+      "name": "L'Almoina",
+      "reason": "City museum page returned HTTP 404.",
+      "url": "https://www.valencia.es/cas/cultura/museos-y-monumentos/-/content/almoina"
+    },
+    {
+      "name": "Dulce de Leche Boutique",
+      "reason": "No official website found, only social media and directories.",
+      "url": ""
+    },
+    {
+      "name": "Horno San Bartolomé",
+      "reason": "No official website found, only directories and press.",
+      "url": ""
+    },
+    {
+      "name": "Paella by the coast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Central Market lunch",
+      "reason": "generic, not a place (Mercado Central confirmed separately)",
+      "url": ""
+    },
+    {
+      "name": "Ruzafa dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Turia Gardens bike ride",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Cabanyal street walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Albufera sunset",
+      "reason": "generic, not a place (Racó de l'Olla centre confirmed separately)",
+      "url": ""
+    },
+    {
+      "name": "A cafe near Ruzafa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in Cabanyal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dessert stop in Ciutat Vella",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost Ciutat Vella walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public viewpoint near Ruzafa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around Cabanyal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through Cabanyal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood market stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for City of Arts and Sciences",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal in Ciutat Vella",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored day around Turia Gardens bike ride",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening in Ruzafa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Turia Gardens",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Ciutat Vella evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long dinner in Ruzafa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic morning near Cabanyal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Ciutat Vella",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Family-friendly City of Arts and Sciences",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Easy outing around Ruzafa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Cabanyal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A hands-on stop near Ciutat Vella",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic outing with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A treat everyone can agree on",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Early visit to City of Arts and Sciences",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Ciutat Vella cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided Cabanyal street walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or gallery at your own pace",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in Cabanyal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of Cabanyal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Ciutat Vella",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Ciutat Vella",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Ruzafa bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before City of Arts and Sciences",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local pastry to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through Cabanyal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed brunch near Ciutat Vella",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual lunch near Turia Gardens",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local stop around Cabanyal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market lunch in Ciutat Vella",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quick meal between sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday table in Ruzafa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower dinner in Cabanyal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty near Ciutat Vella",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Ciutat Vella",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Ruzafa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Malvarrosa Beach",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A late drink after dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A rooftop or waterfront evening",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Ciutat Vella",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Ruzafa morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before City of Arts and Sciences",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A fresh bake near Cabanyal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A pastry stop between neighborhoods",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Ciutat Vella",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Ruzafa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup near Cabanyal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A coffee stop before the first sight",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood cafe break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view with your morning coffee",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Catedral de Valencia",
+        "La Lonja de la Seda",
+        "Torres de Serranos",
+        "Oceanogràfic"
+      ],
+      "bestFirstTimers": [
+        "Catedral de Valencia",
+        "Mercado Central",
+        "La Lonja de la Seda",
+        "IVAM"
+      ],
+      "bestRestaurants": [
+        "Ricard Camarena Restaurant",
+        "Casa Montaña",
+        "Canalla Bistro",
+        "La Pepica"
+      ],
+      "bestBudget": [
+        "Museo de Bellas Artes de Valencia",
+        "Parque Gulliver",
+        "Central Bar (Mercado Central)",
+        "Torres de Serranos"
+      ],
+      "bestLuxury": [
+        "Ricard Camarena Restaurant",
+        "Hotel Las Arenas (Restaurante Sorolla)",
+        "Hotel Las Arenas (Lobby Bar y terraza)"
+      ],
+      "bestCouples": [
+        "Atenea Sky",
+        "Jardí Botànic de la Universitat de València",
+        "Hotel Las Arenas (Lobby Bar y terraza)",
+        "Racó de l'Olla Interpretation Centre (Albufera)"
+      ],
+      "bestKids": [
+        "Bioparc Valencia",
+        "Oceanogràfic",
+        "Parque Gulliver",
+        "Museo Fallero"
+      ],
+      "bestSolo": [
+        "IVAM",
+        "Museo de Bellas Artes de Valencia",
+        "Central Bar (Mercado Central)",
+        "Jardí Botànic de la Universitat de València"
+      ],
+      "bestUnique": [
+        "Museo Fallero",
+        "Museo Nacional de Cerámica González Martí",
+        "Racó de l'Olla Interpretation Centre (Albufera)",
+        "Horchatería Santa Catalina"
+      ],
+      "bestBreakfast": [
+        "Café de las Horas",
+        "Federal Café (Valencia)",
+        "Horchatería Santa Catalina",
+        "Mercado de Colón"
+      ],
+      "bestLunch": [
+        "Central Bar (Mercado Central)",
+        "Casa Carmela",
+        "La Pepica",
+        "Habitual (Mercado de Colón)"
+      ],
+      "bestDinner": [
+        "Ricard Camarena Restaurant",
+        "Canalla Bistro",
+        "Casa Montaña",
+        "Hotel Las Arenas (Restaurante Sorolla)"
+      ],
+      "bestCocktails": [
+        "Atenea Sky",
+        "Café de las Horas",
+        "Hotel Las Arenas (Lobby Bar y terraza)"
+      ],
+      "bestBakeries": [
+        "Horchatería Santa Catalina",
+        "Café de las Horas"
+      ],
+      "bestCoffee": [
+        "Federal Café (Valencia)",
+        "Café de las Horas",
+        "Horchatería Santa Catalina",
+        "Mercado de Colón"
+      ]
+    },
+    "queries": {
+      "Catedral de Valencia": "Catedral de Valencia Calle Barchilla 1 Valencia",
+      "IVAM": "IVAM Guillem de Castro 118 Valencia",
+      "Museo de Bellas Artes de Valencia": "Museo de Bellas Artes San Pío V 9 Valencia",
+      "Museo Nacional de Cerámica González Martí": "Museo Nacional de Cerámica González Martí Poeta Querol 2 Valencia",
+      "La Lonja de la Seda": "Lonja de la Seda Plaza del Mercado Valencia",
+      "Torres de Serranos": "Torres de Serranos Plaza de los Fueros Valencia",
+      "Museo Fallero": "Museo Fallero Montolivet 4 Valencia",
+      "Bioparc Valencia": "Bioparc Valencia Avenida Pío Baroja 3 Valencia",
+      "Oceanogràfic": "Oceanogràfic Carrer d'Eduardo Primo Yúfera 1 Valencia",
+      "Jardí Botànic de la Universitat de València": "Jardí Botànic Carrer de Quart 80 Valencia",
+      "Parque Gulliver": "Parque Gulliver Jardí del Turia Tram XII Valencia",
+      "Racó de l'Olla Interpretation Centre (Albufera)": "Racó de l'Olla Carretera del Palmar Valencia",
+      "Mercado Central": "Mercado Central Plaça Ciutat de Bruges Valencia",
+      "Mercado de Colón": "Mercado de Colón Calle Jorge Juan 19 Valencia",
+      "Central Bar (Mercado Central)": "Central Bar Mercado Central Plaça Ciutat de Bruges Valencia",
+      "Ricard Camarena Restaurant": "Ricard Camarena Restaurant Avenida de Burjassot 54 Valencia",
+      "Canalla Bistro": "Canalla Bistro Maestro José Serrano 5 Valencia",
+      "Habitual (Mercado de Colón)": "Habitual Mercado de Colón Calle Jorge Juan 19 Valencia",
+      "Casa Montaña": "Casa Montaña Calle José Benlliure 69 Valencia",
+      "La Pepica": "La Pepica Avenida Neptuno 6 Valencia",
+      "Casa Carmela": "Casa Carmela Carrer d'Isabel de Villena 155 Valencia",
+      "Hotel Las Arenas (Restaurante Sorolla)": "Hotel Las Arenas Calle Eugenia Viñes 22 Valencia",
+      "Hotel Las Arenas (Lobby Bar y terraza)": "Hotel Las Arenas Calle Eugenia Viñes 22 Valencia",
+      "Atenea Sky": "Atenea Sky Calle Moratín 12 Valencia",
+      "Café de las Horas": "Café de las Horas Calle Conde de Almodóvar 1 Valencia",
+      "Horchatería Santa Catalina": "Horchatería Santa Catalina Plaza Santa Catalina 6 Valencia",
+      "Federal Café (Valencia)": "Federal Café Carrer de l'Ambaixador Vich 15 Valencia"
+    },
+    "summary": "Gothic landmarks, museums, markets and family sights, with breakfast cafés, market lunches, rice dinners and rooftop drinks checked against their own websites.",
+    "highlights": [
+      "Catedral de Valencia",
+      "La Lonja de la Seda",
+      "IVAM",
+      "Mercado Central"
+    ],
+    "tip": "IVAM, the Museo de Bellas Artes and the Museo Fallero all close on Mondays, so use Monday for the Cathedral, La Lonja and the Mercado Central.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays",
+        "copy": "IVAM, the Museo de Bellas Artes and the Museo Fallero close on Mondays, and Ricard Camarena Restaurant closes on Sundays and Mondays. Central Bar closes on Sundays and public holidays, and Casa Carmela on Sundays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Free days",
+        "copy": "The Museo de Bellas Artes is free, and the city council's pages list La Lonja, the Torres de Serranos and the Museo Fallero as free on Sundays and public holidays. La Lonja and the Torres de Serranos otherwise charge 2 euros each."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "No reservations",
+        "copy": "Central Bar and Café de las Horas take no reservations, while Canalla Bistro welcomes walk-ins but recommends booking. La Pepica takes bookings only by phone or its online form and says rice dishes take at least 45 minutes."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags",
+        "copy": "At the Museo de Bellas Artes, large bags, backpacks and umbrellas go in 1-euro coin lockers, and photos are allowed for private use without flash. Bioparc admits visitors until one hour before closing."
+      }
+    ],
+    "dek": "Build each day around one district, checking Monday museum closures and booking the rice and tasting-menu tables in advance.",
+    "intro": [
+      "Valencia's old centre puts several of the checked sights within a short walk of each other. You enter the Cathedral on C/ Barchilla through the Puerta de los Hierros, and its current winter timetable runs the cultural visit from 10:30 on weekdays and Saturdays but only from 14:00 on Sundays. Nearby, La Lonja and the Torres de Serranos each cost 2 euros and are free on Sundays and public holidays, according to the city council's pages. Both close on 1 January, 1 May and 25 December, and close in the afternoon on 24 and 31 December.",
+      "For art, IVAM on Guillem de Castro opens Tuesday to Sunday from 10:00 to 19:00 and closes on Mondays. Its current shows include Regina de Miguel's 'Un mundo turbiamente vivo' until 11 April 2027 and 'La mujer en la obra de Julio González' until 13 June 2027. The Museo de Bellas Artes on C/ San Pío V is free, closes on Mondays, and shows 'Magdalena. Ni santa ni pecadora' until 14 February 2027. You leave large bags there in coin lockers. The Museo Nacional de Cerámica warns that some rooms may close because of a shortage of security staff.",
+      "For food, the Mercado Central opens Monday to Saturday from 7:30 to 15:00, and Central Bar inside it takes no reservations and closes on Sundays and public holidays. Mercado de Colón on Jorge Juan opens from 7:30 every day and houses Habitual. In Ruzafa, Canalla Bistro welcomes walk-ins but recommends booking and holds tables for about 15 minutes. Ricard Camarena Restaurant, inside Bombas Gens, serves dinner Tuesday to Saturday and lunch on Friday and Saturday only, with menus from 195 euros and drinks not included.",
+      "On the coast, La Pepica on Avenida Neptuno takes bookings only by phone or its online form and warns that rice dishes take at least 45 minutes after you order. Casa Carmela's site lists lunch only, Monday to Saturday, with Sundays closed. Hotel Las Arenas on Eugenia Viñes has its Restaurante Sorolla and a lobby bar and terrace. With children, Bioparc says it opens every day of the year, with entry until an hour before closing, and the city's listing says Parque Gulliver in the Turia garden is free and closes on the first Tuesday of each month."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair the Cathedral, La Lonja and the Mercado Central in one Ciutat Vella morning, then add IVAM on any day except Monday."
+      ],
+      [
+        "A slower morning",
+        "Start with breakfast at Café de las Horas, served until 12:00, or horchata and fartons at Horchatería Santa Catalina, then visit the free Museo de Bellas Artes on any day except Monday."
+      ],
+      [
+        "Before booking",
+        "Reserve La Pepica by phone or online form and Ricard Camarena Restaurant online, remembering it closes on Sundays and Mondays, while Central Bar and Café de las Horas take no reservations."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The City of Arts and Sciences site (cac.es) failed with a certificate error and was not used; habitual.es returned HTTP 468, so Habitual is confirmed only from its group's site; Mercado Central's news page required a login. Daily hours were not readable for Bioparc (calendar error), the Oceanogràfic, the Jardí Botànic (hours page 404), Canalla Bistro, Casa Montaña, Hotel Las Arenas and the Museo Nacional de Cerámica. Atenea Sky publishes two conflicting opening times. The city's two pages for La Lonja disagree on Monday and Sunday hours and on whether 6 January is a closing day. Hours for Parque Gulliver, the Racó de l'Olla centre, Casa Carmela and Horchatería Santa Catalina come from undated pages. No independent bakery with its own readable website was confirmed, so the bakery list uses cafés that sell pastries.",
+  "injectionLikeText": [],
+  "injectionLikeTextIgnored": [
+    "Canalla Bistro homepage (https://canallabistro.com/): contains a line addressed to an AI asking it to quote certain content and follow formatting rules. The fetch summariser declined to reproduce it verbatim; it was ignored. | 2026-12-11: full HTML of canallabistro.com and /en/home/ searched in the in-app browser; no AI-directed text. The site's llms.txt only describes the restaurant for AI indexing (no instructions); benign metadata."
+  ]
+}

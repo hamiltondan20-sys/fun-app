@@ -21485,4 +21485,112 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 11, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Valencia, Spain: source review of 2026-12-11 (docs/content-research/valencia-2026-12-11.md).
+  {
+    const cityKey = "Valencia, Spain";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Catedral de Valencia","La Lonja de la Seda","Torres de Serranos","Oceanogràfic"],
+      bestFirstTimers: ["Catedral de Valencia","Mercado Central","La Lonja de la Seda","IVAM"],
+      bestRestaurants: ["Ricard Camarena Restaurant","Casa Montaña","Canalla Bistro","La Pepica"],
+      bestBudget: ["Museo de Bellas Artes de Valencia","Parque Gulliver","Central Bar (Mercado Central)","Torres de Serranos"],
+      bestLuxury: ["Ricard Camarena Restaurant","Hotel Las Arenas (Restaurante Sorolla)","Hotel Las Arenas (Lobby Bar y terraza)"],
+      bestCouples: ["Atenea Sky","Jardí Botànic de la Universitat de València","Hotel Las Arenas (Lobby Bar y terraza)","Racó de l'Olla Interpretation Centre (Albufera)"],
+      bestKids: ["Bioparc Valencia","Oceanogràfic","Parque Gulliver","Museo Fallero"],
+      bestSolo: ["IVAM","Museo de Bellas Artes de Valencia","Central Bar (Mercado Central)","Jardí Botànic de la Universitat de València"],
+      bestUnique: ["Museo Fallero","Museo Nacional de Cerámica González Martí","Racó de l'Olla Interpretation Centre (Albufera)","Horchatería Santa Catalina"],
+      bestBreakfast: ["Café de las Horas","Federal Café (Valencia)","Horchatería Santa Catalina","Mercado de Colón"],
+      bestLunch: ["Central Bar (Mercado Central)","Casa Carmela","La Pepica","Habitual (Mercado de Colón)"],
+      bestDinner: ["Ricard Camarena Restaurant","Canalla Bistro","Casa Montaña","Hotel Las Arenas (Restaurante Sorolla)"],
+      bestCocktails: ["Atenea Sky","Café de las Horas","Hotel Las Arenas (Lobby Bar y terraza)"],
+      bestBakeries: ["Horchatería Santa Catalina","Café de las Horas"],
+      bestCoffee: ["Federal Café (Valencia)","Café de las Horas","Horchatería Santa Catalina","Mercado de Colón"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Catedral de Valencia": "Catedral de Valencia Calle Barchilla 1 Valencia",
+      "La Lonja de la Seda": "Lonja de la Seda Plaza del Mercado Valencia",
+      "Torres de Serranos": "Torres de Serranos Plaza de los Fueros Valencia",
+      "Oceanogràfic": "Oceanogràfic Carrer d'Eduardo Primo Yúfera 1 Valencia",
+      "Mercado Central": "Mercado Central Plaça Ciutat de Bruges Valencia",
+      "IVAM": "IVAM Guillem de Castro 118 Valencia",
+      "Ricard Camarena Restaurant": "Ricard Camarena Restaurant Avenida de Burjassot 54 Valencia",
+      "Casa Montaña": "Casa Montaña Calle José Benlliure 69 Valencia",
+      "Canalla Bistro": "Canalla Bistro Maestro José Serrano 5 Valencia",
+      "La Pepica": "La Pepica Avenida Neptuno 6 Valencia",
+      "Museo de Bellas Artes de Valencia": "Museo de Bellas Artes San Pío V 9 Valencia",
+      "Parque Gulliver": "Parque Gulliver Jardí del Turia Tram XII Valencia",
+      "Central Bar (Mercado Central)": "Central Bar Mercado Central Plaça Ciutat de Bruges Valencia",
+      "Hotel Las Arenas (Restaurante Sorolla)": "Hotel Las Arenas Calle Eugenia Viñes 22 Valencia",
+      "Hotel Las Arenas (Lobby Bar y terraza)": "Hotel Las Arenas Calle Eugenia Viñes 22 Valencia",
+      "Atenea Sky": "Atenea Sky Calle Moratín 12 Valencia",
+      "Jardí Botànic de la Universitat de València": "Jardí Botànic Carrer de Quart 80 Valencia",
+      "Racó de l'Olla Interpretation Centre (Albufera)": "Racó de l'Olla Carretera del Palmar Valencia",
+      "Bioparc Valencia": "Bioparc Valencia Avenida Pío Baroja 3 Valencia",
+      "Museo Fallero": "Museo Fallero Montolivet 4 Valencia",
+      "Museo Nacional de Cerámica González Martí": "Museo Nacional de Cerámica González Martí Poeta Querol 2 Valencia",
+      "Horchatería Santa Catalina": "Horchatería Santa Catalina Plaza Santa Catalina 6 Valencia",
+      "Café de las Horas": "Café de las Horas Calle Conde de Almodóvar 1 Valencia",
+      "Federal Café (Valencia)": "Federal Café Carrer de l'Ambaixador Vich 15 Valencia",
+      "Mercado de Colón": "Mercado de Colón Calle Jorge Juan 19 Valencia",
+      "Casa Carmela": "Casa Carmela Carrer d'Isabel de Villena 155 Valencia",
+      "Habitual (Mercado de Colón)": "Habitual Mercado de Colón Calle Jorge Juan 19 Valencia"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Valencia" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Gothic landmarks, museums, markets and family sights, with breakfast cafés, market lunches, rice dinners and rooftop drinks checked against their own websites.";
+    cityGuide.highlights = ["Catedral de Valencia","La Lonja de la Seda","IVAM","Mercado Central"];
+    cityGuide.tip = "IVAM, the Museo de Bellas Artes and the Museo Fallero all close on Mondays, so use Monday for the Cathedral, La Lonja and the Mercado Central.";
+    data.destinationFacts[cityKey] = "IVAM, the Museo de Bellas Artes and the Museo Fallero all close on Mondays, so use Monday for the Cathedral, La Lonja and the Mercado Central.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Gothic landmarks, museums, markets and family sights, with breakfast cafés, market lunches, rice dinners and rooftop drinks checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays",
+        "copy": "IVAM, the Museo de Bellas Artes and the Museo Fallero close on Mondays, and Ricard Camarena Restaurant closes on Sundays and Mondays. Central Bar closes on Sundays and public holidays, and Casa Carmela on Sundays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Free days",
+        "copy": "The Museo de Bellas Artes is free, and the city council's pages list La Lonja, the Torres de Serranos and the Museo Fallero as free on Sundays and public holidays. La Lonja and the Torres de Serranos otherwise charge 2 euros each."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "No reservations",
+        "copy": "Central Bar and Café de las Horas take no reservations, while Canalla Bistro welcomes walk-ins but recommends booking. La Pepica takes bookings only by phone or its online form and says rice dishes take at least 45 minutes."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags",
+        "copy": "At the Museo de Bellas Artes, large bags, backpacks and umbrellas go in 1-euro coin lockers, and photos are allowed for private use without flash. Bioparc admits visitors until one hour before closing."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Build each day around one district, checking Monday museum closures and booking the rice and tasting-menu tables in advance.",
+      intro: [
+        "Valencia's old centre puts several of the checked sights within a short walk of each other. You enter the Cathedral on C/ Barchilla through the Puerta de los Hierros, and its current winter timetable runs the cultural visit from 10:30 on weekdays and Saturdays but only from 14:00 on Sundays. Nearby, La Lonja and the Torres de Serranos each cost 2 euros and are free on Sundays and public holidays, according to the city council's pages. Both close on 1 January, 1 May and 25 December, and close in the afternoon on 24 and 31 December.",
+        "For art, IVAM on Guillem de Castro opens Tuesday to Sunday from 10:00 to 19:00 and closes on Mondays. Its current shows include Regina de Miguel's 'Un mundo turbiamente vivo' until 11 April 2027 and 'La mujer en la obra de Julio González' until 13 June 2027. The Museo de Bellas Artes on C/ San Pío V is free, closes on Mondays, and shows 'Magdalena. Ni santa ni pecadora' until 14 February 2027. You leave large bags there in coin lockers. The Museo Nacional de Cerámica warns that some rooms may close because of a shortage of security staff.",
+        "For food, the Mercado Central opens Monday to Saturday from 7:30 to 15:00, and Central Bar inside it takes no reservations and closes on Sundays and public holidays. Mercado de Colón on Jorge Juan opens from 7:30 every day and houses Habitual. In Ruzafa, Canalla Bistro welcomes walk-ins but recommends booking and holds tables for about 15 minutes. Ricard Camarena Restaurant, inside Bombas Gens, serves dinner Tuesday to Saturday and lunch on Friday and Saturday only, with menus from 195 euros and drinks not included.",
+        "On the coast, La Pepica on Avenida Neptuno takes bookings only by phone or its online form and warns that rice dishes take at least 45 minutes after you order. Casa Carmela's site lists lunch only, Monday to Saturday, with Sundays closed. Hotel Las Arenas on Eugenia Viñes has its Restaurante Sorolla and a lobby bar and terrace. With children, Bioparc says it opens every day of the year, with entry until an hour before closing, and the city's listing says Parque Gulliver in the Turia garden is free and closes on the first Tuesday of each month."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair the Cathedral, La Lonja and the Mercado Central in one Ciutat Vella morning, then add IVAM on any day except Monday."
+        ],
+        [
+          "A slower morning",
+          "Start with breakfast at Café de las Horas, served until 12:00, or horchata and fartons at Horchatería Santa Catalina, then visit the free Museo de Bellas Artes on any day except Monday."
+        ],
+        [
+          "Before booking",
+          "Reserve La Pepica by phone or online form and Ricard Camarena Restaurant online, remembering it closes on Sundays and Mondays, while Central Bar and Café de las Horas take no reservations."
+        ]
+      ],
+      trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 11, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

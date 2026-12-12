@@ -5,6 +5,617 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Valencia, Spain": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-11",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The City of Arts and Sciences site (cac.es) failed with a certificate error and was not used; habitual.es returned HTTP 468, so Habitual is confirmed only from its group's site; Mercado Central's news page required a login. Daily hours were not readable for Bioparc (calendar error), the Oceanogràfic, the Jardí Botànic (hours page 404), Canalla Bistro, Casa Montaña, Hotel Las Arenas and the Museo Nacional de Cerámica. Atenea Sky publishes two conflicting opening times. The city's two pages for La Lonja disagree on Monday and Sunday hours and on whether 6 January is a closing day. Hours for Parque Gulliver, the Racó de l'Olla centre, Casa Carmela and Horchatería Santa Catalina come from undated pages. No independent bakery with its own readable website was confirmed, so the bakery list uses cafés that sell pastries.",
+    "sourceUrls": [
+      "docs/content-research/valencia-2026-12-11.md",
+      "docs/content-research/valencia-2026-12-11.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "City of Arts and Sciences",
+        "url": "https://www.cac.es/es/",
+        "checkedOn": "2026-12-11",
+        "reason": "Official site refused a secure connection: certificate error 'unable to verify the first certificate'. Not bypassed; Oceanogràfic confirmed separately on its own site."
+      },
+      {
+        "name": "Turia Gardens",
+        "checkedOn": "2026-12-11",
+        "reason": "No official page for the garden as a whole was read; Parque Gulliver (Tram XII) confirmed instead from the city's listing."
+      },
+      {
+        "name": "Malvarrosa Beach",
+        "checkedOn": "2026-12-11",
+        "reason": "Beach with no operator page checked; not confirmed."
+      },
+      {
+        "name": "Mercat del Cabanyal",
+        "url": "https://www.mercadocabanyal.es/",
+        "checkedOn": "2026-12-11",
+        "reason": "No current operating evidence: own site's latest dated items are from 2022-2023, and its address (C/ Martí Grajales, 4) and hours (7:00-14:30) differ from the city listing (Justo Vilar, s/n; 7.30-15.00)."
+      },
+      {
+        "name": "Horchatería El Siglo",
+        "url": "https://www.horchateriaelsiglo.com/",
+        "checkedOn": "2026-12-11",
+        "reason": "No official site found; tried domain did not resolve (ENOTFOUND)."
+      },
+      {
+        "name": "Bluebell Coffee",
+        "url": "https://www.bluebellcoffee.com/",
+        "checkedOn": "2026-12-11",
+        "reason": "Tried domain is parked and for sale; no official site found."
+      },
+      {
+        "name": "Café Madrid",
+        "url": "https://www.myrhoteles.com/",
+        "checkedOn": "2026-12-11",
+        "reason": "No own website found; MYR Hoteles site refused connection (ECONNREFUSED)."
+      },
+      {
+        "name": "La Más Bonita (Patacona / Ruzafa)",
+        "url": "https://www.lamasbonita.es/es/restaurantes/patacona",
+        "checkedOn": "2026-12-11",
+        "reason": "Branch pages give addresses (Paseo Marítimo de la Patacona, 11, Alboraya; Calle Cádiz, 61) but no hours or current operating evidence."
+      },
+      {
+        "name": "Museo de Historia de Valencia",
+        "url": "https://www.valencia.es/cas/cultura/museos-y-monumentos/-/content/museo-de-historia-de-valencia",
+        "checkedOn": "2026-12-11",
+        "reason": "City museum page returned HTTP 404."
+      },
+      {
+        "name": "L'Almoina",
+        "url": "https://www.valencia.es/cas/cultura/museos-y-monumentos/-/content/almoina",
+        "checkedOn": "2026-12-11",
+        "reason": "City museum page returned HTTP 404."
+      },
+      {
+        "name": "Dulce de Leche Boutique",
+        "checkedOn": "2026-12-11",
+        "reason": "No official website found, only social media and directories."
+      },
+      {
+        "name": "Horno San Bartolomé",
+        "checkedOn": "2026-12-11",
+        "reason": "No official website found, only directories and press."
+      },
+      {
+        "name": "Paella by the coast",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Central Market lunch",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place (Mercado Central confirmed separately)"
+      },
+      {
+        "name": "Ruzafa dinner",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Turia Gardens bike ride",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Cabanyal street walk",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Albufera sunset",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place (Racó de l'Olla centre confirmed separately)"
+      },
+      {
+        "name": "A cafe near Ruzafa",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in Cabanyal",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dessert stop in Ciutat Vella",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost Ciutat Vella walk",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public viewpoint near Ruzafa",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around Cabanyal",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through Cabanyal",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood market stop",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for City of Arts and Sciences",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal in Ciutat Vella",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored day around Turia Gardens bike ride",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening in Ruzafa",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Turia Gardens",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Ciutat Vella evening",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long dinner in Ruzafa",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic morning near Cabanyal",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Ciutat Vella",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Family-friendly City of Arts and Sciences",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Easy outing around Ruzafa",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Cabanyal",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A hands-on stop near Ciutat Vella",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic outing with room to move",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A treat everyone can agree on",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Early visit to City of Arts and Sciences",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Ciutat Vella cafe or market",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Cabanyal street walk",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or gallery at your own pace",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in Cabanyal",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of Cabanyal",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Ciutat Vella",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Ciutat Vella",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Ruzafa bakery or market",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before City of Arts and Sciences",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local pastry to take on the road",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through Cabanyal",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed brunch near Ciutat Vella",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual lunch near Turia Gardens",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local stop around Cabanyal",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market lunch in Ciutat Vella",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quick meal between sights",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday table in Ruzafa",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower dinner in Cabanyal",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty near Ciutat Vella",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Ciutat Vella",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Ruzafa",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Malvarrosa Beach",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A late drink after dinner",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A rooftop or waterfront evening",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Ciutat Vella",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Ruzafa morning market",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before City of Arts and Sciences",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A fresh bake near Cabanyal",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A pastry stop between neighborhoods",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Ciutat Vella",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Ruzafa",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup near Cabanyal",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A coffee stop before the first sight",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood cafe break",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view with your morning coffee",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Catedral de Valencia": {
+        "url": "https://www.catedraldevalencia.es/",
+        "sourceType": "operator's own site (Cathedral chapter)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "News dated 9 Dec 2026 ('El Arzobispo preside la misa solemne de la Inmaculada en la Catedral') and 23 Nov 2026; current visiting timetable published."
+      },
+      "IVAM": {
+        "url": "https://www.ivam.es/es/",
+        "sourceType": "official public operator (Institut Valencià d'Art Modern)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Current exhibitions including 'Regina de Miguel. Un mundo turbiamente vivo' (28 Oct 2026 - 11 Apr 2027) and 'La mujer en la obra de Julio González' (27 Mar 2026 - 13 Jun 2027)."
+      },
+      "Museo de Bellas Artes de Valencia": {
+        "url": "https://museobellasartesvalencia.gva.es/es/",
+        "sourceType": "official public operator (Generalitat Valenciana)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Current exhibition 'Magdalena. Ni santa ni pecadora' (29 Oct 2026 - 14 Feb 2027); news item dated 6 Oct 2026. 'Entrada gratuita'."
+      },
+      "Museo Nacional de Cerámica González Martí": {
+        "url": "https://www.cultura.gob.es/mnceramica/home.html",
+        "sourceType": "official public operator (Ministerio de Cultura)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "'Educación 2026-2027' programme and 2026 acquisitions page; notice that some rooms 'podrían estar cerradas al público por motivos de falta de personal de vigilancia'."
+      },
+      "La Lonja de la Seda": {
+        "url": "https://www.valencia.es/cas/cultura/museos-y-monumentos/-/content/lonja",
+        "sourceType": "official public operator (Ajuntament de València)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "City museums page with 2026 visitor and education catalogues (dated 04092026) and current prices: individual entry 2 euros, free on Sundays and public holidays."
+      },
+      "Torres de Serranos": {
+        "url": "https://www.valencia.es/cas/cultura/museos-y-monumentos/-/content/torres-de-serranos",
+        "sourceType": "official public operator (Ajuntament de València)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "City museums page with 2026 education catalogues and current prices: 2 euros, free on Sundays and public holidays, 6-euro three-day bono."
+      },
+      "Museo Fallero": {
+        "url": "https://www.valencia.es/cas/cultura/museos-y-monumentos/-/content/museo-fallero",
+        "sourceType": "official public operator (Ajuntament de València)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "City museums page with 2026 guided-visit and education catalogues; free on Sundays and public holidays; audioguide 1 euro."
+      },
+      "Bioparc Valencia": {
+        "url": "https://www.bioparcvalencia.es/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "News dated 4 Nov - 10 Dec 2026 and the 'BIOnadal' offer 'Del 1 de diciembre 2026 al 6 de enero 2027'; online ticket sales."
+      },
+      "Oceanogràfic": {
+        "url": "https://www.oceanografic.org/contacto/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "'Abierto todo el año, de lunes a domingo'; online ticket booking ('Reserva tu entrada'); footer '2026 © Oceanogràfic'."
+      },
+      "Jardí Botànic de la Universitat de València": {
+        "url": "https://www.jardibotanic.org/",
+        "sourceType": "official public operator (Universitat de València)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Weekend guided tours 'JULIOL 2026 - DESEMBRE 2027' and December 2026 concerts and workshops."
+      },
+      "Parque Gulliver": {
+        "url": "https://www.valencia.es/es/-/infociudad-instalaciones-jard%C3%8Dn-del-turia-parque-gulliver-tram-xii-",
+        "sourceType": "official public operator (Ajuntament de València, Infociudad)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Undated city listing with month-by-month hours and 'Entrada gratuita al jardín del Turia y al Parque Gulliver'; closed on the first Tuesday of each month and when the figure is wet or there is a weather alert."
+      },
+      "Racó de l'Olla Interpretation Centre (Albufera)": {
+        "url": "https://www.valencia.es/es/-/infociudad-centro-de-interpretaci%C3%93n-rac%C3%93-de-l-olla-parque-natural-de-la-albufera",
+        "sourceType": "official public body (Ajuntament de València, Infociudad)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Undated city listing with daily hours and 'Información y reservas: 96.386.80.50'."
+      },
+      "Mercado Central": {
+        "url": "https://www.mercadocentralvalencia.es/",
+        "sourceType": "operator's own site (vendors' association)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Hours notice and a 2026 transparency section; Central Bar's site reports on 26 Nov 2026 that it is expanding inside the market."
+      },
+      "Mercado de Colón": {
+        "url": "https://www.mercadocolon.es/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Event 'Villancicos - Coros de los colegios', '14 - 23 diciembre 2026'; directory of current cafés, restaurants and horchaterías."
+      },
+      "Central Bar (Mercado Central)": {
+        "url": "https://www.centralbar.es/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "News dated 26 Nov 2026 that Central Bar 'triplica su capacidad'; current daily suggestions with prices; no reservations, first come first served."
+      },
+      "Ricard Camarena Restaurant": {
+        "url": "https://ricardcamarena.com/",
+        "sourceType": "operator's own site (Arrop Grup Gastronòmic)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "News that it 'revalida sus dos Estrellas MICHELIN por novena edición consecutiva' (Nov 2026); online booking; menus Experience 250 euros, Recorrido 220 euros, Menú Carta 195 euros, drinks not included."
+      },
+      "Canalla Bistro": {
+        "url": "https://canallabistro.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Christmas home-cooking boxes and a New Year's Eve booking promotion; reservations via its website, Google, TheFork or OpenTable; walk-ins welcome, 15-minute courtesy time."
+      },
+      "Habitual (Mercado de Colón)": {
+        "url": "https://ricardcamarena.com/",
+        "sourceType": "operator's own group site (Arrop Grup Gastronòmic); habitual.es returned HTTP 468",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Listed on the group's site dated '12.12.26' with a booking link (habitual.es/reserva); also listed in Mercado de Colón's current restaurant directory."
+      },
+      "Casa Montaña": {
+        "url": "https://www.emilianobodega.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Grant notice under 'Ayudas para mejorar el posicionamiento del sector turístico para el año 2026' for 'una experiencia gastronómica singular en Casa Montaña'; booking link."
+      },
+      "La Pepica": {
+        "url": "https://www.lapepica.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Bookings 'solo' by phone or online form; rice dishes take at least 45 minutes after ordering; footer 'LA PEPICA © 2026'."
+      },
+      "Casa Carmela": {
+        "url": "https://www.casa-carmela.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Booking by phone, email and online form; 'Toda reserva que no haya sido confirmada por el restaurante no tendrá validez.' No 2026 date seen."
+      },
+      "Hotel Las Arenas (Restaurante Sorolla)": {
+        "url": "https://www.hotelvalencialasarenas.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "'Christmas 2026 brochure' and a booking link with 01/12/2026 check-in; Restaurante Sorolla listed among the hotel's venues."
+      },
+      "Hotel Las Arenas (Lobby Bar y terraza)": {
+        "url": "https://www.hotelvalencialasarenas.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "'Christmas 2026 brochure' on the hotel site; 'Lobby Bar y terraza' listed among its venues."
+      },
+      "Atenea Sky": {
+        "url": "https://ateneasky.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Ticket button 'COMPRAR ENTRADAS 5.12.26' for La Flama Flamenco and a 'Navidad 2026' link; DJ sets and nightly sushi."
+      },
+      "Café de las Horas": {
+        "url": "https://www.cafedelashoras.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Current menu (breakfasts until 12:00, cakes, coffees, Agua de Valencia, cocktails); 'No aceptamos reservas'; footer '© 2026 Café de Las Horas'."
+      },
+      "Horchatería Santa Catalina": {
+        "url": "https://www.horchateriasantacatalina.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Hours notice and menu: horchata with fartons, chocolate with churros, 'bollería variada', coffee. No 2026 date seen."
+      },
+      "Federal Café (Valencia)": {
+        "url": "https://www.federalcafe.es/federalvalencia",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Brunch and specialty coffee; current menu files named 'carta-26fw' (autumn/winter 2026)."
+      }
+    }
+  },
   "Oslo, Norway": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-11",

@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 204.
+- Source-verified (complete dated evidence format): 205.
 - Classifier-passed (published, not fully documented in that format): 59.
-- Held back: 246.
-- Published destinations: 263; country hubs: 20; sitemap URLs: 292.
+- Held back: 245.
+- Published destinations: 264; country hubs: 20; sitemap URLs: 293.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -502,7 +502,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Uluru, Australia | uluru | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |
 | Ushuaia, Argentina | ushuaia | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Utrecht, Netherlands | utrecht | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Valencia, Spain | valencia | held-back | not-reviewed | 0 | 6 | 15 | 2 | has 6 named places across 2 categories; needs at least 5 named places across 3 categories |
+| Valencia, Spain | valencia | source-verified | source-checked | 27 | 42 | 15 | 15 | None |
 | Valletta, Malta | valletta | source-verified | source-checked | 24 | 46 | 15 | 15 | None |
 | Valparaiso, Chile | valparaiso | source-verified | source-checked | 25 | 47 | 15 | 15 | None |
 | Vancouver, Canada | vancouver | source-verified | source-checked | 26 | 57 | 15 | 15 | None |
