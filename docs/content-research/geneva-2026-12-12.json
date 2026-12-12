@@ -1,0 +1,546 @@
+{
+  "city": "Geneva, Switzerland",
+  "checkedOn": "2026-12-12",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Jet d'Eau",
+      "kind": "landmark",
+      "url": "https://ww2.sig-ge.ch/en/node/94",
+      "sourceType": "official public operator (SIG, Services Industriels de Genève)",
+      "address": "\"moved to the end of the Eaux-Vives wharf, in the centre of the bay\"",
+      "operatingEvidence": "SIG publishes 2026 operating hours; after a maintenance shutdown from 2 November to 3 December 2026 it runs 10:00-16:00 from 4 to 31 December. Monitors shut it down \"when weather conditions require it\", such as temperatures near zero or strong wind.",
+      "hours": "4 December-31 December 2026: 10:00-16:00 (SIG 2026 schedule)",
+      "confidence": "high"
+    },
+    {
+      "name": "Cathédrale Saint-Pierre",
+      "kind": "landmark",
+      "url": "https://www.cathedrale-geneve.ch/",
+      "sourceType": "operator's own site",
+      "address": "\"Cour Saint-Pierre, 1204 Genève\"",
+      "operatingEvidence": "Current winter hours and prices are published, plus Christmas 2026 services and concerts (e.g. Bach's Christmas Oratorio on 20 December 2026). Cathedral entry is free; panoramic towers CHF 7 adult; \"Dernière montée aux tours 30 minutes avant la fermeture.\"",
+      "hours": "Winter (1 October-31 May): Monday-Saturday 10:00-17:30, Sunday 12:00-17:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Musée d'art et d'histoire",
+      "kind": "museum",
+      "url": "https://www.mahmah.ch/",
+      "sourceType": "operator's own site (City of Geneva museum)",
+      "address": "\"Rue Charles-Galland 2\", \"1206 Genève\"",
+      "operatingEvidence": "Lists current exhibitions including \"Liotard et Marie-Antoinette\" and \"1602 & Compagnie\", and a 2026 colloquium (3 September-3 December 2026).",
+      "hours": "\"Mardi - dimanche 11h-18h\", \"Jeudis 12h-21h\" (closed Mondays)",
+      "confidence": "high"
+    },
+    {
+      "name": "International Red Cross and Red Crescent Museum",
+      "kind": "museum",
+      "url": "https://www.redcrossmuseum.ch/en/prices-opening-hours-access/",
+      "sourceType": "operator's own site",
+      "address": "\"Avenue de la Paix 17, 1202 Genève\"",
+      "operatingEvidence": "Shows the permanent exhibition \"Humanitarian action, here and now\" and the temporary \"Humanitarian, by design?\"; online ticketing (\"Book your tickets here\"). The permanent exhibition is updated in phases \"between 2026 and 2028\" while the museum stays open.",
+      "hours": "\"Tuesday to Sunday from 10 am to 5 pm\"; Thursdays until 8 pm; \"closed on Mondays and on ... 24, 25 and 31 December and 1 January\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Musée international de la Réforme",
+      "kind": "museum",
+      "url": "https://www.musee-reforme.ch/",
+      "sourceType": "operator's own site",
+      "address": "\"Cour de Saint-Pierre 10, CH-1204 Genève\"",
+      "operatingEvidence": "Temporary exhibition \"Ferdinand Hodler. Profession de foi\", 25 September 2026-24 January 2027; tickets sold online and include the temporary exhibition.",
+      "hours": "Tuesday-Sunday 10:00-17:00; closed 24, 25 and 31 December and 1 January",
+      "confidence": "high"
+    },
+    {
+      "name": "Patek Philippe Museum",
+      "kind": "museum",
+      "url": "https://www.patek.com/en/museum/plan-your-visit",
+      "sourceType": "operator's own site (Patek Philippe)",
+      "address": "\"Rue des Vieux-Grenadiers 7, 1205 Geneva, Switzerland\"",
+      "operatingEvidence": "Museum page lists curator presentations on 26 November and 10 December 2026, the Nautilus exhibition marking 50 years of the model, and advises reserving tickets online.",
+      "hours": "Monday closed; Tuesday-Friday 14:00-18:00; Saturday 10:00-18:00; Sunday 14:00-18:00. Exceptional closures include 25 December and 29 December to 4 January 2027.",
+      "confidence": "high"
+    },
+    {
+      "name": "Musée d'histoire des sciences",
+      "kind": "museum",
+      "url": "https://www.mhng.ch/musee-histoire-des-sciences/preparer-sa-visite/horaires-et-acces",
+      "sourceType": "official public operator (Muséum d'histoire naturelle de Genève, City of Geneva)",
+      "address": "\"Parc de la Perle du Lac, Rue de Lausanne 128, CH-1202 Genève\"",
+      "operatingEvidence": "Exhibition \"À l'ombre des découvertes\", 3 June 2026-11 April 2027, at \"CHF 0.-\".",
+      "hours": "\"Mercredi-lundi, 10h-17h\"; \"Fermée le mardi, le 25 décembre et le 1er janvier\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Palais des Nations",
+      "kind": "landmark",
+      "url": "https://www.ungeneva.org/en/visit",
+      "sourceType": "official public operator (United Nations Office at Geneva)",
+      "address": "\"Visitors Entrance Palais des Nations - Pregny Gate 14 Avenue de la Paix 1211 Genève\"",
+      "operatingEvidence": "Guided tours of about one hour are booked online; \"Available dates are released on our booking platform on the 20th of every month for the next month.\" The page lists 2026 holidays without tours and says offers are \"limited and subject to changes\" during renovations.",
+      "hours": "Tour slots on the booking platform only; not published as weekly hours",
+      "confidence": "high"
+    },
+    {
+      "name": "CERN Science Gateway",
+      "kind": "museum",
+      "url": "https://visit.cern/hours",
+      "sourceType": "operator's own site (CERN)",
+      "address": "\"Esplanade des Particules 1, 1211 Geneva 23, Switzerland\" (from https://visit.cern/)",
+      "operatingEvidence": "Temporary exhibition \"Why? It matters\", 8 October 2026-28 February 2027; free admission with registration; notice that it \"will remain open during CERN's end-of-year closure\".",
+      "hours": "Tuesday-Sunday, exhibitions 09:00-17:00 (last entry 16:30); closed Mondays; exceptional closures 24, 25, 31 December 2026 and 1 January 2027",
+      "confidence": "high"
+    },
+    {
+      "name": "Bains des Pâquis",
+      "kind": "scenic",
+      "url": "https://aubp.ch/",
+      "sourceType": "operator's own site (Association d'usagers des Bains des Pâquis)",
+      "address": "\"Quai du Mont-Blanc 30, CH – 1201 Genève\" (https://aubp.ch/contact/)",
+      "operatingEvidence": "Homepage dated December 2026 shows live water/air temperatures and a sports class on 18 December 2026; \"ouverts tous les jours, horaires selon la météo.\"",
+      "hours": "\"ouverts tous les jours, horaires selon la météo\" (no fixed hours published)",
+      "confidence": "high"
+    },
+    {
+      "name": "Parc des Bastions",
+      "kind": "park",
+      "url": "https://www.geneve.ch/parc-bastions",
+      "sourceType": "official public operator (Ville de Genève)",
+      "address": "\"Promenade des Bastions 1, 1204 Genève\"",
+      "operatingEvidence": "Page updated 09.12.2026 with a feature on the park's 300th anniversary (1726-2026); describes the Monument international de la Réformation and the giant chessboards.",
+      "hours": "\"tous les jours, 24h/24\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Parc La Grange",
+      "kind": "park",
+      "url": "https://www.geneve.ch/parc-grange",
+      "sourceType": "official public operator (Ville de Genève)",
+      "address": "Quai Gustave-Ador (monumental entrance on the Quai Gustave-Ador side)",
+      "operatingEvidence": "Page last modified 18.09.2026; links 2026 guided visits of the Villa La Grange; rose garden with about 400 rose bushes.",
+      "hours": "November to March 7:00-18:00; April and May 7:00-21:00; June to August 6:00-22:00; September and October 7:00-21:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Plainpalais flea market",
+      "kind": "market",
+      "url": "https://www.geneve.ch/marches",
+      "sourceType": "official public operator (Ville de Genève)",
+      "address": "\"La Plaine de Plainpalais\"",
+      "operatingEvidence": "City markets page modified 17.11.2026: the plain hosts \"l'un des plus grands marchés aux puces de Suisse\" on Wednesday, Saturday and Sunday; no markets on listed public holidays including 25 December.",
+      "hours": "Wednesday, Saturday and Sunday (times not published on the page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café du Soleil",
+      "kind": "meal",
+      "url": "https://www.cafedusoleil.ch/",
+      "sourceType": "operator's own site",
+      "address": "\"Place du Petit-Saconnex 6, 1209 Genève\"",
+      "operatingEvidence": "\"Ouvert tous les jours\"; house fondue with Gruyère AOP; online booking via SevenRooms; current notice on tram works diverting bus 51; footer © 2026.",
+      "hours": "Monday-Tuesday 08:30-23:00; Wednesday-Friday 08:30-23:30; Saturday 10:00-23:30; Sunday 10:00-23:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Les Armures",
+      "kind": "meal",
+      "url": "https://www.lesarmures.ch/",
+      "sourceType": "operator's own site",
+      "address": "\"Rue du Puits-Saint-Pierre 1, 1204 Genève, Switzerland\"",
+      "operatingEvidence": "Wine list PDF dated 16.10.2026 and menu uploaded November 2026; \"fondue moitié-moitié (Vacherin et Gruyère)\"; reservation links.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Brasserie Lipp",
+      "kind": "meal",
+      "url": "https://brasserielipp.ch/",
+      "sourceType": "operator's own site",
+      "address": "\"8 Rue de la Confédération, 1204 Geneva, Switzerland\"",
+      "operatingEvidence": "Online reservation button (\"cliquez directement sur le bouton Réserver\"); published daily hours; footer \"© 2026 Brasserie Lipp Genève\".",
+      "hours": "Daily 8:00-1:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bayview (Hotel President Wilson)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/gvalc-hotel-president-wilson-a-luxury-collection-hotel-geneva/dining/",
+      "sourceType": "operator's own site (Marriott, Hotel President Wilson)",
+      "address": "\"47, Quai Wilson, Geneva, Switzerland, 1211\"",
+      "operatingEvidence": "Current dining page lists Bayview as Michelin-starred French, with service hours and smart casual dress.",
+      "hours": "Closed Sunday and Monday; Tuesday 19:00-21:00; Wednesday-Saturday 12:00-13:30 and 19:00-21:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Glowing (Hotel President Wilson)",
+      "kind": "meal",
+      "url": "https://www.marriott.com/en-us/hotels/gvalc-hotel-president-wilson-a-luxury-collection-hotel-geneva/dining/",
+      "sourceType": "operator's own site (Marriott, Hotel President Wilson)",
+      "address": "\"47, Quai Wilson, Geneva, Switzerland, 1211\"",
+      "operatingEvidence": "Current dining page lists Glowing as the hotel's breakfast buffet with daily hours.",
+      "hours": "Monday-Friday 6:30-10:30; Saturday and Sunday 7:00-11:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "So Bar (Hotel President Wilson)",
+      "kind": "bar",
+      "url": "https://www.marriott.com/en-us/hotels/gvalc-hotel-president-wilson-a-luxury-collection-hotel-geneva/dining/",
+      "sourceType": "operator's own site (Marriott, Hotel President Wilson)",
+      "address": "\"47, Quai Wilson, Geneva, Switzerland, 1211\"",
+      "operatingEvidence": "Current dining page lists So Bar as a cocktail bar, \"Closed during summer\", smart casual dress.",
+      "hours": "Closed Sunday and Monday; Tuesday-Saturday 17:30-01:00 (closed during summer)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Domaine de Châteauvieux",
+      "kind": "meal",
+      "url": "https://www.chateauvieux.ch/",
+      "sourceType": "operator's own site",
+      "address": "\"Chemin de Châteauvieux 16, Peney-Dessus, 1242 Satigny\"",
+      "operatingEvidence": "Online, phone and email reservations; winter break notice from Thursday 24 December to Monday 11 January, reopening Tuesday 12 January for dinner (no year given; weekdays match 2026-27).",
+      "hours": "Tuesday-Saturday 12:00-14:00 and 19:00-22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Bottle Brothers",
+      "kind": "bar",
+      "url": "https://www.bottlebrothers.ch/",
+      "sourceType": "operator's own site",
+      "address": "\"12 rue Henri Blanvalet, 1207 Genève\"",
+      "operatingEvidence": "Online table booking (\"RÉSERVER UNE TABLE\"); wine list file \"carte-des-vins-2026.pdf\" in a 2026/12 upload folder.",
+      "hours": "\"MA-MER\" 17:00-01:00; Thursday-Saturday 17:00-02:00; \"DIM-LUN : fermé\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Little Barrel",
+      "kind": "bar",
+      "url": "https://www.littlebarrel.ch/",
+      "sourceType": "operator's own site",
+      "address": "\"Rue du Lac 15, 1207 Genève, Suisse\"",
+      "operatingEvidence": "Zenchef online booking link and published hours; however the footer reads © 2025 and no 2026 content was found.",
+      "hours": "Tuesday-Thursday 18:00-00:30; Friday-Saturday 18:00-01:30; Sunday and Monday closed (from a page with a 2025 footer)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ladurée (Quai des Bergues)",
+      "kind": "bakery",
+      "url": "https://laduree.com/fr-ch/pages/stores/switzerland",
+      "sourceType": "operator's own site (Ladurée)",
+      "address": "\"Quai des Bergues 33, 1201 Geneve, Switzerland\"",
+      "operatingEvidence": "Store page lists the branch with a Salon de thé and hours; the Swiss site promotes \"Noël 2026\".",
+      "hours": "\"Lundi – Dimanche: 09:00 – 19:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Chocolats Rohr (Place du Molard)",
+      "kind": "bakery",
+      "url": "https://rohr.ch/contactez-nous/",
+      "sourceType": "operator's own site",
+      "address": "\"Place du Molard 3\" / \"1204 Genève\"",
+      "operatingEvidence": "Posts dated 30 November and 2 December 2026, including \"Tous nos horaires pour ce mois de décembre 2026\" (schedule is an image, not readable).",
+      "hours": "\"Lundi au vendredi 09h00 – 19h00\"; \"Samedi 09h00 – 18h00\"; \"Dimanche Fermé\" (December 2026 special hours not readable)",
+      "confidence": "high"
+    },
+    {
+      "name": "Chocolats Auer (Rue de Rive)",
+      "kind": "bakery",
+      "url": "https://www.chocolat-auer.ch/",
+      "sourceType": "operator's own site",
+      "address": "\"Rue de Rive, 4 CH-1204 Genève\"",
+      "operatingEvidence": "Notice that online ordering pauses \"entre le 18 décembre 2026 et le 11 janvier 2027\"; footer ©2026.",
+      "hours": "\"Lundi: 10h - 18h45\"; \"Mardi à vendredi: 9h - 18h45\"; \"Samedi: 9h - 17h30\"; \"Dimanche Fermé\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Boréal Coffee Shop (Gare Cornavin)",
+      "kind": "cafe",
+      "url": "https://borealcoffee.ch/locations/",
+      "sourceType": "operator's own site (Boréal Coffee)",
+      "address": "\"Rue du Mont-Blanc 17, 1201 Genève\"",
+      "operatingEvidence": "Locations page lists four Geneva coffee shops with hours; the site runs an e-shop and workshops, footer \"Copyright 2026 Boreal\".",
+      "hours": "\"Mon - Fri: 7:00 - 19:00\", \"Sat - Sun: 8:00 - 19:00\"",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "A scenic viewpoint near Geneva (and all other input entries)",
+      "reason": "generic, not a place: every entry in the input lists is a generic placeholder",
+      "url": ""
+    },
+    {
+      "name": "Muséum d'histoire naturelle (Malagnou)",
+      "reason": "Closed: \"Fermé au public depuis janvier 2024\"; reopening planned \"de manière progressive à partir de 2028\"",
+      "url": "https://www.mhng.ch/museum/actualite-museum/travaux"
+    },
+    {
+      "name": "MAMCO",
+      "reason": "Building under renovation 2025-2028 (\"48-month renovation project\" from March 2025); only off-site projects, no reopening date",
+      "url": "https://www.mamco.ch/en/2141/Timeline"
+    },
+    {
+      "name": "Fondation Baur, Musée des arts d'Extrême-Orient",
+      "reason": "Temporarily closed: \"actuellement fermé en raison de travaux de rénovation technique\", no reopening date",
+      "url": "https://www.fondation-baur.ch/"
+    },
+    {
+      "name": "Musée Ariana",
+      "reason": "Site returned no readable content (fr and en pages empty)",
+      "url": "https://www.musee-ariana.ch/"
+    },
+    {
+      "name": "Conservatoire et Jardin botaniques",
+      "reason": "Site returned no readable content",
+      "url": "https://www.jardinbotaniquegeneve.ch/"
+    },
+    {
+      "name": "Mouettes Genevoises",
+      "reason": "Fetch refused (HTTP 403)",
+      "url": "https://www.mouettesgenevoises.ch/"
+    },
+    {
+      "name": "Hotel Beau-Rivage (Le Chat-Botté)",
+      "reason": "Connection refused on fetch",
+      "url": "https://www.beau-rivage.ch/en/"
+    },
+    {
+      "name": "Four Seasons Hotel des Bergues (Il Lago)",
+      "reason": "Fetch refused (HTTP 403)",
+      "url": "https://www.fourseasons.com/geneva/dining/"
+    },
+    {
+      "name": "Mandarin Oriental Geneva",
+      "reason": "Pages returned only navigation; no address, venues or hours readable",
+      "url": "https://www.mandarinoriental.com/en/geneva/rhone-river"
+    },
+    {
+      "name": "The Woodward",
+      "reason": "Site returned no readable content",
+      "url": "https://www.thewoodward.ch/"
+    },
+    {
+      "name": "Café de Paris (Geneva)",
+      "reason": "Certificate error on cafe-de-paris.ch; cafedeparis.ch is an unrelated company in Kriegstetten",
+      "url": "https://www.cafe-de-paris.ch/"
+    },
+    {
+      "name": "Auberge du Lion d'Or (Cologny)",
+      "reason": "liondor.ch is a parked domain for sale; no official page found",
+      "url": "https://www.liondor.ch/"
+    },
+    {
+      "name": "La Clémence",
+      "reason": "Own site shows no current content (footer © 2023, menu priced with 7.7% VAT); not counted as current evidence",
+      "url": "https://www.laclemence.ch/"
+    },
+    {
+      "name": "Du Rhône Chocolatier",
+      "reason": "Own site gives an address (118 Rue du Rhône) but no hours, menu or dated content beyond the footer; shop status unclear",
+      "url": "https://durhonechocolatier.ch/"
+    },
+    {
+      "name": "Grand Théâtre de Genève",
+      "reason": "Current productions are listed at the Bâtiment des Forces Motrices, whose address was not published on the pages read; bfm.ch did not identify the venue",
+      "url": "https://www.gtg.ch/"
+    },
+    {
+      "name": "Cafés Carasso",
+      "reason": "Own site names shops but gives no addresses or hours",
+      "url": "https://www.carasso.ch/"
+    },
+    {
+      "name": "Horace Café",
+      "reason": "Own site gives two addresses without making clear which is the coffee bar",
+      "url": "https://www.horacecafe.ch/"
+    },
+    {
+      "name": "Pâtisserie Wolfisberg",
+      "reason": "wolfisberg.ch is the municipality of Wolfisberg (BE); no official bakery site found",
+      "url": "https://www.wolfisberg.ch/"
+    },
+    {
+      "name": "Halles de Rive",
+      "reason": "Domain did not resolve",
+      "url": "https://www.halles-de-rive.ch/"
+    },
+    {
+      "name": "Birdie Food & Coffee",
+      "reason": "Certificate error (birdie.ch serves another company's certificate)",
+      "url": "https://www.birdie.ch/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Jet d'Eau",
+        "Cathédrale Saint-Pierre",
+        "Musée d'art et d'histoire",
+        "Palais des Nations"
+      ],
+      "bestFirstTimers": [
+        "Jet d'Eau",
+        "Cathédrale Saint-Pierre",
+        "Parc des Bastions",
+        "International Red Cross and Red Crescent Museum"
+      ],
+      "bestRestaurants": [
+        "Café du Soleil",
+        "Les Armures",
+        "Brasserie Lipp",
+        "Bayview (Hotel President Wilson)"
+      ],
+      "bestBudget": [
+        "Parc des Bastions",
+        "Plainpalais flea market",
+        "CERN Science Gateway",
+        "Musée d'histoire des sciences"
+      ],
+      "bestLuxury": [
+        "Bayview (Hotel President Wilson)",
+        "Domaine de Châteauvieux",
+        "So Bar (Hotel President Wilson)",
+        "Patek Philippe Museum"
+      ],
+      "bestCouples": [
+        "Parc La Grange",
+        "Domaine de Châteauvieux",
+        "Little Barrel",
+        "Bains des Pâquis"
+      ],
+      "bestKids": [
+        "CERN Science Gateway",
+        "Musée d'histoire des sciences",
+        "Parc des Bastions",
+        "Parc La Grange"
+      ],
+      "bestSolo": [
+        "Musée international de la Réforme",
+        "Patek Philippe Museum",
+        "Bains des Pâquis",
+        "Boréal Coffee Shop (Gare Cornavin)"
+      ],
+      "bestUnique": [
+        "Bains des Pâquis",
+        "Plainpalais flea market",
+        "Patek Philippe Museum",
+        "Musée international de la Réforme"
+      ],
+      "bestBreakfast": [
+        "Glowing (Hotel President Wilson)",
+        "Brasserie Lipp",
+        "Café du Soleil",
+        "Boréal Coffee Shop (Gare Cornavin)"
+      ],
+      "bestLunch": [
+        "Café du Soleil",
+        "Les Armures",
+        "Brasserie Lipp",
+        "Bayview (Hotel President Wilson)"
+      ],
+      "bestDinner": [
+        "Bayview (Hotel President Wilson)",
+        "Domaine de Châteauvieux",
+        "Les Armures",
+        "Café du Soleil"
+      ],
+      "bestCocktails": [
+        "Bottle Brothers",
+        "Little Barrel",
+        "So Bar (Hotel President Wilson)"
+      ],
+      "bestBakeries": [
+        "Ladurée (Quai des Bergues)",
+        "Chocolats Rohr (Place du Molard)",
+        "Chocolats Auer (Rue de Rive)"
+      ],
+      "bestCoffee": [
+        "Boréal Coffee Shop (Gare Cornavin)",
+        "Ladurée (Quai des Bergues)",
+        "Brasserie Lipp"
+      ]
+    },
+    "queries": {
+      "Jet d'Eau": "Jet d'Eau Jetée des Eaux-Vives Geneva",
+      "Cathédrale Saint-Pierre": "Cathédrale Saint-Pierre Cour Saint-Pierre Geneva",
+      "Musée d'art et d'histoire": "Musée d'art et d'histoire Rue Charles-Galland 2 Geneva",
+      "International Red Cross and Red Crescent Museum": "International Red Cross and Red Crescent Museum Avenue de la Paix 17 Geneva",
+      "Musée international de la Réforme": "Musée international de la Réforme Cour de Saint-Pierre 10 Geneva",
+      "Patek Philippe Museum": "Patek Philippe Museum Rue des Vieux-Grenadiers 7 Geneva",
+      "Musée d'histoire des sciences": "Musée d'histoire des sciences Rue de Lausanne 128 Geneva",
+      "Palais des Nations": "Palais des Nations Pregny Gate 14 Avenue de la Paix Geneva",
+      "CERN Science Gateway": "CERN Science Gateway Esplanade des Particules 1 Geneva",
+      "Bains des Pâquis": "Bains des Pâquis Quai du Mont-Blanc 30 Geneva",
+      "Parc des Bastions": "Parc des Bastions Promenade des Bastions 1 Geneva",
+      "Parc La Grange": "Parc La Grange Quai Gustave-Ador Geneva",
+      "Plainpalais flea market": "Plaine de Plainpalais flea market Geneva",
+      "Café du Soleil": "Café du Soleil Place du Petit-Saconnex 6 Geneva",
+      "Les Armures": "Les Armures Rue du Puits-Saint-Pierre 1 Geneva",
+      "Brasserie Lipp": "Brasserie Lipp 8 Rue de la Confédération Geneva",
+      "Bayview (Hotel President Wilson)": "Bayview Hotel President Wilson 47 Quai Wilson Geneva",
+      "Glowing (Hotel President Wilson)": "Glowing Hotel President Wilson 47 Quai Wilson Geneva",
+      "So Bar (Hotel President Wilson)": "So Bar Hotel President Wilson 47 Quai Wilson Geneva",
+      "Domaine de Châteauvieux": "Domaine de Châteauvieux Chemin de Châteauvieux 16 Satigny",
+      "Bottle Brothers": "Bottle Brothers 12 Rue Henri-Blanvalet Geneva",
+      "Little Barrel": "Little Barrel Rue du Lac 15 Geneva",
+      "Ladurée (Quai des Bergues)": "Ladurée Quai des Bergues 33 Geneva",
+      "Chocolats Rohr (Place du Molard)": "Chocolats Rohr Place du Molard 3 Geneva",
+      "Chocolats Auer (Rue de Rive)": "Chocolats Auer Rue de Rive 4 Geneva",
+      "Boréal Coffee Shop (Gare Cornavin)": "Boréal Coffee Shop Rue du Mont-Blanc 17 Geneva"
+    },
+    "summary": "Lakefront landmarks, museums, parks and a flea market, with breakfast spots, fondue tables, cocktail bars and chocolatiers checked against their own websites.",
+    "highlights": [
+      "Jet d'Eau",
+      "Cathédrale Saint-Pierre",
+      "Palais des Nations",
+      "CERN Science Gateway"
+    ],
+    "tip": "Plan museum days for Tuesday to Sunday: the Musée d'art et d'histoire, the Red Cross museum, the Musée international de la Réforme, CERN Science Gateway and the Patek Philippe Museum all close on Mondays, while the Musée d'histoire des sciences closes on Tuesdays instead.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays for most museums",
+        "copy": "The Musée d'art et d'histoire, the Red Cross museum, the Musée international de la Réforme, CERN Science Gateway and the Patek Philippe Museum all close on Mondays. The Musée d'histoire des sciences closes on Tuesdays instead."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Register or book ahead",
+        "copy": "CERN Science Gateway is free but asks you to register, and the Palais des Nations releases tour dates on the 20th of each month for the following month. The Red Cross museum's combined ticket costs CHF 15 for adults and is free for children under 12."
+      },
+      {
+        "label": "Dinner tables",
+        "value": "Tuesday to Saturday for the top tables",
+        "copy": "Bayview at the Hotel President Wilson and Domaine de Châteauvieux both serve Tuesday to Saturday, and Châteauvieux lists a winter break from Thursday 24 December to Monday 11 January. Café du Soleil and Brasserie Lipp say they are open every day."
+      },
+      {
+        "label": "Rules",
+        "value": "Passport and small bags at the UN",
+        "copy": "The Palais des Nations requires a valid passport (Schengen ID cards are also accepted) and allows luggage only up to 55 x 40 x 20 cm. At the Cathédrale Saint-Pierre, the last climb up the towers is 30 minutes before closing."
+      }
+    ],
+    "dek": "Base your days on the lakefront and old town, keep Mondays for parks, markets and cafés, and book UN and CERN visits before you arrive.",
+    "intro": [
+      "The lakefront makes an easy first loop. The Jet d'Eau, run by the utility SIG, plays from 10:00 to 16:00 between 4 December and 31 December 2026, and SIG says volunteers shut it down when temperatures near zero or strong wind require it. Across the bay, the Bains des Pâquis on Quai du Mont-Blanc say they are open every day, with hours set by the weather. Up in the old town, entry to the Cathédrale Saint-Pierre is free, while the panoramic towers cost CHF 7 for adults, with the last climb 30 minutes before closing.",
+      "Plan museum days for Tuesday to Sunday. The Musée d'art et d'histoire opens from 11:00 to 18:00, staying open until 21:00 on Thursdays, and the Red Cross and Red Crescent Museum on Avenue de la Paix opens from 10:00 to 17:00, until 20:00 on Thursdays. Beside the cathedral, the Musée international de la Réforme shows \"Ferdinand Hodler. Profession de foi\" until 24 January 2027. The Patek Philippe Museum opens in the afternoons from Tuesday to Friday and all day on Saturday. The Musée d'histoire des sciences, whose shadow exhibition is free until 11 April 2027, closes on Tuesdays instead.",
+      "For international Geneva, the Palais des Nations runs guided tours of about an hour from the Pregny Gate at 14 Avenue de la Paix. Dates are released on the 20th of each month for the following month, you need a valid passport or a Schengen ID card, and UN Geneva says tour offers are limited during renovations. CERN's Science Gateway is free but asks you to register; it opens Tuesday to Sunday from 09:00 to 17:00, and its exhibition \"Why? It matters\" runs until 28 February 2027. Parc des Bastions, open around the clock, has giant chessboards beside the Reformation Wall.",
+      "For meals, Café du Soleil in Petit-Saconnex says it is open every day and serves a Gruyère AOP fondue, and Les Armures in the old town offers a moitié-moitié fondue of Vacherin and Gruyère. Brasserie Lipp on Rue de la Confédération opens daily from 8:00, which suits a late breakfast. For a special dinner, Bayview at the Hotel President Wilson and Domaine de Châteauvieux in Satigny both serve Tuesday to Saturday. Evenings can end at Bottle Brothers in Eaux-Vives, closed on Sundays and Mondays, and for sweets you can head to Ladurée on Quai des Bergues or Chocolats Rohr on Place du Molard."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair the Jet d'Eau and the Bains des Pâquis on the lakefront with the Cathédrale Saint-Pierre towers and the Musée international de la Réforme next door."
+      ],
+      [
+        "A slower morning",
+        "Start with coffee at Boréal Coffee Shop by Gare Cornavin, which opens at 7:00 on weekdays, then wander through Parc des Bastions, which is open around the clock."
+      ],
+      [
+        "Before booking",
+        "Most museums here close on Mondays and the Musée d'histoire des sciences on Tuesdays, and Palais des Nations tour dates are released on the 20th of each month for the next month."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and the Jet d'Eau is switched off in cold or windy weather. Several sites could not be read: Musée Ariana, the Conservatoire et Jardin botaniques and The Woodward returned empty pages, Mouettes Genevoises and the Four Seasons returned 403, the Beau-Rivage refused the connection, and Café de Paris and Birdie had certificate errors. Some places were published only partially: Les Armures gives no opening hours, the Plainpalais flea market page gives days but no times, Chocolats Rohr's December 2026 hours are in an unreadable image, Little Barrel's hours come from a page with a 2025 footer, and Palais des Nations tour times appear only on its booking platform. The Muséum d'histoire naturelle, MAMCO and Fondation Baur are closed for works.",
+  "injectionLikeText": []
+}

@@ -5,6 +5,303 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Geneva, Switzerland": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-12",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and the Jet d'Eau is switched off in cold or windy weather. Several sites could not be read: Musée Ariana, the Conservatoire et Jardin botaniques and The Woodward returned empty pages, Mouettes Genevoises and the Four Seasons returned 403, the Beau-Rivage refused the connection, and Café de Paris and Birdie had certificate errors. Some places were published only partially: Les Armures gives no opening hours, the Plainpalais flea market page gives days but no times, Chocolats Rohr's December 2026 hours are in an unreadable image, Little Barrel's hours come from a page with a 2025 footer, and Palais des Nations tour times appear only on its booking platform. The Muséum d'histoire naturelle, MAMCO and Fondation Baur are closed for works.",
+    "sourceUrls": [
+      "docs/content-research/geneva-2026-12-12.md",
+      "docs/content-research/geneva-2026-12-12.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "A scenic viewpoint near Geneva (and all other input entries)",
+        "checkedOn": "2026-12-12",
+        "reason": "generic, not a place: every entry in the input lists is a generic placeholder"
+      },
+      {
+        "name": "Muséum d'histoire naturelle (Malagnou)",
+        "url": "https://www.mhng.ch/museum/actualite-museum/travaux",
+        "checkedOn": "2026-12-12",
+        "reason": "Closed: \"Fermé au public depuis janvier 2024\"; reopening planned \"de manière progressive à partir de 2028\""
+      },
+      {
+        "name": "MAMCO",
+        "url": "https://www.mamco.ch/en/2141/Timeline",
+        "checkedOn": "2026-12-12",
+        "reason": "Building under renovation 2025-2028 (\"48-month renovation project\" from March 2025); only off-site projects, no reopening date"
+      },
+      {
+        "name": "Fondation Baur, Musée des arts d'Extrême-Orient",
+        "url": "https://www.fondation-baur.ch/",
+        "checkedOn": "2026-12-12",
+        "reason": "Temporarily closed: \"actuellement fermé en raison de travaux de rénovation technique\", no reopening date"
+      },
+      {
+        "name": "Musée Ariana",
+        "url": "https://www.musee-ariana.ch/",
+        "checkedOn": "2026-12-12",
+        "reason": "Site returned no readable content (fr and en pages empty)"
+      },
+      {
+        "name": "Conservatoire et Jardin botaniques",
+        "url": "https://www.jardinbotaniquegeneve.ch/",
+        "checkedOn": "2026-12-12",
+        "reason": "Site returned no readable content"
+      },
+      {
+        "name": "Mouettes Genevoises",
+        "url": "https://www.mouettesgenevoises.ch/",
+        "checkedOn": "2026-12-12",
+        "reason": "Fetch refused (HTTP 403)"
+      },
+      {
+        "name": "Hotel Beau-Rivage (Le Chat-Botté)",
+        "url": "https://www.beau-rivage.ch/en/",
+        "checkedOn": "2026-12-12",
+        "reason": "Connection refused on fetch"
+      },
+      {
+        "name": "Four Seasons Hotel des Bergues (Il Lago)",
+        "url": "https://www.fourseasons.com/geneva/dining/",
+        "checkedOn": "2026-12-12",
+        "reason": "Fetch refused (HTTP 403)"
+      },
+      {
+        "name": "Mandarin Oriental Geneva",
+        "url": "https://www.mandarinoriental.com/en/geneva/rhone-river",
+        "checkedOn": "2026-12-12",
+        "reason": "Pages returned only navigation; no address, venues or hours readable"
+      },
+      {
+        "name": "The Woodward",
+        "url": "https://www.thewoodward.ch/",
+        "checkedOn": "2026-12-12",
+        "reason": "Site returned no readable content"
+      },
+      {
+        "name": "Café de Paris (Geneva)",
+        "url": "https://www.cafe-de-paris.ch/",
+        "checkedOn": "2026-12-12",
+        "reason": "Certificate error on cafe-de-paris.ch; cafedeparis.ch is an unrelated company in Kriegstetten"
+      },
+      {
+        "name": "Auberge du Lion d'Or (Cologny)",
+        "url": "https://www.liondor.ch/",
+        "checkedOn": "2026-12-12",
+        "reason": "liondor.ch is a parked domain for sale; no official page found"
+      },
+      {
+        "name": "La Clémence",
+        "url": "https://www.laclemence.ch/",
+        "checkedOn": "2026-12-12",
+        "reason": "Own site shows no current content (footer © 2023, menu priced with 7.7% VAT); not counted as current evidence"
+      },
+      {
+        "name": "Du Rhône Chocolatier",
+        "url": "https://durhonechocolatier.ch/",
+        "checkedOn": "2026-12-12",
+        "reason": "Own site gives an address (118 Rue du Rhône) but no hours, menu or dated content beyond the footer; shop status unclear"
+      },
+      {
+        "name": "Grand Théâtre de Genève",
+        "url": "https://www.gtg.ch/",
+        "checkedOn": "2026-12-12",
+        "reason": "Current productions are listed at the Bâtiment des Forces Motrices, whose address was not published on the pages read; bfm.ch did not identify the venue"
+      },
+      {
+        "name": "Cafés Carasso",
+        "url": "https://www.carasso.ch/",
+        "checkedOn": "2026-12-12",
+        "reason": "Own site names shops but gives no addresses or hours"
+      },
+      {
+        "name": "Horace Café",
+        "url": "https://www.horacecafe.ch/",
+        "checkedOn": "2026-12-12",
+        "reason": "Own site gives two addresses without making clear which is the coffee bar"
+      },
+      {
+        "name": "Pâtisserie Wolfisberg",
+        "url": "https://www.wolfisberg.ch/",
+        "checkedOn": "2026-12-12",
+        "reason": "wolfisberg.ch is the municipality of Wolfisberg (BE); no official bakery site found"
+      },
+      {
+        "name": "Halles de Rive",
+        "url": "https://www.halles-de-rive.ch/",
+        "checkedOn": "2026-12-12",
+        "reason": "Domain did not resolve"
+      },
+      {
+        "name": "Birdie Food & Coffee",
+        "url": "https://www.birdie.ch/",
+        "checkedOn": "2026-12-12",
+        "reason": "Certificate error (birdie.ch serves another company's certificate)"
+      }
+    ],
+    "placeSources": {
+      "Jet d'Eau": {
+        "url": "https://ww2.sig-ge.ch/en/node/94",
+        "sourceType": "official public operator (SIG, Services Industriels de Genève)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "SIG publishes 2026 operating hours; after a maintenance shutdown from 2 November to 3 December 2026 it runs 10:00-16:00 from 4 to 31 December. Monitors shut it down \"when weather conditions require it\", such as temperatures near zero or strong wind."
+      },
+      "Cathédrale Saint-Pierre": {
+        "url": "https://www.cathedrale-geneve.ch/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Current winter hours and prices are published, plus Christmas 2026 services and concerts (e.g. Bach's Christmas Oratorio on 20 December 2026). Cathedral entry is free; panoramic towers CHF 7 adult; \"Dernière montée aux tours 30 minutes avant la fermeture.\""
+      },
+      "Musée d'art et d'histoire": {
+        "url": "https://www.mahmah.ch/",
+        "sourceType": "operator's own site (City of Geneva museum)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Lists current exhibitions including \"Liotard et Marie-Antoinette\" and \"1602 & Compagnie\", and a 2026 colloquium (3 September-3 December 2026)."
+      },
+      "International Red Cross and Red Crescent Museum": {
+        "url": "https://www.redcrossmuseum.ch/en/prices-opening-hours-access/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Shows the permanent exhibition \"Humanitarian action, here and now\" and the temporary \"Humanitarian, by design?\"; online ticketing (\"Book your tickets here\"). The permanent exhibition is updated in phases \"between 2026 and 2028\" while the museum stays open."
+      },
+      "Musée international de la Réforme": {
+        "url": "https://www.musee-reforme.ch/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Temporary exhibition \"Ferdinand Hodler. Profession de foi\", 25 September 2026-24 January 2027; tickets sold online and include the temporary exhibition."
+      },
+      "Patek Philippe Museum": {
+        "url": "https://www.patek.com/en/museum/plan-your-visit",
+        "sourceType": "operator's own site (Patek Philippe)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Museum page lists curator presentations on 26 November and 10 December 2026, the Nautilus exhibition marking 50 years of the model, and advises reserving tickets online."
+      },
+      "Musée d'histoire des sciences": {
+        "url": "https://www.mhng.ch/musee-histoire-des-sciences/preparer-sa-visite/horaires-et-acces",
+        "sourceType": "official public operator (Muséum d'histoire naturelle de Genève, City of Geneva)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Exhibition \"À l'ombre des découvertes\", 3 June 2026-11 April 2027, at \"CHF 0.-\"."
+      },
+      "Palais des Nations": {
+        "url": "https://www.ungeneva.org/en/visit",
+        "sourceType": "official public operator (United Nations Office at Geneva)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Guided tours of about one hour are booked online; \"Available dates are released on our booking platform on the 20th of every month for the next month.\" The page lists 2026 holidays without tours and says offers are \"limited and subject to changes\" during renovations."
+      },
+      "CERN Science Gateway": {
+        "url": "https://visit.cern/hours",
+        "sourceType": "operator's own site (CERN)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Temporary exhibition \"Why? It matters\", 8 October 2026-28 February 2027; free admission with registration; notice that it \"will remain open during CERN's end-of-year closure\"."
+      },
+      "Bains des Pâquis": {
+        "url": "https://aubp.ch/",
+        "sourceType": "operator's own site (Association d'usagers des Bains des Pâquis)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Homepage dated December 2026 shows live water/air temperatures and a sports class on 18 December 2026; \"ouverts tous les jours, horaires selon la météo.\""
+      },
+      "Parc des Bastions": {
+        "url": "https://www.geneve.ch/parc-bastions",
+        "sourceType": "official public operator (Ville de Genève)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Page updated 09.12.2026 with a feature on the park's 300th anniversary (1726-2026); describes the Monument international de la Réformation and the giant chessboards."
+      },
+      "Parc La Grange": {
+        "url": "https://www.geneve.ch/parc-grange",
+        "sourceType": "official public operator (Ville de Genève)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Page last modified 18.09.2026; links 2026 guided visits of the Villa La Grange; rose garden with about 400 rose bushes."
+      },
+      "Plainpalais flea market": {
+        "url": "https://www.geneve.ch/marches",
+        "sourceType": "official public operator (Ville de Genève)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "City markets page modified 17.11.2026: the plain hosts \"l'un des plus grands marchés aux puces de Suisse\" on Wednesday, Saturday and Sunday; no markets on listed public holidays including 25 December."
+      },
+      "Café du Soleil": {
+        "url": "https://www.cafedusoleil.ch/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "\"Ouvert tous les jours\"; house fondue with Gruyère AOP; online booking via SevenRooms; current notice on tram works diverting bus 51; footer © 2026."
+      },
+      "Les Armures": {
+        "url": "https://www.lesarmures.ch/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Wine list PDF dated 16.10.2026 and menu uploaded November 2026; \"fondue moitié-moitié (Vacherin et Gruyère)\"; reservation links."
+      },
+      "Brasserie Lipp": {
+        "url": "https://brasserielipp.ch/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Online reservation button (\"cliquez directement sur le bouton Réserver\"); published daily hours; footer \"© 2026 Brasserie Lipp Genève\"."
+      },
+      "Bayview (Hotel President Wilson)": {
+        "url": "https://www.marriott.com/en-us/hotels/gvalc-hotel-president-wilson-a-luxury-collection-hotel-geneva/dining/",
+        "sourceType": "operator's own site (Marriott, Hotel President Wilson)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Current dining page lists Bayview as Michelin-starred French, with service hours and smart casual dress."
+      },
+      "Glowing (Hotel President Wilson)": {
+        "url": "https://www.marriott.com/en-us/hotels/gvalc-hotel-president-wilson-a-luxury-collection-hotel-geneva/dining/",
+        "sourceType": "operator's own site (Marriott, Hotel President Wilson)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Current dining page lists Glowing as the hotel's breakfast buffet with daily hours."
+      },
+      "So Bar (Hotel President Wilson)": {
+        "url": "https://www.marriott.com/en-us/hotels/gvalc-hotel-president-wilson-a-luxury-collection-hotel-geneva/dining/",
+        "sourceType": "operator's own site (Marriott, Hotel President Wilson)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Current dining page lists So Bar as a cocktail bar, \"Closed during summer\", smart casual dress."
+      },
+      "Domaine de Châteauvieux": {
+        "url": "https://www.chateauvieux.ch/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Online, phone and email reservations; winter break notice from Thursday 24 December to Monday 11 January, reopening Tuesday 12 January for dinner (no year given; weekdays match 2026-27)."
+      },
+      "Bottle Brothers": {
+        "url": "https://www.bottlebrothers.ch/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Online table booking (\"RÉSERVER UNE TABLE\"); wine list file \"carte-des-vins-2026.pdf\" in a 2026/12 upload folder."
+      },
+      "Little Barrel": {
+        "url": "https://www.littlebarrel.ch/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Zenchef online booking link and published hours; however the footer reads © 2025 and no 2026 content was found."
+      },
+      "Ladurée (Quai des Bergues)": {
+        "url": "https://laduree.com/fr-ch/pages/stores/switzerland",
+        "sourceType": "operator's own site (Ladurée)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Store page lists the branch with a Salon de thé and hours; the Swiss site promotes \"Noël 2026\"."
+      },
+      "Chocolats Rohr (Place du Molard)": {
+        "url": "https://rohr.ch/contactez-nous/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Posts dated 30 November and 2 December 2026, including \"Tous nos horaires pour ce mois de décembre 2026\" (schedule is an image, not readable)."
+      },
+      "Chocolats Auer (Rue de Rive)": {
+        "url": "https://www.chocolat-auer.ch/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Notice that online ordering pauses \"entre le 18 décembre 2026 et le 11 janvier 2027\"; footer ©2026."
+      },
+      "Boréal Coffee Shop (Gare Cornavin)": {
+        "url": "https://borealcoffee.ch/locations/",
+        "sourceType": "operator's own site (Boréal Coffee)",
+        "checkedOn": "2026-12-12",
+        "operatingEvidence": "Locations page lists four Geneva coffee shops with hours; the site runs an e-shop and workshops, footer \"Copyright 2026 Boreal\"."
+      }
+    }
+  },
   "Helsinki, Finland": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-11",

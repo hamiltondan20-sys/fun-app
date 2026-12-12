@@ -21922,4 +21922,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 11, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Geneva, Switzerland: source review of 2026-12-12 (docs/content-research/geneva-2026-12-12.md).
+  {
+    const cityKey = "Geneva, Switzerland";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Jet d'Eau","Cathédrale Saint-Pierre","Musée d'art et d'histoire","Palais des Nations"],
+      bestFirstTimers: ["Jet d'Eau","Cathédrale Saint-Pierre","Parc des Bastions","International Red Cross and Red Crescent Museum"],
+      bestRestaurants: ["Café du Soleil","Les Armures","Brasserie Lipp","Bayview (Hotel President Wilson)"],
+      bestBudget: ["Parc des Bastions","Plainpalais flea market","CERN Science Gateway","Musée d'histoire des sciences"],
+      bestLuxury: ["Bayview (Hotel President Wilson)","Domaine de Châteauvieux","So Bar (Hotel President Wilson)","Patek Philippe Museum"],
+      bestCouples: ["Parc La Grange","Domaine de Châteauvieux","Little Barrel","Bains des Pâquis"],
+      bestKids: ["CERN Science Gateway","Musée d'histoire des sciences","Parc des Bastions","Parc La Grange"],
+      bestSolo: ["Musée international de la Réforme","Patek Philippe Museum","Bains des Pâquis","Boréal Coffee Shop (Gare Cornavin)"],
+      bestUnique: ["Bains des Pâquis","Plainpalais flea market","Patek Philippe Museum","Musée international de la Réforme"],
+      bestBreakfast: ["Glowing (Hotel President Wilson)","Brasserie Lipp","Café du Soleil","Boréal Coffee Shop (Gare Cornavin)"],
+      bestLunch: ["Café du Soleil","Les Armures","Brasserie Lipp","Bayview (Hotel President Wilson)"],
+      bestDinner: ["Bayview (Hotel President Wilson)","Domaine de Châteauvieux","Les Armures","Café du Soleil"],
+      bestCocktails: ["Bottle Brothers","Little Barrel","So Bar (Hotel President Wilson)"],
+      bestBakeries: ["Ladurée (Quai des Bergues)","Chocolats Rohr (Place du Molard)","Chocolats Auer (Rue de Rive)"],
+      bestCoffee: ["Boréal Coffee Shop (Gare Cornavin)","Ladurée (Quai des Bergues)","Brasserie Lipp"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Jet d'Eau": "Jet d'Eau Jetée des Eaux-Vives Geneva",
+      "Cathédrale Saint-Pierre": "Cathédrale Saint-Pierre Cour Saint-Pierre Geneva",
+      "Musée d'art et d'histoire": "Musée d'art et d'histoire Rue Charles-Galland 2 Geneva",
+      "Palais des Nations": "Palais des Nations Pregny Gate 14 Avenue de la Paix Geneva",
+      "Parc des Bastions": "Parc des Bastions Promenade des Bastions 1 Geneva",
+      "International Red Cross and Red Crescent Museum": "International Red Cross and Red Crescent Museum Avenue de la Paix 17 Geneva",
+      "Café du Soleil": "Café du Soleil Place du Petit-Saconnex 6 Geneva",
+      "Les Armures": "Les Armures Rue du Puits-Saint-Pierre 1 Geneva",
+      "Brasserie Lipp": "Brasserie Lipp 8 Rue de la Confédération Geneva",
+      "Bayview (Hotel President Wilson)": "Bayview Hotel President Wilson 47 Quai Wilson Geneva",
+      "Plainpalais flea market": "Plaine de Plainpalais flea market Geneva",
+      "CERN Science Gateway": "CERN Science Gateway Esplanade des Particules 1 Geneva",
+      "Musée d'histoire des sciences": "Musée d'histoire des sciences Rue de Lausanne 128 Geneva",
+      "Domaine de Châteauvieux": "Domaine de Châteauvieux Chemin de Châteauvieux 16 Satigny",
+      "So Bar (Hotel President Wilson)": "So Bar Hotel President Wilson 47 Quai Wilson Geneva",
+      "Patek Philippe Museum": "Patek Philippe Museum Rue des Vieux-Grenadiers 7 Geneva",
+      "Parc La Grange": "Parc La Grange Quai Gustave-Ador Geneva",
+      "Little Barrel": "Little Barrel Rue du Lac 15 Geneva",
+      "Bains des Pâquis": "Bains des Pâquis Quai du Mont-Blanc 30 Geneva",
+      "Musée international de la Réforme": "Musée international de la Réforme Cour de Saint-Pierre 10 Geneva",
+      "Boréal Coffee Shop (Gare Cornavin)": "Boréal Coffee Shop Rue du Mont-Blanc 17 Geneva",
+      "Glowing (Hotel President Wilson)": "Glowing Hotel President Wilson 47 Quai Wilson Geneva",
+      "Bottle Brothers": "Bottle Brothers 12 Rue Henri-Blanvalet Geneva",
+      "Ladurée (Quai des Bergues)": "Ladurée Quai des Bergues 33 Geneva",
+      "Chocolats Rohr (Place du Molard)": "Chocolats Rohr Place du Molard 3 Geneva",
+      "Chocolats Auer (Rue de Rive)": "Chocolats Auer Rue de Rive 4 Geneva"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Geneva" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Lakefront landmarks, museums, parks and a flea market, with breakfast spots, fondue tables, cocktail bars and chocolatiers checked against their own websites.";
+    cityGuide.highlights = ["Jet d'Eau","Cathédrale Saint-Pierre","Palais des Nations","CERN Science Gateway"];
+    cityGuide.tip = "Plan museum days for Tuesday to Sunday: the Musée d'art et d'histoire, the Red Cross museum, the Musée international de la Réforme, CERN Science Gateway and the Patek Philippe Museum all close on Mondays, while the Musée d'histoire des sciences closes on Tuesdays instead.";
+    data.destinationFacts[cityKey] = "Plan museum days for Tuesday to Sunday: the Musée d'art et d'histoire, the Red Cross museum, the Musée international de la Réforme, CERN Science Gateway and the Patek Philippe Museum all close on Mondays, while the Musée d'histoire des sciences closes on Tuesdays instead.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Lakefront landmarks, museums, parks and a flea market, with breakfast spots, fondue tables, cocktail bars and chocolatiers checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays for most museums",
+        "copy": "The Musée d'art et d'histoire, the Red Cross museum, the Musée international de la Réforme, CERN Science Gateway and the Patek Philippe Museum all close on Mondays. The Musée d'histoire des sciences closes on Tuesdays instead."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Register or book ahead",
+        "copy": "CERN Science Gateway is free but asks you to register, and the Palais des Nations releases tour dates on the 20th of each month for the following month. The Red Cross museum's combined ticket costs CHF 15 for adults and is free for children under 12."
+      },
+      {
+        "label": "Dinner tables",
+        "value": "Tuesday to Saturday for the top tables",
+        "copy": "Bayview at the Hotel President Wilson and Domaine de Châteauvieux both serve Tuesday to Saturday, and Châteauvieux lists a winter break from Thursday 24 December to Monday 11 January. Café du Soleil and Brasserie Lipp say they are open every day."
+      },
+      {
+        "label": "Rules",
+        "value": "Passport and small bags at the UN",
+        "copy": "The Palais des Nations requires a valid passport (Schengen ID cards are also accepted) and allows luggage only up to 55 x 40 x 20 cm. At the Cathédrale Saint-Pierre, the last climb up the towers is 30 minutes before closing."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Base your days on the lakefront and old town, keep Mondays for parks, markets and cafés, and book UN and CERN visits before you arrive.",
+      intro: [
+        "The lakefront makes an easy first loop. The Jet d'Eau, run by the utility SIG, plays from 10:00 to 16:00 between 4 December and 31 December 2026, and SIG says volunteers shut it down when temperatures near zero or strong wind require it. Across the bay, the Bains des Pâquis on Quai du Mont-Blanc say they are open every day, with hours set by the weather. Up in the old town, entry to the Cathédrale Saint-Pierre is free, while the panoramic towers cost CHF 7 for adults, with the last climb 30 minutes before closing.",
+        "Plan museum days for Tuesday to Sunday. The Musée d'art et d'histoire opens from 11:00 to 18:00, staying open until 21:00 on Thursdays, and the Red Cross and Red Crescent Museum on Avenue de la Paix opens from 10:00 to 17:00, until 20:00 on Thursdays. Beside the cathedral, the Musée international de la Réforme shows \"Ferdinand Hodler. Profession de foi\" until 24 January 2027. The Patek Philippe Museum opens in the afternoons from Tuesday to Friday and all day on Saturday. The Musée d'histoire des sciences, whose shadow exhibition is free until 11 April 2027, closes on Tuesdays instead.",
+        "For international Geneva, the Palais des Nations runs guided tours of about an hour from the Pregny Gate at 14 Avenue de la Paix. Dates are released on the 20th of each month for the following month, you need a valid passport or a Schengen ID card, and UN Geneva says tour offers are limited during renovations. CERN's Science Gateway is free but asks you to register; it opens Tuesday to Sunday from 09:00 to 17:00, and its exhibition \"Why? It matters\" runs until 28 February 2027. Parc des Bastions, open around the clock, has giant chessboards beside the Reformation Wall.",
+        "For meals, Café du Soleil in Petit-Saconnex says it is open every day and serves a Gruyère AOP fondue, and Les Armures in the old town offers a moitié-moitié fondue of Vacherin and Gruyère. Brasserie Lipp on Rue de la Confédération opens daily from 8:00, which suits a late breakfast. For a special dinner, Bayview at the Hotel President Wilson and Domaine de Châteauvieux in Satigny both serve Tuesday to Saturday. Evenings can end at Bottle Brothers in Eaux-Vives, closed on Sundays and Mondays, and for sweets you can head to Ladurée on Quai des Bergues or Chocolats Rohr on Place du Molard."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair the Jet d'Eau and the Bains des Pâquis on the lakefront with the Cathédrale Saint-Pierre towers and the Musée international de la Réforme next door."
+        ],
+        [
+          "A slower morning",
+          "Start with coffee at Boréal Coffee Shop by Gare Cornavin, which opens at 7:00 on weekdays, then wander through Parc des Bastions, which is open around the clock."
+        ],
+        [
+          "Before booking",
+          "Most museums here close on Mondays and the Musée d'histoire des sciences on Tuesdays, and Palais des Nations tour dates are released on the 20th of each month for the next month."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 12, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
