@@ -21700,4 +21700,115 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 11, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Stockholm, Sweden: source review of 2026-12-11 (docs/content-research/stockholm-2026-12-11.md).
+  {
+    const cityKey = "Stockholm, Sweden";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Vasa Museum","Skansen","Royal Palace","Stockholm City Hall"],
+      bestFirstTimers: ["Vasa Museum","Royal Palace","Nobel Prize Museum","Skansen"],
+      bestRestaurants: ["Ekstedt","Den Gyldene Freden","Sturehof","Pelikan"],
+      bestBudget: ["Hötorgshallen","Nationalmuseum","Moderna Museet","Drop Coffee (Wollmar Yxkullsgatan)"],
+      bestLuxury: ["Ekstedt","The Cadier Bar","Riche","Gondolen"],
+      bestCouples: ["Gondolen","Fotografiska","Rosendals Trädgård","Den Gyldene Freden"],
+      bestKids: ["Junibacken","Skansen","Vasa Museum","Nordiska museet"],
+      bestSolo: ["Fotografiska","Moderna Museet","Hallwylska museet","Drop Coffee (Wollmar Yxkullsgatan)"],
+      bestUnique: ["ABBA The Museum","Hallwylska museet","Fotografiska","Rosendals Trädgård"],
+      bestBreakfast: ["Café Saturnus","Vete-Katten (Kungsgatan)","Tössebageriet"],
+      bestLunch: ["Pelikan","Östermalms Saluhall","Hötorgshallen","Kvarnen"],
+      bestDinner: ["Ekstedt","Tranan","Sturehof","Den Gyldene Freden"],
+      bestCocktails: ["Tjoget","The Cadier Bar","Häktet","Gondolen"],
+      bestBakeries: ["Vete-Katten (Kungsgatan)","Tössebageriet","Rosendals Trädgård"],
+      bestCoffee: ["Drop Coffee (Wollmar Yxkullsgatan)","Café Saturnus","Vete-Katten (Kungsgatan)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Vasa Museum": "Vasa Museum Galärvarvsvägen 14 Stockholm",
+      "Skansen": "Skansen Djurgårdsslätten 49-51 Stockholm",
+      "Royal Palace": "Royal Palace Slottsbacken 1 Stockholm",
+      "Stockholm City Hall": "Stockholm City Hall Hantverkargatan 1 Stockholm",
+      "Nobel Prize Museum": "Nobel Prize Museum Stortorget 2 Stockholm",
+      "Ekstedt": "Ekstedt Humlegårdsgatan 17 Stockholm",
+      "Den Gyldene Freden": "Den Gyldene Freden Österlånggatan 51 Stockholm",
+      "Sturehof": "Sturehof Stureplan 2 Stockholm",
+      "Pelikan": "Pelikan Blekingegatan 40 Stockholm",
+      "Hötorgshallen": "Hötorgshallen Sergelgatan 29 Stockholm",
+      "Nationalmuseum": "Nationalmuseum Södra Blasieholmshamnen 2 Stockholm",
+      "Moderna Museet": "Moderna Museet Exercisplan 4 Skeppsholmen Stockholm",
+      "Drop Coffee (Wollmar Yxkullsgatan)": "Drop Coffee Wollmar Yxkullsgatan 10 Stockholm",
+      "The Cadier Bar": "The Cadier Bar Grand Hôtel Södra Blasieholmshamnen 8 Stockholm",
+      "Riche": "Riche Birger Jarlsgatan 4 Stockholm",
+      "Gondolen": "Gondolen Stadsgården 6 Stockholm",
+      "Fotografiska": "Fotografiska Stadsgårdshamnen 22 Stockholm",
+      "Rosendals Trädgård": "Rosendals Trädgård Rosendalsterrassen 12 Stockholm",
+      "Junibacken": "Junibacken Galärvarvsvägen 8 Stockholm",
+      "Nordiska museet": "Nordiska museet Djurgårdsvägen 6-16 Stockholm",
+      "Hallwylska museet": "Hallwylska museet Hamngatan 4 Stockholm",
+      "ABBA The Museum": "ABBA The Museum Djurgårdsvägen 68 Stockholm",
+      "Café Saturnus": "Café Saturnus Eriksbergsgatan 6 Stockholm",
+      "Vete-Katten (Kungsgatan)": "Vete-Katten Kungsgatan 55 Stockholm",
+      "Tössebageriet": "Tössebageriet Karlavägen 77 Stockholm",
+      "Östermalms Saluhall": "Östermalms Saluhall Östermalmstorg Stockholm",
+      "Kvarnen": "Kvarnen Tjärhovsgatan 4 Stockholm",
+      "Tranan": "Tranan Karlbergsvägen 14 Stockholm",
+      "Tjoget": "Tjoget Hornsbruksgatan 24 Stockholm",
+      "Häktet": "Häktet Hornsgatan 82 Stockholm"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Stockholm" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Royal sights, museums on Djurgården and Skeppsholmen, market halls, bakeries, cafés, dinners and cocktail bars, each checked against its own website.";
+    cityGuide.highlights = ["Vasa Museum","Royal Palace","Skansen","Nationalmuseum"];
+    cityGuide.tip = "Nationalmuseum and Moderna Museet are both closed on Mondays, so use that day for Nordiska museet, which is open daily, and the other sights on Djurgården.";
+    data.destinationFacts[cityKey] = "Nationalmuseum and Moderna Museet are both closed on Mondays, so use that day for Nordiska museet, which is open daily, and the other sights on Djurgården.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Royal sights, museums on Djurgården and Skeppsholmen, market halls, bakeries, cafés, dinners and cocktail bars, each checked against its own website.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Sundays",
+        "copy": "Nationalmuseum and Moderna Museet are closed on Mondays. Hötorgshallen market hall and Häktet are closed on Sundays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Time slots and advance release",
+        "copy": "ABBA The Museum sells tickets for a 30-minute entry slot and takes card payments only. Stockholm City Hall can only be visited on a guided tour, with tickets released online one week in advance."
+      },
+      {
+        "label": "Queues and walk-ins",
+        "value": "Know the policy",
+        "copy": "The Vasa Museum says pre-purchased tickets do not give priority in the queue. Den Gyldene Freden takes online bookings for up to eight and welcomes drop-ins in its street-level Stormen room."
+      },
+      {
+        "label": "Rules",
+        "value": "Age, dress and payment",
+        "copy": "The Cadier Bar at the Grand Hôtel admits guests 18 and over after 10 PM (16 and over with an adult), asks for smart casual dress and is cash-free. At the Royal Palace, the minimum age to visit without an adult is 12."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan museum days around the Monday closures at Nationalmuseum and Moderna Museet, and book timed slots and City Hall tours before you go.",
+      intro: [
+        "Stockholm's major art museums face each other across the water at Blasieholmen and Skeppsholmen, and both are closed on Mondays. Nationalmuseum, on Södra Blasieholmshamnen, stays open until 20:00 on Thursdays and is free from 17:00 that evening; its exhibition To the Sea! runs until 7 February 2027, and visitors under 20 enter free. Moderna Museet, entered from Exercisplan on Skeppsholmen, opens until 20:00 on Tuesdays and Fridays and is free for those 18 and under. It shows Monir Shahroudy Farmanfarmaian until 28 February 2027 and Jan Håfström's The Lost World until 14 March 2027.",
+        "On Djurgården, the Vasa Museum at Galärvarvsvägen 14 includes daily tours in Swedish and English in the ticket, admits visitors aged 18 and under free, and notes that pre-purchased tickets do not give priority in the queue. Nordiska museet nearby is open daily from 10.00 to 17.00, staying open until 20.00 on Wednesdays from September to May, and its exhibition THREADS opens on 22 January 2027. At ABBA The Museum you pick a 30-minute entry slot when you buy and pay by card, since no cash is taken. Junibacken, designed for children up to eight, includes its theatres in admission but requires you to pre-book a seat.",
+        "In Gamla stan, the Royal Palace at Slottsbacken 1 warns that the Royal Apartments can close completely or partially during the King's official receptions, and visitors under 12 need an adult. The Nobel Prize Museum on Stortorget stays open until 21:00 on Fridays and is free for under-18s. Stockholm City Hall can only be visited with a guide: tours take about 45 minutes, tickets are released online one week ahead, and same-day tickets are sold at the City Hall Shop at Hantverkargatan 1. On Södermalm's waterfront, Fotografiska shows Diana Markosian's Father until 9 May 2027.",
+        "For food, Hötorgshallen market hall is closed on Sundays, and Östermalms Saluhall says its restaurants stay open into the evening. Vete-Katten on Kungsgatan opens at 7.30 on weekdays, and Café Saturnus serves breakfast from 8am on weekdays. Tjoget in Hornstull takes reservations up to one month ahead for parties of up to eight, while Den Gyldene Freden in Gamla stan welcomes drop-ins in its Stormen room. At the Grand Hôtel's Cadier Bar, the dress code is smart casual, payment is cash-free, and you must be 18 after 10 PM unless you are 16 or over and with an adult."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair the Vasa Museum and Skansen on Djurgården with the Royal Palace in Gamla stan, remembering that Nationalmuseum and Moderna Museet are closed on Mondays."
+        ],
+        [
+          "A slower morning",
+          "Start with breakfast at Café Saturnus or a pastry at Vete-Katten on Kungsgatan, then take a coffee at Drop Coffee near Mariatorget."
+        ],
+        [
+          "Before booking",
+          "Reserve an ABBA The Museum entry slot and a Stockholm City Hall tour in advance, and note that Tjoget takes reservations up to one month ahead."
+        ]
+      ],
+      trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 11, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

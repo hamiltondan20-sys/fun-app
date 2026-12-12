@@ -5,6 +5,641 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Stockholm, Sweden": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-11",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and holiday hours (late December and early January) differ at many places. Sites that could not be read: Bageri Petrus (expired certificate), Skeppsbro Bageri (domain not found), Lillebrors Bageri and Meatballs for the People (connection refused), Skogskyrkogården (connection reset), and oaxen.com and gastrologik.se, which no longer serve the restaurants' sites. Partially published: Östermalms Saluhall gives no Sunday hours; Fotografiska, Hallwylska museet and Junibacken showed only today's hours on the pages read; Tranan gives no detailed times; Skansen's homepage and opening-hours page show different hours; Rosendals Trädgård and Ekstedt give holiday closures without a year; the Royal Palace partly closes its State Apartments on several December dates; Tössebageriet, Café Saturnus, Häktet and Tranan published weekly hours but no dated content, so they are rated medium. Operakällaren is omitted because it closes at the end of December 2026 for a multi-year renovation. One automated reading of johanochnystrom.se reported instruction-like text addressed to an AI, but a second reading found none and no text could be quoted.",
+    "sourceUrls": [
+      "docs/content-research/stockholm-2026-12-11.md",
+      "docs/content-research/stockholm-2026-12-11.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Operakällaren",
+        "url": "https://www.operakallaren.se/",
+        "checkedOn": "2026-12-11",
+        "reason": "Own site states \"Operakällaren will close at the end of December 2026 for a multi-year renovation\"; would be stale within weeks."
+      },
+      {
+        "name": "Gastrologik",
+        "url": "https://www.gastrologik.se/",
+        "checkedOn": "2026-12-11",
+        "reason": "gastrologik.se now serves an unrelated casino comparison page; no official restaurant page found."
+      },
+      {
+        "name": "Oaxen Krog & Slip",
+        "url": "https://www.oaxen.com/",
+        "checkedOn": "2026-12-11",
+        "reason": "oaxen.com redirects to a domain registrar's 'closed' page; no official page readable (not treated as evidence of closure)."
+      },
+      {
+        "name": "Snickarbacken 7",
+        "url": "https://www.snickarbacken7.se/",
+        "checkedOn": "2026-12-11",
+        "reason": "Own site says \"SNICKARBACKEN 7 ÄR OFFICIELT NEDLAGT\" (permanently closed)."
+      },
+      {
+        "name": "Bageri Petrus",
+        "url": "https://www.bageripetrus.se/",
+        "checkedOn": "2026-12-11",
+        "reason": "Fetch failed: certificate has expired; not bypassed."
+      },
+      {
+        "name": "Skeppsbro Bageri",
+        "url": "https://www.skeppsbrobageri.se/",
+        "checkedOn": "2026-12-11",
+        "reason": "Fetch failed: domain did not resolve (ENOTFOUND)."
+      },
+      {
+        "name": "Lillebrors Bageri",
+        "url": "https://www.lillebrorsbageri.se/",
+        "checkedOn": "2026-12-11",
+        "reason": "Fetch failed: connection refused."
+      },
+      {
+        "name": "Meatballs for the People",
+        "url": "https://www.meatballs.se/",
+        "checkedOn": "2026-12-11",
+        "reason": "Fetch failed: connection refused."
+      },
+      {
+        "name": "Skogskyrkogården",
+        "url": "https://skogskyrkogarden.stockholm/",
+        "checkedOn": "2026-12-11",
+        "reason": "Fetch failed: connection reset."
+      },
+      {
+        "name": "Fabrique (Gamla stan)",
+        "url": "https://www.fabrique.se/",
+        "checkedOn": "2026-12-11",
+        "reason": "Official homepage gives only the head-office address and no branch addresses or hours; branch page returned 404."
+      },
+      {
+        "name": "Café Pascal",
+        "url": "https://www.cafepascal.se/",
+        "checkedOn": "2026-12-11",
+        "reason": "Homepage gives \"Gävlegatan 22\" but no hours or current operating evidence beyond a copyright line; contact page 404."
+      },
+      {
+        "name": "Johan & Nyström",
+        "url": "https://johanochnystrom.se/",
+        "checkedOn": "2026-12-11",
+        "reason": "Homepage is an online shop with no café address or hours."
+      },
+      {
+        "name": "Valhallabageriet",
+        "url": "https://www.valhallabageriet.se/",
+        "checkedOn": "2026-12-11",
+        "reason": "Branch addresses published but no hours or current operating evidence."
+      },
+      {
+        "name": "Gröna Lund",
+        "url": "https://www.gronalund.com/en/",
+        "checkedOn": "2026-12-11",
+        "reason": "Homepage gives address but no current opening dates or season; seasonal amusement park not confirmed as open."
+      },
+      {
+        "name": "A local market in Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood food walk",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal from Sweden",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cooking or tasting experience",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market in Your main base in Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-focused walk through A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature dinner from Sweden",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tasting or cooking experience",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided market walk in Your main base in Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-cost local meal in A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free neighborhood wandering",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A casual cafe stop",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private food walk or cooking class",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A neighborhood food walk",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for a day trip",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A neighborhood food walk",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly market walk",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food hall everyone can browse",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short neighborhood walk",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure afternoon",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A local market in Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Stockholm market or cafe",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided food walk through A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class or tasting",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Sweden",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A local market in Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A local market in Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A local market in Stockholm and A neighborhood food walk",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Sweden near A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A local market in Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Stockholm",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-11",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Vasa Museum": {
+        "url": "https://www.vasamuseet.se/en",
+        "sourceType": "official public operator (Statens maritima och transporthistoriska museer)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Homepage shows \"Open today 10.00–17.00\", admission 195 SEK with ages 0–18 free, and states \"Pre-purchased tickets do not give priority in queue.\" Daily tours in Swedish and English are \"included in the ticket\"."
+      },
+      "Skansen": {
+        "url": "https://skansen.se/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Calendar lists events dated \"12 December 2026\" and a Christmas market \"November 27–December 20\"; zoo keepers' seal talk \"every day at 14.00\"."
+      },
+      "Nationalmuseum": {
+        "url": "https://www.nationalmuseum.se/en",
+        "sourceType": "official public operator (Nationalmuseum, Swedish state museum)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Current exhibitions \"To the Sea!\" (\"24 September 2026–7 February 2027\") and \"Wilhelm Kåge & Shōji Hamada\" (\"23 April 2026 – 10 January 2027\"). Admission 160 kr, under 20 free, Thursday 17:00–20:00 free."
+      },
+      "Moderna Museet": {
+        "url": "https://www.modernamuseet.se/stockholm/en/",
+        "sourceType": "official public operator (Moderna Museet, Swedish state museum)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Exhibitions Monir Shahroudy Farmanfarmaian \"3.10 2026–28.2 2027\" and Jan Håfström \"The Lost World\" \"17.10 2026–14.3 2027\". Regular ticket 170 SEK; \"Free admission for those 18 and under\"."
+      },
+      "Royal Palace": {
+        "url": "https://www.kungligaslotten.se/english/royal-palaces-and-sites/the-royal-palace/visit-us/getting-here.html",
+        "sourceType": "official public operator (The Royal Court / Kungliga slotten)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Opening-hours calendar lists \"2026-12-07 Monday 10.00-16.00\" and warns \"the Royal Apartments can be completely or partially closed\" during official receptions; admission page headed \"Admission prices and free entry 2026\" (adults SEK 220)."
+      },
+      "ABBA The Museum": {
+        "url": "https://www.abbathemuseum.com/en/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Hours published for \"01 Dec – 23 Dec\"; you \"select a 30-minute time slot for your entry\" and \"We don't accept cash at the museum, only card payments.\""
+      },
+      "Fotografiska": {
+        "url": "https://stockholm.fotografiska.com/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Current exhibitions include \"Women Behind the Camera, 1848–1968\" (\"Until 11 Apr 2027\") and Diana Markosian \"Father\" (\"Until 9 May 2027\"); bar and restaurant on site."
+      },
+      "Nordiska museet": {
+        "url": "https://www.nordiskamuseet.se/en/visit-us/opening-hours/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Opening-hours page lists special hours for \"Wednesday 9 December\" and \"Sunday 13 December\"; homepage says exhibition \"THREADS\" \"Opens January 22 2027\". Admission 170 SEK."
+      },
+      "Junibacken": {
+        "url": "https://www.junibacken.se/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "New exhibition \"Nordic summer in Moominvalley\" \"Opens december 19th!\"; theatres \"included in the admission price, but pre-booking is required\"; aimed at \"children aged 0–8 and their grown-ups\"."
+      },
+      "Nobel Prize Museum": {
+        "url": "https://nobelprizemuseum.se/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Nobel Week Lights \"5 December 2026-13 December 2026\" listed; admission adults 160 SEK, \"Under 18 free\"; guided tour \"included in your admission ticket\"."
+      },
+      "Hallwylska museet": {
+        "url": "https://hallwylskamuseet.se/en/",
+        "sourceType": "official public operator (Statens historiska museer)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Exhibition \"War of the corsets\" \"On view March 13–January 10, 2027\"; \"Open today 11:00–17:00\"."
+      },
+      "Stockholm City Hall": {
+        "url": "https://stadshuset.stockholm/en/visit-stockholm-city-hall/guided-tours/",
+        "sourceType": "official public operator (City of Stockholm)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Page \"Updated 2026-10-02\" with a day-by-day tour list; \"Tickets to the guided tours are released one week in advance\"; tour \"takes approximately 45 minutes\"; Swedish page says it \"kan enbart besökas med guide\"."
+      },
+      "Östermalms Saluhall": {
+        "url": "https://www.ostermalmshallen.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Current notice that a supplier outage prevents buying or redeeming gift cards; \"Våra restauranger har kvällsöppet\"."
+      },
+      "Hötorgshallen": {
+        "url": "https://www.hotorgshallen.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Holiday hours list including \"20/12 10.00–16.00\" and \"24/12 Julafton STÄNGT\"; weekday dates in the list (e.g. \"2/4 Skärtorsdag\") match 2026."
+      },
+      "Rosendals Trädgård": {
+        "url": "https://www.rosendalstradgard.se/oppettider/",
+        "sourceType": "operator's own site (Stiftelsen Rosendals Trädgård)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Garden with café, wood-fired bakery and farm shop; Christmas notice \"har öppet till och med 22 december\", closed 23–25 December, open 26–30 December (year not stated); homepage advertises Julbord \"24 NOV – 20 DEC\"."
+      },
+      "Vete-Katten (Kungsgatan)": {
+        "url": "https://www.vetekatten.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Holiday hours published for this branch, e.g. \"Julafton 24/12 9.00-16.00\" and \"Nyårsafton 31/12 9.00-17.00\"."
+      },
+      "Tössebageriet": {
+        "url": "https://www.tosse.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Weekly opening hours published on the homepage; no dated content found."
+      },
+      "Drop Coffee (Wollmar Yxkullsgatan)": {
+        "url": "https://dropcoffee.com/pages/the-cafe",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Café page with current hours and \"© 2026, Drop Coffee Roasters\"; shop sells \"christmas-coffee-2026\"."
+      },
+      "Café Saturnus": {
+        "url": "https://www.cafesaturnus.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Homepage publishes continuous daily service and breakfast times; no dated content found."
+      },
+      "Pelikan": {
+        "url": "https://www.pelikan.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Daily lunch notice \"Dagenslunch serveras vardagar mellan kl 1130-1330\"; table booking link and New Year page."
+      },
+      "Ekstedt": {
+        "url": "https://www.ekstedt.nu/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Special hours \"7/12, 14/12, 21/12 & 22/12: 5.30 pm - 1 am\" (dates fall on 2026 Mondays/Tuesday) and \"23/12 - 7/1 Closed\"."
+      },
+      "Tjoget": {
+        "url": "https://www.tjoget.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Lists 2026 awards (Svenska Gastronomipriset \"Best Bar ... 2026\"); \"All reservations can be made up to one month ahead\"; dining room takes parties of up to eight."
+      },
+      "The Cadier Bar": {
+        "url": "https://grandhotel.se/en/food-beverage/the-cadier-bar/opening-hours-and-contact",
+        "sourceType": "operator's own site (Grand Hôtel)",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "\"Guests must be 18+ after 10 PM (16+ when accompanied by an adult)\"; \"dress code is smart casual\"; \"Table reservations are available until 5 PM, and the Cadier Bar operates cash-free.\" Hotel homepage shows MICHELIN Guide 2026 badges."
+      },
+      "Sturehof": {
+        "url": "https://www.sturehof.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Christmas service \"Tisdag 1/12 - Torsdag 24/12\" and New Year's Eve \"Torsdag 31/12\" (weekdays match 2026); online table booking."
+      },
+      "Riche": {
+        "url": "https://www.riche.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Holiday hours 23 December–6 January, events on Thursday 17 December and New Year's Eve, and \"Korvdagar\" 18–22 January 2027; wine list PDF dated 2026."
+      },
+      "Tranan": {
+        "url": "https://www.tranan.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Hours notice \"Tranan har öppet sju dagar i veckan\" and bar \"öppet sju dagar i veckan till 01\"; no dated content found."
+      },
+      "Den Gyldene Freden": {
+        "url": "https://www.gyldenefreden.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "\"Nu är bokningen för julbordet äntligen öppen\"; New Year's supper at \"1 395 kr per person\" with a menu PDF dated 2026; groups up to 8 book online, drop-ins welcome in the street-level Stormen room."
+      },
+      "Kvarnen": {
+        "url": "https://www.kvarnen.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Christmas brunch \"21 november – 20 december\" and New Year's Eve supper listed; footer \"© 2026\"."
+      },
+      "Häktet": {
+        "url": "https://www.haktet.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Weekly hours and table booking published; New Year menu link; no dated content found."
+      },
+      "Gondolen": {
+        "url": "https://www.gondolen.se/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-11",
+        "operatingEvidence": "Events listed for New Year's Eve \"Torsdag 31/12\" and Easter \"Torsdag 25/03 - Måndag 29/03\"; bookings for more than 8 by email. Restaurant plus Bar Zeppelin."
+      }
+    }
+  },
   "Brussels, Belgium": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-11",

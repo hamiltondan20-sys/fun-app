@@ -1,0 +1,910 @@
+{
+  "city": "Stockholm, Sweden",
+  "checkedOn": "2026-12-11",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Vasa Museum",
+      "kind": "museum",
+      "url": "https://www.vasamuseet.se/en",
+      "sourceType": "official public operator (Statens maritima och transporthistoriska museer)",
+      "address": "Galärvarvsvägen 14, Stockholm",
+      "operatingEvidence": "Homepage shows \"Open today 10.00–17.00\", admission 195 SEK with ages 0–18 free, and states \"Pre-purchased tickets do not give priority in queue.\" Daily tours in Swedish and English are \"included in the ticket\".",
+      "hours": "\"10.00–17.00\"; \"closed December 24-25\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Skansen",
+      "kind": "museum",
+      "url": "https://skansen.se/en/",
+      "sourceType": "operator's own site",
+      "address": "Djurgårdsslätten 49-51, 115 21 Stockholm",
+      "operatingEvidence": "Calendar lists events dated \"12 December 2026\" and a Christmas market \"November 27–December 20\"; zoo keepers' seal talk \"every day at 14.00\".",
+      "hours": "\"Opening hours 10.00–17.00\" shown for today on homepage; opening-hours page lists \"Oct-Dec weekdays 10-15, weekends 10-16\" (pages differ)",
+      "confidence": "high"
+    },
+    {
+      "name": "Nationalmuseum",
+      "kind": "museum",
+      "url": "https://www.nationalmuseum.se/en",
+      "sourceType": "official public operator (Nationalmuseum, Swedish state museum)",
+      "address": "Södra Blasieholmshamnen 2, Stockholm",
+      "operatingEvidence": "Current exhibitions \"To the Sea!\" (\"24 September 2026–7 February 2027\") and \"Wilhelm Kåge & Shōji Hamada\" (\"23 April 2026 – 10 January 2027\"). Admission 160 kr, under 20 free, Thursday 17:00–20:00 free.",
+      "hours": "Monday closed; Tuesday–Wednesday 11:00–17:00; Thursday 11:00–20:00; Friday–Sunday 11:00–17:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Moderna Museet",
+      "kind": "museum",
+      "url": "https://www.modernamuseet.se/stockholm/en/",
+      "sourceType": "official public operator (Moderna Museet, Swedish state museum)",
+      "address": "Skeppsholmen, Stockholm; \"Main entrance: Exercisplan 4\"",
+      "operatingEvidence": "Exhibitions Monir Shahroudy Farmanfarmaian \"3.10 2026–28.2 2027\" and Jan Håfström \"The Lost World\" \"17.10 2026–14.3 2027\". Regular ticket 170 SEK; \"Free admission for those 18 and under\".",
+      "hours": "Monday closed; Tuesday 10–20; Wednesday–Thursday 10–18; Friday 10–20; Saturday–Sunday 10–18",
+      "confidence": "high"
+    },
+    {
+      "name": "Royal Palace",
+      "kind": "landmark",
+      "url": "https://www.kungligaslotten.se/english/royal-palaces-and-sites/the-royal-palace/visit-us/getting-here.html",
+      "sourceType": "official public operator (The Royal Court / Kungliga slotten)",
+      "address": "\"Visiting address: Slottsbacken 1, Old Town (Gamla Stan)\"",
+      "operatingEvidence": "Opening-hours calendar lists \"2026-12-07 Monday 10.00-16.00\" and warns \"the Royal Apartments can be completely or partially closed\" during official receptions; admission page headed \"Admission prices and free entry 2026\" (adults SEK 220).",
+      "hours": "Calendar shows 10.00–16.00 daily through December 2026 and January 2027 (https://www.kungligaslotten.se/english/royal-palaces-and-sites/the-royal-palace/opening-hours.html)",
+      "confidence": "high"
+    },
+    {
+      "name": "ABBA The Museum",
+      "kind": "museum",
+      "url": "https://www.abbathemuseum.com/en/visit",
+      "sourceType": "operator's own site",
+      "address": "\"Djurgårdsvägen 68, 115 21 Stockholm\"",
+      "operatingEvidence": "Hours published for \"01 Dec – 23 Dec\"; you \"select a 30-minute time slot for your entry\" and \"We don't accept cash at the museum, only card payments.\"",
+      "hours": "\"01 Dec – 23 Dec\" Monday–Sunday \"10:00 AM – 6:00 PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Fotografiska",
+      "kind": "museum",
+      "url": "https://stockholm.fotografiska.com/en",
+      "sourceType": "operator's own site",
+      "address": "\"Stadsgårdshamnen 22 116 45 Stockholm\"",
+      "operatingEvidence": "Current exhibitions include \"Women Behind the Camera, 1848–1968\" (\"Until 11 Apr 2027\") and Diana Markosian \"Father\" (\"Until 9 May 2027\"); bar and restaurant on site.",
+      "hours": "\"Opens today at 10:00\" (weekly hours not published on the page read)",
+      "confidence": "high"
+    },
+    {
+      "name": "Nordiska museet",
+      "kind": "museum",
+      "url": "https://www.nordiskamuseet.se/en/visit-us/opening-hours/",
+      "sourceType": "operator's own site",
+      "address": "\"Djurgårdsvägen 6–16\" (https://www.nordiskamuseet.se/en/visit-us/getting-here/)",
+      "operatingEvidence": "Opening-hours page lists special hours for \"Wednesday 9 December\" and \"Sunday 13 December\"; homepage says exhibition \"THREADS\" \"Opens January 22 2027\". Admission 170 SEK.",
+      "hours": "\"open daily 10.00–17.00, Wednesdays 10.00–20.00 (September to May)\"; June to August daily 10.00–17.00",
+      "confidence": "high"
+    },
+    {
+      "name": "Junibacken",
+      "kind": "museum",
+      "url": "https://www.junibacken.se/en/",
+      "sourceType": "operator's own site",
+      "address": "\"Galärvarvsvägen 8\", \"11521 Stockholm\"",
+      "operatingEvidence": "New exhibition \"Nordic summer in Moominvalley\" \"Opens december 19th!\"; theatres \"included in the admission price, but pre-booking is required\"; aimed at \"children aged 0–8 and their grown-ups\".",
+      "hours": "\"9:00 – 17:00\" (today's hours)",
+      "confidence": "high"
+    },
+    {
+      "name": "Nobel Prize Museum",
+      "kind": "museum",
+      "url": "https://nobelprizemuseum.se/en/",
+      "sourceType": "operator's own site",
+      "address": "\"Stortorget 2\", Stockholm",
+      "operatingEvidence": "Nobel Week Lights \"5 December 2026-13 December 2026\" listed; admission adults 160 SEK, \"Under 18 free\"; guided tour \"included in your admission ticket\".",
+      "hours": "Monday–Thursday 11:00–18:00; \"Friday 11:00–21:00\"; Saturday–Sunday 11:00–18:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Hallwylska museet",
+      "kind": "museum",
+      "url": "https://hallwylskamuseet.se/en/",
+      "sourceType": "official public operator (Statens historiska museer)",
+      "address": "\"Hamngatan 4, 111 47 Stockholm\"",
+      "operatingEvidence": "Exhibition \"War of the corsets\" \"On view March 13–January 10, 2027\"; \"Open today 11:00–17:00\".",
+      "hours": "\"Open today 11:00–17:00\" (full weekly hours on a separate page not read)",
+      "confidence": "high"
+    },
+    {
+      "name": "Stockholm City Hall",
+      "kind": "landmark",
+      "url": "https://stadshuset.stockholm/en/visit-stockholm-city-hall/guided-tours/",
+      "sourceType": "official public operator (City of Stockholm)",
+      "address": "City Hall Shop entrance \"in the archway at Hantverkargatan 1\"",
+      "operatingEvidence": "Page \"Updated 2026-10-02\" with a day-by-day tour list; \"Tickets to the guided tours are released one week in advance\"; tour \"takes approximately 45 minutes\"; Swedish page says it \"kan enbart besökas med guide\".",
+      "hours": "Tours mostly 10:00–12:00 in English (some days to 15:00); City Hall Shop ticket office opens 08:30; listed closures include 24–26 December, 31 December and 1 January",
+      "confidence": "high"
+    },
+    {
+      "name": "Östermalms Saluhall",
+      "kind": "market",
+      "url": "https://www.ostermalmshallen.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Östermalms torg 114 39 Stockholm\"",
+      "operatingEvidence": "Current notice that a supplier outage prevents buying or redeeming gift cards; \"Våra restauranger har kvällsöppet\".",
+      "hours": "\"MÅNDAG–FREDAG: 09:30–19:00\"; \"LÖRDAG: 09:30–17:00\"; Sunday not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hötorgshallen",
+      "kind": "market",
+      "url": "https://www.hotorgshallen.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Sergelgatan 29\", \"111 57 Stockholm\"",
+      "operatingEvidence": "Holiday hours list including \"20/12 10.00–16.00\" and \"24/12 Julafton STÄNGT\"; weekday dates in the list (e.g. \"2/4 Skärtorsdag\") match 2026.",
+      "hours": "Upper floor Monday–Thursday 10:00–19:00, Friday 10:00–20:00, Saturday 10:00–17:00; lower floor closes an hour earlier Monday–Friday; \"Söndag STÄNGT\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Rosendals Trädgård",
+      "kind": "park",
+      "url": "https://www.rosendalstradgard.se/oppettider/",
+      "sourceType": "operator's own site (Stiftelsen Rosendals Trädgård)",
+      "address": "\"Rosendalsterrassen 12\", \"115 21 Stockholm\"",
+      "operatingEvidence": "Garden with café, wood-fired bakery and farm shop; Christmas notice \"har öppet till och med 22 december\", closed 23–25 December, open 26–30 December (year not stated); homepage advertises Julbord \"24 NOV – 20 DEC\".",
+      "hours": "Café 11:00–15:00; bakery and farm shop 11:00–16:00 (Monday–Sunday)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Vete-Katten (Kungsgatan)",
+      "kind": "bakery",
+      "url": "https://www.vetekatten.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Kungsgatan 55\", Stockholm",
+      "operatingEvidence": "Holiday hours published for this branch, e.g. \"Julafton 24/12 9.00-16.00\" and \"Nyårsafton 31/12 9.00-17.00\".",
+      "hours": "\"Mån-Fre: 7.30-20.00\"; \"Lör -Sön: 9.00-19.00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tössebageriet",
+      "kind": "bakery",
+      "url": "https://www.tosse.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Karlavägen 77, 114 49 Stockholm\"",
+      "operatingEvidence": "Weekly opening hours published on the homepage; no dated content found.",
+      "hours": "\"Måndag - Fredag: 07.00 - 18.00\"; \"Lördag: 09.00 - 17.00\"; \"Söndag: 09.00 - 17.00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Drop Coffee (Wollmar Yxkullsgatan)",
+      "kind": "cafe",
+      "url": "https://dropcoffee.com/pages/the-cafe",
+      "sourceType": "operator's own site",
+      "address": "\"Wollmar Yxkullsgatan 10, 118 50 Stockholm (Metro: Mariatorget)\"",
+      "operatingEvidence": "Café page with current hours and \"© 2026, Drop Coffee Roasters\"; shop sells \"christmas-coffee-2026\".",
+      "hours": "\"Monday to Friday: 8:00 - 18.00\"; \"Saturday and Sunday: 10.00 - 17.00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Café Saturnus",
+      "kind": "cafe",
+      "url": "https://www.cafesaturnus.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Eriksbergsgatan 6 114 30 Stockholm SWEDEN\"",
+      "operatingEvidence": "Homepage publishes continuous daily service and breakfast times; no dated content found.",
+      "hours": "\"Monday through Friday 8am–7pm. Weekends 9am–7pm\"; breakfast \"from 8am on weekdays and 9am on weekends\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pelikan",
+      "kind": "meal",
+      "url": "https://www.pelikan.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Blekingegatan 40 116 62 Stockholm\"",
+      "operatingEvidence": "Daily lunch notice \"Dagenslunch serveras vardagar mellan kl 1130-1330\"; table booking link and New Year page.",
+      "hours": "\"mån - sön 11:30 - 01\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ekstedt",
+      "kind": "meal",
+      "url": "https://www.ekstedt.nu/",
+      "sourceType": "operator's own site",
+      "address": "\"Humlegårdsgatan 17, 114 46 Stockholm\"",
+      "operatingEvidence": "Special hours \"7/12, 14/12, 21/12 & 22/12: 5.30 pm - 1 am\" (dates fall on 2026 Mondays/Tuesday) and \"23/12 - 7/1 Closed\".",
+      "hours": "Tuesday–Thursday 5.30 pm–1 am; Friday 5.00 pm–1 am; Saturday 3.30 pm–1 am",
+      "confidence": "high"
+    },
+    {
+      "name": "Tjoget",
+      "kind": "bar",
+      "url": "https://www.tjoget.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Hornsbruksgatan 24\", \"117 34 Stockholm\"",
+      "operatingEvidence": "Lists 2026 awards (Svenska Gastronomipriset \"Best Bar ... 2026\"); \"All reservations can be made up to one month ahead\"; dining room takes parties of up to eight.",
+      "hours": "Mon–Thu 17:00–01:00; Fri 16:00–03:00; Sat 13:00–03:00; Sun 17:00–01:00",
+      "confidence": "high"
+    },
+    {
+      "name": "The Cadier Bar",
+      "kind": "bar",
+      "url": "https://grandhotel.se/en/food-beverage/the-cadier-bar/opening-hours-and-contact",
+      "sourceType": "operator's own site (Grand Hôtel)",
+      "address": "Grand Hôtel, Södra Blasieholmshamnen 8, Stockholm",
+      "operatingEvidence": "\"Guests must be 18+ after 10 PM (16+ when accompanied by an adult)\"; \"dress code is smart casual\"; \"Table reservations are available until 5 PM, and the Cadier Bar operates cash-free.\" Hotel homepage shows MICHELIN Guide 2026 badges.",
+      "hours": "Monday–Wednesday 07:00–01:00; Thursday–Friday 07:00–02:00; Saturday 08:00–02:00; Sunday 08:00–01:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Sturehof",
+      "kind": "meal",
+      "url": "https://www.sturehof.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Stureplan 2\", \"114 35 Stockholm\"",
+      "operatingEvidence": "Christmas service \"Tisdag 1/12 - Torsdag 24/12\" and New Year's Eve \"Torsdag 31/12\" (weekdays match 2026); online table booking.",
+      "hours": "\"Måndag - Lördag: 11:30 - 02:00\"; \"Söndag & helgdagar: 12:00 - 02:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Riche",
+      "kind": "meal",
+      "url": "https://www.riche.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Birger Jarlsgatan 4, 114 34 Stockholm\"",
+      "operatingEvidence": "Holiday hours 23 December–6 January, events on Thursday 17 December and New Year's Eve, and \"Korvdagar\" 18–22 January 2027; wine list PDF dated 2026.",
+      "hours": "Mon–Tue 11:30–00:00; Wed–Fri 11:30–02:00; Sat 11:00–02:00; Sun 12:00–22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Tranan",
+      "kind": "meal",
+      "url": "https://www.tranan.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Karlbergsvägen 14\", Stockholm",
+      "operatingEvidence": "Hours notice \"Tranan har öppet sju dagar i veckan\" and bar \"öppet sju dagar i veckan till 01\"; no dated content found.",
+      "hours": "Open seven days; bar until 01 (detailed times not published)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Den Gyldene Freden",
+      "kind": "meal",
+      "url": "https://www.gyldenefreden.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Österlånggatan 51\", \"111 31 Stockholm\"",
+      "operatingEvidence": "\"Nu är bokningen för julbordet äntligen öppen\"; New Year's supper at \"1 395 kr per person\" with a menu PDF dated 2026; groups up to 8 book online, drop-ins welcome in the street-level Stormen room.",
+      "hours": "\"Måndag till Torsdag kl 12:00-23:00\"; \"Fredag och Lördag kl 12:00-01:00\" (page also says it now opens on Sundays; Sunday hours not stated)",
+      "confidence": "high"
+    },
+    {
+      "name": "Kvarnen",
+      "kind": "meal",
+      "url": "https://www.kvarnen.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Tjärhovsgatan 4\", \"116 21 Stockholm\"",
+      "operatingEvidence": "Christmas brunch \"21 november – 20 december\" and New Year's Eve supper listed; footer \"© 2026\".",
+      "hours": "Mon–Tue 11:00–23:00; Wed–Thu 11:00–00:00; Fri 11:00–03:00; Sat 11:30–03:00; Sun 11:30–23:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Häktet",
+      "kind": "bar",
+      "url": "https://www.haktet.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Hornsgatan 82 118 21 Stockholm Sverige\"",
+      "operatingEvidence": "Weekly hours and table booking published; New Year menu link; no dated content found.",
+      "hours": "Mon–Tue 11:30–23:00; Wed–Thu 11:30–00:00; Fri 11:30–03:00; Sat 12:00–03:00; Sunday closed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Gondolen",
+      "kind": "bar",
+      "url": "https://www.gondolen.se/",
+      "sourceType": "operator's own site",
+      "address": "\"Stadsgården 6\", \"116 45 Stockholm\", \"våning 11\"",
+      "operatingEvidence": "Events listed for New Year's Eve \"Torsdag 31/12\" and Easter \"Torsdag 25/03 - Måndag 29/03\"; bookings for more than 8 by email. Restaurant plus Bar Zeppelin.",
+      "hours": "Gondolen \"Måndag–Fredag 11:30–01:00\", \"Lördag–Söndag 12:00–01:00\"; Bar Zeppelin Mon–Thu 11:30–01:00, Fri 11:30–02:00, Sat 12:00–02:00, Sun 12:00–01:00",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Operakällaren",
+      "reason": "Own site states \"Operakällaren will close at the end of December 2026 for a multi-year renovation\"; would be stale within weeks.",
+      "url": "https://www.operakallaren.se/"
+    },
+    {
+      "name": "Gastrologik",
+      "reason": "gastrologik.se now serves an unrelated casino comparison page; no official restaurant page found.",
+      "url": "https://www.gastrologik.se/"
+    },
+    {
+      "name": "Oaxen Krog & Slip",
+      "reason": "oaxen.com redirects to a domain registrar's 'closed' page; no official page readable (not treated as evidence of closure).",
+      "url": "https://www.oaxen.com/"
+    },
+    {
+      "name": "Snickarbacken 7",
+      "reason": "Own site says \"SNICKARBACKEN 7 ÄR OFFICIELT NEDLAGT\" (permanently closed).",
+      "url": "https://www.snickarbacken7.se/"
+    },
+    {
+      "name": "Bageri Petrus",
+      "reason": "Fetch failed: certificate has expired; not bypassed.",
+      "url": "https://www.bageripetrus.se/"
+    },
+    {
+      "name": "Skeppsbro Bageri",
+      "reason": "Fetch failed: domain did not resolve (ENOTFOUND).",
+      "url": "https://www.skeppsbrobageri.se/"
+    },
+    {
+      "name": "Lillebrors Bageri",
+      "reason": "Fetch failed: connection refused.",
+      "url": "https://www.lillebrorsbageri.se/"
+    },
+    {
+      "name": "Meatballs for the People",
+      "reason": "Fetch failed: connection refused.",
+      "url": "https://www.meatballs.se/"
+    },
+    {
+      "name": "Skogskyrkogården",
+      "reason": "Fetch failed: connection reset.",
+      "url": "https://skogskyrkogarden.stockholm/"
+    },
+    {
+      "name": "Fabrique (Gamla stan)",
+      "reason": "Official homepage gives only the head-office address and no branch addresses or hours; branch page returned 404.",
+      "url": "https://www.fabrique.se/"
+    },
+    {
+      "name": "Café Pascal",
+      "reason": "Homepage gives \"Gävlegatan 22\" but no hours or current operating evidence beyond a copyright line; contact page 404.",
+      "url": "https://www.cafepascal.se/"
+    },
+    {
+      "name": "Johan & Nyström",
+      "reason": "Homepage is an online shop with no café address or hours.",
+      "url": "https://johanochnystrom.se/"
+    },
+    {
+      "name": "Valhallabageriet",
+      "reason": "Branch addresses published but no hours or current operating evidence.",
+      "url": "https://www.valhallabageriet.se/"
+    },
+    {
+      "name": "Gröna Lund",
+      "reason": "Homepage gives address but no current opening dates or season; seasonal amusement park not confirmed as open.",
+      "url": "https://www.gronalund.com/en/"
+    },
+    {
+      "name": "A local market in Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal from Sweden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cooking or tasting experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market in Your main base in Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-focused walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature dinner from Sweden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tasting or cooking experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided market walk in Your main base in Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-cost local meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free neighborhood wandering",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A casual cafe stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private food walk or cooking class",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for a day trip",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly market walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A local market in Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Stockholm market or cafe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided food walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class or tasting",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Sweden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A local market in Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A local market in Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A local market in Stockholm and A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Sweden near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A local market in Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Stockholm",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Vasa Museum",
+        "Skansen",
+        "Royal Palace",
+        "Stockholm City Hall"
+      ],
+      "bestFirstTimers": [
+        "Vasa Museum",
+        "Royal Palace",
+        "Nobel Prize Museum",
+        "Skansen"
+      ],
+      "bestRestaurants": [
+        "Ekstedt",
+        "Den Gyldene Freden",
+        "Sturehof",
+        "Pelikan"
+      ],
+      "bestBudget": [
+        "Hötorgshallen",
+        "Nationalmuseum",
+        "Moderna Museet",
+        "Drop Coffee (Wollmar Yxkullsgatan)"
+      ],
+      "bestLuxury": [
+        "Ekstedt",
+        "The Cadier Bar",
+        "Riche",
+        "Gondolen"
+      ],
+      "bestCouples": [
+        "Gondolen",
+        "Fotografiska",
+        "Rosendals Trädgård",
+        "Den Gyldene Freden"
+      ],
+      "bestKids": [
+        "Junibacken",
+        "Skansen",
+        "Vasa Museum",
+        "Nordiska museet"
+      ],
+      "bestSolo": [
+        "Fotografiska",
+        "Moderna Museet",
+        "Hallwylska museet",
+        "Drop Coffee (Wollmar Yxkullsgatan)"
+      ],
+      "bestUnique": [
+        "ABBA The Museum",
+        "Hallwylska museet",
+        "Fotografiska",
+        "Rosendals Trädgård"
+      ],
+      "bestBreakfast": [
+        "Café Saturnus",
+        "Vete-Katten (Kungsgatan)",
+        "Tössebageriet"
+      ],
+      "bestLunch": [
+        "Pelikan",
+        "Östermalms Saluhall",
+        "Hötorgshallen",
+        "Kvarnen"
+      ],
+      "bestDinner": [
+        "Ekstedt",
+        "Tranan",
+        "Sturehof",
+        "Den Gyldene Freden"
+      ],
+      "bestCocktails": [
+        "Tjoget",
+        "The Cadier Bar",
+        "Häktet",
+        "Gondolen"
+      ],
+      "bestBakeries": [
+        "Vete-Katten (Kungsgatan)",
+        "Tössebageriet",
+        "Rosendals Trädgård"
+      ],
+      "bestCoffee": [
+        "Drop Coffee (Wollmar Yxkullsgatan)",
+        "Café Saturnus",
+        "Vete-Katten (Kungsgatan)"
+      ]
+    },
+    "queries": {
+      "Vasa Museum": "Vasa Museum Galärvarvsvägen 14 Stockholm",
+      "Skansen": "Skansen Djurgårdsslätten 49-51 Stockholm",
+      "Nationalmuseum": "Nationalmuseum Södra Blasieholmshamnen 2 Stockholm",
+      "Moderna Museet": "Moderna Museet Exercisplan 4 Skeppsholmen Stockholm",
+      "Royal Palace": "Royal Palace Slottsbacken 1 Stockholm",
+      "ABBA The Museum": "ABBA The Museum Djurgårdsvägen 68 Stockholm",
+      "Fotografiska": "Fotografiska Stadsgårdshamnen 22 Stockholm",
+      "Nordiska museet": "Nordiska museet Djurgårdsvägen 6-16 Stockholm",
+      "Junibacken": "Junibacken Galärvarvsvägen 8 Stockholm",
+      "Nobel Prize Museum": "Nobel Prize Museum Stortorget 2 Stockholm",
+      "Hallwylska museet": "Hallwylska museet Hamngatan 4 Stockholm",
+      "Stockholm City Hall": "Stockholm City Hall Hantverkargatan 1 Stockholm",
+      "Östermalms Saluhall": "Östermalms Saluhall Östermalmstorg Stockholm",
+      "Hötorgshallen": "Hötorgshallen Sergelgatan 29 Stockholm",
+      "Rosendals Trädgård": "Rosendals Trädgård Rosendalsterrassen 12 Stockholm",
+      "Vete-Katten (Kungsgatan)": "Vete-Katten Kungsgatan 55 Stockholm",
+      "Tössebageriet": "Tössebageriet Karlavägen 77 Stockholm",
+      "Drop Coffee (Wollmar Yxkullsgatan)": "Drop Coffee Wollmar Yxkullsgatan 10 Stockholm",
+      "Café Saturnus": "Café Saturnus Eriksbergsgatan 6 Stockholm",
+      "Pelikan": "Pelikan Blekingegatan 40 Stockholm",
+      "Ekstedt": "Ekstedt Humlegårdsgatan 17 Stockholm",
+      "Tjoget": "Tjoget Hornsbruksgatan 24 Stockholm",
+      "The Cadier Bar": "The Cadier Bar Grand Hôtel Södra Blasieholmshamnen 8 Stockholm",
+      "Sturehof": "Sturehof Stureplan 2 Stockholm",
+      "Riche": "Riche Birger Jarlsgatan 4 Stockholm",
+      "Tranan": "Tranan Karlbergsvägen 14 Stockholm",
+      "Den Gyldene Freden": "Den Gyldene Freden Österlånggatan 51 Stockholm",
+      "Kvarnen": "Kvarnen Tjärhovsgatan 4 Stockholm",
+      "Häktet": "Häktet Hornsgatan 82 Stockholm",
+      "Gondolen": "Gondolen Stadsgården 6 Stockholm"
+    },
+    "summary": "Royal sights, museums on Djurgården and Skeppsholmen, market halls, bakeries, cafés, dinners and cocktail bars, each checked against its own website.",
+    "highlights": [
+      "Vasa Museum",
+      "Royal Palace",
+      "Skansen",
+      "Nationalmuseum"
+    ],
+    "tip": "Nationalmuseum and Moderna Museet are both closed on Mondays, so use that day for Nordiska museet, which is open daily, and the other sights on Djurgården.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Sundays",
+        "copy": "Nationalmuseum and Moderna Museet are closed on Mondays. Hötorgshallen market hall and Häktet are closed on Sundays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Time slots and advance release",
+        "copy": "ABBA The Museum sells tickets for a 30-minute entry slot and takes card payments only. Stockholm City Hall can only be visited on a guided tour, with tickets released online one week in advance."
+      },
+      {
+        "label": "Queues and walk-ins",
+        "value": "Know the policy",
+        "copy": "The Vasa Museum says pre-purchased tickets do not give priority in the queue. Den Gyldene Freden takes online bookings for up to eight and welcomes drop-ins in its street-level Stormen room."
+      },
+      {
+        "label": "Rules",
+        "value": "Age, dress and payment",
+        "copy": "The Cadier Bar at the Grand Hôtel admits guests 18 and over after 10 PM (16 and over with an adult), asks for smart casual dress and is cash-free. At the Royal Palace, the minimum age to visit without an adult is 12."
+      }
+    ],
+    "dek": "Plan museum days around the Monday closures at Nationalmuseum and Moderna Museet, and book timed slots and City Hall tours before you go.",
+    "intro": [
+      "Stockholm's major art museums face each other across the water at Blasieholmen and Skeppsholmen, and both are closed on Mondays. Nationalmuseum, on Södra Blasieholmshamnen, stays open until 20:00 on Thursdays and is free from 17:00 that evening; its exhibition To the Sea! runs until 7 February 2027, and visitors under 20 enter free. Moderna Museet, entered from Exercisplan on Skeppsholmen, opens until 20:00 on Tuesdays and Fridays and is free for those 18 and under. It shows Monir Shahroudy Farmanfarmaian until 28 February 2027 and Jan Håfström's The Lost World until 14 March 2027.",
+      "On Djurgården, the Vasa Museum at Galärvarvsvägen 14 includes daily tours in Swedish and English in the ticket, admits visitors aged 18 and under free, and notes that pre-purchased tickets do not give priority in the queue. Nordiska museet nearby is open daily from 10.00 to 17.00, staying open until 20.00 on Wednesdays from September to May, and its exhibition THREADS opens on 22 January 2027. At ABBA The Museum you pick a 30-minute entry slot when you buy and pay by card, since no cash is taken. Junibacken, designed for children up to eight, includes its theatres in admission but requires you to pre-book a seat.",
+      "In Gamla stan, the Royal Palace at Slottsbacken 1 warns that the Royal Apartments can close completely or partially during the King's official receptions, and visitors under 12 need an adult. The Nobel Prize Museum on Stortorget stays open until 21:00 on Fridays and is free for under-18s. Stockholm City Hall can only be visited with a guide: tours take about 45 minutes, tickets are released online one week ahead, and same-day tickets are sold at the City Hall Shop at Hantverkargatan 1. On Södermalm's waterfront, Fotografiska shows Diana Markosian's Father until 9 May 2027.",
+      "For food, Hötorgshallen market hall is closed on Sundays, and Östermalms Saluhall says its restaurants stay open into the evening. Vete-Katten on Kungsgatan opens at 7.30 on weekdays, and Café Saturnus serves breakfast from 8am on weekdays. Tjoget in Hornstull takes reservations up to one month ahead for parties of up to eight, while Den Gyldene Freden in Gamla stan welcomes drop-ins in its Stormen room. At the Grand Hôtel's Cadier Bar, the dress code is smart casual, payment is cash-free, and you must be 18 after 10 PM unless you are 16 or over and with an adult."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair the Vasa Museum and Skansen on Djurgården with the Royal Palace in Gamla stan, remembering that Nationalmuseum and Moderna Museet are closed on Mondays."
+      ],
+      [
+        "A slower morning",
+        "Start with breakfast at Café Saturnus or a pastry at Vete-Katten on Kungsgatan, then take a coffee at Drop Coffee near Mariatorget."
+      ],
+      [
+        "Before booking",
+        "Reserve an ABBA The Museum entry slot and a Stockholm City Hall tour in advance, and note that Tjoget takes reservations up to one month ahead."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and holiday hours (late December and early January) differ at many places. Sites that could not be read: Bageri Petrus (expired certificate), Skeppsbro Bageri (domain not found), Lillebrors Bageri and Meatballs for the People (connection refused), Skogskyrkogården (connection reset), and oaxen.com and gastrologik.se, which no longer serve the restaurants' sites. Partially published: Östermalms Saluhall gives no Sunday hours; Fotografiska, Hallwylska museet and Junibacken showed only today's hours on the pages read; Tranan gives no detailed times; Skansen's homepage and opening-hours page show different hours; Rosendals Trädgård and Ekstedt give holiday closures without a year; the Royal Palace partly closes its State Apartments on several December dates; Tössebageriet, Café Saturnus, Häktet and Tranan published weekly hours but no dated content, so they are rated medium. Operakällaren is omitted because it closes at the end of December 2026 for a multi-year renovation. One automated reading of johanochnystrom.se reported instruction-like text addressed to an AI, but a second reading found none and no text could be quoted.",
+  "injectionLikeText": []
+}
