@@ -21811,4 +21811,115 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 11, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Helsinki, Finland: source review of 2026-12-11 (docs/content-research/helsinki-2026-12-11.md).
+  {
+    const cityKey = "Helsinki, Finland";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Suomenlinna","Helsinki Cathedral","Temppeliaukio Church","Ateneum"],
+      bestFirstTimers: ["Suomenlinna","Ateneum","Old Market Hall","Helsinki City Museum"],
+      bestRestaurants: ["Sea Horse","Restaurant Olo","Ravintola Kosmos","Lappi"],
+      bestBudget: ["Oodi Helsinki Central Library","Suomenlinna","Hakaniemi Market Hall"],
+      bestLuxury: ["Restaurant Olo","Palace Restaurant","Kämp Bar (Hotel Kämp)","Löyly"],
+      bestCouples: ["Ateljee Bar","Palace Restaurant","Löyly","Café Regatta"],
+      bestKids: ["Korkeasaari Zoo","Helsinki City Museum","Oodi Helsinki Central Library","Allas Sea Pool"],
+      bestSolo: ["Kiasma","Amos Rex","HAM Helsinki Art Museum","Sinebrychoff Art Museum"],
+      bestUnique: ["Löyly","Allas Sea Pool","Temppeliaukio Church","Helsinki Distilling Company"],
+      bestBreakfast: ["Café Engel","La Torrefazione (Aleksanterinkatu)","Old Market Hall"],
+      bestLunch: ["Old Market Hall","Hakaniemi Market Hall","La Torrefazione (Aleksanterinkatu)","Kappeli"],
+      bestDinner: ["Sea Horse","Ravintola Kosmos","Lappi","Palace Restaurant"],
+      bestCocktails: ["Ateljee Bar","Kämp Bar (Hotel Kämp)","Twenty Four Social Club","Helsinki Distilling Company"],
+      bestBakeries: ["Café Succès"],
+      bestCoffee: ["Kaffa Roastery","La Torrefazione (Aleksanterinkatu)","Café Regatta","Café Engel"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Suomenlinna": "Suomenlinna Visitor Centre Jetty Barracks Helsinki",
+      "Helsinki Cathedral": "Helsinki Cathedral Unioninkatu 29 Helsinki",
+      "Temppeliaukio Church": "Temppeliaukio Church Lutherinkatu 3 Helsinki",
+      "Ateneum": "Ateneum Kaivokatu 2 Helsinki",
+      "Old Market Hall": "Old Market Hall Eteläranta 9 Helsinki",
+      "Helsinki City Museum": "Helsinki City Museum Aleksanterinkatu 16 Helsinki",
+      "Sea Horse": "Sea Horse Kapteeninkatu 11 Helsinki",
+      "Restaurant Olo": "Restaurant Olo Pohjoisesplanadi 5 Helsinki",
+      "Ravintola Kosmos": "Ravintola Kosmos Kalevankatu 3 Helsinki",
+      "Lappi": "Lappi Ravintola Annankatu 22 Helsinki",
+      "Oodi Helsinki Central Library": "Oodi Helsinki Central Library Töölönlahdenkatu 4 Helsinki",
+      "Hakaniemi Market Hall": "Hakaniemi Market Hall Hämeentie 1A Helsinki",
+      "Palace Restaurant": "Palace Restaurant Eteläranta 10 Helsinki",
+      "Kämp Bar (Hotel Kämp)": "Kämp Bar Hotel Kämp Pohjoisesplanadi 29 Helsinki",
+      "Löyly": "Löyly Hernesaarenranta 4 Helsinki",
+      "Ateljee Bar": "Ateljee Bar Yrjönkatu 26 Helsinki",
+      "Café Regatta": "Café Regatta Merikannontie 8 Helsinki",
+      "Korkeasaari Zoo": "Korkeasaari Zoo Mischan ja Maschan aukio 1 Helsinki",
+      "Allas Sea Pool": "Allas Sea Pool Katajanokanlaituri 2 A Helsinki",
+      "Kiasma": "Kiasma Mannerheiminaukio 2 Helsinki",
+      "Amos Rex": "Amos Rex Mannerheimintie 22 Helsinki",
+      "HAM Helsinki Art Museum": "HAM Helsinki Art Museum Eteläinen Rautatiekatu 8 Helsinki",
+      "Sinebrychoff Art Museum": "Sinebrychoff Art Museum Bulevardi 40 Helsinki",
+      "Helsinki Distilling Company": "Helsinki Distilling Company Työpajankatu 2a Helsinki",
+      "Café Engel": "Café Engel Aleksanterinkatu 26 Helsinki",
+      "La Torrefazione (Aleksanterinkatu)": "La Torrefazione Aleksanterinkatu 50 Helsinki",
+      "Kappeli": "Kappeli Eteläesplanadi 1 Helsinki",
+      "Twenty Four Social Club": "Twenty Four Social Club Kolmas linja 6 Helsinki",
+      "Café Succès": "Café Succès Korkeavuorenkatu 2 Helsinki",
+      "Kaffa Roastery": "Kaffa Roastery Pursimiehenkatu 29 Helsinki"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Helsinki" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Art museums, Suomenlinna, churches, market halls and sea saunas, with breakfast cafés, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Suomenlinna","Helsinki Cathedral","Ateneum","Temppeliaukio Church"];
+    cityGuide.tip = "Ateneum, Kiasma, HAM Helsinki Art Museum and the Sinebrychoff Art Museum close on Mondays and Amos Rex closes on Tuesdays, so plan your art days around those gaps.";
+    data.destinationFacts[cityKey] = "Ateneum, Kiasma, HAM Helsinki Art Museum and the Sinebrychoff Art Museum close on Mondays and Amos Rex closes on Tuesdays, so plan your art days around those gaps.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Art museums, Suomenlinna, churches, market halls and sea saunas, with breakfast cafés, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays for art",
+        "copy": "Ateneum, Kiasma, HAM Helsinki Art Museum and the Sinebrychoff Art Museum close on Mondays, and Amos Rex closes on Tuesdays. Kaffa Roastery and Twenty Four Social Club close on Sundays, and Old Market Hall and Hakaniemi Market Hall list regular hours only from Monday to Saturday."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Buy ferry tickets first",
+        "copy": "For Suomenlinna, HSL ferry tickets must be bought before boarding at a ticket machine or in the HSL app, as none are sold on board; the fortress itself has no entrance fee. Löyly takes sauna bookings through its online booking system."
+      },
+      {
+        "label": "Walk-in and booking limits",
+        "value": "Groups over six ask ahead",
+        "copy": "Restaurant Olo and Twenty Four Social Club take online bookings for up to six people, with larger groups asked to send an enquiry or email. At Lappi, same-evening bookings after 17:00 are taken by phone."
+      },
+      {
+        "label": "Access and rules",
+        "value": "Stairs, swim cut-off",
+        "copy": "The 13th floor of Ateljee Bar is reached by a spiral staircase, while its 12th floor is fully accessible. At Allas Sea Pool, swim and sauna time ends at 20:40 even though the pool closes at 21:00."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan museum days around Monday and Tuesday closures, buy your ferry ticket before heading to Suomenlinna, and book dinner ahead.",
+      intro: [
+        "Helsinki's central art museums sit within a short walk of each other, and several share a Monday closing day. Ateneum, at Kaivokatu 2, is closed on Mondays and stays open until 20:00 on Wednesdays and Thursdays; its exhibition Arcana Borealis – Northern Women and Esotericism runs from 23 October 2026 to 28 February 2027. Kiasma, at Mannerheiminaukio 2, also closes on Mondays and opens until 20:00 on Tuesdays and Fridays. Amos Rex, at Mannerheimintie 22–24, closes on Tuesdays instead, and shows The Other Side of the Mountain from 14 October 2026 to 21 March 2027.",
+        "HAM Helsinki Art Museum, at Eteläinen Rautatiekatu 8, is closed on Mondays; Emma Talbot: You Are Not the Centre runs there until 25 April 2027. The Sinebrychoff Art Museum at Bulevardi 40 also closes on Mondays, shows Anna Sinebrychoff – Ahead of Her Time until 29 August 2027, and offers free admission to its house museum. Helsinki City Museum, at Aleksanterinkatu 16, opens every day, 11–19 on weekdays and 11–17 at weekends, with Our shared village until 25 March 2027. Oodi, the central library at Töölönlahdenkatu 4, opens 8–21 on weekdays and 10–20 at weekends.",
+        "For Suomenlinna, HSL ferries leave from the eastern side of the Market Square and the crossing takes about fifteen minutes. You must buy your ticket before boarding, but the fortress itself has no entrance fee. The visitor centre is in the pink Jetty Barracks next to the main pier, open daily 10–16. Back on the mainland, Allas Sea Pool at Katajanokanlaituri 2 A opens at 06:30 on weekdays, with swim and sauna time ending at 20:40. Löyly, at Hernesaarenranta 4, takes sauna bookings online, and its restaurant is open every day.",
+        "For meals, Sea Horse at Kapteeninkatu 11 has served guests since December 1933 and opens daily, from 15:00 at weekends. Restaurant Olo, at Pohjoisesplanadi 5 beside the Market Square, says it has been Michelin-starred since 2011 and books parties of up to six online. Palace Restaurant, on the tenth floor at Eteläranta 10, serves dinner from Wednesday to Saturday. For mornings, Café Engel at Aleksanterinkatu 26 serves breakfast until noon on weekdays, and Café Succès, a café on Korkeavuorenkatu for over 60 years, highlights its korvapuusti."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair Ateneum or Kiasma, both closed on Mondays, with an HSL ferry from the Market Square to Suomenlinna."
+        ],
+        [
+          "A slower morning",
+          "Café Engel serves breakfast until noon on weekdays, and Old Market Hall at Eteläranta 9 opens at 8:00 from Monday to Saturday."
+        ],
+        [
+          "Before booking",
+          "Palace Restaurant serves dinner Wednesday to Saturday and closes after lunch on 19 December 2026 until 7 January 2027, while Restaurant Olo books parties of up to six online."
+        ]
+      ],
+      trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 11, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

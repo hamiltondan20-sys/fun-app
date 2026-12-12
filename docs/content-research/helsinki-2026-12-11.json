@@ -1,0 +1,887 @@
+{
+  "city": "Helsinki, Finland",
+  "checkedOn": "2026-12-11",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Ateneum",
+      "kind": "museum",
+      "url": "https://ateneum.fi/en/",
+      "sourceType": "official public operator (Finnish National Gallery)",
+      "address": "Kaivokatu 2, 00100 Helsinki",
+      "operatingEvidence": "Current exhibitions listed: \"Arcana Borealis – Northern Women and Esotericism\" 23.10.2026–28.2.2027 and \"Modern Classics: Elga Sesemann\" 18.8.2026–8.8.2027.",
+      "hours": "Mon closed; Tue 10–18; Wed–Thu 10–20; Fri 10–18; Sat–Sun 10–17",
+      "confidence": "high"
+    },
+    {
+      "name": "Kiasma",
+      "kind": "museum",
+      "url": "https://kiasma.fi/en/",
+      "sourceType": "official public operator (Finnish National Gallery)",
+      "address": "Mannerheiminaukio 2, FIN-00100 Helsinki",
+      "operatingEvidence": "Exhibitions listed: Oliver Beer 6.11.2026–28.3.2027, Emma Ainala 9.10.2026–14.2.2027, \"A Dream in Four Colours\" 27.2.2026–10.1.2027.",
+      "hours": "Mon closed; Tue 10–20; Wed–Thu 10–18; Fri 10–20; Sat–Sun 10–17 (separate exceptions page)",
+      "confidence": "high"
+    },
+    {
+      "name": "Amos Rex",
+      "kind": "museum",
+      "url": "https://amosrex.fi/en/",
+      "sourceType": "operator's own site",
+      "address": "Mannerheimintie 22–24, 00100 Helsinki",
+      "operatingEvidence": "Exhibition \"The Other Side of the Mountain\", 14 October 2026 – 21 March 2027, with 11 artists and nearly 60 works.",
+      "hours": "Mon 11–20; Tue closed; Wed–Fri 11–20; Sat–Sun 11–17",
+      "confidence": "high"
+    },
+    {
+      "name": "Oodi Helsinki Central Library",
+      "kind": "landmark",
+      "url": "https://www.oodihelsinki.fi/en/contact-information/",
+      "sourceType": "official public operator (Helsinki City Library)",
+      "address": "\"Töölönlahdenkatu 4, 00100 Helsinki, Finland\"",
+      "operatingEvidence": "Homepage (https://www.oodihelsinki.fi/en/) news dated 10.12.2026 and 4.12.2026 \"Opening hours at the end of the year\".",
+      "hours": "\"Mon–Fri 8–21\", \"Sat–Sun 10–20\" (exceptional hours published separately)",
+      "confidence": "high"
+    },
+    {
+      "name": "Suomenlinna",
+      "kind": "landmark",
+      "url": "https://suomenlinna.fi/en/suomenlinna-visitor-centre-the-best-tips-for-your-visit/",
+      "sourceType": "official public operator (Governing Body of Suomenlinna)",
+      "address": "Visitor Centre \"right next to the main pier, in the pink Jetty Barracks\"; HSL ferry from the eastern side of the Market Square (https://suomenlinna.fi/en/explore/arriving/)",
+      "operatingEvidence": "Homepage lists \"The Magic of Handmade Glass\" at Suomenlinna Museum 6.3.2026–10.1.2027 and the \"Lighthouse Keeper's Route\" 27.11.2026–31.1.2027. Arriving page: \"tickets are not sold on the ferries\"; no entrance fee to Suomenlinna itself.",
+      "hours": "Visitor Centre Mon–Sun 10.00–16.00; Suomenlinna Museum 10.30–17.00",
+      "confidence": "high"
+    },
+    {
+      "name": "Helsinki Cathedral",
+      "kind": "landmark",
+      "url": "https://helsingintuomiokirkko.fi/en/",
+      "sourceType": "official operator (Helsinki Cathedral parish)",
+      "address": "Unioninkatu 29, 00170 Helsinki",
+      "operatingEvidence": "Site publishes 2026 visiting hours and notes hours \"may change because of services and other events\".",
+      "hours": "Only summer hours published: 1.6.–31.8.2026 Mon–Thu 9–18, Fri 9–14, Sun 12–17 (expired; current winter hours not read)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Temppeliaukio Church",
+      "kind": "landmark",
+      "url": "https://www.helsinginseurakunnat.fi/en/tapahtumat/kynjoulukonserttikirjoitinjoulunkynchristmasconcert",
+      "sourceType": "official operator (Helsinki parish union)",
+      "address": "Lutherinkatu 3, 00100 Helsinki",
+      "operatingEvidence": "Parish event listing for a concert at Temppeliaukio Church on 12 December 2026, 19:00–20:00.",
+      "hours": "not published on pages read",
+      "confidence": "medium"
+    },
+    {
+      "name": "HAM Helsinki Art Museum",
+      "kind": "museum",
+      "url": "https://www.hamhelsinki.fi/en/",
+      "sourceType": "official public operator (City of Helsinki art museum)",
+      "address": "Eteläinen Rautatiekatu 8, 00100 Helsinki",
+      "operatingEvidence": "Exhibitions: \"Emma Talbot: You Are Not the Centre\" 09.10.2026–25.04.2027; \"Leena Luostarinen – Misfit\" 09.10.2026–04.04.2027.",
+      "hours": "Mon closed; Tue 10–17; Wed–Fri 11–19; Sat–Sun 11–17",
+      "confidence": "high"
+    },
+    {
+      "name": "Helsinki City Museum",
+      "kind": "museum",
+      "url": "https://www.helsinginkaupunginmuseo.fi/en/opening-hours/",
+      "sourceType": "official public operator (City of Helsinki)",
+      "address": "Aleksanterinkatu 16, 00170 Helsinki",
+      "operatingEvidence": "Homepage lists \"Our shared village\" 6.11.2026–25.3.2027 and permanent \"Children's Town\" and \"The Helsinki Exhibition\".",
+      "hours": "Mon–Fri 11–19; Sat–Sun 11–17 (holiday exceptions listed)",
+      "confidence": "high"
+    },
+    {
+      "name": "Sinebrychoff Art Museum",
+      "kind": "museum",
+      "url": "https://www.sinebrychoffintaidemuseo.fi/en/",
+      "sourceType": "official public operator (Finnish National Gallery)",
+      "address": "Bulevardi 40, 00120 Helsinki",
+      "operatingEvidence": "\"Anna Sinebrychoff – Ahead of Her Time\" 3.3.2026–29.8.2027; \"The Peacock in the Garden\" 24.9.2026–10.1.2027; house museum \"free admission\".",
+      "hours": "Mon closed; Tue 11–18; Wed 10–20; Thu–Fri 11–18; Sat–Sun 10–17",
+      "confidence": "high"
+    },
+    {
+      "name": "Architecture and Design Museum (Korkeavuorenkatu 23)",
+      "kind": "museum",
+      "url": "https://www.admuseo.fi/en/",
+      "sourceType": "operator's own site (designmuseum.fi redirects here)",
+      "address": "\"Korkeavuorenkatu 23\"",
+      "operatingEvidence": "Finnish homepage lists \"Aalto Design – Hyvinvoinnin muodot\" 5.6.2026–6.1.2027 and notes main entrance reached via Punanotkonkatu during Koulupuistikko works.",
+      "hours": "not published on pages read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Korkeasaari Zoo",
+      "kind": "park",
+      "url": "https://www.korkeasaari.fi/en/",
+      "sourceType": "operator's own site",
+      "address": "Mischan ja Maschan aukio 1, 00570 Helsinki",
+      "operatingEvidence": "News dated 05.11.2026 \"Tram services to Korkeasaari Zoo begin\"; \"Korkeasaari Zoo is open all year round.\"",
+      "hours": "Daily display only: \"Today: 10 - 16, tomorrow: 10 - 16\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Old Market Hall",
+      "kind": "market",
+      "url": "https://vanhakauppahalli.fi/en/",
+      "sourceType": "operator's own site",
+      "address": "Eteläranta 9 00130 Helsinki",
+      "operatingEvidence": "December holiday hours published alongside dated January 2027 hours; \"different vendors may have different opening hours\".",
+      "hours": "Mon–Sat 8.00–18.00; no regular Sunday hours listed",
+      "confidence": "high"
+    },
+    {
+      "name": "Hakaniemi Market Hall",
+      "kind": "market",
+      "url": "https://www.hakaniemenkauppahalli.fi/en/",
+      "sourceType": "operator's own site",
+      "address": "Hämeentie 1A, 00530 Helsinki",
+      "operatingEvidence": "Special hours published for late December and \"New Year's Day 1 Jan 2027\"; \"Please note vendor-specific opening hours.\"",
+      "hours": "Mon–Sat 8.00–18.00; no regular Sunday hours listed",
+      "confidence": "high"
+    },
+    {
+      "name": "Löyly",
+      "kind": "scenic",
+      "url": "https://www.loylyhelsinki.fi/en/info",
+      "sourceType": "operator's own site",
+      "address": "Hernesaarenranta 4, 00150 Helsinki",
+      "operatingEvidence": "Info page lists holiday hours for 24.12.2026–1.1.2027; sauna booked through an online booking system, restaurant via \"Book a table\".",
+      "hours": "Restaurant Mon–Tue 11–23, Wed 10–23, Thu 11–23, Fri 11–00, Sat 10–00, Sun 10–22; sauna Mon–Tue 12–22, Wed 9–11 & 13–22, Thu 12–22, Fri 13–23, Sat 9–11 & 13–23, Sun 11–21",
+      "confidence": "high"
+    },
+    {
+      "name": "Allas Sea Pool",
+      "kind": "scenic",
+      "url": "https://www.allaspool.fi/en/",
+      "sourceType": "operator's own site",
+      "address": "Katajanokanlaituri 2 A, 00160 Helsinki",
+      "operatingEvidence": "December programme listed (Christmas lunch at Seagrill, candlelight swims, sauna rituals).",
+      "hours": "Pools and saunas Mon–Fri 06:30–21:00, Sat–Sun 08:00–21:00; \"Swim and sauna time ends at 20.40.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Café Regatta",
+      "kind": "cafe",
+      "url": "https://www.caferegatta.fi/",
+      "sourceType": "operator's own site",
+      "address": "Merikannontie 8, 00260 Helsinki",
+      "operatingEvidence": "Site says it is \"AUKI VUODEN JOKAISENA PÄIVÄNÄ\" (open every day of the year); footer \"Copyright © Cafe Regatta 2026\".",
+      "hours": "Mon–Sun 9:00–21:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Restaurant Olo",
+      "kind": "meal",
+      "url": "https://olo-ravintola.fi/en/",
+      "sourceType": "operator's own site",
+      "address": "Pohjoisesplanadi 5, 00170 Helsinki",
+      "operatingEvidence": "Page dated 2026-11-08 with Michelin 2026 badges; \"We have been Michelin-starred since 2011.\" Online booking for 1–6 guests.",
+      "hours": "not published on page read",
+      "confidence": "high"
+    },
+    {
+      "name": "Ravintola Kosmos",
+      "kind": "meal",
+      "url": "https://www.kosmos.fi/",
+      "sourceType": "operator's own site",
+      "address": "Kalevankatu 3, 00100 Helsinki",
+      "operatingEvidence": "Hours and holiday closures published; \"Pöytävaraukset sähköpostitse tai puhelimitse\" (bookings by email or phone). No dated 2026 content.",
+      "hours": "Mon–Fri 11:30–24:00; Sat 16:00–24:00; kitchen closes 23:00; Sunday not listed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sea Horse",
+      "kind": "meal",
+      "url": "https://www.seahorse.fi/",
+      "sourceType": "operator's own site",
+      "address": "Kapteeninkatu 11, 00140 Helsinki",
+      "operatingEvidence": "Opened \"Joulukuussa 1933\"; holiday hours for December 2026 and articles dated February 2026; SevenRooms booking.",
+      "hours": "Mon–Tue 12–22; Wed–Fri 12–23; Sat 15–23; Sun 15–22",
+      "confidence": "high"
+    },
+    {
+      "name": "Palace Restaurant",
+      "kind": "meal",
+      "url": "https://www.palacerestaurant.fi/",
+      "sourceType": "operator's own site",
+      "address": "Eteläranta 10, 00130 Helsinki",
+      "operatingEvidence": "\"Palace Restaurant will be closed after lunch on the 19th December, and reopen on the 7th January 2027.\" Founded 1952, 10th floor.",
+      "hours": "Restaurant Wed–Sat 18:00–24:00; Palace Bar Wed–Thu 17:00–23:00, Fri–Sat 17:00–24:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Lappi",
+      "kind": "meal",
+      "url": "https://www.lappires.com/",
+      "sourceType": "operator's own site",
+      "address": "Annankatu 22, 00100 Helsinki",
+      "operatingEvidence": "Online SevenRooms booking; \"Klo 17.00 jälkeen kuluvan illan varaukset puhelimitse\" (same-evening bookings after 17:00 by phone). Privacy policy file dated 2026/01.",
+      "hours": "Mon–Sat 16:00–22:00; Sunday not listed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kappeli",
+      "kind": "meal",
+      "url": "https://raflaamo.fi/fi/ravintola/helsinki/kappeli",
+      "sourceType": "operator's own site (S Group Raflaamo; kappeli.fi redirects here)",
+      "address": "Eteläesplanadi 1, 00130 Helsinki",
+      "operatingEvidence": "Current hours page; \"Kappeli nousi keskelle Esplanadia ... 1867.\" No dated 2026 content.",
+      "hours": "Page lists two inconsistent schedules; café Mon–Thu 10–23, Fri–Sat 10–24, Sun 10–22",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Engel",
+      "kind": "cafe",
+      "url": "https://www.cafeengel.fi/",
+      "sourceType": "operator's own site",
+      "address": "\"Aleksanterinkatu 26, 00170, Helsinki, Suomi\"",
+      "operatingEvidence": "Week 50 daily menu published; breakfast until noon on weekdays and until 17:00 at weekends and holidays. No dated 2026 content.",
+      "hours": "\"MA-PE klo 8-21\", \"LA klo 9-21\", \"SU klo 10-19\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Succès",
+      "kind": "bakery",
+      "url": "https://www.cafesucces.fi/",
+      "sourceType": "operator's own site",
+      "address": "Korkeavuorenkatu 2, Helsinki",
+      "operatingEvidence": "\"yli 60 vuotta toiminut kahvila\" (a café for over 60 years); highlights handmade pastries and korvapuusti; images uploaded 2026/11.",
+      "hours": "Mon–Fri 8.00–18.00; Sat 10.00–17.00; Sun 11.00–17.00",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Torrefazione (Aleksanterinkatu)",
+      "kind": "cafe",
+      "url": "https://www.latorre.fi/aleksanterinkatu/",
+      "sourceType": "operator's own site",
+      "address": "\"Aleksanterinkatu 50, 00100 Helsinki\"",
+      "operatingEvidence": "Lunch \"arkisin klo 11.00 – 14.00\"; breakfast weekdays until 10:30 and weekends until 14:00; site footer \"La Torrefazione 2026 ©\".",
+      "hours": "not published on page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kaffa Roastery",
+      "kind": "cafe",
+      "url": "https://www.kaffaroastery.fi/pages/yhteystiedot",
+      "sourceType": "operator's own site",
+      "address": "\"Pursimiehenkatu 29 00150 Helsinki\"",
+      "operatingEvidence": "Contact page publishes café hours; holiday hours referred elsewhere. No dated 2026 content.",
+      "hours": "\"Arkisin: klo. 8-18\", \"Lauantai: klo. 9-18\", \"Sunnuntai: suljettu\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ateljee Bar",
+      "kind": "bar",
+      "url": "https://www.raflaamo.fi/en/restaurant/helsinki/ateljee-bar",
+      "sourceType": "operator's own site (S Group Raflaamo)",
+      "address": "Yrjönkatu 26, 00100 Helsinki (Hotelli Torni, 13th floor)",
+      "operatingEvidence": "Live page with \"Today: 12:00 - 02:00\"; \"Access to the 13th floor of Ateljee Bar is via a spiral staircase, while the 12th floor is fully accessible.\"",
+      "hours": "Page shows two conflicting weekly schedules; both start 12:00 daily",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kämp Bar (Hotel Kämp)",
+      "kind": "bar",
+      "url": "https://www.hotelkamp.com/",
+      "sourceType": "operator's own site",
+      "address": "Pohjoisesplanadi 29, 00100 Helsinki",
+      "operatingEvidence": "Kämp Bar \"known for hand-crafted cocktails and champagne\"; December events and \"© 2026 Kämp Oy\".",
+      "hours": "not published on page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Twenty Four Social Club",
+      "kind": "bar",
+      "url": "https://www.twentyfoursocialclub.fi/kallio",
+      "sourceType": "operator's own site",
+      "address": "Kolmas linja 6, 00530 Helsinki",
+      "operatingEvidence": "Online reservations for up to 6 people; larger groups by email. No dated 2026 content.",
+      "hours": "Mon–Thu 16:00–22:00; Fri–Sat 16:00–23:00; Sun closed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Helsinki Distilling Company",
+      "kind": "bar",
+      "url": "https://www.hdco.fi/",
+      "sourceType": "operator's own site",
+      "address": "Työpajankatu 2a R3, 00580 Helsinki (Teurastamo)",
+      "operatingEvidence": "Tislaamo bar and restaurant with \"Book a Table\" and \"Distillery Tours & Tastings\" booking; no dated 2026 text.",
+      "hours": "not published on page read",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "National Museum of Finland",
+      "reason": "Not open: official site says \"Kansallismuseo avautuu 3. huhtikuuta 2027\" (opens 3 April 2027).",
+      "url": "https://www.suomenkansallismuseo.fi/"
+    },
+    {
+      "name": "Seurasaari Open-Air Museum",
+      "reason": "Official URL redirects to the national museum homepage, which gives no address or hours for Seurasaari.",
+      "url": "https://www.suomenkansallismuseo.fi/"
+    },
+    {
+      "name": "Linnanmäki",
+      "reason": "Page says \"The park is closed today\" and gives no street address or season dates.",
+      "url": "https://www.linnanmaki.fi/en/"
+    },
+    {
+      "name": "Market Square (Kauppatori)",
+      "reason": "City of Helsinki page returned HTTP 404.",
+      "url": "https://www.hel.fi/en/culture-and-leisure/outdoor-activities-parks-and-nature-destinations/markets/market-square"
+    },
+    {
+      "name": "Café Ekberg",
+      "reason": "Fetch failed: too many redirects (cafeekberg.fi says it has moved; ekberg.fi loops).",
+      "url": "https://ekberg.fi/sv/cafe"
+    },
+    {
+      "name": "Fazer Café Kluuvikatu",
+      "reason": "Official page returned only a title; no address or hours readable.",
+      "url": "https://www.fazer.com/en/visit-us/"
+    },
+    {
+      "name": "Ravintola Juuri",
+      "reason": "Fetch failed: HTTP 500.",
+      "url": "https://www.juuri.fi/"
+    },
+    {
+      "name": "Ravintola Nokka",
+      "reason": "Fetch failed: connection timed out.",
+      "url": "https://www.ravintolanokka.fi/"
+    },
+    {
+      "name": "Ravintola Savoy",
+      "reason": "Fetch failed: domain did not resolve (ravintolasavoy.fi, savoy.fi).",
+      "url": "https://www.ravintolasavoy.fi/en/"
+    },
+    {
+      "name": "Johan & Nyström",
+      "reason": "Homepage gives no Helsinki café address; coffee-bar page returned 404.",
+      "url": "https://www.johanochnystrom.fi/"
+    },
+    {
+      "name": "Levain",
+      "reason": "Page returned no readable content.",
+      "url": "https://www.levain.fi/"
+    },
+    {
+      "name": "Gateau",
+      "reason": "Page returned only a title; no branches readable.",
+      "url": "https://www.gateau.fi/"
+    },
+    {
+      "name": "Kanniston Leipomo",
+      "reason": "Page returned only a title; no shop addresses readable.",
+      "url": "https://www.kannistonleipomo.fi/"
+    },
+    {
+      "name": "Good Life Coffee",
+      "reason": "Site is an online shop/roastery; no café address or hours published.",
+      "url": "https://www.goodlifecoffee.fi/"
+    },
+    {
+      "name": "A21",
+      "reason": "Page has no address, hours or dated content.",
+      "url": "https://www.a21.fi/"
+    },
+    {
+      "name": "Liberty or Death",
+      "reason": "No address; latest content from 2017–2019, no current operating evidence.",
+      "url": "https://www.libertyordeath.fi/"
+    },
+    {
+      "name": "Trillby & Chadwick",
+      "reason": "Fetch failed: SSL handshake failure.",
+      "url": "https://www.trillbychadwick.com/"
+    },
+    {
+      "name": "Andante",
+      "reason": "Fetch failed: domain did not resolve.",
+      "url": "https://www.andantecoffee.fi/"
+    },
+    {
+      "name": "Café Ursula",
+      "reason": "Fetch failed: domain did not resolve.",
+      "url": "https://www.cafeursula.fi/"
+    },
+    {
+      "name": "The Firm",
+      "reason": "Fetch failed: domain did not resolve.",
+      "url": "https://www.thefirm.fi/"
+    },
+    {
+      "name": "HogoHuone",
+      "reason": "Fetch failed: domain did not resolve.",
+      "url": "https://www.hogohuone.fi/"
+    },
+    {
+      "name": "A neighborhood walk in Helsinki",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A local market, food hall, or shopping street",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "Helsinki waterfront, park, or main viewpoint",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A museum or cultural stop in Helsinki",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A local meal near Design District",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A nearby day trip from Helsinki",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "Local specialties near Kallio",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A market or food hall in Design District",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A dinner that reflects Finland",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A cafe or bakery near Harbour area",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "An easy lunch between A neighborhood walk in Helsinki and A local market, food hall, or shopping street",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "Free or low-cost walk through Kallio",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A public park or viewpoint near Design District",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A market meal in Harbour area",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "Self-guided time around A neighborhood walk in Helsinki",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "Private guide for A neighborhood walk in Helsinki",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A destination-led dinner in Kallio",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A polished stay near Design District",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A slower day with a local driver",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A special evening around A local market, food hall, or shopping street",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "Sunset near Design District",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A scenic outing built around A local market, food hall, or shopping street",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A slow morning in Harbour area",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A photo-friendly walk through Kallio",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A memorable day trip from Helsinki",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "An easy first stop at A neighborhood walk in Helsinki",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A family-friendly outing near Design District",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A relaxed meal close to Harbour area",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A low-pressure day around Kallio",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "An early visit to A neighborhood walk in Helsinki",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "Kallio cafe or market",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A self-guided walk through Design District",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A people-watching break in Harbour area",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A quieter side of Harbour area",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A less obvious side of Helsinki",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A seasonal experience in Finland",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A short detour beyond Kallio",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "An off-peak version of A neighborhood walk in Helsinki",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "Morning cafe near Kallio",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "Design District bakery or market",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "Slow breakfast before A neighborhood walk in Helsinki",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "Coffee and a walk through Harbour area",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "Casual local lunch near Kallio",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "Market meal around Design District",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "Lunch between A neighborhood walk in Helsinki and A local market, food hall, or shopping street",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A long midday meal in Harbour area",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A local dinner in Kallio",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A local specialty from Finland near Design District",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A memorable table close to Harbour area",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "Sunset drinks near Kallio",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A local bar around Design District",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A view-led evening near Harbour area",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "Local bakery near Kallio",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "Design District morning market",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "Coffee and pastry before A neighborhood walk in Helsinki",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "Coffee near Kallio",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A slow cafe in Design District",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A neighborhood coffee stop in Harbour area",
+      "reason": "generic, not a place"
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Suomenlinna",
+        "Helsinki Cathedral",
+        "Temppeliaukio Church",
+        "Ateneum"
+      ],
+      "bestFirstTimers": [
+        "Suomenlinna",
+        "Ateneum",
+        "Old Market Hall",
+        "Helsinki City Museum"
+      ],
+      "bestRestaurants": [
+        "Sea Horse",
+        "Restaurant Olo",
+        "Ravintola Kosmos",
+        "Lappi"
+      ],
+      "bestBudget": [
+        "Oodi Helsinki Central Library",
+        "Suomenlinna",
+        "Hakaniemi Market Hall"
+      ],
+      "bestLuxury": [
+        "Restaurant Olo",
+        "Palace Restaurant",
+        "Kämp Bar (Hotel Kämp)",
+        "Löyly"
+      ],
+      "bestCouples": [
+        "Ateljee Bar",
+        "Palace Restaurant",
+        "Löyly",
+        "Café Regatta"
+      ],
+      "bestKids": [
+        "Korkeasaari Zoo",
+        "Helsinki City Museum",
+        "Oodi Helsinki Central Library",
+        "Allas Sea Pool"
+      ],
+      "bestSolo": [
+        "Kiasma",
+        "Amos Rex",
+        "HAM Helsinki Art Museum",
+        "Sinebrychoff Art Museum"
+      ],
+      "bestUnique": [
+        "Löyly",
+        "Allas Sea Pool",
+        "Temppeliaukio Church",
+        "Helsinki Distilling Company"
+      ],
+      "bestBreakfast": [
+        "Café Engel",
+        "La Torrefazione (Aleksanterinkatu)",
+        "Old Market Hall"
+      ],
+      "bestLunch": [
+        "Old Market Hall",
+        "Hakaniemi Market Hall",
+        "La Torrefazione (Aleksanterinkatu)",
+        "Kappeli"
+      ],
+      "bestDinner": [
+        "Sea Horse",
+        "Ravintola Kosmos",
+        "Lappi",
+        "Palace Restaurant"
+      ],
+      "bestCocktails": [
+        "Ateljee Bar",
+        "Kämp Bar (Hotel Kämp)",
+        "Twenty Four Social Club",
+        "Helsinki Distilling Company"
+      ],
+      "bestBakeries": [
+        "Café Succès"
+      ],
+      "bestCoffee": [
+        "Kaffa Roastery",
+        "La Torrefazione (Aleksanterinkatu)",
+        "Café Regatta",
+        "Café Engel"
+      ]
+    },
+    "queries": {
+      "Ateneum": "Ateneum Kaivokatu 2 Helsinki",
+      "Kiasma": "Kiasma Mannerheiminaukio 2 Helsinki",
+      "Amos Rex": "Amos Rex Mannerheimintie 22 Helsinki",
+      "Oodi Helsinki Central Library": "Oodi Helsinki Central Library Töölönlahdenkatu 4 Helsinki",
+      "Suomenlinna": "Suomenlinna Visitor Centre Jetty Barracks Helsinki",
+      "Helsinki Cathedral": "Helsinki Cathedral Unioninkatu 29 Helsinki",
+      "Temppeliaukio Church": "Temppeliaukio Church Lutherinkatu 3 Helsinki",
+      "HAM Helsinki Art Museum": "HAM Helsinki Art Museum Eteläinen Rautatiekatu 8 Helsinki",
+      "Helsinki City Museum": "Helsinki City Museum Aleksanterinkatu 16 Helsinki",
+      "Sinebrychoff Art Museum": "Sinebrychoff Art Museum Bulevardi 40 Helsinki",
+      "Architecture and Design Museum (Korkeavuorenkatu 23)": "Architecture and Design Museum Korkeavuorenkatu 23 Helsinki",
+      "Korkeasaari Zoo": "Korkeasaari Zoo Mischan ja Maschan aukio 1 Helsinki",
+      "Old Market Hall": "Old Market Hall Eteläranta 9 Helsinki",
+      "Hakaniemi Market Hall": "Hakaniemi Market Hall Hämeentie 1A Helsinki",
+      "Löyly": "Löyly Hernesaarenranta 4 Helsinki",
+      "Allas Sea Pool": "Allas Sea Pool Katajanokanlaituri 2 A Helsinki",
+      "Café Regatta": "Café Regatta Merikannontie 8 Helsinki",
+      "Restaurant Olo": "Restaurant Olo Pohjoisesplanadi 5 Helsinki",
+      "Ravintola Kosmos": "Ravintola Kosmos Kalevankatu 3 Helsinki",
+      "Sea Horse": "Sea Horse Kapteeninkatu 11 Helsinki",
+      "Palace Restaurant": "Palace Restaurant Eteläranta 10 Helsinki",
+      "Lappi": "Lappi Ravintola Annankatu 22 Helsinki",
+      "Kappeli": "Kappeli Eteläesplanadi 1 Helsinki",
+      "Café Engel": "Café Engel Aleksanterinkatu 26 Helsinki",
+      "Café Succès": "Café Succès Korkeavuorenkatu 2 Helsinki",
+      "La Torrefazione (Aleksanterinkatu)": "La Torrefazione Aleksanterinkatu 50 Helsinki",
+      "Kaffa Roastery": "Kaffa Roastery Pursimiehenkatu 29 Helsinki",
+      "Ateljee Bar": "Ateljee Bar Yrjönkatu 26 Helsinki",
+      "Kämp Bar (Hotel Kämp)": "Kämp Bar Hotel Kämp Pohjoisesplanadi 29 Helsinki",
+      "Twenty Four Social Club": "Twenty Four Social Club Kolmas linja 6 Helsinki",
+      "Helsinki Distilling Company": "Helsinki Distilling Company Työpajankatu 2a Helsinki"
+    },
+    "summary": "Art museums, Suomenlinna, churches, market halls and sea saunas, with breakfast cafés, dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Suomenlinna",
+      "Helsinki Cathedral",
+      "Ateneum",
+      "Temppeliaukio Church"
+    ],
+    "tip": "Ateneum, Kiasma, HAM Helsinki Art Museum and the Sinebrychoff Art Museum close on Mondays and Amos Rex closes on Tuesdays, so plan your art days around those gaps.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays for art",
+        "copy": "Ateneum, Kiasma, HAM Helsinki Art Museum and the Sinebrychoff Art Museum close on Mondays, and Amos Rex closes on Tuesdays. Kaffa Roastery and Twenty Four Social Club close on Sundays, and Old Market Hall and Hakaniemi Market Hall list regular hours only from Monday to Saturday."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Buy ferry tickets first",
+        "copy": "For Suomenlinna, HSL ferry tickets must be bought before boarding at a ticket machine or in the HSL app, as none are sold on board; the fortress itself has no entrance fee. Löyly takes sauna bookings through its online booking system."
+      },
+      {
+        "label": "Walk-in and booking limits",
+        "value": "Groups over six ask ahead",
+        "copy": "Restaurant Olo and Twenty Four Social Club take online bookings for up to six people, with larger groups asked to send an enquiry or email. At Lappi, same-evening bookings after 17:00 are taken by phone."
+      },
+      {
+        "label": "Access and rules",
+        "value": "Stairs, swim cut-off",
+        "copy": "The 13th floor of Ateljee Bar is reached by a spiral staircase, while its 12th floor is fully accessible. At Allas Sea Pool, swim and sauna time ends at 20:40 even though the pool closes at 21:00."
+      }
+    ],
+    "dek": "Plan museum days around Monday and Tuesday closures, buy your ferry ticket before heading to Suomenlinna, and book dinner ahead.",
+    "intro": [
+      "Helsinki's central art museums sit within a short walk of each other, and several share a Monday closing day. Ateneum, at Kaivokatu 2, is closed on Mondays and stays open until 20:00 on Wednesdays and Thursdays; its exhibition Arcana Borealis – Northern Women and Esotericism runs from 23 October 2026 to 28 February 2027. Kiasma, at Mannerheiminaukio 2, also closes on Mondays and opens until 20:00 on Tuesdays and Fridays. Amos Rex, at Mannerheimintie 22–24, closes on Tuesdays instead, and shows The Other Side of the Mountain from 14 October 2026 to 21 March 2027.",
+      "HAM Helsinki Art Museum, at Eteläinen Rautatiekatu 8, is closed on Mondays; Emma Talbot: You Are Not the Centre runs there until 25 April 2027. The Sinebrychoff Art Museum at Bulevardi 40 also closes on Mondays, shows Anna Sinebrychoff – Ahead of Her Time until 29 August 2027, and offers free admission to its house museum. Helsinki City Museum, at Aleksanterinkatu 16, opens every day, 11–19 on weekdays and 11–17 at weekends, with Our shared village until 25 March 2027. Oodi, the central library at Töölönlahdenkatu 4, opens 8–21 on weekdays and 10–20 at weekends.",
+      "For Suomenlinna, HSL ferries leave from the eastern side of the Market Square and the crossing takes about fifteen minutes. You must buy your ticket before boarding, but the fortress itself has no entrance fee. The visitor centre is in the pink Jetty Barracks next to the main pier, open daily 10–16. Back on the mainland, Allas Sea Pool at Katajanokanlaituri 2 A opens at 06:30 on weekdays, with swim and sauna time ending at 20:40. Löyly, at Hernesaarenranta 4, takes sauna bookings online, and its restaurant is open every day.",
+      "For meals, Sea Horse at Kapteeninkatu 11 has served guests since December 1933 and opens daily, from 15:00 at weekends. Restaurant Olo, at Pohjoisesplanadi 5 beside the Market Square, says it has been Michelin-starred since 2011 and books parties of up to six online. Palace Restaurant, on the tenth floor at Eteläranta 10, serves dinner from Wednesday to Saturday. For mornings, Café Engel at Aleksanterinkatu 26 serves breakfast until noon on weekdays, and Café Succès, a café on Korkeavuorenkatu for over 60 years, highlights its korvapuusti."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair Ateneum or Kiasma, both closed on Mondays, with an HSL ferry from the Market Square to Suomenlinna."
+      ],
+      [
+        "A slower morning",
+        "Café Engel serves breakfast until noon on weekdays, and Old Market Hall at Eteläranta 9 opens at 8:00 from Monday to Saturday."
+      ],
+      [
+        "Before booking",
+        "Palace Restaurant serves dinner Wednesday to Saturday and closes after lunch on 19 December 2026 until 7 January 2027, while Restaurant Olo books parties of up to six online."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and several venues note that holiday or event hours differ. Helsinki Cathedral's site showed only its summer 2026 hours (1 June to 31 August 2026), so current visiting hours were not confirmed; Temppeliaukio Church, the Architecture and Design Museum, Restaurant Olo, La Torrefazione (Aleksanterinkatu), Kämp Bar and Helsinki Distilling Company did not publish weekly hours on the pages read, and Ateljee Bar and Kappeli showed conflicting schedules. Ravintola Kosmos, Café Engel, Kaffa Roastery, Kappeli and Twenty Four Social Club published hours without dated 2026 content. The National Museum of Finland is not open until 3 April 2027. Sites for Ravintola Savoy, Juuri, Nokka, Café Ekberg, Fazer Café, Levain, Gateau, Trillby & Chadwick, Andante, Café Ursula, The Firm and HogoHuone could not be read, and the City of Helsinki Market Square page returned 404.",
+  "injectionLikeText": []
+}
