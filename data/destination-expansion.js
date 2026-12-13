@@ -22456,4 +22456,114 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 24 distinct recommendations in this guide were checked against their operators' own websites on December 12, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Yokohama, Japan: source review of 2026-12-13 (docs/content-research/yokohama-2026-12-13.md).
+  {
+    const cityKey = "Yokohama, Japan";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Sankeien Garden","Yokohama Red Brick Warehouse","NYK Hikawa Maru","Yokohama Marine Tower"],
+      bestFirstTimers: ["Cup Noodles Museum Yokohama","Yokohama Red Brick Warehouse","Osanbashi Yokohama International Passenger Terminal","SEABASS (Y Cruise)"],
+      bestRestaurants: ["Le Normandie (Hotel New Grand)","Manchinro Honten","The Cafe (Hotel New Grand)","Shin-Yokohama Raumen Museum"],
+      bestBudget: ["Osanbashi Yokohama International Passenger Terminal","Yokohama Kanteibyo","NYK Hikawa Maru","Silk Museum"],
+      bestLuxury: ["Le Normandie (Hotel New Grand)","Bar Sea Guardian II (Hotel New Grand)","Marine Blue (InterContinental Yokohama Grand)","Ocean Terrace (InterContinental Yokohama Grand)"],
+      bestCouples: ["Sankeien Garden","Bar Sea Guardian II (Hotel New Grand)","Enokitei (Yamate)","Yokohama Marine Tower"],
+      bestKids: ["Cup Noodles Museum Yokohama","Yokohama Cosmo World","Nippon Maru and Yokohama Port Museum","Yokohama Doll Museum"],
+      bestSolo: ["Yokohama Museum of Art","Silk Museum","Shin-Yokohama Raumen Museum","Under Bluff Coffee"],
+      bestUnique: ["Kirin Brewery Yokohama Factory","Shin-Yokohama Raumen Museum","Yokohama Kanteibyo","Yokohama Hammerhead"],
+      bestBreakfast: ["Le Normandie (Hotel New Grand)","Eggs 'n Things (Yokohama Marine Tower)","Blue Bottle Coffee Minatomirai Cafe"],
+      bestLunch: ["Manchinro Honten","The Cafe (Hotel New Grand)","Shin-Yokohama Raumen Museum","Kiyoken Honten Shop"],
+      bestDinner: ["Le Normandie (Hotel New Grand)","Manchinro Honten","Ocean Terrace (InterContinental Yokohama Grand)","The Cafe (Hotel New Grand)"],
+      bestCocktails: ["Bar Sea Guardian II (Hotel New Grand)","Marine Blue (InterContinental Yokohama Grand)","Bar Noble (Yokohama Marine Tower)"],
+      bestBakeries: ["Bluff Bakery (Motomachi Honten)","The Cafe (Hotel New Grand)"],
+      bestCoffee: ["Under Bluff Coffee","Blue Bottle Coffee Minatomirai Cafe","Enokitei (Yamate)","The Cafe (Hotel New Grand)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Sankeien Garden": "Sankeien Garden 58-1 Honmoku Sannotani Naka-ku Yokohama",
+      "Yokohama Red Brick Warehouse": "Yokohama Red Brick Warehouse 1-1 Shinko Naka-ku Yokohama",
+      "NYK Hikawa Maru": "NYK Hikawa Maru Yamashita Park Yamashita-cho Naka-ku Yokohama",
+      "Yokohama Marine Tower": "Yokohama Marine Tower 14-1 Yamashita-cho Naka-ku Yokohama",
+      "Cup Noodles Museum Yokohama": "Cup Noodles Museum Yokohama 2-3-4 Shinko Naka-ku Yokohama",
+      "Osanbashi Yokohama International Passenger Terminal": "Osanbashi Yokohama International Passenger Terminal 1-1-4 Kaigandori Naka-ku Yokohama",
+      "SEABASS (Y Cruise)": "SEABASS Yokohama Bay Quarter 1-10 Kohoku-cho Kanagawa-ku Yokohama",
+      "Le Normandie (Hotel New Grand)": "Hotel New Grand Le Normandie 10 Yamashita-cho Naka-ku Yokohama",
+      "Manchinro Honten": "Manchinro Honten 153 Yamashita-cho Naka-ku Yokohama",
+      "The Cafe (Hotel New Grand)": "Hotel New Grand The Cafe 10 Yamashita-cho Naka-ku Yokohama",
+      "Shin-Yokohama Raumen Museum": "Shin-Yokohama Raumen Museum 2-14-21 Shinyokohama Kohoku-ku Yokohama",
+      "Yokohama Kanteibyo": "Yokohama Kanteibyo 140 Yamashita-cho Naka-ku Yokohama",
+      "Silk Museum": "Silk Museum Silk Center 1 Yamashita-cho Naka-ku Yokohama",
+      "Bar Sea Guardian II (Hotel New Grand)": "Hotel New Grand Bar Sea Guardian II 10 Yamashita-cho Naka-ku Yokohama",
+      "Marine Blue (InterContinental Yokohama Grand)": "InterContinental Yokohama Grand Marine Blue 1-1-1 Minatomirai Nishi-ku Yokohama",
+      "Ocean Terrace (InterContinental Yokohama Grand)": "InterContinental Yokohama Grand Ocean Terrace 1-1-1 Minatomirai Nishi-ku Yokohama",
+      "Enokitei (Yamate)": "Enokitei 89-6 Yamate-cho Naka-ku Yokohama",
+      "Yokohama Cosmo World": "Yokohama Cosmo World 2-8-1 Shinko Naka-ku Yokohama",
+      "Nippon Maru and Yokohama Port Museum": "Nippon Maru and Yokohama Port Museum 2-1-1 Minatomirai Nishi-ku Yokohama",
+      "Yokohama Doll Museum": "Yokohama Doll Museum 18 Yamashita-cho Naka-ku Yokohama",
+      "Yokohama Museum of Art": "Yokohama Museum of Art 3-4-1 Minatomirai Nishi-ku Yokohama",
+      "Under Bluff Coffee": "Under Bluff Coffee 1-8 Uenocho Naka-ku Yokohama",
+      "Kirin Brewery Yokohama Factory": "Kirin Brewery Yokohama Factory 1-17-1 Namamugi Tsurumi-ku Yokohama",
+      "Yokohama Hammerhead": "Yokohama Hammerhead 2-14-1 Shinko Naka-ku Yokohama",
+      "Eggs 'n Things (Yokohama Marine Tower)": "Eggs 'n Things Yokohama Marine Tower 14-1 Yamashita-cho Naka-ku Yokohama",
+      "Blue Bottle Coffee Minatomirai Cafe": "Blue Bottle Coffee MARK IS Minatomirai 3-5-1 Minatomirai Nishi-ku Yokohama",
+      "Kiyoken Honten Shop": "Kiyoken Honten 2-13-12 Takashima Nishi-ku Yokohama",
+      "Bar Noble (Yokohama Marine Tower)": "Bar Noble Yokohama Marine Tower 14-1 Yamashita-cho Naka-ku Yokohama",
+      "Bluff Bakery (Motomachi Honten)": "Bluff Bakery 2-80-9 Motomachi Naka-ku Yokohama"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Yokohama" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Gardens, historic ships, harbour museums and hotel dining rooms, with breakfast, coffee, bakery and cocktail stops checked against their own websites.";
+    cityGuide.highlights = ["Sankeien Garden","Yokohama Red Brick Warehouse","NYK Hikawa Maru","Cup Noodles Museum Yokohama"];
+    cityGuide.tip = "Plan around weekly closures: Cup Noodles Museum Yokohama closes on Tuesdays, while NYK Hikawa Maru, Yokohama Doll Museum, Silk Museum, Kirin Brewery Yokohama Factory and Manchinro Honten close on Mondays.";
+    data.destinationFacts[cityKey] = "Plan around weekly closures: Cup Noodles Museum Yokohama closes on Tuesdays, while NYK Hikawa Maru, Yokohama Doll Museum, Silk Museum, Kirin Brewery Yokohama Factory and Manchinro Honten close on Mondays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Gardens, historic ships, harbour museums and hotel dining rooms, with breakfast, coffee, bakery and cocktail stops checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays",
+        "copy": "Cup Noodles Museum Yokohama closes on Tuesdays. NYK Hikawa Maru, Yokohama Doll Museum, Silk Museum, Kirin Brewery Yokohama Factory and Manchinro Honten close on Mondays, with holiday exceptions stated on each site."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Reserve ahead",
+        "copy": "The Chicken Ramen Factory at Cup Noodles Museum Yokohama needs a reservation, which opens three months before your date, and Kirin Brewery Yokohama Factory tours are booked online only. Le Normandie (Hotel New Grand) takes bookings through TableCheck or by phone, and its vegan menu needs a week's notice."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "First come, first served",
+        "copy": "Most seats at The Cafe (Hotel New Grand) are first-come, first-served, and drink-only orders are not accepted between 11:00 and 14:00. Regular SEABASS (Y Cruise) sailings take phone bookings only for groups of 15 or more."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress and age",
+        "copy": "The Cafe, Bar Sea Guardian II and Le Normandie at Hotel New Grand turn away tank tops and beach sandals, and Le Normandie asks men to wear a jacket at dinner and does not admit children under 10 then. Eating is not allowed aboard NYK Hikawa Maru, and its admission is cash only."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Stay near the harbour, ride SEABASS between piers, and plan your museum days around the Monday and Tuesday closures.",
+      intro: [
+        "Much of this guide sits along Yokohama's harbour, which SEABASS (Y Cruise) water buses link from Yokohama Station East Exit to Hammerhead, Pier Akarenga and Yamashita Park. Yokohama Red Brick Warehouse, at 1-1 Shinko, says it is open every day except legally required inspection days; its art rink 'Ice Coming Together' runs until 14 February 2027, and the Yokohama Strawberry Festival follows from 4 to 28 February 2027. Nearby, Cup Noodles Museum Yokohama opens 10:00-18:00 and closes on Tuesdays. Its Chicken Ramen Factory needs a reservation, which opens three months before your chosen date.",
+        "Two ships tell the port's story. NYK Hikawa Maru, moored in front of Yamashita Park, opens 10:00-17:00 and closes on Mondays, or the next weekday when Monday is a holiday; admission is cash only and you cannot eat aboard. Nippon Maru and Yokohama Port Museum share a site at Minatomirai 2-1-1. Yokohama Museum of Art shows its collection exhibition 「海をこえてゆく彼女／ハイライト」 until 11 February 2027. The Silk Museum and Yokohama Doll Museum both close on Mondays, and the Doll Museum will shut for air-conditioning work from 1 February to 31 March 2027.",
+        "For a meal with history, Hotel New Grand at 10 Yamashita-cho lists its own originals at The Cafe: seafood doria, spaghetti Napolitan and pudding à la mode. You cannot order drinks alone there between 11:00 and 14:00. On the fifth floor of the Tower Building, Le Normandie serves breakfast from 7:00, asks men to wear a jacket at dinner and does not admit children under 10 in the evening. Manchinro Honten, at 153 Yamashita-cho, closes on Mondays unless Monday is a public holiday, while Shin-Yokohama Raumen Museum charges adults ¥450 to enter its ramen streets.",
+        "Sankeien Garden in Honmoku opens 9:00-17:00, with last admission at 16:30; public viewing of its Former Yanohara House has been suspended, per a January 2026 notice. In the evening, Bar Sea Guardian II at Hotel New Grand pours its signature Yokohama cocktail from 17:00 to 23:00, and Marine Blue at InterContinental Yokohama Grand serves a strawberry afternoon tea until 28 February 2027 before cocktails at night. For coffee, Blue Bottle Coffee's Minatomirai cafe lists 8:00-20:00 daily. Kirin Brewery Yokohama Factory runs a 90-minute tour and closes on Mondays."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at Yokohama Red Brick Warehouse and Cup Noodles Museum Yokohama, but avoid Tuesday, when the museum closes."
+        ],
+        [
+          "A slower morning",
+          "Take breakfast at Le Normandie (Hotel New Grand) from 7:00 or coffee at Blue Bottle Coffee Minatomirai Cafe from 8:00, then walk out to Osanbashi Yokohama International Passenger Terminal."
+        ],
+        [
+          "Before booking",
+          "Check closing days: Cup Noodles Museum Yokohama shuts on Tuesdays, and NYK Hikawa Maru, Yokohama Doll Museum, Silk Museum, Kirin Brewery Yokohama Factory and Manchinro Honten shut on Mondays."
+        ]
+      ],
+      trust: "All 29 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

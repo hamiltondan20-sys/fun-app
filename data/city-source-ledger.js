@@ -5,6 +5,622 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Yokohama, Japan": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-13",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Hakkeijima Sea Paradise (HTTP 403), Heichinro and Yokohama Air Cabin (connection refused) could not be read, and Uchiki Pan has no official site that could be found. Opening hours were not published on the pages read for Nippon Maru and Yokohama Port Museum, Yokohama Kanteibyo, Osanbashi Yokohama International Passenger Terminal, Yokohama Hammerhead, Marine Blue, Ocean Terrace, Bluff Bakery and Under Bluff Coffee; closing days were not shown for Sankeien Garden or Yokohama Museum of Art. Kiyoken Honten Shop hours come from a notice dated March 2022, Manchinro's year-end notice prints no year, and Blue Bottle Coffee's page showed no dated notice. The Yokohama Doll Museum closes from 1 February to 31 March 2027.",
+    "sourceUrls": [
+      "docs/content-research/yokohama-2026-12-13.md",
+      "docs/content-research/yokohama-2026-12-13.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Yokohama Landmark Tower Sky Garden",
+        "url": "https://www.yokohama-landmark.jp/skygarden/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official page says operations are temporarily suspended for building renovation, reopening planned for 2028 or later."
+      },
+      {
+        "name": "Hakkeijima Sea Paradise",
+        "url": "https://www.seaparadise.co.jp/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site returned HTTP 403 to automated fetch; not bypassed."
+      },
+      {
+        "name": "Heichinro (Yokohama Honten)",
+        "url": "https://www.heichin.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site refused connection (ECONNREFUSED); not bypassed."
+      },
+      {
+        "name": "Yokohama Air Cabin",
+        "url": "https://yokohama-air-cabin.jp/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site refused connection (ECONNREFUSED); not bypassed."
+      },
+      {
+        "name": "Uchiki Pan",
+        "url": "https://www.uchikipan.jp/",
+        "checkedOn": "2026-12-13",
+        "reason": "No official website found (guessed domain does not resolve); only third-party listings available."
+      },
+      {
+        "name": "Pompadour (Motomachi Honten)",
+        "url": "https://www.pompadour.co.jp/shop.php",
+        "checkedOn": "2026-12-13",
+        "reason": "Official store page lists hours (9:00-20:00) but no street address."
+      },
+      {
+        "name": "bills (Yokohama Red Brick Warehouse)",
+        "url": "https://bills-jp.net/shop/yokohama/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official store page returned 404; address seen only on third-party sites."
+      },
+      {
+        "name": "VANILLABEANS THE ROASTERY (Hammerhead)",
+        "url": "https://www.vanillabeans.yokohama/",
+        "checkedOn": "2026-12-13",
+        "reason": "Brand site gives no address or hours; shop list page returned 404."
+      },
+      {
+        "name": "Yokohama Yoshoku Outei (Hammerhead)",
+        "url": "https://www.hammerhead.co.jp/",
+        "checkedOn": "2026-12-13",
+        "reason": "Listed by Hammerhead as opening 17 December 2026; not yet operating on the check date."
+      },
+      {
+        "name": "Nogeyama Zoo",
+        "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/",
+        "checkedOn": "2026-12-13",
+        "reason": "Zoo site announces pre-renovation farewell events and an undated closure notice; closure dates not readable, so not confirmed."
+      },
+      {
+        "name": "Yokohama Anpanman Children's Museum",
+        "url": "https://www.yokohama-anpanman.jp/",
+        "checkedOn": "2026-12-13",
+        "reason": "Home page gives no address or hours and announces renovation-related partial closures; details not readable."
+      },
+      {
+        "name": "Yokohama beach or shoreline day",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-first neighborhood walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local lunch",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Japan",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Yokohama beach or shoreline day and A water-based outing near Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Yokohama beach or shoreline day",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Japan",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Yokohama beach or shoreline day",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Yokohama beach or shoreline day",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Yokohama beach or shoreline day and A water-based outing near Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Japan near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Yokohama beach or shoreline day",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Yokohama",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Sankeien Garden": {
+        "url": "https://www.sankeien.or.jp/access/",
+        "sourceType": "operator's own site (Sankeien Hoshokai)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Home page (https://www.sankeien.or.jp/) carries notices dated 2026/12/06-2026/12/10 and a January 2027 bonsai exhibition (10-24 January 2027); the Sankeien Memorial Hall is 'temporarily closed' per a 2026/12/08 notice."
+      },
+      "Cup Noodles Museum Yokohama": {
+        "url": "https://www.cupnoodles-museum.jp/en/yokohama/",
+        "sourceType": "operator's own site (Nissin Foods)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Notices dated 2026/12/04 and 2026/12/05: closed 29 December 2026 to 2 January 2027 and 12-15 January 2027 for maintenance; heart-shaped Chicken Ramen from 30 January to 28 February 2027."
+      },
+      "Shin-Yokohama Raumen Museum": {
+        "url": "https://www.raumen.co.jp/english/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Shop and event notices dated October-November 2026, including the 'Ra-haku Limited' 17th edition (16-23 November 2026)."
+      },
+      "Yokohama Red Brick Warehouse": {
+        "url": "https://www.yokohama-akarenga.jp/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Events listed with dates: Art Rink 'Ice Coming Together' 28 November 2026 to 14 February 2027; Yokohama Strawberry Festival 2027, 4-28 February 2027 (announced 9 December 2026)."
+      },
+      "Yokohama Marine Tower": {
+        "url": "https://marinetower.yokohama/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Notices dated 20 November and 1 December 2026 (maintenance closure on 7 December 2026; year-end hours); tower illumination runs 14 December 2026 to 28 February 2027."
+      },
+      "Yokohama Museum of Art": {
+        "url": "https://yokohama.art.museum/",
+        "sourceType": "operator's own site (Yokohama city museum)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Collection exhibition 「海をこえてゆく彼女／ハイライト」 runs 1 August 2026 to 11 February 2027; page shows '本日開館 10時−18時'."
+      },
+      "Nippon Maru and Yokohama Port Museum": {
+        "url": "https://www.nippon-maru.or.jp/",
+        "sourceType": "operator's own site (Nippon Maru and Yokohama Port Museum)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Notices dated November-December 2026, including a 1 December note confirming regular opening on 5-6 December and sea kayak sessions on 15 December 2026 and 17 and 19 January 2027."
+      },
+      "NYK Hikawa Maru": {
+        "url": "https://hikawamaru.nyk.com/",
+        "sourceType": "operator's own site (NYK Line)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Closing-day calendar published from December 2026 to May 2027; 12 November 2026 notice that the lower engine room is closed 24 November to 23 December for a hull survey."
+      },
+      "The Cafe (Hotel New Grand)": {
+        "url": "https://www.hotel-newgrand.co.jp/the-cafe/",
+        "sourceType": "operator's own site (Hotel New Grand)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Christmas course 1-25 December 2026 and early-spring course 13 January to 28 February 2027; strawberry fair 1 December 2026 to 28 February 2027."
+      },
+      "Bar Sea Guardian II (Hotel New Grand)": {
+        "url": "https://www.hotel-newgrand.co.jp/sea-guardian-2/",
+        "sourceType": "operator's own site (Hotel New Grand)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "2026 Christmas cocktails 1-25 December 2026 and a 2027 illumination cocktail from 4 January 2027; signature 'Yokohama' cocktail listed."
+      },
+      "Le Normandie (Hotel New Grand)": {
+        "url": "https://www.hotel-newgrand.co.jp/le-normandie/",
+        "sourceType": "operator's own site (Hotel New Grand)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "'Joyeux Noël' menus 1-27 December 2026 and year-end menus 28 December 2026 to 11 January 2027; bookings via TableCheck."
+      },
+      "Yokohama Kanteibyo": {
+        "url": "https://www.yokohama-kanteibyo.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Notices dated 2026.11.18 (December 2026 worship days and year-end gate hours) and 2026.12.03 (January 2027 and Lunar New Year gate hours)."
+      },
+      "Kirin Brewery Yokohama Factory": {
+        "url": "https://www.kirin.co.jp/experience/factory/yokohama/",
+        "sourceType": "operator's own site (Kirin Brewery)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Notices dated 1 May, 7 August and 30 November 2026 (100th-anniversary event, tour fee revision, year-end closure); about 90-minute tour listed at 1,000 yen for those aged 20 and over."
+      },
+      "Manchinro Honten": {
+        "url": "https://www.manchinro.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Year-end notice for 29 December to 3 January with all locations closed on 'Jan 4 (Monday)'; the year is not printed, but the weekdays match 2026-2027."
+      },
+      "Osanbashi Yokohama International Passenger Terminal": {
+        "url": "https://www.osanbashi.jp/",
+        "sourceType": "official public operator (terminal operator)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Notices dated 4 and 6 December 2026 on parking changes and 27 November 2026 calendar update."
+      },
+      "Yokohama Cosmo World": {
+        "url": "https://www.cosmoworld.jp/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Notices dated 2026.12.12 (Ferris wheel priority tickets for 24-25 December) and 2026.12.01."
+      },
+      "Yokohama Doll Museum": {
+        "url": "https://www.doll-museum.jp/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Exhibitions running to 31 January 2027; 11 November 2026 notice of closure for air-conditioning work from 1 February to 31 March 2027."
+      },
+      "Enokitei (Yamate)": {
+        "url": "https://www.enokitei.co.jp/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Notices dated 2026.11.30 (December hours) and 2026.12.01 (2027 chocolate afternoon tea)."
+      },
+      "Yokohama Hammerhead": {
+        "url": "https://www.hammerhead.co.jp/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "5 November 2026 notice of closure on 1 January 2027; cruise ship calls on 17 and 25 December 2026."
+      },
+      "Marine Blue (InterContinental Yokohama Grand)": {
+        "url": "https://www.icyokohama-grand.com/",
+        "sourceType": "operator's own site (InterContinental Yokohama Grand)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Strawberry afternoon tea 1 December 2026 to 28 February 2027; anniversary cocktails 14 October 2026 to 31 March 2027."
+      },
+      "Ocean Terrace (InterContinental Yokohama Grand)": {
+        "url": "https://www.icyokohama-grand.com/",
+        "sourceType": "operator's own site (InterContinental Yokohama Grand)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Buffet with an open kitchen; Kyushu/Fukuoka food fair 1 December 2026 to 1 March 2027."
+      },
+      "Silk Museum": {
+        "url": "https://www.silkcenter-kbkk.jp/museum/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Scarf exhibition 「スカーフに、港の魂。」 1 December 2026 to 24 January 2027; year-end closure 28 December 2026 to 4 January 2027."
+      },
+      "SEABASS (Y Cruise)": {
+        "url": "https://www.yokohama-cruising.jp/seabass/",
+        "sourceType": "operator's own site (Y Cruise, Inc.)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Operation status for 13 December 2026 posted on 10 December 2026; fares and weekday/weekend timetables published."
+      },
+      "Eggs 'n Things (Yokohama Marine Tower)": {
+        "url": "https://marinetower.yokohama/",
+        "sourceType": "building operator's site (Yokohama Marine Tower)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Listed among current tower shops on a page with notices dated November-December 2026."
+      },
+      "Bar Noble (Yokohama Marine Tower)": {
+        "url": "https://marinetower.yokohama/",
+        "sourceType": "building operator's site (Yokohama Marine Tower)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Listed as Bar Noble MARINE TOWER on a page with notices dated November-December 2026."
+      },
+      "Kiyoken Honten Shop": {
+        "url": "https://kiyoken-restaurant.com/h_shop/",
+        "sourceType": "operator's own site (Kiyoken)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Restaurant site carries a notice dated 2026年08月27日 (2027 New Year shumai, orders closed); Kiyoken corporate site notes a 28 July 2026 renewal of 崎陽軒 中華食堂."
+      },
+      "Bluff Bakery (Motomachi Honten)": {
+        "url": "https://bluffbakery.com/shops/bluff-bakery-head/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Year-end/New Year closure notice filed under a 2026-2027 link; online bread reservations offered for this store."
+      },
+      "Under Bluff Coffee": {
+        "url": "https://bluffbakery.com/shops/under-bluff-coffee/",
+        "sourceType": "operator's own site (Bluff Bakery)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Year-end/New Year closure notice filed under a 2026-2027 link and a summer closure notice under a 2026 link."
+      },
+      "Blue Bottle Coffee Minatomirai Cafe": {
+        "url": "https://store.bluebottlecoffee.jp/pages/minatomirai",
+        "sourceType": "operator's own site (Blue Bottle Coffee Japan)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Current store page lists daily opening hours; no dated notice was visible in the part read."
+      }
+    }
+  },
   "Chiang Mai, Thailand": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-12",

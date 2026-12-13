@@ -1,0 +1,888 @@
+{
+  "city": "Yokohama, Japan",
+  "checkedOn": "2026-12-13",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Sankeien Garden",
+      "kind": "park",
+      "url": "https://www.sankeien.or.jp/access/",
+      "sourceType": "operator's own site (Sankeien Hoshokai)",
+      "address": "〒231-0824 神奈川県横浜市中区本牧三之谷58-1",
+      "operatingEvidence": "Home page (https://www.sankeien.or.jp/) carries notices dated 2026/12/06-2026/12/10 and a January 2027 bonsai exhibition (10-24 January 2027); the Sankeien Memorial Hall is 'temporarily closed' per a 2026/12/08 notice.",
+      "hours": "9:00-17:00 (last admission 16:30); closing days not shown on the pages read",
+      "confidence": "high"
+    },
+    {
+      "name": "Cup Noodles Museum Yokohama",
+      "kind": "museum",
+      "url": "https://www.cupnoodles-museum.jp/en/yokohama/",
+      "sourceType": "operator's own site (Nissin Foods)",
+      "address": "2-3-4 Shinko, Naka-ku, Yokohama 231-0001, Japan",
+      "operatingEvidence": "Notices dated 2026/12/04 and 2026/12/05: closed 29 December 2026 to 2 January 2027 and 12-15 January 2027 for maintenance; heart-shaped Chicken Ramen from 30 January to 28 February 2027.",
+      "hours": "10:00-18:00 (last admission 17:00); closed Tuesdays (next day if Tuesday is a national holiday) and over the year-end and New Year period",
+      "confidence": "high"
+    },
+    {
+      "name": "Shin-Yokohama Raumen Museum",
+      "kind": "museum",
+      "url": "https://www.raumen.co.jp/english/",
+      "sourceType": "operator's own site",
+      "address": "2-14-21 Shinyokohama, Kohoku-ku, Yokohama-City, 222-0033, Japan",
+      "operatingEvidence": "Shop and event notices dated October-November 2026, including the 'Ra-haku Limited' 17th edition (16-23 November 2026).",
+      "hours": "Weekdays 11:00-21:00; holidays 10:30-21:00; closed 31 December and 1 January",
+      "confidence": "high"
+    },
+    {
+      "name": "Yokohama Red Brick Warehouse",
+      "kind": "landmark",
+      "url": "https://www.yokohama-akarenga.jp/",
+      "sourceType": "operator's own site",
+      "address": "神奈川県横浜市中区新港1-1",
+      "operatingEvidence": "Events listed with dates: Art Rink 'Ice Coming Together' 28 November 2026 to 14 February 2027; Yokohama Strawberry Festival 2027, 4-28 February 2027 (announced 9 December 2026).",
+      "hours": "Building 1: 10:00-19:00; Building 2: 11:00-20:00; open every day except legally required inspection days",
+      "confidence": "high"
+    },
+    {
+      "name": "Yokohama Marine Tower",
+      "kind": "scenic",
+      "url": "https://marinetower.yokohama/",
+      "sourceType": "operator's own site",
+      "address": "〒231-0023 神奈川県横浜市中区山下町14番地1",
+      "operatingEvidence": "Notices dated 20 November and 1 December 2026 (maintenance closure on 7 December 2026; year-end hours); tower illumination runs 14 December 2026 to 28 February 2027.",
+      "hours": "Building and observation floors (29-30F) 10:00-22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Yokohama Museum of Art",
+      "kind": "museum",
+      "url": "https://yokohama.art.museum/",
+      "sourceType": "operator's own site (Yokohama city museum)",
+      "address": "〒220-0012 神奈川県横浜市西区みなとみらい3-4-1",
+      "operatingEvidence": "Collection exhibition 「海をこえてゆく彼女／ハイライト」 runs 1 August 2026 to 11 February 2027; page shows '本日開館 10時−18時'.",
+      "hours": "10:00-18:00; closing days on a separate page not read",
+      "confidence": "high"
+    },
+    {
+      "name": "Nippon Maru and Yokohama Port Museum",
+      "kind": "museum",
+      "url": "https://www.nippon-maru.or.jp/",
+      "sourceType": "operator's own site (Nippon Maru and Yokohama Port Museum)",
+      "address": "〒220-0012 Yokohama-shi, Nishi-ku, Minatomirai 2-1-1",
+      "operatingEvidence": "Notices dated November-December 2026, including a 1 December note confirming regular opening on 5-6 December and sea kayak sessions on 15 December 2026 and 17 and 19 January 2027.",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "NYK Hikawa Maru",
+      "kind": "museum",
+      "url": "https://hikawamaru.nyk.com/",
+      "sourceType": "operator's own site (NYK Line)",
+      "address": "〒231-0023 神奈川県横浜市中区山下町山下公園地先",
+      "operatingEvidence": "Closing-day calendar published from December 2026 to May 2027; 12 November 2026 notice that the lower engine room is closed 24 November to 23 December for a hull survey.",
+      "hours": "10:00-17:00 (last admission 16:30); closed Mondays (next weekday if Monday is a holiday)",
+      "confidence": "high"
+    },
+    {
+      "name": "The Cafe (Hotel New Grand)",
+      "kind": "meal",
+      "url": "https://www.hotel-newgrand.co.jp/the-cafe/",
+      "sourceType": "operator's own site (Hotel New Grand)",
+      "address": "Hotel New Grand, 10 Yamashita-cho, Naka-ku, Yokohama, Kanagawa 231-8520, Japan (Main Building 1F)",
+      "operatingEvidence": "Christmas course 1-25 December 2026 and early-spring course 13 January to 28 February 2027; strawberry fair 1 December 2026 to 28 February 2027.",
+      "hours": "10:00-21:30 (last order 21:00); closing days not stated",
+      "confidence": "high"
+    },
+    {
+      "name": "Bar Sea Guardian II (Hotel New Grand)",
+      "kind": "bar",
+      "url": "https://www.hotel-newgrand.co.jp/sea-guardian-2/",
+      "sourceType": "operator's own site (Hotel New Grand)",
+      "address": "Hotel New Grand, 10 Yamashita-cho, Naka-ku, Yokohama, Kanagawa 231-8520, Japan (Main Building 1F)",
+      "operatingEvidence": "2026 Christmas cocktails 1-25 December 2026 and a 2027 illumination cocktail from 4 January 2027; signature 'Yokohama' cocktail listed.",
+      "hours": "17:00-23:00 (last order 22:30); closing days not stated",
+      "confidence": "high"
+    },
+    {
+      "name": "Le Normandie (Hotel New Grand)",
+      "kind": "meal",
+      "url": "https://www.hotel-newgrand.co.jp/le-normandie/",
+      "sourceType": "operator's own site (Hotel New Grand)",
+      "address": "Hotel New Grand, 10 Yamashita-cho, Naka-ku, Yokohama, Kanagawa 231-8520, Japan (Tower Building 5F)",
+      "operatingEvidence": "'Joyeux Noël' menus 1-27 December 2026 and year-end menus 28 December 2026 to 11 January 2027; bookings via TableCheck.",
+      "hours": "Breakfast 7:00-10:30; lunch 11:45-15:30; dinner 17:30-21:00; no regular closing day stated",
+      "confidence": "high"
+    },
+    {
+      "name": "Yokohama Kanteibyo",
+      "kind": "landmark",
+      "url": "https://www.yokohama-kanteibyo.com/",
+      "sourceType": "operator's own site",
+      "address": "〒231-0023 神奈川県横浜市中区山下町 140",
+      "operatingEvidence": "Notices dated 2026.11.18 (December 2026 worship days and year-end gate hours) and 2026.12.03 (January 2027 and Lunar New Year gate hours).",
+      "hours": "not published on the page read (linked page not readable)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kirin Brewery Yokohama Factory",
+      "kind": "landmark",
+      "url": "https://www.kirin.co.jp/experience/factory/yokohama/",
+      "sourceType": "operator's own site (Kirin Brewery)",
+      "address": "〒230-8628, 1-17-1 Namamugi, Tsurumi-ku, Yokohama, Kanagawa",
+      "operatingEvidence": "Notices dated 1 May, 7 August and 30 November 2026 (100th-anniversary event, tour fee revision, year-end closure); about 90-minute tour listed at 1,000 yen for those aged 20 and over.",
+      "hours": "Inquiries 9:30-16:00; closed Mondays (next weekday if Monday is a holiday); tour times on the booking calendar",
+      "confidence": "high"
+    },
+    {
+      "name": "Manchinro Honten",
+      "kind": "meal",
+      "url": "https://www.manchinro.com/",
+      "sourceType": "operator's own site",
+      "address": "神奈川県横浜市中区山下町153番地",
+      "operatingEvidence": "Year-end notice for 29 December to 3 January with all locations closed on 'Jan 4 (Monday)'; the year is not printed, but the weekdays match 2026-2027.",
+      "hours": "Weekdays 11:00-15:00 and 17:00-22:00; weekends and public holidays 11:00-22:00; closed Mondays except public holidays",
+      "confidence": "medium"
+    },
+    {
+      "name": "Osanbashi Yokohama International Passenger Terminal",
+      "kind": "scenic",
+      "url": "https://www.osanbashi.jp/",
+      "sourceType": "official public operator (terminal operator)",
+      "address": "〒231-0002 神奈川県横浜市中区海岸通り1-1-4",
+      "operatingEvidence": "Notices dated 4 and 6 December 2026 on parking changes and 27 November 2026 calendar update.",
+      "hours": "not published on the page read (office hours only)",
+      "confidence": "high"
+    },
+    {
+      "name": "Yokohama Cosmo World",
+      "kind": "park",
+      "url": "https://www.cosmoworld.jp/",
+      "sourceType": "operator's own site",
+      "address": "〒231-0001 神奈川県横浜市中区新港2丁目8番1号",
+      "operatingEvidence": "Notices dated 2026.12.12 (Ferris wheel priority tickets for 24-25 December) and 2026.12.01.",
+      "hours": "Shown for 13 December only: 11:00-21:00; full calendar on a separate page",
+      "confidence": "high"
+    },
+    {
+      "name": "Yokohama Doll Museum",
+      "kind": "museum",
+      "url": "https://www.doll-museum.jp/",
+      "sourceType": "operator's own site",
+      "address": "〒231-0023 横浜市中区山下町18番地",
+      "operatingEvidence": "Exhibitions running to 31 January 2027; 11 November 2026 notice of closure for air-conditioning work from 1 February to 31 March 2027.",
+      "hours": "9:30-17:00 (last entry 16:30); closed Mondays (following day if Monday is a holiday) and year-end/New Year",
+      "confidence": "high"
+    },
+    {
+      "name": "Enokitei (Yamate)",
+      "kind": "cafe",
+      "url": "https://www.enokitei.co.jp/",
+      "sourceType": "operator's own site",
+      "address": "〒231-0862 神奈川県横浜市中区山手町89-6",
+      "operatingEvidence": "Notices dated 2026.11.30 (December hours) and 2026.12.01 (2027 chocolate afternoon tea).",
+      "hours": "Weekdays 12:00-17:30; weekends and holidays 11:30-18:00 (subject to change); closing days not listed",
+      "confidence": "high"
+    },
+    {
+      "name": "Yokohama Hammerhead",
+      "kind": "market",
+      "url": "https://www.hammerhead.co.jp/",
+      "sourceType": "operator's own site",
+      "address": "横浜市中区新港2丁目14番1",
+      "operatingEvidence": "5 November 2026 notice of closure on 1 January 2027; cruise ship calls on 17 and 25 December 2026.",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Marine Blue (InterContinental Yokohama Grand)",
+      "kind": "bar",
+      "url": "https://www.icyokohama-grand.com/",
+      "sourceType": "operator's own site (InterContinental Yokohama Grand)",
+      "address": "〒220-8522 神奈川県横浜市西区みなとみらい1-1-1 (2F)",
+      "operatingEvidence": "Strawberry afternoon tea 1 December 2026 to 28 February 2027; anniversary cocktails 14 October 2026 to 31 March 2027.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Ocean Terrace (InterContinental Yokohama Grand)",
+      "kind": "meal",
+      "url": "https://www.icyokohama-grand.com/",
+      "sourceType": "operator's own site (InterContinental Yokohama Grand)",
+      "address": "〒220-8522 神奈川県横浜市西区みなとみらい1-1-1 (1F)",
+      "operatingEvidence": "Buffet with an open kitchen; Kyushu/Fukuoka food fair 1 December 2026 to 1 March 2027.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Silk Museum",
+      "kind": "museum",
+      "url": "https://www.silkcenter-kbkk.jp/museum/",
+      "sourceType": "operator's own site",
+      "address": "横浜市中区山下町1番地 シルクセンター2階",
+      "operatingEvidence": "Scarf exhibition 「スカーフに、港の魂。」 1 December 2026 to 24 January 2027; year-end closure 28 December 2026 to 4 January 2027.",
+      "hours": "9:30-17:00 (last entry 16:30); closed Mondays (Tuesday if Monday is a holiday) and 28 December-4 January",
+      "confidence": "high"
+    },
+    {
+      "name": "SEABASS (Y Cruise)",
+      "kind": "scenic",
+      "url": "https://www.yokohama-cruising.jp/seabass/",
+      "sourceType": "operator's own site (Y Cruise, Inc.)",
+      "address": "Yokohama East station: Yokohama Bay Quarter 2F, 1-10 Kohoku-cho, Kanagawa-ku; also Hammerhead (2-14-1 Shinko), Pier Akarenga (Red Brick Warehouse No. 1, 1-1-1 Shinko) and Yamashita Park",
+      "operatingEvidence": "Operation status for 13 December 2026 posted on 10 December 2026; fares and weekday/weekend timetables published.",
+      "hours": "Departures from Yokohama East roughly 10:30-18:00 on weekdays and 10:10-18:00 at weekends",
+      "confidence": "high"
+    },
+    {
+      "name": "Eggs 'n Things (Yokohama Marine Tower)",
+      "kind": "meal",
+      "url": "https://marinetower.yokohama/",
+      "sourceType": "building operator's site (Yokohama Marine Tower)",
+      "address": "〒231-0023 神奈川県横浜市中区山下町14番地1 (Yokohama Marine Tower)",
+      "operatingEvidence": "Listed among current tower shops on a page with notices dated November-December 2026.",
+      "hours": "9:00-22:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bar Noble (Yokohama Marine Tower)",
+      "kind": "bar",
+      "url": "https://marinetower.yokohama/",
+      "sourceType": "building operator's site (Yokohama Marine Tower)",
+      "address": "〒231-0023 神奈川県横浜市中区山下町14番地1 (1F)",
+      "operatingEvidence": "Listed as Bar Noble MARINE TOWER on a page with notices dated November-December 2026.",
+      "hours": "16:30-23:30 (last order 23:00); closed Mondays",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kiyoken Honten Shop",
+      "kind": "market",
+      "url": "https://kiyoken-restaurant.com/h_shop/",
+      "sourceType": "operator's own site (Kiyoken)",
+      "address": "〒220-0011 横浜市西区高島2-13-12 崎陽軒本店1階",
+      "operatingEvidence": "Restaurant site carries a notice dated 2026年08月27日 (2027 New Year shumai, orders closed); Kiyoken corporate site notes a 28 July 2026 renewal of 崎陽軒 中華食堂.",
+      "hours": "10:00-20:00 daily, per a notice dated 22 March 2022 that says hours may change",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bluff Bakery (Motomachi Honten)",
+      "kind": "bakery",
+      "url": "https://bluffbakery.com/shops/bluff-bakery-head/",
+      "sourceType": "operator's own site",
+      "address": "神奈川県横浜市中区元町2丁目80-9",
+      "operatingEvidence": "Year-end/New Year closure notice filed under a 2026-2027 link; online bread reservations offered for this store.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Under Bluff Coffee",
+      "kind": "cafe",
+      "url": "https://bluffbakery.com/shops/under-bluff-coffee/",
+      "sourceType": "operator's own site (Bluff Bakery)",
+      "address": "神奈川県横浜市中区上野町１丁目８",
+      "operatingEvidence": "Year-end/New Year closure notice filed under a 2026-2027 link and a summer closure notice under a 2026 link.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Blue Bottle Coffee Minatomirai Cafe",
+      "kind": "cafe",
+      "url": "https://store.bluebottlecoffee.jp/pages/minatomirai",
+      "sourceType": "operator's own site (Blue Bottle Coffee Japan)",
+      "address": "〒220-0012, 3-5-1 Minatomirai, Nishi-ku, Yokohama, Kanagawa (MARK IS Minatomirai)",
+      "operatingEvidence": "Current store page lists daily opening hours; no dated notice was visible in the part read.",
+      "hours": "8:00-20:00 every day",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Yokohama Landmark Tower Sky Garden",
+      "reason": "Official page says operations are temporarily suspended for building renovation, reopening planned for 2028 or later.",
+      "url": "https://www.yokohama-landmark.jp/skygarden/"
+    },
+    {
+      "name": "Hakkeijima Sea Paradise",
+      "reason": "Official site returned HTTP 403 to automated fetch; not bypassed.",
+      "url": "https://www.seaparadise.co.jp/"
+    },
+    {
+      "name": "Heichinro (Yokohama Honten)",
+      "reason": "Official site refused connection (ECONNREFUSED); not bypassed.",
+      "url": "https://www.heichin.com/"
+    },
+    {
+      "name": "Yokohama Air Cabin",
+      "reason": "Official site refused connection (ECONNREFUSED); not bypassed.",
+      "url": "https://yokohama-air-cabin.jp/"
+    },
+    {
+      "name": "Uchiki Pan",
+      "reason": "No official website found (guessed domain does not resolve); only third-party listings available.",
+      "url": "https://www.uchikipan.jp/"
+    },
+    {
+      "name": "Pompadour (Motomachi Honten)",
+      "reason": "Official store page lists hours (9:00-20:00) but no street address.",
+      "url": "https://www.pompadour.co.jp/shop.php"
+    },
+    {
+      "name": "bills (Yokohama Red Brick Warehouse)",
+      "reason": "Official store page returned 404; address seen only on third-party sites.",
+      "url": "https://bills-jp.net/shop/yokohama/"
+    },
+    {
+      "name": "VANILLABEANS THE ROASTERY (Hammerhead)",
+      "reason": "Brand site gives no address or hours; shop list page returned 404.",
+      "url": "https://www.vanillabeans.yokohama/"
+    },
+    {
+      "name": "Yokohama Yoshoku Outei (Hammerhead)",
+      "reason": "Listed by Hammerhead as opening 17 December 2026; not yet operating on the check date.",
+      "url": "https://www.hammerhead.co.jp/"
+    },
+    {
+      "name": "Nogeyama Zoo",
+      "reason": "Zoo site announces pre-renovation farewell events and an undated closure notice; closure dates not readable, so not confirmed.",
+      "url": "https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/"
+    },
+    {
+      "name": "Yokohama Anpanman Children's Museum",
+      "reason": "Home page gives no address or hours and announces renovation-related partial closures; details not readable.",
+      "url": "https://www.yokohama-anpanman.jp/"
+    },
+    {
+      "name": "Yokohama beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A water-based outing near Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-first neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local lunch",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Japan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Yokohama beach or shoreline day and A water-based outing near Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Yokohama beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A water-based outing near Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Japan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Yokohama beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Yokohama beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Yokohama beach or shoreline day and A water-based outing near Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Japan near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Yokohama beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Yokohama",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Sankeien Garden",
+        "Yokohama Red Brick Warehouse",
+        "NYK Hikawa Maru",
+        "Yokohama Marine Tower"
+      ],
+      "bestFirstTimers": [
+        "Cup Noodles Museum Yokohama",
+        "Yokohama Red Brick Warehouse",
+        "Osanbashi Yokohama International Passenger Terminal",
+        "SEABASS (Y Cruise)"
+      ],
+      "bestRestaurants": [
+        "Le Normandie (Hotel New Grand)",
+        "Manchinro Honten",
+        "The Cafe (Hotel New Grand)",
+        "Shin-Yokohama Raumen Museum"
+      ],
+      "bestBudget": [
+        "Osanbashi Yokohama International Passenger Terminal",
+        "Yokohama Kanteibyo",
+        "NYK Hikawa Maru",
+        "Silk Museum"
+      ],
+      "bestLuxury": [
+        "Le Normandie (Hotel New Grand)",
+        "Bar Sea Guardian II (Hotel New Grand)",
+        "Marine Blue (InterContinental Yokohama Grand)",
+        "Ocean Terrace (InterContinental Yokohama Grand)"
+      ],
+      "bestCouples": [
+        "Sankeien Garden",
+        "Bar Sea Guardian II (Hotel New Grand)",
+        "Enokitei (Yamate)",
+        "Yokohama Marine Tower"
+      ],
+      "bestKids": [
+        "Cup Noodles Museum Yokohama",
+        "Yokohama Cosmo World",
+        "Nippon Maru and Yokohama Port Museum",
+        "Yokohama Doll Museum"
+      ],
+      "bestSolo": [
+        "Yokohama Museum of Art",
+        "Silk Museum",
+        "Shin-Yokohama Raumen Museum",
+        "Under Bluff Coffee"
+      ],
+      "bestUnique": [
+        "Kirin Brewery Yokohama Factory",
+        "Shin-Yokohama Raumen Museum",
+        "Yokohama Kanteibyo",
+        "Yokohama Hammerhead"
+      ],
+      "bestBreakfast": [
+        "Le Normandie (Hotel New Grand)",
+        "Eggs 'n Things (Yokohama Marine Tower)",
+        "Blue Bottle Coffee Minatomirai Cafe"
+      ],
+      "bestLunch": [
+        "Manchinro Honten",
+        "The Cafe (Hotel New Grand)",
+        "Shin-Yokohama Raumen Museum",
+        "Kiyoken Honten Shop"
+      ],
+      "bestDinner": [
+        "Le Normandie (Hotel New Grand)",
+        "Manchinro Honten",
+        "Ocean Terrace (InterContinental Yokohama Grand)",
+        "The Cafe (Hotel New Grand)"
+      ],
+      "bestCocktails": [
+        "Bar Sea Guardian II (Hotel New Grand)",
+        "Marine Blue (InterContinental Yokohama Grand)",
+        "Bar Noble (Yokohama Marine Tower)"
+      ],
+      "bestBakeries": [
+        "Bluff Bakery (Motomachi Honten)",
+        "The Cafe (Hotel New Grand)"
+      ],
+      "bestCoffee": [
+        "Under Bluff Coffee",
+        "Blue Bottle Coffee Minatomirai Cafe",
+        "Enokitei (Yamate)",
+        "The Cafe (Hotel New Grand)"
+      ]
+    },
+    "queries": {
+      "Sankeien Garden": "Sankeien Garden 58-1 Honmoku Sannotani Naka-ku Yokohama",
+      "Cup Noodles Museum Yokohama": "Cup Noodles Museum Yokohama 2-3-4 Shinko Naka-ku Yokohama",
+      "Shin-Yokohama Raumen Museum": "Shin-Yokohama Raumen Museum 2-14-21 Shinyokohama Kohoku-ku Yokohama",
+      "Yokohama Red Brick Warehouse": "Yokohama Red Brick Warehouse 1-1 Shinko Naka-ku Yokohama",
+      "Yokohama Marine Tower": "Yokohama Marine Tower 14-1 Yamashita-cho Naka-ku Yokohama",
+      "Yokohama Museum of Art": "Yokohama Museum of Art 3-4-1 Minatomirai Nishi-ku Yokohama",
+      "Nippon Maru and Yokohama Port Museum": "Nippon Maru and Yokohama Port Museum 2-1-1 Minatomirai Nishi-ku Yokohama",
+      "NYK Hikawa Maru": "NYK Hikawa Maru Yamashita Park Yamashita-cho Naka-ku Yokohama",
+      "The Cafe (Hotel New Grand)": "Hotel New Grand The Cafe 10 Yamashita-cho Naka-ku Yokohama",
+      "Bar Sea Guardian II (Hotel New Grand)": "Hotel New Grand Bar Sea Guardian II 10 Yamashita-cho Naka-ku Yokohama",
+      "Le Normandie (Hotel New Grand)": "Hotel New Grand Le Normandie 10 Yamashita-cho Naka-ku Yokohama",
+      "Yokohama Kanteibyo": "Yokohama Kanteibyo 140 Yamashita-cho Naka-ku Yokohama",
+      "Kirin Brewery Yokohama Factory": "Kirin Brewery Yokohama Factory 1-17-1 Namamugi Tsurumi-ku Yokohama",
+      "Manchinro Honten": "Manchinro Honten 153 Yamashita-cho Naka-ku Yokohama",
+      "Osanbashi Yokohama International Passenger Terminal": "Osanbashi Yokohama International Passenger Terminal 1-1-4 Kaigandori Naka-ku Yokohama",
+      "Yokohama Cosmo World": "Yokohama Cosmo World 2-8-1 Shinko Naka-ku Yokohama",
+      "Yokohama Doll Museum": "Yokohama Doll Museum 18 Yamashita-cho Naka-ku Yokohama",
+      "Enokitei (Yamate)": "Enokitei 89-6 Yamate-cho Naka-ku Yokohama",
+      "Yokohama Hammerhead": "Yokohama Hammerhead 2-14-1 Shinko Naka-ku Yokohama",
+      "Marine Blue (InterContinental Yokohama Grand)": "InterContinental Yokohama Grand Marine Blue 1-1-1 Minatomirai Nishi-ku Yokohama",
+      "Ocean Terrace (InterContinental Yokohama Grand)": "InterContinental Yokohama Grand Ocean Terrace 1-1-1 Minatomirai Nishi-ku Yokohama",
+      "Silk Museum": "Silk Museum Silk Center 1 Yamashita-cho Naka-ku Yokohama",
+      "SEABASS (Y Cruise)": "SEABASS Yokohama Bay Quarter 1-10 Kohoku-cho Kanagawa-ku Yokohama",
+      "Eggs 'n Things (Yokohama Marine Tower)": "Eggs 'n Things Yokohama Marine Tower 14-1 Yamashita-cho Naka-ku Yokohama",
+      "Bar Noble (Yokohama Marine Tower)": "Bar Noble Yokohama Marine Tower 14-1 Yamashita-cho Naka-ku Yokohama",
+      "Kiyoken Honten Shop": "Kiyoken Honten 2-13-12 Takashima Nishi-ku Yokohama",
+      "Bluff Bakery (Motomachi Honten)": "Bluff Bakery 2-80-9 Motomachi Naka-ku Yokohama",
+      "Under Bluff Coffee": "Under Bluff Coffee 1-8 Uenocho Naka-ku Yokohama",
+      "Blue Bottle Coffee Minatomirai Cafe": "Blue Bottle Coffee MARK IS Minatomirai 3-5-1 Minatomirai Nishi-ku Yokohama"
+    },
+    "summary": "Gardens, historic ships, harbour museums and hotel dining rooms, with breakfast, coffee, bakery and cocktail stops checked against their own websites.",
+    "highlights": [
+      "Sankeien Garden",
+      "Yokohama Red Brick Warehouse",
+      "NYK Hikawa Maru",
+      "Cup Noodles Museum Yokohama"
+    ],
+    "tip": "Plan around weekly closures: Cup Noodles Museum Yokohama closes on Tuesdays, while NYK Hikawa Maru, Yokohama Doll Museum, Silk Museum, Kirin Brewery Yokohama Factory and Manchinro Honten close on Mondays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays",
+        "copy": "Cup Noodles Museum Yokohama closes on Tuesdays. NYK Hikawa Maru, Yokohama Doll Museum, Silk Museum, Kirin Brewery Yokohama Factory and Manchinro Honten close on Mondays, with holiday exceptions stated on each site."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Reserve ahead",
+        "copy": "The Chicken Ramen Factory at Cup Noodles Museum Yokohama needs a reservation, which opens three months before your date, and Kirin Brewery Yokohama Factory tours are booked online only. Le Normandie (Hotel New Grand) takes bookings through TableCheck or by phone, and its vegan menu needs a week's notice."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "First come, first served",
+        "copy": "Most seats at The Cafe (Hotel New Grand) are first-come, first-served, and drink-only orders are not accepted between 11:00 and 14:00. Regular SEABASS (Y Cruise) sailings take phone bookings only for groups of 15 or more."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress and age",
+        "copy": "The Cafe, Bar Sea Guardian II and Le Normandie at Hotel New Grand turn away tank tops and beach sandals, and Le Normandie asks men to wear a jacket at dinner and does not admit children under 10 then. Eating is not allowed aboard NYK Hikawa Maru, and its admission is cash only."
+      }
+    ],
+    "dek": "Stay near the harbour, ride SEABASS between piers, and plan your museum days around the Monday and Tuesday closures.",
+    "intro": [
+      "Much of this guide sits along Yokohama's harbour, which SEABASS (Y Cruise) water buses link from Yokohama Station East Exit to Hammerhead, Pier Akarenga and Yamashita Park. Yokohama Red Brick Warehouse, at 1-1 Shinko, says it is open every day except legally required inspection days; its art rink 'Ice Coming Together' runs until 14 February 2027, and the Yokohama Strawberry Festival follows from 4 to 28 February 2027. Nearby, Cup Noodles Museum Yokohama opens 10:00-18:00 and closes on Tuesdays. Its Chicken Ramen Factory needs a reservation, which opens three months before your chosen date.",
+      "Two ships tell the port's story. NYK Hikawa Maru, moored in front of Yamashita Park, opens 10:00-17:00 and closes on Mondays, or the next weekday when Monday is a holiday; admission is cash only and you cannot eat aboard. Nippon Maru and Yokohama Port Museum share a site at Minatomirai 2-1-1. Yokohama Museum of Art shows its collection exhibition 「海をこえてゆく彼女／ハイライト」 until 11 February 2027. The Silk Museum and Yokohama Doll Museum both close on Mondays, and the Doll Museum will shut for air-conditioning work from 1 February to 31 March 2027.",
+      "For a meal with history, Hotel New Grand at 10 Yamashita-cho lists its own originals at The Cafe: seafood doria, spaghetti Napolitan and pudding à la mode. You cannot order drinks alone there between 11:00 and 14:00. On the fifth floor of the Tower Building, Le Normandie serves breakfast from 7:00, asks men to wear a jacket at dinner and does not admit children under 10 in the evening. Manchinro Honten, at 153 Yamashita-cho, closes on Mondays unless Monday is a public holiday, while Shin-Yokohama Raumen Museum charges adults ¥450 to enter its ramen streets.",
+      "Sankeien Garden in Honmoku opens 9:00-17:00, with last admission at 16:30; public viewing of its Former Yanohara House has been suspended, per a January 2026 notice. In the evening, Bar Sea Guardian II at Hotel New Grand pours its signature Yokohama cocktail from 17:00 to 23:00, and Marine Blue at InterContinental Yokohama Grand serves a strawberry afternoon tea until 28 February 2027 before cocktails at night. For coffee, Blue Bottle Coffee's Minatomirai cafe lists 8:00-20:00 daily. Kirin Brewery Yokohama Factory runs a 90-minute tour and closes on Mondays."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at Yokohama Red Brick Warehouse and Cup Noodles Museum Yokohama, but avoid Tuesday, when the museum closes."
+      ],
+      [
+        "A slower morning",
+        "Take breakfast at Le Normandie (Hotel New Grand) from 7:00 or coffee at Blue Bottle Coffee Minatomirai Cafe from 8:00, then walk out to Osanbashi Yokohama International Passenger Terminal."
+      ],
+      [
+        "Before booking",
+        "Check closing days: Cup Noodles Museum Yokohama shuts on Tuesdays, and NYK Hikawa Maru, Yokohama Doll Museum, Silk Museum, Kirin Brewery Yokohama Factory and Manchinro Honten shut on Mondays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Hakkeijima Sea Paradise (HTTP 403), Heichinro and Yokohama Air Cabin (connection refused) could not be read, and Uchiki Pan has no official site that could be found. Opening hours were not published on the pages read for Nippon Maru and Yokohama Port Museum, Yokohama Kanteibyo, Osanbashi Yokohama International Passenger Terminal, Yokohama Hammerhead, Marine Blue, Ocean Terrace, Bluff Bakery and Under Bluff Coffee; closing days were not shown for Sankeien Garden or Yokohama Museum of Art. Kiyoken Honten Shop hours come from a notice dated March 2022, Manchinro's year-end notice prints no year, and Blue Bottle Coffee's page showed no dated notice. The Yokohama Doll Museum closes from 1 February to 31 March 2027.",
+  "injectionLikeText": []
+}
