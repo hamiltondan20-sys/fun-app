@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 221.
+- Source-verified (complete dated evidence format): 222.
 - Classifier-passed (published, not fully documented in that format): 60.
-- Held back: 228.
-- Published destinations: 281; country hubs: 20; sitemap URLs: 310.
+- Held back: 227.
+- Published destinations: 282; country hubs: 20; sitemap URLs: 311.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -185,7 +185,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Florence, Italy | florence | source-verified | source-checked | 27 | 52 | 15 | 15 | None |
 | Florianopolis, Brazil | florianopolis | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Fortaleza, Brazil | fortaleza | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Frankfurt, Germany | frankfurt | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
+| Frankfurt, Germany | frankfurt | source-verified | source-checked | 30 | 53 | 15 | 15 | None |
 | Fukuoka, Japan | fukuoka | source-verified | source-checked | 27 | 40 | 15 | 13 | None |
 | Funchal, Portugal | funchal | source-verified | source-checked | 25 | 41 | 15 | 15 | None |
 | Galapagos Islands, Ecuador | galapagos-islands | held-back | not-reviewed | 0 | 3 | 15 | 3 | has 3 named places across 3 categories; needs at least 5 named places across 3 categories |

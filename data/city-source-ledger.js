@@ -5,6 +5,652 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Frankfurt, Germany": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-13",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several pages showed only today's hours rather than a weekly schedule (Senckenberg Naturmuseum, Jüdisches Museum, MMK Zollamt and MMK Tower), and the DFF's weekly hours did not load. The Liebieghaus information page gives Tuesday and Wednesday hours from 12 noon, which conflicts with its homepage 'today' box. The Main Tower, Bar Shuka, Wacker's Kaffee, Struwwelpeter Museum and Frankfurter Goethe-Haus pages carry no 2026-dated content, so their hours are attributed to those pages and may be out of date; the Steigenberger Icon Frankfurter Hof page names its bars but gives no hours. Sites that could not be read (DNS failure, certificate or SSL error, or HTTP 403) include The Kinly Bar, Bonechina, Hunky Dory, Tom Hagen, Logenhaus, Bäckerei Eifler, Villa Kennedy, Adolf Wagner and Plank. The MMK's main museum building is closed for fire-protection work with no reopening date. Only one bakery could be confirmed.",
+    "sourceUrls": [
+      "docs/content-research/frankfurt-2026-12-13.md",
+      "docs/content-research/frankfurt-2026-12-13.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "A local market in Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood food walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal from Germany",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cooking or tasting experience",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market in Your main base in Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-focused walk through A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature dinner from Germany",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tasting or cooking experience",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided market walk in Your main base in Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-cost local meal in A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free neighborhood wandering",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A casual cafe stop",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private food walk or cooking class",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A neighborhood food walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for a day trip",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A neighborhood food walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly market walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food hall everyone can browse",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short neighborhood walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure afternoon",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A local market in Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Frankfurt market or cafe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided food walk through A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class or tasting",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Germany",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A local market in Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A local market in Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A local market in Frankfurt and A neighborhood food walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Germany near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A local market in Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Frankfurt",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "MMK Museum (main building)",
+        "url": "https://www.mmk.art/en/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site says \"Currently closed due to fire protection optimization\", no reopening date given."
+      },
+      {
+        "name": "The Kinly Bar",
+        "url": "https://www.kinlybar.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Fetch failed: DNS lookup failed for www.thekinlybar.com and www.kinlybar.com; no official page read."
+      },
+      {
+        "name": "Bonechina",
+        "url": "https://www.bonechina.bar/",
+        "checkedOn": "2026-12-13",
+        "reason": "Fetch failed: DNS lookup failed (ENOTFOUND) for www.bonechina.bar; no official page read."
+      },
+      {
+        "name": "Hunky Dory",
+        "url": "https://www.hunkydory.bar/",
+        "checkedOn": "2026-12-13",
+        "reason": "Fetch failed: DNS lookup failed (ENOTFOUND) for www.hunkydory.bar; no official page read."
+      },
+      {
+        "name": "Tom Hagen",
+        "url": "https://www.tomhagen.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Fetch failed: SSL handshake failure; not bypassed."
+      },
+      {
+        "name": "Logenhaus",
+        "url": "https://www.logenhaus.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Fetch failed: certificate error (hostname not in certificate); not bypassed."
+      },
+      {
+        "name": "Bäckerei Eifler",
+        "url": "https://www.baeckerei-eifler.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Fetch failed: certificate error (hostname not in certificate); not bypassed."
+      },
+      {
+        "name": "Villa Kennedy",
+        "url": "https://www.roccofortehotels.com/hotels-and-resorts/villa-kennedy/",
+        "checkedOn": "2026-12-13",
+        "reason": "Fetch refused: HTTP 403 Forbidden."
+      },
+      {
+        "name": "Adolf Wagner",
+        "url": "https://www.adolf-wagner.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Fetch failed: DNS lookup failed (ENOTFOUND) for www.adolf-wagner.de."
+      },
+      {
+        "name": "Plank",
+        "url": "https://www.plank-frankfurt.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Fetch failed: DNS lookup failed (ENOTFOUND); no official page read."
+      },
+      {
+        "name": "The Parlour",
+        "url": "https://www.theparlour.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Domain redirects to a domain-sale listing; no official page found."
+      },
+      {
+        "name": "Gekkos",
+        "checkedOn": "2026-12-13",
+        "reason": "No official website found; only third-party listings."
+      },
+      {
+        "name": "Fichtekränzi",
+        "url": "https://www.fichtekraenzi.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Homepage has no address, hours or current content (footer © 2023); subpages returned 404."
+      },
+      {
+        "name": "Seven Swans",
+        "url": "https://www.sevenswans.de/contact.html",
+        "checkedOn": "2026-12-13",
+        "reason": "Address read (Mainkai 4) but no hours, booking details or dated current content on pages read."
+      },
+      {
+        "name": "Kaiserdom St. Bartholomäus",
+        "url": "https://www.dom-frankfurt.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Parish site gives only the parish office address and no visiting hours; covered instead via the Dommuseum's cathedral tours."
+      },
+      {
+        "name": "Ebbelwei-Expreß",
+        "url": "https://www.ebbelwei-express.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Operator page lists fares but no boarding stop or timetable; timetable page returned 404."
+      }
+    ],
+    "placeSources": {
+      "Städel Museum": {
+        "url": "https://www.staedelmuseum.de/en/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Current exhibitions listed with dates: \"Mary Magdalene: Sin. Pray. Love.\" 17 Sept 2026 to 17 Jan 2027 and \"SurFace: On Skin\" 2 Dec 2026 to 28 Feb 2027; holiday hours published for 24 Dec 2026 to 1 Jan 2027."
+      },
+      "Liebieghaus Skulpturensammlung": {
+        "url": "https://liebieghaus.de/en/information-service",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Exhibition \"Athena, the Stage is Yours\" runs 18 November 2026 to 25 July 2027; holiday hours to 1 January 2027 published."
+      },
+      "DFF Deutsches Filminstitut & Filmmuseum": {
+        "url": "https://www.dff.film/en/visit/visitor-information/opening-hours-directions/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Special exhibition \"SHADOWS\": \"December 9, 2026 through August 8, 2027\"; closures listed for 24 and 31 December 2026 and 2027."
+      },
+      "Museum Angewandte Kunst": {
+        "url": "https://www.museumangewandtekunst.de/en/visit/information/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Exhibition \"How to Design a Revolution: The Chilean Road to Design\" 28 Nov 2026 to 7 Mar 2027; early closing notice for 17 December 2026."
+      },
+      "Senckenberg Naturmuseum Frankfurt": {
+        "url": "https://museumfrankfurt.senckenberg.de/en/",
+        "sourceType": "operator's own site (Senckenberg Society)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Special exhibition \"Secret Service: Women in the natural sciences\" runs 25.09.2026 to 31.10.2027."
+      },
+      "Schirn Kunsthalle Frankfurt": {
+        "url": "https://www.schirn.de/en/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Page says the SCHIRN is \"temporarily relocating to the Dondorf Druckerei in Bockenheim from summer 2025\" and lists special hours for 24 December 2026 to 1 January 2027."
+      },
+      "MMK Zollamt": {
+        "url": "https://www.mmk.art/en/",
+        "sourceType": "official public operator (MMK Museum für Moderne Kunst, City of Frankfurt)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Amel Bashier exhibition 12 September 2026 to 10 January 2027; \"Open today 10:00 – 18:00\"."
+      },
+      "MMK Tower": {
+        "url": "https://www.mmk.art/en/",
+        "sourceType": "official public operator (MMK Museum für Moderne Kunst, City of Frankfurt)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Fritz Scholder exhibition 25 April 2026 to 17 January 2027; \"Open today 10:00 – 18:00\"."
+      },
+      "Historisches Museum Frankfurt": {
+        "url": "https://historisches-museum-frankfurt.de/en",
+        "sourceType": "official public operator (City of Frankfurt museum)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Special exhibitions \"The World in Money\" 30 April 2026 to 31 January 2027 and \"Höchst tells its story!\" 10 June 2026 to 28 February 2027."
+      },
+      "Dommuseum Frankfurt": {
+        "url": "https://www.dommuseum-frankfurt.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Exhibition \"Verschlusssache. Mittelalterliche Schränke und ihre heiligen Kontexte\" 19 Nov 2026 to 4 Apr 2027; public cathedral tours Friday, Saturday and Sunday at 15:00."
+      },
+      "Frankfurter Goethe-Haus": {
+        "url": "https://frankfurter-goethe-haus.de/en",
+        "sourceType": "operator's own site (Freies Deutsches Hochstift)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Hours notice and current cabinet exhibition \"Der junge Goethe in Frankfurt am Main 1749 – 1775\" listed; no 2026-dated content found."
+      },
+      "Jüdisches Museum Frankfurt": {
+        "url": "https://www.juedischesmuseum.de/en/",
+        "sourceType": "official public operator (City of Frankfurt museum)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Exhibition \"Out of the Box\" (Gisèle Freund) 11/20/2026 to 04/18/2027; closures announced for 24 and 31 December 2026."
+      },
+      "Struwwelpeter Museum": {
+        "url": "https://www.struwwelpeter-museum.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Homepage publishes hours and online ticket link; no 2026-dated content found."
+      },
+      "Main Tower": {
+        "url": "https://www.maintower.de/en/faq/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Homepage lists current platform hours and holiday hours; FAQ says a visit \"currently takes 45 minutes (from the time of the security check)\". No 2026-dated content found."
+      },
+      "Main Tower Restaurant & Lounge": {
+        "url": "https://www.maintower.de/en/faq/",
+        "sourceType": "operator's own site (MAIN TOWER)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "FAQ publishes restaurant and lounge hours; page undated (upload paths from 2025), so hours are attributed to the FAQ."
+      },
+      "Palmengarten": {
+        "url": "https://www.palmengarten.de/en/visit/palmengarten.html",
+        "sourceType": "official public operator (City of Frankfurt botanical garden)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Price notice: regular admission rises from 9 to 10 euros \"from October 16, 2026\" through 7 February 2027 for the special exhibition \"Garden Utopias\"."
+      },
+      "Zoo Frankfurt": {
+        "url": "https://www.zoo-frankfurt.de/en/plan-your-visit/opening-hours",
+        "sourceType": "official public operator (City of Frankfurt zoo)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "\"OUR ZOO IS OPEN 365 DAYS A YEAR, including all holidays!\"; footer © 2026; online tickets sold."
+      },
+      "Kleinmarkthalle": {
+        "url": "https://www.kleinmarkthalle.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "News of 2 March 2026: renovation's first phase began in February and \"Die Halle bleibt somit durchgehend geöffnet.\" Over 60 stalls."
+      },
+      "Erzeugermarkt Konstablerwache": {
+        "url": "https://www.erzeugermarkt-konstablerwache.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Holiday market times published for 24 and 31 December 2026; usual schedule resumes Saturday 2 January 2027."
+      },
+      "Apfelwein Wagner": {
+        "url": "https://www.apfelwein-wagner.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Weekly menu \"Von Montag, den 07. Dezember bis Sonntag, den 13. Dezember 2026\"; reservations online or by phone, separate form from 21 people."
+      },
+      "Zum Gemalten Haus": {
+        "url": "https://www.zumgemaltenhaus.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "\"Betriebsferien 2026\" notice and 2026 menu uploads; \"Wir nehmen Reservierungen ab 4 Pesonen entgegen.\""
+      },
+      "Dauth-Schneider": {
+        "url": "https://www.dauth-schneider.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "\"Gans- und Weihnachtsessen 2026\" promotion; online reservations."
+      },
+      "Margarete": {
+        "url": "https://margarete.de/kontakt",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Homepage notices on lunch-kitchen closure dates in December and a holiday break; footer © 2026."
+      },
+      "Bar Shuka": {
+        "url": "https://www.barshuka.com/openinghours.php",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Hours page and OpenTable booking link live; no 2026-dated content, so hours are attributed to its hours page."
+      },
+      "Steigenberger Icon Frankfurter Hof": {
+        "url": "https://www.hrewards.com/en/steigenberger-icon-frankfurter-hof",
+        "sourceType": "operator's own site (Steigenberger / H World International)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Goose Menu \"11/10/2026 — 12/29/2026\"; venues listed include Autorenbar, Cigarrum, OSCAR's and Restaurant Hofgarten."
+      },
+      "Café Siesmayer": {
+        "url": "https://www.cafe-siesmayer.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "À la carte menu dated 2026-11-28 and goose takeaway \"Ab dem 13. November erhältlich!\"."
+      },
+      "Wacker's Kaffee (Kornmarkt)": {
+        "url": "https://wackers-kaffee.com/cafes",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Cafés page lists the Stammhaus and three other Frankfurt cafés with hours; no 2026-dated content, so hours are attributed to that page."
+      },
+      "Hoppenworth & Ploch (Altstadt)": {
+        "url": "https://hoppenworth-ploch.de/en/pages/cafe-altstadt",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Footer \"© 2026 Hoppenworth & Ploch\"; homepage promotes \"Unser Winterkaffee 2026\"."
+      },
+      "Zeit für Brot (Oeder Weg)": {
+        "url": "https://www.zeitfuerbrot.com/baeckereien",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Branch list with current hours; homepage footer \"© 2026, Zeit für Brot\" and a Christmas hours banner."
+      },
+      "Bitter & Zart": {
+        "url": "https://www.bitterundzart.de/pages/kontakt",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Chocolate shop; homepage window-display posts with 2026-dated images (\"Herbst 2026\"). No dated text."
+      }
+    }
+  },
   "Cordoba, Spain": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-13",

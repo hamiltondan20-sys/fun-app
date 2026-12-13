@@ -1,0 +1,918 @@
+{
+  "city": "Frankfurt, Germany",
+  "checkedOn": "2026-12-13",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Städel Museum",
+      "kind": "museum",
+      "url": "https://www.staedelmuseum.de/en/visit",
+      "sourceType": "operator's own site",
+      "address": "Schaumainkai 63, 60596 Frankfurt am Main",
+      "operatingEvidence": "Current exhibitions listed with dates: \"Mary Magdalene: Sin. Pray. Love.\" 17 Sept 2026 to 17 Jan 2027 and \"SurFace: On Skin\" 2 Dec 2026 to 28 Feb 2027; holiday hours published for 24 Dec 2026 to 1 Jan 2027.",
+      "hours": "Tue, Wed, Fri, Sat, Sun 10 am-6 pm; Thu 10 am-9 pm; Mon closed. Closed 24 and 31 Dec.",
+      "confidence": "high"
+    },
+    {
+      "name": "Liebieghaus Skulpturensammlung",
+      "kind": "museum",
+      "url": "https://liebieghaus.de/en/information-service",
+      "sourceType": "operator's own site",
+      "address": "Schaumainkai 71, 60596 Frankfurt am Main",
+      "operatingEvidence": "Exhibition \"Athena, the Stage is Yours\" runs 18 November 2026 to 25 July 2027; holiday hours to 1 January 2027 published.",
+      "hours": "\"Tue, Wed 12 noon-6 pm\"; Thu 10 am-9 pm; Fri-Sun 10 am-6 pm; Mondays closed (homepage 'today' box shows 10 am-6 pm, which conflicts for Tue/Wed).",
+      "confidence": "high"
+    },
+    {
+      "name": "DFF Deutsches Filminstitut & Filmmuseum",
+      "kind": "museum",
+      "url": "https://www.dff.film/en/visit/visitor-information/opening-hours-directions/",
+      "sourceType": "operator's own site",
+      "address": "Schaumainkai 41, 60596 Frankfurt am Main",
+      "operatingEvidence": "Special exhibition \"SHADOWS\": \"December 9, 2026 through August 8, 2027\"; closures listed for 24 and 31 December 2026 and 2027.",
+      "hours": "Weekly hours not readable (section showed 'Loading...'); closed 24 and 31 December.",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum Angewandte Kunst",
+      "kind": "museum",
+      "url": "https://www.museumangewandtekunst.de/en/visit/information/",
+      "sourceType": "operator's own site",
+      "address": "Schaumainkai 17, 60594 Frankfurt",
+      "operatingEvidence": "Exhibition \"How to Design a Revolution: The Chilean Road to Design\" 28 Nov 2026 to 7 Mar 2027; early closing notice for 17 December 2026.",
+      "hours": "Tue and Thu-Sun 10 am-6 pm; Wed 10 am-8 pm; closed Mondays; closed 24, 25, 31 Dec and 1 Jan.",
+      "confidence": "high"
+    },
+    {
+      "name": "Senckenberg Naturmuseum Frankfurt",
+      "kind": "museum",
+      "url": "https://museumfrankfurt.senckenberg.de/en/",
+      "sourceType": "operator's own site (Senckenberg Society)",
+      "address": "Senckenberganlage 25, 60325 Frankfurt",
+      "operatingEvidence": "Special exhibition \"Secret Service: Women in the natural sciences\" runs 25.09.2026 to 31.10.2027.",
+      "hours": "Only today's hours shown: \"9 — 18 Uhr\"; weekly schedule not published on the page read.",
+      "confidence": "high"
+    },
+    {
+      "name": "Schirn Kunsthalle Frankfurt",
+      "kind": "museum",
+      "url": "https://www.schirn.de/en/visit/",
+      "sourceType": "operator's own site",
+      "address": "Gabriel-Riesser-Weg 3, 60325 Frankfurt am Main (temporary location in the former Dondorf Druckerei, Bockenheim)",
+      "operatingEvidence": "Page says the SCHIRN is \"temporarily relocating to the Dondorf Druckerei in Bockenheim from summer 2025\" and lists special hours for 24 December 2026 to 1 January 2027.",
+      "hours": "Tue and Fri-Sun 10 am-7 pm; Wed and Thu 10 am-10 pm; Monday not listed. \"Ticket sales and admission close 30 minutes before closing time.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "MMK Zollamt",
+      "kind": "museum",
+      "url": "https://www.mmk.art/en/",
+      "sourceType": "official public operator (MMK Museum für Moderne Kunst, City of Frankfurt)",
+      "address": "Domstraße 3, 60311 Frankfurt am Main",
+      "operatingEvidence": "Amel Bashier exhibition 12 September 2026 to 10 January 2027; \"Open today 10:00 – 18:00\".",
+      "hours": "Only today's hours shown: 10:00-18:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "MMK Tower",
+      "kind": "museum",
+      "url": "https://www.mmk.art/en/",
+      "sourceType": "official public operator (MMK Museum für Moderne Kunst, City of Frankfurt)",
+      "address": "TaunusTurm, Taunustor 1, 60310 Frankfurt am Main",
+      "operatingEvidence": "Fritz Scholder exhibition 25 April 2026 to 17 January 2027; \"Open today 10:00 – 18:00\".",
+      "hours": "Only today's hours shown: 10:00-18:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Historisches Museum Frankfurt",
+      "kind": "museum",
+      "url": "https://historisches-museum-frankfurt.de/en",
+      "sourceType": "official public operator (City of Frankfurt museum)",
+      "address": "Saalhof 1, 60311 Frankfurt on the Main",
+      "operatingEvidence": "Special exhibitions \"The World in Money\" 30 April 2026 to 31 January 2027 and \"Höchst tells its story!\" 10 June 2026 to 28 February 2027.",
+      "hours": "\"Tue - Sun 11:00 - 18:00\"; Thursday until 21:00 (new building only); closed Mondays.",
+      "confidence": "high"
+    },
+    {
+      "name": "Dommuseum Frankfurt",
+      "kind": "museum",
+      "url": "https://www.dommuseum-frankfurt.de/",
+      "sourceType": "operator's own site",
+      "address": "\"Domplatz 3 / Haus am Dom\", 60311 Frankfurt am Main (from /defaults/kontakt)",
+      "operatingEvidence": "Exhibition \"Verschlusssache. Mittelalterliche Schränke und ihre heiligen Kontexte\" 19 Nov 2026 to 4 Apr 2027; public cathedral tours Friday, Saturday and Sunday at 15:00.",
+      "hours": "Tue, Thu, Fri 10:00-17:00; Wed 10:00-19:00; Sat-Sun 11:00-17:00; Monday not listed.",
+      "confidence": "high"
+    },
+    {
+      "name": "Frankfurter Goethe-Haus",
+      "kind": "museum",
+      "url": "https://frankfurter-goethe-haus.de/en",
+      "sourceType": "operator's own site (Freies Deutsches Hochstift)",
+      "address": "Großer Hirschgraben 21, 60311 Frankfurt am Main",
+      "operatingEvidence": "Hours notice and current cabinet exhibition \"Der junge Goethe in Frankfurt am Main 1749 – 1775\" listed; no 2026-dated content found.",
+      "hours": "10-18 h including public holidays; Thursday 10-21 h; \"Closed on 24, 25 and 31 December and 1 January\".",
+      "confidence": "medium"
+    },
+    {
+      "name": "Jüdisches Museum Frankfurt",
+      "kind": "museum",
+      "url": "https://www.juedischesmuseum.de/en/",
+      "sourceType": "official public operator (City of Frankfurt museum)",
+      "address": "Bertha-Pappenheim-Platz 1, 60311 Frankfurt am Main",
+      "operatingEvidence": "Exhibition \"Out of the Box\" (Gisèle Freund) 11/20/2026 to 04/18/2027; closures announced for 24 and 31 December 2026.",
+      "hours": "Only today's hours shown: 10-18; weekly schedule not on the pages read.",
+      "confidence": "high"
+    },
+    {
+      "name": "Struwwelpeter Museum",
+      "kind": "museum",
+      "url": "https://www.struwwelpeter-museum.de/",
+      "sourceType": "operator's own site",
+      "address": "Hinter dem Lämmchen 2-4, 60311 Frankfurt am Main",
+      "operatingEvidence": "Homepage publishes hours and online ticket link; no 2026-dated content found.",
+      "hours": "Tuesday to Sunday 11:00-18:00 (homepage, undated).",
+      "confidence": "medium"
+    },
+    {
+      "name": "Main Tower",
+      "kind": "scenic",
+      "url": "https://www.maintower.de/en/faq/",
+      "sourceType": "operator's own site",
+      "address": "Neue Mainzer Straße 52–58, 60311 Frankfurt am Main",
+      "operatingEvidence": "Homepage lists current platform hours and holiday hours; FAQ says a visit \"currently takes 45 minutes (from the time of the security check)\". No 2026-dated content found.",
+      "hours": "\"Sun. to Thu. 10.00 to 21.00\", \"Fri. and Sat. 10.00 to 23.00\"; last ascent 45 minutes before closing; closed Christmas Eve.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Main Tower Restaurant & Lounge",
+      "kind": "meal",
+      "url": "https://www.maintower.de/en/faq/",
+      "sourceType": "operator's own site (MAIN TOWER)",
+      "address": "Neue Mainzer Straße 52–58, 60311 Frankfurt am Main",
+      "operatingEvidence": "FAQ publishes restaurant and lounge hours; page undated (upload paths from 2025), so hours are attributed to the FAQ.",
+      "hours": "Restaurant Tue-Thu 18:00-24:00, Fri-Sat 18:00-01:00; Lounge Tue-Thu 21:00-24:00, Fri-Sat 21:00-01:00; closed Sunday and Monday (per FAQ).",
+      "confidence": "medium"
+    },
+    {
+      "name": "Palmengarten",
+      "kind": "park",
+      "url": "https://www.palmengarten.de/en/visit/palmengarten.html",
+      "sourceType": "official public operator (City of Frankfurt botanical garden)",
+      "address": "Ticket office and main entrance: Siesmayerstraße 63, Frankfurt",
+      "operatingEvidence": "Price notice: regular admission rises from 9 to 10 euros \"from October 16, 2026\" through 7 February 2027 for the special exhibition \"Garden Utopias\".",
+      "hours": "March to October 9-19 h; November to February 9-16 h; open daily; \"Closed on 24.12. and 31.12.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Zoo Frankfurt",
+      "kind": "park",
+      "url": "https://www.zoo-frankfurt.de/en/plan-your-visit/opening-hours",
+      "sourceType": "official public operator (City of Frankfurt zoo)",
+      "address": "Bernhard-Grzimek-Allee 1, 60316 Frankfurt am Main, Germany",
+      "operatingEvidence": "\"OUR ZOO IS OPEN 365 DAYS A YEAR, including all holidays!\"; footer © 2026; online tickets sold.",
+      "hours": "Winter period 09:00-17:00 (last admission 16:30); summer period 09:00-19:00 (last admission 18:30); periods follow daylight saving time.",
+      "confidence": "high"
+    },
+    {
+      "name": "Kleinmarkthalle",
+      "kind": "market",
+      "url": "https://www.kleinmarkthalle.com/",
+      "sourceType": "operator's own site",
+      "address": "Hasengasse 5-7, 60311 Frankfurt am Main",
+      "operatingEvidence": "News of 2 March 2026: renovation's first phase began in February and \"Die Halle bleibt somit durchgehend geöffnet.\" Over 60 stalls.",
+      "hours": "Mon-Fri 08:00-18:00; Sat 08:00-16:00; closed Sundays and public holidays.",
+      "confidence": "high"
+    },
+    {
+      "name": "Erzeugermarkt Konstablerwache",
+      "kind": "market",
+      "url": "https://www.erzeugermarkt-konstablerwache.de/",
+      "sourceType": "operator's own site",
+      "address": "Konstablerwache, Kurt-Schumacher-Straße, 60311 Frankfurt am Main",
+      "operatingEvidence": "Holiday market times published for 24 and 31 December 2026; usual schedule resumes Saturday 2 January 2027.",
+      "hours": "Thursday 10:00-18:00 or 20:00 (both end times listed); Saturday 8:00-17:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Apfelwein Wagner",
+      "kind": "meal",
+      "url": "https://www.apfelwein-wagner.com/",
+      "sourceType": "operator's own site",
+      "address": "Schweizer Strasse 71, 60594 Frankfurt am Main",
+      "operatingEvidence": "Weekly menu \"Von Montag, den 07. Dezember bis Sonntag, den 13. Dezember 2026\"; reservations online or by phone, separate form from 21 people.",
+      "hours": "\"Geöffnet von 11.00 - 00.00 Uhr\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Zum Gemalten Haus",
+      "kind": "meal",
+      "url": "https://www.zumgemaltenhaus.de/",
+      "sourceType": "operator's own site",
+      "address": "Schweizer Strasse 67, 60594 Frankfurt am Main",
+      "operatingEvidence": "\"Betriebsferien 2026\" notice and 2026 menu uploads; \"Wir nehmen Reservierungen ab 4 Pesonen entgegen.\"",
+      "hours": "Mon and Tue closed; Wed, Thu, Sun 11.00-23.00; Fri and Sat 11.00-24.00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Dauth-Schneider",
+      "kind": "meal",
+      "url": "https://www.dauth-schneider.de/",
+      "sourceType": "operator's own site",
+      "address": "Neuer Wall 5–7, 60594 Frankfurt am Main",
+      "operatingEvidence": "\"Gans- und Weihnachtsessen 2026\" promotion; online reservations.",
+      "hours": "\"Montag bis Sonntag 11:30–00:00 Uhr\"; \"Kurzfristige Änderungen möglich.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Margarete",
+      "kind": "meal",
+      "url": "https://margarete.de/kontakt",
+      "sourceType": "operator's own site",
+      "address": "Braubachstraße 18 - 22, 60311 Frankfurt am Main",
+      "operatingEvidence": "Homepage notices on lunch-kitchen closure dates in December and a holiday break; footer © 2026.",
+      "hours": "Bistro \"Montag bis Samstag 17 – 24 Uhr\"; lunch kitchen \"Montag bis Freitag 12 – 14.30 Uhr\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Bar Shuka",
+      "kind": "meal",
+      "url": "https://www.barshuka.com/openinghours.php",
+      "sourceType": "operator's own site",
+      "address": "Niddastrasse 56, 60329 Frankfurt am Main",
+      "operatingEvidence": "Hours page and OpenTable booking link live; no 2026-dated content, so hours are attributed to its hours page.",
+      "hours": "Breakfast Mon-Fri 6:30-10:30, Sat-Sun 7:30-11:30; lunch Mon-Fri 12:00-14:00; dinner Tue-Sat from 17:30; bar Thu 19:30-01:00, Fri-Sat 22:00-03:00, Sun-Wed closed.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Steigenberger Icon Frankfurter Hof",
+      "kind": "bar",
+      "url": "https://www.hrewards.com/en/steigenberger-icon-frankfurter-hof",
+      "sourceType": "operator's own site (Steigenberger / H World International)",
+      "address": "Am Kaiserplatz, 60311 Frankfurt",
+      "operatingEvidence": "Goose Menu \"11/10/2026 — 12/29/2026\"; venues listed include Autorenbar, Cigarrum, OSCAR's and Restaurant Hofgarten.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Siesmayer",
+      "kind": "cafe",
+      "url": "https://www.cafe-siesmayer.de/",
+      "sourceType": "operator's own site",
+      "address": "Siesmayerstraße 59, 60323 Frankfurt",
+      "operatingEvidence": "À la carte menu dated 2026-11-28 and goose takeaway \"Ab dem 13. November erhältlich!\".",
+      "hours": "\"Mo & Di: Ruhetag\"; Wed-Fri 8:00-18:00; Sat, Sun and holidays 9:00-19:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Wacker's Kaffee (Kornmarkt)",
+      "kind": "cafe",
+      "url": "https://wackers-kaffee.com/cafes",
+      "sourceType": "operator's own site",
+      "address": "Kornmarkt 9, 60311 Frankfurt am Main",
+      "operatingEvidence": "Cafés page lists the Stammhaus and three other Frankfurt cafés with hours; no 2026-dated content, so hours are attributed to that page.",
+      "hours": "Mon-Fri 08:00-18:00; Sat 08:00-18:00; \"So.: geschlossen\".",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hoppenworth & Ploch (Altstadt)",
+      "kind": "cafe",
+      "url": "https://hoppenworth-ploch.de/en/pages/cafe-altstadt",
+      "sourceType": "operator's own site",
+      "address": "Markt 22, 60311 Frankfurt am Main",
+      "operatingEvidence": "Footer \"© 2026 Hoppenworth & Ploch\"; homepage promotes \"Unser Winterkaffee 2026\".",
+      "hours": "\"Mon - Sun: 09:30 a.m. - 7:00 p.m.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zeit für Brot (Oeder Weg)",
+      "kind": "bakery",
+      "url": "https://www.zeitfuerbrot.com/baeckereien",
+      "sourceType": "operator's own site",
+      "address": "Oeder Weg 15, 60318 Frankfurt",
+      "operatingEvidence": "Branch list with current hours; homepage footer \"© 2026, Zeit für Brot\" and a Christmas hours banner.",
+      "hours": "Mon-Fri 07:00-20:00; Sat 07:30-20:00; Sun 07:30-19:00.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bitter & Zart",
+      "kind": "cafe",
+      "url": "https://www.bitterundzart.de/pages/kontakt",
+      "sourceType": "operator's own site",
+      "address": "Braubachstr. 14, 60311 Frankfurt/Main",
+      "operatingEvidence": "Chocolate shop; homepage window-display posts with 2026-dated images (\"Herbst 2026\"). No dated text.",
+      "hours": "Mon-Fri 10-18 Uhr; Sat 10-16 Uhr.",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "A local market in Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal from Germany",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cooking or tasting experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market in Your main base in Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-focused walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature dinner from Germany",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tasting or cooking experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided market walk in Your main base in Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-cost local meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free neighborhood wandering",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A casual cafe stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private food walk or cooking class",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for a day trip",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly market walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A local market in Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Frankfurt market or cafe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided food walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class or tasting",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Germany",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A local market in Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A local market in Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A local market in Frankfurt and A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Germany near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A local market in Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Frankfurt",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "MMK Museum (main building)",
+      "reason": "Official site says \"Currently closed due to fire protection optimization\", no reopening date given.",
+      "url": "https://www.mmk.art/en/"
+    },
+    {
+      "name": "The Kinly Bar",
+      "reason": "Fetch failed: DNS lookup failed for www.thekinlybar.com and www.kinlybar.com; no official page read.",
+      "url": "https://www.kinlybar.com/"
+    },
+    {
+      "name": "Bonechina",
+      "reason": "Fetch failed: DNS lookup failed (ENOTFOUND) for www.bonechina.bar; no official page read.",
+      "url": "https://www.bonechina.bar/"
+    },
+    {
+      "name": "Hunky Dory",
+      "reason": "Fetch failed: DNS lookup failed (ENOTFOUND) for www.hunkydory.bar; no official page read.",
+      "url": "https://www.hunkydory.bar/"
+    },
+    {
+      "name": "Tom Hagen",
+      "reason": "Fetch failed: SSL handshake failure; not bypassed.",
+      "url": "https://www.tomhagen.de/"
+    },
+    {
+      "name": "Logenhaus",
+      "reason": "Fetch failed: certificate error (hostname not in certificate); not bypassed.",
+      "url": "https://www.logenhaus.de/"
+    },
+    {
+      "name": "Bäckerei Eifler",
+      "reason": "Fetch failed: certificate error (hostname not in certificate); not bypassed.",
+      "url": "https://www.baeckerei-eifler.de/"
+    },
+    {
+      "name": "Villa Kennedy",
+      "reason": "Fetch refused: HTTP 403 Forbidden.",
+      "url": "https://www.roccofortehotels.com/hotels-and-resorts/villa-kennedy/"
+    },
+    {
+      "name": "Adolf Wagner",
+      "reason": "Fetch failed: DNS lookup failed (ENOTFOUND) for www.adolf-wagner.de.",
+      "url": "https://www.adolf-wagner.de/"
+    },
+    {
+      "name": "Plank",
+      "reason": "Fetch failed: DNS lookup failed (ENOTFOUND); no official page read.",
+      "url": "https://www.plank-frankfurt.de/"
+    },
+    {
+      "name": "The Parlour",
+      "reason": "Domain redirects to a domain-sale listing; no official page found.",
+      "url": "https://www.theparlour.de/"
+    },
+    {
+      "name": "Gekkos",
+      "reason": "No official website found; only third-party listings.",
+      "url": ""
+    },
+    {
+      "name": "Fichtekränzi",
+      "reason": "Homepage has no address, hours or current content (footer © 2023); subpages returned 404.",
+      "url": "https://www.fichtekraenzi.de/"
+    },
+    {
+      "name": "Seven Swans",
+      "reason": "Address read (Mainkai 4) but no hours, booking details or dated current content on pages read.",
+      "url": "https://www.sevenswans.de/contact.html"
+    },
+    {
+      "name": "Kaiserdom St. Bartholomäus",
+      "reason": "Parish site gives only the parish office address and no visiting hours; covered instead via the Dommuseum's cathedral tours.",
+      "url": "https://www.dom-frankfurt.de/"
+    },
+    {
+      "name": "Ebbelwei-Expreß",
+      "reason": "Operator page lists fares but no boarding stop or timetable; timetable page returned 404.",
+      "url": "https://www.ebbelwei-express.de/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Städel Museum",
+        "Main Tower",
+        "Historisches Museum Frankfurt",
+        "Palmengarten"
+      ],
+      "bestFirstTimers": [
+        "Städel Museum",
+        "Main Tower",
+        "Kleinmarkthalle",
+        "Frankfurter Goethe-Haus"
+      ],
+      "bestRestaurants": [
+        "Zum Gemalten Haus",
+        "Margarete",
+        "Main Tower Restaurant & Lounge",
+        "Dauth-Schneider"
+      ],
+      "bestBudget": [
+        "Erzeugermarkt Konstablerwache",
+        "Kleinmarkthalle",
+        "Historisches Museum Frankfurt",
+        "Museum Angewandte Kunst"
+      ],
+      "bestLuxury": [
+        "Steigenberger Icon Frankfurter Hof",
+        "Main Tower Restaurant & Lounge",
+        "Bitter & Zart"
+      ],
+      "bestCouples": [
+        "Main Tower",
+        "Palmengarten",
+        "Liebieghaus Skulpturensammlung",
+        "Bitter & Zart"
+      ],
+      "bestKids": [
+        "Senckenberg Naturmuseum Frankfurt",
+        "Zoo Frankfurt",
+        "Struwwelpeter Museum",
+        "Palmengarten"
+      ],
+      "bestSolo": [
+        "Schirn Kunsthalle Frankfurt",
+        "MMK Zollamt",
+        "DFF Deutsches Filminstitut & Filmmuseum",
+        "Hoppenworth & Ploch (Altstadt)"
+      ],
+      "bestUnique": [
+        "DFF Deutsches Filminstitut & Filmmuseum",
+        "MMK Tower",
+        "Dommuseum Frankfurt",
+        "Jüdisches Museum Frankfurt"
+      ],
+      "bestBreakfast": [
+        "Café Siesmayer",
+        "Bar Shuka",
+        "Wacker's Kaffee (Kornmarkt)",
+        "Zeit für Brot (Oeder Weg)"
+      ],
+      "bestLunch": [
+        "Kleinmarkthalle",
+        "Margarete",
+        "Apfelwein Wagner",
+        "Dauth-Schneider"
+      ],
+      "bestDinner": [
+        "Zum Gemalten Haus",
+        "Apfelwein Wagner",
+        "Main Tower Restaurant & Lounge",
+        "Bar Shuka"
+      ],
+      "bestCocktails": [
+        "Main Tower Restaurant & Lounge",
+        "Bar Shuka",
+        "Steigenberger Icon Frankfurter Hof"
+      ],
+      "bestBakeries": [
+        "Zeit für Brot (Oeder Weg)",
+        "Kleinmarkthalle"
+      ],
+      "bestCoffee": [
+        "Hoppenworth & Ploch (Altstadt)",
+        "Wacker's Kaffee (Kornmarkt)",
+        "Café Siesmayer"
+      ]
+    },
+    "queries": {
+      "Städel Museum": "Städel Museum Schaumainkai 63 Frankfurt am Main",
+      "Liebieghaus Skulpturensammlung": "Liebieghaus Skulpturensammlung Schaumainkai 71 Frankfurt am Main",
+      "DFF Deutsches Filminstitut & Filmmuseum": "DFF Deutsches Filmmuseum Schaumainkai 41 Frankfurt am Main",
+      "Museum Angewandte Kunst": "Museum Angewandte Kunst Schaumainkai 17 Frankfurt am Main",
+      "Senckenberg Naturmuseum Frankfurt": "Senckenberg Naturmuseum Senckenberganlage 25 Frankfurt am Main",
+      "Schirn Kunsthalle Frankfurt": "Schirn Kunsthalle Gabriel-Riesser-Weg 3 Frankfurt am Main",
+      "MMK Zollamt": "MMK Zollamt Domstraße 3 Frankfurt am Main",
+      "MMK Tower": "MMK Tower Taunustor 1 Frankfurt am Main",
+      "Historisches Museum Frankfurt": "Historisches Museum Frankfurt Saalhof 1 Frankfurt am Main",
+      "Dommuseum Frankfurt": "Dommuseum Frankfurt Domplatz 3 Frankfurt am Main",
+      "Frankfurter Goethe-Haus": "Frankfurter Goethe-Haus Großer Hirschgraben 21 Frankfurt am Main",
+      "Jüdisches Museum Frankfurt": "Jüdisches Museum Frankfurt Bertha-Pappenheim-Platz 1 Frankfurt am Main",
+      "Struwwelpeter Museum": "Struwwelpeter Museum Hinter dem Lämmchen 2-4 Frankfurt am Main",
+      "Main Tower": "Main Tower Neue Mainzer Straße 52-58 Frankfurt am Main",
+      "Main Tower Restaurant & Lounge": "Main Tower Restaurant & Lounge Neue Mainzer Straße 52-58 Frankfurt am Main",
+      "Palmengarten": "Palmengarten Siesmayerstraße 63 Frankfurt am Main",
+      "Zoo Frankfurt": "Zoo Frankfurt Bernhard-Grzimek-Allee 1 Frankfurt am Main",
+      "Kleinmarkthalle": "Kleinmarkthalle Hasengasse 5-7 Frankfurt am Main",
+      "Erzeugermarkt Konstablerwache": "Erzeugermarkt Konstablerwache Kurt-Schumacher-Straße Frankfurt am Main",
+      "Apfelwein Wagner": "Apfelwein Wagner Schweizer Straße 71 Frankfurt am Main",
+      "Zum Gemalten Haus": "Zum Gemalten Haus Schweizer Straße 67 Frankfurt am Main",
+      "Dauth-Schneider": "Dauth-Schneider Neuer Wall 5-7 Frankfurt am Main",
+      "Margarete": "Margarete Braubachstraße 18-22 Frankfurt am Main",
+      "Bar Shuka": "Bar Shuka Niddastraße 56 Frankfurt am Main",
+      "Steigenberger Icon Frankfurter Hof": "Steigenberger Icon Frankfurter Hof Am Kaiserplatz Frankfurt am Main",
+      "Café Siesmayer": "Café Siesmayer Siesmayerstraße 59 Frankfurt am Main",
+      "Wacker's Kaffee (Kornmarkt)": "Wacker's Kaffee Kornmarkt 9 Frankfurt am Main",
+      "Hoppenworth & Ploch (Altstadt)": "Hoppenworth & Ploch Markt 22 Frankfurt am Main",
+      "Zeit für Brot (Oeder Weg)": "Zeit für Brot Oeder Weg 15 Frankfurt am Main",
+      "Bitter & Zart": "Bitter & Zart Braubachstraße 14 Frankfurt am Main"
+    },
+    "summary": "Riverside and old-town museums, a viewing tower, markets and gardens, with apple-wine taverns, cafés, a bakery and bars checked against their own websites.",
+    "highlights": [
+      "Städel Museum",
+      "Main Tower",
+      "Kleinmarkthalle",
+      "Palmengarten"
+    ],
+    "tip": "Plan museum days from Tuesday to Sunday, because the Städel Museum, Liebieghaus Skulpturensammlung, Historisches Museum Frankfurt and Museum Angewandte Kunst are closed on Mondays, and the Kleinmarkthalle is closed on Sundays and public holidays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Sundays",
+        "copy": "The Städel Museum, Liebieghaus Skulpturensammlung, Historisches Museum Frankfurt and Museum Angewandte Kunst are closed on Mondays. The Kleinmarkthalle is closed on Sundays and public holidays, and Zum Gemalten Haus and Café Siesmayer are closed on Mondays and Tuesdays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Cheaper slots",
+        "copy": "The Städel Museum charges €19 for adults, or €10 on Tuesdays from 3 pm to 6 pm. The Schirn offers buy one, get one free on the first Friday of each month, sells reduced tickets only at its on-site box office, and the Museum Angewandte Kunst is free on the last Saturday of each month."
+      },
+      {
+        "label": "Booking",
+        "value": "Groups book, small tables walk in",
+        "copy": "Zum Gemalten Haus takes reservations from four people, while smaller groups ask at the counter or with the service staff. Apfelwein Wagner takes bookings online or by phone, with a separate form for 21 or more people."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags and security",
+        "copy": "At the Städel Museum, bags larger than A4 and jackets go to the free cloakroom, and food and drink are not allowed in the exhibition rooms. The Main Tower FAQ says no large luggage, rucksacks, bags or bottles may be taken onto the viewing platform, and visitors pass a security check."
+      }
+    ],
+    "dek": "Keep Mondays for markets, cafés and the Main Tower, and save the riverside museums for Tuesday to Sunday.",
+    "intro": [
+      "Along Schaumainkai on the south bank of the Main, several museums sit within a short stretch. The Städel Museum at Schaumainkai 63 opens Tuesday to Sunday from 10 am, stays open until 9 pm on Thursdays and is closed on Mondays. Its exhibition Mary Magdalene: Sin. Pray. Love. runs until 17 January 2027, and SurFace: On Skin until 28 February 2027. At Schaumainkai 71, the Liebieghaus Skulpturensammlung shows Athena, the Stage is Yours until 25 July 2027, while the DFF Deutsches Filmmuseum at Schaumainkai 41 runs its special exhibition Shadows until 8 August 2027.",
+      "North of the river, the Historisches Museum Frankfurt at Saalhof 1 opens Tuesday to Sunday from 11:00 to 18:00, with its new building open until 21:00 on Thursdays; The World in Money runs until 31 January 2027. The Dommuseum at Domplatz 3 shows medieval cabinets in Verschlusssache until 4 April 2027 and runs public cathedral tours on Fridays, Saturdays and Sundays at 15:00. The Frankfurter Goethe-Haus at Großer Hirschgraben 21 stays open until 21:00 on Thursdays, and the Jüdisches Museum Frankfurt shows Gisèle Freund in Out of the Box until 18 April 2027.",
+      "For food, the Kleinmarkthalle at Hasengasse 5-7 gathers more than 60 stalls and opens Monday to Friday from 8:00 to 18:00 and Saturday until 16:00; renovation began in February 2026, but the hall stays open throughout. The farmers' market at Konstablerwache trades on Thursdays and Saturdays. In Sachsenhausen, Apfelwein Wagner on Schweizer Strasse opens from 11:00 to midnight, Dauth-Schneider opens daily from 11:30, and Zum Gemalten Haus is closed on Mondays and Tuesdays. In the old town, Margarete serves a lunch kitchen on weekdays from 12:00 to 14:30.",
+      "For the view, the Main Tower viewing platform at Neue Mainzer Straße 52–58 opens at 10:00 and stays open until 23:00 on Fridays and Saturdays; its FAQ notes that it may close in strong wind or rain. According to the same FAQ, the Main Tower Restaurant & Lounge is closed on Sundays and Mondays. For coffee, Hoppenworth & Ploch at Markt 22 lists daily hours from 9:30, and Wacker's Kaffee at Kornmarkt 9 opens at 8:00 and is closed on Sundays, according to its cafés page. Bar Shuka's hours page lists its bar as open Thursday to Saturday."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with the Städel Museum or the Historisches Museum Frankfurt on any day but Monday, then ride up the Main Tower, which opens at 10:00."
+      ],
+      [
+        "A slower morning",
+        "Browse the Kleinmarkthalle from 8:00 Monday to Saturday, as it is closed on Sundays and public holidays, then take coffee at Hoppenworth & Ploch on Markt."
+      ],
+      [
+        "Before booking",
+        "Zum Gemalten Haus takes reservations from four people and is closed on Mondays and Tuesdays, while Main Tower platform tickets are not tied to a specific date."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several pages showed only today's hours rather than a weekly schedule (Senckenberg Naturmuseum, Jüdisches Museum, MMK Zollamt and MMK Tower), and the DFF's weekly hours did not load. The Liebieghaus information page gives Tuesday and Wednesday hours from 12 noon, which conflicts with its homepage 'today' box. The Main Tower, Bar Shuka, Wacker's Kaffee, Struwwelpeter Museum and Frankfurter Goethe-Haus pages carry no 2026-dated content, so their hours are attributed to those pages and may be out of date; the Steigenberger Icon Frankfurter Hof page names its bars but gives no hours. Sites that could not be read (DNS failure, certificate or SSL error, or HTTP 403) include The Kinly Bar, Bonechina, Hunky Dory, Tom Hagen, Logenhaus, Bäckerei Eifler, Villa Kennedy, Adolf Wagner and Plank. The MMK's main museum building is closed for fire-protection work with no reopening date. Only one bakery could be confirmed.",
+  "injectionLikeText": []
+}

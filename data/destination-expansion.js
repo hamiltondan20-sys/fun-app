@@ -23318,4 +23318,115 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Frankfurt, Germany: source review of 2026-12-13 (docs/content-research/frankfurt-2026-12-13.md).
+  {
+    const cityKey = "Frankfurt, Germany";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Städel Museum","Main Tower","Historisches Museum Frankfurt","Palmengarten"],
+      bestFirstTimers: ["Städel Museum","Main Tower","Kleinmarkthalle","Frankfurter Goethe-Haus"],
+      bestRestaurants: ["Zum Gemalten Haus","Margarete","Main Tower Restaurant & Lounge","Dauth-Schneider"],
+      bestBudget: ["Erzeugermarkt Konstablerwache","Kleinmarkthalle","Historisches Museum Frankfurt","Museum Angewandte Kunst"],
+      bestLuxury: ["Steigenberger Icon Frankfurter Hof","Main Tower Restaurant & Lounge","Bitter & Zart"],
+      bestCouples: ["Main Tower","Palmengarten","Liebieghaus Skulpturensammlung","Bitter & Zart"],
+      bestKids: ["Senckenberg Naturmuseum Frankfurt","Zoo Frankfurt","Struwwelpeter Museum","Palmengarten"],
+      bestSolo: ["Schirn Kunsthalle Frankfurt","MMK Zollamt","DFF Deutsches Filminstitut & Filmmuseum","Hoppenworth & Ploch (Altstadt)"],
+      bestUnique: ["DFF Deutsches Filminstitut & Filmmuseum","MMK Tower","Dommuseum Frankfurt","Jüdisches Museum Frankfurt"],
+      bestBreakfast: ["Café Siesmayer","Bar Shuka","Wacker's Kaffee (Kornmarkt)","Zeit für Brot (Oeder Weg)"],
+      bestLunch: ["Kleinmarkthalle","Margarete","Apfelwein Wagner","Dauth-Schneider"],
+      bestDinner: ["Zum Gemalten Haus","Apfelwein Wagner","Main Tower Restaurant & Lounge","Bar Shuka"],
+      bestCocktails: ["Main Tower Restaurant & Lounge","Bar Shuka","Steigenberger Icon Frankfurter Hof"],
+      bestBakeries: ["Zeit für Brot (Oeder Weg)","Kleinmarkthalle"],
+      bestCoffee: ["Hoppenworth & Ploch (Altstadt)","Wacker's Kaffee (Kornmarkt)","Café Siesmayer"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Städel Museum": "Städel Museum Schaumainkai 63 Frankfurt am Main",
+      "Main Tower": "Main Tower Neue Mainzer Straße 52-58 Frankfurt am Main",
+      "Historisches Museum Frankfurt": "Historisches Museum Frankfurt Saalhof 1 Frankfurt am Main",
+      "Palmengarten": "Palmengarten Siesmayerstraße 63 Frankfurt am Main",
+      "Kleinmarkthalle": "Kleinmarkthalle Hasengasse 5-7 Frankfurt am Main",
+      "Frankfurter Goethe-Haus": "Frankfurter Goethe-Haus Großer Hirschgraben 21 Frankfurt am Main",
+      "Zum Gemalten Haus": "Zum Gemalten Haus Schweizer Straße 67 Frankfurt am Main",
+      "Margarete": "Margarete Braubachstraße 18-22 Frankfurt am Main",
+      "Main Tower Restaurant & Lounge": "Main Tower Restaurant & Lounge Neue Mainzer Straße 52-58 Frankfurt am Main",
+      "Dauth-Schneider": "Dauth-Schneider Neuer Wall 5-7 Frankfurt am Main",
+      "Erzeugermarkt Konstablerwache": "Erzeugermarkt Konstablerwache Kurt-Schumacher-Straße Frankfurt am Main",
+      "Museum Angewandte Kunst": "Museum Angewandte Kunst Schaumainkai 17 Frankfurt am Main",
+      "Steigenberger Icon Frankfurter Hof": "Steigenberger Icon Frankfurter Hof Am Kaiserplatz Frankfurt am Main",
+      "Bitter & Zart": "Bitter & Zart Braubachstraße 14 Frankfurt am Main",
+      "Liebieghaus Skulpturensammlung": "Liebieghaus Skulpturensammlung Schaumainkai 71 Frankfurt am Main",
+      "Senckenberg Naturmuseum Frankfurt": "Senckenberg Naturmuseum Senckenberganlage 25 Frankfurt am Main",
+      "Zoo Frankfurt": "Zoo Frankfurt Bernhard-Grzimek-Allee 1 Frankfurt am Main",
+      "Struwwelpeter Museum": "Struwwelpeter Museum Hinter dem Lämmchen 2-4 Frankfurt am Main",
+      "Schirn Kunsthalle Frankfurt": "Schirn Kunsthalle Gabriel-Riesser-Weg 3 Frankfurt am Main",
+      "MMK Zollamt": "MMK Zollamt Domstraße 3 Frankfurt am Main",
+      "DFF Deutsches Filminstitut & Filmmuseum": "DFF Deutsches Filmmuseum Schaumainkai 41 Frankfurt am Main",
+      "Hoppenworth & Ploch (Altstadt)": "Hoppenworth & Ploch Markt 22 Frankfurt am Main",
+      "MMK Tower": "MMK Tower Taunustor 1 Frankfurt am Main",
+      "Dommuseum Frankfurt": "Dommuseum Frankfurt Domplatz 3 Frankfurt am Main",
+      "Jüdisches Museum Frankfurt": "Jüdisches Museum Frankfurt Bertha-Pappenheim-Platz 1 Frankfurt am Main",
+      "Café Siesmayer": "Café Siesmayer Siesmayerstraße 59 Frankfurt am Main",
+      "Bar Shuka": "Bar Shuka Niddastraße 56 Frankfurt am Main",
+      "Wacker's Kaffee (Kornmarkt)": "Wacker's Kaffee Kornmarkt 9 Frankfurt am Main",
+      "Zeit für Brot (Oeder Weg)": "Zeit für Brot Oeder Weg 15 Frankfurt am Main",
+      "Apfelwein Wagner": "Apfelwein Wagner Schweizer Straße 71 Frankfurt am Main"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Frankfurt" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Riverside and old-town museums, a viewing tower, markets and gardens, with apple-wine taverns, cafés, a bakery and bars checked against their own websites.";
+    cityGuide.highlights = ["Städel Museum","Main Tower","Kleinmarkthalle","Palmengarten"];
+    cityGuide.tip = "Plan museum days from Tuesday to Sunday, because the Städel Museum, Liebieghaus Skulpturensammlung, Historisches Museum Frankfurt and Museum Angewandte Kunst are closed on Mondays, and the Kleinmarkthalle is closed on Sundays and public holidays.";
+    data.destinationFacts[cityKey] = "Plan museum days from Tuesday to Sunday, because the Städel Museum, Liebieghaus Skulpturensammlung, Historisches Museum Frankfurt and Museum Angewandte Kunst are closed on Mondays, and the Kleinmarkthalle is closed on Sundays and public holidays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Riverside and old-town museums, a viewing tower, markets and gardens, with apple-wine taverns, cafés, a bakery and bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Sundays",
+        "copy": "The Städel Museum, Liebieghaus Skulpturensammlung, Historisches Museum Frankfurt and Museum Angewandte Kunst are closed on Mondays. The Kleinmarkthalle is closed on Sundays and public holidays, and Zum Gemalten Haus and Café Siesmayer are closed on Mondays and Tuesdays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Cheaper slots",
+        "copy": "The Städel Museum charges €19 for adults, or €10 on Tuesdays from 3 pm to 6 pm. The Schirn offers buy one, get one free on the first Friday of each month, sells reduced tickets only at its on-site box office, and the Museum Angewandte Kunst is free on the last Saturday of each month."
+      },
+      {
+        "label": "Booking",
+        "value": "Groups book, small tables walk in",
+        "copy": "Zum Gemalten Haus takes reservations from four people, while smaller groups ask at the counter or with the service staff. Apfelwein Wagner takes bookings online or by phone, with a separate form for 21 or more people."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags and security",
+        "copy": "At the Städel Museum, bags larger than A4 and jackets go to the free cloakroom, and food and drink are not allowed in the exhibition rooms. The Main Tower FAQ says no large luggage, rucksacks, bags or bottles may be taken onto the viewing platform, and visitors pass a security check."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Keep Mondays for markets, cafés and the Main Tower, and save the riverside museums for Tuesday to Sunday.",
+      intro: [
+        "Along Schaumainkai on the south bank of the Main, several museums sit within a short stretch. The Städel Museum at Schaumainkai 63 opens Tuesday to Sunday from 10 am, stays open until 9 pm on Thursdays and is closed on Mondays. Its exhibition Mary Magdalene: Sin. Pray. Love. runs until 17 January 2027, and SurFace: On Skin until 28 February 2027. At Schaumainkai 71, the Liebieghaus Skulpturensammlung shows Athena, the Stage is Yours until 25 July 2027, while the DFF Deutsches Filmmuseum at Schaumainkai 41 runs its special exhibition Shadows until 8 August 2027.",
+        "North of the river, the Historisches Museum Frankfurt at Saalhof 1 opens Tuesday to Sunday from 11:00 to 18:00, with its new building open until 21:00 on Thursdays; The World in Money runs until 31 January 2027. The Dommuseum at Domplatz 3 shows medieval cabinets in Verschlusssache until 4 April 2027 and runs public cathedral tours on Fridays, Saturdays and Sundays at 15:00. The Frankfurter Goethe-Haus at Großer Hirschgraben 21 stays open until 21:00 on Thursdays, and the Jüdisches Museum Frankfurt shows Gisèle Freund in Out of the Box until 18 April 2027.",
+        "For food, the Kleinmarkthalle at Hasengasse 5-7 gathers more than 60 stalls and opens Monday to Friday from 8:00 to 18:00 and Saturday until 16:00; renovation began in February 2026, but the hall stays open throughout. The farmers' market at Konstablerwache trades on Thursdays and Saturdays. In Sachsenhausen, Apfelwein Wagner on Schweizer Strasse opens from 11:00 to midnight, Dauth-Schneider opens daily from 11:30, and Zum Gemalten Haus is closed on Mondays and Tuesdays. In the old town, Margarete serves a lunch kitchen on weekdays from 12:00 to 14:30.",
+        "For the view, the Main Tower viewing platform at Neue Mainzer Straße 52–58 opens at 10:00 and stays open until 23:00 on Fridays and Saturdays; its FAQ notes that it may close in strong wind or rain. According to the same FAQ, the Main Tower Restaurant & Lounge is closed on Sundays and Mondays. For coffee, Hoppenworth & Ploch at Markt 22 lists daily hours from 9:30, and Wacker's Kaffee at Kornmarkt 9 opens at 8:00 and is closed on Sundays, according to its cafés page. Bar Shuka's hours page lists its bar as open Thursday to Saturday."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with the Städel Museum or the Historisches Museum Frankfurt on any day but Monday, then ride up the Main Tower, which opens at 10:00."
+        ],
+        [
+          "A slower morning",
+          "Browse the Kleinmarkthalle from 8:00 Monday to Saturday, as it is closed on Sundays and public holidays, then take coffee at Hoppenworth & Ploch on Markt."
+        ],
+        [
+          "Before booking",
+          "Zum Gemalten Haus takes reservations from four people and is closed on Mondays and Tuesdays, while Main Tower platform tickets are not tied to a specific date."
+        ]
+      ],
+      trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
