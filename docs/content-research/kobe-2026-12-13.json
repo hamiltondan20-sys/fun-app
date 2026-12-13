@@ -1,0 +1,893 @@
+{
+  "city": "Kobe, Japan",
+  "checkedOn": "2026-12-13",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Kobe Port Tower",
+      "kind": "landmark",
+      "url": "https://www.kobe-port-tower.com/",
+      "sourceType": "operator's own site",
+      "address": "〒650-0042 兵庫県神戸市中央区波止場町5-5",
+      "operatingEvidence": "Notice dated 2026-12-08: the paid floors \"年末年始も通常通り営業いたします\" (open as normal over the New Year). Open \"年中無休\" except maintenance days and private hire; the rooftop deck may close \"予告なく\" in rain or strong wind.",
+      "hours": "Observation floors and rooftop deck 9:00–23:00 (last entry 22:30)",
+      "confidence": "high"
+    },
+    {
+      "name": "Ready go round café & bar (Kobe Port Tower)",
+      "kind": "bar",
+      "url": "https://www.kobe-port-tower.com/",
+      "sourceType": "operator's own site (Kobe Port Tower)",
+      "address": "〒650-0042 兵庫県神戸市中央区波止場町5-5 (Kobe Port Tower 3F)",
+      "operatingEvidence": "Listed on the tower's current site, which carries notices dated December 2026, as the 3F café and bar inside the tower.",
+      "hours": "9:00–23:00 (last order 22:00)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kobe City Museum",
+      "kind": "museum",
+      "url": "https://www.kobecitymuseum.jp/",
+      "sourceType": "official public operator (City of Kobe museum)",
+      "address": "〒650-0034 神戸市中央区京町24番地",
+      "operatingEvidence": "Notice dated 2026-12-02 on museum volunteers; special exhibition 「大ゴッホ展 アルルの跳ね橋」 listed as on; settlement tours on 12 December 2026 and lectures into 2027.",
+      "hours": "9:30–17:30; \"金曜、土曜は 20 時まで開館\"; closed Mondays (休館日: \"月曜日\")",
+      "confidence": "high"
+    },
+    {
+      "name": "Hyogo Prefectural Museum of Art",
+      "kind": "museum",
+      "url": "https://www.artm.pref.hyogo.jp/",
+      "sourceType": "official public operator (Hyogo Prefecture)",
+      "address": "〒651-0073 神戸市中央区脇浜海岸通1-1-1 (HAT神戸内)",
+      "operatingEvidence": "News dated 2026-12-13 (newsletter) and 2026-12-10 (workshop registration); Collection Exhibition II 「前衛って何だ!?」 listed as current. The site is running as a simplified version \"PHP脆弱性に係る対応のため\".",
+      "hours": "10:00–18:00 (gallery entry until 17:30); closed Mondays (next day if Monday is a holiday); year-end closure 28 December to 4 January",
+      "confidence": "high"
+    },
+    {
+      "name": "Kobe Maritime Museum",
+      "kind": "museum",
+      "url": "https://kobe-maritime-museum.com/",
+      "sourceType": "operator's own site",
+      "address": "〒650-0042 兵庫県神戸市中央区波止場町 2-2 (from https://kobe-maritime-museum.com/access/)",
+      "operatingEvidence": "News dated 13 December 2026 (shop closes early on 27 December); exhibition 「鳥瞰図絵師 青山大介が描いたまち・みなと・過去・現代」 runs 5 December 2026 to 24 January 2027.",
+      "hours": "10:00–18:00 (last entry 17:30); closed Mondays (next weekday if Monday is a holiday)",
+      "confidence": "high"
+    },
+    {
+      "name": "Ikuta Shrine",
+      "kind": "landmark",
+      "url": "https://www.ikutajinja.or.jp/",
+      "sourceType": "operator's own site (the shrine)",
+      "address": "〒650-0011 神戸市中央区下山手通1丁目2-1 (from https://www.ikutajinja.or.jp/access/)",
+      "operatingEvidence": "Notice (page URL dated 20261113): \"11月13日（金）より御朱印帳袋の授与を再開\"; December limited goshuin offered \"1日より\".",
+      "hours": "Amulet office and goshuin 9:00–16:30; gates close 17:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Kobe Nunobiki Herb Gardens & Ropeway",
+      "kind": "scenic",
+      "url": "https://www.kobeherb.com/",
+      "sourceType": "operator's own site",
+      "address": "〒650-0002 兵庫県神戸市中央区北野町1-4-3",
+      "operatingEvidence": "Operating status dated 2026年12月13日; warm-winter fair 1 December 2026 to 21 January 2027; The Veranda Kobe \"2026年4月25日（土）リニューアルオープンしました\".",
+      "hours": "On 13 December 2026: ropeway 9:30–20:15 (last descent 21:00), herb garden 10:00–20:30 (garden entry until 20:00); regular closing days not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Disaster Reduction and Human Renovation Institution",
+      "kind": "museum",
+      "url": "https://www.dri.ne.jp/",
+      "sourceType": "operator's own site (人と防災未来センター)",
+      "address": "〒651-0073 神戸市中央区脇浜海岸通1-5-2",
+      "operatingEvidence": "Notice dated 2026.11.27; exhibition 「防災研究者とデザイナーの協同研究の30年」 runs 3 November 2026 to 28 March 2027; 「2026新着資料紹介」 runs 1 October 2026 to 28 February 2027.",
+      "hours": "\"9:30 - 17:30 （最終入館 16:30）\"; closed \"毎週月曜日（祝日・振替休日の場合は翌平日）、年末年始\"; free admission on the 17th of each month (18th if the 17th is a closing day)",
+      "confidence": "high"
+    },
+    {
+      "name": "Kobe Anpanman Children's Museum & Mall",
+      "kind": "museum",
+      "url": "https://www.kobe-anpanman.jp/guide/",
+      "sourceType": "operator's own site",
+      "address": "〒650-0044 兵庫県神戸市中央区東川崎町1-6-2 (from https://www.kobe-anpanman.jp/access/)",
+      "operatingEvidence": "Homepage announces the new play area 『ぼうけんアイランド』 opening 3 February 2027; guide page: \"ミュージアムご入館には事前に「日時指定WEBチケット」の購入が必要です\", sold via asoview from 10:00, 28 days ahead.",
+      "hours": "not published (hours headings present but empty on pages read)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hakutsuru Sake Brewery Museum",
+      "kind": "museum",
+      "url": "https://www.hakutsuru.co.jp/community/shiryo/",
+      "sourceType": "operator's own site (Hakutsuru Sake Brewing)",
+      "address": "〒658-0041 神戸市東灘区住吉南町4丁目5-5",
+      "operatingEvidence": "Year-end closure 28 December 2026 to 4 January 2027 announced; admission free, \"資料館見学は自由見学です。\"; construction of a new brewing facility limits parking.",
+      "hours": "9:30–16:30 (last entry 16:00); groups of 10 or more reserve ahead",
+      "confidence": "high"
+    },
+    {
+      "name": "Dining Igrek (Kobe Kitano Hotel)",
+      "kind": "meal",
+      "url": "https://www.kobe-kitanohotel.co.jp/",
+      "sourceType": "operator's own site (Kobe Kitano Hotel)",
+      "address": "〒650-0003 神戸市中央区山本通3丁目3番20号",
+      "operatingEvidence": "Owner-chef received the \"2026年度「神⼾市⽂化賞」\"; Noël 2026 menu and decorations from November 2026; the hotel's breakfast is also served at lunchtime through the end of March 2027. Restaurants open year-round; booking via TableCheck or phone.",
+      "hours": "Breakfast 7:00–10:00 (last order), lunch 12:00–14:00 (last order; the page also shows 11:30), café 14:00–15:00 (last order), dinner 17:30–20:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Mouriya (Honten)",
+      "kind": "meal",
+      "url": "https://www.mouriya.co.jp/shop/",
+      "sourceType": "operator's own site",
+      "address": "〒650-0011 兵庫県神戸市中央区下山手通2丁目1-17 モーリヤビル",
+      "operatingEvidence": "Homepage notices dated 2026.12.4 (\"神戸各店2月定休日のお知らせ\") and 2026.11.5 (New Year prices and hours); online reservation page linked.",
+      "hours": "not published on pages read (closing days announced monthly)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Weathercock House",
+      "kind": "landmark",
+      "url": "https://www.kobe-kazamidori.com/",
+      "sourceType": "operator's own site (風見鶏の館)",
+      "address": "〒650-0002 神戸市中央区北野町3-13-3",
+      "operatingEvidence": "Notices dated 2026.06.03, 2026.02.28 (two-house ticket price change from 1 April 2026) and 2026.02.17 naming a \"月に一度の休館日\" (once-a-month closing day) on a third Tuesday.",
+      "hours": "not published on page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kobe Shushinkan Brewery",
+      "kind": "landmark",
+      "url": "https://www.shushinkan.co.jp/",
+      "sourceType": "operator's own site",
+      "address": "〒658-0044 神戸市東灘区御影塚町1-8-17",
+      "operatingEvidence": "News dated 11 December 2026 (winter-limited unfiltered daiginjo) and 5 December 2026 (year-end schedule); \"定休日：年中無休（年末年始を除く）\".",
+      "hours": "Open year-round except New Year; daily hours not published on page read",
+      "confidence": "high"
+    },
+    {
+      "name": "Sakabayashi (Kobe Shushinkan)",
+      "kind": "meal",
+      "url": "https://www.shushinkan.co.jp/sakabayashi/",
+      "sourceType": "operator's own site (Kobe Shushinkan)",
+      "address": "〒658-0044 神戸市東灘区御影塚町1-8-17",
+      "operatingEvidence": "December 2026 seasonal menu with Awaji tiger puffer announced 30 November 2026; online booking 24 hours, up to one year ahead.",
+      "hours": "\"昼の部：11:30 〜 15:00（14:30 L.O.）\"; \"夜の部：17:30 〜 21:00（20:00 L.O.）\"; \"定休日：水曜日\"; closed 30 December to 4 January",
+      "confidence": "high"
+    },
+    {
+      "name": "Donq (Sannomiya)",
+      "kind": "bakery",
+      "url": "https://donq.co.jp/shop/kinki",
+      "sourceType": "operator's own site",
+      "address": "三宮店: 神戸市中央区三宮町2丁目9番6号",
+      "operatingEvidence": "Shop listed on the official store finder; company news dated 2026/11/27 announces galette des rois sales from 27 December to 15 January 2027.",
+      "hours": "not published on page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "VIEW BAR (Kobe Meriken Park Oriental Hotel)",
+      "kind": "bar",
+      "url": "https://www.kobe-orientalhotel.co.jp/",
+      "sourceType": "operator's own site (Kobe Meriken Park Oriental Hotel)",
+      "address": "〒650-0042 兵庫県神戸市中央区波止場町5−6",
+      "operatingEvidence": "Bar listed with live music and private rooms; hotel news dated 2026.12.04 and 2026.12.03.",
+      "hours": "not published on page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Main Bar Emerald (Hotel Okura Kobe)",
+      "kind": "bar",
+      "url": "https://www.kobe.hotelokura.co.jp/",
+      "sourceType": "operator's own site (Hotel Okura Kobe)",
+      "address": "〒650-8560 兵庫県神戸市中央区波止場町2番1号",
+      "operatingEvidence": "Described as a bar overlooking the Japanese garden with seasonal fruit cocktails; hotel news dated 2026.12.11 and 2026.12.10.",
+      "hours": "not published on page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Patisserie Tooth Tooth (Sannomiya)",
+      "kind": "bakery",
+      "url": "https://www.toothtooth.com/shoplist",
+      "sourceType": "operator's own site",
+      "address": "神戸市中央区三宮町1丁目4-11ラティス三宮 1F/2F",
+      "operatingEvidence": "News dated 2026.12.11: Christmas cut cake on sale from 19 December; winter gifts from 1 December 2026.",
+      "hours": "1F boutique 10:00–20:00; 2F salon 11:00–19:00 weekdays, 11:00–20:00 weekends and holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Salon15 Tooth Tooth",
+      "kind": "cafe",
+      "url": "https://www.toothtooth.com/shoplist",
+      "sourceType": "operator's own site (Tooth Tooth)",
+      "address": "神戸市中央区浪花町15番地 旧神戸居留地十五番館",
+      "operatingEvidence": "Shop list notes it opens at 11:00 on 19 and 20 December 2026; Tooth Tooth news dated December 2026.",
+      "hours": "Salon 11:00–20:00; weekends and holidays also morning salon 8:00–11:00; \"※不定休\" (irregular closures)",
+      "confidence": "high"
+    },
+    {
+      "name": "Tooth Tooth Garden Restaurant",
+      "kind": "meal",
+      "url": "https://www.toothtooth.com/shoplist",
+      "sourceType": "operator's own site (Tooth Tooth)",
+      "address": "神戸市中央区御幸通8-1-6 神戸国際会館11F",
+      "operatingEvidence": "News dated 2026.12.03: Christmas dinner course on the illuminated rooftop garden.",
+      "hours": "11:00–23:00 (last orders food 22:00, drinks 22:30)",
+      "confidence": "high"
+    },
+    {
+      "name": "Tooth Tooth Fish in the Forest",
+      "kind": "meal",
+      "url": "https://www.toothtooth.com/shoplist",
+      "sourceType": "operator's own site (Tooth Tooth)",
+      "address": "兵庫県神戸市中央区波止場町2-8",
+      "operatingEvidence": "News dated 2026.12.03 (winter party plan) and 2026.12.01 (Christmas buffet with homemade bread).",
+      "hours": "11:00–22:00 (last order 21:00)",
+      "confidence": "high"
+    },
+    {
+      "name": "The Kobe Cruise Concerto",
+      "kind": "scenic",
+      "url": "https://www.thekobecruise.com/",
+      "sourceType": "operator's own site",
+      "address": "Boarding: \"神戸ハーバーランドumieモザイク1F\"",
+      "operatingEvidence": "Status for 13 December 2026 shows all Concerto cruises running; Christmas cruises 18–25 December 2026. From February 2027 vessel, boarding point or times may change because of the umie Mosaic renovation.",
+      "hours": "Lunch 12:30–14:15, Tea 14:45–16:15, Twilight 17:00–18:45, Night 19:15–21:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Nankinmachi (Kobe Chinatown)",
+      "kind": "market",
+      "url": "https://www.nankinmachi.or.jp/access/",
+      "sourceType": "operator's own site (南京町商店街振興組合)",
+      "address": "Association office: 〒650-0023 兵庫県神戸市中央区栄町通１丁目３−１８; street adjoins Sakaemachi-dori to the south",
+      "operatingEvidence": "Homepage news dated 30 October 2026: Lantern Fair 28 November to 25 December; 2027 Spring Festival dates set. No district-wide closing day; hours vary by shop.",
+      "hours": "Varies by shop; association office weekdays 11:00–17:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "UCC Coffee Museum",
+      "kind": "museum",
+      "url": "https://www.ucc.co.jp/museum/",
+      "sourceType": "operator's own site (UCC)",
+      "address": "〒650-0046 神戸市中央区港島中町6丁目6-2",
+      "operatingEvidence": "Notices dated 20 November 2026 (joint tour on 20 December) and 6 November 2026 (November tasting corner).",
+      "hours": "\"10:00～17:00（要・事前予約）\"; closed \"毎週月曜・火曜日（祝日の場合は開館）、年末年始\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Rokko Garden Terrace",
+      "kind": "scenic",
+      "url": "https://www.rokkosan.com/gt/",
+      "sourceType": "operator's own site (Rokkosan)",
+      "address": "〒657-0101 神戸市灘区六甲山町五介山1877-9",
+      "operatingEvidence": "Hours shown as of 2026.12.13; notice dated 12.04: \"六甲山天覧台は2026年12月10日～2027年7月上旬（予定）まで閉鎖いたします\".",
+      "hours": "9:30–20:00 on 13 December 2026; regular closing days not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Bigot no Mise (Kobe Kokusai Kaikan)",
+      "kind": "bakery",
+      "url": "https://www.bigot.co.jp/",
+      "sourceType": "operator's own site",
+      "address": "〒651-0087 兵庫県神戸市中央区御幸通8-1-6 神戸国際会館B2F",
+      "operatingEvidence": "News dated 2026年11月12日 (Christmas Dinner 2026) and 2026年11月05日.",
+      "hours": "10:00–20:00; closing days follow Kobe Kokusai Kaikan SOL",
+      "confidence": "high"
+    },
+    {
+      "name": "Isuzu Bakery (Honten)",
+      "kind": "bakery",
+      "url": "https://isuzu-bakery.jp/?cat=5",
+      "sourceType": "operator's own site",
+      "address": "兵庫県神戸市中央区布引町2-1-4",
+      "operatingEvidence": "Homepage news dated 26/10/9 and 26/9/8 (\"社内研修に伴う営業時間短縮のお知らせ\"); 80th-anniversary event 26/7/6.",
+      "hours": "8:00～20:00 (closing days not stated)",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Freundlieb",
+      "reason": "Official site has a certificate error (hostname not in certificate); not bypassed.",
+      "url": "https://www.freundlieb.jp/"
+    },
+    {
+      "name": "Kobe Fashion Museum",
+      "reason": "Official domain did not resolve (DNS failure); not evidence of closure.",
+      "url": "https://www.fashionmuseum.or.jp/"
+    },
+    {
+      "name": "Takenaka Carpentry Tools Museum",
+      "reason": "Official site returned nothing readable.",
+      "url": "https://www.dougukan.jp/"
+    },
+    {
+      "name": "Roushouki",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.roushouki.com/"
+    },
+    {
+      "name": "Nishimura Coffee (Nakayamate Honten)",
+      "reason": "Homepage gives hours but no address; shop page refused automated reading (HTTP 403).",
+      "url": "https://kobe-nishimura.jp/"
+    },
+    {
+      "name": "Arima Onsen Kin no Yu / Gin no Yu",
+      "reason": "Official page text unreadable (character-encoding error); address and hours not readable.",
+      "url": "https://arimaspa-kingin.jp/"
+    },
+    {
+      "name": "Kobe Suma Sea World",
+      "reason": "Official domain tried did not resolve (DNS failure).",
+      "url": "https://www.kobe-sumaseaworld.jp/"
+    },
+    {
+      "name": "umie (Kobe Harborland)",
+      "reason": "TLS error on official site; not bypassed.",
+      "url": "https://www.umie.jp/"
+    },
+    {
+      "name": "Kobe Oji Zoo",
+      "reason": "Official site shows address but no hours, dated notices or operating evidence; hours page 404.",
+      "url": "https://www.kobe-ojizoo.jp/"
+    },
+    {
+      "name": "Kiku-Masamune Sake Brewery Museum",
+      "reason": "Page read gives no address or dated content; access page 404.",
+      "url": "https://www.kikumasamune.co.jp/kinenkan/"
+    },
+    {
+      "name": "Kobe Plaisir",
+      "reason": "Page read gives no address and no dated content.",
+      "url": "https://www.kobe-plaisir.jp/"
+    },
+    {
+      "name": "Juchheim (Kobe main shop)",
+      "reason": "Homepage has 2026 news but no Kobe shop address; shop page not read.",
+      "url": "https://www.juchheim.co.jp/"
+    },
+    {
+      "name": "Akashi Kaikyo Bridge World tour",
+      "reason": "Applications open for 2026, but no meeting location or address found on pages read (outline page 404).",
+      "url": "https://www.jb-honshi.co.jp/bridgeworld/"
+    },
+    {
+      "name": "Starbucks Coffee Kobe Kitano Ijinkan",
+      "reason": "Official store page not located (store ID tried was a different branch); third-party listings not used.",
+      "url": "https://store.starbucks.co.jp/detail-1093/"
+    },
+    {
+      "name": "Kobe harbor or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterside meal in Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset view by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-first neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local lunch",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Japan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Kobe harbor or waterfront walk and A waterside meal in Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Kobe harbor or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A waterside meal in Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Japan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Kobe harbor or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Kobe harbor or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Kobe harbor or waterfront walk and A waterside meal in Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Japan near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Kobe harbor or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Kobe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Kobe Port Tower",
+        "Kobe City Museum",
+        "Kobe Nunobiki Herb Gardens & Ropeway",
+        "Weathercock House"
+      ],
+      "bestFirstTimers": [
+        "Kobe Port Tower",
+        "Nankinmachi (Kobe Chinatown)",
+        "Ikuta Shrine",
+        "Kobe Maritime Museum"
+      ],
+      "bestRestaurants": [
+        "Mouriya (Honten)",
+        "Sakabayashi (Kobe Shushinkan)",
+        "Tooth Tooth Garden Restaurant",
+        "Tooth Tooth Fish in the Forest"
+      ],
+      "bestBudget": [
+        "Ikuta Shrine",
+        "Hakutsuru Sake Brewery Museum",
+        "Nankinmachi (Kobe Chinatown)",
+        "Disaster Reduction and Human Renovation Institution"
+      ],
+      "bestLuxury": [
+        "Mouriya (Honten)",
+        "Main Bar Emerald (Hotel Okura Kobe)",
+        "Dining Igrek (Kobe Kitano Hotel)",
+        "The Kobe Cruise Concerto"
+      ],
+      "bestCouples": [
+        "The Kobe Cruise Concerto",
+        "Tooth Tooth Garden Restaurant",
+        "VIEW BAR (Kobe Meriken Park Oriental Hotel)",
+        "Rokko Garden Terrace"
+      ],
+      "bestKids": [
+        "Kobe Anpanman Children's Museum & Mall",
+        "Kobe Maritime Museum",
+        "Kobe Nunobiki Herb Gardens & Ropeway",
+        "Kobe Port Tower"
+      ],
+      "bestSolo": [
+        "Hyogo Prefectural Museum of Art",
+        "Disaster Reduction and Human Renovation Institution",
+        "Kobe City Museum",
+        "UCC Coffee Museum"
+      ],
+      "bestUnique": [
+        "Kobe Shushinkan Brewery",
+        "Hakutsuru Sake Brewery Museum",
+        "UCC Coffee Museum",
+        "Rokko Garden Terrace"
+      ],
+      "bestBreakfast": [
+        "Dining Igrek (Kobe Kitano Hotel)",
+        "Salon15 Tooth Tooth",
+        "Isuzu Bakery (Honten)"
+      ],
+      "bestLunch": [
+        "Sakabayashi (Kobe Shushinkan)",
+        "Tooth Tooth Fish in the Forest",
+        "Nankinmachi (Kobe Chinatown)",
+        "Patisserie Tooth Tooth (Sannomiya)"
+      ],
+      "bestDinner": [
+        "Mouriya (Honten)",
+        "Tooth Tooth Garden Restaurant",
+        "Sakabayashi (Kobe Shushinkan)"
+      ],
+      "bestCocktails": [
+        "Main Bar Emerald (Hotel Okura Kobe)",
+        "VIEW BAR (Kobe Meriken Park Oriental Hotel)",
+        "Ready go round café & bar (Kobe Port Tower)"
+      ],
+      "bestBakeries": [
+        "Isuzu Bakery (Honten)",
+        "Bigot no Mise (Kobe Kokusai Kaikan)",
+        "Donq (Sannomiya)",
+        "Patisserie Tooth Tooth (Sannomiya)"
+      ],
+      "bestCoffee": [
+        "UCC Coffee Museum",
+        "Salon15 Tooth Tooth",
+        "Ready go round café & bar (Kobe Port Tower)",
+        "Patisserie Tooth Tooth (Sannomiya)"
+      ]
+    },
+    "queries": {
+      "Kobe Port Tower": "Kobe Port Tower 5-5 Hatoba-cho Chuo-ku Kobe",
+      "Ready go round café & bar (Kobe Port Tower)": "Ready go round cafe & bar Kobe Port Tower 5-5 Hatoba-cho Chuo-ku Kobe",
+      "Kobe City Museum": "Kobe City Museum 24 Kyomachi Chuo-ku Kobe",
+      "Hyogo Prefectural Museum of Art": "Hyogo Prefectural Museum of Art 1-1-1 Wakinohama Kaigan-dori Chuo-ku Kobe",
+      "Kobe Maritime Museum": "Kobe Maritime Museum 2-2 Hatoba-cho Chuo-ku Kobe",
+      "Ikuta Shrine": "Ikuta Shrine 1-2-1 Shimoyamate-dori Chuo-ku Kobe",
+      "Kobe Nunobiki Herb Gardens & Ropeway": "Kobe Nunobiki Herb Gardens & Ropeway 1-4-3 Kitano-cho Chuo-ku Kobe",
+      "Disaster Reduction and Human Renovation Institution": "Disaster Reduction and Human Renovation Institution 1-5-2 Wakinohama Kaigan-dori Chuo-ku Kobe",
+      "Kobe Anpanman Children's Museum & Mall": "Kobe Anpanman Children's Museum & Mall 1-6-2 Higashi Kawasaki-cho Chuo-ku Kobe",
+      "Hakutsuru Sake Brewery Museum": "Hakutsuru Sake Brewery Museum 4-5-5 Sumiyoshi Minami-machi Higashinada-ku Kobe",
+      "Dining Igrek (Kobe Kitano Hotel)": "Kobe Kitano Hotel 3-3-20 Yamamoto-dori Chuo-ku Kobe",
+      "Mouriya (Honten)": "Mouriya Honten 2-1-17 Shimoyamate-dori Chuo-ku Kobe",
+      "Weathercock House": "Weathercock House Kazamidori no Yakata 3-13-3 Kitano-cho Chuo-ku Kobe",
+      "Kobe Shushinkan Brewery": "Kobe Shushinkan Brewery 1-8-17 Mikagezuka-machi Higashinada-ku Kobe",
+      "Sakabayashi (Kobe Shushinkan)": "Sakabayashi Kobe Shushinkan 1-8-17 Mikagezuka-machi Higashinada-ku Kobe",
+      "Donq (Sannomiya)": "Donq Sannomiya 2-9-6 Sannomiya-cho Chuo-ku Kobe",
+      "VIEW BAR (Kobe Meriken Park Oriental Hotel)": "Kobe Meriken Park Oriental Hotel 5-6 Hatoba-cho Chuo-ku Kobe",
+      "Main Bar Emerald (Hotel Okura Kobe)": "Hotel Okura Kobe 2-1 Hatoba-cho Chuo-ku Kobe",
+      "Patisserie Tooth Tooth (Sannomiya)": "Patisserie Tooth Tooth 1-4-11 Sannomiya-cho Chuo-ku Kobe",
+      "Salon15 Tooth Tooth": "Salon15 Tooth Tooth 15 Naniwa-machi Chuo-ku Kobe",
+      "Tooth Tooth Garden Restaurant": "Tooth Tooth Garden Restaurant Kobe Kokusai Kaikan 8-1-6 Goko-dori Chuo-ku Kobe",
+      "Tooth Tooth Fish in the Forest": "Tooth Tooth Fish in the Forest 2-8 Hatoba-cho Chuo-ku Kobe",
+      "The Kobe Cruise Concerto": "The Kobe Cruise Concerto umie Mosaic Harborland Higashi Kawasaki-cho Kobe",
+      "Nankinmachi (Kobe Chinatown)": "Nankinmachi Sakaemachi-dori Chuo-ku Kobe",
+      "UCC Coffee Museum": "UCC Coffee Museum 6-6-2 Minatojima Nakamachi Chuo-ku Kobe",
+      "Rokko Garden Terrace": "Rokko Garden Terrace 1877-9 Gosukeyama Rokkosan-cho Nada-ku Kobe",
+      "Bigot no Mise (Kobe Kokusai Kaikan)": "Bigot no Mise Kobe Kokusai Kaikan 8-1-6 Goko-dori Chuo-ku Kobe",
+      "Isuzu Bakery (Honten)": "Isuzu Bakery 2-1-4 Nunobiki-cho Chuo-ku Kobe"
+    },
+    "summary": "Harbour sights, museums, Kitano and Mount Rokko viewpoints and sake breweries, with breakfast spots, bakeries, dinners and hotel bars checked against their own websites.",
+    "highlights": [
+      "Kobe Port Tower",
+      "Kobe City Museum",
+      "Kobe Nunobiki Herb Gardens & Ropeway",
+      "Disaster Reduction and Human Renovation Institution"
+    ],
+    "tip": "Avoid Mondays for museums: Kobe City Museum, the Hyogo Prefectural Museum of Art, Kobe Maritime Museum and the Disaster Reduction and Human Renovation Institution all close that day, the UCC Coffee Museum closes Mondays and Tuesdays, and Sakabayashi closes on Wednesdays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays for most museums",
+        "copy": "Kobe City Museum, the Hyogo Prefectural Museum of Art, Kobe Maritime Museum and the Disaster Reduction and Human Renovation Institution close on Mondays, and the UCC Coffee Museum closes Mondays and Tuesdays. Sakabayashi closes on Wednesdays, while Kobe Port Tower is open year-round apart from maintenance days and private hire."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book ahead for two museums",
+        "copy": "The Kobe Anpanman Children's Museum & Mall requires a timed web ticket bought in advance, on sale through asoview from 10:00 28 days before your visit. The UCC Coffee Museum opens 10:00–17:00 by advance reservation only."
+      },
+      {
+        "label": "Walk-ins and cancellations",
+        "value": "Same-day cruises, strict dinner rules",
+        "copy": "The Kobe Cruise Concerto sells same-day tickets unless a cruise or event is sold out. Sakabayashi takes online bookings up to a year ahead and charges the full amount for cancellations on the day, or after 15:00 the day before."
+      },
+      {
+        "label": "Free entry and weather",
+        "value": "Free days and rooftop closures",
+        "copy": "The Disaster Reduction and Human Renovation Institution is free on the 17th of each month (the 18th if the 17th is a closing day), and the Hakutsuru Sake Brewery Museum is always free and self-guided. Kobe Port Tower's rooftop deck may close without notice in rain or strong wind."
+      }
+    ],
+    "dek": "Base yourself between Sannomiya and the harbour, keep Mondays for Kitano and Mount Rokko rather than museums, and book the Anpanman museum and UCC Coffee Museum in advance.",
+    "intro": [
+      "Several of Kobe's harbour sights sit side by side in Hatoba-cho. Kobe Port Tower is open year-round apart from maintenance days and private hire, with its observation floors and rooftop deck running 9:00–23:00 (last entry 22:30), though the rooftop may close without notice in rain or strong wind. Next door, Kobe Maritime Museum opens 10:00–18:00 and closes on Mondays; its exhibition of bird's-eye views of the city and port by artist Daisuke Aoyama runs from 5 December 2026 to 24 January 2027. For time on the water, The Kobe Cruise Concerto boards at umie Mosaic in Harborland and sells same-day tickets unless sold out.",
+      "For history and art, Kobe City Museum in the old settlement opens 9:30–17:30, staying open until 20:00 on Fridays and Saturdays, and closes on Mondays. Further east at HAT Kobe, the Hyogo Prefectural Museum of Art opens 10:00–18:00 and also closes on Mondays. Close by, the Disaster Reduction and Human Renovation Institution opens 9:30–17:30 with last entry at 16:30, closes on Mondays and is free on the 17th of each month. Its exhibition on 30 years of joint work between disaster researchers and designers runs until 28 March 2027.",
+      "Uphill, Ikuta Shrine's gates close at 17:00, and Weathercock House in Kitano closes one day a month, so check its notices before you go. From Kitano-cho, the Kobe Nunobiki Herb Gardens & Ropeway posts its ropeway hours day by day, and its winter fair runs until 21 January 2027. Higher up, Rokko Garden Terrace's hours also change with the season, and the nearby Rokko Tenrandai viewpoint is closed from 10 December 2026 until early July 2027 (planned). On Port Island, the UCC Coffee Museum opens by reservation and closes Mondays and Tuesdays.",
+      "In the sake district, the Hakutsuru Sake Brewery Museum is free and self-guided from 9:30 to 16:30, and Kobe Shushinkan's restaurant Sakabayashi serves lunch from 11:30 and dinner from 17:30, closing on Wednesdays. Back in the centre, Dining Igrek at the Kobe Kitano Hotel serves breakfast from 7:00 with last orders at 10:00, Nankinmachi has no district-wide closing day though each shop sets its own hours, and Isuzu Bakery's main shop on Nunobiki-cho opens 8:00–20:00. For a nightcap, Main Bar Emerald at Hotel Okura Kobe looks over the hotel's Japanese garden."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at Kobe Port Tower (9:00–23:00, last entry 22:30), then walk next door to Kobe Maritime Museum, remembering that it closes on Mondays."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Dining Igrek in the Kobe Kitano Hotel from 7:00 (last orders 10:00), or at Salon15 Tooth Tooth, whose morning salon opens at 8:00 on weekends and holidays."
+      ],
+      [
+        "Before booking",
+        "Buy timed web tickets for the Kobe Anpanman Children's Museum & Mall in advance, reserve the UCC Coffee Museum (closed Mondays and Tuesdays), and avoid Wednesdays for Sakabayashi, its weekly closing day."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability; hours for Kobe Nunobiki Herb Gardens & Ropeway and Rokko Garden Terrace are the day's posted hours on 13 December 2026 and change with the season. Sites that could not be read: Freundlieb (certificate error), Kobe Fashion Museum and Kobe Suma Sea World (domains did not resolve), umie (TLS error), Takenaka Carpentry Tools Museum (empty page), Roushouki and Nishimura Coffee's shop page (HTTP 403), and Arima Onsen Kin no Yu / Gin no Yu (garbled encoding). Kobe Oji Zoo's site showed no hours or dated notices. Published only partially: hours were not shown for Mouriya (Honten), Kobe Anpanman Children's Museum & Mall, Weathercock House, Donq (Sannomiya), VIEW BAR, Main Bar Emerald and Kobe Shushinkan Brewery; Weathercock House's monthly closing day was read from a single notice; Nankinmachi publishes only its association office address and no shop hours; the Hyogo Prefectural Museum of Art site is running in a simplified form. Kobe Kitano Hotel lists two different lunch start times (11:30 and 12:00) for Dining Igrek. One automated read of the Rokko Garden Terrace page reported text addressed to an AI, but a second read found none, so nothing could be quoted.",
+  "injectionLikeText": []
+}

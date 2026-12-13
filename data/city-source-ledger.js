@@ -5,6 +5,634 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Kobe, Japan": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-13",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability; hours for Kobe Nunobiki Herb Gardens & Ropeway and Rokko Garden Terrace are the day's posted hours on 13 December 2026 and change with the season. Sites that could not be read: Freundlieb (certificate error), Kobe Fashion Museum and Kobe Suma Sea World (domains did not resolve), umie (TLS error), Takenaka Carpentry Tools Museum (empty page), Roushouki and Nishimura Coffee's shop page (HTTP 403), and Arima Onsen Kin no Yu / Gin no Yu (garbled encoding). Kobe Oji Zoo's site showed no hours or dated notices. Published only partially: hours were not shown for Mouriya (Honten), Kobe Anpanman Children's Museum & Mall, Weathercock House, Donq (Sannomiya), VIEW BAR, Main Bar Emerald and Kobe Shushinkan Brewery; Weathercock House's monthly closing day was read from a single notice; Nankinmachi publishes only its association office address and no shop hours; the Hyogo Prefectural Museum of Art site is running in a simplified form. Kobe Kitano Hotel lists two different lunch start times (11:30 and 12:00) for Dining Igrek. One automated read of the Rokko Garden Terrace page reported text addressed to an AI, but a second read found none, so nothing could be quoted.",
+    "sourceUrls": [
+      "docs/content-research/kobe-2026-12-13.md",
+      "docs/content-research/kobe-2026-12-13.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Freundlieb",
+        "url": "https://www.freundlieb.jp/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site has a certificate error (hostname not in certificate); not bypassed."
+      },
+      {
+        "name": "Kobe Fashion Museum",
+        "url": "https://www.fashionmuseum.or.jp/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official domain did not resolve (DNS failure); not evidence of closure."
+      },
+      {
+        "name": "Takenaka Carpentry Tools Museum",
+        "url": "https://www.dougukan.jp/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site returned nothing readable."
+      },
+      {
+        "name": "Roushouki",
+        "url": "https://www.roushouki.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Nishimura Coffee (Nakayamate Honten)",
+        "url": "https://kobe-nishimura.jp/",
+        "checkedOn": "2026-12-13",
+        "reason": "Homepage gives hours but no address; shop page refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Arima Onsen Kin no Yu / Gin no Yu",
+        "url": "https://arimaspa-kingin.jp/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official page text unreadable (character-encoding error); address and hours not readable."
+      },
+      {
+        "name": "Kobe Suma Sea World",
+        "url": "https://www.kobe-sumaseaworld.jp/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official domain tried did not resolve (DNS failure)."
+      },
+      {
+        "name": "umie (Kobe Harborland)",
+        "url": "https://www.umie.jp/",
+        "checkedOn": "2026-12-13",
+        "reason": "TLS error on official site; not bypassed."
+      },
+      {
+        "name": "Kobe Oji Zoo",
+        "url": "https://www.kobe-ojizoo.jp/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site shows address but no hours, dated notices or operating evidence; hours page 404."
+      },
+      {
+        "name": "Kiku-Masamune Sake Brewery Museum",
+        "url": "https://www.kikumasamune.co.jp/kinenkan/",
+        "checkedOn": "2026-12-13",
+        "reason": "Page read gives no address or dated content; access page 404."
+      },
+      {
+        "name": "Kobe Plaisir",
+        "url": "https://www.kobe-plaisir.jp/",
+        "checkedOn": "2026-12-13",
+        "reason": "Page read gives no address and no dated content."
+      },
+      {
+        "name": "Juchheim (Kobe main shop)",
+        "url": "https://www.juchheim.co.jp/",
+        "checkedOn": "2026-12-13",
+        "reason": "Homepage has 2026 news but no Kobe shop address; shop page not read."
+      },
+      {
+        "name": "Akashi Kaikyo Bridge World tour",
+        "url": "https://www.jb-honshi.co.jp/bridgeworld/",
+        "checkedOn": "2026-12-13",
+        "reason": "Applications open for 2026, but no meeting location or address found on pages read (outline page 404)."
+      },
+      {
+        "name": "Starbucks Coffee Kobe Kitano Ijinkan",
+        "url": "https://store.starbucks.co.jp/detail-1093/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official store page not located (store ID tried was a different branch); third-party listings not used."
+      },
+      {
+        "name": "Kobe harbor or waterfront walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterside meal in Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-first neighborhood walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local lunch",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Japan",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Kobe harbor or waterfront walk and A waterside meal in Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Kobe harbor or waterfront walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A waterside meal in Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Japan",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Kobe harbor or waterfront walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Kobe harbor or waterfront walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Kobe harbor or waterfront walk and A waterside meal in Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Japan near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Kobe harbor or waterfront walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Kobe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Kobe Port Tower": {
+        "url": "https://www.kobe-port-tower.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Notice dated 2026-12-08: the paid floors \"年末年始も通常通り営業いたします\" (open as normal over the New Year). Open \"年中無休\" except maintenance days and private hire; the rooftop deck may close \"予告なく\" in rain or strong wind."
+      },
+      "Ready go round café & bar (Kobe Port Tower)": {
+        "url": "https://www.kobe-port-tower.com/",
+        "sourceType": "operator's own site (Kobe Port Tower)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Listed on the tower's current site, which carries notices dated December 2026, as the 3F café and bar inside the tower."
+      },
+      "Kobe City Museum": {
+        "url": "https://www.kobecitymuseum.jp/",
+        "sourceType": "official public operator (City of Kobe museum)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Notice dated 2026-12-02 on museum volunteers; special exhibition 「大ゴッホ展 アルルの跳ね橋」 listed as on; settlement tours on 12 December 2026 and lectures into 2027."
+      },
+      "Hyogo Prefectural Museum of Art": {
+        "url": "https://www.artm.pref.hyogo.jp/",
+        "sourceType": "official public operator (Hyogo Prefecture)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "News dated 2026-12-13 (newsletter) and 2026-12-10 (workshop registration); Collection Exhibition II 「前衛って何だ!?」 listed as current. The site is running as a simplified version \"PHP脆弱性に係る対応のため\"."
+      },
+      "Kobe Maritime Museum": {
+        "url": "https://kobe-maritime-museum.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "News dated 13 December 2026 (shop closes early on 27 December); exhibition 「鳥瞰図絵師 青山大介が描いたまち・みなと・過去・現代」 runs 5 December 2026 to 24 January 2027."
+      },
+      "Ikuta Shrine": {
+        "url": "https://www.ikutajinja.or.jp/",
+        "sourceType": "operator's own site (the shrine)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Notice (page URL dated 20261113): \"11月13日（金）より御朱印帳袋の授与を再開\"; December limited goshuin offered \"1日より\"."
+      },
+      "Kobe Nunobiki Herb Gardens & Ropeway": {
+        "url": "https://www.kobeherb.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Operating status dated 2026年12月13日; warm-winter fair 1 December 2026 to 21 January 2027; The Veranda Kobe \"2026年4月25日（土）リニューアルオープンしました\"."
+      },
+      "Disaster Reduction and Human Renovation Institution": {
+        "url": "https://www.dri.ne.jp/",
+        "sourceType": "operator's own site (人と防災未来センター)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Notice dated 2026.11.27; exhibition 「防災研究者とデザイナーの協同研究の30年」 runs 3 November 2026 to 28 March 2027; 「2026新着資料紹介」 runs 1 October 2026 to 28 February 2027."
+      },
+      "Kobe Anpanman Children's Museum & Mall": {
+        "url": "https://www.kobe-anpanman.jp/guide/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Homepage announces the new play area 『ぼうけんアイランド』 opening 3 February 2027; guide page: \"ミュージアムご入館には事前に「日時指定WEBチケット」の購入が必要です\", sold via asoview from 10:00, 28 days ahead."
+      },
+      "Hakutsuru Sake Brewery Museum": {
+        "url": "https://www.hakutsuru.co.jp/community/shiryo/",
+        "sourceType": "operator's own site (Hakutsuru Sake Brewing)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Year-end closure 28 December 2026 to 4 January 2027 announced; admission free, \"資料館見学は自由見学です。\"; construction of a new brewing facility limits parking."
+      },
+      "Dining Igrek (Kobe Kitano Hotel)": {
+        "url": "https://www.kobe-kitanohotel.co.jp/",
+        "sourceType": "operator's own site (Kobe Kitano Hotel)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Owner-chef received the \"2026年度「神⼾市⽂化賞」\"; Noël 2026 menu and decorations from November 2026; the hotel's breakfast is also served at lunchtime through the end of March 2027. Restaurants open year-round; booking via TableCheck or phone."
+      },
+      "Mouriya (Honten)": {
+        "url": "https://www.mouriya.co.jp/shop/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Homepage notices dated 2026.12.4 (\"神戸各店2月定休日のお知らせ\") and 2026.11.5 (New Year prices and hours); online reservation page linked."
+      },
+      "Weathercock House": {
+        "url": "https://www.kobe-kazamidori.com/",
+        "sourceType": "operator's own site (風見鶏の館)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Notices dated 2026.06.03, 2026.02.28 (two-house ticket price change from 1 April 2026) and 2026.02.17 naming a \"月に一度の休館日\" (once-a-month closing day) on a third Tuesday."
+      },
+      "Kobe Shushinkan Brewery": {
+        "url": "https://www.shushinkan.co.jp/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "News dated 11 December 2026 (winter-limited unfiltered daiginjo) and 5 December 2026 (year-end schedule); \"定休日：年中無休（年末年始を除く）\"."
+      },
+      "Sakabayashi (Kobe Shushinkan)": {
+        "url": "https://www.shushinkan.co.jp/sakabayashi/",
+        "sourceType": "operator's own site (Kobe Shushinkan)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "December 2026 seasonal menu with Awaji tiger puffer announced 30 November 2026; online booking 24 hours, up to one year ahead."
+      },
+      "Donq (Sannomiya)": {
+        "url": "https://donq.co.jp/shop/kinki",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Shop listed on the official store finder; company news dated 2026/11/27 announces galette des rois sales from 27 December to 15 January 2027."
+      },
+      "VIEW BAR (Kobe Meriken Park Oriental Hotel)": {
+        "url": "https://www.kobe-orientalhotel.co.jp/",
+        "sourceType": "operator's own site (Kobe Meriken Park Oriental Hotel)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Bar listed with live music and private rooms; hotel news dated 2026.12.04 and 2026.12.03."
+      },
+      "Main Bar Emerald (Hotel Okura Kobe)": {
+        "url": "https://www.kobe.hotelokura.co.jp/",
+        "sourceType": "operator's own site (Hotel Okura Kobe)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Described as a bar overlooking the Japanese garden with seasonal fruit cocktails; hotel news dated 2026.12.11 and 2026.12.10."
+      },
+      "Patisserie Tooth Tooth (Sannomiya)": {
+        "url": "https://www.toothtooth.com/shoplist",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "News dated 2026.12.11: Christmas cut cake on sale from 19 December; winter gifts from 1 December 2026."
+      },
+      "Salon15 Tooth Tooth": {
+        "url": "https://www.toothtooth.com/shoplist",
+        "sourceType": "operator's own site (Tooth Tooth)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Shop list notes it opens at 11:00 on 19 and 20 December 2026; Tooth Tooth news dated December 2026."
+      },
+      "Tooth Tooth Garden Restaurant": {
+        "url": "https://www.toothtooth.com/shoplist",
+        "sourceType": "operator's own site (Tooth Tooth)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "News dated 2026.12.03: Christmas dinner course on the illuminated rooftop garden."
+      },
+      "Tooth Tooth Fish in the Forest": {
+        "url": "https://www.toothtooth.com/shoplist",
+        "sourceType": "operator's own site (Tooth Tooth)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "News dated 2026.12.03 (winter party plan) and 2026.12.01 (Christmas buffet with homemade bread)."
+      },
+      "The Kobe Cruise Concerto": {
+        "url": "https://www.thekobecruise.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Status for 13 December 2026 shows all Concerto cruises running; Christmas cruises 18–25 December 2026. From February 2027 vessel, boarding point or times may change because of the umie Mosaic renovation."
+      },
+      "Nankinmachi (Kobe Chinatown)": {
+        "url": "https://www.nankinmachi.or.jp/access/",
+        "sourceType": "operator's own site (南京町商店街振興組合)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Homepage news dated 30 October 2026: Lantern Fair 28 November to 25 December; 2027 Spring Festival dates set. No district-wide closing day; hours vary by shop."
+      },
+      "UCC Coffee Museum": {
+        "url": "https://www.ucc.co.jp/museum/",
+        "sourceType": "operator's own site (UCC)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Notices dated 20 November 2026 (joint tour on 20 December) and 6 November 2026 (November tasting corner)."
+      },
+      "Rokko Garden Terrace": {
+        "url": "https://www.rokkosan.com/gt/",
+        "sourceType": "operator's own site (Rokkosan)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Hours shown as of 2026.12.13; notice dated 12.04: \"六甲山天覧台は2026年12月10日～2027年7月上旬（予定）まで閉鎖いたします\"."
+      },
+      "Bigot no Mise (Kobe Kokusai Kaikan)": {
+        "url": "https://www.bigot.co.jp/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "News dated 2026年11月12日 (Christmas Dinner 2026) and 2026年11月05日."
+      },
+      "Isuzu Bakery (Honten)": {
+        "url": "https://isuzu-bakery.jp/?cat=5",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Homepage news dated 26/10/9 and 26/9/8 (\"社内研修に伴う営業時間短縮のお知らせ\"); 80th-anniversary event 26/7/6."
+      }
+    }
+  },
   "Yokohama, Japan": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-13",

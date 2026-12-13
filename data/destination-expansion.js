@@ -22566,4 +22566,113 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 29 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Kobe, Japan: source review of 2026-12-13 (docs/content-research/kobe-2026-12-13.md).
+  {
+    const cityKey = "Kobe, Japan";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Kobe Port Tower","Kobe City Museum","Kobe Nunobiki Herb Gardens & Ropeway","Weathercock House"],
+      bestFirstTimers: ["Kobe Port Tower","Nankinmachi (Kobe Chinatown)","Ikuta Shrine","Kobe Maritime Museum"],
+      bestRestaurants: ["Mouriya (Honten)","Sakabayashi (Kobe Shushinkan)","Tooth Tooth Garden Restaurant","Tooth Tooth Fish in the Forest"],
+      bestBudget: ["Ikuta Shrine","Hakutsuru Sake Brewery Museum","Nankinmachi (Kobe Chinatown)","Disaster Reduction and Human Renovation Institution"],
+      bestLuxury: ["Mouriya (Honten)","Main Bar Emerald (Hotel Okura Kobe)","Dining Igrek (Kobe Kitano Hotel)","The Kobe Cruise Concerto"],
+      bestCouples: ["The Kobe Cruise Concerto","Tooth Tooth Garden Restaurant","VIEW BAR (Kobe Meriken Park Oriental Hotel)","Rokko Garden Terrace"],
+      bestKids: ["Kobe Anpanman Children's Museum & Mall","Kobe Maritime Museum","Kobe Nunobiki Herb Gardens & Ropeway","Kobe Port Tower"],
+      bestSolo: ["Hyogo Prefectural Museum of Art","Disaster Reduction and Human Renovation Institution","Kobe City Museum","UCC Coffee Museum"],
+      bestUnique: ["Kobe Shushinkan Brewery","Hakutsuru Sake Brewery Museum","UCC Coffee Museum","Rokko Garden Terrace"],
+      bestBreakfast: ["Dining Igrek (Kobe Kitano Hotel)","Salon15 Tooth Tooth","Isuzu Bakery (Honten)"],
+      bestLunch: ["Sakabayashi (Kobe Shushinkan)","Tooth Tooth Fish in the Forest","Nankinmachi (Kobe Chinatown)","Patisserie Tooth Tooth (Sannomiya)"],
+      bestDinner: ["Mouriya (Honten)","Tooth Tooth Garden Restaurant","Sakabayashi (Kobe Shushinkan)"],
+      bestCocktails: ["Main Bar Emerald (Hotel Okura Kobe)","VIEW BAR (Kobe Meriken Park Oriental Hotel)","Ready go round café & bar (Kobe Port Tower)"],
+      bestBakeries: ["Isuzu Bakery (Honten)","Bigot no Mise (Kobe Kokusai Kaikan)","Donq (Sannomiya)","Patisserie Tooth Tooth (Sannomiya)"],
+      bestCoffee: ["UCC Coffee Museum","Salon15 Tooth Tooth","Ready go round café & bar (Kobe Port Tower)","Patisserie Tooth Tooth (Sannomiya)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Kobe Port Tower": "Kobe Port Tower 5-5 Hatoba-cho Chuo-ku Kobe",
+      "Kobe City Museum": "Kobe City Museum 24 Kyomachi Chuo-ku Kobe",
+      "Kobe Nunobiki Herb Gardens & Ropeway": "Kobe Nunobiki Herb Gardens & Ropeway 1-4-3 Kitano-cho Chuo-ku Kobe",
+      "Weathercock House": "Weathercock House Kazamidori no Yakata 3-13-3 Kitano-cho Chuo-ku Kobe",
+      "Nankinmachi (Kobe Chinatown)": "Nankinmachi Sakaemachi-dori Chuo-ku Kobe",
+      "Ikuta Shrine": "Ikuta Shrine 1-2-1 Shimoyamate-dori Chuo-ku Kobe",
+      "Kobe Maritime Museum": "Kobe Maritime Museum 2-2 Hatoba-cho Chuo-ku Kobe",
+      "Mouriya (Honten)": "Mouriya Honten 2-1-17 Shimoyamate-dori Chuo-ku Kobe",
+      "Sakabayashi (Kobe Shushinkan)": "Sakabayashi Kobe Shushinkan 1-8-17 Mikagezuka-machi Higashinada-ku Kobe",
+      "Tooth Tooth Garden Restaurant": "Tooth Tooth Garden Restaurant Kobe Kokusai Kaikan 8-1-6 Goko-dori Chuo-ku Kobe",
+      "Tooth Tooth Fish in the Forest": "Tooth Tooth Fish in the Forest 2-8 Hatoba-cho Chuo-ku Kobe",
+      "Hakutsuru Sake Brewery Museum": "Hakutsuru Sake Brewery Museum 4-5-5 Sumiyoshi Minami-machi Higashinada-ku Kobe",
+      "Disaster Reduction and Human Renovation Institution": "Disaster Reduction and Human Renovation Institution 1-5-2 Wakinohama Kaigan-dori Chuo-ku Kobe",
+      "Main Bar Emerald (Hotel Okura Kobe)": "Hotel Okura Kobe 2-1 Hatoba-cho Chuo-ku Kobe",
+      "Dining Igrek (Kobe Kitano Hotel)": "Kobe Kitano Hotel 3-3-20 Yamamoto-dori Chuo-ku Kobe",
+      "The Kobe Cruise Concerto": "The Kobe Cruise Concerto umie Mosaic Harborland Higashi Kawasaki-cho Kobe",
+      "VIEW BAR (Kobe Meriken Park Oriental Hotel)": "Kobe Meriken Park Oriental Hotel 5-6 Hatoba-cho Chuo-ku Kobe",
+      "Rokko Garden Terrace": "Rokko Garden Terrace 1877-9 Gosukeyama Rokkosan-cho Nada-ku Kobe",
+      "Kobe Anpanman Children's Museum & Mall": "Kobe Anpanman Children's Museum & Mall 1-6-2 Higashi Kawasaki-cho Chuo-ku Kobe",
+      "Hyogo Prefectural Museum of Art": "Hyogo Prefectural Museum of Art 1-1-1 Wakinohama Kaigan-dori Chuo-ku Kobe",
+      "UCC Coffee Museum": "UCC Coffee Museum 6-6-2 Minatojima Nakamachi Chuo-ku Kobe",
+      "Kobe Shushinkan Brewery": "Kobe Shushinkan Brewery 1-8-17 Mikagezuka-machi Higashinada-ku Kobe",
+      "Salon15 Tooth Tooth": "Salon15 Tooth Tooth 15 Naniwa-machi Chuo-ku Kobe",
+      "Isuzu Bakery (Honten)": "Isuzu Bakery 2-1-4 Nunobiki-cho Chuo-ku Kobe",
+      "Patisserie Tooth Tooth (Sannomiya)": "Patisserie Tooth Tooth 1-4-11 Sannomiya-cho Chuo-ku Kobe",
+      "Ready go round café & bar (Kobe Port Tower)": "Ready go round cafe & bar Kobe Port Tower 5-5 Hatoba-cho Chuo-ku Kobe",
+      "Bigot no Mise (Kobe Kokusai Kaikan)": "Bigot no Mise Kobe Kokusai Kaikan 8-1-6 Goko-dori Chuo-ku Kobe",
+      "Donq (Sannomiya)": "Donq Sannomiya 2-9-6 Sannomiya-cho Chuo-ku Kobe"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Kobe" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Harbour sights, museums, Kitano and Mount Rokko viewpoints and sake breweries, with breakfast spots, bakeries, dinners and hotel bars checked against their own websites.";
+    cityGuide.highlights = ["Kobe Port Tower","Kobe City Museum","Kobe Nunobiki Herb Gardens & Ropeway","Disaster Reduction and Human Renovation Institution"];
+    cityGuide.tip = "Avoid Mondays for museums: Kobe City Museum, the Hyogo Prefectural Museum of Art, Kobe Maritime Museum and the Disaster Reduction and Human Renovation Institution all close that day, the UCC Coffee Museum closes Mondays and Tuesdays, and Sakabayashi closes on Wednesdays.";
+    data.destinationFacts[cityKey] = "Avoid Mondays for museums: Kobe City Museum, the Hyogo Prefectural Museum of Art, Kobe Maritime Museum and the Disaster Reduction and Human Renovation Institution all close that day, the UCC Coffee Museum closes Mondays and Tuesdays, and Sakabayashi closes on Wednesdays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Harbour sights, museums, Kitano and Mount Rokko viewpoints and sake breweries, with breakfast spots, bakeries, dinners and hotel bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays for most museums",
+        "copy": "Kobe City Museum, the Hyogo Prefectural Museum of Art, Kobe Maritime Museum and the Disaster Reduction and Human Renovation Institution close on Mondays, and the UCC Coffee Museum closes Mondays and Tuesdays. Sakabayashi closes on Wednesdays, while Kobe Port Tower is open year-round apart from maintenance days and private hire."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book ahead for two museums",
+        "copy": "The Kobe Anpanman Children's Museum & Mall requires a timed web ticket bought in advance, on sale through asoview from 10:00 28 days before your visit. The UCC Coffee Museum opens 10:00–17:00 by advance reservation only."
+      },
+      {
+        "label": "Walk-ins and cancellations",
+        "value": "Same-day cruises, strict dinner rules",
+        "copy": "The Kobe Cruise Concerto sells same-day tickets unless a cruise or event is sold out. Sakabayashi takes online bookings up to a year ahead and charges the full amount for cancellations on the day, or after 15:00 the day before."
+      },
+      {
+        "label": "Free entry and weather",
+        "value": "Free days and rooftop closures",
+        "copy": "The Disaster Reduction and Human Renovation Institution is free on the 17th of each month (the 18th if the 17th is a closing day), and the Hakutsuru Sake Brewery Museum is always free and self-guided. Kobe Port Tower's rooftop deck may close without notice in rain or strong wind."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Base yourself between Sannomiya and the harbour, keep Mondays for Kitano and Mount Rokko rather than museums, and book the Anpanman museum and UCC Coffee Museum in advance.",
+      intro: [
+        "Several of Kobe's harbour sights sit side by side in Hatoba-cho. Kobe Port Tower is open year-round apart from maintenance days and private hire, with its observation floors and rooftop deck running 9:00–23:00 (last entry 22:30), though the rooftop may close without notice in rain or strong wind. Next door, Kobe Maritime Museum opens 10:00–18:00 and closes on Mondays; its exhibition of bird's-eye views of the city and port by artist Daisuke Aoyama runs from 5 December 2026 to 24 January 2027. For time on the water, The Kobe Cruise Concerto boards at umie Mosaic in Harborland and sells same-day tickets unless sold out.",
+        "For history and art, Kobe City Museum in the old settlement opens 9:30–17:30, staying open until 20:00 on Fridays and Saturdays, and closes on Mondays. Further east at HAT Kobe, the Hyogo Prefectural Museum of Art opens 10:00–18:00 and also closes on Mondays. Close by, the Disaster Reduction and Human Renovation Institution opens 9:30–17:30 with last entry at 16:30, closes on Mondays and is free on the 17th of each month. Its exhibition on 30 years of joint work between disaster researchers and designers runs until 28 March 2027.",
+        "Uphill, Ikuta Shrine's gates close at 17:00, and Weathercock House in Kitano closes one day a month, so check its notices before you go. From Kitano-cho, the Kobe Nunobiki Herb Gardens & Ropeway posts its ropeway hours day by day, and its winter fair runs until 21 January 2027. Higher up, Rokko Garden Terrace's hours also change with the season, and the nearby Rokko Tenrandai viewpoint is closed from 10 December 2026 until early July 2027 (planned). On Port Island, the UCC Coffee Museum opens by reservation and closes Mondays and Tuesdays.",
+        "In the sake district, the Hakutsuru Sake Brewery Museum is free and self-guided from 9:30 to 16:30, and Kobe Shushinkan's restaurant Sakabayashi serves lunch from 11:30 and dinner from 17:30, closing on Wednesdays. Back in the centre, Dining Igrek at the Kobe Kitano Hotel serves breakfast from 7:00 with last orders at 10:00, Nankinmachi has no district-wide closing day though each shop sets its own hours, and Isuzu Bakery's main shop on Nunobiki-cho opens 8:00–20:00. For a nightcap, Main Bar Emerald at Hotel Okura Kobe looks over the hotel's Japanese garden."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at Kobe Port Tower (9:00–23:00, last entry 22:30), then walk next door to Kobe Maritime Museum, remembering that it closes on Mondays."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Dining Igrek in the Kobe Kitano Hotel from 7:00 (last orders 10:00), or at Salon15 Tooth Tooth, whose morning salon opens at 8:00 on weekends and holidays."
+        ],
+        [
+          "Before booking",
+          "Buy timed web tickets for the Kobe Anpanman Children's Museum & Mall in advance, reserve the UCC Coffee Museum (closed Mondays and Tuesdays), and avoid Wednesdays for Sakabayashi, its weekly closing day."
+        ]
+      ],
+      trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
