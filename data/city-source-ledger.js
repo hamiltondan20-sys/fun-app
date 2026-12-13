@@ -5,6 +5,683 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Gdansk, Poland": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-13",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Hours for Eliksir and Puro Gdańsk come from undated pages; Brovarnia, Restauracja Hotelu Gdańsk, Montownia Food Hall and Sowa (ul. Długa 13-17) publish no opening hours on the pages read; St Mary's Basilica and Oliwa Archcathedral publish Mass times but not visiting hours; the Museum of the Second World War and European Solidarity Centre show only daily or conflicting hours; Wisłoujście Fortress lists year-round hours but also says it opens seasonally from April to September; Hevelianum publishes holiday closures only for 2025. The National Maritime Museum hours are stated as valid until 31 December 2026. Sites that could not be read: Pod Łososiem, Pellowski, Gvara, Fishmarkt and Granaria (certificate errors), Bar Mleczny Neptun, Hilton Gdańsk and Pierogarnia u Dzika (403), Drukarnia Café and Gdańsk Shakespeare Theatre (connection refused), Pierogarnia Mandu, Flisak 76, Tawerna Mestwin and Hotel Królewski (DNS failures), and Hala Targowa (empty page). Only one bakery and two coffee stops could be confirmed.",
+    "sourceUrls": [
+      "docs/content-research/gdansk-2026-12-13.md",
+      "docs/content-research/gdansk-2026-12-13.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Crane (Żuraw)",
+        "url": "https://nmm.pl/en/crane/",
+        "checkedOn": "2026-12-13",
+        "reason": "Closed: \"the Crane will be closed to visitors from December 7, 2026\", reopening planned for the second half of January 2027"
+      },
+      {
+        "name": "Pod Łososiem",
+        "url": "https://podlososiem.com.pl/",
+        "checkedOn": "2026-12-13",
+        "reason": "Certificate error (hostname not in certificate); not bypassed"
+      },
+      {
+        "name": "Gdański Bowke",
+        "url": "https://gdanskibowke.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official homepage readable but shows no address, hours or dated content"
+      },
+      {
+        "name": "Pierogarnia Mandu",
+        "url": "https://mandu.pl/",
+        "checkedOn": "2026-12-13",
+        "reason": "DNS lookup failed (EAI_AGAIN); not evidence of closure"
+      },
+      {
+        "name": "Bar Mleczny Neptun",
+        "url": "https://www.barneptun.pl/",
+        "checkedOn": "2026-12-13",
+        "reason": "HTTP 403 Forbidden"
+      },
+      {
+        "name": "Drukarnia Café",
+        "url": "https://drukarniacafe.pl/",
+        "checkedOn": "2026-12-13",
+        "reason": "Connection refused"
+      },
+      {
+        "name": "Pellowski bakery",
+        "url": "https://pellowski.pl/",
+        "checkedOn": "2026-12-13",
+        "reason": "Certificate error (hostname not in certificate); not bypassed"
+      },
+      {
+        "name": "Flisak 76",
+        "url": "https://flisak76.pl/",
+        "checkedOn": "2026-12-13",
+        "reason": "Own domain did not resolve (ENOTFOUND); only third-party listings found; Eliksir's site mentions Flisak at Chlebnicka 9/10 but its own page returned 404"
+      },
+      {
+        "name": "Hala Targowa",
+        "url": "https://halatargowa.pl/",
+        "checkedOn": "2026-12-13",
+        "reason": "Page returned no readable content"
+      },
+      {
+        "name": "Gdańsk Shakespeare Theatre",
+        "url": "https://www.teatrszekspirowski.pl/en/",
+        "checkedOn": "2026-12-13",
+        "reason": "Connection refused (www and bare domain)"
+      },
+      {
+        "name": "Hotel Podewils",
+        "url": "https://www.podewils.pl/",
+        "checkedOn": "2026-12-13",
+        "reason": "Homepage shows no visitor address, restaurant hours or dated content"
+      },
+      {
+        "name": "AmberSky ferris wheel",
+        "url": "https://ambersky.pl/",
+        "checkedOn": "2026-12-13",
+        "reason": "Homepage shows no address, season, hours or dated content"
+      },
+      {
+        "name": "Hilton Gdańsk",
+        "url": "https://www.hilton.com/pl/hotels/gdnhghi-hilton-gdansk/dining/",
+        "checkedOn": "2026-12-13",
+        "reason": "HTTP 403 Forbidden"
+      },
+      {
+        "name": "Pierogarnia u Dzika",
+        "url": "https://www.pierogarniaudzika.pl/",
+        "checkedOn": "2026-12-13",
+        "reason": "HTTP 403 Forbidden"
+      },
+      {
+        "name": "Mąka i Woda",
+        "url": "https://makaiwoda.pl/",
+        "checkedOn": "2026-12-13",
+        "reason": "Domain fetched lists only Warsaw locations; no Gdańsk branch"
+      },
+      {
+        "name": "Metamorfoza",
+        "url": "https://restauracjametamorfoza.pl/",
+        "checkedOn": "2026-12-13",
+        "reason": "Domain fetched shows unrelated Karpacz content; official site not found"
+      },
+      {
+        "name": "Velevetka",
+        "url": "https://velevetka.pl/",
+        "checkedOn": "2026-12-13",
+        "reason": "Domain fetched shows unrelated veterinary content; official site not found"
+      },
+      {
+        "name": "Tawerna Mestwin",
+        "url": "https://www.tawernamestwin.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "DNS lookup failed (ENOTFOUND); official site not confirmed"
+      },
+      {
+        "name": "Hotel Królewski",
+        "url": "https://www.hotelkrolewski.pl/",
+        "checkedOn": "2026-12-13",
+        "reason": "DNS lookup failed (EAI_AGAIN)"
+      },
+      {
+        "name": "Gvara",
+        "url": "https://gvara.pl/",
+        "checkedOn": "2026-12-13",
+        "reason": "Certificate error at guessed domain; official site not confirmed"
+      },
+      {
+        "name": "Fishmarkt",
+        "url": "https://fishmarkt.pl/",
+        "checkedOn": "2026-12-13",
+        "reason": "Certificate error at guessed domain; official site not confirmed"
+      },
+      {
+        "name": "Granaria / Grano Hotel",
+        "url": "https://www.granaria.pl/",
+        "checkedOn": "2026-12-13",
+        "reason": "Certificate error at guessed domain; official site not confirmed"
+      },
+      {
+        "name": "Museum of the Polish Post Office",
+        "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/",
+        "checkedOn": "2026-12-13",
+        "reason": "Seasonal branch, open April to September only"
+      },
+      {
+        "name": "Gdańsk Museum of Science",
+        "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/",
+        "checkedOn": "2026-12-13",
+        "reason": "Closed for the winter season (seasonal April to September)"
+      },
+      {
+        "name": "Hammer Forge at Oliwa",
+        "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/",
+        "checkedOn": "2026-12-13",
+        "reason": "Closed for the winter season"
+      },
+      {
+        "name": "Guardhouse No. 1 at Westerplatte",
+        "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/",
+        "checkedOn": "2026-12-13",
+        "reason": "Closed for the winter season, no reopening date given"
+      },
+      {
+        "name": "A local market in Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood food walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal from Poland",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cooking or tasting experience",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market in Your main base in Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-focused walk through A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature dinner from Poland",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tasting or cooking experience",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided market walk in Your main base in Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-cost local meal in A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free neighborhood wandering",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A casual cafe stop",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private food walk or cooking class",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A neighborhood food walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for a day trip",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A neighborhood food walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly market walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food hall everyone can browse",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short neighborhood walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure afternoon",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A local market in Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Gdansk market or cafe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided food walk through A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class or tasting",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Poland",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A local market in Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A local market in Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A local market in Gdansk and A neighborhood food walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Poland near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A local market in Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Gdansk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Main Town Hall": {
+        "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/",
+        "sourceType": "official public operator (Museum of Gdańsk)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Departments page lists current hours and 2026 holiday closures (4–6 April, 4 June); notes the observation tower is \"closed for renovation\" with no end date."
+      },
+      "Artus Court": {
+        "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/",
+        "sourceType": "official public operator (Museum of Gdańsk)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Departments page lists current hours and 2026 holiday closures; the museum homepage posts December closure and early-closing notices for Artus Court (\"7–13 December, 15–16 December – closed\")."
+      },
+      "Uphagen House": {
+        "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/",
+        "sourceType": "official public operator (Museum of Gdańsk)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Departments page lists current hours and 2026 holiday closures (1 & 6 January, 4–6 April, 4 June, 1 November, 24–26 December, 31 December)."
+      },
+      "Museum of Amber": {
+        "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/",
+        "sourceType": "official public operator (Museum of Gdańsk)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Departments page lists current hours and a partial-closure notice: from 28 November the Maritime Hall is closed \"until further notice\"."
+      },
+      "Foregate Complex": {
+        "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/",
+        "sourceType": "official public operator (Museum of Gdańsk)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Departments page lists current hours and 2026 holiday closures for the branch."
+      },
+      "Wisłoujście Fortress": {
+        "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/",
+        "sourceType": "official public operator (Museum of Gdańsk)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Departments page lists hours and closures; it also says the branch \"is open seasonally – from April to September\" while the Napoleonic Barracks \"will be open all year round\", so winter access is unclear."
+      },
+      "Museum of the Second World War": {
+        "url": "https://muzeum1939.pl/en",
+        "sourceType": "official public operator (state museum's own site)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Temporary exhibition \"Between Earth and Heaven: The Geography of Christmas\" opened 4 December 2026 and \"runs until 28 February 2027\"; news items dated through September 2026; online ticket shop."
+      },
+      "European Solidarity Centre": {
+        "url": "https://ecs.gda.pl/en",
+        "sourceType": "official public operator (ECS, city cultural institution)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Header shows \"13/12/2026 (SUN) open 10–18\"; online tickets via bilety.ecs.gda.pl; permanent exhibition (rooms A–G) and \"THE SHIPYARD. Man. Industry. City\"."
+      },
+      "National Maritime Museum (Granaries on Ołowianka)": {
+        "url": "https://nmm.pl/en/opening-hours/",
+        "sourceType": "official public operator (National Maritime Museum)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Hours \"valid until 31.12.2026\" and a list of 2026 holiday closures; several temporary exhibitions posted in 2026."
+      },
+      "Sołdek": {
+        "url": "https://nmm.pl/en/soldek/",
+        "sourceType": "official public operator (National Maritime Museum)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Hours \"valid until 31.12.2026\"; weather notice that the ship \"is closed to visitors on December 12, 2026 due to weather conditions\" (one day, now past)."
+      },
+      "Green Gate": {
+        "url": "https://www.mng.gda.pl/en/",
+        "sourceType": "official public operator (National Museum in Gdańsk)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Current exhibition \"Magdalena Abakanowicz. Bambini\" promoted as \"A moving experience at the Green Gate\" (dates not shown)."
+      },
+      "Gdańsk Gallery of Photography": {
+        "url": "https://www.mng.gda.pl/en/",
+        "sourceType": "official public operator (National Museum in Gdańsk)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Exhibition \"Records. Leszek Brogowski and the gn gallery 1978–1981\" runs 9 October 2026 to 31 January 2027."
+      },
+      "St Mary's Basilica": {
+        "url": "https://bazylikamariacka.gdansk.pl/",
+        "sourceType": "operator's own site (parish)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Current Mass schedule published (8:30, 10:00, 12:00 and 18:00 from 1 September to 30 June; 16:00 English-language Mass in the Royal Chapel); \"© 2026\" footer."
+      },
+      "Oliwa Archcathedral": {
+        "url": "https://archikatedraoliwa.pl/kontakt/",
+        "sourceType": "operator's own site (parish)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Homepage names the \"69. Międzynarodowy Festiwal Muzyki Organowej w Oliwie 2026\" and lists Mass times (Sundays 7.00–20.00; weekdays 7.00, 8.00, 18.00)."
+      },
+      "Hevelianum": {
+        "url": "https://hevelianum.pl/en/",
+        "sourceType": "operator's own site (city-owned science centre)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "December 2026 programme calendar (\"Around the World\", \"With Energy!\"); online tickets; 10% discount at Gradova Restaurant with a Hevelianum ticket."
+      },
+      "Gdańsk Zoo": {
+        "url": "https://zoo.gdansk.pl/godziny-otwarcia/",
+        "sourceType": "operator's own site (municipal zoo)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Homepage news dated 2 December 2026; \"Jesteśmy otwarci przez cały rok!\"; hours page says the zoo is open every day of the year and no reservation is needed."
+      },
+      "Goldwasser": {
+        "url": "https://www.goldwasser.pl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Christmas 2026 group dinners and a New Year's Eve 2026/2027 tasting dinner (530 PLN); reservations via TheFork or +48 58 301 88 78; menu notes a 10% service charge."
+      },
+      "Kubicki": {
+        "url": "https://restauracjakubicki.pl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Homepage posts hours \"czynna pn-czw 12-22, pt-nd 12-22\" and a reservations page, with a 2026 copyright footer."
+      },
+      "Eliksir": {
+        "url": "https://www.eliksir.pl/en/gdansk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Gdańsk page has a \"Book a table\" reservation link, phone and email; page is undated."
+      },
+      "Brovarnia Gdańsk": {
+        "url": "https://brovarnia.pl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Page marked \"Grudzień 2026\" with a \"Menu świąteczne 2026\"; online booking, but \"Weekend reservations only by phone\"; brews \"według oryginalnej receptury z XVI wieku\"."
+      },
+      "Restauracja Hotelu Gdańsk": {
+        "url": "https://www.hotelgdansk.com.pl/",
+        "sourceType": "operator's own site (Hotel Gdańsk)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Hotel site lists the restaurant, a whisky bar and Brovarnia, with a live booking widget for 12–13 December 2026."
+      },
+      "Puro Gdańsk": {
+        "url": "https://purohotels.com/en/gdansk",
+        "sourceType": "operator's own site (Puro Hotels)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Hotel page describes Magari restaurant, INK bar and INK Above bar on the eighth floor, with Friday DJ sets and Thursday live music at Magari; page undated."
+      },
+      "Montownia Food Hall": {
+        "url": "https://montowniagdansk.pl/food-hall",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Food hall on the ground floor serving \"od rana do wieczora\", with Korean, Vietnamese, Thai, Japanese, Italian and American food; 2026 footer and guest reviews dated October 2026."
+      },
+      "NieCzapla": {
+        "url": "https://nieczapla.pl/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Roastery invites visitors: \"Przyjdź do nas na ul. Wajdeloty w Gdańsku\"; page content dated 2026."
+      },
+      "Sowa (ul. Długa 13-17)": {
+        "url": "https://cukierniasowa.pl/cukiernie/gdansk",
+        "sourceType": "operator's own site (Cukiernia Sowa)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Gdańsk branch list includes \"ul. Długa 13-17\"; chain site carries \"Boże Narodzenie 2026\" and winter 2026/2027 drinks."
+      }
+    }
+  },
   "Kobe, Japan": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-13",

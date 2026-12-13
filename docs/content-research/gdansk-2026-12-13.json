@@ -1,0 +1,920 @@
+{
+  "city": "Gdansk, Poland",
+  "checkedOn": "2026-12-13",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Main Town Hall",
+      "kind": "museum",
+      "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/",
+      "sourceType": "official public operator (Museum of Gdańsk)",
+      "address": "Dluga 46/47, 80-831 Gdańsk",
+      "operatingEvidence": "Departments page lists current hours and 2026 holiday closures (4–6 April, 4 June); notes the observation tower is \"closed for renovation\" with no end date.",
+      "hours": "Mon, Wed, Fri–Sun 10:00–16:00; Thu 10:00–18:00; closed Tue; Monday free admission",
+      "confidence": "high"
+    },
+    {
+      "name": "Artus Court",
+      "kind": "museum",
+      "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/",
+      "sourceType": "official public operator (Museum of Gdańsk)",
+      "address": "Długi Targ 43/44, 80-831 Gdańsk",
+      "operatingEvidence": "Departments page lists current hours and 2026 holiday closures; the museum homepage posts December closure and early-closing notices for Artus Court (\"7–13 December, 15–16 December – closed\").",
+      "hours": "Mon, Wed–Sun 10:00–16:00; Thu 10:00–18:00; closed Tue; Monday free admission",
+      "confidence": "high"
+    },
+    {
+      "name": "Uphagen House",
+      "kind": "museum",
+      "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/",
+      "sourceType": "official public operator (Museum of Gdańsk)",
+      "address": "Długa 12, 80-827 Gdańsk",
+      "operatingEvidence": "Departments page lists current hours and 2026 holiday closures (1 & 6 January, 4–6 April, 4 June, 1 November, 24–26 December, 31 December).",
+      "hours": "Mon, Wed–Sun 10:00–16:00; Thu 10:00–18:00; closed Tue; Monday free admission",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum of Amber",
+      "kind": "museum",
+      "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/",
+      "sourceType": "official public operator (Museum of Gdańsk)",
+      "address": "Wielkie Młyny 16, 80-849 Gdańsk",
+      "operatingEvidence": "Departments page lists current hours and a partial-closure notice: from 28 November the Maritime Hall is closed \"until further notice\".",
+      "hours": "Mon, Wed–Sun 10:00–18:00; closed Tue; Monday free admission",
+      "confidence": "medium"
+    },
+    {
+      "name": "Foregate Complex",
+      "kind": "museum",
+      "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/",
+      "sourceType": "official public operator (Museum of Gdańsk)",
+      "address": "Targ Węglowy, 80-836 Gdańsk",
+      "operatingEvidence": "Departments page lists current hours and 2026 holiday closures for the branch.",
+      "hours": "Mon, Wed–Fri 10:00–16:00; Sat–Sun 10:00–20:00; closed Tue",
+      "confidence": "medium"
+    },
+    {
+      "name": "Wisłoujście Fortress",
+      "kind": "landmark",
+      "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/",
+      "sourceType": "official public operator (Museum of Gdańsk)",
+      "address": "Stara Twierdza 1, 80-551 Gdańsk",
+      "operatingEvidence": "Departments page lists hours and closures; it also says the branch \"is open seasonally – from April to September\" while the Napoleonic Barracks \"will be open all year round\", so winter access is unclear.",
+      "hours": "Mon, Wed–Sun 10:00–16:00; closed Tue (page also states seasonal opening April to September)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Museum of the Second World War",
+      "kind": "museum",
+      "url": "https://muzeum1939.pl/en",
+      "sourceType": "official public operator (state museum's own site)",
+      "address": "Pl. Władysława Bartoszewskiego 1, 80-862 Gdańsk",
+      "operatingEvidence": "Temporary exhibition \"Between Earth and Heaven: The Geography of Christmas\" opened 4 December 2026 and \"runs until 28 February 2027\"; news items dated through September 2026; online ticket shop.",
+      "hours": "Shown as open 10:00–18:00 on the day checked; ticket offices 9:30–17:00; full weekly schedule not published on the page",
+      "confidence": "high"
+    },
+    {
+      "name": "European Solidarity Centre",
+      "kind": "museum",
+      "url": "https://ecs.gda.pl/en",
+      "sourceType": "official public operator (ECS, city cultural institution)",
+      "address": "Plac Solidarności 1, 80-863 Gdańsk",
+      "operatingEvidence": "Header shows \"13/12/2026 (SUN) open 10–18\"; online tickets via bilety.ecs.gda.pl; permanent exhibition (rooms A–G) and \"THE SHIPYARD. Man. Industry. City\".",
+      "hours": "Header: open 10:00–18:00 on Sunday 13 December 2026; footer ticket office Mon–Fri 10:00–18:00, Sat–Sun 10:00–19:00 (the two differ)",
+      "confidence": "high"
+    },
+    {
+      "name": "National Maritime Museum (Granaries on Ołowianka)",
+      "kind": "museum",
+      "url": "https://nmm.pl/en/opening-hours/",
+      "sourceType": "official public operator (National Maritime Museum)",
+      "address": "Ołowianka 9-13, 80-751 Gdańsk",
+      "operatingEvidence": "Hours \"valid until 31.12.2026\" and a list of 2026 holiday closures; several temporary exhibitions posted in 2026.",
+      "hours": "Tue 10:00–17:00; Wed 13:00–17:00; Thu–Sun 10:00–17:00; no Monday hours listed; last entry 60 minutes before closing",
+      "confidence": "high"
+    },
+    {
+      "name": "Sołdek",
+      "kind": "museum",
+      "url": "https://nmm.pl/en/soldek/",
+      "sourceType": "official public operator (National Maritime Museum)",
+      "address": "Statek-muzeum \"Sołdek\" ul. Ołowianka 9-13 80-751 Gdańsk",
+      "operatingEvidence": "Hours \"valid until 31.12.2026\"; weather notice that the ship \"is closed to visitors on December 12, 2026 due to weather conditions\" (one day, now past).",
+      "hours": "Tue 10:00–15:00; Wed 13:00–15:00; Thu–Sun 10:00–15:00; no Monday hours listed; weather closures possible",
+      "confidence": "medium"
+    },
+    {
+      "name": "National Museum in Gdańsk (Medieval and Early Modern Art)",
+      "kind": "museum",
+      "url": "https://www.mng.gda.pl/en/",
+      "sourceType": "official public operator (National Museum in Gdańsk)",
+      "address": "Toruńska 1, 80-822 Gdańsk",
+      "operatingEvidence": "Homepage lists the department with hours and a dated closure from 24 to 30 November 2026 (now past), plus December 2026 events.",
+      "hours": "Tue–Sun 10:00–17:00 (no Monday hours listed)",
+      "confidence": "high"
+    },
+    {
+      "name": "Green Gate",
+      "kind": "museum",
+      "url": "https://www.mng.gda.pl/en/",
+      "sourceType": "official public operator (National Museum in Gdańsk)",
+      "address": "24 Długi Targ St, 80-828 Gdańsk",
+      "operatingEvidence": "Current exhibition \"Magdalena Abakanowicz. Bambini\" promoted as \"A moving experience at the Green Gate\" (dates not shown).",
+      "hours": "Tue–Sun 10:00–17:00 (no Monday hours listed)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Gdańsk Gallery of Photography",
+      "kind": "museum",
+      "url": "https://www.mng.gda.pl/en/",
+      "sourceType": "official public operator (National Museum in Gdańsk)",
+      "address": "Stefana Jaracza 14, 80-863 Gdańsk",
+      "operatingEvidence": "Exhibition \"Records. Leszek Brogowski and the gn gallery 1978–1981\" runs 9 October 2026 to 31 January 2027.",
+      "hours": "Tue–Sun 11:00–18:00 (no Monday hours listed)",
+      "confidence": "high"
+    },
+    {
+      "name": "St Mary's Basilica",
+      "kind": "landmark",
+      "url": "https://bazylikamariacka.gdansk.pl/",
+      "sourceType": "operator's own site (parish)",
+      "address": "ul. Podkramarska 5, 80-834 Gdańsk (parish address)",
+      "operatingEvidence": "Current Mass schedule published (8:30, 10:00, 12:00 and 18:00 from 1 September to 30 June; 16:00 English-language Mass in the Royal Chapel); \"© 2026\" footer.",
+      "hours": "Visiting hours not published on the page read (links to a tourist-information page that could not be read)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Oliwa Archcathedral",
+      "kind": "landmark",
+      "url": "https://archikatedraoliwa.pl/kontakt/",
+      "sourceType": "operator's own site (parish)",
+      "address": "ul. Biskupa Edmunda Nowickiego 5, 80-330 Gdańsk",
+      "operatingEvidence": "Homepage names the \"69. Międzynarodowy Festiwal Muzyki Organowej w Oliwie 2026\" and lists Mass times (Sundays 7.00–20.00; weekdays 7.00, 8.00, 18.00).",
+      "hours": "Visiting and organ-presentation times not published on the pages read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hevelianum",
+      "kind": "museum",
+      "url": "https://hevelianum.pl/en/",
+      "sourceType": "operator's own site (city-owned science centre)",
+      "address": "Gradowa Hill, 6 Góra Gradowa St., 80-802 Gdańsk",
+      "operatingEvidence": "December 2026 programme calendar (\"Around the World\", \"With Energy!\"); online tickets; 10% discount at Gradova Restaurant with a Hevelianum ticket.",
+      "hours": "\"Monday – Saturday: 10:00 – 18:00\"; closed Sunday (holiday closures published only for 2025)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Gdańsk Zoo",
+      "kind": "park",
+      "url": "https://zoo.gdansk.pl/godziny-otwarcia/",
+      "sourceType": "operator's own site (municipal zoo)",
+      "address": "ul. Karwieńska 3, 80-328 Gdańsk",
+      "operatingEvidence": "Homepage news dated 2 December 2026; \"Jesteśmy otwarci przez cały rok!\"; hours page says the zoo is open every day of the year and no reservation is needed.",
+      "hours": "Ticket office November and December 9:00–14:00, visiting until 15:00; January and February the same; May to September 9:00–18:00, visiting until 19:00 (full monthly table on page)",
+      "confidence": "high"
+    },
+    {
+      "name": "Goldwasser",
+      "kind": "meal",
+      "url": "https://www.goldwasser.pl/",
+      "sourceType": "operator's own site",
+      "address": "Kamienica Goldwasser, ul. Długie Pobrzeże 22, 80-888 Gdańsk",
+      "operatingEvidence": "Christmas 2026 group dinners and a New Year's Eve 2026/2027 tasting dinner (530 PLN); reservations via TheFork or +48 58 301 88 78; menu notes a 10% service charge.",
+      "hours": "Mon–Thu 12:00–22:00; Fri–Sun 11:00–22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Kubicki",
+      "kind": "meal",
+      "url": "https://restauracjakubicki.pl/",
+      "sourceType": "operator's own site",
+      "address": "Gdańsk, ul. Wartka 5",
+      "operatingEvidence": "Homepage posts hours \"czynna pn-czw 12-22, pt-nd 12-22\" and a reservations page, with a 2026 copyright footer.",
+      "hours": "Daily 12:00–22:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Eliksir",
+      "kind": "meal",
+      "url": "https://www.eliksir.pl/en/gdansk/",
+      "sourceType": "operator's own site",
+      "address": "st. Hemara 1, 80-280 Gdańsk",
+      "operatingEvidence": "Gdańsk page has a \"Book a table\" reservation link, phone and email; page is undated.",
+      "hours": "\"Wed-Fr: from 17.00\"; \"Saturday: from 15.00\"; \"Sunday: from 14.00\" (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Brovarnia Gdańsk",
+      "kind": "bar",
+      "url": "https://brovarnia.pl/",
+      "sourceType": "operator's own site",
+      "address": "Szafarnia 9, 80-755 Gdańsk",
+      "operatingEvidence": "Page marked \"Grudzień 2026\" with a \"Menu świąteczne 2026\"; online booking, but \"Weekend reservations only by phone\"; brews \"według oryginalnej receptury z XVI wieku\".",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Restauracja Hotelu Gdańsk",
+      "kind": "meal",
+      "url": "https://www.hotelgdansk.com.pl/",
+      "sourceType": "operator's own site (Hotel Gdańsk)",
+      "address": "ul. Szafarnia 9, 80-755 Gdańsk",
+      "operatingEvidence": "Hotel site lists the restaurant, a whisky bar and Brovarnia, with a live booking widget for 12–13 December 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Puro Gdańsk",
+      "kind": "bar",
+      "url": "https://purohotels.com/en/gdansk",
+      "sourceType": "operator's own site (Puro Hotels)",
+      "address": "Stągiewna 26, 80-750 Gdańsk",
+      "operatingEvidence": "Hotel page describes Magari restaurant, INK bar and INK Above bar on the eighth floor, with Friday DJ sets and Thursday live music at Magari; page undated.",
+      "hours": "Breakfast \"Monday to Friday from 6:30 AM to 10:30 AM, and on weekends from 7:00 AM to 11:00 AM\" (undated page); bar hours not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Montownia Food Hall",
+      "kind": "market",
+      "url": "https://montowniagdansk.pl/food-hall",
+      "sourceType": "operator's own site",
+      "address": "ul. Lisia Grobla 7 80-860 Gdańsk",
+      "operatingEvidence": "Food hall on the ground floor serving \"od rana do wieczora\", with Korean, Vietnamese, Thai, Japanese, Italian and American food; 2026 footer and guest reviews dated October 2026.",
+      "hours": "not published (\"from morning to evening\")",
+      "confidence": "medium"
+    },
+    {
+      "name": "NieCzapla",
+      "kind": "cafe",
+      "url": "https://nieczapla.pl/",
+      "sourceType": "operator's own site",
+      "address": "ul. Wajdeloty 3/6, 80-437 Gdańsk",
+      "operatingEvidence": "Roastery invites visitors: \"Przyjdź do nas na ul. Wajdeloty w Gdańsku\"; page content dated 2026.",
+      "hours": "Mon–Thu 10:00–19:00; Fri 14:00–19:00; Sat 10:00–17:00; Sun closed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sowa (ul. Długa 13-17)",
+      "kind": "bakery",
+      "url": "https://cukierniasowa.pl/cukiernie/gdansk",
+      "sourceType": "operator's own site (Cukiernia Sowa)",
+      "address": "ul. Długa 13-17, Gdańsk",
+      "operatingEvidence": "Gdańsk branch list includes \"ul. Długa 13-17\"; chain site carries \"Boże Narodzenie 2026\" and winter 2026/2027 drinks.",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Crane (Żuraw)",
+      "reason": "Closed: \"the Crane will be closed to visitors from December 7, 2026\", reopening planned for the second half of January 2027",
+      "url": "https://nmm.pl/en/crane/"
+    },
+    {
+      "name": "Pod Łososiem",
+      "reason": "Certificate error (hostname not in certificate); not bypassed",
+      "url": "https://podlososiem.com.pl/"
+    },
+    {
+      "name": "Gdański Bowke",
+      "reason": "Official homepage readable but shows no address, hours or dated content",
+      "url": "https://gdanskibowke.com/"
+    },
+    {
+      "name": "Pierogarnia Mandu",
+      "reason": "DNS lookup failed (EAI_AGAIN); not evidence of closure",
+      "url": "https://mandu.pl/"
+    },
+    {
+      "name": "Bar Mleczny Neptun",
+      "reason": "HTTP 403 Forbidden",
+      "url": "https://www.barneptun.pl/"
+    },
+    {
+      "name": "Drukarnia Café",
+      "reason": "Connection refused",
+      "url": "https://drukarniacafe.pl/"
+    },
+    {
+      "name": "Pellowski bakery",
+      "reason": "Certificate error (hostname not in certificate); not bypassed",
+      "url": "https://pellowski.pl/"
+    },
+    {
+      "name": "Flisak 76",
+      "reason": "Own domain did not resolve (ENOTFOUND); only third-party listings found; Eliksir's site mentions Flisak at Chlebnicka 9/10 but its own page returned 404",
+      "url": "https://flisak76.pl/"
+    },
+    {
+      "name": "Hala Targowa",
+      "reason": "Page returned no readable content",
+      "url": "https://halatargowa.pl/"
+    },
+    {
+      "name": "Gdańsk Shakespeare Theatre",
+      "reason": "Connection refused (www and bare domain)",
+      "url": "https://www.teatrszekspirowski.pl/en/"
+    },
+    {
+      "name": "Hotel Podewils",
+      "reason": "Homepage shows no visitor address, restaurant hours or dated content",
+      "url": "https://www.podewils.pl/"
+    },
+    {
+      "name": "AmberSky ferris wheel",
+      "reason": "Homepage shows no address, season, hours or dated content",
+      "url": "https://ambersky.pl/"
+    },
+    {
+      "name": "Hilton Gdańsk",
+      "reason": "HTTP 403 Forbidden",
+      "url": "https://www.hilton.com/pl/hotels/gdnhghi-hilton-gdansk/dining/"
+    },
+    {
+      "name": "Pierogarnia u Dzika",
+      "reason": "HTTP 403 Forbidden",
+      "url": "https://www.pierogarniaudzika.pl/"
+    },
+    {
+      "name": "Mąka i Woda",
+      "reason": "Domain fetched lists only Warsaw locations; no Gdańsk branch",
+      "url": "https://makaiwoda.pl/"
+    },
+    {
+      "name": "Metamorfoza",
+      "reason": "Domain fetched shows unrelated Karpacz content; official site not found",
+      "url": "https://restauracjametamorfoza.pl/"
+    },
+    {
+      "name": "Velevetka",
+      "reason": "Domain fetched shows unrelated veterinary content; official site not found",
+      "url": "https://velevetka.pl/"
+    },
+    {
+      "name": "Tawerna Mestwin",
+      "reason": "DNS lookup failed (ENOTFOUND); official site not confirmed",
+      "url": "https://www.tawernamestwin.com/"
+    },
+    {
+      "name": "Hotel Królewski",
+      "reason": "DNS lookup failed (EAI_AGAIN)",
+      "url": "https://www.hotelkrolewski.pl/"
+    },
+    {
+      "name": "Gvara",
+      "reason": "Certificate error at guessed domain; official site not confirmed",
+      "url": "https://gvara.pl/"
+    },
+    {
+      "name": "Fishmarkt",
+      "reason": "Certificate error at guessed domain; official site not confirmed",
+      "url": "https://fishmarkt.pl/"
+    },
+    {
+      "name": "Granaria / Grano Hotel",
+      "reason": "Certificate error at guessed domain; official site not confirmed",
+      "url": "https://www.granaria.pl/"
+    },
+    {
+      "name": "Museum of the Polish Post Office",
+      "reason": "Seasonal branch, open April to September only",
+      "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/"
+    },
+    {
+      "name": "Gdańsk Museum of Science",
+      "reason": "Closed for the winter season (seasonal April to September)",
+      "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/"
+    },
+    {
+      "name": "Hammer Forge at Oliwa",
+      "reason": "Closed for the winter season",
+      "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/"
+    },
+    {
+      "name": "Guardhouse No. 1 at Westerplatte",
+      "reason": "Closed for the winter season, no reopening date given",
+      "url": "https://muzeumgdansk.pl/en/wizyta-w-muzeum-gdanska/departments/"
+    },
+    {
+      "name": "A local market in Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal from Poland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cooking or tasting experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market in Your main base in Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-focused walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature dinner from Poland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tasting or cooking experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided market walk in Your main base in Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-cost local meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free neighborhood wandering",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A casual cafe stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private food walk or cooking class",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for a day trip",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly market walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A local market in Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Gdansk market or cafe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided food walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class or tasting",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Poland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A local market in Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A local market in Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A local market in Gdansk and A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Poland near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A local market in Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Gdansk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Main Town Hall",
+        "Museum of the Second World War",
+        "European Solidarity Centre",
+        "St Mary's Basilica"
+      ],
+      "bestFirstTimers": [
+        "Artus Court",
+        "Main Town Hall",
+        "Museum of Amber",
+        "National Maritime Museum (Granaries on Ołowianka)"
+      ],
+      "bestRestaurants": [
+        "Goldwasser",
+        "Kubicki",
+        "Eliksir",
+        "Brovarnia Gdańsk"
+      ],
+      "bestBudget": [
+        "Main Town Hall",
+        "Uphagen House",
+        "Montownia Food Hall",
+        "Oliwa Archcathedral"
+      ],
+      "bestLuxury": [
+        "Goldwasser",
+        "Restauracja Hotelu Gdańsk",
+        "Puro Gdańsk",
+        "Eliksir"
+      ],
+      "bestCouples": [
+        "Eliksir",
+        "Goldwasser",
+        "Oliwa Archcathedral",
+        "Puro Gdańsk"
+      ],
+      "bestKids": [
+        "Gdańsk Zoo",
+        "Hevelianum",
+        "Sołdek",
+        "National Maritime Museum (Granaries on Ołowianka)"
+      ],
+      "bestSolo": [
+        "European Solidarity Centre",
+        "Green Gate",
+        "Gdańsk Gallery of Photography",
+        "NieCzapla"
+      ],
+      "bestUnique": [
+        "Wisłoujście Fortress",
+        "Foregate Complex",
+        "Sołdek",
+        "Uphagen House"
+      ],
+      "bestBreakfast": [
+        "Puro Gdańsk",
+        "Montownia Food Hall",
+        "Sowa (ul. Długa 13-17)"
+      ],
+      "bestLunch": [
+        "Montownia Food Hall",
+        "Kubicki",
+        "Brovarnia Gdańsk"
+      ],
+      "bestDinner": [
+        "Goldwasser",
+        "Eliksir",
+        "Kubicki",
+        "Restauracja Hotelu Gdańsk"
+      ],
+      "bestCocktails": [
+        "Puro Gdańsk",
+        "Eliksir"
+      ],
+      "bestBakeries": [
+        "Sowa (ul. Długa 13-17)"
+      ],
+      "bestCoffee": [
+        "NieCzapla",
+        "Sowa (ul. Długa 13-17)"
+      ]
+    },
+    "queries": {
+      "Main Town Hall": "Main Town Hall Długa 46/47 Gdańsk",
+      "Artus Court": "Artus Court Długi Targ 43/44 Gdańsk",
+      "Uphagen House": "Uphagen House Długa 12 Gdańsk",
+      "Museum of Amber": "Museum of Amber Wielkie Młyny 16 Gdańsk",
+      "Foregate Complex": "Foregate Complex Targ Węglowy Gdańsk",
+      "Wisłoujście Fortress": "Wisłoujście Fortress Stara Twierdza 1 Gdańsk",
+      "Museum of the Second World War": "Museum of the Second World War Plac Władysława Bartoszewskiego 1 Gdańsk",
+      "European Solidarity Centre": "European Solidarity Centre Plac Solidarności 1 Gdańsk",
+      "National Maritime Museum (Granaries on Ołowianka)": "National Maritime Museum Ołowianka 9-13 Gdańsk",
+      "Sołdek": "Sołdek Ołowianka 9-13 Gdańsk",
+      "National Museum in Gdańsk (Medieval and Early Modern Art)": "National Museum in Gdańsk Toruńska 1 Gdańsk",
+      "Green Gate": "Green Gate Długi Targ 24 Gdańsk",
+      "Gdańsk Gallery of Photography": "Gdańsk Gallery of Photography Stefana Jaracza 14 Gdańsk",
+      "St Mary's Basilica": "St Mary's Basilica Podkramarska 5 Gdańsk",
+      "Oliwa Archcathedral": "Oliwa Archcathedral Biskupa Edmunda Nowickiego 5 Gdańsk",
+      "Hevelianum": "Hevelianum Góra Gradowa 6 Gdańsk",
+      "Gdańsk Zoo": "Gdańsk Zoo Karwieńska 3 Gdańsk",
+      "Goldwasser": "Goldwasser Długie Pobrzeże 22 Gdańsk",
+      "Kubicki": "Kubicki Wartka 5 Gdańsk",
+      "Eliksir": "Eliksir Hemara 1 Gdańsk",
+      "Brovarnia Gdańsk": "Brovarnia Szafarnia 9 Gdańsk",
+      "Restauracja Hotelu Gdańsk": "Hotel Gdańsk Szafarnia 9 Gdańsk",
+      "Puro Gdańsk": "Puro Gdańsk Stągiewna 26 Gdańsk",
+      "Montownia Food Hall": "Montownia Lisia Grobla 7 Gdańsk",
+      "NieCzapla": "NieCzapla Wajdeloty 3/6 Gdańsk",
+      "Sowa (ul. Długa 13-17)": "Cukiernia Sowa Długa 13-17 Gdańsk"
+    },
+    "summary": "Main Town museums, maritime sites and twentieth-century history, with dinners, a brewery, a food hall, cocktails and coffee checked against their own websites.",
+    "highlights": [
+      "Main Town Hall",
+      "Artus Court",
+      "Museum of the Second World War",
+      "European Solidarity Centre"
+    ],
+    "tip": "Avoid Tuesday for the Museum of Gdańsk branches, when Main Town Hall, Artus Court, Uphagen House and the Museum of Amber are all closed, and consider Monday instead, when their admission is free.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Tuesday in the Main Town",
+        "copy": "Main Town Hall, Artus Court, Uphagen House and the Museum of Amber close on Tuesdays. The National Maritime Museum, Sołdek and the National Museum branches list hours for Tuesday to Sunday only, and Hevelianum is closed on Sundays."
+      },
+      {
+        "label": "Free and late entry",
+        "value": "Free Mondays, late Thursdays",
+        "copy": "Admission is free on Mondays at Main Town Hall, Artus Court, Uphagen House and the Museum of Amber. Main Town Hall, Artus Court and Uphagen House stay open until 18:00 on Thursdays."
+      },
+      {
+        "label": "Booking",
+        "value": "Phone ahead for weekends",
+        "copy": "Brovarnia Gdańsk takes weekend reservations only by phone. Goldwasser takes bookings through TheFork or by phone and adds a 10% service charge to the bill."
+      },
+      {
+        "label": "Current closures",
+        "value": "Crane and Town Hall tower",
+        "copy": "The National Maritime Museum's Crane on ul. Szeroka is closed for maintenance from 7 December 2026, with reopening planned for the second half of January 2027. Main Town Hall's observation tower is closed for renovation, and the Museum of Amber's Maritime Hall is closed until further notice."
+      }
+    ],
+    "dek": "Plan the Main Town museums for any day but Tuesday, and phone ahead if you want a weekend table at Brovarnia.",
+    "intro": [
+      "Gdańsk's Main Town is compact enough to explore on foot, and the Museum of Gdańsk runs several of its key sights. Main Town Hall at Długa 46/47, Artus Court at Długi Targ 43/44 and Uphagen House at Długa 12 open at 10:00, close on Tuesdays and stay open until 18:00 on Thursdays, with free admission on Mondays. The Museum of Amber in the Great Mill at Wielkie Młyny 16 shares the Tuesday closure but stays open until 18:00 on its other days. Main Town Hall's observation tower is closed for renovation, and the Maritime Hall at the Museum of Amber is closed until further notice.",
+      "For twentieth-century history, the Museum of the Second World War on Władysława Bartoszewskiego Square is showing \"Between Earth and Heaven: The Geography of Christmas\", which opened on 4 December 2026 and runs until 28 February 2027. A short walk north, the European Solidarity Centre at Plac Solidarności 1 sells tickets online for its permanent exhibition and \"The Shipyard. Man. Industry. City\". The National Museum's Gdańsk Gallery of Photography at Stefana Jaracza 14 has \"Records. Leszek Brogowski and the gn gallery 1978–1981\" until 31 January 2027, while the Green Gate on Długi Targ is showing Magdalena Abakanowicz's \"Bambini\".",
+      "On the water, the National Maritime Museum's granaries on Ołowianka island and the museum-ship Sołdek moored there publish these hours for December 2026: Tuesday and Thursday to Sunday from 10:00 and Wednesday from 13:00. The granaries close at 17:00 and Sołdek at 15:00, with last entry an hour before closing. The museum's Crane on ul. Szeroka is closed for maintenance from 7 December 2026, with reopening planned for the second half of January 2027. If you are travelling with children, Gdańsk Zoo is open every day of the year with no reservation needed, and Hevelianum on Gradowa Hill opens Monday to Saturday.",
+      "For dinner, Goldwasser at Długie Pobrzeże 22 takes bookings through TheFork or by phone and adds a 10% service charge to the bill. Kubicki on ul. Wartka 5 lists hours of 12:00 to 22:00 every day. Brovarnia, the brewery in Hotel Gdańsk at Szafarnia 9, says it brews to an original 16th-century recipe and takes weekend reservations only by phone. Eliksir at ul. Hemara 1 lists evening opening from Wednesday to Sunday on its Gdańsk page, and Montownia's ground-floor food hall at Lisia Grobla 7 serves Asian, Italian and American dishes from morning to evening."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with Main Town Hall and Artus Court, both closed on Tuesdays, then cross to the National Maritime Museum granaries on Ołowianka, which list hours for Tuesday to Sunday only."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Puro Gdańsk on Stągiewna, served from 7:00 at weekends according to its hotel page, then walk to Uphagen House on ul. Długa, which opens at 10:00 every day except Tuesday."
+      ],
+      [
+        "Before booking",
+        "Phone Brovarnia Gdańsk for a weekend table, since it takes weekend reservations only by phone, and expect a 10% service charge on the bill at Goldwasser."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Hours for Eliksir and Puro Gdańsk come from undated pages; Brovarnia, Restauracja Hotelu Gdańsk, Montownia Food Hall and Sowa (ul. Długa 13-17) publish no opening hours on the pages read; St Mary's Basilica and Oliwa Archcathedral publish Mass times but not visiting hours; the Museum of the Second World War and European Solidarity Centre show only daily or conflicting hours; Wisłoujście Fortress lists year-round hours but also says it opens seasonally from April to September; Hevelianum publishes holiday closures only for 2025. The National Maritime Museum hours are stated as valid until 31 December 2026. Sites that could not be read: Pod Łososiem, Pellowski, Gvara, Fishmarkt and Granaria (certificate errors), Bar Mleczny Neptun, Hilton Gdańsk and Pierogarnia u Dzika (403), Drukarnia Café and Gdańsk Shakespeare Theatre (connection refused), Pierogarnia Mandu, Flisak 76, Tawerna Mestwin and Hotel Królewski (DNS failures), and Hala Targowa (empty page). Only one bakery and two coffee stops could be confirmed.",
+  "injectionLikeText": []
+}

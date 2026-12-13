@@ -22675,4 +22675,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Gdansk, Poland: source review of 2026-12-13 (docs/content-research/gdansk-2026-12-13.md).
+  {
+    const cityKey = "Gdansk, Poland";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Main Town Hall","Museum of the Second World War","European Solidarity Centre","St Mary's Basilica"],
+      bestFirstTimers: ["Artus Court","Main Town Hall","Museum of Amber","National Maritime Museum (Granaries on Ołowianka)"],
+      bestRestaurants: ["Goldwasser","Kubicki","Eliksir","Brovarnia Gdańsk"],
+      bestBudget: ["Main Town Hall","Uphagen House","Montownia Food Hall","Oliwa Archcathedral"],
+      bestLuxury: ["Goldwasser","Restauracja Hotelu Gdańsk","Puro Gdańsk","Eliksir"],
+      bestCouples: ["Eliksir","Goldwasser","Oliwa Archcathedral","Puro Gdańsk"],
+      bestKids: ["Gdańsk Zoo","Hevelianum","Sołdek","National Maritime Museum (Granaries on Ołowianka)"],
+      bestSolo: ["European Solidarity Centre","Green Gate","Gdańsk Gallery of Photography","NieCzapla"],
+      bestUnique: ["Wisłoujście Fortress","Foregate Complex","Sołdek","Uphagen House"],
+      bestBreakfast: ["Puro Gdańsk","Montownia Food Hall","Sowa (ul. Długa 13-17)"],
+      bestLunch: ["Montownia Food Hall","Kubicki","Brovarnia Gdańsk"],
+      bestDinner: ["Goldwasser","Eliksir","Kubicki","Restauracja Hotelu Gdańsk"],
+      bestCocktails: ["Puro Gdańsk","Eliksir"],
+      bestBakeries: ["Sowa (ul. Długa 13-17)"],
+      bestCoffee: ["NieCzapla","Sowa (ul. Długa 13-17)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Main Town Hall": "Main Town Hall Długa 46/47 Gdańsk",
+      "Museum of the Second World War": "Museum of the Second World War Plac Władysława Bartoszewskiego 1 Gdańsk",
+      "European Solidarity Centre": "European Solidarity Centre Plac Solidarności 1 Gdańsk",
+      "St Mary's Basilica": "St Mary's Basilica Podkramarska 5 Gdańsk",
+      "Artus Court": "Artus Court Długi Targ 43/44 Gdańsk",
+      "Museum of Amber": "Museum of Amber Wielkie Młyny 16 Gdańsk",
+      "National Maritime Museum (Granaries on Ołowianka)": "National Maritime Museum Ołowianka 9-13 Gdańsk",
+      "Goldwasser": "Goldwasser Długie Pobrzeże 22 Gdańsk",
+      "Kubicki": "Kubicki Wartka 5 Gdańsk",
+      "Eliksir": "Eliksir Hemara 1 Gdańsk",
+      "Brovarnia Gdańsk": "Brovarnia Szafarnia 9 Gdańsk",
+      "Uphagen House": "Uphagen House Długa 12 Gdańsk",
+      "Montownia Food Hall": "Montownia Lisia Grobla 7 Gdańsk",
+      "Oliwa Archcathedral": "Oliwa Archcathedral Biskupa Edmunda Nowickiego 5 Gdańsk",
+      "Restauracja Hotelu Gdańsk": "Hotel Gdańsk Szafarnia 9 Gdańsk",
+      "Puro Gdańsk": "Puro Gdańsk Stągiewna 26 Gdańsk",
+      "Gdańsk Zoo": "Gdańsk Zoo Karwieńska 3 Gdańsk",
+      "Hevelianum": "Hevelianum Góra Gradowa 6 Gdańsk",
+      "Sołdek": "Sołdek Ołowianka 9-13 Gdańsk",
+      "Green Gate": "Green Gate Długi Targ 24 Gdańsk",
+      "Gdańsk Gallery of Photography": "Gdańsk Gallery of Photography Stefana Jaracza 14 Gdańsk",
+      "NieCzapla": "NieCzapla Wajdeloty 3/6 Gdańsk",
+      "Wisłoujście Fortress": "Wisłoujście Fortress Stara Twierdza 1 Gdańsk",
+      "Foregate Complex": "Foregate Complex Targ Węglowy Gdańsk",
+      "Sowa (ul. Długa 13-17)": "Cukiernia Sowa Długa 13-17 Gdańsk"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Gdansk" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Main Town museums, maritime sites and twentieth-century history, with dinners, a brewery, a food hall, cocktails and coffee checked against their own websites.";
+    cityGuide.highlights = ["Main Town Hall","Artus Court","Museum of the Second World War","European Solidarity Centre"];
+    cityGuide.tip = "Avoid Tuesday for the Museum of Gdańsk branches, when Main Town Hall, Artus Court, Uphagen House and the Museum of Amber are all closed, and consider Monday instead, when their admission is free.";
+    data.destinationFacts[cityKey] = "Avoid Tuesday for the Museum of Gdańsk branches, when Main Town Hall, Artus Court, Uphagen House and the Museum of Amber are all closed, and consider Monday instead, when their admission is free.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Main Town museums, maritime sites and twentieth-century history, with dinners, a brewery, a food hall, cocktails and coffee checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Tuesday in the Main Town",
+        "copy": "Main Town Hall, Artus Court, Uphagen House and the Museum of Amber close on Tuesdays. The National Maritime Museum, Sołdek and the National Museum branches list hours for Tuesday to Sunday only, and Hevelianum is closed on Sundays."
+      },
+      {
+        "label": "Free and late entry",
+        "value": "Free Mondays, late Thursdays",
+        "copy": "Admission is free on Mondays at Main Town Hall, Artus Court, Uphagen House and the Museum of Amber. Main Town Hall, Artus Court and Uphagen House stay open until 18:00 on Thursdays."
+      },
+      {
+        "label": "Booking",
+        "value": "Phone ahead for weekends",
+        "copy": "Brovarnia Gdańsk takes weekend reservations only by phone. Goldwasser takes bookings through TheFork or by phone and adds a 10% service charge to the bill."
+      },
+      {
+        "label": "Current closures",
+        "value": "Crane and Town Hall tower",
+        "copy": "The National Maritime Museum's Crane on ul. Szeroka is closed for maintenance from 7 December 2026, with reopening planned for the second half of January 2027. Main Town Hall's observation tower is closed for renovation, and the Museum of Amber's Maritime Hall is closed until further notice."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan the Main Town museums for any day but Tuesday, and phone ahead if you want a weekend table at Brovarnia.",
+      intro: [
+        "Gdańsk's Main Town is compact enough to explore on foot, and the Museum of Gdańsk runs several of its key sights. Main Town Hall at Długa 46/47, Artus Court at Długi Targ 43/44 and Uphagen House at Długa 12 open at 10:00, close on Tuesdays and stay open until 18:00 on Thursdays, with free admission on Mondays. The Museum of Amber in the Great Mill at Wielkie Młyny 16 shares the Tuesday closure but stays open until 18:00 on its other days. Main Town Hall's observation tower is closed for renovation, and the Maritime Hall at the Museum of Amber is closed until further notice.",
+        "For twentieth-century history, the Museum of the Second World War on Władysława Bartoszewskiego Square is showing \"Between Earth and Heaven: The Geography of Christmas\", which opened on 4 December 2026 and runs until 28 February 2027. A short walk north, the European Solidarity Centre at Plac Solidarności 1 sells tickets online for its permanent exhibition and \"The Shipyard. Man. Industry. City\". The National Museum's Gdańsk Gallery of Photography at Stefana Jaracza 14 has \"Records. Leszek Brogowski and the gn gallery 1978–1981\" until 31 January 2027, while the Green Gate on Długi Targ is showing Magdalena Abakanowicz's \"Bambini\".",
+        "On the water, the National Maritime Museum's granaries on Ołowianka island and the museum-ship Sołdek moored there publish these hours for December 2026: Tuesday and Thursday to Sunday from 10:00 and Wednesday from 13:00. The granaries close at 17:00 and Sołdek at 15:00, with last entry an hour before closing. The museum's Crane on ul. Szeroka is closed for maintenance from 7 December 2026, with reopening planned for the second half of January 2027. If you are travelling with children, Gdańsk Zoo is open every day of the year with no reservation needed, and Hevelianum on Gradowa Hill opens Monday to Saturday.",
+        "For dinner, Goldwasser at Długie Pobrzeże 22 takes bookings through TheFork or by phone and adds a 10% service charge to the bill. Kubicki on ul. Wartka 5 lists hours of 12:00 to 22:00 every day. Brovarnia, the brewery in Hotel Gdańsk at Szafarnia 9, says it brews to an original 16th-century recipe and takes weekend reservations only by phone. Eliksir at ul. Hemara 1 lists evening opening from Wednesday to Sunday on its Gdańsk page, and Montownia's ground-floor food hall at Lisia Grobla 7 serves Asian, Italian and American dishes from morning to evening."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with Main Town Hall and Artus Court, both closed on Tuesdays, then cross to the National Maritime Museum granaries on Ołowianka, which list hours for Tuesday to Sunday only."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Puro Gdańsk on Stągiewna, served from 7:00 at weekends according to its hotel page, then walk to Uphagen House on ul. Długa, which opens at 10:00 every day except Tuesday."
+        ],
+        [
+          "Before booking",
+          "Phone Brovarnia Gdańsk for a weekend table, since it takes weekend reservations only by phone, and expect a 10% service charge on the bill at Goldwasser."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
