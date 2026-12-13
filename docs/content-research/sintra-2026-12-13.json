@@ -1,0 +1,922 @@
+{
+  "city": "Sintra, Portugal",
+  "checkedOn": "2026-12-13",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Park and National Palace of Pena",
+      "kind": "landmark",
+      "url": "https://www.parquesdesintra.pt/en/parks-monuments/park-and-national-palace-of-pena/",
+      "sourceType": "official public operator (Parques de Sintra - Monte da Lua)",
+      "address": "\"Main Entrance: 38º 47' 16.45\" N 9º 23' 15.35\" W\"; \"Lakes Entrance: 38° 47' 21.4\" N 9° 23' 31.9\" W\"",
+      "operatingEvidence": "Current page sells palace tickets \"only available for a specific date and time\" with \"Entrance to the palace only at scheduled time\"; Pena Shuttle runs every 15 minutes. Operator's opening-times page is headed \"Opening times and prices 2027\" and its homepage carries \"Christmas 2026\" news.",
+      "hours": "Park 09:00AM to 07:00PM (last admission 06:00PM); Palace 09:30AM to 06:30PM (last ticket 05:30PM)",
+      "confidence": "high"
+    },
+    {
+      "name": "National Palace of Sintra",
+      "kind": "landmark",
+      "url": "https://www.parquesdesintra.pt/en/parks-monuments/national-palace-of-sintra/",
+      "sourceType": "official public operator (Parques de Sintra - Monte da Lua)",
+      "address": "\"Largo Rainha D. Amélia\"; GPS 38º 47' 50.50\" N, 9º 23' 25.87\" W",
+      "operatingEvidence": "Current price table (Essential visit adult €13, family €35) and \"Gardens have free entrance\"; ticket office \"closed from 12:00 to 13:00\" with automatic machines.",
+      "hours": "Palace 09:30 to 18:30 (last admission 17:30); gardens 09:30 to 18:30 (last admission 18:00)",
+      "confidence": "high"
+    },
+    {
+      "name": "Moorish Castle",
+      "kind": "landmark",
+      "url": "https://www.parquesdesintra.pt/en/parks-monuments/the-moorish-castle/",
+      "sourceType": "official public operator (Parques de Sintra - Monte da Lua)",
+      "address": "GPS 38º 47' 24.25\" N, 9º 23' 21.47\" W",
+      "operatingEvidence": "Current prices (adult €12, family €33) and access notes: \"access to this monument is not authorized to private vehicles\"; Bus 434 from Sintra station.",
+      "hours": "09:30 AM to 06:00 PM; \"LAST TICKET AND LAST ADMISSION 05:30PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Park and Palace of Monserrate",
+      "kind": "landmark",
+      "url": "https://www.parquesdesintra.pt/en/parks-monuments/park-and-palace-of-monserrate/",
+      "sourceType": "official public operator (Parques de Sintra - Monte da Lua)",
+      "address": "On the road from Sintra to Colares (EN375); GPS 38°47'30\"N 9°25'09\"W",
+      "operatingEvidence": "Current notice: \"restoration works on the roofs are under way until the first quarter of 2027\" (scaffolding and temporary covering); access via Colares recommended because of road works; dogs welcome in the park.",
+      "hours": "Park 09:00-19:00 (last admission 06:00PM); Palace 09:30-18:00 (last admission 05:30PM)",
+      "confidence": "high"
+    },
+    {
+      "name": "Convent of the Capuchos",
+      "kind": "landmark",
+      "url": "https://www.parquesdesintra.pt/en/parks-monuments/convent-of-the-capuchos/",
+      "sourceType": "official public operator (Parques de Sintra - Monte da Lua)",
+      "address": "GPS 38º 46' 58.48\" N, 9º 26' 8.86\" W; off EN 247-3 at Pé da Serra",
+      "operatingEvidence": "Current prices (adult €11, family €29) and directions; ticket office closed 12:00-13:00 with \"Automatic ticket vending machines available.\"",
+      "hours": "9:00 to 17:30 (last ticket and admission 17:00)",
+      "confidence": "high"
+    },
+    {
+      "name": "Chalet and Garden of the Countess of Edla",
+      "kind": "landmark",
+      "url": "https://www.parquesdesintra.pt/en/parks-monuments/chalet-and-garden-of-the-countess-of-edla/",
+      "sourceType": "official public operator (Parques de Sintra - Monte da Lua)",
+      "address": "GPS 38º 47' 9.41\" N, 9º 23' 58.48\" W, western part of the Park of Pena",
+      "operatingEvidence": "Admission \"Included in the admission tickets to the Park and National Palace of Pena\"; its park gate closes 12:00-14:00, with access at other park entrances.",
+      "hours": "Park 09:00 to 19:00 (last admission 18:00); Chalet 09:00 to 17:30 (last admission 17:00)",
+      "confidence": "high"
+    },
+    {
+      "name": "Villa Sassetti",
+      "kind": "park",
+      "url": "https://www.parquesdesintra.pt/en/parks-monuments/villa-sassetti/",
+      "sourceType": "official public operator (Parques de Sintra - Monte da Lua)",
+      "address": "Entrance \"located nearby the Ferreira de Castro Square\"; GPS 38°47'44.6\"N 9°23'26.4\"W",
+      "operatingEvidence": "\"Access free of charge to the gardens and the hiking trail\"; listed on the operator's current opening-times page.",
+      "hours": "10H00 to 18H00",
+      "confidence": "high"
+    },
+    {
+      "name": "Quinta da Regaleira",
+      "kind": "landmark",
+      "url": "https://www.regaleira.pt/en/visitas",
+      "sourceType": "operator's own site (Fundação CulturSintra)",
+      "address": "\"Quinta da Regaleira, 9, 2710-567 Sintra, Portugal\"",
+      "operatingEvidence": "Ticket prices \"from January 2026\" (adult €20, family €60); slots every 30 minutes from 10:00 to 17:00 with up to 1 hour grace; tickets via the official online ticket office. Homepage notes the Aquarium is closed to the public.",
+      "hours": "January to March 10:00-18:30; April to September 09:00-19:30; October to December 10:00-18:30; last entrance 17:30; closed 1 January and 24, 25 and 31 December",
+      "confidence": "high"
+    },
+    {
+      "name": "Pena Palace Restaurant",
+      "kind": "meal",
+      "url": "https://www.parquesdesintra.pt/en/plan-your-visit/cafeterias-and-restaurants/",
+      "sourceType": "official public operator (Parques de Sintra - Monte da Lua)",
+      "address": "Room of Arches, upper floor of the former palace stables, Park and National Palace of Pena (park GPS 38º 47' 16.45\" N 9º 23' 15.35\" W)",
+      "operatingEvidence": "Listed as open on the operator's current cafeterias and restaurants page.",
+      "hours": "10:30am-5:30pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pena Palace Cafeteria",
+      "kind": "cafe",
+      "url": "https://www.parquesdesintra.pt/en/plan-your-visit/cafeterias-and-restaurants/",
+      "sourceType": "official public operator (Parques de Sintra - Monte da Lua)",
+      "address": "Top floor of the restaurant building, with a terrace, Park and National Palace of Pena",
+      "operatingEvidence": "Listed as open on the operator's current cafeterias and restaurants page.",
+      "hours": "10:00am-6:00pm (last entry 5:45pm)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pena Riding Ring Kiosk",
+      "kind": "cafe",
+      "url": "https://www.parquesdesintra.pt/en/plan-your-visit/cafeterias-and-restaurants/",
+      "sourceType": "official public operator (Parques de Sintra - Monte da Lua)",
+      "address": "Near the riding ring at the start of the park trails, Park of Pena",
+      "operatingEvidence": "Listed as open on the operator's current cafeterias and restaurants page.",
+      "hours": "10:00am-6:00pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Monserrate's Tea House",
+      "kind": "cafe",
+      "url": "https://www.parquesdesintra.pt/en/plan-your-visit/cafeterias-and-restaurants/",
+      "sourceType": "official public operator (Parques de Sintra - Monte da Lua)",
+      "address": "Old stables building in the heart of the Park of Monserrate (park GPS 38°47'30\"N 9°25'09\"W)",
+      "operatingEvidence": "Listed as open on the operator's current cafeterias and restaurants page.",
+      "hours": "9:30am-5:30pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Moorish Castle Cafeteria",
+      "kind": "cafe",
+      "url": "https://www.parquesdesintra.pt/en/plan-your-visit/cafeterias-and-restaurants/",
+      "sourceType": "official public operator (Parques de Sintra - Monte da Lua)",
+      "address": "Inside the castle walls, with a terrace, Moorish Castle (GPS 38º 47' 24.25\" N, 9º 23' 21.47\" W)",
+      "operatingEvidence": "Listed as open (\"Castle Cafeteria\") on the operator's current cafeterias and restaurants page; the visitor-centre cafeteria and Guard House are marked temporarily closed.",
+      "hours": "10:00am-6:00pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Incomum by Luís Santos",
+      "kind": "meal",
+      "url": "https://www.incomumbyluissantos.pt/",
+      "sourceType": "operator's own site",
+      "address": "\"Rua Dr. Alfredo da Costa, 22, Sintra, Portugal\"",
+      "operatingEvidence": "Current menu with prices (e.g. ravioli with Sintra mushrooms €17.50), tasting menu PDF, a \"Réveillon 26-27\" page and footer \"2018 - 2026\"; bookings by phone or email.",
+      "hours": "Monday, Tuesday, Thursday to Sunday 12:00-24:00; closed Wednesday",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurante Azenhas do Mar",
+      "kind": "meal",
+      "url": "https://www.azenhasdomar.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Lugar das Azenhas do Mar, 2705-098 Colares - Sintra\"",
+      "operatingEvidence": "Restaurant menu PDF uploaded in 2026 (\"wp-content/uploads/2026/05/Azenhas_Menu_Comidas.pdf\"); reservations by phone, email or online booking page.",
+      "hours": "\"Todos os dias - 12.00 > 22.30\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurante Mourisco (Pestana Sintra Golf)",
+      "kind": "meal",
+      "url": "https://www.pestana.com/en/hotel/pestana-sintra",
+      "sourceType": "operator's own site (Pestana Hotel Group)",
+      "address": "\"Quinta da Beloura, Rua Mato da Mina, n.º 19 2710-692 Sintra\"",
+      "operatingEvidence": "Hotel page lists restaurant hours and shows guest reviews dated 2026 (latest 24-09-2026).",
+      "hours": "Breakfast 7:00 a.m. - 11:00 a.m.; dinner 7:30 p.m. - 10:00 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "Bar Chafariz (Pestana Sintra Golf)",
+      "kind": "bar",
+      "url": "https://www.pestana.com/en/hotel/pestana-sintra",
+      "sourceType": "operator's own site (Pestana Hotel Group)",
+      "address": "\"Quinta da Beloura, Rua Mato da Mina, n.º 19 2710-692 Sintra\"",
+      "operatingEvidence": "Hotel page lists the bar's hours and shows guest reviews dated 2026.",
+      "hours": "11:00 a.m. - 12:00 a.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurante Versátil (Vila Galé Collection Sintra)",
+      "kind": "meal",
+      "url": "https://www.vilagale.com/en/hotels/lisbon-region/vila-gale-collection-sintra",
+      "sourceType": "operator's own site (Vila Galé)",
+      "address": "\"Rua Fonte da Granja, nº 30\", 2710-652 Sintra",
+      "operatingEvidence": "Hotel page lists meal services; page images uploaded March to July 2026 and footer \"© 2026 Vila Galé S.A.\"",
+      "hours": "Breakfast 07:00-10:30; lunch 12:30-14:30; dinner 19:30-22:30",
+      "confidence": "medium"
+    },
+    {
+      "name": "Restaurante Inevitável (Vila Galé Collection Sintra)",
+      "kind": "meal",
+      "url": "https://www.vilagale.com/en/hotels/lisbon-region/vila-gale-collection-sintra",
+      "sourceType": "operator's own site (Vila Galé)",
+      "address": "\"Rua Fonte da Granja, nº 30\", 2710-652 Sintra",
+      "operatingEvidence": "Hotel page describes it as à la carte \"gourmet light\"; footer \"© 2026 Vila Galé S.A.\"",
+      "hours": "Lunch 12:30-14:30, dinner 19:30-22:30 (the description elsewhere on the page says lunch until 15:00 and dinner until 23:00)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bar Fidelio (Vila Galé Collection Sintra)",
+      "kind": "bar",
+      "url": "https://www.vilagale.com/en/hotels/lisbon-region/vila-gale-collection-sintra",
+      "sourceType": "operator's own site (Vila Galé)",
+      "address": "\"Rua Fonte da Granja, nº 30\", 2710-652 Sintra (lobby bar)",
+      "operatingEvidence": "Hotel page lists the lobby bar's hours; footer \"© 2026 Vila Galé S.A.\"",
+      "hours": "10:00-24:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "LAB by Sergi Arola (Penha Longa Resort)",
+      "kind": "meal",
+      "url": "https://www.ritzcarlton.com/en/hotels/lisrz-penha-longa-resort/dining/",
+      "sourceType": "operator's own site (The Ritz-Carlton / Marriott)",
+      "address": "\"Estrada da Lagoa Azul, Linhó, Quinta da Penha Longa, Sintra, Portugal, 2714-511\"",
+      "operatingEvidence": "Dining page shows \"2026 One Michelin Star - LAB by Sergi Arola\" and current service hours.",
+      "hours": "Dinner Tuesday to Saturday 7:00 PM-10:30 PM; closed Monday and Sunday",
+      "confidence": "high"
+    },
+    {
+      "name": "Midori (Penha Longa Resort)",
+      "kind": "meal",
+      "url": "https://www.ritzcarlton.com/en/hotels/lisrz-penha-longa-resort/dining/",
+      "sourceType": "operator's own site (The Ritz-Carlton / Marriott)",
+      "address": "\"Estrada da Lagoa Azul, Linhó, Quinta da Penha Longa, Sintra, Portugal, 2714-511\"",
+      "operatingEvidence": "Dining page shows \"2026 One Michelin Star - Midori\" and \"2026 Two Repsol Suns - Midori\".",
+      "hours": "Dinner Tuesday to Saturday 7:00 PM-10:30 PM; closed Monday and Sunday",
+      "confidence": "high"
+    },
+    {
+      "name": "Spices (Penha Longa Resort)",
+      "kind": "meal",
+      "url": "https://www.ritzcarlton.com/en/hotels/lisrz-penha-longa-resort/dining/",
+      "sourceType": "operator's own site (The Ritz-Carlton / Marriott)",
+      "address": "\"Estrada da Lagoa Azul, Linhó, Quinta da Penha Longa, Sintra, Portugal, 2714-511\"",
+      "operatingEvidence": "Listed with current dinner hours on the resort's dining page, which carries 2026 awards.",
+      "hours": "Dinner Tuesday to Saturday 7:00 PM-10:30 PM; closed Monday and Sunday",
+      "confidence": "high"
+    },
+    {
+      "name": "Arola (Penha Longa Resort)",
+      "kind": "meal",
+      "url": "https://www.ritzcarlton.com/en/hotels/lisrz-penha-longa-resort/dining/",
+      "sourceType": "operator's own site (The Ritz-Carlton / Marriott)",
+      "address": "\"Estrada da Lagoa Azul, Linhó, Quinta da Penha Longa, Sintra, Portugal, 2714-511\"",
+      "operatingEvidence": "Listed with current hours on the resort's dining page, which carries 2026 awards.",
+      "hours": "Lunch daily 12:00 PM-5:00 PM; dinner 7:00 PM-10:30 PM Monday and Thursday to Sunday (lunch only Tuesday and Wednesday)",
+      "confidence": "high"
+    },
+    {
+      "name": "B Lounge (Penha Longa Resort)",
+      "kind": "bar",
+      "url": "https://www.ritzcarlton.com/en/hotels/lisrz-penha-longa-resort/dining/",
+      "sourceType": "operator's own site (The Ritz-Carlton / Marriott)",
+      "address": "\"Estrada da Lagoa Azul, Linhó, Quinta da Penha Longa, Sintra, Portugal, 2714-511\"",
+      "operatingEvidence": "Listed with current hours on the resort's dining page, which carries 2026 awards.",
+      "hours": "Every day 11:00 AM-1:00 AM",
+      "confidence": "high"
+    },
+    {
+      "name": "Penha Longa Mercatto (Penha Longa Resort)",
+      "kind": "meal",
+      "url": "https://www.ritzcarlton.com/en/hotels/lisrz-penha-longa-resort/dining/",
+      "sourceType": "operator's own site (The Ritz-Carlton / Marriott)",
+      "address": "\"Estrada da Lagoa Azul, Linhó, Quinta da Penha Longa, Sintra, Portugal, 2714-511\"",
+      "operatingEvidence": "Listed with current hours on the resort's dining page, which carries 2026 awards.",
+      "hours": "Monday to Thursday and Sunday 7:00 AM-11:00 AM and 6:30 PM-10:00 PM; Friday and Saturday 7:00 AM-11:00 AM",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Sintra shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or coastal outing near Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset view by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market near Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic walk with room to linger",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby beach or island day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Portugal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Sintra shoreline or waterfront walk and A boat or coastal outing near Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Sintra shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A boat or coastal outing near Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Portugal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Sintra shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Sintra shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Sintra shoreline or waterfront walk and A boat or coastal outing near Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Portugal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Sintra shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Sintra",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "National Palace and Gardens of Queluz",
+      "reason": "Official page gives only a map link and directions, no address or coordinates; it is also in Queluz, outside Sintra town. Its Robillion Pavilion Cafeteria is listed as both open and temporarily closed.",
+      "url": "https://www.parquesdesintra.pt/en/parks-monuments/national-palace-and-gardens-of-queluz/"
+    },
+    {
+      "name": "Cabo da Roca Lighthouse",
+      "reason": "Official page gives only a map link, no address or coordinates.",
+      "url": "https://www.parquesdesintra.pt/en/parks-monuments/cabo-da-roca-lighthouse/"
+    },
+    {
+      "name": "Sanctuary of Peninha",
+      "reason": "Official page gives only a map link, no address or coordinates, and no hours.",
+      "url": "https://www.parquesdesintra.pt/en/parks-monuments/sanctuary-of-peninha/"
+    },
+    {
+      "name": "Portuguese School of Equestrian Art",
+      "reason": "Located on Calçada da Ajuda in Belém, Lisbon, not Sintra.",
+      "url": "https://www.parquesdesintra.pt/en/parks-monuments/portuguese-school-of-equestrian-art/"
+    },
+    {
+      "name": "Moorish Castle Visitor Support Center Cafeteria",
+      "reason": "Official page says temporarily closed.",
+      "url": "https://www.parquesdesintra.pt/en/plan-your-visit/cafeterias-and-restaurants/"
+    },
+    {
+      "name": "Moorish Castle Guard House",
+      "reason": "Official page says temporarily closed.",
+      "url": "https://www.parquesdesintra.pt/en/plan-your-visit/cafeterias-and-restaurants/"
+    },
+    {
+      "name": "Lion Patio Cafeteria (National Palace of Sintra)",
+      "reason": "Official page says temporarily closed.",
+      "url": "https://www.parquesdesintra.pt/en/plan-your-visit/cafeterias-and-restaurants/"
+    },
+    {
+      "name": "Lakes Cafeteria (Pena Park)",
+      "reason": "Official page says temporarily closed.",
+      "url": "https://www.parquesdesintra.pt/en/plan-your-visit/cafeterias-and-restaurants/"
+    },
+    {
+      "name": "Quinta da Regaleira Cafe and Restaurant",
+      "reason": "Official services page names it only generically, with no location or hours.",
+      "url": "https://www.regaleira.pt/en/servicos"
+    },
+    {
+      "name": "Casa Piriquita (Sintra)",
+      "reason": "Official site and contacts page list shops and hours but no street address.",
+      "url": "https://piriquita.pt/pages/contactos"
+    },
+    {
+      "name": "Casa do Preto",
+      "reason": "Official domain is a placeholder (\"Ainda não temos site\"); no address or hours.",
+      "url": "https://www.casadopreto.pt/"
+    },
+    {
+      "name": "Fábrica das Verdadeiras Queijadas da Sapa",
+      "reason": "No official website found (queijadasdasapa.pt does not resolve); only directories and social media.",
+      "url": "https://www.queijadasdasapa.pt/"
+    },
+    {
+      "name": "Pastelaria Gregório",
+      "reason": "Domain pastelariagregorio.pt does not resolve.",
+      "url": "https://www.pastelariagregorio.pt/"
+    },
+    {
+      "name": "Dona Estefânia - Fábrica de Queijadas e Travesseiros",
+      "reason": "Fetch failed (HTTP 523).",
+      "url": "https://www.donaestefania.pt/"
+    },
+    {
+      "name": "Café Saudade",
+      "reason": "saudade.pt refused connection on first fetch; the guesthouse page read mentions the café only as \"150 meters away\" with no address or hours.",
+      "url": "https://www.saudade.pt/"
+    },
+    {
+      "name": "Lawrence's Hotel restaurant",
+      "reason": "Hotel address read, but the dining page failed with a certificate error and no hours or 2026 content were published.",
+      "url": "https://lawrencessintra-hotel.guestcentric.net/gastronomia"
+    },
+    {
+      "name": "Valverde Sintra Palácio de Seteais",
+      "reason": "tivolihotels.com returned 403; valverdesintra.com does not resolve.",
+      "url": "https://www.tivolihotels.com/en/tivoli-palacio-de-seteais"
+    },
+    {
+      "name": "Sintra Boutique Hotel restaurant",
+      "reason": "Official page names no restaurant and gives no hours or 2026 content.",
+      "url": "https://www.sintraboutiquehotel.com/"
+    },
+    {
+      "name": "Sintra Marmòris Palace",
+      "reason": "Hotel page lists no restaurant or bar.",
+      "url": "https://www.marmorishotels.com/sintra-marmoris-palace.html"
+    },
+    {
+      "name": "Aqua (Penha Longa Resort)",
+      "reason": "Official page says seasonal and currently closed for the season.",
+      "url": "https://www.ritzcarlton.com/en/hotels/lisrz-penha-longa-resort/dining/"
+    },
+    {
+      "name": "Restaurante da Praia da Adraga",
+      "reason": "Official site says it is closed for holidays in December.",
+      "url": "https://www.restaurantedaadraga.com/"
+    },
+    {
+      "name": "Búzio",
+      "reason": "Official site shows only images and social links, no address or hours.",
+      "url": "https://www.buzio.pt/"
+    },
+    {
+      "name": "Adega Regional de Colares",
+      "reason": "Official domain adegaregionaldecolares.pt does not resolve.",
+      "url": "https://adegaregionaldecolares.pt/"
+    },
+    {
+      "name": "NewsMuseum",
+      "reason": "Official pages read show no address, hours or tickets.",
+      "url": "https://www.newsmuseum.pt/en"
+    },
+    {
+      "name": "MU.SA - Museu das Artes de Sintra",
+      "reason": "Municipal site cm-sintra.pt failed with a certificate error.",
+      "url": "https://cm-sintra.pt/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Park and National Palace of Pena",
+        "National Palace of Sintra",
+        "Quinta da Regaleira",
+        "Moorish Castle"
+      ],
+      "bestFirstTimers": [
+        "National Palace of Sintra",
+        "Park and National Palace of Pena",
+        "Quinta da Regaleira",
+        "Villa Sassetti"
+      ],
+      "bestRestaurants": [
+        "Incomum by Luís Santos",
+        "Restaurante Azenhas do Mar",
+        "LAB by Sergi Arola (Penha Longa Resort)",
+        "Midori (Penha Longa Resort)"
+      ],
+      "bestBudget": [
+        "Villa Sassetti",
+        "National Palace of Sintra",
+        "Pena Riding Ring Kiosk",
+        "Moorish Castle Cafeteria"
+      ],
+      "bestLuxury": [
+        "LAB by Sergi Arola (Penha Longa Resort)",
+        "Midori (Penha Longa Resort)",
+        "B Lounge (Penha Longa Resort)",
+        "Park and Palace of Monserrate"
+      ],
+      "bestCouples": [
+        "Park and Palace of Monserrate",
+        "Chalet and Garden of the Countess of Edla",
+        "Restaurante Azenhas do Mar",
+        "Restaurante Inevitável (Vila Galé Collection Sintra)"
+      ],
+      "bestKids": [
+        "Moorish Castle",
+        "Park and National Palace of Pena",
+        "Park and Palace of Monserrate",
+        "Pena Riding Ring Kiosk"
+      ],
+      "bestSolo": [
+        "Convent of the Capuchos",
+        "Villa Sassetti",
+        "Monserrate's Tea House",
+        "Incomum by Luís Santos"
+      ],
+      "bestUnique": [
+        "Convent of the Capuchos",
+        "Chalet and Garden of the Countess of Edla",
+        "Quinta da Regaleira",
+        "Spices (Penha Longa Resort)"
+      ],
+      "bestBreakfast": [
+        "Penha Longa Mercatto (Penha Longa Resort)",
+        "Restaurante Mourisco (Pestana Sintra Golf)",
+        "Restaurante Versátil (Vila Galé Collection Sintra)"
+      ],
+      "bestLunch": [
+        "Arola (Penha Longa Resort)",
+        "Pena Palace Restaurant",
+        "Monserrate's Tea House",
+        "Restaurante Azenhas do Mar"
+      ],
+      "bestDinner": [
+        "Incomum by Luís Santos",
+        "Restaurante Inevitável (Vila Galé Collection Sintra)",
+        "Restaurante Mourisco (Pestana Sintra Golf)",
+        "Spices (Penha Longa Resort)"
+      ],
+      "bestCocktails": [
+        "B Lounge (Penha Longa Resort)",
+        "Bar Chafariz (Pestana Sintra Golf)",
+        "Bar Fidelio (Vila Galé Collection Sintra)"
+      ],
+      "bestBakeries": [],
+      "bestCoffee": [
+        "Pena Palace Cafeteria",
+        "Monserrate's Tea House",
+        "Moorish Castle Cafeteria",
+        "Pena Riding Ring Kiosk"
+      ]
+    },
+    "queries": {
+      "Park and National Palace of Pena": "Park and National Palace of Pena Estrada da Pena Sintra",
+      "National Palace of Sintra": "National Palace of Sintra Largo Rainha D. Amélia Sintra",
+      "Moorish Castle": "Moorish Castle Castelo dos Mouros Sintra",
+      "Park and Palace of Monserrate": "Park and Palace of Monserrate EN375 Sintra",
+      "Convent of the Capuchos": "Convent of the Capuchos EN 247-3 Sintra",
+      "Chalet and Garden of the Countess of Edla": "Chalet of the Countess of Edla Parque da Pena Sintra",
+      "Villa Sassetti": "Villa Sassetti Largo Ferreira de Castro Sintra",
+      "Quinta da Regaleira": "Quinta da Regaleira 9 Sintra",
+      "Pena Palace Restaurant": "Pena Palace Restaurant Parque da Pena Sintra",
+      "Pena Palace Cafeteria": "Pena Palace Cafeteria Parque da Pena Sintra",
+      "Pena Riding Ring Kiosk": "Pena Riding Ring Kiosk Parque da Pena Sintra",
+      "Monserrate's Tea House": "Monserrate Tea House Parque de Monserrate Sintra",
+      "Moorish Castle Cafeteria": "Moorish Castle Cafeteria Castelo dos Mouros Sintra",
+      "Incomum by Luís Santos": "Incomum by Luís Santos Rua Dr. Alfredo da Costa 22 Sintra",
+      "Restaurante Azenhas do Mar": "Restaurante Azenhas do Mar Lugar das Azenhas do Mar Colares Sintra",
+      "Restaurante Mourisco (Pestana Sintra Golf)": "Pestana Sintra Golf Rua Mato da Mina 19 Quinta da Beloura Sintra",
+      "Bar Chafariz (Pestana Sintra Golf)": "Pestana Sintra Golf Rua Mato da Mina 19 Quinta da Beloura Sintra",
+      "Restaurante Versátil (Vila Galé Collection Sintra)": "Vila Galé Collection Sintra Rua Fonte da Granja 30 Sintra",
+      "Restaurante Inevitável (Vila Galé Collection Sintra)": "Vila Galé Collection Sintra Rua Fonte da Granja 30 Sintra",
+      "Bar Fidelio (Vila Galé Collection Sintra)": "Vila Galé Collection Sintra Rua Fonte da Granja 30 Sintra",
+      "LAB by Sergi Arola (Penha Longa Resort)": "Penha Longa Resort Estrada da Lagoa Azul Linhó Sintra",
+      "Midori (Penha Longa Resort)": "Penha Longa Resort Estrada da Lagoa Azul Linhó Sintra",
+      "Spices (Penha Longa Resort)": "Penha Longa Resort Estrada da Lagoa Azul Linhó Sintra",
+      "Arola (Penha Longa Resort)": "Penha Longa Resort Estrada da Lagoa Azul Linhó Sintra",
+      "B Lounge (Penha Longa Resort)": "Penha Longa Resort Estrada da Lagoa Azul Linhó Sintra",
+      "Penha Longa Mercatto (Penha Longa Resort)": "Penha Longa Resort Estrada da Lagoa Azul Linhó Sintra"
+    },
+    "summary": "Hilltop palaces, gardens and a convent, with park cafés, hotel breakfasts, dinners and lounge bars checked against their own websites.",
+    "highlights": [
+      "Park and National Palace of Pena",
+      "National Palace of Sintra",
+      "Quinta da Regaleira",
+      "Park and Palace of Monserrate"
+    ],
+    "tip": "Pena Palace tickets are sold for a specific date and time, and Quinta da Regaleira sells 30-minute entry slots and closes on 24, 25 and 31 December and 1 January, so book both before you go.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Check before you plan",
+        "copy": "Quinta da Regaleira closes on 24, 25 and 31 December and 1 January, and Incomum by Luís Santos closes on Wednesdays. At Penha Longa, LAB by Sergi Arola, Midori and Spices serve dinner Tuesday to Saturday only."
+      },
+      {
+        "label": "Tickets",
+        "value": "Timed entry",
+        "copy": "Pena Palace tickets are for a specific date and time, with entrance only at the scheduled time. Quinta da Regaleira sells slots every 30 minutes from 10:00 to 17:00 through its official online ticket office, with up to 1 hour of grace."
+      },
+      {
+        "label": "Queues",
+        "value": "Lunchtime ticket desks",
+        "copy": "Ticket offices at the National Palace of Sintra, the Moorish Castle, Monserrate and the Capuchos close from 12:00 to 13:00, with automatic ticket machines available. The National Palace of Sintra's gardens and Villa Sassetti's gardens and trail are free."
+      },
+      {
+        "label": "Rules",
+        "value": "Cars, guides and dogs",
+        "copy": "Private vehicles are not allowed at Pena or the Moorish Castle, so use Bus 434 from Sintra station. External guides may not lead tours inside Quinta da Regaleira's Palace or Initiatic Well, and dogs are welcome in Monserrate's park, subject to access conditions."
+      }
+    ],
+    "dek": "Book your Pena and Quinta da Regaleira time slots first, then fit the free gardens, park cafés and dinners around them.",
+    "intro": [
+      "Sintra's hill palaces are run by Parques de Sintra, and the Park and National Palace of Pena needs the most planning. Palace tickets are sold for a specific date and time, and you can enter only at the scheduled time. The park opens from 09:00 to 19:00 and the palace from 09:30 to 18:30. Private vehicles are not allowed, so take Bus 434 from Sintra station; inside, the Pena Shuttle runs every 15 minutes. The Chalet and Garden of the Countess of Edla, in the western part of the park, is included in the Pena ticket.",
+      "In the historic centre, the National Palace of Sintra on Largo Rainha D. Amélia opens from 09:30 to 18:30, and its gardens are free. The Moorish Castle opens from 09:30 to 18:00, with last admission at 17:30, and like Pena it is closed to private cars. Ticket offices at these sites close from 12:00 to 13:00, though automatic machines stay available. For a free walk, Villa Sassetti, entered near Ferreira de Castro Square, opens its gardens and hiking trail from 10:00 to 18:00.",
+      "Quinta da Regaleira, run by Fundação CulturSintra, sells timed slots every 30 minutes from 10:00 to 17:00 through its official online ticket office, with up to an hour of grace. From October to December it opens from 10:00 to 18:30, and it closes on 24, 25 and 31 December and 1 January. Further west, the Park and Palace of Monserrate has roof restoration under way until the first quarter of 2027, with scaffolding on the palace, and the operator recommends reaching it through Colares because of road works.",
+      "For meals, Incomum by Luís Santos on Rua Dr. Alfredo da Costa serves from 12:00 to midnight and closes on Wednesdays. On the coast, Restaurante Azenhas do Mar opens every day from 12:00 to 22:30. At Penha Longa Resort, LAB by Sergi Arola and Midori each list a 2026 Michelin star and serve dinner Tuesday to Saturday, while B Lounge opens daily from 11:00 to 01:00. Inside the parks, Monserrate's Tea House opens from 9:30 to 17:30 and the Pena Palace Cafeteria from 10:00 to 18:00."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the National Palace of Sintra in the historic centre, then take Bus 434 up to Pena, where you enter the palace only at the time on your ticket."
+      ],
+      [
+        "A slower morning",
+        "Walk the free gardens and trail at Villa Sassetti, open from 10:00, then stop at Monserrate's Tea House, which opens at 9:30."
+      ],
+      [
+        "Before booking",
+        "Buy Quinta da Regaleira tickets from its official online office, and note that it closes on 24, 25 and 31 December and 1 January."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Parques de Sintra's monument pages give GPS coordinates rather than street addresses and publish no closing days, so holiday closures at Pena, the National Palace, the Moorish Castle, Monserrate and the Capuchos were not confirmed; the park cafés are placed only by their position inside each monument. Vila Galé's page gives two different sets of hours for Restaurante Inevitável. No Sintra bakery could be confirmed: Casa Piriquita's site lists no street address, Casa do Preto's domain is a placeholder, and Queijadas da Sapa, Pastelaria Gregório and Dona Estefânia had no readable official site. Sites that could not be read include cm-sintra.pt (certificate error, so MU.SA and other municipal museums were not checked), tivolihotels.com (403) for Palácio de Seteais, Lawrence's Hotel dining page (certificate error) and the Adega Regional de Colares domain. Quinta da Regaleira's Aquarium is closed to the public. Restaurante da Praia da Adraga is closed for December holidays.",
+  "injectionLikeText": []
+}

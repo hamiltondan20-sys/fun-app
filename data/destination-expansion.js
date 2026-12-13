@@ -23102,4 +23102,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Sintra, Portugal: source review of 2026-12-13 (docs/content-research/sintra-2026-12-13.md).
+  {
+    const cityKey = "Sintra, Portugal";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Park and National Palace of Pena","National Palace of Sintra","Quinta da Regaleira","Moorish Castle"],
+      bestFirstTimers: ["National Palace of Sintra","Park and National Palace of Pena","Quinta da Regaleira","Villa Sassetti"],
+      bestRestaurants: ["Incomum by Luís Santos","Restaurante Azenhas do Mar","LAB by Sergi Arola (Penha Longa Resort)","Midori (Penha Longa Resort)"],
+      bestBudget: ["Villa Sassetti","National Palace of Sintra","Pena Riding Ring Kiosk","Moorish Castle Cafeteria"],
+      bestLuxury: ["LAB by Sergi Arola (Penha Longa Resort)","Midori (Penha Longa Resort)","B Lounge (Penha Longa Resort)","Park and Palace of Monserrate"],
+      bestCouples: ["Park and Palace of Monserrate","Chalet and Garden of the Countess of Edla","Restaurante Azenhas do Mar","Restaurante Inevitável (Vila Galé Collection Sintra)"],
+      bestKids: ["Moorish Castle","Park and National Palace of Pena","Park and Palace of Monserrate","Pena Riding Ring Kiosk"],
+      bestSolo: ["Convent of the Capuchos","Villa Sassetti","Monserrate's Tea House","Incomum by Luís Santos"],
+      bestUnique: ["Convent of the Capuchos","Chalet and Garden of the Countess of Edla","Quinta da Regaleira","Spices (Penha Longa Resort)"],
+      bestBreakfast: ["Penha Longa Mercatto (Penha Longa Resort)","Restaurante Mourisco (Pestana Sintra Golf)","Restaurante Versátil (Vila Galé Collection Sintra)"],
+      bestLunch: ["Arola (Penha Longa Resort)","Pena Palace Restaurant","Monserrate's Tea House","Restaurante Azenhas do Mar"],
+      bestDinner: ["Incomum by Luís Santos","Restaurante Inevitável (Vila Galé Collection Sintra)","Restaurante Mourisco (Pestana Sintra Golf)","Spices (Penha Longa Resort)"],
+      bestCocktails: ["B Lounge (Penha Longa Resort)","Bar Chafariz (Pestana Sintra Golf)","Bar Fidelio (Vila Galé Collection Sintra)"],
+      bestBakeries: [],
+      bestCoffee: ["Pena Palace Cafeteria","Monserrate's Tea House","Moorish Castle Cafeteria","Pena Riding Ring Kiosk"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Park and National Palace of Pena": "Park and National Palace of Pena Estrada da Pena Sintra",
+      "National Palace of Sintra": "National Palace of Sintra Largo Rainha D. Amélia Sintra",
+      "Quinta da Regaleira": "Quinta da Regaleira 9 Sintra",
+      "Moorish Castle": "Moorish Castle Castelo dos Mouros Sintra",
+      "Villa Sassetti": "Villa Sassetti Largo Ferreira de Castro Sintra",
+      "Incomum by Luís Santos": "Incomum by Luís Santos Rua Dr. Alfredo da Costa 22 Sintra",
+      "Restaurante Azenhas do Mar": "Restaurante Azenhas do Mar Lugar das Azenhas do Mar Colares Sintra",
+      "LAB by Sergi Arola (Penha Longa Resort)": "Penha Longa Resort Estrada da Lagoa Azul Linhó Sintra",
+      "Midori (Penha Longa Resort)": "Penha Longa Resort Estrada da Lagoa Azul Linhó Sintra",
+      "Pena Riding Ring Kiosk": "Pena Riding Ring Kiosk Parque da Pena Sintra",
+      "Moorish Castle Cafeteria": "Moorish Castle Cafeteria Castelo dos Mouros Sintra",
+      "B Lounge (Penha Longa Resort)": "Penha Longa Resort Estrada da Lagoa Azul Linhó Sintra",
+      "Park and Palace of Monserrate": "Park and Palace of Monserrate EN375 Sintra",
+      "Chalet and Garden of the Countess of Edla": "Chalet of the Countess of Edla Parque da Pena Sintra",
+      "Restaurante Inevitável (Vila Galé Collection Sintra)": "Vila Galé Collection Sintra Rua Fonte da Granja 30 Sintra",
+      "Convent of the Capuchos": "Convent of the Capuchos EN 247-3 Sintra",
+      "Monserrate's Tea House": "Monserrate Tea House Parque de Monserrate Sintra",
+      "Spices (Penha Longa Resort)": "Penha Longa Resort Estrada da Lagoa Azul Linhó Sintra",
+      "Penha Longa Mercatto (Penha Longa Resort)": "Penha Longa Resort Estrada da Lagoa Azul Linhó Sintra",
+      "Restaurante Mourisco (Pestana Sintra Golf)": "Pestana Sintra Golf Rua Mato da Mina 19 Quinta da Beloura Sintra",
+      "Restaurante Versátil (Vila Galé Collection Sintra)": "Vila Galé Collection Sintra Rua Fonte da Granja 30 Sintra",
+      "Arola (Penha Longa Resort)": "Penha Longa Resort Estrada da Lagoa Azul Linhó Sintra",
+      "Pena Palace Restaurant": "Pena Palace Restaurant Parque da Pena Sintra",
+      "Bar Chafariz (Pestana Sintra Golf)": "Pestana Sintra Golf Rua Mato da Mina 19 Quinta da Beloura Sintra",
+      "Bar Fidelio (Vila Galé Collection Sintra)": "Vila Galé Collection Sintra Rua Fonte da Granja 30 Sintra",
+      "Pena Palace Cafeteria": "Pena Palace Cafeteria Parque da Pena Sintra"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Sintra" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Hilltop palaces, gardens and a convent, with park cafés, hotel breakfasts, dinners and lounge bars checked against their own websites.";
+    cityGuide.highlights = ["Park and National Palace of Pena","National Palace of Sintra","Quinta da Regaleira","Park and Palace of Monserrate"];
+    cityGuide.tip = "Pena Palace tickets are sold for a specific date and time, and Quinta da Regaleira sells 30-minute entry slots and closes on 24, 25 and 31 December and 1 January, so book both before you go.";
+    data.destinationFacts[cityKey] = "Pena Palace tickets are sold for a specific date and time, and Quinta da Regaleira sells 30-minute entry slots and closes on 24, 25 and 31 December and 1 January, so book both before you go.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Hilltop palaces, gardens and a convent, with park cafés, hotel breakfasts, dinners and lounge bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check before you plan",
+        "copy": "Quinta da Regaleira closes on 24, 25 and 31 December and 1 January, and Incomum by Luís Santos closes on Wednesdays. At Penha Longa, LAB by Sergi Arola, Midori and Spices serve dinner Tuesday to Saturday only."
+      },
+      {
+        "label": "Tickets",
+        "value": "Timed entry",
+        "copy": "Pena Palace tickets are for a specific date and time, with entrance only at the scheduled time. Quinta da Regaleira sells slots every 30 minutes from 10:00 to 17:00 through its official online ticket office, with up to 1 hour of grace."
+      },
+      {
+        "label": "Queues",
+        "value": "Lunchtime ticket desks",
+        "copy": "Ticket offices at the National Palace of Sintra, the Moorish Castle, Monserrate and the Capuchos close from 12:00 to 13:00, with automatic ticket machines available. The National Palace of Sintra's gardens and Villa Sassetti's gardens and trail are free."
+      },
+      {
+        "label": "Rules",
+        "value": "Cars, guides and dogs",
+        "copy": "Private vehicles are not allowed at Pena or the Moorish Castle, so use Bus 434 from Sintra station. External guides may not lead tours inside Quinta da Regaleira's Palace or Initiatic Well, and dogs are welcome in Monserrate's park, subject to access conditions."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book your Pena and Quinta da Regaleira time slots first, then fit the free gardens, park cafés and dinners around them.",
+      intro: [
+        "Sintra's hill palaces are run by Parques de Sintra, and the Park and National Palace of Pena needs the most planning. Palace tickets are sold for a specific date and time, and you can enter only at the scheduled time. The park opens from 09:00 to 19:00 and the palace from 09:30 to 18:30. Private vehicles are not allowed, so take Bus 434 from Sintra station; inside, the Pena Shuttle runs every 15 minutes. The Chalet and Garden of the Countess of Edla, in the western part of the park, is included in the Pena ticket.",
+        "In the historic centre, the National Palace of Sintra on Largo Rainha D. Amélia opens from 09:30 to 18:30, and its gardens are free. The Moorish Castle opens from 09:30 to 18:00, with last admission at 17:30, and like Pena it is closed to private cars. Ticket offices at these sites close from 12:00 to 13:00, though automatic machines stay available. For a free walk, Villa Sassetti, entered near Ferreira de Castro Square, opens its gardens and hiking trail from 10:00 to 18:00.",
+        "Quinta da Regaleira, run by Fundação CulturSintra, sells timed slots every 30 minutes from 10:00 to 17:00 through its official online ticket office, with up to an hour of grace. From October to December it opens from 10:00 to 18:30, and it closes on 24, 25 and 31 December and 1 January. Further west, the Park and Palace of Monserrate has roof restoration under way until the first quarter of 2027, with scaffolding on the palace, and the operator recommends reaching it through Colares because of road works.",
+        "For meals, Incomum by Luís Santos on Rua Dr. Alfredo da Costa serves from 12:00 to midnight and closes on Wednesdays. On the coast, Restaurante Azenhas do Mar opens every day from 12:00 to 22:30. At Penha Longa Resort, LAB by Sergi Arola and Midori each list a 2026 Michelin star and serve dinner Tuesday to Saturday, while B Lounge opens daily from 11:00 to 01:00. Inside the parks, Monserrate's Tea House opens from 9:30 to 17:30 and the Pena Palace Cafeteria from 10:00 to 18:00."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the National Palace of Sintra in the historic centre, then take Bus 434 up to Pena, where you enter the palace only at the time on your ticket."
+        ],
+        [
+          "A slower morning",
+          "Walk the free gardens and trail at Villa Sassetti, open from 10:00, then stop at Monserrate's Tea House, which opens at 9:30."
+        ],
+        [
+          "Before booking",
+          "Buy Quinta da Regaleira tickets from its official online office, and note that it closes on 24, 25 and 31 December and 1 January."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
