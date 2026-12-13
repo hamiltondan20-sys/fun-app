@@ -5,6 +5,653 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Dresden, Germany": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-13",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several sites could not be read: Phoenix Coffee Roasters and Frank's Bar (TLS errors), Yenidze (certificate error), and the Innside by Meliá (Twist Bar) and Hilton Dresden pages (HTTP 403); none of these failures is evidence of closure. Some places were published only partially: the Frauenkirche gives day-by-day open-church slots rather than standing hours; the Semperoper page read gave no box-office hours; Sophienkeller, Watzke, Alte Meister, Pfunds Molkerei and the Kunsthofpassage show conflicting hours in different parts of their pages; Kreutzkamm does not date its Advent hours; the Militärhistorisches Museum publishes hours only from 11 January 2027; Neustädter Markthalle traders keep their own hours; Sächsische Dampfschifffahrt gives landing stages rather than a street address. Kastenmeiers and Dresden Gin House show no dated 2026 content, so their confirmation rests on published hours and live booking links. The Kunsthofpassage address comes from its imprint page.",
+    "sourceUrls": [
+      "docs/content-research/dresden-2026-12-13.md",
+      "docs/content-research/dresden-2026-12-13.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Kunstgewerbemuseum, Schloss Pillnitz",
+        "url": "https://www.skd.museum/besuch/schloss-pillnitz/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official page says the museum is \"aktuell geschlossen\" for construction work and opens only May to October."
+      },
+      {
+        "name": "Phoenix Coffee Roasters",
+        "url": "https://www.phoenix-coffee.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Fetch failed with a TLS error (TLSV1_ALERT_INTERNAL_ERROR); not bypassed. Not evidence of closure."
+      },
+      {
+        "name": "Frank's Bar",
+        "url": "https://www.franks-bar.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Fetch failed with a TLS error (TLSV1_ALERT_INTERNAL_ERROR); not bypassed."
+      },
+      {
+        "name": "Yenidze",
+        "url": "https://www.yenidze.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Certificate error (hostname not in certificate); not bypassed."
+      },
+      {
+        "name": "Twist Bar (Innside by Meliá Dresden)",
+        "url": "https://www.melia.com/de/hotels/deutschland/dresden/innside-dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "Official hotel page returned HTTP 403; not bypassed."
+      },
+      {
+        "name": "Hilton Dresden bars and bistro",
+        "url": "https://www.hilton.com/en/hotels/drshitw-hilton-dresden/dining/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official page returned HTTP 403; not bypassed."
+      },
+      {
+        "name": "Bar 1705 (Hotel Taschenbergpalais Kempinski)",
+        "url": "https://www.kempinski.com/de/hotel-taschenbergpalais/restaurants-bars/bar-1705",
+        "checkedOn": "2026-12-13",
+        "reason": "Official bar and contact pages print hours but no street address."
+      },
+      {
+        "name": "Schwebebahn / Standseilbahn (Dresdner Bergbahnen)",
+        "url": "https://www.dvb.de/de-de/entdecken/bergbahnen/schwebebahn",
+        "checkedOn": "2026-12-13",
+        "reason": "DVB pages name stations only as \"Talstation in Loschwitz\" and near Körnerplatz; no exact station address."
+      },
+      {
+        "name": "Raskolnikoff",
+        "url": "https://www.raskolnikoff.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Address and hours shown but no current operating evidence (no dated content, menu or booking)."
+      },
+      {
+        "name": "Lingnerschloss",
+        "url": "https://www.lingnerschloss.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Page read gives no address or opening hours; restaurant operator has changed and catering is for events."
+      },
+      {
+        "name": "Gläserne Manufaktur",
+        "url": "https://www.glaesernemanufaktur.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Home page prints no street address."
+      },
+      {
+        "name": "Großer Garten",
+        "url": "https://www.schloesserland-sachsen.de/de/schloesser-burgen-gaerten/grosser-garten-dresden/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official Schlösserland page gave no address or hours (site under maintenance); grosser-garten-dresden.de returned no readable content."
+      },
+      {
+        "name": "studioBar",
+        "url": "https://www.goerlitzerplatz.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site gives address but no hours or current content beyond a copyright line."
+      },
+      {
+        "name": "Pinta Cocktailbar",
+        "url": "https://www.pinta-dresden.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "No official site found (guessed domain does not resolve)."
+      },
+      {
+        "name": "HERZ American Bar",
+        "url": "https://www.herzbar.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Domain redirects to a domain-parking page; no official site read."
+      },
+      {
+        "name": "Bäckerei Wippler",
+        "url": "https://www.wippler.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Domain redirects to an unrelated site; no official page read."
+      },
+      {
+        "name": "Café Oswaldz",
+        "url": "https://www.oswaldz.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Page read showed only navigation, no address or hours."
+      },
+      {
+        "name": "Café Lloyd's",
+        "url": "https://www.cafe-lloyds.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Domain does not resolve; no official page read."
+      },
+      {
+        "name": "Panometer Dresden",
+        "url": "https://www.panometer.de/",
+        "checkedOn": "2026-12-13",
+        "reason": "Page read covered only the Leipzig Panometer; no Dresden address or programme."
+      },
+      {
+        "name": "A local market in Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood food walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal from Germany",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cooking or tasting experience",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market in Your main base in Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-focused walk through A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature dinner from Germany",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tasting or cooking experience",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided market walk in Your main base in Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-cost local meal in A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free neighborhood wandering",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A casual cafe stop",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private food walk or cooking class",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A neighborhood food walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for a day trip",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A neighborhood food walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly market walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food hall everyone can browse",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short neighborhood walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure afternoon",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A local market in Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Dresden market or cafe",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided food walk through A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class or tasting",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Germany",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A local market in Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A local market in Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A local market in Dresden and A neighborhood food walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Germany near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A local market in Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Dresden",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Frauenkirche Dresden": {
+        "url": "https://www.frauenkirche-dresden.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Current event calendar lists \"DAS SONNTAGSKONZERT\" on Sunday 13 December and the \"34. Weihnachtliche Vesper\" on 23 December, with \"Offene Kirche\" visiting slots between events."
+      },
+      "Residenzschloss (Historic Green Vault)": {
+        "url": "https://www.skd.museum/besuch/residenzschloss/",
+        "sourceType": "official public operator (Staatliche Kunstsammlungen Dresden)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Visitor page lists 2026–27 holiday hours (\"Heiligabend (24.12.2026): 10–14 Uhr\") and the new display \"Masken und Kronen\"; the Historic Green Vault needs a \"Zeitticket\" (€18), with online booking recommended because of limited capacity."
+      },
+      "Zwinger (Gemäldegalerie Alte Meister)": {
+        "url": "https://www.skd.museum/besuch/zwinger-mit-semperbau/",
+        "sourceType": "official public operator (Staatliche Kunstsammlungen Dresden)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Visitor page gives dated hours for \"24.12.2026\" and the special exhibition \"Correggio. Berührend menschlich\"; Hausticket Zwinger €18, not valid for the Correggio exhibition."
+      },
+      "Semperoper Dresden": {
+        "url": "https://www.semperoper.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Current schedule lists \"La bohème\" on Saturday 19 December and \"Die lustige Witwe\" on Sunday 27 December; sold-out shows carry the note \"Evtl. Restkarten an der Abendkasse\"."
+      },
+      "Albertinum": {
+        "url": "https://www.skd.museum/besuch/albertinum/",
+        "sourceType": "official public operator (Staatliche Kunstsammlungen Dresden)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Exhibition \"Das große Drama. Auguste Rodin und der Streit um die Moderne\" runs 31.10.2026–22.08.2027; Hausticket €14."
+      },
+      "Deutsches Hygiene-Museum": {
+        "url": "https://www.dhmd.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Exhibition \"Wie geht's? Die Ausstellung über mentale Gesundheit\" runs \"7. März 2026 bis 4. April 2027\"; children's museum \"Welt der Sinne\" for ages 5 to 12."
+      },
+      "Verkehrsmuseum Dresden": {
+        "url": "https://www.verkehrsmuseum-dresden.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Special exhibition \"Reif für die Insel – Warum wir reisen.\" runs 29.05.2026–30.05.2027; entry currently via the back entrance because of foyer renovation."
+      },
+      "Militärhistorisches Museum der Bundeswehr": {
+        "url": "https://dresden.mhmbw.de/",
+        "sourceType": "official public operator (Bundeswehr)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Special exhibitions \"Wunderwaffen\" (until 9 March 2027) and \"Kunst auf Kommando?\" (until 31 August 2027); the \"1300–1914\" section has been closed since 2 November 2026 for lighting work."
+      },
+      "Pfunds Molkerei": {
+        "url": "https://www.pfunds.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Page updated 2026-11-30 with shop hours, Advent notes and visitor rules: no admission fee, photos welcome (\"Wir freuen uns, wenn Sie Erinnerungsfotos machen\"), no pets in the shop, cards from €5."
+      },
+      "Zoo Dresden": {
+        "url": "https://www.zoo-dresden.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "News dated 13 December 2026 (Advent calendar winners) and \"Heute geöffnet 08:30 - 16:30 Uhr\"."
+      },
+      "Kunsthofpassage": {
+        "url": "https://www.kunsthof-dresden.de/impressum",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Site carried the \"Nikolausmarkt im Kunsthof vom 4. bis 6. Dezember 2026\" and courtyard opening times."
+      },
+      "Sächsische Dampfschifffahrt (Terrassenufer)": {
+        "url": "https://www.saechsische-dampfschifffahrt.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "\"Nächste Abfahrten\" listed sailings on 13.12.2026, including the L72 \"Stadtfahrt zu Wasser\" on MS \"August der Starke\" at 13:00, bookable online."
+      },
+      "Neustädter Markthalle": {
+        "url": "https://www.markthalle-dresden.de/kontakt/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Current site lists 15 traders, opening hours and a 2026–2027 Kunst & Antik Trödelmarkt banner."
+      },
+      "Sophienkeller": {
+        "url": "https://www.sophienkeller-dresden.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "\"Märchenhafte Weihnachten\" from 17 November 2026 and holiday hours through 1 January 2027; same-day bookings by phone."
+      },
+      "Pulverturm": {
+        "url": "https://www.pulverturm-dresden.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Christmas offers \"ab 16. November 2026\" and extra Advent Wednesday openings; same-day reservations by phone."
+      },
+      "Coselpalais": {
+        "url": "https://www.coselpalais-dresden.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Holiday hours through 3 January 2027, inventory closure 25–26 January 2027, and a \"Coselpalais Tasse - Neue Edition 2026\"; Saxon dishes, cake buffet and Dresdner Christstollen."
+      },
+      "Elements": {
+        "url": "https://www.restaurant-elements.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Festive menu on 22–23 and 29–30 December 2026; closed 24–26 December 2026 and 1 January 2027; online reservations."
+      },
+      "Ball- und Brauhaus Watzke": {
+        "url": "https://www.watzke.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Winter menu \"Winter-2026-Ballhaus\" dated December and a \"Monatsbier\"; the Silvesterball is marked \"AUSVERKAUFT\"."
+      },
+      "Watzke am Goldenen Reiter": {
+        "url": "https://www.watzke.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Christmas menu labelled \"KW48\" on the group's current site."
+      },
+      "Alte Meister Café & Restaurant": {
+        "url": "https://www.altemeister.net/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "\"Seit Ende Juni 2026 läuft die neue Sommerkarte!\", a kitchen party on 6 November 2026 and current specials; short-notice bookings by phone."
+      },
+      "Genuss-Atelier": {
+        "url": "https://www.genuss-atelier.net/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "New Year's Eve menu on \"31.12.2026\" from €150; closures 24–28 December and 10–25 January; €60 per-person no-show fee."
+      },
+      "Kastenmeiers": {
+        "url": "https://www.kastenmeiers.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Site states \"Wir sind von Montag bis Sonntag von 17 - 23 Uhr für Sie da\" with phone and form reservations; no dated 2026 content."
+      },
+      "Café Toscana": {
+        "url": "https://www.cafe-toscana.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Weekend breakfast buffet Saturday and Sunday 9–13 (23,90 per guest), holiday hours, \"© 2026 - Eisold GenussManufaktur GmbH\"."
+      },
+      "Café Kreutzkamm (Altmarkt)": {
+        "url": "https://kreutzkamm.de/unsere-cafes/cafe-altmarkt-dresden/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Café menu file \"Speisekarte-Altmarkt-2026\" and Herbst/Winter 2026 catalogue with Stollen."
+      },
+      "Schloßcafé Emil Reimann": {
+        "url": "https://www.emil-reimann.de/de/filialen/uebersicht-unserer-filialen.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Listed in the bakery's current branch overview; site footer \"© Emil Reimann 2026\" and 2026 Christmas catalogue section."
+      },
+      "Lucky Cat Coffee": {
+        "url": "https://www.luckycatcoffee.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Current site for the café and micro roastery with weekly hours and \"© 2026, luckycatcoffee.de\"."
+      },
+      "Dresden Gin House": {
+        "url": "https://www.dresden-ginhouse.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Site gives daily hours and a live \"TISCHRESERVIERUNG\" booking link; no dated 2026 content."
+      }
+    }
+  },
   "Kanazawa, Japan": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-13",

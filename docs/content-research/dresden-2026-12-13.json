@@ -1,0 +1,900 @@
+{
+  "city": "Dresden, Germany",
+  "checkedOn": "2026-12-13",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Frauenkirche Dresden",
+      "kind": "landmark",
+      "url": "https://www.frauenkirche-dresden.de/",
+      "sourceType": "operator's own site",
+      "address": "Georg-Treu-Platz 3, 01067 Dresden",
+      "operatingEvidence": "Current event calendar lists \"DAS SONNTAGSKONZERT\" on Sunday 13 December and the \"34. Weihnachtliche Vesper\" on 23 December, with \"Offene Kirche\" visiting slots between events.",
+      "hours": "not published as standing weekly hours; open-church slots listed per day (e.g. Mon 14 Dec 10:00–11:30 and 13:00–17:30)",
+      "confidence": "high"
+    },
+    {
+      "name": "Residenzschloss (Historic Green Vault)",
+      "kind": "museum",
+      "url": "https://www.skd.museum/besuch/residenzschloss/",
+      "sourceType": "official public operator (Staatliche Kunstsammlungen Dresden)",
+      "address": "Residenzschloss, Taschenberg 2, 01067 Dresden",
+      "operatingEvidence": "Visitor page lists 2026–27 holiday hours (\"Heiligabend (24.12.2026): 10–14 Uhr\") and the new display \"Masken und Kronen\"; the Historic Green Vault needs a \"Zeitticket\" (€18), with online booking recommended because of limited capacity.",
+      "hours": "\"Montag bis Donnerstag, 10–17 Uhr. Dienstag geschlossen\"; Historic Green Vault Wed, Thu, Sat–Mon 10–18, Fri 10–19; all museums closed 18.01.–29.01.2027",
+      "confidence": "high"
+    },
+    {
+      "name": "Zwinger (Gemäldegalerie Alte Meister)",
+      "kind": "museum",
+      "url": "https://www.skd.museum/besuch/zwinger-mit-semperbau/",
+      "sourceType": "official public operator (Staatliche Kunstsammlungen Dresden)",
+      "address": "Zwinger, Theaterplatz 1, 01067 Dresden",
+      "operatingEvidence": "Visitor page gives dated hours for \"24.12.2026\" and the special exhibition \"Correggio. Berührend menschlich\"; Hausticket Zwinger €18, not valid for the Correggio exhibition.",
+      "hours": "Gemäldegalerie Alte Meister daily 10–17, closed Mondays; Mathematisch-Physikalischer Salon and Porzellansammlung 11–17, closed Mondays",
+      "confidence": "high"
+    },
+    {
+      "name": "Semperoper Dresden",
+      "kind": "landmark",
+      "url": "https://www.semperoper.de/",
+      "sourceType": "operator's own site",
+      "address": "Semperoper Dresden, Schinkelwache, Theaterplatz 2, 01067 Dresden",
+      "operatingEvidence": "Current schedule lists \"La bohème\" on Saturday 19 December and \"Die lustige Witwe\" on Sunday 27 December; sold-out shows carry the note \"Evtl. Restkarten an der Abendkasse\".",
+      "hours": "box office hours not published on the page read",
+      "confidence": "high"
+    },
+    {
+      "name": "Albertinum",
+      "kind": "museum",
+      "url": "https://www.skd.museum/besuch/albertinum/",
+      "sourceType": "official public operator (Staatliche Kunstsammlungen Dresden)",
+      "address": "Albertinum, Tzschirnerplatz 2, 01067 Dresden",
+      "operatingEvidence": "Exhibition \"Das große Drama. Auguste Rodin und der Streit um die Moderne\" runs 31.10.2026–22.08.2027; Hausticket €14.",
+      "hours": "\"Dienstag bis Sonntag 11—17 Uhr\"; Thursday 11–20 during \"Das große Drama\"; closed 18.01.2027–05.02.2027",
+      "confidence": "high"
+    },
+    {
+      "name": "Deutsches Hygiene-Museum",
+      "kind": "museum",
+      "url": "https://www.dhmd.de/",
+      "sourceType": "operator's own site",
+      "address": "Deutsches Hygiene-Museum, Lingnerplatz 1, 01069 Dresden",
+      "operatingEvidence": "Exhibition \"Wie geht's? Die Ausstellung über mentale Gesundheit\" runs \"7. März 2026 bis 4. April 2027\"; children's museum \"Welt der Sinne\" for ages 5 to 12.",
+      "hours": "\"Di-So, Feiertage 10-17 Uhr\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Verkehrsmuseum Dresden",
+      "kind": "museum",
+      "url": "https://www.verkehrsmuseum-dresden.de/",
+      "sourceType": "operator's own site",
+      "address": "im Johanneum am Neumarkt, Augustusstraße 1, 01067 Dresden",
+      "operatingEvidence": "Special exhibition \"Reif für die Insel – Warum wir reisen.\" runs 29.05.2026–30.05.2027; entry currently via the back entrance because of foyer renovation.",
+      "hours": "\"Dienstag bis Sonntag von 10 bis 18 Uhr\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Militärhistorisches Museum der Bundeswehr",
+      "kind": "museum",
+      "url": "https://dresden.mhmbw.de/",
+      "sourceType": "official public operator (Bundeswehr)",
+      "address": "Olbrichtplatz 2, 01099 Dresden",
+      "operatingEvidence": "Special exhibitions \"Wunderwaffen\" (until 9 March 2027) and \"Kunst auf Kommando?\" (until 31 August 2027); the \"1300–1914\" section has been closed since 2 November 2026 for lighting work.",
+      "hours": "from 11 January 2027: Mon 9–20, Tue, Thu, Fri 9–17, Sat–Sun 10–18, closed Wednesdays; annual closure 2–10 January 2027",
+      "confidence": "high"
+    },
+    {
+      "name": "Pfunds Molkerei",
+      "kind": "market",
+      "url": "https://www.pfunds.de/",
+      "sourceType": "operator's own site",
+      "address": "Bautzner Str. 79, 01099 Dresden",
+      "operatingEvidence": "Page updated 2026-11-30 with shop hours, Advent notes and visitor rules: no admission fee, photos welcome (\"Wir freuen uns, wenn Sie Erinnerungsfotos machen\"), no pets in the shop, cards from €5.",
+      "hours": "Milchladen Mon–Sat 10:00–18:00; Sunday given inconsistently (table 10:00–15:00, FAQ closed except Advent Sundays)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zoo Dresden",
+      "kind": "park",
+      "url": "https://www.zoo-dresden.de/",
+      "sourceType": "operator's own site",
+      "address": "Zoo Dresden GmbH, Tiergartenstraße 1, 01219 Dresden",
+      "operatingEvidence": "News dated 13 December 2026 (Advent calendar winners) and \"Heute geöffnet 08:30 - 16:30 Uhr\".",
+      "hours": "today's hours shown as 08:30–16:30; weekly schedule not read",
+      "confidence": "high"
+    },
+    {
+      "name": "Kunsthofpassage",
+      "kind": "landmark",
+      "url": "https://www.kunsthof-dresden.de/impressum",
+      "sourceType": "operator's own site",
+      "address": "Görlitzer Straße 23, 01099 Dresden",
+      "operatingEvidence": "Site carried the \"Nikolausmarkt im Kunsthof vom 4. bis 6. Dezember 2026\" and courtyard opening times.",
+      "hours": "open weekdays from 06:00, weekends from 08:00; courtyards close from 23:00 (24:00 at weekends; page wording inconsistent)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sächsische Dampfschifffahrt (Terrassenufer)",
+      "kind": "scenic",
+      "url": "https://www.saechsische-dampfschifffahrt.de/",
+      "sourceType": "operator's own site",
+      "address": "Anleger 1–5 on the Terrassenufer; ticket office \"am Anleger 2\"",
+      "operatingEvidence": "\"Nächste Abfahrten\" listed sailings on 13.12.2026, including the L72 \"Stadtfahrt zu Wasser\" on MS \"August der Starke\" at 13:00, bookable online.",
+      "hours": "no weekly timetable published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Neustädter Markthalle",
+      "kind": "market",
+      "url": "https://www.markthalle-dresden.de/kontakt/",
+      "sourceType": "operator's own site",
+      "address": "Metzer Straße 1, 01097 Dresden",
+      "operatingEvidence": "Current site lists 15 traders, opening hours and a 2026–2027 Kunst & Antik Trödelmarkt banner.",
+      "hours": "\"Montag - Samstag: 08:00 - 20:00 Uhr\"; individual traders' hours vary",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sophienkeller",
+      "kind": "meal",
+      "url": "https://www.sophienkeller-dresden.de/",
+      "sourceType": "operator's own site",
+      "address": "Taschenberg 3, 01067 Dresden",
+      "operatingEvidence": "\"Märchenhafte Weihnachten\" from 17 November 2026 and holiday hours through 1 January 2027; same-day bookings by phone.",
+      "hours": "Monday Ruhetag; Tue–Sat from 11:00, Sun from 11:00 (closing time given as 23:00 or 24:00 in two places on the page)",
+      "confidence": "high"
+    },
+    {
+      "name": "Pulverturm",
+      "kind": "meal",
+      "url": "https://www.pulverturm-dresden.de/",
+      "sourceType": "operator's own site",
+      "address": "An der Frauenkirche 12, 01067 Dresden",
+      "operatingEvidence": "Christmas offers \"ab 16. November 2026\" and extra Advent Wednesday openings; same-day reservations by phone.",
+      "hours": "Mon/Tue 12–23, Wed Ruhetag, Thu 12–23, Fri–Sat 11–0, Sun 11–23",
+      "confidence": "high"
+    },
+    {
+      "name": "Coselpalais",
+      "kind": "meal",
+      "url": "https://www.coselpalais-dresden.de/",
+      "sourceType": "operator's own site",
+      "address": "An der Frauenkirche 12, 01067 Dresden",
+      "operatingEvidence": "Holiday hours through 3 January 2027, inventory closure 25–26 January 2027, and a \"Coselpalais Tasse - Neue Edition 2026\"; Saxon dishes, cake buffet and Dresdner Christstollen.",
+      "hours": "Mon–Thu and Sun 11:00–23:00, Fri–Sat 11:00–24:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Elements",
+      "kind": "meal",
+      "url": "https://www.restaurant-elements.de/",
+      "sourceType": "operator's own site",
+      "address": "Königsbrücker Straße 96 - Haus 25 - 26, 01099 Dresden",
+      "operatingEvidence": "Festive menu on 22–23 and 29–30 December 2026; closed 24–26 December 2026 and 1 January 2027; online reservations.",
+      "hours": "Deli & Lounge Tue–Sat 12–22; Restaurant Wed–Sat 18–22",
+      "confidence": "high"
+    },
+    {
+      "name": "Ball- und Brauhaus Watzke",
+      "kind": "bar",
+      "url": "https://www.watzke.de/",
+      "sourceType": "operator's own site",
+      "address": "Kötzschenbroder Straße 1, 01139 Dresden",
+      "operatingEvidence": "Winter menu \"Winter-2026-Ballhaus\" dated December and a \"Monatsbier\"; the Silvesterball is marked \"AUSVERKAUFT\".",
+      "hours": "Sun–Thu 11:00–23:00, Fri–Sat 11:00–24:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Watzke am Goldenen Reiter",
+      "kind": "meal",
+      "url": "https://www.watzke.de/",
+      "sourceType": "operator's own site",
+      "address": "Hauptstraße 1, 01097 Dresden",
+      "operatingEvidence": "Christmas menu labelled \"KW48\" on the group's current site.",
+      "hours": "Sun–Thu 11:00–23:00, Fri–Sat 11:00–24:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Alte Meister Café & Restaurant",
+      "kind": "meal",
+      "url": "https://www.altemeister.net/",
+      "sourceType": "operator's own site",
+      "address": "Alte Meister – Café & Restaurant, Theaterplatz 1a, 01067 Dresden",
+      "operatingEvidence": "\"Seit Ende Juni 2026 läuft die neue Sommerkarte!\", a kitchen party on 6 November 2026 and current specials; short-notice bookings by phone.",
+      "hours": "Monday Ruhetag; Tue–Thu 12–22, Fri–Sat 12–23, Sun 12–19 (newsletter footer gives different hours)",
+      "confidence": "high"
+    },
+    {
+      "name": "Genuss-Atelier",
+      "kind": "meal",
+      "url": "https://www.genuss-atelier.net/",
+      "sourceType": "operator's own site",
+      "address": "Bautzner Straße 149, 01099 Dresden",
+      "operatingEvidence": "New Year's Eve menu on \"31.12.2026\" from €150; closures 24–28 December and 10–25 January; €60 per-person no-show fee.",
+      "hours": "Tue–Fri 17–23, Sat 12–15:30 and 17–23, closed Sunday and Monday; kitchen closes 21:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Kastenmeiers",
+      "kind": "meal",
+      "url": "https://www.kastenmeiers.de/",
+      "sourceType": "operator's own site",
+      "address": "Taschenberg 3, 01067 Dresden",
+      "operatingEvidence": "Site states \"Wir sind von Montag bis Sonntag von 17 - 23 Uhr für Sie da\" with phone and form reservations; no dated 2026 content.",
+      "hours": "Mon–Sun 17:00–23:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Toscana",
+      "kind": "cafe",
+      "url": "https://www.cafe-toscana.de/",
+      "sourceType": "operator's own site",
+      "address": "Schillerplatz 7, 01309 Dresden",
+      "operatingEvidence": "Weekend breakfast buffet Saturday and Sunday 9–13 (23,90 per guest), holiday hours, \"© 2026 - Eisold GenussManufaktur GmbH\".",
+      "hours": "Mon 9–19, Tue–Thu 9–22, Fri–Sat 9–22:30, Sun 9–19",
+      "confidence": "high"
+    },
+    {
+      "name": "Café Kreutzkamm (Altmarkt)",
+      "kind": "bakery",
+      "url": "https://kreutzkamm.de/unsere-cafes/cafe-altmarkt-dresden/",
+      "sourceType": "operator's own site",
+      "address": "Altmarkt 25, in der Altmarkt-Galerie, 01067 Dresden",
+      "operatingEvidence": "Café menu file \"Speisekarte-Altmarkt-2026\" and Herbst/Winter 2026 catalogue with Stollen.",
+      "hours": "Mon–Sat 10:00–18:00, Sundays and public holidays closed; Advent weeks Mon–Sat 10:00–20:00, Sun 10:00–18:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Schloßcafé Emil Reimann",
+      "kind": "bakery",
+      "url": "https://www.emil-reimann.de/de/filialen/uebersicht-unserer-filialen.html",
+      "sourceType": "operator's own site",
+      "address": "Schloßstr. 16, 01067 Dresden",
+      "operatingEvidence": "Listed in the bakery's current branch overview; site footer \"© Emil Reimann 2026\" and 2026 Christmas catalogue section.",
+      "hours": "\"Mo-So 08:00 - 18:00 Uhr\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lucky Cat Coffee",
+      "kind": "cafe",
+      "url": "https://www.luckycatcoffee.de/",
+      "sourceType": "operator's own site",
+      "address": "Hauptstraße 29 01097 Dresden, Germany",
+      "operatingEvidence": "Current site for the café and micro roastery with weekly hours and \"© 2026, luckycatcoffee.de\".",
+      "hours": "Mon 11–17, Tue closed, Wed–Fri 11–17, Sat–Sun 10–17",
+      "confidence": "medium"
+    },
+    {
+      "name": "Dresden Gin House",
+      "kind": "bar",
+      "url": "https://www.dresden-ginhouse.de/",
+      "sourceType": "operator's own site",
+      "address": "An der Frauenkirche 13 (Anfahrt: Rampische Straße 1), 01067 Dresden",
+      "operatingEvidence": "Site gives daily hours and a live \"TISCHRESERVIERUNG\" booking link; no dated 2026 content.",
+      "hours": "\"täglich 19.00 bis 01.00Uhr\"",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Kunstgewerbemuseum, Schloss Pillnitz",
+      "reason": "Official page says the museum is \"aktuell geschlossen\" for construction work and opens only May to October.",
+      "url": "https://www.skd.museum/besuch/schloss-pillnitz/"
+    },
+    {
+      "name": "Phoenix Coffee Roasters",
+      "reason": "Fetch failed with a TLS error (TLSV1_ALERT_INTERNAL_ERROR); not bypassed. Not evidence of closure.",
+      "url": "https://www.phoenix-coffee.de/"
+    },
+    {
+      "name": "Frank's Bar",
+      "reason": "Fetch failed with a TLS error (TLSV1_ALERT_INTERNAL_ERROR); not bypassed.",
+      "url": "https://www.franks-bar.de/"
+    },
+    {
+      "name": "Yenidze",
+      "reason": "Certificate error (hostname not in certificate); not bypassed.",
+      "url": "https://www.yenidze.de/"
+    },
+    {
+      "name": "Twist Bar (Innside by Meliá Dresden)",
+      "reason": "Official hotel page returned HTTP 403; not bypassed.",
+      "url": "https://www.melia.com/de/hotels/deutschland/dresden/innside-dresden"
+    },
+    {
+      "name": "Hilton Dresden bars and bistro",
+      "reason": "Official page returned HTTP 403; not bypassed.",
+      "url": "https://www.hilton.com/en/hotels/drshitw-hilton-dresden/dining/"
+    },
+    {
+      "name": "Bar 1705 (Hotel Taschenbergpalais Kempinski)",
+      "reason": "Official bar and contact pages print hours but no street address.",
+      "url": "https://www.kempinski.com/de/hotel-taschenbergpalais/restaurants-bars/bar-1705"
+    },
+    {
+      "name": "Schwebebahn / Standseilbahn (Dresdner Bergbahnen)",
+      "reason": "DVB pages name stations only as \"Talstation in Loschwitz\" and near Körnerplatz; no exact station address.",
+      "url": "https://www.dvb.de/de-de/entdecken/bergbahnen/schwebebahn"
+    },
+    {
+      "name": "Raskolnikoff",
+      "reason": "Address and hours shown but no current operating evidence (no dated content, menu or booking).",
+      "url": "https://www.raskolnikoff.de/"
+    },
+    {
+      "name": "Lingnerschloss",
+      "reason": "Page read gives no address or opening hours; restaurant operator has changed and catering is for events.",
+      "url": "https://www.lingnerschloss.de/"
+    },
+    {
+      "name": "Gläserne Manufaktur",
+      "reason": "Home page prints no street address.",
+      "url": "https://www.glaesernemanufaktur.de/"
+    },
+    {
+      "name": "Großer Garten",
+      "reason": "Official Schlösserland page gave no address or hours (site under maintenance); grosser-garten-dresden.de returned no readable content.",
+      "url": "https://www.schloesserland-sachsen.de/de/schloesser-burgen-gaerten/grosser-garten-dresden/"
+    },
+    {
+      "name": "studioBar",
+      "reason": "Official site gives address but no hours or current content beyond a copyright line.",
+      "url": "https://www.goerlitzerplatz.de/"
+    },
+    {
+      "name": "Pinta Cocktailbar",
+      "reason": "No official site found (guessed domain does not resolve).",
+      "url": "https://www.pinta-dresden.de/"
+    },
+    {
+      "name": "HERZ American Bar",
+      "reason": "Domain redirects to a domain-parking page; no official site read.",
+      "url": "https://www.herzbar.de/"
+    },
+    {
+      "name": "Bäckerei Wippler",
+      "reason": "Domain redirects to an unrelated site; no official page read.",
+      "url": "https://www.wippler.de/"
+    },
+    {
+      "name": "Café Oswaldz",
+      "reason": "Page read showed only navigation, no address or hours.",
+      "url": "https://www.oswaldz.de/"
+    },
+    {
+      "name": "Café Lloyd's",
+      "reason": "Domain does not resolve; no official page read.",
+      "url": "https://www.cafe-lloyds.de/"
+    },
+    {
+      "name": "Panometer Dresden",
+      "reason": "Page read covered only the Leipzig Panometer; no Dresden address or programme.",
+      "url": "https://www.panometer.de/"
+    },
+    {
+      "name": "A local market in Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal from Germany",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cooking or tasting experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market in Your main base in Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-focused walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature dinner from Germany",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tasting or cooking experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided market walk in Your main base in Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-cost local meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free neighborhood wandering",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A casual cafe stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private food walk or cooking class",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for a day trip",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly market walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A local market in Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Dresden market or cafe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided food walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class or tasting",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Germany",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A local market in Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A local market in Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A local market in Dresden and A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Germany near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A local market in Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Dresden",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Frauenkirche Dresden",
+        "Zwinger (Gemäldegalerie Alte Meister)",
+        "Residenzschloss (Historic Green Vault)",
+        "Semperoper Dresden"
+      ],
+      "bestFirstTimers": [
+        "Frauenkirche Dresden",
+        "Zwinger (Gemäldegalerie Alte Meister)",
+        "Residenzschloss (Historic Green Vault)",
+        "Sächsische Dampfschifffahrt (Terrassenufer)"
+      ],
+      "bestRestaurants": [
+        "Sophienkeller",
+        "Alte Meister Café & Restaurant",
+        "Genuss-Atelier",
+        "Elements"
+      ],
+      "bestBudget": [
+        "Neustädter Markthalle",
+        "Pfunds Molkerei",
+        "Kunsthofpassage",
+        "Watzke am Goldenen Reiter"
+      ],
+      "bestLuxury": [
+        "Genuss-Atelier",
+        "Elements",
+        "Kastenmeiers",
+        "Semperoper Dresden"
+      ],
+      "bestCouples": [
+        "Dresden Gin House",
+        "Sächsische Dampfschifffahrt (Terrassenufer)",
+        "Alte Meister Café & Restaurant",
+        "Semperoper Dresden"
+      ],
+      "bestKids": [
+        "Zoo Dresden",
+        "Verkehrsmuseum Dresden",
+        "Deutsches Hygiene-Museum",
+        "Neustädter Markthalle"
+      ],
+      "bestSolo": [
+        "Albertinum",
+        "Militärhistorisches Museum der Bundeswehr",
+        "Lucky Cat Coffee",
+        "Kunsthofpassage"
+      ],
+      "bestUnique": [
+        "Pfunds Molkerei",
+        "Kunsthofpassage",
+        "Militärhistorisches Museum der Bundeswehr",
+        "Deutsches Hygiene-Museum"
+      ],
+      "bestBreakfast": [
+        "Café Toscana",
+        "Schloßcafé Emil Reimann",
+        "Café Kreutzkamm (Altmarkt)"
+      ],
+      "bestLunch": [
+        "Coselpalais",
+        "Watzke am Goldenen Reiter",
+        "Pulverturm",
+        "Neustädter Markthalle"
+      ],
+      "bestDinner": [
+        "Sophienkeller",
+        "Pulverturm",
+        "Kastenmeiers",
+        "Ball- und Brauhaus Watzke"
+      ],
+      "bestCocktails": [
+        "Dresden Gin House"
+      ],
+      "bestBakeries": [
+        "Café Kreutzkamm (Altmarkt)",
+        "Schloßcafé Emil Reimann",
+        "Coselpalais"
+      ],
+      "bestCoffee": [
+        "Lucky Cat Coffee",
+        "Café Kreutzkamm (Altmarkt)",
+        "Coselpalais",
+        "Café Toscana"
+      ]
+    },
+    "queries": {
+      "Frauenkirche Dresden": "Frauenkirche Dresden Georg-Treu-Platz 3 Dresden",
+      "Residenzschloss (Historic Green Vault)": "Residenzschloss Taschenberg 2 Dresden",
+      "Zwinger (Gemäldegalerie Alte Meister)": "Zwinger Theaterplatz 1 Dresden",
+      "Semperoper Dresden": "Semperoper Schinkelwache Theaterplatz 2 Dresden",
+      "Albertinum": "Albertinum Tzschirnerplatz 2 Dresden",
+      "Deutsches Hygiene-Museum": "Deutsches Hygiene-Museum Lingnerplatz 1 Dresden",
+      "Verkehrsmuseum Dresden": "Verkehrsmuseum Dresden Augustusstraße 1 Dresden",
+      "Militärhistorisches Museum der Bundeswehr": "Militärhistorisches Museum Olbrichtplatz 2 Dresden",
+      "Pfunds Molkerei": "Pfunds Molkerei Bautzner Straße 79 Dresden",
+      "Zoo Dresden": "Zoo Dresden Tiergartenstraße 1 Dresden",
+      "Kunsthofpassage": "Kunsthofpassage Görlitzer Straße 23 Dresden",
+      "Sächsische Dampfschifffahrt (Terrassenufer)": "Sächsische Dampfschifffahrt Anleger 2 Terrassenufer Dresden",
+      "Neustädter Markthalle": "Neustädter Markthalle Metzer Straße 1 Dresden",
+      "Sophienkeller": "Sophienkeller Taschenberg 3 Dresden",
+      "Pulverturm": "Pulverturm An der Frauenkirche 12 Dresden",
+      "Coselpalais": "Coselpalais An der Frauenkirche 12 Dresden",
+      "Elements": "Elements Königsbrücker Straße 96 Dresden",
+      "Ball- und Brauhaus Watzke": "Ball- und Brauhaus Watzke Kötzschenbroder Straße 1 Dresden",
+      "Watzke am Goldenen Reiter": "Watzke am Goldenen Reiter Hauptstraße 1 Dresden",
+      "Alte Meister Café & Restaurant": "Alte Meister Café Restaurant Theaterplatz 1a Dresden",
+      "Genuss-Atelier": "Genuss-Atelier Bautzner Straße 149 Dresden",
+      "Kastenmeiers": "Kastenmeiers Taschenberg 3 Dresden",
+      "Café Toscana": "Café Toscana Schillerplatz 7 Dresden",
+      "Café Kreutzkamm (Altmarkt)": "Café Kreutzkamm Altmarkt 25 Dresden",
+      "Schloßcafé Emil Reimann": "Schloßcafé Emil Reimann Schloßstraße 16 Dresden",
+      "Lucky Cat Coffee": "Lucky Cat Coffee Hauptstraße 29 Dresden",
+      "Dresden Gin House": "Dresden Gin House An der Frauenkirche 13 Dresden"
+    },
+    "summary": "Palaces, museums and the Semperoper, with Altstadt and Neustadt restaurants, breakfast cafés, bakeries, coffee and a gin bar checked against their own websites.",
+    "highlights": [
+      "Frauenkirche Dresden",
+      "Zwinger (Gemäldegalerie Alte Meister)",
+      "Residenzschloss (Historic Green Vault)",
+      "Semperoper Dresden"
+    ],
+    "tip": "Plan museum days around closing days: the Zwinger's Gemäldegalerie Alte Meister closes on Mondays, the Albertinum, Deutsches Hygiene-Museum and Verkehrsmuseum Dresden open Tuesday to Sunday, and the Residenzschloss closes on Tuesdays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays",
+        "copy": "The Zwinger's Gemäldegalerie Alte Meister closes on Mondays, and the Albertinum, Deutsches Hygiene-Museum and Verkehrsmuseum Dresden open Tuesday to Sunday. The Residenzschloss closes on Tuesdays and shuts all its museums from 18 January to 29 January 2027."
+      },
+      {
+        "label": "Tickets",
+        "value": "Timed entry for the Historic Green Vault",
+        "copy": "The Historic Green Vault in the Residenzschloss needs its own €18 timed ticket, and the palace recommends booking online because capacity is limited. The Zwinger's €18 house ticket does not cover the Correggio exhibition."
+      },
+      {
+        "label": "Booking",
+        "value": "Phone for same-day tables",
+        "copy": "Sophienkeller and Pulverturm ask you to phone for same-day reservations, and Alte Meister Café & Restaurant takes short-notice bookings by phone. Genuss-Atelier treats online requests as non-binding and confirms each one personally within 24 hours, Tuesday to Saturday."
+      },
+      {
+        "label": "Rules",
+        "value": "Fees, pets and photos",
+        "copy": "Genuss-Atelier charges €60 per person for late cancellations or no-shows. Pfunds Molkerei charges no admission and welcomes photos, but pets are not allowed in the shop and cards are accepted from €5."
+      }
+    ],
+    "dek": "Book the Historic Green Vault and any Semperoper night first, then fit the Neustadt's dairy, cafés and markets around the museums' closing days.",
+    "intro": [
+      "Dresden's main sights sit close together in the Altstadt. The Frauenkirche publishes open-church times day by day between its concerts, so check its calendar before you go. The Residenzschloss on Taschenberg holds the Historic Green Vault, which needs its own €18 timed ticket, with online booking recommended. The Zwinger on Theaterplatz houses the Gemäldegalerie Alte Meister, closed on Mondays, where the special exhibition \"Correggio. Berührend menschlich\" is showing. Next door, the Semperoper sells tickets from the Schinkelwache, and for sold-out performances it notes that remaining tickets may be available at the evening box office.",
+      "Several museums run exhibitions well into 2027. The Albertinum shows \"Das große Drama. Auguste Rodin und der Streit um die Moderne\" from 31 October 2026 to 22 August 2027, staying open until 20:00 on Thursdays, though the museum closes from 18 January to 5 February 2027. The Deutsches Hygiene-Museum's mental-health exhibition \"Wie geht's?\" runs to 4 April 2027, and the Verkehrsmuseum Dresden's \"Reif für die Insel\" runs to 30 May 2027; both open Tuesday to Sunday. At the Militärhistorisches Museum, \"Kunst auf Kommando?\" runs to 31 August 2027, and from 11 January 2027 the museum closes on Wednesdays.",
+      "For meals in the old town, Sophienkeller on Taschenberg takes Monday as its rest day, and Pulverturm by the Frauenkirche lists Wednesday as its rest day; both ask you to phone for same-day tables. Alte Meister Café & Restaurant on Theaterplatz is also closed on Mondays, while Coselpalais serves Saxon dishes and a cake buffet daily. In the Neustadt, Elements on Königsbrücker Straße runs its deli and lounge from Tuesday to Saturday and its fine-dining restaurant on Wednesday to Saturday evenings. Genuss-Atelier on Bautzner Straße is closed on Sundays and Mondays, and closes from 10 January to 25 January.",
+      "For a slower start, Café Toscana on Schillerplatz serves a breakfast buffet on Saturdays and Sundays from 9:00 to 13:00, and Café Kreutzkamm in the Altmarkt-Galerie opens Monday to Saturday from 10:00, closing on Sundays outside Advent. Across the river, Pfunds Molkerei on Bautzner Straße charges no admission and welcomes photos, though pets stay out of the shop. Lucky Cat Coffee on Hauptstraße roasts its own beans and closes on Tuesdays. Down on the Terrassenufer, Sächsische Dampfschifffahrt sells river-trip tickets at landing stage 2, and Dresden Gin House near the Frauenkirche pours from 19:00 every evening."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with the Frauenkirche, the Zwinger and the Residenzschloss, remembering that the Zwinger's picture gallery closes on Mondays and the Residenzschloss on Tuesdays."
+      ],
+      [
+        "A slower morning",
+        "Take the weekend breakfast buffet at Café Toscana, served from 9:00 to 13:00 on Saturdays and Sundays, or cross the river to Pfunds Molkerei and Lucky Cat Coffee."
+      ],
+      [
+        "Before booking",
+        "Book the Historic Green Vault's €18 timed ticket online, and note that all Residenzschloss museums close from 18 January to 29 January 2027."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several sites could not be read: Phoenix Coffee Roasters and Frank's Bar (TLS errors), Yenidze (certificate error), and the Innside by Meliá (Twist Bar) and Hilton Dresden pages (HTTP 403); none of these failures is evidence of closure. Some places were published only partially: the Frauenkirche gives day-by-day open-church slots rather than standing hours; the Semperoper page read gave no box-office hours; Sophienkeller, Watzke, Alte Meister, Pfunds Molkerei and the Kunsthofpassage show conflicting hours in different parts of their pages; Kreutzkamm does not date its Advent hours; the Militärhistorisches Museum publishes hours only from 11 January 2027; Neustädter Markthalle traders keep their own hours; Sächsische Dampfschifffahrt gives landing stages rather than a street address. Kastenmeiers and Dresden Gin House show no dated 2026 content, so their confirmation rests on published hours and live booking links. The Kunsthofpassage address comes from its imprint page.",
+  "injectionLikeText": []
+}

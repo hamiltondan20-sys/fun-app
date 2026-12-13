@@ -22887,4 +22887,112 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Dresden, Germany: source review of 2026-12-13 (docs/content-research/dresden-2026-12-13.md).
+  {
+    const cityKey = "Dresden, Germany";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Frauenkirche Dresden","Zwinger (Gemäldegalerie Alte Meister)","Residenzschloss (Historic Green Vault)","Semperoper Dresden"],
+      bestFirstTimers: ["Frauenkirche Dresden","Zwinger (Gemäldegalerie Alte Meister)","Residenzschloss (Historic Green Vault)","Sächsische Dampfschifffahrt (Terrassenufer)"],
+      bestRestaurants: ["Sophienkeller","Alte Meister Café & Restaurant","Genuss-Atelier","Elements"],
+      bestBudget: ["Neustädter Markthalle","Pfunds Molkerei","Kunsthofpassage","Watzke am Goldenen Reiter"],
+      bestLuxury: ["Genuss-Atelier","Elements","Kastenmeiers","Semperoper Dresden"],
+      bestCouples: ["Dresden Gin House","Sächsische Dampfschifffahrt (Terrassenufer)","Alte Meister Café & Restaurant","Semperoper Dresden"],
+      bestKids: ["Zoo Dresden","Verkehrsmuseum Dresden","Deutsches Hygiene-Museum","Neustädter Markthalle"],
+      bestSolo: ["Albertinum","Militärhistorisches Museum der Bundeswehr","Lucky Cat Coffee","Kunsthofpassage"],
+      bestUnique: ["Pfunds Molkerei","Kunsthofpassage","Militärhistorisches Museum der Bundeswehr","Deutsches Hygiene-Museum"],
+      bestBreakfast: ["Café Toscana","Schloßcafé Emil Reimann","Café Kreutzkamm (Altmarkt)"],
+      bestLunch: ["Coselpalais","Watzke am Goldenen Reiter","Pulverturm","Neustädter Markthalle"],
+      bestDinner: ["Sophienkeller","Pulverturm","Kastenmeiers","Ball- und Brauhaus Watzke"],
+      bestCocktails: ["Dresden Gin House"],
+      bestBakeries: ["Café Kreutzkamm (Altmarkt)","Schloßcafé Emil Reimann","Coselpalais"],
+      bestCoffee: ["Lucky Cat Coffee","Café Kreutzkamm (Altmarkt)","Coselpalais","Café Toscana"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Frauenkirche Dresden": "Frauenkirche Dresden Georg-Treu-Platz 3 Dresden",
+      "Zwinger (Gemäldegalerie Alte Meister)": "Zwinger Theaterplatz 1 Dresden",
+      "Residenzschloss (Historic Green Vault)": "Residenzschloss Taschenberg 2 Dresden",
+      "Semperoper Dresden": "Semperoper Schinkelwache Theaterplatz 2 Dresden",
+      "Sächsische Dampfschifffahrt (Terrassenufer)": "Sächsische Dampfschifffahrt Anleger 2 Terrassenufer Dresden",
+      "Sophienkeller": "Sophienkeller Taschenberg 3 Dresden",
+      "Alte Meister Café & Restaurant": "Alte Meister Café Restaurant Theaterplatz 1a Dresden",
+      "Genuss-Atelier": "Genuss-Atelier Bautzner Straße 149 Dresden",
+      "Elements": "Elements Königsbrücker Straße 96 Dresden",
+      "Neustädter Markthalle": "Neustädter Markthalle Metzer Straße 1 Dresden",
+      "Pfunds Molkerei": "Pfunds Molkerei Bautzner Straße 79 Dresden",
+      "Kunsthofpassage": "Kunsthofpassage Görlitzer Straße 23 Dresden",
+      "Watzke am Goldenen Reiter": "Watzke am Goldenen Reiter Hauptstraße 1 Dresden",
+      "Kastenmeiers": "Kastenmeiers Taschenberg 3 Dresden",
+      "Dresden Gin House": "Dresden Gin House An der Frauenkirche 13 Dresden",
+      "Zoo Dresden": "Zoo Dresden Tiergartenstraße 1 Dresden",
+      "Verkehrsmuseum Dresden": "Verkehrsmuseum Dresden Augustusstraße 1 Dresden",
+      "Deutsches Hygiene-Museum": "Deutsches Hygiene-Museum Lingnerplatz 1 Dresden",
+      "Albertinum": "Albertinum Tzschirnerplatz 2 Dresden",
+      "Militärhistorisches Museum der Bundeswehr": "Militärhistorisches Museum Olbrichtplatz 2 Dresden",
+      "Lucky Cat Coffee": "Lucky Cat Coffee Hauptstraße 29 Dresden",
+      "Café Toscana": "Café Toscana Schillerplatz 7 Dresden",
+      "Schloßcafé Emil Reimann": "Schloßcafé Emil Reimann Schloßstraße 16 Dresden",
+      "Café Kreutzkamm (Altmarkt)": "Café Kreutzkamm Altmarkt 25 Dresden",
+      "Coselpalais": "Coselpalais An der Frauenkirche 12 Dresden",
+      "Pulverturm": "Pulverturm An der Frauenkirche 12 Dresden",
+      "Ball- und Brauhaus Watzke": "Ball- und Brauhaus Watzke Kötzschenbroder Straße 1 Dresden"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Dresden" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Palaces, museums and the Semperoper, with Altstadt and Neustadt restaurants, breakfast cafés, bakeries, coffee and a gin bar checked against their own websites.";
+    cityGuide.highlights = ["Frauenkirche Dresden","Zwinger (Gemäldegalerie Alte Meister)","Residenzschloss (Historic Green Vault)","Semperoper Dresden"];
+    cityGuide.tip = "Plan museum days around closing days: the Zwinger's Gemäldegalerie Alte Meister closes on Mondays, the Albertinum, Deutsches Hygiene-Museum and Verkehrsmuseum Dresden open Tuesday to Sunday, and the Residenzschloss closes on Tuesdays.";
+    data.destinationFacts[cityKey] = "Plan museum days around closing days: the Zwinger's Gemäldegalerie Alte Meister closes on Mondays, the Albertinum, Deutsches Hygiene-Museum and Verkehrsmuseum Dresden open Tuesday to Sunday, and the Residenzschloss closes on Tuesdays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Palaces, museums and the Semperoper, with Altstadt and Neustadt restaurants, breakfast cafés, bakeries, coffee and a gin bar checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays",
+        "copy": "The Zwinger's Gemäldegalerie Alte Meister closes on Mondays, and the Albertinum, Deutsches Hygiene-Museum and Verkehrsmuseum Dresden open Tuesday to Sunday. The Residenzschloss closes on Tuesdays and shuts all its museums from 18 January to 29 January 2027."
+      },
+      {
+        "label": "Tickets",
+        "value": "Timed entry for the Historic Green Vault",
+        "copy": "The Historic Green Vault in the Residenzschloss needs its own €18 timed ticket, and the palace recommends booking online because capacity is limited. The Zwinger's €18 house ticket does not cover the Correggio exhibition."
+      },
+      {
+        "label": "Booking",
+        "value": "Phone for same-day tables",
+        "copy": "Sophienkeller and Pulverturm ask you to phone for same-day reservations, and Alte Meister Café & Restaurant takes short-notice bookings by phone. Genuss-Atelier treats online requests as non-binding and confirms each one personally within 24 hours, Tuesday to Saturday."
+      },
+      {
+        "label": "Rules",
+        "value": "Fees, pets and photos",
+        "copy": "Genuss-Atelier charges €60 per person for late cancellations or no-shows. Pfunds Molkerei charges no admission and welcomes photos, but pets are not allowed in the shop and cards are accepted from €5."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book the Historic Green Vault and any Semperoper night first, then fit the Neustadt's dairy, cafés and markets around the museums' closing days.",
+      intro: [
+        "Dresden's main sights sit close together in the Altstadt. The Frauenkirche publishes open-church times day by day between its concerts, so check its calendar before you go. The Residenzschloss on Taschenberg holds the Historic Green Vault, which needs its own €18 timed ticket, with online booking recommended. The Zwinger on Theaterplatz houses the Gemäldegalerie Alte Meister, closed on Mondays, where the special exhibition \"Correggio. Berührend menschlich\" is showing. Next door, the Semperoper sells tickets from the Schinkelwache, and for sold-out performances it notes that remaining tickets may be available at the evening box office.",
+        "Several museums run exhibitions well into 2027. The Albertinum shows \"Das große Drama. Auguste Rodin und der Streit um die Moderne\" from 31 October 2026 to 22 August 2027, staying open until 20:00 on Thursdays, though the museum closes from 18 January to 5 February 2027. The Deutsches Hygiene-Museum's mental-health exhibition \"Wie geht's?\" runs to 4 April 2027, and the Verkehrsmuseum Dresden's \"Reif für die Insel\" runs to 30 May 2027; both open Tuesday to Sunday. At the Militärhistorisches Museum, \"Kunst auf Kommando?\" runs to 31 August 2027, and from 11 January 2027 the museum closes on Wednesdays.",
+        "For meals in the old town, Sophienkeller on Taschenberg takes Monday as its rest day, and Pulverturm by the Frauenkirche lists Wednesday as its rest day; both ask you to phone for same-day tables. Alte Meister Café & Restaurant on Theaterplatz is also closed on Mondays, while Coselpalais serves Saxon dishes and a cake buffet daily. In the Neustadt, Elements on Königsbrücker Straße runs its deli and lounge from Tuesday to Saturday and its fine-dining restaurant on Wednesday to Saturday evenings. Genuss-Atelier on Bautzner Straße is closed on Sundays and Mondays, and closes from 10 January to 25 January.",
+        "For a slower start, Café Toscana on Schillerplatz serves a breakfast buffet on Saturdays and Sundays from 9:00 to 13:00, and Café Kreutzkamm in the Altmarkt-Galerie opens Monday to Saturday from 10:00, closing on Sundays outside Advent. Across the river, Pfunds Molkerei on Bautzner Straße charges no admission and welcomes photos, though pets stay out of the shop. Lucky Cat Coffee on Hauptstraße roasts its own beans and closes on Tuesdays. Down on the Terrassenufer, Sächsische Dampfschifffahrt sells river-trip tickets at landing stage 2, and Dresden Gin House near the Frauenkirche pours from 19:00 every evening."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with the Frauenkirche, the Zwinger and the Residenzschloss, remembering that the Zwinger's picture gallery closes on Mondays and the Residenzschloss on Tuesdays."
+        ],
+        [
+          "A slower morning",
+          "Take the weekend breakfast buffet at Café Toscana, served from 9:00 to 13:00 on Saturdays and Sundays, or cross the river to Pfunds Molkerei and Lucky Cat Coffee."
+        ],
+        [
+          "Before booking",
+          "Book the Historic Green Vault's €18 timed ticket online, and note that all Residenzschloss museums close from 18 January to 29 January 2027."
+        ]
+      ],
+      trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
