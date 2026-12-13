@@ -23209,4 +23209,113 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Cordoba, Spain: source review of 2026-12-13 (docs/content-research/cordoba-2026-12-13.md).
+  {
+    const cityKey = "Cordoba, Spain";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Mezquita-Catedral de Córdoba","Madinat al-Zahra (Medina Azahara)","Palacio de Viana","Sinagoga de Córdoba"],
+      bestFirstTimers: ["Mezquita-Catedral de Córdoba","Sinagoga de Córdoba","Museo Arqueológico de Córdoba","Torre de la Calahorra"],
+      bestRestaurants: ["Bodegas Campos","El Caballo Rojo","Casa Pepe de la Judería","Bodegas Mezquita (Céspedes)"],
+      bestBudget: ["Sinagoga de Córdoba","Madinat al-Zahra (Medina Azahara)","Real Jardín Botánico de Córdoba","Mercado Victoria"],
+      bestLuxury: ["Noor","Choco","Arbequina (Hospes Palacio del Bailío)","Hammam Al Ándalus Córdoba"],
+      bestCouples: ["Hammam Al Ándalus Córdoba","Rooftop 1928 (H10 Palacio Colomera)","Palacio de Viana","Balcón de Córdoba"],
+      bestKids: ["Real Jardín Botánico de Córdoba","Córdoba Ecuestre (Caballerizas Reales)","Torre de la Calahorra","Mercado Victoria"],
+      bestSolo: ["Museo de Bellas Artes de Córdoba","Museo Julio Romero de Torres","C3A Centro de Creación Contemporánea de Andalucía","Taberna Salinas"],
+      bestUnique: ["Córdoba Ecuestre (Caballerizas Reales)","Hammam Al Ándalus Córdoba","C3A Centro de Creación Contemporánea de Andalucía","Torre de la Calahorra"],
+      bestBreakfast: ["Las Meninas (H10 Palacio Colomera)","Pastelerías Roldán (Gran Capitán)","Mercado Victoria","Balcón de Córdoba"],
+      bestLunch: ["Taberna Salinas","Bodegas Mezquita (Céspedes)","El Churrasco","Mercado Victoria"],
+      bestDinner: ["Noor","Choco","El Churrasco","Casa Pepe de la Judería"],
+      bestCocktails: ["Rooftop 1928 (H10 Palacio Colomera)","Arbequina (Hospes Palacio del Bailío)","Mercado Victoria"],
+      bestBakeries: ["Pastelerías Roldán (Gran Capitán)","Pastelerías Roldán (Puerta Gallegos)"],
+      bestCoffee: ["El Rincón de las Tendillas (H10 Palacio Colomera)","Pastelerías Roldán (Gran Capitán)","Mercado Victoria"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Mezquita-Catedral de Córdoba": "Mezquita-Catedral de Córdoba Calle Cardenal Herrero 1 Córdoba",
+      "Madinat al-Zahra (Medina Azahara)": "Conjunto Arqueológico Madinat al-Zahra Carretera Palma del Río km 5.5 Córdoba",
+      "Palacio de Viana": "Palacio de Viana Plaza de Don Gome 2 Córdoba",
+      "Sinagoga de Córdoba": "Sinagoga de Córdoba Calle Judíos 20 Córdoba",
+      "Museo Arqueológico de Córdoba": "Museo Arqueológico de Córdoba Plaza Jerónimo Páez 7 Córdoba",
+      "Torre de la Calahorra": "Torre de la Calahorra Puente Romano Córdoba",
+      "Bodegas Campos": "Bodegas Campos Calle Lineros 32 Córdoba",
+      "El Caballo Rojo": "El Caballo Rojo Calle Cardenal Herrero 28 Córdoba",
+      "Casa Pepe de la Judería": "Casa Pepe de la Judería Calle Romero 1 Córdoba",
+      "Bodegas Mezquita (Céspedes)": "Bodegas Mezquita Calle Céspedes 12 Córdoba",
+      "Real Jardín Botánico de Córdoba": "Real Jardín Botánico de Córdoba Avenida Linneo Córdoba",
+      "Mercado Victoria": "Mercado Victoria Paseo de la Victoria Córdoba",
+      "Noor": "Noor Restaurant Calle Pablo Ruiz Picasso 6 Córdoba",
+      "Choco": "Restaurante Choco Calle Compositor Serrano Lucena 14 Córdoba",
+      "Arbequina (Hospes Palacio del Bailío)": "Arbequina Hospes Palacio del Bailío Calle Ramírez de las Casas Deza 10 Córdoba",
+      "Hammam Al Ándalus Córdoba": "Hammam Al Ándalus Calle Corregidor Luis de la Cerda 51 Córdoba",
+      "Rooftop 1928 (H10 Palacio Colomera)": "H10 Palacio Colomera Plaza de las Tendillas 3 Córdoba",
+      "Balcón de Córdoba": "Balcón de Córdoba Calle Encarnación 8 Córdoba",
+      "Córdoba Ecuestre (Caballerizas Reales)": "Caballerizas Reales Calle Caballerizas Reales 1 Córdoba",
+      "Museo de Bellas Artes de Córdoba": "Museo de Bellas Artes de Córdoba Plaza del Potro 1 Córdoba",
+      "Museo Julio Romero de Torres": "Museo Julio Romero de Torres Plaza del Potro 1 Córdoba",
+      "C3A Centro de Creación Contemporánea de Andalucía": "C3A Centro de Creación Contemporánea de Andalucía Calle Carmen Olmedo Checa Córdoba",
+      "Taberna Salinas": "Taberna Salinas Calle Tundidores 3 Córdoba",
+      "Las Meninas (H10 Palacio Colomera)": "H10 Palacio Colomera Plaza de las Tendillas 3 Córdoba",
+      "Pastelerías Roldán (Gran Capitán)": "Pastelerías Roldán Avenida Gran Capitán 29 Córdoba",
+      "El Churrasco": "El Churrasco Calle Romero 16 Córdoba",
+      "Pastelerías Roldán (Puerta Gallegos)": "Pastelerías Roldán Calle Concepción 18 Córdoba",
+      "El Rincón de las Tendillas (H10 Palacio Colomera)": "H10 Palacio Colomera Plaza de las Tendillas 3 Córdoba"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Cordoba" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "The Mezquita-Catedral, Judería sights, museums and Madinat al-Zahra, with tabernas, rooftop cocktails, breakfasts and pastry cafés checked against their own websites.";
+    cityGuide.highlights = ["Mezquita-Catedral de Córdoba","Madinat al-Zahra (Medina Azahara)","Sinagoga de Córdoba","Palacio de Viana"];
+    cityGuide.tip = "The Sinagoga, Madinat al-Zahra, the Museo Arqueológico, the Museo de Bellas Artes and the Real Jardín Botánico close on Mondays (except some holiday eves) and on 24, 25 and 31 December, so keep a Monday for the Mezquita-Catedral.";
+    data.destinationFacts[cityKey] = "The Sinagoga, Madinat al-Zahra, the Museo Arqueológico, the Museo de Bellas Artes and the Real Jardín Botánico close on Mondays (except some holiday eves) and on 24, 25 and 31 December, so keep a Monday for the Mezquita-Catedral.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "The Mezquita-Catedral, Judería sights, museums and Madinat al-Zahra, with tabernas, rooftop cocktails, breakfasts and pastry cafés checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays; 24, 25 and 31 December",
+        "copy": "The Sinagoga, Madinat al-Zahra, the Museo Arqueológico, the Museo de Bellas Artes and the Real Jardín Botánico close on Mondays (except some holiday eves) and on 24, 25 and 31 December. The Palacio de Viana and the Museo Julio Romero de Torres also close on Mondays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Free Mezquita hour, 8:30–9:30",
+        "copy": "The Mezquita-Catedral offers a free visit from Monday to Saturday between 8:30 and 9:30, not open to groups, and stops ticket sales thirty minutes before closing. Madinat al-Zahra is free for accredited EU citizens and costs €1.50 for other visitors."
+      },
+      {
+        "label": "Booking",
+        "value": "Groups and small dining rooms",
+        "copy": "The Sinagoga is free, but groups of more than six must book ahead through the Junta de Andalucía's ARES portal. Balcón de Córdoba welcomes non-guests to its restaurant and advises booking because it has few tables."
+      },
+      {
+        "label": "Rules",
+        "value": "Noor: no under-8s",
+        "copy": "Noor does not accept children under eight, asks tables of three or more to order the same menu and may charge for cancellations made with less than 48 hours' notice. Choco is closed on Mondays and Tuesdays and through August."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Go early for the Mezquita-Catedral's free hour and plan museum days around the Monday closures.",
+      intro: [
+        "Córdoba's old centre is anchored by the Mezquita-Catedral on Calle Cardenal Herrero, where the cathedral chapter offers a free visit from Monday to Saturday between 8:30 and 9:30. That hour is closed to groups and does not apply on days with special events, and ticket sales stop thirty minutes before closing. A few streets away in the Judería, the Sinagoga on Calle Judíos is free to enter, opens Tuesday to Sunday from 9:00 to 15:00 and asks groups of more than six to book ahead.",
+        "Most museums here follow a Tuesday-to-Sunday rhythm. The Museo Arqueológico on Plaza Jerónimo Páez and the Museo de Bellas Artes on Plaza del Potro open from 9:00 to 21:00 Tuesday to Saturday outside summer, with shorter Sunday hours, and both close on 1 and 6 January, 1 May and 24, 25 and 31 December. On the same square, the Museo Julio Romero de Torres closes on Mondays and lists free entry on non-holiday Thursday evenings. The C3A contemporary art centre shows \"La picadura de la tarántula: sur y folclore\" until 28 March 2027.",
+        "West of the city, Madinat al-Zahra (Medina Azahara) stands at kilometre 5.5 of the Palma del Río road. From 21 September to 20 March it opens Tuesday to Saturday from 9:00 to 18:00 and until 15:00 on Sundays and holidays, with free entry for accredited EU citizens and €1.50 for others. In town, the Palacio de Viana closes on Mondays and runs its Viana en Navidad programme until 5 January 2027, while the Torre de la Calahorra, across the Roman bridge, opens from 10:00 to 18:00 from November to February.",
+        "For meals, Bodegas Campos on Calle Lineros, El Churrasco and Casa Pepe de la Judería on Calle Romero, and El Caballo Rojo on Calle Cardenal Herrero all take reservations. Noor, on Calle Pablo Ruiz Picasso, needs a card to guarantee a table, does not accept children under eight and may charge for late cancellations, and Choco closes on Mondays, Tuesdays and through August. For drinks, Rooftop 1928 at the H10 Palacio Colomera serves cocktails above Plaza de las Tendillas, and the Pastelerías Roldán café on Avenida Gran Capitán opens at 7:30 on weekdays."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Mezquita-Catedral, then walk to the Sinagoga and the Museo Arqueológico, remembering that both close on Mondays (except some holiday eves)."
+        ],
+        [
+          "A slower morning",
+          "Take the Mezquita-Catedral's free visit between 8:30 and 9:30 (Monday to Saturday), then have breakfast at Pastelerías Roldán on Avenida Gran Capitán, open from 7:30 on weekdays."
+        ],
+        [
+          "Before booking",
+          "The Sinagoga, Madinat al-Zahra, the Museo Arqueológico, the Museo de Bellas Artes and the Real Jardín Botánico close on Mondays (except some holiday eves) and on 24, 25 and 31 December, and Noor needs a card guarantee and 48 hours' notice to cancel."
+        ]
+      ],
+      trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

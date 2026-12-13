@@ -5,6 +5,595 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Cordoba, Spain": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-13",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Alcázar de los Reyes Cristianos, the Baños del Alcázar Califal and NH Collection Palacio de Córdoba refused automated reading (HTTP 403), and Casa de Sefarad's domain did not resolve, so none of them are included. Opening hours were not published on the pages read for Bodegas Campos, Noor, Bodegas Mezquita, Hammam Al Ándalus, Arbequina, Balcón de Córdoba, Córdoba Ecuestre and the three H10 Palacio Colomera venues. Mercado Victoria's hours come from a page with a 2024 footer and Taberna Salinas's from a page with a 2017 footer, and the Museo Julio Romero de Torres's Spanish and English pages give slightly different times. The Mezquita-Catedral publishes its hours day by day, and the Real Jardín Botánico reports its mills closed after flooding.",
+    "sourceUrls": [
+      "docs/content-research/cordoba-2026-12-13.md",
+      "docs/content-research/cordoba-2026-12-13.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Alcázar de los Reyes Cristianos",
+        "url": "https://alcazardelosreyescristianos.cordoba.es/",
+        "checkedOn": "2026-12-13",
+        "reason": "official site returned HTTP 403 to automated reading; not bypassed (not evidence of closure)"
+      },
+      {
+        "name": "Baños del Alcázar Califal",
+        "url": "https://banosdelalcazarcalifal.cordoba.es/",
+        "checkedOn": "2026-12-13",
+        "reason": "official site returned HTTP 403 to automated reading; not bypassed"
+      },
+      {
+        "name": "NH Collection Palacio de Córdoba (restaurants)",
+        "url": "https://www.nh-hotels.com/es/hotel/nh-collection-palacio-de-cordoba/restaurantes",
+        "checkedOn": "2026-12-13",
+        "reason": "official page returned HTTP 403 to automated reading; not bypassed"
+      },
+      {
+        "name": "Casa de Sefarad",
+        "url": "https://www.casadesefarad.es/",
+        "checkedOn": "2026-12-13",
+        "reason": "official domain did not resolve (DNS failure); could not be read"
+      },
+      {
+        "name": "Las Casas de la Judería",
+        "url": "https://www.lascasasdelajuderiadecordoba.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "official site names no restaurant or bar and shows no current (2026) operating evidence"
+      },
+      {
+        "name": "Sojo Ribera",
+        "checkedOn": "2026-12-13",
+        "reason": "no official website found; only listings and tourism pages"
+      },
+      {
+        "name": "Obrador San Rafael",
+        "checkedOn": "2026-12-13",
+        "reason": "no official website found; only listings"
+      },
+      {
+        "name": "Zoo de Córdoba",
+        "checkedOn": "2026-12-13",
+        "reason": "official site not found in search results; not checked"
+      },
+      {
+        "name": "Cordoba historic center or old town",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood walk through A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A second museum or cultural stop",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Cordoba",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Cordoba",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Spain",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Cordoba historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free walking route through Your main base in Cordoba",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around Cordoba historic center or old town",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time when available",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Cordoba historic center or old town",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Cordoba",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Cordoba",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Cordoba",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at Cordoba historic center or old town",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Cordoba",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to Cordoba historic center or old town",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Cordoba cafe or market",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Cordoba",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Spain",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Cordoba",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Cordoba historic center or old town",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Cordoba",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Cordoba historic center or old town",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Cordoba",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Cordoba historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Cordoba",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Spain near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Cordoba",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Cordoba",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Cordoba historic center or old town",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Cordoba",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Mezquita-Catedral de Córdoba": {
+        "url": "https://mezquita-catedraldecordoba.es/organiza-la-visita/entradas-y-horarios/",
+        "sourceType": "official operator (Cabildo Catedral de Córdoba)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Homepage carries a video dated 12.12.2026 and the 'Navidad 2026' liturgical programme; the hours page shows live daily times and online ticket sales."
+      },
+      "Palacio de Viana": {
+        "url": "https://www.palaciodeviana.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Lists its 2026 programme including \"Viana en Navidad\" from 7 December 2026 to 5 January 2027; ticket booking links."
+      },
+      "Torre de la Calahorra": {
+        "url": "https://www.torrecalahorra.es/horario-tarifas/",
+        "sourceType": "operator's own site (Fundación Paradigma Córdoba)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Current hours and price page (general €4.50, includes terrace and audioguide); no dated 2026 content seen."
+      },
+      "Madinat al-Zahra (Medina Azahara)": {
+        "url": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/espacios/conjunto-arqueologico-de-madinat-al-zahra",
+        "sourceType": "official public operator (Junta de Andalucía, Consejería de Cultura)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Lists a 1–31 December 2026 activities programme and a night guided visit running from 20 August 2026 to 20 September 2027."
+      },
+      "Sinagoga de Córdoba": {
+        "url": "https://www.juntadeandalucia.es/aaiicc/enclaves/enclave-monumental-sinagoga-de-cordoba",
+        "sourceType": "official public operator (Junta de Andalucía, Consejería de Cultura)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Current Junta page with hours, free entry and ARES booking for groups; no 2026-dated item seen."
+      },
+      "Museo Arqueológico de Córdoba": {
+        "url": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/espacios/museo-arqueologico-de-cordoba",
+        "sourceType": "official public operator (Junta de Andalucía, Consejería de Cultura)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Lists a 1–31 December 2026 activities programme and the Páez de Castillejo patios opening through 31 December 2026."
+      },
+      "Museo de Bellas Artes de Córdoba": {
+        "url": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/espacios/museo-de-bellas-artes-de-cordoba",
+        "sourceType": "official public operator (Junta de Andalucía, Consejería de Cultura)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Lists a December 2026 activities programme and group visits running 2 March to 31 December 2026."
+      },
+      "Museo Julio Romero de Torres": {
+        "url": "https://museojulioromero.cordoba.es/",
+        "sourceType": "official public operator (Ayuntamiento de Córdoba)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Agenda lists November talks and an exhibition, with images uploaded in 2026."
+      },
+      "C3A Centro de Creación Contemporánea de Andalucía": {
+        "url": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/espacios/centro-de-creacion-contemporanea-de-andalucia-c3a",
+        "sourceType": "official public operator (Junta de Andalucía, Consejería de Cultura)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Exhibition \"La picadura de la tarántula: sur y folclore\" runs 16 October 2026 to 28 March 2027."
+      },
+      "Real Jardín Botánico de Córdoba": {
+        "url": "https://www.jardinbotanicodecordoba.com/tarifas-y-horarios/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Current prices and hours page, including a notice that the mills are closed after flooding; no 2026 date seen."
+      },
+      "Córdoba Ecuestre (Caballerizas Reales)": {
+        "url": "https://www.cordobaecuestre.com/contacto/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Homepage lists a December 2026 Copa Navidad and purchase conditions dated November 2026, with online tickets."
+      },
+      "Hammam Al Ándalus Córdoba": {
+        "url": "https://cordoba.hammamalandalus.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Online booking (\"RESERVA AHORA\"), phone and WhatsApp; 2026 appears only in file paths."
+      },
+      "Mercado Victoria": {
+        "url": "https://www.mercadovictoria.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Hours published and an image uploaded January 2026; footer reads ©2024 and news items date to 2022."
+      },
+      "Bodegas Campos": {
+        "url": "https://www.bodegascampos.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Page updated 2026-11-24 with \"© Copyright 2026\"; table booking and a Christmas El Tarantán event."
+      },
+      "El Caballo Rojo": {
+        "url": "https://www.elcaballorojo.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Online booking (\"Haz tu Reserva online\") and restaurant and tapas menus."
+      },
+      "Noor": {
+        "url": "https://www.noorrestaurant.es/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Online booking with published rules (card guarantee, 48-hour changes, no under-8s)."
+      },
+      "Choco": {
+        "url": "https://www.restaurantechoco.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Reservation hours and booking contacts published; footer ©2025."
+      },
+      "El Churrasco": {
+        "url": "https://www.elchurrasco.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Footer \"© 2026 El Churrasco · Córdoba\"; phone bookings."
+      },
+      "Bodegas Mezquita (Céspedes)": {
+        "url": "https://www.bodegasmezquita.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "\"Dato actualizado el 01/11/2026\"; Christmas menus offered at the Céspedes branch; online booking."
+      },
+      "Casa Pepe de la Judería": {
+        "url": "https://restaurantecasapepedelajuderia.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Hours and a reservations link published; menu PDF filed in 2026."
+      },
+      "Taberna Salinas": {
+        "url": "https://www.tabernasalinas.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Hours and phone published; footer reads ©2017, so this is an older page."
+      },
+      "Arbequina (Hospes Palacio del Bailío)": {
+        "url": "https://www.hospes.com/en/palacio-bailio/arbequina-restaurante-bar/",
+        "sourceType": "operator's own site (Hospes)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Restaurant and bar page with \"Book a table\" and 2026 policy documents."
+      },
+      "Rooftop 1928 (H10 Palacio Colomera)": {
+        "url": "https://www.h10hotels.com/es/hoteles-cordoba/h10-palacio-colomera",
+        "sourceType": "operator's own site (H10 Hotels)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Hotel page cites Michelin Guide 2026 and a 2026 Biosphere recognition; the rooftop serves light dishes and cocktails."
+      },
+      "Las Meninas (H10 Palacio Colomera)": {
+        "url": "https://www.h10hotels.com/es/hoteles-cordoba/h10-palacio-colomera",
+        "sourceType": "operator's own site (H10 Hotels)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Restaurant serving a buffet breakfast; hotel page carries 2026 awards."
+      },
+      "El Rincón de las Tendillas (H10 Palacio Colomera)": {
+        "url": "https://www.h10hotels.com/es/hoteles-cordoba/h10-palacio-colomera",
+        "sourceType": "operator's own site (H10 Hotels)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Bar facing the square serving coffee, refreshments and light dishes; hotel page carries 2026 awards."
+      },
+      "Balcón de Córdoba": {
+        "url": "https://www.balcondecordoba.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "FAQ says \"todos son bienvenidos en nuestro restaurante\" and advises booking; 2026 award and event images."
+      },
+      "Pastelerías Roldán (Gran Capitán)": {
+        "url": "https://pasteleriasroldan.com/pages/localizacion",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Footer \"© 2026 Pastelerías Roldán\" and a 2026 Christmas catalogue; branch list with hours."
+      },
+      "Pastelerías Roldán (Puerta Gallegos)": {
+        "url": "https://pasteleriasroldan.com/pages/localizacion",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Footer \"© 2026 Pastelerías Roldán\" and a 2026 Christmas catalogue; branch list with hours."
+      }
+    }
+  },
   "Sintra, Portugal": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-13",

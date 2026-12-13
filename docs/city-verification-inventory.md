@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 220.
-- Classifier-passed (published, not fully documented in that format): 59.
-- Held back: 230.
-- Published destinations: 279; country hubs: 20; sitemap URLs: 308.
+- Source-verified (complete dated evidence format): 221.
+- Classifier-passed (published, not fully documented in that format): 60.
+- Held back: 228.
+- Published destinations: 281; country hubs: 20; sitemap URLs: 310.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -145,8 +145,8 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Como, Italy | como | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Copenhagen, Denmark | copenhagen | source-verified | source-checked | 28 | 51 | 15 | 15 | None |
 | Coral Coast, Fiji | coral-coast | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Cordoba, Spain | cordoba | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Cordoba, Argentina | cordoba-argentina | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Cordoba, Spain | cordoba | source-verified | source-checked | 28 | 45 | 15 | 15 | None |
+| Cordoba, Argentina | cordoba-argentina | classifier-passed | not-reviewed | 0 | 12 | 15 | 3 | None |
 | Corfu, Greece | corfu | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Cork, Ireland | cork | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Cozumel, Mexico | cozumel | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |

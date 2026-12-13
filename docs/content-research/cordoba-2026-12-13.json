@@ -1,0 +1,862 @@
+{
+  "city": "Cordoba, Spain",
+  "checkedOn": "2026-12-13",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Mezquita-Catedral de Córdoba",
+      "kind": "landmark",
+      "url": "https://mezquita-catedraldecordoba.es/organiza-la-visita/entradas-y-horarios/",
+      "sourceType": "official operator (Cabildo Catedral de Córdoba)",
+      "address": "C/ Cardenal Herrero n. º 1. 14003. Córdoba, España",
+      "operatingEvidence": "Homepage carries a video dated 12.12.2026 and the 'Navidad 2026' liturgical programme; the hours page shows live daily times and online ticket sales.",
+      "hours": "Daily schedule shown per date (Sunday 13 December 2026: \"De 08:30 a 11:00 y de 15:00 a 18:00\"); \"Visita gratuita de lunes a sábados, de 8:30 a 9:30 horas\"; sales stop \"Treinta minutos antes del cierre\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Palacio de Viana",
+      "kind": "museum",
+      "url": "https://www.palaciodeviana.com/",
+      "sourceType": "operator's own site",
+      "address": "Plaza de don Gome, 2, 14001 Córdoba",
+      "operatingEvidence": "Lists its 2026 programme including \"Viana en Navidad\" from 7 December 2026 to 5 January 2027; ticket booking links.",
+      "hours": "September to December box: \"de 10 a 19 h, de martes a sábado\"; Sundays and holidays 10:00–15:00; closed Mondays",
+      "confidence": "high"
+    },
+    {
+      "name": "Torre de la Calahorra",
+      "kind": "museum",
+      "url": "https://www.torrecalahorra.es/horario-tarifas/",
+      "sourceType": "operator's own site (Fundación Paradigma Córdoba)",
+      "address": "Puente Romano s/n, 14009 - Córdoba",
+      "operatingEvidence": "Current hours and price page (general €4.50, includes terrace and audioguide); no dated 2026 content seen.",
+      "hours": "\"En noviembre, diciembre, enero y febrero: de 10.00 a 18.00h\"; October, March, April and May 10:00–19:00; June to September 10:00–14:00 and 16:30–20:30; closing days not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Madinat al-Zahra (Medina Azahara)",
+      "kind": "landmark",
+      "url": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/espacios/conjunto-arqueologico-de-madinat-al-zahra",
+      "sourceType": "official public operator (Junta de Andalucía, Consejería de Cultura)",
+      "address": "Carretera Palma del Río Km 5,5, Córdoba",
+      "operatingEvidence": "Lists a 1–31 December 2026 activities programme and a night guided visit running from 20 August 2026 to 20 September 2027.",
+      "hours": "21 September to 20 March: Tuesday to Saturday 09:00–18:00; Sundays, holidays and the Monday before a holiday 09:00–15:00; closed Mondays and 1 and 6 January, 1 May, 24, 25 and 31 December. EU citizens \"gratuita\", others 1.50 euros",
+      "confidence": "high"
+    },
+    {
+      "name": "Sinagoga de Córdoba",
+      "kind": "landmark",
+      "url": "https://www.juntadeandalucia.es/aaiicc/enclaves/enclave-monumental-sinagoga-de-cordoba",
+      "sourceType": "official public operator (Junta de Andalucía, Consejería de Cultura)",
+      "address": "Calle Judíos, 20, 14001 Córdoba",
+      "operatingEvidence": "Current Junta page with hours, free entry and ARES booking for groups; no 2026-dated item seen.",
+      "hours": "\"De martes a domingo: de 9.00 a 15.00 h, incluido festivos de apertura\"; closed Mondays (except holidays and holiday eves) and 1 and 6 January, 1 May, 24, 25 and 31 December",
+      "confidence": "medium"
+    },
+    {
+      "name": "Museo Arqueológico de Córdoba",
+      "kind": "museum",
+      "url": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/espacios/museo-arqueologico-de-cordoba",
+      "sourceType": "official public operator (Junta de Andalucía, Consejería de Cultura)",
+      "address": "Plaza Jerónimo Páez, 7, Córdoba",
+      "operatingEvidence": "Lists a 1–31 December 2026 activities programme and the Páez de Castillejo patios opening through 31 December 2026.",
+      "hours": "16 September to 15 June: \"Martes a sábado de 09:00 a 21:00; domingos y festivos de 09:00 a 15:00\"; closed Mondays and 1 and 6 January, 1 May, 24, 25 and 31 December",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo de Bellas Artes de Córdoba",
+      "kind": "museum",
+      "url": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/espacios/museo-de-bellas-artes-de-cordoba",
+      "sourceType": "official public operator (Junta de Andalucía, Consejería de Cultura)",
+      "address": "Plaza del Potro, 1, Córdoba",
+      "operatingEvidence": "Lists a December 2026 activities programme and group visits running 2 March to 31 December 2026.",
+      "hours": "1 September to 30 June: Tuesday to Saturday 09:00–21:00, Sundays and holidays 09:00–15:00; closed Mondays and \"1 y 6 de enero, 1 de mayo y 24, 25 y 31 de diciembre\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo Julio Romero de Torres",
+      "kind": "museum",
+      "url": "https://museojulioromero.cordoba.es/",
+      "sourceType": "official public operator (Ayuntamiento de Córdoba)",
+      "address": "Plaza del potro, 1-4, 14002, Córdoba",
+      "operatingEvidence": "Agenda lists November talks and an exhibition, with images uploaded in 2026.",
+      "hours": "Spanish page: Tuesday to Friday 08:15–20:15, Saturday 09:30–17:30, Sundays and holidays 08:15–14:15; closed Mondays; free on non-holiday Thursdays 18:00–20:15 (the English page gives slightly different times)",
+      "confidence": "medium"
+    },
+    {
+      "name": "C3A Centro de Creación Contemporánea de Andalucía",
+      "kind": "museum",
+      "url": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/espacios/centro-de-creacion-contemporanea-de-andalucia-c3a",
+      "sourceType": "official public operator (Junta de Andalucía, Consejería de Cultura)",
+      "address": "C/ Carmen Olmedo Checa, s/n, Córdoba",
+      "operatingEvidence": "Exhibition \"La picadura de la tarántula: sur y folclore\" runs 16 October 2026 to 28 March 2027.",
+      "hours": "\"De martes a sábado, de 11:00 a 20:00 horas. Domingos y festivos, de 11.00 a 15.00 horas\"; closed Mondays and 24, 25, 26 and 31 December and 1, 2 and 6 January",
+      "confidence": "high"
+    },
+    {
+      "name": "Real Jardín Botánico de Córdoba",
+      "kind": "park",
+      "url": "https://www.jardinbotanicodecordoba.com/tarifas-y-horarios/",
+      "sourceType": "operator's own site",
+      "address": "Avda. Linneo, s/n 14004 Córdoba",
+      "operatingEvidence": "Current prices and hours page, including a notice that the mills are closed after flooding; no 2026 date seen.",
+      "hours": "Tuesday to Sunday 10:00–17:00; Monday closed; closed 1 and 6 January and 24, 25 and 31 December; adults 3 €",
+      "confidence": "medium"
+    },
+    {
+      "name": "Córdoba Ecuestre (Caballerizas Reales)",
+      "kind": "landmark",
+      "url": "https://www.cordobaecuestre.com/contacto/",
+      "sourceType": "operator's own site",
+      "address": "C. Caballerizas Reales, 1, Centro, 14004 Córdoba",
+      "operatingEvidence": "Homepage lists a December 2026 Copa Navidad and purchase conditions dated November 2026, with online tickets.",
+      "hours": "not published (\"varios horarios según el espectáculo\")",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hammam Al Ándalus Córdoba",
+      "kind": "scenic",
+      "url": "https://cordoba.hammamalandalus.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle Corregidor Luis de la Cerda, 51. Córdoba",
+      "operatingEvidence": "Online booking (\"RESERVA AHORA\"), phone and WhatsApp; 2026 appears only in file paths.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mercado Victoria",
+      "kind": "market",
+      "url": "https://www.mercadovictoria.com/",
+      "sourceType": "operator's own site",
+      "address": "Paseo de la Victoria s/n 14004 Córdoba",
+      "operatingEvidence": "Hours published and an image uploaded January 2026; footer reads ©2024 and news items date to 2022.",
+      "hours": "As published on a page with a 2024 footer: gastronomic zone \"Domingos - Jueves: De 12:00 hrs PM a 00:30 hrs AM\", Friday, Saturday and holiday eves to 2:00; breakfasts from 9:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bodegas Campos",
+      "kind": "meal",
+      "url": "https://www.bodegascampos.com/",
+      "sourceType": "operator's own site",
+      "address": "C/ Lineros, 32, Córdoba",
+      "operatingEvidence": "Page updated 2026-11-24 with \"© Copyright 2026\"; table booking and a Christmas El Tarantán event.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "El Caballo Rojo",
+      "kind": "meal",
+      "url": "https://www.elcaballorojo.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle Cardenal Herrero 28, 14003 Córdoba",
+      "operatingEvidence": "Online booking (\"Haz tu Reserva online\") and restaurant and tapas menus.",
+      "hours": "\"Lunes a domingo\": lunch 13:00–16:00, dinner 20:00–00:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Noor",
+      "kind": "meal",
+      "url": "https://www.noorrestaurant.es/",
+      "sourceType": "operator's own site",
+      "address": "C/ Pablo Ruiz Picasso nº 6 local, 14014 Córdoba",
+      "operatingEvidence": "Online booking with published rules (card guarantee, 48-hour changes, no under-8s).",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Choco",
+      "kind": "meal",
+      "url": "https://www.restaurantechoco.com/",
+      "sourceType": "operator's own site",
+      "address": "C/ Compositor Serrano Lucena, 14, 14010 Córdoba",
+      "operatingEvidence": "Reservation hours and booking contacts published; footer ©2025.",
+      "hours": "\"De miércoles a sábado: 13:30 a 15:00 y 20:30 a 22:00\"; Sundays 13:30–15:00; \"Lunes y martes: cerrado\"; \"Agosto: cerrado\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "El Churrasco",
+      "kind": "meal",
+      "url": "https://www.elchurrasco.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle Romero, 16 - 14003 Córdoba",
+      "operatingEvidence": "Footer \"© 2026 El Churrasco · Córdoba\"; phone bookings.",
+      "hours": "13:00–16:00 and 20:30–23:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Bodegas Mezquita (Céspedes)",
+      "kind": "meal",
+      "url": "https://www.bodegasmezquita.com/",
+      "sourceType": "operator's own site",
+      "address": "C. Céspedes, 12, 14003 Córdoba",
+      "operatingEvidence": "\"Dato actualizado el 01/11/2026\"; Christmas menus offered at the Céspedes branch; online booking.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Casa Pepe de la Judería",
+      "kind": "meal",
+      "url": "https://restaurantecasapepedelajuderia.com/",
+      "sourceType": "operator's own site",
+      "address": "C/ ROMERO, Nº 1, 14003 Córdoba",
+      "operatingEvidence": "Hours and a reservations link published; menu PDF filed in 2026.",
+      "hours": "Sunday to Thursday 13:00–16:00 and 19:30–23:00; Friday and Saturday 13:00–16:00 and 19:30–23:30",
+      "confidence": "medium"
+    },
+    {
+      "name": "Taberna Salinas",
+      "kind": "meal",
+      "url": "https://www.tabernasalinas.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle Tundidores, 3, 14002 Córdoba",
+      "operatingEvidence": "Hours and phone published; footer reads ©2017, so this is an older page.",
+      "hours": "As published on a page with a 2017 footer: Monday to Friday 12:30–16:00 and 20:00–23:30; Saturday 12:30–16:00; \"Domingo: cerrado\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Arbequina (Hospes Palacio del Bailío)",
+      "kind": "meal",
+      "url": "https://www.hospes.com/en/palacio-bailio/arbequina-restaurante-bar/",
+      "sourceType": "operator's own site (Hospes)",
+      "address": "Ramírez de las Casas Deza 10-12 | 14001 - Córdoba",
+      "operatingEvidence": "Restaurant and bar page with \"Book a table\" and 2026 policy documents.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Rooftop 1928 (H10 Palacio Colomera)",
+      "kind": "bar",
+      "url": "https://www.h10hotels.com/es/hoteles-cordoba/h10-palacio-colomera",
+      "sourceType": "operator's own site (H10 Hotels)",
+      "address": "Plaza de las Tendillas, 3, 14002, Córdoba",
+      "operatingEvidence": "Hotel page cites Michelin Guide 2026 and a 2026 Biosphere recognition; the rooftop serves light dishes and cocktails.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Las Meninas (H10 Palacio Colomera)",
+      "kind": "meal",
+      "url": "https://www.h10hotels.com/es/hoteles-cordoba/h10-palacio-colomera",
+      "sourceType": "operator's own site (H10 Hotels)",
+      "address": "Plaza de las Tendillas, 3, 14002, Córdoba",
+      "operatingEvidence": "Restaurant serving a buffet breakfast; hotel page carries 2026 awards.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "El Rincón de las Tendillas (H10 Palacio Colomera)",
+      "kind": "cafe",
+      "url": "https://www.h10hotels.com/es/hoteles-cordoba/h10-palacio-colomera",
+      "sourceType": "operator's own site (H10 Hotels)",
+      "address": "Plaza de las Tendillas, 3, 14002, Córdoba",
+      "operatingEvidence": "Bar facing the square serving coffee, refreshments and light dishes; hotel page carries 2026 awards.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Balcón de Córdoba",
+      "kind": "meal",
+      "url": "https://www.balcondecordoba.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle Encarnación, 8, 14003 Córdoba",
+      "operatingEvidence": "FAQ says \"todos son bienvenidos en nuestro restaurante\" and advises booking; 2026 award and event images.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pastelerías Roldán (Gran Capitán)",
+      "kind": "bakery",
+      "url": "https://pasteleriasroldan.com/pages/localizacion",
+      "sourceType": "operator's own site",
+      "address": "Avda. Gran Capitán, 29, Córdoba",
+      "operatingEvidence": "Footer \"© 2026 Pastelerías Roldán\" and a 2026 Christmas catalogue; branch list with hours.",
+      "hours": "Monday to Friday 7:30–21:30; Saturday, Sunday and holidays 8:00–21:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Pastelerías Roldán (Puerta Gallegos)",
+      "kind": "bakery",
+      "url": "https://pasteleriasroldan.com/pages/localizacion",
+      "sourceType": "operator's own site",
+      "address": "Calle Concepción, 18, Córdoba",
+      "operatingEvidence": "Footer \"© 2026 Pastelerías Roldán\" and a 2026 Christmas catalogue; branch list with hours.",
+      "hours": "Monday to Friday 7:30–21:30; Saturday 8:00–21:30; Sundays and holidays 8:00–21:00",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Alcázar de los Reyes Cristianos",
+      "reason": "official site returned HTTP 403 to automated reading; not bypassed (not evidence of closure)",
+      "url": "https://alcazardelosreyescristianos.cordoba.es/"
+    },
+    {
+      "name": "Baños del Alcázar Califal",
+      "reason": "official site returned HTTP 403 to automated reading; not bypassed",
+      "url": "https://banosdelalcazarcalifal.cordoba.es/"
+    },
+    {
+      "name": "NH Collection Palacio de Córdoba (restaurants)",
+      "reason": "official page returned HTTP 403 to automated reading; not bypassed",
+      "url": "https://www.nh-hotels.com/es/hotel/nh-collection-palacio-de-cordoba/restaurantes"
+    },
+    {
+      "name": "Casa de Sefarad",
+      "reason": "official domain did not resolve (DNS failure); could not be read",
+      "url": "https://www.casadesefarad.es/"
+    },
+    {
+      "name": "Las Casas de la Judería",
+      "reason": "official site names no restaurant or bar and shows no current (2026) operating evidence",
+      "url": "https://www.lascasasdelajuderiadecordoba.com/"
+    },
+    {
+      "name": "Sojo Ribera",
+      "reason": "no official website found; only listings and tourism pages",
+      "url": ""
+    },
+    {
+      "name": "Obrador San Rafael",
+      "reason": "no official website found; only listings",
+      "url": ""
+    },
+    {
+      "name": "Zoo de Córdoba",
+      "reason": "official site not found in search results; not checked",
+      "url": ""
+    },
+    {
+      "name": "Cordoba historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A second museum or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Cordoba",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Cordoba",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects Spain",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Cordoba historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free walking route through Your main base in Cordoba",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around Cordoba historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time when available",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Cordoba historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Cordoba",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Cordoba",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Cordoba",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at Cordoba historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Cordoba",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to Cordoba historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Cordoba cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Cordoba",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Spain",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Cordoba",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Cordoba historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Cordoba",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Cordoba historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Cordoba",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Cordoba historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Cordoba",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Spain near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Cordoba",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Cordoba",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Cordoba historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Cordoba",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Mezquita-Catedral de Córdoba",
+        "Madinat al-Zahra (Medina Azahara)",
+        "Palacio de Viana",
+        "Sinagoga de Córdoba"
+      ],
+      "bestFirstTimers": [
+        "Mezquita-Catedral de Córdoba",
+        "Sinagoga de Córdoba",
+        "Museo Arqueológico de Córdoba",
+        "Torre de la Calahorra"
+      ],
+      "bestRestaurants": [
+        "Bodegas Campos",
+        "El Caballo Rojo",
+        "Casa Pepe de la Judería",
+        "Bodegas Mezquita (Céspedes)"
+      ],
+      "bestBudget": [
+        "Sinagoga de Córdoba",
+        "Madinat al-Zahra (Medina Azahara)",
+        "Real Jardín Botánico de Córdoba",
+        "Mercado Victoria"
+      ],
+      "bestLuxury": [
+        "Noor",
+        "Choco",
+        "Arbequina (Hospes Palacio del Bailío)",
+        "Hammam Al Ándalus Córdoba"
+      ],
+      "bestCouples": [
+        "Hammam Al Ándalus Córdoba",
+        "Rooftop 1928 (H10 Palacio Colomera)",
+        "Palacio de Viana",
+        "Balcón de Córdoba"
+      ],
+      "bestKids": [
+        "Real Jardín Botánico de Córdoba",
+        "Córdoba Ecuestre (Caballerizas Reales)",
+        "Torre de la Calahorra",
+        "Mercado Victoria"
+      ],
+      "bestSolo": [
+        "Museo de Bellas Artes de Córdoba",
+        "Museo Julio Romero de Torres",
+        "C3A Centro de Creación Contemporánea de Andalucía",
+        "Taberna Salinas"
+      ],
+      "bestUnique": [
+        "Córdoba Ecuestre (Caballerizas Reales)",
+        "Hammam Al Ándalus Córdoba",
+        "C3A Centro de Creación Contemporánea de Andalucía",
+        "Torre de la Calahorra"
+      ],
+      "bestBreakfast": [
+        "Las Meninas (H10 Palacio Colomera)",
+        "Pastelerías Roldán (Gran Capitán)",
+        "Mercado Victoria",
+        "Balcón de Córdoba"
+      ],
+      "bestLunch": [
+        "Taberna Salinas",
+        "Bodegas Mezquita (Céspedes)",
+        "El Churrasco",
+        "Mercado Victoria"
+      ],
+      "bestDinner": [
+        "Noor",
+        "Choco",
+        "El Churrasco",
+        "Casa Pepe de la Judería"
+      ],
+      "bestCocktails": [
+        "Rooftop 1928 (H10 Palacio Colomera)",
+        "Arbequina (Hospes Palacio del Bailío)",
+        "Mercado Victoria"
+      ],
+      "bestBakeries": [
+        "Pastelerías Roldán (Gran Capitán)",
+        "Pastelerías Roldán (Puerta Gallegos)"
+      ],
+      "bestCoffee": [
+        "El Rincón de las Tendillas (H10 Palacio Colomera)",
+        "Pastelerías Roldán (Gran Capitán)",
+        "Mercado Victoria"
+      ]
+    },
+    "queries": {
+      "Mezquita-Catedral de Córdoba": "Mezquita-Catedral de Córdoba Calle Cardenal Herrero 1 Córdoba",
+      "Palacio de Viana": "Palacio de Viana Plaza de Don Gome 2 Córdoba",
+      "Torre de la Calahorra": "Torre de la Calahorra Puente Romano Córdoba",
+      "Madinat al-Zahra (Medina Azahara)": "Conjunto Arqueológico Madinat al-Zahra Carretera Palma del Río km 5.5 Córdoba",
+      "Sinagoga de Córdoba": "Sinagoga de Córdoba Calle Judíos 20 Córdoba",
+      "Museo Arqueológico de Córdoba": "Museo Arqueológico de Córdoba Plaza Jerónimo Páez 7 Córdoba",
+      "Museo de Bellas Artes de Córdoba": "Museo de Bellas Artes de Córdoba Plaza del Potro 1 Córdoba",
+      "Museo Julio Romero de Torres": "Museo Julio Romero de Torres Plaza del Potro 1 Córdoba",
+      "C3A Centro de Creación Contemporánea de Andalucía": "C3A Centro de Creación Contemporánea de Andalucía Calle Carmen Olmedo Checa Córdoba",
+      "Real Jardín Botánico de Córdoba": "Real Jardín Botánico de Córdoba Avenida Linneo Córdoba",
+      "Córdoba Ecuestre (Caballerizas Reales)": "Caballerizas Reales Calle Caballerizas Reales 1 Córdoba",
+      "Hammam Al Ándalus Córdoba": "Hammam Al Ándalus Calle Corregidor Luis de la Cerda 51 Córdoba",
+      "Mercado Victoria": "Mercado Victoria Paseo de la Victoria Córdoba",
+      "Bodegas Campos": "Bodegas Campos Calle Lineros 32 Córdoba",
+      "El Caballo Rojo": "El Caballo Rojo Calle Cardenal Herrero 28 Córdoba",
+      "Noor": "Noor Restaurant Calle Pablo Ruiz Picasso 6 Córdoba",
+      "Choco": "Restaurante Choco Calle Compositor Serrano Lucena 14 Córdoba",
+      "El Churrasco": "El Churrasco Calle Romero 16 Córdoba",
+      "Bodegas Mezquita (Céspedes)": "Bodegas Mezquita Calle Céspedes 12 Córdoba",
+      "Casa Pepe de la Judería": "Casa Pepe de la Judería Calle Romero 1 Córdoba",
+      "Taberna Salinas": "Taberna Salinas Calle Tundidores 3 Córdoba",
+      "Arbequina (Hospes Palacio del Bailío)": "Arbequina Hospes Palacio del Bailío Calle Ramírez de las Casas Deza 10 Córdoba",
+      "Rooftop 1928 (H10 Palacio Colomera)": "H10 Palacio Colomera Plaza de las Tendillas 3 Córdoba",
+      "Las Meninas (H10 Palacio Colomera)": "H10 Palacio Colomera Plaza de las Tendillas 3 Córdoba",
+      "El Rincón de las Tendillas (H10 Palacio Colomera)": "H10 Palacio Colomera Plaza de las Tendillas 3 Córdoba",
+      "Balcón de Córdoba": "Balcón de Córdoba Calle Encarnación 8 Córdoba",
+      "Pastelerías Roldán (Gran Capitán)": "Pastelerías Roldán Avenida Gran Capitán 29 Córdoba",
+      "Pastelerías Roldán (Puerta Gallegos)": "Pastelerías Roldán Calle Concepción 18 Córdoba"
+    },
+    "summary": "The Mezquita-Catedral, Judería sights, museums and Madinat al-Zahra, with tabernas, rooftop cocktails, breakfasts and pastry cafés checked against their own websites.",
+    "highlights": [
+      "Mezquita-Catedral de Córdoba",
+      "Madinat al-Zahra (Medina Azahara)",
+      "Sinagoga de Córdoba",
+      "Palacio de Viana"
+    ],
+    "tip": "The Sinagoga, Madinat al-Zahra, the Museo Arqueológico, the Museo de Bellas Artes and the Real Jardín Botánico close on Mondays (except some holiday eves) and on 24, 25 and 31 December, so keep a Monday for the Mezquita-Catedral.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays; 24, 25 and 31 December",
+        "copy": "The Sinagoga, Madinat al-Zahra, the Museo Arqueológico, the Museo de Bellas Artes and the Real Jardín Botánico close on Mondays (except some holiday eves) and on 24, 25 and 31 December. The Palacio de Viana and the Museo Julio Romero de Torres also close on Mondays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Free Mezquita hour, 8:30–9:30",
+        "copy": "The Mezquita-Catedral offers a free visit from Monday to Saturday between 8:30 and 9:30, not open to groups, and stops ticket sales thirty minutes before closing. Madinat al-Zahra is free for accredited EU citizens and costs €1.50 for other visitors."
+      },
+      {
+        "label": "Booking",
+        "value": "Groups and small dining rooms",
+        "copy": "The Sinagoga is free, but groups of more than six must book ahead through the Junta de Andalucía's ARES portal. Balcón de Córdoba welcomes non-guests to its restaurant and advises booking because it has few tables."
+      },
+      {
+        "label": "Rules",
+        "value": "Noor: no under-8s",
+        "copy": "Noor does not accept children under eight, asks tables of three or more to order the same menu and may charge for cancellations made with less than 48 hours' notice. Choco is closed on Mondays and Tuesdays and through August."
+      }
+    ],
+    "dek": "Go early for the Mezquita-Catedral's free hour and plan museum days around the Monday closures.",
+    "intro": [
+      "Córdoba's old centre is anchored by the Mezquita-Catedral on Calle Cardenal Herrero, where the cathedral chapter offers a free visit from Monday to Saturday between 8:30 and 9:30. That hour is closed to groups and does not apply on days with special events, and ticket sales stop thirty minutes before closing. A few streets away in the Judería, the Sinagoga on Calle Judíos is free to enter, opens Tuesday to Sunday from 9:00 to 15:00 and asks groups of more than six to book ahead.",
+      "Most museums here follow a Tuesday-to-Sunday rhythm. The Museo Arqueológico on Plaza Jerónimo Páez and the Museo de Bellas Artes on Plaza del Potro open from 9:00 to 21:00 Tuesday to Saturday outside summer, with shorter Sunday hours, and both close on 1 and 6 January, 1 May and 24, 25 and 31 December. On the same square, the Museo Julio Romero de Torres closes on Mondays and lists free entry on non-holiday Thursday evenings. The C3A contemporary art centre shows \"La picadura de la tarántula: sur y folclore\" until 28 March 2027.",
+      "West of the city, Madinat al-Zahra (Medina Azahara) stands at kilometre 5.5 of the Palma del Río road. From 21 September to 20 March it opens Tuesday to Saturday from 9:00 to 18:00 and until 15:00 on Sundays and holidays, with free entry for accredited EU citizens and €1.50 for others. In town, the Palacio de Viana closes on Mondays and runs its Viana en Navidad programme until 5 January 2027, while the Torre de la Calahorra, across the Roman bridge, opens from 10:00 to 18:00 from November to February.",
+      "For meals, Bodegas Campos on Calle Lineros, El Churrasco and Casa Pepe de la Judería on Calle Romero, and El Caballo Rojo on Calle Cardenal Herrero all take reservations. Noor, on Calle Pablo Ruiz Picasso, needs a card to guarantee a table, does not accept children under eight and may charge for late cancellations, and Choco closes on Mondays, Tuesdays and through August. For drinks, Rooftop 1928 at the H10 Palacio Colomera serves cocktails above Plaza de las Tendillas, and the Pastelerías Roldán café on Avenida Gran Capitán opens at 7:30 on weekdays."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the Mezquita-Catedral, then walk to the Sinagoga and the Museo Arqueológico, remembering that both close on Mondays (except some holiday eves)."
+      ],
+      [
+        "A slower morning",
+        "Take the Mezquita-Catedral's free visit between 8:30 and 9:30 (Monday to Saturday), then have breakfast at Pastelerías Roldán on Avenida Gran Capitán, open from 7:30 on weekdays."
+      ],
+      [
+        "Before booking",
+        "The Sinagoga, Madinat al-Zahra, the Museo Arqueológico, the Museo de Bellas Artes and the Real Jardín Botánico close on Mondays (except some holiday eves) and on 24, 25 and 31 December, and Noor needs a card guarantee and 48 hours' notice to cancel."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Alcázar de los Reyes Cristianos, the Baños del Alcázar Califal and NH Collection Palacio de Córdoba refused automated reading (HTTP 403), and Casa de Sefarad's domain did not resolve, so none of them are included. Opening hours were not published on the pages read for Bodegas Campos, Noor, Bodegas Mezquita, Hammam Al Ándalus, Arbequina, Balcón de Córdoba, Córdoba Ecuestre and the three H10 Palacio Colomera venues. Mercado Victoria's hours come from a page with a 2024 footer and Taberna Salinas's from a page with a 2017 footer, and the Museo Julio Romero de Torres's Spanish and English pages give slightly different times. The Mezquita-Catedral publishes its hours day by day, and the Real Jardín Botánico reports its mills closed after flooding.",
+  "injectionLikeText": []
+}
