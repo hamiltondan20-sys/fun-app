@@ -23429,4 +23429,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // San Sebastian, Spain: source review of 2026-12-13 (docs/content-research/san-sebastian-2026-12-13.md).
+  {
+    const cityKey = "San Sebastian, Spain";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["La Concha Beach","Monte Igueldo Funicular and Amusement Park","Aquarium San Sebastián","Kursaal"],
+      bestFirstTimers: ["La Concha Beach","Monte Igueldo Funicular and Amusement Park","Aquarium San Sebastián","La Bretxa Market"],
+      bestRestaurants: ["Arzak","Akelarre","Casa Urola","Rekondo"],
+      bestBudget: ["La Concha Beach","Cristina Enea Park","La Cepa","La Bretxa Market"],
+      bestLuxury: ["Arzak","Akelarre","Amelia by Paulo Airaudo","Dry Martini by Javier de las Muelas (Hotel Maria Cristina)"],
+      bestCouples: ["Espazio Oteiza (Akelarre)","Mirador de Ulía","Rekondo","Dry Martini by Javier de las Muelas (Hotel Maria Cristina)"],
+      bestKids: ["Eureka! Zientzia Museoa","Aquarium San Sebastián","Monte Igueldo Funicular and Amusement Park","Cristina Enea Park"],
+      bestSolo: ["Old Town Coffee (Reyes Católicos)","Simona Coffee Club (Ramón María Lili)","La Viña","Kursaal"],
+      bestUnique: ["Victoria Eugenia Antzokia","Kursaal","Eureka! Zientzia Museoa","Cristina Enea Park"],
+      bestBreakfast: ["Simona Coffee Club (Ramón María Lili)","El Patio de Simona","Otaegui (Parte Vieja)"],
+      bestLunch: ["La Viña","La Cepa","Bodegón Alejandro","Casa Urola"],
+      bestDinner: ["Arzak","Rekondo","Bodegón Alejandro","The Gallery (Hotel Maria Cristina)"],
+      bestCocktails: ["Dry Martini by Javier de las Muelas (Hotel Maria Cristina)","Espazio Oteiza (Akelarre)"],
+      bestBakeries: ["Otaegui (Parte Vieja)","Simona Obrador","La Viña"],
+      bestCoffee: ["Old Town Coffee (Reyes Católicos)","Simona Coffee Club (Ramón María Lili)","El Patio de Simona"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "La Concha Beach": "Playa de La Concha San Sebastián",
+      "Monte Igueldo Funicular and Amusement Park": "Funicular Monte Igueldo Plaza del Funicular 4 San Sebastián",
+      "Aquarium San Sebastián": "Aquarium Plaza de Carlos Blasco Imaz 1 San Sebastián",
+      "Kursaal": "Kursaal Zurriola Hiribidea 1 San Sebastián",
+      "La Bretxa Market": "La Bretxa Boulevard Zumardia 3 San Sebastián",
+      "Arzak": "Arzak Avenida Alcalde Elósegui 273 San Sebastián",
+      "Akelarre": "Akelarre Padre Orcolaga 56 Igeldo San Sebastián",
+      "Casa Urola": "Casa Urola Fermín Calbetón 20 San Sebastián",
+      "Rekondo": "Rekondo Paseo de Igeldo 57 San Sebastián",
+      "Cristina Enea Park": "Cristina Enea Mandasko Dukearen pasealekua 66 San Sebastián",
+      "La Cepa": "La Cepa Calle 31 de Agosto 7 San Sebastián",
+      "Amelia by Paulo Airaudo": "Amelia Hotel Maria Cristina República Argentina 4 San Sebastián",
+      "Dry Martini by Javier de las Muelas (Hotel Maria Cristina)": "Dry Martini Hotel Maria Cristina Paseo República Argentina 4 San Sebastián",
+      "Espazio Oteiza (Akelarre)": "Espazio Oteiza Akelarre Padre Orcolaga 56 San Sebastián",
+      "Mirador de Ulía": "Mirador de Ulía Paseo de Ulía 193 San Sebastián",
+      "Eureka! Zientzia Museoa": "Eureka Zientzia Museoa Mikeletegi Pasealekua 45 San Sebastián",
+      "Old Town Coffee (Reyes Católicos)": "Old Town Coffee Reyes Católicos 9 San Sebastián",
+      "Simona Coffee Club (Ramón María Lili)": "Simona Coffee Club Ramón María Lili Pasealekua 2 San Sebastián",
+      "La Viña": "La Viña Calle 31 de Agosto 3 San Sebastián",
+      "Victoria Eugenia Antzokia": "Victoria Eugenia Antzokia Argentinako Errepublikaren pasealekua 2 San Sebastián",
+      "El Patio de Simona": "El Patio de Simona Ijentea Kalea 4 San Sebastián",
+      "Otaegui (Parte Vieja)": "Otaegui Narrika Kalea 15 San Sebastián",
+      "Bodegón Alejandro": "Bodegón Alejandro Fermín Calbetón 4 San Sebastián",
+      "The Gallery (Hotel Maria Cristina)": "The Gallery Hotel Maria Cristina Paseo República Argentina 4 San Sebastián",
+      "Simona Obrador": "Simona Obrador Bengoetxea Kalea 1 San Sebastián"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "San Sebastian" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "The bay, a historic funicular, science and sea-life museums, concert venues and a park, with pintxo bars, cafés, pastry shops, cocktail bars and tasting-menu restaurants checked against their own websites.";
+    cityGuide.highlights = ["La Concha Beach","Monte Igueldo Funicular and Amusement Park","Aquarium San Sebastián","Kursaal"];
+    cityGuide.tip = "Arzak closes on Sundays and Mondays while Rekondo and Casa Urola close on Tuesdays and Wednesdays, so book these dinners first and fit the rest of your days around them.";
+    data.destinationFacts[cityKey] = "Arzak closes on Sundays and Mondays while Rekondo and Casa Urola close on Tuesdays and Wednesdays, so book these dinners first and fit the rest of your days around them.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "The bay, a historic funicular, science and sea-life museums, concert venues and a park, with pintxo bars, cafés, pastry shops, cocktail bars and tasting-menu restaurants checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check before you go",
+        "copy": "Arzak closes on Sundays and Mondays, Rekondo and Casa Urola close on Tuesdays and Wednesdays, and La Viña closes on Mondays. Arzak has also announced holiday closures from 31 January to 8 February and from 20 June to 7 July 2027."
+      },
+      {
+        "label": "Booking",
+        "value": "Plan ahead",
+        "copy": "Arzak confirms requests by email within three days, needs a phone call for bookings under 72 hours ahead, and charges 315 € per guest for late cancellation or no-show. Rekondo and Casa Urola accept bookings only with at least 24 hours' notice, and Bodegón Alejandro charges 30 € per diner if you cancel less than 6 hours before."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Some tables unreserved",
+        "copy": "Espazio Oteiza at Akelarre does not take bookings for its terrace and assigns those tables on arrival, and snacks or coffee there need no reservation. Casa Urola holds booked tables for 30 minutes."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress and access",
+        "copy": "Rekondo asks you to avoid swimwear, beachwear and sportswear, and Dry Martini at Hotel Maria Cristina lists a smart casual dress code. Monte Igueldo bans bikes and scooters, welcomes dogs on a leash, and closes its attractions on rainy days."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book the tasting-menu dinners first around their closing days, then fill your days with the bay, the funicular and the Old Town's pintxo bars.",
+      intro: [
+        "This guide covers Donostia-San Sebastián's bay, hills and Old Town, with every place checked against its own website. You can start at La Concha Beach, where the city council's beach page posted water-quality sampling dated 30 November 2026. The Monte Igueldo funicular leaves from Plaza del Funicular 4 and, according to the park, still runs daily with the equipment from its inauguration on 25 August 1912, normally every 15 minutes. An adult round trip costs 5.50 € and includes park entry, though the park closes its attractions on rainy days.",
+        "With children, the Aquarium on Plaza de Carlos Blasco Imaz sells tickets online and has published a 2026-2027 activities programme, and Eureka! Zientzia Museoa on Mikeletegi Pasealekua asks you to book visits to its Animalia room in advance. Cristina Enea Park on Mandasko Dukearen pasealekua runs a full environmental agenda, and the city's parks page lists park hours of 08:00 to 22:00 from April to September and 08:00 to 21:30 from October to March. For evenings, the Kursaal on Zurriola Hiribidea and the Victoria Eugenia Antzokia both publish current concert and theatre programmes.",
+        "Dining here rewards planning. Arzak, on Avenida Alcalde Elósegui, serves lunch and dinner but closes on Sundays and Mondays; it needs a phone call for bookings under 72 hours ahead and charges 315 € per guest for late cancellation or no-show. It has also announced holiday closures from 31 January to 8 February and from 20 June to 7 July 2027. Rekondo and Casa Urola both close on Tuesdays and Wednesdays and take bookings only with 24 hours' notice. Akelarre, on Padre Orcolaga in Igeldo, displays a 2026 Michelin three-star distinction.",
+        "For lighter meals, La Viña on Calle del 31 de Agosto closes on Mondays and sells its cheesecake only at the bar and on its website, while La Cepa on the same street advertises a kitchen that serves without a break. Mornings suit Simona Coffee Club on Ramón María Lili Pasealekua, Old Town Coffee on Reyes Católicos, or Otaegui in the Parte Vieja, home of the Panchineta. For drinks, Dry Martini at Hotel Maria Cristina lists a smart casual dress code, and the terrace cocktail bar at Akelarre's Espazio Oteiza opens from 16:00 until sunset in summer."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Walk La Concha Beach, then ride the Monte Igueldo funicular from Plaza del Funicular for the views, bearing in mind the park closes its attractions on rainy days."
+        ],
+        [
+          "A slower morning",
+          "Start with coffee at Simona Coffee Club or Old Town Coffee, pick up pastries at Otaegui in the Parte Vieja, then walk through Cristina Enea Park."
+        ],
+        [
+          "Before booking",
+          "Arzak closes on Sundays and Mondays and Rekondo closes on Tuesdays and Wednesdays, and both expect advance bookings, so fix those dinners before anything else."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

@@ -5,6 +5,688 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "San Sebastian, Spain": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-13",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Hours were not readable for the Aquarium, Monte Igueldo, Eureka!, the Kursaal, Akelarre, Mirador de Ulía, Otaegui and Old Town Coffee. La Bretxa's hours come from a page last dated 2022, Cristina Enea's park hours from an undated city page, and La Cepa's and Bodegón Alejandro's hours from undated pages. Simona's two cafés publish conflicting hours on the same page, and Casa Urola's reservation times differ from its posted hours. San Telmo Museoa, Tabakalera and Mercado San Martín refused automated reading (HTTP 403). Untzi Museoa, Koldo Mitxelena, La Cuchara de San Telmo and Bar Txepetxa refused connections, Palacio de Miramar had an expired certificate and Rafa Gorrotxategi returned a TLS error. None of these failures is evidence of closure.",
+    "sourceUrls": [
+      "docs/content-research/san-sebastian-2026-12-13.md",
+      "docs/content-research/san-sebastian-2026-12-13.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "San Sebastian beach or shoreline day",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-first neighborhood walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local lunch",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Spain",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between San Sebastian beach or shoreline day and A water-based outing near San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for San Sebastian beach or shoreline day",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Spain",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of San Sebastian beach or shoreline day",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before San Sebastian beach or shoreline day",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between San Sebastian beach or shoreline day and A water-based outing near San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Spain near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before San Sebastian beach or shoreline day",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in San Sebastian",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "San Telmo Museoa",
+        "url": "https://www.santelmomuseoa.eus/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site refused automated reading (HTTP 403); not evidence of closure."
+      },
+      {
+        "name": "Tabakalera",
+        "url": "https://www.tabakalera.eus/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site refused automated reading (HTTP 403); not evidence of closure."
+      },
+      {
+        "name": "Mercado San Martín",
+        "url": "https://www.msanmartin.es/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site refused automated reading (HTTP 403); not evidence of closure."
+      },
+      {
+        "name": "Untzi Museoa (Naval Museum)",
+        "url": "https://www.untzimuseoa.eus/",
+        "checkedOn": "2026-12-13",
+        "reason": "Fetch failed (connection refused); not evidence of closure."
+      },
+      {
+        "name": "Koldo Mitxelena Kulturunea",
+        "url": "https://www.koldomitxelena.eus/",
+        "checkedOn": "2026-12-13",
+        "reason": "Fetch failed (connection refused); not evidence of closure."
+      },
+      {
+        "name": "La Cuchara de San Telmo",
+        "url": "https://www.lacucharadesantelmo.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Fetch failed (connection refused); not evidence of closure."
+      },
+      {
+        "name": "Bar Txepetxa",
+        "url": "https://www.txepetxa.es/",
+        "checkedOn": "2026-12-13",
+        "reason": "Fetch failed (connection refused); not evidence of closure."
+      },
+      {
+        "name": "Palacio de Miramar",
+        "url": "https://www.palaciomiramar.eus/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site has an expired certificate; not bypassed."
+      },
+      {
+        "name": "Rafa Gorrotxategi",
+        "url": "https://www.rafagorrotxategi.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "TLS error on fetch; not bypassed."
+      },
+      {
+        "name": "Gorrotxategi",
+        "url": "https://www.gorrotxategi.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Page returned nothing readable beyond the domain name."
+      },
+      {
+        "name": "Ganbara",
+        "url": "https://www.ganbarajatetxea.com/es/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site shows only the name and legal links; no address, hours or current-operation evidence."
+      },
+      {
+        "name": "Restaurante Gandarias",
+        "url": "https://www.restaurantegandarias.com/es/contacto/",
+        "checkedOn": "2026-12-13",
+        "reason": "Address and hours published, but the site shows only 2019 dates and no booking form, menu or other current-operation evidence."
+      },
+      {
+        "name": "Kokotxa",
+        "url": "https://www.restaurantekokotxa.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site gives no exact address (only 'en pleno corazón de la parte vieja'); booking rules readable."
+      },
+      {
+        "name": "Atari Gastroleku",
+        "url": "https://atarigastroleku.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Only a corner location given, no 2026 content, and the booking section reads 'En este momento no hay disponibilidad'; not enough current-operation evidence."
+      },
+      {
+        "name": "GU San Sebastián",
+        "url": "https://www.gusansebastian.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site gives no street address (only 'beside the city hall' on the bay) and no dated content."
+      },
+      {
+        "name": "Museo del Whisky",
+        "url": "https://www.museodelwhisky.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site shows no address, hours or current content."
+      },
+      {
+        "name": "Bar Zeruko",
+        "url": "https://www.barzeruko.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Domain redirects to an unrelated restaurant (islesrestaurant.com); no official page found."
+      },
+      {
+        "name": "Borda Berri",
+        "url": "https://www.bordaberri.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Domain tried belongs to a restaurant in Vitoria-Gasteiz, not San Sebastián; no official page found."
+      },
+      {
+        "name": "Sakona Coffee Roasters",
+        "url": "https://www.sakonacoffee.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site lists only a roastery pickup point in Irún, outside San Sebastián; no San Sebastián café address."
+      },
+      {
+        "name": "Hotel de Londres y de Inglaterra",
+        "url": "https://www.hlondres.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Hotel site is current (Navidades 2026) but names no bar, restaurant or café with hours; not used as a guide entry."
+      },
+      {
+        "name": "Basílica de Santa María del Coro",
+        "url": "https://www.basilicasantamaria.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Domain tried belongs to a basilica in Castelló d'Empúries; no official San Sebastián page found."
+      },
+      {
+        "name": "The Loaf",
+        "url": "https://www.theloaf.es/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official domain did not resolve (DNS failure); not evidence of closure."
+      },
+      {
+        "name": "Ni Neu",
+        "url": "https://www.restauranteni-neu.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Guessed official domain did not resolve; no official page found."
+      },
+      {
+        "name": "Dickens",
+        "url": "https://www.dickensdonostia.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Guessed official domain did not resolve; no official page found."
+      },
+      {
+        "name": "La Gintonería Donostiarra",
+        "url": "https://www.lagintoneriadonostiarra.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Guessed official domain did not resolve; no official page found."
+      },
+      {
+        "name": "Bar Sport",
+        "url": "https://www.barsport.es/",
+        "checkedOn": "2026-12-13",
+        "reason": "Guessed official domain did not resolve; no official page found."
+      }
+    ],
+    "placeSources": {
+      "La Concha Beach": {
+        "url": "https://www.donostia.eus/eu/nolakoa-den-hiria/hondartzak",
+        "sourceType": "official public operator (Donostia / San Sebastián City Council)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "The city's beach page shows water-quality sampling dated \"2026/11/30\" with the result \"Bainatzea libre da\" (bathing allowed) at a sampling point, and describes free water-resistant wristbands handed out at lifeguard towers."
+      },
+      "Monte Igueldo Funicular and Amusement Park": {
+        "url": "https://www.monteigueldo.es/directions",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "The operator says the funicular \"still works daily with the same equipment and vehicles from its inauguration on 25 August 1912\" and runs \"every 15 minutes from both stations\". Its visit page lists current prices (round trip 5.50 € adults, 2.50 € children up to 7, including park entry) and notes \"Atracciones cerradas en días lluviosos\"."
+      },
+      "Aquarium San Sebastián": {
+        "url": "https://www.aquariumss.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "The site sells tickets through its online shop and has published an \"ACTIVIDADES 2026-2027\" programme (uploaded 2026/08); footer \"© 2026\"."
+      },
+      "Eureka! Zientzia Museoa": {
+        "url": "https://www.eurekamuseoa.eus/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Online ticket booking (\"Reserva tus entradas\"), a 2026 events programme running April to June 2026, and a linked 2026/27 education programme; visits to the Animalia room should be booked in advance (\"RESERVA CON ANTELACIÓN\")."
+      },
+      "Cristina Enea Park": {
+        "url": "https://www.cristinaenea.eus/",
+        "sourceType": "official public operator (Cristina Enea Fundazioa, with park hours from the Donostia City Council parks page)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "News dated 11/12/2026 and an agenda of activities on 15, 22, 23 and 26 December 2026, plus a 2026/2027 educational offer."
+      },
+      "Kursaal": {
+        "url": "https://www.kursaal.eus/",
+        "sourceType": "operator's own site (Centro Kursaal Elkargunea)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Current agenda with December 2026 concerts in the Auditorio Kursaal (e.g. Bach's \"Oratorio de Navidad\" on 16 December). Group guided visits of about an hour are booked on 943 003 000; \"No se garantiza el acceso a aquellas zonas que estén en uso durante la visita.\""
+      },
+      "Victoria Eugenia Antzokia": {
+        "url": "https://www.victoriaeugenia.eus/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Current programme of December 2026 music and theatre performances (e.g. Le Trio Joubran on 18 December)."
+      },
+      "La Bretxa Market": {
+        "url": "https://bretxa.eus/",
+        "sourceType": "operator's own site (Centro Comercial La Bretxa)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "The site publishes trading hours, but its latest dated items are from 2022 and the footer reads \"© Centro Comercial La Bretxa 2021\"; no 2026 content."
+      },
+      "Arzak": {
+        "url": "https://www.arzak.es/es/reserva",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Booking page lists \"Vacaciones: del 1 al 25 de noviembre de 2026\" and 2027 closures (31 January-8 February, 20 June-7 July, 7 November-1 December 2027). Bookings under 72 hours ahead need the form plus a phone call; late cancellation or no-show is charged 315 € per guest."
+      },
+      "Akelarre": {
+        "url": "https://akelarre.net/contacto-y-localizacion/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Home page badge reads \"Restaurante galardonado con tres estrellas Michelin 2026\"; online table and room booking."
+      },
+      "Espazio Oteiza (Akelarre)": {
+        "url": "https://www.akelarre.net/espazio-oteiza/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Open every day with online lunch and dinner booking; terrace tables are not reservable and are assigned on arrival. The terrace cocktail bar runs \"every day in summer time from 16.00 until sunset\"."
+      },
+      "Casa Urola": {
+        "url": "https://www.casaurolajatetxea.es/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Shows 2 Soles in the Guía Repsol 2026 and a Michelin 2026 logo; online booking with \"Solo se aceptan reservas con un mínimo de 24 horas de antelación\" and tables held 30 minutes."
+      },
+      "Rekondo": {
+        "url": "https://www.rekondo.com/es/localizacion-y-reserva",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Current Christmas notice: \"cerramos por Navidad los días 24, 25, 31 de diciembre, y el 1 de enero\", opening on Tuesday/Wednesday 22, 23, 29 and 30 December (which matches the 2026 calendar). Bookings at least 24 hours ahead; guests asked to avoid swimwear, beachwear and sportswear."
+      },
+      "La Viña": {
+        "url": "https://www.lavinarestaurante.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Online cheesecake ordering (\"COMPRAR TARTA\", 55 €), \"disponible sólo en el bar La Viña y en esta web\"; footer \"© La Viña 2026\"."
+      },
+      "La Cepa": {
+        "url": "https://www.barlacepa.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Published opening hours with \"Cocina ininterrumpida\" and a linked menu page; no dated 2026 content."
+      },
+      "Bodegón Alejandro": {
+        "url": "https://www.bodegonalejandro.com/contacto/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Active booking page with cancellation terms (free up to 6 hours before; 30 € per diner after); site carries a Michelin 2026 logo image."
+      },
+      "Amelia by Paulo Airaudo": {
+        "url": "https://www.ameliarestaurant.com/",
+        "sourceType": "operator's own site (hours also on the hotel operator's Marriott dining page)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Online booking and published service times; the restaurant asks diners to allow at least two hours (\"PEDIMOS DEDICARNOS AL MENOS 2HR\")."
+      },
+      "Mirador de Ulía": {
+        "url": "https://www.miradordeulia.es/contacto",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Online reservation page (\"Puedes hacer tu reserva online\"); no dated 2026 content."
+      },
+      "Dry Martini by Javier de las Muelas (Hotel Maria Cristina)": {
+        "url": "https://www.marriott.com/en-us/hotels/easlc-hotel-maria-cristina-a-luxury-collection-hotel-san-sebastian/dining/",
+        "sourceType": "hotel operator's own site (Marriott)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Listed on the hotel's current dining page serving afternoon tea, cocktails and Basque pintxos, dress code \"Smart Casual\"; footer © 2026."
+      },
+      "The Gallery (Hotel Maria Cristina)": {
+        "url": "https://www.marriott.com/en-us/hotels/easlc-hotel-maria-cristina-a-luxury-collection-hotel-san-sebastian/dining/",
+        "sourceType": "hotel operator's own site (Marriott)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Listed on the hotel's current dining page as a Spanish restaurant, dress code casual."
+      },
+      "Otaegui (Parte Vieja)": {
+        "url": "https://www.pasteleriaotaegui.com/",
+        "sourceType": "operator's own site (Casa Otaegui)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Online shop with pastries, cakes, bollería, chocolates and a Navidad category; \"Cada día, nuestros reposteros trabajan desde el alba\"; footer \"2026 Casa Otaegui\". Names the Panchineta® as a house specialty."
+      },
+      "Old Town Coffee (Reyes Católicos)": {
+        "url": "https://www.oldtowncoffeeroasters.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Online shop listing current coffees (Black Diamond seasonal blend, Nicaragua Rosales, Colombia Chevere Decaf), a café menu link and small-group barista training; \"Desde 2015\"."
+      },
+      "Simona Coffee Club (Ramón María Lili)": {
+        "url": "https://www.simonacoffeeclub.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Current site with 2026 merchandise (\"Gorra Mona Natural / Black 26´\") and footer \"© Simona Coffe Club 2026\"; serves coffee and food."
+      },
+      "El Patio de Simona": {
+        "url": "https://www.simonacoffeeclub.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Listed as a current Simona location on the 2026 site."
+      },
+      "Simona Obrador": {
+        "url": "https://www.simonacoffeeclub.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Listed as a current Simona location on the 2026 site, which sells a \"Camiseta El Bakery Simona Cookie 26´\"."
+      }
+    }
+  },
   "Frankfurt, Germany": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-13",
