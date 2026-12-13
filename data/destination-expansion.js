@@ -22995,4 +22995,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Toledo, Spain: source review of 2026-12-13 (docs/content-research/toledo-2026-12-13.md).
+  {
+    const cityKey = "Toledo, Spain";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Catedral Primada de Toledo","Monasterio de San Juan de los Reyes","Museo de Santa Cruz","Museo del Ejército (Alcázar de Toledo)"],
+      bestFirstTimers: ["Catedral Primada de Toledo","Iglesia de Santo Tomé","Sinagoga de Santa María la Blanca","Museo del Greco"],
+      bestRestaurants: ["Adolfo","Venta de Aires","La Clandestina","Alfileritos 24"],
+      bestBudget: ["Museo Sefardí (Sinagoga del Tránsito)","Museo del Greco","Museo del Ejército (Alcázar de Toledo)","Il Cappuccino"],
+      bestLuxury: ["Adolfo","Hospital de Tavera","Eurostars Palacio Buenavista","Venta de Aires"],
+      bestCouples: ["Catedral Primada de Toledo","Mezquita del Cristo de la Luz","La Clandestina","Museo Victorio Macho"],
+      bestKids: ["Fly Toledo","Museo del Ejército (Alcázar de Toledo)","Santo Tomé (Plaza de Zocodover)","Museo de Santa Cruz"],
+      bestSolo: ["Il Cappuccino","Museo de los Concilios y de la Cultura Visigoda","Iglesia de los Jesuitas (San Ildefonso)","Real Colegio de Doncellas Nobles"],
+      bestUnique: ["Fly Toledo","Museo de los Concilios y de la Cultura Visigoda","Real Colegio de Doncellas Nobles","Iglesia de El Salvador"],
+      bestBreakfast: ["Santo Tomé Brunch","Il Cappuccino","Eurostars Palacio Buenavista","La Abadía"],
+      bestLunch: ["Alfileritos 24","La Clandestina","La Abadía","Eurostars Palacio Buenavista"],
+      bestDinner: ["Adolfo","Venta de Aires","Alfileritos 24","La Clandestina"],
+      bestCocktails: ["Eurostars Palacio Buenavista","La Abadía","Alfileritos 24"],
+      bestBakeries: ["Santo Tomé (Plaza de Zocodover)","Santo Tomé (Calle de Santo Tomé)","Santo Tomé Brunch"],
+      bestCoffee: ["Il Cappuccino","Santo Tomé Brunch"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Catedral Primada de Toledo": "Catedral Primada de Toledo Calle Cardenal Cisneros 1 Toledo",
+      "Monasterio de San Juan de los Reyes": "Monasterio de San Juan de los Reyes Calle de los Reyes Católicos 17 Toledo",
+      "Museo de Santa Cruz": "Museo de Santa Cruz Calle Miguel de Cervantes 3 Toledo",
+      "Museo del Ejército (Alcázar de Toledo)": "Museo del Ejército Alcázar Calle de la Paz Toledo",
+      "Iglesia de Santo Tomé": "Iglesia de Santo Tomé Plaza del Conde 4 Toledo",
+      "Sinagoga de Santa María la Blanca": "Sinagoga de Santa María la Blanca Calle de los Reyes Católicos 4 Toledo",
+      "Museo del Greco": "Museo del Greco Paseo del Tránsito Toledo",
+      "Adolfo": "Adolfo Calle Hombre de Palo 7 Toledo",
+      "Venta de Aires": "Venta de Aires Paseo Circo Romano 35 Toledo",
+      "La Clandestina": "La Clandestina Calle Tendillas 3 Toledo",
+      "Alfileritos 24": "Alfileritos 24 Calle Alfileritos 24 Toledo",
+      "Museo Sefardí (Sinagoga del Tránsito)": "Museo Sefardí Sinagoga del Tránsito Calle Samuel Leví Toledo",
+      "Il Cappuccino": "Il Cappuccino Plaza de la Magdalena 4 Toledo",
+      "Hospital de Tavera": "Hospital de Tavera Calle Duque de Lerma 2 Toledo",
+      "Eurostars Palacio Buenavista": "Eurostars Palacio Buenavista Calle Concilios de Toledo 1 Toledo",
+      "Mezquita del Cristo de la Luz": "Mezquita del Cristo de la Luz Calle Cristo de la Luz 22 Toledo",
+      "Museo Victorio Macho": "Museo Victorio Macho Plaza Victorio Macho 2 Toledo",
+      "Fly Toledo": "Fly Toledo Bajada de San Martín 2 Toledo",
+      "Santo Tomé (Plaza de Zocodover)": "Santo Tomé Plaza de Zocodover 17 Toledo",
+      "Museo de los Concilios y de la Cultura Visigoda": "Museo de los Concilios y de la Cultura Visigoda Calle de San Román Toledo",
+      "Iglesia de los Jesuitas (San Ildefonso)": "Iglesia de los Jesuitas San Ildefonso Plaza Padre Juan de Mariana 1 Toledo",
+      "Real Colegio de Doncellas Nobles": "Real Colegio de Doncellas Nobles Plaza Cardenal Siliceo 1 Toledo",
+      "Iglesia de El Salvador": "Iglesia de El Salvador Plaza del Salvador Toledo",
+      "Santo Tomé Brunch": "Santo Tomé Brunch Avenida de Irlanda 3 Toledo",
+      "La Abadía": "La Abadía Calle Núñez de Arce 3 Toledo",
+      "Santo Tomé (Calle de Santo Tomé)": "Santo Tomé Calle de Santo Tomé 3 Toledo"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Toledo" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "The cathedral, synagogues, churches and museums of Toledo, with marzipan shops, coffee, tavern lunches and dinners checked against their own websites.";
+    cityGuide.highlights = ["Catedral Primada de Toledo","Monasterio de San Juan de los Reyes","Museo del Greco","Iglesia de Santo Tomé"];
+    cityGuide.tip = "Keep Mondays for the cathedral, the Toledo Monumental churches and the Museo de Santa Cruz, because the Museo del Greco, Museo Sefardí and Museo de los Concilios close every Monday and the Museo del Ejército closes on most Mondays.";
+    data.destinationFacts[cityKey] = "Keep Mondays for the cathedral, the Toledo Monumental churches and the Museo de Santa Cruz, because the Museo del Greco, Museo Sefardí and Museo de los Concilios close every Monday and the Museo del Ejército closes on most Mondays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "The cathedral, synagogues, churches and museums of Toledo, with marzipan shops, coffee, tavern lunches and dinners checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays",
+        "copy": "The Museo del Greco, Museo Sefardí and Museo de los Concilios close every Monday, and the Museo del Ejército closes on most Mondays. The Catedral Primada opens Monday to Saturday from 10:00, and the Museo de Santa Cruz opens Monday to Saturday from 10:00 to 18:00."
+      },
+      {
+        "label": "Tickets",
+        "value": "Cathedral €12; wristband €14",
+        "copy": "Catedral Primada tickets cost €12 for basic entry, are valid only for the date and time shown, and do not allow re-entry; you always enter through the Puerta Llana. Toledo Monumental sells €4 tickets per monument or a €14 wristband covering seven, including San Juan de los Reyes and Santo Tomé."
+      },
+      {
+        "label": "Walk-in",
+        "value": "Fly Toledo, no booking",
+        "copy": "Fly Toledo needs no booking and runs on a first-come basis daily from 11:00 to 18:30 from Bajada de San Martín. The Museo del Greco requires booking only for groups of eight or more."
+      },
+      {
+        "label": "Rules",
+        "value": "Cathedral conduct",
+        "copy": "Inside the Catedral Primada, photography and filming are prohibited, phones must be off, food and drink are not allowed, dress should be decorous, and minors must be with an adult. Fly Toledo riders must weigh between 20 and 120 kg."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book a dated cathedral slot first, then plan around Mondays, when several state and regional museums close.",
+      intro: [
+        "Toledo's old town is compact, steep and full of ticketed monuments, so it pays to plan the order. Start with the Catedral Primada de Toledo on Calle Cardenal Cisneros, which in 2026 marks 800 years since construction began. Cultural visits run Monday to Saturday from 10:00 to 18:30 and on Sunday from 14:00 to 18:30, with entry closing 30 minutes earlier. Basic entry costs €12 and covers the cloisters, sacristy and art gallery, while the Lumina night show is sold separately. You always enter through the Puerta Llana, photography is not allowed, and you are asked to dress decorously.",
+        "Seven more monuments sit under Toledo Monumental, which lists daily hours of 10:00 to 17:45: the Monasterio de San Juan de los Reyes, the Iglesia de Santo Tomé, the Sinagoga de Santa María la Blanca, the Mezquita del Cristo de la Luz, the Iglesia de los Jesuitas, the Iglesia de El Salvador and the Real Colegio de Doncellas Nobles. Each costs €4, or you can buy a €14 wristband covering all seven. Ticket offices close 10 to 20 minutes before the doors, so arrive well before 17:30 if you want a last visit in.",
+        "The state museums by the Tránsito are inexpensive. The Museo del Greco and the Museo Sefardí charge 3 euros, are free on Saturdays from 14:00 and all day Sunday, and close every Monday. At the Museo del Greco, \"Juana. Otra lectura\" runs until 17 January 2027; the Museo Sefardí shows Jewish marriage contracts in \"El arte del compromiso\" until 4 April 2027. The Museo de Santa Cruz opens Monday to Saturday from 10:00 to 18:00, with \"Toledo Romántico\" until 28 February 2027. In the Alcázar, the Museo del Ejército is free on Wednesdays for its permanent exhibition and closes on most Mondays.",
+        "For food, Adolfo on Calle Hombre de Palo serves a seasonal tasting menu of about an hour and a quarter, and Venta de Aires on Paseo Circo Romano takes online bookings. Alfileritos 24 opens daily from 10:30, until 00:30 on Fridays and Saturdays, and La Clandestina offers a weekly market menu at lunch from Tuesday to Friday. For coffee, Il Cappuccino on Plaza de la Magdalena opens weekdays from 8:00, and Santo Tomé Brunch serves gluten-free baking daily from 8:30. Fly Toledo's zip line over the Tajo runs daily from 11:00 to 18:30 without booking."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Catedral Primada, open Monday to Saturday from 10:00 and Sunday from 14:00, then use the €14 Toledo Monumental wristband for San Juan de los Reyes, Santo Tomé and Santa María la Blanca."
+        ],
+        [
+          "A slower morning",
+          "Have a weekday coffee at Il Cappuccino from 8:00, then walk to the Museo de Santa Cruz, which opens at 10:00 Monday to Saturday."
+        ],
+        [
+          "Before booking",
+          "The Museo del Greco, Museo Sefardí and Museo de los Concilios close every Monday and the Museo del Ejército closes on most Mondays, so book those for another day."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

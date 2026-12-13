@@ -5,6 +5,640 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Toledo, Spain": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-13",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Iván Cerdeño and the Parador de Toledo could not be read because of certificate errors, Venta del Alma because of a TLS error, Mazapanes Conde because of a certificate mismatch, and Kumera because it refused automated reading (403). Puy du Fou España's pages gave no postal address. Hours are not published on the official pages read for Adolfo, Venta de Aires, La Clandestina and both Santo Tomé shops; Il Cappuccino lists weekday hours only; La Abadía's page carries a conflicting template schedule; and Hospital de Tavera's hours come from an undated foundation page. The cathedral's VIII Centenary exhibition page gives no closing date. The Museo de Santa Cruz has parts of the building closed for works, and the Museo del Ejército has rooms H5 and H6 closed for renovation.",
+    "sourceUrls": [
+      "docs/content-research/toledo-2026-12-13.md",
+      "docs/content-research/toledo-2026-12-13.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Toledo historic center or old town",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood walk through A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A second museum or cultural stop",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Toledo",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Toledo",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Spain",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Toledo historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free walking route through Your main base in Toledo",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around Toledo historic center or old town",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time when available",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Toledo historic center or old town",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Toledo",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Toledo",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Toledo",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at Toledo historic center or old town",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Toledo",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to Toledo historic center or old town",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Toledo cafe or market",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Toledo",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Spain",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Toledo",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Toledo historic center or old town",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Toledo",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Toledo historic center or old town",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Toledo",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Toledo historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Toledo",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Spain near A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Toledo",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Toledo",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Toledo historic center or old town",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Toledo",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-13",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Iván Cerdeño (Cigarral del Ángel)",
+        "url": "https://www.ivancerdeno.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site could not be read: certificate error (\"unable to verify the first certificate\")."
+      },
+      {
+        "name": "Parador de Toledo",
+        "url": "https://paradores.es/es/parador-de-toledo",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site could not be read: certificate error (\"unable to verify the first certificate\")."
+      },
+      {
+        "name": "Puy du Fou España",
+        "url": "https://puydufouespana.com/espana/es/como-llegar",
+        "checkedOn": "2026-12-13",
+        "reason": "Pages read give no postal address (only \"a las afueras de la ciudad de Toledo\") and promote the 2027 season; December 2026 opening calendar not on the pages read."
+      },
+      {
+        "name": "Restaurante La Orza",
+        "url": "https://www.restaurantelaorza.com/contacto/",
+        "checkedOn": "2026-12-13",
+        "reason": "No exact address on the official site (only \"junto a la iglesia de Santo Tomé\"); no hours or dated content."
+      },
+      {
+        "name": "Círculo de Arte de Toledo",
+        "url": "https://www.circuloartetoledo.org/contacto",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site gives no street address for the café or sala."
+      },
+      {
+        "name": "Venta del Alma",
+        "url": "https://www.ventadelalma.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site could not be read: TLS error."
+      },
+      {
+        "name": "Mazapanes Conde",
+        "url": "https://www.mazapanesconde.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site could not be read: certificate does not match host."
+      },
+      {
+        "name": "Kumera",
+        "url": "https://www.restaurantekumera.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Mazapanes Barroso",
+        "url": "https://www.mazapanesbarroso.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Site gives only a factory in Olías del Rey (outside Toledo) and no shop in the city."
+      },
+      {
+        "name": "Hotel Hacienda del Cardenal (Restaurante & Taberna)",
+        "url": "https://www.haciendadelcardenal.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "No restaurant hours or current operating evidence on the official page."
+      },
+      {
+        "name": "Hotel Eugenia de Montijo",
+        "url": "https://www.marriott.com/en-us/hotels/madeu-hotel-eugenia-de-montijo-autograph-collection/dining/",
+        "checkedOn": "2026-12-13",
+        "reason": "Official Marriott dining page returned HTTP 404."
+      },
+      {
+        "name": "Azotea de Carlos (Hotel Carlos V)",
+        "url": "https://www.hotelcarlosv.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "No official site found; hotelcarlosv.com returned no readable content."
+      },
+      {
+        "name": "Mercado de San Agustín",
+        "url": "https://www.mercadodesanagustin.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Domain redirects to a domain-sale page; no official source found."
+      },
+      {
+        "name": "Taberna El Botero",
+        "url": "https://www.tabernaelbotero.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Domain does not resolve."
+      },
+      {
+        "name": "Locum",
+        "url": "https://www.locumrestaurante.com/",
+        "checkedOn": "2026-12-13",
+        "reason": "Domain does not resolve."
+      },
+      {
+        "name": "Café del Fin",
+        "url": "https://www.cafedelfin.es/",
+        "checkedOn": "2026-12-13",
+        "reason": "Domain tried does not resolve; no official site found."
+      },
+      {
+        "name": "Biblioteca de Castilla-La Mancha (Alcázar)",
+        "url": "https://www.bclm.es/",
+        "checkedOn": "2026-12-13",
+        "reason": "Domain tried does not resolve."
+      }
+    ],
+    "placeSources": {
+      "Catedral Primada de Toledo": {
+        "url": "https://www.catedralprimada.es/visita-cultural/entradas-catedral-toledo/",
+        "sourceType": "operator's own site (Catedral Primada de Toledo)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Homepage states \"En 2026, la Catedral de Toledo conmemora ochocientos años desde el inicio de su construcción\"; online tickets sold (Entrada básica €12.00, Lumina €24.90). Entry \"always through the Puerta Llana\"; photography and filming prohibited, decorous dress required, no food or drink."
+      },
+      "Museo del Greco": {
+        "url": "https://www.cultura.gob.es/mgreco/la-visita/horariosytarifas.html",
+        "sourceType": "official public operator (Ministerio de Cultura)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Temporary exhibition \"Juana. Otra lectura\" runs \"Del 20 de octubre de 2026 al 17 de enero de 2027\"; current hours and tariffs page."
+      },
+      "Museo Sefardí (Sinagoga del Tránsito)": {
+        "url": "https://www.cultura.gob.es/msefardi/visita/horario.html",
+        "sourceType": "official public operator (Ministerio de Cultura)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Temporary exhibition \"El arte del compromiso. Los contratos matrimoniales judíos\" runs from 10 November 2026 to 4 April 2027; homepage lists December 2026 Hanukkah workshop and winter camp."
+      },
+      "Museo del Ejército (Alcázar de Toledo)": {
+        "url": "https://ejercito.defensa.gob.es/museo/",
+        "sourceType": "official public operator (Ejército de Tierra, Ministerio de Defensa)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Page lists Mondays open in 2026 and 2027 and free-entry days for 2026 and 2027. Rooms H5 and H6 closed for renovation with no reopening date; library closed until further notice."
+      },
+      "Museo de Santa Cruz": {
+        "url": "https://cultura.castillalamancha.es/museos/nuestros-museos/museo-de-santa-cruz",
+        "sourceType": "official public operator (Junta de Comunidades de Castilla-La Mancha)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Exhibition \"Toledo Romántico\" in the Sala Toisón \"Desde el 4 de diciembre de 2026 hasta el 28 de febrero de 2027\". Since 2 April 2024 the lower and upper crossings and visitable store are closed for works; temporary exhibition hall, Sala Carranza and Claustro de Covarrubias open."
+      },
+      "Museo de los Concilios y de la Cultura Visigoda": {
+        "url": "https://cultura.castillalamancha.es/museos/nuestros-museos/museo-de-los-concilios",
+        "sourceType": "official public operator (Junta de Comunidades de Castilla-La Mancha)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Current regional museum page with published hours and closing days; no dated 2026 museum notice on the page."
+      },
+      "Museo Victorio Macho": {
+        "url": "https://www.realfundaciontoledo.es/",
+        "sourceType": "operator's own site (Real Fundación de Toledo)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Blog posts dated 2 December 2026 and 16 November 2026; Espacio Rafael Canogar shows \"Proyecto 1: la construcción de un lenguaje (1973-2024)\" (no end date given)."
+      },
+      "Hospital de Tavera": {
+        "url": "https://fundacionmedinaceli.org/en/monuments/tavera-hospital/",
+        "sourceType": "operator's own site (Fundación Casa Ducal de Medinaceli)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Visitor page publishes hours, prices (full entry €15) and hourly guided visits of the museum, church and pharmacy; page is undated."
+      },
+      "Monasterio de San Juan de los Reyes": {
+        "url": "https://www.toledomonumental.com/",
+        "sourceType": "operator's own site (Toledo Monumental)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Toledo Monumental page (footer \"Toledo Monumental 2026\") sells individual €4 tickets and the €14 \"Pulsera turística\" covering seven monuments."
+      },
+      "Iglesia de Santo Tomé": {
+        "url": "https://www.toledomonumental.com/",
+        "sourceType": "operator's own site (Toledo Monumental)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Listed on the 2026 Toledo Monumental page with €4 tickets and the €14 wristband. The church's own santotome.org page (footer \"® 2023\", latest news 2021) gives seasonal hours of 10:00-18:45 (1 March-15 October) and 10:00-17:45 (16 October-28 February)."
+      },
+      "Sinagoga de Santa María la Blanca": {
+        "url": "https://www.toledomonumental.com/",
+        "sourceType": "operator's own site (Toledo Monumental)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Listed on the 2026 Toledo Monumental page with €4 tickets and the €14 wristband."
+      },
+      "Mezquita del Cristo de la Luz": {
+        "url": "https://www.toledomonumental.com/",
+        "sourceType": "operator's own site (Toledo Monumental)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Listed on the 2026 Toledo Monumental page with €4 tickets and the €14 wristband."
+      },
+      "Iglesia de los Jesuitas (San Ildefonso)": {
+        "url": "https://www.toledomonumental.com/",
+        "sourceType": "operator's own site (Toledo Monumental)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Listed on the 2026 Toledo Monumental page with €4 tickets and the €14 wristband."
+      },
+      "Iglesia de El Salvador": {
+        "url": "https://www.toledomonumental.com/",
+        "sourceType": "operator's own site (Toledo Monumental)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Listed on the 2026 Toledo Monumental page with €4 tickets and the €14 wristband; an undated notice said the patio and archaeological area would close for maintenance on 8 and 9 September."
+      },
+      "Real Colegio de Doncellas Nobles": {
+        "url": "https://www.toledomonumental.com/",
+        "sourceType": "operator's own site (Toledo Monumental)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Listed on the 2026 Toledo Monumental page with €4 tickets and the €14 wristband."
+      },
+      "Fly Toledo": {
+        "url": "https://www.flytoledo.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Page (copyright 2026, map dated October 2026) states \"Abrimos todos los días del año\"; no booking needed, first come first served; jump €14.99."
+      },
+      "Adolfo": {
+        "url": "https://www.adolforestaurante.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Site publishes a seasonal menu (three snacks, three starters, fish, meat, two desserts; about 1 hour 15 minutes) and an online reservations page; no dated 2026 content."
+      },
+      "Venta de Aires": {
+        "url": "https://www.ventadeaires.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Christmas 2026 menus published (from €40 per person) and online booking; footer \"© 2026 Venta de Aires\". Pet friendly, step-free and coeliac-friendly menus stated."
+      },
+      "Alfileritos 24": {
+        "url": "https://www.alfileritos24.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Christmas 2026 menu PDF; blog posts dated 9 June, 15 July and 13 August 2026 (new stage and menu); online table booking."
+      },
+      "La Clandestina": {
+        "url": "https://www.clandestina.la/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Site links main menu, wine list, tasting menu and group menus, a reservations page, and a weekly \"Menú de Mercado\" at Tuesday-to-Friday lunch; no dated 2026 content."
+      },
+      "La Abadía": {
+        "url": "https://www.abadiatoledo.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Site lists hours, a food menu and a beer list including the house beer \"Buenaventura\"; no dated 2026 content."
+      },
+      "Santo Tomé (Plaza de Zocodover)": {
+        "url": "https://www.mazapan.com/",
+        "sourceType": "operator's own site (Santo Tomé obrador de mazapán)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Site footer \"Santo Tomé © 2026\"; 2026 catalogue PDF and workshops PDF uploaded in 2026; online shop."
+      },
+      "Santo Tomé (Calle de Santo Tomé)": {
+        "url": "https://www.mazapan.com/",
+        "sourceType": "operator's own site (Santo Tomé obrador de mazapán)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Listed among the shops on the 2026 site (footer \"Santo Tomé © 2026\", 2026 catalogue PDF)."
+      },
+      "Santo Tomé Brunch": {
+        "url": "https://mazapansingluten.com/",
+        "sourceType": "operator's own site (Santo Tomé)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "\"Santo Tomé Brunch es un espacio culinario para todos, libre de gluten\"; \"CATÁLOGO 2026\" PDF and Copyright 2026."
+      },
+      "Il Cappuccino": {
+        "url": "https://www.ilcappuccino.es/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Specialty coffee shop opened in 2014; site shows customer reviews dated 23/11/2026 and 07/12/2026 and published hours."
+      },
+      "Eurostars Palacio Buenavista": {
+        "url": "https://www.eurostarshotels.com/eurostars-palacio-buenavista.html",
+        "sourceType": "operator's own site (Eurostars Hotel Company)",
+        "checkedOn": "2026-12-13",
+        "operatingEvidence": "Pool \"Abierta del 3 de junio al 20 de septiembre de 2026\"; Lobby Bar \"Almuerzos y cenas todos los días\"; Restaurante Quixote \"servicio de almuerzo de martes a viernes\"."
+      }
+    }
+  },
   "Dresden, Germany": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-13",

@@ -1,0 +1,885 @@
+{
+  "city": "Toledo, Spain",
+  "checkedOn": "2026-12-13",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Catedral Primada de Toledo",
+      "kind": "landmark",
+      "url": "https://www.catedralprimada.es/visita-cultural/entradas-catedral-toledo/",
+      "sourceType": "operator's own site (Catedral Primada de Toledo)",
+      "address": "C/ Cardenal Cisneros, 1. 45002 Toledo",
+      "operatingEvidence": "Homepage states \"En 2026, la Catedral de Toledo conmemora ochocientos años desde el inicio de su construcción\"; online tickets sold (Entrada básica €12.00, Lumina €24.90). Entry \"always through the Puerta Llana\"; photography and filming prohibited, decorous dress required, no food or drink.",
+      "hours": "Cultural visit: Monday to Saturday 10:00-18:30; Sunday 14:00-18:30; access closes 30 minutes before. Closed \"1 de enero, 25 de diciembre y cuando lo requiera alguna celebración (comunicación previa)\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo del Greco",
+      "kind": "museum",
+      "url": "https://www.cultura.gob.es/mgreco/la-visita/horariosytarifas.html",
+      "sourceType": "official public operator (Ministerio de Cultura)",
+      "address": "Paseo del Tránsito, s/n, 45002 Toledo",
+      "operatingEvidence": "Temporary exhibition \"Juana. Otra lectura\" runs \"Del 20 de octubre de 2026 al 17 de enero de 2027\"; current hours and tariffs page.",
+      "hours": "1 March to 31 October: Tuesday to Saturday 9:30-19:30; 1 November to 28 February: Tuesday to Saturday 9:30-18:00; Sundays and holidays 10:00-15:00. Closed Mondays, 1 and 6 January, 1 May, 24, 25 and 31 December. Free Saturdays from 14:00 and all day Sunday. General entry 3 euros.",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo Sefardí (Sinagoga del Tránsito)",
+      "kind": "museum",
+      "url": "https://www.cultura.gob.es/msefardi/visita/horario.html",
+      "sourceType": "official public operator (Ministerio de Cultura)",
+      "address": "C/ Samuel Leví, s/n, 45002 Toledo (España)",
+      "operatingEvidence": "Temporary exhibition \"El arte del compromiso. Los contratos matrimoniales judíos\" runs from 10 November 2026 to 4 April 2027; homepage lists December 2026 Hanukkah workshop and winter camp.",
+      "hours": "\"De martes a sábado de 9:30 a 20:00 horas\"; \"Domingos y festivos de 10:00 a 15:00 horas\". Closed every Monday, 1 and 6 January, 1 May, 24, 25 and 31 December and one local holiday. Free Saturdays from 14:00 and all day Sunday. General entry 3 euros.",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo del Ejército (Alcázar de Toledo)",
+      "kind": "museum",
+      "url": "https://ejercito.defensa.gob.es/museo/",
+      "sourceType": "official public operator (Ejército de Tierra, Ministerio de Defensa)",
+      "address": "C/ Unión, s/n - 45001 Toledo; main entrance on C/ De la Paz s/n",
+      "operatingEvidence": "Page lists Mondays open in 2026 and 2027 and free-entry days for 2026 and 2027. Rooms H5 and H6 closed for renovation with no reopening date; library closed until further notice.",
+      "hours": "10:00-17:00; \"El acceso al Museo se cierra a las 16:30 horas.\" Closed every Monday except listed dates (2026: 16 February, 30 March, 6 April, 12 October, 7 and 28 December), plus 1 and 6 January, 1 May, 24, 25 and 31 December. Free entry on Wednesdays for the permanent exhibition.",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo de Santa Cruz",
+      "kind": "museum",
+      "url": "https://cultura.castillalamancha.es/museos/nuestros-museos/museo-de-santa-cruz",
+      "sourceType": "official public operator (Junta de Comunidades de Castilla-La Mancha)",
+      "address": "Calle Miguel de Cervantes, 3, 45001, Toledo",
+      "operatingEvidence": "Exhibition \"Toledo Romántico\" in the Sala Toisón \"Desde el 4 de diciembre de 2026 hasta el 28 de febrero de 2027\". Since 2 April 2024 the lower and upper crossings and visitable store are closed for works; temporary exhibition hall, Sala Carranza and Claustro de Covarrubias open.",
+      "hours": "Monday to Saturday 10:00-18:00; Sunday 09:00-15:00; last entry 15 minutes before closing. Closed 1, 6 and 23 January, 1 May, 24, 25 and 31 December.",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo de los Concilios y de la Cultura Visigoda",
+      "kind": "museum",
+      "url": "https://cultura.castillalamancha.es/museos/nuestros-museos/museo-de-los-concilios",
+      "sourceType": "official public operator (Junta de Comunidades de Castilla-La Mancha)",
+      "address": "Calle de San Román, s/n, 45002, Toledo",
+      "operatingEvidence": "Current regional museum page with published hours and closing days; no dated 2026 museum notice on the page.",
+      "hours": "\"De martes a sábado de 10:00 a 14:00 h y de 16:00 a 18:00 h\"; Sunday 9:00-15:00; closed \"Todos los lunes\" and 1, 6 and 23 January, 1 May, 24, 25 and 31 December.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Museo Victorio Macho",
+      "kind": "museum",
+      "url": "https://www.realfundaciontoledo.es/",
+      "sourceType": "operator's own site (Real Fundación de Toledo)",
+      "address": "Plaza Victorio Macho, 2, 45002 Toledo",
+      "operatingEvidence": "Blog posts dated 2 December 2026 and 16 November 2026; Espacio Rafael Canogar shows \"Proyecto 1: la construcción de un lenguaje (1973-2024)\" (no end date given).",
+      "hours": "Sunday to Wednesday 10:00-14:00; Thursday to Saturday 11:00-18:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Hospital de Tavera",
+      "kind": "landmark",
+      "url": "https://fundacionmedinaceli.org/en/monuments/tavera-hospital/",
+      "sourceType": "operator's own site (Fundación Casa Ducal de Medinaceli)",
+      "address": "Duque de Lerma, 2 - 45003 Toledo",
+      "operatingEvidence": "Visitor page publishes hours, prices (full entry €15) and hourly guided visits of the museum, church and pharmacy; page is undated.",
+      "hours": "As published on the undated foundation page: Tuesday to Saturday 10:00-18:00; Sunday 10:00-14:00; Monday closed; ticket office closes half an hour before closing.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Monasterio de San Juan de los Reyes",
+      "kind": "landmark",
+      "url": "https://www.toledomonumental.com/",
+      "sourceType": "operator's own site (Toledo Monumental)",
+      "address": "C. de los Reyes Católicos, 17, 45002 Toledo",
+      "operatingEvidence": "Toledo Monumental page (footer \"Toledo Monumental 2026\") sells individual €4 tickets and the €14 \"Pulsera turística\" covering seven monuments.",
+      "hours": "Monday to Sunday 10:00-17:45; ticket office closes 20 minutes before closing.",
+      "confidence": "high"
+    },
+    {
+      "name": "Iglesia de Santo Tomé",
+      "kind": "landmark",
+      "url": "https://www.toledomonumental.com/",
+      "sourceType": "operator's own site (Toledo Monumental)",
+      "address": "Pl. del Conde, 4, 45002 Toledo",
+      "operatingEvidence": "Listed on the 2026 Toledo Monumental page with €4 tickets and the €14 wristband. The church's own santotome.org page (footer \"® 2023\", latest news 2021) gives seasonal hours of 10:00-18:45 (1 March-15 October) and 10:00-17:45 (16 October-28 February).",
+      "hours": "Toledo Monumental (current): Monday to Sunday 10:00-17:45; ticket office closes 10 minutes before closing.",
+      "confidence": "high"
+    },
+    {
+      "name": "Sinagoga de Santa María la Blanca",
+      "kind": "landmark",
+      "url": "https://www.toledomonumental.com/",
+      "sourceType": "operator's own site (Toledo Monumental)",
+      "address": "C. de los Reyes Católicos, 4, 45002 Toledo",
+      "operatingEvidence": "Listed on the 2026 Toledo Monumental page with €4 tickets and the €14 wristband.",
+      "hours": "Monday to Sunday 10:00-17:45; ticket office closes 10 minutes before closing.",
+      "confidence": "high"
+    },
+    {
+      "name": "Mezquita del Cristo de la Luz",
+      "kind": "landmark",
+      "url": "https://www.toledomonumental.com/",
+      "sourceType": "operator's own site (Toledo Monumental)",
+      "address": "C. Cristo de la Luz, 22, 45002 Toledo",
+      "operatingEvidence": "Listed on the 2026 Toledo Monumental page with €4 tickets and the €14 wristband.",
+      "hours": "Monday to Sunday 10:00-17:45; ticket office closes 10 minutes before closing.",
+      "confidence": "high"
+    },
+    {
+      "name": "Iglesia de los Jesuitas (San Ildefonso)",
+      "kind": "landmark",
+      "url": "https://www.toledomonumental.com/",
+      "sourceType": "operator's own site (Toledo Monumental)",
+      "address": "Pl. Padre Juan de Mariana, 1, 45002 Toledo",
+      "operatingEvidence": "Listed on the 2026 Toledo Monumental page with €4 tickets and the €14 wristband.",
+      "hours": "Monday to Sunday 10:00-17:45; ticket office closes 15 minutes before closing.",
+      "confidence": "high"
+    },
+    {
+      "name": "Iglesia de El Salvador",
+      "kind": "landmark",
+      "url": "https://www.toledomonumental.com/",
+      "sourceType": "operator's own site (Toledo Monumental)",
+      "address": "Pl. del Salvador, S/N, 45002 Toledo",
+      "operatingEvidence": "Listed on the 2026 Toledo Monumental page with €4 tickets and the €14 wristband; an undated notice said the patio and archaeological area would close for maintenance on 8 and 9 September.",
+      "hours": "Monday to Sunday 10:00-17:45; ticket office closes 15 minutes before closing.",
+      "confidence": "high"
+    },
+    {
+      "name": "Real Colegio de Doncellas Nobles",
+      "kind": "landmark",
+      "url": "https://www.toledomonumental.com/",
+      "sourceType": "operator's own site (Toledo Monumental)",
+      "address": "Pl. Cardenal Siliceo, 1, 45002 Toledo",
+      "operatingEvidence": "Listed on the 2026 Toledo Monumental page with €4 tickets and the €14 wristband.",
+      "hours": "Monday to Sunday 10:00-17:45; ticket office closes 10 minutes before closing.",
+      "confidence": "high"
+    },
+    {
+      "name": "Fly Toledo",
+      "kind": "scenic",
+      "url": "https://www.flytoledo.com/",
+      "sourceType": "operator's own site",
+      "address": "Bajada de San Martín, 2, Toledo (meeting point by the Puente de San Martín); landing at Carretera de Navalpino, 5",
+      "operatingEvidence": "Page (copyright 2026, map dated October 2026) states \"Abrimos todos los días del año\"; no booking needed, first come first served; jump €14.99.",
+      "hours": "Daily 11:00-18:30.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Adolfo",
+      "kind": "meal",
+      "url": "https://www.adolforestaurante.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle Hombre de Palo 7, C.P. 45001, Toledo",
+      "operatingEvidence": "Site publishes a seasonal menu (three snacks, three starters, fish, meat, two desserts; about 1 hour 15 minutes) and an online reservations page; no dated 2026 content.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Venta de Aires",
+      "kind": "meal",
+      "url": "https://www.ventadeaires.com/",
+      "sourceType": "operator's own site",
+      "address": "Paseo Circo Romano, 35 45004 TOLEDO",
+      "operatingEvidence": "Christmas 2026 menus published (from €40 per person) and online booking; footer \"© 2026 Venta de Aires\". Pet friendly, step-free and coeliac-friendly menus stated.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Alfileritos 24",
+      "kind": "meal",
+      "url": "https://www.alfileritos24.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle Alfileritos, 24, 45003 Toledo, España",
+      "operatingEvidence": "Christmas 2026 menu PDF; blog posts dated 9 June, 15 July and 13 August 2026 (new stage and menu); online table booking.",
+      "hours": "Monday to Thursday 10:30-23:30; Friday and Saturday 10:30-00:30; Sunday 10:30-23:30.",
+      "confidence": "high"
+    },
+    {
+      "name": "La Clandestina",
+      "kind": "meal",
+      "url": "https://www.clandestina.la/",
+      "sourceType": "operator's own site",
+      "address": "Calle Tendillas nº 3, 45002 Toledo",
+      "operatingEvidence": "Site links main menu, wine list, tasting menu and group menus, a reservations page, and a weekly \"Menú de Mercado\" at Tuesday-to-Friday lunch; no dated 2026 content.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Abadía",
+      "kind": "bar",
+      "url": "https://www.abadiatoledo.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle Núñez de Arce, 3, 45001 Toledo",
+      "operatingEvidence": "Site lists hours, a food menu and a beer list including the house beer \"Buenaventura\"; no dated 2026 content.",
+      "hours": "Spanish section: \"LUNES A JUEVES 9:00-00:00\", Friday to 1:00, Saturday 11:00-1:00, Sunday 11:00-00:00. A leftover template block with a Berlin address gives different hours and is disregarded.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Santo Tomé (Plaza de Zocodover)",
+      "kind": "bakery",
+      "url": "https://www.mazapan.com/",
+      "sourceType": "operator's own site (Santo Tomé obrador de mazapán)",
+      "address": "Plaza de Zocodover Nº 17, Toledo",
+      "operatingEvidence": "Site footer \"Santo Tomé © 2026\"; 2026 catalogue PDF and workshops PDF uploaded in 2026; online shop.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Santo Tomé (Calle de Santo Tomé)",
+      "kind": "bakery",
+      "url": "https://www.mazapan.com/",
+      "sourceType": "operator's own site (Santo Tomé obrador de mazapán)",
+      "address": "Santo Tomé Nº 3, Toledo",
+      "operatingEvidence": "Listed among the shops on the 2026 site (footer \"Santo Tomé © 2026\", 2026 catalogue PDF).",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Santo Tomé Brunch",
+      "kind": "cafe",
+      "url": "https://mazapansingluten.com/",
+      "sourceType": "operator's own site (Santo Tomé)",
+      "address": "Avenida de Irlanda, 3, Toledo 45005 España",
+      "operatingEvidence": "\"Santo Tomé Brunch es un espacio culinario para todos, libre de gluten\"; \"CATÁLOGO 2026\" PDF and Copyright 2026.",
+      "hours": "\"LUNES – DOMINGO y festivos 8:30 – 21:00.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Il Cappuccino",
+      "kind": "cafe",
+      "url": "https://www.ilcappuccino.es/",
+      "sourceType": "operator's own site",
+      "address": "PLAZA DE LA MAGDALENA Nº 4, 45001 Toledo",
+      "operatingEvidence": "Specialty coffee shop opened in 2014; site shows customer reviews dated 23/11/2026 and 07/12/2026 and published hours.",
+      "hours": "Monday to Friday 8:00-13:00 and 14:30-18:00; weekend hours not published.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Eurostars Palacio Buenavista",
+      "kind": "bar",
+      "url": "https://www.eurostarshotels.com/eurostars-palacio-buenavista.html",
+      "sourceType": "operator's own site (Eurostars Hotel Company)",
+      "address": "Concilios de Toledo 1, Toledo, 45005, España",
+      "operatingEvidence": "Pool \"Abierta del 3 de junio al 20 de septiembre de 2026\"; Lobby Bar \"Almuerzos y cenas todos los días\"; Restaurante Quixote \"servicio de almuerzo de martes a viernes\".",
+      "hours": "Breakfast Monday to Friday 07:30-10:30, weekends and holidays 08:00-11:00; Lobby Bar daily (hours may change on holidays and eves); Restaurante Quixote lunch Tuesday to Friday.",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Toledo historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A second museum or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Toledo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Toledo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects Spain",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Toledo historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free walking route through Your main base in Toledo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around Toledo historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time when available",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Toledo historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Toledo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Toledo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Toledo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at Toledo historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Toledo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to Toledo historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Toledo cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Toledo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Spain",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Toledo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Toledo historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Toledo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Toledo historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Toledo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Toledo historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Toledo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Spain near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Toledo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Toledo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Toledo historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Toledo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Iván Cerdeño (Cigarral del Ángel)",
+      "reason": "Official site could not be read: certificate error (\"unable to verify the first certificate\").",
+      "url": "https://www.ivancerdeno.com/"
+    },
+    {
+      "name": "Parador de Toledo",
+      "reason": "Official site could not be read: certificate error (\"unable to verify the first certificate\").",
+      "url": "https://paradores.es/es/parador-de-toledo"
+    },
+    {
+      "name": "Puy du Fou España",
+      "reason": "Pages read give no postal address (only \"a las afueras de la ciudad de Toledo\") and promote the 2027 season; December 2026 opening calendar not on the pages read.",
+      "url": "https://puydufouespana.com/espana/es/como-llegar"
+    },
+    {
+      "name": "Restaurante La Orza",
+      "reason": "No exact address on the official site (only \"junto a la iglesia de Santo Tomé\"); no hours or dated content.",
+      "url": "https://www.restaurantelaorza.com/contacto/"
+    },
+    {
+      "name": "Círculo de Arte de Toledo",
+      "reason": "Official site gives no street address for the café or sala.",
+      "url": "https://www.circuloartetoledo.org/contacto"
+    },
+    {
+      "name": "Venta del Alma",
+      "reason": "Official site could not be read: TLS error.",
+      "url": "https://www.ventadelalma.com/"
+    },
+    {
+      "name": "Mazapanes Conde",
+      "reason": "Official site could not be read: certificate does not match host.",
+      "url": "https://www.mazapanesconde.com/"
+    },
+    {
+      "name": "Kumera",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.restaurantekumera.com/"
+    },
+    {
+      "name": "Mazapanes Barroso",
+      "reason": "Site gives only a factory in Olías del Rey (outside Toledo) and no shop in the city.",
+      "url": "https://www.mazapanesbarroso.com/"
+    },
+    {
+      "name": "Hotel Hacienda del Cardenal (Restaurante & Taberna)",
+      "reason": "No restaurant hours or current operating evidence on the official page.",
+      "url": "https://www.haciendadelcardenal.com/"
+    },
+    {
+      "name": "Hotel Eugenia de Montijo",
+      "reason": "Official Marriott dining page returned HTTP 404.",
+      "url": "https://www.marriott.com/en-us/hotels/madeu-hotel-eugenia-de-montijo-autograph-collection/dining/"
+    },
+    {
+      "name": "Azotea de Carlos (Hotel Carlos V)",
+      "reason": "No official site found; hotelcarlosv.com returned no readable content.",
+      "url": "https://www.hotelcarlosv.com/"
+    },
+    {
+      "name": "Mercado de San Agustín",
+      "reason": "Domain redirects to a domain-sale page; no official source found.",
+      "url": "https://www.mercadodesanagustin.com/"
+    },
+    {
+      "name": "Taberna El Botero",
+      "reason": "Domain does not resolve.",
+      "url": "https://www.tabernaelbotero.com/"
+    },
+    {
+      "name": "Locum",
+      "reason": "Domain does not resolve.",
+      "url": "https://www.locumrestaurante.com/"
+    },
+    {
+      "name": "Café del Fin",
+      "reason": "Domain tried does not resolve; no official site found.",
+      "url": "https://www.cafedelfin.es/"
+    },
+    {
+      "name": "Biblioteca de Castilla-La Mancha (Alcázar)",
+      "reason": "Domain tried does not resolve.",
+      "url": "https://www.bclm.es/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Catedral Primada de Toledo",
+        "Monasterio de San Juan de los Reyes",
+        "Museo de Santa Cruz",
+        "Museo del Ejército (Alcázar de Toledo)"
+      ],
+      "bestFirstTimers": [
+        "Catedral Primada de Toledo",
+        "Iglesia de Santo Tomé",
+        "Sinagoga de Santa María la Blanca",
+        "Museo del Greco"
+      ],
+      "bestRestaurants": [
+        "Adolfo",
+        "Venta de Aires",
+        "La Clandestina",
+        "Alfileritos 24"
+      ],
+      "bestBudget": [
+        "Museo Sefardí (Sinagoga del Tránsito)",
+        "Museo del Greco",
+        "Museo del Ejército (Alcázar de Toledo)",
+        "Il Cappuccino"
+      ],
+      "bestLuxury": [
+        "Adolfo",
+        "Hospital de Tavera",
+        "Eurostars Palacio Buenavista",
+        "Venta de Aires"
+      ],
+      "bestCouples": [
+        "Catedral Primada de Toledo",
+        "Mezquita del Cristo de la Luz",
+        "La Clandestina",
+        "Museo Victorio Macho"
+      ],
+      "bestKids": [
+        "Fly Toledo",
+        "Museo del Ejército (Alcázar de Toledo)",
+        "Santo Tomé (Plaza de Zocodover)",
+        "Museo de Santa Cruz"
+      ],
+      "bestSolo": [
+        "Il Cappuccino",
+        "Museo de los Concilios y de la Cultura Visigoda",
+        "Iglesia de los Jesuitas (San Ildefonso)",
+        "Real Colegio de Doncellas Nobles"
+      ],
+      "bestUnique": [
+        "Fly Toledo",
+        "Museo de los Concilios y de la Cultura Visigoda",
+        "Real Colegio de Doncellas Nobles",
+        "Iglesia de El Salvador"
+      ],
+      "bestBreakfast": [
+        "Santo Tomé Brunch",
+        "Il Cappuccino",
+        "Eurostars Palacio Buenavista",
+        "La Abadía"
+      ],
+      "bestLunch": [
+        "Alfileritos 24",
+        "La Clandestina",
+        "La Abadía",
+        "Eurostars Palacio Buenavista"
+      ],
+      "bestDinner": [
+        "Adolfo",
+        "Venta de Aires",
+        "Alfileritos 24",
+        "La Clandestina"
+      ],
+      "bestCocktails": [
+        "Eurostars Palacio Buenavista",
+        "La Abadía",
+        "Alfileritos 24"
+      ],
+      "bestBakeries": [
+        "Santo Tomé (Plaza de Zocodover)",
+        "Santo Tomé (Calle de Santo Tomé)",
+        "Santo Tomé Brunch"
+      ],
+      "bestCoffee": [
+        "Il Cappuccino",
+        "Santo Tomé Brunch"
+      ]
+    },
+    "queries": {
+      "Catedral Primada de Toledo": "Catedral Primada de Toledo Calle Cardenal Cisneros 1 Toledo",
+      "Museo del Greco": "Museo del Greco Paseo del Tránsito Toledo",
+      "Museo Sefardí (Sinagoga del Tránsito)": "Museo Sefardí Sinagoga del Tránsito Calle Samuel Leví Toledo",
+      "Museo del Ejército (Alcázar de Toledo)": "Museo del Ejército Alcázar Calle de la Paz Toledo",
+      "Museo de Santa Cruz": "Museo de Santa Cruz Calle Miguel de Cervantes 3 Toledo",
+      "Museo de los Concilios y de la Cultura Visigoda": "Museo de los Concilios y de la Cultura Visigoda Calle de San Román Toledo",
+      "Museo Victorio Macho": "Museo Victorio Macho Plaza Victorio Macho 2 Toledo",
+      "Hospital de Tavera": "Hospital de Tavera Calle Duque de Lerma 2 Toledo",
+      "Monasterio de San Juan de los Reyes": "Monasterio de San Juan de los Reyes Calle de los Reyes Católicos 17 Toledo",
+      "Iglesia de Santo Tomé": "Iglesia de Santo Tomé Plaza del Conde 4 Toledo",
+      "Sinagoga de Santa María la Blanca": "Sinagoga de Santa María la Blanca Calle de los Reyes Católicos 4 Toledo",
+      "Mezquita del Cristo de la Luz": "Mezquita del Cristo de la Luz Calle Cristo de la Luz 22 Toledo",
+      "Iglesia de los Jesuitas (San Ildefonso)": "Iglesia de los Jesuitas San Ildefonso Plaza Padre Juan de Mariana 1 Toledo",
+      "Iglesia de El Salvador": "Iglesia de El Salvador Plaza del Salvador Toledo",
+      "Real Colegio de Doncellas Nobles": "Real Colegio de Doncellas Nobles Plaza Cardenal Siliceo 1 Toledo",
+      "Fly Toledo": "Fly Toledo Bajada de San Martín 2 Toledo",
+      "Adolfo": "Adolfo Calle Hombre de Palo 7 Toledo",
+      "Venta de Aires": "Venta de Aires Paseo Circo Romano 35 Toledo",
+      "Alfileritos 24": "Alfileritos 24 Calle Alfileritos 24 Toledo",
+      "La Clandestina": "La Clandestina Calle Tendillas 3 Toledo",
+      "La Abadía": "La Abadía Calle Núñez de Arce 3 Toledo",
+      "Santo Tomé (Plaza de Zocodover)": "Santo Tomé Plaza de Zocodover 17 Toledo",
+      "Santo Tomé (Calle de Santo Tomé)": "Santo Tomé Calle de Santo Tomé 3 Toledo",
+      "Santo Tomé Brunch": "Santo Tomé Brunch Avenida de Irlanda 3 Toledo",
+      "Il Cappuccino": "Il Cappuccino Plaza de la Magdalena 4 Toledo",
+      "Eurostars Palacio Buenavista": "Eurostars Palacio Buenavista Calle Concilios de Toledo 1 Toledo"
+    },
+    "summary": "The cathedral, synagogues, churches and museums of Toledo, with marzipan shops, coffee, tavern lunches and dinners checked against their own websites.",
+    "highlights": [
+      "Catedral Primada de Toledo",
+      "Monasterio de San Juan de los Reyes",
+      "Museo del Greco",
+      "Iglesia de Santo Tomé"
+    ],
+    "tip": "Keep Mondays for the cathedral, the Toledo Monumental churches and the Museo de Santa Cruz, because the Museo del Greco, Museo Sefardí and Museo de los Concilios close every Monday and the Museo del Ejército closes on most Mondays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays",
+        "copy": "The Museo del Greco, Museo Sefardí and Museo de los Concilios close every Monday, and the Museo del Ejército closes on most Mondays. The Catedral Primada opens Monday to Saturday from 10:00, and the Museo de Santa Cruz opens Monday to Saturday from 10:00 to 18:00."
+      },
+      {
+        "label": "Tickets",
+        "value": "Cathedral €12; wristband €14",
+        "copy": "Catedral Primada tickets cost €12 for basic entry, are valid only for the date and time shown, and do not allow re-entry; you always enter through the Puerta Llana. Toledo Monumental sells €4 tickets per monument or a €14 wristband covering seven, including San Juan de los Reyes and Santo Tomé."
+      },
+      {
+        "label": "Walk-in",
+        "value": "Fly Toledo, no booking",
+        "copy": "Fly Toledo needs no booking and runs on a first-come basis daily from 11:00 to 18:30 from Bajada de San Martín. The Museo del Greco requires booking only for groups of eight or more."
+      },
+      {
+        "label": "Rules",
+        "value": "Cathedral conduct",
+        "copy": "Inside the Catedral Primada, photography and filming are prohibited, phones must be off, food and drink are not allowed, dress should be decorous, and minors must be with an adult. Fly Toledo riders must weigh between 20 and 120 kg."
+      }
+    ],
+    "dek": "Book a dated cathedral slot first, then plan around Mondays, when several state and regional museums close.",
+    "intro": [
+      "Toledo's old town is compact, steep and full of ticketed monuments, so it pays to plan the order. Start with the Catedral Primada de Toledo on Calle Cardenal Cisneros, which in 2026 marks 800 years since construction began. Cultural visits run Monday to Saturday from 10:00 to 18:30 and on Sunday from 14:00 to 18:30, with entry closing 30 minutes earlier. Basic entry costs €12 and covers the cloisters, sacristy and art gallery, while the Lumina night show is sold separately. You always enter through the Puerta Llana, photography is not allowed, and you are asked to dress decorously.",
+      "Seven more monuments sit under Toledo Monumental, which lists daily hours of 10:00 to 17:45: the Monasterio de San Juan de los Reyes, the Iglesia de Santo Tomé, the Sinagoga de Santa María la Blanca, the Mezquita del Cristo de la Luz, the Iglesia de los Jesuitas, the Iglesia de El Salvador and the Real Colegio de Doncellas Nobles. Each costs €4, or you can buy a €14 wristband covering all seven. Ticket offices close 10 to 20 minutes before the doors, so arrive well before 17:30 if you want a last visit in.",
+      "The state museums by the Tránsito are inexpensive. The Museo del Greco and the Museo Sefardí charge 3 euros, are free on Saturdays from 14:00 and all day Sunday, and close every Monday. At the Museo del Greco, \"Juana. Otra lectura\" runs until 17 January 2027; the Museo Sefardí shows Jewish marriage contracts in \"El arte del compromiso\" until 4 April 2027. The Museo de Santa Cruz opens Monday to Saturday from 10:00 to 18:00, with \"Toledo Romántico\" until 28 February 2027. In the Alcázar, the Museo del Ejército is free on Wednesdays for its permanent exhibition and closes on most Mondays.",
+      "For food, Adolfo on Calle Hombre de Palo serves a seasonal tasting menu of about an hour and a quarter, and Venta de Aires on Paseo Circo Romano takes online bookings. Alfileritos 24 opens daily from 10:30, until 00:30 on Fridays and Saturdays, and La Clandestina offers a weekly market menu at lunch from Tuesday to Friday. For coffee, Il Cappuccino on Plaza de la Magdalena opens weekdays from 8:00, and Santo Tomé Brunch serves gluten-free baking daily from 8:30. Fly Toledo's zip line over the Tajo runs daily from 11:00 to 18:30 without booking."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the Catedral Primada, open Monday to Saturday from 10:00 and Sunday from 14:00, then use the €14 Toledo Monumental wristband for San Juan de los Reyes, Santo Tomé and Santa María la Blanca."
+      ],
+      [
+        "A slower morning",
+        "Have a weekday coffee at Il Cappuccino from 8:00, then walk to the Museo de Santa Cruz, which opens at 10:00 Monday to Saturday."
+      ],
+      [
+        "Before booking",
+        "The Museo del Greco, Museo Sefardí and Museo de los Concilios close every Monday and the Museo del Ejército closes on most Mondays, so book those for another day."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Iván Cerdeño and the Parador de Toledo could not be read because of certificate errors, Venta del Alma because of a TLS error, Mazapanes Conde because of a certificate mismatch, and Kumera because it refused automated reading (403). Puy du Fou España's pages gave no postal address. Hours are not published on the official pages read for Adolfo, Venta de Aires, La Clandestina and both Santo Tomé shops; Il Cappuccino lists weekday hours only; La Abadía's page carries a conflicting template schedule; and Hospital de Tavera's hours come from an undated foundation page. The cathedral's VIII Centenary exhibition page gives no closing date. The Museo de Santa Cruz has parts of the building closed for works, and the Museo del Ejército has rooms H5 and H6 closed for renovation.",
+  "injectionLikeText": []
+}

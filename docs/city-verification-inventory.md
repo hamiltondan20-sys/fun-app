@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 218.
+- Source-verified (complete dated evidence format): 219.
 - Classifier-passed (published, not fully documented in that format): 59.
-- Held back: 232.
-- Published destinations: 277; country hubs: 20; sitemap URLs: 306.
+- Held back: 231.
+- Published destinations: 278; country hubs: 20; sitemap URLs: 307.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -487,7 +487,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Thessaloniki, Greece | thessaloniki | source-verified | source-checked | 25 | 49 | 15 | 15 | None |
 | Tofino, Canada | tofino | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Tokyo, Japan | tokyo | source-verified | source-checked | 21 | 42 | 14 | 14 | None |
-| Toledo, Spain | toledo | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Toledo, Spain | toledo | source-verified | source-checked | 26 | 42 | 15 | 15 | None |
 | Toronto, Canada | toronto | source-verified | source-checked | 26 | 53 | 15 | 15 | None |
 | Toulouse, France | toulouse | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Tromso, Norway | tromso | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
