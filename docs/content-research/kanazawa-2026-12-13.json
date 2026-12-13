@@ -1,0 +1,874 @@
+{
+  "city": "Kanazawa, Japan",
+  "checkedOn": "2026-12-13",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Kenroku-en",
+      "kind": "park",
+      "url": "https://shiro-niwa.pref.ishikawa.lg.jp/kenrokuen-garden/info.html",
+      "sourceType": "official public operator (Ishikawa Prefecture Kanazawa Castle and Kenrokuen Management Office)",
+      "address": "Management office \"石川県金沢市丸の内1番1号\"; gates \"桂坂口\" (Katsurazaka) and \"真弓坂口\" (Mayumizaka) per the access page",
+      "operatingEvidence": "Current prefectural pages list a 2026.12.08 water-flow notice and a 2026.11.30 wooden-bridge repair notice for Kenroku-en; the garden is \"年中無休\".",
+      "hours": "1 March to 15 October 7:00-18:00 (last entry 17:30); 16 October to end of February 8:00-17:00 (last entry 16:30); open every day. Adults 320 yen.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kanazawa Castle Park",
+      "kind": "landmark",
+      "url": "https://shiro-niwa.pref.ishikawa.lg.jp/kanazawa-castle/info/fee.php",
+      "sourceType": "official public operator (Ishikawa Prefecture Kanazawa Castle and Kenrokuen Management Office)",
+      "address": "\"石川県金沢市丸の内1番1号\"",
+      "operatingEvidence": "Site lists 2026 notices including FY2026 \"Kanazawa Castle University\" course (2026.10.06) and a Ninomaru Goten restoration SNS launch (2026.10.21); park shown \"開園時間 8:00〜17:00\" for 12/13.",
+      "hours": "Park 8:00-17:00 (current day); Hishi-yagura and Gojukken-nagaya \"9:00〜16:30（最終入館 16:00）\", \"年中無休\". Adults 320 yen; Kenroku-en + one facility 500 yen.",
+      "confidence": "high"
+    },
+    {
+      "name": "21st Century Museum of Contemporary Art, Kanazawa",
+      "kind": "museum",
+      "url": "https://www.kanazawa21.jp/data_list.php?g=7&d=1",
+      "sourceType": "operator's own site (municipal museum)",
+      "address": "\"〒920-8509 石川県金沢市広坂1-2-1\"",
+      "operatingEvidence": "Current exhibition \"From Today to Tomorrow: On the Stewardship of a Work\" runs \"2026.10.31(Sat.) - 2027.4.18(Sun.)\"; planned long-term closure \"2027年5月6日〜2028年3月（予定）\".",
+      "hours": "Exhibition zone 10:00-18:00 (Fri and Sat to 20:00), closed Mondays (next weekday if a holiday); public zone 9:00-22:00; full closure 29 December 2026 to 1 January 2027.",
+      "confidence": "high"
+    },
+    {
+      "name": "Omicho Market",
+      "kind": "market",
+      "url": "https://ohmicho-ichiba.com/",
+      "sourceType": "operator's own site (market association)",
+      "address": "\"〒920-0905 石川県金沢市上近江町50\"",
+      "operatingEvidence": "Market news dated 2026年11月10日 announces \"近江町市場カニ鍋大会開催！\"; a stall notice of 2026年11月30日 says local crab is sold without a break through the year.",
+      "hours": "not published (market-wide hours not shown)",
+      "confidence": "high"
+    },
+    {
+      "name": "D.T. Suzuki Museum",
+      "kind": "museum",
+      "url": "https://www.kanazawa-museum.jp/daisetz/news.html",
+      "sourceType": "official public operator (Kanazawa City cultural foundation)",
+      "address": "\"〒920-0964 石川県金沢市本多町3丁目4番20号\"",
+      "operatingEvidence": "News dated 2026-12-06 gives year-end closure \"2026年12月28日（月）－ 2027年 1月4日（月）\"; a 2026-12-01 item offers a recorded director's lecture without reservation.",
+      "hours": "\"午前9時半から午後5時\" (last entry 16:30); closed Mondays (next weekday if a holiday). General admission 310 yen.",
+      "confidence": "high"
+    },
+    {
+      "name": "Ishikawa Prefectural Museum of Art",
+      "kind": "museum",
+      "url": "https://www.ishibi.pref.ishikawa.jp/",
+      "sourceType": "official public operator (Ishikawa Prefecture)",
+      "address": "\"〒920-0963 石川県金沢市出羽町2-1\"",
+      "operatingEvidence": "Collection shows including \"茶道美術名品展\" and \"優品選\" run 12 December 2026 to 24 January 2027.",
+      "hours": "\"9:30～18:00（入室は17:30まで）\"; temporary closures for New Year and exhibition changes.",
+      "confidence": "high"
+    },
+    {
+      "name": "Kaikaro",
+      "kind": "landmark",
+      "url": "https://www.kaikaro.jp/",
+      "sourceType": "operator's own site",
+      "address": "\"〒920-0831 ひがし茶屋街 石川県金沢市東山1-14-8\"",
+      "operatingEvidence": "Teahouse announces \"【松の内 艶遊会】2027年1月9日、10日\" and says it is open to the public by day (\"昼は一般に広く公開しています\").",
+      "hours": "\"10:00〜17:00\"; closing days \"不定休\" (see its calendar page).",
+      "confidence": "medium"
+    },
+    {
+      "name": "Oyama Shrine",
+      "kind": "landmark",
+      "url": "https://www.oyama-jinja.or.jp/",
+      "sourceType": "operator's own site",
+      "address": "\"〒920-0918 石川県金沢市尾山町11-1\"",
+      "operatingEvidence": "Site carries New Year visit information and a \"令和9年 数え年・厄年早見表\" for 2027.",
+      "hours": "Charm office and goshuin \"9:00～17:00\"; purification \"9:30〜15:30(予約優先)\".",
+      "confidence": "medium"
+    },
+    {
+      "name": "National Crafts Museum",
+      "kind": "museum",
+      "url": "https://www.momat.go.jp/craft-museum/",
+      "sourceType": "official public operator (National Museum of Modern Art, Tokyo)",
+      "address": "\"石川県金沢市出羽町3-2\"",
+      "operatingEvidence": "\"Design Chronicle\" exhibition on view 9 October 2026 to 11 January 2027; \"KINTSUGI\" announced for 26 February to 6 June 2027.",
+      "hours": "9:30-17:30 (admission until 17:00); closed Mondays (next weekday if a holiday), exhibition changes and New Year.",
+      "confidence": "high"
+    },
+    {
+      "name": "Seisonkaku",
+      "kind": "museum",
+      "url": "https://www.seisonkaku.com/",
+      "sourceType": "operator's own site",
+      "address": "\"石川県金沢市兼六町1番2号\"",
+      "operatingEvidence": "Exhibition \"前田家伝来 冬の衣裳と調度展\" runs \"令和8年12月17日（木）〜令和9年1月31日（月)\".",
+      "hours": "9:00-17:00 (last entry 16:30); closed Wednesdays (next day if a holiday) and 29 December to 2 January.",
+      "confidence": "high"
+    },
+    {
+      "name": "Kanazawa Yasue Gold Leaf Museum",
+      "kind": "museum",
+      "url": "https://www.kanazawa-museum.jp/kinpaku/",
+      "sourceType": "official public operator (Kanazawa City cultural foundation)",
+      "address": "\"〒920-0831 石川県金沢市東山1-3-10\"",
+      "operatingEvidence": "Winter collection show \"キラリ、冬。福のかがやき\" runs 12 December 2026 to 7 March 2027.",
+      "hours": "Hours not shown on page read; closed Tuesdays (next weekday if a holiday).",
+      "confidence": "high"
+    },
+    {
+      "name": "Morihachi (Honten)",
+      "kind": "bakery",
+      "url": "https://www.morihachi.co.jp/honten_top",
+      "sourceType": "operator's own site",
+      "address": "\"石川県金沢市大手町10-15（大樋美術館さん向かい）\"",
+      "operatingEvidence": "Home page news dated 1 December 2026 announces New Year sweets \"福徳\" and \"福あめ\" going on sale.",
+      "hours": "\"9:00～18:00（茶寮・美術館は17:00まで）\"; \"年中無休\" except \"1月1日・2日のみ休業\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Tsubajin",
+      "kind": "meal",
+      "url": "https://www.tsubajin.co.jp/",
+      "sourceType": "operator's own site",
+      "address": "\"921-8033 石川県金沢市寺町5-1-8\"",
+      "operatingEvidence": "News dated 2026-12-03 \"年末年始の営業について\" and 2026-11-21 crab kaiseki notice; online booking for kaiseki and \"かに粥\" breakfast via TableCheck.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Le Grand Chariot (Hotel Nikko Kanazawa)",
+      "kind": "bar",
+      "url": "https://hnkanazawa.jp/restaurant/legrandchariot",
+      "sourceType": "operator's own site (hotel)",
+      "address": "Hotel Nikko Kanazawa 30F, \"〒920-0853 石川県金沢市本町2-15-1\"",
+      "operatingEvidence": "Winter Cocktail Fair 1 December 2026 to 28 February 2027 at 2,800 yen per drink; live-music schedule posted for 13-19 December.",
+      "hours": "\"17:30～23:00（22:30 L.O.）\"; Fri, Sat and eves of holidays to 24:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "The Garden House (Hotel Nikko Kanazawa)",
+      "kind": "meal",
+      "url": "https://hnkanazawa.jp/restaurant/thegardenhouse",
+      "sourceType": "operator's own site (hotel)",
+      "address": "Hotel Nikko Kanazawa 2F, \"〒920-0853 石川県金沢市本町2-15-1\"",
+      "operatingEvidence": "Christmas buffets 19-25 December 2026 and year-end buffets 26 December 2026 to 4 January 2027 are listed.",
+      "hours": "\"7:00～10:00（9:30 L.O.）／11:30～14:00（L.O.）／〈土・日・祝日〉14:00～17:00／17:30～20:30（L.O.）\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Fountain (Hotel Nikko Kanazawa)",
+      "kind": "bakery",
+      "url": "https://hnkanazawa.jp/restaurant/fountain",
+      "sourceType": "operator's own site (hotel)",
+      "address": "Hotel Nikko Kanazawa 1F, \"〒920-0853 石川県金沢市本町2-15-1\"",
+      "operatingEvidence": "Pastry boutique lists Galette des Rois 26 December 2026 to 11 January 2027 and cube croissants through February 2027.",
+      "hours": "\"11：30～19：00（18:30 L.O.）（※ 現在、時間短縮営業をしています。）\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Issho (Higashiyama)",
+      "kind": "cafe",
+      "url": "https://issho.kagaboucha.com/",
+      "sourceType": "operator's own site (Maruhachi Seichajo)",
+      "address": "\"〒920-0831 石川県金沢市東山 1-26-13\"",
+      "operatingEvidence": "Gallery lists Ayako Sagitani glass exhibition 2-27 December 2026; roasted tea with seasonal sweet 2,200 yen.",
+      "hours": "12:00-17:00 (last order 16:30), \"状況により変更する場合がございます\"; closed Mondays and Tuesdays; year-end closure 29 December to 2 January (retail only).",
+      "confidence": "high"
+    },
+    {
+      "name": "Kanazawa Noh Museum",
+      "kind": "museum",
+      "url": "https://www.kanazawa-noh-museum.gr.jp/",
+      "sourceType": "official public operator (Kanazawa City cultural foundation)",
+      "address": "\"〒920-0962 石川県金沢市広坂1丁目2番25号\"",
+      "operatingEvidence": "Notice dated 2026/11/17 announces special exhibition \"加賀宝生の誇り 佐野吉之助コレクション・後編\" from 12/11 to 3/28.",
+      "hours": "not published on page read",
+      "confidence": "high"
+    },
+    {
+      "name": "Kanazawa Phonograph Museum",
+      "kind": "museum",
+      "url": "https://www.kanazawa-museum.jp/chikuonki/",
+      "sourceType": "official public operator (Kanazawa City cultural foundation)",
+      "address": "\"〒920-0902 石川県金沢市尾張町2-11-21\"",
+      "operatingEvidence": "Notice of 6 December 2026 opens early booking for January events; gramophone comparisons daily at 11:00, 14:00 and 16:00.",
+      "hours": "10:00-17:30 (last admission 17:00); closed Tuesdays (next weekday if a holiday), 29 December to 3 January, and 19-21 January 2027.",
+      "confidence": "high"
+    },
+    {
+      "name": "Oriental Brewing (Higashiyama)",
+      "kind": "bar",
+      "url": "https://orientalbrewing.com/higashiyama/",
+      "sourceType": "operator's own site",
+      "address": "\"〒920-0831 石川県金沢市東山3-2-22\"",
+      "operatingEvidence": "Branch page announces its Restaurant Guru 2026 \"BEST PUB & BAR\" award; company news dated 4 December 2026.",
+      "hours": "\"11:00-22:00(L.O Food 21:00 Drink 21:30 )\"; \"定休日なし\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Bistro Oriental (Crossgate Kanazawa)",
+      "kind": "meal",
+      "url": "https://orientalbrewing.com/bistrooriental/",
+      "sourceType": "operator's own site (Oriental Brewing)",
+      "address": "\"石川県金沢市広岡1-5-3 クロスゲート金沢2階\"",
+      "operatingEvidence": "Listed as a current directly run pub on the Oriental Brewing site, which carries news dated 4 December 2026; menu varies with ingredient availability.",
+      "hours": "\"11：30～22：00（L.O. Food 21:00 Drink 21:30）\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sakuda Gold Leaf (Higashiyama main store)",
+      "kind": "landmark",
+      "url": "https://www.goldleaf-sakuda.jp/",
+      "sourceType": "operator's own site",
+      "address": "\"石川県金沢市東山1-3-27\"",
+      "operatingEvidence": "News dated 2026/11/05 and 2026/10/23; gold-leaf application experience offered for all ages.",
+      "hours": "\"9:00 ～ 17:00 (季節により変動あり)\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Le Musée de H Kanazawa",
+      "kind": "bakery",
+      "url": "https://le-musee-de-h.jp/shops/kanazawa.html",
+      "sourceType": "operator's own site",
+      "address": "\"〒920-0963 石川県金沢市出羽町2-1県立美術館内\"",
+      "operatingEvidence": "Home page news dated 2026/11/20 announces the Kanazawa store's 18th-anniversary festival; Christmas cake pre-orders open 2026/11/23.",
+      "hours": "\"10:00～18:00（17:00 L.O.）\"; \"不定休\"; open on the art museum's closing days.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kanazawa Maimon Sushi (Kanazawa Station)",
+      "kind": "meal",
+      "url": "https://www.maimon-susi.com/shop/kanazawaeki/",
+      "sourceType": "operator's own site",
+      "address": "\"石川県金沢市木ノ新保町1-1 金沢百番街あんと内\"",
+      "operatingEvidence": "Group site carries 9 December 2026 year-end notices and New Year sushi-box reservations.",
+      "hours": "\"11:00～21:30 (L.O.21:00)\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Kanazawa Maimon Sushi (Higashi Chaya-gai)",
+      "kind": "meal",
+      "url": "https://www.maimon-susi.com/shop/higashichayagai/",
+      "sourceType": "operator's own site",
+      "address": "\"石川県金沢市東山1－26－1\"",
+      "operatingEvidence": "Branch page lists 2026 temporary-closure notices (10 June and 30 September), with the group's 9 December 2026 year-end notices.",
+      "hours": "Weekdays \"11:00～20:00（L.O.19:30）\"; weekends and holidays \"10:30～20:00（L.O.19:30）\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Kanazawa Katsuzo (main store)",
+      "kind": "meal",
+      "url": "https://www.maimon-susi.com/shop/katsuzo/",
+      "sourceType": "operator's own site (Maimon group)",
+      "address": "\"石川県金沢市駅西新町3-20-12\"",
+      "operatingEvidence": "Notices posted 2026.9.10 and 2026.6.2, plus a year-end hours notice.",
+      "hours": "\"11:00～15:00（LO14:30） 17:00～21:30（LO21:00）\"",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Roof Terrace Bar and FIVE Grill & Lounge (Hyatt Centric Kanazawa)",
+      "reason": "Official site returned HTTP 403 to automated reading; not bypassed",
+      "url": "https://www.hyattrestaurants.com/en/ishikawa/bar/roofterrace-bar"
+    },
+    {
+      "name": "Hakuichi (Higashiyama)",
+      "reason": "Official site returned HTTP 503",
+      "url": "https://www.hakuichi.co.jp/"
+    },
+    {
+      "name": "Myoryuji (Ninja Temple)",
+      "reason": "Official site refused connection (ECONNREFUSED)",
+      "url": "https://www.myouryuji.or.jp/"
+    },
+    {
+      "name": "Shima teahouse",
+      "reason": "Official site refused connection (ECONNREFUSED)",
+      "url": "https://www.ochaya-shima.com/"
+    },
+    {
+      "name": "Nomura Samurai House",
+      "reason": "Official domain did not resolve (ENOTFOUND); no other official page found",
+      "url": "https://www.nomura-ke.jp/"
+    },
+    {
+      "name": "Ishikawa Prefectural Museum of History",
+      "reason": "Official home page read but showed no address or hours; guide page 404",
+      "url": "https://www.ishikawa-rekihaku.jp/"
+    },
+    {
+      "name": "Nagamachi Yuzen-kan",
+      "reason": "Official site says \"現在は基本的に休館中\" (basically closed); no 2026 news",
+      "url": "https://www.kagayuzen-club.co.jp/"
+    },
+    {
+      "name": "Yakan Hiko (Hotel Nikko Kanazawa main bar)",
+      "reason": "Page says it opens only on selected dates (\"一部の日程に限り営業\"); dates not readable",
+      "url": "https://hnkanazawa.jp/restaurant/yakanhiko"
+    },
+    {
+      "name": "Kanazawaya Coffee (Kuromon cafe)",
+      "reason": "Official site gives no street address for the cafe, only the roastery office",
+      "url": "https://www.krf.co.jp/"
+    },
+    {
+      "name": "Higashide Coffee",
+      "reason": "Official site served only over http (redirects https to http); https-only rule",
+      "url": "https://higashidecoffee.amsstudio.jp/"
+    },
+    {
+      "name": "Champion Curry",
+      "reason": "Guessed official domain did not resolve; no official page found",
+      "url": "https://www.championcurry.jp/"
+    },
+    {
+      "name": "Morimori Sushi (Omicho)",
+      "reason": "No official website found; only review and listing sites",
+      "url": "https://www.morimorisushi.jp/"
+    },
+    {
+      "name": "8ban Ramen (Kanazawa branch)",
+      "reason": "Official site read but no Kanazawa branch address found; shop page 404",
+      "url": "https://www.hachiban.co.jp/"
+    },
+    {
+      "name": "Hiramipan",
+      "reason": "No official website found; only listing sites",
+      "url": ""
+    },
+    {
+      "name": "Curio Espresso and Vintage Design",
+      "reason": "No official website; only a social-media page (not accepted)",
+      "url": ""
+    },
+    {
+      "name": "Kanazawa historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A second museum or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Kanazawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Kanazawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects Japan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Kanazawa historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free walking route through Your main base in Kanazawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around Kanazawa historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time when available",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Kanazawa historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Kanazawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Kanazawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Kanazawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at Kanazawa historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Kanazawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to Kanazawa historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Kanazawa cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Kanazawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Japan",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Kanazawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Kanazawa historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Kanazawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Kanazawa historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Kanazawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Kanazawa historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Kanazawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Japan near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Kanazawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Kanazawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Kanazawa historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Kanazawa",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Kenroku-en",
+        "Kanazawa Castle Park",
+        "21st Century Museum of Contemporary Art, Kanazawa",
+        "Omicho Market"
+      ],
+      "bestFirstTimers": [
+        "Kenroku-en",
+        "Kanazawa Castle Park",
+        "Kaikaro",
+        "Omicho Market"
+      ],
+      "bestRestaurants": [
+        "Tsubajin",
+        "Kanazawa Maimon Sushi (Higashi Chaya-gai)",
+        "Bistro Oriental (Crossgate Kanazawa)",
+        "Kanazawa Katsuzo (main store)"
+      ],
+      "bestBudget": [
+        "Omicho Market",
+        "Oyama Shrine",
+        "D.T. Suzuki Museum",
+        "Kanazawa Maimon Sushi (Kanazawa Station)"
+      ],
+      "bestLuxury": [
+        "Tsubajin",
+        "Le Grand Chariot (Hotel Nikko Kanazawa)",
+        "Seisonkaku",
+        "Fountain (Hotel Nikko Kanazawa)"
+      ],
+      "bestCouples": [
+        "Le Grand Chariot (Hotel Nikko Kanazawa)",
+        "Kaikaro",
+        "Issho (Higashiyama)",
+        "D.T. Suzuki Museum"
+      ],
+      "bestKids": [
+        "Kanazawa Phonograph Museum",
+        "Sakuda Gold Leaf (Higashiyama main store)",
+        "21st Century Museum of Contemporary Art, Kanazawa",
+        "Kanazawa Castle Park"
+      ],
+      "bestSolo": [
+        "D.T. Suzuki Museum",
+        "Issho (Higashiyama)",
+        "Kanazawa Noh Museum",
+        "National Crafts Museum"
+      ],
+      "bestUnique": [
+        "Kanazawa Phonograph Museum",
+        "Kanazawa Yasue Gold Leaf Museum",
+        "Kanazawa Noh Museum",
+        "Sakuda Gold Leaf (Higashiyama main store)"
+      ],
+      "bestBreakfast": [
+        "The Garden House (Hotel Nikko Kanazawa)",
+        "Tsubajin"
+      ],
+      "bestLunch": [
+        "Kanazawa Maimon Sushi (Higashi Chaya-gai)",
+        "Kanazawa Katsuzo (main store)",
+        "Bistro Oriental (Crossgate Kanazawa)",
+        "The Garden House (Hotel Nikko Kanazawa)"
+      ],
+      "bestDinner": [
+        "Tsubajin",
+        "Bistro Oriental (Crossgate Kanazawa)",
+        "Kanazawa Maimon Sushi (Kanazawa Station)",
+        "Oriental Brewing (Higashiyama)"
+      ],
+      "bestCocktails": [
+        "Le Grand Chariot (Hotel Nikko Kanazawa)",
+        "Oriental Brewing (Higashiyama)"
+      ],
+      "bestBakeries": [
+        "Fountain (Hotel Nikko Kanazawa)",
+        "Le Musée de H Kanazawa",
+        "Morihachi (Honten)"
+      ],
+      "bestCoffee": [
+        "Issho (Higashiyama)",
+        "Le Musée de H Kanazawa",
+        "Fountain (Hotel Nikko Kanazawa)",
+        "Morihachi (Honten)"
+      ]
+    },
+    "queries": {
+      "Kenroku-en": "Kenroku-en Kenrokumachi Kanazawa",
+      "Kanazawa Castle Park": "Kanazawa Castle Park 1-1 Marunouchi Kanazawa",
+      "21st Century Museum of Contemporary Art, Kanazawa": "21st Century Museum of Contemporary Art 1-2-1 Hirosaka Kanazawa",
+      "Omicho Market": "Omicho Market 50 Kamiomicho Kanazawa",
+      "D.T. Suzuki Museum": "D.T. Suzuki Museum 3-4-20 Hondamachi Kanazawa",
+      "Ishikawa Prefectural Museum of Art": "Ishikawa Prefectural Museum of Art 2-1 Dewamachi Kanazawa",
+      "Kaikaro": "Kaikaro 1-14-8 Higashiyama Kanazawa",
+      "Oyama Shrine": "Oyama Shrine 11-1 Oyamamachi Kanazawa",
+      "National Crafts Museum": "National Crafts Museum 3-2 Dewamachi Kanazawa",
+      "Seisonkaku": "Seisonkaku 1-2 Kenrokumachi Kanazawa",
+      "Kanazawa Yasue Gold Leaf Museum": "Kanazawa Yasue Gold Leaf Museum 1-3-10 Higashiyama Kanazawa",
+      "Morihachi (Honten)": "Morihachi Honten 10-15 Otemachi Kanazawa",
+      "Tsubajin": "Tsubajin 5-1-8 Teramachi Kanazawa",
+      "Le Grand Chariot (Hotel Nikko Kanazawa)": "Le Grand Chariot Hotel Nikko Kanazawa 2-15-1 Honmachi Kanazawa",
+      "The Garden House (Hotel Nikko Kanazawa)": "The Garden House Hotel Nikko Kanazawa 2-15-1 Honmachi Kanazawa",
+      "Fountain (Hotel Nikko Kanazawa)": "Fountain Hotel Nikko Kanazawa 2-15-1 Honmachi Kanazawa",
+      "Issho (Higashiyama)": "Issho 1-26-13 Higashiyama Kanazawa",
+      "Kanazawa Noh Museum": "Kanazawa Noh Museum 1-2-25 Hirosaka Kanazawa",
+      "Kanazawa Phonograph Museum": "Kanazawa Phonograph Museum 2-11-21 Owaricho Kanazawa",
+      "Oriental Brewing (Higashiyama)": "Oriental Brewing 3-2-22 Higashiyama Kanazawa",
+      "Bistro Oriental (Crossgate Kanazawa)": "Bistro Oriental Crossgate Kanazawa 1-5-3 Hirooka Kanazawa",
+      "Sakuda Gold Leaf (Higashiyama main store)": "Sakuda Gold Leaf 1-3-27 Higashiyama Kanazawa",
+      "Le Musée de H Kanazawa": "Le Musee de H 2-1 Dewamachi Kanazawa",
+      "Kanazawa Maimon Sushi (Kanazawa Station)": "Kanazawa Maimon Sushi Kanazawa Hyakubangai Anto 1-1 Kinoshinbomachi Kanazawa",
+      "Kanazawa Maimon Sushi (Higashi Chaya-gai)": "Kanazawa Maimon Sushi 1-26-1 Higashiyama Kanazawa",
+      "Kanazawa Katsuzo (main store)": "Kanazawa Katsuzo 3-20-12 Ekinishishinmachi Kanazawa"
+    },
+    "summary": "Gardens, castle grounds, museums and the Higashi Chaya teahouse district, with breakfasts, sushi, kaiseki, sweets and bars checked against their own websites.",
+    "highlights": [
+      "Kenroku-en",
+      "Kanazawa Castle Park",
+      "21st Century Museum of Contemporary Art, Kanazawa",
+      "Omicho Market"
+    ],
+    "tip": "Plan around weekly closing days: the 21st Century Museum's exhibition zone, the D.T. Suzuki Museum and the National Crafts Museum close on Mondays, the Yasue Gold Leaf and Phonograph museums on Tuesdays and Seisonkaku on Wednesdays, while Kenroku-en and Kanazawa Castle's Hishi-yagura are open every day.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mon, Tue, Wed museums",
+        "copy": "The 21st Century Museum's exhibition zone, the D.T. Suzuki Museum and the National Crafts Museum close on Mondays (the next weekday if Monday is a holiday); the Yasue Gold Leaf and Phonograph museums close on Tuesdays and Seisonkaku on Wednesdays. Kenroku-en and Kanazawa Castle's Hishi-yagura and Gojukken-nagaya are open every day."
+      },
+      {
+        "label": "Tickets",
+        "value": "Web tickets and combos",
+        "copy": "The 21st Century Museum asks you to buy timed web tickets in advance for special exhibitions, with same-day counter sales from 9:30 until 30 minutes before closing. Kenroku-en costs 320 yen for adults, and a 500 yen ticket covers the garden plus one Kanazawa Castle facility."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve ahead at Tsubajin",
+        "copy": "Tsubajin takes bookings online for its kaiseki dinners and its crab-congee breakfast. Kaikaro and Le Musée de H Kanazawa have irregular closing days, and Issho says its hours can change, so check their own pages or call before you go."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress code and garden rules",
+        "copy": "Le Grand Chariot at Hotel Nikko Kanazawa has a smart-casual dress code, turns away shorts and sandals, and admits guests aged 10 and over. Kenroku-en bans smoking and pets."
+      }
+    ],
+    "dek": "Start early at Kenroku-en and the castle, then check each museum's weekly closing day before fixing your afternoon.",
+    "intro": [
+      "Kenroku-en and Kanazawa Castle Park sit side by side in the centre of Kanazawa, both run by Ishikawa Prefecture. The garden is open every day: from 1 March to 15 October it opens 7:00 to 18:00, and from 16 October to the end of February 8:00 to 17:00, with adult tickets at 320 yen. Across the moat, the rebuilt Hishi-yagura and Gojukken-nagaya open 9:00 to 16:30 all year, and a 500 yen ticket combines the garden with one castle facility. Seisonkaku, the Maeda family villa beside the garden, shows winter costumes and furnishings from 17 December 2026 to 31 January 2027 and closes on Wednesdays.",
+      "A short walk south, the 21st Century Museum of Contemporary Art opens its exhibition zone 10:00 to 18:00, until 20:00 on Fridays and Saturdays, and closes on Mondays. Its current paid show, From Today to Tomorrow, runs to 18 April 2027, and the museum plans a long closure from 6 May 2027 to March 2028, so you should plan your visit before then. Nearby, the D.T. Suzuki Museum (310 yen, closed Mondays), the National Crafts Museum, with Design Chronicle until 11 January 2027, and the Ishikawa Prefectural Museum of Art, open 9:30 to 18:00, make an easy museum loop.",
+      "In the Higashi Chaya district, Kaikaro opens its teahouse to the public by day from 10:00 to 17:00, though closing days are irregular. The Yasue Gold Leaf Museum shows its winter collection until 7 March 2027 and closes on Tuesdays, and Sakuda Gold Leaf offers gold-leaf application for all ages. Issho serves roasted Kaga tea with a seasonal sweet from 12:00 to 17:00 but closes Mondays and Tuesdays. Near Owaricho, the Kanazawa Phonograph Museum plays its gramophones daily at 11:00, 14:00 and 16:00, and the Kanazawa Noh Museum's Sano Kichinosuke collection show runs from 11 December to 28 March.",
+      "For food, Omicho Market is the place to browse seafood stalls, and Kanazawa Maimon Sushi has branches in the station's Hyakubangai Anto and in Higashi Chaya. Tsubajin in Teramachi takes online bookings for kaiseki and a crab-congee breakfast, while The Garden House at Hotel Nikko Kanazawa serves breakfast from 7:00. Morihachi's main store sells sweets from 9:00 and closes only on 1 and 2 January. In the evening, you can drink at Le Grand Chariot on the hotel's 30th floor, where a winter cocktail fair runs to 28 February 2027, or at Oriental Brewing's Higashiyama pub, open daily until 22:00."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair Kenroku-en, open every day, with Kanazawa Castle Park on a 500 yen combined ticket, then walk to the 21st Century Museum, which closes on Mondays."
+      ],
+      [
+        "A slower morning",
+        "Breakfast at The Garden House from 7:00 or book Tsubajin's crab-congee breakfast, then browse Omicho Market before the museums open."
+      ],
+      [
+        "Before booking",
+        "Check weekly closures (Mondays at the 21st Century, D.T. Suzuki and National Crafts museums, Tuesdays at the Yasue Gold Leaf and Phonograph museums, Wednesdays at Seisonkaku) and year-end breaks such as the 21st Century Museum's full closure from 29 December 2026 to 1 January 2027."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Hyatt Centric Kanazawa's restaurant site returned 403, Hakuichi returned 503, Myoryuji and Shima refused connections and the Nomura Samurai House domain did not resolve, so those were left out; the Ishikawa Prefectural Museum of History showed no address on the pages read. Omicho Market publishes no market-wide hours, Tsubajin and the Kanazawa Noh Museum publish no hours on the pages read, the Yasue Gold Leaf Museum's hours were not shown, and Kenroku-en's published address is that of its management office. Kaikaro and Le Musée de H Kanazawa have irregular closing days. No dedicated coffee shop with an https official site and published address was confirmed, so the coffee list uses tea rooms and cafes.",
+  "injectionLikeText": []
+}

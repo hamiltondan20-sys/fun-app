@@ -22781,4 +22781,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Kanazawa, Japan: source review of 2026-12-13 (docs/content-research/kanazawa-2026-12-13.md).
+  {
+    const cityKey = "Kanazawa, Japan";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Kenroku-en","Kanazawa Castle Park","21st Century Museum of Contemporary Art, Kanazawa","Omicho Market"],
+      bestFirstTimers: ["Kenroku-en","Kanazawa Castle Park","Kaikaro","Omicho Market"],
+      bestRestaurants: ["Tsubajin","Kanazawa Maimon Sushi (Higashi Chaya-gai)","Bistro Oriental (Crossgate Kanazawa)","Kanazawa Katsuzo (main store)"],
+      bestBudget: ["Omicho Market","Oyama Shrine","D.T. Suzuki Museum","Kanazawa Maimon Sushi (Kanazawa Station)"],
+      bestLuxury: ["Tsubajin","Le Grand Chariot (Hotel Nikko Kanazawa)","Seisonkaku","Fountain (Hotel Nikko Kanazawa)"],
+      bestCouples: ["Le Grand Chariot (Hotel Nikko Kanazawa)","Kaikaro","Issho (Higashiyama)","D.T. Suzuki Museum"],
+      bestKids: ["Kanazawa Phonograph Museum","Sakuda Gold Leaf (Higashiyama main store)","21st Century Museum of Contemporary Art, Kanazawa","Kanazawa Castle Park"],
+      bestSolo: ["D.T. Suzuki Museum","Issho (Higashiyama)","Kanazawa Noh Museum","National Crafts Museum"],
+      bestUnique: ["Kanazawa Phonograph Museum","Kanazawa Yasue Gold Leaf Museum","Kanazawa Noh Museum","Sakuda Gold Leaf (Higashiyama main store)"],
+      bestBreakfast: ["The Garden House (Hotel Nikko Kanazawa)","Tsubajin"],
+      bestLunch: ["Kanazawa Maimon Sushi (Higashi Chaya-gai)","Kanazawa Katsuzo (main store)","Bistro Oriental (Crossgate Kanazawa)","The Garden House (Hotel Nikko Kanazawa)"],
+      bestDinner: ["Tsubajin","Bistro Oriental (Crossgate Kanazawa)","Kanazawa Maimon Sushi (Kanazawa Station)","Oriental Brewing (Higashiyama)"],
+      bestCocktails: ["Le Grand Chariot (Hotel Nikko Kanazawa)","Oriental Brewing (Higashiyama)"],
+      bestBakeries: ["Fountain (Hotel Nikko Kanazawa)","Le Musée de H Kanazawa","Morihachi (Honten)"],
+      bestCoffee: ["Issho (Higashiyama)","Le Musée de H Kanazawa","Fountain (Hotel Nikko Kanazawa)","Morihachi (Honten)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Kenroku-en": "Kenroku-en Kenrokumachi Kanazawa",
+      "Kanazawa Castle Park": "Kanazawa Castle Park 1-1 Marunouchi Kanazawa",
+      "21st Century Museum of Contemporary Art, Kanazawa": "21st Century Museum of Contemporary Art 1-2-1 Hirosaka Kanazawa",
+      "Omicho Market": "Omicho Market 50 Kamiomicho Kanazawa",
+      "Kaikaro": "Kaikaro 1-14-8 Higashiyama Kanazawa",
+      "Tsubajin": "Tsubajin 5-1-8 Teramachi Kanazawa",
+      "Kanazawa Maimon Sushi (Higashi Chaya-gai)": "Kanazawa Maimon Sushi 1-26-1 Higashiyama Kanazawa",
+      "Bistro Oriental (Crossgate Kanazawa)": "Bistro Oriental Crossgate Kanazawa 1-5-3 Hirooka Kanazawa",
+      "Kanazawa Katsuzo (main store)": "Kanazawa Katsuzo 3-20-12 Ekinishishinmachi Kanazawa",
+      "Oyama Shrine": "Oyama Shrine 11-1 Oyamamachi Kanazawa",
+      "D.T. Suzuki Museum": "D.T. Suzuki Museum 3-4-20 Hondamachi Kanazawa",
+      "Kanazawa Maimon Sushi (Kanazawa Station)": "Kanazawa Maimon Sushi Kanazawa Hyakubangai Anto 1-1 Kinoshinbomachi Kanazawa",
+      "Le Grand Chariot (Hotel Nikko Kanazawa)": "Le Grand Chariot Hotel Nikko Kanazawa 2-15-1 Honmachi Kanazawa",
+      "Seisonkaku": "Seisonkaku 1-2 Kenrokumachi Kanazawa",
+      "Fountain (Hotel Nikko Kanazawa)": "Fountain Hotel Nikko Kanazawa 2-15-1 Honmachi Kanazawa",
+      "Issho (Higashiyama)": "Issho 1-26-13 Higashiyama Kanazawa",
+      "Kanazawa Phonograph Museum": "Kanazawa Phonograph Museum 2-11-21 Owaricho Kanazawa",
+      "Sakuda Gold Leaf (Higashiyama main store)": "Sakuda Gold Leaf 1-3-27 Higashiyama Kanazawa",
+      "Kanazawa Noh Museum": "Kanazawa Noh Museum 1-2-25 Hirosaka Kanazawa",
+      "National Crafts Museum": "National Crafts Museum 3-2 Dewamachi Kanazawa",
+      "Kanazawa Yasue Gold Leaf Museum": "Kanazawa Yasue Gold Leaf Museum 1-3-10 Higashiyama Kanazawa",
+      "The Garden House (Hotel Nikko Kanazawa)": "The Garden House Hotel Nikko Kanazawa 2-15-1 Honmachi Kanazawa",
+      "Oriental Brewing (Higashiyama)": "Oriental Brewing 3-2-22 Higashiyama Kanazawa",
+      "Le Musée de H Kanazawa": "Le Musee de H 2-1 Dewamachi Kanazawa",
+      "Morihachi (Honten)": "Morihachi Honten 10-15 Otemachi Kanazawa"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Kanazawa" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Gardens, castle grounds, museums and the Higashi Chaya teahouse district, with breakfasts, sushi, kaiseki, sweets and bars checked against their own websites.";
+    cityGuide.highlights = ["Kenroku-en","Kanazawa Castle Park","21st Century Museum of Contemporary Art, Kanazawa","Omicho Market"];
+    cityGuide.tip = "Plan around weekly closing days: the 21st Century Museum's exhibition zone, the D.T. Suzuki Museum and the National Crafts Museum close on Mondays, the Yasue Gold Leaf and Phonograph museums on Tuesdays and Seisonkaku on Wednesdays, while Kenroku-en and Kanazawa Castle's Hishi-yagura are open every day.";
+    data.destinationFacts[cityKey] = "Plan around weekly closing days: the 21st Century Museum's exhibition zone, the D.T. Suzuki Museum and the National Crafts Museum close on Mondays, the Yasue Gold Leaf and Phonograph museums on Tuesdays and Seisonkaku on Wednesdays, while Kenroku-en and Kanazawa Castle's Hishi-yagura are open every day.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Gardens, castle grounds, museums and the Higashi Chaya teahouse district, with breakfasts, sushi, kaiseki, sweets and bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mon, Tue, Wed museums",
+        "copy": "The 21st Century Museum's exhibition zone, the D.T. Suzuki Museum and the National Crafts Museum close on Mondays (the next weekday if Monday is a holiday); the Yasue Gold Leaf and Phonograph museums close on Tuesdays and Seisonkaku on Wednesdays. Kenroku-en and Kanazawa Castle's Hishi-yagura and Gojukken-nagaya are open every day."
+      },
+      {
+        "label": "Tickets",
+        "value": "Web tickets and combos",
+        "copy": "The 21st Century Museum asks you to buy timed web tickets in advance for special exhibitions, with same-day counter sales from 9:30 until 30 minutes before closing. Kenroku-en costs 320 yen for adults, and a 500 yen ticket covers the garden plus one Kanazawa Castle facility."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve ahead at Tsubajin",
+        "copy": "Tsubajin takes bookings online for its kaiseki dinners and its crab-congee breakfast. Kaikaro and Le Musée de H Kanazawa have irregular closing days, and Issho says its hours can change, so check their own pages or call before you go."
+      },
+      {
+        "label": "Rules",
+        "value": "Dress code and garden rules",
+        "copy": "Le Grand Chariot at Hotel Nikko Kanazawa has a smart-casual dress code, turns away shorts and sandals, and admits guests aged 10 and over. Kenroku-en bans smoking and pets."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Start early at Kenroku-en and the castle, then check each museum's weekly closing day before fixing your afternoon.",
+      intro: [
+        "Kenroku-en and Kanazawa Castle Park sit side by side in the centre of Kanazawa, both run by Ishikawa Prefecture. The garden is open every day: from 1 March to 15 October it opens 7:00 to 18:00, and from 16 October to the end of February 8:00 to 17:00, with adult tickets at 320 yen. Across the moat, the rebuilt Hishi-yagura and Gojukken-nagaya open 9:00 to 16:30 all year, and a 500 yen ticket combines the garden with one castle facility. Seisonkaku, the Maeda family villa beside the garden, shows winter costumes and furnishings from 17 December 2026 to 31 January 2027 and closes on Wednesdays.",
+        "A short walk south, the 21st Century Museum of Contemporary Art opens its exhibition zone 10:00 to 18:00, until 20:00 on Fridays and Saturdays, and closes on Mondays. Its current paid show, From Today to Tomorrow, runs to 18 April 2027, and the museum plans a long closure from 6 May 2027 to March 2028, so you should plan your visit before then. Nearby, the D.T. Suzuki Museum (310 yen, closed Mondays), the National Crafts Museum, with Design Chronicle until 11 January 2027, and the Ishikawa Prefectural Museum of Art, open 9:30 to 18:00, make an easy museum loop.",
+        "In the Higashi Chaya district, Kaikaro opens its teahouse to the public by day from 10:00 to 17:00, though closing days are irregular. The Yasue Gold Leaf Museum shows its winter collection until 7 March 2027 and closes on Tuesdays, and Sakuda Gold Leaf offers gold-leaf application for all ages. Issho serves roasted Kaga tea with a seasonal sweet from 12:00 to 17:00 but closes Mondays and Tuesdays. Near Owaricho, the Kanazawa Phonograph Museum plays its gramophones daily at 11:00, 14:00 and 16:00, and the Kanazawa Noh Museum's Sano Kichinosuke collection show runs from 11 December to 28 March.",
+        "For food, Omicho Market is the place to browse seafood stalls, and Kanazawa Maimon Sushi has branches in the station's Hyakubangai Anto and in Higashi Chaya. Tsubajin in Teramachi takes online bookings for kaiseki and a crab-congee breakfast, while The Garden House at Hotel Nikko Kanazawa serves breakfast from 7:00. Morihachi's main store sells sweets from 9:00 and closes only on 1 and 2 January. In the evening, you can drink at Le Grand Chariot on the hotel's 30th floor, where a winter cocktail fair runs to 28 February 2027, or at Oriental Brewing's Higashiyama pub, open daily until 22:00."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair Kenroku-en, open every day, with Kanazawa Castle Park on a 500 yen combined ticket, then walk to the 21st Century Museum, which closes on Mondays."
+        ],
+        [
+          "A slower morning",
+          "Breakfast at The Garden House from 7:00 or book Tsubajin's crab-congee breakfast, then browse Omicho Market before the museums open."
+        ],
+        [
+          "Before booking",
+          "Check weekly closures (Mondays at the 21st Century, D.T. Suzuki and National Crafts museums, Tuesdays at the Yasue Gold Leaf and Phonograph museums, Wednesdays at Seisonkaku) and year-end breaks such as the 21st Century Museum's full closure from 29 December 2026 to 1 January 2027."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
