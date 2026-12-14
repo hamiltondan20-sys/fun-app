@@ -23862,4 +23862,112 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 14, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Manchester, United Kingdom: source review of 2026-12-14 (docs/content-research/manchester-2026-12-14.md).
+  {
+    const cityKey = "Manchester, United Kingdom";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Science and Industry Museum","Manchester Museum","John Rylands Library","Manchester Cathedral"],
+      bestFirstTimers: ["Science and Industry Museum","People's History Museum","Manchester Cathedral","The Whitworth"],
+      bestRestaurants: ["Hawksmoor Manchester","Dishoom Manchester","The Refuge","Bundobust Brewery (Oxford Street)"],
+      bestBudget: ["People's History Museum","Manchester Museum","John Rylands Library","Federal Café (Northern Quarter)"],
+      bestLuxury: ["20 Stories","Hawksmoor Manchester","The Ivy Spinningfields","The Bridgewater Hall"],
+      bestCouples: ["Royal Exchange Theatre","20 Stories","Elnecot","The Whitworth"],
+      bestKids: ["Science and Industry Museum","Manchester Museum","Aviva Studios (Factory International)","Rudy's Pizza (Ancoats)"],
+      bestSolo: ["John Rylands Library","Chetham's Library","Manchester Craft and Design Centre","Federal Café (Deansgate)"],
+      bestUnique: ["Chetham's Library","Elizabeth Gaskell's House","Manchester Jewish Museum","Aviva Studios (Factory International)"],
+      bestBreakfast: ["Federal Café (Northern Quarter)","Dishoom Manchester","Pot Kettle Black (Barton Arcade)","The Ivy Spinningfields"],
+      bestLunch: ["Bundobust Brewery (Oxford Street)","Rudy's Pizza (Ancoats)","Pot Kettle Black (Barton Arcade)","Albert's Schloss (Manchester)"],
+      bestDinner: ["Hawksmoor Manchester","The Refuge","Dishoom Manchester","Elnecot"],
+      bestCocktails: ["20 Stories","Albert's Schloss (Manchester)","The Refuge","Elnecot"],
+      bestBakeries: ["GAIL's Bakery (King Street)"],
+      bestCoffee: ["Federal Café (Northern Quarter)","Federal Café (Deansgate)","Black Sheep Coffee (Spring Gardens)","Pot Kettle Black (Barton Arcade)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Science and Industry Museum": "Science and Industry Museum Liverpool Road Manchester",
+      "Manchester Museum": "Manchester Museum Oxford Road Manchester",
+      "John Rylands Library": "John Rylands Library 150 Deansgate Manchester",
+      "Manchester Cathedral": "Manchester Cathedral Victoria Street Manchester",
+      "People's History Museum": "People's History Museum Left Bank Manchester",
+      "The Whitworth": "The Whitworth Oxford Road Manchester",
+      "Hawksmoor Manchester": "Hawksmoor 184 Deansgate Manchester",
+      "Dishoom Manchester": "Dishoom 32 Bridge Street Manchester",
+      "The Refuge": "The Refuge Oxford Street Manchester",
+      "Bundobust Brewery (Oxford Street)": "Bundobust Brewery 61-69 Oxford Street Manchester",
+      "Federal Café (Northern Quarter)": "Federal Cafe 9 Nicholas Croft Manchester",
+      "20 Stories": "20 Stories 1 Hardman Square Manchester",
+      "The Ivy Spinningfields": "The Ivy Byrom Street Manchester",
+      "The Bridgewater Hall": "The Bridgewater Hall Lower Mosley Street Manchester",
+      "Royal Exchange Theatre": "Royal Exchange Theatre St Ann's Square Manchester",
+      "Elnecot": "Elnecot 41 Blossom Street Manchester",
+      "Aviva Studios (Factory International)": "Aviva Studios Water Street Manchester",
+      "Rudy's Pizza (Ancoats)": "Rudy's Pizza 9 Cotton Street Manchester",
+      "Chetham's Library": "Chetham's Library Long Millgate Manchester",
+      "Manchester Craft and Design Centre": "Manchester Craft and Design Centre 17 Oak Street Manchester",
+      "Federal Café (Deansgate)": "Federal Cafe 194 Deansgate Manchester",
+      "Elizabeth Gaskell's House": "Elizabeth Gaskell's House 84 Plymouth Grove Manchester",
+      "Manchester Jewish Museum": "Manchester Jewish Museum 190 Cheetham Hill Road Manchester",
+      "Pot Kettle Black (Barton Arcade)": "Pot Kettle Black Barton Arcade Deansgate Manchester",
+      "Albert's Schloss (Manchester)": "Albert's Schloss 27 Peter Street Manchester",
+      "GAIL's Bakery (King Street)": "GAIL's Bakery 16-18 King Street Manchester",
+      "Black Sheep Coffee (Spring Gardens)": "Black Sheep Coffee 60 Spring Gardens Manchester"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Manchester" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, libraries, theatres and a cathedral, with breakfast cafés, dinners, cocktail bars, a bakery and coffee stops checked against their own websites.";
+    cityGuide.highlights = ["Science and Industry Museum","Manchester Museum","John Rylands Library","The Whitworth"];
+    cityGuide.tip = "Plan your week around closing days: Manchester Museum and the Whitworth close on Mondays, the People's History Museum closes on Tuesdays, the John Rylands Library opens only Wednesday to Saturday, and Elizabeth Gaskell's House opens only on Wednesday, Thursday and Sunday.";
+    data.destinationFacts[cityKey] = "Plan your week around closing days: Manchester Museum and the Whitworth close on Mondays, the People's History Museum closes on Tuesdays, the John Rylands Library opens only Wednesday to Saturday, and Elizabeth Gaskell's House opens only on Wednesday, Thursday and Sunday.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, libraries, theatres and a cathedral, with breakfast cafés, dinners, cocktail bars, a bakery and coffee stops checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays",
+        "copy": "Manchester Museum and the Whitworth close on Mondays, the People's History Museum closes on Tuesdays, and the John Rylands Library opens only Wednesday to Saturday. Elizabeth Gaskell's House opens only on Wednesday, Thursday and Sunday."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Mostly free, some booked",
+        "copy": "Entry is free at Manchester Museum, the Whitworth and the John Rylands Library, but Manchester Museum's Magic Place needs advance booking. Elizabeth Gaskell's House is timed entry with booking essential, and Chetham's Library admits visitors only on pre-booked tours and events."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Cafés without booking",
+        "copy": "Both Federal Café branches, in the Northern Quarter and on Deansgate, are walk-in only at all times. Dishoom Manchester keeps most tables for walk-ins, and Pot Kettle Black in Barton Arcade welcomes walk-ins but says availability may be limited."
+      },
+      {
+        "label": "Rules",
+        "value": "Ages and group sizes",
+        "copy": "Chetham's Library tours are for children aged 8 and over. 20 Stories takes online bookings for up to 12 guests with a card, and Hawksmoor Manchester takes online bookings for parties of 15 or fewer."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Group the free museums by day, since several close on Mondays or Tuesdays, and book Chetham's Library and Elizabeth Gaskell's House well ahead.",
+      intro: [
+        "This guide covers central Manchester, from Castlefield and Spinningfields to the Northern Quarter, Ancoats and Oxford Road. The Science and Industry Museum on Liverpool Road is free to enter, though its visit page says construction work continues, some buildings and galleries are closed during its restoration, and the Air and Space Hall is permanently closed. Manchester Museum on Oxford Road is also free and closes on Mondays, with a late opening until 9pm on Wednesdays and quiet time from 8am to 10am on Saturdays; its Vivarium and Nature's Library stay closed until May 2027.",
+        "A short walk away, the Whitworth is free, closes on Mondays and usually opens until 9pm on Thursdays; William Morris: Common Paradise runs there from 5 December 2026 to 31 October 2027. On Deansgate, the John Rylands Library opens Wednesday to Saturday, 10am to 5pm, with free entry and no booking, though its page warns you may queue outside at busier times. The People's History Museum in Spinningfields is free, says most visitors donate £10, and opens every day except Tuesdays; it is closed from 4 to 15 January 2027.",
+        "Some visits need planning. Chetham's Library on Long Millgate admits visitors only on pre-booked guided tours and events, and children must be 8 or over. Elizabeth Gaskell's House on Plymouth Grove opens Wednesday, Thursday and Sunday by timed entry, and booking is essential. Manchester Cathedral is free to visit, suggests a £5 donation and offers free guided tours subject to volunteer availability. For an evening out, the Royal Exchange Theatre stages A Little Night Music until 30 January 2027, and Manchester Museum's booked winter experience Magic Place runs until 17 January 2027.",
+        "For food, both Federal Café branches, in the Northern Quarter and on Deansgate, are walk-in only, and Dishoom on Bridge Street calls itself mostly a walk-in café, keeping most tables for walk-ins. Hawksmoor on Deansgate serves its Sunday roast from 12 to 5pm and takes online bookings for parties of up to 15. For drinks with a view, 20 Stories in Spinningfields takes online bookings for up to 12 guests and asks for a card. Pot Kettle Black in Barton Arcade welcomes walk-ins but warns that availability may be limited."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with the free Science and Industry Museum and Manchester Museum, remembering that Manchester Museum closes on Mondays and parts of the Science and Industry Museum are closed during restoration."
+        ],
+        [
+          "A slower morning",
+          "Walk in for breakfast at Federal Café in the Northern Quarter, then visit the John Rylands Library, which opens Wednesday to Saturday from 10am."
+        ],
+        [
+          "Before booking",
+          "Book Elizabeth Gaskell's House (open Wednesday, Thursday and Sunday) and Chetham's Library tours ahead, and skip the People's History Museum on Tuesdays, when it is closed."
+        ]
+      ],
+      trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 14, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

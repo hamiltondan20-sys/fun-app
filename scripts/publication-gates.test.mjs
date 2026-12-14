@@ -56,11 +56,11 @@ test("publication ratchet respects thresholds without writing generated output",
   }
   // Marrakech was held back until its source review on 2026-10-25 replaced the generated starter lists.
   // Goa was held back until its source review on 2026-12-04 did the same.
-  // Glasgow was held back until its source review on 2026-12-14 did the same.
-  for (const slug of ["rome", "london", "tokyo", "austin", "cusco", "marrakech", "goa", "glasgow"]) {
+  // Glasgow and Manchester were held back until their source reviews on 2026-12-14 did the same.
+  for (const slug of ["rome", "london", "tokyo", "austin", "cusco", "marrakech", "goa", "glasgow", "manchester"]) {
     assert.ok(reports[0].cities.find((city) => city.slug === slug)?.eligible, `${slug} should pass at five`);
   }
-  for (const slug of ["manchester", "liverpool", "nha-trang", "sharjah", "ajman"]) {
+  for (const slug of ["liverpool", "nha-trang", "sharjah", "ajman"]) {
     assert.equal(reports[0].cities.find((city) => city.slug === slug)?.eligible, false, `${slug} should remain held back`);
   }
   assert.equal(generatedSnapshot(), before, "dry-run changed generated files");

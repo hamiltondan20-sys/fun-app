@@ -1,0 +1,972 @@
+{
+  "city": "Manchester, United Kingdom",
+  "checkedOn": "2026-12-14",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Science and Industry Museum",
+      "kind": "museum",
+      "url": "https://www.scienceandindustrymuseum.org.uk/visit",
+      "sourceType": "official public operator (Science Museum Group)",
+      "address": "Science and Industry Museum, Liverpool Road, Manchester M3 4FP",
+      "operatingEvidence": "Visit page says \"Entry to the museum is free\" and recommends booking free tickets; it also notes \"some of our buildings and galleries are currently closed while our multi-million-pound restoration continues\" and that the Air and Space Hall is permanently closed. No year is shown on the page.",
+      "hours": "\"Open 10.00–17.00 daily (closed 24–26 December and 1 January)\" (undated visit page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Manchester Museum",
+      "kind": "museum",
+      "url": "https://www.museum.manchester.ac.uk/visit/",
+      "sourceType": "official public operator (The University of Manchester)",
+      "address": "Manchester Museum The University of Manchester Oxford Road Manchester M13 9PL",
+      "operatingEvidence": "Lists Magic Place, 28 November 2026 to 17 January 2027 (booking required), and Stained Metal, 27 February to 6 June 2027; \"The Vivarium and Nature's Library are now closed until May 2027\".",
+      "hours": "Monday closed; Tuesday, Thursday, Friday, Sunday 10am-5pm; Wednesday 10am-9pm; Saturday 8am-5pm (8-10am Quiet Time); closed 24-28 December and 1 January",
+      "confidence": "high"
+    },
+    {
+      "name": "John Rylands Library",
+      "kind": "museum",
+      "url": "https://www.library.manchester.ac.uk/rylands/visit/plan-your-visit/opening-hours/",
+      "sourceType": "official public operator (The University of Manchester Library)",
+      "address": "John Rylands Library, 150 Deansgate, Manchester, M3 3EH",
+      "operatingEvidence": "Opening-hours page publishes regular hours for 1 January 2025 to 22 December 2026 with dated 2026 closures; visit page says \"Admission is free, no booking required\" and shows the exhibition Church and State: Emperor Charlemagne's legacy.",
+      "hours": "Wednesday to Saturday 10:00-17:00, last entry 16:40; Monday, Tuesday and Sunday closed",
+      "confidence": "high"
+    },
+    {
+      "name": "People's History Museum",
+      "kind": "museum",
+      "url": "https://phm.org.uk/visit/",
+      "sourceType": "operator's own site",
+      "address": "Corner of Left Bank and Bridge Street, Spinningfields, Manchester M3 3ER",
+      "operatingEvidence": "Lists closures 24-29 December 2026 and 1 and 4-15 January 2027, and the 2026 Banner Exhibition and Re/Assemble closing 3 January 2027; entry is free and \"most visitors donate £10\".",
+      "hours": "\"10.00am to 5.00pm, every day except Tuesdays\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The Whitworth",
+      "kind": "museum",
+      "url": "https://www.whitworth.manchester.ac.uk/visit/planyourvisit/opening-times/",
+      "sourceType": "official public operator (The University of Manchester)",
+      "address": "The Whitworth, The University of Manchester, Oxford Road, Manchester M15 6ER",
+      "operatingEvidence": "Homepage lists William Morris: Common Paradise, 5 December 2026 to 31 October 2027 (free); opening-times page gives festive closures for 2026/27.",
+      "hours": "Tuesday to Sunday 10am-5pm, Thursdays until 9pm; closed Mondays including bank holidays; closed 24-27 December and 1 January 2027",
+      "confidence": "high"
+    },
+    {
+      "name": "Manchester Cathedral",
+      "kind": "landmark",
+      "url": "https://manchestercathedral.org/plan-your-visit",
+      "sourceType": "operator's own site",
+      "address": "Manchester Cathedral, Victoria Street, Manchester M3 1SX",
+      "operatingEvidence": "Homepage lists the day's services for \"Mon 14th December\" and a Cathedral Map 2026; plan-your-visit page says \"Visiting the Cathedral is free\" with a suggested £5 donation and free guided tours \"subject to volunteer availability\".",
+      "hours": "Monday to Saturday 9:30am-4pm; Sunday 12pm-4pm; \"These times may vary during special events\" (page undated)",
+      "confidence": "high"
+    },
+    {
+      "name": "Chetham's Library",
+      "kind": "museum",
+      "url": "https://library.chethams.com/",
+      "sourceType": "operator's own site",
+      "address": "Long Millgate, Manchester M3 1SB",
+      "operatingEvidence": "Blog posts dated 27 August, 22 October and 10 December 2026; \"all visitor access is via the pre-booked guided tours and events\", children aged 8 and over; closed \"from Sunday 20th December, to Monday 11th January\" (year not stated).",
+      "hours": "not published (open to visitors five to six days a week on pre-booked tours)",
+      "confidence": "high"
+    },
+    {
+      "name": "Manchester Craft and Design Centre",
+      "kind": "market",
+      "url": "https://www.craftanddesign.com/",
+      "sourceType": "operator's own site",
+      "address": "17 Oak Street, Northern Quarter, Manchester, M4 5JD",
+      "operatingEvidence": "Festive Season \"14th November - 24th December\" 2026 and a Wire Christmas Decoration Workshop on 17 December 2026; Fred's Winter 2026 menu published.",
+      "hours": "Monday to Saturday 10am-5:30pm; \"All Sundays in December 11am - 5pm\"; closed bank holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Aviva Studios (Factory International)",
+      "kind": "landmark",
+      "url": "https://factoryinternational.org/visit/",
+      "sourceType": "operator's own site",
+      "address": "Aviva Studios, Water Street, Manchester, M3 4JQ",
+      "operatingEvidence": "Visit page lists building hours for Monday 14 to Sunday 20 December and current programme including Winter at Aviva Studios and the free exhibition Hetain Patel: Come As You Really Are; What's On guide file covers \"Oct-Feb 26_27\".",
+      "hours": "Week of 14-20 December: Monday, Tuesday, Thursday 10AM-9PM; Wednesday, Friday 10AM-11PM; Saturday, Sunday 9:30AM-9PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Elizabeth Gaskell's House",
+      "kind": "museum",
+      "url": "https://www.elizabethgaskellhouse.co.uk/",
+      "sourceType": "operator's own site",
+      "address": "84 Plymouth Grove, Manchester, M13 9LW",
+      "operatingEvidence": "\"Booking Essential\"; \"Sundays in December have sold out\"; closes from 21 December and reopens on Wednesday 6 January.",
+      "hours": "\"Open: Wed, Thurs and Sun 11.00 - 4.30pm via timed entry (Last entry 3pm)\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Manchester Jewish Museum",
+      "kind": "museum",
+      "url": "https://www.manchesterjewishmuseum.com/visit/",
+      "sourceType": "operator's own site",
+      "address": "190 Cheetham Hill Road Manchester M8 8LW",
+      "operatingEvidence": "Events listed for 17 December 2026 (song-writing group) and 20 December 2026 (Jewish Genealogical Society); tickets bookable \"up to 4 weeks in advance\".",
+      "hours": "\"open seven days a week\" (times not published on page)",
+      "confidence": "high"
+    },
+    {
+      "name": "The Bridgewater Hall",
+      "kind": "landmark",
+      "url": "https://www.bridgewater-hall.co.uk/",
+      "sourceType": "operator's own site",
+      "address": "The Bridgewater Hall, Lower Mosley Street, Manchester, M2 3WS",
+      "operatingEvidence": "Concert listings for December 2026, including New Year's Eve 2026 on Thursday 31 December, and listings into December 2027.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Royal Exchange Theatre",
+      "kind": "landmark",
+      "url": "https://www.royalexchange.co.uk/",
+      "sourceType": "operator's own site",
+      "address": "Royal Exchange Theatre, St Ann's Square, Manchester M2 7DH",
+      "operatingEvidence": "A Little Night Music runs 5 December 2026 to 30 January 2027, followed by Shooters (12 February to 13 March 2027) and Faith Healer (20 March to 18 April 2027).",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "20 Stories",
+      "kind": "bar",
+      "url": "https://www.20stories.co.uk/",
+      "sourceType": "operator's own site",
+      "address": "No 1 Spinningfields, 1 Hardman Square, Spinningfields, Manchester, M3 3EB",
+      "operatingEvidence": "Christmas 2026 section with Christmas Day sittings on 25 December 2026 and a New Year's Eve rooftop party \"taking you into 2027\"; online bookings for up to 12 guests with a card required.",
+      "hours": "Monday to Thursday noon-midnight; Friday noon-1am; Saturday noon-10pm; Sunday noon-11pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Hawksmoor Manchester",
+      "kind": "meal",
+      "url": "https://www.thehawksmoor.com/locations/manchester/",
+      "sourceType": "operator's own site",
+      "address": "Hawksmoor Manchester, 184 – 186 Deansgate, Manchester M3 3WB",
+      "operatingEvidence": "Christmas page (\"20 years in, and we still don't do set menus or turkey\"), Sunday Roast \"12–5pm every Sunday\", online booking for parties of 15 or fewer; footer © 2026.",
+      "hours": "Kitchen: Monday-Wednesday 12-3pm and 4:30-9:30pm; Thursday 12-9:30pm; Friday-Saturday 12-10pm; Sunday 11:30am-9pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Rudy's Pizza (Ancoats)",
+      "kind": "meal",
+      "url": "https://www.rudyspizza.co.uk/locations/ancoats",
+      "sourceType": "operator's own site",
+      "address": "9 Cotton Street, Ancoats, Manchester M4 5BF",
+      "operatingEvidence": "Boxing Day 2026 menu linked; \"Book a Table\" online; footer \"© RUDY'S PIZZA LIMITED 2026\".",
+      "hours": "Monday-Saturday 11:45AM-10PM; Sunday 11:45AM-9PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Albert's Schloss (Manchester)",
+      "kind": "bar",
+      "url": "https://www.albertsschloss.com/manchester/",
+      "sourceType": "operator's own site",
+      "address": "27 Peter St, Manchester M2 5QR",
+      "operatingEvidence": "\"Christmas 2026\" section and table booking online; footer \"© Albert Schloss 2026\".",
+      "hours": "9:00AM-2:00AM daily",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Refuge",
+      "kind": "bar",
+      "url": "https://www.refugemcr.co.uk/",
+      "sourceType": "operator's own site",
+      "address": "Oxford Street, Manchester M60 7HA",
+      "operatingEvidence": "Publishes current bar and dining hours with \"Book a Table\" and phone booking; footer \"Copyright 2026 Refuge Manchester\".",
+      "hours": "Public Bar: Monday-Thursday 10am-11pm, Friday-Saturday until midnight, Sunday until 10:30pm; Dining Room: Monday-Thursday 12-8:45pm, Friday-Saturday 12-9:45pm, Sunday all-day roast 12-8:45pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bundobust Brewery (Oxford Street)",
+      "kind": "meal",
+      "url": "https://bundobust.com/brewery/",
+      "sourceType": "operator's own site",
+      "address": "St James Building, 61-69 Oxford Street, Manchester, M1 6EQ",
+      "operatingEvidence": "Brewery page says it is open as \"a 150-seat taproom and restaurant on Oxford Street, Manchester, 7 days a week\" with online booking; Manchester page shows the new menu (images uploaded 2026).",
+      "hours": "open 7 days a week, times not published (\"Open 'til late daily\")",
+      "confidence": "medium"
+    },
+    {
+      "name": "Elnecot",
+      "kind": "meal",
+      "url": "https://www.elnecot.com/",
+      "sourceType": "operator's own site",
+      "address": "41 Blossom Street, Manchester, England, M4 6AJ",
+      "operatingEvidence": "Christmas Day menu 2026, Wine List Nov-26 and Saturday Brunch Sept-26 published; booking via SevenRooms.",
+      "hours": "page inconsistent: header shows Saturday 11:00am-11:00pm, footer Friday 12pm-12am and Saturday 10am-12am; Saturday brunch 11am-3pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Dishoom Manchester",
+      "kind": "meal",
+      "url": "https://www.dishoom.com/manchester/",
+      "sourceType": "operator's own site",
+      "address": "32 Bridge Street, Manchester, M3 3BT",
+      "operatingEvidence": "\"Dishoom is mostly a walk-in café\"; groups of any size may book and most tables are kept for walk-ins. The page shows hours and holiday hours without a year.",
+      "hours": "Monday-Thursday 8am-11pm; Friday 8am-12am; Saturday 9am-12am; Sunday 9am-11pm (page undated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Ivy Spinningfields",
+      "kind": "meal",
+      "url": "https://ivycollection.com/restaurants-near-me/the-ivy-north-west/the-ivy-manchester/",
+      "sourceType": "operator's own site",
+      "address": "The Pavilion, Byrom Street, Spinningfields, Manchester, M3 3HG",
+      "operatingEvidence": "Current hours published; \"Online booking isn't available for this restaurant. Please contact the restaurant directly\"; footer \"© 2026 The Ivy Collection\".",
+      "hours": "Monday-Thursday 08:30-23:00; Friday-Saturday 08:30-00:30; Sunday 08:30-23:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Federal Café (Northern Quarter)",
+      "kind": "cafe",
+      "url": "https://federalcafe.co.uk/pages/northern-quarter",
+      "sourceType": "operator's own site",
+      "address": "9 Nicholas Croft, Northern Quarter, Manchester, M4 1EY",
+      "operatingEvidence": "Branch page says \"we operate on a walk-in only basis at all times\" and lists hours; order-to-table and click and collect offered; footer © 2026.",
+      "hours": "Monday-Friday 7:30am-4pm; Saturday and Sunday 8am-5pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Federal Café (Deansgate)",
+      "kind": "cafe",
+      "url": "https://federalcafe.co.uk/pages/deansgate",
+      "sourceType": "operator's own site",
+      "address": "194 Deansgate, Manchester, M3 3ND",
+      "operatingEvidence": "Branch page lists hours and says it operates \"walk-in only\" at all times; footer © 2026.",
+      "hours": "Monday-Friday 7:30am-4pm; Saturday and Sunday 8am-5pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Black Sheep Coffee (Spring Gardens)",
+      "kind": "cafe",
+      "url": "https://blacksheepcoffee.co.uk/blogs/locations/spring-gardens",
+      "sourceType": "operator's own site",
+      "address": "60 Spring Gardens, Manchester, M2 2BQ",
+      "operatingEvidence": "Store page publishes branch hours; site links a 2026 Gender Pay Gap Report.",
+      "hours": "Monday-Friday 06:30-19:00; Saturday 07:00-19:00; Sunday 08:00-18:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "GAIL's Bakery (King Street)",
+      "kind": "bakery",
+      "url": "https://gails.com/pages/king-street",
+      "sourceType": "operator's own site",
+      "address": "16 -18 King St, Manchester, M2 6AG",
+      "operatingEvidence": "Branch page carries posts dated 23 November, 28 November and 11 December 2026 and a Christmas Shop delivery offer.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pot Kettle Black (Barton Arcade)",
+      "kind": "cafe",
+      "url": "https://www.potkettleblackltd.co.uk/barton-arcade",
+      "sourceType": "operator's own site",
+      "address": "Barton Arcade, Manchester, M3 2BW",
+      "operatingEvidence": "All Day Menu labelled \"Sept-26\"; \"Walk-ins are always welcome, however, availability may be limited\"; bookings online; footer 2026.",
+      "hours": "Monday-Friday 08:00-16:00; Saturday and Sunday 09:00-17:00",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Manchester historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A second museum or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Manchester",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Manchester",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects United Kingdom",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Manchester historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free walking route through Your main base in Manchester",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around Manchester historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time when available",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Manchester historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Manchester",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Manchester",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Manchester",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at Manchester historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Manchester",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to Manchester historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Manchester cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Manchester",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in United Kingdom",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Manchester",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Manchester historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Manchester",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Manchester historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Manchester",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Manchester historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Manchester",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from United Kingdom near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Manchester",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Manchester",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Manchester historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Manchester",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Manchester Art Gallery",
+      "reason": "Official site refused automated reading (HTTP 403); not bypassed. Not evidence of closure.",
+      "url": "https://www.manchesterartgallery.org/visit/"
+    },
+    {
+      "name": "National Football Museum",
+      "reason": "Official site refused automated reading (HTTP 403); not bypassed.",
+      "url": "https://www.nationalfootballmuseum.com/visit"
+    },
+    {
+      "name": "Heaton Park",
+      "reason": "Both official sites refused automated reading (HTTP 403); not bypassed.",
+      "url": "https://www.heatonpark.org.uk/"
+    },
+    {
+      "name": "Mackie Mayor",
+      "reason": "Official site connection refused; nothing readable.",
+      "url": "https://mackiemayor.co.uk/"
+    },
+    {
+      "name": "Castlefield Viaduct",
+      "reason": "National Trust page showed a browser verification (bot check); not bypassed.",
+      "url": "https://www.nationaltrust.org.uk/visit/north-west/castlefield-viaduct"
+    },
+    {
+      "name": "Manchester Arndale Market",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.manchesterarndale.com/market/"
+    },
+    {
+      "name": "Etihad Stadium tour",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.mancity.com/stadium-tours"
+    },
+    {
+      "name": "Old Trafford museum and stadium tour",
+      "reason": "Official page returned 404; no other official page read.",
+      "url": "https://www.manutd.com/en/visit-old-trafford/museum-and-stadium-tours"
+    },
+    {
+      "name": "Hotel Gotham (Club Brass)",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.hotelgotham.co.uk/"
+    },
+    {
+      "name": "HOME",
+      "reason": "Official visit page failed with too many redirects; nothing readable.",
+      "url": "https://homemcr.org/visit/"
+    },
+    {
+      "name": "Tast Català",
+      "reason": "Official site states the final service was on 20 December 2025; treated as closed.",
+      "url": "https://www.tastcatala.com/"
+    },
+    {
+      "name": "Mana",
+      "reason": "Official homepage shows no address and no current content (only © 2024).",
+      "url": "https://www.manarestaurant.co.uk/"
+    },
+    {
+      "name": "Companio Bakery",
+      "reason": "companio.co.uk redirects to a domain-for-sale page; companiobakery.co.uk returned only a title. Nothing readable.",
+      "url": "https://www.companiobakery.co.uk/"
+    },
+    {
+      "name": "Pollen Bakery",
+      "reason": "Official site certificate error; not bypassed.",
+      "url": "https://www.pollenbakery.com/"
+    },
+    {
+      "name": "Ezra & Gil",
+      "reason": "Official site names branches but gives no street address or hours.",
+      "url": "https://www.ezraandgil.com/"
+    },
+    {
+      "name": "Half Dozen Other (Circle Square)",
+      "reason": "Official page gives address but no hours and no 2026 content (© 2025).",
+      "url": "https://www.halfdozenother.co.uk/"
+    },
+    {
+      "name": "Allpress Coffee Roasters Manchester",
+      "reason": "Official site lists a Manchester cafe without address or hours.",
+      "url": "https://allpress.com/en-gb"
+    },
+    {
+      "name": "Victoria Baths",
+      "reason": "Official page has no 2026 content (© 2023) and says it opens to the public March to November only.",
+      "url": "https://victoriabaths.org.uk/visit/"
+    },
+    {
+      "name": "Bundobust Manchester Piccadilly",
+      "reason": "Branch page returned 404; Oxford Street brewery used instead.",
+      "url": "https://www.bundobust.com/manchester-piccadilly/"
+    },
+    {
+      "name": "North Tea Power",
+      "reason": "Official site returned HTTP 500.",
+      "url": "https://www.northteapower.co.uk/"
+    },
+    {
+      "name": "Takk",
+      "reason": "takkmcr.com redirects to an unrelated website; no official page read.",
+      "url": "https://www.takkmcr.com/"
+    },
+    {
+      "name": "Grindsmith",
+      "reason": "Official site returned HTTP 402.",
+      "url": "https://www.grindsmith.com/"
+    },
+    {
+      "name": "Speak in Code",
+      "reason": "Official site returned HTTP 530.",
+      "url": "https://www.speakincode.co.uk/"
+    },
+    {
+      "name": "Kala",
+      "reason": "Official site certificate error; not bypassed.",
+      "url": "https://www.kalabistro.co.uk/"
+    },
+    {
+      "name": "Schofield's Bar",
+      "reason": "Domain did not resolve (DNS failure).",
+      "url": "https://www.schofieldsbar.co.uk/"
+    },
+    {
+      "name": "Adam Reid at The French",
+      "reason": "Domain tried did not resolve (DNS failure).",
+      "url": "https://www.adamreidatthefrench.co.uk/"
+    },
+    {
+      "name": "Erst",
+      "reason": "Domain tried did not resolve (DNS failure).",
+      "url": "https://www.erst-ancoats.co.uk/"
+    },
+    {
+      "name": "Sam's Chop House",
+      "reason": "Group domain tried did not resolve and no official site could be found; listings only.",
+      "url": "https://www.thevictorianchophousecompany.co.uk/"
+    },
+    {
+      "name": "The Alchemist (Spinningfields)",
+      "reason": "Domain tried did not resolve (DNS failure).",
+      "url": "https://www.thealchemist.uk/bars/manchester-spinningfields"
+    },
+    {
+      "name": "Cottonopolis",
+      "reason": "Domain tried did not resolve (DNS failure).",
+      "url": "https://www.cottonopolisbar.com/"
+    },
+    {
+      "name": "Idle Hands",
+      "reason": "Domain tried did not resolve (DNS failure).",
+      "url": "https://www.idlehandscoffee.co.uk/"
+    },
+    {
+      "name": "Apotheca",
+      "reason": "Domain tried did not resolve (DNS failure).",
+      "url": "https://www.apothecabar.co.uk/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Science and Industry Museum",
+        "Manchester Museum",
+        "John Rylands Library",
+        "Manchester Cathedral"
+      ],
+      "bestFirstTimers": [
+        "Science and Industry Museum",
+        "People's History Museum",
+        "Manchester Cathedral",
+        "The Whitworth"
+      ],
+      "bestRestaurants": [
+        "Hawksmoor Manchester",
+        "Dishoom Manchester",
+        "The Refuge",
+        "Bundobust Brewery (Oxford Street)"
+      ],
+      "bestBudget": [
+        "People's History Museum",
+        "Manchester Museum",
+        "John Rylands Library",
+        "Federal Café (Northern Quarter)"
+      ],
+      "bestLuxury": [
+        "20 Stories",
+        "Hawksmoor Manchester",
+        "The Ivy Spinningfields",
+        "The Bridgewater Hall"
+      ],
+      "bestCouples": [
+        "Royal Exchange Theatre",
+        "20 Stories",
+        "Elnecot",
+        "The Whitworth"
+      ],
+      "bestKids": [
+        "Science and Industry Museum",
+        "Manchester Museum",
+        "Aviva Studios (Factory International)",
+        "Rudy's Pizza (Ancoats)"
+      ],
+      "bestSolo": [
+        "John Rylands Library",
+        "Chetham's Library",
+        "Manchester Craft and Design Centre",
+        "Federal Café (Deansgate)"
+      ],
+      "bestUnique": [
+        "Chetham's Library",
+        "Elizabeth Gaskell's House",
+        "Manchester Jewish Museum",
+        "Aviva Studios (Factory International)"
+      ],
+      "bestBreakfast": [
+        "Federal Café (Northern Quarter)",
+        "Dishoom Manchester",
+        "Pot Kettle Black (Barton Arcade)",
+        "The Ivy Spinningfields"
+      ],
+      "bestLunch": [
+        "Bundobust Brewery (Oxford Street)",
+        "Rudy's Pizza (Ancoats)",
+        "Pot Kettle Black (Barton Arcade)",
+        "Albert's Schloss (Manchester)"
+      ],
+      "bestDinner": [
+        "Hawksmoor Manchester",
+        "The Refuge",
+        "Dishoom Manchester",
+        "Elnecot"
+      ],
+      "bestCocktails": [
+        "20 Stories",
+        "Albert's Schloss (Manchester)",
+        "The Refuge",
+        "Elnecot"
+      ],
+      "bestBakeries": [
+        "GAIL's Bakery (King Street)"
+      ],
+      "bestCoffee": [
+        "Federal Café (Northern Quarter)",
+        "Federal Café (Deansgate)",
+        "Black Sheep Coffee (Spring Gardens)",
+        "Pot Kettle Black (Barton Arcade)"
+      ]
+    },
+    "queries": {
+      "Science and Industry Museum": "Science and Industry Museum Liverpool Road Manchester",
+      "Manchester Museum": "Manchester Museum Oxford Road Manchester",
+      "John Rylands Library": "John Rylands Library 150 Deansgate Manchester",
+      "People's History Museum": "People's History Museum Left Bank Manchester",
+      "The Whitworth": "The Whitworth Oxford Road Manchester",
+      "Manchester Cathedral": "Manchester Cathedral Victoria Street Manchester",
+      "Chetham's Library": "Chetham's Library Long Millgate Manchester",
+      "Manchester Craft and Design Centre": "Manchester Craft and Design Centre 17 Oak Street Manchester",
+      "Aviva Studios (Factory International)": "Aviva Studios Water Street Manchester",
+      "Elizabeth Gaskell's House": "Elizabeth Gaskell's House 84 Plymouth Grove Manchester",
+      "Manchester Jewish Museum": "Manchester Jewish Museum 190 Cheetham Hill Road Manchester",
+      "The Bridgewater Hall": "The Bridgewater Hall Lower Mosley Street Manchester",
+      "Royal Exchange Theatre": "Royal Exchange Theatre St Ann's Square Manchester",
+      "20 Stories": "20 Stories 1 Hardman Square Manchester",
+      "Hawksmoor Manchester": "Hawksmoor 184 Deansgate Manchester",
+      "Rudy's Pizza (Ancoats)": "Rudy's Pizza 9 Cotton Street Manchester",
+      "Albert's Schloss (Manchester)": "Albert's Schloss 27 Peter Street Manchester",
+      "The Refuge": "The Refuge Oxford Street Manchester",
+      "Bundobust Brewery (Oxford Street)": "Bundobust Brewery 61-69 Oxford Street Manchester",
+      "Elnecot": "Elnecot 41 Blossom Street Manchester",
+      "Dishoom Manchester": "Dishoom 32 Bridge Street Manchester",
+      "The Ivy Spinningfields": "The Ivy Byrom Street Manchester",
+      "Federal Café (Northern Quarter)": "Federal Cafe 9 Nicholas Croft Manchester",
+      "Federal Café (Deansgate)": "Federal Cafe 194 Deansgate Manchester",
+      "Black Sheep Coffee (Spring Gardens)": "Black Sheep Coffee 60 Spring Gardens Manchester",
+      "GAIL's Bakery (King Street)": "GAIL's Bakery 16-18 King Street Manchester",
+      "Pot Kettle Black (Barton Arcade)": "Pot Kettle Black Barton Arcade Deansgate Manchester"
+    },
+    "summary": "Museums, libraries, theatres and a cathedral, with breakfast cafés, dinners, cocktail bars, a bakery and coffee stops checked against their own websites.",
+    "highlights": [
+      "Science and Industry Museum",
+      "Manchester Museum",
+      "John Rylands Library",
+      "The Whitworth"
+    ],
+    "tip": "Plan your week around closing days: Manchester Museum and the Whitworth close on Mondays, the People's History Museum closes on Tuesdays, the John Rylands Library opens only Wednesday to Saturday, and Elizabeth Gaskell's House opens only on Wednesday, Thursday and Sunday.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays",
+        "copy": "Manchester Museum and the Whitworth close on Mondays, the People's History Museum closes on Tuesdays, and the John Rylands Library opens only Wednesday to Saturday. Elizabeth Gaskell's House opens only on Wednesday, Thursday and Sunday."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Mostly free, some booked",
+        "copy": "Entry is free at Manchester Museum, the Whitworth and the John Rylands Library, but Manchester Museum's Magic Place needs advance booking. Elizabeth Gaskell's House is timed entry with booking essential, and Chetham's Library admits visitors only on pre-booked tours and events."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Cafés without booking",
+        "copy": "Both Federal Café branches, in the Northern Quarter and on Deansgate, are walk-in only at all times. Dishoom Manchester keeps most tables for walk-ins, and Pot Kettle Black in Barton Arcade welcomes walk-ins but says availability may be limited."
+      },
+      {
+        "label": "Rules",
+        "value": "Ages and group sizes",
+        "copy": "Chetham's Library tours are for children aged 8 and over. 20 Stories takes online bookings for up to 12 guests with a card, and Hawksmoor Manchester takes online bookings for parties of 15 or fewer."
+      }
+    ],
+    "dek": "Group the free museums by day, since several close on Mondays or Tuesdays, and book Chetham's Library and Elizabeth Gaskell's House well ahead.",
+    "intro": [
+      "This guide covers central Manchester, from Castlefield and Spinningfields to the Northern Quarter, Ancoats and Oxford Road. The Science and Industry Museum on Liverpool Road is free to enter, though its visit page says construction work continues, some buildings and galleries are closed during its restoration, and the Air and Space Hall is permanently closed. Manchester Museum on Oxford Road is also free and closes on Mondays, with a late opening until 9pm on Wednesdays and quiet time from 8am to 10am on Saturdays; its Vivarium and Nature's Library stay closed until May 2027.",
+      "A short walk away, the Whitworth is free, closes on Mondays and usually opens until 9pm on Thursdays; William Morris: Common Paradise runs there from 5 December 2026 to 31 October 2027. On Deansgate, the John Rylands Library opens Wednesday to Saturday, 10am to 5pm, with free entry and no booking, though its page warns you may queue outside at busier times. The People's History Museum in Spinningfields is free, says most visitors donate £10, and opens every day except Tuesdays; it is closed from 4 to 15 January 2027.",
+      "Some visits need planning. Chetham's Library on Long Millgate admits visitors only on pre-booked guided tours and events, and children must be 8 or over. Elizabeth Gaskell's House on Plymouth Grove opens Wednesday, Thursday and Sunday by timed entry, and booking is essential. Manchester Cathedral is free to visit, suggests a £5 donation and offers free guided tours subject to volunteer availability. For an evening out, the Royal Exchange Theatre stages A Little Night Music until 30 January 2027, and Manchester Museum's booked winter experience Magic Place runs until 17 January 2027.",
+      "For food, both Federal Café branches, in the Northern Quarter and on Deansgate, are walk-in only, and Dishoom on Bridge Street calls itself mostly a walk-in café, keeping most tables for walk-ins. Hawksmoor on Deansgate serves its Sunday roast from 12 to 5pm and takes online bookings for parties of up to 15. For drinks with a view, 20 Stories in Spinningfields takes online bookings for up to 12 guests and asks for a card. Pot Kettle Black in Barton Arcade welcomes walk-ins but warns that availability may be limited."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with the free Science and Industry Museum and Manchester Museum, remembering that Manchester Museum closes on Mondays and parts of the Science and Industry Museum are closed during restoration."
+      ],
+      [
+        "A slower morning",
+        "Walk in for breakfast at Federal Café in the Northern Quarter, then visit the John Rylands Library, which opens Wednesday to Saturday from 10am."
+      ],
+      [
+        "Before booking",
+        "Book Elizabeth Gaskell's House (open Wednesday, Thursday and Sunday) and Chetham's Library tours ahead, and skip the People's History Museum on Tuesdays, when it is closed."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several official sites could not be read (Manchester Art Gallery, National Football Museum, Heaton Park, Mackie Mayor, Castlefield Viaduct, Arndale Market, both stadium tours, HOME and several cafés and bars), so they are left out rather than judged closed. Hours for the Science and Industry Museum, Manchester Cathedral and Dishoom come from pages that show no year; Elnecot's page gives conflicting hours; Bundobust Brewery, the Manchester Jewish Museum, Chetham's Library, the Bridgewater Hall, the Royal Exchange Theatre and GAIL's King Street do not publish full weekly hours on the pages read. The John Rylands Library publishes regular hours only up to 22 December 2026, and Chetham's Library and Elizabeth Gaskell's House give winter closure dates without a year.",
+  "injectionLikeText": []
+}

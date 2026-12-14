@@ -5,6 +5,736 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Manchester, United Kingdom": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-14",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several official sites could not be read (Manchester Art Gallery, National Football Museum, Heaton Park, Mackie Mayor, Castlefield Viaduct, Arndale Market, both stadium tours, HOME and several cafés and bars), so they are left out rather than judged closed. Hours for the Science and Industry Museum, Manchester Cathedral and Dishoom come from pages that show no year; Elnecot's page gives conflicting hours; Bundobust Brewery, the Manchester Jewish Museum, Chetham's Library, the Bridgewater Hall, the Royal Exchange Theatre and GAIL's King Street do not publish full weekly hours on the pages read. The John Rylands Library publishes regular hours only up to 22 December 2026, and Chetham's Library and Elizabeth Gaskell's House give winter closure dates without a year.",
+    "sourceUrls": [
+      "docs/content-research/manchester-2026-12-14.md",
+      "docs/content-research/manchester-2026-12-14.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Manchester historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood walk through A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A second museum or cultural stop",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Manchester",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Manchester",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects United Kingdom",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Manchester historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free walking route through Your main base in Manchester",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around Manchester historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time when available",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Manchester historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Manchester",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Manchester",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Manchester",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at Manchester historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Manchester",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to Manchester historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Manchester cafe or market",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Manchester",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in United Kingdom",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Manchester",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Manchester historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Manchester",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Manchester historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Manchester",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Manchester historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Manchester",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United Kingdom near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Manchester",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Manchester",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Manchester historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Manchester",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Manchester Art Gallery",
+        "url": "https://www.manchesterartgallery.org/visit/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site refused automated reading (HTTP 403); not bypassed. Not evidence of closure."
+      },
+      {
+        "name": "National Football Museum",
+        "url": "https://www.nationalfootballmuseum.com/visit",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site refused automated reading (HTTP 403); not bypassed."
+      },
+      {
+        "name": "Heaton Park",
+        "url": "https://www.heatonpark.org.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Both official sites refused automated reading (HTTP 403); not bypassed."
+      },
+      {
+        "name": "Mackie Mayor",
+        "url": "https://mackiemayor.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site connection refused; nothing readable."
+      },
+      {
+        "name": "Castlefield Viaduct",
+        "url": "https://www.nationaltrust.org.uk/visit/north-west/castlefield-viaduct",
+        "checkedOn": "2026-12-14",
+        "reason": "National Trust page showed a browser verification (bot check); not bypassed."
+      },
+      {
+        "name": "Manchester Arndale Market",
+        "url": "https://www.manchesterarndale.com/market/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Etihad Stadium tour",
+        "url": "https://www.mancity.com/stadium-tours",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Old Trafford museum and stadium tour",
+        "url": "https://www.manutd.com/en/visit-old-trafford/museum-and-stadium-tours",
+        "checkedOn": "2026-12-14",
+        "reason": "Official page returned 404; no other official page read."
+      },
+      {
+        "name": "Hotel Gotham (Club Brass)",
+        "url": "https://www.hotelgotham.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "HOME",
+        "url": "https://homemcr.org/visit/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official visit page failed with too many redirects; nothing readable."
+      },
+      {
+        "name": "Tast Català",
+        "url": "https://www.tastcatala.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site states the final service was on 20 December 2025; treated as closed."
+      },
+      {
+        "name": "Mana",
+        "url": "https://www.manarestaurant.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official homepage shows no address and no current content (only © 2024)."
+      },
+      {
+        "name": "Companio Bakery",
+        "url": "https://www.companiobakery.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "companio.co.uk redirects to a domain-for-sale page; companiobakery.co.uk returned only a title. Nothing readable."
+      },
+      {
+        "name": "Pollen Bakery",
+        "url": "https://www.pollenbakery.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site certificate error; not bypassed."
+      },
+      {
+        "name": "Ezra & Gil",
+        "url": "https://www.ezraandgil.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site names branches but gives no street address or hours."
+      },
+      {
+        "name": "Half Dozen Other (Circle Square)",
+        "url": "https://www.halfdozenother.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official page gives address but no hours and no 2026 content (© 2025)."
+      },
+      {
+        "name": "Allpress Coffee Roasters Manchester",
+        "url": "https://allpress.com/en-gb",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site lists a Manchester cafe without address or hours."
+      },
+      {
+        "name": "Victoria Baths",
+        "url": "https://victoriabaths.org.uk/visit/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official page has no 2026 content (© 2023) and says it opens to the public March to November only."
+      },
+      {
+        "name": "Bundobust Manchester Piccadilly",
+        "url": "https://www.bundobust.com/manchester-piccadilly/",
+        "checkedOn": "2026-12-14",
+        "reason": "Branch page returned 404; Oxford Street brewery used instead."
+      },
+      {
+        "name": "North Tea Power",
+        "url": "https://www.northteapower.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site returned HTTP 500."
+      },
+      {
+        "name": "Takk",
+        "url": "https://www.takkmcr.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "takkmcr.com redirects to an unrelated website; no official page read."
+      },
+      {
+        "name": "Grindsmith",
+        "url": "https://www.grindsmith.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site returned HTTP 402."
+      },
+      {
+        "name": "Speak in Code",
+        "url": "https://www.speakincode.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site returned HTTP 530."
+      },
+      {
+        "name": "Kala",
+        "url": "https://www.kalabistro.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site certificate error; not bypassed."
+      },
+      {
+        "name": "Schofield's Bar",
+        "url": "https://www.schofieldsbar.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Domain did not resolve (DNS failure)."
+      },
+      {
+        "name": "Adam Reid at The French",
+        "url": "https://www.adamreidatthefrench.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Domain tried did not resolve (DNS failure)."
+      },
+      {
+        "name": "Erst",
+        "url": "https://www.erst-ancoats.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Domain tried did not resolve (DNS failure)."
+      },
+      {
+        "name": "Sam's Chop House",
+        "url": "https://www.thevictorianchophousecompany.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Group domain tried did not resolve and no official site could be found; listings only."
+      },
+      {
+        "name": "The Alchemist (Spinningfields)",
+        "url": "https://www.thealchemist.uk/bars/manchester-spinningfields",
+        "checkedOn": "2026-12-14",
+        "reason": "Domain tried did not resolve (DNS failure)."
+      },
+      {
+        "name": "Cottonopolis",
+        "url": "https://www.cottonopolisbar.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Domain tried did not resolve (DNS failure)."
+      },
+      {
+        "name": "Idle Hands",
+        "url": "https://www.idlehandscoffee.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Domain tried did not resolve (DNS failure)."
+      },
+      {
+        "name": "Apotheca",
+        "url": "https://www.apothecabar.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Domain tried did not resolve (DNS failure)."
+      }
+    ],
+    "placeSources": {
+      "Science and Industry Museum": {
+        "url": "https://www.scienceandindustrymuseum.org.uk/visit",
+        "sourceType": "official public operator (Science Museum Group)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Visit page says \"Entry to the museum is free\" and recommends booking free tickets; it also notes \"some of our buildings and galleries are currently closed while our multi-million-pound restoration continues\" and that the Air and Space Hall is permanently closed. No year is shown on the page."
+      },
+      "Manchester Museum": {
+        "url": "https://www.museum.manchester.ac.uk/visit/",
+        "sourceType": "official public operator (The University of Manchester)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Lists Magic Place, 28 November 2026 to 17 January 2027 (booking required), and Stained Metal, 27 February to 6 June 2027; \"The Vivarium and Nature's Library are now closed until May 2027\"."
+      },
+      "John Rylands Library": {
+        "url": "https://www.library.manchester.ac.uk/rylands/visit/plan-your-visit/opening-hours/",
+        "sourceType": "official public operator (The University of Manchester Library)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Opening-hours page publishes regular hours for 1 January 2025 to 22 December 2026 with dated 2026 closures; visit page says \"Admission is free, no booking required\" and shows the exhibition Church and State: Emperor Charlemagne's legacy."
+      },
+      "People's History Museum": {
+        "url": "https://phm.org.uk/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Lists closures 24-29 December 2026 and 1 and 4-15 January 2027, and the 2026 Banner Exhibition and Re/Assemble closing 3 January 2027; entry is free and \"most visitors donate £10\"."
+      },
+      "The Whitworth": {
+        "url": "https://www.whitworth.manchester.ac.uk/visit/planyourvisit/opening-times/",
+        "sourceType": "official public operator (The University of Manchester)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Homepage lists William Morris: Common Paradise, 5 December 2026 to 31 October 2027 (free); opening-times page gives festive closures for 2026/27."
+      },
+      "Manchester Cathedral": {
+        "url": "https://manchestercathedral.org/plan-your-visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Homepage lists the day's services for \"Mon 14th December\" and a Cathedral Map 2026; plan-your-visit page says \"Visiting the Cathedral is free\" with a suggested £5 donation and free guided tours \"subject to volunteer availability\"."
+      },
+      "Chetham's Library": {
+        "url": "https://library.chethams.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Blog posts dated 27 August, 22 October and 10 December 2026; \"all visitor access is via the pre-booked guided tours and events\", children aged 8 and over; closed \"from Sunday 20th December, to Monday 11th January\" (year not stated)."
+      },
+      "Manchester Craft and Design Centre": {
+        "url": "https://www.craftanddesign.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Festive Season \"14th November - 24th December\" 2026 and a Wire Christmas Decoration Workshop on 17 December 2026; Fred's Winter 2026 menu published."
+      },
+      "Aviva Studios (Factory International)": {
+        "url": "https://factoryinternational.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Visit page lists building hours for Monday 14 to Sunday 20 December and current programme including Winter at Aviva Studios and the free exhibition Hetain Patel: Come As You Really Are; What's On guide file covers \"Oct-Feb 26_27\"."
+      },
+      "Elizabeth Gaskell's House": {
+        "url": "https://www.elizabethgaskellhouse.co.uk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "\"Booking Essential\"; \"Sundays in December have sold out\"; closes from 21 December and reopens on Wednesday 6 January."
+      },
+      "Manchester Jewish Museum": {
+        "url": "https://www.manchesterjewishmuseum.com/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Events listed for 17 December 2026 (song-writing group) and 20 December 2026 (Jewish Genealogical Society); tickets bookable \"up to 4 weeks in advance\"."
+      },
+      "The Bridgewater Hall": {
+        "url": "https://www.bridgewater-hall.co.uk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Concert listings for December 2026, including New Year's Eve 2026 on Thursday 31 December, and listings into December 2027."
+      },
+      "Royal Exchange Theatre": {
+        "url": "https://www.royalexchange.co.uk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "A Little Night Music runs 5 December 2026 to 30 January 2027, followed by Shooters (12 February to 13 March 2027) and Faith Healer (20 March to 18 April 2027)."
+      },
+      "20 Stories": {
+        "url": "https://www.20stories.co.uk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Christmas 2026 section with Christmas Day sittings on 25 December 2026 and a New Year's Eve rooftop party \"taking you into 2027\"; online bookings for up to 12 guests with a card required."
+      },
+      "Hawksmoor Manchester": {
+        "url": "https://www.thehawksmoor.com/locations/manchester/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Christmas page (\"20 years in, and we still don't do set menus or turkey\"), Sunday Roast \"12–5pm every Sunday\", online booking for parties of 15 or fewer; footer © 2026."
+      },
+      "Rudy's Pizza (Ancoats)": {
+        "url": "https://www.rudyspizza.co.uk/locations/ancoats",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Boxing Day 2026 menu linked; \"Book a Table\" online; footer \"© RUDY'S PIZZA LIMITED 2026\"."
+      },
+      "Albert's Schloss (Manchester)": {
+        "url": "https://www.albertsschloss.com/manchester/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "\"Christmas 2026\" section and table booking online; footer \"© Albert Schloss 2026\"."
+      },
+      "The Refuge": {
+        "url": "https://www.refugemcr.co.uk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Publishes current bar and dining hours with \"Book a Table\" and phone booking; footer \"Copyright 2026 Refuge Manchester\"."
+      },
+      "Bundobust Brewery (Oxford Street)": {
+        "url": "https://bundobust.com/brewery/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Brewery page says it is open as \"a 150-seat taproom and restaurant on Oxford Street, Manchester, 7 days a week\" with online booking; Manchester page shows the new menu (images uploaded 2026)."
+      },
+      "Elnecot": {
+        "url": "https://www.elnecot.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Christmas Day menu 2026, Wine List Nov-26 and Saturday Brunch Sept-26 published; booking via SevenRooms."
+      },
+      "Dishoom Manchester": {
+        "url": "https://www.dishoom.com/manchester/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "\"Dishoom is mostly a walk-in café\"; groups of any size may book and most tables are kept for walk-ins. The page shows hours and holiday hours without a year."
+      },
+      "The Ivy Spinningfields": {
+        "url": "https://ivycollection.com/restaurants-near-me/the-ivy-north-west/the-ivy-manchester/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Current hours published; \"Online booking isn't available for this restaurant. Please contact the restaurant directly\"; footer \"© 2026 The Ivy Collection\"."
+      },
+      "Federal Café (Northern Quarter)": {
+        "url": "https://federalcafe.co.uk/pages/northern-quarter",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Branch page says \"we operate on a walk-in only basis at all times\" and lists hours; order-to-table and click and collect offered; footer © 2026."
+      },
+      "Federal Café (Deansgate)": {
+        "url": "https://federalcafe.co.uk/pages/deansgate",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Branch page lists hours and says it operates \"walk-in only\" at all times; footer © 2026."
+      },
+      "Black Sheep Coffee (Spring Gardens)": {
+        "url": "https://blacksheepcoffee.co.uk/blogs/locations/spring-gardens",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Store page publishes branch hours; site links a 2026 Gender Pay Gap Report."
+      },
+      "GAIL's Bakery (King Street)": {
+        "url": "https://gails.com/pages/king-street",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Branch page carries posts dated 23 November, 28 November and 11 December 2026 and a Christmas Shop delivery offer."
+      },
+      "Pot Kettle Black (Barton Arcade)": {
+        "url": "https://www.potkettleblackltd.co.uk/barton-arcade",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "All Day Menu labelled \"Sept-26\"; \"Walk-ins are always welcome, however, availability may be limited\"; bookings online; footer 2026."
+      }
+    }
+  },
   "Glasgow, United Kingdom": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-14",
