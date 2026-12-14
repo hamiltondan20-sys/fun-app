@@ -1,0 +1,941 @@
+{
+  "city": "Cork, Ireland",
+  "checkedOn": "2026-12-14",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Cork City Gaol",
+      "kind": "landmark",
+      "url": "https://corkcitygaol.com/",
+      "sourceType": "operator's own site",
+      "address": "Convent Avenue, Sunday's Well, Cork City, T23 VX25, Ireland",
+      "operatingEvidence": "Online booking for self-guided tours at bookings.corkcitygaol.com; adult ticket \"€12.00\", family \"€37.00\"; footer \"©2026 Copyright - Cork City Gaol\".",
+      "hours": "\"Open daily from 10am to 4pm\"; guided tour at 2pm daily",
+      "confidence": "high"
+    },
+    {
+      "name": "St Anne's Church, Shandon",
+      "kind": "landmark",
+      "url": "https://www.stanneshandon.ie/",
+      "sourceType": "operator's own site",
+      "address": "Church Street, Shandon, Cork City, T23 YN88 (footer also gives \"Eason's Hill, Shandon, Cork City, T23 YN88\")",
+      "operatingEvidence": "Dated services for December 2026, e.g. \"Lessons & Carols: Tuesday 15 December 2026\"; \"Book Tickets\" link.",
+      "hours": "\"Current Opening Hours: Mon - Sat 11:00 to 15:00/ Sun 12:00 to 15:00 Last Entry 14:30\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The Glucksman",
+      "kind": "museum",
+      "url": "https://www.glucksman.org/",
+      "sourceType": "operator's own site",
+      "address": "The Glucksman, University College Cork, Ireland T12 V1WH",
+      "operatingEvidence": "Current exhibition \"Tidal Flows\", 28 November 2026 to 11 April 2027; \"Free Entry / Suggested Donation €5\".",
+      "hours": "11am to 5pm, Tuesday to Sunday; closed Mondays",
+      "confidence": "high"
+    },
+    {
+      "name": "Nano Nagle Place",
+      "kind": "museum",
+      "url": "https://nanonagleplace.ie/",
+      "sourceType": "operator's own site",
+      "address": "South Presentation Centre CLG, Douglas Street, Cork City, T12 X70A",
+      "operatingEvidence": "2026 events listed, including \"Illumination Installation: Be The Light, 17th December 2026\" in the gardens; \"Book Tickets\" link.",
+      "hours": "Museum: Tuesday to Friday 10:00am-5:00pm; Saturday and Sunday 9:30am-5:00pm (Monday not listed)",
+      "confidence": "high"
+    },
+    {
+      "name": "Blackrock Castle Observatory",
+      "kind": "museum",
+      "url": "https://www.bco.ie/",
+      "sourceType": "operator's own site",
+      "address": "Castle Rd, Blackrock, Cork, Ireland. T12 YW52",
+      "operatingEvidence": "Published prices (adult \"€11\", family \"€32\") and \"No booking required – walk ins welcome!\"; event listing (NOVUM) without a stated year.",
+      "hours": "\"Open Monday to Sunday 10:00 - 18:00\", \"Last entry: 17:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Fota Wildlife Park",
+      "kind": "park",
+      "url": "https://www.fotawildlife.ie/pages/contact-us",
+      "sourceType": "operator's own site",
+      "address": "Fota Wildlife Park, Carrigtwohill, Co. Cork, Ireland T45CD93",
+      "operatingEvidence": "News dated Dec 10, 2026 (\"Meet Po and Chai\", red panda cubs); FAQ: \"visitors may simply arrive and pay at the gate\".",
+      "hours": "\"open daily from 9.30 am\" (closing time not stated); FAQ: \"closed 24th – 26th of December inclusive\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The Butter Museum",
+      "kind": "museum",
+      "url": "https://thebuttermuseum.com/",
+      "sourceType": "operator's own site",
+      "address": "O'Connell Square, Shandon, Cork T23 H004, Ireland",
+      "operatingEvidence": "Posts dated 13 November 2026 and 3 November 2026; adult admission \"€5.00\".",
+      "hours": "Seasonal: October to December, Wednesday to Saturday 10:00-16:00 and Sunday 11:00-16:00, closed Mondays and Tuesdays; January and February \"Open Sat 10 – 4 and Sun 11-4 only\"; May to September daily; last admission 15:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Cork Public Museum",
+      "kind": "museum",
+      "url": "https://www.corkcity.ie/en/cork-public-museum/visit/opening-hours/",
+      "sourceType": "official public operator (Cork City Council)",
+      "address": "Fitzgerald's Park, on the western side of Cork city centre (council location page https://www.corkcity.ie/en/cork-public-museum/visit/location/)",
+      "operatingEvidence": "Council opening-hours page (no year label) publishes current times and \"Admission is free.\" The separate location page labels the same hours \"Opening Times 2023\".",
+      "hours": "\"Open: Tue to Fri 10-4pm, Sat 11-4pm\"; \"Closed: Mon and Sun\"; \"Closed: During bank holiday weekends\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cork Opera House",
+      "kind": "landmark",
+      "url": "https://www.corkoperahouse.ie/",
+      "sourceType": "operator's own site",
+      "address": "Cork Opera House, Emmet Place, Cork City, Ireland, T12 DW6P",
+      "operatingEvidence": "Panto \"Beauty and The Beast\", Wed 25 Nov 2026 to Sun 17 Jan 2027, from €35; 2027 shows on sale.",
+      "hours": "Box office hours not published (phone +353 (0) 21 427 0022)",
+      "confidence": "high"
+    },
+    {
+      "name": "Marina Market",
+      "kind": "market",
+      "url": "https://www.marinamarket.ie/",
+      "sourceType": "operator's own site",
+      "address": "Marina Market, Center Park Road, Cork. T12YX76",
+      "operatingEvidence": "Lists \"over 35 amazing food & drink vendors\" and \"Dog-friendly\"; no dated 2026 text on the page.",
+      "hours": "\"Monday - Sunday 8am - 8pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Farmgate Café",
+      "kind": "meal",
+      "url": "https://farmgatecork.ie/",
+      "sourceType": "operator's own site",
+      "address": "English Market, Princes Street, Cork, T12NC8Y",
+      "operatingEvidence": "\"Winter Hours 2026–27\" notice and news \"Now open for Monday Lunch\" (21 Feb 2026); online booking link.",
+      "hours": "Café upstairs: Monday 12:00-15:00 lunch only; Tuesday to Friday 09:00-15:30; Saturday 08:30-16:00; Sunday closed; breakfast 09:00-11:15. Winter notice: closed from after breakfast on Christmas Eve until Friday 8 January.",
+      "confidence": "high"
+    },
+    {
+      "name": "Café Paradiso",
+      "kind": "meal",
+      "url": "https://paradiso.restaurant/contact/",
+      "sourceType": "operator's own site",
+      "address": "16 Lancaster Quay, Cork City, Ireland.",
+      "operatingEvidence": "Six-course menu \"€72 per person\"; \"reserve a table online now\"; footer \"© 1993–2026\".",
+      "hours": "\"5pm — 10pm, Tuesday to Saturday.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Market Lane",
+      "kind": "meal",
+      "url": "https://www.marketlane.ie/",
+      "sourceType": "operator's own site",
+      "address": "5 & 6 Oliver Plunkett St, Cork City, T12 T959, Ireland.",
+      "operatingEvidence": "Links to a Christmas menu and \"Reserve a table\"; a \"2025-26\" award badge; no other dated 2026 text.",
+      "hours": "Monday to Wednesday and Sunday 12:00pm-9:00pm; Thursday 12:00pm-9:30pm; Friday and Saturday 12:00pm-10:00pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Goldie",
+      "kind": "meal",
+      "url": "https://www.goldie.ie/",
+      "sourceType": "operator's own site",
+      "address": "No. 128 Oliver Plunkett Street in Cork city centre.",
+      "operatingEvidence": "December 2026 opening days listed and \"December bookings now open\"; menu sourced from \"small day boats and local producers\".",
+      "hours": "Wednesday to Saturday, 5pm to 10pm (extra December 2026 dates listed)",
+      "confidence": "high"
+    },
+    {
+      "name": "Orso",
+      "kind": "meal",
+      "url": "https://www.orso.ie/",
+      "sourceType": "operator's own site",
+      "address": "No. 8 Pembroke Street (Cork city centre, near the General Post Office)",
+      "operatingEvidence": "\"Reserve A Table\" booking links; a #lovelocal note \"Since 1 Jan 2026\".",
+      "hours": "Lunch \"Monday – Saturday 11:30am – 4pm\"; dinner \"Monday – Friday 4:30pm – late\"; \"Closed Sundays except Bank Holidays.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Elbow Lane Brew and Smokehouse",
+      "kind": "meal",
+      "url": "https://www.elbowlane.ie/",
+      "sourceType": "operator's own site",
+      "address": "Elbow Lane Brew and Smokehouse, 4 Oliver Plunkett Street, Cork, Ireland.",
+      "operatingEvidence": "Online booking; footer \"© 2012–2026 Elbow Lane Brewhouse ltd.\"",
+      "hours": "\"Open 7 Days a week, 5pm–9:30pm (last reservations).\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The SpitJack (Washington Street)",
+      "kind": "meal",
+      "url": "https://www.thespitjack.com/",
+      "sourceType": "operator's own site",
+      "address": "34 Washington St, Cork, T12 RY96",
+      "operatingEvidence": "\"Christmas Menus have arrived\" banner, \"Book a Table\" links and a Monday to Friday \"Express Lunch\" at €19.99.",
+      "hours": "Breakfast/brunch from 09:00 Monday to Saturday (10:00 Sunday); lunch/brunch to 15:30; dinner from 17:00 daily, to 21:00-22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Fitzgerald's Bar (Imperial Hotel)",
+      "kind": "bar",
+      "url": "https://www.imperialhotelcork.com/dining/fitzgeraldsbar/",
+      "sourceType": "operator's own site",
+      "address": "Imperial Hotel, 76 South Mall, Cork, Ireland, T12 A2YT",
+      "operatingEvidence": "\"Drinks Menu October 2026\" and a December 2026 live music line-up; cocktails that \"put a modern spin on beloved classics\".",
+      "hours": "Monday to Thursday 4pm until close; Friday 3pm until close; Saturday and Sunday 2pm until close",
+      "confidence": "high"
+    },
+    {
+      "name": "Sober Lane",
+      "kind": "bar",
+      "url": "https://www.soberlane.ie/",
+      "sourceType": "operator's own site",
+      "address": "5 Sullivan's Quay, Cork, T12 H771",
+      "operatingEvidence": "Current cocktail list with prices (Espresso Martini €13.50) and weekly offers; footer \"© 2026 Sober Lane\".",
+      "hours": "Closed Monday; bar Tuesday and Wednesday 17:00-23:00, Thursday 17:00-23:30, Friday and Saturday 16:00-00:30, Sunday 16:00-22:00 (kitchen closes earlier)",
+      "confidence": "high"
+    },
+    {
+      "name": "The Lobby (The Metropole Hotel)",
+      "kind": "bar",
+      "url": "https://www.themetropolehotel.ie/",
+      "sourceType": "operator's own site",
+      "address": "MacCurtain Street, Victorian Quarter, Cork, T23 EEC3",
+      "operatingEvidence": "\"Book To Dine\" and \"Book To Stay\" buttons; \"on Thursday Friday and Saturday evenings we offer live music, small plates and great cocktails\". No dated 2026 text.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Butlers Chocolate Café (Oliver Plunkett Street)",
+      "kind": "cafe",
+      "url": "https://butlerschocolates.com/pages/butlers-chocolate-cafe-cork",
+      "sourceType": "operator's own site",
+      "address": "30 Oliver Plunkett Street, Cork, Ireland, T12 R68V",
+      "operatingEvidence": "Branch page with weekly hours; footer \"© 2026 Butlers Chocolates\".",
+      "hours": "Monday to Thursday 7:30am-6:00pm; Friday 7:30am-7:00pm; Saturday 8:00am-7:00pm; Sunday 11:00am-6:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Bakestone (Perry Street)",
+      "kind": "bakery",
+      "url": "https://www.bakestone.ie/",
+      "sourceType": "operator's own site",
+      "address": "Perry Street, T12TV04",
+      "operatingEvidence": "Branch hours published; Christmas hampers and online store mentioned. No dated 2026 text and no baked goods listed.",
+      "hours": "Monday to Friday 8am-4pm; Saturday 9am-5pm; Sunday and bank holidays 10am-4pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Grumpy Bakers (Washington Street)",
+      "kind": "bakery",
+      "url": "https://www.thegrumpybakers.ie/",
+      "sourceType": "operator's own site",
+      "address": "2 Washington Street, Centre, Cork, T12 C677",
+      "operatingEvidence": "Sourdough fermented \"for 36 to 48 hours\", croissants, Christmas puddings and mince pies; footer \"© 2026 The Grumpy Bakers\".",
+      "hours": "Wednesday to Friday 07:30-16:00; Saturday and Sunday 08:30-16:00; closed Monday and Tuesday",
+      "confidence": "high"
+    },
+    {
+      "name": "Cafe Gusto (Washington Street)",
+      "kind": "cafe",
+      "url": "https://www.cafegusto.com/",
+      "sourceType": "operator's own site",
+      "address": "3 Washington Street",
+      "operatingEvidence": "Branch hours published; footer \"© 2002–2026 Cafe Gusto Ltd.\"",
+      "hours": "Monday to Friday 07:00-15:00; Saturday 08:00-15:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Three Fools Coffee (Grand Parade)",
+      "kind": "cafe",
+      "url": "https://threefoolscoffee.ie/pages/contact",
+      "sourceType": "operator's own site",
+      "address": "Grand Parade, Centre, Cork, T12 X967",
+      "operatingEvidence": "Branch hours on contact page; footer \"© 2026, Three Fools Coffee\".",
+      "hours": "Monday to Friday 7:30-17:00; Saturday 9:00-17:00; Sunday 10:00-17:00",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "A neighborhood walk in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Cork waterfront, park, or main viewpoint",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A museum or cultural stop in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects Ireland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between A neighborhood walk in Cork and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free or low-cost walk through Your main base in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public park or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around A neighborhood walk in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for A neighborhood walk in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local driver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at A neighborhood walk in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A neighborhood walk in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Cork cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Ireland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A neighborhood walk in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A neighborhood walk in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A neighborhood walk in Cork and A local market, food hall, or shopping street",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Ireland near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A neighborhood walk in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Cork",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "English Market",
+      "reason": "Official site failed on every attempt (connection reset); Cork City Council market pages returned only navigation in the portion read. Not evidence of closure. Farmgate Café inside the market is confirmed separately.",
+      "url": "https://www.englishmarket.ie/"
+    },
+    {
+      "name": "Elizabeth Fort",
+      "reason": "Official site failed on repeated attempts (connection reset); not evidence of closure.",
+      "url": "https://www.elizabethfort.ie/"
+    },
+    {
+      "name": "Crawford Art Gallery",
+      "reason": "Official site: \"Crawford Art Gallery is now closed for redevelopment\"; closed since 22 September 2024, reopening expected in 2028.",
+      "url": "https://crawfordartgallery.ie/"
+    },
+    {
+      "name": "St Fin Barre's Cathedral",
+      "reason": "Certificate/TLS error on the official site; not bypassed.",
+      "url": "https://cathedral.cork.anglican.org/"
+    },
+    {
+      "name": "Franciscan Well Brewery",
+      "reason": "Certificate/TLS error on the official site; not bypassed.",
+      "url": "https://www.franciscanwellbrewery.com/"
+    },
+    {
+      "name": "Monk cocktail bar",
+      "reason": "No official website found; only listings and news.",
+      "url": ""
+    },
+    {
+      "name": "Hayfield Manor",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.hayfieldmanor.ie/"
+    },
+    {
+      "name": "The Montenotte Hotel",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.themontenottehotel.com/"
+    },
+    {
+      "name": "The River Lee Hotel",
+      "reason": "Official dining page refused automated reading (HTTP 403).",
+      "url": "https://doylecollection.com/hotels/the-river-lee-hotel/dining"
+    },
+    {
+      "name": "Cask",
+      "reason": "cask.ie shows a parked domain page with no venue content.",
+      "url": "https://www.cask.ie/"
+    },
+    {
+      "name": "Cork Coffee Roasters",
+      "reason": "corkcoffee.com redirects to a domain-sale page; no official site found.",
+      "url": "https://www.corkcoffee.com/"
+    },
+    {
+      "name": "Greene's",
+      "reason": "Domain did not resolve (DNS not found).",
+      "url": "https://www.greenesrestaurant.com/"
+    },
+    {
+      "name": "Liberty Grill",
+      "reason": "Domain did not resolve (DNS lookup failure).",
+      "url": "https://www.libertygrillcork.com/"
+    },
+    {
+      "name": "Nash 19",
+      "reason": "nash19.com redirects to a domain-auction page.",
+      "url": "https://www.nash19.com/"
+    },
+    {
+      "name": "O'Conaill Chocolate",
+      "reason": "Official site under construction (\"Site will be available soon\"); no address or hours.",
+      "url": "https://www.oconaillchocolate.ie/"
+    },
+    {
+      "name": "Paladar",
+      "reason": "Address published (6 Bridge St) but no opening hours, no dated 2026 content or other current-operation evidence.",
+      "url": "https://www.paladar.ie/"
+    },
+    {
+      "name": "Isaacs Restaurant",
+      "reason": "Home page shows no address or hours; contact page returned 404.",
+      "url": "https://www.isaacsrestaurant.ie/"
+    },
+    {
+      "name": "Izz Cafe",
+      "reason": "Official site returned no readable content.",
+      "url": "https://www.izzcafe.com/"
+    },
+    {
+      "name": "Spike Island",
+      "reason": "No dated 2026 content (footer ©2025); visit page gives seasons up to November but does not mention December or January, so current operation is not shown.",
+      "url": "https://www.spikeislandcork.ie/visit-us/"
+    },
+    {
+      "name": "The Kingsley",
+      "reason": "Official site gives no full postal address (only \"Victoria Cross, Cork\" for the spa).",
+      "url": "https://www.thekingsley.ie/contact-us/"
+    },
+    {
+      "name": "Electric",
+      "reason": "Official site returned no readable content.",
+      "url": "https://www.electriccork.com/"
+    },
+    {
+      "name": "Cornstore",
+      "reason": "Official site returned no readable content.",
+      "url": "https://www.cornstore.ie/"
+    },
+    {
+      "name": "Fenn's Quay",
+      "reason": "Domain did not resolve (DNS not found).",
+      "url": "https://www.fennsquay.ie/"
+    },
+    {
+      "name": "Arthur Mayne's",
+      "reason": "Domain did not resolve (DNS not found).",
+      "url": "https://www.arthurmaynes.com/"
+    },
+    {
+      "name": "Dukes Coffee Company",
+      "reason": "No working official site (dukescoffee.ie did not resolve).",
+      "url": "https://www.dukescoffee.ie/"
+    },
+    {
+      "name": "Soma Coffee",
+      "reason": "Domain did not resolve (DNS not found).",
+      "url": "https://www.somacoffee.ie/"
+    },
+    {
+      "name": "Alchemy Coffee & Books",
+      "reason": "Domain did not resolve (DNS not found).",
+      "url": "https://www.alchemycoffee.ie/"
+    },
+    {
+      "name": "Filter (George's Quay)",
+      "reason": "No official website found; only social media and reviews, which are not accepted as evidence.",
+      "url": ""
+    },
+    {
+      "name": "Arbutus Breads",
+      "reason": "No official website found; listed as a wholesale bakery.",
+      "url": ""
+    },
+    {
+      "name": "Priory Coffee",
+      "reason": "Domain tried did not resolve; no official site confirmed.",
+      "url": "https://www.prioryfoods.ie/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Cork City Gaol",
+        "St Anne's Church, Shandon",
+        "The Glucksman",
+        "Blackrock Castle Observatory"
+      ],
+      "bestFirstTimers": [
+        "St Anne's Church, Shandon",
+        "Cork City Gaol",
+        "Farmgate Café",
+        "The Butter Museum"
+      ],
+      "bestRestaurants": [
+        "Café Paradiso",
+        "Goldie",
+        "Market Lane",
+        "Farmgate Café"
+      ],
+      "bestBudget": [
+        "The Glucksman",
+        "Cork Public Museum",
+        "Marina Market",
+        "Three Fools Coffee (Grand Parade)"
+      ],
+      "bestLuxury": [
+        "Café Paradiso",
+        "Goldie",
+        "Fitzgerald's Bar (Imperial Hotel)",
+        "Cork Opera House"
+      ],
+      "bestCouples": [
+        "Café Paradiso",
+        "Sober Lane",
+        "Cork Opera House",
+        "Nano Nagle Place"
+      ],
+      "bestKids": [
+        "Fota Wildlife Park",
+        "Blackrock Castle Observatory",
+        "Marina Market",
+        "Cork City Gaol"
+      ],
+      "bestSolo": [
+        "The Glucksman",
+        "Nano Nagle Place",
+        "Farmgate Café",
+        "Three Fools Coffee (Grand Parade)"
+      ],
+      "bestUnique": [
+        "The Butter Museum",
+        "Blackrock Castle Observatory",
+        "Cork City Gaol",
+        "Elbow Lane Brew and Smokehouse"
+      ],
+      "bestBreakfast": [
+        "Farmgate Café",
+        "The SpitJack (Washington Street)",
+        "Cafe Gusto (Washington Street)",
+        "Bakestone (Perry Street)"
+      ],
+      "bestLunch": [
+        "Farmgate Café",
+        "Market Lane",
+        "Orso",
+        "The SpitJack (Washington Street)"
+      ],
+      "bestDinner": [
+        "Goldie",
+        "Café Paradiso",
+        "Elbow Lane Brew and Smokehouse",
+        "Market Lane"
+      ],
+      "bestCocktails": [
+        "Fitzgerald's Bar (Imperial Hotel)",
+        "Sober Lane",
+        "The Lobby (The Metropole Hotel)"
+      ],
+      "bestBakeries": [
+        "The Grumpy Bakers (Washington Street)",
+        "Bakestone (Perry Street)",
+        "Butlers Chocolate Café (Oliver Plunkett Street)"
+      ],
+      "bestCoffee": [
+        "Three Fools Coffee (Grand Parade)",
+        "Cafe Gusto (Washington Street)",
+        "Butlers Chocolate Café (Oliver Plunkett Street)",
+        "Farmgate Café"
+      ]
+    },
+    "queries": {
+      "Cork City Gaol": "Cork City Gaol Convent Avenue Sunday's Well Cork",
+      "St Anne's Church, Shandon": "St Anne's Church Church Street Shandon Cork",
+      "The Glucksman": "The Glucksman University College Cork Western Road Cork",
+      "Nano Nagle Place": "Nano Nagle Place Douglas Street Cork",
+      "Blackrock Castle Observatory": "Blackrock Castle Observatory Castle Road Blackrock Cork",
+      "Fota Wildlife Park": "Fota Wildlife Park Fota Island Carrigtwohill Cork",
+      "The Butter Museum": "The Butter Museum O'Connell Square Shandon Cork",
+      "Cork Public Museum": "Cork Public Museum Fitzgerald's Park Mardyke Cork",
+      "Cork Opera House": "Cork Opera House Emmet Place Cork",
+      "Marina Market": "Marina Market Centre Park Road Cork",
+      "Farmgate Café": "Farmgate Café English Market Princes Street Cork",
+      "Café Paradiso": "Café Paradiso 16 Lancaster Quay Cork",
+      "Market Lane": "Market Lane 5 Oliver Plunkett Street Cork",
+      "Goldie": "Goldie 128 Oliver Plunkett Street Cork",
+      "Orso": "Orso 8 Pembroke Street Cork",
+      "Elbow Lane Brew and Smokehouse": "Elbow Lane Brew and Smokehouse 4 Oliver Plunkett Street Cork",
+      "The SpitJack (Washington Street)": "The SpitJack 34 Washington Street Cork",
+      "Fitzgerald's Bar (Imperial Hotel)": "Imperial Hotel 76 South Mall Cork",
+      "Sober Lane": "Sober Lane 5 Sullivan's Quay Cork",
+      "The Lobby (The Metropole Hotel)": "The Metropole Hotel MacCurtain Street Cork",
+      "Butlers Chocolate Café (Oliver Plunkett Street)": "Butlers Chocolate Café 30 Oliver Plunkett Street Cork",
+      "Bakestone (Perry Street)": "Bakestone Perry Street Cork",
+      "The Grumpy Bakers (Washington Street)": "The Grumpy Bakers 2 Washington Street Cork",
+      "Cafe Gusto (Washington Street)": "Cafe Gusto 3 Washington Street Cork",
+      "Three Fools Coffee (Grand Parade)": "Three Fools Coffee Grand Parade Cork"
+    },
+    "summary": "A gaol, a church tower, galleries and museums, with breakfast cafés, bakeries, dinners and cocktail bars in Cork, all checked against their own websites.",
+    "highlights": [
+      "St Anne's Church, Shandon",
+      "Cork City Gaol",
+      "The Glucksman",
+      "Fota Wildlife Park"
+    ],
+    "tip": "Plan Mondays around Cork City Gaol, which opens daily from 10am to 4pm, because The Glucksman and Cork Public Museum are both closed on Mondays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays are thin",
+        "copy": "The Glucksman, Cork Public Museum and Sober Lane are closed on Mondays, and The Grumpy Bakers on Washington Street is closed on Mondays and Tuesdays. Cork Public Museum also closes on Sundays and bank holiday weekends."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book dinner ahead",
+        "copy": "Café Paradiso serves dinner Tuesday to Saturday and takes online reservations, and Goldie lists regular dinner hours Wednesday to Saturday. Cork City Gaol sells self-guided tour tickets online, with adult entry at €12.00."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "No booking needed",
+        "copy": "Blackrock Castle Observatory says \"No booking required – walk ins welcome!\", and Fota Wildlife Park says you can arrive and pay at the gate. The Glucksman and Cork Public Museum are free to enter."
+      },
+      {
+        "label": "Rules",
+        "value": "Dogs and last entry",
+        "copy": "Fota Wildlife Park does not allow dogs, including guide dogs and assistance animals, while Marina Market calls itself dog-friendly. St Anne's Church, Shandon has last entry at 14:30 and The Butter Museum at 15:30."
+      }
+    ],
+    "dek": "Climb the Shandon tower before mid-afternoon, keep Mondays for Cork City Gaol, and book Café Paradiso or Goldie before you arrive.",
+    "intro": [
+      "Cork rewards you for walking between its hill districts and its river quays. On the north side, St Anne's Church in Shandon publishes current visiting hours of 11:00 to 15:00 from Monday to Saturday and 12:00 to 15:00 on Sunday, with last entry at 14:30, so climb the tower early in the afternoon. Nearby on O'Connell Square, The Butter Museum charges adults €5.00 and has last admission at 15:30. Across the river, Cork City Gaol in Sunday's Well says it is open daily from 10am to 4pm, with a guided tour at 2pm.",
+      "For galleries, The Glucksman at University College Cork has free entry with a suggested €5 donation and opens 11am to 5pm, Tuesday to Sunday. Its exhibition Tidal Flows runs from 28 November 2026 to 11 April 2027. Cork Public Museum in Fitzgerald's Park is also free, opening Tuesday to Friday 10am to 4pm and Saturday 11am to 4pm, and closed on Mondays, Sundays and bank holiday weekends. Nano Nagle Place on Douglas Street publishes museum hours from Tuesday to Sunday, opening at 9:30am at weekends. Crawford Art Gallery is closed for redevelopment and is preparing to reopen in 2028.",
+      "Eating well starts upstairs in the English Market at Farmgate Café, which serves breakfast from 9am Tuesday to Friday, stays closed on Sundays and takes online bookings. For dinner, Café Paradiso on Lancaster Quay serves a six-course menu at €72 per person from Tuesday to Saturday, with a vegan version if you tell them in advance. Goldie on Oliver Plunkett Street opens Wednesday to Saturday from 5pm and builds its daily menu around small day boats and local producers. Elbow Lane Brew and Smokehouse, also on Oliver Plunkett Street, opens seven days a week, with last reservations at 9:30pm.",
+      "Families can head out to Fota Wildlife Park in East Cork, which opens daily from 9.30am apart from a short closure over Christmas, lets you pay at the gate and allows picnics, though not dogs, including assistance animals. Blackrock Castle Observatory welcomes walk-ins daily from 10:00 to 18:00. In the evening, Cork Opera House stages the panto Beauty and The Beast until 17 January 2027. For a drink afterwards, Sober Lane on Sullivan's Quay pours cocktails from Tuesday to Sunday and closes on Mondays, while Fitzgerald's Bar at the Imperial Hotel on South Mall opens from 2pm at weekends."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Climb the tower at St Anne's Church, Shandon before its 14:30 last entry, then cross to Cork City Gaol, which opens daily from 10am to 4pm."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Farmgate Café in the English Market, served from 9am Tuesday to Friday, then walk to The Glucksman, which opens at 11am and is closed on Mondays."
+      ],
+      [
+        "Before booking",
+        "Café Paradiso serves dinner Tuesday to Saturday and Goldie lists regular hours Wednesday to Saturday, so reserve online before you fix your evenings."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and holiday hours (for example Christmas closures at Fota Wildlife Park, The Butter Museum and Farmgate Café) differ from the weekly hours quoted. The English Market and Elizabeth Fort sites could not be read (connection reset); St Fin Barre's Cathedral and Franciscan Well returned certificate errors; Hayfield Manor, The Montenotte and The River Lee Hotel refused automated reading (HTTP 403). Partly published: Fota Wildlife Park gives no closing time; Cork Opera House gives no box office hours; The Metropole Hotel gives no bar hours; Bakestone, Marina Market and The Metropole Hotel show no dated 2026 text; Cork Public Museum's location page labels its hours \"Opening Times 2023\", while its current opening-hours page carries no year; Blackrock Castle Observatory's event dates carry no stated year; Nano Nagle Place does not list Monday hours.",
+  "injectionLikeText": []
+}

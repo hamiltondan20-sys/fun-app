@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 227.
+- Source-verified (complete dated evidence format): 228.
 - Classifier-passed (published, not fully documented in that format): 60.
-- Held back: 222.
-- Published destinations: 287; country hubs: 20; sitemap URLs: 316.
+- Held back: 221.
+- Published destinations: 288; country hubs: 20; sitemap URLs: 317.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -148,7 +148,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Cordoba, Spain | cordoba | source-verified | source-checked | 28 | 45 | 15 | 15 | None |
 | Cordoba, Argentina | cordoba-argentina | classifier-passed | not-reviewed | 0 | 12 | 15 | 3 | None |
 | Corfu, Greece | corfu | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Cork, Ireland | cork | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Cork, Ireland | cork | source-verified | source-checked | 25 | 56 | 15 | 15 | None |
 | Cozumel, Mexico | cozumel | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Crete, Greece | crete | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |
 | Cuba, Cuba | cuba | classifier-passed | not-reviewed | 0 | 6 | 15 | 4 | None |

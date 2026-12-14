@@ -23970,4 +23970,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 14, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Cork, Ireland: source review of 2026-12-14 (docs/content-research/cork-2026-12-14.md).
+  {
+    const cityKey = "Cork, Ireland";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Cork City Gaol","St Anne's Church, Shandon","The Glucksman","Blackrock Castle Observatory"],
+      bestFirstTimers: ["St Anne's Church, Shandon","Cork City Gaol","Farmgate Café","The Butter Museum"],
+      bestRestaurants: ["Café Paradiso","Goldie","Market Lane","Farmgate Café"],
+      bestBudget: ["The Glucksman","Cork Public Museum","Marina Market","Three Fools Coffee (Grand Parade)"],
+      bestLuxury: ["Café Paradiso","Goldie","Fitzgerald's Bar (Imperial Hotel)","Cork Opera House"],
+      bestCouples: ["Café Paradiso","Sober Lane","Cork Opera House","Nano Nagle Place"],
+      bestKids: ["Fota Wildlife Park","Blackrock Castle Observatory","Marina Market","Cork City Gaol"],
+      bestSolo: ["The Glucksman","Nano Nagle Place","Farmgate Café","Three Fools Coffee (Grand Parade)"],
+      bestUnique: ["The Butter Museum","Blackrock Castle Observatory","Cork City Gaol","Elbow Lane Brew and Smokehouse"],
+      bestBreakfast: ["Farmgate Café","The SpitJack (Washington Street)","Cafe Gusto (Washington Street)","Bakestone (Perry Street)"],
+      bestLunch: ["Farmgate Café","Market Lane","Orso","The SpitJack (Washington Street)"],
+      bestDinner: ["Goldie","Café Paradiso","Elbow Lane Brew and Smokehouse","Market Lane"],
+      bestCocktails: ["Fitzgerald's Bar (Imperial Hotel)","Sober Lane","The Lobby (The Metropole Hotel)"],
+      bestBakeries: ["The Grumpy Bakers (Washington Street)","Bakestone (Perry Street)","Butlers Chocolate Café (Oliver Plunkett Street)"],
+      bestCoffee: ["Three Fools Coffee (Grand Parade)","Cafe Gusto (Washington Street)","Butlers Chocolate Café (Oliver Plunkett Street)","Farmgate Café"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Cork City Gaol": "Cork City Gaol Convent Avenue Sunday's Well Cork",
+      "St Anne's Church, Shandon": "St Anne's Church Church Street Shandon Cork",
+      "The Glucksman": "The Glucksman University College Cork Western Road Cork",
+      "Blackrock Castle Observatory": "Blackrock Castle Observatory Castle Road Blackrock Cork",
+      "Farmgate Café": "Farmgate Café English Market Princes Street Cork",
+      "The Butter Museum": "The Butter Museum O'Connell Square Shandon Cork",
+      "Café Paradiso": "Café Paradiso 16 Lancaster Quay Cork",
+      "Goldie": "Goldie 128 Oliver Plunkett Street Cork",
+      "Market Lane": "Market Lane 5 Oliver Plunkett Street Cork",
+      "Cork Public Museum": "Cork Public Museum Fitzgerald's Park Mardyke Cork",
+      "Marina Market": "Marina Market Centre Park Road Cork",
+      "Three Fools Coffee (Grand Parade)": "Three Fools Coffee Grand Parade Cork",
+      "Fitzgerald's Bar (Imperial Hotel)": "Imperial Hotel 76 South Mall Cork",
+      "Cork Opera House": "Cork Opera House Emmet Place Cork",
+      "Sober Lane": "Sober Lane 5 Sullivan's Quay Cork",
+      "Nano Nagle Place": "Nano Nagle Place Douglas Street Cork",
+      "Fota Wildlife Park": "Fota Wildlife Park Fota Island Carrigtwohill Cork",
+      "Elbow Lane Brew and Smokehouse": "Elbow Lane Brew and Smokehouse 4 Oliver Plunkett Street Cork",
+      "The SpitJack (Washington Street)": "The SpitJack 34 Washington Street Cork",
+      "Cafe Gusto (Washington Street)": "Cafe Gusto 3 Washington Street Cork",
+      "Bakestone (Perry Street)": "Bakestone Perry Street Cork",
+      "Orso": "Orso 8 Pembroke Street Cork",
+      "The Lobby (The Metropole Hotel)": "The Metropole Hotel MacCurtain Street Cork",
+      "The Grumpy Bakers (Washington Street)": "The Grumpy Bakers 2 Washington Street Cork",
+      "Butlers Chocolate Café (Oliver Plunkett Street)": "Butlers Chocolate Café 30 Oliver Plunkett Street Cork"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Cork" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "A gaol, a church tower, galleries and museums, with breakfast cafés, bakeries, dinners and cocktail bars in Cork, all checked against their own websites.";
+    cityGuide.highlights = ["St Anne's Church, Shandon","Cork City Gaol","The Glucksman","Fota Wildlife Park"];
+    cityGuide.tip = "Plan Mondays around Cork City Gaol, which opens daily from 10am to 4pm, because The Glucksman and Cork Public Museum are both closed on Mondays.";
+    data.destinationFacts[cityKey] = "Plan Mondays around Cork City Gaol, which opens daily from 10am to 4pm, because The Glucksman and Cork Public Museum are both closed on Mondays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "A gaol, a church tower, galleries and museums, with breakfast cafés, bakeries, dinners and cocktail bars in Cork, all checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays are thin",
+        "copy": "The Glucksman, Cork Public Museum and Sober Lane are closed on Mondays, and The Grumpy Bakers on Washington Street is closed on Mondays and Tuesdays. Cork Public Museum also closes on Sundays and bank holiday weekends."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book dinner ahead",
+        "copy": "Café Paradiso serves dinner Tuesday to Saturday and takes online reservations, and Goldie lists regular dinner hours Wednesday to Saturday. Cork City Gaol sells self-guided tour tickets online, with adult entry at €12.00."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "No booking needed",
+        "copy": "Blackrock Castle Observatory says \"No booking required – walk ins welcome!\", and Fota Wildlife Park says you can arrive and pay at the gate. The Glucksman and Cork Public Museum are free to enter."
+      },
+      {
+        "label": "Rules",
+        "value": "Dogs and last entry",
+        "copy": "Fota Wildlife Park does not allow dogs, including guide dogs and assistance animals, while Marina Market calls itself dog-friendly. St Anne's Church, Shandon has last entry at 14:30 and The Butter Museum at 15:30."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Climb the Shandon tower before mid-afternoon, keep Mondays for Cork City Gaol, and book Café Paradiso or Goldie before you arrive.",
+      intro: [
+        "Cork rewards you for walking between its hill districts and its river quays. On the north side, St Anne's Church in Shandon publishes current visiting hours of 11:00 to 15:00 from Monday to Saturday and 12:00 to 15:00 on Sunday, with last entry at 14:30, so climb the tower early in the afternoon. Nearby on O'Connell Square, The Butter Museum charges adults €5.00 and has last admission at 15:30. Across the river, Cork City Gaol in Sunday's Well says it is open daily from 10am to 4pm, with a guided tour at 2pm.",
+        "For galleries, The Glucksman at University College Cork has free entry with a suggested €5 donation and opens 11am to 5pm, Tuesday to Sunday. Its exhibition Tidal Flows runs from 28 November 2026 to 11 April 2027. Cork Public Museum in Fitzgerald's Park is also free, opening Tuesday to Friday 10am to 4pm and Saturday 11am to 4pm, and closed on Mondays, Sundays and bank holiday weekends. Nano Nagle Place on Douglas Street publishes museum hours from Tuesday to Sunday, opening at 9:30am at weekends. Crawford Art Gallery is closed for redevelopment and is preparing to reopen in 2028.",
+        "Eating well starts upstairs in the English Market at Farmgate Café, which serves breakfast from 9am Tuesday to Friday, stays closed on Sundays and takes online bookings. For dinner, Café Paradiso on Lancaster Quay serves a six-course menu at €72 per person from Tuesday to Saturday, with a vegan version if you tell them in advance. Goldie on Oliver Plunkett Street opens Wednesday to Saturday from 5pm and builds its daily menu around small day boats and local producers. Elbow Lane Brew and Smokehouse, also on Oliver Plunkett Street, opens seven days a week, with last reservations at 9:30pm.",
+        "Families can head out to Fota Wildlife Park in East Cork, which opens daily from 9.30am apart from a short closure over Christmas, lets you pay at the gate and allows picnics, though not dogs, including assistance animals. Blackrock Castle Observatory welcomes walk-ins daily from 10:00 to 18:00. In the evening, Cork Opera House stages the panto Beauty and The Beast until 17 January 2027. For a drink afterwards, Sober Lane on Sullivan's Quay pours cocktails from Tuesday to Sunday and closes on Mondays, while Fitzgerald's Bar at the Imperial Hotel on South Mall opens from 2pm at weekends."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Climb the tower at St Anne's Church, Shandon before its 14:30 last entry, then cross to Cork City Gaol, which opens daily from 10am to 4pm."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Farmgate Café in the English Market, served from 9am Tuesday to Friday, then walk to The Glucksman, which opens at 11am and is closed on Mondays."
+        ],
+        [
+          "Before booking",
+          "Café Paradiso serves dinner Tuesday to Saturday and Goldie lists regular hours Wednesday to Saturday, so reserve online before you fix your evenings."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 14, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

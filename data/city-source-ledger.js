@@ -5,6 +5,709 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Cork, Ireland": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-14",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and holiday hours (for example Christmas closures at Fota Wildlife Park, The Butter Museum and Farmgate Café) differ from the weekly hours quoted. The English Market and Elizabeth Fort sites could not be read (connection reset); St Fin Barre's Cathedral and Franciscan Well returned certificate errors; Hayfield Manor, The Montenotte and The River Lee Hotel refused automated reading (HTTP 403). Partly published: Fota Wildlife Park gives no closing time; Cork Opera House gives no box office hours; The Metropole Hotel gives no bar hours; Bakestone, Marina Market and The Metropole Hotel show no dated 2026 text; Cork Public Museum's location page labels its hours \"Opening Times 2023\", while its current opening-hours page carries no year; Blackrock Castle Observatory's event dates carry no stated year; Nano Nagle Place does not list Monday hours.",
+    "sourceUrls": [
+      "docs/content-research/cork-2026-12-14.md",
+      "docs/content-research/cork-2026-12-14.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "A neighborhood walk in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Cork waterfront, park, or main viewpoint",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or cultural stop in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects Ireland",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A neighborhood walk in Cork and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost walk through Your main base in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public park or viewpoint near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around A neighborhood walk in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for A neighborhood walk in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local driver",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at A neighborhood walk in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A neighborhood walk in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Cork cafe or market",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Ireland",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A neighborhood walk in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A neighborhood walk in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A neighborhood walk in Cork and A local market, food hall, or shopping street",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Ireland near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A neighborhood walk in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Cork",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "English Market",
+        "url": "https://www.englishmarket.ie/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site failed on every attempt (connection reset); Cork City Council market pages returned only navigation in the portion read. Not evidence of closure. Farmgate Café inside the market is confirmed separately."
+      },
+      {
+        "name": "Elizabeth Fort",
+        "url": "https://www.elizabethfort.ie/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site failed on repeated attempts (connection reset); not evidence of closure."
+      },
+      {
+        "name": "Crawford Art Gallery",
+        "url": "https://crawfordartgallery.ie/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site: \"Crawford Art Gallery is now closed for redevelopment\"; closed since 22 September 2024, reopening expected in 2028."
+      },
+      {
+        "name": "St Fin Barre's Cathedral",
+        "url": "https://cathedral.cork.anglican.org/",
+        "checkedOn": "2026-12-14",
+        "reason": "Certificate/TLS error on the official site; not bypassed."
+      },
+      {
+        "name": "Franciscan Well Brewery",
+        "url": "https://www.franciscanwellbrewery.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Certificate/TLS error on the official site; not bypassed."
+      },
+      {
+        "name": "Monk cocktail bar",
+        "checkedOn": "2026-12-14",
+        "reason": "No official website found; only listings and news."
+      },
+      {
+        "name": "Hayfield Manor",
+        "url": "https://www.hayfieldmanor.ie/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "The Montenotte Hotel",
+        "url": "https://www.themontenottehotel.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "The River Lee Hotel",
+        "url": "https://doylecollection.com/hotels/the-river-lee-hotel/dining",
+        "checkedOn": "2026-12-14",
+        "reason": "Official dining page refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Cask",
+        "url": "https://www.cask.ie/",
+        "checkedOn": "2026-12-14",
+        "reason": "cask.ie shows a parked domain page with no venue content."
+      },
+      {
+        "name": "Cork Coffee Roasters",
+        "url": "https://www.corkcoffee.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "corkcoffee.com redirects to a domain-sale page; no official site found."
+      },
+      {
+        "name": "Greene's",
+        "url": "https://www.greenesrestaurant.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Domain did not resolve (DNS not found)."
+      },
+      {
+        "name": "Liberty Grill",
+        "url": "https://www.libertygrillcork.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Domain did not resolve (DNS lookup failure)."
+      },
+      {
+        "name": "Nash 19",
+        "url": "https://www.nash19.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "nash19.com redirects to a domain-auction page."
+      },
+      {
+        "name": "O'Conaill Chocolate",
+        "url": "https://www.oconaillchocolate.ie/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site under construction (\"Site will be available soon\"); no address or hours."
+      },
+      {
+        "name": "Paladar",
+        "url": "https://www.paladar.ie/",
+        "checkedOn": "2026-12-14",
+        "reason": "Address published (6 Bridge St) but no opening hours, no dated 2026 content or other current-operation evidence."
+      },
+      {
+        "name": "Isaacs Restaurant",
+        "url": "https://www.isaacsrestaurant.ie/",
+        "checkedOn": "2026-12-14",
+        "reason": "Home page shows no address or hours; contact page returned 404."
+      },
+      {
+        "name": "Izz Cafe",
+        "url": "https://www.izzcafe.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site returned no readable content."
+      },
+      {
+        "name": "Spike Island",
+        "url": "https://www.spikeislandcork.ie/visit-us/",
+        "checkedOn": "2026-12-14",
+        "reason": "No dated 2026 content (footer ©2025); visit page gives seasons up to November but does not mention December or January, so current operation is not shown."
+      },
+      {
+        "name": "The Kingsley",
+        "url": "https://www.thekingsley.ie/contact-us/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site gives no full postal address (only \"Victoria Cross, Cork\" for the spa)."
+      },
+      {
+        "name": "Electric",
+        "url": "https://www.electriccork.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site returned no readable content."
+      },
+      {
+        "name": "Cornstore",
+        "url": "https://www.cornstore.ie/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site returned no readable content."
+      },
+      {
+        "name": "Fenn's Quay",
+        "url": "https://www.fennsquay.ie/",
+        "checkedOn": "2026-12-14",
+        "reason": "Domain did not resolve (DNS not found)."
+      },
+      {
+        "name": "Arthur Mayne's",
+        "url": "https://www.arthurmaynes.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Domain did not resolve (DNS not found)."
+      },
+      {
+        "name": "Dukes Coffee Company",
+        "url": "https://www.dukescoffee.ie/",
+        "checkedOn": "2026-12-14",
+        "reason": "No working official site (dukescoffee.ie did not resolve)."
+      },
+      {
+        "name": "Soma Coffee",
+        "url": "https://www.somacoffee.ie/",
+        "checkedOn": "2026-12-14",
+        "reason": "Domain did not resolve (DNS not found)."
+      },
+      {
+        "name": "Alchemy Coffee & Books",
+        "url": "https://www.alchemycoffee.ie/",
+        "checkedOn": "2026-12-14",
+        "reason": "Domain did not resolve (DNS not found)."
+      },
+      {
+        "name": "Filter (George's Quay)",
+        "checkedOn": "2026-12-14",
+        "reason": "No official website found; only social media and reviews, which are not accepted as evidence."
+      },
+      {
+        "name": "Arbutus Breads",
+        "checkedOn": "2026-12-14",
+        "reason": "No official website found; listed as a wholesale bakery."
+      },
+      {
+        "name": "Priory Coffee",
+        "url": "https://www.prioryfoods.ie/",
+        "checkedOn": "2026-12-14",
+        "reason": "Domain tried did not resolve; no official site confirmed."
+      }
+    ],
+    "placeSources": {
+      "Cork City Gaol": {
+        "url": "https://corkcitygaol.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Online booking for self-guided tours at bookings.corkcitygaol.com; adult ticket \"€12.00\", family \"€37.00\"; footer \"©2026 Copyright - Cork City Gaol\"."
+      },
+      "St Anne's Church, Shandon": {
+        "url": "https://www.stanneshandon.ie/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Dated services for December 2026, e.g. \"Lessons & Carols: Tuesday 15 December 2026\"; \"Book Tickets\" link."
+      },
+      "The Glucksman": {
+        "url": "https://www.glucksman.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Current exhibition \"Tidal Flows\", 28 November 2026 to 11 April 2027; \"Free Entry / Suggested Donation €5\"."
+      },
+      "Nano Nagle Place": {
+        "url": "https://nanonagleplace.ie/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "2026 events listed, including \"Illumination Installation: Be The Light, 17th December 2026\" in the gardens; \"Book Tickets\" link."
+      },
+      "Blackrock Castle Observatory": {
+        "url": "https://www.bco.ie/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Published prices (adult \"€11\", family \"€32\") and \"No booking required – walk ins welcome!\"; event listing (NOVUM) without a stated year."
+      },
+      "Fota Wildlife Park": {
+        "url": "https://www.fotawildlife.ie/pages/contact-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "News dated Dec 10, 2026 (\"Meet Po and Chai\", red panda cubs); FAQ: \"visitors may simply arrive and pay at the gate\"."
+      },
+      "The Butter Museum": {
+        "url": "https://thebuttermuseum.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Posts dated 13 November 2026 and 3 November 2026; adult admission \"€5.00\"."
+      },
+      "Cork Public Museum": {
+        "url": "https://www.corkcity.ie/en/cork-public-museum/visit/opening-hours/",
+        "sourceType": "official public operator (Cork City Council)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Council opening-hours page (no year label) publishes current times and \"Admission is free.\" The separate location page labels the same hours \"Opening Times 2023\"."
+      },
+      "Cork Opera House": {
+        "url": "https://www.corkoperahouse.ie/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Panto \"Beauty and The Beast\", Wed 25 Nov 2026 to Sun 17 Jan 2027, from €35; 2027 shows on sale."
+      },
+      "Marina Market": {
+        "url": "https://www.marinamarket.ie/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Lists \"over 35 amazing food & drink vendors\" and \"Dog-friendly\"; no dated 2026 text on the page."
+      },
+      "Farmgate Café": {
+        "url": "https://farmgatecork.ie/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "\"Winter Hours 2026–27\" notice and news \"Now open for Monday Lunch\" (21 Feb 2026); online booking link."
+      },
+      "Café Paradiso": {
+        "url": "https://paradiso.restaurant/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Six-course menu \"€72 per person\"; \"reserve a table online now\"; footer \"© 1993–2026\"."
+      },
+      "Market Lane": {
+        "url": "https://www.marketlane.ie/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Links to a Christmas menu and \"Reserve a table\"; a \"2025-26\" award badge; no other dated 2026 text."
+      },
+      "Goldie": {
+        "url": "https://www.goldie.ie/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "December 2026 opening days listed and \"December bookings now open\"; menu sourced from \"small day boats and local producers\"."
+      },
+      "Orso": {
+        "url": "https://www.orso.ie/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "\"Reserve A Table\" booking links; a #lovelocal note \"Since 1 Jan 2026\"."
+      },
+      "Elbow Lane Brew and Smokehouse": {
+        "url": "https://www.elbowlane.ie/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Online booking; footer \"© 2012–2026 Elbow Lane Brewhouse ltd.\""
+      },
+      "The SpitJack (Washington Street)": {
+        "url": "https://www.thespitjack.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "\"Christmas Menus have arrived\" banner, \"Book a Table\" links and a Monday to Friday \"Express Lunch\" at €19.99."
+      },
+      "Fitzgerald's Bar (Imperial Hotel)": {
+        "url": "https://www.imperialhotelcork.com/dining/fitzgeraldsbar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "\"Drinks Menu October 2026\" and a December 2026 live music line-up; cocktails that \"put a modern spin on beloved classics\"."
+      },
+      "Sober Lane": {
+        "url": "https://www.soberlane.ie/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Current cocktail list with prices (Espresso Martini €13.50) and weekly offers; footer \"© 2026 Sober Lane\"."
+      },
+      "The Lobby (The Metropole Hotel)": {
+        "url": "https://www.themetropolehotel.ie/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "\"Book To Dine\" and \"Book To Stay\" buttons; \"on Thursday Friday and Saturday evenings we offer live music, small plates and great cocktails\". No dated 2026 text."
+      },
+      "Butlers Chocolate Café (Oliver Plunkett Street)": {
+        "url": "https://butlerschocolates.com/pages/butlers-chocolate-cafe-cork",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Branch page with weekly hours; footer \"© 2026 Butlers Chocolates\"."
+      },
+      "Bakestone (Perry Street)": {
+        "url": "https://www.bakestone.ie/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Branch hours published; Christmas hampers and online store mentioned. No dated 2026 text and no baked goods listed."
+      },
+      "The Grumpy Bakers (Washington Street)": {
+        "url": "https://www.thegrumpybakers.ie/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Sourdough fermented \"for 36 to 48 hours\", croissants, Christmas puddings and mince pies; footer \"© 2026 The Grumpy Bakers\"."
+      },
+      "Cafe Gusto (Washington Street)": {
+        "url": "https://www.cafegusto.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Branch hours published; footer \"© 2002–2026 Cafe Gusto Ltd.\""
+      },
+      "Three Fools Coffee (Grand Parade)": {
+        "url": "https://threefoolscoffee.ie/pages/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Branch hours on contact page; footer \"© 2026, Three Fools Coffee\"."
+      }
+    }
+  },
   "Manchester, United Kingdom": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-14",
