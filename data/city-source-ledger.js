@@ -5,6 +5,626 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Belfast, United Kingdom": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-14",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Crown Liquor Saloon, Hadskis and Maggie May's refused automated reading (HTTP 403), Kaffe O returned a TLS error, and a James Street domain did not resolve, so none were confirmed; no official sites were found for Bakari or The Spaniard. Hours were not published on the pages read for St Anne's Cathedral, Deanes at Queens, the Merchant Hotel's Great Room and Cocktail Bar, or the Bullitt Hotel's Taylor & Clay, Rattlebag and Tetto. Mourne Seafood Bar's hours are labelled Christmas operating hours. W5's seasonal hours page was not read. The Muddlers Club and Sawers showed no dated 2026 content, and the Palm House and Tropical Ravine status was not checked.",
+    "sourceUrls": [
+      "docs/content-research/belfast-2026-12-14.md",
+      "docs/content-research/belfast-2026-12-14.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "The Crown Liquor Saloon",
+        "url": "https://www.nicholsonspubs.co.uk/restaurants/northernireland/thecrownliquorsaloonbelfast",
+        "checkedOn": "2026-12-14",
+        "reason": "Official page returned HTTP 403 to automated fetch; not bypassed. Not evidence of closure."
+      },
+      {
+        "name": "Hadskis",
+        "url": "https://www.hadskis.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site returned HTTP 403 to automated fetch; not bypassed."
+      },
+      {
+        "name": "Maggie May's",
+        "url": "https://www.maggiemaysbelfastcafe.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site returned HTTP 403 to automated fetch; not bypassed."
+      },
+      {
+        "name": "Kaffe O",
+        "url": "https://www.kaffeo.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "TLS/certificate error on fetch; not bypassed."
+      },
+      {
+        "name": "James Street",
+        "url": "https://www.jamesstreetbelfast.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Assumed official domain did not resolve (DNS failure); official site not found."
+      },
+      {
+        "name": "The Duke of York",
+        "url": "https://www.dukeofyorkbelfast.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official page gives an address (7-11 Commercial Ct) but no hours, menu, events or dated content as evidence of current operation."
+      },
+      {
+        "name": "Established Coffee",
+        "url": "https://established.coffee/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site read (2026 Christmas Blend in its shop) but café address and hours not found on pages that loaded; café pages returned 404."
+      },
+      {
+        "name": "Bakari",
+        "checkedOn": "2026-12-14",
+        "reason": "No official website found; only directories and news."
+      },
+      {
+        "name": "The Spaniard",
+        "checkedOn": "2026-12-14",
+        "reason": "No official website found; only tourism-board and review listings."
+      },
+      {
+        "name": "Palm House and Tropical Ravine (Botanic Gardens)",
+        "url": "https://www.belfastcity.gov.uk/botanicgardens/",
+        "checkedOn": "2026-12-14",
+        "reason": "Current status not shown on the council pages read; not confirmed separately."
+      },
+      {
+        "name": "Belfast historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood walk through A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A second museum or cultural stop",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Belfast",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Belfast",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects United Kingdom",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Belfast historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free walking route through Your main base in Belfast",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around Belfast historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time when available",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Belfast historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Belfast",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Belfast",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Belfast",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at Belfast historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Belfast",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to Belfast historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Belfast cafe or market",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Belfast",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in United Kingdom",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Belfast",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Belfast historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Belfast",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Belfast historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Belfast",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Belfast historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Belfast",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United Kingdom near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Belfast",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Belfast",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Belfast historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Belfast",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Titanic Belfast": {
+        "url": "https://www.titanicbelfast.com/visitor-information/opening-hours",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Opening-hours table for 2026-2027, with dated entries through 2027; homepage lists ticket prices (adult \"£24.95\", under 5 free) and says a Titanic Experience ticket includes entry to SS Nomadic."
+      },
+      "Belfast City Hall": {
+        "url": "https://www.belfastcity.gov.uk/things-to-do/city-hall/tours-of-city-hall",
+        "sourceType": "official public operator (Belfast City Council)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Council visitor page lists current building, exhibition and tour times and 2026 Christmas Market dates; tours page says adult tickets cost £6 and are sold at reception \"on a first-come, first-served basis\"."
+      },
+      "The Bobbin Coffee Shop (City Hall)": {
+        "url": "https://www.belfastcity.gov.uk/things-to-do/city-hall/visitor-information",
+        "sourceType": "official public operator (Belfast City Council)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Listed with current hours on the council's City Hall visitor information page, alongside 2026 notices."
+      },
+      "Ulster Museum": {
+        "url": "https://www.ulstermuseum.org/visit",
+        "sourceType": "official public operator (National Museums NI)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Visit page lists current galleries by floor (e.g. \"Troubles and Beyond\", \"Ancient Egypt\") and a Customer Charter dated 2026; admission described as \"free admission\"."
+      },
+      "Crumlin Road Gaol": {
+        "url": "https://www.crumlinroadgaol.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Homepage with weekly hours, a \"Book Now\" tours link and 2026 copyright; tour \"Lasts Approx: 60-90 minutes\"."
+      },
+      "St George's Market": {
+        "url": "https://www.belfastcity.gov.uk/things-to-do/markets/st-george-s-market/information-about-st-george-s-market",
+        "sourceType": "official public operator (Belfast City Council)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Council page lists current market days, quiet hours and a market survey closing \"Sunday 20 December 2026\"."
+      },
+      "Belfast Castle": {
+        "url": "https://www.belfastcity.gov.uk/belfastcastle/home",
+        "sourceType": "official public operator (Belfast City Council)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Council-run castle site lists current hours for the castle, Cellar Restaurant and Tavern Coffee Shop and says \"Open 7 days a week\"."
+      },
+      "Cellar Restaurant (Belfast Castle)": {
+        "url": "https://www.belfastcity.gov.uk/belfastcastle/home",
+        "sourceType": "official public operator (Belfast City Council)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Listed with current hours on the castle's council-run homepage."
+      },
+      "Tavern Coffee Shop (Belfast Castle)": {
+        "url": "https://www.belfastcity.gov.uk/belfastcastle/home",
+        "sourceType": "official public operator (Belfast City Council)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Listed with current hours on the castle's council-run homepage."
+      },
+      "Cave Hill Country Park": {
+        "url": "https://www.belfastcity.gov.uk/cavehill",
+        "sourceType": "official public operator (Belfast City Council)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Council page lists 2026-2027 closing times and an update dated 10 September 2026: \"Cavehill Trail is partially closed between Devil's Punchbowl and McArt's Fort due to erosion.\""
+      },
+      "Botanic Gardens": {
+        "url": "https://www.belfastcity.gov.uk/botanicgardens/",
+        "sourceType": "official public operator (Belfast City Council)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Council page lists 2026-2027 park closing times. Palm House and Tropical Ravine status was not shown on this page."
+      },
+      "Belfast Zoo": {
+        "url": "https://www.belfastcity.gov.uk/zoo/opening-times",
+        "sourceType": "official public operator (Belfast City Council)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Opening-times page gives dated seasons from 27 September 2026 to 26 September 2027 and recommends booking online to \"skip the queues\"."
+      },
+      "W5": {
+        "url": "https://www.w5online.co.uk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Homepage lists dated programmes such as \"Deep Freeze Live Science Show: 27th Dec 2026 - 3rd Jan 2027\" and says \"Pre-booking essential. Last admission 2 hours before closing\"."
+      },
+      "Linen Hall Library": {
+        "url": "https://www.linenhall.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Homepage lists the exhibition \"Celebrating 50 Years of Belfast Print Workshop\", \"11th December 2026 - 26th January 2027\"."
+      },
+      "St Anne's Cathedral": {
+        "url": "https://belfastcathedral.org/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Homepage news dated through 4 December 2026, daily services (\"13:00 - 13:30 Simple Eucharist\") and a visitor \"BOOK NOW\" link."
+      },
+      "The MAC": {
+        "url": "https://themaclive.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Current exhibition \"Unruly Ordinances\", 12 Nov 2026 - 14 Feb 2027, bookable online."
+      },
+      "Grand Opera House": {
+        "url": "https://www.goh.co.uk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Listings dated into 2027 (e.g. CATS, Tue 2 Mar to Sat 13 Mar 2027) and Saturday theatre tours from 23 January to 17 April 2027 at 10:30am."
+      },
+      "OX": {
+        "url": "https://oxbelfast.com/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Booking page says \"We will be opening on additional days for both lunch and dinner throughout December 2026\"; credit card details required for all bookings."
+      },
+      "The Muddlers Club": {
+        "url": "https://www.themuddlersclubbelfast.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Homepage with online reservations for up to 6 guests and a menus page listing the seasonal tasting menu at £110.00; no dated 2026 content seen."
+      },
+      "Mourne Seafood Bar (Bank Street)": {
+        "url": "https://www.mourneseafood.com/belfast",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Belfast page lists \"Christmas Operating Hours\" and links an a la carte menu PDF named \"WINTER-MENU-26\" in a 2026/11 folder."
+      },
+      "Deanes at Queens": {
+        "url": "https://www.michaeldeane.co.uk/deanesatqueens/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Restaurant page links a \"Christmas 2026\" menu and online booking."
+      },
+      "The Great Room (The Merchant Hotel)": {
+        "url": "https://www.themerchanthotel.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Hotel homepage presents The Great Room as its fine-dining room and afternoon tea venue, with 2026 copyright and a booking note for 26th November to 31st December."
+      },
+      "Cocktail Bar (The Merchant Hotel)": {
+        "url": "https://www.themerchanthotel.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Hotel homepage lists its \"award-winning\" Cocktail Bar; 2026 copyright and AA 2026 badge."
+      },
+      "Taylor & Clay (Bullitt Hotel)": {
+        "url": "https://www.bullitthotel.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Hotel homepage with December 2026 events lists Taylor & Clay as a steakhouse with \"wood-fired grill, seafood & bold wine\"."
+      },
+      "Rattlebag (Bullitt Hotel)": {
+        "url": "https://www.bullitthotel.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Described as \"A late-night cocktail bar\"; event \"Rattlebag x Belfast Music Club\" on Saturday 19 December on a page with 2026-dated uploads."
+      },
+      "Tetto Rooftop (Bullitt Hotel)": {
+        "url": "https://www.bullitthotel.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Rooftop restaurant and bar \"Where great cocktails, feel-good DJs and Belfast skyline views come together\"; NYE party to \"welcome 2027\" listed."
+      },
+      "The Dirty Onion": {
+        "url": "https://www.thedirtyonion.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Homepage announces live music \"every day we're open\" from 20 December through New Year's Day, with a 2026-dated event image."
+      },
+      "General Merchants (Ormeau Road)": {
+        "url": "https://www.generalmerchants.co.uk/ormeau-road/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Branch page says brunch is served \"all day, everyday\" and \"Walk ins only!\"; homepage links a winter 2026-27 brunch menu."
+      },
+      "Bread and Banjo Bakery": {
+        "url": "https://www.breadandbanjo.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Live shop with priced loaves and pastries (e.g. Croissant £3.30, some items \"sold out\"); product images dated May 2026."
+      },
+      "Krumb Bakery": {
+        "url": "https://www.krumbbakery.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Homepage lists Christmas bakes and Christmas Eve hours plus a priced range (Large Sourdough £5.50) and café drinks."
+      },
+      "Sawers": {
+        "url": "https://www.sawersbelfast.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Homepage publishes current weekly hours; no dated 2026 content seen."
+      }
+    }
+  },
   "San Sebastian, Spain": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-13",

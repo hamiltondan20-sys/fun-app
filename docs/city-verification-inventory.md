@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 223.
+- Source-verified (complete dated evidence format): 224.
 - Classifier-passed (published, not fully documented in that format): 60.
-- Held back: 226.
-- Published destinations: 283; country hubs: 20; sitemap URLs: 312.
+- Held back: 225.
+- Published destinations: 284; country hubs: 20; sitemap URLs: 313.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -78,7 +78,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Bariloche, Argentina | bariloche | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Bath, United Kingdom | bath | source-verified | source-checked | 26 | 54 | 15 | 15 | None |
 | Beijing, China | beijing | source-verified | source-checked | 26 | 43 | 15 | 15 | None |
-| Belfast, United Kingdom | belfast | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Belfast, United Kingdom | belfast | source-verified | source-checked | 31 | 56 | 15 | 15 | None |
 | Belgrade, Serbia | belgrade | source-verified | source-checked | 30 | 46 | 15 | 15 | None |
 | Bengaluru, India | bengaluru | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
 | Bergen, Norway | bergen | source-verified | source-checked | 30 | 56 | 15 | 15 | None |

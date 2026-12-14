@@ -1,0 +1,907 @@
+{
+  "city": "Belfast, United Kingdom",
+  "checkedOn": "2026-12-14",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Titanic Belfast",
+      "kind": "museum",
+      "url": "https://www.titanicbelfast.com/visitor-information/opening-hours",
+      "sourceType": "operator's own site",
+      "address": "Titanic Belfast, 1 Olympic Way, Queen's Road, Titanic Quarter, Belfast BT3 9EP",
+      "operatingEvidence": "Opening-hours table for 2026-2027, with dated entries through 2027; homepage lists ticket prices (adult \"£24.95\", under 5 free) and says a Titanic Experience ticket includes entry to SS Nomadic.",
+      "hours": "December 2026: \"9.50am - 5pm\" (SS Nomadic 11am - 4.30pm); closed 24-26 December 2026 and 12 January 2027; last admission to the Titanic Experience \"1 hour 40 minutes before closing time\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Belfast City Hall",
+      "kind": "landmark",
+      "url": "https://www.belfastcity.gov.uk/things-to-do/city-hall/tours-of-city-hall",
+      "sourceType": "official public operator (Belfast City Council)",
+      "address": "Belfast City Hall, Donegall Square, Belfast, BT1 5GS",
+      "operatingEvidence": "Council visitor page lists current building, exhibition and tour times and 2026 Christmas Market dates; tours page says adult tickets cost £6 and are sold at reception \"on a first-come, first-served basis\".",
+      "hours": "Building: Monday to Friday 9am-5pm, Saturday and Sunday 10am-5pm, last admission 4.45pm. Tours (October to May): Monday to Friday 11am, 2pm, 3pm; Saturday and Sunday 12 noon, 2pm, 3pm.",
+      "confidence": "high"
+    },
+    {
+      "name": "The Bobbin Coffee Shop (City Hall)",
+      "kind": "cafe",
+      "url": "https://www.belfastcity.gov.uk/things-to-do/city-hall/visitor-information",
+      "sourceType": "official public operator (Belfast City Council)",
+      "address": "Belfast City Hall, Donegall Square, Belfast, BT1 5GS",
+      "operatingEvidence": "Listed with current hours on the council's City Hall visitor information page, alongside 2026 notices.",
+      "hours": "Monday to Friday 9.30am-4.30pm; Saturday and Sunday 10am-4.30pm.",
+      "confidence": "high"
+    },
+    {
+      "name": "Ulster Museum",
+      "kind": "museum",
+      "url": "https://www.ulstermuseum.org/visit",
+      "sourceType": "official public operator (National Museums NI)",
+      "address": "Stranmillis Road, Botanic Gardens, Belfast, BT9 5AB",
+      "operatingEvidence": "Visit page lists current galleries by floor (e.g. \"Troubles and Beyond\", \"Ancient Egypt\") and a Customer Charter dated 2026; admission described as \"free admission\".",
+      "hours": "Tuesday to Sunday 10:00-17:00; closed Mondays.",
+      "confidence": "high"
+    },
+    {
+      "name": "Crumlin Road Gaol",
+      "kind": "landmark",
+      "url": "https://www.crumlinroadgaol.com/",
+      "sourceType": "operator's own site",
+      "address": "53-55 Crumlin Road, Belfast, BT14 6ST",
+      "operatingEvidence": "Homepage with weekly hours, a \"Book Now\" tours link and 2026 copyright; tour \"Lasts Approx: 60-90 minutes\".",
+      "hours": "Monday to Friday 10:30-15:30; Saturday and Sunday 10:00-16:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "St George's Market",
+      "kind": "market",
+      "url": "https://www.belfastcity.gov.uk/things-to-do/markets/st-george-s-market/information-about-st-george-s-market",
+      "sourceType": "official public operator (Belfast City Council)",
+      "address": "St George's Market, 12 - 20 East Bridge Street, Belfast BT1 3NQ (address from https://www.belfastcity.gov.uk/stgeorgesmarket)",
+      "operatingEvidence": "Council page lists current market days, quiet hours and a market survey closing \"Sunday 20 December 2026\".",
+      "hours": "Friday 8am-2pm; Saturday 9am-3pm; Sunday 10am-3pm. Quiet hour Friday and Saturday 9am-10am, Sunday 10am-11am.",
+      "confidence": "high"
+    },
+    {
+      "name": "Belfast Castle",
+      "kind": "landmark",
+      "url": "https://www.belfastcity.gov.uk/belfastcastle/home",
+      "sourceType": "official public operator (Belfast City Council)",
+      "address": "Belfast Castle, Antrim Road, Belfast, BT15 5GR",
+      "operatingEvidence": "Council-run castle site lists current hours for the castle, Cellar Restaurant and Tavern Coffee Shop and says \"Open 7 days a week\".",
+      "hours": "Castle 9am-6pm, open 7 days a week.",
+      "confidence": "high"
+    },
+    {
+      "name": "Cellar Restaurant (Belfast Castle)",
+      "kind": "meal",
+      "url": "https://www.belfastcity.gov.uk/belfastcastle/home",
+      "sourceType": "official public operator (Belfast City Council)",
+      "address": "Belfast Castle, Antrim Road, Belfast, BT15 5GR",
+      "operatingEvidence": "Listed with current hours on the castle's council-run homepage.",
+      "hours": "12 noon-6pm.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tavern Coffee Shop (Belfast Castle)",
+      "kind": "cafe",
+      "url": "https://www.belfastcity.gov.uk/belfastcastle/home",
+      "sourceType": "official public operator (Belfast City Council)",
+      "address": "Belfast Castle, Antrim Road, Belfast, BT15 5GR",
+      "operatingEvidence": "Listed with current hours on the castle's council-run homepage.",
+      "hours": "9am-6pm.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cave Hill Country Park",
+      "kind": "park",
+      "url": "https://www.belfastcity.gov.uk/cavehill",
+      "sourceType": "official public operator (Belfast City Council)",
+      "address": "Antrim Road at Innisfayle Park junction, Belfast BT15 5GR",
+      "operatingEvidence": "Council page lists 2026-2027 closing times and an update dated 10 September 2026: \"Cavehill Trail is partially closed between Devil's Punchbowl and McArt's Fort due to erosion.\"",
+      "hours": "Opens 7.30am daily; closes 4.30pm from 22 November 2026 to 11 January 2027.",
+      "confidence": "high"
+    },
+    {
+      "name": "Botanic Gardens",
+      "kind": "park",
+      "url": "https://www.belfastcity.gov.uk/botanicgardens/",
+      "sourceType": "official public operator (Belfast City Council)",
+      "address": "Botanic Gardens, College Park, Botanic Avenue, Belfast, BT7 1LP",
+      "operatingEvidence": "Council page lists 2026-2027 park closing times. Palm House and Tropical Ravine status was not shown on this page.",
+      "hours": "Opens 7.30am daily; closes 4.30pm from 22 November 2026 to 11 January 2027.",
+      "confidence": "high"
+    },
+    {
+      "name": "Belfast Zoo",
+      "kind": "park",
+      "url": "https://www.belfastcity.gov.uk/zoo/opening-times",
+      "sourceType": "official public operator (Belfast City Council)",
+      "address": "Antrim Road, Newtownabbey, BT36 7PN",
+      "operatingEvidence": "Opening-times page gives dated seasons from 27 September 2026 to 26 September 2027 and recommends booking online to \"skip the queues\".",
+      "hours": "27 September 2026 to 27 March 2027: 10am-4pm, animal houses close 3pm, last entry 2.30pm. \"We are open every day except 25 and 26 December.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "W5",
+      "kind": "museum",
+      "url": "https://www.w5online.co.uk/",
+      "sourceType": "operator's own site",
+      "address": "2 Queens Quay, Belfast, BT3 9QQ",
+      "operatingEvidence": "Homepage lists dated programmes such as \"Deep Freeze Live Science Show: 27th Dec 2026 - 3rd Jan 2027\" and says \"Pre-booking essential. Last admission 2 hours before closing\".",
+      "hours": "Weekly table: Monday 10:00-16:00; Tuesday CLOSED; Wednesday 10:00-16:00; Thursday and Friday 10:00-18:00; Saturday 13:00-20:00; Sunday 12:00-20:00 (seasonal hours linked separately, not read).",
+      "confidence": "high"
+    },
+    {
+      "name": "Linen Hall Library",
+      "kind": "museum",
+      "url": "https://www.linenhall.com/",
+      "sourceType": "operator's own site",
+      "address": "17 Donegall Square North, Belfast, BT1 5GB",
+      "operatingEvidence": "Homepage lists the exhibition \"Celebrating 50 Years of Belfast Print Workshop\", \"11th December 2026 - 26th January 2027\".",
+      "hours": "\"Mon - Fri 9.30am - 5.30pm\"; closed Saturday and Sunday.",
+      "confidence": "high"
+    },
+    {
+      "name": "St Anne's Cathedral",
+      "kind": "landmark",
+      "url": "https://belfastcathedral.org/contact/",
+      "sourceType": "operator's own site",
+      "address": "Belfast Cathedral, Donegall St, Belfast, BT1 2HB",
+      "operatingEvidence": "Homepage news dated through 4 December 2026, daily services (\"13:00 - 13:30 Simple Eucharist\") and a visitor \"BOOK NOW\" link.",
+      "hours": "not published on the pages read",
+      "confidence": "high"
+    },
+    {
+      "name": "The MAC",
+      "kind": "museum",
+      "url": "https://themaclive.com/",
+      "sourceType": "operator's own site",
+      "address": "10 Exchange St West, Belfast BT1 2NJ",
+      "operatingEvidence": "Current exhibition \"Unruly Ordinances\", 12 Nov 2026 - 14 Feb 2027, bookable online.",
+      "hours": "\"Tuesday - Sunday from 9am\"; \"Galleries open 11am - 5pm\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Grand Opera House",
+      "kind": "landmark",
+      "url": "https://www.goh.co.uk/",
+      "sourceType": "operator's own site",
+      "address": "2-4 Great Victoria St, Belfast, BT2 7HR",
+      "operatingEvidence": "Listings dated into 2027 (e.g. CATS, Tue 2 Mar to Sat 13 Mar 2027) and Saturday theatre tours from 23 January to 17 April 2027 at 10:30am.",
+      "hours": "Box office Monday to Saturday 10am-5pm; closed Sundays and Bank Holidays.",
+      "confidence": "high"
+    },
+    {
+      "name": "OX",
+      "kind": "meal",
+      "url": "https://oxbelfast.com/contact/",
+      "sourceType": "operator's own site",
+      "address": "OX - 1 Oxford Street, Belfast, BT1 3LA",
+      "operatingEvidence": "Booking page says \"We will be opening on additional days for both lunch and dinner throughout December 2026\"; credit card details required for all bookings.",
+      "hours": "Lunch Friday and Saturday noon-2pm; dinner Wednesday to Saturday 5pm until late; closed Sunday, Monday and Tuesday.",
+      "confidence": "high"
+    },
+    {
+      "name": "The Muddlers Club",
+      "kind": "meal",
+      "url": "https://www.themuddlersclubbelfast.com/",
+      "sourceType": "operator's own site",
+      "address": "1 Warehouse Lane, Belfast BT1 2DX",
+      "operatingEvidence": "Homepage with online reservations for up to 6 guests and a menus page listing the seasonal tasting menu at £110.00; no dated 2026 content seen.",
+      "hours": "Dinner Wednesday to Saturday 5pm-9.30pm; lunch Friday and Saturday (\"12.30pm | 1.00pm\").",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mourne Seafood Bar (Bank Street)",
+      "kind": "meal",
+      "url": "https://www.mourneseafood.com/belfast",
+      "sourceType": "operator's own site",
+      "address": "BELFAST: 34- 36 BANK STREET",
+      "operatingEvidence": "Belfast page lists \"Christmas Operating Hours\" and links an a la carte menu PDF named \"WINTER-MENU-26\" in a 2026/11 folder.",
+      "hours": "Christmas Operating Hours: Monday to Thursday 12pm-3pm and 5pm-9pm; Friday and Saturday 12pm-3pm and 5pm-9.30pm; Sunday 12pm-6pm.",
+      "confidence": "high"
+    },
+    {
+      "name": "Deanes at Queens",
+      "kind": "meal",
+      "url": "https://www.michaeldeane.co.uk/deanesatqueens/",
+      "sourceType": "operator's own site",
+      "address": "1 College Gardens, Belfast, BT9 6BQ",
+      "operatingEvidence": "Restaurant page links a \"Christmas 2026\" menu and online booking.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "The Great Room (The Merchant Hotel)",
+      "kind": "meal",
+      "url": "https://www.themerchanthotel.com/",
+      "sourceType": "operator's own site",
+      "address": "16 Skipper Street, Belfast, BT1 2DZ",
+      "operatingEvidence": "Hotel homepage presents The Great Room as its fine-dining room and afternoon tea venue, with 2026 copyright and a booking note for 26th November to 31st December.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cocktail Bar (The Merchant Hotel)",
+      "kind": "bar",
+      "url": "https://www.themerchanthotel.com/",
+      "sourceType": "operator's own site",
+      "address": "16 Skipper Street, Belfast, BT1 2DZ",
+      "operatingEvidence": "Hotel homepage lists its \"award-winning\" Cocktail Bar; 2026 copyright and AA 2026 badge.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Taylor & Clay (Bullitt Hotel)",
+      "kind": "meal",
+      "url": "https://www.bullitthotel.com/",
+      "sourceType": "operator's own site",
+      "address": "Bullitt Hotel, 40a Church Lane, Belfast, BT1 4QN",
+      "operatingEvidence": "Hotel homepage with December 2026 events lists Taylor & Clay as a steakhouse with \"wood-fired grill, seafood & bold wine\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Rattlebag (Bullitt Hotel)",
+      "kind": "bar",
+      "url": "https://www.bullitthotel.com/",
+      "sourceType": "operator's own site",
+      "address": "Bullitt Hotel, 40a Church Lane, Belfast, BT1 4QN",
+      "operatingEvidence": "Described as \"A late-night cocktail bar\"; event \"Rattlebag x Belfast Music Club\" on Saturday 19 December on a page with 2026-dated uploads.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tetto Rooftop (Bullitt Hotel)",
+      "kind": "bar",
+      "url": "https://www.bullitthotel.com/",
+      "sourceType": "operator's own site",
+      "address": "Bullitt Hotel, 40a Church Lane, Belfast, BT1 4QN",
+      "operatingEvidence": "Rooftop restaurant and bar \"Where great cocktails, feel-good DJs and Belfast skyline views come together\"; NYE party to \"welcome 2027\" listed.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Dirty Onion",
+      "kind": "bar",
+      "url": "https://www.thedirtyonion.com/",
+      "sourceType": "operator's own site",
+      "address": "3 Hill Street, Belfast, BT1 2LA",
+      "operatingEvidence": "Homepage announces live music \"every day we're open\" from 20 December through New Year's Day, with a 2026-dated event image.",
+      "hours": "Not published for the bar; Yardbird upstairs \"open daily from 12pm to 11pm\".",
+      "confidence": "medium"
+    },
+    {
+      "name": "General Merchants (Ormeau Road)",
+      "kind": "cafe",
+      "url": "https://www.generalmerchants.co.uk/ormeau-road/",
+      "sourceType": "operator's own site",
+      "address": "361 Ormeau Road, Belfast",
+      "operatingEvidence": "Branch page says brunch is served \"all day, everyday\" and \"Walk ins only!\"; homepage links a winter 2026-27 brunch menu.",
+      "hours": "Monday to Wednesday 08:00-17:00; Thursday to Saturday 08:00-late; Sunday 09:00-17:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Bread and Banjo Bakery",
+      "kind": "bakery",
+      "url": "https://www.breadandbanjo.com/",
+      "sourceType": "operator's own site",
+      "address": "353 Ormeau Road, BT7 3GL, Belfast",
+      "operatingEvidence": "Live shop with priced loaves and pastries (e.g. Croissant £3.30, some items \"sold out\"); product images dated May 2026.",
+      "hours": "Monday to Friday 8am-3pm; Saturday and Sunday 10am-3pm.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Krumb Bakery",
+      "kind": "bakery",
+      "url": "https://www.krumbbakery.com/",
+      "sourceType": "operator's own site",
+      "address": "258 Ormeau Road, Belfast, BT7 2FZ",
+      "operatingEvidence": "Homepage lists Christmas bakes and Christmas Eve hours plus a priced range (Large Sourdough £5.50) and café drinks.",
+      "hours": "Monday to Sunday 9am-4pm; Christmas Eve closes 2pm; closed 25 to 27 December.",
+      "confidence": "high"
+    },
+    {
+      "name": "Sawers",
+      "kind": "meal",
+      "url": "https://www.sawersbelfast.com/",
+      "sourceType": "operator's own site",
+      "address": "5-6 Fountain Centre, College Street, Belfast, Northern Ireland, BT1 6ES",
+      "operatingEvidence": "Homepage publishes current weekly hours; no dated 2026 content seen.",
+      "hours": "\"Mon - Sat, 9.00am - 5:00pm\"; \"Closed Sundays\".",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "The Crown Liquor Saloon",
+      "reason": "Official page returned HTTP 403 to automated fetch; not bypassed. Not evidence of closure.",
+      "url": "https://www.nicholsonspubs.co.uk/restaurants/northernireland/thecrownliquorsaloonbelfast"
+    },
+    {
+      "name": "Hadskis",
+      "reason": "Official site returned HTTP 403 to automated fetch; not bypassed.",
+      "url": "https://www.hadskis.co.uk/"
+    },
+    {
+      "name": "Maggie May's",
+      "reason": "Official site returned HTTP 403 to automated fetch; not bypassed.",
+      "url": "https://www.maggiemaysbelfastcafe.co.uk/"
+    },
+    {
+      "name": "Kaffe O",
+      "reason": "TLS/certificate error on fetch; not bypassed.",
+      "url": "https://www.kaffeo.com/"
+    },
+    {
+      "name": "James Street",
+      "reason": "Assumed official domain did not resolve (DNS failure); official site not found.",
+      "url": "https://www.jamesstreetbelfast.com/"
+    },
+    {
+      "name": "The Duke of York",
+      "reason": "Official page gives an address (7-11 Commercial Ct) but no hours, menu, events or dated content as evidence of current operation.",
+      "url": "https://www.dukeofyorkbelfast.com/"
+    },
+    {
+      "name": "Established Coffee",
+      "reason": "Official site read (2026 Christmas Blend in its shop) but café address and hours not found on pages that loaded; café pages returned 404.",
+      "url": "https://established.coffee/"
+    },
+    {
+      "name": "Bakari",
+      "reason": "No official website found; only directories and news.",
+      "url": ""
+    },
+    {
+      "name": "The Spaniard",
+      "reason": "No official website found; only tourism-board and review listings.",
+      "url": ""
+    },
+    {
+      "name": "Palm House and Tropical Ravine (Botanic Gardens)",
+      "reason": "Current status not shown on the council pages read; not confirmed separately.",
+      "url": "https://www.belfastcity.gov.uk/botanicgardens/"
+    },
+    {
+      "name": "Belfast historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A second museum or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Belfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Belfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects United Kingdom",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Belfast historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free walking route through Your main base in Belfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around Belfast historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time when available",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Belfast historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Belfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Belfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Belfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at Belfast historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Belfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to Belfast historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Belfast cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Belfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in United Kingdom",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Belfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Belfast historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Belfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Belfast historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Belfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Belfast historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Belfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from United Kingdom near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Belfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Belfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Belfast historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Belfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Titanic Belfast",
+        "Belfast City Hall",
+        "Ulster Museum",
+        "Crumlin Road Gaol"
+      ],
+      "bestFirstTimers": [
+        "Titanic Belfast",
+        "Belfast City Hall",
+        "St George's Market",
+        "Botanic Gardens"
+      ],
+      "bestRestaurants": [
+        "OX",
+        "The Muddlers Club",
+        "Mourne Seafood Bar (Bank Street)",
+        "Deanes at Queens"
+      ],
+      "bestBudget": [
+        "Ulster Museum",
+        "Botanic Gardens",
+        "Cave Hill Country Park",
+        "St George's Market"
+      ],
+      "bestLuxury": [
+        "The Great Room (The Merchant Hotel)",
+        "OX",
+        "The Muddlers Club",
+        "Taylor & Clay (Bullitt Hotel)"
+      ],
+      "bestCouples": [
+        "Belfast Castle",
+        "Cave Hill Country Park",
+        "Tetto Rooftop (Bullitt Hotel)",
+        "Grand Opera House"
+      ],
+      "bestKids": [
+        "W5",
+        "Belfast Zoo",
+        "Titanic Belfast",
+        "Ulster Museum"
+      ],
+      "bestSolo": [
+        "Linen Hall Library",
+        "The MAC",
+        "St Anne's Cathedral",
+        "Crumlin Road Gaol"
+      ],
+      "bestUnique": [
+        "Crumlin Road Gaol",
+        "Linen Hall Library",
+        "The Dirty Onion",
+        "St Anne's Cathedral"
+      ],
+      "bestBreakfast": [
+        "General Merchants (Ormeau Road)",
+        "Bread and Banjo Bakery",
+        "Krumb Bakery",
+        "Tavern Coffee Shop (Belfast Castle)"
+      ],
+      "bestLunch": [
+        "Mourne Seafood Bar (Bank Street)",
+        "Sawers",
+        "St George's Market",
+        "Cellar Restaurant (Belfast Castle)"
+      ],
+      "bestDinner": [
+        "OX",
+        "The Muddlers Club",
+        "Deanes at Queens",
+        "Taylor & Clay (Bullitt Hotel)"
+      ],
+      "bestCocktails": [
+        "Cocktail Bar (The Merchant Hotel)",
+        "Rattlebag (Bullitt Hotel)",
+        "Tetto Rooftop (Bullitt Hotel)",
+        "General Merchants (Ormeau Road)"
+      ],
+      "bestBakeries": [
+        "Krumb Bakery",
+        "Bread and Banjo Bakery"
+      ],
+      "bestCoffee": [
+        "The Bobbin Coffee Shop (City Hall)",
+        "Tavern Coffee Shop (Belfast Castle)",
+        "Krumb Bakery",
+        "General Merchants (Ormeau Road)"
+      ]
+    },
+    "queries": {
+      "Titanic Belfast": "Titanic Belfast 1 Olympic Way Queen's Road Belfast",
+      "Belfast City Hall": "Belfast City Hall Donegall Square Belfast",
+      "The Bobbin Coffee Shop (City Hall)": "The Bobbin Coffee Shop City Hall Donegall Square Belfast",
+      "Ulster Museum": "Ulster Museum Stranmillis Road Belfast",
+      "Crumlin Road Gaol": "Crumlin Road Gaol 53-55 Crumlin Road Belfast",
+      "St George's Market": "St George's Market 12-20 East Bridge Street Belfast",
+      "Belfast Castle": "Belfast Castle Antrim Road Belfast",
+      "Cellar Restaurant (Belfast Castle)": "Cellar Restaurant Belfast Castle Antrim Road Belfast",
+      "Tavern Coffee Shop (Belfast Castle)": "Tavern Coffee Shop Belfast Castle Antrim Road Belfast",
+      "Cave Hill Country Park": "Cave Hill Country Park Antrim Road Innisfayle Park Belfast",
+      "Botanic Gardens": "Botanic Gardens College Park Botanic Avenue Belfast",
+      "Belfast Zoo": "Belfast Zoo Antrim Road Newtownabbey",
+      "W5": "W5 2 Queens Quay Belfast",
+      "Linen Hall Library": "Linen Hall Library 17 Donegall Square North Belfast",
+      "St Anne's Cathedral": "St Anne's Cathedral Donegall Street Belfast",
+      "The MAC": "The MAC 10 Exchange Street West Belfast",
+      "Grand Opera House": "Grand Opera House 2-4 Great Victoria Street Belfast",
+      "OX": "OX 1 Oxford Street Belfast",
+      "The Muddlers Club": "The Muddlers Club 1 Warehouse Lane Belfast",
+      "Mourne Seafood Bar (Bank Street)": "Mourne Seafood Bar 34-36 Bank Street Belfast",
+      "Deanes at Queens": "Deanes at Queens 1 College Gardens Belfast",
+      "The Great Room (The Merchant Hotel)": "The Great Room The Merchant Hotel 16 Skipper Street Belfast",
+      "Cocktail Bar (The Merchant Hotel)": "Cocktail Bar The Merchant Hotel 16 Skipper Street Belfast",
+      "Taylor & Clay (Bullitt Hotel)": "Taylor & Clay Bullitt Hotel 40a Church Lane Belfast",
+      "Rattlebag (Bullitt Hotel)": "Rattlebag Bullitt Hotel 40a Church Lane Belfast",
+      "Tetto Rooftop (Bullitt Hotel)": "Tetto Rooftop Bullitt Hotel 40a Church Lane Belfast",
+      "The Dirty Onion": "The Dirty Onion 3 Hill Street Belfast",
+      "General Merchants (Ormeau Road)": "General Merchants 361 Ormeau Road Belfast",
+      "Bread and Banjo Bakery": "Bread and Banjo Bakery 353 Ormeau Road Belfast",
+      "Krumb Bakery": "Krumb Bakery 258 Ormeau Road Belfast",
+      "Sawers": "Sawers Fountain Centre College Street Belfast"
+    },
+    "summary": "Titanic Belfast, City Hall, museums, parks and markets, with brunch spots, bakeries, dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Titanic Belfast",
+      "Belfast City Hall",
+      "Ulster Museum",
+      "Crumlin Road Gaol"
+    ],
+    "tip": "Plan around fixed closing days: the Ulster Museum is closed on Mondays, OX is closed Sunday to Tuesday, the Linen Hall Library is closed at weekends, W5's weekly hours list Tuesday as closed, and St George's Market trades only Friday to Sunday.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Check before you go",
+        "copy": "The Ulster Museum is closed on Mondays, OX is closed Sunday to Tuesday, and the Linen Hall Library is closed at weekends. St George's Market trades only Friday to Sunday, and W5's weekly hours list Tuesday as closed."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book ahead for W5",
+        "copy": "W5 says pre-booking is essential, with last admission 2 hours before closing, and Belfast Zoo recommends booking online. A Titanic Belfast adult ticket is £24.95 and includes SS Nomadic, with last admission to the Titanic Experience 1 hour 40 minutes before closing."
+      },
+      {
+        "label": "Walk-ins and queues",
+        "value": "Same-day tickets",
+        "copy": "Belfast City Hall sells £6 adult tour tickets at reception on the day, first come, first served, card or contactless only, and asks you to arrive 15 minutes early. General Merchants (Ormeau Road) takes walk-ins only for its all-day brunch."
+      },
+      {
+        "label": "Rules",
+        "value": "Dogs, cards, group size",
+        "copy": "Dogs are not allowed inside Belfast City Hall or its grounds except assistance dogs, while St George's Market allows dogs kept on a lead. OX needs card details for every booking and takes parties above 6 by email; The Muddlers Club books online for up to 6 guests."
+      }
+    ],
+    "dek": "Anchor each day on one timed sight, Titanic Belfast or a City Hall tour, and fit museums, markets and meals around the published closing days.",
+    "intro": [
+      "Titanic Belfast, at 1 Olympic Way in Titanic Quarter, publishes seasonal opening hours and stops admitting you to the Titanic Experience 1 hour 40 minutes before closing, so don't arrive too late in the day. An adult ticket is £24.95 and covers SS Nomadic too, and under-5s go free. Belfast City Hall on Donegall Square opens every day, and its public tours last 45 to 50 minutes. Adult tickets cost £6, are sold at reception on the day on a first-come, first-served basis, and are card or contactless only, so arrive 15 minutes before the start.",
+      "The Ulster Museum on Stranmillis Road is free and opens Tuesday to Sunday, 10am to 5pm, closing on Mondays. Its floors run from Ancient Egypt and the Spanish Armada to Troubles and Beyond and the art galleries. The Linen Hall Library at 17 Donegall Square North opens Monday to Friday only and shows Celebrating 50 Years of Belfast Print Workshop from 11 December 2026 to 26 January 2027. At the MAC on Exchange Street West, Unruly Ordinances runs until 14 February 2027, with galleries open 11am to 5pm. Crumlin Road Gaol says its tours take about 60 to 90 minutes.",
+      "St George's Market on East Bridge Street trades Friday 8am to 2pm, Saturday 9am to 3pm and Sunday 10am to 3pm, with a quiet hour each morning when the music is turned off. On the Ormeau Road, General Merchants serves brunch all day and takes walk-ins only, while Krumb Bakery and Bread and Banjo Bakery bake sourdough and pastries. For dinner, OX on Oxford Street opens Wednesday to Saturday and needs card details to book. The Muddlers Club in Warehouse Lane, which says it holds a Michelin star, takes online reservations for up to 6 and lists its seasonal tasting menu at £110.",
+      "For evenings, the Bullitt Hotel on Church Lane has Rattlebag, which it calls a late-night cocktail bar, and the Tetto rooftop, while the Merchant Hotel on Skipper Street has an award-winning Cocktail Bar and serves afternoon tea in The Great Room. With children, W5 at Queens Quay requires pre-booking and stops admitting 2 hours before closing, and Belfast Zoo recommends booking online, with last entry at 2.30pm until 27 March 2027. On Cave Hill, the council says the trail is partially closed between the Devil's Punchbowl and McArt's Fort because of erosion."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair Titanic Belfast, where last admission to the Titanic Experience is 1 hour 40 minutes before closing, with a £6 Belfast City Hall tour bought at reception on the day."
+      ],
+      [
+        "A slower morning",
+        "Start with all-day brunch at General Merchants (Ormeau Road), then walk through Botanic Gardens to the free Ulster Museum, which opens at 10am Tuesday to Sunday and is closed on Mondays."
+      ],
+      [
+        "Before booking",
+        "Pre-book W5, whose weekly hours list Tuesday as closed, and plan OX for Wednesday to Saturday because it is closed Sunday to Tuesday."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Crown Liquor Saloon, Hadskis and Maggie May's refused automated reading (HTTP 403), Kaffe O returned a TLS error, and a James Street domain did not resolve, so none were confirmed; no official sites were found for Bakari or The Spaniard. Hours were not published on the pages read for St Anne's Cathedral, Deanes at Queens, the Merchant Hotel's Great Room and Cocktail Bar, or the Bullitt Hotel's Taylor & Clay, Rattlebag and Tetto. Mourne Seafood Bar's hours are labelled Christmas operating hours. W5's seasonal hours page was not read. The Muddlers Club and Sawers showed no dated 2026 content, and the Palm House and Tropical Ravine status was not checked.",
+  "injectionLikeText": []
+}

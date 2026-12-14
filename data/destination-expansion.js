@@ -23535,4 +23535,116 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 13, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Belfast, United Kingdom: source review of 2026-12-14 (docs/content-research/belfast-2026-12-14.md).
+  {
+    const cityKey = "Belfast, United Kingdom";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Titanic Belfast","Belfast City Hall","Ulster Museum","Crumlin Road Gaol"],
+      bestFirstTimers: ["Titanic Belfast","Belfast City Hall","St George's Market","Botanic Gardens"],
+      bestRestaurants: ["OX","The Muddlers Club","Mourne Seafood Bar (Bank Street)","Deanes at Queens"],
+      bestBudget: ["Ulster Museum","Botanic Gardens","Cave Hill Country Park","St George's Market"],
+      bestLuxury: ["The Great Room (The Merchant Hotel)","OX","The Muddlers Club","Taylor & Clay (Bullitt Hotel)"],
+      bestCouples: ["Belfast Castle","Cave Hill Country Park","Tetto Rooftop (Bullitt Hotel)","Grand Opera House"],
+      bestKids: ["W5","Belfast Zoo","Titanic Belfast","Ulster Museum"],
+      bestSolo: ["Linen Hall Library","The MAC","St Anne's Cathedral","Crumlin Road Gaol"],
+      bestUnique: ["Crumlin Road Gaol","Linen Hall Library","The Dirty Onion","St Anne's Cathedral"],
+      bestBreakfast: ["General Merchants (Ormeau Road)","Bread and Banjo Bakery","Krumb Bakery","Tavern Coffee Shop (Belfast Castle)"],
+      bestLunch: ["Mourne Seafood Bar (Bank Street)","Sawers","St George's Market","Cellar Restaurant (Belfast Castle)"],
+      bestDinner: ["OX","The Muddlers Club","Deanes at Queens","Taylor & Clay (Bullitt Hotel)"],
+      bestCocktails: ["Cocktail Bar (The Merchant Hotel)","Rattlebag (Bullitt Hotel)","Tetto Rooftop (Bullitt Hotel)","General Merchants (Ormeau Road)"],
+      bestBakeries: ["Krumb Bakery","Bread and Banjo Bakery"],
+      bestCoffee: ["The Bobbin Coffee Shop (City Hall)","Tavern Coffee Shop (Belfast Castle)","Krumb Bakery","General Merchants (Ormeau Road)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Titanic Belfast": "Titanic Belfast 1 Olympic Way Queen's Road Belfast",
+      "Belfast City Hall": "Belfast City Hall Donegall Square Belfast",
+      "Ulster Museum": "Ulster Museum Stranmillis Road Belfast",
+      "Crumlin Road Gaol": "Crumlin Road Gaol 53-55 Crumlin Road Belfast",
+      "St George's Market": "St George's Market 12-20 East Bridge Street Belfast",
+      "Botanic Gardens": "Botanic Gardens College Park Botanic Avenue Belfast",
+      "OX": "OX 1 Oxford Street Belfast",
+      "The Muddlers Club": "The Muddlers Club 1 Warehouse Lane Belfast",
+      "Mourne Seafood Bar (Bank Street)": "Mourne Seafood Bar 34-36 Bank Street Belfast",
+      "Deanes at Queens": "Deanes at Queens 1 College Gardens Belfast",
+      "Cave Hill Country Park": "Cave Hill Country Park Antrim Road Innisfayle Park Belfast",
+      "The Great Room (The Merchant Hotel)": "The Great Room The Merchant Hotel 16 Skipper Street Belfast",
+      "Taylor & Clay (Bullitt Hotel)": "Taylor & Clay Bullitt Hotel 40a Church Lane Belfast",
+      "Belfast Castle": "Belfast Castle Antrim Road Belfast",
+      "Tetto Rooftop (Bullitt Hotel)": "Tetto Rooftop Bullitt Hotel 40a Church Lane Belfast",
+      "Grand Opera House": "Grand Opera House 2-4 Great Victoria Street Belfast",
+      "W5": "W5 2 Queens Quay Belfast",
+      "Belfast Zoo": "Belfast Zoo Antrim Road Newtownabbey",
+      "Linen Hall Library": "Linen Hall Library 17 Donegall Square North Belfast",
+      "The MAC": "The MAC 10 Exchange Street West Belfast",
+      "St Anne's Cathedral": "St Anne's Cathedral Donegall Street Belfast",
+      "The Dirty Onion": "The Dirty Onion 3 Hill Street Belfast",
+      "General Merchants (Ormeau Road)": "General Merchants 361 Ormeau Road Belfast",
+      "Bread and Banjo Bakery": "Bread and Banjo Bakery 353 Ormeau Road Belfast",
+      "Krumb Bakery": "Krumb Bakery 258 Ormeau Road Belfast",
+      "Tavern Coffee Shop (Belfast Castle)": "Tavern Coffee Shop Belfast Castle Antrim Road Belfast",
+      "Sawers": "Sawers Fountain Centre College Street Belfast",
+      "Cellar Restaurant (Belfast Castle)": "Cellar Restaurant Belfast Castle Antrim Road Belfast",
+      "Cocktail Bar (The Merchant Hotel)": "Cocktail Bar The Merchant Hotel 16 Skipper Street Belfast",
+      "Rattlebag (Bullitt Hotel)": "Rattlebag Bullitt Hotel 40a Church Lane Belfast",
+      "The Bobbin Coffee Shop (City Hall)": "The Bobbin Coffee Shop City Hall Donegall Square Belfast"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Belfast" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Titanic Belfast, City Hall, museums, parks and markets, with brunch spots, bakeries, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Titanic Belfast","Belfast City Hall","Ulster Museum","Crumlin Road Gaol"];
+    cityGuide.tip = "Plan around fixed closing days: the Ulster Museum is closed on Mondays, OX is closed Sunday to Tuesday, the Linen Hall Library is closed at weekends, W5's weekly hours list Tuesday as closed, and St George's Market trades only Friday to Sunday.";
+    data.destinationFacts[cityKey] = "Plan around fixed closing days: the Ulster Museum is closed on Mondays, OX is closed Sunday to Tuesday, the Linen Hall Library is closed at weekends, W5's weekly hours list Tuesday as closed, and St George's Market trades only Friday to Sunday.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Titanic Belfast, City Hall, museums, parks and markets, with brunch spots, bakeries, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check before you go",
+        "copy": "The Ulster Museum is closed on Mondays, OX is closed Sunday to Tuesday, and the Linen Hall Library is closed at weekends. St George's Market trades only Friday to Sunday, and W5's weekly hours list Tuesday as closed."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book ahead for W5",
+        "copy": "W5 says pre-booking is essential, with last admission 2 hours before closing, and Belfast Zoo recommends booking online. A Titanic Belfast adult ticket is £24.95 and includes SS Nomadic, with last admission to the Titanic Experience 1 hour 40 minutes before closing."
+      },
+      {
+        "label": "Walk-ins and queues",
+        "value": "Same-day tickets",
+        "copy": "Belfast City Hall sells £6 adult tour tickets at reception on the day, first come, first served, card or contactless only, and asks you to arrive 15 minutes early. General Merchants (Ormeau Road) takes walk-ins only for its all-day brunch."
+      },
+      {
+        "label": "Rules",
+        "value": "Dogs, cards, group size",
+        "copy": "Dogs are not allowed inside Belfast City Hall or its grounds except assistance dogs, while St George's Market allows dogs kept on a lead. OX needs card details for every booking and takes parties above 6 by email; The Muddlers Club books online for up to 6 guests."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Anchor each day on one timed sight, Titanic Belfast or a City Hall tour, and fit museums, markets and meals around the published closing days.",
+      intro: [
+        "Titanic Belfast, at 1 Olympic Way in Titanic Quarter, publishes seasonal opening hours and stops admitting you to the Titanic Experience 1 hour 40 minutes before closing, so don't arrive too late in the day. An adult ticket is £24.95 and covers SS Nomadic too, and under-5s go free. Belfast City Hall on Donegall Square opens every day, and its public tours last 45 to 50 minutes. Adult tickets cost £6, are sold at reception on the day on a first-come, first-served basis, and are card or contactless only, so arrive 15 minutes before the start.",
+        "The Ulster Museum on Stranmillis Road is free and opens Tuesday to Sunday, 10am to 5pm, closing on Mondays. Its floors run from Ancient Egypt and the Spanish Armada to Troubles and Beyond and the art galleries. The Linen Hall Library at 17 Donegall Square North opens Monday to Friday only and shows Celebrating 50 Years of Belfast Print Workshop from 11 December 2026 to 26 January 2027. At the MAC on Exchange Street West, Unruly Ordinances runs until 14 February 2027, with galleries open 11am to 5pm. Crumlin Road Gaol says its tours take about 60 to 90 minutes.",
+        "St George's Market on East Bridge Street trades Friday 8am to 2pm, Saturday 9am to 3pm and Sunday 10am to 3pm, with a quiet hour each morning when the music is turned off. On the Ormeau Road, General Merchants serves brunch all day and takes walk-ins only, while Krumb Bakery and Bread and Banjo Bakery bake sourdough and pastries. For dinner, OX on Oxford Street opens Wednesday to Saturday and needs card details to book. The Muddlers Club in Warehouse Lane, which says it holds a Michelin star, takes online reservations for up to 6 and lists its seasonal tasting menu at £110.",
+        "For evenings, the Bullitt Hotel on Church Lane has Rattlebag, which it calls a late-night cocktail bar, and the Tetto rooftop, while the Merchant Hotel on Skipper Street has an award-winning Cocktail Bar and serves afternoon tea in The Great Room. With children, W5 at Queens Quay requires pre-booking and stops admitting 2 hours before closing, and Belfast Zoo recommends booking online, with last entry at 2.30pm until 27 March 2027. On Cave Hill, the council says the trail is partially closed between the Devil's Punchbowl and McArt's Fort because of erosion."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair Titanic Belfast, where last admission to the Titanic Experience is 1 hour 40 minutes before closing, with a £6 Belfast City Hall tour bought at reception on the day."
+        ],
+        [
+          "A slower morning",
+          "Start with all-day brunch at General Merchants (Ormeau Road), then walk through Botanic Gardens to the free Ulster Museum, which opens at 10am Tuesday to Sunday and is closed on Mondays."
+        ],
+        [
+          "Before booking",
+          "Pre-book W5, whose weekly hours list Tuesday as closed, and plan OX for Wednesday to Saturday because it is closed Sunday to Tuesday."
+        ]
+      ],
+      trust: "All 31 distinct recommendations in this guide were checked against their operators' own websites on December 14, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
