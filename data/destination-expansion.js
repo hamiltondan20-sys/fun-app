@@ -23755,4 +23755,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 14, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Glasgow, United Kingdom: source review of 2026-12-14 (docs/content-research/glasgow-2026-12-14.md).
+  {
+    const cityKey = "Glasgow, United Kingdom";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Kelvingrove Art Gallery and Museum","The Burrell Collection","Glasgow Cathedral","Gallery of Modern Art (GoMA)"],
+      bestFirstTimers: ["Kelvingrove Art Gallery and Museum","Glasgow Cathedral","Provand's Lordship","The Tall Ship Glenlee"],
+      bestRestaurants: ["Cail Bruich","The Ubiquitous Chip","Ox and Finch","Mother India (Westminster Terrace)"],
+      bestBudget: ["Gallery of Modern Art (GoMA)","St Mungo Museum of Religious Life and Art","Provand's Lordship","Barras Market"],
+      bestLuxury: ["Cail Bruich","Kimpton Blythswood Square (The Salon)","The Ubiquitous Chip"],
+      bestCouples: ["The Mackintosh House","Stravaigin","Kimpton Blythswood Square (The Salon)","Hillhead Bookclub"],
+      bestKids: ["Glasgow Science Centre","The Tall Ship Glenlee","Kelvingrove Art Gallery and Museum","The Burrell Collection"],
+      bestSolo: ["Hunterian Art Gallery","Gallery of Modern Art (GoMA)","Papercup Coffee (Great Western Road)","The Pot Still"],
+      bestUnique: ["The Clydeside Distillery","The Mackintosh House","Barras Market","The Pot Still"],
+      bestBreakfast: ["Singl-end (Merchant City)","Café Gandolfi","Eusebi Deli"],
+      bestLunch: ["Eusebi Deli","Paesano Pizza (Miller Street)","Café Gandolfi","Mother India (Westminster Terrace)"],
+      bestDinner: ["Cail Bruich","Stravaigin","Ox and Finch","The Ubiquitous Chip"],
+      bestCocktails: ["The Gate","Hillhead Bookclub","The Pot Still"],
+      bestBakeries: ["Singl-end (Merchant City)"],
+      bestCoffee: ["Papercup Coffee (Great Western Road)","Singl-end (Merchant City)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Kelvingrove Art Gallery and Museum": "Kelvingrove Art Gallery and Museum Argyle Street Glasgow",
+      "The Burrell Collection": "The Burrell Collection Pollokshaws Road Glasgow",
+      "Glasgow Cathedral": "Glasgow Cathedral Castle Street Glasgow",
+      "Gallery of Modern Art (GoMA)": "Gallery of Modern Art Royal Exchange Square Glasgow",
+      "Provand's Lordship": "Provand's Lordship Castle Street Glasgow",
+      "The Tall Ship Glenlee": "The Tall Ship Glenlee 150 Pointhouse Place Glasgow",
+      "Cail Bruich": "Cail Bruich 725 Great Western Road Glasgow",
+      "The Ubiquitous Chip": "The Ubiquitous Chip 12 Ashton Lane Glasgow",
+      "Ox and Finch": "Ox and Finch 920 Sauchiehall Street Glasgow",
+      "Mother India (Westminster Terrace)": "Mother India 28 Westminster Terrace Glasgow",
+      "St Mungo Museum of Religious Life and Art": "St Mungo Museum of Religious Life and Art Castle Street Glasgow",
+      "Barras Market": "Barras Market Gallowgate Glasgow",
+      "Kimpton Blythswood Square (The Salon)": "Kimpton Blythswood Square 11 Blythswood Square Glasgow",
+      "The Mackintosh House": "The Mackintosh House Hillhead Street Glasgow",
+      "Stravaigin": "Stravaigin 28 Gibson Street Glasgow",
+      "Hillhead Bookclub": "Hillhead Bookclub 17 Vinicombe Street Glasgow",
+      "Glasgow Science Centre": "Glasgow Science Centre 50 Pacific Quay Glasgow",
+      "Hunterian Art Gallery": "Hunterian Art Gallery Hillhead Street Glasgow",
+      "Papercup Coffee (Great Western Road)": "Papercup Coffee 603 Great Western Road Glasgow",
+      "The Pot Still": "The Pot Still 154 Hope Street Glasgow",
+      "The Clydeside Distillery": "The Clydeside Distillery 100 Stobcross Road Glasgow",
+      "Singl-end (Merchant City)": "Singl-end 15 John Street Glasgow",
+      "Café Gandolfi": "Café Gandolfi 64 Albion Street Glasgow",
+      "Eusebi Deli": "Eusebi Deli 152 Park Road Glasgow",
+      "Paesano Pizza (Miller Street)": "Paesano Pizza 94 Miller Street Glasgow",
+      "The Gate": "The Gate 251 Gallowgate Glasgow"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Glasgow" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Free civic museums, the cathedral quarter, West End Mackintosh sites and Clydeside attractions, with breakfast cafés, dinners and bars checked against their own websites.";
+    cityGuide.highlights = ["Kelvingrove Art Gallery and Museum","The Burrell Collection","Glasgow Cathedral","The Mackintosh House"];
+    cityGuide.tip = "Cail Bruich is closed Sunday and Monday, the Hunterian Art Gallery and The Mackintosh House open Tuesday to Sunday only, and The Gate lists hours Wednesday to Sunday only, so use Monday for Kelvingrove, GoMA or The Burrell, which list hours every day.";
+    data.destinationFacts[cityKey] = "Cail Bruich is closed Sunday and Monday, the Hunterian Art Gallery and The Mackintosh House open Tuesday to Sunday only, and The Gate lists hours Wednesday to Sunday only, so use Monday for Kelvingrove, GoMA or The Burrell, which list hours every day.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Free civic museums, the cathedral quarter, West End Mackintosh sites and Clydeside attractions, with breakfast cafés, dinners and bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Watch Mondays",
+        "copy": "Cail Bruich is closed Sunday and Monday, the Hunterian Art Gallery and The Mackintosh House open Tuesday to Sunday only, and The Gate lists hours Wednesday to Sunday only. Kelvingrove, GoMA and The Burrell list hours every day."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book slots and tours",
+        "copy": "Glasgow Cathedral is free but asks you to choose an entry slot, and Mackintosh House guided tours (£20, 12 people at most) must be booked in advance on Eventbrite. The Tall Ship Glenlee recommends booking and charges £5.50 for adults."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Often welcome",
+        "copy": "Ox and Finch, The Gate and Singl-end (Merchant City) say walk-ins are welcome, though Ox and Finch recommends booking. Café Gandolfi asks for credit card details for all reservations."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags and food",
+        "copy": "Kelvingrove's cloakroom costs £2, cash only, and takes no prams, buggies or bulky items. The Tall Ship Glenlee does not allow outside food on board and admits only guidance and support animals during public hours."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan museum days around the free Glasgow Life venues, which list hours every day, and save Tuesday to Sunday for the Hunterian Art Gallery and The Mackintosh House.",
+      intro: [
+        "Glasgow's big civic museums are free, and the Glasgow Life venues list hours for every day of the week. Kelvingrove Art Gallery and Museum on Argyle Street, the Gallery of Modern Art (GoMA) on Royal Exchange Square and The Burrell Collection in Pollok Country Park all open 10am to 5pm Monday to Thursday and Saturday, and 11am to 5pm on Friday and Sunday. At Kelvingrove, 'Who was Chevalière d'Eon?' runs until 1 July 2027; conservation works mean some areas are scaffolded, but the venue says it will remain open throughout.",
+        "On Castle Street, Glasgow Cathedral is free, but you choose an entry slot when you book. From 1 October to 31 March it opens Monday to Saturday 10am to 4pm and Sunday 1pm to 4pm, with last entry 45 minutes before closing, and it is closed 1 to 4 January. It is a working church, so hours can change for services and events. Provand's Lordship and the St Mungo Museum of Religious Life and Art, also on Castle Street, are free Glasgow Life venues with the same daily hours as Kelvingrove. Back in town, GoMA's 'Still Glasgow' runs until 13 June 2027.",
+        "In the West End, the Hunterian Art Gallery and The Mackintosh House on Hillhead Street open Tuesday to Sunday, 10am to 5pm, and both close from 31 December 2026 to 4 January 2027. The Mackintosh House charges £12 for adults, with last admission at 4.15pm, and its Thursday-to-Sunday guided tours at 10.15am must be booked in advance on Eventbrite, with 12 people at most. Nearby on Great Western Road, Cail Bruich is closed Sunday and Monday and says its dinner rises from £140 to £155 per person from 12 January 2027.",
+        "Along the Clyde, The Tall Ship Glenlee on Pointhouse Place charges £5.50 for adults, recommends booking ahead and does not allow outside food on board; it closes from 31 December to 2 January. The Clydeside Distillery on Stobcross Road runs tours lasting one to two hours, and Glasgow Science Centre at Pacific Quay sells tickets online. For meals, Singl-end in Merchant City opens 9am to 5pm seven days a week and takes bookings and walk-ins, Café Gandolfi asks for card details on all reservations, and The Gate on Gallowgate lists hours Wednesday to Sunday only."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with Kelvingrove Art Gallery and Museum or GoMA, which are free and list hours every day, then book a free entry slot for Glasgow Cathedral."
+        ],
+        [
+          "A slower morning",
+          "Singl-end (Merchant City) opens at 9am every day and takes walk-ins, and Papercup Coffee on Great Western Road opens 9am to 5pm seven days a week."
+        ],
+        [
+          "Before booking",
+          "Cail Bruich is closed Sunday and Monday, the Hunterian Art Gallery and The Mackintosh House open Tuesday to Sunday only, and The Gate lists hours Wednesday to Sunday only."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 14, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

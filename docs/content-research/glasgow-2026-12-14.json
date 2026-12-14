@@ -1,0 +1,941 @@
+{
+  "city": "Glasgow, United Kingdom",
+  "checkedOn": "2026-12-14",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Kelvingrove Art Gallery and Museum",
+      "kind": "museum",
+      "url": "https://www.glasgowlife.org.uk/museums/venues/kelvingrove-art-gallery-and-museum",
+      "sourceType": "official public operator (Glasgow Life)",
+      "address": "Argyle Street, Glasgow, G3 8AG",
+      "operatingEvidence": "'Free Entry'; exhibition 'Who was Chevalière d'Eon?' runs 6 July 2026 to 1 July 2027; 'Kelvingrove is 125 this year!'. Conservation works under way with some areas scaffolded; venue 'will remain open to visitors throughout the restoration process'.",
+      "hours": "Monday to Thursday and Saturday 10:00am-5:00pm; Friday and Sunday 11:00am-5:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "The Burrell Collection",
+      "kind": "museum",
+      "url": "https://www.glasgowlife.org.uk/museums/venues/the-burrell-collection",
+      "sourceType": "official public operator (Glasgow Life)",
+      "address": "Pollokshaws Road, Pollok Country Park, Glasgow, G43 1AT",
+      "operatingEvidence": "'Free Entry'; dated events including Festive Performances 28 November to 20 December 2026 and weekly Burrell Bites from 9 December 2026.",
+      "hours": "Monday to Thursday and Saturday 10:00am-5:00pm; Friday and Sunday 11:00am-5:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Gallery of Modern Art (GoMA)",
+      "kind": "museum",
+      "url": "https://www.glasgowlife.org.uk/museums/venues/gallery-of-modern-art-goma",
+      "sourceType": "official public operator (Glasgow Life)",
+      "address": "Royal Exchange Square, Glasgow, G1 3AH",
+      "operatingEvidence": "'Free Entry'; current exhibitions include 'Still Glasgow' (29 Nov 2025 to 13 Jun 2027) and 'Domestic Bliss' (1 Jan 2026 to 31 Dec 2027).",
+      "hours": "Monday to Thursday and Saturday 10:00am-5:00pm; Friday and Sunday 11:00am-5:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Glasgow Cathedral",
+      "kind": "landmark",
+      "url": "https://www.historicenvironment.scot/visit-a-place/places/glasgow-cathedral/prices-and-opening-times",
+      "sourceType": "official public operator (Historic Environment Scotland)",
+      "address": "Cathedral Precinct, Castle Street, Glasgow",
+      "operatingEvidence": "Admission 'Free, but donations are welcome'; 'Choose an entry slot and pre-purchase an audio guide if you would like one'. Lists closures 25-28 December and 1-4 January; 'a working church and opening hours may vary due to private services and events'.",
+      "hours": "1 April - 30 September: Monday to Saturday 9.30am-5pm, Sunday 1pm-5pm; 1 October - 31 March: Monday to Saturday 10am-4pm, Sunday 1pm-4pm; last entry 45 minutes before closing",
+      "confidence": "high"
+    },
+    {
+      "name": "Provand's Lordship",
+      "kind": "museum",
+      "url": "https://www.glasgowlife.org.uk/museums/venues/provands-lordship",
+      "sourceType": "official public operator (Glasgow Life)",
+      "address": "Castle Street, Glasgow, G4 0RB",
+      "operatingEvidence": "Current venue page shows 'Open tomorrow', 'Free Entry' and a festive opening hours link; no dated 2026 item on the page.",
+      "hours": "Monday to Thursday and Saturday 10:00am-5:00pm; Friday and Sunday 11:00am-5:00pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "St Mungo Museum of Religious Life and Art",
+      "kind": "museum",
+      "url": "https://www.glasgowlife.org.uk/museums/venues/st-mungo-museum-of-religious-life-and-art",
+      "sourceType": "official public operator (Glasgow Life)",
+      "address": "Castle Street, Glasgow, G4 0RH",
+      "operatingEvidence": "Current venue page lists 'Free Entry', weekly hours and a festive opening hours link; no dated 2026 item on the page.",
+      "hours": "Monday to Thursday and Saturday 10:00am-5:00pm; Friday and Sunday 11:00am-5:00pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hunterian Art Gallery",
+      "kind": "museum",
+      "url": "https://www.gla.ac.uk/hunterian/visit/our-venues/art-gallery/",
+      "sourceType": "official public operator (University of Glasgow)",
+      "address": "'located on Hillhead Street beside the University Library', Gilmorehill campus, Glasgow",
+      "operatingEvidence": "'Free entry'. The Hunterian notices page (https://gla.ac.uk/hunterian/visit/notices) lists festive hours: closed Thu 24 - Mon 28 Dec 2026 and Thu 31 Dec 2026 - Mon 4 Jan 2027, reopening 10.00am Tue 5 Jan 2027.",
+      "hours": "'Open Tuesday-Sunday' 10am-5pm",
+      "confidence": "high"
+    },
+    {
+      "name": "The Mackintosh House",
+      "kind": "museum",
+      "url": "https://www.gla.ac.uk/hunterian/visit/our-venues/mackintosh-house",
+      "sourceType": "official public operator (University of Glasgow)",
+      "address": "'located on Hillhead Street beside the University Library', Gilmorehill campus, Glasgow",
+      "operatingEvidence": "Adults £12, concessions £8, under-18s free; guided tours Thursday to Sunday 10.15am-11am, £20, booked in advance through Eventbrite, 12 people per tour. Notices page says tours run from Thursday 26 November 2026 and lists the same festive closures as the Art Gallery.",
+      "hours": "'Open Tuesday-Sunday' 10am-5pm; last admission 4.15pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Glasgow Science Centre",
+      "kind": "museum",
+      "url": "https://www.glasgowsciencecentre.org/",
+      "sourceType": "operator's own site",
+      "address": "50 Pacific Quay, Glasgow, G51 1EA",
+      "operatingEvidence": "Online 'Book Tickets' links; 'Universe for Beginners - January 2027' starting 6 January 2027 in the Planetarium; Science Passport annual membership on sale. Homepage showed a 'closed today' notice without a reason.",
+      "hours": "not published on the page read (opening-times page returned 404)",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Tall Ship Glenlee",
+      "kind": "landmark",
+      "url": "https://www.thetallship.com/",
+      "sourceType": "operator's own site",
+      "address": "150 Pointhouse Place, Glasgow G3 8RS",
+      "operatingEvidence": "'Festive Opening Hours 2026' notice: closed 24-26 December and 31 December - 2 January. 'now a paid attraction': adults £5.50, children £3.70; 'We recommend booking in advance'; 'We don't allow external food on board'.",
+      "hours": "not published (closures only)",
+      "confidence": "high"
+    },
+    {
+      "name": "The Clydeside Distillery",
+      "kind": "landmark",
+      "url": "https://www.theclydeside.com/",
+      "sourceType": "operator's own site",
+      "address": "100 Stobcross Road, Glasgow, G3 8QQ",
+      "operatingEvidence": "Bookable tours from 1 hour (Clydeside Tour) to 2 hours (Distillery Manager Tour); blog posts dated 12.11.26 and 01.12.26; 'Open Today: 11am - 5.00pm'.",
+      "hours": "Only 'Open Today: 11am - 5.00pm' shown; weekly schedule not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Barras Market",
+      "kind": "market",
+      "url": "https://market.barrowland.co.uk/blogs/the-barras/visit-us",
+      "sourceType": "operator's own site",
+      "address": "'Bounded by Gallowgate and London Road, extending from Bain Street to Glasgow Cross', Glasgow East End",
+      "operatingEvidence": "Current visit page states 'EVERY SATURDAY & SUNDAY: 10AM-4PM'; opening-times page adds special events and occasional weekday late-night markets. No dated 2026 item.",
+      "hours": "Saturday and Sunday 10am-4pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Ubiquitous Chip",
+      "kind": "meal",
+      "url": "https://www.ubiquitouschip.co.uk/",
+      "sourceType": "operator's own site",
+      "address": "12 Ashton Lane Hillhead Glasgow G12 8SJ",
+      "operatingEvidence": "Hogmanay 2026 packages on sale, including 'NYE Event - £160 Per Person'; Brasserie bookable through OpenTable; venues page lists its bars under 'Walk-ins welcome'.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Cail Bruich",
+      "kind": "meal",
+      "url": "https://www.cailbruich.co.uk/",
+      "sourceType": "operator's own site",
+      "address": "725 Great Western Road, Glasgow, G12 8QX",
+      "operatingEvidence": "Hogmanay 2026 page; dinner £140 per person, rising to £155 per person 'from 12th January 2027'; reservations online.",
+      "hours": "Tuesday to Thursday 6.30pm-midnight; Friday and Saturday 12pm-4.30pm and 7pm-midnight; 'Closed Sunday & Monday'",
+      "confidence": "high"
+    },
+    {
+      "name": "Ox and Finch",
+      "kind": "meal",
+      "url": "https://www.oxandfinch.com/reservations/",
+      "sourceType": "operator's own site",
+      "address": "920 Sauchiehall Street, Glasgow, G3 7TF",
+      "operatingEvidence": "Reservations page: 'open daily with reservations starting at 12pm noon and our last arrivals at 10pm'; 'walk-ins are always welcome'. No dated 2026 content.",
+      "hours": "Daily, reservations from 12pm, last arrivals 10pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mother India (Westminster Terrace)",
+      "kind": "meal",
+      "url": "https://www.motherindia.co.uk/mother-india.html",
+      "sourceType": "operator's own site",
+      "address": "28 Westminster Terrace, Glasgow, G3 7RU",
+      "operatingEvidence": "'Christmas menus are now live' with 2026 menus; from 27 November to 3 January only Christmas, Christmas Set and Lunch menus; December bookings by phone.",
+      "hours": "Monday to Thursday noon-9:30pm; Friday noon-10pm; Saturday and Sunday 1pm-10pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Stravaigin",
+      "kind": "meal",
+      "url": "https://www.stravaigin.co.uk/",
+      "sourceType": "operator's own site",
+      "address": "28 Gibson St, Glasgow G12 8NX",
+      "operatingEvidence": "'Festive Menu 2026', 'Hogmanay Hoolie 2026' and 'Winter TRAD Sessions 2026' published; Book A Table link.",
+      "hours": "Sun-Thurs 12pm-12am; Fri-Sat 12pm-1am",
+      "confidence": "high"
+    },
+    {
+      "name": "Paesano Pizza (Miller Street)",
+      "kind": "meal",
+      "url": "https://www.paesanopizza.co.uk/",
+      "sourceType": "operator's own site",
+      "address": "94 Miller St, Glasgow G1 1DT",
+      "operatingEvidence": "Branch listed with phone number, online ordering and gift vouchers; footer '© Paesano Pizza 2026'.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Gandolfi",
+      "kind": "meal",
+      "url": "https://www.cafegandolfi.com/",
+      "sourceType": "operator's own site",
+      "address": "64 Albion Street, Glasgow G1 1NY",
+      "operatingEvidence": "Weekly hours and reservation policy published: 'We require credit card details for all reservations'. No dated 2026 content.",
+      "hours": "Monday 8am-3pm; Tuesday-Thursday 8am-10pm; Friday-Saturday 8am-11pm; Sunday 9am-3pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Eusebi Deli",
+      "kind": "meal",
+      "url": "https://www.eusebideli.com/",
+      "sourceType": "operator's own site",
+      "address": "152 Park Road, Glasgow, G4 9HB",
+      "operatingEvidence": "Christmas feast orders 'for pick up on 23rd or 24th december'; Book a table link; footer 'Copyright © 2026 Eusebi Deli'.",
+      "hours": "Wednesday to Sunday breakfast 8:00-10:45; daily lunch 12:00-15:00, dinner 17:00 until late (last orders 8:15pm)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Singl-end (Merchant City)",
+      "kind": "cafe",
+      "url": "https://www.thesingl-end.co.uk/",
+      "sourceType": "operator's own site",
+      "address": "15 John Street, Glasgow, G1 1HP",
+      "operatingEvidence": "'Singl-end Cafe and Bakehouse'; menu file 'APRIL2026'; festive bakes 'Freshly baked by our in-house bakery'; 'Bookings are available, and walk-ins welcome'.",
+      "hours": "9am-5pm, 'Open 7 days a week'",
+      "confidence": "high"
+    },
+    {
+      "name": "Papercup Coffee (Great Western Road)",
+      "kind": "cafe",
+      "url": "https://www.papercupcoffee.co.uk/pages/locations",
+      "sourceType": "operator's own site",
+      "address": "603 Great Western Rd, Glasgow G12 8HX",
+      "operatingEvidence": "Locations page lists the café with an 'AW26' menu and footer '© 2026, Papercup Coffee'.",
+      "hours": "9am-5pm, '7 Days a Week'",
+      "confidence": "high"
+    },
+    {
+      "name": "Hillhead Bookclub",
+      "kind": "bar",
+      "url": "https://www.hillheadbookclub.co.uk/",
+      "sourceType": "operator's own site",
+      "address": "17 vinicombe street, Glasgow G12 8SJ",
+      "operatingEvidence": "'Bookclub Bootsale Market' on 20 Dec 2026 and 'Céleste's New Years Eve Party 2026' on 31 Dec 2026; book a table link.",
+      "hours": "Monday to Friday noon-midnight; Saturday and Sunday 11am-midnight",
+      "confidence": "high"
+    },
+    {
+      "name": "The Gate",
+      "kind": "bar",
+      "url": "https://www.thegateglasgow.com/",
+      "sourceType": "operator's own site",
+      "address": "251 Gallowgate, Glasgow, G4 0TP",
+      "operatingEvidence": "Menu file 'The-Gate-Menu-2026'; 'Christmas Events Now Live!'; 'Book to avoid disappointment // walk-ins are welcome'.",
+      "hours": "Wed-Fri 4PM-12AM; Sat 2PM-12AM; Sun 2PM-12AM (Monday and Tuesday not listed)",
+      "confidence": "high"
+    },
+    {
+      "name": "The Pot Still",
+      "kind": "bar",
+      "url": "https://www.thepotstill.co.uk/",
+      "sourceType": "operator's own site",
+      "address": "154 Hope St, Glasgow G2 2TH",
+      "operatingEvidence": "Drop-in whisky tasting on Thursdays and Sundays 3pm-4pm, £25 per person. No dated 2026 content.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kimpton Blythswood Square (The Salon)",
+      "kind": "meal",
+      "url": "https://www.kimptonblythswoodsquare.com/afternoon-tea",
+      "sourceType": "operator's own site",
+      "address": "11 Blythswood Square, Glasgow G2 4AD",
+      "operatingEvidence": "Festive afternoon tea 'Available Monday to Sunday, 12-5pm. £49pp', in The Salon Wednesday to Sunday and iasg restaurant Monday and Tuesday, bookable through OpenTable. No explicit 2026 date.",
+      "hours": "Afternoon tea daily 12-5pm",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Riverside Museum",
+      "reason": "Official Glasgow Life page read but publishes no street address for the museum (only 'north bank of the River Clyde' and the head-office address); getting-here and plan-your-visit pages returned 404.",
+      "url": "https://www.glasgowlife.org.uk/museums/venues/riverside-museum"
+    },
+    {
+      "name": "The Tenement House",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.nts.org.uk/visit/places/the-tenement-house"
+    },
+    {
+      "name": "Pollok House",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.nts.org.uk/visit/places/pollok-house"
+    },
+    {
+      "name": "Mackintosh at the Willow / The Mackintosh Tearooms",
+      "reason": "Own domain redirects to National Trust for Scotland, which refuses automated reading (HTTP 403).",
+      "url": "https://www.nts.org.uk/visit/places/the-mackintosh-tearooms"
+    },
+    {
+      "name": "Glasgow Botanic Gardens",
+      "reason": "Glasgow City Council page refused automated reading (HTTP 403).",
+      "url": "https://www.glasgow.gov.uk/article/2636/Glasgow-Botanic-Gardens"
+    },
+    {
+      "name": "Hunterian Museum",
+      "reason": "Venue page returned 404; no address or hours read.",
+      "url": "https://www.gla.ac.uk/hunterian/visit/our-venues/hunterian-museum/"
+    },
+    {
+      "name": "Rogano",
+      "reason": "Own site says 'we will be pausing trading across our bars, restaurants and event spaces'; no reopening date or address.",
+      "url": "https://www.roganoglasgow.com/"
+    },
+    {
+      "name": "Gin71",
+      "reason": "Domain redirects to an unrelated third-party site; not followed.",
+      "url": "https://www.gin71.com/"
+    },
+    {
+      "name": "Laboratorio Espresso",
+      "reason": "Domain redirects to a non-https Tumblr page; not an official https source.",
+      "url": "https://www.laboratorioespresso.com/"
+    },
+    {
+      "name": "Hanoi Bike Shop",
+      "reason": "Certificate error (certificate issued for a different domain); not bypassed.",
+      "url": "https://www.hanoibikeshop.co.uk/"
+    },
+    {
+      "name": "Riverhill Coffee Bar",
+      "reason": "Domain shows a domain-for-sale page.",
+      "url": "https://www.riverhillcafe.com/"
+    },
+    {
+      "name": "Kahawa Coffee",
+      "reason": "Domain shows a domain-for-sale page.",
+      "url": "https://www.kahawa.co.uk/"
+    },
+    {
+      "name": "Kember & Jones",
+      "reason": "Fetch failed (HTTP 523).",
+      "url": "https://www.kemberandjones.co.uk/"
+    },
+    {
+      "name": "Freedom Bakery",
+      "reason": "Fetch failed (connection timed out/refused).",
+      "url": "https://www.freedombakery.co.uk/"
+    },
+    {
+      "name": "Big Bear Bakery",
+      "reason": "Fetch failed (TLS error).",
+      "url": "https://www.bigbearbakery.co.uk/"
+    },
+    {
+      "name": "Tapa Bakehouse",
+      "reason": "Fetch failed (connection reset).",
+      "url": "https://www.tapabakehouse.com/"
+    },
+    {
+      "name": "Deanston Bakery",
+      "reason": "Guessed official domain did not resolve; no official page found.",
+      "url": "https://www.deanstonbakery.co.uk/"
+    },
+    {
+      "name": "Bakery 47",
+      "reason": "Guessed official domain did not resolve; no official page found.",
+      "url": "https://www.bakery47.co.uk/"
+    },
+    {
+      "name": "Platform (Argyle Street Arches)",
+      "reason": "Guessed official domain did not resolve; only press and listings found.",
+      "url": "https://www.platform-glasgow.com/"
+    },
+    {
+      "name": "Brett",
+      "reason": "Guessed official domain did not resolve; no official page found.",
+      "url": "https://www.brettglasgow.co.uk/"
+    },
+    {
+      "name": "Cottonrake Bakery",
+      "reason": "Official site shows 'Christmas Menu 2026' but no shop address or hours on pages read (only 'Glasgow's West End').",
+      "url": "https://www.cottonrake.com/"
+    },
+    {
+      "name": "Tantrum Doughnuts",
+      "reason": "Shop addresses listed but no hours, dated content or other operating evidence on the page read.",
+      "url": "https://www.tantrumdoughnuts.com/"
+    },
+    {
+      "name": "Kelvingrove Café",
+      "reason": "Official site shows a winter menu but no address or hours.",
+      "url": "https://www.kelvingrovecafe.com/"
+    },
+    {
+      "name": "Dear Green Coffee Roasters",
+      "reason": "Roastery address given but site does not say it is open to the public as a café; no hours.",
+      "url": "https://www.deargreencoffee.com/"
+    },
+    {
+      "name": "Artisan Roast",
+      "reason": "Official site lists Edinburgh cafés only; no Glasgow branch.",
+      "url": "https://www.artisanroast.co.uk/"
+    },
+    {
+      "name": "Two Fat Ladies at The Buttery",
+      "reason": "Homepage read had no address, hours or operating evidence.",
+      "url": "https://www.twofatladiesrestaurant.com/"
+    },
+    {
+      "name": "WEST Brewery",
+      "reason": "Homepage read has no address or hours.",
+      "url": "https://www.westbeer.com/"
+    },
+    {
+      "name": "Sharmanka Kinetic Theatre",
+      "reason": "Homepage read had no address, show schedule or dated content; visit page 404.",
+      "url": "https://www.sharmanka.com/"
+    },
+    {
+      "name": "Glasgow Necropolis",
+      "reason": "Only site found is run by the Friends of Glasgow Necropolis charity, not the operator; page read had no address or hours.",
+      "url": "https://www.glasgownecropolis.org/"
+    },
+    {
+      "name": "Glasgow historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A second museum or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Glasgow",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Glasgow",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects United Kingdom",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Glasgow historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free walking route through Your main base in Glasgow",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around Glasgow historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time when available",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Glasgow historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Glasgow",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Glasgow",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Glasgow",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at Glasgow historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Glasgow",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to Glasgow historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Glasgow cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Glasgow",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in United Kingdom",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Glasgow",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Glasgow historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Glasgow",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Glasgow historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Glasgow",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Glasgow historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Glasgow",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from United Kingdom near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Glasgow",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Glasgow",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Glasgow historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Glasgow",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Kelvingrove Art Gallery and Museum",
+        "The Burrell Collection",
+        "Glasgow Cathedral",
+        "Gallery of Modern Art (GoMA)"
+      ],
+      "bestFirstTimers": [
+        "Kelvingrove Art Gallery and Museum",
+        "Glasgow Cathedral",
+        "Provand's Lordship",
+        "The Tall Ship Glenlee"
+      ],
+      "bestRestaurants": [
+        "Cail Bruich",
+        "The Ubiquitous Chip",
+        "Ox and Finch",
+        "Mother India (Westminster Terrace)"
+      ],
+      "bestBudget": [
+        "Gallery of Modern Art (GoMA)",
+        "St Mungo Museum of Religious Life and Art",
+        "Provand's Lordship",
+        "Barras Market"
+      ],
+      "bestLuxury": [
+        "Cail Bruich",
+        "Kimpton Blythswood Square (The Salon)",
+        "The Ubiquitous Chip"
+      ],
+      "bestCouples": [
+        "The Mackintosh House",
+        "Stravaigin",
+        "Kimpton Blythswood Square (The Salon)",
+        "Hillhead Bookclub"
+      ],
+      "bestKids": [
+        "Glasgow Science Centre",
+        "The Tall Ship Glenlee",
+        "Kelvingrove Art Gallery and Museum",
+        "The Burrell Collection"
+      ],
+      "bestSolo": [
+        "Hunterian Art Gallery",
+        "Gallery of Modern Art (GoMA)",
+        "Papercup Coffee (Great Western Road)",
+        "The Pot Still"
+      ],
+      "bestUnique": [
+        "The Clydeside Distillery",
+        "The Mackintosh House",
+        "Barras Market",
+        "The Pot Still"
+      ],
+      "bestBreakfast": [
+        "Singl-end (Merchant City)",
+        "Café Gandolfi",
+        "Eusebi Deli"
+      ],
+      "bestLunch": [
+        "Eusebi Deli",
+        "Paesano Pizza (Miller Street)",
+        "Café Gandolfi",
+        "Mother India (Westminster Terrace)"
+      ],
+      "bestDinner": [
+        "Cail Bruich",
+        "Stravaigin",
+        "Ox and Finch",
+        "The Ubiquitous Chip"
+      ],
+      "bestCocktails": [
+        "The Gate",
+        "Hillhead Bookclub",
+        "The Pot Still"
+      ],
+      "bestBakeries": [
+        "Singl-end (Merchant City)"
+      ],
+      "bestCoffee": [
+        "Papercup Coffee (Great Western Road)",
+        "Singl-end (Merchant City)"
+      ]
+    },
+    "queries": {
+      "Kelvingrove Art Gallery and Museum": "Kelvingrove Art Gallery and Museum Argyle Street Glasgow",
+      "The Burrell Collection": "The Burrell Collection Pollokshaws Road Glasgow",
+      "Gallery of Modern Art (GoMA)": "Gallery of Modern Art Royal Exchange Square Glasgow",
+      "Glasgow Cathedral": "Glasgow Cathedral Castle Street Glasgow",
+      "Provand's Lordship": "Provand's Lordship Castle Street Glasgow",
+      "St Mungo Museum of Religious Life and Art": "St Mungo Museum of Religious Life and Art Castle Street Glasgow",
+      "Hunterian Art Gallery": "Hunterian Art Gallery Hillhead Street Glasgow",
+      "The Mackintosh House": "The Mackintosh House Hillhead Street Glasgow",
+      "Glasgow Science Centre": "Glasgow Science Centre 50 Pacific Quay Glasgow",
+      "The Tall Ship Glenlee": "The Tall Ship Glenlee 150 Pointhouse Place Glasgow",
+      "The Clydeside Distillery": "The Clydeside Distillery 100 Stobcross Road Glasgow",
+      "Barras Market": "Barras Market Gallowgate Glasgow",
+      "The Ubiquitous Chip": "The Ubiquitous Chip 12 Ashton Lane Glasgow",
+      "Cail Bruich": "Cail Bruich 725 Great Western Road Glasgow",
+      "Ox and Finch": "Ox and Finch 920 Sauchiehall Street Glasgow",
+      "Mother India (Westminster Terrace)": "Mother India 28 Westminster Terrace Glasgow",
+      "Stravaigin": "Stravaigin 28 Gibson Street Glasgow",
+      "Paesano Pizza (Miller Street)": "Paesano Pizza 94 Miller Street Glasgow",
+      "Café Gandolfi": "Café Gandolfi 64 Albion Street Glasgow",
+      "Eusebi Deli": "Eusebi Deli 152 Park Road Glasgow",
+      "Singl-end (Merchant City)": "Singl-end 15 John Street Glasgow",
+      "Papercup Coffee (Great Western Road)": "Papercup Coffee 603 Great Western Road Glasgow",
+      "Hillhead Bookclub": "Hillhead Bookclub 17 Vinicombe Street Glasgow",
+      "The Gate": "The Gate 251 Gallowgate Glasgow",
+      "The Pot Still": "The Pot Still 154 Hope Street Glasgow",
+      "Kimpton Blythswood Square (The Salon)": "Kimpton Blythswood Square 11 Blythswood Square Glasgow"
+    },
+    "summary": "Free civic museums, the cathedral quarter, West End Mackintosh sites and Clydeside attractions, with breakfast cafés, dinners and bars checked against their own websites.",
+    "highlights": [
+      "Kelvingrove Art Gallery and Museum",
+      "The Burrell Collection",
+      "Glasgow Cathedral",
+      "The Mackintosh House"
+    ],
+    "tip": "Cail Bruich is closed Sunday and Monday, the Hunterian Art Gallery and The Mackintosh House open Tuesday to Sunday only, and The Gate lists hours Wednesday to Sunday only, so use Monday for Kelvingrove, GoMA or The Burrell, which list hours every day.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Watch Mondays",
+        "copy": "Cail Bruich is closed Sunday and Monday, the Hunterian Art Gallery and The Mackintosh House open Tuesday to Sunday only, and The Gate lists hours Wednesday to Sunday only. Kelvingrove, GoMA and The Burrell list hours every day."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book slots and tours",
+        "copy": "Glasgow Cathedral is free but asks you to choose an entry slot, and Mackintosh House guided tours (£20, 12 people at most) must be booked in advance on Eventbrite. The Tall Ship Glenlee recommends booking and charges £5.50 for adults."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Often welcome",
+        "copy": "Ox and Finch, The Gate and Singl-end (Merchant City) say walk-ins are welcome, though Ox and Finch recommends booking. Café Gandolfi asks for credit card details for all reservations."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags and food",
+        "copy": "Kelvingrove's cloakroom costs £2, cash only, and takes no prams, buggies or bulky items. The Tall Ship Glenlee does not allow outside food on board and admits only guidance and support animals during public hours."
+      }
+    ],
+    "dek": "Plan museum days around the free Glasgow Life venues, which list hours every day, and save Tuesday to Sunday for the Hunterian Art Gallery and The Mackintosh House.",
+    "intro": [
+      "Glasgow's big civic museums are free, and the Glasgow Life venues list hours for every day of the week. Kelvingrove Art Gallery and Museum on Argyle Street, the Gallery of Modern Art (GoMA) on Royal Exchange Square and The Burrell Collection in Pollok Country Park all open 10am to 5pm Monday to Thursday and Saturday, and 11am to 5pm on Friday and Sunday. At Kelvingrove, 'Who was Chevalière d'Eon?' runs until 1 July 2027; conservation works mean some areas are scaffolded, but the venue says it will remain open throughout.",
+      "On Castle Street, Glasgow Cathedral is free, but you choose an entry slot when you book. From 1 October to 31 March it opens Monday to Saturday 10am to 4pm and Sunday 1pm to 4pm, with last entry 45 minutes before closing, and it is closed 1 to 4 January. It is a working church, so hours can change for services and events. Provand's Lordship and the St Mungo Museum of Religious Life and Art, also on Castle Street, are free Glasgow Life venues with the same daily hours as Kelvingrove. Back in town, GoMA's 'Still Glasgow' runs until 13 June 2027.",
+      "In the West End, the Hunterian Art Gallery and The Mackintosh House on Hillhead Street open Tuesday to Sunday, 10am to 5pm, and both close from 31 December 2026 to 4 January 2027. The Mackintosh House charges £12 for adults, with last admission at 4.15pm, and its Thursday-to-Sunday guided tours at 10.15am must be booked in advance on Eventbrite, with 12 people at most. Nearby on Great Western Road, Cail Bruich is closed Sunday and Monday and says its dinner rises from £140 to £155 per person from 12 January 2027.",
+      "Along the Clyde, The Tall Ship Glenlee on Pointhouse Place charges £5.50 for adults, recommends booking ahead and does not allow outside food on board; it closes from 31 December to 2 January. The Clydeside Distillery on Stobcross Road runs tours lasting one to two hours, and Glasgow Science Centre at Pacific Quay sells tickets online. For meals, Singl-end in Merchant City opens 9am to 5pm seven days a week and takes bookings and walk-ins, Café Gandolfi asks for card details on all reservations, and The Gate on Gallowgate lists hours Wednesday to Sunday only."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with Kelvingrove Art Gallery and Museum or GoMA, which are free and list hours every day, then book a free entry slot for Glasgow Cathedral."
+      ],
+      [
+        "A slower morning",
+        "Singl-end (Merchant City) opens at 9am every day and takes walk-ins, and Papercup Coffee on Great Western Road opens 9am to 5pm seven days a week."
+      ],
+      [
+        "Before booking",
+        "Cail Bruich is closed Sunday and Monday, the Hunterian Art Gallery and The Mackintosh House open Tuesday to Sunday only, and The Gate lists hours Wednesday to Sunday only."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and Glasgow Life venues and Glasgow Cathedral publish separate festive hours that were not fully read. National Trust for Scotland pages (The Tenement House, Pollok House, The Mackintosh Tearooms) and the Glasgow City Council Botanic Gardens page refused automated reading; Kember & Jones, Freedom Bakery, Big Bear Bakery and Tapa Bakehouse failed to load, and Hanoi Bike Shop had a certificate error. Riverside Museum was left out because its official page gives no street address. Hours were not published on the pages read for Glasgow Science Centre, The Tall Ship Glenlee, The Ubiquitous Chip, Paesano Pizza and The Pot Still, and The Clydeside Distillery showed only the current day's hours. Ox and Finch, Café Gandolfi, Provand's Lordship, St Mungo Museum, Barras Market, The Pot Still and Kimpton Blythswood Square showed current hours or booking details but no explicitly dated 2026 content, so they are rated medium.",
+  "injectionLikeText": []
+}

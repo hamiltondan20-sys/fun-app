@@ -5,6 +5,712 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Glasgow, United Kingdom": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-14",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and Glasgow Life venues and Glasgow Cathedral publish separate festive hours that were not fully read. National Trust for Scotland pages (The Tenement House, Pollok House, The Mackintosh Tearooms) and the Glasgow City Council Botanic Gardens page refused automated reading; Kember & Jones, Freedom Bakery, Big Bear Bakery and Tapa Bakehouse failed to load, and Hanoi Bike Shop had a certificate error. Riverside Museum was left out because its official page gives no street address. Hours were not published on the pages read for Glasgow Science Centre, The Tall Ship Glenlee, The Ubiquitous Chip, Paesano Pizza and The Pot Still, and The Clydeside Distillery showed only the current day's hours. Ox and Finch, Café Gandolfi, Provand's Lordship, St Mungo Museum, Barras Market, The Pot Still and Kimpton Blythswood Square showed current hours or booking details but no explicitly dated 2026 content, so they are rated medium.",
+    "sourceUrls": [
+      "docs/content-research/glasgow-2026-12-14.md",
+      "docs/content-research/glasgow-2026-12-14.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Riverside Museum",
+        "url": "https://www.glasgowlife.org.uk/museums/venues/riverside-museum",
+        "checkedOn": "2026-12-14",
+        "reason": "Official Glasgow Life page read but publishes no street address for the museum (only 'north bank of the River Clyde' and the head-office address); getting-here and plan-your-visit pages returned 404."
+      },
+      {
+        "name": "The Tenement House",
+        "url": "https://www.nts.org.uk/visit/places/the-tenement-house",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Pollok House",
+        "url": "https://www.nts.org.uk/visit/places/pollok-house",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Mackintosh at the Willow / The Mackintosh Tearooms",
+        "url": "https://www.nts.org.uk/visit/places/the-mackintosh-tearooms",
+        "checkedOn": "2026-12-14",
+        "reason": "Own domain redirects to National Trust for Scotland, which refuses automated reading (HTTP 403)."
+      },
+      {
+        "name": "Glasgow Botanic Gardens",
+        "url": "https://www.glasgow.gov.uk/article/2636/Glasgow-Botanic-Gardens",
+        "checkedOn": "2026-12-14",
+        "reason": "Glasgow City Council page refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Hunterian Museum",
+        "url": "https://www.gla.ac.uk/hunterian/visit/our-venues/hunterian-museum/",
+        "checkedOn": "2026-12-14",
+        "reason": "Venue page returned 404; no address or hours read."
+      },
+      {
+        "name": "Rogano",
+        "url": "https://www.roganoglasgow.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Own site says 'we will be pausing trading across our bars, restaurants and event spaces'; no reopening date or address."
+      },
+      {
+        "name": "Gin71",
+        "url": "https://www.gin71.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Domain redirects to an unrelated third-party site; not followed."
+      },
+      {
+        "name": "Laboratorio Espresso",
+        "url": "https://www.laboratorioespresso.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Domain redirects to a non-https Tumblr page; not an official https source."
+      },
+      {
+        "name": "Hanoi Bike Shop",
+        "url": "https://www.hanoibikeshop.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Certificate error (certificate issued for a different domain); not bypassed."
+      },
+      {
+        "name": "Riverhill Coffee Bar",
+        "url": "https://www.riverhillcafe.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Domain shows a domain-for-sale page."
+      },
+      {
+        "name": "Kahawa Coffee",
+        "url": "https://www.kahawa.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Domain shows a domain-for-sale page."
+      },
+      {
+        "name": "Kember & Jones",
+        "url": "https://www.kemberandjones.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Fetch failed (HTTP 523)."
+      },
+      {
+        "name": "Freedom Bakery",
+        "url": "https://www.freedombakery.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Fetch failed (connection timed out/refused)."
+      },
+      {
+        "name": "Big Bear Bakery",
+        "url": "https://www.bigbearbakery.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Fetch failed (TLS error)."
+      },
+      {
+        "name": "Tapa Bakehouse",
+        "url": "https://www.tapabakehouse.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Fetch failed (connection reset)."
+      },
+      {
+        "name": "Deanston Bakery",
+        "url": "https://www.deanstonbakery.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Guessed official domain did not resolve; no official page found."
+      },
+      {
+        "name": "Bakery 47",
+        "url": "https://www.bakery47.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Guessed official domain did not resolve; no official page found."
+      },
+      {
+        "name": "Platform (Argyle Street Arches)",
+        "url": "https://www.platform-glasgow.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Guessed official domain did not resolve; only press and listings found."
+      },
+      {
+        "name": "Brett",
+        "url": "https://www.brettglasgow.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Guessed official domain did not resolve; no official page found."
+      },
+      {
+        "name": "Cottonrake Bakery",
+        "url": "https://www.cottonrake.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site shows 'Christmas Menu 2026' but no shop address or hours on pages read (only 'Glasgow's West End')."
+      },
+      {
+        "name": "Tantrum Doughnuts",
+        "url": "https://www.tantrumdoughnuts.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Shop addresses listed but no hours, dated content or other operating evidence on the page read."
+      },
+      {
+        "name": "Kelvingrove Café",
+        "url": "https://www.kelvingrovecafe.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site shows a winter menu but no address or hours."
+      },
+      {
+        "name": "Dear Green Coffee Roasters",
+        "url": "https://www.deargreencoffee.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Roastery address given but site does not say it is open to the public as a café; no hours."
+      },
+      {
+        "name": "Artisan Roast",
+        "url": "https://www.artisanroast.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "Official site lists Edinburgh cafés only; no Glasgow branch."
+      },
+      {
+        "name": "Two Fat Ladies at The Buttery",
+        "url": "https://www.twofatladiesrestaurant.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Homepage read had no address, hours or operating evidence."
+      },
+      {
+        "name": "WEST Brewery",
+        "url": "https://www.westbeer.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Homepage read has no address or hours."
+      },
+      {
+        "name": "Sharmanka Kinetic Theatre",
+        "url": "https://www.sharmanka.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "Homepage read had no address, show schedule or dated content; visit page 404."
+      },
+      {
+        "name": "Glasgow Necropolis",
+        "url": "https://www.glasgownecropolis.org/",
+        "checkedOn": "2026-12-14",
+        "reason": "Only site found is run by the Friends of Glasgow Necropolis charity, not the operator; page read had no address or hours."
+      },
+      {
+        "name": "Glasgow historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood walk through A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A second museum or cultural stop",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Glasgow",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Glasgow",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects United Kingdom",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Glasgow historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free walking route through Your main base in Glasgow",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around Glasgow historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time when available",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Glasgow historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Glasgow",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Glasgow",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Glasgow",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at Glasgow historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Glasgow",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to Glasgow historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Glasgow cafe or market",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Glasgow",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in United Kingdom",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Glasgow",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Glasgow historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Glasgow",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Glasgow historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Glasgow",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Glasgow historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Glasgow",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United Kingdom near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Glasgow",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Glasgow",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Glasgow historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Glasgow",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Kelvingrove Art Gallery and Museum": {
+        "url": "https://www.glasgowlife.org.uk/museums/venues/kelvingrove-art-gallery-and-museum",
+        "sourceType": "official public operator (Glasgow Life)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "'Free Entry'; exhibition 'Who was Chevalière d'Eon?' runs 6 July 2026 to 1 July 2027; 'Kelvingrove is 125 this year!'. Conservation works under way with some areas scaffolded; venue 'will remain open to visitors throughout the restoration process'."
+      },
+      "The Burrell Collection": {
+        "url": "https://www.glasgowlife.org.uk/museums/venues/the-burrell-collection",
+        "sourceType": "official public operator (Glasgow Life)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "'Free Entry'; dated events including Festive Performances 28 November to 20 December 2026 and weekly Burrell Bites from 9 December 2026."
+      },
+      "Gallery of Modern Art (GoMA)": {
+        "url": "https://www.glasgowlife.org.uk/museums/venues/gallery-of-modern-art-goma",
+        "sourceType": "official public operator (Glasgow Life)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "'Free Entry'; current exhibitions include 'Still Glasgow' (29 Nov 2025 to 13 Jun 2027) and 'Domestic Bliss' (1 Jan 2026 to 31 Dec 2027)."
+      },
+      "Glasgow Cathedral": {
+        "url": "https://www.historicenvironment.scot/visit-a-place/places/glasgow-cathedral/prices-and-opening-times",
+        "sourceType": "official public operator (Historic Environment Scotland)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Admission 'Free, but donations are welcome'; 'Choose an entry slot and pre-purchase an audio guide if you would like one'. Lists closures 25-28 December and 1-4 January; 'a working church and opening hours may vary due to private services and events'."
+      },
+      "Provand's Lordship": {
+        "url": "https://www.glasgowlife.org.uk/museums/venues/provands-lordship",
+        "sourceType": "official public operator (Glasgow Life)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Current venue page shows 'Open tomorrow', 'Free Entry' and a festive opening hours link; no dated 2026 item on the page."
+      },
+      "St Mungo Museum of Religious Life and Art": {
+        "url": "https://www.glasgowlife.org.uk/museums/venues/st-mungo-museum-of-religious-life-and-art",
+        "sourceType": "official public operator (Glasgow Life)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Current venue page lists 'Free Entry', weekly hours and a festive opening hours link; no dated 2026 item on the page."
+      },
+      "Hunterian Art Gallery": {
+        "url": "https://www.gla.ac.uk/hunterian/visit/our-venues/art-gallery/",
+        "sourceType": "official public operator (University of Glasgow)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "'Free entry'. The Hunterian notices page (https://gla.ac.uk/hunterian/visit/notices) lists festive hours: closed Thu 24 - Mon 28 Dec 2026 and Thu 31 Dec 2026 - Mon 4 Jan 2027, reopening 10.00am Tue 5 Jan 2027."
+      },
+      "The Mackintosh House": {
+        "url": "https://www.gla.ac.uk/hunterian/visit/our-venues/mackintosh-house",
+        "sourceType": "official public operator (University of Glasgow)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Adults £12, concessions £8, under-18s free; guided tours Thursday to Sunday 10.15am-11am, £20, booked in advance through Eventbrite, 12 people per tour. Notices page says tours run from Thursday 26 November 2026 and lists the same festive closures as the Art Gallery."
+      },
+      "Glasgow Science Centre": {
+        "url": "https://www.glasgowsciencecentre.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Online 'Book Tickets' links; 'Universe for Beginners - January 2027' starting 6 January 2027 in the Planetarium; Science Passport annual membership on sale. Homepage showed a 'closed today' notice without a reason."
+      },
+      "The Tall Ship Glenlee": {
+        "url": "https://www.thetallship.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "'Festive Opening Hours 2026' notice: closed 24-26 December and 31 December - 2 January. 'now a paid attraction': adults £5.50, children £3.70; 'We recommend booking in advance'; 'We don't allow external food on board'."
+      },
+      "The Clydeside Distillery": {
+        "url": "https://www.theclydeside.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Bookable tours from 1 hour (Clydeside Tour) to 2 hours (Distillery Manager Tour); blog posts dated 12.11.26 and 01.12.26; 'Open Today: 11am - 5.00pm'."
+      },
+      "Barras Market": {
+        "url": "https://market.barrowland.co.uk/blogs/the-barras/visit-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Current visit page states 'EVERY SATURDAY & SUNDAY: 10AM-4PM'; opening-times page adds special events and occasional weekday late-night markets. No dated 2026 item."
+      },
+      "The Ubiquitous Chip": {
+        "url": "https://www.ubiquitouschip.co.uk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Hogmanay 2026 packages on sale, including 'NYE Event - £160 Per Person'; Brasserie bookable through OpenTable; venues page lists its bars under 'Walk-ins welcome'."
+      },
+      "Cail Bruich": {
+        "url": "https://www.cailbruich.co.uk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Hogmanay 2026 page; dinner £140 per person, rising to £155 per person 'from 12th January 2027'; reservations online."
+      },
+      "Ox and Finch": {
+        "url": "https://www.oxandfinch.com/reservations/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Reservations page: 'open daily with reservations starting at 12pm noon and our last arrivals at 10pm'; 'walk-ins are always welcome'. No dated 2026 content."
+      },
+      "Mother India (Westminster Terrace)": {
+        "url": "https://www.motherindia.co.uk/mother-india.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "'Christmas menus are now live' with 2026 menus; from 27 November to 3 January only Christmas, Christmas Set and Lunch menus; December bookings by phone."
+      },
+      "Stravaigin": {
+        "url": "https://www.stravaigin.co.uk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "'Festive Menu 2026', 'Hogmanay Hoolie 2026' and 'Winter TRAD Sessions 2026' published; Book A Table link."
+      },
+      "Paesano Pizza (Miller Street)": {
+        "url": "https://www.paesanopizza.co.uk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Branch listed with phone number, online ordering and gift vouchers; footer '© Paesano Pizza 2026'."
+      },
+      "Café Gandolfi": {
+        "url": "https://www.cafegandolfi.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Weekly hours and reservation policy published: 'We require credit card details for all reservations'. No dated 2026 content."
+      },
+      "Eusebi Deli": {
+        "url": "https://www.eusebideli.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Christmas feast orders 'for pick up on 23rd or 24th december'; Book a table link; footer 'Copyright © 2026 Eusebi Deli'."
+      },
+      "Singl-end (Merchant City)": {
+        "url": "https://www.thesingl-end.co.uk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "'Singl-end Cafe and Bakehouse'; menu file 'APRIL2026'; festive bakes 'Freshly baked by our in-house bakery'; 'Bookings are available, and walk-ins welcome'."
+      },
+      "Papercup Coffee (Great Western Road)": {
+        "url": "https://www.papercupcoffee.co.uk/pages/locations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Locations page lists the café with an 'AW26' menu and footer '© 2026, Papercup Coffee'."
+      },
+      "Hillhead Bookclub": {
+        "url": "https://www.hillheadbookclub.co.uk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "'Bookclub Bootsale Market' on 20 Dec 2026 and 'Céleste's New Years Eve Party 2026' on 31 Dec 2026; book a table link."
+      },
+      "The Gate": {
+        "url": "https://www.thegateglasgow.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Menu file 'The-Gate-Menu-2026'; 'Christmas Events Now Live!'; 'Book to avoid disappointment // walk-ins are welcome'."
+      },
+      "The Pot Still": {
+        "url": "https://www.thepotstill.co.uk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Drop-in whisky tasting on Thursdays and Sundays 3pm-4pm, £25 per person. No dated 2026 content."
+      },
+      "Kimpton Blythswood Square (The Salon)": {
+        "url": "https://www.kimptonblythswoodsquare.com/afternoon-tea",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Festive afternoon tea 'Available Monday to Sunday, 12-5pm. £49pp', in The Salon Wednesday to Sunday and iasg restaurant Monday and Tuesday, bookable through OpenTable. No explicit 2026 date."
+      }
+    }
+  },
   "Cambridge, United Kingdom": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-14",
