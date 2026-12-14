@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 224.
+- Source-verified (complete dated evidence format): 225.
 - Classifier-passed (published, not fully documented in that format): 60.
-- Held back: 225.
-- Published destinations: 284; country hubs: 20; sitemap URLs: 313.
+- Held back: 224.
+- Published destinations: 285; country hubs: 20; sitemap URLs: 314.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -113,7 +113,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Cairo, Egypt | cairo | source-verified | source-checked | 21 | 45 | 15 | 15 | None |
 | Calgary, Canada | calgary | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Cali, Colombia | cali | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Cambridge, United Kingdom | cambridge | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Cambridge, United Kingdom | cambridge | source-verified | source-checked | 27 | 47 | 15 | 15 | None |
 | Canberra, Australia | canberra | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Cancun, Mexico | cancun | source-verified | source-checked | 25 | 53 | 15 | 15 | None |
 | Cannes, France | cannes | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |

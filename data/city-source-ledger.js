@@ -5,6 +5,628 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Cambridge, United Kingdom": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-14",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and seasonal or festive hours may differ from those quoted. King's College Chapel opening times and prices load dynamically and could not be read; Great St Mary's tower hours, Parker's Tavern, Hotel du Vin and SIX opening hours were not published on the pages read; Scudamore's punting station addresses and a St John's College postcode were not shown, so only the office address and gate location are given. Hidden Rooms hours are from a weekly listing for the week ending 13 December 2026 and may change week to week, and Museum of Cambridge hours depend on volunteer availability. Kettle's Yard and the Sedgwick Museum could not be read (certificate errors), IWM Duxford refused automated reading (403), Cambridge Gin refused the connection and the Round Church domain did not resolve; none of these failures is evidence of closure.",
+    "sourceUrls": [
+      "docs/content-research/cambridge-2026-12-14.md",
+      "docs/content-research/cambridge-2026-12-14.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Kettle's Yard",
+        "url": "https://www.kettlesyard.co.uk/visit/",
+        "checkedOn": "2026-12-14",
+        "reason": "certificate error on official site (hostname not in certificate); not bypassed"
+      },
+      {
+        "name": "Sedgwick Museum of Earth Sciences",
+        "url": "https://www.sedgwickmuseum.org/index.php?page=visiting-the-museum",
+        "checkedOn": "2026-12-14",
+        "reason": "self-signed certificate error on official site; not bypassed"
+      },
+      {
+        "name": "IWM Duxford",
+        "url": "https://www.iwm.org.uk/visits/iwm-duxford",
+        "checkedOn": "2026-12-14",
+        "reason": "HTTP 403 Forbidden on official site; not bypassed"
+      },
+      {
+        "name": "Cambridge Distillery / Cambridge Gin",
+        "url": "https://www.cambridgegin.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "connection refused on official site"
+      },
+      {
+        "name": "Round Church",
+        "url": "https://www.round-church.org/",
+        "checkedOn": "2026-12-14",
+        "reason": "domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "Bould Brothers Coffee",
+        "url": "https://www.bouldbrothers.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "official page returned no readable content"
+      },
+      {
+        "name": "Espresso Library",
+        "url": "https://www.espressolibrary.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "official URL returned HTTP 404"
+      },
+      {
+        "name": "Jack's Gelato",
+        "url": "https://www.jacksgelato.com/",
+        "checkedOn": "2026-12-14",
+        "reason": "homepage gives no shop address or hours and no 2026 content; times-and-locations URL returned 404"
+      },
+      {
+        "name": "Aromi",
+        "url": "https://www.aromi.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "homepage names Bene't Street, Peas Hill and Fitzroy Street but gives no street addresses or hours, and no dated 2026 content; locations URL returned 404"
+      },
+      {
+        "name": "Pint Shop (Cambridge)",
+        "url": "https://pintshop.co.uk/cambridge/",
+        "checkedOn": "2026-12-14",
+        "reason": "no current operating evidence: no hours, latest dated posts from 2019, only an undetailed 'Xmas 2026' link"
+      },
+      {
+        "name": "The Orchard Tea Garden, Grantchester",
+        "url": "https://www.theorchardteagarden.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "no current operating evidence: latest content dated 2024 and timetable dated from 3 October 2022"
+      },
+      {
+        "name": "Queens' College (Mathematical Bridge)",
+        "url": "https://www.queens.cam.ac.uk/visiting-queens",
+        "checkedOn": "2026-12-14",
+        "reason": "visitor page gives no opening times or charges; tourist-information URL returned 404"
+      },
+      {
+        "name": "Cambridge University Library exhibitions",
+        "url": "https://www.libraries.cam.ac.uk/whats/exhibitions",
+        "checkedOn": "2026-12-14",
+        "reason": "exhibition 'Living Water' closed 5 December 2026; next exhibition due April 2027, so no current exhibition"
+      },
+      {
+        "name": "Dulcedo",
+        "url": "https://www.dulcedo.co.uk/",
+        "checkedOn": "2026-12-14",
+        "reason": "domain now hosts an unrelated software consultancy; no patisserie found"
+      },
+      {
+        "name": "Cambridge historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood walk through A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A second museum or cultural stop",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Cambridge",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local specialties near Your main base in Cambridge",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall in A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dinner that reflects United Kingdom",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Cambridge historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free walking route through Your main base in Cambridge",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market meal in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided time around Cambridge historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local neighborhood afternoon",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time when available",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Cambridge historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Cambridge",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored food or culture experience",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Cambridge",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Cambridge",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop at Cambridge historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly outing near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal close to A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure day around Your main base in Cambridge",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to Cambridge historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Cambridge cafe or market",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class, museum, or food stop",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day with one clear anchor",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Cambridge",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in United Kingdom",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Cambridge",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Cambridge historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Cambridge",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Cambridge historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Cambridge",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Cambridge historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Cambridge",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United Kingdom near A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Cambridge",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Cambridge",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Cambridge historic center or old town",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Cambridge",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-14",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "King's College Chapel": {
+        "url": "https://www.kings.cam.ac.uk/opening-times-and-tickets",
+        "sourceType": "operator's own site (King's College, Cambridge)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Tickets are on sale online: \"Take advantage of our 'Early Bird' discounted tickets by booking in advance\"; \"Our reduced ticket price ends every Sunday night, for the week ahead.\""
+      },
+      "Fitzwilliam Museum": {
+        "url": "https://fitzmuseum.cam.ac.uk/visit-us",
+        "sourceType": "official public operator (University of Cambridge)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Current exhibitions include \"A Call to Art: William Morris and the Pre-Raphaelites\" (\"Until 3 May 2027\") and \"Frank Bowling: Seeking the Sublime\" (\"Until 17 January 2027\"); October 2026 cafe menu published."
+      },
+      "Cambridge University Botanic Garden": {
+        "url": "https://www.botanic.cam.ac.uk/visit-us/",
+        "sourceType": "official public operator (University of Cambridge)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Dated notice: \"Christmas Closure: Thursday 24 December 2026 – Friday 1 January 2027\"; Cambridge Botanic Lights 2026 nights close the Garden at 3.30pm."
+      },
+      "Museum of Zoology": {
+        "url": "https://www.museum.zoo.cam.ac.uk/visit-us",
+        "sourceType": "official public operator (University of Cambridge)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "\"WINTER 2026 CLOSURE: The Museum will close at 4.30pm on Wednesday 23 December and re-open at 10am on Saturday 2 January 2027.\" \"Admission is FREE.\""
+      },
+      "Museum of Archaeology and Anthropology": {
+        "url": "https://maa.cam.ac.uk/",
+        "sourceType": "official public operator (University of Cambridge)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "\"Christmas closure: 24 December 2026 to 4 January 2027\"; current displays listed include \"Pacific Currents: New Displays from Oceania in the World Anthropology Gallery\". \"Entry is free.\""
+      },
+      "Whipple Museum of the History of Science": {
+        "url": "https://www.whipplemuseum.cam.ac.uk/visit-us",
+        "sourceType": "official public operator (University of Cambridge)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Dated winter notice: last day before Christmas is \"Saturday 19 December (10am–5pm)\"; reopens Monday 11 January 2027 (1–5pm). \"Entry is free.\""
+      },
+      "The Polar Museum": {
+        "url": "https://www.spri.cam.ac.uk/museum/",
+        "sourceType": "official public operator (Scott Polar Research Institute, University of Cambridge)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Page \"last updated: 3rd December 2026\": \"We will close for the Christmas period on Saturday 19th December 2026 and reopen for visitors on Saturday 9th January 2027.\""
+      },
+      "Trinity College (Wren Library)": {
+        "url": "https://www.trin.cam.ac.uk/library/wren-library/",
+        "sourceType": "operator's own site (Trinity College, Cambridge)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Wren Library Saturday openings listed for \"16 January – 20 March 2027\"; closed \"24th December-3rd January inclusive\". Guided tours \"available daily\" at 10:00 and 14:00, £10, \"children under 12 free of charge\" (visiting page)."
+      },
+      "St John's College": {
+        "url": "https://www.joh.cam.ac.uk/visit-us/visitor-information",
+        "sourceType": "operator's own site (St John's College, Cambridge)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "2026 admission prices (adults £17) and dated notice: \"The College is closed to all visitors from midday on 24 December 2026 until Saturday 2 January 2027\"."
+      },
+      "Great St Mary's, the University Church": {
+        "url": "https://www.greatstmarys.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Recent services posted, e.g. \"Morning Prayer on 8th December 2026\"; visitors invited \"to climb our world-famous tower\"."
+      },
+      "Cambridge Market": {
+        "url": "https://www.cambridge.gov.uk/cambridge-market",
+        "sourceType": "official public operator (Cambridge City Council)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Council page (2026) describes stalls selling street food, plants, clothes, jewellery, books, music and art, trading daily."
+      },
+      "Museum of Cambridge": {
+        "url": "https://www.museumofcambridge.org.uk/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Current hours and admission published: \"We are open Friday to Monday during term time and open Thursday to Monday during the school holidays.\" Standard admission \"£7/£7.70*\", children 16 and under free."
+      },
+      "Scudamore's Punting Company": {
+        "url": "https://www.scudamores.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Live schedule for \"Mon 14 Dec 2026\": \"Open today 09:00–16:00 · last tour 15:00\"; \"We are at your service every day, except Christmas Day.\""
+      },
+      "Cambridge Science Centre": {
+        "url": "https://www.cambridgesciencecentre.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "\"From Saturday 16th January Gums to Bum explores what happens to food\"; festive closure \"Friday 25th – Sunday 27th December\". \"All sessions must be pre-booked, including Annual Members\"."
+      },
+      "Anglesey Abbey, Gardens and Lode Mill": {
+        "url": "https://www.nationaltrust.org.uk/visit/cambridgeshire/anglesey-abbey-gardens-and-lode-mill",
+        "sourceType": "operator's own site (National Trust)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Prices \"from 1 March 2026\" (adult £20.90 with Gift Aid); dated events including a Winnie-the-Pooh Centenary Exhibition 15 December 2026 to 3 January 2027."
+      },
+      "Fitzbillies (Trumpington Street)": {
+        "url": "https://www.fitzbillies.com/pages/cafes",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Christmas notice: \"Last orders for Christmas midday Tues 22nd\"; cafes closed \"Christmas Day, Boxing Day and New Year's Day\". \"We've been baking Chelsea buns since 1920\"."
+      },
+      "Fitzbillies (Bridge Street)": {
+        "url": "https://www.fitzbillies.com/pages/cafes",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Listed as a current cafe with a \"Full Brunch & Lunch Menu\"; same 2026 Christmas ordering notice."
+      },
+      "Hot Numbers Coffee (Trumpington Street)": {
+        "url": "https://hotnumberscoffee.co.uk/trumpington-st",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Homepage links a \"Christmas 2026 @ Hot Numbers\" post; cafe and brunch hours published."
+      },
+      "Midsummer House": {
+        "url": "https://www.midsummerhouse.co.uk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "\"Block closures & special opening days (2026)\" including winter closure 24 December to 16 January 2027. \"Our reservation calendar opens three months in advance, on the 1st of each month at 09:00hrs.\""
+      },
+      "Restaurant Twenty Two": {
+        "url": "https://www.restaurant22.co.uk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "\"December 2026 – Wednesday Lunch\"; \"We are currently taking reservations until the end of March 2027.\" \"we require credit card details to secure a reservation\"."
+      },
+      "Cambridge Chop House": {
+        "url": "https://cambridgechophouse.co.uk/",
+        "sourceType": "operator's own site (Cambscuisine)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "\"Christmas 2026\" page with menu download; \"Booking dates for Christmas: Friday 20th November to Christmas Eve\"; \"We're closed Christmas Day, Boxing Day and New Year's Day.\""
+      },
+      "Parker's Tavern (University Arms)": {
+        "url": "https://universityarms.com/",
+        "sourceType": "operator's own site (University Arms hotel)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Hotel events dated \"20/12/2026 - 21/12/2026\" (A Christmas Carol) and \"22/11/2026\" (live jazz); restaurant \"Parker's Tavern\" with \"Book a table\" link."
+      },
+      "The Ivy Cambridge Brasserie": {
+        "url": "https://ivycollection.com/restaurants/the-ivy-cambridge-brasserie/",
+        "sourceType": "operator's own site (The Ivy Collection)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "Current hours and booking line published; \"Online booking isn't available for this restaurant. Please contact the restaurant directly.\""
+      },
+      "Hotel du Vin Cambridge (Bistro)": {
+        "url": "https://www.hotelduvin.com/locations/cambridge/",
+        "sourceType": "operator's own site (Hotel du Vin)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "\"This Christmas 2026, discover a season of indulgent stays, sparkling celebrations and memorable moments.\" Bistro with \"Book a Table\" link; cashless payments only."
+      },
+      "The Eagle": {
+        "url": "https://www.greeneking.co.uk/pubs/cambridgeshire/eagle",
+        "sourceType": "operator's own site (Greene King)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "\"Christmas 2026 at Eagle\"; \"This venue does not accept bookings. For any group food bookings of 12 or more please enquire.\""
+      },
+      "SIX Panoramic Bar & Brasserie (The Varsity Hotel)": {
+        "url": "https://www.thevarsityhotel.co.uk/",
+        "sourceType": "operator's own site (The Varsity Hotel)",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "\"Now Taking Booking for Christmas Parties 2026\"; SIX on the \"6th-floor\": \"Tables of 7 or more, please call. Deposit required.\""
+      },
+      "Hidden Rooms": {
+        "url": "https://www.hiddenrooms.co.uk/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-14",
+        "operatingEvidence": "\"Now taking bookings for 2026\"; described as \"reservation only\" with table service; weekly listing for the week ending 13 December 2026 on /opening-hours."
+      }
+    }
+  },
   "Belfast, United Kingdom": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-14",

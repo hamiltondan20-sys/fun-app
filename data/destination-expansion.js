@@ -23647,4 +23647,112 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 31 distinct recommendations in this guide were checked against their operators' own websites on December 14, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Cambridge, United Kingdom: source review of 2026-12-14 (docs/content-research/cambridge-2026-12-14.md).
+  {
+    const cityKey = "Cambridge, United Kingdom";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["King's College Chapel","Fitzwilliam Museum","Trinity College (Wren Library)","Cambridge University Botanic Garden"],
+      bestFirstTimers: ["King's College Chapel","Fitzwilliam Museum","Scudamore's Punting Company","Great St Mary's, the University Church"],
+      bestRestaurants: ["Midsummer House","Restaurant Twenty Two","Cambridge Chop House","Parker's Tavern (University Arms)"],
+      bestBudget: ["Museum of Zoology","Museum of Archaeology and Anthropology","Cambridge Market","Whipple Museum of the History of Science"],
+      bestLuxury: ["Midsummer House","Restaurant Twenty Two","Parker's Tavern (University Arms)","SIX Panoramic Bar & Brasserie (The Varsity Hotel)"],
+      bestCouples: ["Scudamore's Punting Company","Cambridge University Botanic Garden","SIX Panoramic Bar & Brasserie (The Varsity Hotel)","Hotel du Vin Cambridge (Bistro)"],
+      bestKids: ["Cambridge Science Centre","Museum of Zoology","Anglesey Abbey, Gardens and Lode Mill","The Polar Museum"],
+      bestSolo: ["Whipple Museum of the History of Science","The Polar Museum","Museum of Cambridge","Hot Numbers Coffee (Trumpington Street)"],
+      bestUnique: ["The Polar Museum","Museum of Cambridge","The Eagle","St John's College"],
+      bestBreakfast: ["Hot Numbers Coffee (Trumpington Street)","Fitzbillies (Trumpington Street)","The Ivy Cambridge Brasserie"],
+      bestLunch: ["Cambridge Market","Cambridge Chop House","Fitzbillies (Bridge Street)","The Eagle"],
+      bestDinner: ["Restaurant Twenty Two","Midsummer House","Hotel du Vin Cambridge (Bistro)","The Ivy Cambridge Brasserie"],
+      bestCocktails: ["Hidden Rooms","SIX Panoramic Bar & Brasserie (The Varsity Hotel)","The Eagle"],
+      bestBakeries: ["Fitzbillies (Trumpington Street)","Fitzbillies (Bridge Street)"],
+      bestCoffee: ["Hot Numbers Coffee (Trumpington Street)","Fitzbillies (Bridge Street)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "King's College Chapel": "King's College Chapel King's Parade Cambridge",
+      "Fitzwilliam Museum": "Fitzwilliam Museum Trumpington Street Cambridge",
+      "Trinity College (Wren Library)": "Trinity College Great Gate Trinity Street Cambridge",
+      "Cambridge University Botanic Garden": "Cambridge University Botanic Garden 1 Brookside Cambridge",
+      "Scudamore's Punting Company": "Scudamore's Punting Company 32a Bridge Street Cambridge",
+      "Great St Mary's, the University Church": "Great St Mary's Senate House Hill Cambridge",
+      "Midsummer House": "Midsummer House Midsummer Common Cambridge",
+      "Restaurant Twenty Two": "Restaurant Twenty Two 22 Chesterton Road Cambridge",
+      "Cambridge Chop House": "Cambridge Chop House 1 King's Parade Cambridge",
+      "Parker's Tavern (University Arms)": "Parker's Tavern University Arms Regent Street Cambridge",
+      "Museum of Zoology": "Museum of Zoology Downing Street Cambridge",
+      "Museum of Archaeology and Anthropology": "Museum of Archaeology and Anthropology Downing Street Cambridge",
+      "Cambridge Market": "Cambridge Market Market Hill Cambridge",
+      "Whipple Museum of the History of Science": "Whipple Museum of the History of Science Free School Lane Cambridge",
+      "SIX Panoramic Bar & Brasserie (The Varsity Hotel)": "SIX The Varsity Hotel Thompson's Lane Cambridge",
+      "Hotel du Vin Cambridge (Bistro)": "Hotel du Vin 15-19 Trumpington Street Cambridge",
+      "Cambridge Science Centre": "Cambridge Science Centre Trinity Centre Milton Road Cambridge",
+      "Anglesey Abbey, Gardens and Lode Mill": "Anglesey Abbey Quy Road Lode Cambridge",
+      "The Polar Museum": "The Polar Museum Lensfield Road Cambridge",
+      "Museum of Cambridge": "Museum of Cambridge 2-3 Castle Street Cambridge",
+      "Hot Numbers Coffee (Trumpington Street)": "Hot Numbers Coffee Trumpington Street Cambridge CB2 1QA",
+      "The Eagle": "The Eagle Bene't Street Cambridge",
+      "St John's College": "St John's College Great Gate St John's Street Cambridge",
+      "Fitzbillies (Trumpington Street)": "Fitzbillies 51-53 Trumpington Street Cambridge",
+      "The Ivy Cambridge Brasserie": "The Ivy Cambridge Brasserie 16 Trinity Street Cambridge",
+      "Fitzbillies (Bridge Street)": "Fitzbillies 36 Bridge Street Cambridge",
+      "Hidden Rooms": "Hidden Rooms 7b Jesus Lane Cambridge"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Cambridge" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Colleges, university museums, gardens and punting, with breakfast cafes, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["King's College Chapel","Fitzwilliam Museum","Trinity College (Wren Library)","Cambridge University Botanic Garden"];
+    cityGuide.tip = "Plan museum days around closing days: the Fitzwilliam Museum and Museum of Zoology open Tuesday to Sunday, the Polar Museum opens Tuesday to Saturday, and the Whipple Museum is closed on Sundays.";
+    data.destinationFacts[cityKey] = "Plan museum days around closing days: the Fitzwilliam Museum and Museum of Zoology open Tuesday to Sunday, the Polar Museum opens Tuesday to Saturday, and the Whipple Museum is closed on Sundays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Colleges, university museums, gardens and punting, with breakfast cafes, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Sundays",
+        "copy": "The Fitzwilliam Museum and Museum of Zoology open Tuesday to Sunday (Zoology also opens on bank holiday Mondays), and the Polar Museum opens Tuesday to Saturday. The Whipple Museum is closed on Sundays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book ahead",
+        "copy": "King's College Chapel sells tickets online, with an early-bird price that ends every Sunday night for the week ahead, and every Cambridge Science Centre session must be pre-booked. Midsummer House opens its reservation calendar three months ahead, on the 1st of each month at 09:00."
+      },
+      {
+        "label": "Walk-in policies",
+        "value": "Varies by venue",
+        "copy": "The Eagle does not accept bookings except group food bookings of 12 or more, while Hidden Rooms is reservation only. The Ivy Cambridge Brasserie takes no online bookings, so you contact the restaurant directly."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags and bikes",
+        "copy": "At the Fitzwilliam Museum, bags worn in the galleries must be 40 × 26 × 15 cm or smaller and suitcases are not allowed, and the Wren Library will not admit bags larger than a rucksack. Trinity College does not allow bicycles, dogs or picnics, and St John's College takes bank cards only, with no re-entry."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book King's College Chapel and any special dinner first, then fit the free university museums around their closing days.",
+      intro: [
+        "This guide covers central Cambridge, plus one day trip to Anglesey Abbey at Lode. You can start on King's Parade at King's College Chapel, where tickets are sold online and an early-bird reduced price ends every Sunday night for the week ahead. Trinity College runs guided tours daily at 10am and 2pm for £10, free for children under 12, and its Wren Library is open to the public from 12 noon to 2pm, Monday to Friday. At St John's College you enter through the Great Gate on St John's Street; the college closes to all visitors from midday on 24 December 2026 until 2 January 2027.",
+        "The Fitzwilliam Museum on Trumpington Street is free to enter and opens Tuesday to Saturday from 10am to 5pm and on Sundays from 12 to 5pm. Its ticketed exhibitions include A Call to Art: William Morris and the Pre-Raphaelites until 3 May 2027 and A Mughal Songbook: Art, Music and Empire until 7 March 2027; under-18s go free, and on the first Sunday of every month you pay what you can. On Downing Street, the Museum of Zoology and the Museum of Archaeology and Anthropology are both free, and the Whipple Museum on Free School Lane is free and closed on Sundays.",
+        "Cambridge University Botanic Garden at 1 Brookside opens daily from 10am and closes at 4pm from November to January, with a Christmas closure from 24 December 2026 to 1 January 2027; children up to 16 go free. Cambridge Market on Market Hill trades from 10am to 4pm every day except Christmas Day, Boxing Day and New Year's Day. Scudamore's runs chauffeured punt tours and self-hire every day except Christmas Day. For children aged 4 to 13, Cambridge Science Centre on Milton Road opens at weekends in term time and every day in school holidays, and every session must be pre-booked.",
+        "For breakfast, Hot Numbers on Trumpington Street serves brunch from 8am, and Fitzbillies, which says it has baked Chelsea buns since 1920, opens its Trumpington Street and Bridge Street cafes at 8am on weekdays. Midsummer House opens Wednesday to Saturday and releases tables three months ahead, on the 1st of each month at 09:00. Restaurant Twenty Two on Chesterton Road serves dinner Wednesday to Saturday and asks for card details to secure a table. The Eagle on Bene't Street, where Crick and Watson announced the DNA double helix, takes no bookings, while Hidden Rooms on Jesus Lane is reservation only."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair King's College Chapel with the Fitzwilliam Museum, remembering that the Fitzwilliam opens Tuesday to Sunday and the Whipple Museum is closed on Sundays."
+        ],
+        [
+          "A slower morning",
+          "Hot Numbers on Trumpington Street serves brunch from 8am, and Fitzbillies on Trumpington Street opens at 8am on weekdays and 8:30am at weekends, before the Botanic Garden opens at 10am."
+        ],
+        [
+          "Before booking",
+          "Midsummer House opens Wednesday to Saturday and releases tables three months ahead, while Restaurant Twenty Two serves dinner Wednesday to Saturday and asks for card details to secure a reservation."
+        ]
+      ],
+      trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 14, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

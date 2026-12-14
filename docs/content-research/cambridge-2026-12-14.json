@@ -1,0 +1,879 @@
+{
+  "city": "Cambridge, United Kingdom",
+  "checkedOn": "2026-12-14",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "King's College Chapel",
+      "kind": "landmark",
+      "url": "https://www.kings.cam.ac.uk/opening-times-and-tickets",
+      "sourceType": "operator's own site (King's College, Cambridge)",
+      "address": "King's Parade, Cambridge, CB2 1ST, UK",
+      "operatingEvidence": "Tickets are on sale online: \"Take advantage of our 'Early Bird' discounted tickets by booking in advance\"; \"Our reduced ticket price ends every Sunday night, for the week ahead.\"",
+      "hours": "not published (slot times load dynamically and could not be read)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Fitzwilliam Museum",
+      "kind": "museum",
+      "url": "https://fitzmuseum.cam.ac.uk/visit-us",
+      "sourceType": "official public operator (University of Cambridge)",
+      "address": "Trumpington Street, Cambridge, CB2 1RB",
+      "operatingEvidence": "Current exhibitions include \"A Call to Art: William Morris and the Pre-Raphaelites\" (\"Until 3 May 2027\") and \"Frank Bowling: Seeking the Sublime\" (\"Until 17 January 2027\"); October 2026 cafe menu published.",
+      "hours": "\"Tuesday – Saturday: 10am – 5pm\" and \"Sundays: 12 – 5pm\"; \"Last entry to the Museum is at 4.40pm.\" Closed 24-26, 28 and 31 December and 1 January.",
+      "confidence": "high"
+    },
+    {
+      "name": "Cambridge University Botanic Garden",
+      "kind": "park",
+      "url": "https://www.botanic.cam.ac.uk/visit-us/",
+      "sourceType": "official public operator (University of Cambridge)",
+      "address": "1 Brookside / Cambridge / CB2 1JE (entrances on Trumpington Road and Hills Road)",
+      "operatingEvidence": "Dated notice: \"Christmas Closure: Thursday 24 December 2026 – Friday 1 January 2027\"; Cambridge Botanic Lights 2026 nights close the Garden at 3.30pm.",
+      "hours": "February - March: 10:00am - 5:00pm; April - September: 10:00am - 6:00pm; October: 10:00am - 5:00pm; November - January: 10:00am - 4:00pm. Last paid admission \"30 minutes before closing time.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum of Zoology",
+      "kind": "museum",
+      "url": "https://www.museum.zoo.cam.ac.uk/visit-us",
+      "sourceType": "official public operator (University of Cambridge)",
+      "address": "Museum of Zoology, Downing Street, Cambridge. CB2 3EJ",
+      "operatingEvidence": "\"WINTER 2026 CLOSURE: The Museum will close at 4.30pm on Wednesday 23 December and re-open at 10am on Saturday 2 January 2027.\" \"Admission is FREE.\"",
+      "hours": "Tuesday to Saturday 10.00 - 16.30; Sunday 12.00 - 16.30; \"Monday - Closed (except Bank Holiday Mondays we open 12 to 4.30pm)\"; last entry 16.15",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum of Archaeology and Anthropology",
+      "kind": "museum",
+      "url": "https://maa.cam.ac.uk/",
+      "sourceType": "official public operator (University of Cambridge)",
+      "address": "Downing Street Cambridge CB2 3DZ",
+      "operatingEvidence": "\"Christmas closure: 24 December 2026 to 4 January 2027\"; current displays listed include \"Pacific Currents: New Displays from Oceania in the World Anthropology Gallery\". \"Entry is free.\"",
+      "hours": "\"We're open Tuesday to Saturday 10am–5pm, and Sunday 12pm-5pm.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Whipple Museum of the History of Science",
+      "kind": "museum",
+      "url": "https://www.whipplemuseum.cam.ac.uk/visit-us",
+      "sourceType": "official public operator (University of Cambridge)",
+      "address": "Whipple Museum of the History of Science, Free School Lane, Cambridge CB2 3RH",
+      "operatingEvidence": "Dated winter notice: last day before Christmas is \"Saturday 19 December (10am–5pm)\"; reopens Monday 11 January 2027 (1–5pm). \"Entry is free.\"",
+      "hours": "Monday to Friday 13:00-17:00; Saturday 10:00-17:00; \"closed on Sundays\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The Polar Museum",
+      "kind": "museum",
+      "url": "https://www.spri.cam.ac.uk/museum/",
+      "sourceType": "official public operator (Scott Polar Research Institute, University of Cambridge)",
+      "address": "Scott Polar Research Institute (SPRI) / The Polar Museum / Lensfield Road / Cambridge / CB2 1ER (from https://www.spri.cam.ac.uk/contacts/directions/)",
+      "operatingEvidence": "Page \"last updated: 3rd December 2026\": \"We will close for the Christmas period on Saturday 19th December 2026 and reopen for visitors on Saturday 9th January 2027.\"",
+      "hours": "\"open to the public on Tuesdays, Wednesdays, Thursdays, Fridays, and Saturdays from 10am-4pm\"; free",
+      "confidence": "high"
+    },
+    {
+      "name": "Trinity College (Wren Library)",
+      "kind": "landmark",
+      "url": "https://www.trin.cam.ac.uk/library/wren-library/",
+      "sourceType": "operator's own site (Trinity College, Cambridge)",
+      "address": "Trinity College Cambridge CB2 1TQ, U.K.; tours meet \"at the Great Gate on Trinity Street\"",
+      "operatingEvidence": "Wren Library Saturday openings listed for \"16 January – 20 March 2027\"; closed \"24th December-3rd January inclusive\". Guided tours \"available daily\" at 10:00 and 14:00, £10, \"children under 12 free of charge\" (visiting page).",
+      "hours": "Wren Library \"Monday-Friday 12pm-2pm\" (last admission 1:50pm); \"Saturday 10.30-12.30\" on listed term dates only",
+      "confidence": "high"
+    },
+    {
+      "name": "St John's College",
+      "kind": "landmark",
+      "url": "https://www.joh.cam.ac.uk/visit-us/visitor-information",
+      "sourceType": "operator's own site (St John's College, Cambridge)",
+      "address": "\"Turn left onto St John's Street and enter the College via The Great Gate Porters' Lodge\" (https://www.joh.cam.ac.uk/visit-us/directions-and-map); no postcode published on pages read",
+      "operatingEvidence": "2026 admission prices (adults £17) and dated notice: \"The College is closed to all visitors from midday on 24 December 2026 until Saturday 2 January 2027\".",
+      "hours": "visitors \"between 9.30am and 3.30pm\" during opening times",
+      "confidence": "medium"
+    },
+    {
+      "name": "Great St Mary's, the University Church",
+      "kind": "landmark",
+      "url": "https://www.greatstmarys.org/",
+      "sourceType": "operator's own site",
+      "address": "The University Church, Senate House Hill, Cambridge CB2 3PQ, UK",
+      "operatingEvidence": "Recent services posted, e.g. \"Morning Prayer on 8th December 2026\"; visitors invited \"to climb our world-famous tower\".",
+      "hours": "not published on pages read (tower hours and prices not readable)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cambridge Market",
+      "kind": "market",
+      "url": "https://www.cambridge.gov.uk/cambridge-market",
+      "sourceType": "official public operator (Cambridge City Council)",
+      "address": "Market Hill, Cambridge CB1 0SS",
+      "operatingEvidence": "Council page (2026) describes stalls selling street food, plants, clothes, jewellery, books, music and art, trading daily.",
+      "hours": "10am to 4pm every day except Christmas Day, Boxing Day and New Year's Day",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum of Cambridge",
+      "kind": "museum",
+      "url": "https://www.museumofcambridge.org.uk/visit/",
+      "sourceType": "operator's own site",
+      "address": "2-3 Castle St, Cambridge, CB3 0AQ",
+      "operatingEvidence": "Current hours and admission published: \"We are open Friday to Monday during term time and open Thursday to Monday during the school holidays.\" Standard admission \"£7/£7.70*\", children 16 and under free.",
+      "hours": "Monday, Friday, Saturday 10:00 am – 5:00 pm; Sunday 11:00 am – 5:00 pm; Tuesday to Thursday closed in term time. \"our hours may change due to volunteer availability\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Scudamore's Punting Company",
+      "kind": "scenic",
+      "url": "https://www.scudamores.com/",
+      "sourceType": "operator's own site",
+      "address": "32a Bridge Street, Cambridge, CB2 1UJ, UK (office, from https://www.scudamores.com/contact-us; station addresses not shown)",
+      "operatingEvidence": "Live schedule for \"Mon 14 Dec 2026\": \"Open today 09:00–16:00 · last tour 15:00\"; \"We are at your service every day, except Christmas Day.\"",
+      "hours": "09:00-16:00, last tour 15:00 (week of 14 December 2026)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cambridge Science Centre",
+      "kind": "museum",
+      "url": "https://www.cambridgesciencecentre.org/",
+      "sourceType": "operator's own site",
+      "address": "The Trinity Centre, Cambridge Science Park, Milton Road, Cambridge, CB4 0FN",
+      "operatingEvidence": "\"From Saturday 16th January Gums to Bum explores what happens to food\"; festive closure \"Friday 25th – Sunday 27th December\". \"All sessions must be pre-booked, including Annual Members\".",
+      "hours": "\"open to families Saturdays and Sundays during term time and every day in school holidays\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Anglesey Abbey, Gardens and Lode Mill",
+      "kind": "landmark",
+      "url": "https://www.nationaltrust.org.uk/visit/cambridgeshire/anglesey-abbey-gardens-and-lode-mill",
+      "sourceType": "operator's own site (National Trust)",
+      "address": "Quy Road, Lode, Cambridge, Cambridgeshire, CB25 9EJ",
+      "operatingEvidence": "Prices \"from 1 March 2026\" (adult £20.90 with Gift Aid); dated events including a Winnie-the-Pooh Centenary Exhibition 15 December 2026 to 3 January 2027.",
+      "hours": "On 14 December 2026: house 11:00-15:30, garden 09:30-16:00 (calendar varies by day)",
+      "confidence": "high"
+    },
+    {
+      "name": "Fitzbillies (Trumpington Street)",
+      "kind": "bakery",
+      "url": "https://www.fitzbillies.com/pages/cafes",
+      "sourceType": "operator's own site",
+      "address": "51 - 53 Trumpington Street, CB2 1RG",
+      "operatingEvidence": "Christmas notice: \"Last orders for Christmas midday Tues 22nd\"; cafes closed \"Christmas Day, Boxing Day and New Year's Day\". \"We've been baking Chelsea buns since 1920\".",
+      "hours": "Monday to Friday 8am to 6pm; weekends 8:30am to 6pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Fitzbillies (Bridge Street)",
+      "kind": "bakery",
+      "url": "https://www.fitzbillies.com/pages/cafes",
+      "sourceType": "operator's own site",
+      "address": "36 Bridge Street, CB2 1UW",
+      "operatingEvidence": "Listed as a current cafe with a \"Full Brunch & Lunch Menu\"; same 2026 Christmas ordering notice.",
+      "hours": "Monday to Friday 8am to 6pm; weekends 8:30am to 6pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Hot Numbers Coffee (Trumpington Street)",
+      "kind": "cafe",
+      "url": "https://hotnumberscoffee.co.uk/trumpington-st",
+      "sourceType": "operator's own site",
+      "address": "Trumpington St., CAMBRIDGE | CB2 1QA (no street number published)",
+      "operatingEvidence": "Homepage links a \"Christmas 2026 @ Hot Numbers\" post; cafe and brunch hours published.",
+      "hours": "\"Café: Mon - Sun 7am - 6pm\"; \"Brunch: Mon– Fri 8am–2pm | Sat-Sun 8am-3pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Midsummer House",
+      "kind": "meal",
+      "url": "https://www.midsummerhouse.co.uk/",
+      "sourceType": "operator's own site",
+      "address": "Midsummer House, Midsummer Common, Cambridge, CB4 1HA",
+      "operatingEvidence": "\"Block closures & special opening days (2026)\" including winter closure 24 December to 16 January 2027. \"Our reservation calendar opens three months in advance, on the 1st of each month at 09:00hrs.\"",
+      "hours": "\"open Wednesday to Saturday\"; lunch 12:00-1:30pm last reservation; dinner 6:30-9:00pm last reservation",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurant Twenty Two",
+      "kind": "meal",
+      "url": "https://www.restaurant22.co.uk/",
+      "sourceType": "operator's own site",
+      "address": "22 Chesterton Road, Cambridge, CB4 3AX",
+      "operatingEvidence": "\"December 2026 – Wednesday Lunch\"; \"We are currently taking reservations until the end of March 2027.\" \"we require credit card details to secure a reservation\".",
+      "hours": "lunch Thursday to Saturday (close 4pm); dinner Wednesday to Saturday (close 11pm)",
+      "confidence": "high"
+    },
+    {
+      "name": "Cambridge Chop House",
+      "kind": "meal",
+      "url": "https://cambridgechophouse.co.uk/",
+      "sourceType": "operator's own site (Cambscuisine)",
+      "address": "1 King's Parade, Cambridge, CB2 1SJ",
+      "operatingEvidence": "\"Christmas 2026\" page with menu download; \"Booking dates for Christmas: Friday 20th November to Christmas Eve\"; \"We're closed Christmas Day, Boxing Day and New Year's Day.\"",
+      "hours": "Daily from 11:30; closes 20:45 Monday to Thursday, 21:30 Friday and Saturday, 20:00 Sunday",
+      "confidence": "high"
+    },
+    {
+      "name": "Parker's Tavern (University Arms)",
+      "kind": "meal",
+      "url": "https://universityarms.com/",
+      "sourceType": "operator's own site (University Arms hotel)",
+      "address": "Regent Street, Cambridge CB2 1AD",
+      "operatingEvidence": "Hotel events dated \"20/12/2026 - 21/12/2026\" (A Christmas Carol) and \"22/11/2026\" (live jazz); restaurant \"Parker's Tavern\" with \"Book a table\" link.",
+      "hours": "not published on page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Ivy Cambridge Brasserie",
+      "kind": "meal",
+      "url": "https://ivycollection.com/restaurants/the-ivy-cambridge-brasserie/",
+      "sourceType": "operator's own site (The Ivy Collection)",
+      "address": "16 Trinity St, City Centre, Cambridge, CB2 1TB, United Kingdom",
+      "operatingEvidence": "Current hours and booking line published; \"Online booking isn't available for this restaurant. Please contact the restaurant directly.\"",
+      "hours": "Monday to Thursday and Sunday 08:30-23:00; Friday and Saturday 08:30-0:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hotel du Vin Cambridge (Bistro)",
+      "kind": "meal",
+      "url": "https://www.hotelduvin.com/locations/cambridge/",
+      "sourceType": "operator's own site (Hotel du Vin)",
+      "address": "15-19 Trumpington Street, Cambridge, CB2 1QA, United Kingdom",
+      "operatingEvidence": "\"This Christmas 2026, discover a season of indulgent stays, sparkling celebrations and memorable moments.\" Bistro with \"Book a Table\" link; cashless payments only.",
+      "hours": "not published on page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Eagle",
+      "kind": "bar",
+      "url": "https://www.greeneking.co.uk/pubs/cambridgeshire/eagle",
+      "sourceType": "operator's own site (Greene King)",
+      "address": "Bene't Street Cambridge Cambridgeshire England CB2 3QN",
+      "operatingEvidence": "\"Christmas 2026 at Eagle\"; \"This venue does not accept bookings. For any group food bookings of 12 or more please enquire.\"",
+      "hours": "Monday to Wednesday 11:30am - 11:00pm; Thursday to Saturday 11:00am - 12:00am; Sunday 12:00pm - 10:30pm",
+      "confidence": "high"
+    },
+    {
+      "name": "SIX Panoramic Bar & Brasserie (The Varsity Hotel)",
+      "kind": "bar",
+      "url": "https://www.thevarsityhotel.co.uk/",
+      "sourceType": "operator's own site (The Varsity Hotel)",
+      "address": "Thompson's Lane (off Bridge Street), Cambridge, England, CB5 8AQ",
+      "operatingEvidence": "\"Now Taking Booking for Christmas Parties 2026\"; SIX on the \"6th-floor\": \"Tables of 7 or more, please call. Deposit required.\"",
+      "hours": "not published on page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hidden Rooms",
+      "kind": "bar",
+      "url": "https://www.hiddenrooms.co.uk/",
+      "sourceType": "operator's own site",
+      "address": "Hidden Rooms | 7b Jesus Lane, Cambridge. UK. CB5 8BA",
+      "operatingEvidence": "\"Now taking bookings for 2026\"; described as \"reservation only\" with table service; weekly listing for the week ending 13 December 2026 on /opening-hours.",
+      "hours": "Week ending 13 December 2026 (https://www.hiddenrooms.co.uk/opening-hours): Tuesday cocktail lounge 8:00pm-10:30pm; Wednesday to Saturday private events; Monday private hire; Sunday \"Closed\"",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Kettle's Yard",
+      "reason": "certificate error on official site (hostname not in certificate); not bypassed",
+      "url": "https://www.kettlesyard.co.uk/visit/"
+    },
+    {
+      "name": "Sedgwick Museum of Earth Sciences",
+      "reason": "self-signed certificate error on official site; not bypassed",
+      "url": "https://www.sedgwickmuseum.org/index.php?page=visiting-the-museum"
+    },
+    {
+      "name": "IWM Duxford",
+      "reason": "HTTP 403 Forbidden on official site; not bypassed",
+      "url": "https://www.iwm.org.uk/visits/iwm-duxford"
+    },
+    {
+      "name": "Cambridge Distillery / Cambridge Gin",
+      "reason": "connection refused on official site",
+      "url": "https://www.cambridgegin.com/"
+    },
+    {
+      "name": "Round Church",
+      "reason": "domain did not resolve (DNS failure)",
+      "url": "https://www.round-church.org/"
+    },
+    {
+      "name": "Bould Brothers Coffee",
+      "reason": "official page returned no readable content",
+      "url": "https://www.bouldbrothers.co.uk/"
+    },
+    {
+      "name": "Espresso Library",
+      "reason": "official URL returned HTTP 404",
+      "url": "https://www.espressolibrary.com/"
+    },
+    {
+      "name": "Jack's Gelato",
+      "reason": "homepage gives no shop address or hours and no 2026 content; times-and-locations URL returned 404",
+      "url": "https://www.jacksgelato.com/"
+    },
+    {
+      "name": "Aromi",
+      "reason": "homepage names Bene't Street, Peas Hill and Fitzroy Street but gives no street addresses or hours, and no dated 2026 content; locations URL returned 404",
+      "url": "https://www.aromi.co.uk/"
+    },
+    {
+      "name": "Pint Shop (Cambridge)",
+      "reason": "no current operating evidence: no hours, latest dated posts from 2019, only an undetailed 'Xmas 2026' link",
+      "url": "https://pintshop.co.uk/cambridge/"
+    },
+    {
+      "name": "The Orchard Tea Garden, Grantchester",
+      "reason": "no current operating evidence: latest content dated 2024 and timetable dated from 3 October 2022",
+      "url": "https://www.theorchardteagarden.co.uk/"
+    },
+    {
+      "name": "Queens' College (Mathematical Bridge)",
+      "reason": "visitor page gives no opening times or charges; tourist-information URL returned 404",
+      "url": "https://www.queens.cam.ac.uk/visiting-queens"
+    },
+    {
+      "name": "Cambridge University Library exhibitions",
+      "reason": "exhibition 'Living Water' closed 5 December 2026; next exhibition due April 2027, so no current exhibition",
+      "url": "https://www.libraries.cam.ac.uk/whats/exhibitions"
+    },
+    {
+      "name": "Dulcedo",
+      "reason": "domain now hosts an unrelated software consultancy; no patisserie found",
+      "url": "https://www.dulcedo.co.uk/"
+    },
+    {
+      "name": "Cambridge historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A second museum or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Cambridge",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local specialties near Your main base in Cambridge",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A dinner that reflects United Kingdom",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Cambridge historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free walking route through Your main base in Cambridge",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided time around Cambridge historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local neighborhood afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free museum or public garden time when available",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Private guide for Cambridge historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Cambridge",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored food or culture experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Cambridge",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Cambridge",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop at Cambridge historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly outing near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure day around Your main base in Cambridge",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to Cambridge historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Cambridge cafe or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class, museum, or food stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Cambridge",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in United Kingdom",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Cambridge",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Cambridge historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Cambridge",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Cambridge historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Cambridge",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Cambridge historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Cambridge",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from United Kingdom near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Cambridge",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Cambridge",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Cambridge historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Cambridge",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "King's College Chapel",
+        "Fitzwilliam Museum",
+        "Trinity College (Wren Library)",
+        "Cambridge University Botanic Garden"
+      ],
+      "bestFirstTimers": [
+        "King's College Chapel",
+        "Fitzwilliam Museum",
+        "Scudamore's Punting Company",
+        "Great St Mary's, the University Church"
+      ],
+      "bestRestaurants": [
+        "Midsummer House",
+        "Restaurant Twenty Two",
+        "Cambridge Chop House",
+        "Parker's Tavern (University Arms)"
+      ],
+      "bestBudget": [
+        "Museum of Zoology",
+        "Museum of Archaeology and Anthropology",
+        "Cambridge Market",
+        "Whipple Museum of the History of Science"
+      ],
+      "bestLuxury": [
+        "Midsummer House",
+        "Restaurant Twenty Two",
+        "Parker's Tavern (University Arms)",
+        "SIX Panoramic Bar & Brasserie (The Varsity Hotel)"
+      ],
+      "bestCouples": [
+        "Scudamore's Punting Company",
+        "Cambridge University Botanic Garden",
+        "SIX Panoramic Bar & Brasserie (The Varsity Hotel)",
+        "Hotel du Vin Cambridge (Bistro)"
+      ],
+      "bestKids": [
+        "Cambridge Science Centre",
+        "Museum of Zoology",
+        "Anglesey Abbey, Gardens and Lode Mill",
+        "The Polar Museum"
+      ],
+      "bestSolo": [
+        "Whipple Museum of the History of Science",
+        "The Polar Museum",
+        "Museum of Cambridge",
+        "Hot Numbers Coffee (Trumpington Street)"
+      ],
+      "bestUnique": [
+        "The Polar Museum",
+        "Museum of Cambridge",
+        "The Eagle",
+        "St John's College"
+      ],
+      "bestBreakfast": [
+        "Hot Numbers Coffee (Trumpington Street)",
+        "Fitzbillies (Trumpington Street)",
+        "The Ivy Cambridge Brasserie"
+      ],
+      "bestLunch": [
+        "Cambridge Market",
+        "Cambridge Chop House",
+        "Fitzbillies (Bridge Street)",
+        "The Eagle"
+      ],
+      "bestDinner": [
+        "Restaurant Twenty Two",
+        "Midsummer House",
+        "Hotel du Vin Cambridge (Bistro)",
+        "The Ivy Cambridge Brasserie"
+      ],
+      "bestCocktails": [
+        "Hidden Rooms",
+        "SIX Panoramic Bar & Brasserie (The Varsity Hotel)",
+        "The Eagle"
+      ],
+      "bestBakeries": [
+        "Fitzbillies (Trumpington Street)",
+        "Fitzbillies (Bridge Street)"
+      ],
+      "bestCoffee": [
+        "Hot Numbers Coffee (Trumpington Street)",
+        "Fitzbillies (Bridge Street)"
+      ]
+    },
+    "queries": {
+      "King's College Chapel": "King's College Chapel King's Parade Cambridge",
+      "Fitzwilliam Museum": "Fitzwilliam Museum Trumpington Street Cambridge",
+      "Cambridge University Botanic Garden": "Cambridge University Botanic Garden 1 Brookside Cambridge",
+      "Museum of Zoology": "Museum of Zoology Downing Street Cambridge",
+      "Museum of Archaeology and Anthropology": "Museum of Archaeology and Anthropology Downing Street Cambridge",
+      "Whipple Museum of the History of Science": "Whipple Museum of the History of Science Free School Lane Cambridge",
+      "The Polar Museum": "The Polar Museum Lensfield Road Cambridge",
+      "Trinity College (Wren Library)": "Trinity College Great Gate Trinity Street Cambridge",
+      "St John's College": "St John's College Great Gate St John's Street Cambridge",
+      "Great St Mary's, the University Church": "Great St Mary's Senate House Hill Cambridge",
+      "Cambridge Market": "Cambridge Market Market Hill Cambridge",
+      "Museum of Cambridge": "Museum of Cambridge 2-3 Castle Street Cambridge",
+      "Scudamore's Punting Company": "Scudamore's Punting Company 32a Bridge Street Cambridge",
+      "Cambridge Science Centre": "Cambridge Science Centre Trinity Centre Milton Road Cambridge",
+      "Anglesey Abbey, Gardens and Lode Mill": "Anglesey Abbey Quy Road Lode Cambridge",
+      "Fitzbillies (Trumpington Street)": "Fitzbillies 51-53 Trumpington Street Cambridge",
+      "Fitzbillies (Bridge Street)": "Fitzbillies 36 Bridge Street Cambridge",
+      "Hot Numbers Coffee (Trumpington Street)": "Hot Numbers Coffee Trumpington Street Cambridge CB2 1QA",
+      "Midsummer House": "Midsummer House Midsummer Common Cambridge",
+      "Restaurant Twenty Two": "Restaurant Twenty Two 22 Chesterton Road Cambridge",
+      "Cambridge Chop House": "Cambridge Chop House 1 King's Parade Cambridge",
+      "Parker's Tavern (University Arms)": "Parker's Tavern University Arms Regent Street Cambridge",
+      "The Ivy Cambridge Brasserie": "The Ivy Cambridge Brasserie 16 Trinity Street Cambridge",
+      "Hotel du Vin Cambridge (Bistro)": "Hotel du Vin 15-19 Trumpington Street Cambridge",
+      "The Eagle": "The Eagle Bene't Street Cambridge",
+      "SIX Panoramic Bar & Brasserie (The Varsity Hotel)": "SIX The Varsity Hotel Thompson's Lane Cambridge",
+      "Hidden Rooms": "Hidden Rooms 7b Jesus Lane Cambridge"
+    },
+    "summary": "Colleges, university museums, gardens and punting, with breakfast cafes, dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "King's College Chapel",
+      "Fitzwilliam Museum",
+      "Trinity College (Wren Library)",
+      "Cambridge University Botanic Garden"
+    ],
+    "tip": "Plan museum days around closing days: the Fitzwilliam Museum and Museum of Zoology open Tuesday to Sunday, the Polar Museum opens Tuesday to Saturday, and the Whipple Museum is closed on Sundays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Sundays",
+        "copy": "The Fitzwilliam Museum and Museum of Zoology open Tuesday to Sunday (Zoology also opens on bank holiday Mondays), and the Polar Museum opens Tuesday to Saturday. The Whipple Museum is closed on Sundays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book ahead",
+        "copy": "King's College Chapel sells tickets online, with an early-bird price that ends every Sunday night for the week ahead, and every Cambridge Science Centre session must be pre-booked. Midsummer House opens its reservation calendar three months ahead, on the 1st of each month at 09:00."
+      },
+      {
+        "label": "Walk-in policies",
+        "value": "Varies by venue",
+        "copy": "The Eagle does not accept bookings except group food bookings of 12 or more, while Hidden Rooms is reservation only. The Ivy Cambridge Brasserie takes no online bookings, so you contact the restaurant directly."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags and bikes",
+        "copy": "At the Fitzwilliam Museum, bags worn in the galleries must be 40 × 26 × 15 cm or smaller and suitcases are not allowed, and the Wren Library will not admit bags larger than a rucksack. Trinity College does not allow bicycles, dogs or picnics, and St John's College takes bank cards only, with no re-entry."
+      }
+    ],
+    "dek": "Book King's College Chapel and any special dinner first, then fit the free university museums around their closing days.",
+    "intro": [
+      "This guide covers central Cambridge, plus one day trip to Anglesey Abbey at Lode. You can start on King's Parade at King's College Chapel, where tickets are sold online and an early-bird reduced price ends every Sunday night for the week ahead. Trinity College runs guided tours daily at 10am and 2pm for £10, free for children under 12, and its Wren Library is open to the public from 12 noon to 2pm, Monday to Friday. At St John's College you enter through the Great Gate on St John's Street; the college closes to all visitors from midday on 24 December 2026 until 2 January 2027.",
+      "The Fitzwilliam Museum on Trumpington Street is free to enter and opens Tuesday to Saturday from 10am to 5pm and on Sundays from 12 to 5pm. Its ticketed exhibitions include A Call to Art: William Morris and the Pre-Raphaelites until 3 May 2027 and A Mughal Songbook: Art, Music and Empire until 7 March 2027; under-18s go free, and on the first Sunday of every month you pay what you can. On Downing Street, the Museum of Zoology and the Museum of Archaeology and Anthropology are both free, and the Whipple Museum on Free School Lane is free and closed on Sundays.",
+      "Cambridge University Botanic Garden at 1 Brookside opens daily from 10am and closes at 4pm from November to January, with a Christmas closure from 24 December 2026 to 1 January 2027; children up to 16 go free. Cambridge Market on Market Hill trades from 10am to 4pm every day except Christmas Day, Boxing Day and New Year's Day. Scudamore's runs chauffeured punt tours and self-hire every day except Christmas Day. For children aged 4 to 13, Cambridge Science Centre on Milton Road opens at weekends in term time and every day in school holidays, and every session must be pre-booked.",
+      "For breakfast, Hot Numbers on Trumpington Street serves brunch from 8am, and Fitzbillies, which says it has baked Chelsea buns since 1920, opens its Trumpington Street and Bridge Street cafes at 8am on weekdays. Midsummer House opens Wednesday to Saturday and releases tables three months ahead, on the 1st of each month at 09:00. Restaurant Twenty Two on Chesterton Road serves dinner Wednesday to Saturday and asks for card details to secure a table. The Eagle on Bene't Street, where Crick and Watson announced the DNA double helix, takes no bookings, while Hidden Rooms on Jesus Lane is reservation only."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair King's College Chapel with the Fitzwilliam Museum, remembering that the Fitzwilliam opens Tuesday to Sunday and the Whipple Museum is closed on Sundays."
+      ],
+      [
+        "A slower morning",
+        "Hot Numbers on Trumpington Street serves brunch from 8am, and Fitzbillies on Trumpington Street opens at 8am on weekdays and 8:30am at weekends, before the Botanic Garden opens at 10am."
+      ],
+      [
+        "Before booking",
+        "Midsummer House opens Wednesday to Saturday and releases tables three months ahead, while Restaurant Twenty Two serves dinner Wednesday to Saturday and asks for card details to secure a reservation."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and seasonal or festive hours may differ from those quoted. King's College Chapel opening times and prices load dynamically and could not be read; Great St Mary's tower hours, Parker's Tavern, Hotel du Vin and SIX opening hours were not published on the pages read; Scudamore's punting station addresses and a St John's College postcode were not shown, so only the office address and gate location are given. Hidden Rooms hours are from a weekly listing for the week ending 13 December 2026 and may change week to week, and Museum of Cambridge hours depend on volunteer availability. Kettle's Yard and the Sedgwick Museum could not be read (certificate errors), IWM Duxford refused automated reading (403), Cambridge Gin refused the connection and the Round Church domain did not resolve; none of these failures is evidence of closure.",
+  "injectionLikeText": []
+}
