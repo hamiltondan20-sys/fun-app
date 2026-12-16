@@ -24856,4 +24856,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 34 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Positano, Italy: source review of 2026-12-16 (docs/content-research/positano-2026-12-16.md).
+  {
+    const cityKey = "Positano, Italy";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["MAR Positano","Church of Santa Maria Assunta","Spiaggia Grande","Chiesa Nuova"],
+      bestFirstTimers: ["Church of Santa Maria Assunta","MAR Positano","Spiaggia Grande","Lucibello"],
+      bestRestaurants: ["Al Palazzo","Da Vincenzo","Next2","Rada Beach"],
+      bestBudget: ["Spiaggia Grande","Church of Santa Maria Assunta","Chiesa Nuova","Church of Santa Croce, Nocelle"],
+      bestLuxury: ["Li Galli","La Serra","Maestro's","Al Palazzo"],
+      bestCouples: ["Lucibello","Rada Rooftop","Li Galli"],
+      bestKids: ["Spiaggia Grande","MAR Positano","Da Ferdinando"],
+      bestSolo: ["MAR Positano","La Zagara","Church of Santa Croce, Nocelle"],
+      bestUnique: ["Da Adolfo","MAR Positano","Church of Santa Croce, Nocelle","Music on the Rocks"],
+      bestBreakfast: ["Da Ferdinando","La Serra","Maestro's"],
+      bestLunch: ["Da Adolfo","Ristorante Buca di Bacco","GOLD Sky Bar & Restaurant","Rada Beach"],
+      bestDinner: ["Donna Rosa","Il Ritrovo","Next2","Da Vincenzo"],
+      bestCocktails: ["GOLD Sky Bar & Restaurant","FlyBar","O'RO Bar Lounge","Bacco's"],
+      bestBakeries: ["La Zagara"],
+      bestCoffee: ["Da Ferdinando"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "MAR Positano": "MAR Museo Archeologico Romano Piazza Flavio Gioia 7 Positano",
+      "Church of Santa Maria Assunta": "Chiesa di Santa Maria Assunta Piazza Flavio Gioia Positano",
+      "Spiaggia Grande": "Spiaggia Grande Via del Brigantino Positano",
+      "Chiesa Nuova": "Chiesa Nuova Via Chiesa Nuova Positano",
+      "Lucibello": "Lucibello Via del Brigantino 9 Positano",
+      "Al Palazzo": "Al Palazzo Hotel Palazzo Murat Via dei Mulini 23 Positano",
+      "Da Vincenzo": "Da Vincenzo Viale Pasitea 172 Positano",
+      "Next2": "Next2 Via Pasitea 242 Positano",
+      "Rada Beach": "Rada Beach Località Grotte dell'Incanto 51 Positano",
+      "Church of Santa Croce, Nocelle": "Chiesa di Santa Croce Via Santa Croce Nocelle Positano",
+      "Li Galli": "Li Galli Hotel Villa Franca Viale Pasitea 318 Positano",
+      "La Serra": "La Serra Hotel Le Agavi Via G. Marconi 171 Positano",
+      "Maestro's": "Maestro's Villa Treville Via Arienzo 30 Positano",
+      "Rada Rooftop": "Rada Rooftop Località Grotte dell'Incanto 51 Positano",
+      "Da Ferdinando": "Da Ferdinando Fornillo Beach Positano",
+      "La Zagara": "La Zagara Via dei Mulini 10 Positano",
+      "Da Adolfo": "Da Adolfo Via Laurito 40 Positano",
+      "Music on the Rocks": "Music on the Rocks Località Grotte dell'Incanto 51 Positano",
+      "Ristorante Buca di Bacco": "Ristorante Buca di Bacco Via Rampa Teglia 4 Positano",
+      "GOLD Sky Bar & Restaurant": "GOLD Sky Bar Hotel Villa Franca Viale Pasitea 318 Positano",
+      "Donna Rosa": "Donna Rosa Via Montepertuso 97/99 Positano",
+      "Il Ritrovo": "Il Ritrovo Piazza Cappella 3 Montepertuso Positano",
+      "FlyBar": "FlyBar Rada Località Grotte dell'Incanto 51 Positano",
+      "O'RO Bar Lounge": "O'RO Bar Lounge Hotel Villa Franca Viale Pasitea 318 Positano",
+      "Bacco's": "Bacco's Hotel Buca di Bacco Via Rampa Teglia 4 Positano"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Positano" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "A Roman villa, churches, beaches and boat trips, with breakfasts, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["MAR Positano","Church of Santa Maria Assunta","Spiaggia Grande","Church of Santa Croce, Nocelle"];
+    cityGuide.tip = "Confirm that each venue is open on your dates, since several Positano hotels and restaurants close for winter, and note that La Serra serves no lunch or dinner on Monday while Donna Rosa closes on Tuesday.";
+    data.destinationFacts[cityKey] = "Confirm that each venue is open on your dates, since several Positano hotels and restaurants close for winter, and note that La Serra serves no lunch or dinner on Monday while Donna Rosa closes on Tuesday.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "A Roman villa, churches, beaches and boat trips, with breakfasts, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Seasons",
+        "value": "Winter closures are common",
+        "copy": "Several hotel and beach venues left out of this guide publish spring-to-autumn seasons. Rada Positano, Hotel Villa Franca and Da Ferdinando do not state a season on the pages read, so contact them before a winter trip."
+      },
+      {
+        "label": "Closing days",
+        "value": "Monday and Tuesday",
+        "copy": "La Serra serves lunch and dinner Tuesday through Sunday, so plan Monday meals elsewhere. Donna Rosa in Montepertuso lists Tuesday as its closing day."
+      },
+      {
+        "label": "Museum tickets",
+        "value": "Timed, card only",
+        "copy": "MAR Positano asks you to arrive 15 minutes early, and a late arrival means a missed visit with no refund. It does not take cash, and accompanied children up to 12 are exempt from paying."
+      },
+      {
+        "label": "Tables and rules",
+        "value": "Walk in, phone or guarantee",
+        "copy": "La Zagara does not accept reservations, while Da Adolfo takes bookings by telephone only. Li Galli holds a card guarantee of €150 per person and does not admit children under 10."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Confirm that your chosen restaurants are open on your dates, then book the museum slot, the boat and any hotel restaurant before you arrive.",
+      intro: [
+        "Start around Piazza Flavio Gioia, where two main sights share a square. MAR Positano takes you into the remains of a Roman villa on a guided visit of about 30 minutes, in groups of no more than 10. Its site lists daily opening from 9:00 to 21:00 between April and October, and 10:00 to 16:00 from November to March. The Church of Santa Maria Assunta holds a Byzantine icon of the Madonna, and the town council lists entry as free. From there, Spiaggia Grande is the central beach, with a pier used by ferries from Salerno, Naples, Sorrento, Capri, Ischia and Amalfi.",
+        "Timing matters here, because some hotels and restaurants close for winter and reopen in spring. The places in this guide did not publish a winter closure on the pages read, but not all of them state a season, so confirm every meal directly if you come outside the warmer months. MAR Positano is the simplest winter plan, since it publishes separate hours for November to March. Ristorante Buca di Bacco lists lunch from 12:00 to 15:00 and dinner from 19:00 to 22:30, and its terrace bar, Bacco's, is open to outside customers as well as hotel guests.",
+        "Some meals are reached by boat or shuttle. Da Adolfo runs a free boat for its restaurant clients from the Positano pier between 10:00 and 13:00, returning from 16:00, and takes bookings by telephone only. Up in Montepertuso, Il Ritrovo offers guests a free shuttle from Positano, while Donna Rosa closes on Tuesday. Higher still, in Nocelle, the Church of Santa Croce has a terrace looking over the coast. For a day on the water, Lucibello is already selling 2027 tours, including seven-hour private trips to Capri or along the Amalfi Coast for up to 12 people.",
+        "Evenings range from relaxed drinks to formal dinners. GOLD Sky Bar & Restaurant lists its cocktail bar from 10:00 to midnight, cancels tables after a 15-minute delay and welcomes only children over 10. In the same hotel, O'RO Bar Lounge lists hours from 12:00 to midnight, and Li Galli serves dinner from 19:30 to 22:30. La Serra serves dinner Tuesday through Sunday and charges €80 per person for cancellations within 72 hours. Next2 on Via Pasitea opens from 18:30 to 23:00. At Music on the Rocks, check the start time, because two official sites give different ones."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Book a guided slot at MAR Positano, step into the Church of Santa Maria Assunta on the same square, then walk down to Spiaggia Grande."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Da Ferdinando's bar on Fornillo Beach, which lists daily opening from 9:00, after checking that it is open on your dates."
+        ],
+        [
+          "Before booking",
+          "Check that each venue is open on your dates, then avoid Monday for lunch or dinner at La Serra and Tuesday for Donna Rosa."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

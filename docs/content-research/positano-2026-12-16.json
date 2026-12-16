@@ -1,0 +1,593 @@
+{
+  "city": "Positano, Italy",
+  "checkedOn": "2026-12-16",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "MAR Positano",
+      "kind": "museum",
+      "url": "https://marpositano.it/web/en/ticketoffice/",
+      "sourceType": "official museum site; also the Comune di Positano place page",
+      "address": "Piazza Flavio Gioia, 7 - 84017 Positano (SA)",
+      "operatingEvidence": "Ticket office page publishes summer and winter hours and online ticketing. The Comune di Positano page, 'Ultimo aggiornamento: 29/05/2025', gives the same hours; no 2026-dated text was found. Purchase conditions state a guided tour of about 30 minutes for at most 10 people.",
+      "hours": "From 1st April to 31st October from Monday to Sunday: 09.00am - 09.00pm; From November 1st to March 31st: 10.00am - 4.00pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Church of Santa Maria Assunta",
+      "kind": "landmark",
+      "url": "https://comune.positano.sa.it/vivere-il-comune/luogo/edificio-di-culto/chiesa-di-santa-maria-assunta",
+      "sourceType": "official public body (Comune di Positano)",
+      "address": "P.za Flavio Gioia, - Positano SA",
+      "operatingEvidence": "Municipal page lists it as 'APERTO TUTTI I GIORNI' with free access ('accesso libero'). The page was last updated 03/03/2024, so hours may have changed.",
+      "hours": "09.00 to 21.00 every day (municipal page last updated 3 March 2024)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Chiesa Nuova",
+      "kind": "landmark",
+      "url": "https://comune.positano.sa.it/vivere-il-comune/luogo/edificio-di-culto/chiesa-nuova-s-maria-delle-grazie-ex-chiesa-ss-sacramento",
+      "sourceType": "official public body (Comune di Positano)",
+      "address": "Via Chiesa Nuova - Positano SA",
+      "operatingEvidence": "Municipal page lists it as open every day and describes an elliptical plan and majolica floor. The page was last updated 3 March 2024.",
+      "hours": "9:00 to 21:00 every day (municipal page last updated 3 March 2024)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Church of Santa Croce, Nocelle",
+      "kind": "scenic",
+      "url": "https://comune.positano.sa.it/vivere-il-comune/luogo/edificio-di-culto/chiesa-della-santa-croce",
+      "sourceType": "official public body (Comune di Positano)",
+      "address": "Via Santa Croce , Nocelle - Positano SA",
+      "operatingEvidence": "Municipal page lists it as 'APERTO TUTTI I GIORNI' with free access, and describes the churchyard as a terrace with coastal views. Last updated 03/03/2024.",
+      "hours": "09.00 to 21.00 every day (municipal page last updated 3 March 2024)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Spiaggia Grande",
+      "kind": "scenic",
+      "url": "https://comune.positano.sa.it/vivere-il-comune/luogo/bellezza-naturale/spiaggia-di-marina-grande",
+      "sourceType": "official public body (Comune di Positano)",
+      "address": "Via del Brigantino, 84017 Positano SA",
+      "operatingEvidence": "Municipal page describes the central beach as a public place reached on foot from Piazza dei Mulini via Via dei Mulini, with a ferry pier. Last updated 03/03/2024.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lucibello",
+      "kind": "scenic",
+      "url": "https://www.lucibello.it/",
+      "sourceType": "operator's own site",
+      "address": "Via del Brigantino, 9, 84017 Positano (SA) Italy",
+      "operatingEvidence": "Site is selling 2027 boat tours, with 20% off if booked by February 28. Lists private trips to Capri and the Amalfi Coast (7 hours, up to 12 people) and a Li Galli sunset trip.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "La Zagara",
+      "kind": "bakery",
+      "url": "https://www.lazagara.com/",
+      "sourceType": "operator's own site",
+      "address": "Via dei Mulini, 10 - 84017 Positano (SA)",
+      "operatingEvidence": "Live site presents its pastry, garden, restaurant and brunch sections, links to an online menu and says it does not accept reservations. No dated 2026 text was found.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Al Palazzo",
+      "kind": "meal",
+      "url": "https://palazzomurat.it/en/dining/restaurant-positano/our-menus",
+      "sourceType": "operator's own site (Hotel Palazzo Murat)",
+      "address": "via dei Mulini, 23 84017 Positano (SA)",
+      "operatingEvidence": "Menu page links lunch, a la carte dinner, tasting and vegetarian tasting menus with files dated 2026-09.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Ristorante Buca di Bacco",
+      "kind": "meal",
+      "url": "https://bucadibacco.it/en/index.php/restaurant/",
+      "sourceType": "operator's own site (Hotel Buca di Bacco)",
+      "address": "Via Rampa Teglia, 4, 84017 Positano SA",
+      "operatingEvidence": "Page gives lunch and dinner hours alongside a current 'Early Booking 2027' hotel offer bookable by December 31, 2026.",
+      "hours": "Lunch 12:00 to 15:00; dinner 19:00 to 22:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Bacco's",
+      "kind": "bar",
+      "url": "https://bucadibacco.it/en/index.php/baccos/",
+      "sourceType": "operator's own site (Hotel Buca di Bacco)",
+      "address": "Via Rampa Teglia, 4, 84017 Positano SA",
+      "operatingEvidence": "Terrace bar 'open to hotel guests and outside customers', with a food menu file dated June 2026.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Li Galli",
+      "kind": "meal",
+      "url": "https://www.villafrancahotel.it/en/reserve-a-table-li-galli-restaurant/",
+      "sourceType": "operator's own site (Hotel Villa Franca)",
+      "address": "Viale Pasitea 318 - 84017 Positano (Sa) - Italy",
+      "operatingEvidence": "Live reservation page with table rules; the restaurant's own site shows 'Copyright 2026' and a menu link.",
+      "hours": "Dinner seven days a week, 19:30 to 22:30",
+      "confidence": "medium"
+    },
+    {
+      "name": "GOLD Sky Bar & Restaurant",
+      "kind": "bar",
+      "url": "https://www.villafrancahotel.it/en/reserve-a-table-gold-sky-lounge/",
+      "sourceType": "operator's own site (Hotel Villa Franca)",
+      "address": "Viale Pasitea 318 - 84017 Positano (Sa) - Italy",
+      "operatingEvidence": "Live reservation page with hours, a late-arrival rule and a no-show fee; footer shows 2026. No season dates are given.",
+      "hours": "Cocktail bar daily 10:00 to midnight; lunch 13:00 to 16:00; dinner 19:30 to 23:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "O'RO Bar Lounge",
+      "kind": "bar",
+      "url": "https://www.villafrancahotel.it/en/reserve-oro-incanto-lounge/",
+      "sourceType": "operator's own site (Hotel Villa Franca)",
+      "address": "Viale Pasitea 318 - 84017 Positano (Sa) - Italy",
+      "operatingEvidence": "Live reservation page: 'open everyday from 12:00pm to midnight'; the hotel's dining page shows 'Copyright 2026'. No season dates are given.",
+      "hours": "Every day 12:00pm to midnight; light menu 12:00 to 11:00pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Serra",
+      "kind": "meal",
+      "url": "https://www.leagavi.it/la-serra-restaurant",
+      "sourceType": "operator's own site (Hotel Le Agavi)",
+      "address": "Via G. Marconi 171, 84017 Positano (SA), Italy",
+      "operatingEvidence": "Publishes meal hours and booking terms, with a menu file labelled 'SETTEMBRE 2026'.",
+      "hours": "Breakfast 7:00 AM to 11:00 AM; lunch Tuesday through Sunday 12:30 PM to 2:30 PM; dinner Tuesday through Sunday 7:30 PM to 11:30 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Rada Beach",
+      "kind": "meal",
+      "url": "https://www.radapositano.it/rada-beach/",
+      "sourceType": "operator's own site",
+      "address": "Località Grotte dell'Incanto, 51, 84017, Positano SA",
+      "operatingEvidence": "Publishes hours and a reservation page; footer reads '2026 All Right Reserved'. No season dates are given.",
+      "hours": "11:00 to 24:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Rada Rooftop",
+      "kind": "meal",
+      "url": "https://www.radapositano.it/",
+      "sourceType": "operator's own site",
+      "address": "Località Grotte dell'Incanto, 51, 84017, Positano SA",
+      "operatingEvidence": "Publishes hours and a reservation page; footer reads '2026 All Right Reserved'. No season dates are given.",
+      "hours": "19:00 to 24:00, Monday to Sunday",
+      "confidence": "medium"
+    },
+    {
+      "name": "FlyBar",
+      "kind": "bar",
+      "url": "https://www.radapositano.it/flybar/",
+      "sourceType": "operator's own site (Rada Positano)",
+      "address": "Località Grotte dell'Incanto, 51, 84017, Positano SA",
+      "operatingEvidence": "Cocktail bar page with hours and a 'make a reservation' link; 2026 copyright notice. No season dates are given.",
+      "hours": "18:00 to 02:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Music on the Rocks",
+      "kind": "bar",
+      "url": "https://www.musicontherocks.it/",
+      "sourceType": "operator's own site",
+      "address": "Località Grotte Dell'incanto, 51 84017 Positano (SA), Italy",
+      "operatingEvidence": "Own site shows daily hours and a 2026 copyright notice; the Rada Positano site also lists it with a reservation page. The two sites give different start times.",
+      "hours": "'Every day 17:00 — 04:00' on its own site; 21:00 to 04:00 on the Rada Positano site",
+      "confidence": "medium"
+    },
+    {
+      "name": "Da Adolfo",
+      "kind": "meal",
+      "url": "https://www.daadolfo.com/",
+      "sourceType": "operator's own site",
+      "address": "Via Laurito, 40, 84017 Positano, Italia",
+      "operatingEvidence": "Publishes its boat times and telephone-only booking rule: the free boat for restaurant clients leaves the Positano pier from 10 am to 1 pm and returns from 4 pm. No dated 2026 text was found.",
+      "hours": "Restaurant hours not published; boat from 10 am to 1 pm, returning from 4 pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Il Ritrovo",
+      "kind": "meal",
+      "url": "https://www.ilritrovo.com/",
+      "sourceType": "operator's own site",
+      "address": "Piazza Cappella, 3, 84017 Positano (SA)",
+      "operatingEvidence": "Takes bookings by email or online and offers guests 'un servizio navetta gratuito' from Positano. No dated 2026 text was found and its booking page refused automated reading.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Donna Rosa",
+      "kind": "meal",
+      "url": "https://www.donnarosapositano.it/",
+      "sourceType": "operator's own site",
+      "address": "Via Montepertuso, 97/99, 84017 Positano (SA), Italy",
+      "operatingEvidence": "Live booking form; lists 'Martedì' under 'GIORNI DI CHIUSURA' and asks for SMS or WhatsApp contact for same-day tables. No dated 2026 text was found.",
+      "hours": "Closed Tuesday; times not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Da Vincenzo",
+      "kind": "meal",
+      "url": "https://www.davincenzo.it/",
+      "sourceType": "operator's own site",
+      "address": "Viale Pasitea 172 84017 Positano (SA) Italy",
+      "operatingEvidence": "Site offers 'Reserve a table / Prenota un tavolo' through an online reservation page. No dated 2026 text was found.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Next2",
+      "kind": "meal",
+      "url": "https://www.next2.it/",
+      "sourceType": "operator's own site",
+      "address": "Via Pasitea, 242 84017 Positano SA",
+      "operatingEvidence": "Links a food menu file named for autumn 2026 and a cocktail menu file named 'Estate2026'.",
+      "hours": "dalle 18:30 alle 23:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Da Ferdinando",
+      "kind": "cafe",
+      "url": "https://www.daferdinandobeachclub.com/en/bar-ristorante",
+      "sourceType": "operator's own site",
+      "address": "Fornillo Beach, 84017 Positano (SA)",
+      "operatingEvidence": "Beach club with an online booking widget; its bar offers 'cocktails, local wines, craft beers, coffees and smoothies' and breakfast with a sea view. No season dates or 2026 text were found.",
+      "hours": "Tutti i giorni alle 9:00 alle 19:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Maestro's",
+      "kind": "meal",
+      "url": "https://villatreville.com/maestros-restaurant/",
+      "sourceType": "operator's own site (Villa Treville)",
+      "address": "Via Arienzo, 30 - 84017 Positano (SA), Italy",
+      "operatingEvidence": "Serves breakfast, lunch and dinner, with an online table-booking link; footer shows 2026. The page does not state a policy for non-resident guests.",
+      "hours": "'from morning to evening'; times not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "All entries in the current guide lists (for example 'Positano beach or shoreline day', 'A market breakfast in Positano', 'Coffee near Your main base in Positano')",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Le Sirenuse (La Sponda, Aldo's)",
+      "reason": "official site refused automated reading (403)",
+      "url": "https://sirenuse.it/en/"
+    },
+    {
+      "name": "Buca di Bacco pastry shop, La Gelateria, Bar Paradise, Bar Buca di Bacco, Paradise Factory and La Pergola",
+      "reason": "live official site (2026 footer), but no street address published on the pages read",
+      "url": "https://www.bucapositano.it/"
+    },
+    {
+      "name": "Chez Black",
+      "reason": "address and hours published, but the site carries a 2014 copyright and nothing showing it is current",
+      "url": "https://www.chezblack.it/prenota.html"
+    },
+    {
+      "name": "Casa Mele",
+      "reason": "address published, but no hours, dated content or online booking found",
+      "url": "https://www.casamele.com/"
+    },
+    {
+      "name": "Ristorante Max",
+      "reason": "address published, but no hours, dated content or booking found",
+      "url": "https://www.ristorantemax.it/"
+    },
+    {
+      "name": "La Cambusa",
+      "reason": "no full street address and no dated content on the page read",
+      "url": "https://www.lacambusapositano.com/"
+    },
+    {
+      "name": "Hotel Pupetto",
+      "reason": "address published, but no hours, season or dated content on the page read",
+      "url": "https://www.hotelpupetto.it/"
+    },
+    {
+      "name": "Il Fornillo",
+      "reason": "undated page with an unclear opening time ('12am - 10:30pm')",
+      "url": "https://ilfornillo.it/"
+    },
+    {
+      "name": "Eden Roc (Adamo ed Eva, Roc Pizza & Steak, Eden Sky Bar)",
+      "reason": "address published, but no 2026 dates or season on the pages read",
+      "url": "https://edenroc.it/"
+    },
+    {
+      "name": "Hotel Montemare (Il Capitano, Don Vito's Bar)",
+      "reason": "address published, but no restaurant hours, season or dated content",
+      "url": "https://www.hotelmontemare.it/"
+    },
+    {
+      "name": "Hotel Marincanto (Terrazza Celè)",
+      "reason": "no hours, season or dated content on the page read",
+      "url": "https://www.marincanto.it/en/"
+    },
+    {
+      "name": "Volavento",
+      "reason": "page describes it as open to hotel guests; no public access stated",
+      "url": "https://www.covodeisaraceni.it/en/restaurants-positano/volavento"
+    },
+    {
+      "name": "Bar Le Petit Murat",
+      "reason": "no hours, dated menu or season on its page",
+      "url": "https://palazzomurat.it/en/dining/bar-le-petit-murat"
+    },
+    {
+      "name": "Bianca Bar",
+      "reason": "no hours and no stated access for non-resident guests",
+      "url": "https://villatreville.com/bianca-bar/"
+    },
+    {
+      "name": "Caffè Positano",
+      "reason": "page only partly readable; no address found in the parts read",
+      "url": "https://caffepositano.it/"
+    },
+    {
+      "name": "Positano Boats",
+      "reason": "current site, but no street address, only a 'Spiaggia Grande' map label",
+      "url": "https://www.positanoboats.info/"
+    },
+    {
+      "name": "Cassiopea",
+      "reason": "no address or dated content on the page read",
+      "url": "https://www.cassiopea-positano.com/"
+    },
+    {
+      "name": "Bagni d'Arienzo",
+      "reason": "site could not be read (connection reset)",
+      "url": "https://www.bagnidarienzo.it/"
+    },
+    {
+      "name": "Ceramica Assunta",
+      "reason": "page returned only the shop name",
+      "url": "https://www.ceramicassunta.it/"
+    },
+    {
+      "name": "Path of the Gods (Sentiero degli Dei)",
+      "reason": "municipal page dates from August 2023 and gives no exact trailhead address or current trail status",
+      "url": "https://comune.positano.sa.it/novita/comunicati/le-frazioni-di-positano-montepertuso-e-nocelle"
+    },
+    {
+      "name": "Municipal art collections, Sala Consiliare Andrea Milano",
+      "reason": "page covers a single opening event on 28 March 2026; no regular visiting hours",
+      "url": "https://comune.positano.sa.it/vivere-il-comune/eventi/evento-culturale/un-grande-dono-di-felicita-positano"
+    },
+    {
+      "name": "Collina Bakery",
+      "reason": "no official website found",
+      "url": ""
+    },
+    {
+      "name": "Angelo Pasticceria Artigianale 1970",
+      "reason": "no official website found",
+      "url": ""
+    },
+    {
+      "name": "Franco's Bar",
+      "reason": "own site lists an April to October season; closed on the check date",
+      "url": "https://francosbar.com/en"
+    },
+    {
+      "name": "Savino",
+      "reason": "own site lists an April to October season; closed on the check date",
+      "url": "https://www.covodeisaraceni.it/en/restaurants-positano/fine-dining-savino"
+    },
+    {
+      "name": "Cala Marinai",
+      "reason": "own site lists an April to October season; closed on the check date",
+      "url": "https://www.covodeisaraceni.it/en/seafront-restaurants-positano/cala-marinai"
+    },
+    {
+      "name": "La Coquille",
+      "reason": "own site lists an April to October season; closed on the check date",
+      "url": "https://www.covodeisaraceni.it/en/cocktail-bar-positano"
+    },
+    {
+      "name": "Zass",
+      "reason": "hotel says it is generally open April to October; closed on the check date",
+      "url": "https://www.ilsanpietro.com/faq/"
+    },
+    {
+      "name": "Carlino",
+      "reason": "hotel says it is generally open April to October; closed on the check date",
+      "url": "https://www.ilsanpietro.com/restaurants-and-bars/"
+    },
+    {
+      "name": "Il Tridente",
+      "reason": "Hotel Poseidon says it is closed until 8 April 2027",
+      "url": "https://www.hotelposeidonpositano.it/en/hotel-with-restaurant-and-bar-positano"
+    },
+    {
+      "name": "Remmese",
+      "reason": "own site lists a 15 May to 8 October season; closed on the check date",
+      "url": "https://www.leagavi.it/remmese-restaurant"
+    },
+    {
+      "name": "Saraceno d'Oro",
+      "reason": "own site lists a March to November season; closed on the check date",
+      "url": "https://sadopositano.com/"
+    },
+    {
+      "name": "La Tagliata",
+      "reason": "own site says open from 10 March 2027; closed on the check date",
+      "url": "https://www.latagliata.com/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "MAR Positano",
+        "Church of Santa Maria Assunta",
+        "Spiaggia Grande",
+        "Chiesa Nuova"
+      ],
+      "bestFirstTimers": [
+        "Church of Santa Maria Assunta",
+        "MAR Positano",
+        "Spiaggia Grande",
+        "Lucibello"
+      ],
+      "bestRestaurants": [
+        "Al Palazzo",
+        "Da Vincenzo",
+        "Next2",
+        "Rada Beach"
+      ],
+      "bestBudget": [
+        "Spiaggia Grande",
+        "Church of Santa Maria Assunta",
+        "Chiesa Nuova",
+        "Church of Santa Croce, Nocelle"
+      ],
+      "bestLuxury": [
+        "Li Galli",
+        "La Serra",
+        "Maestro's",
+        "Al Palazzo"
+      ],
+      "bestCouples": [
+        "Lucibello",
+        "Rada Rooftop",
+        "Li Galli"
+      ],
+      "bestKids": [
+        "Spiaggia Grande",
+        "MAR Positano",
+        "Da Ferdinando"
+      ],
+      "bestSolo": [
+        "MAR Positano",
+        "La Zagara",
+        "Church of Santa Croce, Nocelle"
+      ],
+      "bestUnique": [
+        "Da Adolfo",
+        "MAR Positano",
+        "Church of Santa Croce, Nocelle",
+        "Music on the Rocks"
+      ],
+      "bestBreakfast": [
+        "Da Ferdinando",
+        "La Serra",
+        "Maestro's"
+      ],
+      "bestLunch": [
+        "Da Adolfo",
+        "Ristorante Buca di Bacco",
+        "GOLD Sky Bar & Restaurant",
+        "Rada Beach"
+      ],
+      "bestDinner": [
+        "Donna Rosa",
+        "Il Ritrovo",
+        "Next2",
+        "Da Vincenzo"
+      ],
+      "bestCocktails": [
+        "GOLD Sky Bar & Restaurant",
+        "FlyBar",
+        "O'RO Bar Lounge",
+        "Bacco's"
+      ],
+      "bestBakeries": [
+        "La Zagara"
+      ],
+      "bestCoffee": [
+        "Da Ferdinando"
+      ]
+    },
+    "queries": {
+      "MAR Positano": "MAR Museo Archeologico Romano Piazza Flavio Gioia 7 Positano",
+      "Church of Santa Maria Assunta": "Chiesa di Santa Maria Assunta Piazza Flavio Gioia Positano",
+      "Chiesa Nuova": "Chiesa Nuova Via Chiesa Nuova Positano",
+      "Church of Santa Croce, Nocelle": "Chiesa di Santa Croce Via Santa Croce Nocelle Positano",
+      "Spiaggia Grande": "Spiaggia Grande Via del Brigantino Positano",
+      "Lucibello": "Lucibello Via del Brigantino 9 Positano",
+      "La Zagara": "La Zagara Via dei Mulini 10 Positano",
+      "Al Palazzo": "Al Palazzo Hotel Palazzo Murat Via dei Mulini 23 Positano",
+      "Ristorante Buca di Bacco": "Ristorante Buca di Bacco Via Rampa Teglia 4 Positano",
+      "Bacco's": "Bacco's Hotel Buca di Bacco Via Rampa Teglia 4 Positano",
+      "Li Galli": "Li Galli Hotel Villa Franca Viale Pasitea 318 Positano",
+      "GOLD Sky Bar & Restaurant": "GOLD Sky Bar Hotel Villa Franca Viale Pasitea 318 Positano",
+      "O'RO Bar Lounge": "O'RO Bar Lounge Hotel Villa Franca Viale Pasitea 318 Positano",
+      "La Serra": "La Serra Hotel Le Agavi Via G. Marconi 171 Positano",
+      "Rada Beach": "Rada Beach Località Grotte dell'Incanto 51 Positano",
+      "Rada Rooftop": "Rada Rooftop Località Grotte dell'Incanto 51 Positano",
+      "FlyBar": "FlyBar Rada Località Grotte dell'Incanto 51 Positano",
+      "Music on the Rocks": "Music on the Rocks Località Grotte dell'Incanto 51 Positano",
+      "Da Adolfo": "Da Adolfo Via Laurito 40 Positano",
+      "Il Ritrovo": "Il Ritrovo Piazza Cappella 3 Montepertuso Positano",
+      "Donna Rosa": "Donna Rosa Via Montepertuso 97/99 Positano",
+      "Da Vincenzo": "Da Vincenzo Viale Pasitea 172 Positano",
+      "Next2": "Next2 Via Pasitea 242 Positano",
+      "Da Ferdinando": "Da Ferdinando Fornillo Beach Positano",
+      "Maestro's": "Maestro's Villa Treville Via Arienzo 30 Positano"
+    },
+    "summary": "A Roman villa, churches, beaches and boat trips, with breakfasts, dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "MAR Positano",
+      "Church of Santa Maria Assunta",
+      "Spiaggia Grande",
+      "Church of Santa Croce, Nocelle"
+    ],
+    "tip": "Confirm that each venue is open on your dates, since several Positano hotels and restaurants close for winter, and note that La Serra serves no lunch or dinner on Monday while Donna Rosa closes on Tuesday.",
+    "toolkit": [
+      {
+        "label": "Seasons",
+        "value": "Winter closures are common",
+        "copy": "Several hotel and beach venues left out of this guide publish spring-to-autumn seasons. Rada Positano, Hotel Villa Franca and Da Ferdinando do not state a season on the pages read, so contact them before a winter trip."
+      },
+      {
+        "label": "Closing days",
+        "value": "Monday and Tuesday",
+        "copy": "La Serra serves lunch and dinner Tuesday through Sunday, so plan Monday meals elsewhere. Donna Rosa in Montepertuso lists Tuesday as its closing day."
+      },
+      {
+        "label": "Museum tickets",
+        "value": "Timed, card only",
+        "copy": "MAR Positano asks you to arrive 15 minutes early, and a late arrival means a missed visit with no refund. It does not take cash, and accompanied children up to 12 are exempt from paying."
+      },
+      {
+        "label": "Tables and rules",
+        "value": "Walk in, phone or guarantee",
+        "copy": "La Zagara does not accept reservations, while Da Adolfo takes bookings by telephone only. Li Galli holds a card guarantee of €150 per person and does not admit children under 10."
+      }
+    ],
+    "dek": "Confirm that your chosen restaurants are open on your dates, then book the museum slot, the boat and any hotel restaurant before you arrive.",
+    "intro": [
+      "Start around Piazza Flavio Gioia, where two main sights share a square. MAR Positano takes you into the remains of a Roman villa on a guided visit of about 30 minutes, in groups of no more than 10. Its site lists daily opening from 9:00 to 21:00 between April and October, and 10:00 to 16:00 from November to March. The Church of Santa Maria Assunta holds a Byzantine icon of the Madonna, and the town council lists entry as free. From there, Spiaggia Grande is the central beach, with a pier used by ferries from Salerno, Naples, Sorrento, Capri, Ischia and Amalfi.",
+      "Timing matters here, because some hotels and restaurants close for winter and reopen in spring. The places in this guide did not publish a winter closure on the pages read, but not all of them state a season, so confirm every meal directly if you come outside the warmer months. MAR Positano is the simplest winter plan, since it publishes separate hours for November to March. Ristorante Buca di Bacco lists lunch from 12:00 to 15:00 and dinner from 19:00 to 22:30, and its terrace bar, Bacco's, is open to outside customers as well as hotel guests.",
+      "Some meals are reached by boat or shuttle. Da Adolfo runs a free boat for its restaurant clients from the Positano pier between 10:00 and 13:00, returning from 16:00, and takes bookings by telephone only. Up in Montepertuso, Il Ritrovo offers guests a free shuttle from Positano, while Donna Rosa closes on Tuesday. Higher still, in Nocelle, the Church of Santa Croce has a terrace looking over the coast. For a day on the water, Lucibello is already selling 2027 tours, including seven-hour private trips to Capri or along the Amalfi Coast for up to 12 people.",
+      "Evenings range from relaxed drinks to formal dinners. GOLD Sky Bar & Restaurant lists its cocktail bar from 10:00 to midnight, cancels tables after a 15-minute delay and welcomes only children over 10. In the same hotel, O'RO Bar Lounge lists hours from 12:00 to midnight, and Li Galli serves dinner from 19:30 to 22:30. La Serra serves dinner Tuesday through Sunday and charges €80 per person for cancellations within 72 hours. Next2 on Via Pasitea opens from 18:30 to 23:00. At Music on the Rocks, check the start time, because two official sites give different ones."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Book a guided slot at MAR Positano, step into the Church of Santa Maria Assunta on the same square, then walk down to Spiaggia Grande."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Da Ferdinando's bar on Fornillo Beach, which lists daily opening from 9:00, after checking that it is open on your dates."
+      ],
+      [
+        "Before booking",
+        "Check that each venue is open on your dates, then avoid Monday for lunch or dinner at La Serra and Tuesday for Donna Rosa."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and seasonal details do not guarantee availability. The review was made in December, when some venues are closed for winter; ten whose own sites show them closed at that time were left out, and several sites do not state their season, including Rada Positano, Hotel Villa Franca and Da Ferdinando. The municipal pages for the churches and Spiaggia Grande were last updated in March 2024, and the council's museum page in May 2025, so confirm those hours. La Zagara, Da Adolfo, Il Ritrovo, Donna Rosa and Da Vincenzo have working sites but showed no 2026-dated text. Opening times were not published for Al Palazzo, Bacco's, La Zagara, Il Ritrovo and some others. Music on the Rocks shows different start times on two official sites. Le Sirenuse refused automated reading, Bagni d'Arienzo could not be reached, and the Buca di Bacco pastry shop and gelateria publish no street address on the pages read. Only one bakery and one coffee stop met the evidence rules.",
+  "injectionLikeText": []
+}

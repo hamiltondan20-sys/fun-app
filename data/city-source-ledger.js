@@ -5,6 +5,373 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Positano, Italy": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-16",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and seasonal details do not guarantee availability. The review was made in December, when some venues are closed for winter; ten whose own sites show them closed at that time were left out, and several sites do not state their season, including Rada Positano, Hotel Villa Franca and Da Ferdinando. The municipal pages for the churches and Spiaggia Grande were last updated in March 2024, and the council's museum page in May 2025, so confirm those hours. La Zagara, Da Adolfo, Il Ritrovo, Donna Rosa and Da Vincenzo have working sites but showed no 2026-dated text. Opening times were not published for Al Palazzo, Bacco's, La Zagara, Il Ritrovo and some others. Music on the Rocks shows different start times on two official sites. Le Sirenuse refused automated reading, Bagni d'Arienzo could not be reached, and the Buca di Bacco pastry shop and gelateria publish no street address on the pages read. Only one bakery and one coffee stop met the evidence rules.",
+    "sourceUrls": [
+      "docs/content-research/positano-2026-12-16.md",
+      "docs/content-research/positano-2026-12-16.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "All entries in the current guide lists (for example 'Positano beach or shoreline day', 'A market breakfast in Positano', 'Coffee near Your main base in Positano')",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Le Sirenuse (La Sponda, Aldo's)",
+        "url": "https://sirenuse.it/en/",
+        "checkedOn": "2026-12-16",
+        "reason": "official site refused automated reading (403)"
+      },
+      {
+        "name": "Buca di Bacco pastry shop, La Gelateria, Bar Paradise, Bar Buca di Bacco, Paradise Factory and La Pergola",
+        "url": "https://www.bucapositano.it/",
+        "checkedOn": "2026-12-16",
+        "reason": "live official site (2026 footer), but no street address published on the pages read"
+      },
+      {
+        "name": "Chez Black",
+        "url": "https://www.chezblack.it/prenota.html",
+        "checkedOn": "2026-12-16",
+        "reason": "address and hours published, but the site carries a 2014 copyright and nothing showing it is current"
+      },
+      {
+        "name": "Casa Mele",
+        "url": "https://www.casamele.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "address published, but no hours, dated content or online booking found"
+      },
+      {
+        "name": "Ristorante Max",
+        "url": "https://www.ristorantemax.it/",
+        "checkedOn": "2026-12-16",
+        "reason": "address published, but no hours, dated content or booking found"
+      },
+      {
+        "name": "La Cambusa",
+        "url": "https://www.lacambusapositano.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "no full street address and no dated content on the page read"
+      },
+      {
+        "name": "Hotel Pupetto",
+        "url": "https://www.hotelpupetto.it/",
+        "checkedOn": "2026-12-16",
+        "reason": "address published, but no hours, season or dated content on the page read"
+      },
+      {
+        "name": "Il Fornillo",
+        "url": "https://ilfornillo.it/",
+        "checkedOn": "2026-12-16",
+        "reason": "undated page with an unclear opening time ('12am - 10:30pm')"
+      },
+      {
+        "name": "Eden Roc (Adamo ed Eva, Roc Pizza & Steak, Eden Sky Bar)",
+        "url": "https://edenroc.it/",
+        "checkedOn": "2026-12-16",
+        "reason": "address published, but no 2026 dates or season on the pages read"
+      },
+      {
+        "name": "Hotel Montemare (Il Capitano, Don Vito's Bar)",
+        "url": "https://www.hotelmontemare.it/",
+        "checkedOn": "2026-12-16",
+        "reason": "address published, but no restaurant hours, season or dated content"
+      },
+      {
+        "name": "Hotel Marincanto (Terrazza Celè)",
+        "url": "https://www.marincanto.it/en/",
+        "checkedOn": "2026-12-16",
+        "reason": "no hours, season or dated content on the page read"
+      },
+      {
+        "name": "Volavento",
+        "url": "https://www.covodeisaraceni.it/en/restaurants-positano/volavento",
+        "checkedOn": "2026-12-16",
+        "reason": "page describes it as open to hotel guests; no public access stated"
+      },
+      {
+        "name": "Bar Le Petit Murat",
+        "url": "https://palazzomurat.it/en/dining/bar-le-petit-murat",
+        "checkedOn": "2026-12-16",
+        "reason": "no hours, dated menu or season on its page"
+      },
+      {
+        "name": "Bianca Bar",
+        "url": "https://villatreville.com/bianca-bar/",
+        "checkedOn": "2026-12-16",
+        "reason": "no hours and no stated access for non-resident guests"
+      },
+      {
+        "name": "Caffè Positano",
+        "url": "https://caffepositano.it/",
+        "checkedOn": "2026-12-16",
+        "reason": "page only partly readable; no address found in the parts read"
+      },
+      {
+        "name": "Positano Boats",
+        "url": "https://www.positanoboats.info/",
+        "checkedOn": "2026-12-16",
+        "reason": "current site, but no street address, only a 'Spiaggia Grande' map label"
+      },
+      {
+        "name": "Cassiopea",
+        "url": "https://www.cassiopea-positano.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "no address or dated content on the page read"
+      },
+      {
+        "name": "Bagni d'Arienzo",
+        "url": "https://www.bagnidarienzo.it/",
+        "checkedOn": "2026-12-16",
+        "reason": "site could not be read (connection reset)"
+      },
+      {
+        "name": "Ceramica Assunta",
+        "url": "https://www.ceramicassunta.it/",
+        "checkedOn": "2026-12-16",
+        "reason": "page returned only the shop name"
+      },
+      {
+        "name": "Path of the Gods (Sentiero degli Dei)",
+        "url": "https://comune.positano.sa.it/novita/comunicati/le-frazioni-di-positano-montepertuso-e-nocelle",
+        "checkedOn": "2026-12-16",
+        "reason": "municipal page dates from August 2023 and gives no exact trailhead address or current trail status"
+      },
+      {
+        "name": "Municipal art collections, Sala Consiliare Andrea Milano",
+        "url": "https://comune.positano.sa.it/vivere-il-comune/eventi/evento-culturale/un-grande-dono-di-felicita-positano",
+        "checkedOn": "2026-12-16",
+        "reason": "page covers a single opening event on 28 March 2026; no regular visiting hours"
+      },
+      {
+        "name": "Collina Bakery",
+        "checkedOn": "2026-12-16",
+        "reason": "no official website found"
+      },
+      {
+        "name": "Angelo Pasticceria Artigianale 1970",
+        "checkedOn": "2026-12-16",
+        "reason": "no official website found"
+      },
+      {
+        "name": "Franco's Bar",
+        "url": "https://francosbar.com/en",
+        "checkedOn": "2026-12-16",
+        "reason": "own site lists an April to October season; closed on the check date"
+      },
+      {
+        "name": "Savino",
+        "url": "https://www.covodeisaraceni.it/en/restaurants-positano/fine-dining-savino",
+        "checkedOn": "2026-12-16",
+        "reason": "own site lists an April to October season; closed on the check date"
+      },
+      {
+        "name": "Cala Marinai",
+        "url": "https://www.covodeisaraceni.it/en/seafront-restaurants-positano/cala-marinai",
+        "checkedOn": "2026-12-16",
+        "reason": "own site lists an April to October season; closed on the check date"
+      },
+      {
+        "name": "La Coquille",
+        "url": "https://www.covodeisaraceni.it/en/cocktail-bar-positano",
+        "checkedOn": "2026-12-16",
+        "reason": "own site lists an April to October season; closed on the check date"
+      },
+      {
+        "name": "Zass",
+        "url": "https://www.ilsanpietro.com/faq/",
+        "checkedOn": "2026-12-16",
+        "reason": "hotel says it is generally open April to October; closed on the check date"
+      },
+      {
+        "name": "Carlino",
+        "url": "https://www.ilsanpietro.com/restaurants-and-bars/",
+        "checkedOn": "2026-12-16",
+        "reason": "hotel says it is generally open April to October; closed on the check date"
+      },
+      {
+        "name": "Il Tridente",
+        "url": "https://www.hotelposeidonpositano.it/en/hotel-with-restaurant-and-bar-positano",
+        "checkedOn": "2026-12-16",
+        "reason": "Hotel Poseidon says it is closed until 8 April 2027"
+      },
+      {
+        "name": "Remmese",
+        "url": "https://www.leagavi.it/remmese-restaurant",
+        "checkedOn": "2026-12-16",
+        "reason": "own site lists a 15 May to 8 October season; closed on the check date"
+      },
+      {
+        "name": "Saraceno d'Oro",
+        "url": "https://sadopositano.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "own site lists a March to November season; closed on the check date"
+      },
+      {
+        "name": "La Tagliata",
+        "url": "https://www.latagliata.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "own site says open from 10 March 2027; closed on the check date"
+      }
+    ],
+    "placeSources": {
+      "MAR Positano": {
+        "url": "https://marpositano.it/web/en/ticketoffice/",
+        "sourceType": "official museum site; also the Comune di Positano place page",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Ticket office page publishes summer and winter hours and online ticketing. The Comune di Positano page, 'Ultimo aggiornamento: 29/05/2025', gives the same hours; no 2026-dated text was found. Purchase conditions state a guided tour of about 30 minutes for at most 10 people."
+      },
+      "Church of Santa Maria Assunta": {
+        "url": "https://comune.positano.sa.it/vivere-il-comune/luogo/edificio-di-culto/chiesa-di-santa-maria-assunta",
+        "sourceType": "official public body (Comune di Positano)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Municipal page lists it as 'APERTO TUTTI I GIORNI' with free access ('accesso libero'). The page was last updated 03/03/2024, so hours may have changed."
+      },
+      "Chiesa Nuova": {
+        "url": "https://comune.positano.sa.it/vivere-il-comune/luogo/edificio-di-culto/chiesa-nuova-s-maria-delle-grazie-ex-chiesa-ss-sacramento",
+        "sourceType": "official public body (Comune di Positano)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Municipal page lists it as open every day and describes an elliptical plan and majolica floor. The page was last updated 3 March 2024."
+      },
+      "Church of Santa Croce, Nocelle": {
+        "url": "https://comune.positano.sa.it/vivere-il-comune/luogo/edificio-di-culto/chiesa-della-santa-croce",
+        "sourceType": "official public body (Comune di Positano)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Municipal page lists it as 'APERTO TUTTI I GIORNI' with free access, and describes the churchyard as a terrace with coastal views. Last updated 03/03/2024."
+      },
+      "Spiaggia Grande": {
+        "url": "https://comune.positano.sa.it/vivere-il-comune/luogo/bellezza-naturale/spiaggia-di-marina-grande",
+        "sourceType": "official public body (Comune di Positano)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Municipal page describes the central beach as a public place reached on foot from Piazza dei Mulini via Via dei Mulini, with a ferry pier. Last updated 03/03/2024."
+      },
+      "Lucibello": {
+        "url": "https://www.lucibello.it/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site is selling 2027 boat tours, with 20% off if booked by February 28. Lists private trips to Capri and the Amalfi Coast (7 hours, up to 12 people) and a Li Galli sunset trip."
+      },
+      "La Zagara": {
+        "url": "https://www.lazagara.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Live site presents its pastry, garden, restaurant and brunch sections, links to an online menu and says it does not accept reservations. No dated 2026 text was found."
+      },
+      "Al Palazzo": {
+        "url": "https://palazzomurat.it/en/dining/restaurant-positano/our-menus",
+        "sourceType": "operator's own site (Hotel Palazzo Murat)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Menu page links lunch, a la carte dinner, tasting and vegetarian tasting menus with files dated 2026-09."
+      },
+      "Ristorante Buca di Bacco": {
+        "url": "https://bucadibacco.it/en/index.php/restaurant/",
+        "sourceType": "operator's own site (Hotel Buca di Bacco)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Page gives lunch and dinner hours alongside a current 'Early Booking 2027' hotel offer bookable by December 31, 2026."
+      },
+      "Bacco's": {
+        "url": "https://bucadibacco.it/en/index.php/baccos/",
+        "sourceType": "operator's own site (Hotel Buca di Bacco)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Terrace bar 'open to hotel guests and outside customers', with a food menu file dated June 2026."
+      },
+      "Li Galli": {
+        "url": "https://www.villafrancahotel.it/en/reserve-a-table-li-galli-restaurant/",
+        "sourceType": "operator's own site (Hotel Villa Franca)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Live reservation page with table rules; the restaurant's own site shows 'Copyright 2026' and a menu link."
+      },
+      "GOLD Sky Bar & Restaurant": {
+        "url": "https://www.villafrancahotel.it/en/reserve-a-table-gold-sky-lounge/",
+        "sourceType": "operator's own site (Hotel Villa Franca)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Live reservation page with hours, a late-arrival rule and a no-show fee; footer shows 2026. No season dates are given."
+      },
+      "O'RO Bar Lounge": {
+        "url": "https://www.villafrancahotel.it/en/reserve-oro-incanto-lounge/",
+        "sourceType": "operator's own site (Hotel Villa Franca)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Live reservation page: 'open everyday from 12:00pm to midnight'; the hotel's dining page shows 'Copyright 2026'. No season dates are given."
+      },
+      "La Serra": {
+        "url": "https://www.leagavi.it/la-serra-restaurant",
+        "sourceType": "operator's own site (Hotel Le Agavi)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Publishes meal hours and booking terms, with a menu file labelled 'SETTEMBRE 2026'."
+      },
+      "Rada Beach": {
+        "url": "https://www.radapositano.it/rada-beach/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Publishes hours and a reservation page; footer reads '2026 All Right Reserved'. No season dates are given."
+      },
+      "Rada Rooftop": {
+        "url": "https://www.radapositano.it/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Publishes hours and a reservation page; footer reads '2026 All Right Reserved'. No season dates are given."
+      },
+      "FlyBar": {
+        "url": "https://www.radapositano.it/flybar/",
+        "sourceType": "operator's own site (Rada Positano)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Cocktail bar page with hours and a 'make a reservation' link; 2026 copyright notice. No season dates are given."
+      },
+      "Music on the Rocks": {
+        "url": "https://www.musicontherocks.it/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Own site shows daily hours and a 2026 copyright notice; the Rada Positano site also lists it with a reservation page. The two sites give different start times."
+      },
+      "Da Adolfo": {
+        "url": "https://www.daadolfo.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Publishes its boat times and telephone-only booking rule: the free boat for restaurant clients leaves the Positano pier from 10 am to 1 pm and returns from 4 pm. No dated 2026 text was found."
+      },
+      "Il Ritrovo": {
+        "url": "https://www.ilritrovo.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Takes bookings by email or online and offers guests 'un servizio navetta gratuito' from Positano. No dated 2026 text was found and its booking page refused automated reading."
+      },
+      "Donna Rosa": {
+        "url": "https://www.donnarosapositano.it/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Live booking form; lists 'Martedì' under 'GIORNI DI CHIUSURA' and asks for SMS or WhatsApp contact for same-day tables. No dated 2026 text was found."
+      },
+      "Da Vincenzo": {
+        "url": "https://www.davincenzo.it/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site offers 'Reserve a table / Prenota un tavolo' through an online reservation page. No dated 2026 text was found."
+      },
+      "Next2": {
+        "url": "https://www.next2.it/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Links a food menu file named for autumn 2026 and a cocktail menu file named 'Estate2026'."
+      },
+      "Da Ferdinando": {
+        "url": "https://www.daferdinandobeachclub.com/en/bar-ristorante",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Beach club with an online booking widget; its bar offers 'cocktails, local wines, craft beers, coffees and smoothies' and breakfast with a sea view. No season dates or 2026 text were found."
+      },
+      "Maestro's": {
+        "url": "https://villatreville.com/maestros-restaurant/",
+        "sourceType": "operator's own site (Villa Treville)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Serves breakfast, lunch and dinner, with an online table-booking link; footer shows 2026. The page does not state a policy for non-resident guests."
+      }
+    }
+  },
   "Hakone, Japan": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-16",
