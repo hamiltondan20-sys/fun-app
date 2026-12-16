@@ -24184,4 +24184,114 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Merida, Mexico: source review of 2026-12-16 (docs/content-research/merida-2026-12-16.md).
+  {
+    const cityKey = "Merida, Mexico";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Palacio Cantón","Gran Museo del Mundo Maya","Museo Casa Montejo","Dzibilchaltún Archaeological Zone"],
+      bestFirstTimers: ["Museo Casa Montejo","Palacio Cantón","La Quinta Montes Molina","La Chaya Maya (Calle 62)"],
+      bestRestaurants: ["La Chaya Maya (Casona)","Micaela Mar & Leña","Huniik","Teya Santa Lucía"],
+      bestBudget: ["Museo Casa Montejo","Museo de la Canción Yucateca","Museo de la Luz","Mercado 60"],
+      bestLuxury: ["Casa Lecanda","Rosas & Xocolate","Huniik","Anata Vin Bar"],
+      bestCouples: ["Anata Vin Bar","Picheta","La Quinta Montes Molina","Hacienda Teya"],
+      bestKids: ["Museo de la Luz","Gran Museo del Mundo Maya","Dzibilchaltún Archaeological Zone","Hacienda Yaxcopoil"],
+      bestSolo: ["Cafebrería Dos Encuentros","Museo Casa Montejo","Mercado 60","Palacio Cantón"],
+      bestUnique: ["Museo de Sitio Ichkaantijoo","Museo de la Canción Yucateca","Hacienda Yaxcopoil","Cafe Loco Coffee LAB"],
+      bestBreakfast: ["Soco (Centro)","Avelino & María","La Chaya Maya (Calle 62)","Teya Santa Lucía"],
+      bestLunch: ["Hacienda Teya","La Chaya Maya (Casona)","Micaela Mar & Leña","Teya Viva"],
+      bestDinner: ["Huniik","Micaela Mar & Leña","Teya Santa Lucía","Picheta"],
+      bestCocktails: ["Picheta","La Fundación Mezcalería","Anata Vin Bar","Alulas Sky Bar"],
+      bestBakeries: ["Soco (Centro)","Cafebrería Dos Encuentros","Cafe Loco Coffee LAB"],
+      bestCoffee: ["Manifesto Casa Tostadora","Cafebrería Dos Encuentros","Cafe Loco Coffee LAB","Blue Bag Roasters Coffee"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Palacio Cantón": "Palacio Canton Calle 43 481 Paseo de Montejo Merida Yucatan",
+      "Gran Museo del Mundo Maya": "Gran Museo del Mundo Maya Calle 60 Norte 299 E Merida Yucatan",
+      "Museo Casa Montejo": "Museo Casa Montejo Calle 63 506 Centro Merida Yucatan",
+      "Dzibilchaltún Archaeological Zone": "Zona Arqueologica Dzibilchaltun Chablekal Merida Yucatan",
+      "La Quinta Montes Molina": "Quinta Montes Molina Paseo de Montejo 469 Merida Yucatan",
+      "La Chaya Maya (Calle 62)": "La Chaya Maya Calle 62 x 57 Centro Merida Yucatan",
+      "La Chaya Maya (Casona)": "La Chaya Maya Casona Calle 55 x 60 y 62 Centro Merida Yucatan",
+      "Micaela Mar & Leña": "Micaela Mar y Lena Calle 47 458 Centro Merida Yucatan",
+      "Huniik": "Huniik Calle 60 415-B Centro Merida Yucatan",
+      "Teya Santa Lucía": "Teya Santa Lucia Calle 60 468 Parque Santa Lucia Merida Yucatan",
+      "Museo de la Canción Yucateca": "Museo de la Cancion Yucateca Calle 57 x 48 Centro Merida Yucatan",
+      "Museo de la Luz": "Museo de la Luz Calle 50 x 43 Parque La Plancha Merida Yucatan",
+      "Mercado 60": "Mercado 60 Calle 60 461 Centro Merida Yucatan",
+      "Casa Lecanda": "Casa Lecanda Calle 47 471 Centro Merida Yucatan",
+      "Rosas & Xocolate": "Rosas y Xocolate Paseo de Montejo 480 Merida Yucatan",
+      "Anata Vin Bar": "Anata Vin Bar Calle 47 471 Centro Merida Yucatan",
+      "Picheta": "Picheta Calle 61 x 60 y 62 Centro Merida Yucatan",
+      "Hacienda Teya": "Hacienda Teya Carretera Merida-Cancun km 12.5 Teya Yucatan",
+      "Hacienda Yaxcopoil": "Hacienda Yaxcopoil Carretera Federal 261 km 220 Yaxcopoil Yucatan",
+      "Cafebrería Dos Encuentros": "Cafebreria Dos Encuentros Paseo de Montejo 469 Merida Yucatan",
+      "Museo de Sitio Ichkaantijoo": "Museo de Sitio Ichkaantijoo Dzibilchaltun Chablekal Merida Yucatan",
+      "Cafe Loco Coffee LAB": "Cafe Loco Coffee LAB 1H 192 Mexico Norte Merida Yucatan",
+      "Soco (Centro)": "Soco Calle 51 492C Centro Merida Yucatan",
+      "Avelino & María": "Avelino y Maria Paseo de Montejo 469 Merida Yucatan",
+      "Teya Viva": "Teya Viva Calle 60 346 Paseo 60 Merida Yucatan",
+      "La Fundación Mezcalería": "La Fundacion Mezcaleria Calle 59 509 Centro Merida Yucatan",
+      "Alulas Sky Bar": "Alulas Sky Bar Courtyard Avenida Colon 504 Merida Yucatan",
+      "Manifesto Casa Tostadora": "Manifesto Casa Tostadora Calle 59 538 Santiago Merida Yucatan",
+      "Blue Bag Roasters Coffee": "Blue Bag Coffee Calle 55 543 Centro Merida Yucatan"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Merida" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Maya museums, Paseo de Montejo mansions and a nearby archaeological zone, with Yucatecan restaurants, bakeries, coffee roasters and bars checked against their own websites.";
+    cityGuide.highlights = ["Palacio Cantón","Gran Museo del Mundo Maya","Museo Casa Montejo","Dzibilchaltún Archaeological Zone"];
+    cityGuide.tip = "Closing days differ: Palacio Cantón, Museo Casa Montejo and Museo de la Luz list no Monday opening, Gran Museo del Mundo Maya closes on Tuesdays, and La Quinta Montes Molina opens every day.";
+    data.destinationFacts[cityKey] = "Closing days differ: Palacio Cantón, Museo Casa Montejo and Museo de la Luz list no Monday opening, Gran Museo del Mundo Maya closes on Tuesdays, and La Quinta Montes Molina opens every day.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Maya museums, Paseo de Montejo mansions and a nearby archaeological zone, with Yucatecan restaurants, bakeries, coffee roasters and bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check Mondays and Tuesdays",
+        "copy": "Palacio Cantón, Museo Casa Montejo and Museo de la Luz open Tuesday to Sunday, while Gran Museo del Mundo Maya closes on Tuesdays. Museo de la Canción Yucateca closes on Sundays and Mondays, and Hacienda Yaxcopoil closes on Sundays and holidays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Free entry to 210 pesos",
+        "copy": "Museo Casa Montejo is free, general admission at Palacio Cantón is 210 pesos and Gran Museo del Mundo Maya charges 200. Dzibilchaltún lists a 105-peso INAH fee plus a state fee of 223 pesos for foreign visitors or 90 for Mexican nationals."
+      },
+      {
+        "label": "Booking",
+        "value": "Tables and tours",
+        "copy": "Huniik, Teya Santa Lucía and Anata Vin Bar link to OpenTable, and Avelino & María takes reservations by WhatsApp. La Quinta Montes Molina's guided tour is subject to availability, and the house recommends calling ahead."
+      },
+      {
+        "label": "House rules",
+        "value": "Bags, flash and ages",
+        "copy": "Gran Museo del Mundo Maya asks you to leave backpacks, large bags and umbrellas in the cloakroom, and bans flash and tripods in its galleries. Anata Vin Bar is for adults over 18 only."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Group your museum visits around their different closing days, and give Dzibilchaltún a morning of its own because the site closes at 4 p.m.",
+      intro: [
+        "Start in the centre at Museo Casa Montejo on Calle 63, where entry is free and the period rooms sit beside temporary exhibition space. It opens Tuesday to Saturday from 10 a.m. to 6 p.m. and on Sundays until 2 p.m., with free guided visits on each of those days. On Paseo de Montejo, Palacio Cantón houses the regional anthropology museum in a building completed in 1911. It opens Tuesday to Sunday from 8 a.m. to 5 p.m., with last entry at 4:30 p.m.",
+        "La Quinta Montes Molina, also on Paseo de Montejo, is a house museum open every day from 10 a.m. to 6 p.m. You can walk through at your own pace or pay a little more for a guided tour of about 45 minutes that includes the basement. Further north, Gran Museo del Mundo Maya opens Wednesday to Monday and closes on Tuesdays for maintenance. Museo de la Luz, beside Parque La Plancha, splits its day in two, opening from 9 a.m. to 1 p.m. and again from 4 p.m. to 8 p.m., Tuesday to Sunday.",
+        "Outside the centre, Dzibilchaltún Archaeological Zone opens daily from 8 a.m. to 4 p.m. INAH's page, updated in January 2026, says the Xlacah cenote and the older Museo del Pueblo Maya are closed, so don't plan on a swim. A new museum, Museo de Sitio Ichkaantijoo, opened inside the zone in July 2026 and is included in the site ticket from Tuesday to Sunday. On the road to Uxmal, Hacienda Yaxcopoil runs one-hour tours in Spanish, with printed guides in English and German, and closes on Sundays and holidays.",
+        "For Yucatecan cooking, La Chaya Maya has two central branches serving dishes such as cochinita pibil, poc chuc and sopa de lima every day. Hacienda Teya, on the Cancún highway, closes at 6 p.m., so treat it as lunch; its sister restaurant Teya Santa Lucía stays open until midnight. Soco bakes every morning and closes its Centro branch at 2 p.m. In the evening, Mercado 60 has seven food counters and live music from 6 p.m., while Picheta and La Fundación Mezcalería are both open nightly in the centre."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair the free Museo Casa Montejo with Palacio Cantón on any day from Tuesday to Sunday, then eat at La Chaya Maya."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Avelino & María from 8 a.m., then tour La Quinta Montes Molina next door when it opens at 10 a.m."
+        ],
+        [
+          "Before booking",
+          "Avoid Monday for Palacio Cantón, Museo Casa Montejo and Museo de la Luz, and Tuesday for Gran Museo del Mundo Maya."
+        ]
+      ],
+      trust: "All 29 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

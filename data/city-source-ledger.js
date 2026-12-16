@@ -5,6 +5,345 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Merida, Mexico": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-16",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The city's zoo pages sit behind a bot check, and the Hyatt and Holiday Inn sites refused automated reading, so none of those were used. Several cafe and restaurant sites could not be reached or were not read because the fetch tool was rate-limited. Anata Vin Bar, Rosas & Xocolate, Manifesto, Cafe Loco and Blue Bag do not publish readable hours, and Alulas Sky Bar gives only meal periods. Huniik's hours come from a page with a 2019 footer and Rosas & Xocolate's site is dated 2022, so check both before going. Gran Museo del Mundo Maya's site shows two sets of hours, 9:00 to 17:00 and 9:30 to 16:30. INAH lists Dzibilchaltún as closing at 16:00 but its new site museum as closing at 17:00. Entrance fees may change.",
+    "sourceUrls": [
+      "docs/content-research/merida-2026-12-16.md",
+      "docs/content-research/merida-2026-12-16.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "All 78 entries in the input lists (for example \"Merida historic center or old town\", \"A local market or craft district\", \"Morning cafe near Your main base in Merida\")",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Pinacoteca Juan Gamboa Guzmán",
+        "url": "https://lugares.inah.gob.mx/en/node/4292",
+        "checkedOn": "2026-12-16",
+        "reason": "INAH lists it as \"Temporarily closed\" with no reopening date"
+      },
+      {
+        "name": "Catrín",
+        "url": "https://catrin47.com/contacto",
+        "checkedOn": "2026-12-16",
+        "reason": "site carries © 2026 but its contact page says \"Por el momento la pagina está inactiva\"; current operation unclear and no hours published"
+      },
+      {
+        "name": "Parque Zoológico del Centenario",
+        "url": "https://www.merida.gob.mx/parquesdeconservacion/centenario/",
+        "checkedOn": "2026-12-16",
+        "reason": "city website redirected the fetch to a bot check; not bypassed"
+      },
+      {
+        "name": "Parque Zoológico Animaya",
+        "url": "https://www.merida.gob.mx/parquesdeconservacion/animaya/",
+        "checkedOn": "2026-12-16",
+        "reason": "city website redirected the fetch to a bot check; not bypassed"
+      },
+      {
+        "name": "Palacio de la Música",
+        "url": "https://palaciodelamusica.yucatan.gob.mx",
+        "checkedOn": "2026-12-16",
+        "reason": "official page returned only a title; no address or hours readable"
+      },
+      {
+        "name": "Montejo 495 Casa Museo",
+        "url": "https://montejo495.com",
+        "checkedOn": "2026-12-16",
+        "reason": "address published, but no hours, prices or current content; copyright dated 2024"
+      },
+      {
+        "name": "Dzalbay Cantina",
+        "url": "https://dzalbaycantina.com/donde-estamos/",
+        "checkedOn": "2026-12-16",
+        "reason": "hours published, but no street address on the official site"
+      },
+      {
+        "name": "La Negrita Cantina",
+        "url": "https://cantinanegrita.com",
+        "checkedOn": "2026-12-16",
+        "reason": "address published, but no hours or current evidence; copyright dated 2023"
+      },
+      {
+        "name": "Néctar",
+        "url": "https://www.nectarmerida.com.mx",
+        "checkedOn": "2026-12-16",
+        "reason": "page returned only section headings; no address or hours readable"
+      },
+      {
+        "name": "Soco (Montes de Amé)",
+        "url": "https://www.socomerida.com/montesdeame",
+        "checkedOn": "2026-12-16",
+        "reason": "page gives two differently worded street addresses; the Centro branch is used instead"
+      },
+      {
+        "name": "Pola Gelato",
+        "url": "https://www.polagelato.com",
+        "checkedOn": "2026-12-16",
+        "reason": "hours published, but the location page returned 404 and no street address was readable; copyright dated 2014"
+      },
+      {
+        "name": "Dulcería y Sorbetería Colón",
+        "url": "https://dulceriaysorbeteriacolon.wordpress.com",
+        "checkedOn": "2026-12-16",
+        "reason": "only site found was last updated in 2011 and gives no street address"
+      },
+      {
+        "name": "Tierra de Café",
+        "url": "https://www.tierradecafe.mx/",
+        "checkedOn": "2026-12-16",
+        "reason": "no exact street number, hours or current date readable"
+      },
+      {
+        "name": "Ixi'im at Chablé Yucatán",
+        "url": "https://yucatan.chablehotels.com/cuisine/ixiim/",
+        "checkedOn": "2026-12-16",
+        "reason": "2026 content found, but no street address on the pages read; the resort says it is about 40 km from Mérida"
+      },
+      {
+        "name": "Hyatt Regency Mérida restaurants",
+        "url": "https://www.hyatt.com/en-US/hotel/mexico/hyatt-regency-merida/merid/dining",
+        "checkedOn": "2026-12-16",
+        "reason": "site refused automated reading (403)"
+      },
+      {
+        "name": "Holiday Inn Mérida restaurants",
+        "url": "https://www.ihg.com/holidayinn/hotels/us/en/merida/midmx/hoteldetail/dining",
+        "checkedOn": "2026-12-16",
+        "reason": "site refused automated reading (403)"
+      },
+      {
+        "name": "Diez Diez Collection",
+        "url": "https://www.diezdiezcollection.com",
+        "checkedOn": "2026-12-16",
+        "reason": "certificate error (expired)"
+      },
+      {
+        "name": "Wayam Mundo Imperial",
+        "url": "https://mundoimperial.com/wayam",
+        "checkedOn": "2026-12-16",
+        "reason": "secure connection failed on the hotel page; the dining page showed no Mérida address"
+      },
+      {
+        "name": "Tempestad Café",
+        "url": "https://tempestadcafe.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "site could not be reached"
+      },
+      {
+        "name": "K'u'uk",
+        "url": "https://www.kuuk.mx",
+        "checkedOn": "2026-12-16",
+        "reason": "kuuk.mx returned 404 and the other address tried could not be checked by the fetch tool"
+      },
+      {
+        "name": "Nol",
+        "url": "https://nolrestaurante.com",
+        "checkedOn": "2026-12-16",
+        "reason": "fetch tool was rate-limited; page not read"
+      },
+      {
+        "name": "Atentamente - Jornada de Café",
+        "url": "https://www.atentamente.cafe",
+        "checkedOn": "2026-12-16",
+        "reason": "fetch tool was rate-limited; page not read"
+      },
+      {
+        "name": "Café de Casa (Expendio Doméstico)",
+        "url": "https://www.expendiodomestico.mx",
+        "checkedOn": "2026-12-16",
+        "reason": "fetch tool was rate-limited; page not read"
+      },
+      {
+        "name": "Ánima / El Viento",
+        "url": "https://www.animaelviento.mx/",
+        "checkedOn": "2026-12-16",
+        "reason": "site could not be reached"
+      }
+    ],
+    "placeSources": {
+      "Museo Casa Montejo": {
+        "url": "https://www.banamex.com/compromiso-social/sedes/casa-montejo",
+        "sourceType": "operator's own site (Banamex)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Page dated 15 October 2026 lists current hours, \"Entrada libre\" and free guided visits for the general public."
+      },
+      "Palacio Cantón": {
+        "url": "https://www.inah.gob.mx/museos/museo-regional-de-antropologia-de-yucatan-palacio-canton",
+        "sourceType": "official public operator (INAH)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "INAH's museum page publishes current hours and fees of $210 general and $105 for Mexican nationals and residents; INAH's Lugares page adds \"Last entry 16:30 h\". No closure notice shown."
+      },
+      "Gran Museo del Mundo Maya": {
+        "url": "https://www.granmuseodelmundomaya.com.mx/planea-tu-visita",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Visit page gives current opening days, the Tuesday closure for maintenance and a $200 general ticket. No 2026-dated item was readable."
+      },
+      "Dzibilchaltún Archaeological Zone": {
+        "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-dzibilchaltun",
+        "sourceType": "official public operator (INAH)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Page marked \"Última actualización: 19 Enero 2026\" lists daily opening and fees. It says \"El cenote Xlacah y el Museo del Pueblo Maya se encuentran cerrados.\""
+      },
+      "Museo de Sitio Ichkaantijoo": {
+        "url": "https://inah.gob.mx/boletines/la-historia-de-dzibilchaltun-y-el-linaje-de-kalonche-uk-uuw-chan-chaahk-habitan-en-nuevo-museo-de-sitio",
+        "sourceType": "official public operator (INAH)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "INAH bulletin of 20 July 2026 reports that the museum opened on 19 July 2026 and is entered with the archaeological zone ticket."
+      },
+      "La Quinta Montes Molina": {
+        "url": "https://laquintamm.com/casa-museo",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "House museum page lists daily hours, $150 general admission and a $200 guided tour; the site's blog has posts dated May to August 2026."
+      },
+      "Museo de la Canción Yucateca": {
+        "url": "https://mucy.mx/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site carries \"© 2026 Museo de la Canción Yucateca, AC\" with current hours and a $50 general ticket."
+      },
+      "Museo de la Luz": {
+        "url": "https://www.dgdc.unam.mx/museo-de-la-luz/",
+        "sourceType": "official public operator (UNAM)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "UNAM's page lists opening hours, tickets from $25 to $100 and the permanent workshop exhibition \"Fábrica de luz y color\". No 2026 date was readable."
+      },
+      "Hacienda Yaxcopoil": {
+        "url": "https://www.yaxcopoil.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site states \"LA ADMISIÓN PARA EL AÑO 2026 CUESTA $200 PESOS POR PERSONA Y SE PAGA EN LA ENTRADA\" and posts holiday hours for December 2026."
+      },
+      "Avelino & María": {
+        "url": "https://laquintamm.com/restaurante",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Page offers \"desayunos, brunch, cenas, cócteles, panadería y repostería\" and WhatsApp reservations; the parent site carries © 2026 and 2026 blog posts."
+      },
+      "Cafebrería Dos Encuentros": {
+        "url": "https://laquintamm.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Parent site carries © 2026 and an 11 May 2026 post titled \"Dos Encuentros: el arte de reunir café, pan y libros\"."
+      },
+      "La Chaya Maya (Calle 62)": {
+        "url": "https://lachayamaya.com/sucursales/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Branch page lists current hours and the site links a 2026 menu, \"CHAYA-MAYA-MENÚ-ESPAÑOL-2026.pdf\"."
+      },
+      "La Chaya Maya (Casona)": {
+        "url": "https://lachayamaya.com/sucursales/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Branch page lists current hours and the site links a 2026 menu, \"CHAYA-MAYA-MENÚ-ESPAÑOL-2026.pdf\"."
+      },
+      "Teya Santa Lucía": {
+        "url": "https://haciendateya.com/sucursales/restaurante-hacienda-teya/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site carries \"© 2026 Hacienda Teya\", with live OpenTable and WhatsApp booking for this branch."
+      },
+      "Teya Viva": {
+        "url": "https://haciendateya.com/sucursales/gastronomia-yucateca-viva-teya/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site carries \"© 2026 Hacienda Teya\", with OpenTable and WhatsApp booking for this branch."
+      },
+      "Hacienda Teya": {
+        "url": "https://haciendateya.com/sucursales/hacienda-teya/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site carries \"© 2026 Hacienda Teya\" and an OpenTable booking link labelled \"Sitio Web Febrero 2026\"."
+      },
+      "Micaela Mar & Leña": {
+        "url": "https://www.restaurantemicaela.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site publishes weekly hours, an online booking page and a reservations phone line. No 2026 date was readable."
+      },
+      "Huniik": {
+        "url": "https://huniik.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site publishes weekly hours and an OpenTable reservations link. Its footer is dated 2019, so the hours may be old."
+      },
+      "Picheta": {
+        "url": "https://picheta.mx",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site publishes restaurant and bar hours with a table booking page, WhatsApp and OpenTable links. No 2026 date was readable."
+      },
+      "Mercado 60": {
+        "url": "https://www.mercado60.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site (© 2025) lists seven food counters, nightly live music and \"364 días al año · (cerrado 24 de Diciembre)\"."
+      },
+      "La Fundación Mezcalería": {
+        "url": "https://www.fundacionmezcaleria.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site publishes nightly hours, a menu link and \"buena comida, bebidas y música en vivo\". No 2026 date was readable."
+      },
+      "Anata Vin Bar": {
+        "url": "https://www.casalecanda.com/gastronomia",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Casa Lecanda's site offers live OpenTable booking for Anata and describes wines, \"coctelería de autor\" and product-led cooking. It states \"Solo para adultos mayores de 18 años.\""
+      },
+      "Casa Lecanda": {
+        "url": "https://www.casalecanda.com/contacto",
+        "sourceType": "operator's own site (boutique hotel)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site has a live room-booking link, current booking terms and a 2025 award notice."
+      },
+      "Rosas & Xocolate": {
+        "url": "https://www.rosasandxocolate.com",
+        "sourceType": "operator's own site (boutique hotel and restaurant)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site has live room booking, a linked restaurant menu and phone or WhatsApp table reservations. Its footer is dated 2022."
+      },
+      "Alulas Sky Bar": {
+        "url": "https://www.marriott.com/en-us/hotels/midcy-courtyard-merida-downtown/dining/",
+        "sourceType": "operator's own site (Courtyard by Marriott)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The hotel's dining page lists the bar as \"Open for lunch and dinner\" with city views. No 2026 date was readable."
+      },
+      "Soco (Centro)": {
+        "url": "https://www.socomerida.com/centro",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Branch page gives daily hours and breakfasts, and the site links online reservations. No 2026 date was readable."
+      },
+      "Manifesto Casa Tostadora": {
+        "url": "https://manifesto.mx/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site describes specialty coffee roasted in Mérida and links a live online store selling coffee and subscriptions. No 2026 date was readable."
+      },
+      "Cafe Loco Coffee LAB": {
+        "url": "https://cafelococoffee.com/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site carries \"© 2026, Cafe Loco Coffee LAB\" and a menu page covering house-roasted coffee and Korean-style breads baked daily."
+      },
+      "Blue Bag Roasters Coffee": {
+        "url": "https://www.bluebagcoffee.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site carries \"Copyright © 2026, Blue Bag Coffee\" and a live online store."
+      }
+    }
+  },
   "San Miguel de Allende, Mexico": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-16",

@@ -1,0 +1,601 @@
+{
+  "city": "Merida, Mexico",
+  "checkedOn": "2026-12-16",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Museo Casa Montejo",
+      "kind": "museum",
+      "url": "https://www.banamex.com/compromiso-social/sedes/casa-montejo",
+      "sourceType": "operator's own site (Banamex)",
+      "address": "Calle 63 No. 506, Col. Centro, Mérida, Yucatán",
+      "operatingEvidence": "Page dated 15 October 2026 lists current hours, \"Entrada libre\" and free guided visits for the general public.",
+      "hours": "Martes a sábado de 10:00 a 18:00 h, y domingos de 10:00 a 14:00 h",
+      "confidence": "high"
+    },
+    {
+      "name": "Palacio Cantón",
+      "kind": "museum",
+      "url": "https://www.inah.gob.mx/museos/museo-regional-de-antropologia-de-yucatan-palacio-canton",
+      "sourceType": "official public operator (INAH)",
+      "address": "C. 43 481, Zona Paseo Montejo, Centro, 97000 Mérida, Yuc.",
+      "operatingEvidence": "INAH's museum page publishes current hours and fees of $210 general and $105 for Mexican nationals and residents; INAH's Lugares page adds \"Last entry 16:30 h\". No closure notice shown.",
+      "hours": "Martes a domingo de 8 h a 17 h",
+      "confidence": "high"
+    },
+    {
+      "name": "Gran Museo del Mundo Maya",
+      "kind": "museum",
+      "url": "https://www.granmuseodelmundomaya.com.mx/planea-tu-visita",
+      "sourceType": "operator's own site",
+      "address": "Calle 60 Norte No. 299 E, Unidad Revolución, C.P. 97110, Mérida, Yuc.",
+      "operatingEvidence": "Visit page gives current opening days, the Tuesday closure for maintenance and a $200 general ticket. No 2026-dated item was readable.",
+      "hours": "De miércoles a lunes, 09:00 a 17:00 hrs (the visit page also gives 9:30 am to 4:30 pm)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Dzibilchaltún Archaeological Zone",
+      "kind": "landmark",
+      "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-dzibilchaltun",
+      "sourceType": "official public operator (INAH)",
+      "address": "Road to Chablekal km 6.5, Comisaría de Mérida, Dzibilchaltún Archaeological Zone, C.P. 97310 Mérida, Yucatán (INAH Lugares page, https://lugares.inah.gob.mx/en/node/4400)",
+      "operatingEvidence": "Page marked \"Última actualización: 19 Enero 2026\" lists daily opening and fees. It says \"El cenote Xlacah y el Museo del Pueblo Maya se encuentran cerrados.\"",
+      "hours": "Lunes a domingo de 8:00 a 16:00 hrs",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo de Sitio Ichkaantijoo",
+      "kind": "museum",
+      "url": "https://inah.gob.mx/boletines/la-historia-de-dzibilchaltun-y-el-linaje-de-kalonche-uk-uuw-chan-chaahk-habitan-en-nuevo-museo-de-sitio",
+      "sourceType": "official public operator (INAH)",
+      "address": "Inside the Dzibilchaltún Archaeological Zone, Road to Chablekal km 6.5, C.P. 97310 Mérida, Yucatán",
+      "operatingEvidence": "INAH bulletin of 20 July 2026 reports that the museum opened on 19 July 2026 and is entered with the archaeological zone ticket.",
+      "hours": "Martes a domingo, de 8:00 a 17:00 h",
+      "confidence": "high"
+    },
+    {
+      "name": "La Quinta Montes Molina",
+      "kind": "museum",
+      "url": "https://laquintamm.com/casa-museo",
+      "sourceType": "operator's own site",
+      "address": "Paseo de Montejo Nº 469, entre 33 y 35, CP 97000, Mérida, Yucatán",
+      "operatingEvidence": "House museum page lists daily hours, $150 general admission and a $200 guided tour; the site's blog has posts dated May to August 2026.",
+      "hours": "Todos los días 10:00 – 18:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo de la Canción Yucateca",
+      "kind": "museum",
+      "url": "https://mucy.mx/",
+      "sourceType": "operator's own site",
+      "address": "Calle 57 x 48, Centro Histórico, Mérida, Yucatán",
+      "operatingEvidence": "Site carries \"© 2026 Museo de la Canción Yucateca, AC\" with current hours and a $50 general ticket.",
+      "hours": "Martes a viernes 9:00 a 17:00; sábados 9:00 a 15:00; domingos y lunes cerrado",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo de la Luz",
+      "kind": "museum",
+      "url": "https://www.dgdc.unam.mx/museo-de-la-luz/",
+      "sourceType": "official public operator (UNAM)",
+      "address": "Esquina de la Calle 50 y la Calle 43, a un costado del Parque La Plancha, Centro, Mérida, Yucatán, CP 97000",
+      "operatingEvidence": "UNAM's page lists opening hours, tickets from $25 to $100 and the permanent workshop exhibition \"Fábrica de luz y color\". No 2026 date was readable.",
+      "hours": "Martes a domingo, 9:00 a 13:00 horas y de 16:00 a 20:00 horas",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hacienda Yaxcopoil",
+      "kind": "landmark",
+      "url": "https://www.yaxcopoil.com",
+      "sourceType": "operator's own site",
+      "address": "Km. 220, Carretera Federal 261, Mérida-Uxmal, Yaxcopoil, Yucatán, C.P. 97396",
+      "operatingEvidence": "Site states \"LA ADMISIÓN PARA EL AÑO 2026 CUESTA $200 PESOS POR PERSONA Y SE PAGA EN LA ENTRADA\" and posts holiday hours for December 2026.",
+      "hours": "Monday to Friday 9 AM to 6 PM (last tour 5 PM); Saturday 9 AM to 2 PM (last tour 1 PM); closed Sundays and holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Avelino & María",
+      "kind": "meal",
+      "url": "https://laquintamm.com/restaurante",
+      "sourceType": "operator's own site",
+      "address": "Paseo de Montejo 469, entre 33 y 35, Mérida, Yucatán",
+      "operatingEvidence": "Page offers \"desayunos, brunch, cenas, cócteles, panadería y repostería\" and WhatsApp reservations; the parent site carries © 2026 and 2026 blog posts.",
+      "hours": "Lunes a sábado 8:00 a 22:00; domingos 8:00 a 20:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Cafebrería Dos Encuentros",
+      "kind": "cafe",
+      "url": "https://laquintamm.com",
+      "sourceType": "operator's own site",
+      "address": "Paseo de Montejo Nº 469, entre 33 y 35, Mérida, Yucatán",
+      "operatingEvidence": "Parent site carries © 2026 and an 11 May 2026 post titled \"Dos Encuentros: el arte de reunir café, pan y libros\".",
+      "hours": "Lunes a sábado de 8:00 a.m. a 10:00 p.m.; domingos de 8:00 a.m. a 8:00 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "La Chaya Maya (Calle 62)",
+      "kind": "meal",
+      "url": "https://lachayamaya.com/sucursales/",
+      "sourceType": "operator's own site",
+      "address": "Calle 62 x 57, Centro Mérida, Yucatán",
+      "operatingEvidence": "Branch page lists current hours and the site links a 2026 menu, \"CHAYA-MAYA-MENÚ-ESPAÑOL-2026.pdf\".",
+      "hours": "Lunes a Domingo de 7:00 am a 11:00 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "La Chaya Maya (Casona)",
+      "kind": "meal",
+      "url": "https://lachayamaya.com/sucursales/",
+      "sourceType": "operator's own site",
+      "address": "Calle 55 x 60 y 62, Centro Mérida, Yucatán",
+      "operatingEvidence": "Branch page lists current hours and the site links a 2026 menu, \"CHAYA-MAYA-MENÚ-ESPAÑOL-2026.pdf\".",
+      "hours": "Lunes a Domingo de 7:30am a 11:00 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Teya Santa Lucía",
+      "kind": "meal",
+      "url": "https://haciendateya.com/sucursales/restaurante-hacienda-teya/",
+      "sourceType": "operator's own site",
+      "address": "C. 60 468, Parque Santa Lucía, Centro, 97000 Mérida, Yuc.",
+      "operatingEvidence": "Site carries \"© 2026 Hacienda Teya\", with live OpenTable and WhatsApp booking for this branch.",
+      "hours": "Lunes – Domingo 08:00am – 12:00 am",
+      "confidence": "high"
+    },
+    {
+      "name": "Teya Viva",
+      "kind": "meal",
+      "url": "https://haciendateya.com/sucursales/gastronomia-yucateca-viva-teya/",
+      "sourceType": "operator's own site",
+      "address": "Calle 60 #346 interior Paseo 60, Zona Paseo Montejo, Centro, 97000 Mérida, Yuc.",
+      "operatingEvidence": "Site carries \"© 2026 Hacienda Teya\", with OpenTable and WhatsApp booking for this branch.",
+      "hours": "Martes – Jueves 12:00pm – 12:00am y Viernes a Lunes 8:00am a 12:00am",
+      "confidence": "high"
+    },
+    {
+      "name": "Hacienda Teya",
+      "kind": "meal",
+      "url": "https://haciendateya.com/sucursales/hacienda-teya/",
+      "sourceType": "operator's own site",
+      "address": "Carretera Merida-Cancun km 12.5, 97370 Teya, Yuc. (published as \"carretera Merida -Cancun km 12, 5 hacienda 97 370, Hacienda, 97370 Teya, Yuc.\")",
+      "operatingEvidence": "Site carries \"© 2026 Hacienda Teya\" and an OpenTable booking link labelled \"Sitio Web Febrero 2026\".",
+      "hours": "Lunes – Jueves 12:00pm – 6:00 pm y Viernes a Domingo 9:00am – 6:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Micaela Mar & Leña",
+      "kind": "meal",
+      "url": "https://www.restaurantemicaela.com",
+      "sourceType": "operator's own site",
+      "address": "Calle 47 458, Centro, 97000 Mérida, Yuc.",
+      "operatingEvidence": "Site publishes weekly hours, an online booking page and a reservations phone line. No 2026 date was readable.",
+      "hours": "Sunday to Wednesday 1:00 to 10:30 p.m.; Thursday to Saturday 1:00 to 11:30 p.m.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Huniik",
+      "kind": "meal",
+      "url": "https://huniik.com",
+      "sourceType": "operator's own site",
+      "address": "Calle 60 No.415-B entre Calle 45 y Calle 47, Col. Centro, 97000, Mérida",
+      "operatingEvidence": "Site publishes weekly hours and an OpenTable reservations link. Its footer is dated 2019, so the hours may be old.",
+      "hours": "Martes a Sábado, 18:00 - 23:00 h (page footer dated 2019)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Picheta",
+      "kind": "bar",
+      "url": "https://picheta.mx",
+      "sourceType": "operator's own site",
+      "address": "Calle 61 #239 x 60 y 62, Plaza Central, Mérida",
+      "operatingEvidence": "Site publishes restaurant and bar hours with a table booking page, WhatsApp and OpenTable links. No 2026 date was readable.",
+      "hours": "Lunes a Sábados 5:00 pm - 1:00 am; Domingo 5:00 pm - 11:00 pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mercado 60",
+      "kind": "market",
+      "url": "https://www.mercado60.com",
+      "sourceType": "operator's own site",
+      "address": "Calle 60 No. 461 x 53 y 51, Centro Histórico, Mérida, Yucatán",
+      "operatingEvidence": "Site (© 2025) lists seven food counters, nightly live music and \"364 días al año · (cerrado 24 de Diciembre)\".",
+      "hours": "Lunes – Domingo 6:00 PM – 3:00 AM",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Fundación Mezcalería",
+      "kind": "bar",
+      "url": "https://www.fundacionmezcaleria.com/",
+      "sourceType": "operator's own site",
+      "address": "C. 59 509, Parque Santa Lucia, Centro, 97000 Mérida, Yuc.",
+      "operatingEvidence": "Site publishes nightly hours, a menu link and \"buena comida, bebidas y música en vivo\". No 2026 date was readable.",
+      "hours": "Lunes a Domingo de 6:00PM a 3:00AM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Anata Vin Bar",
+      "kind": "bar",
+      "url": "https://www.casalecanda.com/gastronomia",
+      "sourceType": "operator's own site",
+      "address": "C.47 N°. 471 X 54 & 56, Centro, Mérida, Yucatán",
+      "operatingEvidence": "Casa Lecanda's site offers live OpenTable booking for Anata and describes wines, \"coctelería de autor\" and product-led cooking. It states \"Solo para adultos mayores de 18 años.\"",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Casa Lecanda",
+      "kind": "landmark",
+      "url": "https://www.casalecanda.com/contacto",
+      "sourceType": "operator's own site (boutique hotel)",
+      "address": "Calle 47 #471 Entre 54 Y 56, Colonia Centro, 97000, Mérida, Yucatán, México",
+      "operatingEvidence": "Site has a live room-booking link, current booking terms and a 2025 award notice.",
+      "hours": "Check-in from 3:00 PM; check-out before 12:00 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Rosas & Xocolate",
+      "kind": "meal",
+      "url": "https://www.rosasandxocolate.com",
+      "sourceType": "operator's own site (boutique hotel and restaurant)",
+      "address": "Paseo de Montejo 480, Zona Paseo Montejo, Centro, Mérida, Yucatán 97000",
+      "operatingEvidence": "Site has live room booking, a linked restaurant menu and phone or WhatsApp table reservations. Its footer is dated 2022.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Alulas Sky Bar",
+      "kind": "bar",
+      "url": "https://www.marriott.com/en-us/hotels/midcy-courtyard-merida-downtown/dining/",
+      "sourceType": "operator's own site (Courtyard by Marriott)",
+      "address": "Avenida Colon, No 504 Centro, Merida, Mexico, 97000",
+      "operatingEvidence": "The hotel's dining page lists the bar as \"Open for lunch and dinner\" with city views. No 2026 date was readable.",
+      "hours": "Open for lunch and dinner; exact times not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Soco (Centro)",
+      "kind": "bakery",
+      "url": "https://www.socomerida.com/centro",
+      "sourceType": "operator's own site",
+      "address": "Calle 51 #492C, x 56 y 58, Centro, Mérida",
+      "operatingEvidence": "Branch page gives daily hours and breakfasts, and the site links online reservations. No 2026 date was readable.",
+      "hours": "Todos los días 7AM - 2PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Manifesto Casa Tostadora",
+      "kind": "cafe",
+      "url": "https://manifesto.mx/",
+      "sourceType": "operator's own site",
+      "address": "Calle 59, #538, x 66 y 68, Barrio de Santiago, Centro, Mérida, Yucatán",
+      "operatingEvidence": "Site describes specialty coffee roasted in Mérida and links a live online store selling coffee and subscriptions. No 2026 date was readable.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cafe Loco Coffee LAB",
+      "kind": "cafe",
+      "url": "https://cafelococoffee.com/en",
+      "sourceType": "operator's own site",
+      "address": "1H 192, Mexico North, 97125, Merida, Yucatan, Mexico",
+      "operatingEvidence": "Site carries \"© 2026, Cafe Loco Coffee LAB\" and a menu page covering house-roasted coffee and Korean-style breads baked daily.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Blue Bag Roasters Coffee",
+      "kind": "cafe",
+      "url": "https://www.bluebagcoffee.com",
+      "sourceType": "operator's own site",
+      "address": "Calle 55 #543 Col. Centro, Mérida, Yucatan",
+      "operatingEvidence": "Site carries \"Copyright © 2026, Blue Bag Coffee\" and a live online store.",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "All 78 entries in the input lists (for example \"Merida historic center or old town\", \"A local market or craft district\", \"Morning cafe near Your main base in Merida\")",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Pinacoteca Juan Gamboa Guzmán",
+      "reason": "INAH lists it as \"Temporarily closed\" with no reopening date",
+      "url": "https://lugares.inah.gob.mx/en/node/4292"
+    },
+    {
+      "name": "Catrín",
+      "reason": "site carries © 2026 but its contact page says \"Por el momento la pagina está inactiva\"; current operation unclear and no hours published",
+      "url": "https://catrin47.com/contacto"
+    },
+    {
+      "name": "Parque Zoológico del Centenario",
+      "reason": "city website redirected the fetch to a bot check; not bypassed",
+      "url": "https://www.merida.gob.mx/parquesdeconservacion/centenario/"
+    },
+    {
+      "name": "Parque Zoológico Animaya",
+      "reason": "city website redirected the fetch to a bot check; not bypassed",
+      "url": "https://www.merida.gob.mx/parquesdeconservacion/animaya/"
+    },
+    {
+      "name": "Palacio de la Música",
+      "reason": "official page returned only a title; no address or hours readable",
+      "url": "https://palaciodelamusica.yucatan.gob.mx"
+    },
+    {
+      "name": "Montejo 495 Casa Museo",
+      "reason": "address published, but no hours, prices or current content; copyright dated 2024",
+      "url": "https://montejo495.com"
+    },
+    {
+      "name": "Dzalbay Cantina",
+      "reason": "hours published, but no street address on the official site",
+      "url": "https://dzalbaycantina.com/donde-estamos/"
+    },
+    {
+      "name": "La Negrita Cantina",
+      "reason": "address published, but no hours or current evidence; copyright dated 2023",
+      "url": "https://cantinanegrita.com"
+    },
+    {
+      "name": "Néctar",
+      "reason": "page returned only section headings; no address or hours readable",
+      "url": "https://www.nectarmerida.com.mx"
+    },
+    {
+      "name": "Soco (Montes de Amé)",
+      "reason": "page gives two differently worded street addresses; the Centro branch is used instead",
+      "url": "https://www.socomerida.com/montesdeame"
+    },
+    {
+      "name": "Pola Gelato",
+      "reason": "hours published, but the location page returned 404 and no street address was readable; copyright dated 2014",
+      "url": "https://www.polagelato.com"
+    },
+    {
+      "name": "Dulcería y Sorbetería Colón",
+      "reason": "only site found was last updated in 2011 and gives no street address",
+      "url": "https://dulceriaysorbeteriacolon.wordpress.com"
+    },
+    {
+      "name": "Tierra de Café",
+      "reason": "no exact street number, hours or current date readable",
+      "url": "https://www.tierradecafe.mx/"
+    },
+    {
+      "name": "Ixi'im at Chablé Yucatán",
+      "reason": "2026 content found, but no street address on the pages read; the resort says it is about 40 km from Mérida",
+      "url": "https://yucatan.chablehotels.com/cuisine/ixiim/"
+    },
+    {
+      "name": "Hyatt Regency Mérida restaurants",
+      "reason": "site refused automated reading (403)",
+      "url": "https://www.hyatt.com/en-US/hotel/mexico/hyatt-regency-merida/merid/dining"
+    },
+    {
+      "name": "Holiday Inn Mérida restaurants",
+      "reason": "site refused automated reading (403)",
+      "url": "https://www.ihg.com/holidayinn/hotels/us/en/merida/midmx/hoteldetail/dining"
+    },
+    {
+      "name": "Diez Diez Collection",
+      "reason": "certificate error (expired)",
+      "url": "https://www.diezdiezcollection.com"
+    },
+    {
+      "name": "Wayam Mundo Imperial",
+      "reason": "secure connection failed on the hotel page; the dining page showed no Mérida address",
+      "url": "https://mundoimperial.com/wayam"
+    },
+    {
+      "name": "Tempestad Café",
+      "reason": "site could not be reached",
+      "url": "https://tempestadcafe.com/"
+    },
+    {
+      "name": "K'u'uk",
+      "reason": "kuuk.mx returned 404 and the other address tried could not be checked by the fetch tool",
+      "url": "https://www.kuuk.mx"
+    },
+    {
+      "name": "Nol",
+      "reason": "fetch tool was rate-limited; page not read",
+      "url": "https://nolrestaurante.com"
+    },
+    {
+      "name": "Atentamente - Jornada de Café",
+      "reason": "fetch tool was rate-limited; page not read",
+      "url": "https://www.atentamente.cafe"
+    },
+    {
+      "name": "Café de Casa (Expendio Doméstico)",
+      "reason": "fetch tool was rate-limited; page not read",
+      "url": "https://www.expendiodomestico.mx"
+    },
+    {
+      "name": "Ánima / El Viento",
+      "reason": "site could not be reached",
+      "url": "https://www.animaelviento.mx/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Palacio Cantón",
+        "Gran Museo del Mundo Maya",
+        "Museo Casa Montejo",
+        "Dzibilchaltún Archaeological Zone"
+      ],
+      "bestFirstTimers": [
+        "Museo Casa Montejo",
+        "Palacio Cantón",
+        "La Quinta Montes Molina",
+        "La Chaya Maya (Calle 62)"
+      ],
+      "bestRestaurants": [
+        "La Chaya Maya (Casona)",
+        "Micaela Mar & Leña",
+        "Huniik",
+        "Teya Santa Lucía"
+      ],
+      "bestBudget": [
+        "Museo Casa Montejo",
+        "Museo de la Canción Yucateca",
+        "Museo de la Luz",
+        "Mercado 60"
+      ],
+      "bestLuxury": [
+        "Casa Lecanda",
+        "Rosas & Xocolate",
+        "Huniik",
+        "Anata Vin Bar"
+      ],
+      "bestCouples": [
+        "Anata Vin Bar",
+        "Picheta",
+        "La Quinta Montes Molina",
+        "Hacienda Teya"
+      ],
+      "bestKids": [
+        "Museo de la Luz",
+        "Gran Museo del Mundo Maya",
+        "Dzibilchaltún Archaeological Zone",
+        "Hacienda Yaxcopoil"
+      ],
+      "bestSolo": [
+        "Cafebrería Dos Encuentros",
+        "Museo Casa Montejo",
+        "Mercado 60",
+        "Palacio Cantón"
+      ],
+      "bestUnique": [
+        "Museo de Sitio Ichkaantijoo",
+        "Museo de la Canción Yucateca",
+        "Hacienda Yaxcopoil",
+        "Cafe Loco Coffee LAB"
+      ],
+      "bestBreakfast": [
+        "Soco (Centro)",
+        "Avelino & María",
+        "La Chaya Maya (Calle 62)",
+        "Teya Santa Lucía"
+      ],
+      "bestLunch": [
+        "Hacienda Teya",
+        "La Chaya Maya (Casona)",
+        "Micaela Mar & Leña",
+        "Teya Viva"
+      ],
+      "bestDinner": [
+        "Huniik",
+        "Micaela Mar & Leña",
+        "Teya Santa Lucía",
+        "Picheta"
+      ],
+      "bestCocktails": [
+        "Picheta",
+        "La Fundación Mezcalería",
+        "Anata Vin Bar",
+        "Alulas Sky Bar"
+      ],
+      "bestBakeries": [
+        "Soco (Centro)",
+        "Cafebrería Dos Encuentros",
+        "Cafe Loco Coffee LAB"
+      ],
+      "bestCoffee": [
+        "Manifesto Casa Tostadora",
+        "Cafebrería Dos Encuentros",
+        "Cafe Loco Coffee LAB",
+        "Blue Bag Roasters Coffee"
+      ]
+    },
+    "queries": {
+      "Museo Casa Montejo": "Museo Casa Montejo Calle 63 506 Centro Merida Yucatan",
+      "Palacio Cantón": "Palacio Canton Calle 43 481 Paseo de Montejo Merida Yucatan",
+      "Gran Museo del Mundo Maya": "Gran Museo del Mundo Maya Calle 60 Norte 299 E Merida Yucatan",
+      "Dzibilchaltún Archaeological Zone": "Zona Arqueologica Dzibilchaltun Chablekal Merida Yucatan",
+      "Museo de Sitio Ichkaantijoo": "Museo de Sitio Ichkaantijoo Dzibilchaltun Chablekal Merida Yucatan",
+      "La Quinta Montes Molina": "Quinta Montes Molina Paseo de Montejo 469 Merida Yucatan",
+      "Museo de la Canción Yucateca": "Museo de la Cancion Yucateca Calle 57 x 48 Centro Merida Yucatan",
+      "Museo de la Luz": "Museo de la Luz Calle 50 x 43 Parque La Plancha Merida Yucatan",
+      "Hacienda Yaxcopoil": "Hacienda Yaxcopoil Carretera Federal 261 km 220 Yaxcopoil Yucatan",
+      "Avelino & María": "Avelino y Maria Paseo de Montejo 469 Merida Yucatan",
+      "Cafebrería Dos Encuentros": "Cafebreria Dos Encuentros Paseo de Montejo 469 Merida Yucatan",
+      "La Chaya Maya (Calle 62)": "La Chaya Maya Calle 62 x 57 Centro Merida Yucatan",
+      "La Chaya Maya (Casona)": "La Chaya Maya Casona Calle 55 x 60 y 62 Centro Merida Yucatan",
+      "Teya Santa Lucía": "Teya Santa Lucia Calle 60 468 Parque Santa Lucia Merida Yucatan",
+      "Teya Viva": "Teya Viva Calle 60 346 Paseo 60 Merida Yucatan",
+      "Hacienda Teya": "Hacienda Teya Carretera Merida-Cancun km 12.5 Teya Yucatan",
+      "Micaela Mar & Leña": "Micaela Mar y Lena Calle 47 458 Centro Merida Yucatan",
+      "Huniik": "Huniik Calle 60 415-B Centro Merida Yucatan",
+      "Picheta": "Picheta Calle 61 x 60 y 62 Centro Merida Yucatan",
+      "Mercado 60": "Mercado 60 Calle 60 461 Centro Merida Yucatan",
+      "La Fundación Mezcalería": "La Fundacion Mezcaleria Calle 59 509 Centro Merida Yucatan",
+      "Anata Vin Bar": "Anata Vin Bar Calle 47 471 Centro Merida Yucatan",
+      "Casa Lecanda": "Casa Lecanda Calle 47 471 Centro Merida Yucatan",
+      "Rosas & Xocolate": "Rosas y Xocolate Paseo de Montejo 480 Merida Yucatan",
+      "Alulas Sky Bar": "Alulas Sky Bar Courtyard Avenida Colon 504 Merida Yucatan",
+      "Soco (Centro)": "Soco Calle 51 492C Centro Merida Yucatan",
+      "Manifesto Casa Tostadora": "Manifesto Casa Tostadora Calle 59 538 Santiago Merida Yucatan",
+      "Cafe Loco Coffee LAB": "Cafe Loco Coffee LAB 1H 192 Mexico Norte Merida Yucatan",
+      "Blue Bag Roasters Coffee": "Blue Bag Coffee Calle 55 543 Centro Merida Yucatan"
+    },
+    "summary": "Maya museums, Paseo de Montejo mansions and a nearby archaeological zone, with Yucatecan restaurants, bakeries, coffee roasters and bars checked against their own websites.",
+    "highlights": [
+      "Palacio Cantón",
+      "Gran Museo del Mundo Maya",
+      "Museo Casa Montejo",
+      "Dzibilchaltún Archaeological Zone"
+    ],
+    "tip": "Closing days differ: Palacio Cantón, Museo Casa Montejo and Museo de la Luz list no Monday opening, Gran Museo del Mundo Maya closes on Tuesdays, and La Quinta Montes Molina opens every day.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Check Mondays and Tuesdays",
+        "copy": "Palacio Cantón, Museo Casa Montejo and Museo de la Luz open Tuesday to Sunday, while Gran Museo del Mundo Maya closes on Tuesdays. Museo de la Canción Yucateca closes on Sundays and Mondays, and Hacienda Yaxcopoil closes on Sundays and holidays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Free entry to 210 pesos",
+        "copy": "Museo Casa Montejo is free, general admission at Palacio Cantón is 210 pesos and Gran Museo del Mundo Maya charges 200. Dzibilchaltún lists a 105-peso INAH fee plus a state fee of 223 pesos for foreign visitors or 90 for Mexican nationals."
+      },
+      {
+        "label": "Booking",
+        "value": "Tables and tours",
+        "copy": "Huniik, Teya Santa Lucía and Anata Vin Bar link to OpenTable, and Avelino & María takes reservations by WhatsApp. La Quinta Montes Molina's guided tour is subject to availability, and the house recommends calling ahead."
+      },
+      {
+        "label": "House rules",
+        "value": "Bags, flash and ages",
+        "copy": "Gran Museo del Mundo Maya asks you to leave backpacks, large bags and umbrellas in the cloakroom, and bans flash and tripods in its galleries. Anata Vin Bar is for adults over 18 only."
+      }
+    ],
+    "dek": "Group your museum visits around their different closing days, and give Dzibilchaltún a morning of its own because the site closes at 4 p.m.",
+    "intro": [
+      "Start in the centre at Museo Casa Montejo on Calle 63, where entry is free and the period rooms sit beside temporary exhibition space. It opens Tuesday to Saturday from 10 a.m. to 6 p.m. and on Sundays until 2 p.m., with free guided visits on each of those days. On Paseo de Montejo, Palacio Cantón houses the regional anthropology museum in a building completed in 1911. It opens Tuesday to Sunday from 8 a.m. to 5 p.m., with last entry at 4:30 p.m.",
+      "La Quinta Montes Molina, also on Paseo de Montejo, is a house museum open every day from 10 a.m. to 6 p.m. You can walk through at your own pace or pay a little more for a guided tour of about 45 minutes that includes the basement. Further north, Gran Museo del Mundo Maya opens Wednesday to Monday and closes on Tuesdays for maintenance. Museo de la Luz, beside Parque La Plancha, splits its day in two, opening from 9 a.m. to 1 p.m. and again from 4 p.m. to 8 p.m., Tuesday to Sunday.",
+      "Outside the centre, Dzibilchaltún Archaeological Zone opens daily from 8 a.m. to 4 p.m. INAH's page, updated in January 2026, says the Xlacah cenote and the older Museo del Pueblo Maya are closed, so don't plan on a swim. A new museum, Museo de Sitio Ichkaantijoo, opened inside the zone in July 2026 and is included in the site ticket from Tuesday to Sunday. On the road to Uxmal, Hacienda Yaxcopoil runs one-hour tours in Spanish, with printed guides in English and German, and closes on Sundays and holidays.",
+      "For Yucatecan cooking, La Chaya Maya has two central branches serving dishes such as cochinita pibil, poc chuc and sopa de lima every day. Hacienda Teya, on the Cancún highway, closes at 6 p.m., so treat it as lunch; its sister restaurant Teya Santa Lucía stays open until midnight. Soco bakes every morning and closes its Centro branch at 2 p.m. In the evening, Mercado 60 has seven food counters and live music from 6 p.m., while Picheta and La Fundación Mezcalería are both open nightly in the centre."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair the free Museo Casa Montejo with Palacio Cantón on any day from Tuesday to Sunday, then eat at La Chaya Maya."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Avelino & María from 8 a.m., then tour La Quinta Montes Molina next door when it opens at 10 a.m."
+      ],
+      [
+        "Before booking",
+        "Avoid Monday for Palacio Cantón, Museo Casa Montejo and Museo de la Luz, and Tuesday for Gran Museo del Mundo Maya."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The city's zoo pages sit behind a bot check, and the Hyatt and Holiday Inn sites refused automated reading, so none of those were used. Several cafe and restaurant sites could not be reached or were not read because the fetch tool was rate-limited. Anata Vin Bar, Rosas & Xocolate, Manifesto, Cafe Loco and Blue Bag do not publish readable hours, and Alulas Sky Bar gives only meal periods. Huniik's hours come from a page with a 2019 footer and Rosas & Xocolate's site is dated 2022, so check both before going. Gran Museo del Mundo Maya's site shows two sets of hours, 9:00 to 17:00 and 9:30 to 16:30. INAH lists Dzibilchaltún as closing at 16:00 but its new site museum as closing at 17:00. Entrance fees may change.",
+  "injectionLikeText": []
+}
