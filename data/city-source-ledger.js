@@ -5,6 +5,301 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "San Miguel de Allende, Mexico": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-16",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. INAH gives two schedules for Cañada de la Virgen: a temporary Thursday to Sunday timetable in May 2026 and Tuesday to Sunday on a page updated in July 2026. The INAH listing for Casa de Allende, and the Fábrica La Aurora, Café de la Aurora and Dos Búhos pages, are undated. El Charco del Ingenio publishes a postcode and map link but no street address, and its prices date from a December 2024 notice. Hours are not published for Moxi, Bovine, Monkey Bar or Panio. INBAL's page for El Nigromante and Hyatt's page for Numu refused automated reading, and several independent restaurants and cafés had no working or complete official site, so hotel restaurants are over-represented. Holiday hours were not checked.",
+    "sourceUrls": [
+      "docs/content-research/san-miguel-de-allende-2026-12-16.md",
+      "docs/content-research/san-miguel-de-allende-2026-12-16.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "All entries in the input lists",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place (for example 'A market breakfast', 'Free neighborhood wandering', 'Morning cafe near Your main base')"
+      },
+      {
+        "name": "San Miguel de Allende historic center or old town",
+        "checkedOn": "2026-12-16",
+        "reason": "generic area, not a single place with an operator"
+      },
+      {
+        "name": "Centro Cultural Ignacio Ramírez El Nigromante",
+        "url": "https://inba.gob.mx/prensa/23709/llega-la-caricatura-de-jesus-martinez-carrion-al-centro-cultural-el-nigromante",
+        "checkedOn": "2026-12-16",
+        "reason": "INBAL page refused automated reading (403); current programme and hours could not be read"
+      },
+      {
+        "name": "Casa Dragones Tasting Room",
+        "url": "https://casadragones.com/us/visit-us",
+        "checkedOn": "2026-12-16",
+        "reason": "official pages read give no street address or hours; they say only that it is in the Dôce 18 Concept House"
+      },
+      {
+        "name": "La Gruta Spa",
+        "url": "https://www.lagrutaspa.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "the address tried, lagrutaspa.com, shows unrelated gambling spam and no visitor information; not evidence of closure"
+      },
+      {
+        "name": "Antonia Bistro",
+        "url": "https://www.antoniabistro.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "the address tried redirects to an unrelated gambling site, which was not opened; not evidence of closure"
+      },
+      {
+        "name": "Ki'bok Coffee",
+        "url": "https://kibokcoffee.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "official site shows no San Miguel address or hours, only unrelated business listings"
+      },
+      {
+        "name": "Lavanda Café",
+        "url": "https://www.lavandacafe.com/en",
+        "checkedOn": "2026-12-16",
+        "reason": "official site gives holiday closures but no street address"
+      },
+      {
+        "name": "Geek & Coffee",
+        "url": "https://www.geekandcoffee.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "own site failed with an SSL error; only an undated directory entry at Fábrica La Aurora could be read"
+      },
+      {
+        "name": "The Restaurant",
+        "url": "https://www.therestaurantsanmiguel.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "address and hours are published, but the site has no 2026 content (copyright 2024) and lists two different schedules"
+      },
+      {
+        "name": "Panina",
+        "url": "https://panina.mx/",
+        "checkedOn": "2026-12-16",
+        "reason": "address published, but no shop opening hours and no 2026 content"
+      },
+      {
+        "name": "Mask Museum",
+        "url": "https://www.maskmuseumsma.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "by appointment only; the page has no recent dated content to show it is operating now"
+      },
+      {
+        "name": "Vía Orgánica",
+        "url": "https://viaorganica.org/contacto/",
+        "checkedOn": "2026-12-16",
+        "reason": "only the organisation's address is given; no separate address or hours for the shop, restaurant or ranch"
+      },
+      {
+        "name": "Numu Boutique Hotel (Enrique, NOIA)",
+        "url": "https://www.hyatt.com/unbound-collection/en-US/bjxub-numu/dining",
+        "checkedOn": "2026-12-16",
+        "reason": "Hyatt page refused automated reading (403)"
+      },
+      {
+        "name": "Cuna de Tierra",
+        "url": "https://www.cunadetierra.com.mx/",
+        "checkedOn": "2026-12-16",
+        "reason": "operating, but located in Dolores Hidalgo, outside this guide's area"
+      },
+      {
+        "name": "Posada Corazón",
+        "url": "https://www.posadacorazon.com.mx/",
+        "checkedOn": "2026-12-16",
+        "reason": "website refused the connection"
+      },
+      {
+        "name": "Hotel Amparo",
+        "url": "https://www.hotelamparo.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "website refused the connection; a later attempt was rate-limited"
+      },
+      {
+        "name": "Mercado Ignacio Ramírez",
+        "checkedOn": "2026-12-16",
+        "reason": "no official municipal page with address and hours was found"
+      },
+      {
+        "name": "Sazón Cooking School",
+        "url": "https://www.belmond.com/en/hotels/north-america/mexico/casa-de-sierra-nevada-san-miguel-de-allende/sazon-cooking-school",
+        "checkedOn": "2026-12-16",
+        "reason": "its page shows only the parent hotel's footer address, not a location for the venue itself"
+      },
+      {
+        "name": "Restaurante del Parque",
+        "url": "https://www.belmond.com/en/hotels/north-america/mexico/casa-de-sierra-nevada-san-miguel-de-allende/restaurants-and-bars/modal/restaurante-del-parque",
+        "checkedOn": "2026-12-16",
+        "reason": "its page shows only the parent hotel's footer address, not a location for the venue itself"
+      }
+    ],
+    "placeSources": {
+      "El Charco del Ingenio": {
+        "url": "https://elcharco.org.mx/visitanos/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The home page carries dated 2026 newsletters, the latest published on 2 December 2026. The visit page says 'ABIERTO TODO LOS DÍAS DEL AÑO'."
+      },
+      "Museo La Esquina": {
+        "url": "https://museolaesquina.mx/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The site publishes current weekly hours and links a 2026 contest catalogue ('catalogo-memoria-concursos-2026')."
+      },
+      "Museo Histórico Casa de Allende": {
+        "url": "https://lugares.inah.gob.mx/en/node/5277",
+        "sourceType": "official public operator (INAH)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "INAH lists weekly hours and admission. INAH bulletin 213 of 22 May 2026 records a meeting held at the museum that day."
+      },
+      "Zona Arqueológica Cañada de la Virgen": {
+        "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-canada-de-la-virgen",
+        "sourceType": "official public operator (INAH)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "INAH bulletin 213 announced reopening on 24 May 2026, with guided groups at fixed times. INAH's site page, last updated 6 July 2026, shows opening hours and no closure notice."
+      },
+      "Biblioteca de San Miguel de Allende": {
+        "url": "https://labibliotecapublica.org/tours/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The tours page lists a library tour every Tuesday at 11:00 am, a house and garden tour on Friday, December 18 and a vineyard tour on Wednesday, January 13."
+      },
+      "Fábrica La Aurora": {
+        "url": "https://fabricalaaurora.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The site publishes an hours notice, 'Abiertos todos los días de 10am a 6pm y domingos de 10am a 5pm', and a directory of galleries, shops and cafés. The page is undated."
+      },
+      "Escondido Place": {
+        "url": "https://www.escondidoplace.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The site posts current hours, a $300 MXN entrance price and a 2026 copyright notice, and says the park opens every day of the year."
+      },
+      "Dos Búhos": {
+        "url": "https://www.dosbuhos.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The winery publishes weekly hours and takes online bookings for guided tastings, most bookable the same day. The page is undated."
+      },
+      "Viñedo San Miguel": {
+        "url": "https://www.vinedosanmiguel.com.mx/pages/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The winery's site has October, November and December 2026 posts, including one on its restaurant Trasiego. It says it is about 15 minutes from downtown San Miguel de Allende."
+      },
+      "Quince Rooftop": {
+        "url": "https://quincesma.com/sma/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The page shows weekly hours, a 'Reserve Now' booking link and '© 2026 Quince'."
+      },
+      "Moxi": {
+        "url": "https://hotelmatilda.com/moxi-restaurant-san-miguel-de-allende/",
+        "sourceType": "operator's own site (Hotel Matilda)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The page links breakfast and tasting menus filed as 2026 and online booking. It advertised a November 26 dinner with prepayment."
+      },
+      "Bovine": {
+        "url": "https://hotelmatilda.com/bovine-restaurant-san-miguel-de-allende/",
+        "sourceType": "operator's own site (Hotel Matilda)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The page says 'Upstairs at Hotel Matilda, Bovine settles into a new home', with 2026 image uploads and a live 'BOOK YOUR TABLE' link."
+      },
+      "Monkey Bar": {
+        "url": "https://hotelmatilda.com/bars-and-restaurants-san-miguel/",
+        "sourceType": "operator's own site (Hotel Matilda)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Listed on the hotel's current eat and drink page with a menu, 'right by our pool'. The same page carries 2026 material for the hotel's restaurants."
+      },
+      "Luna Rooftop": {
+        "url": "https://www.rosewoodhotels.com/en/san-miguel-de-allende/dining/luna-rooftop",
+        "sourceType": "operator's own site (Rosewood)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The page shows weekly hours, a live 'RESERVE A TABLE' link and a 2026 copyright notice. A DJ is listed on Thursdays and live music on Saturdays."
+      },
+      "1826 Restaurant": {
+        "url": "https://www.rosewoodhotels.com/en/san-miguel-de-allende/dining/1826-restaurant",
+        "sourceType": "operator's own site (Rosewood)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The page shows hours by meal, separate booking links for the table and the Sunday brunch, and a 2026 copyright notice."
+      },
+      "Pirules Garden Kitchen": {
+        "url": "https://www.rosewoodhotels.com/en/san-miguel-de-allende/dining/pirules-garden-kitchen",
+        "sourceType": "operator's own site (Rosewood)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The page shows lunch and dinner hours, a live 'RESERVE A TABLE' link and a 2026 copyright notice."
+      },
+      "1826 Tequila Bar": {
+        "url": "https://www.rosewoodhotels.com/en/san-miguel-de-allende/dining/1826-tequila-bar",
+        "sourceType": "operator's own site (Rosewood)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The page lists daily hours, takes tequila tasting inquiries and carries a 2026 copyright notice."
+      },
+      "Tunki Rooftop": {
+        "url": "https://www.belmond.com/hotels/north-america/mexico/san-miguel-de-allende/belmond-casa-de-sierra-nevada/tunki-rooftop-by-handshake",
+        "sourceType": "operator's own site (Belmond)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The page lists daily hours, a casual dress code and a 2026 copyright notice. The hotel's dining page links its tapas and cocktail menus."
+      },
+      "Andanza": {
+        "url": "https://www.belmond.com/en/hotels/north-america/mexico/casa-de-sierra-nevada-san-miguel-de-allende/restaurants-and-bars/modal/andanza",
+        "sourceType": "operator's own site (Belmond)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The page lists daily hours and links breakfast, lunch, dinner and dessert menus."
+      },
+      "Bekeb": {
+        "url": "https://www.fiestamericanatravelty.com/en/live-aqua/hotels/live-aqua-san-miguel-de-allende/dining/bekeb",
+        "sourceType": "operator's own site (Live Aqua hotel)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The page says the bar is 'ranked No. 24 in North America's 50 Best Bars 2026' and has a 'Book a table' link."
+      },
+      "Zibu Allende": {
+        "url": "https://www.fiestamericanatravelty.com/en/live-aqua/hotels/live-aqua-san-miguel-de-allende/dining/zibu-allende",
+        "sourceType": "operator's own site (Live Aqua hotel)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The page lists weekly hours and a live 'Book a table' link for its Mexican and Thai menu."
+      },
+      "Pinda": {
+        "url": "https://www.fiestamericanatravelty.com/en/live-aqua/hotels/live-aqua-san-miguel-de-allende/dining/pinda",
+        "sourceType": "operator's own site (Live Aqua hotel)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The hotel's current dining page lists Pinda for 'Fire-Grilled Cuisine & Signature Dining', with weekly hours."
+      },
+      "Patio del Árbol": {
+        "url": "https://www.fiestamericanatravelty.com/en/live-aqua/hotels/live-aqua-san-miguel-de-allende/dining/patio-del-arbol",
+        "sourceType": "operator's own site (Live Aqua hotel)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The page lists hours, breakfast buffet and Sunday brunch prices, and invites bookings. The brunch includes a 'Boulangerie & Patisserie' station."
+      },
+      "Cumpanio": {
+        "url": "https://www.cumpanio.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The site shows weekly hours, a reservations number and '© Cumpanio 2026'."
+      },
+      "Panio (Relox 12)": {
+        "url": "https://www.cumpanio.com/",
+        "sourceType": "operator's own site (Cumpanio and Panio share a site)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The shared site, copyright 2026, lists this branch. Panio's own shop site, also © 2026, says 'Entregamos todos los días en San Miguel'."
+      },
+      "Hecho en México": {
+        "url": "https://www.hechoenmexicosma.com/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The site shows weekly hours, a menu page and 'Copyright © 2026 Hecho en México'."
+      },
+      "Café de la Aurora": {
+        "url": "https://fabricalaaurora.com/kora_portfolio/cafe-de-la-aurora/",
+        "sourceType": "operator's own site (Fábrica La Aurora directory)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The art centre's directory lists the outdoor café with its own hours, serving paninis, salads, desserts and coffee. The page is undated."
+      }
+    }
+  },
   "Cork, Ireland": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-14",

@@ -24076,4 +24076,112 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 14, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // San Miguel de Allende, Mexico: source review of 2026-12-16 (docs/content-research/san-miguel-de-allende-2026-12-16.md).
+  {
+    const cityKey = "San Miguel de Allende, Mexico";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["El Charco del Ingenio","Museo La Esquina","Fábrica La Aurora","Zona Arqueológica Cañada de la Virgen"],
+      bestFirstTimers: ["Museo Histórico Casa de Allende","Museo La Esquina","El Charco del Ingenio","Biblioteca de San Miguel de Allende"],
+      bestRestaurants: ["Moxi","Bovine","Pirules Garden Kitchen"],
+      bestBudget: ["El Charco del Ingenio","Biblioteca de San Miguel de Allende","Zona Arqueológica Cañada de la Virgen","Panio (Relox 12)"],
+      bestLuxury: ["Moxi","1826 Restaurant","Andanza","Luna Rooftop"],
+      bestCouples: ["Luna Rooftop","Viñedo San Miguel","Zibu Allende","Tunki Rooftop"],
+      bestKids: ["Museo La Esquina","El Charco del Ingenio","Escondido Place"],
+      bestSolo: ["Biblioteca de San Miguel de Allende","Fábrica La Aurora","Cumpanio"],
+      bestUnique: ["Zona Arqueológica Cañada de la Virgen","Escondido Place","Dos Búhos"],
+      bestBreakfast: ["Cumpanio","Andanza","Patio del Árbol","1826 Restaurant"],
+      bestLunch: ["Hecho en México","Café de la Aurora","Quince Rooftop"],
+      bestDinner: ["Bovine","Moxi","Pinda","Zibu Allende"],
+      bestCocktails: ["Bekeb","Tunki Rooftop","1826 Tequila Bar","Monkey Bar"],
+      bestBakeries: ["Panio (Relox 12)","Cumpanio","Patio del Árbol"],
+      bestCoffee: ["Cumpanio","Café de la Aurora"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "El Charco del Ingenio": "El Charco del Ingenio botanical garden San Miguel de Allende",
+      "Museo La Esquina": "Museo La Esquina Núñez 40 San Miguel de Allende",
+      "Fábrica La Aurora": "Fábrica La Aurora Calzada de la Aurora San Miguel de Allende",
+      "Zona Arqueológica Cañada de la Virgen": "Zona Arqueológica Cañada de la Virgen Highway 51 km 10.8 San Miguel de Allende",
+      "Museo Histórico Casa de Allende": "Museo Histórico Casa de Allende Cuna de Allende 1 San Miguel de Allende",
+      "Biblioteca de San Miguel de Allende": "Biblioteca Pública Insurgentes 25 San Miguel de Allende",
+      "Moxi": "Moxi Hotel Matilda Aldama 53 San Miguel de Allende",
+      "Bovine": "Bovine Hotel Matilda Aldama 53 San Miguel de Allende",
+      "Pirules Garden Kitchen": "Pirules Garden Kitchen Rosewood Nemesio Diez 11 San Miguel de Allende",
+      "Panio (Relox 12)": "Panio Relox 12 San Miguel de Allende",
+      "1826 Restaurant": "1826 Restaurant Rosewood Nemesio Diez 11 San Miguel de Allende",
+      "Andanza": "Andanza Casa de Sierra Nevada Hospicio 35 San Miguel de Allende",
+      "Luna Rooftop": "Luna Rooftop Rosewood Nemesio Diez 11 San Miguel de Allende",
+      "Viñedo San Miguel": "Viñedo San Miguel Carretera Comonfort San Miguel de Allende 1 Comonfort",
+      "Zibu Allende": "Zibu Allende Live Aqua Calzada de la Presa 85 San Miguel de Allende",
+      "Tunki Rooftop": "Tunki Rooftop Hospicio 35 San Miguel de Allende",
+      "Escondido Place": "Escondido Place Carretera Dolores Hidalgo km 10 San Miguel de Allende",
+      "Cumpanio": "Cumpanio Correo 29 San Miguel de Allende",
+      "Dos Búhos": "Viñedo Dos Búhos Carretera Buenavista km 2.8 San Miguel de Allende",
+      "Patio del Árbol": "Patio del Árbol Live Aqua Calzada de la Presa 85 San Miguel de Allende",
+      "Hecho en México": "Hecho en México Ancha de San Antonio 8 San Miguel de Allende",
+      "Café de la Aurora": "Café de la Aurora Fábrica La Aurora Calzada de la Aurora San Miguel de Allende",
+      "Quince Rooftop": "Quince Rooftop Cuna de Allende 15 San Miguel de Allende",
+      "Pinda": "Pinda Live Aqua Calzada de la Presa 85 San Miguel de Allende",
+      "Bekeb": "Bekeb Live Aqua Calzada de la Presa 85 San Miguel de Allende",
+      "1826 Tequila Bar": "1826 Tequila Bar Rosewood Nemesio Diez 11 San Miguel de Allende",
+      "Monkey Bar": "Monkey Bar Hotel Matilda Aldama 53 San Miguel de Allende"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "San Miguel de Allende" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, a botanical garden, an archaeological site and vineyards, with breakfast spots, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["El Charco del Ingenio","Museo La Esquina","Museo Histórico Casa de Allende","Zona Arqueológica Cañada de la Virgen"];
+    cityGuide.tip = "Plan museums for Wednesday to Saturday: those are the only days INAH lists for the Museo Histórico Casa de Allende, and Museo La Esquina lists no Monday hours.";
+    data.destinationFacts[cityKey] = "Plan museums for Wednesday to Saturday: those are the only days INAH lists for the Museo Histórico Casa de Allende, and Museo La Esquina lists no Monday hours.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, a botanical garden, an archaeological site and vineyards, with breakfast spots, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Monday and Tuesday are thin",
+        "copy": "Museo Histórico Casa de Allende lists Wednesday to Saturday only, and Museo La Esquina lists no Monday hours. Dos Búhos closes on Monday and Tuesday, while Bekeb and Pirules Garden Kitchen close on Tuesday."
+      },
+      {
+        "label": "Guided entry",
+        "value": "Cañada de la Virgen",
+        "copy": "INAH's May 2026 reopening notice set guided groups at fixed times, temporarily Thursday to Sunday. Its site page, updated in July 2026, lists Tuesday to Sunday with last entry at 16:00, so confirm the day before you travel."
+      },
+      {
+        "label": "Booking ahead",
+        "value": "Library tours and tastings",
+        "copy": "The Biblioteca de San Miguel de Allende asks you to book its tours at least two days ahead and gives no refunds for same-day cancellations. Dos Búhos says most of its wine experiences can be booked online the same day."
+      },
+      {
+        "label": "Garden rules",
+        "value": "No pets, no outside food",
+        "copy": "El Charco del Ingenio asks you to leave pets at home, stay on the trails and eat only food from its cafeteria. Children must be with an adult, and under-10s enter free."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Put the museums between Wednesday and Saturday, then use the other days for the botanical garden and hot springs park, which both say they open every day of the year.",
+      intro: [
+        "Start in the centre with two museums. Museo Histórico Casa de Allende, at Cuna de Allende 1, is run by INAH, which lists it as open Wednesday to Saturday from 09:00 to 17:00. Museo La Esquina, on the corner of Núñez and San Francisco, opens Tuesday to Saturday from 10:00 to 18:00 and Sunday from 11:00 to 16:00. The Biblioteca de San Miguel de Allende at Insurgentes 25 opens on weekdays and Saturday mornings into early afternoon, and runs a tour of the library every Tuesday at 11:00.",
+        "For open air, El Charco del Ingenio says it opens every day of the year from 9:00 to 17:00. General entry has been listed at 100 pesos since December 2024, and tours in English run on Tuesdays and Thursdays from 10:00 to 12:00. Escondido Place, at kilometre 10 on the Dolores Hidalgo road, also says it opens daily all year, from 8:00 to 17:00, with entry at 300 pesos. Fábrica La Aurora gathers galleries, shops and cafés on Calzada de la Aurora, and its website lists opening hours for every day of the week.",
+        "Cañada de la Virgen needs the most planning. INAH reopened the archaeological site on 24 May 2026, with guided groups at fixed times and a temporary Thursday to Sunday schedule. Its site page, updated in July 2026, lists Tuesday to Sunday instead, so check before you set out. You leave your car at the visitor centre and finish the trip by official bus and on foot. For wine, Dos Búhos opens Wednesday to Sunday, and Viñedo San Miguel, in neighbouring Comonfort, runs its visits on the same days.",
+        "Meals are easy to spread across the day. Cumpanio, at Correo 29, opens at 8:00 every morning, and Andanza serves from 7:30. Hecho en México opens at noon daily. For dinner, Bovine has moved to a new space upstairs at Hotel Matilda, where Moxi also offers a tasting menu. The main dining room at 1826 Restaurant serves dinner from Tuesday to Saturday only. For drinks, Bekeb opens at 17:00 except on Tuesday, when it is closed, while Tunki Rooftop pours daily from 14:30 and Luna Rooftop opens at 14:00 on Monday and noon on other days."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair Museo Histórico Casa de Allende with Museo La Esquina between Wednesday and Saturday, when both list opening hours."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Cumpanio from 8:00, then walk the trails at El Charco del Ingenio, which opens every day at 9:00."
+        ],
+        [
+          "Before booking",
+          "Confirm the current days for Cañada de la Virgen, and avoid Tuesday for Bekeb and Pirules Garden Kitchen, which are both closed then."
+        ]
+      ],
+      trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

@@ -1,0 +1,547 @@
+{
+  "city": "San Miguel de Allende, Mexico",
+  "checkedOn": "2026-12-16",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "El Charco del Ingenio",
+      "kind": "park",
+      "url": "https://elcharco.org.mx/visitanos/",
+      "sourceType": "operator's own site",
+      "address": "El Charco del Ingenio A.C., San Miguel de Allende, Guanajuato. México, C.P. 37720 (no street given; the page links to its exact Google Maps and Waze pin)",
+      "operatingEvidence": "The home page carries dated 2026 newsletters, the latest published on 2 December 2026. The visit page says 'ABIERTO TODO LOS DÍAS DEL AÑO'.",
+      "hours": "Every day of the year, 9:00am to 5:00pm; cafeteria 9 AM to 4 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Museo La Esquina",
+      "kind": "museum",
+      "url": "https://museolaesquina.mx/",
+      "sourceType": "operator's own site",
+      "address": "Núñez #40 (Esquina con San Francisco), Centro Histórico. San Miguel de Allende, Gto. México",
+      "operatingEvidence": "The site publishes current weekly hours and links a 2026 contest catalogue ('catalogo-memoria-concursos-2026').",
+      "hours": "Tuesday to Saturday 10:00 am - 6:00 pm; Sunday 11:00 am - 4:00 pm; Monday not listed",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo Histórico Casa de Allende",
+      "kind": "museum",
+      "url": "https://lugares.inah.gob.mx/en/node/5277",
+      "sourceType": "official public operator (INAH)",
+      "address": "Cuna de Allende No. 1, Centro Neighborhood, Zip Code 37700, San Miguel de Allende, Guanajuato, Mexico",
+      "operatingEvidence": "INAH lists weekly hours and admission. INAH bulletin 213 of 22 May 2026 records a meeting held at the museum that day.",
+      "hours": "Wednesday to Saturday from 09:00 to 17:00 h",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zona Arqueológica Cañada de la Virgen",
+      "kind": "landmark",
+      "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-canada-de-la-virgen",
+      "sourceType": "official public operator (INAH)",
+      "address": "Highway 51 (Don Sebastián-San Miguel de Allende section) Km 10 + 800, Municipality of San Miguel de Allende, Guanajuato",
+      "operatingEvidence": "INAH bulletin 213 announced reopening on 24 May 2026, with guided groups at fixed times. INAH's site page, last updated 6 July 2026, shows opening hours and no closure notice.",
+      "hours": "INAH page (updated 6 July 2026): Tuesday to Sunday 10:00 to 18:00, last entry 16:00. May 2026 bulletin: temporarily Thursday to Sunday, 10:00 to 18:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Biblioteca de San Miguel de Allende",
+      "kind": "landmark",
+      "url": "https://labibliotecapublica.org/tours/",
+      "sourceType": "operator's own site",
+      "address": "Insurgentes 25, Centro, San Miguel de Allende, Guanajuato, México",
+      "operatingEvidence": "The tours page lists a library tour every Tuesday at 11:00 am, a house and garden tour on Friday, December 18 and a vineyard tour on Wednesday, January 13.",
+      "hours": "Lunes a Viernes de 10:00 am a 5:00 pm; Sábados de 10:00 am a 2:00 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Fábrica La Aurora",
+      "kind": "landmark",
+      "url": "https://fabricalaaurora.com/",
+      "sourceType": "operator's own site",
+      "address": "Calz. de la Aurora s/n S.M.A., Gto. México",
+      "operatingEvidence": "The site publishes an hours notice, 'Abiertos todos los días de 10am a 6pm y domingos de 10am a 5pm', and a directory of galleries, shops and cafés. The page is undated.",
+      "hours": "Galleries and shops: daily 10am to 6pm; Sunday 10am to 5pm (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Escondido Place",
+      "kind": "park",
+      "url": "https://www.escondidoplace.com/",
+      "sourceType": "operator's own site",
+      "address": "Carretera San Miguel de Allende - Dolores Hidalgo km 10",
+      "operatingEvidence": "The site posts current hours, a $300 MXN entrance price and a 2026 copyright notice, and says the park opens every day of the year.",
+      "hours": "Monday through Sunday, 8:00 AM to 5:00 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Dos Búhos",
+      "kind": "landmark",
+      "url": "https://www.dosbuhos.com/",
+      "sourceType": "operator's own site",
+      "address": "Carretera San Miguel de Allende – Buenavista, Km 2.8, junto a Zirándaro",
+      "operatingEvidence": "The winery publishes weekly hours and takes online bookings for guided tastings, most bookable the same day. The page is undated.",
+      "hours": "Wednesday and Thursday 11:00 a.m. to 5:00 p.m.; Friday to Sunday 11:00 a.m. to 6:00 p.m.; Monday and Tuesday closed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Viñedo San Miguel",
+      "kind": "landmark",
+      "url": "https://www.vinedosanmiguel.com.mx/pages/contact",
+      "sourceType": "operator's own site",
+      "address": "Carretera Comonfort San Miguel de Allende #1, 38206 Comonfort, Gto.",
+      "operatingEvidence": "The winery's site has October, November and December 2026 posts, including one on its restaurant Trasiego. It says it is about 15 minutes from downtown San Miguel de Allende.",
+      "hours": "Experiences: Wednesday to Friday 12:00, 14:00 and 16:00; Saturday and Sunday 10:30, 12:00, 14:00 and 16:00. Restaurante Trasiego: Thursday to Saturday 13:00–21:00; Sunday 13:00–20:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Quince Rooftop",
+      "kind": "meal",
+      "url": "https://quincesma.com/sma/",
+      "sourceType": "operator's own site",
+      "address": "Cuna de Allende 15, Zona Centro, Centro, 37700 San Miguel de Allende, Gto., Mexico",
+      "operatingEvidence": "The page shows weekly hours, a 'Reserve Now' booking link and '© 2026 Quince'.",
+      "hours": "Monday 1:00pm – 10:30pm; Tuesday–Friday 1:00pm – 11:30pm; Saturday 10:00am – 11:30pm; Sunday 10:00am – 10:30pm; weekend brunch 10:00am – 3:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Moxi",
+      "kind": "meal",
+      "url": "https://hotelmatilda.com/moxi-restaurant-san-miguel-de-allende/",
+      "sourceType": "operator's own site (Hotel Matilda)",
+      "address": "Aldama 53 · San Miguel de Allende, Gto · Mexico 37700",
+      "operatingEvidence": "The page links breakfast and tasting menus filed as 2026 and online booking. It advertised a November 26 dinner with prepayment.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Bovine",
+      "kind": "meal",
+      "url": "https://hotelmatilda.com/bovine-restaurant-san-miguel-de-allende/",
+      "sourceType": "operator's own site (Hotel Matilda)",
+      "address": "Aldama 53, San Miguel de Allende, Gto, Mexico 37700",
+      "operatingEvidence": "The page says 'Upstairs at Hotel Matilda, Bovine settles into a new home', with 2026 image uploads and a live 'BOOK YOUR TABLE' link.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Monkey Bar",
+      "kind": "bar",
+      "url": "https://hotelmatilda.com/bars-and-restaurants-san-miguel/",
+      "sourceType": "operator's own site (Hotel Matilda)",
+      "address": "Aldama 53 · San Miguel de Allende Gto · Mexico 37700",
+      "operatingEvidence": "Listed on the hotel's current eat and drink page with a menu, 'right by our pool'. The same page carries 2026 material for the hotel's restaurants.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Luna Rooftop",
+      "kind": "bar",
+      "url": "https://www.rosewoodhotels.com/en/san-miguel-de-allende/dining/luna-rooftop",
+      "sourceType": "operator's own site (Rosewood)",
+      "address": "Nemesio Diez 11, Colonia Centro, San Miguel de Allende, GTO 37700 Mexico",
+      "operatingEvidence": "The page shows weekly hours, a live 'RESERVE A TABLE' link and a 2026 copyright notice. A DJ is listed on Thursdays and live music on Saturdays.",
+      "hours": "Tuesday to Sunday: 12:00 pm – 11:00 pm; Monday: 2:00 pm – 11:00 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "1826 Restaurant",
+      "kind": "meal",
+      "url": "https://www.rosewoodhotels.com/en/san-miguel-de-allende/dining/1826-restaurant",
+      "sourceType": "operator's own site (Rosewood)",
+      "address": "Nemesio Diez 11, Colonia Centro, San Miguel de Allende, GTO 37700 Mexico",
+      "operatingEvidence": "The page shows hours by meal, separate booking links for the table and the Sunday brunch, and a 2026 copyright notice.",
+      "hours": "Breakfast: 7 am - 11:30 am (Monday-Sunday); Lunch: 12:30 pm - 6 pm (Monday-Sunday); Dining: 6 pm - 10 pm (Tuesday-Saturday); Brunch: 10 am - 2 pm (Sunday)",
+      "confidence": "high"
+    },
+    {
+      "name": "Pirules Garden Kitchen",
+      "kind": "meal",
+      "url": "https://www.rosewoodhotels.com/en/san-miguel-de-allende/dining/pirules-garden-kitchen",
+      "sourceType": "operator's own site (Rosewood)",
+      "address": "Nemesio Diez 11, Colonia Centro, San Miguel de Allende, GTO 37700 Mexico",
+      "operatingEvidence": "The page shows lunch and dinner hours, a live 'RESERVE A TABLE' link and a 2026 copyright notice.",
+      "hours": "Lunch: 1 pm - 5 pm (Wednesday-Monday); Dinner: 6 pm - 10 pm (Wednesday-Monday)",
+      "confidence": "high"
+    },
+    {
+      "name": "1826 Tequila Bar",
+      "kind": "bar",
+      "url": "https://www.rosewoodhotels.com/en/san-miguel-de-allende/dining/1826-tequila-bar",
+      "sourceType": "operator's own site (Rosewood)",
+      "address": "Nemesio Diez 11, Colonia Centro, San Miguel de Allende, GTO 37700 Mexico",
+      "operatingEvidence": "The page lists daily hours, takes tequila tasting inquiries and carries a 2026 copyright notice.",
+      "hours": "4 pm - 11 pm daily",
+      "confidence": "high"
+    },
+    {
+      "name": "Tunki Rooftop",
+      "kind": "bar",
+      "url": "https://www.belmond.com/hotels/north-america/mexico/san-miguel-de-allende/belmond-casa-de-sierra-nevada/tunki-rooftop-by-handshake",
+      "sourceType": "operator's own site (Belmond)",
+      "address": "Hospicio 35, San Miguel de Allende, Guanajuato, Mexico, 37700",
+      "operatingEvidence": "The page lists daily hours, a casual dress code and a 2026 copyright notice. The hotel's dining page links its tapas and cocktail menus.",
+      "hours": "Open daily, 2:30pm to 10:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Andanza",
+      "kind": "meal",
+      "url": "https://www.belmond.com/en/hotels/north-america/mexico/casa-de-sierra-nevada-san-miguel-de-allende/restaurants-and-bars/modal/andanza",
+      "sourceType": "operator's own site (Belmond)",
+      "address": "Hospicio 35, San Miguel de Allende, Guanajuato, Mexico, 37700",
+      "operatingEvidence": "The page lists daily hours and links breakfast, lunch, dinner and dessert menus.",
+      "hours": "Open daily, 7:30am to 10:30pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Bekeb",
+      "kind": "bar",
+      "url": "https://www.fiestamericanatravelty.com/en/live-aqua/hotels/live-aqua-san-miguel-de-allende/dining/bekeb",
+      "sourceType": "operator's own site (Live Aqua hotel)",
+      "address": "Calzada de la Presa No. 85, Zona Centro, 37700, San Miguel de Allende, Guanajuato, Mexico",
+      "operatingEvidence": "The page says the bar is 'ranked No. 24 in North America's 50 Best Bars 2026' and has a 'Book a table' link.",
+      "hours": "Monday, Wednesday, Thursday, Sunday 5:00 PM to 11:30 PM; Friday and Saturday 5:00 PM to 12:30 AM; Tuesday closed",
+      "confidence": "high"
+    },
+    {
+      "name": "Zibu Allende",
+      "kind": "meal",
+      "url": "https://www.fiestamericanatravelty.com/en/live-aqua/hotels/live-aqua-san-miguel-de-allende/dining/zibu-allende",
+      "sourceType": "operator's own site (Live Aqua hotel)",
+      "address": "Calzada de la Presa No. 85, Zona Centro, 37700, San Miguel de Allende, Guanajuato, Mexico",
+      "operatingEvidence": "The page lists weekly hours and a live 'Book a table' link for its Mexican and Thai menu.",
+      "hours": "Sunday 3:00 p.m. to 11:00 p.m.; Monday to Thursday 1:30 p.m. to 11:00 p.m.; Friday to Saturday 1:30 p.m. to 12:00 a.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "Pinda",
+      "kind": "meal",
+      "url": "https://www.fiestamericanatravelty.com/en/live-aqua/hotels/live-aqua-san-miguel-de-allende/dining/pinda",
+      "sourceType": "operator's own site (Live Aqua hotel)",
+      "address": "Calzada de la Presa No. 85, Zona Centro, 37700, San Miguel de Allende, Guanajuato, Mexico",
+      "operatingEvidence": "The hotel's current dining page lists Pinda for 'Fire-Grilled Cuisine & Signature Dining', with weekly hours.",
+      "hours": "Monday to Thursday: 2:00 PM - 10:00 PM; Friday and Saturday: 2:00 PM - 11:00 PM; Sunday: 2:00 PM - 9:00 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Patio del Árbol",
+      "kind": "cafe",
+      "url": "https://www.fiestamericanatravelty.com/en/live-aqua/hotels/live-aqua-san-miguel-de-allende/dining/patio-del-arbol",
+      "sourceType": "operator's own site (Live Aqua hotel)",
+      "address": "Calzada de la Presa No. 85, Zona Centro, 37700, San Miguel de Allende, Guanajuato, Mexico",
+      "operatingEvidence": "The page lists hours, breakfast buffet and Sunday brunch prices, and invites bookings. The brunch includes a 'Boulangerie & Patisserie' station.",
+      "hours": "Monday to Saturday from 7:00 a.m. to 12:30 p.m.; Sunday 7:00 a.m. to 2:00 p.m.; Sunday brunch 9:00 a.m. to 2:00 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "Cumpanio",
+      "kind": "cafe",
+      "url": "https://www.cumpanio.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle Correo, Num. 29 Esq. con Recreo. San Miguel de Allende Gto.",
+      "operatingEvidence": "The site shows weekly hours, a reservations number and '© Cumpanio 2026'.",
+      "hours": "Monday to Saturday 8:00 to 21:00; Sunday 8:00 to 20:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Panio (Relox 12)",
+      "kind": "bakery",
+      "url": "https://www.cumpanio.com/",
+      "sourceType": "operator's own site (Cumpanio and Panio share a site)",
+      "address": "Relox #12 - SMA",
+      "operatingEvidence": "The shared site, copyright 2026, lists this branch. Panio's own shop site, also © 2026, says 'Entregamos todos los días en San Miguel'.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hecho en México",
+      "kind": "meal",
+      "url": "https://www.hechoenmexicosma.com/en/",
+      "sourceType": "operator's own site",
+      "address": "Ancha de San Antonio 8, Zona Centro, 37700 San Miguel de Allende, Gto.",
+      "operatingEvidence": "The site shows weekly hours, a menu page and 'Copyright © 2026 Hecho en México'.",
+      "hours": "Sun – Thu: 12:00 to 22:00; Fri – Sat: 12:00 to 23:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Café de la Aurora",
+      "kind": "cafe",
+      "url": "https://fabricalaaurora.com/kora_portfolio/cafe-de-la-aurora/",
+      "sourceType": "operator's own site (Fábrica La Aurora directory)",
+      "address": "Local 8C, Fábrica la Aurora, Calzada de la Aurora s/n, San Miguel de Allende, Gto., Mexico",
+      "operatingEvidence": "The art centre's directory lists the outdoor café with its own hours, serving paninis, salads, desserts and coffee. The page is undated.",
+      "hours": "Monday to Saturday 9:00 am to 6:00 pm; Sunday 10:00 am to 5:00 pm (undated page)",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "All entries in the input lists",
+      "reason": "generic, not a place (for example 'A market breakfast', 'Free neighborhood wandering', 'Morning cafe near Your main base')",
+      "url": ""
+    },
+    {
+      "name": "San Miguel de Allende historic center or old town",
+      "reason": "generic area, not a single place with an operator",
+      "url": ""
+    },
+    {
+      "name": "Centro Cultural Ignacio Ramírez El Nigromante",
+      "reason": "INBAL page refused automated reading (403); current programme and hours could not be read",
+      "url": "https://inba.gob.mx/prensa/23709/llega-la-caricatura-de-jesus-martinez-carrion-al-centro-cultural-el-nigromante"
+    },
+    {
+      "name": "Casa Dragones Tasting Room",
+      "reason": "official pages read give no street address or hours; they say only that it is in the Dôce 18 Concept House",
+      "url": "https://casadragones.com/us/visit-us"
+    },
+    {
+      "name": "La Gruta Spa",
+      "reason": "the address tried, lagrutaspa.com, shows unrelated gambling spam and no visitor information; not evidence of closure",
+      "url": "https://www.lagrutaspa.com/"
+    },
+    {
+      "name": "Antonia Bistro",
+      "reason": "the address tried redirects to an unrelated gambling site, which was not opened; not evidence of closure",
+      "url": "https://www.antoniabistro.com/"
+    },
+    {
+      "name": "Ki'bok Coffee",
+      "reason": "official site shows no San Miguel address or hours, only unrelated business listings",
+      "url": "https://kibokcoffee.com/"
+    },
+    {
+      "name": "Lavanda Café",
+      "reason": "official site gives holiday closures but no street address",
+      "url": "https://www.lavandacafe.com/en"
+    },
+    {
+      "name": "Geek & Coffee",
+      "reason": "own site failed with an SSL error; only an undated directory entry at Fábrica La Aurora could be read",
+      "url": "https://www.geekandcoffee.com/"
+    },
+    {
+      "name": "The Restaurant",
+      "reason": "address and hours are published, but the site has no 2026 content (copyright 2024) and lists two different schedules",
+      "url": "https://www.therestaurantsanmiguel.com/"
+    },
+    {
+      "name": "Panina",
+      "reason": "address published, but no shop opening hours and no 2026 content",
+      "url": "https://panina.mx/"
+    },
+    {
+      "name": "Mask Museum",
+      "reason": "by appointment only; the page has no recent dated content to show it is operating now",
+      "url": "https://www.maskmuseumsma.com/"
+    },
+    {
+      "name": "Vía Orgánica",
+      "reason": "only the organisation's address is given; no separate address or hours for the shop, restaurant or ranch",
+      "url": "https://viaorganica.org/contacto/"
+    },
+    {
+      "name": "Numu Boutique Hotel (Enrique, NOIA)",
+      "reason": "Hyatt page refused automated reading (403)",
+      "url": "https://www.hyatt.com/unbound-collection/en-US/bjxub-numu/dining"
+    },
+    {
+      "name": "Cuna de Tierra",
+      "reason": "operating, but located in Dolores Hidalgo, outside this guide's area",
+      "url": "https://www.cunadetierra.com.mx/"
+    },
+    {
+      "name": "Posada Corazón",
+      "reason": "website refused the connection",
+      "url": "https://www.posadacorazon.com.mx/"
+    },
+    {
+      "name": "Hotel Amparo",
+      "reason": "website refused the connection; a later attempt was rate-limited",
+      "url": "https://www.hotelamparo.com/"
+    },
+    {
+      "name": "Mercado Ignacio Ramírez",
+      "reason": "no official municipal page with address and hours was found",
+      "url": ""
+    },
+    {
+      "name": "Sazón Cooking School",
+      "reason": "its page shows only the parent hotel's footer address, not a location for the venue itself",
+      "url": "https://www.belmond.com/en/hotels/north-america/mexico/casa-de-sierra-nevada-san-miguel-de-allende/sazon-cooking-school"
+    },
+    {
+      "name": "Restaurante del Parque",
+      "reason": "its page shows only the parent hotel's footer address, not a location for the venue itself",
+      "url": "https://www.belmond.com/en/hotels/north-america/mexico/casa-de-sierra-nevada-san-miguel-de-allende/restaurants-and-bars/modal/restaurante-del-parque"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "El Charco del Ingenio",
+        "Museo La Esquina",
+        "Fábrica La Aurora",
+        "Zona Arqueológica Cañada de la Virgen"
+      ],
+      "bestFirstTimers": [
+        "Museo Histórico Casa de Allende",
+        "Museo La Esquina",
+        "El Charco del Ingenio",
+        "Biblioteca de San Miguel de Allende"
+      ],
+      "bestRestaurants": [
+        "Moxi",
+        "Bovine",
+        "Pirules Garden Kitchen"
+      ],
+      "bestBudget": [
+        "El Charco del Ingenio",
+        "Biblioteca de San Miguel de Allende",
+        "Zona Arqueológica Cañada de la Virgen",
+        "Panio (Relox 12)"
+      ],
+      "bestLuxury": [
+        "Moxi",
+        "1826 Restaurant",
+        "Andanza",
+        "Luna Rooftop"
+      ],
+      "bestCouples": [
+        "Luna Rooftop",
+        "Viñedo San Miguel",
+        "Zibu Allende",
+        "Tunki Rooftop"
+      ],
+      "bestKids": [
+        "Museo La Esquina",
+        "El Charco del Ingenio",
+        "Escondido Place"
+      ],
+      "bestSolo": [
+        "Biblioteca de San Miguel de Allende",
+        "Fábrica La Aurora",
+        "Cumpanio"
+      ],
+      "bestUnique": [
+        "Zona Arqueológica Cañada de la Virgen",
+        "Escondido Place",
+        "Dos Búhos"
+      ],
+      "bestBreakfast": [
+        "Cumpanio",
+        "Andanza",
+        "Patio del Árbol",
+        "1826 Restaurant"
+      ],
+      "bestLunch": [
+        "Hecho en México",
+        "Café de la Aurora",
+        "Quince Rooftop"
+      ],
+      "bestDinner": [
+        "Bovine",
+        "Moxi",
+        "Pinda",
+        "Zibu Allende"
+      ],
+      "bestCocktails": [
+        "Bekeb",
+        "Tunki Rooftop",
+        "1826 Tequila Bar",
+        "Monkey Bar"
+      ],
+      "bestBakeries": [
+        "Panio (Relox 12)",
+        "Cumpanio",
+        "Patio del Árbol"
+      ],
+      "bestCoffee": [
+        "Cumpanio",
+        "Café de la Aurora"
+      ]
+    },
+    "queries": {
+      "El Charco del Ingenio": "El Charco del Ingenio botanical garden San Miguel de Allende",
+      "Museo La Esquina": "Museo La Esquina Núñez 40 San Miguel de Allende",
+      "Museo Histórico Casa de Allende": "Museo Histórico Casa de Allende Cuna de Allende 1 San Miguel de Allende",
+      "Zona Arqueológica Cañada de la Virgen": "Zona Arqueológica Cañada de la Virgen Highway 51 km 10.8 San Miguel de Allende",
+      "Biblioteca de San Miguel de Allende": "Biblioteca Pública Insurgentes 25 San Miguel de Allende",
+      "Fábrica La Aurora": "Fábrica La Aurora Calzada de la Aurora San Miguel de Allende",
+      "Escondido Place": "Escondido Place Carretera Dolores Hidalgo km 10 San Miguel de Allende",
+      "Dos Búhos": "Viñedo Dos Búhos Carretera Buenavista km 2.8 San Miguel de Allende",
+      "Viñedo San Miguel": "Viñedo San Miguel Carretera Comonfort San Miguel de Allende 1 Comonfort",
+      "Quince Rooftop": "Quince Rooftop Cuna de Allende 15 San Miguel de Allende",
+      "Moxi": "Moxi Hotel Matilda Aldama 53 San Miguel de Allende",
+      "Bovine": "Bovine Hotel Matilda Aldama 53 San Miguel de Allende",
+      "Monkey Bar": "Monkey Bar Hotel Matilda Aldama 53 San Miguel de Allende",
+      "Luna Rooftop": "Luna Rooftop Rosewood Nemesio Diez 11 San Miguel de Allende",
+      "1826 Restaurant": "1826 Restaurant Rosewood Nemesio Diez 11 San Miguel de Allende",
+      "Pirules Garden Kitchen": "Pirules Garden Kitchen Rosewood Nemesio Diez 11 San Miguel de Allende",
+      "1826 Tequila Bar": "1826 Tequila Bar Rosewood Nemesio Diez 11 San Miguel de Allende",
+      "Tunki Rooftop": "Tunki Rooftop Hospicio 35 San Miguel de Allende",
+      "Andanza": "Andanza Casa de Sierra Nevada Hospicio 35 San Miguel de Allende",
+      "Bekeb": "Bekeb Live Aqua Calzada de la Presa 85 San Miguel de Allende",
+      "Zibu Allende": "Zibu Allende Live Aqua Calzada de la Presa 85 San Miguel de Allende",
+      "Pinda": "Pinda Live Aqua Calzada de la Presa 85 San Miguel de Allende",
+      "Patio del Árbol": "Patio del Árbol Live Aqua Calzada de la Presa 85 San Miguel de Allende",
+      "Cumpanio": "Cumpanio Correo 29 San Miguel de Allende",
+      "Panio (Relox 12)": "Panio Relox 12 San Miguel de Allende",
+      "Hecho en México": "Hecho en México Ancha de San Antonio 8 San Miguel de Allende",
+      "Café de la Aurora": "Café de la Aurora Fábrica La Aurora Calzada de la Aurora San Miguel de Allende"
+    },
+    "summary": "Museums, a botanical garden, an archaeological site and vineyards, with breakfast spots, dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "El Charco del Ingenio",
+      "Museo La Esquina",
+      "Museo Histórico Casa de Allende",
+      "Zona Arqueológica Cañada de la Virgen"
+    ],
+    "tip": "Plan museums for Wednesday to Saturday: those are the only days INAH lists for the Museo Histórico Casa de Allende, and Museo La Esquina lists no Monday hours.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Monday and Tuesday are thin",
+        "copy": "Museo Histórico Casa de Allende lists Wednesday to Saturday only, and Museo La Esquina lists no Monday hours. Dos Búhos closes on Monday and Tuesday, while Bekeb and Pirules Garden Kitchen close on Tuesday."
+      },
+      {
+        "label": "Guided entry",
+        "value": "Cañada de la Virgen",
+        "copy": "INAH's May 2026 reopening notice set guided groups at fixed times, temporarily Thursday to Sunday. Its site page, updated in July 2026, lists Tuesday to Sunday with last entry at 16:00, so confirm the day before you travel."
+      },
+      {
+        "label": "Booking ahead",
+        "value": "Library tours and tastings",
+        "copy": "The Biblioteca de San Miguel de Allende asks you to book its tours at least two days ahead and gives no refunds for same-day cancellations. Dos Búhos says most of its wine experiences can be booked online the same day."
+      },
+      {
+        "label": "Garden rules",
+        "value": "No pets, no outside food",
+        "copy": "El Charco del Ingenio asks you to leave pets at home, stay on the trails and eat only food from its cafeteria. Children must be with an adult, and under-10s enter free."
+      }
+    ],
+    "dek": "Put the museums between Wednesday and Saturday, then use the other days for the botanical garden and hot springs park, which both say they open every day of the year.",
+    "intro": [
+      "Start in the centre with two museums. Museo Histórico Casa de Allende, at Cuna de Allende 1, is run by INAH, which lists it as open Wednesday to Saturday from 09:00 to 17:00. Museo La Esquina, on the corner of Núñez and San Francisco, opens Tuesday to Saturday from 10:00 to 18:00 and Sunday from 11:00 to 16:00. The Biblioteca de San Miguel de Allende at Insurgentes 25 opens on weekdays and Saturday mornings into early afternoon, and runs a tour of the library every Tuesday at 11:00.",
+      "For open air, El Charco del Ingenio says it opens every day of the year from 9:00 to 17:00. General entry has been listed at 100 pesos since December 2024, and tours in English run on Tuesdays and Thursdays from 10:00 to 12:00. Escondido Place, at kilometre 10 on the Dolores Hidalgo road, also says it opens daily all year, from 8:00 to 17:00, with entry at 300 pesos. Fábrica La Aurora gathers galleries, shops and cafés on Calzada de la Aurora, and its website lists opening hours for every day of the week.",
+      "Cañada de la Virgen needs the most planning. INAH reopened the archaeological site on 24 May 2026, with guided groups at fixed times and a temporary Thursday to Sunday schedule. Its site page, updated in July 2026, lists Tuesday to Sunday instead, so check before you set out. You leave your car at the visitor centre and finish the trip by official bus and on foot. For wine, Dos Búhos opens Wednesday to Sunday, and Viñedo San Miguel, in neighbouring Comonfort, runs its visits on the same days.",
+      "Meals are easy to spread across the day. Cumpanio, at Correo 29, opens at 8:00 every morning, and Andanza serves from 7:30. Hecho en México opens at noon daily. For dinner, Bovine has moved to a new space upstairs at Hotel Matilda, where Moxi also offers a tasting menu. The main dining room at 1826 Restaurant serves dinner from Tuesday to Saturday only. For drinks, Bekeb opens at 17:00 except on Tuesday, when it is closed, while Tunki Rooftop pours daily from 14:30 and Luna Rooftop opens at 14:00 on Monday and noon on other days."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair Museo Histórico Casa de Allende with Museo La Esquina between Wednesday and Saturday, when both list opening hours."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Cumpanio from 8:00, then walk the trails at El Charco del Ingenio, which opens every day at 9:00."
+      ],
+      [
+        "Before booking",
+        "Confirm the current days for Cañada de la Virgen, and avoid Tuesday for Bekeb and Pirules Garden Kitchen, which are both closed then."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. INAH gives two schedules for Cañada de la Virgen: a temporary Thursday to Sunday timetable in May 2026 and Tuesday to Sunday on a page updated in July 2026. The INAH listing for Casa de Allende, and the Fábrica La Aurora, Café de la Aurora and Dos Búhos pages, are undated. El Charco del Ingenio publishes a postcode and map link but no street address, and its prices date from a December 2024 notice. Hours are not published for Moxi, Bovine, Monkey Bar or Panio. INBAL's page for El Nigromante and Hyatt's page for Numu refused automated reading, and several independent restaurants and cafés had no working or complete official site, so hotel restaurants are over-represented. Holiday hours were not checked.",
+  "injectionLikeText": []
+}
