@@ -25069,4 +25069,116 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Koh Samui, Thailand: source review of 2026-12-16 (docs/content-research/koh-samui-2026-12-16.md).
+  {
+    const cityKey = "Koh Samui, Thailand";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Blue Stars Kayaking","Discovery Dive Center","ARKbar Beach Club","SamPhaTaoTour"],
+      bestFirstTimers: ["Blue Stars Kayaking","ARKbar Beach Club","The Shack","SamPhaTaoTour"],
+      bestRestaurants: ["Sexy Fish Samui","2 Fishes","Sala Thai at Santiburi","The Height"],
+      bestBudget: ["ARKbar Beach Club","Vikasa","HIP Restaurant"],
+      bestLuxury: ["Kamalaya","Nikki Beach Koh Samui","The Dining Room at Rocky's","STAR at Silavadee"],
+      bestCouples: ["STAR at Silavadee","The Dining Room at Rocky's","The Tent Beachfront Restaurant and Bar","The Jungle Club"],
+      bestKids: ["EasyKart Koh Samui","Blue Stars Kayaking","SALA Restaurant, Choengmon","The Tent Beachfront Restaurant and Bar"],
+      bestSolo: ["Vikasa","Vikasa Life Cafe","Discovery Dive Center","Kamalaya"],
+      bestUnique: ["Blue Stars Kayaking","SamPhaTaoTour","1933 Bar","Kamalaya"],
+      bestBreakfast: ["HIP Restaurant","Amaya Food Gallery","SALA Restaurant, Choengmon","Déjà Brew"],
+      bestLunch: ["2 Fishes","Nikki Beach Koh Samui","H Bistro","The Beach House at Santiburi"],
+      bestDinner: ["The Shack","Sala Thai at Santiburi","Prego Italian Restaurant","The Beach Club at Buri Rasa"],
+      bestCocktails: ["1933 Bar","STAR at Silavadee","SALA Beach Bar, Chaweng","Amaya Bar"],
+      bestBakeries: ["Sun at Silavadee","Amaya Café"],
+      bestCoffee: ["Amaya Café","Sun at Silavadee"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Blue Stars Kayaking": "Blue Stars Kayaking 83/23 Moo 2 Chaweng Lake Road Koh Samui",
+      "Discovery Dive Center": "Discovery Dive Center Amari Koh Samui Chaweng Beach Road Koh Samui",
+      "ARKbar Beach Club": "ARKbar Beach Club 159/89 Moo 2 Chaweng Beach Road Koh Samui",
+      "SamPhaTaoTour": "SamPhaTaoTour 34/1 Moo 6 Lamai Koh Samui",
+      "The Shack": "The Shack Grill 8/3 Moo 1 Fisherman's Village Bophut Koh Samui",
+      "Sexy Fish Samui": "Sexy Fish Samui 99/10 Moo 2 Chaweng Beach Koh Samui",
+      "2 Fishes": "2 Fishes 109/15 Bophut Koh Samui",
+      "Sala Thai at Santiburi": "Sala Thai Santiburi 12/12 Moo 1 Maenam Koh Samui",
+      "The Height": "The Height Silavadee 208/66 Moo 4 Maret Koh Samui",
+      "Vikasa": "Vikasa Yoga 211 Moo 4 Maret Koh Samui",
+      "HIP Restaurant": "HIP Restaurant 159/89 Moo 2 Chaweng Beach Road Koh Samui",
+      "Kamalaya": "Kamalaya 102/9 Moo 3 Laem Set Road Koh Samui",
+      "Nikki Beach Koh Samui": "Nikki Beach 96/3 Moo 2 Lipa Noi Koh Samui",
+      "The Dining Room at Rocky's": "The Dining Room Rocky's Boutique Resort 438/1 Moo 1 Maret Koh Samui",
+      "STAR at Silavadee": "STAR rooftop Silavadee 208/66 Moo 4 Maret Koh Samui",
+      "The Tent Beachfront Restaurant and Bar": "The Tent SALA Samui Chaweng 99/10 Moo 2 Chaweng Beach Koh Samui",
+      "The Jungle Club": "The Jungle Club Soi Panyadee Chaweng Noi Koh Samui",
+      "EasyKart Koh Samui": "EasyKart 3/196 Moo 2 Chaweng Lake Koh Samui",
+      "SALA Restaurant, Choengmon": "SALA Samui Choengmon Restaurant 10/9 Moo 5 Plai Laem Koh Samui",
+      "Vikasa Life Cafe": "Vikasa Life Cafe 211 Moo 4 Maret Koh Samui",
+      "1933 Bar": "1933 Bar Santiburi 12/12 Moo 1 Maenam Koh Samui",
+      "Amaya Food Gallery": "Amaya Food Gallery 14/3 Chaweng Beach Road Koh Samui",
+      "Déjà Brew": "Deja Brew Centara Life Lamai 124/25 Moo 3 Maret Koh Samui",
+      "H Bistro": "H Bistro Hansar Samui 101/28 Moo 1 Bophut Koh Samui",
+      "The Beach House at Santiburi": "The Beach House Santiburi 12/12 Moo 1 Maenam Koh Samui",
+      "Prego Italian Restaurant": "Prego Italian Restaurant 14/3 Chaweng Beach Road Koh Samui",
+      "The Beach Club at Buri Rasa": "Buri Rasa Village Beach Club 11/2 Moo 2 Chaweng Beach Koh Samui",
+      "SALA Beach Bar, Chaweng": "SALA Samui Chaweng Beach Bar 99/10 Moo 2 Chaweng Beach Koh Samui",
+      "Amaya Bar": "Amaya Bar Amari 14/3 Chaweng Beach Road Koh Samui",
+      "Sun at Silavadee": "Sun Lounge Silavadee 208/66 Moo 4 Maret Koh Samui",
+      "Amaya Café": "Amaya Cafe Amari 14/3 Chaweng Beach Road Koh Samui"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Koh Samui" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Marine park kayaking, diving and beach clubs, with breakfast spots, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Blue Stars Kayaking","Discovery Dive Center","ARKbar Beach Club","Nikki Beach Koh Samui"];
+    cityGuide.tip = "Blue Stars Kayaking says Ang Thong marine park closes every November, so plan the boat day for another month, and note that 2 Fishes lists Tuesday to Sunday opening only.";
+    data.destinationFacts[cityKey] = "Blue Stars Kayaking says Ang Thong marine park closes every November, so plan the boat day for another month, and note that 2 Fishes lists Tuesday to Sunday opening only.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Marine park kayaking, diving and beach clubs, with breakfast spots, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and holidays",
+        "copy": "2 Fishes lists opening hours for Tuesday to Sunday only. Discovery Dive Center closes on New Year's Day and on April 13 for Songkran."
+      },
+      {
+        "label": "Marine park season",
+        "value": "Closed in November",
+        "copy": "Blue Stars Kayaking says Ang Thong marine park closes from November 1 to November 30 each year. Operators do not all give the same reopening date, so confirm early December trips with yours."
+      },
+      {
+        "label": "Booking and walk-ins",
+        "value": "Varies by place",
+        "copy": "The Jungle Club asks for table reservations at least 3 days ahead and does not accept last-minute bookings. Vikasa takes drop-in yoga students without booking, and ARKbar Beach Club sunbeds are walk-in only."
+      },
+      {
+        "label": "Age and kit rules",
+        "value": "Check before you go",
+        "copy": "EasyKart Koh Samui requires closed-toe sport shoes and sets its Kid Kart at ages 7 to 13 and at least 125 cm. Blue Stars Kayaking does not let children aged 3 and under kayak."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Choose your marine park day first, then group meals by coast, because the places here are spread across Chaweng, Bophut, Maenam, Lamai and Lipa Noi.",
+      intro: [
+        "Start with the sea. Blue Stars Kayaking runs a full-day trip to Ang Thong marine park with two kayaking sessions, snorkelling and lunch on board. Hotel pickup is at 07:00, the boat leaves Nathon Pier at 08:00, and the park entrance fee is included. The company says the park closes every November. SamPhaTaoTour, with an office in Lamai, also sells Ang Thong day trips, along with jeep safaris and Pig Island tours. For diving, Discovery Dive Center at the Amari resort offers a one-day Discover Scuba Diving programme, along with PADI courses.",
+        "Chaweng keeps late hours. ARKbar Beach Club opens from 10AM to 2AM, with free evening entry and fire shows every night from 8 PM to midnight. From the same operator, HIP Restaurant serves breakfast from 7 AM to 1 AM. At the Amari, Amaya Café pairs coffee with freshly baked pastries, and its Art of Indulgence tea pairing runs from December 17, 2026 to January 31, 2027. Sexy Fish Samui opens at 3 pm for seafood, while EasyKart Koh Samui, by Chaweng Lake, races daily from 10 AM to midnight.",
+        "On the north coast, The Shack grills steaks and seafood in Fisherman's Village from 6 PM to 10:30 PM every day. 2 Fishes in Bophut opens from noon, Tuesday to Sunday, and recommends reserving, especially for six or more. In Maenam, Santiburi has Sala Thai for dinner from 6 PM, The Beach House from 11 AM, and 1933 Bar, where you can pick a record from the vinyl collection.",
+        "The south and west suit a slower day. Vikasa, between Chaweng Noi and Lamai, sells single yoga classes for 600 THB with no booking needed, and Vikasa Life Cafe is open to everyone from 9am to 9pm. Near Lamai, Sun at Silavadee serves homemade bakery items and coffee by day, and STAR at Silavadee opens at 17:30 for cocktails. Kamalaya sells wellness day passes that you book for a set date. Over in Lipa Noi, Nikki Beach Koh Samui opens daily from 11AM to 7PM, with brunch on Sundays from 12PM to 4PM."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Take a full-day Ang Thong trip with Blue Stars Kayaking outside November, then see the nightly fire shows at ARKbar Beach Club."
+        ],
+        [
+          "A slower morning",
+          "Have coffee and a pastry at Amaya Café from 06:30, or go to Vikasa Life Cafe, open daily from 9am."
+        ],
+        [
+          "Before booking",
+          "2 Fishes lists Tuesday to Sunday opening only, and The Jungle Club needs at least 3 days' notice for a table."
+        ]
+      ],
+      trust: "All 31 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

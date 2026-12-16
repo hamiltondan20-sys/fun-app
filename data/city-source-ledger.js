@@ -5,6 +5,742 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Koh Samui, Thailand": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-16",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and event details do not guarantee availability. Many confirmed places are inside hotels, and not every hotel states its policy for outside guests, so check before travelling for a meal. Big Buddha, the public beaches, the waterfalls and the night markets are not confirmed because no official page for them could be read; the municipality site refused automated reading and the national park page timed out. Operator pages disagree on when Ang Thong marine park reopens after its November closure. Several hotel groups (Four Seasons, Six Senses, Conrad, Anantara, Hyatt and Kimpton) refused automated reading. No standalone bakery, coffee shop or market could be confirmed, so the bakery and coffee lists use resort cafes. SamPhaTaoTour's address is its office, and Vikasa's class timetable and Kamalaya's hours were not readable.",
+    "sourceUrls": [
+      "docs/content-research/koh-samui-2026-12-16.md",
+      "docs/content-research/koh-samui-2026-12-16.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Big Buddha",
+        "url": "https://www.kohsamuicity.go.th",
+        "checkedOn": "2026-12-16",
+        "reason": "No official temple or public-body page with address and current status could be read; the municipality site refused automated reading (403)."
+      },
+      {
+        "name": "Ang Thong Marine Park",
+        "url": "https://nps.dnp.go.th/parksdetail.php?id=107",
+        "checkedOn": "2026-12-16",
+        "reason": "Park authority page timed out, so the park itself is not confirmed. Covered through licensed tour operators. Operator pages differ on the reopening date: one says closed 1 to 30 November, another says opening 16 December 2026."
+      },
+      {
+        "name": "Fisherman's Village evening",
+        "url": "https://www.fishermansvillagesamui.com",
+        "checkedOn": "2026-12-16",
+        "reason": "No readable official page for the village or walking street; certificate error on the only candidate site. Restaurants in the village are covered."
+      },
+      {
+        "name": "Chaweng or Lamai Beach",
+        "url": "https://www.kohsamuicity.go.th",
+        "checkedOn": "2026-12-16",
+        "reason": "Public beaches with no readable official page; the municipality site returned 403."
+      },
+      {
+        "name": "InterContinental Koh Samui (Air Bar, Amber, Flames)",
+        "url": "https://samui.intercontinental.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "Likely closed for renovation. The resort's own notice says it 'prepares for an exciting new chapter', invites event proposals from February 2028 and speaks of welcoming guests back; menus stop at August 2026. No closure date on the pages read. A non-official report gives 1 September 2026."
+      },
+      {
+        "name": "Samui Elephant Sanctuary",
+        "url": "https://samuielephantsanctuary.org",
+        "checkedOn": "2026-12-16",
+        "reason": "Operating, with a 2026 promotion, but no street address on any page read."
+      },
+      {
+        "name": "Supattra Thai Dining",
+        "url": "https://www.supattrathaidining.com/reservations/",
+        "checkedOn": "2026-12-16",
+        "reason": "Operating (Tuesday to Saturday), but no street address on the pages read."
+      },
+      {
+        "name": "Samui Aquarium and Tiger Zoo",
+        "url": "https://www.samuiaquariumandtigerzoo.com",
+        "checkedOn": "2026-12-16",
+        "reason": "Site says its tiger, bird and sea lion shows are 'currently unavailable'; copyright 2014 and no current evidence."
+      },
+      {
+        "name": "Samui Institute of Thai Culinary Arts",
+        "url": "https://www.sitca.com",
+        "checkedOn": "2026-12-16",
+        "reason": "Domain redirects to a for-sale page; no official site."
+      },
+      {
+        "name": "Samui Football Golf",
+        "url": "https://www.samuifootballgolf.com",
+        "checkedOn": "2026-12-16",
+        "reason": "No dated current evidence (latest date 2019), and the hours on the page disagree."
+      },
+      {
+        "name": "Boutique Yachting",
+        "url": "https://www.boutiqueyachting.com",
+        "checkedOn": "2026-12-16",
+        "reason": "Address found, but the sunset cruise page says 'We don't have any tours planned currently' and no other dated evidence was found."
+      },
+      {
+        "name": "100 Degrees East",
+        "url": "https://www.100degreeseast.com",
+        "checkedOn": "2026-12-16",
+        "reason": "Address found, but nothing dated after 2019."
+      },
+      {
+        "name": "Samui Boat Charter",
+        "url": "https://www.samuiboatcharter.com",
+        "checkedOn": "2026-12-16",
+        "reason": "Address found, but nothing dated after 2021."
+      },
+      {
+        "name": "Easy Divers",
+        "url": "https://www.easydivers-thailand.com",
+        "checkedOn": "2026-12-16",
+        "reason": "Address found, but only a 2026 footer and no hours or current schedule."
+      },
+      {
+        "name": "Lamai Muay Thai",
+        "url": "https://lamaimuaythai.com/thailand",
+        "checkedOn": "2026-12-16",
+        "reason": "No street address readable."
+      },
+      {
+        "name": "The Club by Zazen",
+        "url": "https://samuizazen.com/the-club-by-zazen/",
+        "checkedOn": "2026-12-16",
+        "reason": "Address found, but no hours or current dated content beyond a 2026 footer."
+      },
+      {
+        "name": "Central Samui",
+        "url": "https://www.centralpattana.co.th/en/our-business/shopping-center/378/central-samui",
+        "checkedOn": "2026-12-16",
+        "reason": "Official page gives no street address or hours (copyright 2020); the mall's own site did not resolve."
+      },
+      {
+        "name": "Palette Cafe & Studio",
+        "url": "https://www.anantara.com/en/lawana-koh-samui/restaurants/palette-cafe-and-studio",
+        "checkedOn": "2026-12-16",
+        "reason": "Site refused automated reading (403)."
+      },
+      {
+        "name": "CoCoRum at Four Seasons",
+        "url": "https://www.fourseasons.com/kohsamui/dining/lounges/coco_rum/",
+        "checkedOn": "2026-12-16",
+        "reason": "Site refused automated reading (403)."
+      },
+      {
+        "name": "Dining on the Rocks at Six Senses",
+        "url": "https://www.sixsenses.com/en/resorts/samui/dining/drinks-on-the-rocks",
+        "checkedOn": "2026-12-16",
+        "reason": "Site refused automated reading (403)."
+      },
+      {
+        "name": "Conrad Koh Samui restaurants",
+        "url": "https://www.hilton.com/en/hotels/usmksci-conrad-koh-samui/dining/",
+        "checkedOn": "2026-12-16",
+        "reason": "Site refused automated reading (403)."
+      },
+      {
+        "name": "HOM Baking Company (Kimpton Kitalay)",
+        "url": "https://www.ihg.com/kimptonhotels/hotels/us/en/koh-samui/usmkm/hoteldetail/dining/hom",
+        "checkedOn": "2026-12-16",
+        "reason": "Site refused automated reading (403)."
+      },
+      {
+        "name": "Hyatt Regency Koh Samui restaurants",
+        "url": "https://www.hyatt.com/hyatt-regency/en-US/usmrk-hyatt-regency-koh-samui/dining",
+        "checkedOn": "2026-12-16",
+        "reason": "Site refused automated reading (403)."
+      },
+      {
+        "name": "Coco Tam's",
+        "url": "https://www.cocotams.com",
+        "checkedOn": "2026-12-16",
+        "reason": "Connection reset; not evidence of closure."
+      },
+      {
+        "name": "Krua Bophut",
+        "url": "https://www.kruabophut.com",
+        "checkedOn": "2026-12-16",
+        "reason": "Secure connection failed; not evidence of closure."
+      },
+      {
+        "name": "CLUB SEEN Koh Samui",
+        "url": "https://www.clubseenkohsamui.com",
+        "checkedOn": "2026-12-16",
+        "reason": "Site did not resolve; not evidence of closure."
+      },
+      {
+        "name": "The Wharf Samui",
+        "url": "https://www.thewharfsamui.com",
+        "checkedOn": "2026-12-16",
+        "reason": "Site did not resolve; not evidence of closure."
+      },
+      {
+        "name": "The Library",
+        "url": "https://www.thelibrarysamui.com",
+        "checkedOn": "2026-12-16",
+        "reason": "Secure connection failed; not evidence of closure."
+      },
+      {
+        "name": "Ang Thong boat day",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Waterfall and island drive",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "a beachfront Thai dinner",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Koh Samui market or cafe",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Chaweng",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near Bophut",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in Lamai",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dessert stop in Chaweng",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost Chaweng walk",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public viewpoint near Bophut",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around Lamai",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through Lamai",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood market stop",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Chaweng or Lamai Beach",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal in Chaweng",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored day around Ang Thong boat day",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening in Bophut",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Big Buddha",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Chaweng evening",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long dinner in Bophut",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic morning near Lamai",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Chaweng",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Family-friendly Chaweng or Lamai Beach",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Easy outing around Bophut",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Lamai",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A hands-on stop near Chaweng",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic outing with room to move",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A treat everyone can agree on",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Early visit to Chaweng or Lamai Beach",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Chaweng cafe or market",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Fisherman's Village evening",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or gallery at your own pace",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in Lamai",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of Lamai",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Chaweng",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Chaweng",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Bophut bakery or market",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Chaweng or Lamai Beach",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local pastry to take on the road",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through Lamai",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed brunch near Chaweng",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual lunch near Big Buddha",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local stop around Lamai",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market lunch in Chaweng",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quick meal between sights",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday table in Bophut",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower dinner in Lamai",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty near Chaweng",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Chaweng",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Bophut",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Ang Thong Marine Park",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A late drink after dinner",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A rooftop or waterfront evening",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Chaweng",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Bophut morning market",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Chaweng or Lamai Beach",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A fresh bake near Lamai",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A pastry stop between neighborhoods",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Chaweng",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Bophut",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup near Lamai",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A coffee stop before the first sight",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood cafe break",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view with your morning coffee",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Santiburi Samui Country Club",
+        "url": "https://santiburisamui.com/things-to-do/santiburi-golf/",
+        "checkedOn": "2026-12-16",
+        "reason": "page publishes only the resort's address; the course itself is about 10 minutes away"
+      }
+    ],
+    "placeSources": {
+      "Blue Stars Kayaking": {
+        "url": "https://bluestars.info/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Guest reviews dated January to March 2026, 2026 footer and live booking page with 'Availability : December - October'. Seasons page: park 'closes annually from November 1 to November 30'."
+      },
+      "SamPhaTaoTour": {
+        "url": "https://www.samphataotour.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Page titled 'Koh Samui Tours & Day Trips 2026 – Book Online' with the banner 'ANGTHONG NATIONAL MARINE PARK opening 16th December 2026'. TAT License No: 44/00409. The address is the operator's office, not the start point of each tour."
+      },
+      "Discovery Dive Center": {
+        "url": "https://www.discoverydivers.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current course prices, stated yearly closing days and footer '© 2026 Discovery Dive Center – Koh Samui Diving'."
+      },
+      "EasyKart Koh Samui": {
+        "url": "https://easykart.net/samui/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current race prices and online booking; footer '©2026. Easykart.net All Rights Reserved'. Site says 'open 365 days a year'."
+      },
+      "Vikasa": {
+        "url": "https://vikasa.com/yoga-classes/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Drop-in passes on sale; site lists trainings on December 17 to 28, 2026 and January 3 to 24, 2027."
+      },
+      "Vikasa Life Cafe": {
+        "url": "https://vikasa.com/life-cafe/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "'The Life Cafe is open to everyone and is open daily from 9am to 9pm.' Footer '© 2026 Vikasa'."
+      },
+      "Kamalaya": {
+        "url": "https://kamalaya.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Wellness day passes on sale and stay offers dated through 18 and 19 December 2026."
+      },
+      "ARKbar Beach Club": {
+        "url": "https://www.ark-bar.com/best-beach-club-koh-samui/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Events calendar with dated December 2026 parties; 'Our fire shows take place every night from 8:00 PM to 12:00 AM midnight.'"
+      },
+      "HIP Restaurant": {
+        "url": "https://www.ark-bar.com/hip-restaurant/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Lists events on 18 and 19 December 2026; all-day breakfast served from 7 AM to 1 AM."
+      },
+      "The Tent Beachfront Restaurant and Bar": {
+        "url": "https://www.salahospitality.com/samui-chaweng/eat-drink/the-tent-beachfront-restaurant-and-bar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Live table booking and menu files uploaded through November 2026."
+      },
+      "Sexy Fish Samui": {
+        "url": "https://www.salahospitality.com/samui-chaweng/eat-drink/sexy-fish/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Live table booking; food menu file uploaded November 2026."
+      },
+      "SALA Beach Bar, Chaweng": {
+        "url": "https://www.salahospitality.com/samui-chaweng/eat-drink/beach-bar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Drinks menu file uploaded September 2026; daily happy hour '4:00 pm – 6.00 pm'."
+      },
+      "SALA Restaurant, Choengmon": {
+        "url": "https://www.salahospitality.com/samui-choengmon/eat-drink/sala-samui-restaurant/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Live table booking; lunch and dinner menu files uploaded November 2026."
+      },
+      "Amaya Food Gallery": {
+        "url": "https://www.amari.com/koh-samui/dine/amaya-food-gallery",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Menu file labelled 2026 and an offer dated '17 December 2026 - 31 December 2026'."
+      },
+      "Amaya Café": {
+        "url": "https://www.amari.com/koh-samui/dine/amaya-cafe",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The 'Art of Indulgence' pairing runs December 17, 2026 through January 31, 2027. The resort describes 'Coffee, tea and freshly baked pastries'."
+      },
+      "Amaya Bar": {
+        "url": "https://www.amari.com/koh-samui/dine/amaya-bar",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current hours published; resort footer '2026 Amari.com All Rights Reserved' and live booking."
+      },
+      "Prego Italian Restaurant": {
+        "url": "https://www.amari.com/koh-samui/dine/prego-italian-restaurant",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current dishes and prices listed; footer '2026 Amari.com All Rights Reserved'."
+      },
+      "The Shack": {
+        "url": "https://www.theshackgrillsamui.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Priced menu and reservation page live; footer '© 2026. All rights reserved.'"
+      },
+      "2 Fishes": {
+        "url": "https://www.2fishessamui.com/contact-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Menu page: 'Menus last updated December 2026.'"
+      },
+      "Nikki Beach Koh Samui": {
+        "url": "https://nikkibeach.com/koh-samui/dine-drink/nikki-beach-restaurant-beach-club/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Dated December 2026 events on sale; 'Amazing Sundays Brunch' listed 'Every Sunday 12PM - 4PM'."
+      },
+      "The Dining Room at Rocky's": {
+        "url": "https://www.rockyresort.com/beachfront-dining-lamai-beach-samui/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Table reservation form live; footer '© 2026 Rocky's Boutique Resort'. Page lists a Tuesday Thai Night and Saturday BBQ."
+      },
+      "The Beach House at Santiburi": {
+        "url": "https://santiburisamui.com/dining/the-beach-house/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current hours published; footer '© Copyright Santiburi Koh Samui 2026'. Dining page lists weekly themed nights."
+      },
+      "Sala Thai at Santiburi": {
+        "url": "https://santiburisamui.com/dining/sala-thai/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current hours published; footer '© Copyright Santiburi Koh Samui 2026'."
+      },
+      "1933 Bar": {
+        "url": "https://santiburisamui.com/dining/1933-bar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current hours and daily happy hour published; resort footer '© Copyright Santiburi Koh Samui 2026'."
+      },
+      "The Beach Club at Buri Rasa": {
+        "url": "https://www.burirasa.com/samui/chaweng/dining/the-beach-club/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current hours published; footer '© Copyright 2026 Buri Rasa Village Koh Samui'."
+      },
+      "H Bistro": {
+        "url": "https://www.hansarsamui.com/dining/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current meal times published and live booking; footer '© 2026 Hansar Samui'."
+      },
+      "Sun at Silavadee": {
+        "url": "https://www.silavadeeresort.com/dining/sun/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Page lists 'Homemade Bakery , Coffee, Lunch and Ice – cream'; the resort's offers page carries December 2026 dates."
+      },
+      "The Height": {
+        "url": "https://www.silavadeeresort.com/dining/the-height/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Hosts a dated 31 December 2026 dinner on the resort's offers page; footer '© 2026 Silavadee Pool Spa Resort'."
+      },
+      "STAR at Silavadee": {
+        "url": "https://www.silavadeeresort.com/dining/star/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Table booking link live and dated 24 and 31 December 2026 events on the resort's offers page."
+      },
+      "Déjà Brew": {
+        "url": "https://www.centarahotelsresorts.com/centra/csa/deja-brew",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Restaurant of Centara Life Lamai Resort Samui, whose page carries offers bookable to 31 December, 2026."
+      },
+      "The Jungle Club": {
+        "url": "https://www.jungleclubsamui.com/restaurant/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "New Year's Eve set menu image uploaded November 2026; restaurant page gives current reservation rules."
+      }
+    }
+  },
   "Taormina, Italy": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-16",
