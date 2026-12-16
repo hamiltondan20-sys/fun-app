@@ -5,6 +5,778 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Zagreb, Croatia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-16",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Museum of Contemporary Art, Zagreb 360, the Botanical Garden and several restaurants and bakeries could not be read, so their absence says nothing about whether they are open. Pod Zidom and Pupitres do not publish hours on the pages read, and Caffe Bar Boja shows only its parent restaurant's hours. Hours for Dolac Market, Branimirova Market and Lotrščak Tower come from undated official pages. Zagreb Zoo shows different hours on two of its pages. Noel, NRG Restaurant, Caffe Bar Boja and the two Dežman bars were confirmed mainly from current hours, menus or booking pages with a 2026 site footer. Only one bakery could be confirmed.",
+    "sourceUrls": [
+      "docs/content-research/zagreb-2026-12-16.md",
+      "docs/content-research/zagreb-2026-12-16.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Art Pavilion",
+        "url": "https://umjetnicki-paviljon.hr/izlozba/pravo-mjesto/",
+        "checkedOn": "2026-12-16",
+        "reason": "Opening postponed: the pavilion site marks the reopening exhibition \"ODGOĐENO\" (postponed) and gives no new opening date"
+      },
+      {
+        "name": "Museum of Contemporary Art Zagreb",
+        "url": "https://www.msu.hr/en/",
+        "checkedOn": "2026-12-16",
+        "reason": "Page returned only its title; nothing readable"
+      },
+      {
+        "name": "Zagreb 360",
+        "url": "https://www.zagreb360.hr/",
+        "checkedOn": "2026-12-16",
+        "reason": "Page returned only the domain name; nothing readable"
+      },
+      {
+        "name": "Botanical Garden",
+        "url": "https://botanickivrt.biol.pmf.hr/en/",
+        "checkedOn": "2026-12-16",
+        "reason": "Certificate error"
+      },
+      {
+        "name": "National Museum of Modern Art (main building)",
+        "url": "https://nmmu.hr/en/",
+        "checkedOn": "2026-12-16",
+        "reason": "Site links a notice that the collection display is closed for structural renovation; no reopening found. Its Josip Račić Gallery is confirmed instead"
+      },
+      {
+        "name": "Zagreb Funicular",
+        "url": "https://www.zet.hr/en",
+        "checkedOn": "2026-12-16",
+        "reason": "Operator says it resumed on May 19, 2026, but no station address was readable"
+      },
+      {
+        "name": "Sljeme Cable Car",
+        "url": "https://www.zet.hr/home/cable-car/7770",
+        "checkedOn": "2026-12-16",
+        "reason": "No station address or readable timetable on the operator pages"
+      },
+      {
+        "name": "Maksimir Park",
+        "url": "https://prirodazagreb.hr/",
+        "checkedOn": "2026-12-16",
+        "reason": "Only the managing body's office address was found, with no park hours"
+      },
+      {
+        "name": "Britanski trg Market",
+        "url": "https://www.trznice-zg.hr/default.aspx?id=303",
+        "checkedOn": "2026-12-16",
+        "reason": "Address and hours found, but nothing dated 2026 for this market"
+      },
+      {
+        "name": "Cogito Coffee",
+        "url": "https://cogitocoffee.com/visit",
+        "checkedOn": "2026-12-16",
+        "reason": "Branch addresses published, but no café hours or dated content"
+      },
+      {
+        "name": "Salo",
+        "url": "https://cogitocoffee.com/visit",
+        "checkedOn": "2026-12-16",
+        "reason": "Address appears only on the Cogito site, with no hours or dated content"
+      },
+      {
+        "name": "Quahwa",
+        "url": "https://www.quahwa.hr/",
+        "checkedOn": "2026-12-16",
+        "reason": "No address or hours on the page read"
+      },
+      {
+        "name": "Eliscaffe",
+        "url": "https://eliscaffe.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "No address, hours or current content on the page read"
+      },
+      {
+        "name": "Korica",
+        "url": "https://www.korica.hr/",
+        "checkedOn": "2026-12-16",
+        "reason": "Addresses published, but no hours or 2026 content"
+      },
+      {
+        "name": "Vincek",
+        "url": "https://www.vincek.com.hr/",
+        "checkedOn": "2026-12-16",
+        "reason": "Page marked under construction, with no hours or dated content"
+      },
+      {
+        "name": "Mlinar",
+        "url": "https://mlinar.hr/hr/prodajna-mjesta",
+        "checkedOn": "2026-12-16",
+        "reason": "No branch address readable in the store locator"
+      },
+      {
+        "name": "Dubravica",
+        "url": "https://www.dubravica.hr/",
+        "checkedOn": "2026-12-16",
+        "reason": "Connection refused"
+      },
+      {
+        "name": "Pan-Pek",
+        "url": "https://www.panpek.hr/",
+        "checkedOn": "2026-12-16",
+        "reason": "Site did not respond"
+      },
+      {
+        "name": "Torte i to",
+        "url": "https://torteito.hr/",
+        "checkedOn": "2026-12-16",
+        "reason": "Certificate error"
+      },
+      {
+        "name": "Bistro Agava",
+        "url": "https://restaurant-agava.hr/",
+        "checkedOn": "2026-12-16",
+        "reason": "No hours or current content; latest date is 2022"
+      },
+      {
+        "name": "Okrugljak",
+        "url": "https://okrugljak.hr/",
+        "checkedOn": "2026-12-16",
+        "reason": "Hours published, but no 2026 content"
+      },
+      {
+        "name": "Trilogija",
+        "url": "https://trilogija.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "Secure connection failed"
+      },
+      {
+        "name": "Batak (Tkalčićeva)",
+        "url": "https://batak.hr/eng/?p=90508",
+        "checkedOn": "2026-12-16",
+        "reason": "Branch address not readable on the page fetched"
+      },
+      {
+        "name": "Dubravkin Put",
+        "url": "https://www.dubravkin-put.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "Could not be read: fetch tool safety check was rate-limited twice"
+      },
+      {
+        "name": "Boban",
+        "url": "https://www.boban.hr/",
+        "checkedOn": "2026-12-16",
+        "reason": "Could not be read: fetch tool safety check was rate-limited twice"
+      },
+      {
+        "name": "La Štruk",
+        "url": "https://lastruk.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "Could not be read: fetch tool safety check was rate-limited"
+      },
+      {
+        "name": "Johann Franck",
+        "url": "https://johannfranck.hr/",
+        "checkedOn": "2026-12-16",
+        "reason": "Server error (HTTP 522)"
+      },
+      {
+        "name": "Brunch.",
+        "url": "https://brunch.hr/",
+        "checkedOn": "2026-12-16",
+        "reason": "Host could not be reached"
+      },
+      {
+        "name": "Swanky Monkey Garden",
+        "url": "https://swanky-hostel.com/swanky-monkey-garden/",
+        "checkedOn": "2026-12-16",
+        "reason": "Site refused automated reading (403)"
+      },
+      {
+        "name": "art'otel Zagreb restaurants",
+        "url": "https://www.radissonhotels.com/hr-hr/hoteli/artotel-zagreb/restorani-i-barovi",
+        "checkedOn": "2026-12-16",
+        "reason": "Site refused automated reading (403)"
+      },
+      {
+        "name": "The Garden Brewery",
+        "url": "https://thegardenbrewery.hr/",
+        "checkedOn": "2026-12-16",
+        "reason": "Host could not be reached"
+      },
+      {
+        "name": "Zagreb shoreline or waterfront walk",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or coastal outing near Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market near Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic walk with room to linger",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby beach or island day",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Croatia",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Zagreb shoreline or waterfront walk and A boat or coastal outing near Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Zagreb shoreline or waterfront walk",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A boat or coastal outing near Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Croatia",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Zagreb shoreline or waterfront walk",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Zagreb shoreline or waterfront walk",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Zagreb shoreline or waterfront walk and A boat or coastal outing near Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Croatia near A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Zagreb shoreline or waterfront walk",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Zagreb",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Museum of Broken Relationships": {
+        "url": "https://brokenships.com/visit/museum-details/zagreb",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Visitor page gives current seasonal hours, €9 adult tickets and holiday closures; the museum café site lists a programme from 1 October 2026 to 31 March 2027 at the same address."
+      },
+      "Brokenships Café": {
+        "url": "https://brokenships.cafe/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Lists the Knjigoljupci programme from 1 October 2026 to 31 March 2027; offers coffee, cakes and winter mulled wine."
+      },
+      "Croatian Museum of Naïve Art": {
+        "url": "https://hmnu.hr/en/info",
+        "sourceType": "official museum site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Home page names a current exhibition, \"The Way You See and Feel\", and closure notices for \"Friday, 9 October\" and \"Wednesday, 18 Nov\", weekdays that match 2026 although no year is printed."
+      },
+      "Archaeological Museum in Zagreb": {
+        "url": "https://www.amz.hr/en/",
+        "sourceType": "official museum site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Exhibition \"Mercury, Hermes, Thoth – Merchant, Thief, Scholar\" listed \"10 November 2026 - 21 January 2027\"."
+      },
+      "Zagreb City Museum": {
+        "url": "https://www.mgz.hr/hr/",
+        "sourceType": "official museum site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Božićna priča exhibition listed 26 November 2026 to 6 January 2027, with December 2026 events."
+      },
+      "Klovićevi dvori Gallery": {
+        "url": "https://gkd.hr/en/",
+        "sourceType": "operator's own site (public gallery)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "\"Vlaho Bukovac in Europe\" 3/3 runs \"12 November 2026 – 14 March 2027\"; news posts dated December 2026."
+      },
+      "Lotrščak Tower": {
+        "url": "https://gkd.hr/en/stronglotrscak-tower-strong/",
+        "sourceType": "official public operator (Klovićevi dvori Gallery)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Operator page gives shop and viewpoint hours and €3.00 adult tickets; the same site carries December 2026 notices, though the tower page itself is undated."
+      },
+      "Nikola Tesla Technical Museum": {
+        "url": "https://tmnt.hr/en/visit/working-hours/",
+        "sourceType": "official museum site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Home page lists \"The Women of Wooden Shipbuilding\", 09.10.2026 – 31.01.2027."
+      },
+      "Zagreb Zoo": {
+        "url": "https://zoo.hr/en/",
+        "sourceType": "official public operator (Zagreb Zoo)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Home page shows current winter-length hours and links a 2026 price list."
+      },
+      "Chocolate Museum Zagreb": {
+        "url": "https://muzejcokolade.hr/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Exhibition \"Inner Landscapes\" runs November 26, 2026 to January 11, 2027; ticket prices marked 10.09.2026."
+      },
+      "Museum of Illusions Zagreb": {
+        "url": "https://muzejiluzija.com/en/contact-us/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Ticket table headed \"Price as of 10 September 2026\"; adult price €12."
+      },
+      "Ethnographic Museum Zagreb": {
+        "url": "https://emz.hr/en/visits/",
+        "sourceType": "official museum site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Food-culture exhibition \"Watch What You Eat Laboratory\" listed 03.11.2026 – 02.05.2027."
+      },
+      "Croatian Natural History Museum": {
+        "url": "https://www.hpm.hr/en",
+        "sourceType": "official museum site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "\"Sebastijan Dračić: The Silence of Memory\" listed 22 December 2026 to 28 February 2027."
+      },
+      "Mimara Museum": {
+        "url": "https://www.mimara.hr/posjet/radno-vrijeme",
+        "sourceType": "official museum site; address from the National Museum of Modern Art site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The museum announced its ceremonial reopening after renovation in late October 2026 and lists Magna Collectio until 28 March 2027."
+      },
+      "Josip Račić Gallery": {
+        "url": "https://nmmu.hr/en/visit/",
+        "sourceType": "official public operator (National Museum of Modern Art)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Exhibition \"Darije Petković, Traumatology\" listed 3 December 2026 to 4 January 2027."
+      },
+      "Meštrović Atelier": {
+        "url": "https://mestrovic.hr/en/atelier-mestrovic-2/",
+        "sourceType": "official public operator (Ivan Meštrović Museums)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Visitor page gives hours and €10 adult tickets; the operator site carries a December 2026 closure note for another of its sites and none for the Atelier."
+      },
+      "Medvedgrad": {
+        "url": "https://medvedgrad.hr/en/",
+        "sourceType": "official public operator (Medvednica Nature Park)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Visitor centre page carries a one-day closure notice for December 10, 2026; price list available."
+      },
+      "Mirogoj Cemetery": {
+        "url": "https://www.gradskagroblja.hr/",
+        "sourceType": "official public operator (Zagreb city cemeteries)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Notices dated October and November 2026 cover the 150th anniversary and storm repairs in their final phase."
+      },
+      "Croatian National Theatre in Zagreb": {
+        "url": "https://www.hnk.hr/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Programme runs into June 2027, including the premiere of Salome on 5 February."
+      },
+      "Dolac Market": {
+        "url": "https://www.trznice-zg.hr/default.aspx?id=298",
+        "sourceType": "official public operator (Zagreb city markets)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Market page gives stall hours; the operator home page carries notices dated December 2026. The market page itself is undated."
+      },
+      "Branimirova Market": {
+        "url": "https://www.trznice-zg.hr/default.aspx?id=302",
+        "sourceType": "official public operator (Zagreb city markets)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Operator posted a notice on 09.12.26 for a December night market here."
+      },
+      "Zinfandel's": {
+        "url": "https://www.zinfandels.hr/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "New à la carte menu announced 20/11/2026. Notice: \"closed for renovations from early January until mid-March 2027\"."
+      },
+      "Le Bistro Esplanade": {
+        "url": "https://lebistro.hr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Esplanade post dated 01/12/2026 announces seasonal dishes at Le Bistro; its page shows no renovation closure."
+      },
+      "Esplanade 1925 Lounge & Cocktail Bar": {
+        "url": "https://esplanade1925.hr/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Offered in an Esplanade post dated 01/12/2026. Notice: \"temporarily closed for renovations from early January until mid-March 2027\"."
+      },
+      "Noel": {
+        "url": "https://www.noel.hr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Booking link, current hours and \"Copyright ©2026 Noel\"."
+      },
+      "Vinodol": {
+        "url": "https://vinodol-zg.hr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Menu prices dated 10.9.2026, with a price change dated 19.11.2026; reservations open."
+      },
+      "Caffe Bar Boja": {
+        "url": "https://vinodol-zg.hr/caffe-boja/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Described on the Vinodol site (© 2026) as serving coffee and a cocktail list in the passage before the restaurant."
+      },
+      "Stari Fijaker": {
+        "url": "https://www.starifijaker.hr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Online booking and a menu file named STARI-FIJAKER-MENU-2026."
+      },
+      "Pod Zidom": {
+        "url": "https://podzidom.hr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Reservation button and a price list file dated 17 November 2026."
+      },
+      "NRG Restaurant": {
+        "url": "https://www.maistra.com/properties/zonar-zagreb/restaurants-bars/",
+        "sourceType": "operator's own site (Zonar Zagreb hotel)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Listed on the hotel restaurant page with current meal times; site footer \"© 2026 Maistra d.d.\""
+      },
+      "Skin2Skin Bar": {
+        "url": "https://www.maistra.com/properties/zonar-zagreb/restaurants-bars/skin2skin-bar/",
+        "sourceType": "operator's own site (Zonar Zagreb hotel)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Linked menus dated 27.04.26 and 04-2026; serves \"craft cocktails\" and premium coffee."
+      },
+      "Amélie (Vlaška 6)": {
+        "url": "https://slasticeamelie.com/lokacije",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Price list page links a file dated 20261120 covering all its shops."
+      },
+      "Dežman Bar": {
+        "url": "https://www.dezman.hr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current hours, menu links and footer \"©2026 DEŽMAN\"."
+      },
+      "Dežman Mini Bar": {
+        "url": "https://www.dezman.hr/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current hours, its own menu link and footer \"©2026 DEŽMAN\"; focuses on mixology."
+      },
+      "Pupitres": {
+        "url": "https://pupitres.hr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Most recent post dated October 2026."
+      }
+    }
+  },
   "Merida, Mexico": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-16",

@@ -1,0 +1,1053 @@
+{
+  "city": "Zagreb, Croatia",
+  "checkedOn": "2026-12-16",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Museum of Broken Relationships",
+      "kind": "museum",
+      "url": "https://brokenships.com/visit/museum-details/zagreb",
+      "sourceType": "operator's own site",
+      "address": "Sv. Ćirila i Metoda 2, 10000, Zagreb",
+      "operatingEvidence": "Visitor page gives current seasonal hours, €9 adult tickets and holiday closures; the museum café site lists a programme from 1 October 2026 to 31 March 2027 at the same address.",
+      "hours": "June 1 to September 30: daily 9:00 a.m. to 10:00 p.m.; October 1 to May 31: daily 9:00 a.m. to 9:00 p.m. Last entry 30 minutes before closing",
+      "confidence": "high"
+    },
+    {
+      "name": "Brokenships Café",
+      "kind": "cafe",
+      "url": "https://brokenships.cafe/",
+      "sourceType": "operator's own site",
+      "address": "Sv. Ćirila i Metoda 2, Gornji grad, Zagreb",
+      "operatingEvidence": "Lists the Knjigoljupci programme from 1 October 2026 to 31 March 2027; offers coffee, cakes and winter mulled wine.",
+      "hours": "\"svaki dan od 8 do 22\" (daily 8:00 to 22:00)",
+      "confidence": "high"
+    },
+    {
+      "name": "Croatian Museum of Naïve Art",
+      "kind": "museum",
+      "url": "https://hmnu.hr/en/info",
+      "sourceType": "official museum site",
+      "address": "Ul sv. Ćirila i Metoda 3, 10000 Zagreb",
+      "operatingEvidence": "Home page names a current exhibition, \"The Way You See and Feel\", and closure notices for \"Friday, 9 October\" and \"Wednesday, 18 Nov\", weekdays that match 2026 although no year is printed.",
+      "hours": "Monday to Friday 9:00-17:00 (last entry 16:30); Saturday 10:00-14:00 (last entry 13:30); Sunday and national holidays closed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Archaeological Museum in Zagreb",
+      "kind": "museum",
+      "url": "https://www.amz.hr/en/",
+      "sourceType": "official museum site",
+      "address": "19 Nikola Subic Zrinski Square, 10000 Zagreb",
+      "operatingEvidence": "Exhibition \"Mercury, Hermes, Thoth – Merchant, Thief, Scholar\" listed \"10 November 2026 - 21 January 2027\".",
+      "hours": "Tuesday - Friday 10 am - 6 pm; Saturday 10 am - 8 pm; Sunday 10 am - 1 pm; closed on Mondays and Holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Zagreb City Museum",
+      "kind": "museum",
+      "url": "https://www.mgz.hr/hr/",
+      "sourceType": "official museum site",
+      "address": "Opatička 20, 10000 Zagreb",
+      "operatingEvidence": "Božićna priča exhibition listed 26 November 2026 to 6 January 2027, with December 2026 events.",
+      "hours": "Tuesday to Saturday 10:00-18:00; Sunday 10:00-14:00; closed on holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Klovićevi dvori Gallery",
+      "kind": "museum",
+      "url": "https://gkd.hr/en/",
+      "sourceType": "operator's own site (public gallery)",
+      "address": "Jezuitski trg 4, 10000 Zagreb",
+      "operatingEvidence": "\"Vlaho Bukovac in Europe\" 3/3 runs \"12 November 2026 – 14 March 2027\"; news posts dated December 2026.",
+      "hours": "Tuesday - Sunday, 11:00 - 19:00; tickets sold until 6:00 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "Lotrščak Tower",
+      "kind": "landmark",
+      "url": "https://gkd.hr/en/stronglotrscak-tower-strong/",
+      "sourceType": "official public operator (Klovićevi dvori Gallery)",
+      "address": "Strossmayerovo šetalište 9, 10 000 Zagreb",
+      "operatingEvidence": "Operator page gives shop and viewpoint hours and €3.00 adult tickets; the same site carries December 2026 notices, though the tower page itself is undated.",
+      "hours": "Monday closed; Tuesday to Friday 09:00-20:00; Saturday and Sunday 11:00-20:00 (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Nikola Tesla Technical Museum",
+      "kind": "museum",
+      "url": "https://tmnt.hr/en/visit/working-hours/",
+      "sourceType": "official museum site",
+      "address": "Savska cesta 18 10000 Zagreb",
+      "operatingEvidence": "Home page lists \"The Women of Wooden Shipbuilding\", 09.10.2026 – 31.01.2027.",
+      "hours": "Tuesday to Friday 9:00-17:00; Saturday and Sunday 9:00-13:00; closed on Mondays and public holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Zagreb Zoo",
+      "kind": "park",
+      "url": "https://zoo.hr/en/",
+      "sourceType": "official public operator (Zagreb Zoo)",
+      "address": "Ulica Fakultetsko dobro 1, 10000 Zagreb",
+      "operatingEvidence": "Home page shows current winter-length hours and links a 2026 price list.",
+      "hours": "Home page: \"TICKETS: 9.00 – 15.00\", \"ZOO: 9.00 – 16.00\", every day. The info page still shows longer hours",
+      "confidence": "high"
+    },
+    {
+      "name": "Chocolate Museum Zagreb",
+      "kind": "museum",
+      "url": "https://muzejcokolade.hr/en/",
+      "sourceType": "operator's own site",
+      "address": "Gundulićeva 26",
+      "operatingEvidence": "Exhibition \"Inner Landscapes\" runs November 26, 2026 to January 11, 2027; ticket prices marked 10.09.2026.",
+      "hours": "Monday 12:30 – 20:00; Tuesday – Saturday 10:00 – 20:00; Sunday 10:00 – 19:00; entrance until one hour before closing",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum of Illusions Zagreb",
+      "kind": "museum",
+      "url": "https://muzejiluzija.com/en/contact-us/",
+      "sourceType": "operator's own site",
+      "address": "Ilica 72, 10000 Zagreb",
+      "operatingEvidence": "Ticket table headed \"Price as of 10 September 2026\"; adult price €12.",
+      "hours": "Monday - Sunday 9AM - 10PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Ethnographic Museum Zagreb",
+      "kind": "museum",
+      "url": "https://emz.hr/en/visits/",
+      "sourceType": "official museum site",
+      "address": "Trg Mažuranića 14, 10000 Zagreb",
+      "operatingEvidence": "Food-culture exhibition \"Watch What You Eat Laboratory\" listed 03.11.2026 – 02.05.2027.",
+      "hours": "Tuesday to Friday 10 a.m. to 6 p.m.; Saturday and Sunday 10 a.m. to 1 p.m.; closed on Mondays and public holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Croatian Natural History Museum",
+      "kind": "museum",
+      "url": "https://www.hpm.hr/en",
+      "sourceType": "official museum site",
+      "address": "Demetrova 1, Zagreb's Upper Town",
+      "operatingEvidence": "\"Sebastijan Dračić: The Silence of Memory\" listed 22 December 2026 to 28 February 2027.",
+      "hours": "Tuesday to Thursday 10:00-18:00; Friday and Saturday 11:00-19:00; Sunday 11:00-19:00 listed only for 29 November to 3 January; closed Mondays and holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Mimara Museum",
+      "kind": "museum",
+      "url": "https://www.mimara.hr/posjet/radno-vrijeme",
+      "sourceType": "official museum site; address from the National Museum of Modern Art site",
+      "address": "Rooseveltov trg 5, Zagreb",
+      "operatingEvidence": "The museum announced its ceremonial reopening after renovation in late October 2026 and lists Magna Collectio until 28 March 2027.",
+      "hours": "\"PONEDJELJAK – SUBOTA: 10 – 18 h\"; last entry one hour before closing; closed on holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Josip Račić Gallery",
+      "kind": "museum",
+      "url": "https://nmmu.hr/en/visit/",
+      "sourceType": "official public operator (National Museum of Modern Art)",
+      "address": "Margaretska 3, Zagreb",
+      "operatingEvidence": "Exhibition \"Darije Petković, Traumatology\" listed 3 December 2026 to 4 January 2027.",
+      "hours": "Monday to Friday 11 am - 2 pm and 3 pm - 7 pm; Saturday and Sunday 10 a.m. to 1 p.m.; closed on public holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Meštrović Atelier",
+      "kind": "museum",
+      "url": "https://mestrovic.hr/en/atelier-mestrovic-2/",
+      "sourceType": "official public operator (Ivan Meštrović Museums)",
+      "address": "Mletačka 8, 10 000 Zagreb",
+      "operatingEvidence": "Visitor page gives hours and €10 adult tickets; the operator site carries a December 2026 closure note for another of its sites and none for the Atelier.",
+      "hours": "Tuesday – Sunday 10.00 AM – 6.00 PM; closed on Mondays and public holidays; last entry 30 minutes before closing",
+      "confidence": "medium"
+    },
+    {
+      "name": "Medvedgrad",
+      "kind": "landmark",
+      "url": "https://medvedgrad.hr/en/",
+      "sourceType": "official public operator (Medvednica Nature Park)",
+      "address": "Himper 16, Zagreb, Croatia",
+      "operatingEvidence": "Visitor centre page carries a one-day closure notice for December 10, 2026; price list available.",
+      "hours": "Tuesday to Sunday 9 am to 4 pm; last entry 3 pm; closed on Mondays",
+      "confidence": "high"
+    },
+    {
+      "name": "Mirogoj Cemetery",
+      "kind": "landmark",
+      "url": "https://www.gradskagroblja.hr/",
+      "sourceType": "official public operator (Zagreb city cemeteries)",
+      "address": "Aleja Hermana Bollea 27, 10000 Zagreb",
+      "operatingEvidence": "Notices dated October and November 2026 cover the 150th anniversary and storm repairs in their final phase.",
+      "hours": "1 April to 30 October 06:00-20:00; 3 November to 31 March 07:30-18:00; 31 October and 1–2 November 06:00-24:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Croatian National Theatre in Zagreb",
+      "kind": "landmark",
+      "url": "https://www.hnk.hr/en/",
+      "sourceType": "operator's own site",
+      "address": "Trg Republike Hrvatske 15",
+      "operatingEvidence": "Programme runs into June 2027, including the premiere of Salome on 5 February.",
+      "hours": "Performance times vary; box office hours not read",
+      "confidence": "high"
+    },
+    {
+      "name": "Dolac Market",
+      "kind": "market",
+      "url": "https://www.trznice-zg.hr/default.aspx?id=298",
+      "sourceType": "official public operator (Zagreb city markets)",
+      "address": "Dolac 2",
+      "operatingEvidence": "Market page gives stall hours; the operator home page carries notices dated December 2026. The market page itself is undated.",
+      "hours": "Open-air stalls: Monday to Friday 06:30–16:00; Saturday 06:30–15:00; Sunday 06:30–14:00 (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Branimirova Market",
+      "kind": "market",
+      "url": "https://www.trznice-zg.hr/default.aspx?id=302",
+      "sourceType": "official public operator (Zagreb city markets)",
+      "address": "Ulica Kneza Branimira 67",
+      "operatingEvidence": "Operator posted a notice on 09.12.26 for a December night market here.",
+      "hours": "Covered hall: Monday to Saturday 6:30-14:00, Sunday 6:30-13:00 (undated page)",
+      "confidence": "high"
+    },
+    {
+      "name": "Zinfandel's",
+      "kind": "meal",
+      "url": "https://www.zinfandels.hr/en",
+      "sourceType": "operator's own site",
+      "address": "Mihanovićeva 1, 10000 Zagreb, Croatia",
+      "operatingEvidence": "New à la carte menu announced 20/11/2026. Notice: \"closed for renovations from early January until mid-March 2027\".",
+      "hours": "06:30 am – 11:00 pm (Mon – Sun), outside the stated renovation closure",
+      "confidence": "high"
+    },
+    {
+      "name": "Le Bistro Esplanade",
+      "kind": "meal",
+      "url": "https://lebistro.hr/",
+      "sourceType": "operator's own site",
+      "address": "Mihanovićeva 1, 10000 Zagreb",
+      "operatingEvidence": "Esplanade post dated 01/12/2026 announces seasonal dishes at Le Bistro; its page shows no renovation closure.",
+      "hours": "\"9:00 – 23:00 (svakodnevno)\" (daily)",
+      "confidence": "high"
+    },
+    {
+      "name": "Esplanade 1925 Lounge & Cocktail Bar",
+      "kind": "bar",
+      "url": "https://esplanade1925.hr/en",
+      "sourceType": "operator's own site",
+      "address": "Mihanovićeva 1, 10000 Zagreb, Croatia",
+      "operatingEvidence": "Offered in an Esplanade post dated 01/12/2026. Notice: \"temporarily closed for renovations from early January until mid-March 2027\".",
+      "hours": "Daily 8:00 am – 00:00 midnight, outside the stated renovation closure",
+      "confidence": "high"
+    },
+    {
+      "name": "Noel",
+      "kind": "meal",
+      "url": "https://www.noel.hr/",
+      "sourceType": "operator's own site",
+      "address": "Ul. popa Dukljanina 1, 10000 Zagreb",
+      "operatingEvidence": "Booking link, current hours and \"Copyright ©2026 Noel\".",
+      "hours": "Tuesday to Saturday 18:00-00:00; Saturday lunch 12:00-15:00; closed Sunday and Monday",
+      "confidence": "medium"
+    },
+    {
+      "name": "Vinodol",
+      "kind": "meal",
+      "url": "https://vinodol-zg.hr/",
+      "sourceType": "operator's own site",
+      "address": "Teslina 10, 10000 Zagreb",
+      "operatingEvidence": "Menu prices dated 10.9.2026, with a price change dated 19.11.2026; reservations open.",
+      "hours": "12:00 - 24:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Caffe Bar Boja",
+      "kind": "cafe",
+      "url": "https://vinodol-zg.hr/caffe-boja/",
+      "sourceType": "operator's own site",
+      "address": "Teslina 10, 10000 Zagreb",
+      "operatingEvidence": "Described on the Vinodol site (© 2026) as serving coffee and a cocktail list in the passage before the restaurant.",
+      "hours": "Not published separately; the page shows only the restaurant hours, 12:00 - 24:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Stari Fijaker",
+      "kind": "meal",
+      "url": "https://www.starifijaker.hr/",
+      "sourceType": "operator's own site",
+      "address": "Mesnička 6, Zagreb",
+      "operatingEvidence": "Online booking and a menu file named STARI-FIJAKER-MENU-2026.",
+      "hours": "Monday to Saturday 11:00-23:00; Sunday and holidays 11:00-22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Pod Zidom",
+      "kind": "meal",
+      "url": "https://podzidom.hr/",
+      "sourceType": "operator's own site",
+      "address": "Pod zidom 5, 10000 Zagreb",
+      "operatingEvidence": "Reservation button and a price list file dated 17 November 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "NRG Restaurant",
+      "kind": "meal",
+      "url": "https://www.maistra.com/properties/zonar-zagreb/restaurants-bars/",
+      "sourceType": "operator's own site (Zonar Zagreb hotel)",
+      "address": "Trg Krešimira Ćosića 9, 10000 Zagreb",
+      "operatingEvidence": "Listed on the hotel restaurant page with current meal times; site footer \"© 2026 Maistra d.d.\"",
+      "hours": "Breakfast 6:30–10:00 AM (until 10:30 AM on weekends); lunch 12:00–3:00 PM; dinner 7:00–9:00 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Skin2Skin Bar",
+      "kind": "bar",
+      "url": "https://www.maistra.com/properties/zonar-zagreb/restaurants-bars/skin2skin-bar/",
+      "sourceType": "operator's own site (Zonar Zagreb hotel)",
+      "address": "Trg Krešimira Ćosića 9, 10000 Zagreb",
+      "operatingEvidence": "Linked menus dated 27.04.26 and 04-2026; serves \"craft cocktails\" and premium coffee.",
+      "hours": "from 7 am until midnight",
+      "confidence": "high"
+    },
+    {
+      "name": "Amélie (Vlaška 6)",
+      "kind": "bakery",
+      "url": "https://slasticeamelie.com/lokacije",
+      "sourceType": "operator's own site",
+      "address": "Vlaška 6, 10000 Zagreb",
+      "operatingEvidence": "Price list page links a file dated 20261120 covering all its shops.",
+      "hours": "\"Pon.- Ned. 08-22h\" (daily 8:00 to 22:00)",
+      "confidence": "high"
+    },
+    {
+      "name": "Dežman Bar",
+      "kind": "bar",
+      "url": "https://www.dezman.hr/",
+      "sourceType": "operator's own site",
+      "address": "Dežmanova ulica 3, 10 000 Zagreb",
+      "operatingEvidence": "Current hours, menu links and footer \"©2026 DEŽMAN\".",
+      "hours": "Monday to Saturday 08:00–00:00; no Sunday hours listed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Dežman Mini Bar",
+      "kind": "bar",
+      "url": "https://www.dezman.hr/en",
+      "sourceType": "operator's own site",
+      "address": "Dežmanova ulica 1, 10 000 Zagreb",
+      "operatingEvidence": "Current hours, its own menu link and footer \"©2026 DEŽMAN\"; focuses on mixology.",
+      "hours": "Tuesday and Wednesday 17:00–00:00; Thursday to Saturday 17:00–01:00; closed Sunday and Monday",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pupitres",
+      "kind": "bar",
+      "url": "https://pupitres.hr/",
+      "sourceType": "operator's own site",
+      "address": "Medulićeva 12, 10 000 Zagreb",
+      "operatingEvidence": "Most recent post dated October 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Art Pavilion",
+      "reason": "Opening postponed: the pavilion site marks the reopening exhibition \"ODGOĐENO\" (postponed) and gives no new opening date",
+      "url": "https://umjetnicki-paviljon.hr/izlozba/pravo-mjesto/"
+    },
+    {
+      "name": "Museum of Contemporary Art Zagreb",
+      "reason": "Page returned only its title; nothing readable",
+      "url": "https://www.msu.hr/en/"
+    },
+    {
+      "name": "Zagreb 360",
+      "reason": "Page returned only the domain name; nothing readable",
+      "url": "https://www.zagreb360.hr/"
+    },
+    {
+      "name": "Botanical Garden",
+      "reason": "Certificate error",
+      "url": "https://botanickivrt.biol.pmf.hr/en/"
+    },
+    {
+      "name": "National Museum of Modern Art (main building)",
+      "reason": "Site links a notice that the collection display is closed for structural renovation; no reopening found. Its Josip Račić Gallery is confirmed instead",
+      "url": "https://nmmu.hr/en/"
+    },
+    {
+      "name": "Zagreb Funicular",
+      "reason": "Operator says it resumed on May 19, 2026, but no station address was readable",
+      "url": "https://www.zet.hr/en"
+    },
+    {
+      "name": "Sljeme Cable Car",
+      "reason": "No station address or readable timetable on the operator pages",
+      "url": "https://www.zet.hr/home/cable-car/7770"
+    },
+    {
+      "name": "Maksimir Park",
+      "reason": "Only the managing body's office address was found, with no park hours",
+      "url": "https://prirodazagreb.hr/"
+    },
+    {
+      "name": "Britanski trg Market",
+      "reason": "Address and hours found, but nothing dated 2026 for this market",
+      "url": "https://www.trznice-zg.hr/default.aspx?id=303"
+    },
+    {
+      "name": "Cogito Coffee",
+      "reason": "Branch addresses published, but no café hours or dated content",
+      "url": "https://cogitocoffee.com/visit"
+    },
+    {
+      "name": "Salo",
+      "reason": "Address appears only on the Cogito site, with no hours or dated content",
+      "url": "https://cogitocoffee.com/visit"
+    },
+    {
+      "name": "Quahwa",
+      "reason": "No address or hours on the page read",
+      "url": "https://www.quahwa.hr/"
+    },
+    {
+      "name": "Eliscaffe",
+      "reason": "No address, hours or current content on the page read",
+      "url": "https://eliscaffe.com/"
+    },
+    {
+      "name": "Korica",
+      "reason": "Addresses published, but no hours or 2026 content",
+      "url": "https://www.korica.hr/"
+    },
+    {
+      "name": "Vincek",
+      "reason": "Page marked under construction, with no hours or dated content",
+      "url": "https://www.vincek.com.hr/"
+    },
+    {
+      "name": "Mlinar",
+      "reason": "No branch address readable in the store locator",
+      "url": "https://mlinar.hr/hr/prodajna-mjesta"
+    },
+    {
+      "name": "Dubravica",
+      "reason": "Connection refused",
+      "url": "https://www.dubravica.hr/"
+    },
+    {
+      "name": "Pan-Pek",
+      "reason": "Site did not respond",
+      "url": "https://www.panpek.hr/"
+    },
+    {
+      "name": "Torte i to",
+      "reason": "Certificate error",
+      "url": "https://torteito.hr/"
+    },
+    {
+      "name": "Bistro Agava",
+      "reason": "No hours or current content; latest date is 2022",
+      "url": "https://restaurant-agava.hr/"
+    },
+    {
+      "name": "Okrugljak",
+      "reason": "Hours published, but no 2026 content",
+      "url": "https://okrugljak.hr/"
+    },
+    {
+      "name": "Trilogija",
+      "reason": "Secure connection failed",
+      "url": "https://trilogija.com/"
+    },
+    {
+      "name": "Batak (Tkalčićeva)",
+      "reason": "Branch address not readable on the page fetched",
+      "url": "https://batak.hr/eng/?p=90508"
+    },
+    {
+      "name": "Dubravkin Put",
+      "reason": "Could not be read: fetch tool safety check was rate-limited twice",
+      "url": "https://www.dubravkin-put.com/"
+    },
+    {
+      "name": "Boban",
+      "reason": "Could not be read: fetch tool safety check was rate-limited twice",
+      "url": "https://www.boban.hr/"
+    },
+    {
+      "name": "La Štruk",
+      "reason": "Could not be read: fetch tool safety check was rate-limited",
+      "url": "https://lastruk.com/"
+    },
+    {
+      "name": "Johann Franck",
+      "reason": "Server error (HTTP 522)",
+      "url": "https://johannfranck.hr/"
+    },
+    {
+      "name": "Brunch.",
+      "reason": "Host could not be reached",
+      "url": "https://brunch.hr/"
+    },
+    {
+      "name": "Swanky Monkey Garden",
+      "reason": "Site refused automated reading (403)",
+      "url": "https://swanky-hostel.com/swanky-monkey-garden/"
+    },
+    {
+      "name": "art'otel Zagreb restaurants",
+      "reason": "Site refused automated reading (403)",
+      "url": "https://www.radissonhotels.com/hr-hr/hoteli/artotel-zagreb/restorani-i-barovi"
+    },
+    {
+      "name": "The Garden Brewery",
+      "reason": "Host could not be reached",
+      "url": "https://thegardenbrewery.hr/"
+    },
+    {
+      "name": "Zagreb shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or coastal outing near Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset view by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market near Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic walk with room to linger",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby beach or island day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Croatia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Zagreb shoreline or waterfront walk and A boat or coastal outing near Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Zagreb shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A boat or coastal outing near Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Croatia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Zagreb shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Zagreb shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Zagreb shoreline or waterfront walk and A boat or coastal outing near Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Croatia near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Zagreb shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Zagreb",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Museum of Broken Relationships",
+        "Klovićevi dvori Gallery",
+        "Mimara Museum",
+        "Archaeological Museum in Zagreb"
+      ],
+      "bestFirstTimers": [
+        "Lotrščak Tower",
+        "Dolac Market",
+        "Museum of Broken Relationships",
+        "Zagreb City Museum"
+      ],
+      "bestRestaurants": [
+        "Vinodol",
+        "Stari Fijaker",
+        "Pod Zidom",
+        "Noel"
+      ],
+      "bestBudget": [
+        "Josip Račić Gallery",
+        "Lotrščak Tower",
+        "Ethnographic Museum Zagreb",
+        "Mirogoj Cemetery"
+      ],
+      "bestLuxury": [
+        "Noel",
+        "Zinfandel's",
+        "Esplanade 1925 Lounge & Cocktail Bar"
+      ],
+      "bestCouples": [
+        "Museum of Broken Relationships",
+        "Croatian National Theatre in Zagreb",
+        "Pupitres",
+        "Meštrović Atelier"
+      ],
+      "bestKids": [
+        "Zagreb Zoo",
+        "Nikola Tesla Technical Museum",
+        "Chocolate Museum Zagreb",
+        "Museum of Illusions Zagreb"
+      ],
+      "bestSolo": [
+        "Croatian Museum of Naïve Art",
+        "Mimara Museum",
+        "Brokenships Café",
+        "Branimirova Market"
+      ],
+      "bestUnique": [
+        "Croatian Museum of Naïve Art",
+        "Medvedgrad",
+        "Mirogoj Cemetery",
+        "Croatian Natural History Museum"
+      ],
+      "bestBreakfast": [
+        "NRG Restaurant",
+        "Le Bistro Esplanade",
+        "Amélie (Vlaška 6)"
+      ],
+      "bestLunch": [
+        "Vinodol",
+        "Stari Fijaker",
+        "Le Bistro Esplanade",
+        "Dolac Market"
+      ],
+      "bestDinner": [
+        "Noel",
+        "Vinodol",
+        "Stari Fijaker",
+        "Pod Zidom"
+      ],
+      "bestCocktails": [
+        "Dežman Mini Bar",
+        "Skin2Skin Bar",
+        "Esplanade 1925 Lounge & Cocktail Bar",
+        "Caffe Bar Boja"
+      ],
+      "bestBakeries": [
+        "Amélie (Vlaška 6)"
+      ],
+      "bestCoffee": [
+        "Brokenships Café",
+        "Dežman Bar",
+        "Skin2Skin Bar",
+        "Caffe Bar Boja"
+      ]
+    },
+    "queries": {
+      "Museum of Broken Relationships": "Museum of Broken Relationships Cirila i Metoda 2 Zagreb",
+      "Brokenships Café": "Brokenships Cafe Cirila i Metoda 2 Zagreb",
+      "Croatian Museum of Naïve Art": "Croatian Museum of Naive Art Cirila i Metoda 3 Zagreb",
+      "Archaeological Museum in Zagreb": "Archaeological Museum Trg Nikole Subica Zrinskog 19 Zagreb",
+      "Zagreb City Museum": "Zagreb City Museum Opaticka 20 Zagreb",
+      "Klovićevi dvori Gallery": "Klovicevi dvori Gallery Jezuitski trg 4 Zagreb",
+      "Lotrščak Tower": "Lotrscak Tower Strossmayerovo setaliste 9 Zagreb",
+      "Nikola Tesla Technical Museum": "Nikola Tesla Technical Museum Savska cesta 18 Zagreb",
+      "Zagreb Zoo": "Zagreb Zoo Fakultetsko dobro 1 Zagreb",
+      "Chocolate Museum Zagreb": "Chocolate Museum Gunduliceva 26 Zagreb",
+      "Museum of Illusions Zagreb": "Museum of Illusions Ilica 72 Zagreb",
+      "Ethnographic Museum Zagreb": "Ethnographic Museum Trg Mazuranica 14 Zagreb",
+      "Croatian Natural History Museum": "Croatian Natural History Museum Demetrova 1 Zagreb",
+      "Mimara Museum": "Mimara Museum Rooseveltov trg 5 Zagreb",
+      "Josip Račić Gallery": "Josip Racic Gallery Margaretska 3 Zagreb",
+      "Meštrović Atelier": "Mestrovic Atelier Mletacka 8 Zagreb",
+      "Medvedgrad": "Medvedgrad Visitor Centre Himper 16 Zagreb",
+      "Mirogoj Cemetery": "Mirogoj Cemetery Aleja Hermana Bollea 27 Zagreb",
+      "Croatian National Theatre in Zagreb": "Croatian National Theatre Trg Republike Hrvatske 15 Zagreb",
+      "Dolac Market": "Dolac Market Dolac 2 Zagreb",
+      "Branimirova Market": "Branimirova Market Kneza Branimira 67 Zagreb",
+      "Zinfandel's": "Zinfandels Esplanade Mihanoviceva 1 Zagreb",
+      "Le Bistro Esplanade": "Le Bistro Esplanade Mihanoviceva 1 Zagreb",
+      "Esplanade 1925 Lounge & Cocktail Bar": "Esplanade 1925 Bar Mihanoviceva 1 Zagreb",
+      "Noel": "Noel Popa Dukljanina 1 Zagreb",
+      "Vinodol": "Vinodol Teslina 10 Zagreb",
+      "Caffe Bar Boja": "Caffe Bar Boja Teslina 10 Zagreb",
+      "Stari Fijaker": "Stari Fijaker Mesnicka 6 Zagreb",
+      "Pod Zidom": "Pod Zidom Bistro Pod zidom 5 Zagreb",
+      "NRG Restaurant": "NRG Restaurant Zonar Trg Kresimira Cosica 9 Zagreb",
+      "Skin2Skin Bar": "Skin2Skin Bar Zonar Trg Kresimira Cosica 9 Zagreb",
+      "Amélie (Vlaška 6)": "Amelie Vlaska 6 Zagreb",
+      "Dežman Bar": "Dezman Bar Dezmanova 3 Zagreb",
+      "Dežman Mini Bar": "Dezman Mini Bar Dezmanova 1 Zagreb",
+      "Pupitres": "Pupitres Wine Bar Meduliceva 12 Zagreb"
+    },
+    "summary": "Upper Town museums, city markets and a hillside castle, with breakfast spots, dinners and cocktail bars checked against their operators' own websites.",
+    "highlights": [
+      "Museum of Broken Relationships",
+      "Lotrščak Tower",
+      "Mimara Museum",
+      "Dolac Market"
+    ],
+    "tip": "Many Zagreb museums close on Mondays, but the Mimara Museum and the Croatian Museum of Naïve Art open that day and close on Sundays instead.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Monday or Sunday",
+        "copy": "The Archaeological, Ethnographic and Nikola Tesla Technical museums close on Mondays, as do Lotrščak Tower and Medvedgrad. The Mimara Museum and the Croatian Museum of Naïve Art close on Sundays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Some desk-only sales",
+        "copy": "Klovićevi dvori Gallery sells tickets only at the gallery, until 6 p.m., and the Mimara sells permanent-collection tickets only at its box office. The Josip Račić Gallery is free."
+      },
+      {
+        "label": "Hotel renovations",
+        "value": "January to March 2027",
+        "copy": "Zinfandel's and the Esplanade 1925 bar both say they will close for renovation from early January until mid-March 2027. Le Bistro, in the same hotel, shows no such notice and asks guests to reserve."
+      },
+      {
+        "label": "Last entry",
+        "value": "Arrive before closing",
+        "copy": "Medvedgrad admits its last visitors at 3 p.m., an hour before it closes. The Chocolate Museum and the Mimara also stop entry an hour before closing, while the Museum of Broken Relationships stops 30 minutes before."
+      }
+    ],
+    "dek": "Plan your museum days around Monday and Sunday closures, and reserve dinner once your sightseeing days are fixed.",
+    "intro": [
+      "Start in the Upper Town, where several small museums share a few streets. The Museum of Broken Relationships opens daily, apart from a short list of holidays, and stays open until 9 p.m. from October through May and 10 p.m. from June through September. The Croatian Museum of Naïve Art is at number 3 on the same street and closes on Sundays. Klovićevi dvori Gallery opens Tuesday to Sunday and has the final part of its Vlaho Bukovac series until 14 March 2027. Nearby Lotrščak Tower has a viewpoint and a cannon that fires at noon each day.",
+      "The Mimara Museum reopened in late October 2026 after renovation, with a new permanent display arranged around nature, society and faith. It opens Monday to Saturday and hosts Magna Collectio, an exhibition from the National Museum of Modern Art, until 28 March 2027. The Ethnographic Museum looks at food culture in a show running until 2 May 2027, and closes on Mondays. The Nikola Tesla Technical Museum also closes on Mondays and shuts at 1 p.m. on weekends, so go on a weekday if you want a longer visit.",
+      "For time outdoors, Medvedgrad is a medieval castle on the southern slope of Medvednica. Its visitor centre opens Tuesday to Sunday, with guided tours at 11 a.m. and 2 p.m., and weekend tickets cost more than weekday ones. Mirogoj Cemetery marked its 150th anniversary in 2026 and opens daily, with shorter hours in winter. Zagreb Zoo also opens every day, but its closing time changes, so check its home page first. In the centre, Dolac Market lists stalls from 6:30 a.m. every day, finishing earlier at weekends.",
+      "Breakfast can be a buffet at NRG Restaurant in the Zonar hotel, or something sweet at Amélie on Vlaška, open daily from 8 a.m. Vinodol serves Zagorje štrukli and Zagreb-style schnitzel from noon, while Stari Fijaker on Mesnička cooks traditional dishes and takes online bookings. Pod Zidom buys its produce daily at Dolac and changes its menu with the seasons. For a tasting menu, Noel opens Tuesday to Saturday. Dežman Mini Bar keeps the same days for cocktails, opening at 5 p.m. and closing later from Thursday to Saturday."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair the Museum of Broken Relationships with Lotrščak Tower in the Upper Town, on any day except Monday, when the tower is closed."
+      ],
+      [
+        "A slower morning",
+        "Have coffee at Brokenships Café, open daily from 8 a.m., then browse the stalls at Dolac Market."
+      ],
+      [
+        "Before booking",
+        "Check dates for Zinfandel's and the Esplanade 1925 bar, which plan to close from early January until mid-March 2027, and note that Noel is closed on Sundays and Mondays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Museum of Contemporary Art, Zagreb 360, the Botanical Garden and several restaurants and bakeries could not be read, so their absence says nothing about whether they are open. Pod Zidom and Pupitres do not publish hours on the pages read, and Caffe Bar Boja shows only its parent restaurant's hours. Hours for Dolac Market, Branimirova Market and Lotrščak Tower come from undated official pages. Zagreb Zoo shows different hours on two of its pages. Noel, NRG Restaurant, Caffe Bar Boja and the two Dežman bars were confirmed mainly from current hours, menus or booking pages with a 2026 site footer. Only one bakery could be confirmed.",
+  "injectionLikeText": []
+}

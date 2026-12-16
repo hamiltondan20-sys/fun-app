@@ -24294,4 +24294,120 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 29 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Zagreb, Croatia: source review of 2026-12-16 (docs/content-research/zagreb-2026-12-16.md).
+  {
+    const cityKey = "Zagreb, Croatia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Museum of Broken Relationships","Klovićevi dvori Gallery","Mimara Museum","Archaeological Museum in Zagreb"],
+      bestFirstTimers: ["Lotrščak Tower","Dolac Market","Museum of Broken Relationships","Zagreb City Museum"],
+      bestRestaurants: ["Vinodol","Stari Fijaker","Pod Zidom","Noel"],
+      bestBudget: ["Josip Račić Gallery","Lotrščak Tower","Ethnographic Museum Zagreb","Mirogoj Cemetery"],
+      bestLuxury: ["Noel","Zinfandel's","Esplanade 1925 Lounge & Cocktail Bar"],
+      bestCouples: ["Museum of Broken Relationships","Croatian National Theatre in Zagreb","Pupitres","Meštrović Atelier"],
+      bestKids: ["Zagreb Zoo","Nikola Tesla Technical Museum","Chocolate Museum Zagreb","Museum of Illusions Zagreb"],
+      bestSolo: ["Croatian Museum of Naïve Art","Mimara Museum","Brokenships Café","Branimirova Market"],
+      bestUnique: ["Croatian Museum of Naïve Art","Medvedgrad","Mirogoj Cemetery","Croatian Natural History Museum"],
+      bestBreakfast: ["NRG Restaurant","Le Bistro Esplanade","Amélie (Vlaška 6)"],
+      bestLunch: ["Vinodol","Stari Fijaker","Le Bistro Esplanade","Dolac Market"],
+      bestDinner: ["Noel","Vinodol","Stari Fijaker","Pod Zidom"],
+      bestCocktails: ["Dežman Mini Bar","Skin2Skin Bar","Esplanade 1925 Lounge & Cocktail Bar","Caffe Bar Boja"],
+      bestBakeries: ["Amélie (Vlaška 6)"],
+      bestCoffee: ["Brokenships Café","Dežman Bar","Skin2Skin Bar","Caffe Bar Boja"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Museum of Broken Relationships": "Museum of Broken Relationships Cirila i Metoda 2 Zagreb",
+      "Klovićevi dvori Gallery": "Klovicevi dvori Gallery Jezuitski trg 4 Zagreb",
+      "Mimara Museum": "Mimara Museum Rooseveltov trg 5 Zagreb",
+      "Archaeological Museum in Zagreb": "Archaeological Museum Trg Nikole Subica Zrinskog 19 Zagreb",
+      "Lotrščak Tower": "Lotrscak Tower Strossmayerovo setaliste 9 Zagreb",
+      "Dolac Market": "Dolac Market Dolac 2 Zagreb",
+      "Zagreb City Museum": "Zagreb City Museum Opaticka 20 Zagreb",
+      "Vinodol": "Vinodol Teslina 10 Zagreb",
+      "Stari Fijaker": "Stari Fijaker Mesnicka 6 Zagreb",
+      "Pod Zidom": "Pod Zidom Bistro Pod zidom 5 Zagreb",
+      "Noel": "Noel Popa Dukljanina 1 Zagreb",
+      "Josip Račić Gallery": "Josip Racic Gallery Margaretska 3 Zagreb",
+      "Ethnographic Museum Zagreb": "Ethnographic Museum Trg Mazuranica 14 Zagreb",
+      "Mirogoj Cemetery": "Mirogoj Cemetery Aleja Hermana Bollea 27 Zagreb",
+      "Zinfandel's": "Zinfandels Esplanade Mihanoviceva 1 Zagreb",
+      "Esplanade 1925 Lounge & Cocktail Bar": "Esplanade 1925 Bar Mihanoviceva 1 Zagreb",
+      "Croatian National Theatre in Zagreb": "Croatian National Theatre Trg Republike Hrvatske 15 Zagreb",
+      "Pupitres": "Pupitres Wine Bar Meduliceva 12 Zagreb",
+      "Meštrović Atelier": "Mestrovic Atelier Mletacka 8 Zagreb",
+      "Zagreb Zoo": "Zagreb Zoo Fakultetsko dobro 1 Zagreb",
+      "Nikola Tesla Technical Museum": "Nikola Tesla Technical Museum Savska cesta 18 Zagreb",
+      "Chocolate Museum Zagreb": "Chocolate Museum Gunduliceva 26 Zagreb",
+      "Museum of Illusions Zagreb": "Museum of Illusions Ilica 72 Zagreb",
+      "Croatian Museum of Naïve Art": "Croatian Museum of Naive Art Cirila i Metoda 3 Zagreb",
+      "Brokenships Café": "Brokenships Cafe Cirila i Metoda 2 Zagreb",
+      "Branimirova Market": "Branimirova Market Kneza Branimira 67 Zagreb",
+      "Medvedgrad": "Medvedgrad Visitor Centre Himper 16 Zagreb",
+      "Croatian Natural History Museum": "Croatian Natural History Museum Demetrova 1 Zagreb",
+      "NRG Restaurant": "NRG Restaurant Zonar Trg Kresimira Cosica 9 Zagreb",
+      "Le Bistro Esplanade": "Le Bistro Esplanade Mihanoviceva 1 Zagreb",
+      "Amélie (Vlaška 6)": "Amelie Vlaska 6 Zagreb",
+      "Dežman Mini Bar": "Dezman Mini Bar Dezmanova 1 Zagreb",
+      "Skin2Skin Bar": "Skin2Skin Bar Zonar Trg Kresimira Cosica 9 Zagreb",
+      "Caffe Bar Boja": "Caffe Bar Boja Teslina 10 Zagreb",
+      "Dežman Bar": "Dezman Bar Dezmanova 3 Zagreb"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Zagreb" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Upper Town museums, city markets and a hillside castle, with breakfast spots, dinners and cocktail bars checked against their operators' own websites.";
+    cityGuide.highlights = ["Museum of Broken Relationships","Lotrščak Tower","Mimara Museum","Dolac Market"];
+    cityGuide.tip = "Many Zagreb museums close on Mondays, but the Mimara Museum and the Croatian Museum of Naïve Art open that day and close on Sundays instead.";
+    data.destinationFacts[cityKey] = "Many Zagreb museums close on Mondays, but the Mimara Museum and the Croatian Museum of Naïve Art open that day and close on Sundays instead.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Upper Town museums, city markets and a hillside castle, with breakfast spots, dinners and cocktail bars checked against their operators' own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Monday or Sunday",
+        "copy": "The Archaeological, Ethnographic and Nikola Tesla Technical museums close on Mondays, as do Lotrščak Tower and Medvedgrad. The Mimara Museum and the Croatian Museum of Naïve Art close on Sundays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Some desk-only sales",
+        "copy": "Klovićevi dvori Gallery sells tickets only at the gallery, until 6 p.m., and the Mimara sells permanent-collection tickets only at its box office. The Josip Račić Gallery is free."
+      },
+      {
+        "label": "Hotel renovations",
+        "value": "January to March 2027",
+        "copy": "Zinfandel's and the Esplanade 1925 bar both say they will close for renovation from early January until mid-March 2027. Le Bistro, in the same hotel, shows no such notice and asks guests to reserve."
+      },
+      {
+        "label": "Last entry",
+        "value": "Arrive before closing",
+        "copy": "Medvedgrad admits its last visitors at 3 p.m., an hour before it closes. The Chocolate Museum and the Mimara also stop entry an hour before closing, while the Museum of Broken Relationships stops 30 minutes before."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan your museum days around Monday and Sunday closures, and reserve dinner once your sightseeing days are fixed.",
+      intro: [
+        "Start in the Upper Town, where several small museums share a few streets. The Museum of Broken Relationships opens daily, apart from a short list of holidays, and stays open until 9 p.m. from October through May and 10 p.m. from June through September. The Croatian Museum of Naïve Art is at number 3 on the same street and closes on Sundays. Klovićevi dvori Gallery opens Tuesday to Sunday and has the final part of its Vlaho Bukovac series until 14 March 2027. Nearby Lotrščak Tower has a viewpoint and a cannon that fires at noon each day.",
+        "The Mimara Museum reopened in late October 2026 after renovation, with a new permanent display arranged around nature, society and faith. It opens Monday to Saturday and hosts Magna Collectio, an exhibition from the National Museum of Modern Art, until 28 March 2027. The Ethnographic Museum looks at food culture in a show running until 2 May 2027, and closes on Mondays. The Nikola Tesla Technical Museum also closes on Mondays and shuts at 1 p.m. on weekends, so go on a weekday if you want a longer visit.",
+        "For time outdoors, Medvedgrad is a medieval castle on the southern slope of Medvednica. Its visitor centre opens Tuesday to Sunday, with guided tours at 11 a.m. and 2 p.m., and weekend tickets cost more than weekday ones. Mirogoj Cemetery marked its 150th anniversary in 2026 and opens daily, with shorter hours in winter. Zagreb Zoo also opens every day, but its closing time changes, so check its home page first. In the centre, Dolac Market lists stalls from 6:30 a.m. every day, finishing earlier at weekends.",
+        "Breakfast can be a buffet at NRG Restaurant in the Zonar hotel, or something sweet at Amélie on Vlaška, open daily from 8 a.m. Vinodol serves Zagorje štrukli and Zagreb-style schnitzel from noon, while Stari Fijaker on Mesnička cooks traditional dishes and takes online bookings. Pod Zidom buys its produce daily at Dolac and changes its menu with the seasons. For a tasting menu, Noel opens Tuesday to Saturday. Dežman Mini Bar keeps the same days for cocktails, opening at 5 p.m. and closing later from Thursday to Saturday."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair the Museum of Broken Relationships with Lotrščak Tower in the Upper Town, on any day except Monday, when the tower is closed."
+        ],
+        [
+          "A slower morning",
+          "Have coffee at Brokenships Café, open daily from 8 a.m., then browse the stalls at Dolac Market."
+        ],
+        [
+          "Before booking",
+          "Check dates for Zinfandel's and the Esplanade 1925 bar, which plan to close from early January until mid-March 2027, and note that Noel is closed on Sundays and Mondays."
+        ]
+      ],
+      trust: "All 35 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
