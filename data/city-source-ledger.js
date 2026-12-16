@@ -5,6 +5,682 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Sorrento, Italy": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-16",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several sites are undated or old: 'o Parrucchiano La Favorita has a 2020 footer, and L'Antica Trattoria, Da Bob Cook Fish, Soul & Fish and RistoBar La Piazzetta publish hours without a date. MUTA's details come from a city page last updated in April 2025 because the museum's own site does not load over https. Museo Correale's visit page gives a closure from 10 January to 16 March 2027, while an undated notice on its home page says January 6th to April 2nd, so confirm before a winter or early spring visit. Bar Veneruso lists Tuesday as its closing day alongside Monday to Friday hours, and does not explain two other date ranges. The city publishes no opening hours for the churches, cloister or park, and Torre del Saracino, Terrazza Bosquet and Ristorante Tasso show no service hours on the pages read. Hotel Michelangelo's address runs the street number and postcode together, and was read as Corso Italia 275, 80067. Access for people not staying at the hotel is not stated for Il Costiera Bar, the American Bar, MiHo Sky Bar or Vesuvio Panoramic Restaurant. Gelateria Primavera, Teatro Tasso and Ristorante Museo Caruso could not be read, which says nothing about whether they are open.",
+    "sourceUrls": [
+      "docs/content-research/sorrento-2026-12-16.md",
+      "docs/content-research/sorrento-2026-12-16.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Sorrento beach or shoreline day",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sorrento shoreline or waterfront walk",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or coastal outing near Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Italy",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Sorrento beach or shoreline day and A water-based outing near Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Sorrento beach or shoreline day",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Italy",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Sorrento beach or shoreline day",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Sorrento beach or shoreline day",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Sorrento beach or shoreline day and A water-based outing near Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Italy near A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Sorrento beach or shoreline day",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fauno Bar",
+        "url": "https://www.faunobar.it/en/index",
+        "checkedOn": "2026-12-16",
+        "reason": "address published, but no hours, booking or dated content to show current operation"
+      },
+      {
+        "name": "Trattoria Da Emilia",
+        "url": "https://www.daemilia.it",
+        "checkedOn": "2026-12-16",
+        "reason": "address published, but no hours, booking or dated content found"
+      },
+      {
+        "name": "Ristorante Donna Sofia",
+        "url": "https://www.ristorantedonnasofia.com/en/",
+        "checkedOn": "2026-12-16",
+        "reason": "address and booking link published, but no hours or dated content found"
+      },
+      {
+        "name": "Inn Bufalito",
+        "url": "https://www.innbufalito.it",
+        "checkedOn": "2026-12-16",
+        "reason": "address and telephone published, but no hours or dated content found"
+      },
+      {
+        "name": "Ristorante Bagni Sant'Anna",
+        "url": "https://www.ristorantebagnisantanna.com/contacts/?lang=en",
+        "checkedOn": "2026-12-16",
+        "reason": "only an old page was readable (copyright 2015-2018); no current evidence"
+      },
+      {
+        "name": "D'Anton Design & Bistrot",
+        "url": "https://www.dantonsorrento.com/it/contatti",
+        "checkedOn": "2026-12-16",
+        "reason": "address published, but no hours, menu or dated content found"
+      },
+      {
+        "name": "Café Latino",
+        "url": "https://www.cafelatinosorrento.it/en/",
+        "checkedOn": "2026-12-16",
+        "reason": "address published, but no hours, season or dated content found"
+      },
+      {
+        "name": "Bougainvillea",
+        "url": "https://www.bougainvillea.it/en/cakes.html",
+        "checkedOn": "2026-12-16",
+        "reason": "address published, but no hours or current content found"
+      },
+      {
+        "name": "Ristorante Museo Caruso",
+        "url": "https://www.ristorantemuseocaruso.com",
+        "checkedOn": "2026-12-16",
+        "reason": "page returned only a title, nothing readable"
+      },
+      {
+        "name": "Gelateria Primavera",
+        "url": "https://www.primaverasorrento.it",
+        "checkedOn": "2026-12-16",
+        "reason": "website certificate has expired"
+      },
+      {
+        "name": "Raki",
+        "url": "https://www.raki.it",
+        "checkedOn": "2026-12-16",
+        "reason": "no official website found; the one address tried, raki.it, had a certificate error and was not confirmed as theirs"
+      },
+      {
+        "name": "Bagni Delfino",
+        "url": "https://www.bagnidelfino.it",
+        "checkedOn": "2026-12-16",
+        "reason": "guessed website address refused the connection"
+      },
+      {
+        "name": "Accanto",
+        "url": "https://www.accantosorrento.com",
+        "checkedOn": "2026-12-16",
+        "reason": "page could not be read: the fetch tool's domain safety check was rate-limited; not evidence of closure"
+      },
+      {
+        "name": "Leonelli's Beach",
+        "url": "https://www.leonellisbeach.com/en/",
+        "checkedOn": "2026-12-16",
+        "reason": "location published, but no season, hours or dated content found"
+      },
+      {
+        "name": "Bagni Salvatore",
+        "url": "https://www.bagnisalvatore.com",
+        "checkedOn": "2026-12-16",
+        "reason": "location published, but no season, hours or dated content found on the page read"
+      },
+      {
+        "name": "Marameo Beach Club",
+        "url": "https://www.marameobeach.com",
+        "checkedOn": "2026-12-16",
+        "reason": "seasonal (\"Aperto da Aprile ad Ottobre\") with no dated 2026 content; booking page could not be checked"
+      },
+      {
+        "name": "Sorrento Experience (multimedia museum)",
+        "url": "https://www.sorrentomusei.it",
+        "checkedOn": "2026-12-16",
+        "reason": "named on the Sorrento Musei site, but no official page with its address was found"
+      },
+      {
+        "name": "Teatro Tasso",
+        "url": "https://www.teatrotasso.com",
+        "checkedOn": "2026-12-16",
+        "reason": "own site refused automated reading (403)"
+      },
+      {
+        "name": "Sedile Dominova",
+        "url": "https://www.comune.sorrento.na.it/it/sezione/cultura-e-turismo/page/il-centro-antico-della-citta-di-sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "described on a city page, but no street address published there"
+      },
+      {
+        "name": "Vallone dei Mulini",
+        "url": "https://www.comune.sorrento.na.it/it/sezione/cultura-e-turismo/page/il-centro-antico-della-citta-di-sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "described on a city page, but no street address published there"
+      },
+      {
+        "name": "Vista Skybar",
+        "url": "https://www.mediterraneosorrento.com/vista-sky-bar-rooftop-cocktail-bar-sorrento",
+        "checkedOn": "2026-12-16",
+        "reason": "out of season: its own page says open from April to October"
+      },
+      {
+        "name": "Terrazza Mediterraneo",
+        "url": "https://www.mediterraneosorrento.com/restaurants-and-bars",
+        "checkedOn": "2026-12-16",
+        "reason": "out of season: its own site offers it during the warmer months"
+      }
+    ],
+    "placeSources": {
+      "Museo Correale di Terranova": {
+        "url": "https://www.museocorreale.it/visita-il-museo/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The visit page announces a closure \"dal 10 gennaio al 16 marzo 2027\" and the news page has entries dated up to December 7, 2026. Adult ticket € 15; address read on the museum's home page."
+      },
+      "MUTA - Museobottega della Tarsialignea": {
+        "url": "https://www.comune.sorrento.na.it/it/luoghi/museo-bottega-della-tarsia-lignea",
+        "sourceType": "official public body (Comune di Sorrento)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The city page lists it as open to visitors, and the Sorrento Musei site (https://www.sorrentomusei.it) currently sells it as one of \"3 esperienze\" in a 180-day carnet. The museum's own site redirects to http, so it was not read."
+      },
+      "Villa Fiorentino": {
+        "url": "https://www.fondazionesorrento.com",
+        "sourceType": "operator's own site (Fondazione Sorrento)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "\"Maestri del Presepe 2026\" is listed for 1 December 2026 to 10 January 2027, ticket €2. Permanent displays of the Salierno Carillon Collection and Sorrentine inlay are also listed. One event listing gives number 51 instead of 53."
+      },
+      "Chiostro di San Francesco": {
+        "url": "https://www.comune.sorrento.na.it/it/luoghi/chiostro-di-san-francesco",
+        "sourceType": "official public body (Comune di Sorrento)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The city's Christmas 2026 programme placed the Fiera di Natale here on 4-8 December 2026. The place page lists access as \"libero\"."
+      },
+      "Villa Comunale": {
+        "url": "https://www.comune.sorrento.na.it/it/luoghi/villa-comunale",
+        "sourceType": "official public body (Comune di Sorrento)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "City park page, updated 21/11/2025, lists access as \"Libero\" and describes \"Un'autentica terrazza sul mare\". No dated 2026 notice was found."
+      },
+      "Cattedrale dei Santi Filippo e Giacomo": {
+        "url": "https://www.comune.sorrento.na.it/it/luoghi/cattedrale-dei-ss-filippo-e-giacomo",
+        "sourceType": "official public body (Comune di Sorrento)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The city's Christmas 2026 programme lists a cathedral choir concert here on 26 December 2026. The place page lists access as \"Libera\"."
+      },
+      "Basilica di Sant'Antonino": {
+        "url": "https://www.comune.sorrento.na.it/it/luoghi/la-basilica-di-sant-antonino",
+        "sourceType": "official public body (Comune di Sorrento)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The city page lists \"Accesso libero\" and describes the crypt and a sacristy that serves as a small museum. Page last updated 30/04/2025; no dated 2026 notice was found."
+      },
+      "Piazza Tasso": {
+        "url": "https://www.comune.sorrento.na.it/it/luoghi/piazza-tasso",
+        "sourceType": "official public body (Comune di Sorrento)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The city page calls it \"la piazza principale di Sorrento\" with \"Accesso libero\". The Christmas 2026 programme schedules events here in December 2026."
+      },
+      "I Giardini di Cataldo": {
+        "url": "https://www.igiardinidicataldo.it/it/cms/2/visita-nostro-giardino",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The site takes requests for guided visits (\"Prenota la tua visita guidata\") with tastings of citrus and products made from it. No dated 2026 content was found."
+      },
+      "Limonoro": {
+        "url": "https://www.limonorosorrento.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current Christmas notice: \"ORDERS FROM DEC 14 MAY NOT ARRIVE BY CHRISTMAS\", with new products added in 2026. The shop invites you to \"Come visit us in Sorrento\"."
+      },
+      "Il Buco": {
+        "url": "https://www.ilbucoristorante.it",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The site links a \"Menu 2026\", shows \"© 2026 Il Buco\" and takes table requests that the restaurant confirms by contacting you."
+      },
+      "Torre del Saracino": {
+        "url": "https://www.torredelsaracino.it",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The site carries \"il Menu 2026\", a \"© 2026\" footer and an online booking link. Hotel Bellevue Syrene, at the same address, also links to it."
+      },
+      "Terrazza Bosquet": {
+        "url": "https://terrazzabosquet.exvitt.it",
+        "sourceType": "operator's own site (Grand Hotel Excelsior Vittoria)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The page shows a \"1 Michelin Star 2026\" badge and takes reservations. \"Smart casual attire is requested\"; sports shoes and Bermuda shorts are not allowed."
+      },
+      "La Pergola at Bellevue Syrene": {
+        "url": "https://www.bellevue.it/ristorante-sorrento",
+        "sourceType": "operator's own site (Hotel Bellevue Syrene)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The hotel site runs an offer \"Dal 12 Ottobre al 30 Dicembre 2026\" and takes table bookings. Its breakfast page says people not staying at the hotel can book breakfast."
+      },
+      "Il Costiera Bar": {
+        "url": "https://www.bellevue.it/costiera-cocktail-bar",
+        "sourceType": "operator's own site (Hotel Bellevue Syrene)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The bar page says \"Sempre aperto\" and has a table booking link; the hotel site carries an offer running to 30 December 2026. Access for people not staying is not stated."
+      },
+      "Ristorante Tasso": {
+        "url": "https://www.ristorantetasso.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The site publishes a \"Capodanno 2027\" menu at €160 per person and has a booking page. It also offers a one-day pizza school."
+      },
+      "Bar Veneruso": {
+        "url": "https://www.barveneruso.it/contatti/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The home page feed shows posts tagged #natale2026 and new panettoni. It describes itself as \"Pasticceria, ristorazione, gelateria, caffetteria e cocktail bar\"."
+      },
+      "Gelateria David": {
+        "url": "https://www.gelateriadavidsorrento.it/come-raggiungere-gelateria-david-sorrento.php",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The site shows \"© 2004 - 2026\" and takes bookings for a daily Gelato Class \"della durata di circa 45 minuti\"."
+      },
+      "RistoBar La Piazzetta": {
+        "url": "https://www.lapiazzettasorrento.it/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The site publishes opening hours and describes breakfast, home-style Campanian cooking, pastries and evening drinks. The page is undated."
+      },
+      "L'Antica Trattoria": {
+        "url": "https://www.lanticatrattoria.com/newsite/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The site publishes hours for all seven days and links to online booking. No dated 2026 content was found."
+      },
+      "'o Parrucchiano La Favorita": {
+        "url": "https://www.parrucchiano.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "A notice says tables can be booked only by telephone, \"max 15 days before\". The footer is dated 2020 and no 2026 content was found."
+      },
+      "Da Bob Cook Fish": {
+        "url": "https://www.dabobcookfish.com/en/contatti/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The contact page publishes service hours \"with a weekly closing day on Tuesday\". Ristorante Tasso's current site lists it as a sister restaurant."
+      },
+      "Soul & Fish": {
+        "url": "https://www.soulandfish.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The site has a live \"BOOK NOW\" link and publishes daily service hours. No season or dated 2026 content was found."
+      },
+      "Vesuvio Panoramic Restaurant": {
+        "url": "https://www.mediterraneosorrento.com/restaurants-and-bars",
+        "sourceType": "operator's own site (Hotel Mediterraneo)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The page links a summer 2026 menu file and says dinner needs a reservation. Access for people not staying is not stated."
+      },
+      "American Bar at Hotel Antiche Mura": {
+        "url": "https://www.hotelantichemura.com/en/services",
+        "sourceType": "operator's own site (Hotel Antiche Mura)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The services page says the lobby bar is \"open from 4 pm until midnight\", and the hotel's booking form accepts December 2026 dates. Access for people not staying is not stated."
+      },
+      "MiHo Sky Bar": {
+        "url": "https://www.michelangelosorrento.com/en/miho-sky-bar-sorrento-solarium",
+        "sourceType": "operator's own site (Hotel Michelangelo)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The page describes the rooftop bar and solarium as \"open from morning until sunset\", and the hotel's booking form accepts December 2026 dates. Season and access for people not staying are not stated."
+      },
+      "Tirabusciò Cooking School": {
+        "url": "https://tirabusciosorrento.com/en/cooking-school",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Bookable classes with prices and instant confirmation, under a \"© 2026\" footer. The Pizza Masterclass is listed at 60 EUR for 2 hours."
+      },
+      "L'Accademia Cooking Class & Pizza School": {
+        "url": "https://www.cookingclassorrento.com/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The site has a \"Book Now\" link for cooking, pizza and wine sessions, with images uploaded in 2026. Cooking and pizza sessions last \"between 2 and 3 hours\"."
+      }
+    }
+  },
   "Zagreb, Croatia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-16",

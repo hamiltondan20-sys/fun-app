@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 231.
+- Source-verified (complete dated evidence format): 232.
 - Classifier-passed (published, not fully documented in that format): 60.
-- Held back: 218.
-- Published destinations: 291; country hubs: 20; sitemap URLs: 320.
+- Held back: 217.
+- Published destinations: 292; country hubs: 20; sitemap URLs: 321.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -459,7 +459,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Sitges, Spain | sitges | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Sofia, Bulgaria | sofia | source-verified | source-checked | 27 | 39 | 15 | 15 | None |
 | Solovetsky Islands, Russia | solovetsky-islands | held-back | not-reviewed | 0 | 3 | 15 | 3 | has 3 named places across 3 categories; needs at least 5 named places across 3 categories |
-| Sorrento, Italy | sorrento | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Sorrento, Italy | sorrento | source-verified | source-checked | 28 | 48 | 15 | 15 | None |
 | Split, Croatia | split | source-verified | source-checked | 23 | 40 | 15 | 14 | None |
 | Stavanger, Norway | stavanger | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Stellenbosch, South Africa | stellenbosch | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |

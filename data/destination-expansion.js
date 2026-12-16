@@ -24410,4 +24410,113 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 35 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Sorrento, Italy: source review of 2026-12-16 (docs/content-research/sorrento-2026-12-16.md).
+  {
+    const cityKey = "Sorrento, Italy";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Museo Correale di Terranova","Chiostro di San Francesco","Villa Comunale","Villa Fiorentino"],
+      bestFirstTimers: ["Piazza Tasso","Villa Comunale","Museo Correale di Terranova","Cattedrale dei Santi Filippo e Giacomo"],
+      bestRestaurants: ["Il Buco","Torre del Saracino","Terrazza Bosquet","L'Antica Trattoria"],
+      bestBudget: ["Villa Comunale","Chiostro di San Francesco","Basilica di Sant'Antonino","RistoBar La Piazzetta"],
+      bestLuxury: ["Terrazza Bosquet","Torre del Saracino","La Pergola at Bellevue Syrene","Il Costiera Bar"],
+      bestCouples: ["Villa Comunale","Terrazza Bosquet","I Giardini di Cataldo"],
+      bestKids: ["Gelateria David","Tirabusciò Cooking School","Ristorante Tasso","Villa Comunale"],
+      bestSolo: ["MUTA - Museobottega della Tarsialignea","Cattedrale dei Santi Filippo e Giacomo","Basilica di Sant'Antonino","RistoBar La Piazzetta"],
+      bestUnique: ["MUTA - Museobottega della Tarsialignea","I Giardini di Cataldo","L'Accademia Cooking Class & Pizza School","Limonoro"],
+      bestBreakfast: ["La Pergola at Bellevue Syrene","RistoBar La Piazzetta","Vesuvio Panoramic Restaurant","Bar Veneruso"],
+      bestLunch: ["Il Buco","'o Parrucchiano La Favorita","Da Bob Cook Fish","Soul & Fish"],
+      bestDinner: ["Il Buco","L'Antica Trattoria","Vesuvio Panoramic Restaurant","Soul & Fish"],
+      bestCocktails: ["Il Costiera Bar","American Bar at Hotel Antiche Mura","MiHo Sky Bar"],
+      bestBakeries: ["Bar Veneruso","RistoBar La Piazzetta"],
+      bestCoffee: ["Bar Veneruso","RistoBar La Piazzetta"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Museo Correale di Terranova": "Museo Correale di Terranova Via Correale 50 Sorrento",
+      "Chiostro di San Francesco": "Chiostro di San Francesco Via San Francesco 12 Sorrento",
+      "Villa Comunale": "Villa Comunale Via San Francesco Sorrento",
+      "Villa Fiorentino": "Villa Fiorentino Corso Italia 53 Sorrento",
+      "Piazza Tasso": "Piazza Tasso Sorrento",
+      "Cattedrale dei Santi Filippo e Giacomo": "Cattedrale dei Santi Filippo e Giacomo Corso Italia Sorrento",
+      "Il Buco": "Il Buco Rampa Marina Piccola 5 Sorrento",
+      "Torre del Saracino": "Torre del Saracino Piazza della Vittoria 5 Sorrento",
+      "Terrazza Bosquet": "Terrazza Bosquet Piazza Tasso 34 Sorrento",
+      "L'Antica Trattoria": "L'Antica Trattoria Via Padre Reginaldo Giuliani 33 Sorrento",
+      "Basilica di Sant'Antonino": "Basilica di Sant'Antonino Piazza Sant'Antonino Sorrento",
+      "RistoBar La Piazzetta": "RistoBar La Piazzetta Corso Italia 317 Sorrento",
+      "La Pergola at Bellevue Syrene": "Bellevue Syrene Piazza della Vittoria 5 Sorrento",
+      "Il Costiera Bar": "Il Costiera Bar Bellevue Syrene Piazza della Vittoria 5 Sorrento",
+      "I Giardini di Cataldo": "I Giardini di Cataldo Via Correale 27 Sorrento",
+      "Gelateria David": "Gelateria David Via Marziale 19 Sorrento",
+      "Tirabusciò Cooking School": "Tirabuscio Cooking School Via Nastro Verde 91 Sorrento",
+      "Ristorante Tasso": "Ristorante Tasso Via Correale 11 Sorrento",
+      "MUTA - Museobottega della Tarsialignea": "Museo della Tarsia Lignea Via San Nicola 28 Sorrento",
+      "L'Accademia Cooking Class & Pizza School": "L'Accademia Cooking Class Via dell'Accademia 6 Sorrento",
+      "Limonoro": "Limonoro Via San Cesareo 49 Sorrento",
+      "Vesuvio Panoramic Restaurant": "Vesuvio Panoramic Restaurant Hotel Mediterraneo Corso Marion Crawford 85 Sant'Agnello",
+      "Bar Veneruso": "Bar Veneruso Corso Italia 43 Sorrento",
+      "'o Parrucchiano La Favorita": "O Parrucchiano La Favorita Corso Italia 71 Sorrento",
+      "Da Bob Cook Fish": "Da Bob Cook Fish Largo Parsano Vecchio 16 Sorrento",
+      "Soul & Fish": "Soul & Fish Via Marina Grande Sorrento",
+      "American Bar at Hotel Antiche Mura": "Hotel Antiche Mura Via Fuorimura 7 Sorrento",
+      "MiHo Sky Bar": "MiHo Sky Bar Hotel Michelangelo Corso Italia 275 Sorrento"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Sorrento" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, churches, a clifftop park and citrus gardens, with breakfasts, dinners and cocktail bars in Sorrento and neighbouring Sant'Agnello checked against official websites.";
+    cityGuide.highlights = ["Museo Correale di Terranova","Chiostro di San Francesco","Villa Comunale","Villa Fiorentino"];
+    cityGuide.tip = "Museo Correale closes on Mondays, Bar Veneruso and Da Bob Cook Fish on Tuesdays, and Il Buco and Gelateria David on Wednesdays, so match your meals and museum visit to the day.";
+    data.destinationFacts[cityKey] = "Museo Correale closes on Mondays, Bar Veneruso and Da Bob Cook Fish on Tuesdays, and Il Buco and Gelateria David on Wednesdays, so match your meals and museum visit to the day.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, churches, a clifftop park and citrus gardens, with breakfasts, dinners and cocktail bars in Sorrento and neighbouring Sant'Agnello checked against official websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Monday to Wednesday vary",
+        "copy": "Museo Correale is closed on Mondays. Bar Veneruso and Da Bob Cook Fish list Tuesday as their closing day, while Il Buco and Gelateria David close on Wednesdays."
+      },
+      {
+        "label": "Seasonal breaks",
+        "value": "Check winter dates",
+        "copy": "Museo Correale says it will be closed from 10 January to 16 March 2027, and Bar Veneruso lists its opening period as 13 February to 6 January."
+      },
+      {
+        "label": "Museum tickets",
+        "value": "€15, or €31 for three",
+        "copy": "Museo Correale lists adult entry at €15 and free entry for children up to age 10, with last entry one hour before closing. The €31 Sorrento Musei ticket covers Museo Correale, MUTA and Sorrento Experience and is valid for 180 days."
+      },
+      {
+        "label": "Tables and dress",
+        "value": "Reserve and dress up",
+        "copy": "Terrazza Bosquet asks for smart casual clothes and does not allow sports shoes or Bermuda shorts. Il Buco contacts you to confirm a table request, and Vesuvio Panoramic Restaurant requires a reservation for dinner."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Put Museo Correale in the morning, leave the free cloister and clifftop park for later in the day, and check weekly closing days before you choose where to eat.",
+      intro: [
+        "Start at Piazza Tasso, which the city describes as Sorrento's main square, named after the poet Torquato Tasso. The Chiostro di San Francesco and the Villa Comunale are both on Via San Francesco, and the city lists free access to each. The cloister was reworked in the 15th century. The Villa Comunale was laid out in the late 1870s on former Franciscan orchards, and looks across the Gulf of Naples to Vesuvius. The Basilica di Sant'Antonino is also free to enter, with a crypt and a sacristy that serves as a small museum.",
+        "Museo Correale di Terranova, on Via Correale, works best as a morning visit. It lists hours of 9:30 to 14:30 from Tuesday to Saturday and 9:00 to 14:00 on Sundays and public holidays, with last entry an hour before closing. It is closed on Mondays, and has announced a winter closure from 10 January to 16 March 2027. For Sorrento's inlaid woodwork, MUTA displays furniture and objects in Palazzo Pomarici Santomasi. Villa Fiorentino, on Corso Italia, also lists a permanent inlay display, alongside the Salierno Carillon Collection.",
+        "For a special dinner, Terrazza Bosquet sits inside the Grand Hotel Excelsior Vittoria and shows a 2026 Michelin star on its website. Torre del Saracino has a 2026 menu and an address on Piazza della Vittoria. Il Buco serves lunch and dinner near Piazza Sant'Antonino, and is closed on Wednesdays. For an earlier start, RistoBar La Piazzetta says it opens at 6:30 every day, and Bellevue Syrene accepts breakfast bookings from people who are not staying at the hotel. Gelateria David runs daily gelato classes of about 45 minutes, although its shop hours show it closed on Wednesdays.",
+        "Citrus and cooking give you two ways to spend a slower few hours. I Giardini di Cataldo takes bookings for guided visits to its citrus orchard, with tastings of fresh fruit, jams and liqueurs. Tirabusciò lists a two-hour pizza class at €60, and L'Accademia runs cooking and pizza sessions lasting two to three hours. In neighbouring Sant'Agnello, Vesuvio Panoramic Restaurant lists breakfast from 7:30 to 10:30 and dinner from 18:30 to 22:15, with a reservation required in the evening."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "See Piazza Tasso, the Chiostro di San Francesco and the Villa Comunale, then give a morning to Museo Correale on any day except Monday."
+        ],
+        [
+          "A slower morning",
+          "Book breakfast at Bellevue Syrene between 7:00 and 10:30, then arrange a guided visit to the citrus orchard at I Giardini di Cataldo."
+        ],
+        [
+          "Before booking",
+          "Check closing days: Monday for Museo Correale, Tuesday for Bar Veneruso and Da Bob Cook Fish, and Wednesday for Il Buco and Gelateria David."
+        ]
+      ],
+      trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
