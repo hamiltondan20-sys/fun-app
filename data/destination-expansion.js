@@ -24962,4 +24962,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Taormina, Italy: source review of 2026-12-16 (docs/content-research/taormina-2026-12-16.md).
+  {
+    const cityKey = "Taormina, Italy";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Teatro Antico di Taormina","Castello di Taormina","Funivia Taormina-Mazzarò","Duomo di Taormina"],
+      bestFirstTimers: ["Teatro Antico di Taormina","Corso Umberto I","Piazza IX Aprile","Funivia Taormina-Mazzarò"],
+      bestRestaurants: ["La Capinera","Kisté","Vineria Modì","Tischi Toschi"],
+      bestBudget: ["Odeon di Taormina","Parco Trevelyan","Santuario Madonna della Rocca","A Vastedda (Taormina)"],
+      bestLuxury: ["La Capinera","Vineria Modì","Kisté"],
+      bestCouples: ["Sky Rooftop","La Capinera","Santuario Madonna della Rocca","Casa Cuseni"],
+      bestKids: ["Funivia Taormina-Mazzarò","Parco Trevelyan","Pizzeria Villa Zuccaro","Bar Capriccio"],
+      bestSolo: ["Casa Cuseni","Museo Archeologico di Naxos","Corso Umberto I","Bar Capriccio"],
+      bestUnique: ["Casa Cuseni","Bar Turrisi","Odeon di Taormina","Museo Archeologico di Naxos"],
+      bestBreakfast: ["Crema e Cioccolato","A Vastedda (Taormina)"],
+      bestLunch: ["Osteria Villa Zuccaro","Trattoria da Nino","Trattoria Tutti Ccà","Ristorante Malvasia"],
+      bestDinner: ["Kisté","La Capinera","Tischi Toschi","Granduca"],
+      bestCocktails: ["Sky Rooftop"],
+      bestBakeries: ["A Vastedda (Taormina)"],
+      bestCoffee: ["Crema e Cioccolato","Bar Capriccio"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Teatro Antico di Taormina": "Teatro Antico di Taormina Via del Teatro Greco 40 Taormina",
+      "Castello di Taormina": "Castello di Taormina Via Madonna della Rocca 9 Taormina",
+      "Funivia Taormina-Mazzarò": "Funivia Taormina Mazzarò Via Nazionale 232 Taormina",
+      "Duomo di Taormina": "Duomo di Taormina Piazza Duomo Taormina",
+      "Corso Umberto I": "Corso Umberto I Taormina",
+      "Piazza IX Aprile": "Piazza IX Aprile Taormina",
+      "La Capinera": "La Capinera Via Nazionale 177 Taormina",
+      "Kisté": "Kisté Via Santa Maria de' Greci Taormina",
+      "Vineria Modì": "Vineria Modì Via Calapitrulli 13 Taormina",
+      "Tischi Toschi": "Tischi Toschi Vico Francesco Paladini 3 Taormina",
+      "Odeon di Taormina": "Odeon di Taormina Via Timeo 31 Taormina",
+      "Parco Trevelyan": "Parco Trevelyan Via Bagnoli Croci Taormina",
+      "Santuario Madonna della Rocca": "Santuario Madonna della Rocca Via Madonna della Rocca Taormina",
+      "A Vastedda (Taormina)": "A Vastedda Viale San Pancrazio 17 Taormina",
+      "Sky Rooftop": "Sky Rooftop Via Tommaso Fazzello 45 Taormina",
+      "Casa Cuseni": "Casa Cuseni Via Leonardo da Vinci 5 Taormina",
+      "Pizzeria Villa Zuccaro": "Pizzeria Villa Zuccaro Piazza Carmine 5 Taormina",
+      "Bar Capriccio": "Bar Capriccio Corso Umberto 85 Taormina",
+      "Museo Archeologico di Naxos": "Museo Archeologico di Naxos Via Schisò Giardini Naxos",
+      "Bar Turrisi": "Bar Turrisi Via Pio IX 19 Castelmola",
+      "Crema e Cioccolato": "Crema e Cioccolato Via Bagnoli Croci 68 Taormina",
+      "Osteria Villa Zuccaro": "Osteria Villa Zuccaro Corso Umberto I 38 Taormina",
+      "Trattoria da Nino": "Trattoria da Nino Via Luigi Pirandello 37 Taormina",
+      "Trattoria Tutti Ccà": "Trattoria Tutti Ccà Via Fratelli Ingegnere 12 Taormina",
+      "Ristorante Malvasia": "Ristorante Malvasia Viale Apollo Arcageta 8 Taormina",
+      "Granduca": "Ristorante Granduca Corso Umberto I 172 Taormina"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Taormina" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "The ancient theatre, hilltop castle, cable car and public gardens, with breakfast stops, Sicilian dinners, a bakery and rooftop drinks checked against official websites.";
+    cityGuide.highlights = ["Teatro Antico di Taormina","Castello di Taormina","Funivia Taormina-Mazzarò","Corso Umberto I"];
+    cityGuide.tip = "Reserve Casa Cuseni before you go, check the archaeological park's notices for current hours and any Isola Bella closure, and note that La Capinera closes on Mondays except in August.";
+    data.destinationFacts[cityKey] = "Reserve Casa Cuseni before you go, check the archaeological park's notices for current hours and any Isola Bella closure, and note that La Capinera closes on Mondays except in August.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "The ancient theatre, hilltop castle, cable car and public gardens, with breakfast stops, Sicilian dinners, a bakery and rooftop drinks checked against official websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check Mondays",
+        "copy": "La Capinera closes on Mondays except in August, and Kisté lists no Monday hours. A Vastedda closes on 25 December, 1 January and Easter Day, and shuts at 13:30 on Sundays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Buy online, reserve Casa Cuseni",
+        "copy": "The archaeological park sells online tickets for Teatro Antico di Taormina, Castello di Taormina and Museo Archeologico di Naxos. Casa Cuseni requires a reservation for museum visits and tours."
+      },
+      {
+        "label": "Restaurant booking",
+        "value": "Deposits and confirmations",
+        "copy": "Vineria Modì asks for a €50 deposit per person to confirm a table. Granduca takes table bookings by phone rather than email, and Osteria Villa Zuccaro bookings count only once staff reply."
+      },
+      {
+        "label": "Cable car",
+        "value": "€8 one way, €15 return",
+        "copy": "Those are the visitor fares published for Funivia Taormina-Mazzarò, which runs every 15 minutes from 08:00 to 20:00 on its winter timetable. Animals must be muzzled and on a lead, though small dogs may travel in a carrier."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Check seasonal closures first, then plan the theatre and old town on foot and reserve Casa Cuseni and dinner ahead.",
+      intro: [
+        "Start with Teatro Antico di Taormina, on Via del Teatro Greco. The archaeological park dates the original building to the 3rd or 2nd century BC, though most of what you see is Roman. From there, Corso Umberto I runs between Porta Messina and Porta Catania, passing the outdoor cafés of Piazza IX Aprile. The Comune says Duomo di Taormina was built around 1400 on the remains of a small church. Odeon di Taormina, a small Roman theatre on Via Timeo, is free to enter and opens from 9:00 until an hour before sunset.",
+        "For height, Castello di Taormina stands on a rocky outcrop almost 400 metres above sea level, and Santuario Madonna della Rocca looks over the town from its own small hill. The park's pages give different castle hours, so check before you climb. Funivia Taormina-Mazzarò links the old town with the shore at Mazzarò. Its operator announced a reopening on 10 December 2026 after replacing the main haulage rope. Isola Bella closed for maintenance in November 2026, so check the archaeological park's notices before you go down to visit it.",
+        "Casa Cuseni suits a slower day. The house museum says it opens every day of the year, but you need a reservation. Guided tours start at 11:00 and last about 60 to 90 minutes, in English from Monday to Friday and in Italian at weekends. Parco Trevelyan, a historic garden on Via Bagnoli Croci, is free during public opening hours. Down in Giardini Naxos, Museo Archeologico di Naxos shows finds from the ancient Greek colony, with stone and lead anchors recovered from the bay displayed in a 16th-century tower.",
+        "Crema e Cioccolato serves breakfasts from cornetti to eggs and pancakes, while A Vastedda opens at 7:30 for bread and focaccia. At lunch, Trattoria da Nino says it opens every day from 12:30. For dinner, La Capinera closes on Mondays except in August, and Kisté lists no Monday hours. Tischi Toschi changes its menu daily and recommends booking because it has few seats. Sky Rooftop lists daily hours from noon to midnight. In Castelmola, Bar Turrisi dates itself to 1947 and sells its own almond wine."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair Teatro Antico di Taormina with a walk along Corso Umberto I to Piazza IX Aprile and the Duomo."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Crema e Cioccolato, then spend time in Parco Trevelyan on the same street."
+        ],
+        [
+          "Before booking",
+          "La Capinera closes on Mondays except in August, Kisté lists no Monday hours, and Casa Cuseni needs a reservation."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

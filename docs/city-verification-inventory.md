@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 236.
+- Source-verified (complete dated evidence format): 237.
 - Classifier-passed (published, not fully documented in that format): 60.
-- Held back: 213.
-- Published destinations: 296; country hubs: 20; sitemap URLs: 325.
+- Held back: 212.
+- Published destinations: 297; country hubs: 20; sitemap URLs: 326.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -476,7 +476,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Taj Mahal, India | taj-mahal | classifier-passed | not-reviewed | 0 | 8 | 15 | 4 | None |
 | Tallinn, Estonia | tallinn | source-verified | source-checked | 30 | 56 | 15 | 15 | None |
 | Tangier, Morocco | tangier | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Taormina, Italy | taormina | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
+| Taormina, Italy | taormina | source-verified | source-checked | 26 | 49 | 15 | 15 | None |
 | Tashkent, Uzbekistan | tashkent | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Tasmania, Australia | tasmania | classifier-passed | not-reviewed | 0 | 5 | 15 | 3 | None |
 | Tbilisi, Georgia | tbilisi | source-verified | source-checked | 25 | 29 | 15 | 12 | None |

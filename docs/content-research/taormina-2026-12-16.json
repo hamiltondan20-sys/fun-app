@@ -1,0 +1,903 @@
+{
+  "city": "Taormina, Italy",
+  "checkedOn": "2026-12-16",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Teatro Antico di Taormina",
+      "kind": "landmark",
+      "url": "https://parchiarcheologici.regione.sicilia.it/naxos-taormina/biglietti/teatro-antico-di-taormina-2/",
+      "sourceType": "official public operator (Parco Archeologico Naxos Taormina, Regione Siciliana)",
+      "address": "Via del Teatro Greco, 40, 98039 Taormina (ME)",
+      "operatingEvidence": "Current ticket page with online purchase and a 13 July 2026 evening-opening note. The park's news page was still being updated in November 2026.",
+      "hours": "Ticket page: 'Tutti i giorni dalle 9.00 alle 19.45 (ultimo ingresso alle 19.00)'. The park's separate timetable gave 9.00-17.45 for 16-31 October and no later dates, so winter closing time is not confirmed.",
+      "confidence": "high"
+    },
+    {
+      "name": "Castello di Taormina",
+      "kind": "landmark",
+      "url": "https://parchiarcheologici.regione.sicilia.it/naxos-taormina/biglietti/castello-di-taormina/",
+      "sourceType": "official public operator (Parco Archeologico Naxos Taormina, Regione Siciliana)",
+      "address": "Via Madonna della Rocca, 9, 98039 Taormina (ME)",
+      "operatingEvidence": "Current ticket page with online purchase: 'Intero EUR 10.00 - Ridotto EUR 5.00'. Comune page for the castle updated 11 May 2026.",
+      "hours": "Ticket page: 'Dalle 10.00 fino al tramonto tutti i giorni dell'anno'. Park timetable: 'Tutti i giorni dalle 9.00 alle 17.00 (ultimo ingresso alle 16.30)'. The two pages disagree.",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo Archeologico di Naxos",
+      "kind": "museum",
+      "url": "https://parchiarcheologici.regione.sicilia.it/naxos-taormina/biglietti/museo-archeologico-di-naxos-2/",
+      "sourceType": "official public operator (Parco Archeologico Naxos Taormina, Regione Siciliana)",
+      "address": "Via Schisò, 98034 Giardini Naxos ME",
+      "operatingEvidence": "Park news dated 18 November 2026 announced a project presentation at the museum on 20 November 2026. Tickets are sold online.",
+      "hours": "Ticket page: 'Tutti i giorni dalle 9.00 alle 19.45 (ultimo ingresso alle 19.00)'. The park's separate timetable gave 9.00-17.45 for 16-31 October and no later dates.",
+      "confidence": "high"
+    },
+    {
+      "name": "Odeon di Taormina",
+      "kind": "landmark",
+      "url": "https://www.comune.taormina.me.it/vivere-il-comune/luoghi/odeon-via-timeo-31-taormina-98039.aspx",
+      "sourceType": "official public body (Comune di Taormina)",
+      "address": "Via Timeo 31, Taormina, 98039",
+      "operatingEvidence": "Comune page updated '11 mag 2026' and gives 'Accesso libero' during public opening hours. The archaeological park lists it as free.",
+      "hours": "Park timetable: 'Dalle 9.00 a un'ora prima del tramonto'",
+      "confidence": "high"
+    },
+    {
+      "name": "Funivia Taormina-Mazzarò",
+      "kind": "scenic",
+      "url": "https://www.asmtaormina.com/funivia-mazzaro-taormina/",
+      "sourceType": "official public operator (ASM Taormina)",
+      "address": "Via Nazionale, 232, 98039 Mazzarò - Taormina (ME) (valley station)",
+      "operatingEvidence": "Operator notice of 9 December 2026 announced reopening on Thursday 10 December 2026 after maintenance that included replacing the main haulage rope.",
+      "hours": "Winter timetable: 'tutti i giorni, dal lunedì alla domenica, dalle ore 08:00 alle ore 20:00, con corse ogni 15 minuti'",
+      "confidence": "high"
+    },
+    {
+      "name": "Casa Cuseni",
+      "kind": "museum",
+      "url": "https://www.casacuseni.it/en/museum/",
+      "sourceType": "operator's own site",
+      "address": "Via Leonardo da Vinci, 5 - 7 98039 Taormina ME - Italy",
+      "operatingEvidence": "Current visit and tour notice: 'The Museum is open all year-round, every day, including holidays.' Reservations are required. Site footer is dated 2025, with no 2026 date shown.",
+      "hours": "Open daily; 'Guided tours take place daily at 11 a.m.'",
+      "confidence": "medium"
+    },
+    {
+      "name": "Parco Trevelyan",
+      "kind": "park",
+      "url": "https://www.comune.taormina.me.it/vivere-il-comune/luoghi/parco-trevelyan-via-bagnoli-croci-taormina-98039.aspx",
+      "sourceType": "official public body (Comune di Taormina)",
+      "address": "Via Bagnoli Croci, Taormina, 98039",
+      "operatingEvidence": "Comune page updated 11 May 2026; access is free during public opening hours.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Duomo di Taormina",
+      "kind": "landmark",
+      "url": "https://www.comune.taormina.me.it/vivere-il-comune/luoghi/il-duomo-piazza-duomo-taormina-98039.aspx",
+      "sourceType": "official public body (Comune di Taormina)",
+      "address": "Piazza Duomo, Taormina, 98039",
+      "operatingEvidence": "Comune page updated 11 May 2026: 'Accesso libero rispettando gli orari di apertura al pubblico'.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Piazza IX Aprile",
+      "kind": "scenic",
+      "url": "https://www.comune.taormina.me.it/vivere-il-comune/luoghi/piazza-ix-aprile-piazza-9-aprile-taormina-98039.aspx",
+      "sourceType": "official public body (Comune di Taormina)",
+      "address": "Piazza 9 Aprile, Taormina, 98039",
+      "operatingEvidence": "Comune page updated 11 May 2026; public square with free access.",
+      "hours": "Public square; no hours published",
+      "confidence": "high"
+    },
+    {
+      "name": "Corso Umberto I",
+      "kind": "landmark",
+      "url": "https://www.comune.taormina.me.it/vivere-il-comune/luoghi/corso-umberto-i-corso-umberto-i-taormina-98039.aspx",
+      "sourceType": "official public body (Comune di Taormina)",
+      "address": "Corso Umberto I, Taormina, 98039",
+      "operatingEvidence": "Comune page updated 11 May 2026 calls it 'la via più importante di Taormina'.",
+      "hours": "Public street; no hours published",
+      "confidence": "high"
+    },
+    {
+      "name": "Santuario Madonna della Rocca",
+      "kind": "scenic",
+      "url": "https://www.comune.taormina.me.it/vivere-il-comune/luoghi/chiesa-santuario-s--maria-della-rocca-via-madonna-della-rocca-taormina-98039.aspx",
+      "sourceType": "official public body (Comune di Taormina)",
+      "address": "Via Madonna della Rocca, Taormina, 98039",
+      "operatingEvidence": "Comune page updated 11 May 2026; free access during public opening hours.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Sky Rooftop",
+      "kind": "bar",
+      "url": "https://www.skybartaormina.com/",
+      "sourceType": "operator's own site",
+      "address": "Ingresso, Via Tommaso Fazzello, 45, 98039 Taormina (ME)",
+      "operatingEvidence": "Footer 'Copyright © 2026', reviews dated April and May 2026 on its own page, and a live reservation link.",
+      "hours": "'Open Daily', 'Noon - Midnight'",
+      "confidence": "high"
+    },
+    {
+      "name": "Kisté",
+      "kind": "meal",
+      "url": "https://www.kiste.it/",
+      "sourceType": "operator's own site",
+      "address": "Via S. Maria dè Greci, 298039 Taormina (as printed; street number and postcode run together)",
+      "operatingEvidence": "Dinner, dessert and vegetarian menus are marked 2026; footer '©2026 Pietro D'Agostino'; online booking is live.",
+      "hours": "Tuesday-Friday 19:00-22:30; Saturday-Sunday 12:30-14:30 and 19:30-22:00; no Monday hours listed",
+      "confidence": "high"
+    },
+    {
+      "name": "La Capinera",
+      "kind": "meal",
+      "url": "https://www.pietrodagostino.it/la-capinera/",
+      "sourceType": "operator's own site",
+      "address": "Via Nazionale, 177, 98039 Taormina mare, Loc. Spisone (ME)",
+      "operatingEvidence": "Menu PDFs dated 2026 and a live 'Prenota ora' booking link.",
+      "hours": "Tuesday-Friday 19:00-22:30; Saturday-Sunday 12:30-14:30 and 19:30-22:30; Monday closed. July: Tuesday-Sunday, dinner only. August: daily, dinner only.",
+      "confidence": "high"
+    },
+    {
+      "name": "Vineria Modì",
+      "kind": "meal",
+      "url": "https://www.vineriamodi.com/",
+      "sourceType": "operator's own site",
+      "address": "Via Calapitrulli, 13 Taormina",
+      "operatingEvidence": "Live booking page with current deposit terms: 'richiediamo un deposito di 50€ a persona per confermare la prenotazione'. No dated 2026 text.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tischi Toschi",
+      "kind": "meal",
+      "url": "https://www.tischitoschitaormina.com/contattaci/",
+      "sourceType": "operator's own site",
+      "address": "Vico Francesco Paladini, 3 - 98039 Taormina",
+      "operatingEvidence": "Site footer '© 2026' and a working reservation form; the home page advises booking ahead because there are few covers.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Osteria Villa Zuccaro",
+      "kind": "meal",
+      "url": "https://www.villazuccaro.com/prenota-osteria/",
+      "sourceType": "operator's own site",
+      "address": "Corso Umberto I, 38, Taormina",
+      "operatingEvidence": "Current hours and a live booking form: a booking is not confirmed until staff reply.",
+      "hours": "Monday-Friday 12:00-23:30; Saturday 12:00-00:00; Sunday 12:00-23:30",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pizzeria Villa Zuccaro",
+      "kind": "meal",
+      "url": "https://www.villazuccaro.com/pizzeria-villa-zuccaro/",
+      "sourceType": "operator's own site",
+      "address": "Piazza Carmine, 5, Taormina",
+      "operatingEvidence": "Current day-by-day hours and reservation contacts; the menu has '40 different flavours' of pizza. No dated 2026 text.",
+      "hours": "Monday, Tuesday, Thursday, Friday and Sunday 12:00-23:30; Wednesday 18:00-23:30; Saturday 12:00-00:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Granduca",
+      "kind": "meal",
+      "url": "https://ristorantegranduca.it/",
+      "sourceType": "operator's own site",
+      "address": "Corso Umberto I, 172, 98039 Taormina (ME)",
+      "operatingEvidence": "Home page advertises a 31 December 2026 dinner and says 'Da sabato 5 dicembre torniamo ad accogliervi!'",
+      "hours": "not published; telephone bookings taken from 12:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Trattoria da Nino",
+      "kind": "meal",
+      "url": "https://trattoriadaninotaormina.com/",
+      "sourceType": "operator's own site",
+      "address": "Via Luigi Pirandello 37 Taormina (ME) Italy",
+      "operatingEvidence": "Current hours notice 'OPEN EVERY DAY' and live WhatsApp booking. No dated 2026 text.",
+      "hours": "'OPEN EVERY DAY 12:30 - 22-30' (as printed)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Trattoria Tutti Ccà",
+      "kind": "meal",
+      "url": "https://www.trattoriatutticcataormina.com/",
+      "sourceType": "operator's own site",
+      "address": "Via Fratelli Ingegnere 12, 98039 Taormina (ME)",
+      "operatingEvidence": "Current hours notice and live booking form: 'Attendi la nostra conferma'. No dated 2026 text.",
+      "hours": "'Aperto tutti i giorni dalle 12:00 alle 00:00'; embedded posts give slightly earlier closing times",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ristorante Malvasia",
+      "kind": "meal",
+      "url": "https://ristorantemalvasiataormina.it/",
+      "sourceType": "operator's own site",
+      "address": "Viale Apollo Arcageta, 8, 98039 Taormina ME",
+      "operatingEvidence": "Current weekly hours and booking contacts; footer '© Copyright 2025'. No dated 2026 text.",
+      "hours": "Monday-Sunday 12:30-14:30 and 18:45-22:30",
+      "confidence": "medium"
+    },
+    {
+      "name": "Crema e Cioccolato",
+      "kind": "cafe",
+      "url": "https://cremaecioccolatotaormina.it/",
+      "sourceType": "operator's own site",
+      "address": "Via Bagnoli Croci, 68, 98039 Taormina ME",
+      "operatingEvidence": "Footer '2026 © CINGARI ANDREA'; site describes current breakfasts with cornetti, eggs, avocado toast and pancakes.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bar Capriccio",
+      "kind": "cafe",
+      "url": "https://barcapricciotaormina.it/",
+      "sourceType": "operator's own site",
+      "address": "Corso Umberto, 85 - 98039 Taormina (ME)",
+      "operatingEvidence": "Footer '© 2026 Bar Capriccio'; site lists gelato, granita, cannoli, arancini and classic coffee.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "A Vastedda (Taormina)",
+      "kind": "bakery",
+      "url": "https://avastedda.it/",
+      "sourceType": "operator's own site",
+      "address": "Viale S. Pancrazio, 17, 98039 Taormina (ME)",
+      "operatingEvidence": "Current hours and holiday-closure notice; footer 'Copyright © 2025'. No dated 2026 text.",
+      "hours": "Monday-Saturday 7:30-21:00; Sunday 7:30-13:30; closed 25 December, 1 January and Easter Day",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bar Turrisi",
+      "kind": "bar",
+      "url": "https://www.turrisibar.it/",
+      "sourceType": "operator's own site",
+      "address": "Via Pio IX, 19 - 98030 Castelmola (ME)",
+      "operatingEvidence": "Footer '©2026 Turrisi & Co. Srl.'; the site sells its almond wine and says 'E' un bar fondato nel 1947'.",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "A market breakfast in Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-first neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local lunch",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic viewpoint or nature day from Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A park, trail, or landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower morning outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional meal near Your main base in Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge, village, or trailhead dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Italy",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A simple lunch between outdoor stops",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A warm drink after a day outside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A meal with a view of the landscape",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short trail or viewpoint near Your main base in Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Low-cost time outdoors near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A picnic or simple local meal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public lookout or scenic drive",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure nature day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private guide for A market breakfast in Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A comfortable stay near Your main base in Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between outdoor highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge or scenic stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A food-first neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first outdoor stop near Your main base in Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly nature outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A wildlife or landscape experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early outdoor start near Your main base in Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet scenic break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal after the day's main outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Italy",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A market breakfast in Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A market breakfast in Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A market breakfast in Taormina and A food-first neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Italy near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A market breakfast in Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Taormina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Isola Bella",
+      "reason": "Official notice: closed from 2 November 2026 until extraordinary maintenance ends, 'prevista entro il 15 dicembre 2026'. No reopening notice found on 16 December 2026.",
+      "url": "https://parchiarcheologici.regione.sicilia.it/naxos-taormina/blog/2026/10/24/parco-archeologico-di-naxos-e-taormina-isola-bella-chiusa-dal-2-novembre-per-lavori-di-manutenzione-straordinaria/"
+    },
+    {
+      "name": "Morgana",
+      "reason": "Operating (footer 2013/2026; 'January to March CLOSED'), but its own site shows no readable street address, only a map link.",
+      "url": "https://www.morganataormina.it/"
+    },
+    {
+      "name": "Principe Cerami and Bar & Chiostro (Four Seasons San Domenico Palace)",
+      "reason": "Official site returned 403 to automated reading.",
+      "url": "https://www.fourseasons.com/taormina/dining/"
+    },
+    {
+      "name": "NH Collection Taormina restaurants",
+      "reason": "Official site returned 403 to automated reading.",
+      "url": "https://www.nh-collection.com/en/hotel/nh-collection-taormina/restaurants"
+    },
+    {
+      "name": "Pasticceria Etna",
+      "reason": "Official site returned 403 to automated reading.",
+      "url": "https://www.pasticceriaetna.com/"
+    },
+    {
+      "name": "Osteria RossoDiVino",
+      "reason": "Official site returned HTTP 520 twice.",
+      "url": "https://www.osteria-rosso-divino.com/"
+    },
+    {
+      "name": "Wunderbar Caffè",
+      "reason": "Official site is a 'New website coming soon' page with no address or hours.",
+      "url": "https://wunderbarcaffe.com/"
+    },
+    {
+      "name": "Pasticceria Minotauro",
+      "reason": "Site carries a 2026 footer but no readable address.",
+      "url": "https://www.pasticceriaminotauro.it/"
+    },
+    {
+      "name": "Pasticceria D'Amore",
+      "reason": "Site carries a 2026 footer but no street address on the pages read.",
+      "url": "https://www.pasticceriadamore.it/contatti/"
+    },
+    {
+      "name": "BamBar",
+      "reason": "Tried a likely domain, which redirects to a hosting placeholder; no official site found.",
+      "url": "https://www.bambar.it/"
+    },
+    {
+      "name": "Osteria Nero d'Avola",
+      "reason": "No official website found; a guessed domain did not resolve.",
+      "url": ""
+    },
+    {
+      "name": "San Michele",
+      "reason": "Hours conflict on its own page ('Monday - Sunday' and 'Closed on Tuesday') and there is no dated text.",
+      "url": "https://www.sanmicheletaormina.it/"
+    },
+    {
+      "name": "Villa Zuccaro cooking classes",
+      "reason": "Page gives only 'Taormina, 98039 Sicily', with no street address.",
+      "url": "https://cookingclassintaormina.it/"
+    },
+    {
+      "name": "Hotel Villa Carlotta (Euphoria and Terrace Bar)",
+      "reason": "Site carries a 2026-27 closure notice as an image; its dates could not be read.",
+      "url": "https://www.hotelvillacarlottataormina.com/"
+    },
+    {
+      "name": "St. George Restaurant (The Ashbee Hotel)",
+      "reason": "No hours, season or dated content; footer is 2021.",
+      "url": "https://www.theashbeehotel.com/"
+    },
+    {
+      "name": "Liolà Risto Bar",
+      "reason": "No hours or dated content; footer is 2023.",
+      "url": "https://liolaristobar.it/"
+    },
+    {
+      "name": "Siciliano Taormina",
+      "reason": "No hours or 2026 content; footer is 2025.",
+      "url": "https://sicilianotaormina.it/"
+    },
+    {
+      "name": "Al Duomo",
+      "reason": "No dated content, and the all-day 08:00-23:59 hours look like a placeholder.",
+      "url": "https://www.alduomotaormina.com/"
+    },
+    {
+      "name": "Arkè Lounge Bar",
+      "reason": "No dated content, and the stated serving times contradict each other.",
+      "url": "https://www.arkeloungebar.it/arke"
+    },
+    {
+      "name": "Bar Timeo",
+      "reason": "hotel page says it is closed until 25 March 2027",
+      "url": "https://www.belmond.com/en/hotels/europe/italy/grand-hotel-timeo-taormina/restaurants-and-bars/modal/bar-timeo"
+    },
+    {
+      "name": "Otto Geleng",
+      "reason": "hotel page says it is closed until 25 March 2027",
+      "url": "https://www.belmond.com/en/hotels/europe/italy/grand-hotel-timeo-taormina/restaurants-and-bars"
+    },
+    {
+      "name": "Laboratorio Pasticceria Roberto",
+      "reason": "own site lists hours for March to September only, none for the current season",
+      "url": "https://www.labpasticceriaroberto.com/contatti"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Teatro Antico di Taormina",
+        "Castello di Taormina",
+        "Funivia Taormina-Mazzarò",
+        "Duomo di Taormina"
+      ],
+      "bestFirstTimers": [
+        "Teatro Antico di Taormina",
+        "Corso Umberto I",
+        "Piazza IX Aprile",
+        "Funivia Taormina-Mazzarò"
+      ],
+      "bestRestaurants": [
+        "La Capinera",
+        "Kisté",
+        "Vineria Modì",
+        "Tischi Toschi"
+      ],
+      "bestBudget": [
+        "Odeon di Taormina",
+        "Parco Trevelyan",
+        "Santuario Madonna della Rocca",
+        "A Vastedda (Taormina)"
+      ],
+      "bestLuxury": [
+        "La Capinera",
+        "Vineria Modì",
+        "Kisté"
+      ],
+      "bestCouples": [
+        "Sky Rooftop",
+        "La Capinera",
+        "Santuario Madonna della Rocca",
+        "Casa Cuseni"
+      ],
+      "bestKids": [
+        "Funivia Taormina-Mazzarò",
+        "Parco Trevelyan",
+        "Pizzeria Villa Zuccaro",
+        "Bar Capriccio"
+      ],
+      "bestSolo": [
+        "Casa Cuseni",
+        "Museo Archeologico di Naxos",
+        "Corso Umberto I",
+        "Bar Capriccio"
+      ],
+      "bestUnique": [
+        "Casa Cuseni",
+        "Bar Turrisi",
+        "Odeon di Taormina",
+        "Museo Archeologico di Naxos"
+      ],
+      "bestBreakfast": [
+        "Crema e Cioccolato",
+        "A Vastedda (Taormina)"
+      ],
+      "bestLunch": [
+        "Osteria Villa Zuccaro",
+        "Trattoria da Nino",
+        "Trattoria Tutti Ccà",
+        "Ristorante Malvasia"
+      ],
+      "bestDinner": [
+        "Kisté",
+        "La Capinera",
+        "Tischi Toschi",
+        "Granduca"
+      ],
+      "bestCocktails": [
+        "Sky Rooftop"
+      ],
+      "bestBakeries": [
+        "A Vastedda (Taormina)"
+      ],
+      "bestCoffee": [
+        "Crema e Cioccolato",
+        "Bar Capriccio"
+      ]
+    },
+    "queries": {
+      "Teatro Antico di Taormina": "Teatro Antico di Taormina Via del Teatro Greco 40 Taormina",
+      "Castello di Taormina": "Castello di Taormina Via Madonna della Rocca 9 Taormina",
+      "Museo Archeologico di Naxos": "Museo Archeologico di Naxos Via Schisò Giardini Naxos",
+      "Odeon di Taormina": "Odeon di Taormina Via Timeo 31 Taormina",
+      "Funivia Taormina-Mazzarò": "Funivia Taormina Mazzarò Via Nazionale 232 Taormina",
+      "Casa Cuseni": "Casa Cuseni Via Leonardo da Vinci 5 Taormina",
+      "Parco Trevelyan": "Parco Trevelyan Via Bagnoli Croci Taormina",
+      "Duomo di Taormina": "Duomo di Taormina Piazza Duomo Taormina",
+      "Piazza IX Aprile": "Piazza IX Aprile Taormina",
+      "Corso Umberto I": "Corso Umberto I Taormina",
+      "Santuario Madonna della Rocca": "Santuario Madonna della Rocca Via Madonna della Rocca Taormina",
+      "Sky Rooftop": "Sky Rooftop Via Tommaso Fazzello 45 Taormina",
+      "Kisté": "Kisté Via Santa Maria de' Greci Taormina",
+      "La Capinera": "La Capinera Via Nazionale 177 Taormina",
+      "Vineria Modì": "Vineria Modì Via Calapitrulli 13 Taormina",
+      "Tischi Toschi": "Tischi Toschi Vico Francesco Paladini 3 Taormina",
+      "Osteria Villa Zuccaro": "Osteria Villa Zuccaro Corso Umberto I 38 Taormina",
+      "Pizzeria Villa Zuccaro": "Pizzeria Villa Zuccaro Piazza Carmine 5 Taormina",
+      "Granduca": "Ristorante Granduca Corso Umberto I 172 Taormina",
+      "Trattoria da Nino": "Trattoria da Nino Via Luigi Pirandello 37 Taormina",
+      "Trattoria Tutti Ccà": "Trattoria Tutti Ccà Via Fratelli Ingegnere 12 Taormina",
+      "Ristorante Malvasia": "Ristorante Malvasia Viale Apollo Arcageta 8 Taormina",
+      "Crema e Cioccolato": "Crema e Cioccolato Via Bagnoli Croci 68 Taormina",
+      "Bar Capriccio": "Bar Capriccio Corso Umberto 85 Taormina",
+      "A Vastedda (Taormina)": "A Vastedda Viale San Pancrazio 17 Taormina",
+      "Bar Turrisi": "Bar Turrisi Via Pio IX 19 Castelmola"
+    },
+    "summary": "The ancient theatre, hilltop castle, cable car and public gardens, with breakfast stops, Sicilian dinners, a bakery and rooftop drinks checked against official websites.",
+    "highlights": [
+      "Teatro Antico di Taormina",
+      "Castello di Taormina",
+      "Funivia Taormina-Mazzarò",
+      "Corso Umberto I"
+    ],
+    "tip": "Reserve Casa Cuseni before you go, check the archaeological park's notices for current hours and any Isola Bella closure, and note that La Capinera closes on Mondays except in August.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Check Mondays",
+        "copy": "La Capinera closes on Mondays except in August, and Kisté lists no Monday hours. A Vastedda closes on 25 December, 1 January and Easter Day, and shuts at 13:30 on Sundays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Buy online, reserve Casa Cuseni",
+        "copy": "The archaeological park sells online tickets for Teatro Antico di Taormina, Castello di Taormina and Museo Archeologico di Naxos. Casa Cuseni requires a reservation for museum visits and tours."
+      },
+      {
+        "label": "Restaurant booking",
+        "value": "Deposits and confirmations",
+        "copy": "Vineria Modì asks for a €50 deposit per person to confirm a table. Granduca takes table bookings by phone rather than email, and Osteria Villa Zuccaro bookings count only once staff reply."
+      },
+      {
+        "label": "Cable car",
+        "value": "€8 one way, €15 return",
+        "copy": "Those are the visitor fares published for Funivia Taormina-Mazzarò, which runs every 15 minutes from 08:00 to 20:00 on its winter timetable. Animals must be muzzled and on a lead, though small dogs may travel in a carrier."
+      }
+    ],
+    "dek": "Check seasonal closures first, then plan the theatre and old town on foot and reserve Casa Cuseni and dinner ahead.",
+    "intro": [
+      "Start with Teatro Antico di Taormina, on Via del Teatro Greco. The archaeological park dates the original building to the 3rd or 2nd century BC, though most of what you see is Roman. From there, Corso Umberto I runs between Porta Messina and Porta Catania, passing the outdoor cafés of Piazza IX Aprile. The Comune says Duomo di Taormina was built around 1400 on the remains of a small church. Odeon di Taormina, a small Roman theatre on Via Timeo, is free to enter and opens from 9:00 until an hour before sunset.",
+      "For height, Castello di Taormina stands on a rocky outcrop almost 400 metres above sea level, and Santuario Madonna della Rocca looks over the town from its own small hill. The park's pages give different castle hours, so check before you climb. Funivia Taormina-Mazzarò links the old town with the shore at Mazzarò. Its operator announced a reopening on 10 December 2026 after replacing the main haulage rope. Isola Bella closed for maintenance in November 2026, so check the archaeological park's notices before you go down to visit it.",
+      "Casa Cuseni suits a slower day. The house museum says it opens every day of the year, but you need a reservation. Guided tours start at 11:00 and last about 60 to 90 minutes, in English from Monday to Friday and in Italian at weekends. Parco Trevelyan, a historic garden on Via Bagnoli Croci, is free during public opening hours. Down in Giardini Naxos, Museo Archeologico di Naxos shows finds from the ancient Greek colony, with stone and lead anchors recovered from the bay displayed in a 16th-century tower.",
+      "Crema e Cioccolato serves breakfasts from cornetti to eggs and pancakes, while A Vastedda opens at 7:30 for bread and focaccia. At lunch, Trattoria da Nino says it opens every day from 12:30. For dinner, La Capinera closes on Mondays except in August, and Kisté lists no Monday hours. Tischi Toschi changes its menu daily and recommends booking because it has few seats. Sky Rooftop lists daily hours from noon to midnight. In Castelmola, Bar Turrisi dates itself to 1947 and sells its own almond wine."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair Teatro Antico di Taormina with a walk along Corso Umberto I to Piazza IX Aprile and the Duomo."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Crema e Cioccolato, then spend time in Parco Trevelyan on the same street."
+      ],
+      [
+        "Before booking",
+        "La Capinera closes on Mondays except in August, Kisté lists no Monday hours, and Casa Cuseni needs a reservation."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and menu details do not guarantee availability. The archaeological park's pages disagree on hours and some ticket prices, and its timetable listed no dates after October, so winter closing times for Teatro Antico di Taormina and Museo Archeologico di Naxos are not confirmed; the two castle timetables also differ. Isola Bella's reopening could not be confirmed. Kisté's street number runs into its postcode on its own site. No opening hours were readable for Parco Trevelyan, Duomo di Taormina, Santuario Madonna della Rocca, Vineria Modì, Tischi Toschi, Granduca, Crema e Cioccolato, Bar Capriccio or Bar Turrisi. Several medium-confidence places show current hours or booking but no dated 2026 text: Casa Cuseni, Vineria Modì, both Villa Zuccaro restaurants, Trattoria da Nino, Trattoria Tutti Ccà, Ristorante Malvasia and A Vastedda. The Four Seasons, NH Collection and Pasticceria Etna sites refused automated reading, and Osteria RossoDiVino's site returned an error.",
+  "injectionLikeText": []
+}
