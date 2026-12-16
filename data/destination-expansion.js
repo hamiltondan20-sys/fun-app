@@ -24519,4 +24519,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Arequipa, Peru: source review of 2026-12-16 (docs/content-research/arequipa-2026-12-16.md).
+  {
+    const cityKey = "Arequipa, Peru";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Monasterio de Santa Catalina","Museo de la Catedral de Arequipa","Mundo Alpaca Arequipa","La Mansión del Fundador"],
+      bestFirstTimers: ["Monasterio de Santa Catalina","Free Walking Tours Peru (Arequipa)","Museo de la Catedral de Arequipa","Colca Trek"],
+      bestRestaurants: ["Chicha Arequipa","Salamanto","Zíngaro Restaurante","Lazos Parrilla"],
+      bestBudget: ["Mundo Alpaca Arequipa","Free Walking Tours Peru (Arequipa)","La Mansión del Fundador","Masamama To-Go"],
+      bestLuxury: ["Salamanto","Chicha Arequipa","Lazos Parrilla"],
+      bestCouples: ["Salamanto","Zíngaro Restaurante","Cafetín at Casona Solar","Museo del Pisco Arequipa"],
+      bestKids: ["Mundo Alpaca Arequipa","Chaqchao (Centro Histórico)","La Mansión del Fundador","Crepisimo"],
+      bestSolo: ["Free Walking Tours Peru (Arequipa)","Kafi Wasi","Centro Cultural Peruano Norteamericano","Chelawasi"],
+      bestUnique: ["Chaqchao (Centro Histórico)","Mundo Alpaca Arequipa","Pablo Tour","Carlos Zárate Aventuras"],
+      bestBreakfast: ["Kafi Wasi","Masamama Bakery & Mill","Crepisimo","Masamama Umacollo"],
+      bestLunch: ["Sambambaia's","Chicha Arequipa","Crepisimo","Lazos Parrilla"],
+      bestDinner: ["Salamanto","Zíngaro Restaurante","Chicha Arequipa","Sambambaia's"],
+      bestCocktails: ["Museo del Pisco Arequipa","Chelawasi","Crepisimo"],
+      bestBakeries: ["Masamama Bakery & Mill","Masamama Umacollo","Masamama To-Go","Cafetería del Monasterio"],
+      bestCoffee: ["Kafi Wasi","Chaqchao (Centro Histórico)","Chaqchao Express (Yanahuara)","Cafetín at Casona Solar"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Monasterio de Santa Catalina": "Monasterio de Santa Catalina Santa Catalina 301 Arequipa",
+      "Museo de la Catedral de Arequipa": "Museo de la Catedral Plaza de Armas Arequipa",
+      "Mundo Alpaca Arequipa": "Mundo Alpaca Av. Juan de la Torre 101 San Lázaro Arequipa",
+      "La Mansión del Fundador": "La Mansión del Fundador Huasacache Vía Paisajista Hunter Arequipa",
+      "Free Walking Tours Peru (Arequipa)": "Free Walking Tours Peru Calle San Francisco 204 Arequipa",
+      "Colca Trek": "Colca Trek Jerusalén 401-B Arequipa",
+      "Chicha Arequipa": "Chicha Calle Santa Catalina 210 Arequipa",
+      "Salamanto": "Salamanto Santa Catalina 213 Arequipa",
+      "Zíngaro Restaurante": "Zíngaro Restaurante San Francisco 309 Arequipa",
+      "Lazos Parrilla": "Lazos Parrilla San Francisco 315 Arequipa",
+      "Masamama To-Go": "Masamama To-Go Misti 415 Yanahuara Arequipa",
+      "Cafetín at Casona Solar": "Casona Solar Calle Consuelo 116 Arequipa",
+      "Museo del Pisco Arequipa": "Museo del Pisco Calle Moral 229 Arequipa",
+      "Chaqchao (Centro Histórico)": "Chaqchao Chocolates Calle Santa Catalina 204 Arequipa",
+      "Crepisimo": "Crepisimo Calle Santa Catalina 208 Arequipa",
+      "Kafi Wasi": "Kafi Wasi Calle Puente Bolognesi 216 Arequipa",
+      "Centro Cultural Peruano Norteamericano": "Centro Cultural Peruano Norteamericano Calle Melgar 109 Arequipa",
+      "Chelawasi": "Chelawasi Campo Redondo 102 San Lázaro Arequipa",
+      "Pablo Tour": "Pablo Tour Jerusalén 400 AB-1 Arequipa",
+      "Carlos Zárate Aventuras": "Carlos Zárate Aventuras Calle Jerusalén 206 Arequipa",
+      "Masamama Bakery & Mill": "Masamama Bakery & Mill Bolívar 107 Cercado Arequipa",
+      "Masamama Umacollo": "Masamama Ballón Farfán 635 Yanahuara Arequipa",
+      "Sambambaia's": "Sambambaia's Luna Pizarro 304 Vallecito Arequipa",
+      "Cafetería del Monasterio": "Cafetería del Monasterio de Santa Catalina Santa Catalina 301 Arequipa",
+      "Chaqchao Express (Yanahuara)": "Chaqchao Express Avenida Ejército 313 Yanahuara Arequipa"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Arequipa" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "A historic monastery, small museums, alpaca textiles and Colca Canyon operators, with bakeries, restaurants and bars checked against their own websites.";
+    cityGuide.highlights = ["Monasterio de Santa Catalina","Museo de la Catedral de Arequipa","Mundo Alpaca Arequipa","La Mansión del Fundador"];
+    cityGuide.tip = "Visit Monasterio de Santa Catalina on a Tuesday or Wednesday if you want a late opening, until 8 pm with last admission at 7 pm, and note that it closes on Good Friday, 25 December and 1 January.";
+    data.destinationFacts[cityKey] = "Visit Monasterio de Santa Catalina on a Tuesday or Wednesday if you want a late opening, until 8 pm with last admission at 7 pm, and note that it closes on Good Friday, 25 December and 1 January.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "A historic monastery, small museums, alpaca textiles and Colca Canyon operators, with bakeries, restaurants and bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check Sundays and holidays",
+        "copy": "Monasterio de Santa Catalina opens daily except Good Friday, 25 December and 1 January. Museo de la Catedral does not list Sunday opening, and its pages disagree about Saturday, so a weekday is the safer choice."
+      },
+      {
+        "label": "Tickets and prices",
+        "value": "S/ 50 at the monastery",
+        "copy": "Monasterio de Santa Catalina lists S/ 50 for adults and S/ 30 for foreign visitors aged 7 to 18, with under-7s free alongside an adult. La Mansión del Fundador lists S/ 17 for adults, and Mundo Alpaca says its visit is at no cost."
+      },
+      {
+        "label": "Booking ahead",
+        "value": "Classes, tours and big cuts",
+        "copy": "Chaqchao accepts only paid reservations for its chocolate class, and in-store booking closes 3 hours before. Lazos Parrilla recommends reserving its largest cuts in advance, while Chelawasi takes walk-ins but says Friday and Saturday nights fill up."
+      },
+      {
+        "label": "House rules",
+        "value": "Pets, tips and age limits",
+        "copy": "Monasterio de Santa Catalina restricts pets, with an exemption for accredited assistance dogs. Free Walking Tours Peru accepts tips in cash only and says its tour is for foreign tourists, and Chelawasi does not sell alcohol to under-18s."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Allow up to two hours for the monastery, eat along Calle Santa Catalina, and set aside at least two days if you want to walk in the Colca Canyon.",
+      intro: [
+        "Start with Monasterio de Santa Catalina, at Santa Catalina 301, two blocks from the Plaza de Armas. The monastery suggests about an hour with a guide, or one and a half to two hours on your own. It opens daily from 9 am to 5 pm and stays open until 8 pm on Tuesdays and Wednesdays, with last admission at 7 pm on those evenings. It closes on Good Friday, 25 December and 1 January. Inside, Cafetería del Monasterio serves traditional desserts made by the nuns, including alfajores and cocadas.",
+        "Museo de la Catedral is on the Plaza de Armas, with its entrance on Calle Santa Catalina. Its visitor page, which carries a 2019 footer, lists 10 am to 4:15 pm from Monday to Saturday, so check before you go. In San Lázaro, Mundo Alpaca has live alpacas and llamas, hand-sorting of fibre, backstrap loom weaving and a pre-Columbian textile museum. At Centro Cultural Peruano Norteamericano on Calle Melgar, an exhibition from the 2026 Málaga Grenet international caricature prize runs from 17 December 2026 to 27 January 2027.",
+        "Calle Santa Catalina makes eating simple. Chicha is at number 210, with a tasting menu alongside its main one, and Salamanto is at 213, open daily from 1 pm to 10 pm. Crepisimo, at 208, lists crêpes filled with ají de gallina as well as a French breakfast. For an earlier start, Kafi Wasi opens at 8 am every day, and Masamama Bakery & Mill opens at 7 am from Monday to Saturday and 7:30 am on Sunday. In the evening, Museo del Pisco pours cocktails on Calle Moral, while Chelawasi has 36 taps of Peruvian craft beer.",
+        "For the mountains and canyon, three operators publish offices on Calle Jerusalén. Colca Trek's two-day trip leaves Arequipa at 7:30 am and includes a walk to Cruz del Cóndor to look for condors. Pablo Tour lists Colca treks of two, three and four days, rates the two-day route moderate, and describes May to November as sunny and dry, with afternoon rain from December to April. Carlos Zárate Aventuras adds climbing and rafting. Closer to town, La Mansión del Fundador in Huasacache opens daily from 9 am to 5 pm, including holidays, with visits limited to two hours."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Walk through Monasterio de Santa Catalina, then join a Free Walking Tours Peru departure from Calle San Francisco 204 at 10:00, 12:30 or 15:00."
+        ],
+        [
+          "A slower morning",
+          "Have coffee at Kafi Wasi, open from 8 am daily, then take the 11 am chocolate class at Chaqchao, which says its Saturday 11 am session may be rescheduled."
+        ],
+        [
+          "Before booking",
+          "Check that your dates avoid the monastery's closures on Good Friday, 25 December and 1 January, and leave at least two days for a Colca trek."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

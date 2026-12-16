@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 232.
+- Source-verified (complete dated evidence format): 233.
 - Classifier-passed (published, not fully documented in that format): 60.
-- Held back: 217.
-- Published destinations: 292; country hubs: 20; sitemap URLs: 321.
+- Held back: 216.
+- Published destinations: 293; country hubs: 20; sitemap URLs: 322.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -54,7 +54,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Antwerp, Belgium | antwerp | source-verified | source-checked | 25 | 50 | 15 | 15 | None |
 | Ao Nang, Thailand | ao-nang | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Aqaba, Jordan | aqaba | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Arequipa, Peru | arequipa | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Arequipa, Peru | arequipa | source-verified | source-checked | 25 | 52 | 15 | 15 | None |
 | Arizona, United States | arizona | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |
 | Arusha, Tanzania | arusha | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Aswan, Egypt | aswan | source-verified | source-checked | 10 | 34 | 13 | 13 | None |

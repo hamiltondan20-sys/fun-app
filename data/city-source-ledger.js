@@ -5,6 +5,301 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Arequipa, Peru": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-16",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Museo Santuarios Andinos and Sonesta could not be read because their sites refused automated access, La Nueva Palomino's site had a certificate error, and El Ekeko's inner pages returned server errors. Hours were not published for Cafetería del Monasterio, Museo del Pisco, Colca Trek, Pablo Tour or Carlos Zárate Aventuras. Mundo Alpaca's and Museo de la Catedral's hours come from pages with older footers (2022 and 2019), and the cathedral museum's Spanish and English pages disagree about Saturday opening. Masamama's pages differ slightly on closing times at two branches. Several restaurant and operator pages are undated and are marked medium confidence. Cafetín at Casona Solar is in a hotel, and its page does not say whether non-guests are admitted. Official Colca fees could not be confirmed.",
+    "sourceUrls": [
+      "docs/content-research/arequipa-2026-12-16.md",
+      "docs/content-research/arequipa-2026-12-16.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "All entries in the input lists (for example 'A scenic viewpoint near Arequipa', 'A simple lunch between outdoor stops', 'Local bakery near Your main base in Arequipa')",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Museo Santuarios Andinos",
+        "url": "https://www.ucsm.edu.pe/museo-santuarios-andinos/",
+        "checkedOn": "2026-12-16",
+        "reason": "Official university site refused automated reading (HTTP 403); not evidence of closure."
+      },
+      {
+        "name": "Museo de Arte Virreinal Santa Teresa",
+        "url": "https://museosantateresa.org/visitanos/",
+        "checkedOn": "2026-12-16",
+        "reason": "Address and hours are published (Calle Melgar 303), but the newest dated page is from March 2023 and the agenda stops in 2019; no evidence of current operation."
+      },
+      {
+        "name": "Zig Zag Restaurant",
+        "url": "https://zigzagrestaurant.com/reservas/",
+        "checkedOn": "2026-12-16",
+        "reason": "Current hours and booking rules are published, but no street address: the site says only that it faces Plaza San Francisco."
+      },
+      {
+        "name": "Tío Darío",
+        "url": "https://tiodario.com/reservas/",
+        "checkedOn": "2026-12-16",
+        "reason": "Current hours and menu are published, but no street address: the site says only that it is a few metres from Yanahuara's plaza."
+      },
+      {
+        "name": "13 Monjas",
+        "url": "https://www.13monjas.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "2026 breakfast menu read, but no street address found on the pages that could be read."
+      },
+      {
+        "name": "La Nueva Palomino",
+        "url": "https://lanuevapalomino.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "Certificate error: the domain's certificate belongs to another host."
+      },
+      {
+        "name": "Picantería La Capitana",
+        "url": "https://picanterialacapitana.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "Address published (Los Arces 209), but the site's only dates are from 2018 and no hours are shown; no evidence of current operation."
+      },
+      {
+        "name": "Palacios Coffee",
+        "url": "https://palacioscoffee.com/contacto/",
+        "checkedOn": "2026-12-16",
+        "reason": "Address published (Av. Lima 201, Vallecito), but no hours, dates or other evidence of current operation."
+      },
+      {
+        "name": "CIRQA",
+        "url": "https://andean.travel/cirqa/kitchen",
+        "checkedOn": "2026-12-16",
+        "reason": "No street address on the pages read, and dining is described as belonging to those staying there."
+      },
+      {
+        "name": "La Ibérica",
+        "url": "https://www.laiberica.com.pe/pages/donde-comprar",
+        "checkedOn": "2026-12-16",
+        "reason": "The store locator did not load, so no Arequipa branch address could be read."
+      },
+      {
+        "name": "María Almenara (Arequipa)",
+        "url": "https://mariaalmenara.pe/",
+        "checkedOn": "2026-12-16",
+        "reason": "No Arequipa branch address could be read on the official site."
+      },
+      {
+        "name": "Giardino Tours",
+        "url": "https://giardinotours.com/contact/",
+        "checkedOn": "2026-12-16",
+        "reason": "The official site gives two different current addresses (Puente Grau 205 and Jerusalén 604-A)."
+      },
+      {
+        "name": "Los Tambos Boutique (Ruphai cafeteria)",
+        "url": "https://lostambos.com.pe/boutique/",
+        "checkedOn": "2026-12-16",
+        "reason": "Address published, but no hours or recent dates, and breakfast is described only as a hotel service."
+      },
+      {
+        "name": "Bar y Restaurant Sillar, Casona Plaza Hotel AQP",
+        "url": "https://www.casonaplazahoteles.com/casona-plaza-hotel-aqp/",
+        "checkedOn": "2026-12-16",
+        "reason": "Only the hotel guests' breakfast times are published, with no dates; no evidence of public restaurant service."
+      },
+      {
+        "name": "El Ekeko",
+        "url": "https://elekeko.pe/mapa-de-sitio/locales/",
+        "checkedOn": "2026-12-16",
+        "reason": "Branch, promotions and contact pages returned a server error (HTTP 500)."
+      },
+      {
+        "name": "Molino de Sabandía",
+        "url": "https://molinodesabandia.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "Connection refused at the candidate address, which was not verified as the official site; not evidence of closure."
+      },
+      {
+        "name": "Las Gringas",
+        "url": "https://lasgringas.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "The candidate address returned nothing readable and was not verified as the official site."
+      },
+      {
+        "name": "Casa Andina Premium Arequipa",
+        "url": "https://www.casa-andina.com/es/destinos/arequipa",
+        "checkedOn": "2026-12-16",
+        "reason": "The chain's pages returned only a title and a contact link; no address or restaurant details readable."
+      },
+      {
+        "name": "Sonesta Hotel Arequipa",
+        "url": "https://www.sonestaarequipa.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "Official site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Casa del Moral",
+        "checkedOn": "2026-12-16",
+        "reason": "No official website found."
+      },
+      {
+        "name": "Cruz del Cóndor viewpoint (Colca)",
+        "checkedOn": "2026-12-16",
+        "reason": "No official Autocolca page found for current access and fees; reached through the confirmed Colca operators instead."
+      }
+    ],
+    "placeSources": {
+      "Monasterio de Santa Catalina": {
+        "url": "https://santacatalina.org.pe/horarios-y-precios",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current hours and ticket page (foreign adults \"S/ 50.00\"), site marked © 2026, and an after-hours theatrical visit listed for 6 November 2026."
+      },
+      "Cafetería del Monasterio": {
+        "url": "https://santacatalina.org.pe/servicios/cafeteria",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Listed as a current visitor service on the monastery's © 2026 site, with \"Postres tradicionales hechos por las monjas\" and a downloadable menu."
+      },
+      "Museo de la Catedral de Arequipa": {
+        "url": "https://museocatedralarequipa.org.pe/visitenos.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Home page carries a 2026 footer and says the museum works \"de lunes a sábado\". The visitor page with the hours has a 2019 footer, and the English home page says Monday through Friday."
+      },
+      "Mundo Alpaca Arequipa": {
+        "url": "https://mundoalpaca.com.pe/mundoalpaca-arequipa",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Operator's branch page publishes daily hours and says visitors take part \"at no cost\". The page footer is dated 2022, so recent operation is not separately dated."
+      },
+      "La Mansión del Fundador": {
+        "url": "https://lamansiondelfundador.com/experiencias",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Publishes a current tariff (tourist visit: adults S/ 17, seniors and children S/ 12) and opening hours that include holidays. The page itself is undated."
+      },
+      "Chaqchao (Centro Histórico)": {
+        "url": "https://www.chaqchao-chocolates.com/workshops",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Bookable bean-to-bar class: \"The class runs at 11am or 2:45pm\", at \"U$35 if you book it online\". Opening hours are published for this branch."
+      },
+      "Chaqchao Express (Yanahuara)": {
+        "url": "https://www.chaqchao-chocolates.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Listed as the second current branch, with its own hours and delivery number."
+      },
+      "Centro Cultural Peruano Norteamericano": {
+        "url": "https://cultural.edu.pe/exposiciones/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Gallery programme lists the \"Gran Premio Internacional de Caricatura Málaga Grenet 2026\" exhibition from 17 December 2026 to 27 January 2027."
+      },
+      "Chicha Arequipa": {
+        "url": "https://chicha.com.pe/arequipa/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Branch page gives hours, a reservations contact and separate food, drinks, wine and tasting menus; notes \"Los horarios pueden variar según la temporada\"."
+      },
+      "Salamanto": {
+        "url": "https://salamanto.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "\"Te esperamos todos los días de 1pm a 10pm\", with an à la carte menu, a tasting menu \"inspirado en ingredientes nativos\" and WhatsApp reservations."
+      },
+      "Crepisimo": {
+        "url": "https://crepisimo.com/contacto-es.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Online reservation form, published hours and a menu of over 100 items including a \"Desayuno francés\"; footer © 2025."
+      },
+      "Zíngaro Restaurante": {
+        "url": "https://www.zingarorestaurante.com/reservas",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Reservations page with weekly hours and a booking link, plus a priced English menu. The pages are undated."
+      },
+      "Lazos Parrilla": {
+        "url": "https://www.lazos-parrilla.com/reservas",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Reservations page with lunch and dinner hours and a priced menu that recommends reserving large cuts in advance. The pages are undated."
+      },
+      "Sambambaia's": {
+        "url": "https://sambambaias.com.pe/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Footer \"© Sambambaia's 2026\"; current hours, a weekday lunch menu, a Sunday buffet and a Monday to Saturday pizza offer are listed."
+      },
+      "Chelawasi": {
+        "url": "https://chelawasi.pe/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Agenda for the week \"14 dic al 20 dic\" on a © 2026 site; 36 taps of Peruvian craft beer plus \"cócteles\"."
+      },
+      "Museo del Pisco Arequipa": {
+        "url": "https://museodelpisco.org/locales/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site marked © 2026 with a \"CARTA 2026\" menu, and Arequipa listed as a current location with online reservations."
+      },
+      "Kafi Wasi": {
+        "url": "https://kafiwasi.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site marked © 2026 with weekly hours, a menu link and barista courses; \"Pasión por el Café de Especialidad\"."
+      },
+      "Masamama Bakery & Mill": {
+        "url": "https://www.masamama.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current branch hours; explains that it mills its own grain (\"Molemos nuestros granos enteros poco tiempo antes de usarlos\"). Footer ©2025; the café page gives a 9:30 pm weekday close instead of 10:00 pm."
+      },
+      "Masamama Umacollo": {
+        "url": "https://www.masamama.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Listed as a current branch with its own hours; footer ©2025. The café page gives an earlier Sunday close of 3:30 pm."
+      },
+      "Masamama To-Go": {
+        "url": "https://www.masamama.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Listed as a current branch with its own hours, consistent across the site's pages; footer ©2025."
+      },
+      "Cafetín at Casona Solar": {
+        "url": "https://casonasolar.com/cafetin",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Hotel site marked © 2026 lists the café's daily hours, coffee \"procedente de la selva\", toasts, and wine on the patios. It does not say whether non-guests are admitted."
+      },
+      "Free Walking Tours Peru (Arequipa)": {
+        "url": "https://freewalkingtoursperu.com/arequipa/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Footer \"Copyright - Free Walking Tours Peru LCC® 2026\" with an online booking form and daily departures."
+      },
+      "Colca Trek": {
+        "url": "https://colcatrek.com.pe/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site marked \"© Copyright 2026\" with a current tour list; the two-day Colca trip starts \"in Arequipa at 7:30am\"."
+      },
+      "Pablo Tour": {
+        "url": "https://pablotour.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Home page marked \"Copyright © 2026\" with two, three and four-day Colca treks listed."
+      },
+      "Carlos Zárate Aventuras": {
+        "url": "https://zarateadventures.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current list of climbing, trekking and rafting trips with seasonal advice and booking contacts. The page text is undated; one image filename carries an April 2026 date."
+      }
+    }
+  },
   "Sorrento, Italy": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-16",

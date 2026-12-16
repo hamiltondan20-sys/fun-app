@@ -1,0 +1,552 @@
+{
+  "city": "Arequipa, Peru",
+  "checkedOn": "2026-12-16",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Monasterio de Santa Catalina",
+      "kind": "landmark",
+      "url": "https://santacatalina.org.pe/horarios-y-precios",
+      "sourceType": "operator's own site",
+      "address": "Santa Catalina 301, Cercado, Arequipa",
+      "operatingEvidence": "Current hours and ticket page (foreign adults \"S/ 50.00\"), site marked © 2026, and an after-hours theatrical visit listed for 6 November 2026.",
+      "hours": "Monday to Sunday 9:00 AM - 5:00 PM; Tuesday and Wednesday 9:00 AM - 8:00 PM (last admission 7:00 PM). Closed Good Friday, 25 December and 1 January.",
+      "confidence": "high"
+    },
+    {
+      "name": "Cafetería del Monasterio",
+      "kind": "cafe",
+      "url": "https://santacatalina.org.pe/servicios/cafeteria",
+      "sourceType": "operator's own site",
+      "address": "Inside the monastery, \"En el corazón del recorrido\"; Santa Catalina 301, Cercado, Arequipa",
+      "operatingEvidence": "Listed as a current visitor service on the monastery's © 2026 site, with \"Postres tradicionales hechos por las monjas\" and a downloadable menu.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Museo de la Catedral de Arequipa",
+      "kind": "museum",
+      "url": "https://museocatedralarequipa.org.pe/visitenos.html",
+      "sourceType": "operator's own site",
+      "address": "Plaza de Armas, Catedral de Arequipa (entrance by the side portal on Calle Santa Catalina)",
+      "operatingEvidence": "Home page carries a 2026 footer and says the museum works \"de lunes a sábado\". The visitor page with the hours has a 2019 footer, and the English home page says Monday through Friday.",
+      "hours": "\"Lunes a sábado de 10 am – 4:15 pm\" (visitor page with a 2019 footer)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mundo Alpaca Arequipa",
+      "kind": "museum",
+      "url": "https://mundoalpaca.com.pe/mundoalpaca-arequipa",
+      "sourceType": "operator's own site",
+      "address": "Av. Juan de la Torre 101 San Lázaro, Cercado, Arequipa",
+      "operatingEvidence": "Operator's branch page publishes daily hours and says visitors take part \"at no cost\". The page footer is dated 2022, so recent operation is not separately dated.",
+      "hours": "\"Monday to Sunday from 9.00 am to 5.30 pm\" (page with a 2022 footer)",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Mansión del Fundador",
+      "kind": "landmark",
+      "url": "https://lamansiondelfundador.com/experiencias",
+      "sourceType": "operator's own site",
+      "address": "Huasacache s/n Vía Paisajista, Hunter, Arequipa - Perú",
+      "operatingEvidence": "Publishes a current tariff (tourist visit: adults S/ 17, seniors and children S/ 12) and opening hours that include holidays. The page itself is undated.",
+      "hours": "Monday to Sunday, 9 am to 5 pm, including holidays",
+      "confidence": "medium"
+    },
+    {
+      "name": "Chaqchao (Centro Histórico)",
+      "kind": "cafe",
+      "url": "https://www.chaqchao-chocolates.com/workshops",
+      "sourceType": "operator's own site",
+      "address": "Calle Santa Catalina 204, Arequipa, Perú",
+      "operatingEvidence": "Bookable bean-to-bar class: \"The class runs at 11am or 2:45pm\", at \"U$35 if you book it online\". Opening hours are published for this branch.",
+      "hours": "Sunday to Thursday from 10am to 11pm; Friday and Saturday from 10am (closing time printed as \"12pm\")",
+      "confidence": "medium"
+    },
+    {
+      "name": "Chaqchao Express (Yanahuara)",
+      "kind": "cafe",
+      "url": "https://www.chaqchao-chocolates.com/",
+      "sourceType": "operator's own site",
+      "address": "Avenida Ejército 313, Yanahuara, Arequipa, Perú",
+      "operatingEvidence": "Listed as the second current branch, with its own hours and delivery number.",
+      "hours": "Monday to Sunday, 8am - 10:30pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Centro Cultural Peruano Norteamericano",
+      "kind": "museum",
+      "url": "https://cultural.edu.pe/exposiciones/",
+      "sourceType": "operator's own site",
+      "address": "Calle Melgar 109 - Arequipa",
+      "operatingEvidence": "Gallery programme lists the \"Gran Premio Internacional de Caricatura Málaga Grenet 2026\" exhibition from 17 December 2026 to 27 January 2027.",
+      "hours": "Gallery: Monday to Friday 8:30 - 19:30; Saturday 14:00 - 19:00 (most recent listing)",
+      "confidence": "high"
+    },
+    {
+      "name": "Alianza Francesa de Arequipa",
+      "kind": "landmark",
+      "url": "https://afarequipa.org.pe/",
+      "sourceType": "operator's own site",
+      "address": "Calle Santa Catalina 208, Arequipa",
+      "operatingEvidence": "December 2026 cultural agenda with dated events, described as \"Cine, conciertos, exposiciones — abierto a la comunidad arequipeña\", and exams scheduled for March 2027.",
+      "hours": "Office: Monday to Friday, 8:30 - 19:00; event times vary",
+      "confidence": "high"
+    },
+    {
+      "name": "Chicha Arequipa",
+      "kind": "meal",
+      "url": "https://chicha.com.pe/arequipa/",
+      "sourceType": "operator's own site",
+      "address": "Calle Santa Catalina 210 Cercado, Arequipa",
+      "operatingEvidence": "Branch page gives hours, a reservations contact and separate food, drinks, wine and tasting menus; notes \"Los horarios pueden variar según la temporada\".",
+      "hours": "Monday to Saturday 12:00 - 22:00; Sunday 12:00 - 20:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Salamanto",
+      "kind": "meal",
+      "url": "https://salamanto.com/",
+      "sourceType": "operator's own site",
+      "address": "Santa Catalina 213, Arequipa, Perú",
+      "operatingEvidence": "\"Te esperamos todos los días de 1pm a 10pm\", with an à la carte menu, a tasting menu \"inspirado en ingredientes nativos\" and WhatsApp reservations.",
+      "hours": "\"Todos los días de 1PM a 10PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Crepisimo",
+      "kind": "meal",
+      "url": "https://crepisimo.com/contacto-es.html",
+      "sourceType": "operator's own site",
+      "address": "Calle Santa Catalina 208, Cercado, Arequipa, Perú",
+      "operatingEvidence": "Online reservation form, published hours and a menu of over 100 items including a \"Desayuno francés\"; footer © 2025.",
+      "hours": "Monday to Saturday 10:00 - 23:00; Sunday 10:00 - 22:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zíngaro Restaurante",
+      "kind": "meal",
+      "url": "https://www.zingarorestaurante.com/reservas",
+      "sourceType": "operator's own site",
+      "address": "San Francisco 309, Arequipa",
+      "operatingEvidence": "Reservations page with weekly hours and a booking link, plus a priced English menu. The pages are undated.",
+      "hours": "Monday to Saturday 12:30 - 22:30; Sunday 12:30 - 21:30",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lazos Parrilla",
+      "kind": "meal",
+      "url": "https://www.lazos-parrilla.com/reservas",
+      "sourceType": "operator's own site",
+      "address": "San Francisco 315, Arequipa",
+      "operatingEvidence": "Reservations page with lunch and dinner hours and a priced menu that recommends reserving large cuts in advance. The pages are undated.",
+      "hours": "Monday to Saturday 1 - 3 pm and 6 - 10:30 pm; Sunday 1 - 4 pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sambambaia's",
+      "kind": "meal",
+      "url": "https://sambambaias.com.pe/",
+      "sourceType": "operator's own site",
+      "address": "Luna Pizarro 304, Vallecito. AREQUIPA – PERÚ",
+      "operatingEvidence": "Footer \"© Sambambaia's 2026\"; current hours, a weekday lunch menu, a Sunday buffet and a Monday to Saturday pizza offer are listed.",
+      "hours": "Monday to Saturday 12:00 - 10:30 PM; Sunday 12:00 - 5:00 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Chelawasi",
+      "kind": "bar",
+      "url": "https://chelawasi.pe/",
+      "sourceType": "operator's own site",
+      "address": "Campo Redondo 102, San Lázaro, Arequipa",
+      "operatingEvidence": "Agenda for the week \"14 dic al 20 dic\" on a © 2026 site; 36 taps of Peruvian craft beer plus \"cócteles\".",
+      "hours": "Monday to Thursday 12:00 - 23:00; Friday and Saturday 13:00 - 01:00; Sunday 14:30 - 22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo del Pisco Arequipa",
+      "kind": "bar",
+      "url": "https://museodelpisco.org/locales/",
+      "sourceType": "operator's own site",
+      "address": "Calle Moral 229, Arequipa",
+      "operatingEvidence": "Site marked © 2026 with a \"CARTA 2026\" menu, and Arequipa listed as a current location with online reservations.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Kafi Wasi",
+      "kind": "cafe",
+      "url": "https://kafiwasi.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle Puente Bolognesi 216, Arequipa",
+      "operatingEvidence": "Site marked © 2026 with weekly hours, a menu link and barista courses; \"Pasión por el Café de Especialidad\".",
+      "hours": "Monday to Saturday 8:00 AM - 9:00 PM; Sunday 8:00 AM - 4:00 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Masamama Bakery & Mill",
+      "kind": "bakery",
+      "url": "https://www.masamama.org/",
+      "sourceType": "operator's own site",
+      "address": "Bolívar 107, Cercado",
+      "operatingEvidence": "Current branch hours; explains that it mills its own grain (\"Molemos nuestros granos enteros poco tiempo antes de usarlos\"). Footer ©2025; the café page gives a 9:30 pm weekday close instead of 10:00 pm.",
+      "hours": "Monday to Saturday 7:00 am - 10:00 pm; Sunday 7:30 am - 8:00 pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Masamama Umacollo",
+      "kind": "bakery",
+      "url": "https://www.masamama.org/",
+      "sourceType": "operator's own site",
+      "address": "Ballón Farfán 635, Yanahuara",
+      "operatingEvidence": "Listed as a current branch with its own hours; footer ©2025. The café page gives an earlier Sunday close of 3:30 pm.",
+      "hours": "Monday to Saturday 7:00 am - 8:00 pm; Sunday 8:30 am - 6:30 pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Masamama To-Go",
+      "kind": "bakery",
+      "url": "https://www.masamama.org/",
+      "sourceType": "operator's own site",
+      "address": "Misti 415, Yanahuara",
+      "operatingEvidence": "Listed as a current branch with its own hours, consistent across the site's pages; footer ©2025.",
+      "hours": "Monday to Saturday 7:00 am - 8:00 pm; Sunday 8:30 am - 3:30 pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cafetín at Casona Solar",
+      "kind": "cafe",
+      "url": "https://casonasolar.com/cafetin",
+      "sourceType": "operator's own site",
+      "address": "Calle Consuelo 116, Cercado, Arequipa, Perú",
+      "operatingEvidence": "Hotel site marked © 2026 lists the café's daily hours, coffee \"procedente de la selva\", toasts, and wine on the patios. It does not say whether non-guests are admitted.",
+      "hours": "Monday to Sunday, 9:00 AM - 10:00 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Free Walking Tours Peru (Arequipa)",
+      "kind": "landmark",
+      "url": "https://freewalkingtoursperu.com/arequipa/",
+      "sourceType": "operator's own site",
+      "address": "Calle San Francisco 204, office 205, second floor",
+      "operatingEvidence": "Footer \"Copyright - Free Walking Tours Peru LCC® 2026\" with an online booking form and daily departures.",
+      "hours": "Daily at 10:00, 12:30 and 15:00; also 17:15 Monday to Saturday; no tours on January 1",
+      "confidence": "high"
+    },
+    {
+      "name": "Colca Trek",
+      "kind": "scenic",
+      "url": "https://colcatrek.com.pe/",
+      "sourceType": "operator's own site",
+      "address": "Jerusalen 401-B Arequipa - Peru",
+      "operatingEvidence": "Site marked \"© Copyright 2026\" with a current tour list; the two-day Colca trip starts \"in Arequipa at 7:30am\".",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Pablo Tour",
+      "kind": "scenic",
+      "url": "https://pablotour.com/",
+      "sourceType": "operator's own site",
+      "address": "Jerusalén Street 400 AB-1, Arequipa, Peru",
+      "operatingEvidence": "Home page marked \"Copyright © 2026\" with two, three and four-day Colca treks listed.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Carlos Zárate Aventuras",
+      "kind": "scenic",
+      "url": "https://zarateadventures.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle Jerusalén #206 Arequipa",
+      "operatingEvidence": "Current list of climbing, trekking and rafting trips with seasonal advice and booking contacts. The page text is undated; one image filename carries an April 2026 date.",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "All entries in the input lists (for example 'A scenic viewpoint near Arequipa', 'A simple lunch between outdoor stops', 'Local bakery near Your main base in Arequipa')",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Museo Santuarios Andinos",
+      "reason": "Official university site refused automated reading (HTTP 403); not evidence of closure.",
+      "url": "https://www.ucsm.edu.pe/museo-santuarios-andinos/"
+    },
+    {
+      "name": "Museo de Arte Virreinal Santa Teresa",
+      "reason": "Address and hours are published (Calle Melgar 303), but the newest dated page is from March 2023 and the agenda stops in 2019; no evidence of current operation.",
+      "url": "https://museosantateresa.org/visitanos/"
+    },
+    {
+      "name": "Zig Zag Restaurant",
+      "reason": "Current hours and booking rules are published, but no street address: the site says only that it faces Plaza San Francisco.",
+      "url": "https://zigzagrestaurant.com/reservas/"
+    },
+    {
+      "name": "Tío Darío",
+      "reason": "Current hours and menu are published, but no street address: the site says only that it is a few metres from Yanahuara's plaza.",
+      "url": "https://tiodario.com/reservas/"
+    },
+    {
+      "name": "13 Monjas",
+      "reason": "2026 breakfast menu read, but no street address found on the pages that could be read.",
+      "url": "https://www.13monjas.com/"
+    },
+    {
+      "name": "La Nueva Palomino",
+      "reason": "Certificate error: the domain's certificate belongs to another host.",
+      "url": "https://lanuevapalomino.com/"
+    },
+    {
+      "name": "Picantería La Capitana",
+      "reason": "Address published (Los Arces 209), but the site's only dates are from 2018 and no hours are shown; no evidence of current operation.",
+      "url": "https://picanterialacapitana.com/"
+    },
+    {
+      "name": "Palacios Coffee",
+      "reason": "Address published (Av. Lima 201, Vallecito), but no hours, dates or other evidence of current operation.",
+      "url": "https://palacioscoffee.com/contacto/"
+    },
+    {
+      "name": "CIRQA",
+      "reason": "No street address on the pages read, and dining is described as belonging to those staying there.",
+      "url": "https://andean.travel/cirqa/kitchen"
+    },
+    {
+      "name": "La Ibérica",
+      "reason": "The store locator did not load, so no Arequipa branch address could be read.",
+      "url": "https://www.laiberica.com.pe/pages/donde-comprar"
+    },
+    {
+      "name": "María Almenara (Arequipa)",
+      "reason": "No Arequipa branch address could be read on the official site.",
+      "url": "https://mariaalmenara.pe/"
+    },
+    {
+      "name": "Giardino Tours",
+      "reason": "The official site gives two different current addresses (Puente Grau 205 and Jerusalén 604-A).",
+      "url": "https://giardinotours.com/contact/"
+    },
+    {
+      "name": "Los Tambos Boutique (Ruphai cafeteria)",
+      "reason": "Address published, but no hours or recent dates, and breakfast is described only as a hotel service.",
+      "url": "https://lostambos.com.pe/boutique/"
+    },
+    {
+      "name": "Bar y Restaurant Sillar, Casona Plaza Hotel AQP",
+      "reason": "Only the hotel guests' breakfast times are published, with no dates; no evidence of public restaurant service.",
+      "url": "https://www.casonaplazahoteles.com/casona-plaza-hotel-aqp/"
+    },
+    {
+      "name": "El Ekeko",
+      "reason": "Branch, promotions and contact pages returned a server error (HTTP 500).",
+      "url": "https://elekeko.pe/mapa-de-sitio/locales/"
+    },
+    {
+      "name": "Molino de Sabandía",
+      "reason": "Connection refused at the candidate address, which was not verified as the official site; not evidence of closure.",
+      "url": "https://molinodesabandia.com/"
+    },
+    {
+      "name": "Las Gringas",
+      "reason": "The candidate address returned nothing readable and was not verified as the official site.",
+      "url": "https://lasgringas.com/"
+    },
+    {
+      "name": "Casa Andina Premium Arequipa",
+      "reason": "The chain's pages returned only a title and a contact link; no address or restaurant details readable.",
+      "url": "https://www.casa-andina.com/es/destinos/arequipa"
+    },
+    {
+      "name": "Sonesta Hotel Arequipa",
+      "reason": "Official site refused automated reading (HTTP 403).",
+      "url": "https://www.sonestaarequipa.com/"
+    },
+    {
+      "name": "Casa del Moral",
+      "reason": "No official website found.",
+      "url": ""
+    },
+    {
+      "name": "Cruz del Cóndor viewpoint (Colca)",
+      "reason": "No official Autocolca page found for current access and fees; reached through the confirmed Colca operators instead.",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Monasterio de Santa Catalina",
+        "Museo de la Catedral de Arequipa",
+        "Mundo Alpaca Arequipa",
+        "La Mansión del Fundador"
+      ],
+      "bestFirstTimers": [
+        "Monasterio de Santa Catalina",
+        "Free Walking Tours Peru (Arequipa)",
+        "Museo de la Catedral de Arequipa",
+        "Colca Trek"
+      ],
+      "bestRestaurants": [
+        "Chicha Arequipa",
+        "Salamanto",
+        "Zíngaro Restaurante",
+        "Lazos Parrilla"
+      ],
+      "bestBudget": [
+        "Mundo Alpaca Arequipa",
+        "Free Walking Tours Peru (Arequipa)",
+        "La Mansión del Fundador",
+        "Masamama To-Go"
+      ],
+      "bestLuxury": [
+        "Salamanto",
+        "Chicha Arequipa",
+        "Lazos Parrilla"
+      ],
+      "bestCouples": [
+        "Salamanto",
+        "Zíngaro Restaurante",
+        "Cafetín at Casona Solar",
+        "Museo del Pisco Arequipa"
+      ],
+      "bestKids": [
+        "Mundo Alpaca Arequipa",
+        "Chaqchao (Centro Histórico)",
+        "La Mansión del Fundador",
+        "Crepisimo"
+      ],
+      "bestSolo": [
+        "Free Walking Tours Peru (Arequipa)",
+        "Kafi Wasi",
+        "Centro Cultural Peruano Norteamericano",
+        "Chelawasi"
+      ],
+      "bestUnique": [
+        "Chaqchao (Centro Histórico)",
+        "Mundo Alpaca Arequipa",
+        "Pablo Tour",
+        "Carlos Zárate Aventuras"
+      ],
+      "bestBreakfast": [
+        "Kafi Wasi",
+        "Masamama Bakery & Mill",
+        "Crepisimo",
+        "Masamama Umacollo"
+      ],
+      "bestLunch": [
+        "Sambambaia's",
+        "Chicha Arequipa",
+        "Crepisimo",
+        "Lazos Parrilla"
+      ],
+      "bestDinner": [
+        "Salamanto",
+        "Zíngaro Restaurante",
+        "Chicha Arequipa",
+        "Sambambaia's"
+      ],
+      "bestCocktails": [
+        "Museo del Pisco Arequipa",
+        "Chelawasi",
+        "Crepisimo"
+      ],
+      "bestBakeries": [
+        "Masamama Bakery & Mill",
+        "Masamama Umacollo",
+        "Masamama To-Go",
+        "Cafetería del Monasterio"
+      ],
+      "bestCoffee": [
+        "Kafi Wasi",
+        "Chaqchao (Centro Histórico)",
+        "Chaqchao Express (Yanahuara)",
+        "Cafetín at Casona Solar"
+      ]
+    },
+    "queries": {
+      "Monasterio de Santa Catalina": "Monasterio de Santa Catalina Santa Catalina 301 Arequipa",
+      "Cafetería del Monasterio": "Cafetería del Monasterio de Santa Catalina Santa Catalina 301 Arequipa",
+      "Museo de la Catedral de Arequipa": "Museo de la Catedral Plaza de Armas Arequipa",
+      "Mundo Alpaca Arequipa": "Mundo Alpaca Av. Juan de la Torre 101 San Lázaro Arequipa",
+      "La Mansión del Fundador": "La Mansión del Fundador Huasacache Vía Paisajista Hunter Arequipa",
+      "Chaqchao (Centro Histórico)": "Chaqchao Chocolates Calle Santa Catalina 204 Arequipa",
+      "Chaqchao Express (Yanahuara)": "Chaqchao Express Avenida Ejército 313 Yanahuara Arequipa",
+      "Centro Cultural Peruano Norteamericano": "Centro Cultural Peruano Norteamericano Calle Melgar 109 Arequipa",
+      "Alianza Francesa de Arequipa": "Alianza Francesa Calle Santa Catalina 208 Arequipa",
+      "Chicha Arequipa": "Chicha Calle Santa Catalina 210 Arequipa",
+      "Salamanto": "Salamanto Santa Catalina 213 Arequipa",
+      "Crepisimo": "Crepisimo Calle Santa Catalina 208 Arequipa",
+      "Zíngaro Restaurante": "Zíngaro Restaurante San Francisco 309 Arequipa",
+      "Lazos Parrilla": "Lazos Parrilla San Francisco 315 Arequipa",
+      "Sambambaia's": "Sambambaia's Luna Pizarro 304 Vallecito Arequipa",
+      "Chelawasi": "Chelawasi Campo Redondo 102 San Lázaro Arequipa",
+      "Museo del Pisco Arequipa": "Museo del Pisco Calle Moral 229 Arequipa",
+      "Kafi Wasi": "Kafi Wasi Calle Puente Bolognesi 216 Arequipa",
+      "Masamama Bakery & Mill": "Masamama Bakery & Mill Bolívar 107 Cercado Arequipa",
+      "Masamama Umacollo": "Masamama Ballón Farfán 635 Yanahuara Arequipa",
+      "Masamama To-Go": "Masamama To-Go Misti 415 Yanahuara Arequipa",
+      "Cafetín at Casona Solar": "Casona Solar Calle Consuelo 116 Arequipa",
+      "Free Walking Tours Peru (Arequipa)": "Free Walking Tours Peru Calle San Francisco 204 Arequipa",
+      "Colca Trek": "Colca Trek Jerusalén 401-B Arequipa",
+      "Pablo Tour": "Pablo Tour Jerusalén 400 AB-1 Arequipa",
+      "Carlos Zárate Aventuras": "Carlos Zárate Aventuras Calle Jerusalén 206 Arequipa"
+    },
+    "summary": "A historic monastery, small museums, alpaca textiles and Colca Canyon operators, with bakeries, restaurants and bars checked against their own websites.",
+    "highlights": [
+      "Monasterio de Santa Catalina",
+      "Museo de la Catedral de Arequipa",
+      "Mundo Alpaca Arequipa",
+      "La Mansión del Fundador"
+    ],
+    "tip": "Visit Monasterio de Santa Catalina on a Tuesday or Wednesday if you want a late opening, until 8 pm with last admission at 7 pm, and note that it closes on Good Friday, 25 December and 1 January.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Check Sundays and holidays",
+        "copy": "Monasterio de Santa Catalina opens daily except Good Friday, 25 December and 1 January. Museo de la Catedral does not list Sunday opening, and its pages disagree about Saturday, so a weekday is the safer choice."
+      },
+      {
+        "label": "Tickets and prices",
+        "value": "S/ 50 at the monastery",
+        "copy": "Monasterio de Santa Catalina lists S/ 50 for adults and S/ 30 for foreign visitors aged 7 to 18, with under-7s free alongside an adult. La Mansión del Fundador lists S/ 17 for adults, and Mundo Alpaca says its visit is at no cost."
+      },
+      {
+        "label": "Booking ahead",
+        "value": "Classes, tours and big cuts",
+        "copy": "Chaqchao accepts only paid reservations for its chocolate class, and in-store booking closes 3 hours before. Lazos Parrilla recommends reserving its largest cuts in advance, while Chelawasi takes walk-ins but says Friday and Saturday nights fill up."
+      },
+      {
+        "label": "House rules",
+        "value": "Pets, tips and age limits",
+        "copy": "Monasterio de Santa Catalina restricts pets, with an exemption for accredited assistance dogs. Free Walking Tours Peru accepts tips in cash only and says its tour is for foreign tourists, and Chelawasi does not sell alcohol to under-18s."
+      }
+    ],
+    "dek": "Allow up to two hours for the monastery, eat along Calle Santa Catalina, and set aside at least two days if you want to walk in the Colca Canyon.",
+    "intro": [
+      "Start with Monasterio de Santa Catalina, at Santa Catalina 301, two blocks from the Plaza de Armas. The monastery suggests about an hour with a guide, or one and a half to two hours on your own. It opens daily from 9 am to 5 pm and stays open until 8 pm on Tuesdays and Wednesdays, with last admission at 7 pm on those evenings. It closes on Good Friday, 25 December and 1 January. Inside, Cafetería del Monasterio serves traditional desserts made by the nuns, including alfajores and cocadas.",
+      "Museo de la Catedral is on the Plaza de Armas, with its entrance on Calle Santa Catalina. Its visitor page, which carries a 2019 footer, lists 10 am to 4:15 pm from Monday to Saturday, so check before you go. In San Lázaro, Mundo Alpaca has live alpacas and llamas, hand-sorting of fibre, backstrap loom weaving and a pre-Columbian textile museum. At Centro Cultural Peruano Norteamericano on Calle Melgar, an exhibition from the 2026 Málaga Grenet international caricature prize runs from 17 December 2026 to 27 January 2027.",
+      "Calle Santa Catalina makes eating simple. Chicha is at number 210, with a tasting menu alongside its main one, and Salamanto is at 213, open daily from 1 pm to 10 pm. Crepisimo, at 208, lists crêpes filled with ají de gallina as well as a French breakfast. For an earlier start, Kafi Wasi opens at 8 am every day, and Masamama Bakery & Mill opens at 7 am from Monday to Saturday and 7:30 am on Sunday. In the evening, Museo del Pisco pours cocktails on Calle Moral, while Chelawasi has 36 taps of Peruvian craft beer.",
+      "For the mountains and canyon, three operators publish offices on Calle Jerusalén. Colca Trek's two-day trip leaves Arequipa at 7:30 am and includes a walk to Cruz del Cóndor to look for condors. Pablo Tour lists Colca treks of two, three and four days, rates the two-day route moderate, and describes May to November as sunny and dry, with afternoon rain from December to April. Carlos Zárate Aventuras adds climbing and rafting. Closer to town, La Mansión del Fundador in Huasacache opens daily from 9 am to 5 pm, including holidays, with visits limited to two hours."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Walk through Monasterio de Santa Catalina, then join a Free Walking Tours Peru departure from Calle San Francisco 204 at 10:00, 12:30 or 15:00."
+      ],
+      [
+        "A slower morning",
+        "Have coffee at Kafi Wasi, open from 8 am daily, then take the 11 am chocolate class at Chaqchao, which says its Saturday 11 am session may be rescheduled."
+      ],
+      [
+        "Before booking",
+        "Check that your dates avoid the monastery's closures on Good Friday, 25 December and 1 January, and leave at least two days for a Colca trek."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Museo Santuarios Andinos and Sonesta could not be read because their sites refused automated access, La Nueva Palomino's site had a certificate error, and El Ekeko's inner pages returned server errors. Hours were not published for Cafetería del Monasterio, Museo del Pisco, Colca Trek, Pablo Tour or Carlos Zárate Aventuras. Mundo Alpaca's and Museo de la Catedral's hours come from pages with older footers (2022 and 2019), and the cathedral museum's Spanish and English pages disagree about Saturday opening. Masamama's pages differ slightly on closing times at two branches. Several restaurant and operator pages are undated and are marked medium confidence. Cafetín at Casona Solar is in a hotel, and its page does not say whether non-guests are admitted. Official Colca fees could not be confirmed.",
+  "injectionLikeText": []
+}
