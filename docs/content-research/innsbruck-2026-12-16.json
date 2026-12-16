@@ -1,0 +1,989 @@
+{
+  "city": "Innsbruck, Austria",
+  "checkedOn": "2026-12-16",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Hofburg Innsbruck",
+      "kind": "landmark",
+      "url": "https://www.burghauptmannschaft.at/Betriebe/Hofburg-Innsbruck/Museum.html",
+      "sourceType": "official public operator (Burghauptmannschaft Österreich)",
+      "address": "Rennweg 1, 6020 Innsbruck",
+      "operatingEvidence": "Ticket prices valid from 1 January 2026; special exhibition \"Sisi als Medienstar\" runs 24 September 2026 to 10 January 2027. Closed for renovation work 11 January to 7 February 2027.",
+      "hours": "Daily 9:00-17:00; \"Letzter Einlass ist um 16:30 Uhr\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Hofkirche",
+      "kind": "landmark",
+      "url": "https://www.tiroler-landesmuseen.at/haeuser/hofkirche/",
+      "sourceType": "official public operator (Tiroler Landesmuseen)",
+      "address": "Universitätsstraße 2, 6020 Innsbruck",
+      "operatingEvidence": "Visitor page (https://www.tiroler-landesmuseen.at/besuch/) lists special hours from December 2026 to May 2027. Entrance is via the Volkskunstmuseum.",
+      "hours": "Mon-Sat 9-17; Sun and public holidays 12:30-17; last entry 16:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Tiroler Volkskunstmuseum",
+      "kind": "museum",
+      "url": "https://www.tiroler-landesmuseen.at/besuch/",
+      "sourceType": "official public operator (Tiroler Landesmuseen)",
+      "address": "Universitätsstraße 2, 6020 Innsbruck",
+      "operatingEvidence": "Visitor page lists special hours from December 2026 into 2027; the exhibitions page lists an Easter intervention there from 10 February to 4 April 2027. Address read on the operator's contact page.",
+      "hours": "Mon-Sun 9-17; last entry 16:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum im Zeughaus",
+      "kind": "museum",
+      "url": "https://www.tiroler-landesmuseen.at/haeuser/zeughaus-in-innsbruck/",
+      "sourceType": "official public operator (Tiroler Landesmuseen)",
+      "address": "Zeughausgasse 1, 6020 Innsbruck",
+      "operatingEvidence": "Current exhibition \"Schatz Tirol. Gestern. Heute. Morgen.\" and events dated December 2026.",
+      "hours": "Tue-Sun 9-17; closed Mondays",
+      "confidence": "high"
+    },
+    {
+      "name": "Tirol Panorama with Kaiserjägermuseum",
+      "kind": "museum",
+      "url": "https://www.tiroler-landesmuseen.at/haeuser/tirol-panorama-mit-kjm/",
+      "sourceType": "official public operator (Tiroler Landesmuseen)",
+      "address": "Bergisel 1-2, 6020 Innsbruck",
+      "operatingEvidence": "Current exhibitions: \"Jawoll, Bestzeit!\" 4.2.2026-11.7.2027 and \"Spielweisen\" 26.9.2025-31.12.2027.",
+      "hours": "Wed-Mon 9-17; last entry 16:30; closed Tuesdays",
+      "confidence": "high"
+    },
+    {
+      "name": "Golden Roof Museum",
+      "kind": "museum",
+      "url": "https://www.innsbruck.gv.at/en/freizeit/kultur/museen-stadtarchiv/museum-goldenes-dachl",
+      "sourceType": "official public operator (City of Innsbruck)",
+      "address": "Herzog-Friedrich-Straße 15, A-6020 Innsbruck",
+      "operatingEvidence": "Page last updated 16.12.2026, with 2026/27 closure dates and the special exhibition \"What remains?\".",
+      "hours": "May-September 10:00-17:00; October-April Tue-Sun 10:00-17:00, closed Mondays",
+      "confidence": "high"
+    },
+    {
+      "name": "Ambras Castle",
+      "kind": "landmark",
+      "url": "https://www.schlossambras-innsbruck.at/en/visit/",
+      "sourceType": "official public operator (KHM-Museumsverband)",
+      "address": "Schlossstraße 20, 6020 Innsbruck",
+      "operatingEvidence": "From 1 December 2026 admission is \"exclusively during reserved time slots\"; holiday hours listed for 21 December 2026 to 6 January 2027.",
+      "hours": "Daily 10:00-17:00; \"Closed in November\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Café & Bistro Ferdinand",
+      "kind": "cafe",
+      "url": "https://www.schlossambras-innsbruck.at/en/visit/cafe-bistro-ferdinand",
+      "sourceType": "official public operator (KHM-Museumsverband, Ambras Castle)",
+      "address": "Upper Castle, Ambras Castle, Schlossstraße 20, 6020 Innsbruck",
+      "operatingEvidence": "Listed as open alongside the castle on its visitor page, which carries December 2026 notices.",
+      "hours": "\"Daily from 10 am to 5 pm\"; closed in November",
+      "confidence": "high"
+    },
+    {
+      "name": "Nordkette Cable Cars",
+      "kind": "scenic",
+      "url": "https://www.nordkette.com/en/facilities-/-timetable/",
+      "sourceType": "operator's own site",
+      "address": "\"Altstadt\" station, Rennweg 3, A-6020 Innsbruck",
+      "operatingEvidence": "Winter season 2026/27 runs 20.11.2026-25.04.2027; maintenance closure 26.04.2027-30.04.2027.",
+      "hours": "Hungerburgbahn Mon-Fri 07:15-19:15, weekends and holidays 08:00-19:15; Seegrubenbahn 08:30-17:30 (first Friday of the month to 23:30); Hafelekarbahn 09:00-16:45",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurant Seegrube",
+      "kind": "meal",
+      "url": "https://www.seegrube.at/",
+      "sourceType": "operator's own site",
+      "address": "Höhenstraße 145, 6020 Innsbruck",
+      "operatingEvidence": "Site carries winter 2026 notices, including a market running 20.11.2026-06.01.2027. Table reservations are taken from 10 people.",
+      "hours": "Mon-Sun 09:15-17:00; hot food until 16:15; breakfast Mon-Sat 09:15-11:00; Sunday brunch 10:00-13:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Cloud 9 Bar",
+      "kind": "bar",
+      "url": "https://www.seegrube.at/",
+      "sourceType": "operator's own site",
+      "address": "Seegrube, Höhenstraße 145, 6020 Innsbruck",
+      "operatingEvidence": "Hours listed on the current Seegrube site; the cable car operator lists a Cloud 9 Sundowner event for 16 January 2027 and places the bar at the Seegrube at 1,905 m.",
+      "hours": "\"Bei Schönwetter von 10:30 – 16:30 Uhr geöffnet\" (good weather only)",
+      "confidence": "high"
+    },
+    {
+      "name": "Bergisel Ski Jump",
+      "kind": "landmark",
+      "url": "https://www.bergisel.info/en/",
+      "sourceType": "operator's own site",
+      "address": "Bergiselweg 3, A-6020 Innsbruck",
+      "operatingEvidence": "Current hours plus a notice that the separate Restaurant 1809 ends operation on 31 December 2026.",
+      "hours": "November-May Wed-Mon 09:00-17:00 (last entry 16:30), closed Tuesdays; June-October daily 09:00-18:00 (last entry 17:30)",
+      "confidence": "high"
+    },
+    {
+      "name": "Bergisel SKY",
+      "kind": "cafe",
+      "url": "https://www.bergisel.info/at/erkunden/restaurant/sky.php",
+      "sourceType": "operator's own site",
+      "address": "Bergiselweg 3, A-6020 Innsbruck",
+      "operatingEvidence": "Organic breakfast offered at €35.20 including stadium entry and lifts; \"Tischreservierungen für Frühstück sind erforderlich.\" 2026 menu suggestions are available.",
+      "hours": "November-May Wed-Mon 09:00-17:00, closed Tuesdays; June-October daily 09:00-18:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Alpenzoo Innsbruck",
+      "kind": "park",
+      "url": "https://www.alpenzoo.at/en/",
+      "sourceType": "operator's own site",
+      "address": "Weiherburggasse 37a, 6020 Innsbruck",
+      "operatingEvidence": "News items dated October and November 2026; \"The Alpenzoo is open throughout the holiday season!\"",
+      "hours": "Daily; April-October 9:00-18:00, November-March 9:00-17:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Grassmayr Bell Museum",
+      "kind": "museum",
+      "url": "https://www.grassmayr.at/at/museum/oeffnungszeiten.php",
+      "sourceType": "operator's own site",
+      "address": "Leopoldstraße 53, 6020 Innsbruck",
+      "operatingEvidence": "\"GESCHLOSSEN von 24.12.2026 - einschließlich 10.01.2027\"; regular hours resume afterwards.",
+      "hours": "Mon-Fri 10:00-16:00; Saturdays 1 April-31 December 2026 10:00-16:00; closed Sundays and public holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Markthalle Innsbruck",
+      "kind": "market",
+      "url": "https://www.markthalle-innsbruck.at/",
+      "sourceType": "operator's own site",
+      "address": "Herzog-Siegmund-Ufer 1-3, 6020 Innsbruck",
+      "operatingEvidence": "Craft market listed for 18.12.26; more than 40 traders listed.",
+      "hours": "Market Mon-Fri 7:00-18:00, Sat 7:00-13:00; food and drink stalls Mon-Sat until 22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "BrotSchmiede (Markthalle)",
+      "kind": "bakery",
+      "url": "https://www.markthalle-innsbruck.at/wir-sind-markthalle/brotschmiede",
+      "sourceType": "market operator's own site",
+      "address": "Herzog-Siegmund-Ufer 1-3, 6020 Innsbruck",
+      "operatingEvidence": "Listed among the current traders of the Markthalle, whose site carries December 2026 notices; bakes only with ancient grains. The bakery's own site also lists the Markthalle stall, with the same hours.",
+      "hours": "Tue-Sat 07:00-13:00; closed Monday",
+      "confidence": "high"
+    },
+    {
+      "name": "Patscherkofelbahn",
+      "kind": "scenic",
+      "url": "https://www.patscherkofelbahn.at/en/",
+      "sourceType": "operator's own site",
+      "address": "Römerstraße 81, 6080 Igls",
+      "operatingEvidence": "\"Winter season from 2026/12/12 to 2027/03/29\"; winter 2026/27 prices published.",
+      "hours": "Winter season daily 8:30-16:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Swarovski Kristallwelten",
+      "kind": "museum",
+      "url": "https://kristallwelten.swarovski.com/de/besuchen",
+      "sourceType": "operator's own site",
+      "address": "Kristallweltenstraße 1, 6112 Wattens",
+      "operatingEvidence": "Current hours, shuttle fares and a \"Copyright 2026\" footer; shuttle from Innsbruck Hauptbahnhof five times daily. Address read on the home page.",
+      "hours": "\"Täglich von 9 bis 19 Uhr\"; last entry 18:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Stiftskeller",
+      "kind": "meal",
+      "url": "https://www.stiftskeller.eu/",
+      "sourceType": "operator's own site",
+      "address": "Stiftgasse 1, 6020 Innsbruck",
+      "operatingEvidence": "Notices dated 10.12.2026 and an autumn/winter 2026 menu.",
+      "hours": "\"Täglich 10:00 bis 23:00 Uhr\"; warm kitchen 11:00-22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Weisses Rössl",
+      "kind": "meal",
+      "url": "https://www.roessl.at/restaurant/",
+      "sourceType": "operator's own site",
+      "address": "Kiebachgasse 8, 6020 Innsbruck",
+      "operatingEvidence": "Food, lunch and drinks menus uploaded in December 2026. Address read on the home page.",
+      "hours": "Mon-Sat 11:30-14:00 and 17:30-21:30; closed Sundays and public holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Goldener Adler",
+      "kind": "meal",
+      "url": "https://www.goldeneradler.com/",
+      "sourceType": "operator's own site",
+      "address": "Herzog-Friedrich-Strasse 6, 6020 Innsbruck",
+      "operatingEvidence": "\"Täglich geöffnet. Kein Ruhetag.\"; © 2026 footer, a current New Year's Eve menu and published reservation terms.",
+      "hours": "\"Mo-So von 11:30 bis 23:00 Uhr\"; last orders 21:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Ottoburg",
+      "kind": "meal",
+      "url": "https://www.ottoburg.at/",
+      "sourceType": "operator's own site",
+      "address": "Herzog-Friedrich-Straße 1, 6020 Innsbruck",
+      "operatingEvidence": "Menu PDF uploaded in November 2026; the site recommends reserving a table.",
+      "hours": "Daily, including public holidays; kitchen 11:30-22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurant Lichtblick",
+      "kind": "meal",
+      "url": "https://www.restaurant-lichtblick.at/",
+      "sourceType": "operator's own site",
+      "address": "Maria-Theresien-Straße 18, 6020 Innsbruck",
+      "operatingEvidence": "Menu PDF created on 16 December 2026; online reservation form active. The menu text itself was not readable.",
+      "hours": "Mon-Sat 10:00-01:00; warm kitchen 12:00-14:00 and 18:30-22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Das Schindler",
+      "kind": "meal",
+      "url": "https://www.dasschindler.com/",
+      "sourceType": "operator's own site",
+      "address": "Maria-Theresien-Straße 31, 6020 Innsbruck",
+      "operatingEvidence": "Shows a \"Restaurant Selection 2026\" logo and current lunch, afternoon, dinner and bar sections; reservations by phone.",
+      "hours": "\"Dienstag – Samstag 11:30 – 01:00\"; closed Sundays, Mondays and public holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurant Sitzwohl",
+      "kind": "meal",
+      "url": "https://www.restaurantsitzwohl.at/mittags-und-a-la-carte",
+      "sourceType": "operator's own site",
+      "address": "Gilmstraße 4, A-6020 Innsbruck",
+      "operatingEvidence": "Weekly menu dated 14.12. to 18.12.2026; set menus of three to five courses at €80-€100. Address read on the home page.",
+      "hours": "Restaurant Mon-Fri 11:30-14:00 and 18:00-23:00; bar Mon-Fri 08:30-01:00; closed Saturdays, Sundays and public holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "weitsicht",
+      "kind": "meal",
+      "url": "https://www.weitsicht-innsbruck.at/",
+      "sourceType": "operator's own site",
+      "address": "Brunecker Straße 1, A-6020 Innsbruck",
+      "operatingEvidence": "Linked menu PDFs were uploaded in September and November 2026.",
+      "hours": "Tue-Sat 11:30-14:30 and 18:00-22:00",
+      "confidence": "high"
+    },
+    {
+      "name": "ADLERS Bar",
+      "kind": "bar",
+      "url": "https://www.adlers-innsbruck.com/bar-rooftop/",
+      "sourceType": "operator's own site",
+      "address": "Brunecker Straße 1, A-6020 Innsbruck",
+      "operatingEvidence": "Live hours, signature drinks and a table reservation link; the linked bar menu is dated June 2025 and no 2026 notice was shown. Address read on the home page.",
+      "hours": "Sun-Thu 08:00-00:00; Fri-Sat 08:00-01:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bierstindl",
+      "kind": "meal",
+      "url": "https://www.bierstindl.eu/",
+      "sourceType": "operator's own site",
+      "address": "Klostergasse 6, 6020 Innsbruck",
+      "operatingEvidence": "Dated notice: \"24. & 25.12.2026: geschlossen\", with shorter hours on 31 December.",
+      "hours": "Wed-Sun 11:00-23:00; closed Mondays and Tuesdays",
+      "confidence": "high"
+    },
+    {
+      "name": "Liquid Diary",
+      "kind": "bar",
+      "url": "https://www.liquiddiary.com/",
+      "sourceType": "operator's own site",
+      "address": "Adolf-Pichler-Platz 2, 6020 Innsbruck",
+      "operatingEvidence": "\"Am 1. Oktober 2026 haben wir unser Barkonzept radikal umgestellt\": no refined sugar or citrus. No reservations, \"first come, first served\".",
+      "hours": "Tue-Sat 18:00-01:00; closed Sunday and Monday",
+      "confidence": "high"
+    },
+    {
+      "name": "Stage12 Bar",
+      "kind": "bar",
+      "url": "https://www.stage12.at/bar",
+      "sourceType": "operator's own site",
+      "address": "Maria-Theresien-Straße 12, A-6020 Innsbruck",
+      "operatingEvidence": "Drinks menu labelled April to October 2026; house-made syrups, ginger beer and shrubs. No reservations on Fridays and Saturdays.",
+      "hours": "Mon-Thu 12:00-00:00; Fri-Sat 12:00-01:00; Sunday closing time misprinted on the page",
+      "confidence": "high"
+    },
+    {
+      "name": "Treibhaus",
+      "kind": "bar",
+      "url": "https://www.treibhaus.at/programm",
+      "sourceType": "operator's own site",
+      "address": "Angerzellgasse 8, 6020 Innsbruck",
+      "operatingEvidence": "Programme lists dated events from December 2026 through May 2027. Address and hours read on the home page.",
+      "hours": "\"Geöffnet alltäglich von 16:00 bis Sperrstund ist\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Café Central",
+      "kind": "cafe",
+      "url": "https://www.hotel-cafe-central.at/",
+      "sourceType": "operator's own site",
+      "address": "Gilmstraße 5, A-6020 Innsbruck",
+      "operatingEvidence": "Menu dated 17.12.2026 and \"Jazz im Café\" dates from 15 January to 11 June 2027; 14 kinds of breakfast offered.",
+      "hours": "\"Montag bis Samstag von 07:00 – 20:00 Uhr\"; closed Sundays and public holidays (another section of the page mentions daily kitchen service)",
+      "confidence": "high"
+    },
+    {
+      "name": "coffeekult Kaffeerösterei",
+      "kind": "cafe",
+      "url": "https://coffeekult.com/pages/coffeekult-standorte",
+      "sourceType": "operator's own site",
+      "address": "Tschamlerstraße 10, 6020 Innsbruck",
+      "operatingEvidence": "Site shows a © 2026 footer and a 2026 café guide award for the Innsbruck location.",
+      "hours": "\"Montag bis Freitag von 9:00 bis 15:00 Uhr\"; weekend hours unclear",
+      "confidence": "high"
+    },
+    {
+      "name": "Café Munding",
+      "kind": "bakery",
+      "url": "https://www.munding.at/",
+      "sourceType": "operator's own site",
+      "address": "Kiebachgasse 16, A-6020 Innsbruck",
+      "operatingEvidence": "Live site publishes weekly hours and its cakes and chocolates from the in-house bakery; no 2026 date was shown.",
+      "hours": "\"Di–Sa 09.00–18.00 Uhr\"; closed Sundays and Mondays",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Tiroler Landesmuseum Ferdinandeum",
+      "reason": "closed: \"Umbaubedingt bis 2029 geschlossen\"",
+      "url": "https://www.tiroler-landesmuseen.at/besuch/"
+    },
+    {
+      "name": "Stadtmuseum Innsbruck",
+      "reason": "address and hours published, but no 2026 date or current exhibition on the page",
+      "url": "https://www.innsbruck.gv.at/en/freizeit/kultur/museen-stadtarchiv/stadtmuseum"
+    },
+    {
+      "name": "Taxispalais Kunsthalle Tirol",
+      "reason": "page returned only its title; no readable address, hours or exhibitions",
+      "url": "https://www.taxispalais.art/en"
+    },
+    {
+      "name": "Restaurant 1809 am Bergisel",
+      "reason": "operator says operation ends on 31 December 2026",
+      "url": "https://www.bergisel.info/en/"
+    },
+    {
+      "name": "Weitblick",
+      "reason": "official site says it opens from 21 December; not yet open on the review date",
+      "url": "https://www.seegrube.at/"
+    },
+    {
+      "name": "die Wilderin",
+      "reason": "address published, but no opening hours or current dated content; copyright line reads 2017",
+      "url": "https://www.diewilderin.at/kontakt/"
+    },
+    {
+      "name": "360 Grad",
+      "reason": "no current dated content; page still carries an undated COVID-19 testing notice",
+      "url": "https://www.360-grad.at/"
+    },
+    {
+      "name": "Breakfast Club",
+      "reason": "address published, but no 2026 content; linked menu is dated June 2025",
+      "url": "https://www.breakfast-club.at/"
+    },
+    {
+      "name": "Strudel-Café Kröll",
+      "reason": "address published, but no 2026 content; linked menus are labelled 2025",
+      "url": "https://www.strudel-cafe.at/"
+    },
+    {
+      "name": "Café Katzung",
+      "reason": "address and hours published, but no current dated content; footer reads 2023",
+      "url": "https://www.cafe-katzung.at/cafe"
+    },
+    {
+      "name": "Oniriq",
+      "reason": "address published, but no 2026 content; footer reads 2025",
+      "url": "https://www.oniriq.at/"
+    },
+    {
+      "name": "Tribaun",
+      "reason": "address published, but no dated content",
+      "url": "https://www.tribaun.com/"
+    },
+    {
+      "name": "Cloud One Bar (Motel One Innsbruck)",
+      "reason": "hotel page mentions a rooftop bar, but no readable bar hours or name for this hotel",
+      "url": "https://www.motel-one.com/en/hotels/innsbruck/hotel-innsbruck/"
+    },
+    {
+      "name": "Café Sacher Innsbruck",
+      "reason": "no Innsbruck page found on the official site; tried addresses returned the Vienna café or 404",
+      "url": "https://www.sacher.com/en/restaurants/cafe-innsbruck/"
+    },
+    {
+      "name": "Brennpunkt Coffee",
+      "reason": "no street address readable on the official page",
+      "url": "https://www.brennpunktcoffee.at/"
+    },
+    {
+      "name": "Bäckerei Ruetz",
+      "reason": "no branch addresses or hours readable on the pages fetched",
+      "url": "https://www.ruetz.at/standorte"
+    },
+    {
+      "name": "Hofgarten Innsbruck",
+      "reason": "official page gives 2026 hours but no address or exact location",
+      "url": "https://www.bundesgaerten.at/innsbruck/oeffnungszeiten1.html"
+    },
+    {
+      "name": "Innsbruck Cathedral (Dom St. Jakob)",
+      "reason": "official page gives hours but no street address",
+      "url": "https://www.dibk.at/st.jakob"
+    },
+    {
+      "name": "Stift Wilten",
+      "reason": "address published, but no visitor opening hours or tour times readable",
+      "url": "https://www.stift-wilten.at/"
+    },
+    {
+      "name": "A scenic viewpoint near Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A landscape experience shaped by the weather",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy outdoor walk near Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local village or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional meal near Your main base in Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge, village, or trailhead dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Austria",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A simple lunch between outdoor stops",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A warm drink after a day outside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A meal with a view of the landscape",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short trail or viewpoint near Your main base in Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Low-cost time outdoors near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A picnic or simple local meal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public lookout or scenic drive",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure nature day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private guide for A scenic viewpoint near Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A comfortable stay near Your main base in Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between outdoor highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge or scenic stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first outdoor stop near Your main base in Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly nature outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A wildlife or landscape experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early outdoor start near Your main base in Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet scenic break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal after the day's main outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Austria",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A scenic viewpoint near Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A scenic viewpoint near Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A scenic viewpoint near Innsbruck and A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Austria near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A scenic viewpoint near Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Innsbruck",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Hofburg Innsbruck",
+        "Ambras Castle",
+        "Nordkette Cable Cars",
+        "Bergisel Ski Jump"
+      ],
+      "bestFirstTimers": [
+        "Golden Roof Museum",
+        "Hofkirche",
+        "Hofburg Innsbruck",
+        "Nordkette Cable Cars"
+      ],
+      "bestRestaurants": [
+        "Weisses Rössl",
+        "Ottoburg",
+        "Das Schindler",
+        "Goldener Adler"
+      ],
+      "bestBudget": [
+        "Markthalle Innsbruck",
+        "BrotSchmiede (Markthalle)",
+        "Treibhaus",
+        "Café Central"
+      ],
+      "bestLuxury": [
+        "Restaurant Sitzwohl",
+        "weitsicht",
+        "Bergisel SKY",
+        "Swarovski Kristallwelten"
+      ],
+      "bestCouples": [
+        "weitsicht",
+        "Bergisel SKY",
+        "Nordkette Cable Cars",
+        "Ambras Castle"
+      ],
+      "bestKids": [
+        "Alpenzoo Innsbruck",
+        "Golden Roof Museum",
+        "Swarovski Kristallwelten",
+        "Grassmayr Bell Museum"
+      ],
+      "bestSolo": [
+        "Museum im Zeughaus",
+        "Tiroler Volkskunstmuseum",
+        "Markthalle Innsbruck",
+        "coffeekult Kaffeerösterei"
+      ],
+      "bestUnique": [
+        "Grassmayr Bell Museum",
+        "Tirol Panorama with Kaiserjägermuseum",
+        "Cloud 9 Bar",
+        "Patscherkofelbahn"
+      ],
+      "bestBreakfast": [
+        "Bergisel SKY",
+        "Café Central",
+        "Restaurant Seegrube"
+      ],
+      "bestLunch": [
+        "Markthalle Innsbruck",
+        "Restaurant Seegrube",
+        "Stiftskeller",
+        "Café & Bistro Ferdinand"
+      ],
+      "bestDinner": [
+        "Weisses Rössl",
+        "Restaurant Lichtblick",
+        "Bierstindl",
+        "Restaurant Sitzwohl"
+      ],
+      "bestCocktails": [
+        "Liquid Diary",
+        "Stage12 Bar",
+        "ADLERS Bar",
+        "Das Schindler"
+      ],
+      "bestBakeries": [
+        "BrotSchmiede (Markthalle)",
+        "Café Munding"
+      ],
+      "bestCoffee": [
+        "coffeekult Kaffeerösterei",
+        "Café Central",
+        "Café Munding"
+      ]
+    },
+    "queries": {
+      "Hofburg Innsbruck": "Hofburg Rennweg 1 Innsbruck",
+      "Hofkirche": "Hofkirche Universitätsstraße 2 Innsbruck",
+      "Tiroler Volkskunstmuseum": "Tiroler Volkskunstmuseum Universitätsstraße 2 Innsbruck",
+      "Museum im Zeughaus": "Museum im Zeughaus Zeughausgasse 1 Innsbruck",
+      "Tirol Panorama with Kaiserjägermuseum": "Tirol Panorama Bergisel 1-2 Innsbruck",
+      "Golden Roof Museum": "Museum Goldenes Dachl Herzog-Friedrich-Straße 15 Innsbruck",
+      "Ambras Castle": "Schloss Ambras Schlossstraße 20 Innsbruck",
+      "Café & Bistro Ferdinand": "Café Bistro Ferdinand Schloss Ambras Schlossstraße 20 Innsbruck",
+      "Nordkette Cable Cars": "Nordkettenbahnen Altstadt station Rennweg 3 Innsbruck",
+      "Restaurant Seegrube": "Restaurant Seegrube Höhenstraße 145 Innsbruck",
+      "Cloud 9 Bar": "Cloud 9 Bar Seegrube Höhenstraße 145 Innsbruck",
+      "Bergisel Ski Jump": "Bergisel Schanze Bergiselweg 3 Innsbruck",
+      "Bergisel SKY": "Bergisel SKY Bergiselweg 3 Innsbruck",
+      "Alpenzoo Innsbruck": "Alpenzoo Weiherburggasse 37a Innsbruck",
+      "Grassmayr Bell Museum": "Grassmayr Glockenmuseum Leopoldstraße 53 Innsbruck",
+      "Markthalle Innsbruck": "Markthalle Herzog-Siegmund-Ufer 1-3 Innsbruck",
+      "BrotSchmiede (Markthalle)": "BrotSchmiede Markthalle Herzog-Siegmund-Ufer 1-3 Innsbruck",
+      "Patscherkofelbahn": "Patscherkofelbahn Römerstraße 81 Igls Innsbruck",
+      "Swarovski Kristallwelten": "Swarovski Kristallwelten Kristallweltenstraße 1 Wattens",
+      "Stiftskeller": "Stiftskeller Stiftgasse 1 Innsbruck",
+      "Weisses Rössl": "Weisses Rössl Kiebachgasse 8 Innsbruck",
+      "Goldener Adler": "Goldener Adler Herzog-Friedrich-Straße 6 Innsbruck",
+      "Ottoburg": "Ottoburg Herzog-Friedrich-Straße 1 Innsbruck",
+      "Restaurant Lichtblick": "Restaurant Lichtblick Maria-Theresien-Straße 18 Innsbruck",
+      "Das Schindler": "Das Schindler Maria-Theresien-Straße 31 Innsbruck",
+      "Restaurant Sitzwohl": "Restaurant Sitzwohl Gilmstraße 4 Innsbruck",
+      "weitsicht": "weitsicht Restaurant Brunecker Straße 1 Innsbruck",
+      "ADLERS Bar": "ADLERS Bar Brunecker Straße 1 Innsbruck",
+      "Bierstindl": "Bierstindl Klostergasse 6 Innsbruck",
+      "Liquid Diary": "Liquid Diary Adolf-Pichler-Platz 2 Innsbruck",
+      "Stage12 Bar": "Stage12 Bar Maria-Theresien-Straße 12 Innsbruck",
+      "Treibhaus": "Treibhaus Angerzellgasse 8 Innsbruck",
+      "Café Central": "Café Central Gilmstraße 5 Innsbruck",
+      "coffeekult Kaffeerösterei": "coffeekult Kaffeerösterei Tschamlerstraße 10 Innsbruck",
+      "Café Munding": "Café Munding Kiebachgasse 16 Innsbruck"
+    },
+    "summary": "Imperial sights, mountain cable cars and museums, with breakfasts, Tyrolean dinners, coffee and cocktail bars checked against their operators' own websites.",
+    "highlights": [
+      "Hofburg Innsbruck",
+      "Hofkirche",
+      "Ambras Castle",
+      "Nordkette Cable Cars"
+    ],
+    "tip": "Book a time slot before going to Ambras Castle, and check your dates for the Hofburg, which is closed for renovation work from 11 January to 7 February 2027.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays vary",
+        "copy": "Museum im Zeughaus closes on Mondays, as does the Golden Roof Museum from October to April. Tirol Panorama closes on Tuesdays, and so does the Bergisel Ski Jump from November to May."
+      },
+      {
+        "label": "Longer closures",
+        "value": "Check your travel dates",
+        "copy": "Hofburg Innsbruck is closed from 11 January to 7 February 2027, and the Nordkette Cable Cars stop for maintenance from 26 to 30 April 2027. Ambras Castle closes every November."
+      },
+      {
+        "label": "Tickets",
+        "value": "Time slots at Ambras Castle",
+        "copy": "Ambras Castle admits visitors only in reserved time slots, and adult tickets cost €16 online or €18 on site. The Tiroler Landesmuseen €14 combined ticket is valid for a year and covers one entry each to houses including the Hofkirche, Zeughaus and Tirol Panorama."
+      },
+      {
+        "label": "Tables and walk-ins",
+        "value": "Rules differ by venue",
+        "copy": "Bergisel SKY requires a reservation for breakfast, while Liquid Diary takes no reservations. Goldener Adler books indoor tables only and releases unclaimed ones after 15 minutes."
+      }
+    ],
+    "dek": "Reserve your Ambras Castle time slot first, then fit the old town museums around their closing days and keep a clear day for the mountains.",
+    "intro": [
+      "Start in the old town. The Golden Roof Museum covers the history of the roof and Emperor Maximilian I, and closes on Mondays from October to April. In the Hofkirche, you can see Maximilian's tomb surrounded by 28 life-size bronze statues; on Sundays and public holidays it opens only at 12:30. You enter through the Tiroler Volkskunstmuseum, which is open daily. Hofburg Innsbruck normally opens daily from 9:00 to 17:00, but it is closed for renovation work from 11 January to 7 February 2027.",
+      "For the mountains, the Nordkette Cable Cars leave from the Altstadt station at Rennweg 3. The winter season runs until 25 April 2027, followed by a maintenance closure from 26 to 30 April. On the first Friday of each month, the Seegrube section runs until 23:30. Restaurant Seegrube serves breakfast from Monday to Saturday and brunch on Sundays, while the Cloud 9 Bar opens only in good weather. In Igls, the Patscherkofelbahn winter season runs until 29 March 2027, with daily hours of 8:30 to 16:00.",
+      "Ambras Castle needs planning: admission is by reserved time slot only, and it closes each November. Some rooms are unheated in winter, so dress warmly. At Bergisel, you can pair the ski jump with Tirol Panorama, where a painting of about 1,000 square metres shows the 1809 battle fought there. Its exhibition on the 1976 Winter Olympics runs until 11 July 2027. Tirol Panorama closes on Tuesdays all year, and the ski jump does from November to May. Alpenzoo Innsbruck opens every day, but dogs are not allowed. Swarovski Kristallwelten is in Wattens, with a shuttle from Innsbruck's main station five times a day.",
+      "For meals, check the day first. Weisses Rössl closes on Sundays and public holidays, Das Schindler also closes on Mondays, and Restaurant Sitzwohl opens only from Monday to Friday. Ottoburg, Goldener Adler and Stiftskeller list daily opening. Markthalle Innsbruck trades from Monday to Saturday, with BrotSchmiede baking from ancient grains at its stall from Tuesday to Saturday. In the evening, Liquid Diary mixes drinks without refined sugar or citrus and takes no reservations. Treibhaus has concerts and comedy listed into May 2027, and Café Central has jazz evenings scheduled from January to June 2027."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "See the Golden Roof Museum and Hofkirche in the old town, then ride the Nordkette Cable Cars from Rennweg 3."
+      ],
+      [
+        "A slower morning",
+        "Reserve breakfast at Bergisel SKY, which is closed on Tuesdays from November to May, then visit the neighbouring Tirol Panorama."
+      ],
+      [
+        "Before booking",
+        "Check the Hofburg closure from 11 January to 7 February 2027 and reserve a time slot for Ambras Castle."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and holiday hours can differ from the regular hours given here. ADLERS Bar and Café Munding publish addresses and hours but showed no 2026 date on the pages read. Café Central's page gives conflicting Sunday information, Stage12 Bar's Sunday closing time is misprinted, and weekend hours at coffeekult were unclear. Menu contents for Restaurant Lichtblick could not be read. Taxispalais Kunsthalle Tirol returned no readable details and was left out.",
+  "injectionLikeText": []
+}

@@ -5,6 +5,701 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Innsbruck, Austria": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-16",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and holiday hours can differ from the regular hours given here. ADLERS Bar and Café Munding publish addresses and hours but showed no 2026 date on the pages read. Café Central's page gives conflicting Sunday information, Stage12 Bar's Sunday closing time is misprinted, and weekend hours at coffeekult were unclear. Menu contents for Restaurant Lichtblick could not be read. Taxispalais Kunsthalle Tirol returned no readable details and was left out.",
+    "sourceUrls": [
+      "docs/content-research/innsbruck-2026-12-16.md",
+      "docs/content-research/innsbruck-2026-12-16.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Tiroler Landesmuseum Ferdinandeum",
+        "url": "https://www.tiroler-landesmuseen.at/besuch/",
+        "checkedOn": "2026-12-16",
+        "reason": "closed: \"Umbaubedingt bis 2029 geschlossen\""
+      },
+      {
+        "name": "Stadtmuseum Innsbruck",
+        "url": "https://www.innsbruck.gv.at/en/freizeit/kultur/museen-stadtarchiv/stadtmuseum",
+        "checkedOn": "2026-12-16",
+        "reason": "address and hours published, but no 2026 date or current exhibition on the page"
+      },
+      {
+        "name": "Taxispalais Kunsthalle Tirol",
+        "url": "https://www.taxispalais.art/en",
+        "checkedOn": "2026-12-16",
+        "reason": "page returned only its title; no readable address, hours or exhibitions"
+      },
+      {
+        "name": "Restaurant 1809 am Bergisel",
+        "url": "https://www.bergisel.info/en/",
+        "checkedOn": "2026-12-16",
+        "reason": "operator says operation ends on 31 December 2026"
+      },
+      {
+        "name": "Weitblick",
+        "url": "https://www.seegrube.at/",
+        "checkedOn": "2026-12-16",
+        "reason": "official site says it opens from 21 December; not yet open on the review date"
+      },
+      {
+        "name": "die Wilderin",
+        "url": "https://www.diewilderin.at/kontakt/",
+        "checkedOn": "2026-12-16",
+        "reason": "address published, but no opening hours or current dated content; copyright line reads 2017"
+      },
+      {
+        "name": "360 Grad",
+        "url": "https://www.360-grad.at/",
+        "checkedOn": "2026-12-16",
+        "reason": "no current dated content; page still carries an undated COVID-19 testing notice"
+      },
+      {
+        "name": "Breakfast Club",
+        "url": "https://www.breakfast-club.at/",
+        "checkedOn": "2026-12-16",
+        "reason": "address published, but no 2026 content; linked menu is dated June 2025"
+      },
+      {
+        "name": "Strudel-Café Kröll",
+        "url": "https://www.strudel-cafe.at/",
+        "checkedOn": "2026-12-16",
+        "reason": "address published, but no 2026 content; linked menus are labelled 2025"
+      },
+      {
+        "name": "Café Katzung",
+        "url": "https://www.cafe-katzung.at/cafe",
+        "checkedOn": "2026-12-16",
+        "reason": "address and hours published, but no current dated content; footer reads 2023"
+      },
+      {
+        "name": "Oniriq",
+        "url": "https://www.oniriq.at/",
+        "checkedOn": "2026-12-16",
+        "reason": "address published, but no 2026 content; footer reads 2025"
+      },
+      {
+        "name": "Tribaun",
+        "url": "https://www.tribaun.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "address published, but no dated content"
+      },
+      {
+        "name": "Cloud One Bar (Motel One Innsbruck)",
+        "url": "https://www.motel-one.com/en/hotels/innsbruck/hotel-innsbruck/",
+        "checkedOn": "2026-12-16",
+        "reason": "hotel page mentions a rooftop bar, but no readable bar hours or name for this hotel"
+      },
+      {
+        "name": "Café Sacher Innsbruck",
+        "url": "https://www.sacher.com/en/restaurants/cafe-innsbruck/",
+        "checkedOn": "2026-12-16",
+        "reason": "no Innsbruck page found on the official site; tried addresses returned the Vienna café or 404"
+      },
+      {
+        "name": "Brennpunkt Coffee",
+        "url": "https://www.brennpunktcoffee.at/",
+        "checkedOn": "2026-12-16",
+        "reason": "no street address readable on the official page"
+      },
+      {
+        "name": "Bäckerei Ruetz",
+        "url": "https://www.ruetz.at/standorte",
+        "checkedOn": "2026-12-16",
+        "reason": "no branch addresses or hours readable on the pages fetched"
+      },
+      {
+        "name": "Hofgarten Innsbruck",
+        "url": "https://www.bundesgaerten.at/innsbruck/oeffnungszeiten1.html",
+        "checkedOn": "2026-12-16",
+        "reason": "official page gives 2026 hours but no address or exact location"
+      },
+      {
+        "name": "Innsbruck Cathedral (Dom St. Jakob)",
+        "url": "https://www.dibk.at/st.jakob",
+        "checkedOn": "2026-12-16",
+        "reason": "official page gives hours but no street address"
+      },
+      {
+        "name": "Stift Wilten",
+        "url": "https://www.stift-wilten.at/",
+        "checkedOn": "2026-12-16",
+        "reason": "address published, but no visitor opening hours or tour times readable"
+      },
+      {
+        "name": "A scenic viewpoint near Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A guided nature or wildlife outing",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A landscape experience shaped by the weather",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy outdoor walk near Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local village or cultural stop",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day outdoors",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional meal near Your main base in Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge, village, or trailhead dinner",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Austria",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A simple lunch between outdoor stops",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A warm drink after a day outside",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A meal with a view of the landscape",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short trail or viewpoint near Your main base in Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Low-cost time outdoors near A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A picnic or simple local meal",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public lookout or scenic drive",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure nature day",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private guide for A scenic viewpoint near Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A comfortable stay near Your main base in Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special landscape outing",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between outdoor highlights",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge or scenic stay near A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A guided nature or wildlife outing",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first outdoor stop near Your main base in Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly nature outing",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A wildlife or landscape experience",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early outdoor start near Your main base in Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk near A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet scenic break in A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal after the day's main outing",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon outdoors",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Austria",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A scenic viewpoint near Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A scenic viewpoint near Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A scenic viewpoint near Innsbruck and A guided nature or wildlife outing",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Austria near A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A scenic viewpoint near Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Innsbruck",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Hofburg Innsbruck": {
+        "url": "https://www.burghauptmannschaft.at/Betriebe/Hofburg-Innsbruck/Museum.html",
+        "sourceType": "official public operator (Burghauptmannschaft Österreich)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Ticket prices valid from 1 January 2026; special exhibition \"Sisi als Medienstar\" runs 24 September 2026 to 10 January 2027. Closed for renovation work 11 January to 7 February 2027."
+      },
+      "Hofkirche": {
+        "url": "https://www.tiroler-landesmuseen.at/haeuser/hofkirche/",
+        "sourceType": "official public operator (Tiroler Landesmuseen)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Visitor page (https://www.tiroler-landesmuseen.at/besuch/) lists special hours from December 2026 to May 2027. Entrance is via the Volkskunstmuseum."
+      },
+      "Tiroler Volkskunstmuseum": {
+        "url": "https://www.tiroler-landesmuseen.at/besuch/",
+        "sourceType": "official public operator (Tiroler Landesmuseen)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Visitor page lists special hours from December 2026 into 2027; the exhibitions page lists an Easter intervention there from 10 February to 4 April 2027. Address read on the operator's contact page."
+      },
+      "Museum im Zeughaus": {
+        "url": "https://www.tiroler-landesmuseen.at/haeuser/zeughaus-in-innsbruck/",
+        "sourceType": "official public operator (Tiroler Landesmuseen)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current exhibition \"Schatz Tirol. Gestern. Heute. Morgen.\" and events dated December 2026."
+      },
+      "Tirol Panorama with Kaiserjägermuseum": {
+        "url": "https://www.tiroler-landesmuseen.at/haeuser/tirol-panorama-mit-kjm/",
+        "sourceType": "official public operator (Tiroler Landesmuseen)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current exhibitions: \"Jawoll, Bestzeit!\" 4.2.2026-11.7.2027 and \"Spielweisen\" 26.9.2025-31.12.2027."
+      },
+      "Golden Roof Museum": {
+        "url": "https://www.innsbruck.gv.at/en/freizeit/kultur/museen-stadtarchiv/museum-goldenes-dachl",
+        "sourceType": "official public operator (City of Innsbruck)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Page last updated 16.12.2026, with 2026/27 closure dates and the special exhibition \"What remains?\"."
+      },
+      "Ambras Castle": {
+        "url": "https://www.schlossambras-innsbruck.at/en/visit/",
+        "sourceType": "official public operator (KHM-Museumsverband)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "From 1 December 2026 admission is \"exclusively during reserved time slots\"; holiday hours listed for 21 December 2026 to 6 January 2027."
+      },
+      "Café & Bistro Ferdinand": {
+        "url": "https://www.schlossambras-innsbruck.at/en/visit/cafe-bistro-ferdinand",
+        "sourceType": "official public operator (KHM-Museumsverband, Ambras Castle)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Listed as open alongside the castle on its visitor page, which carries December 2026 notices."
+      },
+      "Nordkette Cable Cars": {
+        "url": "https://www.nordkette.com/en/facilities-/-timetable/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Winter season 2026/27 runs 20.11.2026-25.04.2027; maintenance closure 26.04.2027-30.04.2027."
+      },
+      "Restaurant Seegrube": {
+        "url": "https://www.seegrube.at/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site carries winter 2026 notices, including a market running 20.11.2026-06.01.2027. Table reservations are taken from 10 people."
+      },
+      "Cloud 9 Bar": {
+        "url": "https://www.seegrube.at/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Hours listed on the current Seegrube site; the cable car operator lists a Cloud 9 Sundowner event for 16 January 2027 and places the bar at the Seegrube at 1,905 m."
+      },
+      "Bergisel Ski Jump": {
+        "url": "https://www.bergisel.info/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current hours plus a notice that the separate Restaurant 1809 ends operation on 31 December 2026."
+      },
+      "Bergisel SKY": {
+        "url": "https://www.bergisel.info/at/erkunden/restaurant/sky.php",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Organic breakfast offered at €35.20 including stadium entry and lifts; \"Tischreservierungen für Frühstück sind erforderlich.\" 2026 menu suggestions are available."
+      },
+      "Alpenzoo Innsbruck": {
+        "url": "https://www.alpenzoo.at/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "News items dated October and November 2026; \"The Alpenzoo is open throughout the holiday season!\""
+      },
+      "Grassmayr Bell Museum": {
+        "url": "https://www.grassmayr.at/at/museum/oeffnungszeiten.php",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "\"GESCHLOSSEN von 24.12.2026 - einschließlich 10.01.2027\"; regular hours resume afterwards."
+      },
+      "Markthalle Innsbruck": {
+        "url": "https://www.markthalle-innsbruck.at/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Craft market listed for 18.12.26; more than 40 traders listed."
+      },
+      "BrotSchmiede (Markthalle)": {
+        "url": "https://www.markthalle-innsbruck.at/wir-sind-markthalle/brotschmiede",
+        "sourceType": "market operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Listed among the current traders of the Markthalle, whose site carries December 2026 notices; bakes only with ancient grains. The bakery's own site also lists the Markthalle stall, with the same hours."
+      },
+      "Patscherkofelbahn": {
+        "url": "https://www.patscherkofelbahn.at/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "\"Winter season from 2026/12/12 to 2027/03/29\"; winter 2026/27 prices published."
+      },
+      "Swarovski Kristallwelten": {
+        "url": "https://kristallwelten.swarovski.com/de/besuchen",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current hours, shuttle fares and a \"Copyright 2026\" footer; shuttle from Innsbruck Hauptbahnhof five times daily. Address read on the home page."
+      },
+      "Stiftskeller": {
+        "url": "https://www.stiftskeller.eu/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Notices dated 10.12.2026 and an autumn/winter 2026 menu."
+      },
+      "Weisses Rössl": {
+        "url": "https://www.roessl.at/restaurant/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Food, lunch and drinks menus uploaded in December 2026. Address read on the home page."
+      },
+      "Goldener Adler": {
+        "url": "https://www.goldeneradler.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "\"Täglich geöffnet. Kein Ruhetag.\"; © 2026 footer, a current New Year's Eve menu and published reservation terms."
+      },
+      "Ottoburg": {
+        "url": "https://www.ottoburg.at/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Menu PDF uploaded in November 2026; the site recommends reserving a table."
+      },
+      "Restaurant Lichtblick": {
+        "url": "https://www.restaurant-lichtblick.at/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Menu PDF created on 16 December 2026; online reservation form active. The menu text itself was not readable."
+      },
+      "Das Schindler": {
+        "url": "https://www.dasschindler.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Shows a \"Restaurant Selection 2026\" logo and current lunch, afternoon, dinner and bar sections; reservations by phone."
+      },
+      "Restaurant Sitzwohl": {
+        "url": "https://www.restaurantsitzwohl.at/mittags-und-a-la-carte",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Weekly menu dated 14.12. to 18.12.2026; set menus of three to five courses at €80-€100. Address read on the home page."
+      },
+      "weitsicht": {
+        "url": "https://www.weitsicht-innsbruck.at/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Linked menu PDFs were uploaded in September and November 2026."
+      },
+      "ADLERS Bar": {
+        "url": "https://www.adlers-innsbruck.com/bar-rooftop/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Live hours, signature drinks and a table reservation link; the linked bar menu is dated June 2025 and no 2026 notice was shown. Address read on the home page."
+      },
+      "Bierstindl": {
+        "url": "https://www.bierstindl.eu/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Dated notice: \"24. & 25.12.2026: geschlossen\", with shorter hours on 31 December."
+      },
+      "Liquid Diary": {
+        "url": "https://www.liquiddiary.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "\"Am 1. Oktober 2026 haben wir unser Barkonzept radikal umgestellt\": no refined sugar or citrus. No reservations, \"first come, first served\"."
+      },
+      "Stage12 Bar": {
+        "url": "https://www.stage12.at/bar",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Drinks menu labelled April to October 2026; house-made syrups, ginger beer and shrubs. No reservations on Fridays and Saturdays."
+      },
+      "Treibhaus": {
+        "url": "https://www.treibhaus.at/programm",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Programme lists dated events from December 2026 through May 2027. Address and hours read on the home page."
+      },
+      "Café Central": {
+        "url": "https://www.hotel-cafe-central.at/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Menu dated 17.12.2026 and \"Jazz im Café\" dates from 15 January to 11 June 2027; 14 kinds of breakfast offered."
+      },
+      "coffeekult Kaffeerösterei": {
+        "url": "https://coffeekult.com/pages/coffeekult-standorte",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Site shows a © 2026 footer and a 2026 café guide award for the Innsbruck location."
+      },
+      "Café Munding": {
+        "url": "https://www.munding.at/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Live site publishes weekly hours and its cakes and chocolates from the in-house bakery; no 2026 date was shown."
+      }
+    }
+  },
   "Arequipa, Peru": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-16",

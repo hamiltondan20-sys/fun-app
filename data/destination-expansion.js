@@ -24625,4 +24625,120 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Innsbruck, Austria: source review of 2026-12-16 (docs/content-research/innsbruck-2026-12-16.md).
+  {
+    const cityKey = "Innsbruck, Austria";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Hofburg Innsbruck","Ambras Castle","Nordkette Cable Cars","Bergisel Ski Jump"],
+      bestFirstTimers: ["Golden Roof Museum","Hofkirche","Hofburg Innsbruck","Nordkette Cable Cars"],
+      bestRestaurants: ["Weisses Rössl","Ottoburg","Das Schindler","Goldener Adler"],
+      bestBudget: ["Markthalle Innsbruck","BrotSchmiede (Markthalle)","Treibhaus","Café Central"],
+      bestLuxury: ["Restaurant Sitzwohl","weitsicht","Bergisel SKY","Swarovski Kristallwelten"],
+      bestCouples: ["weitsicht","Bergisel SKY","Nordkette Cable Cars","Ambras Castle"],
+      bestKids: ["Alpenzoo Innsbruck","Golden Roof Museum","Swarovski Kristallwelten","Grassmayr Bell Museum"],
+      bestSolo: ["Museum im Zeughaus","Tiroler Volkskunstmuseum","Markthalle Innsbruck","coffeekult Kaffeerösterei"],
+      bestUnique: ["Grassmayr Bell Museum","Tirol Panorama with Kaiserjägermuseum","Cloud 9 Bar","Patscherkofelbahn"],
+      bestBreakfast: ["Bergisel SKY","Café Central","Restaurant Seegrube"],
+      bestLunch: ["Markthalle Innsbruck","Restaurant Seegrube","Stiftskeller","Café & Bistro Ferdinand"],
+      bestDinner: ["Weisses Rössl","Restaurant Lichtblick","Bierstindl","Restaurant Sitzwohl"],
+      bestCocktails: ["Liquid Diary","Stage12 Bar","ADLERS Bar","Das Schindler"],
+      bestBakeries: ["BrotSchmiede (Markthalle)","Café Munding"],
+      bestCoffee: ["coffeekult Kaffeerösterei","Café Central","Café Munding"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Hofburg Innsbruck": "Hofburg Rennweg 1 Innsbruck",
+      "Ambras Castle": "Schloss Ambras Schlossstraße 20 Innsbruck",
+      "Nordkette Cable Cars": "Nordkettenbahnen Altstadt station Rennweg 3 Innsbruck",
+      "Bergisel Ski Jump": "Bergisel Schanze Bergiselweg 3 Innsbruck",
+      "Golden Roof Museum": "Museum Goldenes Dachl Herzog-Friedrich-Straße 15 Innsbruck",
+      "Hofkirche": "Hofkirche Universitätsstraße 2 Innsbruck",
+      "Weisses Rössl": "Weisses Rössl Kiebachgasse 8 Innsbruck",
+      "Ottoburg": "Ottoburg Herzog-Friedrich-Straße 1 Innsbruck",
+      "Das Schindler": "Das Schindler Maria-Theresien-Straße 31 Innsbruck",
+      "Goldener Adler": "Goldener Adler Herzog-Friedrich-Straße 6 Innsbruck",
+      "Markthalle Innsbruck": "Markthalle Herzog-Siegmund-Ufer 1-3 Innsbruck",
+      "BrotSchmiede (Markthalle)": "BrotSchmiede Markthalle Herzog-Siegmund-Ufer 1-3 Innsbruck",
+      "Treibhaus": "Treibhaus Angerzellgasse 8 Innsbruck",
+      "Café Central": "Café Central Gilmstraße 5 Innsbruck",
+      "Restaurant Sitzwohl": "Restaurant Sitzwohl Gilmstraße 4 Innsbruck",
+      "weitsicht": "weitsicht Restaurant Brunecker Straße 1 Innsbruck",
+      "Bergisel SKY": "Bergisel SKY Bergiselweg 3 Innsbruck",
+      "Swarovski Kristallwelten": "Swarovski Kristallwelten Kristallweltenstraße 1 Wattens",
+      "Alpenzoo Innsbruck": "Alpenzoo Weiherburggasse 37a Innsbruck",
+      "Grassmayr Bell Museum": "Grassmayr Glockenmuseum Leopoldstraße 53 Innsbruck",
+      "Museum im Zeughaus": "Museum im Zeughaus Zeughausgasse 1 Innsbruck",
+      "Tiroler Volkskunstmuseum": "Tiroler Volkskunstmuseum Universitätsstraße 2 Innsbruck",
+      "coffeekult Kaffeerösterei": "coffeekult Kaffeerösterei Tschamlerstraße 10 Innsbruck",
+      "Tirol Panorama with Kaiserjägermuseum": "Tirol Panorama Bergisel 1-2 Innsbruck",
+      "Cloud 9 Bar": "Cloud 9 Bar Seegrube Höhenstraße 145 Innsbruck",
+      "Patscherkofelbahn": "Patscherkofelbahn Römerstraße 81 Igls Innsbruck",
+      "Restaurant Seegrube": "Restaurant Seegrube Höhenstraße 145 Innsbruck",
+      "Stiftskeller": "Stiftskeller Stiftgasse 1 Innsbruck",
+      "Café & Bistro Ferdinand": "Café Bistro Ferdinand Schloss Ambras Schlossstraße 20 Innsbruck",
+      "Restaurant Lichtblick": "Restaurant Lichtblick Maria-Theresien-Straße 18 Innsbruck",
+      "Bierstindl": "Bierstindl Klostergasse 6 Innsbruck",
+      "Liquid Diary": "Liquid Diary Adolf-Pichler-Platz 2 Innsbruck",
+      "Stage12 Bar": "Stage12 Bar Maria-Theresien-Straße 12 Innsbruck",
+      "ADLERS Bar": "ADLERS Bar Brunecker Straße 1 Innsbruck",
+      "Café Munding": "Café Munding Kiebachgasse 16 Innsbruck"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Innsbruck" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Imperial sights, mountain cable cars and museums, with breakfasts, Tyrolean dinners, coffee and cocktail bars checked against their operators' own websites.";
+    cityGuide.highlights = ["Hofburg Innsbruck","Hofkirche","Ambras Castle","Nordkette Cable Cars"];
+    cityGuide.tip = "Book a time slot before going to Ambras Castle, and check your dates for the Hofburg, which is closed for renovation work from 11 January to 7 February 2027.";
+    data.destinationFacts[cityKey] = "Book a time slot before going to Ambras Castle, and check your dates for the Hofburg, which is closed for renovation work from 11 January to 7 February 2027.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Imperial sights, mountain cable cars and museums, with breakfasts, Tyrolean dinners, coffee and cocktail bars checked against their operators' own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays vary",
+        "copy": "Museum im Zeughaus closes on Mondays, as does the Golden Roof Museum from October to April. Tirol Panorama closes on Tuesdays, and so does the Bergisel Ski Jump from November to May."
+      },
+      {
+        "label": "Longer closures",
+        "value": "Check your travel dates",
+        "copy": "Hofburg Innsbruck is closed from 11 January to 7 February 2027, and the Nordkette Cable Cars stop for maintenance from 26 to 30 April 2027. Ambras Castle closes every November."
+      },
+      {
+        "label": "Tickets",
+        "value": "Time slots at Ambras Castle",
+        "copy": "Ambras Castle admits visitors only in reserved time slots, and adult tickets cost €16 online or €18 on site. The Tiroler Landesmuseen €14 combined ticket is valid for a year and covers one entry each to houses including the Hofkirche, Zeughaus and Tirol Panorama."
+      },
+      {
+        "label": "Tables and walk-ins",
+        "value": "Rules differ by venue",
+        "copy": "Bergisel SKY requires a reservation for breakfast, while Liquid Diary takes no reservations. Goldener Adler books indoor tables only and releases unclaimed ones after 15 minutes."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Reserve your Ambras Castle time slot first, then fit the old town museums around their closing days and keep a clear day for the mountains.",
+      intro: [
+        "Start in the old town. The Golden Roof Museum covers the history of the roof and Emperor Maximilian I, and closes on Mondays from October to April. In the Hofkirche, you can see Maximilian's tomb surrounded by 28 life-size bronze statues; on Sundays and public holidays it opens only at 12:30. You enter through the Tiroler Volkskunstmuseum, which is open daily. Hofburg Innsbruck normally opens daily from 9:00 to 17:00, but it is closed for renovation work from 11 January to 7 February 2027.",
+        "For the mountains, the Nordkette Cable Cars leave from the Altstadt station at Rennweg 3. The winter season runs until 25 April 2027, followed by a maintenance closure from 26 to 30 April. On the first Friday of each month, the Seegrube section runs until 23:30. Restaurant Seegrube serves breakfast from Monday to Saturday and brunch on Sundays, while the Cloud 9 Bar opens only in good weather. In Igls, the Patscherkofelbahn winter season runs until 29 March 2027, with daily hours of 8:30 to 16:00.",
+        "Ambras Castle needs planning: admission is by reserved time slot only, and it closes each November. Some rooms are unheated in winter, so dress warmly. At Bergisel, you can pair the ski jump with Tirol Panorama, where a painting of about 1,000 square metres shows the 1809 battle fought there. Its exhibition on the 1976 Winter Olympics runs until 11 July 2027. Tirol Panorama closes on Tuesdays all year, and the ski jump does from November to May. Alpenzoo Innsbruck opens every day, but dogs are not allowed. Swarovski Kristallwelten is in Wattens, with a shuttle from Innsbruck's main station five times a day.",
+        "For meals, check the day first. Weisses Rössl closes on Sundays and public holidays, Das Schindler also closes on Mondays, and Restaurant Sitzwohl opens only from Monday to Friday. Ottoburg, Goldener Adler and Stiftskeller list daily opening. Markthalle Innsbruck trades from Monday to Saturday, with BrotSchmiede baking from ancient grains at its stall from Tuesday to Saturday. In the evening, Liquid Diary mixes drinks without refined sugar or citrus and takes no reservations. Treibhaus has concerts and comedy listed into May 2027, and Café Central has jazz evenings scheduled from January to June 2027."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "See the Golden Roof Museum and Hofkirche in the old town, then ride the Nordkette Cable Cars from Rennweg 3."
+        ],
+        [
+          "A slower morning",
+          "Reserve breakfast at Bergisel SKY, which is closed on Tuesdays from November to May, then visit the neighbouring Tirol Panorama."
+        ],
+        [
+          "Before booking",
+          "Check the Hofburg closure from 11 January to 7 February 2027 and reserve a time slot for Ambras Castle."
+        ]
+      ],
+      trust: "All 35 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
