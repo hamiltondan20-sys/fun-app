@@ -1,0 +1,605 @@
+{
+  "city": "Hakone, Japan",
+  "checkedOn": "2026-12-16",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Hakone Open-Air Museum",
+      "kind": "museum",
+      "url": "https://www.hakone-oam.or.jp/en/info/",
+      "sourceType": "operator's own site",
+      "address": "Ninotaira 1121, Hakone-machi, Ashigarashimo-gun, Kanagawa Prefecture 250-0493",
+      "operatingEvidence": "The museum's Japanese homepage lists a collection exhibition from \"2026年12月12日（土）〜\" and an exhibition from 16 January to 22 March 2027. The visitor page says \"365 days/year\".",
+      "hours": "9:00 – 17:00, 365 days/year; last admission 30 minutes before closing",
+      "confidence": "high"
+    },
+    {
+      "name": "Pola Museum of Art",
+      "kind": "museum",
+      "url": "https://www.polamuseum.or.jp/en/info/",
+      "sourceType": "operator's own site",
+      "address": "1285 Kozukayama, Sengokuhara, Hakone, Kanagawa, 250-0631 Japan",
+      "operatingEvidence": "Current exhibition \"The New Vision: Monet and the Contemporary Gaze\", June 17, 2026 – April 7, 2027. The whole facility closes April 8 to April 26, 2027 for a display change.",
+      "hours": "9:00AM to 5:00PM (Last admission: 4:30PM)",
+      "confidence": "high"
+    },
+    {
+      "name": "Okada Museum of Art",
+      "kind": "museum",
+      "url": "https://www.okada-museum.com/en/guide/",
+      "sourceType": "operator's own site",
+      "address": "493-1 Kowakudani, Hakone-machi, Ashigarashimo-gun, Kanagawa, 250-0406 Japan",
+      "operatingEvidence": "The exhibition page lists a current display from December 13, 2026 to June 6, 2027, covering ceramics and paintings from Japan and other parts of Asia.",
+      "hours": "9:00 am - 5:00 pm (Last admission: 30 minutes before closing); closed 12/31, 1/1 and occasionally for exhibition renewal",
+      "confidence": "high"
+    },
+    {
+      "name": "Hakone Museum of Art",
+      "kind": "museum",
+      "url": "https://moaart.or.jp/hakone/guide/",
+      "sourceType": "operator's own site",
+      "address": "〒250-0408 神奈川県足柄下郡箱根町強羅1300",
+      "operatingEvidence": "Dated garden-status posts run to 5 December 2026. The homepage describes a pre-opening period after renewal work, with the grand opening on \"12月23日（水）\".",
+      "hours": "April–November 9:30–16:30 (last entry 16:00); December–March 9:30–16:00 (last entry 15:30); closed Thursdays (open if a public holiday), New Year and exhibition-change days",
+      "confidence": "high"
+    },
+    {
+      "name": "Narukawa Art Museum",
+      "kind": "museum",
+      "url": "https://www.narukawamuseum.co.jp/about/guide.html",
+      "sourceType": "operator's own site",
+      "address": "〒250-0522 神奈川県足柄下郡箱根町元箱根570番",
+      "operatingEvidence": "Current exhibitions run \"2026年11月12日（木）～2027年3月17日（水）\". The homepage announces a full closure on 12, 13 and 14 January 2027 for facility work.",
+      "hours": "9:00 to 17:00; \"無休（臨時休館あり）\" (open year-round, occasional temporary closures)",
+      "confidence": "high"
+    },
+    {
+      "name": "Hakone Venetian Glass Museum",
+      "kind": "museum",
+      "url": "https://www.hakone-garasunomori.jp/entrance/",
+      "sourceType": "operator's own site",
+      "address": "〒250-0631 神奈川県足柄下郡箱根町仙石原940-48",
+      "operatingEvidence": "Its 30th-anniversary exhibition runs July 18, 2026 to January 11, 2027, and a glass-school exhibition follows from January 23 to February 21, 2027.",
+      "hours": "10:00 to 17:30, last entry 17:00; winter closure of 11 days from the day after Coming-of-Age Day",
+      "confidence": "high"
+    },
+    {
+      "name": "Hakone Shrine",
+      "kind": "landmark",
+      "url": "https://hakonejinja.or.jp/access",
+      "sourceType": "operator's own site",
+      "address": "〒250-0522 神奈川県足柄下郡箱根町元箱根80-1",
+      "operatingEvidence": "The homepage carries December festival notices whose links are dated December 2026, and current reception hours.",
+      "hours": "Amulets and goshuin 8:15–17:00; prayers 8:30–16:00; treasure hall 9:00–16:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Hakone Sekisho",
+      "kind": "landmark",
+      "url": "https://www.hakonesekisyo.jp/access/index.html",
+      "sourceType": "official public operator (Hakone Town)",
+      "address": "〒250-0521　神奈川県足柄下郡箱根町箱根1番地",
+      "operatingEvidence": "The homepage offers a leaflet for an event programme running October 2026 to March 2027. The user guide says \"年中無休\" (open every day of the year).",
+      "hours": "1 March–30 November 9:00–17:00; 1 December–end of February 9:00–16:30; last entry 30 minutes before closing",
+      "confidence": "high"
+    },
+    {
+      "name": "Hakone Ropeway (Owakudani Station)",
+      "kind": "scenic",
+      "url": "https://www.hakonenavi.jp/transportation/station/ohwakudani/",
+      "sourceType": "operator's own site (Odakyu Hakone)",
+      "address": "神奈川県足柄下郡箱根町箱根仙石原1251",
+      "operatingEvidence": "The ropeway page has notices dated 4 November to 7 December 2026, including paid priority boarding and replacement buses on some sections during scheduled maintenance.",
+      "hours": "February–November 9:00–17:00; December and January 9:00–16:15",
+      "confidence": "high"
+    },
+    {
+      "name": "Hakone Sightseeing Cruise (Motohakone Port)",
+      "kind": "scenic",
+      "url": "https://www.hakonenavi.jp/transportation/station/motohakone/",
+      "sourceType": "operator's own site (Odakyu Hakone)",
+      "address": "神奈川県足柄下郡箱根町元箱根6-40",
+      "operatingEvidence": "The cruise page has notices dated 2 and 15 December 2026, the latter saying renovation of Hakone-machi Port starts on 6 January.",
+      "hours": "Timetable published as an image; not readable",
+      "confidence": "high"
+    },
+    {
+      "name": "Komagatake Ropeway",
+      "kind": "scenic",
+      "url": "https://www.princehotels.co.jp/amuse/hakone-en/ropeway/",
+      "sourceType": "operator's own site (Prince Hotels)",
+      "address": "〒250-0522　神奈川県足柄下郡箱根町元箱根139",
+      "operatingEvidence": "The operator's status page, headed \"2026年12月17日（木）\" (Japan date), lists the ropeway as operating normally.",
+      "hours": "First departure 9:00; last ascent 16:30; last descent 16:50 on the ropeway page (17:00 on the daily status page); every 20 minutes",
+      "confidence": "high"
+    },
+    {
+      "name": "Hakone-en Aquarium",
+      "kind": "landmark",
+      "url": "https://www.princehotels.co.jp/amuse/hakone-en/suizokukan/",
+      "sourceType": "operator's own site (Prince Hotels)",
+      "address": "〒250-0522 神奈川県足柄下郡箱根町元箱根139",
+      "operatingEvidence": "The operator's status page, headed \"2026年12月17日（木）\" (Japan date), lists the aquarium as operating normally. The address is published on the Hakone-en homepage.",
+      "hours": "9:00A.M.～4:30P.M., last admission 30 minutes before closing; may change by season",
+      "confidence": "high"
+    },
+    {
+      "name": "Hakone Gora Park",
+      "kind": "park",
+      "url": "https://www.hakonenavi.jp/gorapark/access/",
+      "sourceType": "operator's own site (Odakyu Hakone)",
+      "address": "〒250-0408　神奈川県足柄下郡箱根町強羅1300",
+      "operatingEvidence": "The park homepage has notices up to 16 December 2026, and its winter menu notice gives hours for 1 December 2026 to 28 February 2027.",
+      "hours": "March–November 9:00–17:00 (last entry 16:30); December–February 9:30–16:30 (last entry 16:00); closed 1 January, third Monday of January, second Monday of May",
+      "confidence": "high"
+    },
+    {
+      "name": "Hakone Geomuseum",
+      "kind": "museum",
+      "url": "https://www.hakone-geomuseum.jp/",
+      "sourceType": "operator's own site",
+      "address": "〒250-0631 神奈川県足柄下郡箱根町仙石原1251",
+      "operatingEvidence": "A notice dated 1 December 2026 announces a travelling photo exhibition. The site says it is open year-round (\"年中無休\").",
+      "hours": "開館時間：9：00～16：00; may close temporarily because of weather",
+      "confidence": "high"
+    },
+    {
+      "name": "Onshi-Hakone Park",
+      "kind": "park",
+      "url": "https://www.kanagawa-park.or.jp/onsisite/",
+      "sourceType": "official public operator (Kanagawa park association)",
+      "address": "〒250-0522 神奈川県足柄下郡箱根町元箱根171",
+      "operatingEvidence": "The homepage links a 2026 parking congestion forecast calendar and says \"入園自由・入園無料\" (enter freely, free admission).",
+      "hours": "Park open at any time; parking 7:00–21:00 (entry until 19:00); Lakeside Observatory closed 29 December–3 January",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hakone Yuryo",
+      "kind": "landmark",
+      "url": "https://www.hakoneyuryo.jp/price/",
+      "sourceType": "operator's own site",
+      "address": "〒250-0315 Kanagawa Prefecture, Ashigarashimo-gun, Hakone-machi, Tonosawa 4",
+      "operatingEvidence": "A notice dated 1 December 2026 announces winter menus and events from 4 December. Online booking for the private baths opened on 17 July 2026.",
+      "hours": "Main bath: weekdays 10:00–20:00 (last entry 19:00); weekends and holidays 10:00–21:00 (last entry 20:00)",
+      "confidence": "high"
+    },
+    {
+      "name": "Hakone Kowakien Yunessun",
+      "kind": "landmark",
+      "url": "https://www.yunessun.com/",
+      "sourceType": "operator's own site",
+      "address": "〒250-0407 神奈川県足柄下郡箱根町二ノ平1297",
+      "operatingEvidence": "A notice dated 1 December 2026 gives the December schedule, and one dated 11 December 2026 sets out parking and rental fees from 1 January 2027.",
+      "hours": "Yunessun: weekdays 10:00–18:00; weekends, holidays and 28 December–3 January 9:00–19:00; last entry one hour before closing. Mori no Yu: 11:00–20:00 (last entry 19:30)",
+      "confidence": "high"
+    },
+    {
+      "name": "Irori Saryo Hachiri",
+      "kind": "meal",
+      "url": "https://www.hakoneyuryo.jp/food/hachiri/",
+      "sourceType": "operator's own site",
+      "address": "〒250-0315 Kanagawa Prefecture, Ashigarashimo-gun, Hakone-machi, Tonosawa 4 (inside Hakone Yuryo)",
+      "operatingEvidence": "The current winter menu runs from December 4, 2026 to February 28, 2027, including irori hearth courses.",
+      "hours": "Weekdays 11:30–20:00 (last order 19:00); weekends and holidays 11:30–21:00 (last order 20:00)",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurant Array",
+      "kind": "meal",
+      "url": "https://www.polamuseum.or.jp/en/shop/restaurant/",
+      "sourceType": "operator's own site",
+      "address": "1285 Kozukayama, Sengokuhara, Hakone, Kanagawa, 250-0631 Japan (inside Pola Museum of Art)",
+      "operatingEvidence": "Publishes hours for December 2, 2026 – February 28, 2027 and a course tied to the current Monet exhibition, with online reservation.",
+      "hours": "December 2, 2026 – February 28, 2027: 10:45–16:00 (last order 15:00)",
+      "confidence": "high"
+    },
+    {
+      "name": "Café Tune",
+      "kind": "cafe",
+      "url": "https://www.polamuseum.or.jp/en/shop/cafe/",
+      "sourceType": "operator's own site",
+      "address": "1285 Kozukayama, Sengokuhara, Hakone, Kanagawa, 250-0631 Japan (inside Pola Museum of Art)",
+      "operatingEvidence": "The menu includes special sweets for the current Monet exhibition, which runs to April 7, 2027, and a seasonal winter-to-spring parfait.",
+      "hours": "10:00 a.m. – 5:00 p.m. (Last order 4:30 p.m.); breakfast set 10:00–11:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Café Terrazza Ukai",
+      "kind": "meal",
+      "url": "https://www.hakone-garasunomori.jp/cafe_restaurant/",
+      "sourceType": "operator's own site",
+      "address": "〒250-0631 神奈川県足柄下郡箱根町仙石原940-48 (at Hakone Venetian Glass Museum)",
+      "operatingEvidence": "The museum's notice of 1 November 2026 says the café restaurant also opens on its Christmas night openings. The page gives current lunch and morning-set times.",
+      "hours": "10:00–17:00; lunch from 11:00, last order 15:00 on weekdays and 15:30 on weekends and holidays; morning set 10:00–11:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Owakudani Kitchen",
+      "kind": "meal",
+      "url": "https://www.hakonenavi.jp/ourbrand/owakudani_restaurant/",
+      "sourceType": "operator's own site (Odakyu Hakone)",
+      "address": "神奈川県足柄下郡箱根町仙石原1251 大涌谷駅2階",
+      "operatingEvidence": "A notice dated 7 December 2026 announces a short closure for 14–18 December only. The page lists the current menu and hours.",
+      "hours": "10:30～16:00（ラストオーダー15:30）",
+      "confidence": "high"
+    },
+    {
+      "name": "Bakery & Table Hakone",
+      "kind": "bakery",
+      "url": "https://www.bthjapan.com/hakone.php",
+      "sourceType": "operator's own site",
+      "address": "〒250-0522 神奈川県足柄下郡箱根町元箱根9-1",
+      "operatingEvidence": "A notice dated 21 September 2026 gives one-day shorter hours at the Hakone shop because of bad weather. Current hours are listed floor by floor.",
+      "hours": "1F bakery 9:00–17:00; 2F café 9:00–17:00 (last order 16:30); 3F Coffee & Vista 10:00–16:00 (last order 15:30); no regular closing day",
+      "confidence": "high"
+    },
+    {
+      "name": "Public House",
+      "kind": "meal",
+      "url": "https://itoh-dining.co.jp/publichouse/",
+      "sourceType": "operator's own site",
+      "address": "神奈川県足柄下郡箱根町湯本740",
+      "operatingEvidence": "Press items dated 2 February 2026 (menu update) and 7 September 2026 (\"大ジョッキフェア 2026\").",
+      "hours": "11:30～21:00, L.O. 20:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Brewers Cafe",
+      "kind": "cafe",
+      "url": "https://itoh-dining.co.jp/brewers/index.html",
+      "sourceType": "operator's own site",
+      "address": "神奈川県足柄下郡箱根町強羅1300-72",
+      "operatingEvidence": "A notice dated April 1, 2026 moves opening time from 10:00 to 9:00.",
+      "hours": "9:00～17:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Naraya Cafe",
+      "kind": "cafe",
+      "url": "https://naraya-cafe.com/",
+      "sourceType": "operator's own site",
+      "address": "神奈川県足柄下郡箱根町宮ノ下 404-13",
+      "operatingEvidence": "The gallery and shop displays run December 3 to January 31, and the homepage names the 24th as December's fourth-Thursday closure, which matches 2026.",
+      "hours": "10:30–18:00 (until 17:00 from December to February); closed Wednesdays and the fourth Thursday; winter closure in mid-to-late January",
+      "confidence": "high"
+    },
+    {
+      "name": "Hatsuhana Soba (Main Store)",
+      "kind": "meal",
+      "url": "https://www.hatsuhana.co.jp/access/",
+      "sourceType": "operator's own site",
+      "address": "神奈川県足柄下郡箱根町湯本635 (湯本橋際)",
+      "operatingEvidence": "A notice dated 27 November 2026 sets last orders at 18:45 and says the annex is closed, directing guests to the main store.",
+      "hours": "10:00–19:00, last orders 18:45 (fried dishes 18:30); closed Wednesdays, or the day before or after if Wednesday is a public holiday",
+      "confidence": "high"
+    },
+    {
+      "name": "Bakery & Sweets Picot",
+      "kind": "bakery",
+      "url": "https://www.fujiyahotel.jp/meal/picot/index.html",
+      "sourceType": "operator's own site (Fujiya Hotel)",
+      "address": "〒250-0404 神奈川県足柄下郡箱根町宮ノ下359 (Fujiya Hotel grounds, along National Route 1)",
+      "operatingEvidence": "Publishes changed hours for 12 January to 12 March 2027 and sales events from December 2026 to February 2027.",
+      "hours": "8:00–17:00; 8:00–16:00 from 12 January to 12 March 2027; no regular closing day; closed 19–21 January 2027",
+      "confidence": "high"
+    },
+    {
+      "name": "Main Dining Room The Fujiya",
+      "kind": "meal",
+      "url": "https://www.fujiyahotel.jp/meal/thefujiya/index.html",
+      "sourceType": "operator's own site (Fujiya Hotel)",
+      "address": "〒250-0404 神奈川県足柄下郡箱根町宮ノ下359",
+      "operatingEvidence": "Lists a New Year dinner menu and changed service from January 12 to March 12, 2027, when lunch is closed.",
+      "hours": "Breakfast 7:30–10:00; lunch 12:00–15:00 on Saturdays, Sundays and holidays, reservation required; dinner 17:30–20:30, reservation required",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurant Cascade",
+      "kind": "meal",
+      "url": "https://www.fujiyahotel.jp/meal/cascade/index.html",
+      "sourceType": "operator's own site (Fujiya Hotel)",
+      "address": "〒250-0404 神奈川県足柄下郡箱根町宮ノ下359",
+      "operatingEvidence": "Lists a private-hire lunch on February 14, 2027 and a winter vegetable curry. The hotel's hours notice for 12 January to 12 March 2027 includes it.",
+      "hours": "Lunch 11:30–15:00 (last order 13:30); dinner 17:30–21:30, reservation required",
+      "confidence": "high"
+    },
+    {
+      "name": "Bar Victoria",
+      "kind": "bar",
+      "url": "https://www.fujiyahotel.jp/meal/victoria/index.html",
+      "sourceType": "operator's own site (Fujiya Hotel)",
+      "address": "〒250-0404 神奈川県足柄下郡箱根町宮ノ下359",
+      "operatingEvidence": "The hotel's hours notice for 12 January to 12 March 2027 lists the bar at 17:00–22:00. The bar page shows current cocktails and a happy hour.",
+      "hours": "17:00–22:00 (food last order 21:00, drinks 21:30)",
+      "confidence": "high"
+    },
+    {
+      "name": "Main Bar Hinoki",
+      "kind": "bar",
+      "url": "https://www.princehotels.co.jp/the_prince_hakone/restaurant/hinoki/",
+      "sourceType": "operator's own site (The Prince Hakone Ashinoko)",
+      "address": "神奈川県足柄下郡箱根町元箱根144 本館 1F",
+      "operatingEvidence": "The page lists private-event dates for 2026, most recently 6 November, when the bar is closed to general guests.",
+      "hours": "8:00P.M. ～ 11:00P.M.（L.O.10:30P.M.）",
+      "confidence": "high"
+    },
+    {
+      "name": "Watanabe Bakery",
+      "kind": "bakery",
+      "url": "https://watanabebakery.jp/",
+      "sourceType": "operator's own site",
+      "address": "神奈川県足柄下郡箱根町宮ノ下343-3",
+      "operatingEvidence": "A notice dated November 29, 2026 gives the December 2026 schedule.",
+      "hours": "OPEN：9:30～17:00; closed Wednesdays and the first, third and fifth Tuesdays, plus occasional temporary closures",
+      "confidence": "high"
+    },
+    {
+      "name": "Isshikido Saro",
+      "kind": "cafe",
+      "url": "https://www.hakonenavi.jp/gorapark/map/isshikido/",
+      "sourceType": "operator's own site (Odakyu Hakone)",
+      "address": "〒250-0408　神奈川県足柄下郡箱根町強羅1300 (inside Hakone Gora Park)",
+      "operatingEvidence": "A winter menu runs from December 1, 2026 to February 25, 2027, including an afternoon tea from December 26.",
+      "hours": "10:00～16:00(L.O.15:30)",
+      "confidence": "high"
+    },
+    {
+      "name": "Hakone Cafe",
+      "kind": "cafe",
+      "url": "https://www.odakyu-hotel.co.jp/hakone-cafe/",
+      "sourceType": "operator's own site (Odakyu)",
+      "address": "神奈川県足柄下郡箱根町湯本707 (inside Hakone-Yumoto Station)",
+      "operatingEvidence": "A notice says the café has been fully cashless since \"2026年7月1日\".",
+      "hours": "平日10:00〜17:00／土休日10:00〜19:00 (weekdays / weekends and holidays)",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "All original list entries (for example \"A lakeside walk near Hakone\", \"A scenic lake outing\", \"Morning cafe near Your main base in Hakone\")",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Amasake-chaya",
+      "reason": "The web address tried for this teahouse (amasake-chaya.jp) now shows online casino promotion, not the teahouse. No other official page was found. This is not evidence that the teahouse has closed.",
+      "url": "https://www.amasake-chaya.jp/"
+    },
+    {
+      "name": "Tamura Ginkatsutei",
+      "reason": "Certificate error on the official site; not bypassed",
+      "url": "https://ginkatsutei.jp/"
+    },
+    {
+      "name": "Hyatt Regency Hakone dining",
+      "reason": "Site refused automated reading (HTTP 403)",
+      "url": "https://www.hyatt.com/hyatt-regency/en-US/hakrh-hyatt-regency-hakone-resort-and-spa/dining"
+    },
+    {
+      "name": "Hatsuhana Soba (Annex)",
+      "reason": "Official notice dated 27 November 2026 says the annex is currently closed, with no reopening date",
+      "url": "https://www.hatsuhana.co.jp/news/"
+    },
+    {
+      "name": "Itoh Dining by Nobu",
+      "reason": "Address and hours published, but no dated 2026 evidence found on the page",
+      "url": "https://itoh-dining.co.jp/hakone/index.html"
+    },
+    {
+      "name": "Gora Brewery & Grill",
+      "reason": "Address and hours published, but no dated 2026 evidence found on the page",
+      "url": "https://itoh-dining.co.jp/gorabrewery/index.html"
+    },
+    {
+      "name": "Tenzan Tohji-kyo",
+      "reason": "Homepage has an address and 2026 notices, but hours and rules were not readable: the guide address tried returned HTTP 404",
+      "url": "https://www.tenzan.jp/"
+    },
+    {
+      "name": "Kikkaso",
+      "reason": "No separate address for the villa on the Fujiya Hotel pages read",
+      "url": "https://www.fujiyahotel.jp/meal/kikkaso/index.html"
+    },
+    {
+      "name": "Togendai View Restaurant",
+      "reason": "Address and hours published, but no dated 2026 evidence found on the page",
+      "url": "https://www.hakonenavi.jp/ourbrand/togendai_restaurant/"
+    },
+    {
+      "name": "Cafe KOMON (Chaya Honjin Hotoriya)",
+      "reason": "Address and hours published, but no dated 2026 evidence found on the page",
+      "url": "https://www.chayahonjin-hotoriya.com/"
+    },
+    {
+      "name": "Hakone Honbako",
+      "reason": "Hotel page mentions only stay plans; no visitor access to its dining or books was stated",
+      "url": "https://hakonehonbako.com/"
+    },
+    {
+      "name": "Hakone Craft House",
+      "reason": "Park page gives no hours, booking details or street address for the workshop",
+      "url": "https://www.hakonenavi.jp/gorapark/map/craft/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Hakone Open-Air Museum",
+        "Hakone Ropeway (Owakudani Station)",
+        "Hakone Shrine",
+        "Pola Museum of Art"
+      ],
+      "bestFirstTimers": [
+        "Hakone Ropeway (Owakudani Station)",
+        "Hakone Sightseeing Cruise (Motohakone Port)",
+        "Hakone Open-Air Museum",
+        "Hakone Sekisho"
+      ],
+      "bestRestaurants": [
+        "Main Dining Room The Fujiya",
+        "Hatsuhana Soba (Main Store)",
+        "Irori Saryo Hachiri",
+        "Restaurant Array"
+      ],
+      "bestBudget": [
+        "Onshi-Hakone Park",
+        "Hakone Sekisho",
+        "Hakone Gora Park",
+        "Watanabe Bakery"
+      ],
+      "bestLuxury": [
+        "Main Dining Room The Fujiya",
+        "Okada Museum of Art",
+        "Restaurant Array",
+        "Main Bar Hinoki"
+      ],
+      "bestCouples": [
+        "Hakone Yuryo",
+        "Narukawa Art Museum",
+        "Hakone Venetian Glass Museum",
+        "Bar Victoria"
+      ],
+      "bestKids": [
+        "Hakone Kowakien Yunessun",
+        "Hakone-en Aquarium",
+        "Hakone Open-Air Museum",
+        "Hakone Geomuseum"
+      ],
+      "bestSolo": [
+        "Hakone Museum of Art",
+        "Irori Saryo Hachiri",
+        "Naraya Cafe",
+        "Okada Museum of Art"
+      ],
+      "bestUnique": [
+        "Hakone Geomuseum",
+        "Komagatake Ropeway",
+        "Hakone Sekisho",
+        "Hakone Kowakien Yunessun"
+      ],
+      "bestBreakfast": [
+        "Bakery & Sweets Picot",
+        "Brewers Cafe",
+        "Main Dining Room The Fujiya",
+        "Café Terrazza Ukai"
+      ],
+      "bestLunch": [
+        "Hatsuhana Soba (Main Store)",
+        "Owakudani Kitchen",
+        "Restaurant Cascade",
+        "Restaurant Array"
+      ],
+      "bestDinner": [
+        "Main Dining Room The Fujiya",
+        "Irori Saryo Hachiri",
+        "Public House",
+        "Restaurant Cascade"
+      ],
+      "bestCocktails": [
+        "Bar Victoria",
+        "Main Bar Hinoki"
+      ],
+      "bestBakeries": [
+        "Bakery & Table Hakone",
+        "Bakery & Sweets Picot",
+        "Watanabe Bakery"
+      ],
+      "bestCoffee": [
+        "Naraya Cafe",
+        "Brewers Cafe",
+        "Hakone Cafe",
+        "Isshikido Saro"
+      ]
+    },
+    "queries": {
+      "Hakone Open-Air Museum": "Hakone Open-Air Museum 1121 Ninotaira Hakone",
+      "Pola Museum of Art": "Pola Museum of Art 1285 Kozukayama Sengokuhara Hakone",
+      "Okada Museum of Art": "Okada Museum of Art 493-1 Kowakudani Hakone",
+      "Hakone Museum of Art": "Hakone Museum of Art 1300 Gora Hakone",
+      "Narukawa Art Museum": "Narukawa Art Museum 570 Motohakone Hakone",
+      "Hakone Venetian Glass Museum": "Hakone Venetian Glass Museum 940-48 Sengokuhara Hakone",
+      "Hakone Shrine": "Hakone Shrine 80-1 Motohakone Hakone",
+      "Hakone Sekisho": "Hakone Sekisho Checkpoint 1 Hakone Hakone-machi",
+      "Hakone Ropeway (Owakudani Station)": "Hakone Ropeway Owakudani Station 1251 Sengokuhara Hakone",
+      "Hakone Sightseeing Cruise (Motohakone Port)": "Hakone Sightseeing Cruise Motohakone Port 6-40 Motohakone Hakone",
+      "Komagatake Ropeway": "Hakone Komagatake Ropeway 139 Motohakone Hakone",
+      "Hakone-en Aquarium": "Hakone-en Aquarium 139 Motohakone Hakone",
+      "Hakone Gora Park": "Hakone Gora Park 1300 Gora Hakone",
+      "Hakone Geomuseum": "Hakone Geomuseum 1251 Sengokuhara Hakone",
+      "Onshi-Hakone Park": "Onshi-Hakone Park 171 Motohakone Hakone",
+      "Hakone Yuryo": "Hakone Yuryo 4 Tonosawa Hakone",
+      "Hakone Kowakien Yunessun": "Hakone Kowakien Yunessun 1297 Ninotaira Hakone",
+      "Irori Saryo Hachiri": "Irori Saryo Hachiri Hakone Yuryo 4 Tonosawa Hakone",
+      "Restaurant Array": "Restaurant Array Pola Museum of Art 1285 Kozukayama Sengokuhara Hakone",
+      "Café Tune": "Cafe Tune Pola Museum of Art 1285 Kozukayama Sengokuhara Hakone",
+      "Café Terrazza Ukai": "Cafe Terrazza Ukai 940-48 Sengokuhara Hakone",
+      "Owakudani Kitchen": "Owakudani Kitchen Owakudani Station 1251 Sengokuhara Hakone",
+      "Bakery & Table Hakone": "Bakery & Table Hakone 9-1 Motohakone Hakone",
+      "Public House": "Public House Itoh Dining 740 Yumoto Hakone",
+      "Brewers Cafe": "Brewers Cafe 1300-72 Gora Hakone",
+      "Naraya Cafe": "Naraya Cafe 404-13 Miyanoshita Hakone",
+      "Hatsuhana Soba (Main Store)": "Hatsuhana Soba Honten 635 Yumoto Hakone",
+      "Bakery & Sweets Picot": "Bakery & Sweets Picot Fujiya Hotel 359 Miyanoshita Hakone",
+      "Main Dining Room The Fujiya": "Main Dining Room The Fujiya Fujiya Hotel 359 Miyanoshita Hakone",
+      "Restaurant Cascade": "Restaurant Cascade Fujiya Hotel 359 Miyanoshita Hakone",
+      "Bar Victoria": "Bar Victoria Fujiya Hotel 359 Miyanoshita Hakone",
+      "Main Bar Hinoki": "Main Bar Hinoki The Prince Hakone Lake Ashinoko 144 Motohakone Hakone",
+      "Watanabe Bakery": "Watanabe Bakery 343-3 Miyanoshita Hakone",
+      "Isshikido Saro": "Isshikido Saro Hakone Gora Park 1300 Gora Hakone",
+      "Hakone Cafe": "Hakone Cafe Hakone-Yumoto Station 707 Yumoto Hakone"
+    },
+    "summary": "Art museums, ropeways, Lake Ashi sights and hot spring baths, with bakeries, soba, hotel dining and bars checked against their own websites.",
+    "highlights": [
+      "Hakone Open-Air Museum",
+      "Pola Museum of Art",
+      "Hakone Ropeway (Owakudani Station)",
+      "Hakone Shrine"
+    ],
+    "tip": "On Wednesdays, Hatsuhana Soba's main store, Naraya Cafe and Watanabe Bakery are all normally closed; on Thursdays, Hakone Museum of Art closes unless it is a public holiday.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Check Wednesday and Thursday",
+        "copy": "Hatsuhana Soba's main store, Naraya Cafe and Watanabe Bakery normally close on Wednesdays, and Hakone Museum of Art closes on Thursdays unless it is a public holiday. Naraya Cafe also closes on the fourth Thursday of the month, and Watanabe Bakery on the first, third and fifth Tuesdays."
+      },
+      {
+        "label": "Ropeway and weather",
+        "value": "Have a backup",
+        "copy": "Hakone Ropeway can stop for bad weather, volcanic gas or scheduled inspections, so check its status before you set out. Komagatake Ropeway can also stop for strong wind or lightning."
+      },
+      {
+        "label": "Tables and tickets",
+        "value": "Reserve hotel dinners",
+        "copy": "Main Dining Room The Fujiya and Restaurant Cascade require reservations for dinner, while Owakudani Kitchen and Main Bar Hinoki do not take them. Hakone Open-Air Museum lists adult tickets at 1,800 yen online and 2,000 yen on the day."
+      },
+      {
+        "label": "Bath and museum rules",
+        "value": "Tattoos, phones, bags",
+        "copy": "Hakone Yuryo lifted its tattoo restrictions in April 2025, while Yunessun requires tattoos to be covered. Okada Museum of Art does not allow phones or cameras in its galleries, and Pola Museum of Art asks you to put bags of B4 size or larger in a locker."
+      }
+    ],
+    "dek": "Group your stops by area, such as Gora, Sengokuhara, Miyanoshita or the Lake Ashi shore, and check ropeway status and closing days before you set out.",
+    "intro": [
+      "Start with the art. Hakone Open-Air Museum in Ninotaira says it opens 365 days a year, from 9:00 to 17:00, and has a Picasso Pavilion as well as outdoor sculpture. Pola Museum of Art in Sengokuhara is showing \"The New Vision: Monet and the Contemporary Gaze\" until April 7, 2027, then closes completely from April 8 to April 26. Okada Museum of Art has a display of Asian ceramics and paintings until June 6, 2027. It closes on December 31 and January 1, and you must leave phones and cameras in a locker.",
+      "For the mountain and lake views, Hakone Ropeway links Sounzan, Owakudani, Ubako and Togendai. It runs from 9:00 to 17:00 from February to November, and finishes at 16:15 in December and January. Hakone Geomuseum and Owakudani Kitchen share the Owakudani address. On Lake Ashi, sightseeing ships call at Togendai, Hakone-machi and Motohakone. Hakone Shrine is in Motohakone too; its website has a no-entry notice for the area around the Heiwa-no-Torii gate, so read that before planning a photo stop. Hakone Sekisho, the old checkpoint, opens every day of the year.",
+      "Two bathing places suit different trips. Hakone Yuryo in Tonosawa has a main bath for elementary school age and up, plus private open-air baths you can book online from one month ahead. At Hakone Kowakien Yunessun you wear swimwear in the main area, and Mori no Yu is the separate hot spring section. Gora has gentler options: Hakone Gora Park charges adults 650 yen and closes on January 1, the third Monday of January and the second Monday of May. Hakone Museum of Art, at the same Gora street number, has a moss garden and a tea room.",
+      "Food is spread across the villages. In Yumoto, Hatsuhana Soba's main store serves yam soba from 10:00 and takes last orders at 18:45, while Public House pours craft beer beside Naples-style pizza. In Miyanoshita, Bakery & Sweets Picot opens at 8:00 and Bar Victoria serves from 17:00 to 22:00. Both belong to Fujiya Hotel, which takes no overnight guests from January 18 to 21, 2027 because of a power shutdown. By the lake, Bakery & Table Hakone has a bakery, a café and a coffee floor, and Main Bar Hinoki opens at 20:00."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair Hakone Open-Air Museum with Hakone Ropeway, then continue to Lake Ashi for the sightseeing cruise and Hakone Shrine."
+      ],
+      [
+        "A slower morning",
+        "Pick up bread at Bakery & Sweets Picot from 8:00, then have coffee at Naraya Cafe from 10:30, except on Wednesdays and the fourth Thursday of the month."
+      ],
+      [
+        "Before booking",
+        "Check ropeway status, reserve dinner at Main Dining Room The Fujiya, and remember that Hakone Museum of Art closes on Thursdays unless it is a public holiday."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Many pages were read in Japanese through an automated reader, so wording is translated or summarised. Tamura Ginkatsutei (certificate error) and Hyatt Regency Hakone (HTTP 403) could not be read, and no working official page was found for Amasake-chaya. The sightseeing cruise timetable and the ropeway maintenance details are published as images or PDFs and were not readable. The contents of Hakone Shrine's no-entry notice for the Heiwa-no-Torii area were not read, only its title. Places inside museums, parks and hotels use the host's published address. Komagatake Ropeway's last descent differs between two official pages (16:50 and 17:00). Onshi-Hakone Park is rated medium because its only dated 2026 item was a parking calendar.",
+  "injectionLikeText": []
+}

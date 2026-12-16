@@ -5,6 +5,303 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Hakone, Japan": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-16",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Many pages were read in Japanese through an automated reader, so wording is translated or summarised. Tamura Ginkatsutei (certificate error) and Hyatt Regency Hakone (HTTP 403) could not be read, and no working official page was found for Amasake-chaya. The sightseeing cruise timetable and the ropeway maintenance details are published as images or PDFs and were not readable. The contents of Hakone Shrine's no-entry notice for the Heiwa-no-Torii area were not read, only its title. Places inside museums, parks and hotels use the host's published address. Komagatake Ropeway's last descent differs between two official pages (16:50 and 17:00). Onshi-Hakone Park is rated medium because its only dated 2026 item was a parking calendar.",
+    "sourceUrls": [
+      "docs/content-research/hakone-2026-12-16.md",
+      "docs/content-research/hakone-2026-12-16.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "All original list entries (for example \"A lakeside walk near Hakone\", \"A scenic lake outing\", \"Morning cafe near Your main base in Hakone\")",
+        "checkedOn": "2026-12-16",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Amasake-chaya",
+        "url": "https://www.amasake-chaya.jp/",
+        "checkedOn": "2026-12-16",
+        "reason": "The web address tried for this teahouse (amasake-chaya.jp) now shows online casino promotion, not the teahouse. No other official page was found. This is not evidence that the teahouse has closed."
+      },
+      {
+        "name": "Tamura Ginkatsutei",
+        "url": "https://ginkatsutei.jp/",
+        "checkedOn": "2026-12-16",
+        "reason": "Certificate error on the official site; not bypassed"
+      },
+      {
+        "name": "Hyatt Regency Hakone dining",
+        "url": "https://www.hyatt.com/hyatt-regency/en-US/hakrh-hyatt-regency-hakone-resort-and-spa/dining",
+        "checkedOn": "2026-12-16",
+        "reason": "Site refused automated reading (HTTP 403)"
+      },
+      {
+        "name": "Hatsuhana Soba (Annex)",
+        "url": "https://www.hatsuhana.co.jp/news/",
+        "checkedOn": "2026-12-16",
+        "reason": "Official notice dated 27 November 2026 says the annex is currently closed, with no reopening date"
+      },
+      {
+        "name": "Itoh Dining by Nobu",
+        "url": "https://itoh-dining.co.jp/hakone/index.html",
+        "checkedOn": "2026-12-16",
+        "reason": "Address and hours published, but no dated 2026 evidence found on the page"
+      },
+      {
+        "name": "Gora Brewery & Grill",
+        "url": "https://itoh-dining.co.jp/gorabrewery/index.html",
+        "checkedOn": "2026-12-16",
+        "reason": "Address and hours published, but no dated 2026 evidence found on the page"
+      },
+      {
+        "name": "Tenzan Tohji-kyo",
+        "url": "https://www.tenzan.jp/",
+        "checkedOn": "2026-12-16",
+        "reason": "Homepage has an address and 2026 notices, but hours and rules were not readable: the guide address tried returned HTTP 404"
+      },
+      {
+        "name": "Kikkaso",
+        "url": "https://www.fujiyahotel.jp/meal/kikkaso/index.html",
+        "checkedOn": "2026-12-16",
+        "reason": "No separate address for the villa on the Fujiya Hotel pages read"
+      },
+      {
+        "name": "Togendai View Restaurant",
+        "url": "https://www.hakonenavi.jp/ourbrand/togendai_restaurant/",
+        "checkedOn": "2026-12-16",
+        "reason": "Address and hours published, but no dated 2026 evidence found on the page"
+      },
+      {
+        "name": "Cafe KOMON (Chaya Honjin Hotoriya)",
+        "url": "https://www.chayahonjin-hotoriya.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "Address and hours published, but no dated 2026 evidence found on the page"
+      },
+      {
+        "name": "Hakone Honbako",
+        "url": "https://hakonehonbako.com/",
+        "checkedOn": "2026-12-16",
+        "reason": "Hotel page mentions only stay plans; no visitor access to its dining or books was stated"
+      },
+      {
+        "name": "Hakone Craft House",
+        "url": "https://www.hakonenavi.jp/gorapark/map/craft/",
+        "checkedOn": "2026-12-16",
+        "reason": "Park page gives no hours, booking details or street address for the workshop"
+      }
+    ],
+    "placeSources": {
+      "Hakone Open-Air Museum": {
+        "url": "https://www.hakone-oam.or.jp/en/info/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The museum's Japanese homepage lists a collection exhibition from \"2026年12月12日（土）〜\" and an exhibition from 16 January to 22 March 2027. The visitor page says \"365 days/year\"."
+      },
+      "Pola Museum of Art": {
+        "url": "https://www.polamuseum.or.jp/en/info/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current exhibition \"The New Vision: Monet and the Contemporary Gaze\", June 17, 2026 – April 7, 2027. The whole facility closes April 8 to April 26, 2027 for a display change."
+      },
+      "Okada Museum of Art": {
+        "url": "https://www.okada-museum.com/en/guide/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The exhibition page lists a current display from December 13, 2026 to June 6, 2027, covering ceramics and paintings from Japan and other parts of Asia."
+      },
+      "Hakone Museum of Art": {
+        "url": "https://moaart.or.jp/hakone/guide/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Dated garden-status posts run to 5 December 2026. The homepage describes a pre-opening period after renewal work, with the grand opening on \"12月23日（水）\"."
+      },
+      "Narukawa Art Museum": {
+        "url": "https://www.narukawamuseum.co.jp/about/guide.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Current exhibitions run \"2026年11月12日（木）～2027年3月17日（水）\". The homepage announces a full closure on 12, 13 and 14 January 2027 for facility work."
+      },
+      "Hakone Venetian Glass Museum": {
+        "url": "https://www.hakone-garasunomori.jp/entrance/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Its 30th-anniversary exhibition runs July 18, 2026 to January 11, 2027, and a glass-school exhibition follows from January 23 to February 21, 2027."
+      },
+      "Hakone Shrine": {
+        "url": "https://hakonejinja.or.jp/access",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The homepage carries December festival notices whose links are dated December 2026, and current reception hours."
+      },
+      "Hakone Sekisho": {
+        "url": "https://www.hakonesekisyo.jp/access/index.html",
+        "sourceType": "official public operator (Hakone Town)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The homepage offers a leaflet for an event programme running October 2026 to March 2027. The user guide says \"年中無休\" (open every day of the year)."
+      },
+      "Hakone Ropeway (Owakudani Station)": {
+        "url": "https://www.hakonenavi.jp/transportation/station/ohwakudani/",
+        "sourceType": "operator's own site (Odakyu Hakone)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The ropeway page has notices dated 4 November to 7 December 2026, including paid priority boarding and replacement buses on some sections during scheduled maintenance."
+      },
+      "Hakone Sightseeing Cruise (Motohakone Port)": {
+        "url": "https://www.hakonenavi.jp/transportation/station/motohakone/",
+        "sourceType": "operator's own site (Odakyu Hakone)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The cruise page has notices dated 2 and 15 December 2026, the latter saying renovation of Hakone-machi Port starts on 6 January."
+      },
+      "Komagatake Ropeway": {
+        "url": "https://www.princehotels.co.jp/amuse/hakone-en/ropeway/",
+        "sourceType": "operator's own site (Prince Hotels)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The operator's status page, headed \"2026年12月17日（木）\" (Japan date), lists the ropeway as operating normally."
+      },
+      "Hakone-en Aquarium": {
+        "url": "https://www.princehotels.co.jp/amuse/hakone-en/suizokukan/",
+        "sourceType": "operator's own site (Prince Hotels)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The operator's status page, headed \"2026年12月17日（木）\" (Japan date), lists the aquarium as operating normally. The address is published on the Hakone-en homepage."
+      },
+      "Hakone Gora Park": {
+        "url": "https://www.hakonenavi.jp/gorapark/access/",
+        "sourceType": "operator's own site (Odakyu Hakone)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The park homepage has notices up to 16 December 2026, and its winter menu notice gives hours for 1 December 2026 to 28 February 2027."
+      },
+      "Hakone Geomuseum": {
+        "url": "https://www.hakone-geomuseum.jp/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "A notice dated 1 December 2026 announces a travelling photo exhibition. The site says it is open year-round (\"年中無休\")."
+      },
+      "Onshi-Hakone Park": {
+        "url": "https://www.kanagawa-park.or.jp/onsisite/",
+        "sourceType": "official public operator (Kanagawa park association)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The homepage links a 2026 parking congestion forecast calendar and says \"入園自由・入園無料\" (enter freely, free admission)."
+      },
+      "Hakone Yuryo": {
+        "url": "https://www.hakoneyuryo.jp/price/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "A notice dated 1 December 2026 announces winter menus and events from 4 December. Online booking for the private baths opened on 17 July 2026."
+      },
+      "Hakone Kowakien Yunessun": {
+        "url": "https://www.yunessun.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "A notice dated 1 December 2026 gives the December schedule, and one dated 11 December 2026 sets out parking and rental fees from 1 January 2027."
+      },
+      "Irori Saryo Hachiri": {
+        "url": "https://www.hakoneyuryo.jp/food/hachiri/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The current winter menu runs from December 4, 2026 to February 28, 2027, including irori hearth courses."
+      },
+      "Restaurant Array": {
+        "url": "https://www.polamuseum.or.jp/en/shop/restaurant/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Publishes hours for December 2, 2026 – February 28, 2027 and a course tied to the current Monet exhibition, with online reservation."
+      },
+      "Café Terrazza Ukai": {
+        "url": "https://www.hakone-garasunomori.jp/cafe_restaurant/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The museum's notice of 1 November 2026 says the café restaurant also opens on its Christmas night openings. The page gives current lunch and morning-set times."
+      },
+      "Owakudani Kitchen": {
+        "url": "https://www.hakonenavi.jp/ourbrand/owakudani_restaurant/",
+        "sourceType": "operator's own site (Odakyu Hakone)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "A notice dated 7 December 2026 announces a short closure for 14–18 December only. The page lists the current menu and hours."
+      },
+      "Bakery & Table Hakone": {
+        "url": "https://www.bthjapan.com/hakone.php",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "A notice dated 21 September 2026 gives one-day shorter hours at the Hakone shop because of bad weather. Current hours are listed floor by floor."
+      },
+      "Public House": {
+        "url": "https://itoh-dining.co.jp/publichouse/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Press items dated 2 February 2026 (menu update) and 7 September 2026 (\"大ジョッキフェア 2026\")."
+      },
+      "Brewers Cafe": {
+        "url": "https://itoh-dining.co.jp/brewers/index.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "A notice dated April 1, 2026 moves opening time from 10:00 to 9:00."
+      },
+      "Naraya Cafe": {
+        "url": "https://naraya-cafe.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The gallery and shop displays run December 3 to January 31, and the homepage names the 24th as December's fourth-Thursday closure, which matches 2026."
+      },
+      "Hatsuhana Soba (Main Store)": {
+        "url": "https://www.hatsuhana.co.jp/access/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "A notice dated 27 November 2026 sets last orders at 18:45 and says the annex is closed, directing guests to the main store."
+      },
+      "Bakery & Sweets Picot": {
+        "url": "https://www.fujiyahotel.jp/meal/picot/index.html",
+        "sourceType": "operator's own site (Fujiya Hotel)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Publishes changed hours for 12 January to 12 March 2027 and sales events from December 2026 to February 2027."
+      },
+      "Main Dining Room The Fujiya": {
+        "url": "https://www.fujiyahotel.jp/meal/thefujiya/index.html",
+        "sourceType": "operator's own site (Fujiya Hotel)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Lists a New Year dinner menu and changed service from January 12 to March 12, 2027, when lunch is closed."
+      },
+      "Restaurant Cascade": {
+        "url": "https://www.fujiyahotel.jp/meal/cascade/index.html",
+        "sourceType": "operator's own site (Fujiya Hotel)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "Lists a private-hire lunch on February 14, 2027 and a winter vegetable curry. The hotel's hours notice for 12 January to 12 March 2027 includes it."
+      },
+      "Bar Victoria": {
+        "url": "https://www.fujiyahotel.jp/meal/victoria/index.html",
+        "sourceType": "operator's own site (Fujiya Hotel)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The hotel's hours notice for 12 January to 12 March 2027 lists the bar at 17:00–22:00. The bar page shows current cocktails and a happy hour."
+      },
+      "Main Bar Hinoki": {
+        "url": "https://www.princehotels.co.jp/the_prince_hakone/restaurant/hinoki/",
+        "sourceType": "operator's own site (The Prince Hakone Ashinoko)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "The page lists private-event dates for 2026, most recently 6 November, when the bar is closed to general guests."
+      },
+      "Watanabe Bakery": {
+        "url": "https://watanabebakery.jp/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "A notice dated November 29, 2026 gives the December 2026 schedule."
+      },
+      "Isshikido Saro": {
+        "url": "https://www.hakonenavi.jp/gorapark/map/isshikido/",
+        "sourceType": "operator's own site (Odakyu Hakone)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "A winter menu runs from December 1, 2026 to February 25, 2027, including an afternoon tea from December 26."
+      },
+      "Hakone Cafe": {
+        "url": "https://www.odakyu-hotel.co.jp/hakone-cafe/",
+        "sourceType": "operator's own site (Odakyu)",
+        "checkedOn": "2026-12-16",
+        "operatingEvidence": "A notice says the café has been fully cashless since \"2026年7月1日\"."
+      }
+    }
+  },
   "Innsbruck, Austria": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-16",

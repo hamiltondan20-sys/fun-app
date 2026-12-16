@@ -24741,4 +24741,119 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 35 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Hakone, Japan: source review of 2026-12-16 (docs/content-research/hakone-2026-12-16.md).
+  {
+    const cityKey = "Hakone, Japan";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Hakone Open-Air Museum","Hakone Ropeway (Owakudani Station)","Hakone Shrine","Pola Museum of Art"],
+      bestFirstTimers: ["Hakone Ropeway (Owakudani Station)","Hakone Sightseeing Cruise (Motohakone Port)","Hakone Open-Air Museum","Hakone Sekisho"],
+      bestRestaurants: ["Main Dining Room The Fujiya","Hatsuhana Soba (Main Store)","Irori Saryo Hachiri","Restaurant Array"],
+      bestBudget: ["Onshi-Hakone Park","Hakone Sekisho","Hakone Gora Park","Watanabe Bakery"],
+      bestLuxury: ["Main Dining Room The Fujiya","Okada Museum of Art","Restaurant Array","Main Bar Hinoki"],
+      bestCouples: ["Hakone Yuryo","Narukawa Art Museum","Hakone Venetian Glass Museum","Bar Victoria"],
+      bestKids: ["Hakone Kowakien Yunessun","Hakone-en Aquarium","Hakone Open-Air Museum","Hakone Geomuseum"],
+      bestSolo: ["Hakone Museum of Art","Irori Saryo Hachiri","Naraya Cafe","Okada Museum of Art"],
+      bestUnique: ["Hakone Geomuseum","Komagatake Ropeway","Hakone Sekisho","Hakone Kowakien Yunessun"],
+      bestBreakfast: ["Bakery & Sweets Picot","Brewers Cafe","Main Dining Room The Fujiya","Café Terrazza Ukai"],
+      bestLunch: ["Hatsuhana Soba (Main Store)","Owakudani Kitchen","Restaurant Cascade","Restaurant Array"],
+      bestDinner: ["Main Dining Room The Fujiya","Irori Saryo Hachiri","Public House","Restaurant Cascade"],
+      bestCocktails: ["Bar Victoria","Main Bar Hinoki"],
+      bestBakeries: ["Bakery & Table Hakone","Bakery & Sweets Picot","Watanabe Bakery"],
+      bestCoffee: ["Naraya Cafe","Brewers Cafe","Hakone Cafe","Isshikido Saro"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Hakone Open-Air Museum": "Hakone Open-Air Museum 1121 Ninotaira Hakone",
+      "Hakone Ropeway (Owakudani Station)": "Hakone Ropeway Owakudani Station 1251 Sengokuhara Hakone",
+      "Hakone Shrine": "Hakone Shrine 80-1 Motohakone Hakone",
+      "Pola Museum of Art": "Pola Museum of Art 1285 Kozukayama Sengokuhara Hakone",
+      "Hakone Sightseeing Cruise (Motohakone Port)": "Hakone Sightseeing Cruise Motohakone Port 6-40 Motohakone Hakone",
+      "Hakone Sekisho": "Hakone Sekisho Checkpoint 1 Hakone Hakone-machi",
+      "Main Dining Room The Fujiya": "Main Dining Room The Fujiya Fujiya Hotel 359 Miyanoshita Hakone",
+      "Hatsuhana Soba (Main Store)": "Hatsuhana Soba Honten 635 Yumoto Hakone",
+      "Irori Saryo Hachiri": "Irori Saryo Hachiri Hakone Yuryo 4 Tonosawa Hakone",
+      "Restaurant Array": "Restaurant Array Pola Museum of Art 1285 Kozukayama Sengokuhara Hakone",
+      "Onshi-Hakone Park": "Onshi-Hakone Park 171 Motohakone Hakone",
+      "Hakone Gora Park": "Hakone Gora Park 1300 Gora Hakone",
+      "Watanabe Bakery": "Watanabe Bakery 343-3 Miyanoshita Hakone",
+      "Okada Museum of Art": "Okada Museum of Art 493-1 Kowakudani Hakone",
+      "Main Bar Hinoki": "Main Bar Hinoki The Prince Hakone Lake Ashinoko 144 Motohakone Hakone",
+      "Hakone Yuryo": "Hakone Yuryo 4 Tonosawa Hakone",
+      "Narukawa Art Museum": "Narukawa Art Museum 570 Motohakone Hakone",
+      "Hakone Venetian Glass Museum": "Hakone Venetian Glass Museum 940-48 Sengokuhara Hakone",
+      "Bar Victoria": "Bar Victoria Fujiya Hotel 359 Miyanoshita Hakone",
+      "Hakone Kowakien Yunessun": "Hakone Kowakien Yunessun 1297 Ninotaira Hakone",
+      "Hakone-en Aquarium": "Hakone-en Aquarium 139 Motohakone Hakone",
+      "Hakone Geomuseum": "Hakone Geomuseum 1251 Sengokuhara Hakone",
+      "Hakone Museum of Art": "Hakone Museum of Art 1300 Gora Hakone",
+      "Naraya Cafe": "Naraya Cafe 404-13 Miyanoshita Hakone",
+      "Komagatake Ropeway": "Hakone Komagatake Ropeway 139 Motohakone Hakone",
+      "Bakery & Sweets Picot": "Bakery & Sweets Picot Fujiya Hotel 359 Miyanoshita Hakone",
+      "Brewers Cafe": "Brewers Cafe 1300-72 Gora Hakone",
+      "Café Terrazza Ukai": "Cafe Terrazza Ukai 940-48 Sengokuhara Hakone",
+      "Owakudani Kitchen": "Owakudani Kitchen Owakudani Station 1251 Sengokuhara Hakone",
+      "Restaurant Cascade": "Restaurant Cascade Fujiya Hotel 359 Miyanoshita Hakone",
+      "Public House": "Public House Itoh Dining 740 Yumoto Hakone",
+      "Bakery & Table Hakone": "Bakery & Table Hakone 9-1 Motohakone Hakone",
+      "Hakone Cafe": "Hakone Cafe Hakone-Yumoto Station 707 Yumoto Hakone",
+      "Isshikido Saro": "Isshikido Saro Hakone Gora Park 1300 Gora Hakone"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Hakone" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Art museums, ropeways, Lake Ashi sights and hot spring baths, with bakeries, soba, hotel dining and bars checked against their own websites.";
+    cityGuide.highlights = ["Hakone Open-Air Museum","Pola Museum of Art","Hakone Ropeway (Owakudani Station)","Hakone Shrine"];
+    cityGuide.tip = "On Wednesdays, Hatsuhana Soba's main store, Naraya Cafe and Watanabe Bakery are all normally closed; on Thursdays, Hakone Museum of Art closes unless it is a public holiday.";
+    data.destinationFacts[cityKey] = "On Wednesdays, Hatsuhana Soba's main store, Naraya Cafe and Watanabe Bakery are all normally closed; on Thursdays, Hakone Museum of Art closes unless it is a public holiday.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Art museums, ropeways, Lake Ashi sights and hot spring baths, with bakeries, soba, hotel dining and bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check Wednesday and Thursday",
+        "copy": "Hatsuhana Soba's main store, Naraya Cafe and Watanabe Bakery normally close on Wednesdays, and Hakone Museum of Art closes on Thursdays unless it is a public holiday. Naraya Cafe also closes on the fourth Thursday of the month, and Watanabe Bakery on the first, third and fifth Tuesdays."
+      },
+      {
+        "label": "Ropeway and weather",
+        "value": "Have a backup",
+        "copy": "Hakone Ropeway can stop for bad weather, volcanic gas or scheduled inspections, so check its status before you set out. Komagatake Ropeway can also stop for strong wind or lightning."
+      },
+      {
+        "label": "Tables and tickets",
+        "value": "Reserve hotel dinners",
+        "copy": "Main Dining Room The Fujiya and Restaurant Cascade require reservations for dinner, while Owakudani Kitchen and Main Bar Hinoki do not take them. Hakone Open-Air Museum lists adult tickets at 1,800 yen online and 2,000 yen on the day."
+      },
+      {
+        "label": "Bath and museum rules",
+        "value": "Tattoos, phones, bags",
+        "copy": "Hakone Yuryo lifted its tattoo restrictions in April 2025, while Yunessun requires tattoos to be covered. Okada Museum of Art does not allow phones or cameras in its galleries, and Pola Museum of Art asks you to put bags of B4 size or larger in a locker."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Group your stops by area, such as Gora, Sengokuhara, Miyanoshita or the Lake Ashi shore, and check ropeway status and closing days before you set out.",
+      intro: [
+        "Start with the art. Hakone Open-Air Museum in Ninotaira says it opens 365 days a year, from 9:00 to 17:00, and has a Picasso Pavilion as well as outdoor sculpture. Pola Museum of Art in Sengokuhara is showing \"The New Vision: Monet and the Contemporary Gaze\" until April 7, 2027, then closes completely from April 8 to April 26. Okada Museum of Art has a display of Asian ceramics and paintings until June 6, 2027. It closes on December 31 and January 1, and you must leave phones and cameras in a locker.",
+        "For the mountain and lake views, Hakone Ropeway links Sounzan, Owakudani, Ubako and Togendai. It runs from 9:00 to 17:00 from February to November, and finishes at 16:15 in December and January. Hakone Geomuseum and Owakudani Kitchen share the Owakudani address. On Lake Ashi, sightseeing ships call at Togendai, Hakone-machi and Motohakone. Hakone Shrine is in Motohakone too; its website has a no-entry notice for the area around the Heiwa-no-Torii gate, so read that before planning a photo stop. Hakone Sekisho, the old checkpoint, opens every day of the year.",
+        "Two bathing places suit different trips. Hakone Yuryo in Tonosawa has a main bath for elementary school age and up, plus private open-air baths you can book online from one month ahead. At Hakone Kowakien Yunessun you wear swimwear in the main area, and Mori no Yu is the separate hot spring section. Gora has gentler options: Hakone Gora Park charges adults 650 yen and closes on January 1, the third Monday of January and the second Monday of May. Hakone Museum of Art, at the same Gora street number, has a moss garden and a tea room.",
+        "Food is spread across the villages. In Yumoto, Hatsuhana Soba's main store serves yam soba from 10:00 and takes last orders at 18:45, while Public House pours craft beer beside Naples-style pizza. In Miyanoshita, Bakery & Sweets Picot opens at 8:00 and Bar Victoria serves from 17:00 to 22:00. Both belong to Fujiya Hotel, which takes no overnight guests from January 18 to 21, 2027 because of a power shutdown. By the lake, Bakery & Table Hakone has a bakery, a café and a coffee floor, and Main Bar Hinoki opens at 20:00."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair Hakone Open-Air Museum with Hakone Ropeway, then continue to Lake Ashi for the sightseeing cruise and Hakone Shrine."
+        ],
+        [
+          "A slower morning",
+          "Pick up bread at Bakery & Sweets Picot from 8:00, then have coffee at Naraya Cafe from 10:30, except on Wednesdays and the fourth Thursday of the month."
+        ],
+        [
+          "Before booking",
+          "Check ropeway status, reserve dinner at Main Dining Room The Fujiya, and remember that Hakone Museum of Art closes on Thursdays unless it is a public holiday."
+        ]
+      ],
+      trust: "All 34 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
