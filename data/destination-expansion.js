@@ -24243,8 +24243,8 @@ window.HB_DATA = window.HB_DATA || {};
     }
     cityGuide.summary = "Maya museums, Paseo de Montejo mansions and a nearby archaeological zone, with Yucatecan restaurants, bakeries, coffee roasters and bars checked against their own websites.";
     cityGuide.highlights = ["Palacio Cantón","Gran Museo del Mundo Maya","Museo Casa Montejo","Dzibilchaltún Archaeological Zone"];
-    cityGuide.tip = "Closing days differ: Palacio Cantón, Museo Casa Montejo and Museo de la Luz list no Monday opening, Gran Museo del Mundo Maya closes on Tuesdays, and La Quinta Montes Molina opens every day.";
-    data.destinationFacts[cityKey] = "Closing days differ: Palacio Cantón, Museo Casa Montejo and Museo de la Luz list no Monday opening, Gran Museo del Mundo Maya closes on Tuesdays, and La Quinta Montes Molina opens every day.";
+    cityGuide.tip = "Closing days differ: Museo Casa Montejo and Museo de la Luz list no Monday opening, Gran Museo del Mundo Maya closes on Tuesdays, and La Quinta Montes Molina opens every day.";
+    data.destinationFacts[cityKey] = "Closing days differ: Museo Casa Montejo and Museo de la Luz list no Monday opening, Gran Museo del Mundo Maya closes on Tuesdays, and La Quinta Montes Molina opens every day.";
     if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Maya museums, Paseo de Montejo mansions and a nearby archaeological zone, with Yucatecan restaurants, bakeries, coffee roasters and bars checked against their own websites.";
     data.cityPlanningToolkitData[cityKey] = [
       {
