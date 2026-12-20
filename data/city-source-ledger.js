@@ -5,6 +5,652 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Heidelberg, Germany": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-19",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Café Knösel, Hotel Die Hirschgasse, Café Rossi and Herrenmühle could not be read because of certificate or TLS errors, and Zum Schnookeloch, Max Bar and the Heiliggeistkirche domain led to parked or for-sale pages; none of these failures is evidence of closure. Several places were published only partially: Bent Bar, Palmbräu Gasse and the Altstadt Wochenmarkt show hours but no dated 2026 notice; Zum Roten Ochsen publishes kitchen hours only for Friday and Saturday; Weisse Flotte publishes trips by date rather than weekly hours; the Bergbahn Kornmarkt station has no street number; the Deutsches Apotheken-Museum hours come from the castle's official site; and Kurpfälzisches Museum notes that Riemenschneider's Zwölfbotenaltar is currently not fully on view. Holiday hours around Christmas and New Year differ from the regular hours above.",
+    "sourceUrls": [
+      "docs/content-research/heidelberg-2026-12-19.md",
+      "docs/content-research/heidelberg-2026-12-19.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "A local market in Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood food walk",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal from Germany",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cooking or tasting experience",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby day trip from Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market in Your main base in Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-focused walk through A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature dinner from Germany",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tasting or cooking experience",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided market walk in Your main base in Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-cost local meal in A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free neighborhood wandering",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A casual cafe stop",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Your main base in Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private food walk or cooking class",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A neighborhood food walk",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for a day trip",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A neighborhood food walk",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly market walk",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food hall everyone can browse",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short neighborhood walk",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure afternoon",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A local market in Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Your main base in Heidelberg market or cafe",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided food walk through A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class or tasting",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Germany",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A local market in Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A local market in Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A local market in Heidelberg and A neighborhood food walk",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Germany near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A local market in Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Heidelberg",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Café Knösel",
+        "url": "https://www.cafe-knoesel.de/",
+        "checkedOn": "2026-12-19",
+        "reason": "fetch failed: certificate error (unable to get local issuer certificate); not evidence of closure"
+      },
+      {
+        "name": "Hotel Die Hirschgasse",
+        "url": "https://www.hirschgasse.de/",
+        "checkedOn": "2026-12-19",
+        "reason": "fetch failed: TLS internal error; not evidence of closure"
+      },
+      {
+        "name": "Café Rossi",
+        "url": "https://www.caferossi.de/",
+        "checkedOn": "2026-12-19",
+        "reason": "fetch failed: TLS internal error; not evidence of closure"
+      },
+      {
+        "name": "Herrenmühle",
+        "url": "https://www.herrenmuehle-heidelberg.de/",
+        "checkedOn": "2026-12-19",
+        "reason": "fetch failed: TLS handshake failure; not evidence of closure"
+      },
+      {
+        "name": "Zum Schnookeloch",
+        "url": "https://www.schnookeloch.de/",
+        "checkedOn": "2026-12-19",
+        "reason": "domain redirects to a domain-parking page; no official site readable"
+      },
+      {
+        "name": "Max Bar",
+        "url": "https://www.maxbar.de/",
+        "checkedOn": "2026-12-19",
+        "reason": "domain redirects to a domain-sale listing; no official site readable"
+      },
+      {
+        "name": "Heiliggeistkirche",
+        "url": "https://www.heiliggeistkirche.de/",
+        "checkedOn": "2026-12-19",
+        "reason": "heiliggeistkirche.de is a domain-for-sale page; no official parish page found"
+      },
+      {
+        "name": "Märchenparadies Königstuhl",
+        "url": "https://maerchen-paradies.de/",
+        "checkedOn": "2026-12-19",
+        "reason": "own site says it is closed: \"Park in der Winterpause ab 12.11.2026\""
+      },
+      {
+        "name": "Zum Seppl",
+        "url": "https://www.heidelberger-kulturbrauerei.de/zum-seppl",
+        "checkedOn": "2026-12-19",
+        "reason": "operator page says the Wirtshaus is currently bookable only for events"
+      },
+      {
+        "name": "Restaurant Oben",
+        "url": "https://www.restaurant-oben.de/",
+        "checkedOn": "2026-12-19",
+        "reason": "no address or opening days found on the official pages read (home and Anfahrt)"
+      },
+      {
+        "name": "Destille",
+        "url": "https://www.destilleonline.de/",
+        "checkedOn": "2026-12-19",
+        "reason": "address published but no current operating evidence (only an undated event notice)"
+      },
+      {
+        "name": "Hackteufel",
+        "url": "https://www.hackteufel.de/",
+        "checkedOn": "2026-12-19",
+        "reason": "address published but no hours or dated content on the page read"
+      },
+      {
+        "name": "Haus der Astronomie",
+        "url": "https://www.haus-der-astronomie.de/de/angebote/hda-besuchen",
+        "checkedOn": "2026-12-19",
+        "reason": "no fixed public opening hours and no address on the pages read"
+      },
+      {
+        "name": "Helder & Leeuwen (Heidelberg)",
+        "url": "https://www.helder-leeuwen.de/",
+        "checkedOn": "2026-12-19",
+        "reason": "official site shows no Heidelberg branch address; Heidelberg page returned 404"
+      },
+      {
+        "name": "Coffee Nerd",
+        "url": "https://www.coffeenerd.de/",
+        "checkedOn": "2026-12-19",
+        "reason": "official site is an online shop with no café address"
+      },
+      {
+        "name": "Café Gundel",
+        "url": "https://www.gundel.de/",
+        "checkedOn": "2026-12-19",
+        "reason": "no official site found (gundel.de is an unrelated cookware firm; cafe-gundel.de does not resolve)"
+      },
+      {
+        "name": "Hotel Zum Ritter St. Georg",
+        "url": "https://www.hotel-ritter-heidelberg.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "guessed official domain does not resolve; no official site read"
+      },
+      {
+        "name": "Zum Güldenen Schaf",
+        "url": "https://www.schaf-heidelberg.de/",
+        "checkedOn": "2026-12-19",
+        "reason": "guessed official domain does not resolve; no official site read"
+      },
+      {
+        "name": "Kaffeezimmer",
+        "url": "https://www.kaffeezimmer-heidelberg.de/",
+        "checkedOn": "2026-12-19",
+        "reason": "no official site found; guessed domain does not resolve"
+      },
+      {
+        "name": "RADA Coffee & Rösterei",
+        "checkedOn": "2026-12-19",
+        "reason": "no verifiable official site found (only third-party listings)"
+      },
+      {
+        "name": "Textilsammlung Max Berk",
+        "url": "https://www.museum-heidelberg.de/",
+        "checkedOn": "2026-12-19",
+        "reason": "no street address on the official museum pages read"
+      }
+    ],
+    "placeSources": {
+      "Heidelberg Castle": {
+        "url": "https://www.schloss-heidelberg.de/besuchsinformation/oeffnungszeiten",
+        "sourceType": "official public operator (Staatliche Schlösser und Gärten Baden-Württemberg site schloss-heidelberg.de)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Current opening-hours page lists daily hours plus holiday exceptions for 24 and 31 December and 1 January; palace interiors \"only on a guided tour\" of about 60 minutes; garden freely accessible by day."
+      },
+      "Deutsches Apotheken-Museum": {
+        "url": "https://www.deutsches-apotheken-museum.de/aktuell",
+        "sourceType": "operator's own site; hours from official castle site (https://www.schloss-heidelberg.de/besuchsinformation/oeffnungszeiten)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "News page carries 2026 items (\"Arzneipflanze des Jahres 2026\", a meeting \"im Oktober 2026\"); castle site publishes current museum hours."
+      },
+      "Heidelberger Bergbahnen": {
+        "url": "https://www.bergbahn-heidelberg.de/winterfahrplan",
+        "sourceType": "operator's own site (Heidelberger Straßen- und Bergbahn GmbH)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Winter timetable \"gültig vom 2. November 2026 bis 19. März 2027\"; press notice dated 28.10.2026. Homepage announces both lines suspended from Monday 4 October 2027 to Friday 7 April 2028 for bridge works, with a replacement bus Kornmarkt–Schloss–Molkenkur."
+      },
+      "Kurpfälzisches Museum": {
+        "url": "https://www.museum-heidelberg.de/Museum-Heidelberg/startseite/besuch/oeffnungszeiten+und+eintrittspreise.html",
+        "sourceType": "official public operator (City of Heidelberg museum)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Exhibition \"Unschätzbar\" runs 17 October 2026 to 30 May 2027 (https://www.museum-heidelberg.de/Museum-Heidelberg/startseite/ausstellungen/unschaetzbar.html); Lotte Hofmann Preis für Textilkunst 2026 at the Textilsammlung Max Berk."
+      },
+      "Studentenkarzer": {
+        "url": "https://www.heicollections.uni-heidelberg.de/de/museen-sammlungen/studentenkarzer/",
+        "sourceType": "official public operator (Heidelberg University)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Page lists 2026 closure dates \"07.12.2026 | 14.12.2026 | 24.12.2026 bis 11.01.2027\", time slots and current prices."
+      },
+      "Universitätsmuseum (Alte Universität)": {
+        "url": "https://www.heicollections.uni-heidelberg.de/de/museen-sammlungen/universitaetsmuseum",
+        "sourceType": "official public operator (Heidelberg University)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "\"Schließzeiten: 24.12.2026-11.01.2027\"; exhibition \"Druck mir 'ne Handschrift!\" extended to 23 December 2026."
+      },
+      "Sammlung Prinzhorn": {
+        "url": "https://www.sammlung-prinzhorn.de/besucherinfo/",
+        "sourceType": "operator's own site (Universitätsklinikum Heidelberg); address from https://www.heicollections.uni-heidelberg.de/de/museen-sammlungen/sammlung-prinzhorn",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Anniversary exhibition \"Alles Kunst? 25 Jahre Museum Sammlung Prinzhorn\" until 31 January 2027; 2026/27 holiday closure list published."
+      },
+      "Völkerkundemuseum vPST": {
+        "url": "https://www.vkm-vpst.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Current exhibitions LET'S PLAY! (until 18 April 2027), IMMERSIVE TEXTILES (until 4 July 2027), Alles Wild Gesammelt (until 22 August 2027); events dated 20 December 2026."
+      },
+      "Zoo Heidelberg": {
+        "url": "https://www.zoo-heidelberg.de/besuch-planen/informationen/oeffnungszeiten-preise/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "News dated 16.12.2026 (elephant Vinh) and 09.12.2026 (Zoo-Akademie 2027 programme); \"Wir haben 365 Tage im Jahr für Sie geöffnet!\""
+      },
+      "Botanischer Garten der Universität Heidelberg": {
+        "url": "https://botgart.cos.uni-heidelberg.de/en/address-opening-hours-how-to-get-here-map",
+        "sourceType": "official public operator (Heidelberg University)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Current visitor page (\"©2026 University Botanical Garden\") with hours and a notice that the \"Botanischer Garten\" bus stop is currently removed for construction."
+      },
+      "Weisse Flotte Heidelberg": {
+        "url": "https://weisseflotte.com/anlegestellen",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Booking calendar shows trips on 19–20 December 2026 (e.g. \"Heidelberger Glühwein-Rundfahrt\") and a footer \"© 2026 Weisse Flotte Heidelberg\"."
+      },
+      "Wochenmarkt Altstadt (Marktplatz)": {
+        "url": "https://www.heidelberg.de/HD/Leben/Wochenmaerkte.html",
+        "sourceType": "official public operator (City of Heidelberg)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "City market timetable lists the Altstadt Marktplatz market on Saturdays; page is current (2026 copyright) but carries no dated market notice."
+      },
+      "Heidelberger Kulturbrauerei": {
+        "url": "https://www.heidelberger-kulturbrauerei.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "2026 Christmas notices (Christmas Eve open until 15:00; New Year's Eve 2026/27 menu at €85 or €95); open \"an 365 Tagen im Jahr\"."
+      },
+      "Weisser Bock": {
+        "url": "https://www.weisserbock.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Weihnachtsmenü 2026, Silvestermenü 2026 and Gans-Menü 2026 published."
+      },
+      "Kurfürstenstube (Hotel Europäischer Hof)": {
+        "url": "https://www.europaeischerhof.com/gourmet-restaurant-kurfuerstenstube-heidelberg/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Shows a \"Michelin Guide 2026\" logo and a wine list labelled \"11.2026\"; serves guests \"von Mitte September bis Mitte April\"."
+      },
+      "Europa Bar (Hotel Europäischer Hof)": {
+        "url": "https://www.europaeischerhof.com/en/europa-bar-heidelberg-happy-hour/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Current bar page with daily hours and reservation contact; hotel site carries 2026 Michelin listing and dated 2026 menus."
+      },
+      "Zum Roten Ochsen": {
+        "url": "https://www.roterochsen.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Header reads \"Seit 185 Jahren in Besitz der Familie Spengel | 1839-2026\"; online reservation page and menu PDF linked."
+      },
+      "Vetter's Alt Heidelberger Brauhaus": {
+        "url": "https://www.brauhaus-vetter.de/kontakt",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Menu file \"speisekarte_032026\" and online table reservation form on the homepage."
+      },
+      "Schnitzelbank": {
+        "url": "https://www.schnitzelbank-heidelberg.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Holiday notice \"24.12.-26.12.26 geschlossen\" and \"31.12. 26 - 01.01.27 geschlossen\"."
+      },
+      "Palmbräu Gasse": {
+        "url": "https://www.palmbraeugasse.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Hours notice \"Täglich ab 12 Uhr\" with \"Durchgehend warme Küche\"; no dated 2026 notice found."
+      },
+      "Café Schafheutle": {
+        "url": "https://www.cafe-schafheutle.de/pages/kaffeehaus",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Christmas order banner (\"Letzte Bestellung am 20.12.\"), online reservations and \"© 2026\" footer; offers \"Frühstücksspezialitäten\" and cakes from its own confectionery."
+      },
+      "Café Frisch": {
+        "url": "https://www.cafe-frisch.de/oeffnungszeiten",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Current hours page for bakery and café; \"© 2026 CAFE FRISCH\"."
+      },
+      "Zeit für Brot (Hauptstraße 146)": {
+        "url": "https://www.zeitfuerbrot.com/baeckereien",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Branch listing with hours; site banner gives Christmas hours and \"© 2026, Zeit für Brot\"."
+      },
+      "Simon & Bearns (Stellwerk 5)": {
+        "url": "https://simonandbearns.coffee/",
+        "sourceType": "operator's own site (roaster)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Christmas promotion dated 17.12.–18.12.2026; café list with hours."
+      },
+      "Bent Bar": {
+        "url": "https://www.bentbar.de/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Hours notice \"Di-SA | ab 19 Uhr\"; no dated 2026 content found."
+      }
+    }
+  },
   "Cannes, France": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-19",

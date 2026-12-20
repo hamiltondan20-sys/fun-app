@@ -1,0 +1,886 @@
+{
+  "city": "Heidelberg, Germany",
+  "checkedOn": "2026-12-19",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Heidelberg Castle",
+      "kind": "landmark",
+      "url": "https://www.schloss-heidelberg.de/besuchsinformation/oeffnungszeiten",
+      "sourceType": "official public operator (Staatliche Schlösser und Gärten Baden-Württemberg site schloss-heidelberg.de)",
+      "address": "Schloss Heidelberg, Schlosshof 1, 69117 Heidelberg (https://www.schloss-heidelberg.de/besuchsinformation/anfahrt)",
+      "operatingEvidence": "Current opening-hours page lists daily hours plus holiday exceptions for 24 and 31 December and 1 January; palace interiors \"only on a guided tour\" of about 60 minutes; garden freely accessible by day.",
+      "hours": "Schlosshof, Altan und Fasskeller: daily including public holidays 09:00–18:00, last entry 17:30; ticket office 09:00–17:15; closed 25 December",
+      "confidence": "high"
+    },
+    {
+      "name": "Deutsches Apotheken-Museum",
+      "kind": "museum",
+      "url": "https://www.deutsches-apotheken-museum.de/aktuell",
+      "sourceType": "operator's own site; hours from official castle site (https://www.schloss-heidelberg.de/besuchsinformation/oeffnungszeiten)",
+      "address": "Deutsches Apotheken-Museum, Schloss Heidelberg, 69117 Heidelberg",
+      "operatingEvidence": "News page carries 2026 items (\"Arzneipflanze des Jahres 2026\", a meeting \"im Oktober 2026\"); castle site publishes current museum hours.",
+      "hours": "April 1 to January 5: daily 10:00–18:00 (last entry 17:40); January 6 to March 31: daily 10:00–17:30 (last entry 17:10); closed 25 December (per schloss-heidelberg.de)",
+      "confidence": "high"
+    },
+    {
+      "name": "Heidelberger Bergbahnen",
+      "kind": "scenic",
+      "url": "https://www.bergbahn-heidelberg.de/winterfahrplan",
+      "sourceType": "operator's own site (Heidelberger Straßen- und Bergbahn GmbH)",
+      "address": "Talstation Kornmarkt, Heidelberg Altstadt (\"Die Talstation Kornmarkt liegt im Herzen der romantischen Heidelberger Altstadt\", https://www.bergbahn-heidelberg.de/kornmarkt); stations Kornmarkt, Schloss, Molkenkur, Königstuhl",
+      "operatingEvidence": "Winter timetable \"gültig vom 2. November 2026 bis 19. März 2027\"; press notice dated 28.10.2026. Homepage announces both lines suspended from Monday 4 October 2027 to Friday 7 April 2028 for bridge works, with a replacement bus Kornmarkt–Schloss–Molkenkur.",
+      "hours": "Winter timetable (2 November 2026 to 19 March 2027): lower line from Kornmarkt every 10 min, first 9:00, last up 17:10, last down from Molkenkur 17:40; upper line every 20 min, last down from Königstuhl 17:28",
+      "confidence": "high"
+    },
+    {
+      "name": "Kurpfälzisches Museum",
+      "kind": "museum",
+      "url": "https://www.museum-heidelberg.de/Museum-Heidelberg/startseite/besuch/oeffnungszeiten+und+eintrittspreise.html",
+      "sourceType": "official public operator (City of Heidelberg museum)",
+      "address": "Hauptstraße 97, 69117 Heidelberg",
+      "operatingEvidence": "Exhibition \"Unschätzbar\" runs 17 October 2026 to 30 May 2027 (https://www.museum-heidelberg.de/Museum-Heidelberg/startseite/ausstellungen/unschaetzbar.html); Lotte Hofmann Preis für Textilkunst 2026 at the Textilsammlung Max Berk.",
+      "hours": "\"Dienstag bis Sonntag, geöffnet 10 bis 18 Uhr\"; closed Mondays and on 24, 25, 31 December, 1 January, Shrove Tuesday and 1 May",
+      "confidence": "high"
+    },
+    {
+      "name": "Studentenkarzer",
+      "kind": "landmark",
+      "url": "https://www.heicollections.uni-heidelberg.de/de/museen-sammlungen/studentenkarzer/",
+      "sourceType": "official public operator (Heidelberg University)",
+      "address": "Augustinergasse 2, 69117 Heidelberg",
+      "operatingEvidence": "Page lists 2026 closure dates \"07.12.2026 | 14.12.2026 | 24.12.2026 bis 11.01.2027\", time slots and current prices.",
+      "hours": "October to May: Monday to Saturday 10:30–16:00; June to September: daily 10:00–18:00 with a 13:45–14:15 break; closed 24 December 2026 to 11 January 2027",
+      "confidence": "high"
+    },
+    {
+      "name": "Universitätsmuseum (Alte Universität)",
+      "kind": "museum",
+      "url": "https://www.heicollections.uni-heidelberg.de/de/museen-sammlungen/universitaetsmuseum",
+      "sourceType": "official public operator (Heidelberg University)",
+      "address": "Alte Universität, Universitätsmuseum, Augustinergasse 2, 69117 Heidelberg",
+      "operatingEvidence": "\"Schließzeiten: 24.12.2026-11.01.2027\"; exhibition \"Druck mir 'ne Handschrift!\" extended to 23 December 2026.",
+      "hours": "October to May: Tuesday to Saturday 10:30–16:00; June to September: Tuesday to Sunday 10:00–18:00; last admission 45 minutes before closing",
+      "confidence": "high"
+    },
+    {
+      "name": "Sammlung Prinzhorn",
+      "kind": "museum",
+      "url": "https://www.sammlung-prinzhorn.de/besucherinfo/",
+      "sourceType": "operator's own site (Universitätsklinikum Heidelberg); address from https://www.heicollections.uni-heidelberg.de/de/museen-sammlungen/sammlung-prinzhorn",
+      "address": "Sammlung Prinzhorn, Voßstraße 2, 69115 Heidelberg",
+      "operatingEvidence": "Anniversary exhibition \"Alles Kunst? 25 Jahre Museum Sammlung Prinzhorn\" until 31 January 2027; 2026/27 holiday closure list published.",
+      "hours": "Tue, Thu–Sun 11:00–17:00; Wed 11:00–20:00; Monday closed; last entry 30 minutes before closing",
+      "confidence": "high"
+    },
+    {
+      "name": "Völkerkundemuseum vPST",
+      "kind": "museum",
+      "url": "https://www.vkm-vpst.de/",
+      "sourceType": "operator's own site",
+      "address": "Palais Weimar, Hauptstraße 235, 69117 Heidelberg",
+      "operatingEvidence": "Current exhibitions LET'S PLAY! (until 18 April 2027), IMMERSIVE TEXTILES (until 4 July 2027), Alles Wild Gesammelt (until 22 August 2027); events dated 20 December 2026.",
+      "hours": "Wednesday to Saturday 14:00–18:00; Sunday and holidays 11:00–18:00; closed Monday and Tuesday",
+      "confidence": "high"
+    },
+    {
+      "name": "Zoo Heidelberg",
+      "kind": "park",
+      "url": "https://www.zoo-heidelberg.de/besuch-planen/informationen/oeffnungszeiten-preise/",
+      "sourceType": "operator's own site",
+      "address": "Tiergartenstraße 3, 69120 Heidelberg",
+      "operatingEvidence": "News dated 16.12.2026 (elephant Vinh) and 09.12.2026 (Zoo-Akademie 2027 programme); \"Wir haben 365 Tage im Jahr für Sie geöffnet!\"",
+      "hours": "April to September 9:00–19:00; March and October 9:00–18:00; November to February 9:00–17:00; last entry 30 minutes before closing",
+      "confidence": "high"
+    },
+    {
+      "name": "Botanischer Garten der Universität Heidelberg",
+      "kind": "park",
+      "url": "https://botgart.cos.uni-heidelberg.de/en/address-opening-hours-how-to-get-here-map",
+      "sourceType": "official public operator (Heidelberg University)",
+      "address": "Im Neuenheimer Feld 361, D-69120 Heidelberg",
+      "operatingEvidence": "Current visitor page (\"©2026 University Botanical Garden\") with hours and a notice that the \"Botanischer Garten\" bus stop is currently removed for construction.",
+      "hours": "Outdoor garden open all year, all day, no entry fee; greenhouses Monday to Thursday 9–16, Friday 9–14:30, Saturday closed, Sunday and holidays 10–17 in summer and 9–16 in winter",
+      "confidence": "medium"
+    },
+    {
+      "name": "Weisse Flotte Heidelberg",
+      "kind": "scenic",
+      "url": "https://weisseflotte.com/anlegestellen",
+      "sourceType": "operator's own site",
+      "address": "Main landing stage Heidelberg Stadthalle, \"Neckarstaden 25, 69117 Heidelberg\"",
+      "operatingEvidence": "Booking calendar shows trips on 19–20 December 2026 (e.g. \"Heidelberger Glühwein-Rundfahrt\") and a footer \"© 2026 Weisse Flotte Heidelberg\".",
+      "hours": "not published as weekly hours; trips shown per date in the booking calendar",
+      "confidence": "medium"
+    },
+    {
+      "name": "Wochenmarkt Altstadt (Marktplatz)",
+      "kind": "market",
+      "url": "https://www.heidelberg.de/HD/Leben/Wochenmaerkte.html",
+      "sourceType": "official public operator (City of Heidelberg)",
+      "address": "Marktplatz, Heidelberg-Altstadt",
+      "operatingEvidence": "City market timetable lists the Altstadt Marktplatz market on Saturdays; page is current (2026 copyright) but carries no dated market notice.",
+      "hours": "Marktplatz: Saturday 8:00–14:00 (Friedrich-Ebert-Platz: Friday 7:00–13:00)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Heidelberger Kulturbrauerei",
+      "kind": "meal",
+      "url": "https://www.heidelberger-kulturbrauerei.de/",
+      "sourceType": "operator's own site",
+      "address": "Leyergasse 6, 69117 Heidelberg",
+      "operatingEvidence": "2026 Christmas notices (Christmas Eve open until 15:00; New Year's Eve 2026/27 menu at €85 or €95); open \"an 365 Tagen im Jahr\".",
+      "hours": "Monday to Thursday 12:00–21:30; Friday to Sunday 12:00–22:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Weisser Bock",
+      "kind": "meal",
+      "url": "https://www.weisserbock.de/",
+      "sourceType": "operator's own site",
+      "address": "Große Mantelgasse 24, 69117 Heidelberg",
+      "operatingEvidence": "Weihnachtsmenü 2026, Silvestermenü 2026 and Gans-Menü 2026 published.",
+      "hours": "\"Di-Sa, ab 17:30 Uhr\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Kurfürstenstube (Hotel Europäischer Hof)",
+      "kind": "meal",
+      "url": "https://www.europaeischerhof.com/gourmet-restaurant-kurfuerstenstube-heidelberg/",
+      "sourceType": "operator's own site",
+      "address": "Friedrich-Ebert-Anlage 1, D-69117 Heidelberg",
+      "operatingEvidence": "Shows a \"Michelin Guide 2026\" logo and a wine list labelled \"11.2026\"; serves guests \"von Mitte September bis Mitte April\".",
+      "hours": "\"Montag bis Sonntag von 12 bis 23 Uhr\", food orders until 21:00 (season mid-September to mid-April)",
+      "confidence": "high"
+    },
+    {
+      "name": "Europa Bar (Hotel Europäischer Hof)",
+      "kind": "bar",
+      "url": "https://www.europaeischerhof.com/en/europa-bar-heidelberg-happy-hour/",
+      "sourceType": "operator's own site",
+      "address": "Friedrich-Ebert-Anlage 1, D-69117 Heidelberg",
+      "operatingEvidence": "Current bar page with daily hours and reservation contact; hotel site carries 2026 Michelin listing and dated 2026 menus.",
+      "hours": "\"daily from 17:00\"; Smokers' Lounge open to non-hotel guests from 17:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zum Roten Ochsen",
+      "kind": "meal",
+      "url": "https://www.roterochsen.de/",
+      "sourceType": "operator's own site",
+      "address": "Hauptstraße 217, 69117 Heidelberg",
+      "operatingEvidence": "Header reads \"Seit 185 Jahren in Besitz der Familie Spengel | 1839-2026\"; online reservation page and menu PDF linked.",
+      "hours": "Kitchen Friday and Saturday 17:30–20:30; other times \"nach Absprache\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Vetter's Alt Heidelberger Brauhaus",
+      "kind": "meal",
+      "url": "https://www.brauhaus-vetter.de/kontakt",
+      "sourceType": "operator's own site",
+      "address": "Steingasse 9, 69117 Heidelberg",
+      "operatingEvidence": "Menu file \"speisekarte_032026\" and online table reservation form on the homepage.",
+      "hours": "Sunday to Thursday 11:30–24:00; Friday and Saturday 11:30–01:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Schnitzelbank",
+      "kind": "meal",
+      "url": "https://www.schnitzelbank-heidelberg.de/",
+      "sourceType": "operator's own site",
+      "address": "Bauamtsgasse 7, 69117 Heidelberg (https://www.schnitzelbank-heidelberg.de/kontakt/)",
+      "operatingEvidence": "Holiday notice \"24.12.-26.12.26 geschlossen\" and \"31.12. 26 - 01.01.27 geschlossen\".",
+      "hours": "\"Montag bis Freitag 17.00 - 22.00\", \"Samstag - Sonntag 12.00 - 22.00\", kitchen until 21:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Palmbräu Gasse",
+      "kind": "meal",
+      "url": "https://www.palmbraeugasse.de/",
+      "sourceType": "operator's own site",
+      "address": "Hauptstraße 185, 69117 Heidelberg",
+      "operatingEvidence": "Hours notice \"Täglich ab 12 Uhr\" with \"Durchgehend warme Küche\"; no dated 2026 notice found.",
+      "hours": "\"Täglich ab 12 Uhr\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Schafheutle",
+      "kind": "cafe",
+      "url": "https://www.cafe-schafheutle.de/pages/kaffeehaus",
+      "sourceType": "operator's own site",
+      "address": "Hauptstraße 94, 69117 Heidelberg",
+      "operatingEvidence": "Christmas order banner (\"Letzte Bestellung am 20.12.\"), online reservations and \"© 2026\" footer; offers \"Frühstücksspezialitäten\" and cakes from its own confectionery.",
+      "hours": "Tuesday to Sunday 09:30–18:00; Monday \"Ruhetag\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Café Frisch",
+      "kind": "bakery",
+      "url": "https://www.cafe-frisch.de/oeffnungszeiten",
+      "sourceType": "operator's own site",
+      "address": "Jahnstraße 34, 69120 Heidelberg (Neuenheim)",
+      "operatingEvidence": "Current hours page for bakery and café; \"© 2026 CAFE FRISCH\".",
+      "hours": "Bakery: Mo–Fr 6:00–18:00, Sa 6:00–12:00, Su 8:00–17:00; Café: Mo–Fr 8:00–18:00, Sa \"Ruhetag\", Su 9:00–17:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Zeit für Brot (Hauptstraße 146)",
+      "kind": "bakery",
+      "url": "https://www.zeitfuerbrot.com/baeckereien",
+      "sourceType": "operator's own site",
+      "address": "Hauptstraße 146, 69117 Heidelberg / Altstadt",
+      "operatingEvidence": "Branch listing with hours; site banner gives Christmas hours and \"© 2026, Zeit für Brot\".",
+      "hours": "\"Mo–Fr 08:30 – 20:00\", \"Sa–So 08:30 – 19:00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Simon & Bearns (Stellwerk 5)",
+      "kind": "cafe",
+      "url": "https://simonandbearns.coffee/",
+      "sourceType": "operator's own site (roaster)",
+      "address": "Simferopolstraße 11, 69115 Heidelberg (Bahnstadt)",
+      "operatingEvidence": "Christmas promotion dated 17.12.–18.12.2026; café list with hours.",
+      "hours": "Monday to Sunday 9:00–18:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Bent Bar",
+      "kind": "bar",
+      "url": "https://www.bentbar.de/",
+      "sourceType": "operator's own site",
+      "address": "Leyergasse 2, 69117 Heidelberg",
+      "operatingEvidence": "Hours notice \"Di-SA | ab 19 Uhr\"; no dated 2026 content found.",
+      "hours": "Tuesday to Saturday from 19:00",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "A local market in Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal from Germany",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cooking or tasting experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby day trip from Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market in Your main base in Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-focused walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature dinner from Germany",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tasting or cooking experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided market walk in Your main base in Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-cost local meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free neighborhood wandering",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A casual cafe stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Your main base in Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private food walk or cooking class",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for a day trip",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly market walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A local market in Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Your main base in Heidelberg market or cafe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided food walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class or tasting",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Germany",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A local market in Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A local market in Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A local market in Heidelberg and A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Germany near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A local market in Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Heidelberg",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Café Knösel",
+      "reason": "fetch failed: certificate error (unable to get local issuer certificate); not evidence of closure",
+      "url": "https://www.cafe-knoesel.de/"
+    },
+    {
+      "name": "Hotel Die Hirschgasse",
+      "reason": "fetch failed: TLS internal error; not evidence of closure",
+      "url": "https://www.hirschgasse.de/"
+    },
+    {
+      "name": "Café Rossi",
+      "reason": "fetch failed: TLS internal error; not evidence of closure",
+      "url": "https://www.caferossi.de/"
+    },
+    {
+      "name": "Herrenmühle",
+      "reason": "fetch failed: TLS handshake failure; not evidence of closure",
+      "url": "https://www.herrenmuehle-heidelberg.de/"
+    },
+    {
+      "name": "Zum Schnookeloch",
+      "reason": "domain redirects to a domain-parking page; no official site readable",
+      "url": "https://www.schnookeloch.de/"
+    },
+    {
+      "name": "Max Bar",
+      "reason": "domain redirects to a domain-sale listing; no official site readable",
+      "url": "https://www.maxbar.de/"
+    },
+    {
+      "name": "Heiliggeistkirche",
+      "reason": "heiliggeistkirche.de is a domain-for-sale page; no official parish page found",
+      "url": "https://www.heiliggeistkirche.de/"
+    },
+    {
+      "name": "Märchenparadies Königstuhl",
+      "reason": "own site says it is closed: \"Park in der Winterpause ab 12.11.2026\"",
+      "url": "https://maerchen-paradies.de/"
+    },
+    {
+      "name": "Zum Seppl",
+      "reason": "operator page says the Wirtshaus is currently bookable only for events",
+      "url": "https://www.heidelberger-kulturbrauerei.de/zum-seppl"
+    },
+    {
+      "name": "Restaurant Oben",
+      "reason": "no address or opening days found on the official pages read (home and Anfahrt)",
+      "url": "https://www.restaurant-oben.de/"
+    },
+    {
+      "name": "Destille",
+      "reason": "address published but no current operating evidence (only an undated event notice)",
+      "url": "https://www.destilleonline.de/"
+    },
+    {
+      "name": "Hackteufel",
+      "reason": "address published but no hours or dated content on the page read",
+      "url": "https://www.hackteufel.de/"
+    },
+    {
+      "name": "Haus der Astronomie",
+      "reason": "no fixed public opening hours and no address on the pages read",
+      "url": "https://www.haus-der-astronomie.de/de/angebote/hda-besuchen"
+    },
+    {
+      "name": "Helder & Leeuwen (Heidelberg)",
+      "reason": "official site shows no Heidelberg branch address; Heidelberg page returned 404",
+      "url": "https://www.helder-leeuwen.de/"
+    },
+    {
+      "name": "Coffee Nerd",
+      "reason": "official site is an online shop with no café address",
+      "url": "https://www.coffeenerd.de/"
+    },
+    {
+      "name": "Café Gundel",
+      "reason": "no official site found (gundel.de is an unrelated cookware firm; cafe-gundel.de does not resolve)",
+      "url": "https://www.gundel.de/"
+    },
+    {
+      "name": "Hotel Zum Ritter St. Georg",
+      "reason": "guessed official domain does not resolve; no official site read",
+      "url": "https://www.hotel-ritter-heidelberg.com/"
+    },
+    {
+      "name": "Zum Güldenen Schaf",
+      "reason": "guessed official domain does not resolve; no official site read",
+      "url": "https://www.schaf-heidelberg.de/"
+    },
+    {
+      "name": "Kaffeezimmer",
+      "reason": "no official site found; guessed domain does not resolve",
+      "url": "https://www.kaffeezimmer-heidelberg.de/"
+    },
+    {
+      "name": "RADA Coffee & Rösterei",
+      "reason": "no verifiable official site found (only third-party listings)",
+      "url": ""
+    },
+    {
+      "name": "Textilsammlung Max Berk",
+      "reason": "no street address on the official museum pages read",
+      "url": "https://www.museum-heidelberg.de/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Heidelberg Castle",
+        "Heidelberger Bergbahnen",
+        "Kurpfälzisches Museum",
+        "Studentenkarzer"
+      ],
+      "bestFirstTimers": [
+        "Heidelberg Castle",
+        "Deutsches Apotheken-Museum",
+        "Universitätsmuseum (Alte Universität)",
+        "Weisse Flotte Heidelberg"
+      ],
+      "bestRestaurants": [
+        "Weisser Bock",
+        "Kurfürstenstube (Hotel Europäischer Hof)",
+        "Heidelberger Kulturbrauerei",
+        "Zum Roten Ochsen"
+      ],
+      "bestBudget": [
+        "Botanischer Garten der Universität Heidelberg",
+        "Wochenmarkt Altstadt (Marktplatz)",
+        "Kurpfälzisches Museum"
+      ],
+      "bestLuxury": [
+        "Kurfürstenstube (Hotel Europäischer Hof)",
+        "Europa Bar (Hotel Europäischer Hof)",
+        "Weisser Bock"
+      ],
+      "bestCouples": [
+        "Heidelberger Bergbahnen",
+        "Weisse Flotte Heidelberg",
+        "Bent Bar",
+        "Weisser Bock"
+      ],
+      "bestKids": [
+        "Zoo Heidelberg",
+        "Völkerkundemuseum vPST",
+        "Botanischer Garten der Universität Heidelberg",
+        "Heidelberger Bergbahnen"
+      ],
+      "bestSolo": [
+        "Sammlung Prinzhorn",
+        "Völkerkundemuseum vPST",
+        "Simon & Bearns (Stellwerk 5)",
+        "Studentenkarzer"
+      ],
+      "bestUnique": [
+        "Sammlung Prinzhorn",
+        "Studentenkarzer",
+        "Deutsches Apotheken-Museum",
+        "Völkerkundemuseum vPST"
+      ],
+      "bestBreakfast": [
+        "Café Schafheutle",
+        "Café Frisch",
+        "Zeit für Brot (Hauptstraße 146)"
+      ],
+      "bestLunch": [
+        "Heidelberger Kulturbrauerei",
+        "Palmbräu Gasse",
+        "Vetter's Alt Heidelberger Brauhaus",
+        "Wochenmarkt Altstadt (Marktplatz)"
+      ],
+      "bestDinner": [
+        "Schnitzelbank",
+        "Zum Roten Ochsen",
+        "Vetter's Alt Heidelberger Brauhaus",
+        "Weisser Bock"
+      ],
+      "bestCocktails": [
+        "Bent Bar",
+        "Europa Bar (Hotel Europäischer Hof)"
+      ],
+      "bestBakeries": [
+        "Zeit für Brot (Hauptstraße 146)",
+        "Café Frisch",
+        "Café Schafheutle"
+      ],
+      "bestCoffee": [
+        "Simon & Bearns (Stellwerk 5)",
+        "Café Schafheutle",
+        "Café Frisch"
+      ]
+    },
+    "queries": {
+      "Heidelberg Castle": "Schloss Heidelberg Schlosshof 1 Heidelberg",
+      "Deutsches Apotheken-Museum": "Deutsches Apotheken-Museum Schlosshof 1 Heidelberg",
+      "Heidelberger Bergbahnen": "Bergbahn Talstation Kornmarkt Heidelberg",
+      "Kurpfälzisches Museum": "Kurpfälzisches Museum Hauptstraße 97 Heidelberg",
+      "Studentenkarzer": "Studentenkarzer Augustinergasse 2 Heidelberg",
+      "Universitätsmuseum (Alte Universität)": "Universitätsmuseum Augustinergasse 2 Heidelberg",
+      "Sammlung Prinzhorn": "Sammlung Prinzhorn Voßstraße 2 Heidelberg",
+      "Völkerkundemuseum vPST": "Völkerkundemuseum Palais Weimar Hauptstraße 235 Heidelberg",
+      "Zoo Heidelberg": "Zoo Heidelberg Tiergartenstraße 3 Heidelberg",
+      "Botanischer Garten der Universität Heidelberg": "Botanischer Garten Im Neuenheimer Feld 361 Heidelberg",
+      "Weisse Flotte Heidelberg": "Weisse Flotte Neckarstaden 25 Heidelberg",
+      "Wochenmarkt Altstadt (Marktplatz)": "Wochenmarkt Marktplatz Altstadt Heidelberg",
+      "Heidelberger Kulturbrauerei": "Heidelberger Kulturbrauerei Leyergasse 6 Heidelberg",
+      "Weisser Bock": "Weisser Bock Große Mantelgasse 24 Heidelberg",
+      "Kurfürstenstube (Hotel Europäischer Hof)": "Kurfürstenstube Europäischer Hof Friedrich-Ebert-Anlage 1 Heidelberg",
+      "Europa Bar (Hotel Europäischer Hof)": "Europa Bar Europäischer Hof Friedrich-Ebert-Anlage 1 Heidelberg",
+      "Zum Roten Ochsen": "Zum Roten Ochsen Hauptstraße 217 Heidelberg",
+      "Vetter's Alt Heidelberger Brauhaus": "Vetter's Alt Heidelberger Brauhaus Steingasse 9 Heidelberg",
+      "Schnitzelbank": "Schnitzelbank Bauamtsgasse 7 Heidelberg",
+      "Palmbräu Gasse": "Palmbräu Gasse Hauptstraße 185 Heidelberg",
+      "Café Schafheutle": "Café Schafheutle Hauptstraße 94 Heidelberg",
+      "Café Frisch": "Café Frisch Jahnstraße 34 Heidelberg",
+      "Zeit für Brot (Hauptstraße 146)": "Zeit für Brot Hauptstraße 146 Heidelberg",
+      "Simon & Bearns (Stellwerk 5)": "Simon & Bearns Stellwerk 5 Simferopolstraße 11 Heidelberg",
+      "Bent Bar": "Bent Bar Leyergasse 2 Heidelberg"
+    },
+    "summary": "Castle, funicular, university and city museums, river boats and gardens, with breakfast cafés, bakeries, beer-hall lunches, dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Heidelberg Castle",
+      "Heidelberger Bergbahnen",
+      "Kurpfälzisches Museum",
+      "Studentenkarzer"
+    ],
+    "tip": "Kurpfälzisches Museum, Sammlung Prinzhorn and Café Schafheutle close on Mondays and the Völkerkundemuseum vPST on Mondays and Tuesdays, while Heidelberg Castle lists its courtyard as open daily, including public holidays, from 09:00 to 18:00 except on 25 December.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays",
+        "copy": "Kurpfälzisches Museum, Sammlung Prinzhorn and Café Schafheutle close on Mondays, and the Völkerkundemuseum vPST closes on Mondays and Tuesdays. Heidelberg Castle lists its courtyard as open daily, including public holidays, from 09:00 to 18:00 except on 25 December."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Reserve the Karzer",
+        "copy": "The Studentenkarzer takes ticket reservations up to two weeks ahead by phone or email, and a combined €7.50 ticket also covers the Universitätsmuseum. Heidelberg Castle's palace interiors are shown only on guided tours of about 60 minutes, and Zoo Heidelberg sells tickets in its online shop."
+      },
+      {
+        "label": "Timing",
+        "value": "Funicular and late openings",
+        "copy": "The Heidelberger Bergbahnen winter timetable, valid from 2 November 2026 to 19 March 2027, runs from Kornmarkt every 10 minutes from 9:00 with the last upward ride at 17:10. Sammlung Prinzhorn stays open until 20:00 on Wednesdays."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags and free entry",
+        "copy": "Jackets and bags must go in lockers before you enter the Studentenkarzer. Kurpfälzisches Museum is free for visitors up to and including age 16, and Sammlung Prinzhorn is free for children up to 14."
+      }
+    ],
+    "dek": "Do the castle and funicular early, and plan museum days around the Monday closures in the Altstadt.",
+    "intro": [
+      "Heidelberg's main sights sit above and along the Neckar in the Altstadt. Heidelberg Castle lists its courtyard, terrace and cask cellar as open daily, including public holidays, from 09:00 to 18:00, with last entry at 17:30, and you can see the palace interiors only on guided tours of about 60 minutes. The Deutsches Apotheken-Museum is inside the castle. To ride up, the Heidelberger Bergbahnen leave from the Talstation Kornmarkt; the winter timetable, valid from 2 November 2026 to 19 March 2027, runs every 10 minutes from 9:00, with the last upward ride from Kornmarkt at 17:10.",
+      "Back on Hauptstraße, the Kurpfälzisches Museum opens Tuesday to Sunday from 10:00 to 18:00 and closes on Mondays; its exhibition \"Unschätzbar\", on the art of collecting, runs from 17 October 2026 to 30 May 2027. The Völkerkundemuseum vPST in Palais Weimar opens Wednesday to Saturday from 14:00 and Sundays from 11:00, closes on Mondays and Tuesdays, and shows LET'S PLAY! until 18 April 2027. Sammlung Prinzhorn on Voßstraße closes on Mondays, stays open until 20:00 on Wednesdays, and shows \"Alles Kunst? 25 Jahre Museum Sammlung Prinzhorn\" until 31 January 2027.",
+      "The Studentenkarzer and the Universitätsmuseum share Augustinergasse 2 and a combined €7.50 ticket. Both list a closure from 24 December 2026 to 11 January 2027, and you must leave jackets and bags in lockers before entering the Karzer; reserving up to two weeks ahead saves waiting. For open space, the outdoor Botanischer Garten in Neuenheim is open all year with no entry fee, Zoo Heidelberg says it is open 365 days a year, and Weisse Flotte boats leave mainly from the Stadthalle pier at Neckarstaden 25.",
+      "For food, Café Schafheutle on Hauptstraße serves breakfast and cakes from its own confectionery Tuesday to Sunday, 09:30 to 18:00, and closes on Mondays. Heidelberger Kulturbrauerei on Leyergasse combines hotel, brewery and inn and says it is open 365 days a year. Schnitzelbank on Bauamtsgasse opens weekday evenings from 17:00 and weekends from 12:00, Weisser Bock serves from 17:30 Tuesday to Saturday, and the Kurfürstenstube at the Europäischer Hof serves guests from mid-September to mid-April. Bent Bar on Leyergasse opens Tuesday to Saturday from 19:00."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at Heidelberg Castle, whose courtyard is listed as open daily, including public holidays, from 09:00 to 18:00 except on 25 December, and ride the Heidelberger Bergbahnen up from Kornmarkt."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Café Schafheutle on Hauptstraße, which closes on Mondays, then walk the free outdoor Botanischer Garten in Neuenheim."
+      ],
+      [
+        "Before booking",
+        "Kurpfälzisches Museum, Sammlung Prinzhorn and Café Schafheutle close on Mondays and the Völkerkundemuseum vPST on Mondays and Tuesdays, the Studentenkarzer and Universitätsmuseum are closed from 24 December 2026 to 11 January 2027, and the Heidelberger Bergbahnen announce no service from 4 October 2027 to 7 April 2028."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Café Knösel, Hotel Die Hirschgasse, Café Rossi and Herrenmühle could not be read because of certificate or TLS errors, and Zum Schnookeloch, Max Bar and the Heiliggeistkirche domain led to parked or for-sale pages; none of these failures is evidence of closure. Several places were published only partially: Bent Bar, Palmbräu Gasse and the Altstadt Wochenmarkt show hours but no dated 2026 notice; Zum Roten Ochsen publishes kitchen hours only for Friday and Saturday; Weisse Flotte publishes trips by date rather than weekly hours; the Bergbahn Kornmarkt station has no street number; the Deutsches Apotheken-Museum hours come from the castle's official site; and Kurpfälzisches Museum notes that Riemenschneider's Zwölfbotenaltar is currently not fully on view. Holiday hours around Christmas and New Year differ from the regular hours above.",
+  "injectionLikeText": []
+}

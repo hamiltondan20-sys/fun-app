@@ -25401,4 +25401,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 31 distinct recommendations in this guide were checked against their operators' own websites on December 19, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Heidelberg, Germany: source review of 2026-12-19 (docs/content-research/heidelberg-2026-12-19.md).
+  {
+    const cityKey = "Heidelberg, Germany";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Heidelberg Castle","Heidelberger Bergbahnen","Kurpfälzisches Museum","Studentenkarzer"],
+      bestFirstTimers: ["Heidelberg Castle","Deutsches Apotheken-Museum","Universitätsmuseum (Alte Universität)","Weisse Flotte Heidelberg"],
+      bestRestaurants: ["Weisser Bock","Kurfürstenstube (Hotel Europäischer Hof)","Heidelberger Kulturbrauerei","Zum Roten Ochsen"],
+      bestBudget: ["Botanischer Garten der Universität Heidelberg","Wochenmarkt Altstadt (Marktplatz)","Kurpfälzisches Museum"],
+      bestLuxury: ["Kurfürstenstube (Hotel Europäischer Hof)","Europa Bar (Hotel Europäischer Hof)","Weisser Bock"],
+      bestCouples: ["Heidelberger Bergbahnen","Weisse Flotte Heidelberg","Bent Bar","Weisser Bock"],
+      bestKids: ["Zoo Heidelberg","Völkerkundemuseum vPST","Botanischer Garten der Universität Heidelberg","Heidelberger Bergbahnen"],
+      bestSolo: ["Sammlung Prinzhorn","Völkerkundemuseum vPST","Simon & Bearns (Stellwerk 5)","Studentenkarzer"],
+      bestUnique: ["Sammlung Prinzhorn","Studentenkarzer","Deutsches Apotheken-Museum","Völkerkundemuseum vPST"],
+      bestBreakfast: ["Café Schafheutle","Café Frisch","Zeit für Brot (Hauptstraße 146)"],
+      bestLunch: ["Heidelberger Kulturbrauerei","Palmbräu Gasse","Vetter's Alt Heidelberger Brauhaus","Wochenmarkt Altstadt (Marktplatz)"],
+      bestDinner: ["Schnitzelbank","Zum Roten Ochsen","Vetter's Alt Heidelberger Brauhaus","Weisser Bock"],
+      bestCocktails: ["Bent Bar","Europa Bar (Hotel Europäischer Hof)"],
+      bestBakeries: ["Zeit für Brot (Hauptstraße 146)","Café Frisch","Café Schafheutle"],
+      bestCoffee: ["Simon & Bearns (Stellwerk 5)","Café Schafheutle","Café Frisch"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Heidelberg Castle": "Schloss Heidelberg Schlosshof 1 Heidelberg",
+      "Heidelberger Bergbahnen": "Bergbahn Talstation Kornmarkt Heidelberg",
+      "Kurpfälzisches Museum": "Kurpfälzisches Museum Hauptstraße 97 Heidelberg",
+      "Studentenkarzer": "Studentenkarzer Augustinergasse 2 Heidelberg",
+      "Deutsches Apotheken-Museum": "Deutsches Apotheken-Museum Schlosshof 1 Heidelberg",
+      "Universitätsmuseum (Alte Universität)": "Universitätsmuseum Augustinergasse 2 Heidelberg",
+      "Weisse Flotte Heidelberg": "Weisse Flotte Neckarstaden 25 Heidelberg",
+      "Weisser Bock": "Weisser Bock Große Mantelgasse 24 Heidelberg",
+      "Kurfürstenstube (Hotel Europäischer Hof)": "Kurfürstenstube Europäischer Hof Friedrich-Ebert-Anlage 1 Heidelberg",
+      "Heidelberger Kulturbrauerei": "Heidelberger Kulturbrauerei Leyergasse 6 Heidelberg",
+      "Zum Roten Ochsen": "Zum Roten Ochsen Hauptstraße 217 Heidelberg",
+      "Botanischer Garten der Universität Heidelberg": "Botanischer Garten Im Neuenheimer Feld 361 Heidelberg",
+      "Wochenmarkt Altstadt (Marktplatz)": "Wochenmarkt Marktplatz Altstadt Heidelberg",
+      "Europa Bar (Hotel Europäischer Hof)": "Europa Bar Europäischer Hof Friedrich-Ebert-Anlage 1 Heidelberg",
+      "Bent Bar": "Bent Bar Leyergasse 2 Heidelberg",
+      "Zoo Heidelberg": "Zoo Heidelberg Tiergartenstraße 3 Heidelberg",
+      "Völkerkundemuseum vPST": "Völkerkundemuseum Palais Weimar Hauptstraße 235 Heidelberg",
+      "Sammlung Prinzhorn": "Sammlung Prinzhorn Voßstraße 2 Heidelberg",
+      "Simon & Bearns (Stellwerk 5)": "Simon & Bearns Stellwerk 5 Simferopolstraße 11 Heidelberg",
+      "Café Schafheutle": "Café Schafheutle Hauptstraße 94 Heidelberg",
+      "Café Frisch": "Café Frisch Jahnstraße 34 Heidelberg",
+      "Zeit für Brot (Hauptstraße 146)": "Zeit für Brot Hauptstraße 146 Heidelberg",
+      "Palmbräu Gasse": "Palmbräu Gasse Hauptstraße 185 Heidelberg",
+      "Vetter's Alt Heidelberger Brauhaus": "Vetter's Alt Heidelberger Brauhaus Steingasse 9 Heidelberg",
+      "Schnitzelbank": "Schnitzelbank Bauamtsgasse 7 Heidelberg"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Heidelberg" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Castle, funicular, university and city museums, river boats and gardens, with breakfast cafés, bakeries, beer-hall lunches, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Heidelberg Castle","Heidelberger Bergbahnen","Kurpfälzisches Museum","Studentenkarzer"];
+    cityGuide.tip = "Kurpfälzisches Museum, Sammlung Prinzhorn and Café Schafheutle close on Mondays and the Völkerkundemuseum vPST on Mondays and Tuesdays, while Heidelberg Castle lists its courtyard as open daily, including public holidays, from 09:00 to 18:00 except on 25 December.";
+    data.destinationFacts[cityKey] = "Kurpfälzisches Museum, Sammlung Prinzhorn and Café Schafheutle close on Mondays and the Völkerkundemuseum vPST on Mondays and Tuesdays, while Heidelberg Castle lists its courtyard as open daily, including public holidays, from 09:00 to 18:00 except on 25 December.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Castle, funicular, university and city museums, river boats and gardens, with breakfast cafés, bakeries, beer-hall lunches, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Tuesdays",
+        "copy": "Kurpfälzisches Museum, Sammlung Prinzhorn and Café Schafheutle close on Mondays, and the Völkerkundemuseum vPST closes on Mondays and Tuesdays. Heidelberg Castle lists its courtyard as open daily, including public holidays, from 09:00 to 18:00 except on 25 December."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Reserve the Karzer",
+        "copy": "The Studentenkarzer takes ticket reservations up to two weeks ahead by phone or email, and a combined €7.50 ticket also covers the Universitätsmuseum. Heidelberg Castle's palace interiors are shown only on guided tours of about 60 minutes, and Zoo Heidelberg sells tickets in its online shop."
+      },
+      {
+        "label": "Timing",
+        "value": "Funicular and late openings",
+        "copy": "The Heidelberger Bergbahnen winter timetable, valid from 2 November 2026 to 19 March 2027, runs from Kornmarkt every 10 minutes from 9:00 with the last upward ride at 17:10. Sammlung Prinzhorn stays open until 20:00 on Wednesdays."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags and free entry",
+        "copy": "Jackets and bags must go in lockers before you enter the Studentenkarzer. Kurpfälzisches Museum is free for visitors up to and including age 16, and Sammlung Prinzhorn is free for children up to 14."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Do the castle and funicular early, and plan museum days around the Monday closures in the Altstadt.",
+      intro: [
+        "Heidelberg's main sights sit above and along the Neckar in the Altstadt. Heidelberg Castle lists its courtyard, terrace and cask cellar as open daily, including public holidays, from 09:00 to 18:00, with last entry at 17:30, and you can see the palace interiors only on guided tours of about 60 minutes. The Deutsches Apotheken-Museum is inside the castle. To ride up, the Heidelberger Bergbahnen leave from the Talstation Kornmarkt; the winter timetable, valid from 2 November 2026 to 19 March 2027, runs every 10 minutes from 9:00, with the last upward ride from Kornmarkt at 17:10.",
+        "Back on Hauptstraße, the Kurpfälzisches Museum opens Tuesday to Sunday from 10:00 to 18:00 and closes on Mondays; its exhibition \"Unschätzbar\", on the art of collecting, runs from 17 October 2026 to 30 May 2027. The Völkerkundemuseum vPST in Palais Weimar opens Wednesday to Saturday from 14:00 and Sundays from 11:00, closes on Mondays and Tuesdays, and shows LET'S PLAY! until 18 April 2027. Sammlung Prinzhorn on Voßstraße closes on Mondays, stays open until 20:00 on Wednesdays, and shows \"Alles Kunst? 25 Jahre Museum Sammlung Prinzhorn\" until 31 January 2027.",
+        "The Studentenkarzer and the Universitätsmuseum share Augustinergasse 2 and a combined €7.50 ticket. Both list a closure from 24 December 2026 to 11 January 2027, and you must leave jackets and bags in lockers before entering the Karzer; reserving up to two weeks ahead saves waiting. For open space, the outdoor Botanischer Garten in Neuenheim is open all year with no entry fee, Zoo Heidelberg says it is open 365 days a year, and Weisse Flotte boats leave mainly from the Stadthalle pier at Neckarstaden 25.",
+        "For food, Café Schafheutle on Hauptstraße serves breakfast and cakes from its own confectionery Tuesday to Sunday, 09:30 to 18:00, and closes on Mondays. Heidelberger Kulturbrauerei on Leyergasse combines hotel, brewery and inn and says it is open 365 days a year. Schnitzelbank on Bauamtsgasse opens weekday evenings from 17:00 and weekends from 12:00, Weisser Bock serves from 17:30 Tuesday to Saturday, and the Kurfürstenstube at the Europäischer Hof serves guests from mid-September to mid-April. Bent Bar on Leyergasse opens Tuesday to Saturday from 19:00."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at Heidelberg Castle, whose courtyard is listed as open daily, including public holidays, from 09:00 to 18:00 except on 25 December, and ride the Heidelberger Bergbahnen up from Kornmarkt."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Café Schafheutle on Hauptstraße, which closes on Mondays, then walk the free outdoor Botanischer Garten in Neuenheim."
+        ],
+        [
+          "Before booking",
+          "Kurpfälzisches Museum, Sammlung Prinzhorn and Café Schafheutle close on Mondays and the Völkerkundemuseum vPST on Mondays and Tuesdays, the Studentenkarzer and Universitätsmuseum are closed from 24 December 2026 to 11 January 2027, and the Heidelberger Bergbahnen announce no service from 4 October 2027 to 7 April 2028."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 19, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
