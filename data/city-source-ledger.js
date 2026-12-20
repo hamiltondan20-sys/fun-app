@@ -5,6 +5,732 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Cannes, France": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-19",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation; pages were read on 18 and 19 December 2026. Advertised opening, booking and exhibition details do not guarantee availability. Several sites could not be read: Astoux et Brun, hyatt.com and hyattrestaurants.com (Martinez Bar) and hilton.com (Canopy by Hilton) returned HTTP 403, Jean-Luc Pelé returned HTTP 522, AMAMO and Emilie and the Cool Kids timed out, and maison-cresci.fr had a certificate error. Some places are published only partially: Laura Todd and the Palais des Festivals publish no opening hours, the Abbaye de Lérins publishes Mass times but no visiting hours, two city pages give different closing times for the Villa Rothschild gardens, Lenôtre's page contradicts itself on Sunday opening, Mimosa Café Céramique lists two different Thursday and Friday hours, and Columbus Café prints the postcode 06200. Mantel, Le Maschou, La Petite Maison Cannes, Le Bar du Gray, S Bar, Columbus Café and Mimosa Café Céramique show current hours or booking but no dated 2026 notice beyond a copyright line. The Five Seas Hotel, Mr. Nakamoto and the Panorama Rooftop are closed for the season, and Église Notre-Dame d'Espérance is closed for restoration until July 2027.",
+    "sourceUrls": [
+      "docs/content-research/cannes-2026-12-19.md",
+      "docs/content-research/cannes-2026-12-19.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Cannes harbor or waterfront walk",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterside meal in Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Cannes shoreline or waterfront walk",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or coastal outing near Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market near Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from France",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Cannes harbor or waterfront walk and A waterside meal in Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Cannes harbor or waterfront walk",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A waterside meal in Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in France",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Cannes harbor or waterfront walk",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Cannes harbor or waterfront walk",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Cannes harbor or waterfront walk and A waterside meal in Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from France near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Cannes harbor or waterfront walk",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Église Notre-Dame d'Espérance",
+        "url": "https://www.cannes.com/fr/index/actualites/annee-2026/novembre/cannes-restaure-l-eglise-notre-dame-d-esperance.html",
+        "checkedOn": "2026-12-19",
+        "reason": "City of Cannes article dated 9 November 2026: 'l'église est fermée au public d'octobre 2026 à juillet 2027' (restoration)."
+      },
+      {
+        "name": "Five Seas Hotel (Lounge Bar Le Roof, Sea Sens)",
+        "url": "https://www.fiveseashotel.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Hotel's own site says it is on its winter break and reopens 27 January 2027 (closed now); Sea Sens no longer mentioned."
+      },
+      {
+        "name": "Mr. Nakamoto (Mondrian Cannes)",
+        "url": "https://mondrianhotels.com/cannes/dining/mr-nakamoto/",
+        "checkedOn": "2026-12-19",
+        "reason": "Own page: 'Temporarily closed | Reopening on January 27'."
+      },
+      {
+        "name": "Le Panorama Rooftop (JW Marriott Cannes)",
+        "url": "https://www.marriott.com/en-us/hotels/ncejw-jw-marriott-cannes/dining/",
+        "checkedOn": "2026-12-19",
+        "reason": "Seasonal; own page says 'open until 15 September' (closed now)."
+      },
+      {
+        "name": "La Tonnelle (Abbaye de Lérins)",
+        "url": "https://www.abbayedelerins.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Abbey site: 'restera ouvert jusqu'au 31 octobre 2026' (seasonally closed now)."
+      },
+      {
+        "name": "Le Fouquet's Cannes / Bar Fouquet's (Hôtel Barrière Le Majestic)",
+        "url": "https://www.hotelsbarriere.com/en/cannes/le-majestic/restaurants-et-bars/fouquets-cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "Hotel pages mention an annual closure with no dates and the holiday page still shows the 2025-26 season; current opening not verifiable."
+      },
+      {
+        "name": "Beefbar Cannes (Hôtel Barrière Le Majestic)",
+        "url": "https://www.beefbar.com/cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "Only dated content is 'OPENING JUNE 2026'; host hotel mentions an undated annual closure, so current opening not verifiable."
+      },
+      {
+        "name": "Astoux et Brun",
+        "url": "https://www.astouxbrun.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official site returned HTTP 403 Forbidden."
+      },
+      {
+        "name": "Jean-Luc Pelé",
+        "url": "https://www.jeanlucpele.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official site returned HTTP 522."
+      },
+      {
+        "name": "Grand Hyatt Cannes Hôtel Martinez (Martinez Bar)",
+        "url": "https://www.hyattrestaurants.com/en/cannes/bar/martinez-bar",
+        "checkedOn": "2026-12-19",
+        "reason": "hyatt.com and hyattrestaurants.com returned HTTP 403; hotel-martinez.com redirects to an http URL."
+      },
+      {
+        "name": "Canopy by Hilton Cannes (Marea, Café Crème)",
+        "url": "https://www.hilton.com/en/hotels/ceqcfpy-canopy-cannes/dining/",
+        "checkedOn": "2026-12-19",
+        "reason": "hilton.com returned HTTP 403 Forbidden."
+      },
+      {
+        "name": "AMAMO Speciality Coffee",
+        "url": "https://amamo.fr/",
+        "checkedOn": "2026-12-19",
+        "reason": "Fetch of amamo.fr timed out (connect ETIMEDOUT)."
+      },
+      {
+        "name": "Emilie and the Cool Kids",
+        "url": "https://www.emilieandthecoolkids.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Fetch timed out (connect ETIMEDOUT)."
+      },
+      {
+        "name": "Cafés Sauvage",
+        "url": "https://www.cafessauvage.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "cafessauvage.com is a domain-for-sale placeholder; no official site found."
+      },
+      {
+        "name": "La Pizza Cresci",
+        "url": "https://www.maison-cresci.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "maison-cresci.fr has a certificate error; maison-cresci.com gives no Cannes address or current hours."
+      },
+      {
+        "name": "Fred l'Écailler",
+        "url": "https://www.fredlecailler.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Own site gives '7 Place de l'Étang' but no hours and no 2026 content (footer © 2025)."
+      },
+      {
+        "name": "Café Le Suquet (Hôtel Le Suquet)",
+        "url": "https://www.hotelsuquetcannes.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Own site gives '5-7 Rue du Pré' but no hours and no dated content."
+      },
+      {
+        "name": "Le Bistrot de Grand-Mère by La Brouette",
+        "url": "https://lebistrotdegrandmere.fr/",
+        "checkedOn": "2026-12-19",
+        "reason": "Own site shows '3 Rue du Pré' but no 2026 content and unclear hours."
+      },
+      {
+        "name": "Ma Nolan's (Cannes)",
+        "url": "https://www.ma-nolans.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Own site gives '6 Rue Buttura' but no Cannes-specific hours and footer © 2022; no current evidence."
+      },
+      {
+        "name": "Horizon (boats to Lérins)",
+        "url": "https://www.horizon-lerins.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Own site says it runs 'toute l'année' but no dated timetable was read."
+      },
+      {
+        "name": "Écomusée sous-marin",
+        "url": "https://www.cannes.com/fr/culture/musees-et-expositions/ecomusee-sous-marin.html",
+        "checkedOn": "2026-12-19",
+        "reason": "City page gives location off Île Sainte-Marguerite but no operating or seasonal information."
+      },
+      {
+        "name": "Hôtel Splendid (Lounge Bar)",
+        "url": "https://www.splendid-hotel-cannes.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Own site gives '4 rue Felix Faure' but no bar hours and no dated content."
+      },
+      {
+        "name": "Le Park 45 (Grand Hôtel)",
+        "url": "https://mondrianhotels.com/cannes/",
+        "checkedOn": "2026-12-19",
+        "reason": "grand-hotel-cannes.com now redirects to Mondrian Cannes, which no longer lists Le Park 45."
+      },
+      {
+        "name": "Aux Bons Enfants",
+        "checkedOn": "2026-12-19",
+        "reason": "No official website found; only guides and tourism listings."
+      },
+      {
+        "name": "La Mère Besson",
+        "checkedOn": "2026-12-19",
+        "reason": "No official website found; only directories."
+      },
+      {
+        "name": "Les Petits Trains de Cannes",
+        "checkedOn": "2026-12-19",
+        "reason": "Domain given in listings (cannes-petit-train.com) does not resolve; no official site found."
+      },
+      {
+        "name": "L'Affable",
+        "url": "https://www.laffable.fr/",
+        "checkedOn": "2026-12-19",
+        "reason": "laffable.fr belongs to a different restaurant in Paris; no official Cannes site found."
+      },
+      {
+        "name": "Paul (Cannes) / Amorino (Cannes)",
+        "checkedOn": "2026-12-19",
+        "reason": "No Cannes branch page found on the official sites (store locator pages 404 or empty)."
+      }
+    ],
+    "placeSources": {
+      "Palais des Festivals et des Congrès": {
+        "url": "https://www.palaisdesfestivals.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Current programme lists a 'Visite guidée du Palais des Festivals (en français)' in December and Ballet Julien Lestel's 'Carmen' on 23 January 2027."
+      },
+      "Musée des Explorations du Monde": {
+        "url": "https://www.cannes.com/fr/culture/musees-et-expositions/musee-des-explorations-du-monde.html",
+        "sourceType": "official public operator (Ville de Cannes)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Current exhibition 'Alexandre Roubtzoff, Sous le soleil de Carthage', 12 December 2026 to 27 June 2027; full ticket €6.50."
+      },
+      "Musée du Masque de Fer et du Fort Royal": {
+        "url": "https://www.cannes.com/fr/culture/musees-et-expositions/musee-du-masque-de-fer-et-du-fort-royal.html",
+        "sourceType": "official public operator (Ville de Cannes)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Temporary exhibition 'Les oubliés du Fort Royal', 28 November 2026 to 30 May 2027; tickets bookable online via Tickeasy."
+      },
+      "La Malmaison": {
+        "url": "https://www.cannes.com/fr/culture/musees-et-expositions/la-malmaison.html",
+        "sourceType": "official public operator (Ville de Cannes)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Was 'fermée au public jusqu'au 4 décembre 2026 inclus'; exhibition 'Picabia Méditerranée, l'atelier azuréen' runs 5 December 2026 to 25 April 2027."
+      },
+      "Café Olympe (La Malmaison)": {
+        "url": "https://www.cannes.com/fr/culture/musees-et-expositions/la-malmaison.html",
+        "sourceType": "official public operator (Ville de Cannes)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "City page lists current hours for the rooftop café, stays open during exhibition changeovers; 'Access to the rooftop is free through the main entrance'."
+      },
+      "Suquet des Artistes": {
+        "url": "https://www.cannes.com/fr/culture/musees-et-expositions/suquet-des-artistes.html",
+        "sourceType": "official public operator (Ville de Cannes)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Current exhibition Marion Charlet, 'Felicità', until 10 January 2027; admission €4.50."
+      },
+      "Villa Domergue": {
+        "url": "https://www.cannes.com/fr/culture/musees-et-expositions/villa-domergue.html",
+        "sourceType": "official public operator (Ville de Cannes)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "'La Villa Domergue est accessible le premier samedi de chaque mois, uniquement sur réservation'; a guided visit is listed for 2 January 2027."
+      },
+      "Marché Forville": {
+        "url": "https://www.cannes.com/en/city-hall/directory/marche-provencal-forville.html",
+        "sourceType": "official public operator (Ville de Cannes)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "City directory lists current hours; producers and fishermen moved to the hall on the Allées de la Liberté from 16 April 2024 during a 'comprehensive renovation'."
+      },
+      "Marché Gambetta": {
+        "url": "https://www.cannes.com/fr/mairie/annuaire-pratique/equipements-municipaux/marche-provencal-gambetta.html",
+        "sourceType": "official public operator (Ville de Cannes)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "City directory lists current season hours for the 'entièrement couvert' market; no closure notice."
+      },
+      "Riviera Lines (Cannes - Île Sainte-Marguerite)": {
+        "url": "https://www.riviera-lines.com/croisieres/traversees-cannes-ile-sainte-marguerite/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Publishes a 2026-2027 timetable running every day all year, with 2026 fares (adult €19, child 5-12 €13.50)."
+      },
+      "Trans Côte d'Azur": {
+        "url": "https://www.trans-cote-azur.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Says the Île Sainte-Marguerite crossing runs 'tous les jours, toute l'année au départ de Cannes !'; current Christmas promotion and © 2026."
+      },
+      "Planaria (Cannes - Île Saint-Honorat)": {
+        "url": "https://www.cannes-ilesdelerins.com/en/?p=3984",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Timetable 'Valid from 05/12/2026 to 02/04/2027'; online ticket sales 'are temporarily suspended'; Laubeuf car park 'is closed for renovation'."
+      },
+      "Abbaye de Lérins": {
+        "url": "https://www.abbayedelerins.com/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Homepage gives the November and December 2026 Mass schedule (e.g. Friday 25 December at 10h00) and invites visitors to join the offices."
+      },
+      "Jardins de la Villa Rothschild": {
+        "url": "https://www.cannes.com/fr/mairie/annuaire-pratique/equipements-municipaux/villa-rothschild-et-ses-jardins.html",
+        "sourceType": "official public operator (Ville de Cannes)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "City directory lists the gardens with hours and no closure notice."
+      },
+      "La Palme d'Or": {
+        "url": "https://lapalmedor-restaurant.fr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Publishes a 2026 'Menu Des Fêtes' and annual closures 'Du 1er novembre au 26 novembre 2026 inclus' and 'Du 1er janvier au 1er mars 2027 inclus'."
+      },
+      "Le Bistrot Gourmand": {
+        "url": "https://www.bistrotgourmandcannes.fr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "New Year's Eve dinner for 'Jeudi 31 décembre 2026' at €135; Zenchef booking ('Pensez à réserver')."
+      },
+      "Bistro Les Canailles": {
+        "url": "https://www.bistrolescanailles.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Promotes a Saint-Sylvestre dinner on 31 December 2026 ('Places limitées'); Zenchef booking; Copyright © 2026."
+      },
+      "La Petite Maison Cannes": {
+        "url": "https://www.lapetitemaison-cannes.com/cannes",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Lists current hours and SevenRooms booking; ©2026 DB Group."
+      },
+      "Le Maschou": {
+        "url": "https://www.lemaschou.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Lists 'Tous les jours, de 19h à 2h30' with an online reservation form; © 2026 Le Maschou."
+      },
+      "Mantel": {
+        "url": "https://www.restaurantmantel.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Live Zenchef reservations link and current hours 'Du lundi au dimanche, de 19 h à 22 h'."
+      },
+      "Mademoiselle Gray (Le Gray d'Albion)": {
+        "url": "https://www.hotelsbarriere.com/fr/cannes/le-gray-d-albion.html",
+        "sourceType": "operator's own site (Hôtels Barrière)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Beach restaurant listed as 'Ouverture toute l'année (hors congrès, évènements spéciaux)'; hotel shows low-season rates from 1 October 2026 to 9 May 2027."
+      },
+      "Le Bar du Gray": {
+        "url": "https://www.hotelsbarriere.com/en/cannes/le-gray-d-albion/restaurants-and-bars/le-bar-du-gray",
+        "sourceType": "operator's own site (Hôtels Barrière)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Bar page lists current hours and says it is open daily; hotel offers 2026-2027 low-season rates; © 2026."
+      },
+      "Rooftop Bella (Hôtel Belle Plage)": {
+        "url": "https://www.hotelbelleplage.fr/fr/page/restaurant-rooftop-cannes.12413.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Lists a Christmas brunch on 25 December, a New Year's Eve dinner on 31 December and a 'Brunch 2027' on 1 January."
+      },
+      "S Bar (JW Marriott Cannes)": {
+        "url": "https://www.marriott.com/en-us/hotels/ncejw-jw-marriott-cannes/dining/",
+        "sourceType": "operator's own site (Marriott)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Dining page lists current daily hours with no seasonal closure (unlike the hotel's Panorama Rooftop, 'open until 15 September')."
+      },
+      "Lenôtre (Cannes)": {
+        "url": "https://www.lenotre.com/nos-boutiques/lenotre-cannes/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Boutique page lists holiday hours for 23-31 December 2026; bûches 'Disponible jusqu'au 25/12/2026'."
+      },
+      "Ladurée (Cannes)": {
+        "url": "https://laduree.com/pages/store/laduree-cannes",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Store page offers in-store pickup and Christmas ordering 'Commandez avant le 22/12 à 12h'; site runs a Noël 2026 collection."
+      },
+      "Philippe Tayac Pâtisserie & Salon de thé": {
+        "url": "https://philippetayac.com/pages/patisserie-cannes",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Live online ordering ('Commandez aujourd'hui avant 12h pour un retrait dès le lendemain 8h'), current prices (croissant €2.40), tea room and breakfast from 8h; © 2026."
+      },
+      "Maison Charlotte Busset": {
+        "url": "https://www.maisoncharlottebusset.com/brunch",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Current brunch menu with prices ('Le Cannois' €19, 'La Croisette' €29) and live reservation form."
+      },
+      "Columbus Café & Co (Rue Hoche)": {
+        "url": "https://www.columbuscafe.com/?p=4579",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Current branch page with weekly hours; © 2026 Columbus Café."
+      },
+      "Laura Todd (Cannes)": {
+        "url": "https://www.lauratodd.com/pages/boutiques",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Live click and collect ('Disponible tous les jours selon les horaires d'ouverture des magasins') and current Christmas cookie bûches at €14.70."
+      },
+      "Mimosa Café Céramique": {
+        "url": "https://www.mimosacafe.fr",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Ceramic-painting café with content uploaded in 2026 and © 2026; lists weekly hours."
+      }
+    }
+  },
   "Avignon, France": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-18",

@@ -25289,4 +25289,116 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 18, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Cannes, France: source review of 2026-12-19 (docs/content-research/cannes-2026-12-19.md).
+  {
+    const cityKey = "Cannes, France";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Palais des Festivals et des Congrès","Musée du Masque de Fer et du Fort Royal","Musée des Explorations du Monde","La Malmaison"],
+      bestFirstTimers: ["Palais des Festivals et des Congrès","Marché Forville","Riviera Lines (Cannes - Île Sainte-Marguerite)","Musée des Explorations du Monde"],
+      bestRestaurants: ["Mantel","Le Bistrot Gourmand","Bistro Les Canailles","La Palme d'Or"],
+      bestBudget: ["Marché Gambetta","Jardins de la Villa Rothschild","Suquet des Artistes","Trans Côte d'Azur"],
+      bestLuxury: ["La Palme d'Or","La Petite Maison Cannes","Le Bar du Gray","Rooftop Bella (Hôtel Belle Plage)"],
+      bestCouples: ["Rooftop Bella (Hôtel Belle Plage)","Le Maschou","La Petite Maison Cannes","Abbaye de Lérins"],
+      bestKids: ["Mimosa Café Céramique","Planaria (Cannes - Île Saint-Honorat)","Musée du Masque de Fer et du Fort Royal","Laura Todd (Cannes)"],
+      bestSolo: ["Café Olympe (La Malmaison)","Suquet des Artistes","Jardins de la Villa Rothschild","Columbus Café & Co (Rue Hoche)"],
+      bestUnique: ["Villa Domergue","Abbaye de Lérins","Planaria (Cannes - Île Saint-Honorat)","Mimosa Café Céramique"],
+      bestBreakfast: ["Philippe Tayac Pâtisserie & Salon de thé","Maison Charlotte Busset","Columbus Café & Co (Rue Hoche)"],
+      bestLunch: ["Mademoiselle Gray (Le Gray d'Albion)","Le Bistrot Gourmand","Bistro Les Canailles","Maison Charlotte Busset"],
+      bestDinner: ["Mantel","Le Maschou","Bistro Les Canailles","Le Bistrot Gourmand"],
+      bestCocktails: ["Rooftop Bella (Hôtel Belle Plage)","Le Bar du Gray","S Bar (JW Marriott Cannes)"],
+      bestBakeries: ["Lenôtre (Cannes)","Ladurée (Cannes)","Philippe Tayac Pâtisserie & Salon de thé","Laura Todd (Cannes)"],
+      bestCoffee: ["Columbus Café & Co (Rue Hoche)","Café Olympe (La Malmaison)","Maison Charlotte Busset","Philippe Tayac Pâtisserie & Salon de thé"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Palais des Festivals et des Congrès": "Palais des Festivals et des Congrès 1 boulevard de la Croisette Cannes",
+      "Musée du Masque de Fer et du Fort Royal": "Musée du Masque de Fer et du Fort Royal Fort Royal Île Sainte-Marguerite Cannes",
+      "Musée des Explorations du Monde": "Musée des Explorations du Monde Place de la Castre Cannes",
+      "La Malmaison": "La Malmaison 47 boulevard de la Croisette Cannes",
+      "Marché Forville": "Marché Forville Rue du Marché Forville Cannes",
+      "Riviera Lines (Cannes - Île Sainte-Marguerite)": "Riviera Lines 20 Quai Saint-Pierre Cannes",
+      "Mantel": "Mantel 22 rue Saint-Antoine Cannes",
+      "Le Bistrot Gourmand": "Le Bistrot Gourmand 10 rue Docteur Pierre Gazagnaire Cannes",
+      "Bistro Les Canailles": "Bistro Les Canailles 12 rue Jean Daumas Cannes",
+      "La Palme d'Or": "La Palme d'Or 73 boulevard de la Croisette Cannes",
+      "Marché Gambetta": "Marché Gambetta Place Gambetta Cannes",
+      "Jardins de la Villa Rothschild": "Villa Rothschild 1 avenue Jean de Noailles Cannes",
+      "Suquet des Artistes": "Suquet des Artistes 7 rue Saint-Dizier Cannes",
+      "Trans Côte d'Azur": "Trans Côte d'Azur 20 Quai Saint-Pierre Cannes",
+      "La Petite Maison Cannes": "La Petite Maison Palm Beach Place Franklin Roosevelt Cannes",
+      "Le Bar du Gray": "Le Bar du Gray 38 rue des Serbes Cannes",
+      "Rooftop Bella (Hôtel Belle Plage)": "Hôtel Belle Plage 2 rue Brougham Cannes",
+      "Le Maschou": "Le Maschou 15 rue Saint-Antoine Cannes",
+      "Abbaye de Lérins": "Abbaye de Lérins Île Saint-Honorat Cannes",
+      "Mimosa Café Céramique": "Mimosa Café Céramique 4 avenue du Petit Juas Cannes",
+      "Planaria (Cannes - Île Saint-Honorat)": "Planaria Quai Maxime Laubeuf Cannes",
+      "Laura Todd (Cannes)": "Laura Todd 7 rue Félix Faure Cannes",
+      "Café Olympe (La Malmaison)": "Café Olympe La Malmaison 47 boulevard de la Croisette Cannes",
+      "Columbus Café & Co (Rue Hoche)": "Columbus Café 3 rue Hoche Cannes",
+      "Villa Domergue": "Villa Domergue 15 avenue Fiesole Cannes",
+      "Philippe Tayac Pâtisserie & Salon de thé": "Philippe Tayac 131 rue d'Antibes Cannes",
+      "Maison Charlotte Busset": "Maison Charlotte Busset 24 rue Hoche Cannes",
+      "Mademoiselle Gray (Le Gray d'Albion)": "Mademoiselle Gray Le Gray d'Albion 38 rue des Serbes Cannes",
+      "S Bar (JW Marriott Cannes)": "JW Marriott Cannes 50 boulevard de la Croisette Cannes",
+      "Lenôtre (Cannes)": "Lenôtre 63 rue d'Antibes Cannes",
+      "Ladurée (Cannes)": "Ladurée 79 rue d'Antibes Cannes"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Cannes" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, island boats, markets and Croisette landmarks, with breakfast spots, pâtisseries, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Palais des Festivals et des Congrès","Musée du Masque de Fer et du Fort Royal","Musée des Explorations du Monde","Abbaye de Lérins"];
+    cityGuide.tip = "The city museums (Musée des Explorations du Monde, Musée du Masque de Fer et du Fort Royal, La Malmaison and Suquet des Artistes) all close on Mondays from October to March and on 25 December and 1 January, so plan Monday around a Riviera Lines crossing, which runs every day of the year.";
+    data.destinationFacts[cityKey] = "The city museums (Musée des Explorations du Monde, Musée du Masque de Fer et du Fort Royal, La Malmaison and Suquet des Artistes) all close on Mondays from October to March and on 25 December and 1 January, so plan Monday around a Riviera Lines crossing, which runs every day of the year.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, island boats, markets and Croisette landmarks, with breakfast spots, pâtisseries, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays, October to March",
+        "copy": "The Musée des Explorations du Monde, Musée du Masque de Fer et du Fort Royal, La Malmaison and Suquet des Artistes all close on Mondays from October to March and on 25 December and 1 January. Marché Forville is closed on Mondays outside July and August, and Marché Gambetta is closed on Mondays from 16 September to 14 June."
+      },
+      {
+        "label": "Tickets",
+        "value": "€6.50 city museums",
+        "copy": "Full price is €6.50 at the Musée des Explorations du Monde, the Musée du Masque de Fer et du Fort Royal and La Malmaison, and entry is free on the first Sunday of each month from November to March. Villa Domergue opens only on the first Saturday of each month, by reservation, with guided visits at 15:00 and 16:00."
+      },
+      {
+        "label": "Island boats",
+        "value": "Buy at the quay",
+        "copy": "Planaria says online ticket sales to Île Saint-Honorat are temporarily suspended, so buy at its ticket office on Quai Maxime Laubeuf and book your return time; it also says the Laubeuf car park is closed for renovation. Riviera Lines sails to Île Sainte-Marguerite every day of the year."
+      },
+      {
+        "label": "Dress and booking",
+        "value": "Elegant at La Palme d'Or",
+        "copy": "La Palme d'Or requires elegant dress, with no sportswear, shorts or flip-flops, and Le Bar du Gray favours smart attire. Le Bistrot Gourmand asks you to order bouillabaisse when you book."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan museum visits from Tuesday to Sunday, book dinners ahead, and buy Planaria boat tickets at the quay while its online sales are suspended.",
+      intro: [
+        "Cannes is compact enough to explore on foot, and its city-run museums give you a solid base. The Musée des Explorations du Monde, on Place de la Castre in Le Suquet, shows Alexandre Roubtzoff's \"Sous le soleil de Carthage\" from 12 December 2026 to 27 June 2027. On the Croisette, La Malmaison hosts \"Picabia Méditerranée, l'atelier azuréen\" until 25 April 2027, and its rooftop Café Olympe is free to reach through the main entrance. Both museums, like the Musée du Masque de Fer et du Fort Royal and the Suquet des Artistes, close on Mondays from October to March.",
+        "The Lérins Islands are a short crossing from the old port. Riviera Lines sails to Île Sainte-Marguerite every day of the year, and there the Musée du Masque de Fer et du Fort Royal shows \"Les oubliés du Fort Royal\" until 30 May 2027; on Mondays from October to May the museum is shut but the fort stays open for €3.50. Planaria sails to Île Saint-Honorat, home of the monks of the Abbaye de Lérins, which posts its Mass times online. For now Planaria sells tickets only at its office on Quai Maxime Laubeuf, and it says there is no food service on the island in winter.",
+        "For dinner, Mantel on rue Saint-Antoine serves every evening from 7pm to 10pm, and Le Maschou on the same street opens daily from 7pm. Le Bistrot Gourmand closes on Mondays and Sunday evenings and asks you to order bouillabaisse when booking, while Bistro Les Canailles closes on Sundays and Mondays. For a dressier night, La Palme d'Or on the Croisette serves dinner from Tuesday to Saturday, requires elegant dress, and is closed from 1 January to 1 March 2027.",
+        "Mornings start well at Marché Forville, open from Tuesday to Sunday, 7am to 1pm, outside July and August, or at the covered Marché Gambetta. Philippe Tayac on rue d'Antibes opens daily from 8am with a tea room, and Maison Charlotte Busset on rue Hoche serves brunch every day. For evening drinks, Rooftop Bella on the eighth floor of the Hôtel Belle Plage is open daily from noon to midnight, and Le Bar du Gray at the Gray d'Albion opens at 5pm and favours smart attire."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Palais des Festivals et des Congrès on the Croisette, then climb to the Musée des Explorations du Monde in Le Suquet, remembering the city museums close on Mondays from October to March."
+        ],
+        [
+          "A slower morning",
+          "Browse Marché Forville, open Tuesday to Sunday from 7am to 1pm outside July and August, then settle in for breakfast at Philippe Tayac or Maison Charlotte Busset."
+        ],
+        [
+          "Before booking",
+          "La Palme d'Or serves dinner from Tuesday to Saturday and is closed from 1 January to 1 March 2027, while Bistro Les Canailles closes on Sundays and Mondays."
+        ]
+      ],
+      trust: "All 31 distinct recommendations in this guide were checked against their operators' own websites on December 19, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
