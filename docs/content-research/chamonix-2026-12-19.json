@@ -1,0 +1,881 @@
+{
+  "city": "Chamonix, France",
+  "checkedOn": "2026-12-19",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Musée du Mont-Blanc",
+      "kind": "museum",
+      "url": "https://www.cc-valleedechamonixmontblanc.fr/demarches/culture-et-patrimoine/musee-du-mont-blanc/",
+      "sourceType": "official public operator (Communauté de communes de la Vallée de Chamonix-Mont-Blanc)",
+      "address": "Avenue Michel Croz, 74400 Chamonix-Mont-Blanc",
+      "operatingEvidence": "2026 prices listed; annual closure \"du 2 novembre au 15 décembre 2026\"; temporary exhibition \"Métamorphoses du regard, les Alpes magnifiées\" from 16 December 2026 to 30 April 2027.",
+      "hours": "\"Ouvert de 10h à 18h\"; closed Mondays and Tuesdays (Tuesdays only in July and August); closed 1 January, 1 May, 25 December",
+      "confidence": "high"
+    },
+    {
+      "name": "Musée des Cristaux",
+      "kind": "museum",
+      "url": "https://www.cc-valleedechamonixmontblanc.fr/demarches/culture-et-patrimoine/musee-des-cristaux/",
+      "sourceType": "official public operator (Communauté de communes de la Vallée de Chamonix-Mont-Blanc)",
+      "address": "615 Allée Recteur Payot, 74400 Chamonix-Mont-Blanc",
+      "operatingEvidence": "2026 prices; annual closure \"du 16 novembre au 14 décembre 2026\"; exhibition \"Trésor minéral : la collection Raymond Thibault\" until December 2027.",
+      "hours": "Tuesday to Sunday; outside school holidays 14:00-18:00; school holidays 10:00-12:00 and 14:00-18:00; July and August 10:00-13:00 and 14:00-18:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Patinoire Richard Bozon",
+      "kind": "park",
+      "url": "https://www.cc-valleedechamonixmontblanc.fr/demarches/sports/patinoire-richard-bozon/",
+      "sourceType": "official public operator (Communauté de communes de la Vallée de Chamonix-Mont-Blanc)",
+      "address": "165 Route de la Patinoire, 74400 Chamonix-Mont-Blanc",
+      "operatingEvidence": "Lists \"Tarifs patinoire intérieure 2026/2027\" (adult €6.80, child €5.00, skate hire €4.50).",
+      "hours": "Outside school holidays 14:00-17:00; Christmas and February holidays 14:00-18:00 plus one evening session a week; annual closure in May and June",
+      "confidence": "high"
+    },
+    {
+      "name": "Piscine Richard Bozon",
+      "kind": "park",
+      "url": "https://www.cc-valleedechamonixmontblanc.fr/demarches/sports/la-piscine/",
+      "sourceType": "official public operator (Communauté de communes de la Vallée de Chamonix-Mont-Blanc)",
+      "address": "214 Avenue de la Plage, 74400 Chamonix-Mont-Blanc",
+      "operatingEvidence": "Indoor pools open year-round with dated timetables and prices; outdoor pool reopens 12 June 2027; \"3 semaines de fermeture en mai pour vidange\".",
+      "hours": "From 20 December: Monday to Friday 12:00-19:30, Saturday and Sunday 14:00-19:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Compagnie des Guides de Chamonix",
+      "kind": "scenic",
+      "url": "https://www.chamonix-guides.com/en/activities/category/snowshoeing/snowshoeing-day-trips",
+      "sourceType": "operator's own site",
+      "address": "Maison de la montagne, 190 place de l'église, 74400 Chamonix",
+      "operatingEvidence": "Bookable outings with prices: half-day snowshoeing \"from 53€\", full day from 68€; Vallée Blanche skiing day from 175€ for \"a confident skier on steep, mogulled black runs\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Albert 1er",
+      "kind": "meal",
+      "url": "https://www.hameaualbert.fr/fr/restaurant/",
+      "sourceType": "operator's own site (Hameau Albert 1er)",
+      "address": "Hameau Albert 1er, 38 route du Bouchet, 74400 Chamonix Mont Blanc",
+      "operatingEvidence": "\"Restaurant 1* Michelin\"; winter season from Friday 4 December for dinner until 10 April 2027; menus Reflets Alpins (178 €) and L'Appel des Cimes (205 €).",
+      "hours": "Dinner Friday to Tuesday 19:15-21:00; closed Wednesdays and Thursdays",
+      "confidence": "high"
+    },
+    {
+      "name": "Maison Carrier",
+      "kind": "meal",
+      "url": "https://www.hameaualbert.fr/fr/restaurant-de-pays/",
+      "sourceType": "operator's own site (Hameau Albert 1er)",
+      "address": "Hameau Albert 1er, 38 route du Bouchet, 74400 Chamonix Mont Blanc",
+      "operatingEvidence": "Online booking via Zenchef; afternoon service \"Réservation conseillée, nombre de places limitées\"; Christmas and New Year 2026 menus.",
+      "hours": "Wednesday to Sunday; lunch 12:00-14:00; afternoon menu 14:00-16:00; dinner hours given inconsistently on the page (19:00-21:30 and 18:30-21:00)",
+      "confidence": "high"
+    },
+    {
+      "name": "QuartzBar",
+      "kind": "bar",
+      "url": "https://www.hameaualbert.fr/fr/bar-cocktail-chamonix/",
+      "sourceType": "operator's own site (Hameau Albert 1er)",
+      "address": "Hameau Albert 1er, 38 route du Bouchet, 74400 Chamonix Mont Blanc",
+      "operatingEvidence": "Cocktails made to order, a large Chartreuse collection and live music; links to the 2026-2027 season music programme.",
+      "hours": "\"Ouvert tous les jours de 10h00 à 23h00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Aux Petits Gourmands",
+      "kind": "bakery",
+      "url": "https://boutique.petitsgourmands.fr/content/11-nos-maisons-",
+      "sourceType": "operator's own site",
+      "address": "168 rue Docteur Paccard, 74400 Chamonix-Mont-Blanc",
+      "operatingEvidence": "Pâtisserie and tea room; shop lists \"COLLECTION DE NOËL 2026\".",
+      "hours": "\"Ouvert tous les jours de 7h30 à 19h30\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Chalet 4810",
+      "kind": "cafe",
+      "url": "https://boutique.petitsgourmands.fr/content/11-nos-maisons-",
+      "sourceType": "operator's own site (Aux Petits Gourmands)",
+      "address": "191 rue Joseph-Vallot, 74400 Chamonix-Mont-Blanc",
+      "operatingEvidence": "Tea room \"dans un chalet de 1909 entièrement rénové, ouvert en 2014\"; same site carries the 2026 Christmas collection.",
+      "hours": "\"Ouvert tous les jours de 7h30 à 19h30\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Marché de Chamonix-Centre",
+      "kind": "market",
+      "url": "https://www.chamonix.fr/demarches/voirie-et-espace-public/foires-et-marches/",
+      "sourceType": "official public operator (Commune de Chamonix-Mont-Blanc)",
+      "address": "Place du Mont-Blanc, Chamonix-Mont-Blanc",
+      "operatingEvidence": "Town page lists the market \"Samedi de 6h à 14h\" \"sur la Place du Mont-Blanc\"; no dated 2026 notice.",
+      "hours": "Saturday 06:00-14:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Atmosphère",
+      "kind": "meal",
+      "url": "https://www.restaurant-atmosphere.com/menu",
+      "sourceType": "operator's own site",
+      "address": "123, place Balmat, Chamonix",
+      "operatingEvidence": "Quotes the Michelin Guide 2026; online table booking; menus \"à partir du 17 décembre\" (menu du jour 24€, Menu Savoyard 50€; plat du jour \"MIDI UNIQUEMENT\").",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Le Matafan",
+      "kind": "meal",
+      "url": "https://www.hotelmontblancchamonix.com/hiver/restaurant",
+      "sourceType": "operator's own site (Hôtel Mont-Blanc)",
+      "address": "62 allée du majestic, 74400 Chamonix Mont-Blanc",
+      "operatingEvidence": "Zenchef booking; lunch \"Du lundi au samedi\" plat du jour + dessert 39 €, Sunday menu 59 €; bar menu labelled \"hiver 2026-2027\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lounge Bar (Hôtel Mont-Blanc)",
+      "kind": "bar",
+      "url": "https://www.hotelmontblancchamonix.com/hiver/restaurant",
+      "sourceType": "operator's own site (Hôtel Mont-Blanc)",
+      "address": "62 allée du majestic, 74400 Chamonix Mont-Blanc",
+      "operatingEvidence": "Bar menu \"carte en cours Marilou hiver 2026-2027\"; champagnes and wines; live music every Saturday evening.",
+      "hours": "not published (\"à toute heure de la journée\")",
+      "confidence": "medium"
+    },
+    {
+      "name": "Les Planards",
+      "kind": "park",
+      "url": "https://www.planards.fr/",
+      "sourceType": "operator's own site",
+      "address": "351, Chemin du Pied du Grépon, 74400 Chamonix Mont-Blanc",
+      "operatingEvidence": "\"Ouvert TOUTE l'année !\"; online luge ticket shop; luge sur rails \"dès 3 ans\". No dated 2026 notice beyond reviews.",
+      "hours": "Restaurant \"Tous les jours de 9h à 19h\"; luge and ski hours not published on the site",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pointe Isabelle Bar & Bistro",
+      "kind": "cafe",
+      "url": "https://www.pointeisabelle.com/",
+      "sourceType": "operator's own site (Hôtel Pointe Isabelle)",
+      "address": "165 Avenue Michel Croz, 74400 Chamonix Mont-Blanc",
+      "operatingEvidence": "Reopened \"le jeudi 10 décembre pour une nouvelle saison d'hiver\"; Xmas2026 menus; wine list \"Winter 2027\".",
+      "hours": "Every day for breakfast, lunch and dinner (times not published)",
+      "confidence": "high"
+    },
+    {
+      "name": "Munchie",
+      "kind": "meal",
+      "url": "https://www.munchie.fr/",
+      "sourceType": "operator's own site",
+      "address": "87 Rue des Moulins, Chamonix-Mont-Blanc 74400",
+      "operatingEvidence": "Online booking via Zenchef; phone bookings 15:00-18:30; groups over 8 must call; walk-ins may try if full. No dated 2026 text.",
+      "hours": "\"Open 7/7 from 18:30 to late\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Refuge Payot",
+      "kind": "market",
+      "url": "https://www.refugepayot.com/",
+      "sourceType": "operator's own site",
+      "address": "166, rue Joseph Vallot, 74400 Chamonix Mont-Blanc (second shop: 255, rue du Docteur Paccard)",
+      "operatingEvidence": "Two shops listed with phone numbers and an online ordering (\"Commander\") link; no dated content.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Restaurant du Bois Prin",
+      "kind": "meal",
+      "url": "https://www.boisprin.com/",
+      "sourceType": "operator's own site (Hôtel du Bois Prin)",
+      "address": "69 Chemin de l'Hermine, 74400 Chamonix Mont Blanc",
+      "operatingEvidence": "Menu PDF dated December 2026; table booking link; restaurant \"ouvert du Mercredi au Dimanche inclus\".",
+      "hours": "Wednesday to Sunday (times not published)",
+      "confidence": "high"
+    },
+    {
+      "name": "Cabane des Praz",
+      "kind": "meal",
+      "url": "https://www.restaurant-cabane-chamonix.com/",
+      "sourceType": "operator's own site",
+      "address": "23 route du Golf, 74400 Chamonix",
+      "operatingEvidence": "\"Ouvert toute l'année\"; wine list 2026-2027 and New Year 2027 offer; annual closure \"mi-novembre à début décembre\".",
+      "hours": "\"à partir de 10h jusqu'à 23h\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Maison Balmat",
+      "kind": "meal",
+      "url": "https://www.maison-balmat-chamonix.com/",
+      "sourceType": "operator's own site (Hôtel Le Morgane)",
+      "address": "151 Avenue de l'Aiguille du Midi, 74400 Chamonix-Mont-Blanc",
+      "operatingEvidence": "\"Noël 2026 · 135 €\" and \"31 décembre 2026 · 227 €\" menus; TheFork booking. Hotel page: serves \"du mardi soir au dimanche midi\".",
+      "hours": "Tuesday evening to Sunday lunch (times not published)",
+      "confidence": "high"
+    },
+    {
+      "name": "Akashon",
+      "kind": "meal",
+      "url": "https://www.heliopic.com/restaurants-bar",
+      "sourceType": "operator's own site (Hôtel Héliopic)",
+      "address": "610, route Blanche, 74400 Chamonix Mont-Blanc",
+      "operatingEvidence": "Table booking via Zenchef; Bib Gourmand \"depuis 2020\"; breakfast buffet 20 € adults. No dated 2026 text.",
+      "hours": "\"Ouvert tous les soirs de 19h à 22h\"; breakfast buffet 6:30-10:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Frometon",
+      "kind": "meal",
+      "url": "https://www.heliopic.com/restaurants-bar",
+      "sourceType": "operator's own site (Hôtel Héliopic)",
+      "address": "610, route Blanche, 74400 Chamonix Mont-Blanc",
+      "operatingEvidence": "Table booking link and menu PDF. No dated 2026 text.",
+      "hours": "\"tous les soirs de 18h30 à 22h\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bar de l'Héliopic",
+      "kind": "bar",
+      "url": "https://www.heliopic.com/restaurants-bar",
+      "sourceType": "operator's own site (Hôtel Héliopic)",
+      "address": "610, route Blanche, 74400 Chamonix Mont-Blanc",
+      "operatingEvidence": "Bar menu PDF; tapas 18:00-21:30; winter events with live concerts. No dated 2026 text.",
+      "hours": "15:00 to midnight",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lounge Bar (Hôtel Le Morgane)",
+      "kind": "bar",
+      "url": "https://morgane-hotel-chamonix.com/fr/restaurant-chamonix/",
+      "sourceType": "operator's own site (Hôtel Le Morgane)",
+      "address": "145, avenue de l'Aiguille du Midi, 74400 Chamonix-Mont-Blanc",
+      "operatingEvidence": "Alcoholic and alcohol-free cocktails including house creations with local herbs; hotel open \"toute l'année\". No dated 2026 text.",
+      "hours": "not published (open throughout the day)",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "A scenic viewpoint or nature day from Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A park, trail, or landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower morning outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic viewpoint near Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A landscape experience shaped by the weather",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional meal near Your main base in Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge, village, or trailhead dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from France",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A simple lunch between outdoor stops",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A warm drink after a day outside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A meal with a view of the landscape",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short trail or viewpoint near Your main base in Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Low-cost time outdoors near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A picnic or simple local meal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public lookout or scenic drive",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure nature day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private guide for A scenic viewpoint or nature day from Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A comfortable stay near Your main base in Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between outdoor highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge or scenic stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A park, trail, or landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first outdoor stop near Your main base in Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly nature outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A wildlife or landscape experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early outdoor start near Your main base in Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet scenic break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal after the day's main outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in France",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A scenic viewpoint or nature day from Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A scenic viewpoint or nature day from Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A scenic viewpoint or nature day from Chamonix and A park, trail, or landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from France near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A scenic viewpoint or nature day from Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Chamonix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Aiguille du Midi",
+      "reason": "Own site shows the cable car as \"Closed\" (on 18 December: \"Reopening on December 19th\"; on 19 December still \"Closed\" with snow-clearing notice). Closed now, so not used.",
+      "url": "https://aiguilledumidi.montblancnaturalresort.com/en"
+    },
+    {
+      "name": "Montenvers - Mer de Glace",
+      "reason": "Own site status bar shows \"Closed\"; live page shows 0/6 trains and visits open.",
+      "url": "https://montenversmerdeglace.montblancnaturalresort.com/en"
+    },
+    {
+      "name": "Brévent, Flégère, Grands Montets and Balme lift areas",
+      "reason": "Operator's live page shows 0 lifts open at each area at the time of checking.",
+      "url": "https://www.montblancnaturalresort.com/en/info-live"
+    },
+    {
+      "name": "Maison de la Mémoire et du Patrimoine Janny Couttet",
+      "reason": "Official page: \"actuellement fermée jusqu'à nouvel ordre\".",
+      "url": "https://www.cc-valleedechamonixmontblanc.fr/demarches/culture-et-patrimoine/maison-de-la-memoire-et-du-patrimoine-janny-couttet/"
+    },
+    {
+      "name": "Moody Coffee Roasters",
+      "reason": "No official website found (moodycoffeeroasters.com does not resolve); only directories and review sites.",
+      "url": ""
+    },
+    {
+      "name": "Pâtisserie Richard (Chez Richard)",
+      "reason": "No official website found; only tourism-board and directory listings.",
+      "url": ""
+    },
+    {
+      "name": "Arcus Coffee",
+      "reason": "Official site gives hours but no Chamonix street address.",
+      "url": "https://www.arcuscoffee.com/contact"
+    },
+    {
+      "name": "Bighorn Bistro",
+      "reason": "Official site gives hours but no street address.",
+      "url": "https://www.bighornbistro.com/"
+    },
+    {
+      "name": "Micro Brasserie de Chamonix (MBC)",
+      "reason": "No official website could be read (mbchamonix.com does not resolve); only directories.",
+      "url": ""
+    },
+    {
+      "name": "Elevation 1904",
+      "reason": "Fetch failed (connection timed out); not evidence of closure.",
+      "url": "https://www.elevation1904.com"
+    },
+    {
+      "name": "La Folie Douce Hotel Chamonix",
+      "reason": "Fetch failed (connection timed out / reset); not evidence of closure.",
+      "url": "https://www.foliedoucehotels.com"
+    },
+    {
+      "name": "Le Comptoir des Alpes",
+      "reason": "Fetch failed (TLS error); not evidence of closure.",
+      "url": "https://www.lecomptoirdesalpes.com"
+    },
+    {
+      "name": "L'Impossible",
+      "reason": "Fetch failed (connection timed out); not evidence of closure.",
+      "url": "https://www.restaurant-impossible.com"
+    },
+    {
+      "name": "Restaurant La Calèche",
+      "reason": "Fetch failed (response stopped arriving); not evidence of closure.",
+      "url": "https://www.restaurant-caleche.com"
+    },
+    {
+      "name": "Le Bistrot (Chamonix)",
+      "reason": "lebistrotchamonix.com serves an unrelated blog; no official restaurant site found.",
+      "url": "https://www.lebistrotchamonix.com"
+    },
+    {
+      "name": "Grand Hôtel des Alpes",
+      "reason": "Official page gives address but no dated content, hours or current-operation evidence for its bar or restaurant.",
+      "url": "https://www.grandhoteldesalpes.com/"
+    },
+    {
+      "name": "Les Aiglons (Casa Nonna)",
+      "reason": "Official page gives address but no hours or dated content (footer © 2024).",
+      "url": "https://www.aiglons.com/"
+    },
+    {
+      "name": "Hôtel Eden",
+      "reason": "Official page names no restaurant and gives no hours or dated content.",
+      "url": "https://edenchamonix.com/"
+    },
+    {
+      "name": "La Crèmerie du Glacier",
+      "reason": "Guessed official domain does not resolve; no official site confirmed.",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Musée du Mont-Blanc",
+        "Musée des Cristaux",
+        "Compagnie des Guides de Chamonix",
+        "Marché de Chamonix-Centre"
+      ],
+      "bestFirstTimers": [
+        "Musée du Mont-Blanc",
+        "Compagnie des Guides de Chamonix",
+        "Marché de Chamonix-Centre",
+        "Aux Petits Gourmands"
+      ],
+      "bestRestaurants": [
+        "Albert 1er",
+        "Atmosphère",
+        "Maison Balmat",
+        "Cabane des Praz"
+      ],
+      "bestBudget": [
+        "Marché de Chamonix-Centre",
+        "Patinoire Richard Bozon",
+        "Refuge Payot",
+        "Musée des Cristaux"
+      ],
+      "bestLuxury": [
+        "Albert 1er",
+        "Restaurant du Bois Prin",
+        "QuartzBar",
+        "Le Matafan"
+      ],
+      "bestCouples": [
+        "Atmosphère",
+        "QuartzBar",
+        "Lounge Bar (Hôtel Mont-Blanc)",
+        "Restaurant du Bois Prin"
+      ],
+      "bestKids": [
+        "Les Planards",
+        "Patinoire Richard Bozon",
+        "Piscine Richard Bozon",
+        "Musée des Cristaux"
+      ],
+      "bestSolo": [
+        "Compagnie des Guides de Chamonix",
+        "Musée du Mont-Blanc",
+        "Chalet 4810",
+        "Pointe Isabelle Bar & Bistro"
+      ],
+      "bestUnique": [
+        "Maison Carrier",
+        "Musée des Cristaux",
+        "Les Planards",
+        "Frometon"
+      ],
+      "bestBreakfast": [
+        "Aux Petits Gourmands",
+        "Chalet 4810",
+        "Pointe Isabelle Bar & Bistro",
+        "Akashon"
+      ],
+      "bestLunch": [
+        "Maison Carrier",
+        "Le Matafan",
+        "Cabane des Praz",
+        "Atmosphère"
+      ],
+      "bestDinner": [
+        "Munchie",
+        "Akashon",
+        "Frometon",
+        "Maison Balmat"
+      ],
+      "bestCocktails": [
+        "QuartzBar",
+        "Bar de l'Héliopic",
+        "Lounge Bar (Hôtel Le Morgane)",
+        "Lounge Bar (Hôtel Mont-Blanc)"
+      ],
+      "bestBakeries": [
+        "Aux Petits Gourmands",
+        "Chalet 4810"
+      ],
+      "bestCoffee": [
+        "Chalet 4810",
+        "Aux Petits Gourmands",
+        "Pointe Isabelle Bar & Bistro",
+        "Bar de l'Héliopic"
+      ]
+    },
+    "queries": {
+      "Musée du Mont-Blanc": "Musée du Mont-Blanc Avenue Michel Croz Chamonix-Mont-Blanc",
+      "Musée des Cristaux": "Musée des Cristaux 615 Allée Recteur Payot Chamonix-Mont-Blanc",
+      "Patinoire Richard Bozon": "Patinoire Richard Bozon 165 Route de la Patinoire Chamonix-Mont-Blanc",
+      "Piscine Richard Bozon": "Piscine Richard Bozon 214 Avenue de la Plage Chamonix-Mont-Blanc",
+      "Compagnie des Guides de Chamonix": "Compagnie des Guides de Chamonix 190 place de l'église Chamonix",
+      "Albert 1er": "Albert 1er 38 route du Bouchet Chamonix",
+      "Maison Carrier": "Maison Carrier 38 route du Bouchet Chamonix",
+      "QuartzBar": "QuartzBar Hameau Albert 1er 38 route du Bouchet Chamonix",
+      "Aux Petits Gourmands": "Aux Petits Gourmands 168 rue du Docteur Paccard Chamonix",
+      "Chalet 4810": "Chalet 4810 191 rue Joseph Vallot Chamonix",
+      "Marché de Chamonix-Centre": "Marché de Chamonix Place du Mont-Blanc Chamonix",
+      "Atmosphère": "Atmosphère 123 place Balmat Chamonix",
+      "Le Matafan": "Le Matafan Hôtel Mont-Blanc 62 allée du Majestic Chamonix",
+      "Lounge Bar (Hôtel Mont-Blanc)": "Hôtel Mont-Blanc 62 allée du Majestic Chamonix",
+      "Les Planards": "Les Planards 351 Chemin du Pied du Grépon Chamonix",
+      "Pointe Isabelle Bar & Bistro": "Pointe Isabelle 165 Avenue Michel Croz Chamonix",
+      "Munchie": "Munchie 87 Rue des Moulins Chamonix",
+      "Refuge Payot": "Refuge Payot 166 rue Joseph Vallot Chamonix",
+      "Restaurant du Bois Prin": "Hôtel du Bois Prin 69 Chemin de l'Hermine Chamonix",
+      "Cabane des Praz": "Cabane des Praz 23 route du Golf Chamonix",
+      "Maison Balmat": "Maison Balmat 151 Avenue de l'Aiguille du Midi Chamonix",
+      "Akashon": "Akashon Hôtel Héliopic 610 route Blanche Chamonix",
+      "Frometon": "Frometon Hôtel Héliopic 610 route Blanche Chamonix",
+      "Bar de l'Héliopic": "Hôtel Héliopic 610 route Blanche Chamonix",
+      "Lounge Bar (Hôtel Le Morgane)": "Hôtel Le Morgane 145 avenue de l'Aiguille du Midi Chamonix"
+    },
+    "summary": "Museums, guided snow outings, a Saturday market and family sports, with breakfast cafés, dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Musée du Mont-Blanc",
+      "Musée des Cristaux",
+      "Compagnie des Guides de Chamonix",
+      "Marché de Chamonix-Centre"
+    ],
+    "tip": "Plan museum days around closing days: the Musée du Mont-Blanc closes on Mondays and Tuesdays (Tuesdays only in July and August), and the Musée des Cristaux closes on Mondays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Museums Mon/Tue; Albert 1er Wed/Thu",
+        "copy": "The Musée du Mont-Blanc closes on Mondays and Tuesdays (Tuesdays only in July and August), and the Musée des Cristaux closes on Mondays. Albert 1er closes on Wednesdays and Thursdays, and Maison Balmat serves from Tuesday evening to Sunday lunch, so it is closed on Mondays."
+      },
+      {
+        "label": "Museum tickets",
+        "value": "€12 full; under 18 free",
+        "copy": "Musée du Mont-Blanc entry is €12 full price and the Musée des Cristaux is €8, both free for under-18s outside groups. The €25 Pass Musées gives a year of unlimited entry to four valley museums."
+      },
+      {
+        "label": "Booking rules",
+        "value": "Card guarantee at Albert 1er",
+        "copy": "Albert 1er takes a credit card as guarantee and charges €100 per person for a same-day cancellation after noon or a no-show, and its tasting menus are served only to the whole table. Maison Carrier advises booking for its afternoon service because places are limited."
+      },
+      {
+        "label": "Walk-ins and ages",
+        "value": "Luge from 3; pool under-10s with an adult",
+        "copy": "Munchie asks groups of more than 8 to phone, and if it is fully booked you can still try for a walk-in table. The rail luge at Les Planards is for ages 3 and up, and children under 10 must be with an adult at the Richard Bozon pool."
+      }
+    ],
+    "dek": "Book dinner tables ahead and plan museum visits around the Monday and Tuesday closures.",
+    "intro": [
+      "Chamonix's museums are run by the Communauté de communes de la Vallée de Chamonix-Mont-Blanc. The Musée du Mont-Blanc on avenue Michel Croz opens from 10:00 to 18:00 and closes on Mondays and Tuesdays, except in July and August, when it closes on Tuesdays only. Its exhibition \"Métamorphoses du regard, les Alpes magnifiées\" runs from 16 December 2026 to 30 April 2027. The Musée des Cristaux on allée Recteur Payot opens Tuesday to Sunday and shows \"Trésor minéral: la collection Raymond Thibault\" until December 2027. Both are free for visitors under 18 outside groups.",
+      "For time outside, the Compagnie des Guides de Chamonix at the Maison de la montagne, 190 place de l'église, lists half-day snowshoe outings from €53 and Vallée Blanche ski days from €175. It says the Vallée Blanche needs a confident skier on steep, mogulled black runs. Les Planards, which says it is open all year, runs a rail luge for ages 3 and up, and its restaurant opens daily from 9:00 to 19:00. On Saturdays, the Chamonix-Centre market fills Place du Mont-Blanc from 6:00 to 14:00.",
+      "Albert 1er at Hameau Albert 1er holds one Michelin star. It serves dinner only, from 19:15, closes on Wednesdays and Thursdays, and its winter season runs from 4 December 2026 to 10 April 2027. Next door, Maison Carrier opens Wednesday to Sunday, with lunch from 12:00 to 14:00. Maison Balmat at Hôtel Le Morgane serves from Tuesday evening to Sunday lunch. Munchie on rue des Moulins opens every day from 18:30 and lets you try for a walk-in table when it is full. At Hôtel Héliopic, Akashon serves every evening from 19:00 to 22:00.",
+      "Mornings are easy here. Aux Petits Gourmands on rue du Docteur Paccard and its tea room, Chalet 4810 on rue Joseph Vallot, both open every day from 7:30 to 19:30. The Pointe Isabelle Bar & Bistro serves breakfast, lunch and dinner every day. For drinks, the QuartzBar at Hameau Albert 1er opens daily from 10:00 to 23:00 and makes cocktails to order, and the Héliopic bar opens from 15:00. On bad-weather days, the Richard Bozon sports centre has an indoor pool and an ice rink, and children under 10 must be with an adult at the pool."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the Musée du Mont-Blanc, which closes on Mondays and Tuesdays (Tuesdays only in July and August), then book a half-day snowshoe outing with the Compagnie des Guides de Chamonix."
+      ],
+      [
+        "A slower morning",
+        "Have pastries at Aux Petits Gourmands or Chalet 4810, both open daily from 7:30, then browse the Saturday market on Place du Mont-Blanc."
+      ],
+      [
+        "Before booking",
+        "Albert 1er closes on Wednesdays and Thursdays and charges €100 per person for a same-day cancellation after noon or a no-show."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Compagnie du Mont-Blanc lifts (Aiguille du Midi, Montenvers, Brévent, Flégère, Grands Montets, Balme) showed as closed or with no lifts open when checked, so none are included; check the operator's live page before going up. Several sites could not be read (Elevation 1904, La Folie Douce Hotel, Le Comptoir des Alpes, L'Impossible, La Calèche), and Moody Coffee Roasters, Pâtisserie Richard and the Micro Brasserie de Chamonix had no official site that could be found. Hours were not published for Atmosphère, Le Matafan, the Compagnie des Guides, Refuge Payot or the Hôtel Mont-Blanc and Le Morgane bars, and several places (Munchie, the Héliopic restaurants and bar, Les Planards, Refuge Payot, the market) showed no dated 2026 content, so they are rated medium. Maison Carrier's page gives two different dinner times. One fetch of the Mont-Blanc Natural Resort live page reported text addressed to an assistant, but two later fetches found none and it could not be quoted.",
+  "injectionLikeText": []
+}

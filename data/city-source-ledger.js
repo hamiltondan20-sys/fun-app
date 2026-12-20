@@ -5,6 +5,637 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Chamonix, France": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-19",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Compagnie du Mont-Blanc lifts (Aiguille du Midi, Montenvers, Brévent, Flégère, Grands Montets, Balme) showed as closed or with no lifts open when checked, so none are included; check the operator's live page before going up. Several sites could not be read (Elevation 1904, La Folie Douce Hotel, Le Comptoir des Alpes, L'Impossible, La Calèche), and Moody Coffee Roasters, Pâtisserie Richard and the Micro Brasserie de Chamonix had no official site that could be found. Hours were not published for Atmosphère, Le Matafan, the Compagnie des Guides, Refuge Payot or the Hôtel Mont-Blanc and Le Morgane bars, and several places (Munchie, the Héliopic restaurants and bar, Les Planards, Refuge Payot, the market) showed no dated 2026 content, so they are rated medium. Maison Carrier's page gives two different dinner times. One fetch of the Mont-Blanc Natural Resort live page reported text addressed to an assistant, but two later fetches found none and it could not be quoted.",
+    "sourceUrls": [
+      "docs/content-research/chamonix-2026-12-19.md",
+      "docs/content-research/chamonix-2026-12-19.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "A scenic viewpoint or nature day from Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A park, trail, or landscape outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower morning outdoors",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic viewpoint near Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A guided nature or wildlife outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A landscape experience shaped by the weather",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional meal near Your main base in Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge, village, or trailhead dinner",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from France",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A simple lunch between outdoor stops",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A warm drink after a day outside",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A meal with a view of the landscape",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short trail or viewpoint near Your main base in Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Low-cost time outdoors near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A picnic or simple local meal",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public lookout or scenic drive",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure nature day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private guide for A scenic viewpoint or nature day from Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A comfortable stay near Your main base in Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special landscape outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between outdoor highlights",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge or scenic stay near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A park, trail, or landscape outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first outdoor stop near Your main base in Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly nature outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A wildlife or landscape experience",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early outdoor start near Your main base in Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet scenic break in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal after the day's main outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon outdoors",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in France",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A scenic viewpoint or nature day from Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A scenic viewpoint or nature day from Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A scenic viewpoint or nature day from Chamonix and A park, trail, or landscape outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from France near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A scenic viewpoint or nature day from Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Chamonix",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Aiguille du Midi",
+        "url": "https://aiguilledumidi.montblancnaturalresort.com/en",
+        "checkedOn": "2026-12-19",
+        "reason": "Own site shows the cable car as \"Closed\" (on 18 December: \"Reopening on December 19th\"; on 19 December still \"Closed\" with snow-clearing notice). Closed now, so not used."
+      },
+      {
+        "name": "Montenvers - Mer de Glace",
+        "url": "https://montenversmerdeglace.montblancnaturalresort.com/en",
+        "checkedOn": "2026-12-19",
+        "reason": "Own site status bar shows \"Closed\"; live page shows 0/6 trains and visits open."
+      },
+      {
+        "name": "Brévent, Flégère, Grands Montets and Balme lift areas",
+        "url": "https://www.montblancnaturalresort.com/en/info-live",
+        "checkedOn": "2026-12-19",
+        "reason": "Operator's live page shows 0 lifts open at each area at the time of checking."
+      },
+      {
+        "name": "Maison de la Mémoire et du Patrimoine Janny Couttet",
+        "url": "https://www.cc-valleedechamonixmontblanc.fr/demarches/culture-et-patrimoine/maison-de-la-memoire-et-du-patrimoine-janny-couttet/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official page: \"actuellement fermée jusqu'à nouvel ordre\"."
+      },
+      {
+        "name": "Moody Coffee Roasters",
+        "checkedOn": "2026-12-19",
+        "reason": "No official website found (moodycoffeeroasters.com does not resolve); only directories and review sites."
+      },
+      {
+        "name": "Pâtisserie Richard (Chez Richard)",
+        "checkedOn": "2026-12-19",
+        "reason": "No official website found; only tourism-board and directory listings."
+      },
+      {
+        "name": "Arcus Coffee",
+        "url": "https://www.arcuscoffee.com/contact",
+        "checkedOn": "2026-12-19",
+        "reason": "Official site gives hours but no Chamonix street address."
+      },
+      {
+        "name": "Bighorn Bistro",
+        "url": "https://www.bighornbistro.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official site gives hours but no street address."
+      },
+      {
+        "name": "Micro Brasserie de Chamonix (MBC)",
+        "checkedOn": "2026-12-19",
+        "reason": "No official website could be read (mbchamonix.com does not resolve); only directories."
+      },
+      {
+        "name": "Elevation 1904",
+        "url": "https://www.elevation1904.com",
+        "checkedOn": "2026-12-19",
+        "reason": "Fetch failed (connection timed out); not evidence of closure."
+      },
+      {
+        "name": "La Folie Douce Hotel Chamonix",
+        "url": "https://www.foliedoucehotels.com",
+        "checkedOn": "2026-12-19",
+        "reason": "Fetch failed (connection timed out / reset); not evidence of closure."
+      },
+      {
+        "name": "Le Comptoir des Alpes",
+        "url": "https://www.lecomptoirdesalpes.com",
+        "checkedOn": "2026-12-19",
+        "reason": "Fetch failed (TLS error); not evidence of closure."
+      },
+      {
+        "name": "L'Impossible",
+        "url": "https://www.restaurant-impossible.com",
+        "checkedOn": "2026-12-19",
+        "reason": "Fetch failed (connection timed out); not evidence of closure."
+      },
+      {
+        "name": "Restaurant La Calèche",
+        "url": "https://www.restaurant-caleche.com",
+        "checkedOn": "2026-12-19",
+        "reason": "Fetch failed (response stopped arriving); not evidence of closure."
+      },
+      {
+        "name": "Le Bistrot (Chamonix)",
+        "url": "https://www.lebistrotchamonix.com",
+        "checkedOn": "2026-12-19",
+        "reason": "lebistrotchamonix.com serves an unrelated blog; no official restaurant site found."
+      },
+      {
+        "name": "Grand Hôtel des Alpes",
+        "url": "https://www.grandhoteldesalpes.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official page gives address but no dated content, hours or current-operation evidence for its bar or restaurant."
+      },
+      {
+        "name": "Les Aiglons (Casa Nonna)",
+        "url": "https://www.aiglons.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official page gives address but no hours or dated content (footer © 2024)."
+      },
+      {
+        "name": "Hôtel Eden",
+        "url": "https://edenchamonix.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official page names no restaurant and gives no hours or dated content."
+      },
+      {
+        "name": "La Crèmerie du Glacier",
+        "checkedOn": "2026-12-19",
+        "reason": "Guessed official domain does not resolve; no official site confirmed."
+      }
+    ],
+    "placeSources": {
+      "Musée du Mont-Blanc": {
+        "url": "https://www.cc-valleedechamonixmontblanc.fr/demarches/culture-et-patrimoine/musee-du-mont-blanc/",
+        "sourceType": "official public operator (Communauté de communes de la Vallée de Chamonix-Mont-Blanc)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "2026 prices listed; annual closure \"du 2 novembre au 15 décembre 2026\"; temporary exhibition \"Métamorphoses du regard, les Alpes magnifiées\" from 16 December 2026 to 30 April 2027."
+      },
+      "Musée des Cristaux": {
+        "url": "https://www.cc-valleedechamonixmontblanc.fr/demarches/culture-et-patrimoine/musee-des-cristaux/",
+        "sourceType": "official public operator (Communauté de communes de la Vallée de Chamonix-Mont-Blanc)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "2026 prices; annual closure \"du 16 novembre au 14 décembre 2026\"; exhibition \"Trésor minéral : la collection Raymond Thibault\" until December 2027."
+      },
+      "Patinoire Richard Bozon": {
+        "url": "https://www.cc-valleedechamonixmontblanc.fr/demarches/sports/patinoire-richard-bozon/",
+        "sourceType": "official public operator (Communauté de communes de la Vallée de Chamonix-Mont-Blanc)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Lists \"Tarifs patinoire intérieure 2026/2027\" (adult €6.80, child €5.00, skate hire €4.50)."
+      },
+      "Piscine Richard Bozon": {
+        "url": "https://www.cc-valleedechamonixmontblanc.fr/demarches/sports/la-piscine/",
+        "sourceType": "official public operator (Communauté de communes de la Vallée de Chamonix-Mont-Blanc)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Indoor pools open year-round with dated timetables and prices; outdoor pool reopens 12 June 2027; \"3 semaines de fermeture en mai pour vidange\"."
+      },
+      "Compagnie des Guides de Chamonix": {
+        "url": "https://www.chamonix-guides.com/en/activities/category/snowshoeing/snowshoeing-day-trips",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Bookable outings with prices: half-day snowshoeing \"from 53€\", full day from 68€; Vallée Blanche skiing day from 175€ for \"a confident skier on steep, mogulled black runs\"."
+      },
+      "Albert 1er": {
+        "url": "https://www.hameaualbert.fr/fr/restaurant/",
+        "sourceType": "operator's own site (Hameau Albert 1er)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "\"Restaurant 1* Michelin\"; winter season from Friday 4 December for dinner until 10 April 2027; menus Reflets Alpins (178 €) and L'Appel des Cimes (205 €)."
+      },
+      "Maison Carrier": {
+        "url": "https://www.hameaualbert.fr/fr/restaurant-de-pays/",
+        "sourceType": "operator's own site (Hameau Albert 1er)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Online booking via Zenchef; afternoon service \"Réservation conseillée, nombre de places limitées\"; Christmas and New Year 2026 menus."
+      },
+      "QuartzBar": {
+        "url": "https://www.hameaualbert.fr/fr/bar-cocktail-chamonix/",
+        "sourceType": "operator's own site (Hameau Albert 1er)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Cocktails made to order, a large Chartreuse collection and live music; links to the 2026-2027 season music programme."
+      },
+      "Aux Petits Gourmands": {
+        "url": "https://boutique.petitsgourmands.fr/content/11-nos-maisons-",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Pâtisserie and tea room; shop lists \"COLLECTION DE NOËL 2026\"."
+      },
+      "Chalet 4810": {
+        "url": "https://boutique.petitsgourmands.fr/content/11-nos-maisons-",
+        "sourceType": "operator's own site (Aux Petits Gourmands)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Tea room \"dans un chalet de 1909 entièrement rénové, ouvert en 2014\"; same site carries the 2026 Christmas collection."
+      },
+      "Marché de Chamonix-Centre": {
+        "url": "https://www.chamonix.fr/demarches/voirie-et-espace-public/foires-et-marches/",
+        "sourceType": "official public operator (Commune de Chamonix-Mont-Blanc)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Town page lists the market \"Samedi de 6h à 14h\" \"sur la Place du Mont-Blanc\"; no dated 2026 notice."
+      },
+      "Atmosphère": {
+        "url": "https://www.restaurant-atmosphere.com/menu",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Quotes the Michelin Guide 2026; online table booking; menus \"à partir du 17 décembre\" (menu du jour 24€, Menu Savoyard 50€; plat du jour \"MIDI UNIQUEMENT\")."
+      },
+      "Le Matafan": {
+        "url": "https://www.hotelmontblancchamonix.com/hiver/restaurant",
+        "sourceType": "operator's own site (Hôtel Mont-Blanc)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Zenchef booking; lunch \"Du lundi au samedi\" plat du jour + dessert 39 €, Sunday menu 59 €; bar menu labelled \"hiver 2026-2027\"."
+      },
+      "Lounge Bar (Hôtel Mont-Blanc)": {
+        "url": "https://www.hotelmontblancchamonix.com/hiver/restaurant",
+        "sourceType": "operator's own site (Hôtel Mont-Blanc)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Bar menu \"carte en cours Marilou hiver 2026-2027\"; champagnes and wines; live music every Saturday evening."
+      },
+      "Les Planards": {
+        "url": "https://www.planards.fr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "\"Ouvert TOUTE l'année !\"; online luge ticket shop; luge sur rails \"dès 3 ans\". No dated 2026 notice beyond reviews."
+      },
+      "Pointe Isabelle Bar & Bistro": {
+        "url": "https://www.pointeisabelle.com/",
+        "sourceType": "operator's own site (Hôtel Pointe Isabelle)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Reopened \"le jeudi 10 décembre pour une nouvelle saison d'hiver\"; Xmas2026 menus; wine list \"Winter 2027\"."
+      },
+      "Munchie": {
+        "url": "https://www.munchie.fr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Online booking via Zenchef; phone bookings 15:00-18:30; groups over 8 must call; walk-ins may try if full. No dated 2026 text."
+      },
+      "Refuge Payot": {
+        "url": "https://www.refugepayot.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Two shops listed with phone numbers and an online ordering (\"Commander\") link; no dated content."
+      },
+      "Restaurant du Bois Prin": {
+        "url": "https://www.boisprin.com/",
+        "sourceType": "operator's own site (Hôtel du Bois Prin)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Menu PDF dated December 2026; table booking link; restaurant \"ouvert du Mercredi au Dimanche inclus\"."
+      },
+      "Cabane des Praz": {
+        "url": "https://www.restaurant-cabane-chamonix.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "\"Ouvert toute l'année\"; wine list 2026-2027 and New Year 2027 offer; annual closure \"mi-novembre à début décembre\"."
+      },
+      "Maison Balmat": {
+        "url": "https://www.maison-balmat-chamonix.com/",
+        "sourceType": "operator's own site (Hôtel Le Morgane)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "\"Noël 2026 · 135 €\" and \"31 décembre 2026 · 227 €\" menus; TheFork booking. Hotel page: serves \"du mardi soir au dimanche midi\"."
+      },
+      "Akashon": {
+        "url": "https://www.heliopic.com/restaurants-bar",
+        "sourceType": "operator's own site (Hôtel Héliopic)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Table booking via Zenchef; Bib Gourmand \"depuis 2020\"; breakfast buffet 20 € adults. No dated 2026 text."
+      },
+      "Frometon": {
+        "url": "https://www.heliopic.com/restaurants-bar",
+        "sourceType": "operator's own site (Hôtel Héliopic)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Table booking link and menu PDF. No dated 2026 text."
+      },
+      "Bar de l'Héliopic": {
+        "url": "https://www.heliopic.com/restaurants-bar",
+        "sourceType": "operator's own site (Hôtel Héliopic)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Bar menu PDF; tapas 18:00-21:30; winter events with live concerts. No dated 2026 text."
+      },
+      "Lounge Bar (Hôtel Le Morgane)": {
+        "url": "https://morgane-hotel-chamonix.com/fr/restaurant-chamonix/",
+        "sourceType": "operator's own site (Hôtel Le Morgane)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Alcoholic and alcohol-free cocktails including house creations with local herbs; hotel open \"toute l'année\". No dated 2026 text."
+      }
+    }
+  },
   "Saint-Tropez, France": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-19",

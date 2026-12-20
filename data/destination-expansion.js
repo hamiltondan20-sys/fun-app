@@ -25605,4 +25605,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 17 distinct recommendations in this guide were checked against their operators' own websites on December 19, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Chamonix, France: source review of 2026-12-19 (docs/content-research/chamonix-2026-12-19.md).
+  {
+    const cityKey = "Chamonix, France";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Musée du Mont-Blanc","Musée des Cristaux","Compagnie des Guides de Chamonix","Marché de Chamonix-Centre"],
+      bestFirstTimers: ["Musée du Mont-Blanc","Compagnie des Guides de Chamonix","Marché de Chamonix-Centre","Aux Petits Gourmands"],
+      bestRestaurants: ["Albert 1er","Atmosphère","Maison Balmat","Cabane des Praz"],
+      bestBudget: ["Marché de Chamonix-Centre","Patinoire Richard Bozon","Refuge Payot","Musée des Cristaux"],
+      bestLuxury: ["Albert 1er","Restaurant du Bois Prin","QuartzBar","Le Matafan"],
+      bestCouples: ["Atmosphère","QuartzBar","Lounge Bar (Hôtel Mont-Blanc)","Restaurant du Bois Prin"],
+      bestKids: ["Les Planards","Patinoire Richard Bozon","Piscine Richard Bozon","Musée des Cristaux"],
+      bestSolo: ["Compagnie des Guides de Chamonix","Musée du Mont-Blanc","Chalet 4810","Pointe Isabelle Bar & Bistro"],
+      bestUnique: ["Maison Carrier","Musée des Cristaux","Les Planards","Frometon"],
+      bestBreakfast: ["Aux Petits Gourmands","Chalet 4810","Pointe Isabelle Bar & Bistro","Akashon"],
+      bestLunch: ["Maison Carrier","Le Matafan","Cabane des Praz","Atmosphère"],
+      bestDinner: ["Munchie","Akashon","Frometon","Maison Balmat"],
+      bestCocktails: ["QuartzBar","Bar de l'Héliopic","Lounge Bar (Hôtel Le Morgane)","Lounge Bar (Hôtel Mont-Blanc)"],
+      bestBakeries: ["Aux Petits Gourmands","Chalet 4810"],
+      bestCoffee: ["Chalet 4810","Aux Petits Gourmands","Pointe Isabelle Bar & Bistro","Bar de l'Héliopic"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Musée du Mont-Blanc": "Musée du Mont-Blanc Avenue Michel Croz Chamonix-Mont-Blanc",
+      "Musée des Cristaux": "Musée des Cristaux 615 Allée Recteur Payot Chamonix-Mont-Blanc",
+      "Compagnie des Guides de Chamonix": "Compagnie des Guides de Chamonix 190 place de l'église Chamonix",
+      "Marché de Chamonix-Centre": "Marché de Chamonix Place du Mont-Blanc Chamonix",
+      "Aux Petits Gourmands": "Aux Petits Gourmands 168 rue du Docteur Paccard Chamonix",
+      "Albert 1er": "Albert 1er 38 route du Bouchet Chamonix",
+      "Atmosphère": "Atmosphère 123 place Balmat Chamonix",
+      "Maison Balmat": "Maison Balmat 151 Avenue de l'Aiguille du Midi Chamonix",
+      "Cabane des Praz": "Cabane des Praz 23 route du Golf Chamonix",
+      "Patinoire Richard Bozon": "Patinoire Richard Bozon 165 Route de la Patinoire Chamonix-Mont-Blanc",
+      "Refuge Payot": "Refuge Payot 166 rue Joseph Vallot Chamonix",
+      "Restaurant du Bois Prin": "Hôtel du Bois Prin 69 Chemin de l'Hermine Chamonix",
+      "QuartzBar": "QuartzBar Hameau Albert 1er 38 route du Bouchet Chamonix",
+      "Le Matafan": "Le Matafan Hôtel Mont-Blanc 62 allée du Majestic Chamonix",
+      "Lounge Bar (Hôtel Mont-Blanc)": "Hôtel Mont-Blanc 62 allée du Majestic Chamonix",
+      "Les Planards": "Les Planards 351 Chemin du Pied du Grépon Chamonix",
+      "Piscine Richard Bozon": "Piscine Richard Bozon 214 Avenue de la Plage Chamonix-Mont-Blanc",
+      "Chalet 4810": "Chalet 4810 191 rue Joseph Vallot Chamonix",
+      "Pointe Isabelle Bar & Bistro": "Pointe Isabelle 165 Avenue Michel Croz Chamonix",
+      "Maison Carrier": "Maison Carrier 38 route du Bouchet Chamonix",
+      "Frometon": "Frometon Hôtel Héliopic 610 route Blanche Chamonix",
+      "Akashon": "Akashon Hôtel Héliopic 610 route Blanche Chamonix",
+      "Munchie": "Munchie 87 Rue des Moulins Chamonix",
+      "Bar de l'Héliopic": "Hôtel Héliopic 610 route Blanche Chamonix",
+      "Lounge Bar (Hôtel Le Morgane)": "Hôtel Le Morgane 145 avenue de l'Aiguille du Midi Chamonix"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Chamonix" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, guided snow outings, a Saturday market and family sports, with breakfast cafés, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Musée du Mont-Blanc","Musée des Cristaux","Compagnie des Guides de Chamonix","Marché de Chamonix-Centre"];
+    cityGuide.tip = "Plan museum days around closing days: the Musée du Mont-Blanc closes on Mondays and Tuesdays (Tuesdays only in July and August), and the Musée des Cristaux closes on Mondays.";
+    data.destinationFacts[cityKey] = "Plan museum days around closing days: the Musée du Mont-Blanc closes on Mondays and Tuesdays (Tuesdays only in July and August), and the Musée des Cristaux closes on Mondays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, guided snow outings, a Saturday market and family sports, with breakfast cafés, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Museums Mon/Tue; Albert 1er Wed/Thu",
+        "copy": "The Musée du Mont-Blanc closes on Mondays and Tuesdays (Tuesdays only in July and August), and the Musée des Cristaux closes on Mondays. Albert 1er closes on Wednesdays and Thursdays, and Maison Balmat serves from Tuesday evening to Sunday lunch, so it is closed on Mondays."
+      },
+      {
+        "label": "Museum tickets",
+        "value": "€12 full; under 18 free",
+        "copy": "Musée du Mont-Blanc entry is €12 full price and the Musée des Cristaux is €8, both free for under-18s outside groups. The €25 Pass Musées gives a year of unlimited entry to four valley museums."
+      },
+      {
+        "label": "Booking rules",
+        "value": "Card guarantee at Albert 1er",
+        "copy": "Albert 1er takes a credit card as guarantee and charges €100 per person for a same-day cancellation after noon or a no-show, and its tasting menus are served only to the whole table. Maison Carrier advises booking for its afternoon service because places are limited."
+      },
+      {
+        "label": "Walk-ins and ages",
+        "value": "Luge from 3; pool under-10s with an adult",
+        "copy": "Munchie asks groups of more than 8 to phone, and if it is fully booked you can still try for a walk-in table. The rail luge at Les Planards is for ages 3 and up, and children under 10 must be with an adult at the Richard Bozon pool."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book dinner tables ahead and plan museum visits around the Monday and Tuesday closures.",
+      intro: [
+        "Chamonix's museums are run by the Communauté de communes de la Vallée de Chamonix-Mont-Blanc. The Musée du Mont-Blanc on avenue Michel Croz opens from 10:00 to 18:00 and closes on Mondays and Tuesdays, except in July and August, when it closes on Tuesdays only. Its exhibition \"Métamorphoses du regard, les Alpes magnifiées\" runs from 16 December 2026 to 30 April 2027. The Musée des Cristaux on allée Recteur Payot opens Tuesday to Sunday and shows \"Trésor minéral: la collection Raymond Thibault\" until December 2027. Both are free for visitors under 18 outside groups.",
+        "For time outside, the Compagnie des Guides de Chamonix at the Maison de la montagne, 190 place de l'église, lists half-day snowshoe outings from €53 and Vallée Blanche ski days from €175. It says the Vallée Blanche needs a confident skier on steep, mogulled black runs. Les Planards, which says it is open all year, runs a rail luge for ages 3 and up, and its restaurant opens daily from 9:00 to 19:00. On Saturdays, the Chamonix-Centre market fills Place du Mont-Blanc from 6:00 to 14:00.",
+        "Albert 1er at Hameau Albert 1er holds one Michelin star. It serves dinner only, from 19:15, closes on Wednesdays and Thursdays, and its winter season runs from 4 December 2026 to 10 April 2027. Next door, Maison Carrier opens Wednesday to Sunday, with lunch from 12:00 to 14:00. Maison Balmat at Hôtel Le Morgane serves from Tuesday evening to Sunday lunch. Munchie on rue des Moulins opens every day from 18:30 and lets you try for a walk-in table when it is full. At Hôtel Héliopic, Akashon serves every evening from 19:00 to 22:00.",
+        "Mornings are easy here. Aux Petits Gourmands on rue du Docteur Paccard and its tea room, Chalet 4810 on rue Joseph Vallot, both open every day from 7:30 to 19:30. The Pointe Isabelle Bar & Bistro serves breakfast, lunch and dinner every day. For drinks, the QuartzBar at Hameau Albert 1er opens daily from 10:00 to 23:00 and makes cocktails to order, and the Héliopic bar opens from 15:00. On bad-weather days, the Richard Bozon sports centre has an indoor pool and an ice rink, and children under 10 must be with an adult at the pool."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Musée du Mont-Blanc, which closes on Mondays and Tuesdays (Tuesdays only in July and August), then book a half-day snowshoe outing with the Compagnie des Guides de Chamonix."
+        ],
+        [
+          "A slower morning",
+          "Have pastries at Aux Petits Gourmands or Chalet 4810, both open daily from 7:30, then browse the Saturday market on Place du Mont-Blanc."
+        ],
+        [
+          "Before booking",
+          "Albert 1er closes on Wednesdays and Thursdays and charges €100 per person for a same-day cancellation after noon or a no-show."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 19, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
