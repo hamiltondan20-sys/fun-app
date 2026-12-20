@@ -1,0 +1,873 @@
+{
+  "city": "Avignon, France",
+  "checkedOn": "2026-12-18",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Palais des Papes",
+      "kind": "landmark",
+      "url": "https://www.palais-des-papes.com/",
+      "sourceType": "operator's own site",
+      "address": "Place du Palais des Papes, 84000 Avignon",
+      "operatingEvidence": "2026-2027 opening table on the site; a transformation began on 1 May 2026 with works continuing until spring 2027, and some rooms are \"opening to the public for the first time\". FAQ says the palace is open every day of the year.",
+      "hours": "5 January to 6 February 2026: 10h-17h; 7 to 28 February 2026: 10h-18h; 1 March to 1 November 2026: 9h-19h; 2 November to 18 December 2026: 10h-17h; 19 December 2026 to 3 January 2027: 10h-18h. Last entry 1 hour before closing.",
+      "confidence": "high"
+    },
+    {
+      "name": "Pont d'Avignon (Pont Saint-Bénezet)",
+      "kind": "landmark",
+      "url": "https://avignon-pont.com/",
+      "sourceType": "operator's own site",
+      "address": "Boulevard du Rhône, 84000 Avignon",
+      "operatingEvidence": "2026-2027 opening table and ticket prices; the site says the Pont is open every day of the year.",
+      "hours": "Same seasonal table as the Palais des Papes (e.g. 1 March to 1 November: 9:00-19:00); last entry 30 minutes before closing.",
+      "confidence": "high"
+    },
+    {
+      "name": "Musée du Petit Palais",
+      "kind": "museum",
+      "url": "https://www.avignon.fr/les-equipements/les-musees/musee-du-petit-palais",
+      "sourceType": "official public operator (Ville d'Avignon)",
+      "address": "Palais des archevêques, Place du Palais des Papes, 84000 Avignon",
+      "operatingEvidence": "City page publishes seasonal hours and group booking rules; \"Le musée est ouvert à tous et gratuit.\" No closure notice.",
+      "hours": "1 November to 31 March: Tuesday to Friday 11:00-18:00, Saturday and Sunday 10:00-18:00; 1 April to 31 October: Tuesday to Sunday 10:00-18:00. Closed Mondays, 1 January, Easter Monday, Whit Monday, 1 May, 25 December.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Musée Calvet",
+      "kind": "museum",
+      "url": "https://www.avignon.fr/les-equipements/les-musees/musee-calvet",
+      "sourceType": "official public operator (Ville d'Avignon)",
+      "address": "65, rue Joseph Vernet, 84000 Avignon",
+      "operatingEvidence": "City page notes a temporary closure from 21 September and reopening to the public on Tuesday 8 December 2026; free entry.",
+      "hours": "1 November to 31 March: Tuesday to Friday 11:00-18:00, Saturday and Sunday 10:00-18:00; 1 April to 31 October: Tuesday to Sunday 10:00-18:00. Closed Mondays, 1 January, Easter Monday, Whit Monday, 1 May, 25 December.",
+      "confidence": "high"
+    },
+    {
+      "name": "Musée Lapidaire",
+      "kind": "museum",
+      "url": "https://www.avignon.fr/les-equipements/les-musees/musee-lapidaire/",
+      "sourceType": "official public operator (Ville d'Avignon)",
+      "address": "27, rue de la République, 84000 Avignon",
+      "operatingEvidence": "City page publishes seasonal hours and group booking rules; \"ouvert à tous et gratuit\". No closure notice.",
+      "hours": "1 November to 31 March: Tuesday to Friday 11:00-18:00, Saturday and Sunday 10:00-18:00; 1 April to 31 October: Tuesday to Sunday 10:00-18:00. Closed Mondays, 1 January, Easter Monday, Whit Monday, 1 May, 25 December.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Palais du Roure",
+      "kind": "museum",
+      "url": "https://www.avignon.fr/les-equipements/les-musees/palais-du-roure",
+      "sourceType": "official public operator (Ville d'Avignon)",
+      "address": "3, rue Collège du Roure, 84000 Avignon",
+      "operatingEvidence": "City page publishes seasonal hours and group booking rules; free entry. No closure notice.",
+      "hours": "1 November to 31 March: Tuesday to Friday 13:00-18:00, Saturday and Sunday 10:00-18:00; 1 April to 31 October: Tuesday to Sunday 10:00-18:00. Closed Mondays, 1 January, Easter Monday, Whit Monday, 1 May, 25 December.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Musée Angladon",
+      "kind": "museum",
+      "url": "https://www.angladon.com/",
+      "sourceType": "operator's own site",
+      "address": "5 rue Laboureur, 84000 Avignon",
+      "operatingEvidence": "Current exhibition \"Jean Angladon et Paulette Martin\" extended until 31 December 2026; news item dated 31.03.26.",
+      "hours": "Tuesday to Saturday, 13:00-18:00; last entry 17:15.",
+      "confidence": "high"
+    },
+    {
+      "name": "Collection Lambert",
+      "kind": "museum",
+      "url": "https://collectionlambert.com/en/your-visit/",
+      "sourceType": "operator's own site",
+      "address": "5 rue Violette, 84000 Avignon",
+      "operatingEvidence": "Homepage lists \"Écho et Zéphyr\" from 26 September 2026 to 3 January 2027 and an event on 19 December 2026. Bookshop café opens at 11am, Wednesday to Sunday.",
+      "hours": "September to June: Wednesday to Friday 14:00-18:00, Saturday and Sunday 11:00-18:00; July: daily 11:00-18:00; August: Tuesday to Sunday 11:00-18:00. Closed 1 January, 1 May, 25 December. Last admission 30 minutes before closing.",
+      "confidence": "high"
+    },
+    {
+      "name": "Musée Louis Vouland",
+      "kind": "museum",
+      "url": "https://www.vouland.com/contact-2",
+      "sourceType": "operator's own site (Fondation Louis Vouland)",
+      "address": "17 Rue Victor Hugo, 84000 Avignon",
+      "operatingEvidence": "2026 hours table on the site and current exhibitions listed until 3 January; annual closure from 4 January 2027 to 8 February 2027, reopening Tuesday 9 February 2027 at 14h.",
+      "hours": "Tuesday to Sunday; 14 February to 19 June 2026: 14:00-18:00; 20 June to 20 September 2026: 13:00-18:00; late September to 31 December 2026: 14:00-18:00. Closed Mondays, 25 December, 1 January.",
+      "confidence": "high"
+    },
+    {
+      "name": "Parc du Rocher des Doms",
+      "kind": "park",
+      "url": "https://www.avignon.fr/les-equipements/les-parcs-et-jardins/les-parcs-du-centre-ville/parc-du-rocher-des-doms",
+      "sourceType": "official public operator (Ville d'Avignon)",
+      "address": "Place du Palais, 84000 Avignon",
+      "operatingEvidence": "City page publishes year-round opening times, two play areas, a seasonal restaurant-buvette and a viewing esplanade; no closure notice.",
+      "hours": "Opens 7:30 year-round; closes 18:00 October to March, 20:00 in April, May, August and September, 22:00 in June and July.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Marché du Centre-Ville (place des Carmes)",
+      "kind": "market",
+      "url": "https://www.avignon.fr/ma-ville/marches-et-brocantes",
+      "sourceType": "official public operator (Ville d'Avignon)",
+      "address": "Place des Carmes, Rue Carreterie, Rue Portail Magnanen and Rue Carnot, 84000 Avignon",
+      "operatingEvidence": "Listed among the city's weekly markets on the current markets page (footer © 2026).",
+      "hours": "Saturdays 8:00-13:00.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Marché aux puces des Carmes",
+      "kind": "market",
+      "url": "https://www.avignon.fr/ma-ville/marches-et-brocantes",
+      "sourceType": "official public operator (Ville d'Avignon)",
+      "address": "Place des Carmes, 84000 Avignon",
+      "operatingEvidence": "Listed under flea markets on the city's current markets page (footer © 2026).",
+      "hours": "Sundays 6:00-13:00.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Grands Bateaux de Provence (Mireio)",
+      "kind": "scenic",
+      "url": "https://www.bateauxprovence.com/",
+      "sourceType": "operator's own site",
+      "address": "Allée de l'Oulle, 84000 Avignon",
+      "operatingEvidence": "Booking pages for December 2026 dinner cruises aboard the Mireio and a dated event on 13 February 2027; group bookings for 20 or more by quote.",
+      "hours": "not published (cruises by date)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Opéra Grand Avignon",
+      "kind": "landmark",
+      "url": "https://www.operagrandavignon.fr/",
+      "sourceType": "operator's own site",
+      "address": "Place de l'Horloge, 84000 Avignon",
+      "operatingEvidence": "2026-2027 season on sale, including \"La Fille du Régiment\" on 30-31 January and a New Year concert on 8 January.",
+      "hours": "not published (performance times per show)",
+      "confidence": "high"
+    },
+    {
+      "name": "Utopia Manutention",
+      "kind": "landmark",
+      "url": "https://avignon.cinemas-utopia.org/",
+      "sourceType": "operator's own site",
+      "address": "4 Rue des Escaliers Sainte-Anne, 84000 Avignon",
+      "operatingEvidence": "Current programme with screenings dated December 2026, e.g. a cycle running 9 September to 22 December 2026.",
+      "hours": "not published (screening times per programme)",
+      "confidence": "high"
+    },
+    {
+      "name": "Chartreuse de Villeneuve-lez-Avignon",
+      "kind": "landmark",
+      "url": "https://www.chartreuse.org/site/visites-du-monument",
+      "sourceType": "operator's own site",
+      "address": "Villeneuve-lez-Avignon, entrance on rue de l'Amelier; GPS lat. 43.9657523 / long. 4.7963014 (published on https://www.chartreuse.org/site/plan-et-acces)",
+      "operatingEvidence": "Exhibition \"La materia cuentera\" from 9 October 2026 to 21 February 2027; annual closure 4-18 January 2027 inclusive.",
+      "hours": "Mid-October to mid-April: Tuesday to Sunday 10:00-13:00 and 14:00-17:00; mid-April to mid-October: Tuesday to Sunday 9:30-18:30; July and August: daily 9:30-18:30. Closed Mondays (except Easter and Whit Monday), 1 January, 1 May, 1 and 11 November, 25 December.",
+      "confidence": "high"
+    },
+    {
+      "name": "Fort Saint-André",
+      "kind": "landmark",
+      "url": "https://www.fort-saint-andre.fr/visiter/informations-pratiques",
+      "sourceType": "operator's own site",
+      "address": "57A, rue Montée du Fort, 30400 Villeneuve-lez-Avignon",
+      "operatingEvidence": "Homepage lists the exhibition \"Marc Bloch : vie, combats, héritages\" (6 November 2026 to 4 January 2027) and guided visits on 19 December 2026 and 16 January 2027.",
+      "hours": "1 October to 31 May: 10:00-13:00 and 14:00-17:00; 1 June to 13 July and 1 to 30 September: 10:00-13:00 and 14:00-18:00; 14 July to 31 August: 9:00-13:00 and 14:00-18:00. Closed 1 January, 1 May, 1 and 11 November, 25 December.",
+      "confidence": "high"
+    },
+    {
+      "name": "La Mirande",
+      "kind": "meal",
+      "url": "https://www.la-mirande.fr/fr/",
+      "sourceType": "operator's own site",
+      "address": "4 place de l'Amirande, 84000 Avignon",
+      "operatingEvidence": "Online table booking for Le Restaurant La Mirande, Le Bistrot Pamard, La Table Haute and Le Mirage; festive menus in a section dated 2026/12; footer \"© 2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Vieille Fontaine (Hôtel d'Europe)",
+      "kind": "meal",
+      "url": "https://heurope.com/fr/restaurant.html",
+      "sourceType": "operator's own site",
+      "address": "12 Place Crillon, 84000 Avignon",
+      "operatingEvidence": "Restaurant page links December 2026 festive menus; \"A credit card is required to secure each reservation\" (paraphrased).",
+      "hours": "Tuesday to Saturday; lunch 12:00-14:00, dinner 19:00-21:15.",
+      "confidence": "high"
+    },
+    {
+      "name": "Bar de l'Hôtel d'Europe",
+      "kind": "bar",
+      "url": "https://heurope.com/fr/bar.html",
+      "sourceType": "operator's own site",
+      "address": "12 Place Crillon, 84000 Avignon",
+      "operatingEvidence": "Bar page lists house cocktails by the head bartender, a daily tea room from 15:00 with pastries, and bar food service hours.",
+      "hours": "Bar 6:00-1:00; food 7:00-14:30 and 18:00-20:30; tea room daily from 15:00.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hiély-Lucullus",
+      "kind": "meal",
+      "url": "https://www.hiely-lucullus.com/",
+      "sourceType": "operator's own site",
+      "address": "5 Rue de la République, 84000 Avignon",
+      "operatingEvidence": "Homepage publishes service hours, a seasonal \"Pérouvence\" menu and an online reservation page.",
+      "hours": "Lunch Friday to Saturday 12h-12h30; dinner Tuesday to Saturday 19h30-20h00 (as published).",
+      "confidence": "medium"
+    },
+    {
+      "name": "L'Agape",
+      "kind": "meal",
+      "url": "https://www.restaurant-agape-avignon.com/",
+      "sourceType": "operator's own site",
+      "address": "21 Place des Corps-Saints, 84000 Avignon",
+      "operatingEvidence": "Homepage states \"Ouvert du mardi au samedi\" with service times and phone booking; seasonal menu.",
+      "hours": "Tuesday to Saturday; lunch 12:00-13:15, dinner 19:00-21:15 (last orders).",
+      "confidence": "medium"
+    },
+    {
+      "name": "Italie Là-Bas-Ré",
+      "kind": "meal",
+      "url": "https://www.italielabas.fr/",
+      "sourceType": "operator's own site",
+      "address": "5, rue Violette, 84000 Avignon",
+      "operatingEvidence": "Current menus published (Menu Voyage 80 euros, Menu Déjeuner 28 euros September to June, Sunday \"Vivement Dimanche\") with a reservations page.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bibendum",
+      "kind": "meal",
+      "url": "https://www.bibendumavignon.fr/",
+      "sourceType": "operator's own site",
+      "address": "83 rue Joseph Vernet, 84000 Avignon",
+      "operatingEvidence": "Homepage lists the restaurant \"Ouvert 7j/7\", the BBD Club cocktail and tapas bar and the Cheesy wine bar with hours.",
+      "hours": "Restaurant 12:00-14:00 and 19:30-21:30, 7 days; BBD Club 18:00-01:00; Cheesy Wednesday to Saturday 18:00-21:30.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Baryum 56",
+      "kind": "bar",
+      "url": "https://www.baryum56.fr/",
+      "sourceType": "operator's own site",
+      "address": "21 rue des Trois Faucons, 84000 Avignon",
+      "operatingEvidence": "Homepage publishes weekly hours and \"authentiques cocktails créés par notre mixologue\"; no dated 2026 content.",
+      "hours": "Tuesday 17:00-23:30; Wednesday 17:00-00:00; Thursday 17:00-00:30; Friday and Saturday 17:00-01:00.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Brunch Coffee",
+      "kind": "cafe",
+      "url": "https://brunchcoffee.fr/",
+      "sourceType": "operator's own site",
+      "address": "6 Rue Mignard, 84000 Avignon",
+      "operatingEvidence": "Homepage lists daily hours and menu (house bagels, brunch dishes, smoothie bowls); footer \"© Brunch Coffee 2026\".",
+      "hours": "Monday to Sunday 09:30-19:00.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Aline Géhant Chocolatier",
+      "kind": "bakery",
+      "url": "https://www.aline-gehant-chocolatier.com/pages/mes-pages/pour-commander.html",
+      "sourceType": "operator's own site",
+      "address": "15 rue des Trois Faucons, 84000 Avignon",
+      "operatingEvidence": "Christmas order form with a deadline of 15/12/2026 and \"Calendriers de l'Avent 2026\" priced on the site. Chocolatier rather than a bread bakery.",
+      "hours": "Monday to Saturday 10:00-13:00 and 14:00-19:00 (Sunday hours only for specific December dates).",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Les Halles d'Avignon",
+      "reason": "Official site failed to load (TLS internal error); city markets page gives no address or hours for the Halles.",
+      "url": "https://www.avignon-leshalles.com/"
+    },
+    {
+      "name": "Musée Requien",
+      "reason": "No readable official page: city URL returned 404 and musee-calvet.org has a certificate error.",
+      "url": "https://www.avignon.fr/les-equipements/les-musees/museum-requien"
+    },
+    {
+      "name": "Maison Jean Vilar",
+      "reason": "Own site says it is closed from 20 December 2026 to 4 January 2027 inclusive; excluded as the closure begins two days after review.",
+      "url": "https://www.maisonjeanvilar.org/"
+    },
+    {
+      "name": "Le 26",
+      "reason": "Own site gives no street address (only 'between place des Corps Saint and place Saint Didier').",
+      "url": "https://www.restaurantle26avignon.fr/"
+    },
+    {
+      "name": "La Fabrique des Saveurs",
+      "reason": "Address on own site (48, rue Bonneterie) but no hours, menu or 2026 content; footer 'Copyright 2025'. No current operating evidence.",
+      "url": "https://www.lafabriquedessaveurs.fr/"
+    },
+    {
+      "name": "Hôtel du Cloître Saint-Louis",
+      "reason": "Official site certificate error (hostname mismatch); not bypassed.",
+      "url": "https://www.cloitre-saint-louis.com/"
+    },
+    {
+      "name": "Coffeecina",
+      "reason": "Official site failed to load (TLS internal error).",
+      "url": "https://www.coffeecina.fr/"
+    },
+    {
+      "name": "Les Cafés Gigi",
+      "reason": "Official site failed to load (TLS handshake failure).",
+      "url": "https://www.lescafesgigi.fr/"
+    },
+    {
+      "name": "Pollen",
+      "reason": "No official website found; only guide listings.",
+      "url": ""
+    },
+    {
+      "name": "Mallard Pâtisserie",
+      "reason": "No official website found; only tourism-directory listings.",
+      "url": ""
+    },
+    {
+      "name": "Maison Violette",
+      "reason": "No official website found; only directory listings.",
+      "url": ""
+    },
+    {
+      "name": "Bella Ciao (boulangerie)",
+      "reason": "No official website found; only directory listings.",
+      "url": ""
+    },
+    {
+      "name": "Édition Café",
+      "reason": "No official website found; only press/guide listings.",
+      "url": ""
+    },
+    {
+      "name": "A riverfront or canal walk in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterside lunch in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or ferry ride",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Avignon historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from France",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between A riverfront or canal walk in Avignon and A waterside lunch in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for A riverfront or canal walk in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A waterside lunch in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in France",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A riverfront or canal walk in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A riverfront or canal walk in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A riverfront or canal walk in Avignon and A waterside lunch in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from France near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A riverfront or canal walk in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Avignon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Palais des Papes",
+        "Pont d'Avignon (Pont Saint-Bénezet)",
+        "Musée du Petit Palais",
+        "Parc du Rocher des Doms"
+      ],
+      "bestFirstTimers": [
+        "Palais des Papes",
+        "Pont d'Avignon (Pont Saint-Bénezet)",
+        "Musée Calvet",
+        "Grands Bateaux de Provence (Mireio)"
+      ],
+      "bestRestaurants": [
+        "L'Agape",
+        "Hiély-Lucullus",
+        "Bibendum",
+        "Italie Là-Bas-Ré"
+      ],
+      "bestBudget": [
+        "Musée Lapidaire",
+        "Palais du Roure",
+        "Marché du Centre-Ville (place des Carmes)",
+        "Parc du Rocher des Doms"
+      ],
+      "bestLuxury": [
+        "La Mirande",
+        "La Vieille Fontaine (Hôtel d'Europe)",
+        "Collection Lambert"
+      ],
+      "bestCouples": [
+        "Opéra Grand Avignon",
+        "La Mirande",
+        "Grands Bateaux de Provence (Mireio)",
+        "Chartreuse de Villeneuve-lez-Avignon"
+      ],
+      "bestKids": [
+        "Parc du Rocher des Doms",
+        "Fort Saint-André",
+        "Utopia Manutention",
+        "Pont d'Avignon (Pont Saint-Bénezet)"
+      ],
+      "bestSolo": [
+        "Musée Angladon",
+        "Musée Louis Vouland",
+        "Utopia Manutention",
+        "Collection Lambert"
+      ],
+      "bestUnique": [
+        "Chartreuse de Villeneuve-lez-Avignon",
+        "Fort Saint-André",
+        "Marché aux puces des Carmes",
+        "Palais du Roure"
+      ],
+      "bestBreakfast": [
+        "Brunch Coffee",
+        "Bar de l'Hôtel d'Europe"
+      ],
+      "bestLunch": [
+        "L'Agape",
+        "Italie Là-Bas-Ré",
+        "Bibendum",
+        "Brunch Coffee"
+      ],
+      "bestDinner": [
+        "Hiély-Lucullus",
+        "La Vieille Fontaine (Hôtel d'Europe)",
+        "La Mirande",
+        "L'Agape"
+      ],
+      "bestCocktails": [
+        "Baryum 56",
+        "Bibendum",
+        "Bar de l'Hôtel d'Europe"
+      ],
+      "bestBakeries": [
+        "Aline Géhant Chocolatier",
+        "Bar de l'Hôtel d'Europe"
+      ],
+      "bestCoffee": [
+        "Brunch Coffee",
+        "Collection Lambert",
+        "Bar de l'Hôtel d'Europe"
+      ]
+    },
+    "queries": {
+      "Palais des Papes": "Palais des Papes Place du Palais des Papes Avignon",
+      "Pont d'Avignon (Pont Saint-Bénezet)": "Pont Saint-Bénezet Boulevard du Rhône Avignon",
+      "Musée du Petit Palais": "Musée du Petit Palais Place du Palais des Papes Avignon",
+      "Musée Calvet": "Musée Calvet 65 rue Joseph Vernet Avignon",
+      "Musée Lapidaire": "Musée Lapidaire 27 rue de la République Avignon",
+      "Palais du Roure": "Palais du Roure 3 rue Collège du Roure Avignon",
+      "Musée Angladon": "Musée Angladon 5 rue Laboureur Avignon",
+      "Collection Lambert": "Collection Lambert 5 rue Violette Avignon",
+      "Musée Louis Vouland": "Musée Louis Vouland 17 rue Victor Hugo Avignon",
+      "Parc du Rocher des Doms": "Parc du Rocher des Doms Place du Palais Avignon",
+      "Marché du Centre-Ville (place des Carmes)": "Marché Place des Carmes Avignon",
+      "Marché aux puces des Carmes": "Marché aux puces Place des Carmes Avignon",
+      "Grands Bateaux de Provence (Mireio)": "Grands Bateaux de Provence Mireio Allée de l'Oulle Avignon",
+      "Opéra Grand Avignon": "Opéra Grand Avignon Place de l'Horloge Avignon",
+      "Utopia Manutention": "Utopia Manutention 4 rue des Escaliers Sainte-Anne Avignon",
+      "Chartreuse de Villeneuve-lez-Avignon": "Chartreuse rue de l'Amelier Villeneuve-lez-Avignon",
+      "Fort Saint-André": "Fort Saint-André 57A rue Montée du Fort Villeneuve-lez-Avignon",
+      "La Mirande": "La Mirande 4 place de l'Amirande Avignon",
+      "La Vieille Fontaine (Hôtel d'Europe)": "La Vieille Fontaine Hôtel d'Europe 12 Place Crillon Avignon",
+      "Bar de l'Hôtel d'Europe": "Hôtel d'Europe bar 12 Place Crillon Avignon",
+      "Hiély-Lucullus": "Hiély-Lucullus 5 rue de la République Avignon",
+      "L'Agape": "L'Agape 21 Place des Corps-Saints Avignon",
+      "Italie Là-Bas-Ré": "Italie Là-Bas-Ré 5 rue Violette Avignon",
+      "Bibendum": "Bibendum 83 rue Joseph Vernet Avignon",
+      "Baryum 56": "Baryum 56 21 rue des Trois Faucons Avignon",
+      "Brunch Coffee": "Brunch Coffee 6 rue Mignard Avignon",
+      "Aline Géhant Chocolatier": "Aline Géhant Chocolatier 15 rue des Trois Faucons Avignon"
+    },
+    "summary": "Papal monuments, free city museums and a fort and charterhouse across the Rhône, with brunch, dinners, cocktail bars and a chocolatier checked against their own or the city's websites.",
+    "highlights": [
+      "Palais des Papes",
+      "Pont d'Avignon (Pont Saint-Bénezet)",
+      "Musée du Petit Palais",
+      "Parc du Rocher des Doms"
+    ],
+    "tip": "The Palais des Papes and the Pont d'Avignon open every day of the year, but the Musée du Petit Palais, Musée Calvet, Musée Lapidaire and Palais du Roure close on Mondays, so keep Monday for the palace and bridge.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays at city museums",
+        "copy": "The Musée du Petit Palais, Musée Calvet, Musée Lapidaire and Palais du Roure close on Mondays, 1 January and 25 December. The Palais des Papes and the Pont d'Avignon say they are open every day of the year."
+      },
+      {
+        "label": "Tickets",
+        "value": "Duo ticket over two days",
+        "copy": "The Palais des Papes and Pont d'Avignon duo ticket is valid from the day of purchase until the next day, with one entry per site. The Musée du Petit Palais, Musée Calvet, Musée Lapidaire and Palais du Roure are free."
+      },
+      {
+        "label": "Booking",
+        "value": "Recommended, card to hold a table",
+        "copy": "Booking the Palais des Papes is recommended but not required, and pre-booked visitors still pass bag checks. La Vieille Fontaine at the Hôtel d'Europe requires a credit card to secure each reservation."
+      },
+      {
+        "label": "Bags and rules",
+        "value": "No cloakrooms across the river",
+        "copy": "Fort Saint-André has no cloakroom and does not allow backpacks or suitcases inside, and the Chartreuse checks bags with no cloakroom for bags, coats or strollers. Animals are not allowed in the Parc du Rocher des Doms."
+      }
+    ],
+    "dek": "Pair the daily-open Palais des Papes and Pont d'Avignon with the free city museums from Tuesday to Sunday, and book dinner tables ahead.",
+    "intro": [
+      "Avignon's walled centre is compact enough to walk, and this guide starts at the Palais des Papes, which its own site says is open every day of the year. A transformation of the palace began on 1 May 2026, with works continuing until spring 2027 and some rooms opening to the public for the first time. A duo ticket with the Pont d'Avignon (Pont Saint-Bénezet) is valid from the day of purchase until the next day, with one entry per site. Booking is recommended but not required, and pre-booked visitors still pass bag checks.",
+      "The city runs several free museums: the Musée du Petit Palais beside the palace, the Musée Calvet on rue Joseph Vernet, the Musée Lapidaire on rue de la République and the Palais du Roure. All four close on Mondays, as well as on 1 January and 25 December. The Musée Calvet reopened on 8 December 2026 after a temporary closure to care for its collections and spaces. For smaller collections, the Musée Angladon opens Tuesday to Saturday afternoons, and the Collection Lambert opens Wednesday to Sunday from September to June.",
+      "Across the Rhône in Villeneuve-lez-Avignon, the Chartreuse is showing La materia cuentera from 9 October 2026 to 21 February 2027; it closes on Mondays and for an annual break from 4 to 18 January 2027. The nearby Fort Saint-André is free for under-18s, and its rules bar backpacks and suitcases, with no cloakroom and about 200 steps on uneven ground. Back in town, the Parc du Rocher des Doms opens at 7:30 year-round and has two play areas and a viewing esplanade over the Rhône valley.",
+      "For meals, L'Agape on place des Corps-Saints serves lunch and dinner Tuesday to Saturday, and La Vieille Fontaine at the Hôtel d'Europe asks for a credit card to secure each reservation. Hiély-Lucullus on rue de la République lists dinner Tuesday to Saturday. Bibendum on rue Joseph Vernet pairs a restaurant open seven days a week with the BBD Club cocktail bar, while Baryum 56 on rue des Trois Faucons opens from 17:00, Tuesday to Saturday. Brunch Coffee on rue Mignard opens daily from 09:30."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the Palais des Papes and Pont d'Avignon, which open every day, and save the free city museums for Tuesday to Sunday, since they close on Mondays."
+      ],
+      [
+        "A slower morning",
+        "Brunch Coffee on rue Mignard opens daily from 09:30, and the Parc du Rocher des Doms opens at 7:30 year-round for a walk above the Rhône."
+      ],
+      [
+        "Before booking",
+        "Reserve L'Agape or La Vieille Fontaine ahead (the latter needs a credit card to hold a table), and note the Chartreuse closes for its annual break from 4 to 18 January 2027."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The input lists were entirely generic, so every place here was added as a gap candidate. Several official sites could not be read and were not bypassed: petit-palais.org (timeout) and musee-calvet.org (certificate error), so the Ville d'Avignon pages were used for those museums; avignon-leshalles.com, coffeecina.fr and lescafesgigi.fr (TLS errors) and cloitre-saint-louis.com (certificate error). Partially published: La Mirande and Italie Là-Bas-Ré publish no opening hours; Grands Bateaux de Provence gives no boarding quay or regular timetable; the Chartreuse publishes GPS coordinates and an entrance street rather than a street number; Hiély-Lucullus publishes an unusually short lunch window (Friday and Saturday 12h-12h30) that may be worth confirming; Baryum 56 and the city museum pages carry no dated 2026 notice beyond hours. The Musée Louis Vouland closes annually from 4 January 2027 to 8 February 2027. No dedicated bread bakery could be confirmed; Aline Géhant is a chocolatier, and the Hôtel d'Europe bar serves pastries at tea time.",
+  "injectionLikeText": []
+}

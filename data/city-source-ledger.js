@@ -5,6 +5,617 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Avignon, France": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-18",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The input lists were entirely generic, so every place here was added as a gap candidate. Several official sites could not be read and were not bypassed: petit-palais.org (timeout) and musee-calvet.org (certificate error), so the Ville d'Avignon pages were used for those museums; avignon-leshalles.com, coffeecina.fr and lescafesgigi.fr (TLS errors) and cloitre-saint-louis.com (certificate error). Partially published: La Mirande and Italie Là-Bas-Ré publish no opening hours; Grands Bateaux de Provence gives no boarding quay or regular timetable; the Chartreuse publishes GPS coordinates and an entrance street rather than a street number; Hiély-Lucullus publishes an unusually short lunch window (Friday and Saturday 12h-12h30) that may be worth confirming; Baryum 56 and the city museum pages carry no dated 2026 notice beyond hours. The Musée Louis Vouland closes annually from 4 January 2027 to 8 February 2027. No dedicated bread bakery could be confirmed; Aline Géhant is a chocolatier, and the Hôtel d'Europe bar serves pastries at tea time.",
+    "sourceUrls": [
+      "docs/content-research/avignon-2026-12-18.md",
+      "docs/content-research/avignon-2026-12-18.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Les Halles d'Avignon",
+        "url": "https://www.avignon-leshalles.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Official site failed to load (TLS internal error); city markets page gives no address or hours for the Halles."
+      },
+      {
+        "name": "Musée Requien",
+        "url": "https://www.avignon.fr/les-equipements/les-musees/museum-requien",
+        "checkedOn": "2026-12-18",
+        "reason": "No readable official page: city URL returned 404 and musee-calvet.org has a certificate error."
+      },
+      {
+        "name": "Maison Jean Vilar",
+        "url": "https://www.maisonjeanvilar.org/",
+        "checkedOn": "2026-12-18",
+        "reason": "Own site says it is closed from 20 December 2026 to 4 January 2027 inclusive; excluded as the closure begins two days after review."
+      },
+      {
+        "name": "Le 26",
+        "url": "https://www.restaurantle26avignon.fr/",
+        "checkedOn": "2026-12-18",
+        "reason": "Own site gives no street address (only 'between place des Corps Saint and place Saint Didier')."
+      },
+      {
+        "name": "La Fabrique des Saveurs",
+        "url": "https://www.lafabriquedessaveurs.fr/",
+        "checkedOn": "2026-12-18",
+        "reason": "Address on own site (48, rue Bonneterie) but no hours, menu or 2026 content; footer 'Copyright 2025'. No current operating evidence."
+      },
+      {
+        "name": "Hôtel du Cloître Saint-Louis",
+        "url": "https://www.cloitre-saint-louis.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Official site certificate error (hostname mismatch); not bypassed."
+      },
+      {
+        "name": "Coffeecina",
+        "url": "https://www.coffeecina.fr/",
+        "checkedOn": "2026-12-18",
+        "reason": "Official site failed to load (TLS internal error)."
+      },
+      {
+        "name": "Les Cafés Gigi",
+        "url": "https://www.lescafesgigi.fr/",
+        "checkedOn": "2026-12-18",
+        "reason": "Official site failed to load (TLS handshake failure)."
+      },
+      {
+        "name": "Pollen",
+        "checkedOn": "2026-12-18",
+        "reason": "No official website found; only guide listings."
+      },
+      {
+        "name": "Mallard Pâtisserie",
+        "checkedOn": "2026-12-18",
+        "reason": "No official website found; only tourism-directory listings."
+      },
+      {
+        "name": "Maison Violette",
+        "checkedOn": "2026-12-18",
+        "reason": "No official website found; only directory listings."
+      },
+      {
+        "name": "Bella Ciao (boulangerie)",
+        "checkedOn": "2026-12-18",
+        "reason": "No official website found; only directory listings."
+      },
+      {
+        "name": "Édition Café",
+        "checkedOn": "2026-12-18",
+        "reason": "No official website found; only press/guide listings."
+      },
+      {
+        "name": "A riverfront or canal walk in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterside lunch in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or ferry ride",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Avignon historic center or old town",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from France",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between A riverfront or canal walk in Avignon and A waterside lunch in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for A riverfront or canal walk in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A waterside lunch in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in France",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A riverfront or canal walk in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A riverfront or canal walk in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A riverfront or canal walk in Avignon and A waterside lunch in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from France near A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A riverfront or canal walk in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Avignon",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Palais des Papes": {
+        "url": "https://www.palais-des-papes.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "2026-2027 opening table on the site; a transformation began on 1 May 2026 with works continuing until spring 2027, and some rooms are \"opening to the public for the first time\". FAQ says the palace is open every day of the year."
+      },
+      "Pont d'Avignon (Pont Saint-Bénezet)": {
+        "url": "https://avignon-pont.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "2026-2027 opening table and ticket prices; the site says the Pont is open every day of the year."
+      },
+      "Musée du Petit Palais": {
+        "url": "https://www.avignon.fr/les-equipements/les-musees/musee-du-petit-palais",
+        "sourceType": "official public operator (Ville d'Avignon)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "City page publishes seasonal hours and group booking rules; \"Le musée est ouvert à tous et gratuit.\" No closure notice."
+      },
+      "Musée Calvet": {
+        "url": "https://www.avignon.fr/les-equipements/les-musees/musee-calvet",
+        "sourceType": "official public operator (Ville d'Avignon)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "City page notes a temporary closure from 21 September and reopening to the public on Tuesday 8 December 2026; free entry."
+      },
+      "Musée Lapidaire": {
+        "url": "https://www.avignon.fr/les-equipements/les-musees/musee-lapidaire/",
+        "sourceType": "official public operator (Ville d'Avignon)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "City page publishes seasonal hours and group booking rules; \"ouvert à tous et gratuit\". No closure notice."
+      },
+      "Palais du Roure": {
+        "url": "https://www.avignon.fr/les-equipements/les-musees/palais-du-roure",
+        "sourceType": "official public operator (Ville d'Avignon)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "City page publishes seasonal hours and group booking rules; free entry. No closure notice."
+      },
+      "Musée Angladon": {
+        "url": "https://www.angladon.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Current exhibition \"Jean Angladon et Paulette Martin\" extended until 31 December 2026; news item dated 31.03.26."
+      },
+      "Collection Lambert": {
+        "url": "https://collectionlambert.com/en/your-visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Homepage lists \"Écho et Zéphyr\" from 26 September 2026 to 3 January 2027 and an event on 19 December 2026. Bookshop café opens at 11am, Wednesday to Sunday."
+      },
+      "Musée Louis Vouland": {
+        "url": "https://www.vouland.com/contact-2",
+        "sourceType": "operator's own site (Fondation Louis Vouland)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "2026 hours table on the site and current exhibitions listed until 3 January; annual closure from 4 January 2027 to 8 February 2027, reopening Tuesday 9 February 2027 at 14h."
+      },
+      "Parc du Rocher des Doms": {
+        "url": "https://www.avignon.fr/les-equipements/les-parcs-et-jardins/les-parcs-du-centre-ville/parc-du-rocher-des-doms",
+        "sourceType": "official public operator (Ville d'Avignon)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "City page publishes year-round opening times, two play areas, a seasonal restaurant-buvette and a viewing esplanade; no closure notice."
+      },
+      "Marché du Centre-Ville (place des Carmes)": {
+        "url": "https://www.avignon.fr/ma-ville/marches-et-brocantes",
+        "sourceType": "official public operator (Ville d'Avignon)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Listed among the city's weekly markets on the current markets page (footer © 2026)."
+      },
+      "Marché aux puces des Carmes": {
+        "url": "https://www.avignon.fr/ma-ville/marches-et-brocantes",
+        "sourceType": "official public operator (Ville d'Avignon)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Listed under flea markets on the city's current markets page (footer © 2026)."
+      },
+      "Grands Bateaux de Provence (Mireio)": {
+        "url": "https://www.bateauxprovence.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Booking pages for December 2026 dinner cruises aboard the Mireio and a dated event on 13 February 2027; group bookings for 20 or more by quote."
+      },
+      "Opéra Grand Avignon": {
+        "url": "https://www.operagrandavignon.fr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "2026-2027 season on sale, including \"La Fille du Régiment\" on 30-31 January and a New Year concert on 8 January."
+      },
+      "Utopia Manutention": {
+        "url": "https://avignon.cinemas-utopia.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Current programme with screenings dated December 2026, e.g. a cycle running 9 September to 22 December 2026."
+      },
+      "Chartreuse de Villeneuve-lez-Avignon": {
+        "url": "https://www.chartreuse.org/site/visites-du-monument",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Exhibition \"La materia cuentera\" from 9 October 2026 to 21 February 2027; annual closure 4-18 January 2027 inclusive."
+      },
+      "Fort Saint-André": {
+        "url": "https://www.fort-saint-andre.fr/visiter/informations-pratiques",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Homepage lists the exhibition \"Marc Bloch : vie, combats, héritages\" (6 November 2026 to 4 January 2027) and guided visits on 19 December 2026 and 16 January 2027."
+      },
+      "La Mirande": {
+        "url": "https://www.la-mirande.fr/fr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Online table booking for Le Restaurant La Mirande, Le Bistrot Pamard, La Table Haute and Le Mirage; festive menus in a section dated 2026/12; footer \"© 2026\"."
+      },
+      "La Vieille Fontaine (Hôtel d'Europe)": {
+        "url": "https://heurope.com/fr/restaurant.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Restaurant page links December 2026 festive menus; \"A credit card is required to secure each reservation\" (paraphrased)."
+      },
+      "Bar de l'Hôtel d'Europe": {
+        "url": "https://heurope.com/fr/bar.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Bar page lists house cocktails by the head bartender, a daily tea room from 15:00 with pastries, and bar food service hours."
+      },
+      "Hiély-Lucullus": {
+        "url": "https://www.hiely-lucullus.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Homepage publishes service hours, a seasonal \"Pérouvence\" menu and an online reservation page."
+      },
+      "L'Agape": {
+        "url": "https://www.restaurant-agape-avignon.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Homepage states \"Ouvert du mardi au samedi\" with service times and phone booking; seasonal menu."
+      },
+      "Italie Là-Bas-Ré": {
+        "url": "https://www.italielabas.fr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Current menus published (Menu Voyage 80 euros, Menu Déjeuner 28 euros September to June, Sunday \"Vivement Dimanche\") with a reservations page."
+      },
+      "Bibendum": {
+        "url": "https://www.bibendumavignon.fr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Homepage lists the restaurant \"Ouvert 7j/7\", the BBD Club cocktail and tapas bar and the Cheesy wine bar with hours."
+      },
+      "Baryum 56": {
+        "url": "https://www.baryum56.fr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Homepage publishes weekly hours and \"authentiques cocktails créés par notre mixologue\"; no dated 2026 content."
+      },
+      "Brunch Coffee": {
+        "url": "https://brunchcoffee.fr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Homepage lists daily hours and menu (house bagels, brunch dishes, smoothie bowls); footer \"© Brunch Coffee 2026\"."
+      },
+      "Aline Géhant Chocolatier": {
+        "url": "https://www.aline-gehant-chocolatier.com/pages/mes-pages/pour-commander.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Christmas order form with a deadline of 15/12/2026 and \"Calendriers de l'Avent 2026\" priced on the site. Chocolatier rather than a bread bakery."
+      }
+    }
+  },
   "Koh Samui, Thailand": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-16",

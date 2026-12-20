@@ -6875,7 +6875,7 @@ window.HB_DATA = window.HB_DATA || {};
       dek: "Fix your Alhambra slot first, then plan the cathedral quarter and the Albaicín around the Monday and Sunday closures.",
       intro: [
         "The Alhambra shapes most visits to Granada, and its own site sets out the rules. In the winter period, from 15 October to 31 March, daytime visits run every day from 08:30 to 18:00, and evening visits run on Friday and Saturday from 20:00 to 21:30. You must enter the Nasrid Palaces at the time printed on your ticket, and the Patronato recommends buying early because demand is high. Children under 12 go free, but their tickets must be bought at the same time as everyone else's. The site closes only on 25 December and 1 January.",
-        "In the centre, the Cathedral and the Capilla Real stand side by side, and both sites ask you to confirm hours before you go. The Capilla Real opens daily except Good Friday, 25 December and 1 January. On the same street, the Palacio de la Madraza is open Monday to Friday from 09:00 to 21:00, and its exhibition on Arab and Islamic scientific heritage, La casa de la ciencia, runs until 22 December 2026. Near the Alhambra, Fundación Rodríguez-Acosta sells timed tickets, asks you to leave large bags at reception and does not allow photography indoors.",
+        "In the centre, the Cathedral and the Capilla Real stand side by side, and both sites ask you to confirm hours before you go. The Capilla Real opens daily except Good Friday, 25 December and 1 January. On the same street, the Palacio de la Madraza is open Monday to Friday from 09:00 to 21:00. Near the Alhambra, Fundación Rodríguez-Acosta sells timed tickets, asks you to leave large bags at reception and does not allow photography indoors.",
         "In Sacromonte, the Museo Cuevas del Sacromonte keeps winter hours from 26 October, opening every day from 10:00 to 18:00, with general entry at 6 euros. Hammam Al Ándalus on Calle Santa Ana requires advance booking and a swimsuit, and its sessions last 90 minutes including massage time. For flamenco, Jardines de Zoraya in the Albaicín stages shows at 18:00, 20:00 and 22:30, and children under seven go free. Cueva de la Rocío on Camino del Sacromonte offers shows with a drink or with dinner. If you are travelling with children, Parque de las Ciencias is closed on Mondays.",
         "Plan your meals around closing days. Carmen de San Miguel and Mirador de Morayma close on Sundays and Mondays, Chikito closes on Wednesdays, and Damasqueros serves only lunch on Sundays and closes on Mondays. Restaurante El Agua in the Albaicín serves lunch and dinner every day, and Los Manueles on Reyes Católicos keeps its kitchen open from noon to midnight. For mornings, Café Futbol opens at 08:00, Despiertoo has cafés on Calle Jáudenes and Gran Vía, and Malamiga bakes sourdough and croissants. B-Heaven, the rooftop at Barceló Carmen, serves cocktails from 15:00 to 21:00."
       ],
@@ -7622,7 +7622,7 @@ window.HB_DATA = window.HB_DATA || {};
       dek: "Plan around the Monday closures at Akshardham and KNMA, start early in the gardens, and book hotel dining rooms ahead for the evening.",
       intro: [
         "This Delhi guide is built around places whose own websites you can check before you go. Swaminarayan Akshardham on NH 24 is open Tuesday to Sunday, with first entry at 10:00 am and last entry at 6:30 pm, and it is closed every Monday. Mandir entry and darshan are free, while the three exhibitions cost ₹260 for adults. Security is strict: phones, cameras, bags and food are not allowed, so you leave them in the free cloakroom, and your clothing must cover your upper arms and reach below the knee.",
-        "For art, the Kiran Nadar Museum of Art in DLF South Court Mall, Saket, is free, open Tuesday to Sunday from 11:00 AM to 8:00 PM and closed on Mondays. You register at reception, and large bags stay there. Two exhibitions, Inheritors of Earth and In-Rhythm, which pairs Bice Lazzari and Nasreen Mohamedi, run from 9 September to 22 December 2026. At Rashtrapati Bhavan, the visit website lists working hours of Tuesday to Sunday, 9:00 to 16:00, and notes that Museum Phase II remains closed until further notice.",
+        "For art, the Kiran Nadar Museum of Art in DLF South Court Mall, Saket, is free, open Tuesday to Sunday from 11:00 AM to 8:00 PM and closed on Mondays. You register at reception, and large bags stay there. At Rashtrapati Bhavan, the visit website lists working hours of Tuesday to Sunday, 9:00 to 16:00, and notes that Museum Phase II remains closed until further notice.",
         "Green space is easy to fit in. Sunder Nursery in Nizamuddin opens from 7am to 10pm, seven days a week, with last entry at 9:00 pm, though its Garden House, Museum and Restaurant blocks are under construction and not accessible. NDMC lists Lodhi Garden on Lodhi Road as closing at 8.00 PM. For breakfast, The Qube at The Leela Palace runs a buffet from 6:30 am to 10:30 am, and 1911 Restaurant at The Imperial opens at 6:30am. Third Wave Coffee at DLF Midtown Plaza serves from 9:30 AM daily.",
         "Evenings centre on hotel dining rooms and bars. Bukhara and Dum Pukht at ITC Maurya serve lunch from 12:30 and dinner from 19:00, and Dum Pukht admits children above the age of 8 at dinner. Jamavar at The Leela Palace recommends booking ahead, while Dhilli at The Oberoi does not allow children under 13 after 9:00 pm. For drinks, The Library Bar admits only patrons over 25, and Cirrus 9 lets under-25s in until 8.00 pm, with full-length trousers and closed shoes required for men."
       ],
@@ -21679,7 +21679,7 @@ window.HB_DATA = window.HB_DATA || {};
       dek: "Plan Mondays with care: several major museums close that day, while the Atomium opens daily and the bars run late.",
       intro: [
         "Brussels rewards a plan built around opening days. The Atomium at Place de l'Atomium opens every day from 10 am to 6 pm, with last entry at 5:30 pm, but its upper-sphere Panorama level is temporarily inaccessible and tickets are, exceptionally, sold only at the on-site ticket office. It also closes for annual maintenance from 18 January to 5 February 2027. In the centre, the Magritte Museum on Place Royale and the Comics Art Museum on Rue des Sables both close on Mondays, although the comics museum opens on most Mondays in July and August.",
-        "Several current exhibitions run well into 2027. The Comics Art Museum has Mangatopia until 17 May 2027 and Lucky Luke rides again! until 12 September 2027. At the Art & History Museum in Cinquantenaire Park, Inuit – Impressions of the Canadian Far North runs until 18 April 2027, while the Antiquities wing is closed for renovation. The Museum of Natural Sciences shows Animazing until 29 August 2027, and Train World in Schaerbeek has Fashion & Trains until the same date, with last admission at 3:30 pm. Nearby Autoworld opens 75 Years of Ferrari in Belgium on 19 December 2026, running to 28 February 2027.",
+        "Several current exhibitions run well into 2027. The Comics Art Museum has Mangatopia until 17 May 2027 and Lucky Luke rides again! until 12 September 2027. At the Art & History Museum in Cinquantenaire Park, Inuit – Impressions of the Canadian Far North runs until 18 April 2027, while the Antiquities wing is closed for renovation. The Museum of Natural Sciences shows Animazing until 29 August 2027, and Train World in Schaerbeek has Fashion & Trains until the same date, with last admission at 3:30 pm. Nearby Autoworld shows 75 Years of Ferrari in Belgium until 28 February 2027.",
         "For something sweet, Maison Dandoy's shop at Rue au Beurre 31 lists daily hours of 10 am to 9 pm, and Wittamer on Place du Grand Sablon says it is open seven days a week, with hours varying by shop. Le Pain Quotidien on Rue des Sablons opens at 8 am every day, and MOK Coffee on Rue Antoine Dansaert opens at 8 am on weekdays. For lunch, the Noordzee Mer du Nord fish bar on Sint-Katelijnestraat serves from 11 am Tuesday to Sunday. Les Brigittines on Place de la Chapelle opens Monday to Friday only and closes on public holidays.",
         "Evenings can run late. L'Archiduc on Rue Antoine Dansaert opens every day from 4 pm to 5 am, with jazz sets on Saturday and Sunday from 5 pm, though it closes on Christmas Eve. À la Mort Subite is open Monday to Saturday from 11 am to midnight and lists Sunday as closed. Aux Armes de Bruxelles on Rue des Bouchers serves from noon daily except Monday, when it opens at 6 pm, and it is closed on the evening of 31 December. To see where lambic is made, Brasserie Cantillon on Rue Gheude closes on Wednesdays, Sundays and public holidays."
       ],
@@ -21916,7 +21916,7 @@ window.HB_DATA = window.HB_DATA || {};
         ],
         [
           "Before booking",
-          "Palace Restaurant serves dinner Wednesday to Saturday and closes after lunch on 19 December 2026 until 7 January 2027, while Restaurant Olo books parties of up to six online."
+          "Palace Restaurant is closed until 7 January 2027 and otherwise serves dinner Wednesday to Saturday, while Restaurant Olo books parties of up to six online."
         ]
       ],
       trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 11, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
@@ -25179,6 +25179,114 @@ window.HB_DATA = window.HB_DATA || {};
         ]
       ],
       trust: "All 31 distinct recommendations in this guide were checked against their operators' own websites on December 16, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
+  // Avignon, France: source review of 2026-12-18 (docs/content-research/avignon-2026-12-18.md).
+  {
+    const cityKey = "Avignon, France";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Palais des Papes","Pont d'Avignon (Pont Saint-Bénezet)","Musée du Petit Palais","Parc du Rocher des Doms"],
+      bestFirstTimers: ["Palais des Papes","Pont d'Avignon (Pont Saint-Bénezet)","Musée Calvet","Grands Bateaux de Provence (Mireio)"],
+      bestRestaurants: ["L'Agape","Hiély-Lucullus","Bibendum","Italie Là-Bas-Ré"],
+      bestBudget: ["Musée Lapidaire","Palais du Roure","Marché du Centre-Ville (place des Carmes)","Parc du Rocher des Doms"],
+      bestLuxury: ["La Mirande","La Vieille Fontaine (Hôtel d'Europe)","Collection Lambert"],
+      bestCouples: ["Opéra Grand Avignon","La Mirande","Grands Bateaux de Provence (Mireio)","Chartreuse de Villeneuve-lez-Avignon"],
+      bestKids: ["Parc du Rocher des Doms","Fort Saint-André","Utopia Manutention","Pont d'Avignon (Pont Saint-Bénezet)"],
+      bestSolo: ["Musée Angladon","Musée Louis Vouland","Utopia Manutention","Collection Lambert"],
+      bestUnique: ["Chartreuse de Villeneuve-lez-Avignon","Fort Saint-André","Marché aux puces des Carmes","Palais du Roure"],
+      bestBreakfast: ["Brunch Coffee","Bar de l'Hôtel d'Europe"],
+      bestLunch: ["L'Agape","Italie Là-Bas-Ré","Bibendum","Brunch Coffee"],
+      bestDinner: ["Hiély-Lucullus","La Vieille Fontaine (Hôtel d'Europe)","La Mirande","L'Agape"],
+      bestCocktails: ["Baryum 56","Bibendum","Bar de l'Hôtel d'Europe"],
+      bestBakeries: ["Aline Géhant Chocolatier","Bar de l'Hôtel d'Europe"],
+      bestCoffee: ["Brunch Coffee","Collection Lambert","Bar de l'Hôtel d'Europe"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Palais des Papes": "Palais des Papes Place du Palais des Papes Avignon",
+      "Pont d'Avignon (Pont Saint-Bénezet)": "Pont Saint-Bénezet Boulevard du Rhône Avignon",
+      "Musée du Petit Palais": "Musée du Petit Palais Place du Palais des Papes Avignon",
+      "Parc du Rocher des Doms": "Parc du Rocher des Doms Place du Palais Avignon",
+      "Musée Calvet": "Musée Calvet 65 rue Joseph Vernet Avignon",
+      "Grands Bateaux de Provence (Mireio)": "Grands Bateaux de Provence Mireio Allée de l'Oulle Avignon",
+      "L'Agape": "L'Agape 21 Place des Corps-Saints Avignon",
+      "Hiély-Lucullus": "Hiély-Lucullus 5 rue de la République Avignon",
+      "Bibendum": "Bibendum 83 rue Joseph Vernet Avignon",
+      "Italie Là-Bas-Ré": "Italie Là-Bas-Ré 5 rue Violette Avignon",
+      "Musée Lapidaire": "Musée Lapidaire 27 rue de la République Avignon",
+      "Palais du Roure": "Palais du Roure 3 rue Collège du Roure Avignon",
+      "Marché du Centre-Ville (place des Carmes)": "Marché Place des Carmes Avignon",
+      "La Mirande": "La Mirande 4 place de l'Amirande Avignon",
+      "La Vieille Fontaine (Hôtel d'Europe)": "La Vieille Fontaine Hôtel d'Europe 12 Place Crillon Avignon",
+      "Collection Lambert": "Collection Lambert 5 rue Violette Avignon",
+      "Opéra Grand Avignon": "Opéra Grand Avignon Place de l'Horloge Avignon",
+      "Chartreuse de Villeneuve-lez-Avignon": "Chartreuse rue de l'Amelier Villeneuve-lez-Avignon",
+      "Fort Saint-André": "Fort Saint-André 57A rue Montée du Fort Villeneuve-lez-Avignon",
+      "Utopia Manutention": "Utopia Manutention 4 rue des Escaliers Sainte-Anne Avignon",
+      "Musée Angladon": "Musée Angladon 5 rue Laboureur Avignon",
+      "Musée Louis Vouland": "Musée Louis Vouland 17 rue Victor Hugo Avignon",
+      "Marché aux puces des Carmes": "Marché aux puces Place des Carmes Avignon",
+      "Brunch Coffee": "Brunch Coffee 6 rue Mignard Avignon",
+      "Bar de l'Hôtel d'Europe": "Hôtel d'Europe bar 12 Place Crillon Avignon",
+      "Baryum 56": "Baryum 56 21 rue des Trois Faucons Avignon",
+      "Aline Géhant Chocolatier": "Aline Géhant Chocolatier 15 rue des Trois Faucons Avignon"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Avignon" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Papal monuments, free city museums and a fort and charterhouse across the Rhône, with brunch, dinners, cocktail bars and a chocolatier checked against their own or the city's websites.";
+    cityGuide.highlights = ["Palais des Papes","Pont d'Avignon (Pont Saint-Bénezet)","Musée du Petit Palais","Parc du Rocher des Doms"];
+    cityGuide.tip = "The Palais des Papes and the Pont d'Avignon open every day of the year, but the Musée du Petit Palais, Musée Calvet, Musée Lapidaire and Palais du Roure close on Mondays, so keep Monday for the palace and bridge.";
+    data.destinationFacts[cityKey] = "The Palais des Papes and the Pont d'Avignon open every day of the year, but the Musée du Petit Palais, Musée Calvet, Musée Lapidaire and Palais du Roure close on Mondays, so keep Monday for the palace and bridge.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Papal monuments, free city museums and a fort and charterhouse across the Rhône, with brunch, dinners, cocktail bars and a chocolatier checked against their own or the city's websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays at city museums",
+        "copy": "The Musée du Petit Palais, Musée Calvet, Musée Lapidaire and Palais du Roure close on Mondays, 1 January and 25 December. The Palais des Papes and the Pont d'Avignon say they are open every day of the year."
+      },
+      {
+        "label": "Tickets",
+        "value": "Duo ticket over two days",
+        "copy": "The Palais des Papes and Pont d'Avignon duo ticket is valid from the day of purchase until the next day, with one entry per site. The Musée du Petit Palais, Musée Calvet, Musée Lapidaire and Palais du Roure are free."
+      },
+      {
+        "label": "Booking",
+        "value": "Recommended, card to hold a table",
+        "copy": "Booking the Palais des Papes is recommended but not required, and pre-booked visitors still pass bag checks. La Vieille Fontaine at the Hôtel d'Europe requires a credit card to secure each reservation."
+      },
+      {
+        "label": "Bags and rules",
+        "value": "No cloakrooms across the river",
+        "copy": "Fort Saint-André has no cloakroom and does not allow backpacks or suitcases inside, and the Chartreuse checks bags with no cloakroom for bags, coats or strollers. Animals are not allowed in the Parc du Rocher des Doms."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Pair the daily-open Palais des Papes and Pont d'Avignon with the free city museums from Tuesday to Sunday, and book dinner tables ahead.",
+      intro: [
+        "Avignon's walled centre is compact enough to walk, and this guide starts at the Palais des Papes, which its own site says is open every day of the year. A transformation of the palace began on 1 May 2026, with works continuing until spring 2027 and some rooms opening to the public for the first time. A duo ticket with the Pont d'Avignon (Pont Saint-Bénezet) is valid from the day of purchase until the next day, with one entry per site. Booking is recommended but not required, and pre-booked visitors still pass bag checks.",
+        "The city runs several free museums: the Musée du Petit Palais beside the palace, the Musée Calvet on rue Joseph Vernet, the Musée Lapidaire on rue de la République and the Palais du Roure. All four close on Mondays, as well as on 1 January and 25 December. The Musée Calvet reopened on 8 December 2026 after a temporary closure to care for its collections and spaces. For smaller collections, the Musée Angladon opens Tuesday to Saturday afternoons, and the Collection Lambert opens Wednesday to Sunday from September to June.",
+        "Across the Rhône in Villeneuve-lez-Avignon, the Chartreuse is showing La materia cuentera from 9 October 2026 to 21 February 2027; it closes on Mondays and for an annual break from 4 to 18 January 2027. The nearby Fort Saint-André is free for under-18s, and its rules bar backpacks and suitcases, with no cloakroom and about 200 steps on uneven ground. Back in town, the Parc du Rocher des Doms opens at 7:30 year-round and has two play areas and a viewing esplanade over the Rhône valley.",
+        "For meals, L'Agape on place des Corps-Saints serves lunch and dinner Tuesday to Saturday, and La Vieille Fontaine at the Hôtel d'Europe asks for a credit card to secure each reservation. Hiély-Lucullus on rue de la République lists dinner Tuesday to Saturday. Bibendum on rue Joseph Vernet pairs a restaurant open seven days a week with the BBD Club cocktail bar, while Baryum 56 on rue des Trois Faucons opens from 17:00, Tuesday to Saturday. Brunch Coffee on rue Mignard opens daily from 09:30."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Palais des Papes and Pont d'Avignon, which open every day, and save the free city museums for Tuesday to Sunday, since they close on Mondays."
+        ],
+        [
+          "A slower morning",
+          "Brunch Coffee on rue Mignard opens daily from 09:30, and the Parc du Rocher des Doms opens at 7:30 year-round for a walk above the Rhône."
+        ],
+        [
+          "Before booking",
+          "Reserve L'Agape or La Vieille Fontaine ahead (the latter needs a credit card to hold a table), and note the Chartreuse closes for its annual break from 4 to 18 January 2027."
+        ]
+      ],
+      trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 18, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
 })();
