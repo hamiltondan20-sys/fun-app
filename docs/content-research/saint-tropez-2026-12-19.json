@@ -1,0 +1,830 @@
+{
+  "city": "Saint-Tropez, France",
+  "checkedOn": "2026-12-19",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Musée de la Citadelle",
+      "kind": "museum",
+      "url": "https://www.saint-tropez.fr/culture/citadelle/",
+      "sourceType": "official public operator (Ville de Saint-Tropez)",
+      "address": "1, montée de la citadelle – 83990 Saint-Tropez",
+      "operatingEvidence": "City page carries a dated 2026 notice: \"Fermeture exceptionnelle de la Citadelle et du musée à 17h au lieu de 18h30 les 17 et 18 juillet 2026\"; full price \"5 €\", free under 12.",
+      "hours": "Every day; 1 October to 31 March 10h–17h30, 1 April to 30 September 10h–18h30; last entry 30 minutes before closing. Closed \"01/05 • 17/05 • 11/11 • 25/12 • 01/01\".",
+      "confidence": "high"
+    },
+    {
+      "name": "Musée de l'Annonciade",
+      "kind": "museum",
+      "url": "https://www.saint-tropez.fr/culture/musee-de-lannonciade/",
+      "sourceType": "official public operator (Ville de Saint-Tropez)",
+      "address": "2, place Georges Grammont – 83990 Saint-Tropez",
+      "operatingEvidence": "City page lists 2026 notice \"Fermeture exceptionnelle le samedi 11 juillet 2026 à 18h\" and says several works are \"confiées à des centres spécialisés pour étude et restauration\" ahead of a planned rehabilitation (no closure date given).",
+      "hours": "January, February, March, November, December: \"Du mardi au Dimanche de 10h à 17h\"; April to June: Tuesday to Sunday 10h–18h; July, August, September: \"Tous les jours de 10h à 19h\". Closed 1 January, 15 January to 10 February, 1 May, 17 May, 15 to 30 November, 25 December.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Musée de la Gendarmerie et du Cinéma",
+      "kind": "museum",
+      "url": "https://www.saint-tropez.fr/fr/fiche/exposition-de-la-caserne-au-musee-10-ans-deja-7883369",
+      "sourceType": "official public operator (Ville de Saint-Tropez)",
+      "address": "2, place Blanqui – 83990 Saint-Tropez (https://www.saint-tropez.fr/culture/mgc/)",
+      "operatingEvidence": "City listing: \"Du 20/07 au 31/12/2026 tous les jours\", \"Tarif unique : 5 €\". Museum page lists the temporary exhibition \"Et Dieu…créa la femme, 70 ans de légende\" from 16 April 2026 to 7 March 2027.",
+      "hours": "Open every day until 31 December 2026 per the current city listing; daily times for winter appear only on the museum's older \"Horaires 2025\" page (10h–17h from 1 November to 28 February 2026).",
+      "confidence": "high"
+    },
+    {
+      "name": "Cinéma Star",
+      "kind": "landmark",
+      "url": "https://www.saint-tropez.fr/culture/cinemas/",
+      "sourceType": "official public operator (Ville de Saint-Tropez)",
+      "address": "3, traverse de la gendarmerie, 83990 Saint-Tropez",
+      "operatingEvidence": "City page: \"Le cinéma sera fermé du 29 juillet au 18 août 2026 inclus. Reprise mercredi 19 août.\" Showtimes are published on Allociné.",
+      "hours": "not published (showtimes only)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bibliothèque Municipale Jeunesse Charles Vildrac",
+      "kind": "landmark",
+      "url": "https://www.saint-tropez.fr/culture/bibliotheque/",
+      "sourceType": "official public operator (Ville de Saint-Tropez)",
+      "address": "69, rue Gambetta, 83990 Saint-Tropez",
+      "operatingEvidence": "City page publishes term-time and holiday hours and says \"L'entrée et la consultation sur place sont libres et gratuites\"; no dated 2026 item on the page.",
+      "hours": "Term time: Monday 16h–18h; Tuesday and Wednesday 10h–12h30 and 14h–18h; Friday 16h–18h; Saturday 10h–12h30. Closed Thursdays, Sundays and public holidays.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Les Bateaux Verts",
+      "kind": "scenic",
+      "url": "https://www.bateauxverts.com/wp-content/uploads/2026/11/max-trop-hiver1.pdf",
+      "sourceType": "operator's own site",
+      "address": "Saint-Tropez arrival: \"arrivée dans le Vieux Port\" (operator office: 14 Quai Léon Condroyer, 83120 Sainte-Maxime)",
+      "operatingEvidence": "Winter timetable PDF uploaded November 2026 covers 1 November 2026 to 2 January 2027 with \"TARIFS 2026\"; homepage says the Sainte-Maxime ⇄ Saint-Tropez shuttle runs \"toute l'année 7J/7\" and \"fonctionne tout l'hiver\".",
+      "hours": "Timetabled departures (about 20 minutes per crossing); some departures do not run on weekends or Sundays.",
+      "confidence": "high"
+    },
+    {
+      "name": "Sénéquier",
+      "kind": "cafe",
+      "url": "https://www.senequier.com/patisserie/",
+      "sourceType": "operator's own site",
+      "address": "29 Quai Jean Jaurès, 83990 Saint-Tropez",
+      "operatingEvidence": "Current menu and pâtisserie pages list nougat (house specialty), Tarte Tropézienne and rum baba, with daily hours; images uploaded March to June 2026.",
+      "hours": "\"Tous les jours : de 08h00 à 01h00\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café de Paris",
+      "kind": "cafe",
+      "url": "https://www.cafedeparis.fr/",
+      "sourceType": "operator's own site",
+      "address": "25 QUAI DE SUFFREN - ST-TROPEZ",
+      "operatingEvidence": "Site lists services from breakfast (7–11am) to night (10pm–1am), food, drinks and wine menus, and \"les cocktails sur mesure d'Alex\"; no closure notice.",
+      "hours": "\"All days Long 7.00 - 01.00 • 7/7\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Le Girelier",
+      "kind": "meal",
+      "url": "https://www.legirelier.fr/",
+      "sourceType": "operator's own site",
+      "address": "Quai Jean Jaurès - 83990 Saint-Tropez",
+      "operatingEvidence": "Site links a Christmas menu and a New Year's Eve menu PDF dated \"31.12.2026 | 21H00\"; seafood cooking including bouillabaisse \"servie avec des poissons nobles\"; online booking.",
+      "hours": "\"Nous sommes ouverts de 12h00 à 23h00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "La Ponche",
+      "kind": "meal",
+      "url": "https://www.laponche.com/restaurant-bar-saint-germain-des-pres-la-ponche",
+      "sourceType": "operator's own site",
+      "address": "5 Rue des Remparts, 83990 Saint-Tropez",
+      "operatingEvidence": "Hotel offer valid \"entre le 16 octobre 2026 et le 29 décembre 2026\"; restaurant page lists dinner \"Ouvert du mardi au samedi\", breakfast and bar hours, and a Zenchef table booking link. Bar has \"une vaste cheminée\".",
+      "hours": "Dinner Tuesday to Saturday 19h00–21h30; breakfast 7h30–11h00; bar 10h00–22h00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Odette (Hôtel des Lices)",
+      "kind": "meal",
+      "url": "https://www.hoteldeslices.com/fr/restaurant",
+      "sourceType": "operator's own site",
+      "address": "10 Avenue Augustin Grangeon, 83990 Saint-Tropez",
+      "operatingEvidence": "Restaurant page links lunch and dinner menus and a \"Menu du 31/12\" (file named menu_31.12.26), indicating current service.",
+      "hours": "not published on the site's own text (an embedded social-media caption was not used)",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Strand (AREV St. Tropez)",
+      "kind": "meal",
+      "url": "https://www.arevcollection.com/dine-sip",
+      "sourceType": "operator's own site",
+      "address": "8 Chemin des Vendanges, 83990 Saint-Tropez",
+      "operatingEvidence": "Homepage says \"Open all year round\" and promotes the festive season (\"Come for Christmas. Stay for New Year.\"); The Strand runs a Sunday Brunch \"with a generous sweet and savoury buffet, live music\"; Book a Table via Zenchef.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Q's Bar (AREV St. Tropez)",
+      "kind": "bar",
+      "url": "https://www.arevcollection.com/dine-sip/q-s-bar",
+      "sourceType": "operator's own site",
+      "address": "8 Chemin des Vendanges, 83990 Saint-Tropez",
+      "operatingEvidence": "Bar page links a winter menu and festive offers; described as \"the perfect spot for a morning mimosa, an evening nightcap\", with mixologists, rare whisky and a cigar display.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Pâtisserie Cyril Lignac (Saint-Tropez Village)",
+      "kind": "bakery",
+      "url": "https://lapatisseriecyrillignac.com/fr/boutiques",
+      "sourceType": "operator's own site",
+      "address": "1 rue de l'Annonciade 83990 Saint-Tropez",
+      "operatingEvidence": "Boutiques page lists current holiday-period hours and \"Fermeture exceptionnelle le 25 décembre\"; chocolates available by Click & Collect in the Saint-Tropez shops.",
+      "hours": "\"Lundi à dimanche de 8h à 19h\"",
+      "confidence": "high"
+    },
+    {
+      "name": "La Pâtisserie Cyril Lignac (Route des Plages)",
+      "kind": "bakery",
+      "url": "https://lapatisseriecyrillignac.com/fr/boutiques",
+      "sourceType": "operator's own site",
+      "address": "66 Route des Plages 83990 Saint-Tropez",
+      "operatingEvidence": "Boutiques page lists regular hours plus current holiday-period hours for this shop.",
+      "hours": "\"Lundi à dimanche de 7h à 19h\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Glacé Cyril Lignac",
+      "kind": "cafe",
+      "url": "https://lapatisseriecyrillignac.com/fr/boutiques",
+      "sourceType": "operator's own site",
+      "address": "2 rue Georges Clémenceau 83990 Saint-Tropez",
+      "operatingEvidence": "Boutiques page lists regular hours plus current holiday-period hours for the ice-cream shop.",
+      "hours": "\"Lundi à vendredi 11h à 18h\"; \"Samedi à dimanche de 11h à 19h\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Tarte Tropézienne (Route des Plages)",
+      "kind": "bakery",
+      "url": "https://www.latartetropezienne.fr/fr/blog/route-des-plages-notre-nouvelle-adresse-a-saint-tropez-n30",
+      "sourceType": "operator's own site",
+      "address": "30-36 Route des Plages, Saint-Tropez",
+      "operatingEvidence": "News post dated 26/10/2026 says the new Saint-Tropez address was inaugurated on Thursday 6 August 2026; site sells a \"Collection des Fêtes 2026\" with some items \"DISPONIBLE UNIQUEMENT EN BOUTIQUE\".",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Maison des Papillons",
+      "reason": "Seasonal: city page publishes hours only from 15 March to 2 November and lists a winter closure (\"3 Novembre 2025 au 7 Février 2026\"); no winter opening stated, so treated as closed now.",
+      "url": "https://www.saint-tropez.fr/culture/maison-des-papillons/"
+    },
+    {
+      "name": "Chapelle Sainte-Anne",
+      "reason": "City listing page returned 404; city search result indicates 2026 opening only from 4 April to 1 November (seasonal, closed now).",
+      "url": "https://www.saint-tropez.fr/fr/fiche/chapelle-sainte-anne-ouverture-au-public-7386965/"
+    },
+    {
+      "name": "Hôtel Byblos",
+      "reason": "Own site: \"The Byblos has closed for the winter season\"; reopens 22 April 2027.",
+      "url": "https://www.byblos.com/en/"
+    },
+    {
+      "name": "Hôtel de Paris Saint-Tropez (Les Toits, Pationata, L'Atrium)",
+      "reason": "Own site: restaurants and bars closed for winter, \"welcoming you back in 2027\".",
+      "url": "https://hoteldeparis-sainttropez.com/en/restaurants-bars/"
+    },
+    {
+      "name": "Cheval Blanc St-Tropez (La Vague d'Or)",
+      "reason": "Site refused automated reading (HTTP 403); not bypassed.",
+      "url": "https://www.chevalblanc.com/en/maison/st-tropez/"
+    },
+    {
+      "name": "Bar du Port",
+      "reason": "Certificate error on official site (hostname mismatch); not bypassed.",
+      "url": "https://www.barduport.com/"
+    },
+    {
+      "name": "Le Café (Place des Lices)",
+      "reason": "Own site gives only \"Place des Lices\" without a street number, gives conflicting opening days and says it opens only \"pendant sa période d'ouverture\" without dates.",
+      "url": "https://www.lecafe.fr/saint-tropez-restaurant"
+    },
+    {
+      "name": "Le Clémenceau",
+      "reason": "Only a city news item (11 December 2026) about buying the building; no address or operating details on an official page.",
+      "url": "https://www.saint-tropez.fr/la-ville-de-saint-tropez-va-acquerir-les-murs-du-clemenceau-pour-preserver-la-vie-locale/"
+    },
+    {
+      "name": "Marché de la Place des Lices",
+      "reason": "Only 2020-era city pages found; no current official schedule.",
+      "url": "https://www.saint-tropez.fr/le-2-juin-ouverture-du-marche-forain-aux-commerces-non-alimentaires/"
+    },
+    {
+      "name": "Marché aux poissons",
+      "reason": "Only a 2020 city article found; no current official schedule or exact address.",
+      "url": "https://www.saint-tropez.fr/pour-noel-consommons-local/"
+    },
+    {
+      "name": "Église Notre-Dame de l'Assomption",
+      "reason": "City pages (December 2026 concerts) give no address or visiting hours; heritage-days page returned 404.",
+      "url": "https://www.saint-tropez.fr/le-sacre-musique-festival-fait-rayonner-leglise-notre-dame-de-lassomption-de-saint-tropez/"
+    },
+    {
+      "name": "Sentier du littoral",
+      "reason": "Latest city page found is from July 2024; no current notice or exact starting point.",
+      "url": "https://www.saint-tropez.fr/fin-des-travaux-de-la-passerelle-des-canebiers/"
+    },
+    {
+      "name": "Crèche provençale (Lavoir Vasserot)",
+      "reason": "Temporary Christmas display (until 10 January 2027); city page gives no address.",
+      "url": "https://www.saint-tropez.fr/la-creche-provencale-sest-installee-au-lavoir-vasserot/"
+    },
+    {
+      "name": "La Forêt enchantée (salle Jean-Despas)",
+      "reason": "Temporary exhibition ending 3 January 2027 (within two weeks); no venue address on page.",
+      "url": "https://www.saint-tropez.fr/lexposition-la-foret-enchantee-transforme-la-salle-jean-despas-pour-noel/"
+    },
+    {
+      "name": "Marché de Noël de l'AGDA",
+      "reason": "Event ends 20 December 2026; too short-lived.",
+      "url": "https://www.saint-tropez.fr/fr/fiche/le-marche-de-noel-de-l-agda-8040346"
+    },
+    {
+      "name": "Pearl Beach",
+      "reason": "Own site says \"Ouvert à l'année\" but shows no 2026 content or hours.",
+      "url": "https://www.thepearlbeach.com/"
+    },
+    {
+      "name": "Hôtel Le Sube (bar)",
+      "reason": "Own site gives no hours, season or current menu; only a © 2026 footer.",
+      "url": "https://hotelsube.com/fr/"
+    },
+    {
+      "name": "Hôtel Les Palmiers",
+      "reason": "Own site shows no 2026 content or season dates.",
+      "url": "https://www.hotel-les-palmiers.com/"
+    },
+    {
+      "name": "Pastis Hôtel",
+      "reason": "Homepage gives no address or season; access page returned 404.",
+      "url": "https://www.pastis-st-tropez.com/"
+    },
+    {
+      "name": "African Queen",
+      "reason": "Own site gives no Saint-Tropez address, hours or dated content.",
+      "url": "https://www.africanqueen-restaurant.com/saint-tropez/"
+    },
+    {
+      "name": "La Table du Marché (Christophe Leroy)",
+      "reason": "Official site failed to resolve (DNS error); fetch failure, not evidence of closure.",
+      "url": "https://www.christophe-leroy.com/"
+    },
+    {
+      "name": "Auberge des Maures",
+      "reason": "Official site timed out; fetch failure, not evidence of closure.",
+      "url": "https://www.aubergedesmaures.fr/"
+    },
+    {
+      "name": "Leï Mouscardins",
+      "reason": "Official site failed to resolve (DNS error); fetch failure, not evidence of closure.",
+      "url": "https://www.leimouscardins.com/"
+    },
+    {
+      "name": "La Bastide de Saint-Tropez",
+      "reason": "Official site failed to resolve (DNS error); fetch failure, not evidence of closure.",
+      "url": "https://www.labastidedesainttropez.com/"
+    },
+    {
+      "name": "La Tarte Tropézienne (Place des Lices) / La Table Tropézienne",
+      "reason": "Official boutique finder showed only placeholder entries; no address published on an official page read.",
+      "url": "https://boutiques.latartetropezienne.fr/"
+    },
+    {
+      "name": "Saint-Tropez beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A water-based outing near Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Saint-Tropez shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or coastal outing near Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset view by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from France",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Saint-Tropez beach or shoreline day and A water-based outing near Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Saint-Tropez beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A water-based outing near Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in France",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Saint-Tropez beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Saint-Tropez beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Saint-Tropez beach or shoreline day and A water-based outing near Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from France near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Saint-Tropez beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Saint-Tropez",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Musée de la Citadelle",
+        "Musée de l'Annonciade",
+        "Musée de la Gendarmerie et du Cinéma",
+        "Les Bateaux Verts"
+      ],
+      "bestFirstTimers": [
+        "Musée de la Citadelle",
+        "Sénéquier",
+        "Les Bateaux Verts",
+        "Musée de l'Annonciade"
+      ],
+      "bestRestaurants": [
+        "Le Girelier",
+        "La Ponche",
+        "The Strand (AREV St. Tropez)",
+        "Odette (Hôtel des Lices)"
+      ],
+      "bestBudget": [
+        "Cinéma Star",
+        "Bibliothèque Municipale Jeunesse Charles Vildrac",
+        "Glacé Cyril Lignac",
+        "La Tarte Tropézienne (Route des Plages)"
+      ],
+      "bestLuxury": [
+        "The Strand (AREV St. Tropez)",
+        "Q's Bar (AREV St. Tropez)",
+        "Le Girelier",
+        "La Ponche"
+      ],
+      "bestCouples": [
+        "La Ponche",
+        "Odette (Hôtel des Lices)",
+        "Q's Bar (AREV St. Tropez)",
+        "Le Girelier"
+      ],
+      "bestKids": [
+        "Musée de la Gendarmerie et du Cinéma",
+        "Musée de la Citadelle",
+        "Bibliothèque Municipale Jeunesse Charles Vildrac",
+        "Glacé Cyril Lignac"
+      ],
+      "bestSolo": [
+        "Musée de l'Annonciade",
+        "Cinéma Star",
+        "Sénéquier",
+        "Les Bateaux Verts"
+      ],
+      "bestUnique": [
+        "Musée de la Gendarmerie et du Cinéma",
+        "Les Bateaux Verts",
+        "Cinéma Star",
+        "La Tarte Tropézienne (Route des Plages)"
+      ],
+      "bestBreakfast": [
+        "La Ponche",
+        "Café de Paris",
+        "La Pâtisserie Cyril Lignac (Saint-Tropez Village)",
+        "Sénéquier"
+      ],
+      "bestLunch": [
+        "Café de Paris",
+        "Le Girelier",
+        "The Strand (AREV St. Tropez)",
+        "Sénéquier"
+      ],
+      "bestDinner": [
+        "Le Girelier",
+        "La Ponche",
+        "Odette (Hôtel des Lices)",
+        "Café de Paris"
+      ],
+      "bestCocktails": [
+        "Q's Bar (AREV St. Tropez)",
+        "Café de Paris",
+        "La Ponche",
+        "Sénéquier"
+      ],
+      "bestBakeries": [
+        "La Pâtisserie Cyril Lignac (Saint-Tropez Village)",
+        "La Pâtisserie Cyril Lignac (Route des Plages)",
+        "La Tarte Tropézienne (Route des Plages)",
+        "Sénéquier"
+      ],
+      "bestCoffee": [
+        "Sénéquier",
+        "Café de Paris",
+        "La Pâtisserie Cyril Lignac (Saint-Tropez Village)",
+        "La Pâtisserie Cyril Lignac (Route des Plages)"
+      ]
+    },
+    "queries": {
+      "Musée de la Citadelle": "Musée de la Citadelle 1 montée de la citadelle Saint-Tropez",
+      "Musée de l'Annonciade": "Musée de l'Annonciade 2 place Georges Grammont Saint-Tropez",
+      "Musée de la Gendarmerie et du Cinéma": "Musée de la Gendarmerie et du Cinéma 2 place Blanqui Saint-Tropez",
+      "Cinéma Star": "Cinéma Star 3 traverse de la gendarmerie Saint-Tropez",
+      "Bibliothèque Municipale Jeunesse Charles Vildrac": "Bibliothèque Municipale Jeunesse Charles Vildrac 69 rue Gambetta Saint-Tropez",
+      "Les Bateaux Verts": "Les Bateaux Verts Vieux Port Saint-Tropez",
+      "Sénéquier": "Sénéquier 29 Quai Jean Jaurès Saint-Tropez",
+      "Café de Paris": "Café de Paris 25 Quai de Suffren Saint-Tropez",
+      "Le Girelier": "Le Girelier Quai Jean Jaurès Saint-Tropez",
+      "La Ponche": "La Ponche 5 Rue des Remparts Saint-Tropez",
+      "Odette (Hôtel des Lices)": "Odette Hôtel des Lices 10 Avenue Augustin Grangeon Saint-Tropez",
+      "The Strand (AREV St. Tropez)": "AREV St. Tropez The Strand 8 Chemin des Vendanges Saint-Tropez",
+      "Q's Bar (AREV St. Tropez)": "AREV St. Tropez Q's Bar 8 Chemin des Vendanges Saint-Tropez",
+      "La Pâtisserie Cyril Lignac (Saint-Tropez Village)": "La Pâtisserie Cyril Lignac 1 rue de l'Annonciade Saint-Tropez",
+      "La Pâtisserie Cyril Lignac (Route des Plages)": "La Pâtisserie Cyril Lignac 66 Route des Plages Saint-Tropez",
+      "Glacé Cyril Lignac": "Glacé Cyril Lignac 2 rue Georges Clémenceau Saint-Tropez",
+      "La Tarte Tropézienne (Route des Plages)": "La Tarte Tropézienne 30-36 Route des Plages Saint-Tropez"
+    },
+    "summary": "Town museums, a year-round boat shuttle, port cafés, dinner tables and pâtisseries open in winter Saint-Tropez, each checked against its own or the city's website.",
+    "highlights": [
+      "Musée de la Citadelle",
+      "Musée de l'Annonciade",
+      "Musée de la Gendarmerie et du Cinéma",
+      "Les Bateaux Verts"
+    ],
+    "tip": "Plan museum days around closing days: the Musée de l'Annonciade is closed on Mondays except in July, August and September, and from 15 January to 10 February, while the Musée de la Citadelle opens every day except 1 January, 1 May, 17 May, 11 November and 25 December.",
+    "toolkit": [
+      {
+        "label": "Winter closures",
+        "value": "Many venues close",
+        "copy": "Many Saint-Tropez venues close for winter: Hôtel Byblos says it has closed for the winter season until 22 April 2027, and the restaurants and bars at Hôtel de Paris are closed until 2027. AREV St. Tropez says it is open all year round, and Les Bateaux Verts say their Sainte-Maxime shuttle runs all winter."
+      },
+      {
+        "label": "Closing days",
+        "value": "Annonciade: Mondays",
+        "copy": "The Musée de l'Annonciade is closed on Mondays except in July, August and September, and from 15 January to 10 February; the Musée de la Citadelle opens every day except 1 January, 1 May, 17 May, 11 November and 25 December. La Ponche serves dinner Tuesday to Saturday only."
+      },
+      {
+        "label": "Tickets",
+        "value": "Museums from 5 €",
+        "copy": "Full price is 5 € at the Musée de la Citadelle and the Musée de la Gendarmerie et du Cinéma, and 5 € or 6 € at the Musée de l'Annonciade, with under-12s free at the Citadelle and the Annonciade. Les Bateaux Verts list a 2026 adult single fare of 9.20 € and a return of 16.30 €."
+      },
+      {
+        "label": "Booking",
+        "value": "Book dinner ahead",
+        "copy": "La Ponche, Le Girelier and The Strand at AREV St. Tropez all take table bookings through their websites. The Bibliothèque Municipale Jeunesse Charles Vildrac is free to enter but closed on Thursdays, Sundays and public holidays."
+      }
+    ],
+    "dek": "In winter, build your days around the town museums and the port, check closing days first, and book dinner ahead, since many venues close for the season.",
+    "intro": [
+      "Saint-Tropez is quieter in winter, and many venues close for the season: Hôtel Byblos says it has closed for the winter and reopens on 22 April 2027, and the restaurants and bars at Hôtel de Paris stay shut until 2027. This guide sticks to places whose own websites, or the city's, show them operating now. The Musée de la Citadelle, at 1 montée de la citadelle, opens every day, from 10h to 17h30 between 1 October and 31 March, and closes on 1 January, 1 May, 17 May, 11 November and 25 December. Full price is 5 €, and under-12s enter free.",
+      "The Musée de l'Annonciade on place Georges Grammont opens Tuesday to Sunday from 10h to 17h in January, February, March, November and December, and closes from 15 January to 10 February and on 25 December. The city notes that several works are away for study and restoration ahead of a planned rehabilitation. At the Musée de la Gendarmerie et du Cinéma, 2 place Blanqui, the exhibition « Et Dieu…créa la femme, 70 ans de légende » runs from 16 April 2026 to 7 March 2027, with a single 5 € ticket.",
+      "For time on the water, Les Bateaux Verts say their Sainte-Maxime to Saint-Tropez shuttle runs all winter, seven days a week, arriving in the Vieux Port after about 20 minutes; the 2026 adult single fare is 9.20 €. On the port, Sénéquier at 29 quai Jean Jaurès lists daily hours of 08h00 to 01h00 and sells its own nougat and Tarte Tropézienne, while Café de Paris at 25 quai de Suffren lists service from 7.00 to 01.00, seven days a week, with custom cocktails. On a wet afternoon, you can catch a film at the city's Cinéma Star on traverse de la gendarmerie.",
+      "For dinner, Le Girelier on quai Jean Jaurès serves seafood, including bouillabaisse, and lists hours of 12h00 to 23h00. La Ponche, at 5 rue des Remparts, serves dinner Tuesday to Saturday and has a bar with a large fireplace. AREV St. Tropez, on chemin des Vendanges, says it is open all year round and hosts a Sunday brunch at The Strand with a buffet and live music. For pastries, La Pâtisserie Cyril Lignac has a village shop at 1 rue de l'Annonciade, and La Tarte Tropézienne opened a new shop at 30-36 route des Plages on 6 August 2026."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the Musée de la Citadelle, open every day except a few public holidays, then walk down to Sénéquier on the port."
+      ],
+      [
+        "A slower morning",
+        "Take breakfast at La Ponche, served from 7:30 to 11:00, or pick up pastries at La Pâtisserie Cyril Lignac on rue de l'Annonciade."
+      ],
+      [
+        "Before booking",
+        "La Ponche serves dinner Tuesday to Saturday only, and the Musée de l'Annonciade is closed on Mondays except in July, August and September, and from 15 January to 10 February."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and winter hours in Saint-Tropez change often. Only 17 places could be confirmed, below the 25–35 target, because many venues close for winter and several sites could not be read: Cheval Blanc St-Tropez refused automated reading (403), Bar du Port had a certificate error, and the sites of La Table du Marché, Leï Mouscardins, La Bastide de Saint-Tropez and Auberge des Maures did not resolve or timed out. The Musée de la Gendarmerie et du Cinéma's winter daily times appear only on an older 2025 hours page; Cinéma Star prices may be outdated; no hours are published for The Strand, Q's Bar, Odette or La Tarte Tropézienne (Route des Plages); Sénéquier and Café de Paris pages carry no dated text. Markets and the coastal path could not be confirmed from current official pages.",
+  "injectionLikeText": []
+}

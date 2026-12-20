@@ -5,6 +5,634 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Saint-Tropez, France": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-19",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and winter hours in Saint-Tropez change often. Only 17 places could be confirmed, below the 25–35 target, because many venues close for winter and several sites could not be read: Cheval Blanc St-Tropez refused automated reading (403), Bar du Port had a certificate error, and the sites of La Table du Marché, Leï Mouscardins, La Bastide de Saint-Tropez and Auberge des Maures did not resolve or timed out. The Musée de la Gendarmerie et du Cinéma's winter daily times appear only on an older 2025 hours page; Cinéma Star prices may be outdated; no hours are published for The Strand, Q's Bar, Odette or La Tarte Tropézienne (Route des Plages); Sénéquier and Café de Paris pages carry no dated text. Markets and the coastal path could not be confirmed from current official pages.",
+    "sourceUrls": [
+      "docs/content-research/saint-tropez-2026-12-19.md",
+      "docs/content-research/saint-tropez-2026-12-19.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Maison des Papillons",
+        "url": "https://www.saint-tropez.fr/culture/maison-des-papillons/",
+        "checkedOn": "2026-12-19",
+        "reason": "Seasonal: city page publishes hours only from 15 March to 2 November and lists a winter closure (\"3 Novembre 2025 au 7 Février 2026\"); no winter opening stated, so treated as closed now."
+      },
+      {
+        "name": "Chapelle Sainte-Anne",
+        "url": "https://www.saint-tropez.fr/fr/fiche/chapelle-sainte-anne-ouverture-au-public-7386965/",
+        "checkedOn": "2026-12-19",
+        "reason": "City listing page returned 404; city search result indicates 2026 opening only from 4 April to 1 November (seasonal, closed now)."
+      },
+      {
+        "name": "Hôtel Byblos",
+        "url": "https://www.byblos.com/en/",
+        "checkedOn": "2026-12-19",
+        "reason": "Own site: \"The Byblos has closed for the winter season\"; reopens 22 April 2027."
+      },
+      {
+        "name": "Hôtel de Paris Saint-Tropez (Les Toits, Pationata, L'Atrium)",
+        "url": "https://hoteldeparis-sainttropez.com/en/restaurants-bars/",
+        "checkedOn": "2026-12-19",
+        "reason": "Own site: restaurants and bars closed for winter, \"welcoming you back in 2027\"."
+      },
+      {
+        "name": "Cheval Blanc St-Tropez (La Vague d'Or)",
+        "url": "https://www.chevalblanc.com/en/maison/st-tropez/",
+        "checkedOn": "2026-12-19",
+        "reason": "Site refused automated reading (HTTP 403); not bypassed."
+      },
+      {
+        "name": "Bar du Port",
+        "url": "https://www.barduport.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Certificate error on official site (hostname mismatch); not bypassed."
+      },
+      {
+        "name": "Le Café (Place des Lices)",
+        "url": "https://www.lecafe.fr/saint-tropez-restaurant",
+        "checkedOn": "2026-12-19",
+        "reason": "Own site gives only \"Place des Lices\" without a street number, gives conflicting opening days and says it opens only \"pendant sa période d'ouverture\" without dates."
+      },
+      {
+        "name": "Le Clémenceau",
+        "url": "https://www.saint-tropez.fr/la-ville-de-saint-tropez-va-acquerir-les-murs-du-clemenceau-pour-preserver-la-vie-locale/",
+        "checkedOn": "2026-12-19",
+        "reason": "Only a city news item (11 December 2026) about buying the building; no address or operating details on an official page."
+      },
+      {
+        "name": "Marché de la Place des Lices",
+        "url": "https://www.saint-tropez.fr/le-2-juin-ouverture-du-marche-forain-aux-commerces-non-alimentaires/",
+        "checkedOn": "2026-12-19",
+        "reason": "Only 2020-era city pages found; no current official schedule."
+      },
+      {
+        "name": "Marché aux poissons",
+        "url": "https://www.saint-tropez.fr/pour-noel-consommons-local/",
+        "checkedOn": "2026-12-19",
+        "reason": "Only a 2020 city article found; no current official schedule or exact address."
+      },
+      {
+        "name": "Église Notre-Dame de l'Assomption",
+        "url": "https://www.saint-tropez.fr/le-sacre-musique-festival-fait-rayonner-leglise-notre-dame-de-lassomption-de-saint-tropez/",
+        "checkedOn": "2026-12-19",
+        "reason": "City pages (December 2026 concerts) give no address or visiting hours; heritage-days page returned 404."
+      },
+      {
+        "name": "Sentier du littoral",
+        "url": "https://www.saint-tropez.fr/fin-des-travaux-de-la-passerelle-des-canebiers/",
+        "checkedOn": "2026-12-19",
+        "reason": "Latest city page found is from July 2024; no current notice or exact starting point."
+      },
+      {
+        "name": "Crèche provençale (Lavoir Vasserot)",
+        "url": "https://www.saint-tropez.fr/la-creche-provencale-sest-installee-au-lavoir-vasserot/",
+        "checkedOn": "2026-12-19",
+        "reason": "Temporary Christmas display (until 10 January 2027); city page gives no address."
+      },
+      {
+        "name": "La Forêt enchantée (salle Jean-Despas)",
+        "url": "https://www.saint-tropez.fr/lexposition-la-foret-enchantee-transforme-la-salle-jean-despas-pour-noel/",
+        "checkedOn": "2026-12-19",
+        "reason": "Temporary exhibition ending 3 January 2027 (within two weeks); no venue address on page."
+      },
+      {
+        "name": "Marché de Noël de l'AGDA",
+        "url": "https://www.saint-tropez.fr/fr/fiche/le-marche-de-noel-de-l-agda-8040346",
+        "checkedOn": "2026-12-19",
+        "reason": "Event ends 20 December 2026; too short-lived."
+      },
+      {
+        "name": "Pearl Beach",
+        "url": "https://www.thepearlbeach.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Own site says \"Ouvert à l'année\" but shows no 2026 content or hours."
+      },
+      {
+        "name": "Hôtel Le Sube (bar)",
+        "url": "https://hotelsube.com/fr/",
+        "checkedOn": "2026-12-19",
+        "reason": "Own site gives no hours, season or current menu; only a © 2026 footer."
+      },
+      {
+        "name": "Hôtel Les Palmiers",
+        "url": "https://www.hotel-les-palmiers.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Own site shows no 2026 content or season dates."
+      },
+      {
+        "name": "Pastis Hôtel",
+        "url": "https://www.pastis-st-tropez.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Homepage gives no address or season; access page returned 404."
+      },
+      {
+        "name": "African Queen",
+        "url": "https://www.africanqueen-restaurant.com/saint-tropez/",
+        "checkedOn": "2026-12-19",
+        "reason": "Own site gives no Saint-Tropez address, hours or dated content."
+      },
+      {
+        "name": "La Table du Marché (Christophe Leroy)",
+        "url": "https://www.christophe-leroy.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official site failed to resolve (DNS error); fetch failure, not evidence of closure."
+      },
+      {
+        "name": "Auberge des Maures",
+        "url": "https://www.aubergedesmaures.fr/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official site timed out; fetch failure, not evidence of closure."
+      },
+      {
+        "name": "Leï Mouscardins",
+        "url": "https://www.leimouscardins.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official site failed to resolve (DNS error); fetch failure, not evidence of closure."
+      },
+      {
+        "name": "La Bastide de Saint-Tropez",
+        "url": "https://www.labastidedesainttropez.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official site failed to resolve (DNS error); fetch failure, not evidence of closure."
+      },
+      {
+        "name": "La Tarte Tropézienne (Place des Lices) / La Table Tropézienne",
+        "url": "https://boutiques.latartetropezienne.fr/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official boutique finder showed only placeholder entries; no address published on an official page read."
+      },
+      {
+        "name": "Saint-Tropez beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Saint-Tropez shoreline or waterfront walk",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or coastal outing near Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from France",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Saint-Tropez beach or shoreline day and A water-based outing near Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Saint-Tropez beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in France",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Saint-Tropez beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Saint-Tropez beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Saint-Tropez beach or shoreline day and A water-based outing near Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from France near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Saint-Tropez beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Saint-Tropez",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Musée de la Citadelle": {
+        "url": "https://www.saint-tropez.fr/culture/citadelle/",
+        "sourceType": "official public operator (Ville de Saint-Tropez)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "City page carries a dated 2026 notice: \"Fermeture exceptionnelle de la Citadelle et du musée à 17h au lieu de 18h30 les 17 et 18 juillet 2026\"; full price \"5 €\", free under 12."
+      },
+      "Musée de l'Annonciade": {
+        "url": "https://www.saint-tropez.fr/culture/musee-de-lannonciade/",
+        "sourceType": "official public operator (Ville de Saint-Tropez)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "City page lists 2026 notice \"Fermeture exceptionnelle le samedi 11 juillet 2026 à 18h\" and says several works are \"confiées à des centres spécialisés pour étude et restauration\" ahead of a planned rehabilitation (no closure date given)."
+      },
+      "Musée de la Gendarmerie et du Cinéma": {
+        "url": "https://www.saint-tropez.fr/fr/fiche/exposition-de-la-caserne-au-musee-10-ans-deja-7883369",
+        "sourceType": "official public operator (Ville de Saint-Tropez)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "City listing: \"Du 20/07 au 31/12/2026 tous les jours\", \"Tarif unique : 5 €\". Museum page lists the temporary exhibition \"Et Dieu…créa la femme, 70 ans de légende\" from 16 April 2026 to 7 March 2027."
+      },
+      "Cinéma Star": {
+        "url": "https://www.saint-tropez.fr/culture/cinemas/",
+        "sourceType": "official public operator (Ville de Saint-Tropez)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "City page: \"Le cinéma sera fermé du 29 juillet au 18 août 2026 inclus. Reprise mercredi 19 août.\" Showtimes are published on Allociné."
+      },
+      "Bibliothèque Municipale Jeunesse Charles Vildrac": {
+        "url": "https://www.saint-tropez.fr/culture/bibliotheque/",
+        "sourceType": "official public operator (Ville de Saint-Tropez)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "City page publishes term-time and holiday hours and says \"L'entrée et la consultation sur place sont libres et gratuites\"; no dated 2026 item on the page."
+      },
+      "Les Bateaux Verts": {
+        "url": "https://www.bateauxverts.com/wp-content/uploads/2026/11/max-trop-hiver1.pdf",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Winter timetable PDF uploaded November 2026 covers 1 November 2026 to 2 January 2027 with \"TARIFS 2026\"; homepage says the Sainte-Maxime ⇄ Saint-Tropez shuttle runs \"toute l'année 7J/7\" and \"fonctionne tout l'hiver\"."
+      },
+      "Sénéquier": {
+        "url": "https://www.senequier.com/patisserie/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Current menu and pâtisserie pages list nougat (house specialty), Tarte Tropézienne and rum baba, with daily hours; images uploaded March to June 2026."
+      },
+      "Café de Paris": {
+        "url": "https://www.cafedeparis.fr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Site lists services from breakfast (7–11am) to night (10pm–1am), food, drinks and wine menus, and \"les cocktails sur mesure d'Alex\"; no closure notice."
+      },
+      "Le Girelier": {
+        "url": "https://www.legirelier.fr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Site links a Christmas menu and a New Year's Eve menu PDF dated \"31.12.2026 | 21H00\"; seafood cooking including bouillabaisse \"servie avec des poissons nobles\"; online booking."
+      },
+      "La Ponche": {
+        "url": "https://www.laponche.com/restaurant-bar-saint-germain-des-pres-la-ponche",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Hotel offer valid \"entre le 16 octobre 2026 et le 29 décembre 2026\"; restaurant page lists dinner \"Ouvert du mardi au samedi\", breakfast and bar hours, and a Zenchef table booking link. Bar has \"une vaste cheminée\"."
+      },
+      "Odette (Hôtel des Lices)": {
+        "url": "https://www.hoteldeslices.com/fr/restaurant",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Restaurant page links lunch and dinner menus and a \"Menu du 31/12\" (file named menu_31.12.26), indicating current service."
+      },
+      "The Strand (AREV St. Tropez)": {
+        "url": "https://www.arevcollection.com/dine-sip",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Homepage says \"Open all year round\" and promotes the festive season (\"Come for Christmas. Stay for New Year.\"); The Strand runs a Sunday Brunch \"with a generous sweet and savoury buffet, live music\"; Book a Table via Zenchef."
+      },
+      "Q's Bar (AREV St. Tropez)": {
+        "url": "https://www.arevcollection.com/dine-sip/q-s-bar",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Bar page links a winter menu and festive offers; described as \"the perfect spot for a morning mimosa, an evening nightcap\", with mixologists, rare whisky and a cigar display."
+      },
+      "La Pâtisserie Cyril Lignac (Saint-Tropez Village)": {
+        "url": "https://lapatisseriecyrillignac.com/fr/boutiques",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Boutiques page lists current holiday-period hours and \"Fermeture exceptionnelle le 25 décembre\"; chocolates available by Click & Collect in the Saint-Tropez shops."
+      },
+      "La Pâtisserie Cyril Lignac (Route des Plages)": {
+        "url": "https://lapatisseriecyrillignac.com/fr/boutiques",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Boutiques page lists regular hours plus current holiday-period hours for this shop."
+      },
+      "Glacé Cyril Lignac": {
+        "url": "https://lapatisseriecyrillignac.com/fr/boutiques",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Boutiques page lists regular hours plus current holiday-period hours for the ice-cream shop."
+      },
+      "La Tarte Tropézienne (Route des Plages)": {
+        "url": "https://www.latartetropezienne.fr/fr/blog/route-des-plages-notre-nouvelle-adresse-a-saint-tropez-n30",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "News post dated 26/10/2026 says the new Saint-Tropez address was inaugurated on Thursday 6 August 2026; site sells a \"Collection des Fêtes 2026\" with some items \"DISPONIBLE UNIQUEMENT EN BOUTIQUE\"."
+      }
+    }
+  },
   "Heidelberg, Germany": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-19",

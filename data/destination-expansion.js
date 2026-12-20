@@ -25507,4 +25507,102 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 19, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Saint-Tropez, France: source review of 2026-12-19 (docs/content-research/saint-tropez-2026-12-19.md).
+  {
+    const cityKey = "Saint-Tropez, France";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Musée de la Citadelle","Musée de l'Annonciade","Musée de la Gendarmerie et du Cinéma","Les Bateaux Verts"],
+      bestFirstTimers: ["Musée de la Citadelle","Sénéquier","Les Bateaux Verts","Musée de l'Annonciade"],
+      bestRestaurants: ["Le Girelier","La Ponche","The Strand (AREV St. Tropez)","Odette (Hôtel des Lices)"],
+      bestBudget: ["Cinéma Star","Bibliothèque Municipale Jeunesse Charles Vildrac","Glacé Cyril Lignac","La Tarte Tropézienne (Route des Plages)"],
+      bestLuxury: ["The Strand (AREV St. Tropez)","Q's Bar (AREV St. Tropez)","Le Girelier","La Ponche"],
+      bestCouples: ["La Ponche","Odette (Hôtel des Lices)","Q's Bar (AREV St. Tropez)","Le Girelier"],
+      bestKids: ["Musée de la Gendarmerie et du Cinéma","Musée de la Citadelle","Bibliothèque Municipale Jeunesse Charles Vildrac","Glacé Cyril Lignac"],
+      bestSolo: ["Musée de l'Annonciade","Cinéma Star","Sénéquier","Les Bateaux Verts"],
+      bestUnique: ["Musée de la Gendarmerie et du Cinéma","Les Bateaux Verts","Cinéma Star","La Tarte Tropézienne (Route des Plages)"],
+      bestBreakfast: ["La Ponche","Café de Paris","La Pâtisserie Cyril Lignac (Saint-Tropez Village)","Sénéquier"],
+      bestLunch: ["Café de Paris","Le Girelier","The Strand (AREV St. Tropez)","Sénéquier"],
+      bestDinner: ["Le Girelier","La Ponche","Odette (Hôtel des Lices)","Café de Paris"],
+      bestCocktails: ["Q's Bar (AREV St. Tropez)","Café de Paris","La Ponche","Sénéquier"],
+      bestBakeries: ["La Pâtisserie Cyril Lignac (Saint-Tropez Village)","La Pâtisserie Cyril Lignac (Route des Plages)","La Tarte Tropézienne (Route des Plages)","Sénéquier"],
+      bestCoffee: ["Sénéquier","Café de Paris","La Pâtisserie Cyril Lignac (Saint-Tropez Village)","La Pâtisserie Cyril Lignac (Route des Plages)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Musée de la Citadelle": "Musée de la Citadelle 1 montée de la citadelle Saint-Tropez",
+      "Musée de l'Annonciade": "Musée de l'Annonciade 2 place Georges Grammont Saint-Tropez",
+      "Musée de la Gendarmerie et du Cinéma": "Musée de la Gendarmerie et du Cinéma 2 place Blanqui Saint-Tropez",
+      "Les Bateaux Verts": "Les Bateaux Verts Vieux Port Saint-Tropez",
+      "Sénéquier": "Sénéquier 29 Quai Jean Jaurès Saint-Tropez",
+      "Le Girelier": "Le Girelier Quai Jean Jaurès Saint-Tropez",
+      "La Ponche": "La Ponche 5 Rue des Remparts Saint-Tropez",
+      "The Strand (AREV St. Tropez)": "AREV St. Tropez The Strand 8 Chemin des Vendanges Saint-Tropez",
+      "Odette (Hôtel des Lices)": "Odette Hôtel des Lices 10 Avenue Augustin Grangeon Saint-Tropez",
+      "Cinéma Star": "Cinéma Star 3 traverse de la gendarmerie Saint-Tropez",
+      "Bibliothèque Municipale Jeunesse Charles Vildrac": "Bibliothèque Municipale Jeunesse Charles Vildrac 69 rue Gambetta Saint-Tropez",
+      "Glacé Cyril Lignac": "Glacé Cyril Lignac 2 rue Georges Clémenceau Saint-Tropez",
+      "La Tarte Tropézienne (Route des Plages)": "La Tarte Tropézienne 30-36 Route des Plages Saint-Tropez",
+      "Q's Bar (AREV St. Tropez)": "AREV St. Tropez Q's Bar 8 Chemin des Vendanges Saint-Tropez",
+      "Café de Paris": "Café de Paris 25 Quai de Suffren Saint-Tropez",
+      "La Pâtisserie Cyril Lignac (Saint-Tropez Village)": "La Pâtisserie Cyril Lignac 1 rue de l'Annonciade Saint-Tropez",
+      "La Pâtisserie Cyril Lignac (Route des Plages)": "La Pâtisserie Cyril Lignac 66 Route des Plages Saint-Tropez"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Saint-Tropez" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Town museums, a year-round boat shuttle, port cafés, dinner tables and pâtisseries open in winter Saint-Tropez, each checked against its own or the city's website.";
+    cityGuide.highlights = ["Musée de la Citadelle","Musée de l'Annonciade","Musée de la Gendarmerie et du Cinéma","Les Bateaux Verts"];
+    cityGuide.tip = "Plan museum days around closing days: the Musée de l'Annonciade is closed on Mondays except in July, August and September, and from 15 January to 10 February, while the Musée de la Citadelle opens every day except 1 January, 1 May, 17 May, 11 November and 25 December.";
+    data.destinationFacts[cityKey] = "Plan museum days around closing days: the Musée de l'Annonciade is closed on Mondays except in July, August and September, and from 15 January to 10 February, while the Musée de la Citadelle opens every day except 1 January, 1 May, 17 May, 11 November and 25 December.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Town museums, a year-round boat shuttle, port cafés, dinner tables and pâtisseries open in winter Saint-Tropez, each checked against its own or the city's website.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Winter closures",
+        "value": "Many venues close",
+        "copy": "Many Saint-Tropez venues close for winter: Hôtel Byblos says it has closed for the winter season until 22 April 2027, and the restaurants and bars at Hôtel de Paris are closed until 2027. AREV St. Tropez says it is open all year round, and Les Bateaux Verts say their Sainte-Maxime shuttle runs all winter."
+      },
+      {
+        "label": "Closing days",
+        "value": "Annonciade: Mondays",
+        "copy": "The Musée de l'Annonciade is closed on Mondays except in July, August and September, and from 15 January to 10 February; the Musée de la Citadelle opens every day except 1 January, 1 May, 17 May, 11 November and 25 December. La Ponche serves dinner Tuesday to Saturday only."
+      },
+      {
+        "label": "Tickets",
+        "value": "Museums from 5 €",
+        "copy": "Full price is 5 € at the Musée de la Citadelle and the Musée de la Gendarmerie et du Cinéma, and 5 € or 6 € at the Musée de l'Annonciade, with under-12s free at the Citadelle and the Annonciade. Les Bateaux Verts list a 2026 adult single fare of 9.20 € and a return of 16.30 €."
+      },
+      {
+        "label": "Booking",
+        "value": "Book dinner ahead",
+        "copy": "La Ponche, Le Girelier and The Strand at AREV St. Tropez all take table bookings through their websites. The Bibliothèque Municipale Jeunesse Charles Vildrac is free to enter but closed on Thursdays, Sundays and public holidays."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "In winter, build your days around the town museums and the port, check closing days first, and book dinner ahead, since many venues close for the season.",
+      intro: [
+        "Saint-Tropez is quieter in winter, and many venues close for the season: Hôtel Byblos says it has closed for the winter and reopens on 22 April 2027, and the restaurants and bars at Hôtel de Paris stay shut until 2027. This guide sticks to places whose own websites, or the city's, show them operating now. The Musée de la Citadelle, at 1 montée de la citadelle, opens every day, from 10h to 17h30 between 1 October and 31 March, and closes on 1 January, 1 May, 17 May, 11 November and 25 December. Full price is 5 €, and under-12s enter free.",
+        "The Musée de l'Annonciade on place Georges Grammont opens Tuesday to Sunday from 10h to 17h in January, February, March, November and December, and closes from 15 January to 10 February and on 25 December. The city notes that several works are away for study and restoration ahead of a planned rehabilitation. At the Musée de la Gendarmerie et du Cinéma, 2 place Blanqui, the exhibition « Et Dieu…créa la femme, 70 ans de légende » runs from 16 April 2026 to 7 March 2027, with a single 5 € ticket.",
+        "For time on the water, Les Bateaux Verts say their Sainte-Maxime to Saint-Tropez shuttle runs all winter, seven days a week, arriving in the Vieux Port after about 20 minutes; the 2026 adult single fare is 9.20 €. On the port, Sénéquier at 29 quai Jean Jaurès lists daily hours of 08h00 to 01h00 and sells its own nougat and Tarte Tropézienne, while Café de Paris at 25 quai de Suffren lists service from 7.00 to 01.00, seven days a week, with custom cocktails. On a wet afternoon, you can catch a film at the city's Cinéma Star on traverse de la gendarmerie.",
+        "For dinner, Le Girelier on quai Jean Jaurès serves seafood, including bouillabaisse, and lists hours of 12h00 to 23h00. La Ponche, at 5 rue des Remparts, serves dinner Tuesday to Saturday and has a bar with a large fireplace. AREV St. Tropez, on chemin des Vendanges, says it is open all year round and hosts a Sunday brunch at The Strand with a buffet and live music. For pastries, La Pâtisserie Cyril Lignac has a village shop at 1 rue de l'Annonciade, and La Tarte Tropézienne opened a new shop at 30-36 route des Plages on 6 August 2026."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Musée de la Citadelle, open every day except a few public holidays, then walk down to Sénéquier on the port."
+        ],
+        [
+          "A slower morning",
+          "Take breakfast at La Ponche, served from 7:30 to 11:00, or pick up pastries at La Pâtisserie Cyril Lignac on rue de l'Annonciade."
+        ],
+        [
+          "Before booking",
+          "La Ponche serves dinner Tuesday to Saturday only, and the Musée de l'Annonciade is closed on Mondays except in July, August and September, and from 15 January to 10 February."
+        ]
+      ],
+      trust: "All 17 distinct recommendations in this guide were checked against their operators' own websites on December 19, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
