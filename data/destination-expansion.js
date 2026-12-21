@@ -25825,4 +25825,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 21 distinct recommendations in this guide were checked against their operators' own websites on December 19, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Bodrum, Turkey: source review of 2026-12-19 (docs/content-research/bodrum-2026-12-19.md).
+  {
+    const cityKey = "Bodrum, Turkey";
+    for (const twin of ["Bodrum, Türkiye"]) {
+      delete data.cityGuideDetailData[twin];
+      delete data.cityPlaceQueries[twin];
+      for (const map of [data.destinationHeroData, data.cityPlanningToolkitData, data.cityEditorialPageData, data.destinationFacts]) {
+        if (map && twin in map) {
+          if (!(cityKey in map)) map[cityKey] = map[twin];
+          delete map[twin];
+        }
+      }
+      const twinGuide = data.cityGuideData.find((item) => item.city === twin);
+      if (twinGuide && !data.cityGuideData.some((item) => item.city === cityKey)) twinGuide.city = cityKey;
+    }
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Bodrum Museum of Underwater Archaeology","Bodrum Mausoleum Memorial Museum","Zeki Müren Art Museum","Bodrum Feribot (Kale Limanı pier)"],
+      bestFirstTimers: ["Bodrum Museum of Underwater Archaeology","Bodrum Mausoleum Memorial Museum","Marina Yacht Club"],
+      bestRestaurants: ["Orfoz","Tuti Restaurant (The Marmara Bodrum)","Olive Restaurant (Casa Nonna Bodrum)","Sünger Pizza (Bodrum)"],
+      bestBudget: ["Çarşı Cafe (Bodrum Municipality)","Sünger Pizza (Bodrum)","Bodrum Mausoleum Memorial Museum"],
+      bestLuxury: ["Orfoz","Tuti Restaurant (The Marmara Bodrum)","Olive Restaurant (Casa Nonna Bodrum)"],
+      bestCouples: ["Orfoz","Tuti Bar & Lounge (The Marmara Bodrum)","Marina Yacht Club"],
+      bestKids: ["Bodrum Museum of Underwater Archaeology","Sünger Pizza (Bodrum)","Zeki Müren Art Museum"],
+      bestSolo: ["Zeki Müren Art Museum","Starbucks (Bodrum Kale)","Çarşı Cafe (Bodrum Municipality)"],
+      bestUnique: ["Zeki Müren Art Museum","Bodrum Feribot (Kale Limanı pier)","Çarşı Cafe (Bodrum Municipality)"],
+      bestBreakfast: ["Sünger Pizza (Bodrum)","Starbucks (Bodrum Sahil)"],
+      bestLunch: ["Çarşı Cafe (Bodrum Municipality)","Sünger Pizza (Bodrum)","Marina Yacht Club"],
+      bestDinner: ["Orfoz","Tuti Restaurant (The Marmara Bodrum)","Olive Restaurant (Casa Nonna Bodrum)","Marina Yacht Club"],
+      bestCocktails: ["Tuti Bar & Lounge (The Marmara Bodrum)","Marina Yacht Club"],
+      bestBakeries: [],
+      bestCoffee: ["Starbucks (Bodrum Kale)","Starbucks (Bodrum Sahil)","Starbucks (Bodrum Gözakademi)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Bodrum Museum of Underwater Archaeology": "Bodrum Museum of Underwater Archaeology Barış Meydanı Sokak 36 Bodrum",
+      "Bodrum Mausoleum Memorial Museum": "Mausoleum Memorial Museum Turgutreis Caddesi 93 Bodrum",
+      "Zeki Müren Art Museum": "Zeki Müren Sanat Müzesi Zeki Müren Caddesi 11 Bodrum",
+      "Bodrum Feribot (Kale Limanı pier)": "Bodrum Feribot Kale Limanı Datça Feribot İskelesi Bodrum",
+      "Marina Yacht Club": "Marina Yacht Club Neyzen Tevfik Caddesi 5 Bodrum",
+      "Orfoz": "Orfoz Zeki Müren Caddesi 13/1 Bodrum",
+      "Tuti Restaurant (The Marmara Bodrum)": "Tuti Restaurant The Marmara Bodrum Suluhasan Caddesi 18 Bodrum",
+      "Olive Restaurant (Casa Nonna Bodrum)": "Casa Nonna Bodrum İçmeler Mevkii 60 Yalı Mahallesi Bodrum",
+      "Sünger Pizza (Bodrum)": "Sünger Pizza Neyzen Tevfik Caddesi 160 Bodrum",
+      "Çarşı Cafe (Bodrum Municipality)": "Çarşı Cafe Belediye Meydanı 1 Bodrum",
+      "Tuti Bar & Lounge (The Marmara Bodrum)": "Tuti Bar Lounge The Marmara Bodrum Suluhasan Caddesi 18 Bodrum",
+      "Starbucks (Bodrum Kale)": "Starbucks Bodrum Kale Dr. Alimbey Caddesi 36 Bodrum",
+      "Starbucks (Bodrum Sahil)": "Starbucks Bodrum Sahil Neyzen Tevfik Caddesi 57 Bodrum",
+      "Starbucks (Bodrum Gözakademi)": "Starbucks Gözakademi Bodrum Caddesi 27 Yahşi Ortakent Bodrum"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Bodrum" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Castle and museum sights, harbour dinners, cocktail bars and coffee stops in Bodrum, checked against their own websites and ministry pages.";
+    cityGuide.highlights = ["Bodrum Museum of Underwater Archaeology","Bodrum Mausoleum Memorial Museum","Zeki Müren Art Museum","Bodrum Feribot (Kale Limanı pier)"];
+    cityGuide.tip = "The Mausoleum Memorial Museum and the Zeki Müren Art Museum both close on Mondays, while the Museum of Underwater Archaeology in Bodrum Castle lists no weekly closing day, so make Monday your castle day.";
+    data.destinationFacts[cityKey] = "The Mausoleum Memorial Museum and the Zeki Müren Art Museum both close on Mondays, while the Museum of Underwater Archaeology in Bodrum Castle lists no weekly closing day, so make Monday your castle day.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Castle and museum sights, harbour dinners, cocktail bars and coffee stops in Bodrum, checked against their own websites and ministry pages.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays",
+        "copy": "The Mausoleum Memorial Museum and the Zeki Müren Art Museum close on Mondays. The Museum of Underwater Archaeology lists no weekly closing day and keeps winter hours of 08:30 to 17:30 from 1 October to 1 June, with the ticket office closing at 17:00."
+      },
+      {
+        "label": "Museum tickets",
+        "value": "€3 to €20",
+        "copy": "Non-Turkish adults pay €20 at the Museum of Underwater Archaeology, €3 at the Mausoleum and €4 at the Zeki Müren Art Museum. The ministry's Museum Pass The Aegean costs €95 for 7 days and covers more than 40 sites in İzmir, Aydın, Muğla and Denizli."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinners",
+        "copy": "Orfoz takes reservations for its set experiences through its own site, with the sunset tasting menu served from 18:00 to 21:00. Tuti Restaurant at The Marmara Bodrum recommends booking ahead because it has a limited number of tables."
+      },
+      {
+        "label": "Rules",
+        "value": "Ages and check-in",
+        "copy": "The Marmara Bodrum, home of Tuti and Tuti Bar & Lounge, does not accept guests under the age of 13. Bodrum Feribot closes check-in 15 minutes before departure and asks you to reach the port at least an hour early."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "In winter, build your days around the castle museum, which lists no weekly closing day, and book dinners ahead.",
+      intro: [
+        "Bodrum's old town is compact, and three ministry-run museums anchor it. The Bodrum Museum of Underwater Archaeology sits inside Bodrum Castle on Barış Meydanı Sokak, with halls given to Late Bronze Age shipwrecks and the Serçelimanı glass wreck. Its page lists no weekly closing day, and its winter hours, from 1 October to 1 June, run from 08:30 to 17:30. The Mausoleum Memorial Museum on Turgutreis Caddesi shows the site of the tomb of the Carian satrap Maussollos and closes on Mondays, as does the Zeki Müren Art Museum, the singer's former house in Kumbahçe.",
+        "For dinner, Orfoz on Zeki Müren Caddesi runs set experiences from 18:00, including a sunset tasting menu served from 18:00 to 21:00, and its own site shows Michelin Guide 2026 recognition. Up the hill in Yokuşbaşı, Tuti Restaurant at The Marmara Bodrum serves contemporary Aegean and Mediterranean food from 19:00 to 23:00 and recommends booking ahead because tables are limited, while Tuti Bar & Lounge stays open until 02:00. Casa Nonna Bodrum says its indoor Olive Restaurant is open throughout the winter season.",
+        "On the waterfront along Neyzen Tevfik Caddesi, Sünger Pizza says it is open morning, noon and evening, summer and winter, with a menu that runs from breakfast to pizza, pasta and seafood. Marina Yacht Club lists daily hours of 9AM to 1AM and says its Jazz Bar has live music 365 days a year. In the central bazaar, the municipality's Çarşı Cafe is known for fish bread, and Starbucks lists branches by the castle at Bodrum Kale and on the seafront at Bodrum Sahil, which opens at 08:00.",
+        "If you want to leave Bodrum by sea, Bodrum Feribot sells tickets online for routes to Kos and Datça from Bodrum Kale Limanı, Bodrum Cruise Port and Turgutreis; check-in closes 15 minutes before departure. Several well-known Bodrum restaurants, including Zuma, Hakkasan and Nusr-Et, say on their own sites that they are closed for the season until summer 2027, so plan your winter meals around the places above, and check each one again before you travel."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Museum of Underwater Archaeology in Bodrum Castle, which lists no weekly closing day, then walk to the Mausoleum Memorial Museum on any day except Monday."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Sünger Pizza or coffee at Starbucks Bodrum Sahil from 08:00, then visit the Zeki Müren Art Museum, which closes on Mondays."
+        ],
+        [
+          "Before booking",
+          "Reserve Orfoz's set menus and Tuti's limited tables ahead, and note that The Marmara Bodrum does not accept guests under 13."
+        ]
+      ],
+      trust: "All 14 distinct recommendations in this guide were checked against their operators' own websites on December 19, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

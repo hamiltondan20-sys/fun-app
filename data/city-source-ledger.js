@@ -5,6 +5,724 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Bodrum, Turkey": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-19",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and this check was made in December, when many Bodrum venues close for the season. Only 14 places could be confirmed, below the 25–35 target, and no bakery was confirmed; the web-search allowance ran out before more candidates could be found. Several sites could not be read: marriott.com and hilton.com (HTTP 403, covering Caresse, The Bodrum EDITION, Susona and Hilton Bodrum Türkbükü), Yalıkavak Marina, Liman Köftecisi and Hafız Mustafa (403), Mandarin Oriental Bodrum (navigation only), Gemibaşı (title only), Köşebaşı (under maintenance), Kısmet Lokantası (certificate error) and the Kahve Dünyası store locator. Some places are published only partially: Sünger Pizza and Olive Restaurant give no opening hours; Dibeklihan was left out because its site serves only over http; Çarşı Cafe's page shows only the municipality's standard working hours; Starbucks Bodrum Sahil's hours differ between Starbucks Türkiye's store list and its global locator; Bodrum Feribot's timetable could not be read, so winter sailings are unconfirmed; Marina Yacht Club, Sünger Pizza and the Starbucks list carry no dated 2026 content.",
+    "sourceUrls": [
+      "docs/content-research/bodrum-2026-12-19.md",
+      "docs/content-research/bodrum-2026-12-19.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Dibeklihan Culture and Art Village",
+        "url": "https://dibeklihan.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official site is served only over http (https redirects to http), so it cannot be cited with an https URL; it otherwise shows December 2026 news and a 2027 season"
+      },
+      {
+        "name": "Bodrum Maritime Museum",
+        "url": "https://www.bodrumdenizmuzesi.org",
+        "checkedOn": "2026-12-19",
+        "reason": "Own site says \"Geçici bir süreliğine ziyarete kapalıyız\" (temporarily closed to visitors), no reopening date"
+      },
+      {
+        "name": "Pool Bar (The Marmara Bodrum)",
+        "url": "https://www.themarmarahotels.com/en/hotels/the-marmara-bodrum/gastronomy/pool-bar",
+        "checkedOn": "2026-12-19",
+        "reason": "Outdoor pool bar with no December evidence; a first automated read reported a line asking agents to quote details, which a second read did not reproduce, so it could not be quoted or cleared"
+      },
+      {
+        "name": "Pera Thai Bodrum",
+        "url": "https://www.perathai.com.tr/pera-thai-bodrum/",
+        "checkedOn": "2026-12-19",
+        "reason": "Own page describes the Dibeklihan branch as serving mainly in the summer months; no evidence it operates in December"
+      },
+      {
+        "name": "Amanruya",
+        "url": "https://www.aman.com/resorts/amanruya",
+        "checkedOn": "2026-12-19",
+        "reason": "Own site: \"currently closed while it undergoes resort enhancements\", reopening dates to be announced"
+      },
+      {
+        "name": "Swissôtel Resort Bodrum Beach",
+        "url": "https://all.accor.com/hotel/A5C6/index.en.shtml",
+        "checkedOn": "2026-12-19",
+        "reason": "Hotel's own October 2026 replies refer to its \"upcoming seasonal closure\"; no availability shown"
+      },
+      {
+        "name": "Nusr-Et Bodrum Yalıkavak",
+        "url": "https://www.nusr-et.com.tr/tr/restoranlar/bodrum-yalikavak",
+        "checkedOn": "2026-12-19",
+        "reason": "Seasonally closed: \"2027 yazında görüşmek üzere!\""
+      },
+      {
+        "name": "Zuma Bodrum",
+        "url": "https://zumarestaurant.com/en/bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "Seasonally closed: \"we are now closed for the season!\", reopening summer 2027"
+      },
+      {
+        "name": "Hakkasan Bodrum",
+        "url": "https://hakkasan.com/bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "Seasonally closed: \"CLOSED FOR THE SEASON\", back in summer 2027"
+      },
+      {
+        "name": "Maçakızı",
+        "url": "https://www.macakizi.com/macakizi-restaurant",
+        "checkedOn": "2026-12-19",
+        "reason": "Address and hours published but no evidence of December operation (menu PDF dated 2025); later fetch returned HTTP 502"
+      },
+      {
+        "name": "Kempinski Hotel Barbaros Bay",
+        "url": "https://kempinski.com/en/hotel-barbaros-bay/hotel-overview/hotel-information/location",
+        "checkedOn": "2026-12-19",
+        "reason": "Address published but venue pages inconsistent and no current operating evidence beyond a copyright footer"
+      },
+      {
+        "name": "Mandarin Oriental Bodrum",
+        "url": "https://www.mandarinoriental.com/en/bodrum/paradise-bay",
+        "checkedOn": "2026-12-19",
+        "reason": "Fetch returned navigation only; no address, venues or dates readable"
+      },
+      {
+        "name": "Caresse, a Luxury Collection Resort",
+        "url": "https://www.marriott.com",
+        "checkedOn": "2026-12-19",
+        "reason": "Fetch failed: marriott.com HTTP 403"
+      },
+      {
+        "name": "The Bodrum EDITION",
+        "url": "https://www.editionhotels.com/bodrum/",
+        "checkedOn": "2026-12-19",
+        "reason": "Fetch failed: redirects to marriott.com, HTTP 403"
+      },
+      {
+        "name": "Susona Bodrum LXR",
+        "url": "https://www.hilton.com/en/hotels/bjvlxol-susona-bodrum/",
+        "checkedOn": "2026-12-19",
+        "reason": "Fetch failed: HTTP 403"
+      },
+      {
+        "name": "Hilton Bodrum Türkbükü",
+        "url": "https://www.hilton.com/en/hotels/bjvtktt-hilton-bodrum-turkbuku-resort-and-spa/",
+        "checkedOn": "2026-12-19",
+        "reason": "Fetch failed: HTTP 403"
+      },
+      {
+        "name": "Mezra Yalıkavak",
+        "url": "https://www.mezrayalikavak.com",
+        "checkedOn": "2026-12-19",
+        "reason": "Address published but no dates, hours or current operating evidence; menu \"served seasonally\""
+      },
+      {
+        "name": "Limon Gümüşlük",
+        "url": "https://www.limongumusluk.com/rezervasyon-yol-tarifi",
+        "checkedOn": "2026-12-19",
+        "reason": "Address published but only \"© 2024\"; no current operating evidence"
+      },
+      {
+        "name": "Karma Bodrum",
+        "url": "https://www.karmabodrum.com",
+        "checkedOn": "2026-12-19",
+        "reason": "Address published but only \"Copyright 2025\" and no hours; no current operating evidence"
+      },
+      {
+        "name": "Memedof",
+        "url": "https://www.memedof.com/en/contact.html",
+        "checkedOn": "2026-12-19",
+        "reason": "Addresses published but no dates, hours or season"
+      },
+      {
+        "name": "Halikarnas The Club",
+        "url": "https://www.halikarnas.com.tr/contact",
+        "checkedOn": "2026-12-19",
+        "reason": "Address published but site dated 2013; no current operating evidence"
+      },
+      {
+        "name": "Bagatelle Bodrum",
+        "url": "https://www.bagatelle.com/venues/bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "\"Now open!\" page undated (© 2022); no current evidence for December"
+      },
+      {
+        "name": "Gemibaşı",
+        "url": "https://www.gemibasi.com",
+        "checkedOn": "2026-12-19",
+        "reason": "Homepage returns only its title; sitemap pages return HTTP 404"
+      },
+      {
+        "name": "Köşebaşı (Bitez)",
+        "url": "https://www.kosebasi.com.tr",
+        "checkedOn": "2026-12-19",
+        "reason": "Own site under maintenance (\"Sitemiz şu anda bakımda\"); no branch details readable"
+      },
+      {
+        "name": "Liman Köftecisi",
+        "url": "https://www.limankoftecisi.com",
+        "checkedOn": "2026-12-19",
+        "reason": "Fetch failed: HTTP 403"
+      },
+      {
+        "name": "Kısmet Lokantası",
+        "url": "https://www.kismetlokantasi.com",
+        "checkedOn": "2026-12-19",
+        "reason": "Fetch failed: certificate hostname mismatch"
+      },
+      {
+        "name": "Cafe Chives",
+        "url": "https://www.cafechives.com",
+        "checkedOn": "2026-12-19",
+        "reason": "Fetch returned an empty page"
+      },
+      {
+        "name": "Mimoza Gümüşlük",
+        "url": "https://www.mimozabodrum.com",
+        "checkedOn": "2026-12-19",
+        "reason": "Own site \"under construction\""
+      },
+      {
+        "name": "Kocadon",
+        "url": "https://www.kocadon.com",
+        "checkedOn": "2026-12-19",
+        "reason": "Old site with no address, hours or dates"
+      },
+      {
+        "name": "Mado (Bodrum branches)",
+        "url": "https://mado.com.tr/en/yurt-ici-subeler/bodrum-pal-marina-mado-2/",
+        "checkedOn": "2026-12-19",
+        "reason": "Branch pages show names only, no address or hours"
+      },
+      {
+        "name": "Kahve Dünyası (Bodrum)",
+        "url": "https://www.kahvedunyasi.com/magazalar",
+        "checkedOn": "2026-12-19",
+        "reason": "Store locator is JavaScript-rendered and returned \"Mağaza Bulunamadı\""
+      },
+      {
+        "name": "Hafız Mustafa 1864 (Bodrum)",
+        "url": "https://online.hafizmustafa.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Fetch failed: HTTP 403"
+      },
+      {
+        "name": "Boho Bakery (Yalıkavak)",
+        "url": "https://www.bohobakery.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "No official site found; guessed domain returned an empty page"
+      },
+      {
+        "name": "Yalıkavak Marina",
+        "url": "https://www.yalikavakmarina.com.tr/en",
+        "checkedOn": "2026-12-19",
+        "reason": "Fetch failed: HTTP 403"
+      },
+      {
+        "name": "Milta Bodrum Marina",
+        "url": "https://www.miltabodrummarina.com/bize-ulasin/",
+        "checkedOn": "2026-12-19",
+        "reason": "Address published but site dated 2022; no current operating evidence"
+      },
+      {
+        "name": "D-Marin Turgutreis",
+        "url": "https://www.d-marin.com/en/marinas/turgutreis",
+        "checkedOn": "2026-12-19",
+        "reason": "Address published but no hours or dated content beyond a copyright footer"
+      },
+      {
+        "name": "Kumbahçe Cafe (Bodrum Municipality)",
+        "url": "https://www.bodrum.bel.tr/en/tesis.php?id=56",
+        "checkedOn": "2026-12-19",
+        "reason": "Municipality page gives address but no menu, dated content or cafe-specific hours"
+      },
+      {
+        "name": "Türkbükü Cafe (Bodrum Municipality)",
+        "url": "https://www.bodrum.bel.tr/en/tesis.php?id=197",
+        "checkedOn": "2026-12-19",
+        "reason": "Beach cafe page gives address but no season, menu or dated content"
+      },
+      {
+        "name": "Gümüşlük Cafe (Bodrum Municipality)",
+        "url": "https://www.bodrum.bel.tr/en/tesis.php?id=194",
+        "checkedOn": "2026-12-19",
+        "reason": "Beach cafe page gives address but no season, hours or dated content"
+      },
+      {
+        "name": "Yalıkavak Iskele Cafe (Bodrum Municipality)",
+        "url": "https://www.bodrum.bel.tr/en/tesis.php?id=192",
+        "checkedOn": "2026-12-19",
+        "reason": "Page gives address but no season, menu or dated content"
+      },
+      {
+        "name": "Myndos Gate",
+        "url": "https://www.bodrum.bel.tr/en/page.php?id=24/myndos_gate",
+        "checkedOn": "2026-12-19",
+        "reason": "Municipality page gives no exact address (\"Located to the west of Halicarnassus\") or visiting information"
+      },
+      {
+        "name": "Bodrum Ancient Theatre",
+        "url": "https://www.bodrum.bel.tr/en/page.php?id=23/amphitheater",
+        "checkedOn": "2026-12-19",
+        "reason": "Municipality page gives no exact address (\"southern slopes of Göktepe\") or visiting information"
+      },
+      {
+        "name": "Pedasa",
+        "url": "https://mugla.ktb.gov.tr/TR-273330/pedasa.html",
+        "checkedOn": "2026-12-19",
+        "reason": "Ministry page gives no site address, hours or entry details"
+      },
+      {
+        "name": "Bodrum beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Bodrum shoreline or waterfront walk",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or coastal outing near Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Turkey",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Bodrum beach or shoreline day and A water-based outing near Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Bodrum beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Turkey",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Bodrum beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Bodrum beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Bodrum beach or shoreline day and A water-based outing near Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Turkey near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Bodrum beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Bodrum",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Bodrum Museum of Underwater Archaeology": {
+        "url": "https://turkishmuseums.com/museum/detail/2168-mugla-bodrum-sualti-arkeoloji-muzesi/2168/4",
+        "sourceType": "official public operator (Ministry of Culture and Tourism, General Directorate of Cultural Heritage and Museums)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Ministry page lists current ticket prices (\"20.00€\" for non-Turkish adults), Museum Pass The Aegean validity and an event dated \"28.10.2025 14:30 - 31.12.2026\"; no closure notice. Housed in Bodrum Castle, with halls such as the Late Bronze Age Shipwrecks Hall and the Serçelimanı Glass Shipwreck Hall."
+      },
+      "Bodrum Mausoleum Memorial Museum": {
+        "url": "https://www.turkishmuseums.com/museum/detail/2172-mugla-bodrum-mausoleum-memorial-museum/2172/4",
+        "sourceType": "official public operator (Ministry of Culture and Tourism, General Directorate of Cultural Heritage and Museums)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Ministry page lists current seasonal hours and ticket prices (\"3.00€\" for non-Turkish adults); no closure notice. Covers the site of the Maussolleion, tomb of the Carian satrap Maussollos."
+      },
+      "Zeki Müren Art Museum": {
+        "url": "https://www.turkishmuseums.com/museum/detail/2176-mugla-zeki-muren-sanat-muzesi/2176/4",
+        "sourceType": "official public operator (Ministry of Culture and Tourism, General Directorate of Cultural Heritage and Museums)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Ministry page lists current ticket prices (\"€4.00\" for non-Turkish adults, \"200.00 TL\" for Turkish adults) and online ticket sales; no closure notice."
+      },
+      "Orfoz": {
+        "url": "https://www.orfoz.net",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Own site shows \"© Orfoz Bodrum 2026\", Michelin Guide 2026 and Gault&Millau 2026 badges, and bookable experiences with current prices (Orfoz Deneyim Menüsü 8.500 TL, Tadım Menüsü 5.000 TL, Günbatımı Tadım Menüsü 6.250 TL); no closure notice."
+      },
+      "Marina Yacht Club": {
+        "url": "https://www.marinayachtclub.com/en",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Own site gives daily hours and a reservations page, says the Jazz Bar has live music \"365 days a year\", and lists venues including Gozo, Coozin, Roof Marine, Jazz Bar, Cafe Coozin and Mua Gelatieri. No dated 2026 content."
+      },
+      "Sünger Pizza (Bodrum)": {
+        "url": "https://www.sungerpizza.com.tr",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Own site says it is open \"Sabah, öğle, akşam ve yaz kış açık\" (morning, noon and evening, summer and winter), runs a reservation widget and shows a full menu from breakfast to pizza, pasta and seafood. Footer is dated 2024."
+      },
+      "Tuti Restaurant (The Marmara Bodrum)": {
+        "url": "https://www.themarmarahotels.com/en/hotels/the-marmara-bodrum/gastronomy/tuti-restaurant",
+        "sourceType": "operator's own site (The Marmara Hotels)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Hotel site has blog posts dated 26 November 2026 and 5 October 2026, winter-themed posts and a live reservation button; no seasonal closure notice. Page says \"Advance reservations are recommended due to the restaurant's limited number of tables\"; non-guests welcome; the hotel \"does not accept guests under the age of 13\"."
+      },
+      "Tuti Bar & Lounge (The Marmara Bodrum)": {
+        "url": "https://www.themarmarahotels.com/en/hotels/the-marmara-bodrum/gastronomy/tuti-bar-lounge",
+        "sourceType": "operator's own site (The Marmara Hotels)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Hotel site describes cocktails and Aegean sunset views and shows blog posts dated 26 November 2026; no seasonal closure notice."
+      },
+      "Olive Restaurant (Casa Nonna Bodrum)": {
+        "url": "https://www.casanonnabodrum.com/dining/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Dining page says \"Olive Restaurant is a stylish indoor restaurant open throughout the winter season\"; the same page dates the summer venues to 2026 (Pool & Beach Bar \"Open from May 20 to October 31, 2026\")."
+      },
+      "Starbucks (Bodrum Kale)": {
+        "url": "https://www.starbucks.com.tr/en/magazalar",
+        "sourceType": "operator's own site (store list)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Listed on Starbucks Türkiye's live store list with hours; page is undated."
+      },
+      "Starbucks (Bodrum Sahil)": {
+        "url": "https://www.starbucks.com.tr/en/magazalar",
+        "sourceType": "operator's own site (store list)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Listed on Starbucks Türkiye's live store list with hours; page is undated. Starbucks' global locator gives different hours (9:30 AM–1:00 AM)."
+      },
+      "Starbucks (Bodrum Gözakademi)": {
+        "url": "https://www.starbucks.com.tr/en/magazalar",
+        "sourceType": "operator's own site (store list)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Listed on Starbucks Türkiye's live store list with hours; page is undated."
+      },
+      "Çarşı Cafe (Bodrum Municipality)": {
+        "url": "https://www.bodrum.bel.tr/en/tesis.php?id=208",
+        "sourceType": "official public operator (Bodrum Municipality)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Municipality facility page with menu note \"Fish bread, ie perch in bread, is famous\", phone and email; footer dated 2025."
+      },
+      "Bodrum Feribot (Kale Limanı pier)": {
+        "url": "https://www.bodrumferibot.com",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Live booking engine at ticket.bodrumferibot.com lists routes from Bodrum (Cruise Port), Bodrum (Kale Limanı) and Turgutreis to Kos and Datça; footer \"© 2026 Bodrum Feribot\". Check-in \"sefer saatinden 15 dakika önce kapanmaktadır\" and passengers should arrive at least one hour before departure. No December timetable was readable."
+      }
+    }
+  },
   "Antalya, Turkey": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-19",

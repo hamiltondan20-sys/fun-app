@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 244.
+- Source-verified (complete dated evidence format): 245.
 - Classifier-passed (published, not fully documented in that format): 60.
-- Held back: 205.
-- Published destinations: 304; country hubs: 21; sitemap URLs: 334.
+- Held back: 204.
+- Published destinations: 305; country hubs: 21; sitemap URLs: 335.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -87,7 +87,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Bern, Switzerland | bern | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Bilbao, Spain | bilbao | source-verified | source-checked | 25 | 54 | 15 | 15 | None |
 | Bled, Slovenia | bled | source-verified | source-checked | 25 | 44 | 15 | 15 | None |
-| Bodrum, Turkey | bodrum | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Bodrum, Turkey | bodrum | source-verified | source-checked | 14 | 35 | 14 | 14 | None |
 | Bogota, Colombia | bogota | source-verified | source-checked | 26 | 48 | 15 | 15 | None |
 | Bohol, Philippines | bohol | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Bologna, Italy | bologna | source-verified | source-checked | 27 | 44 | 15 | 15 | None |
