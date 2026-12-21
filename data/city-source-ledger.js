@@ -5,6 +5,783 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Salvador, Brazil": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-21",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The MAM-BA site (mam.ba.gov.br) timed out, so MAM-BA, MAB, MAC_Bahia and the Memorial das Matriarcas rest on IPAC pages; IPAC's undated museums page gives MAC_Bahia hours to 20h while its 15 December 2026 notice gives 18h, and it calls the Solar Ferrão closed for works while the notice lists it as open. The Fundação Casa de Jorge Amado's footer hours predate its 15 December 2026 notice of later opening. Hours for the Wish Hotel da Bahia venues and A Cubana Sorvetes come from undated pages, and A Cubana shows no 2026-dated content. Fasano Salvador, Casa de Tereza, Mistura, Purgatório Bar and Garimpo da Barista publish no opening hours, and the Museu Náutico da Bahia publishes no weekly hours. Sites that could not be read include MAFRO (certificate error), Basílica do Senhor do Bonfim, Casa do Rio Vermelho, Cidade da Música da Bahia, Mercado Modelo, Fera Palace Hotel, Amado, Yemanjá, Dona Mariquita, Soho and Latitude 13. Museu de Arte Sacra da UFBA is closed for general visits pending restoration.",
+    "sourceUrls": [
+      "docs/content-research/salvador-2026-12-21.md",
+      "docs/content-research/salvador-2026-12-21.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Museu de Arte Sacra da UFBA",
+        "url": "https://mas.ufba.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site says it is \"fechado para visitação geral às exposições devido a previsão de realização de obras de restauração\" (no reopening date)."
+      },
+      {
+        "name": "Centro Cultural Solar Ferrão",
+        "url": "https://www.ba.gov.br/ipac/museus-0",
+        "checkedOn": "2026-12-21",
+        "reason": "IPAC museums page says \"fechado para obras de requalificação\"; a 15/12/2026 IPAC notice lists it with hours. Conflicting, so not used."
+      },
+      {
+        "name": "Museu Afro-Brasileiro (MAFRO, UFBA)",
+        "url": "https://mafro.ceao.ufba.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch failed: certificate error (\"unable to verify the first certificate\")."
+      },
+      {
+        "name": "Museu Carlos Costa Pinto",
+        "url": "https://www.museucostapinto.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official domain shows only a default hosting welcome page; no address, hours or content."
+      },
+      {
+        "name": "Casa do Rio Vermelho",
+        "url": "https://casadoriovermelho.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch failed: DNS not found (ENOTFOUND)."
+      },
+      {
+        "name": "Basílica do Senhor do Bonfim",
+        "url": "https://www.senhordobonfim.org.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch failed: DNS not found (ENOTFOUND); no other official site found."
+      },
+      {
+        "name": "Cidade da Música da Bahia",
+        "url": "https://cidadedamusicadabahia.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site fails DNS (ENOTFOUND); only an undated city tourism-portal listing found."
+      },
+      {
+        "name": "Mercado Modelo",
+        "url": "https://www.mercadomodelobahia.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch failed: DNS error (EAI_AGAIN); no official current page found."
+      },
+      {
+        "name": "Mercado do Rio Vermelho",
+        "url": "https://www.ba.gov.br/comunicacao/noticias/2026-10/385031/feriado-de-finados-confira-os-horarios-de-funcionamento-dos-equipamentos",
+        "checkedOn": "2026-12-21",
+        "reason": "State notice (28/10/2026) gives holiday hours only and no address."
+      },
+      {
+        "name": "Museu do Recôncavo Wanderley Pinho",
+        "url": "https://www.ba.gov.br/ipac/museus-0",
+        "checkedOn": "2026-12-21",
+        "reason": "In Candeias (\"Via Matoim, s/n, Caboto, Candeias\"), outside Salvador."
+      },
+      {
+        "name": "Elevador Lacerda",
+        "checkedOn": "2026-12-21",
+        "reason": "No official operator page with current hours or fares found; only news coverage."
+      },
+      {
+        "name": "Zoológico de Salvador (Parque Zoobotânico Getúlio Vargas)",
+        "url": "https://www.ba.gov.br/inema/2015/10/zoo-de-salvador-funcionara-normalmente-no-dia-das-criancas",
+        "checkedOn": "2026-12-21",
+        "reason": "No current official page found; the only official notice found is from 2015."
+      },
+      {
+        "name": "Mosteiro de São Bento da Bahia",
+        "url": "https://www.mosteirodesaobento.org.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site not found (guessed domain ENOTFOUND)."
+      },
+      {
+        "name": "Fera Palace Hotel (Fera Rooftop, Fera Lounge, OMI)",
+        "url": "https://www.ferapalacehotel.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site returns \"Error. Page cannot be displayed\"."
+      },
+      {
+        "name": "Pelô Bistrô (Casa do Amarelindo)",
+        "url": "https://www.casadoamarelindo.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Hotel page names the restaurant and gives the hotel address but no hours or current restaurant content; /pelo-bistro returns 404."
+      },
+      {
+        "name": "Restaurante do Convento (Pestana Convento do Carmo)",
+        "url": "https://www.restaurantedoconvento.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Restaurant domain ENOTFOUND; Pestana hotel URLs tried returned 404."
+      },
+      {
+        "name": "Hotel Villa Bahia",
+        "url": "https://lavillabahia.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "lavillabahia.com gives the address and a booking link but only a hotel bar, with no restaurant, hours or dated content. villabahia.com is an unrelated rental in Mexico."
+      },
+      {
+        "name": "Origem / Ori / Gem / Ori Rooftop (Grupo Origem)",
+        "url": "https://www.grupoorigem.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Group site lists the venues with no addresses or hours; restauranteorigem.com.br failed with DNS error EAI_AGAIN."
+      },
+      {
+        "name": "Amado",
+        "url": "https://www.amadobahia.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch failed: read ECONNRESET."
+      },
+      {
+        "name": "Yemanjá",
+        "url": "https://www.restauranteyemanja.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch failed: certificate hostname mismatch."
+      },
+      {
+        "name": "Barravento",
+        "url": "https://www.barravento.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch failed: DNS not found (ENOTFOUND)."
+      },
+      {
+        "name": "Dona Mariquita",
+        "url": "https://donamariquita.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch failed: HTTP 503."
+      },
+      {
+        "name": "Soho",
+        "url": "https://sohorestaurante.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch failed: read ECONNRESET."
+      },
+      {
+        "name": "Pereira",
+        "url": "https://www.pereirarestaurante.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch failed: DNS not found (ENOTFOUND)."
+      },
+      {
+        "name": "Lafayette",
+        "url": "https://www.restaurantelafayette.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch failed: DNS not found (ENOTFOUND)."
+      },
+      {
+        "name": "Paraíso Tropical",
+        "url": "https://restauranteparaisotropical.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Domain redirects to a domain-parking page; no official site."
+      },
+      {
+        "name": "Restaurante-Escola Senac Pelourinho",
+        "url": "https://www.ba.senac.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Senac page body empty; menu page returned 404."
+      },
+      {
+        "name": "Coco Bambu (Bahia / Paralela)",
+        "url": "https://www.cocobambu.com/unidades/cb-bahia",
+        "checkedOn": "2026-12-21",
+        "reason": "Unit pages give no street address."
+      },
+      {
+        "name": "Fogo de Chão Salvador",
+        "url": "https://fogodechao.com.br/restaurantes",
+        "checkedOn": "2026-12-21",
+        "reason": "Official restaurant finder lists no Salvador unit (\"Nenhum restaurante foi localizado\")."
+      },
+      {
+        "name": "Bahia Marina",
+        "url": "https://www.bahiamarina.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official page returned no readable content."
+      },
+      {
+        "name": "Vista Mar (Novotel Salvador Rio Vermelho)",
+        "url": "https://all.accor.com/hotel/B275/index.pt-br.shtml",
+        "checkedOn": "2026-12-21",
+        "reason": "Only a booking engine and no dated or venue-specific current content; too weak to confirm."
+      },
+      {
+        "name": "Zank Restô (Zank Hotel)",
+        "url": "https://www.zankhotel.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Only a reservations link with no dated content; too weak to confirm."
+      },
+      {
+        "name": "Perini (Graça / Pituba / Costa Azul)",
+        "url": "https://www.perini.com.br/contato",
+        "checkedOn": "2026-12-21",
+        "reason": "Site lists branch names without street addresses; /lojas returned HTTP 500."
+      },
+      {
+        "name": "Latitude 13 Cafés Especiais",
+        "url": "https://www.latitude13.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch failed: certificate hostname mismatch."
+      },
+      {
+        "name": "Sorveteria da Ribeira",
+        "url": "https://www.sorveteriadaribeira.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official page returned no readable content."
+      },
+      {
+        "name": "Feito a Grão (Shopping Barra / Salvador Shopping)",
+        "url": "https://www.feitoagrao.com.br/nossas-cafeterias/",
+        "checkedOn": "2026-12-21",
+        "reason": "Menus labelled July 2022 and copyright 2020; no current evidence."
+      },
+      {
+        "name": "Casa Castanho",
+        "url": "https://www.casacastanho.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official pages returned no readable content."
+      },
+      {
+        "name": "Padó Padaria",
+        "url": "https://www.padopadaria.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch failed: DNS not found (ENOTFOUND)."
+      },
+      {
+        "name": "Gauchinha Confeitaria",
+        "url": "https://www.gauchinha.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch failed: DNS not found (ENOTFOUND)."
+      },
+      {
+        "name": "Almacen Pepe",
+        "url": "https://www.almacenpepe.com.br/",
+        "checkedOn": "2026-12-21",
+        "reason": "Homepage empty apart from its title; store pages 404."
+      },
+      {
+        "name": "Kopenhagen (Salvador)",
+        "url": "https://www.kopenhagen.com.br/lojas",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch failed: HTTP 403."
+      },
+      {
+        "name": "Salvador shoreline or waterfront walk",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or coastal outing near Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market near Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic walk with room to linger",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby beach or island day",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Brazil",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Salvador shoreline or waterfront walk and A boat or coastal outing near Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Salvador shoreline or waterfront walk",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A boat or coastal outing near Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Brazil",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Salvador shoreline or waterfront walk",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Salvador shoreline or waterfront walk",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Salvador shoreline or waterfront walk and A boat or coastal outing near Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Brazil near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Salvador shoreline or waterfront walk",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Salvador",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Fundação Casa de Jorge Amado": {
+        "url": "https://www.jorgeamado.org.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "News dated 15 Dec 2026: \"Fundação Casa de Jorge Amado amplia horário de funcionamento e passa a receber visitantes até as 19h\"; further 2026 items (26 Nov, 19 Nov) and the Prêmio Myriam Fraga 2026-27 call."
+      },
+      "Museu Náutico da Bahia": {
+        "url": "https://museunauticodabahia.org.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Online guided-visit ticket sales (\"Inteira: R$25,00\"; R$12,50 for students, teachers, over-60s and residents) and news from December 2026 (\"Astronomia no Farol 19-12\") and November 2026 (\"Exposição Fotográfica Rota dos Portos\")."
+      },
+      "Teatro Castro Alves": {
+        "url": "https://www.ba.gov.br/tca/",
+        "sourceType": "official public operator (Governo da Bahia)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Programme lists \"João Bosco 80 Anos\" (Sex., 15/01, Sala Principal), \"Yamandu Costa\" (Dom., 28/02) and \"Vice Versa – Arnaldo Antunes e Adriana Calcanhotto\" (Dom., 11/04, Concha Acústica); December 2026 notice on the Sala do Coro TCA 2027.1 call."
+      },
+      "Museu de Arte Moderna da Bahia (MAM-BA)": {
+        "url": "https://www.ba.gov.br/ipac/noticias/2026-12/10150/museus-do-estado-recebem-duas-novas-exposicoes-nesta-semana-em-salvador",
+        "sourceType": "official public operator (IPAC, Governo da Bahia)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "IPAC notice published 15/12/2026 lists current shows \"As Naturezas de Frans Krajcberg – II ato\", \"Smetak – Encontro de Mestres\" and \"Genaro 100 anos\"; IPAC news of 17/12/2026: \"Espaço Lina ganha nova expografia e valoriza coleção de arte popular no MAM\"."
+      },
+      "Museu de Arte da Bahia (MAB)": {
+        "url": "https://www.ba.gov.br/ipac/noticias/2026-12/10150/museus-do-estado-recebem-duas-novas-exposicoes-nesta-semana-em-salvador",
+        "sourceType": "official public operator (IPAC, Governo da Bahia)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "IPAC notice published 15/12/2026: new exhibition \"Felina\" opens 17/12, alongside \"Carybé e o Povo da Bahia\" and \"Atlântico Sertão\"; \"As duas exposições têm entrada gratuita.\""
+      },
+      "Museu de Arte Contemporânea da Bahia (MAC_Bahia)": {
+        "url": "https://www.ba.gov.br/ipac/noticias/2026-12/10150/museus-do-estado-recebem-duas-novas-exposicoes-nesta-semana-em-salvador",
+        "sourceType": "official public operator (IPAC, Governo da Bahia)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "IPAC notice published 15/12/2026: \"Foto Síntese Acervo MAC_Bahia\" opens 15/12, plus \"Adupé – Coleção MAC_Bahia. Novas aquisições 2023-2026\" and \"Frank Walter – Filosofia da Cor\"; free entry to the new exhibition."
+      },
+      "Museu Geológico da Bahia": {
+        "url": "https://www.ba.gov.br/comunicacao/noticias/2026-10/384990/camerata-bahia-cordas-se-apresenta-no-projeto-tercas-musicais-do-mgb",
+        "sourceType": "official public operator (SDE, Governo da Bahia)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "State notice published 27/10/2026 on the museum's free Terças Musicais concert; SDE holiday notice of 28/10/2026: \"Não funciona às segundas-feiras\"."
+      },
+      "Memorial das Matriarcas Odé Kayodê": {
+        "url": "https://www.ba.gov.br/ipac/noticias/2026-12/10150/museus-do-estado-recebem-duas-novas-exposicoes-nesta-semana-em-salvador",
+        "sourceType": "official public operator (IPAC, Governo da Bahia)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Listed in IPAC's 15/12/2026 notice of what state museums are showing, with its photography room, timeline, video room and digital Xirê room."
+      },
+      "Gero Salvador (Fasano Salvador)": {
+        "url": "https://www.fasano.com.br/hoteis/fasano-salvador/",
+        "sourceType": "operator's own site (Fasano)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Hotel page describes \"Gero Salvador\" with \"clássicos da marca e pratos locais\" under chef Bahia Brito; live booking form for December 2026 stays."
+      },
+      "Bar da Piscina (Fasano Salvador)": {
+        "url": "https://www.fasano.com.br/hoteis/fasano-salvador/",
+        "sourceType": "operator's own site (Fasano)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Rooftop bar \"com vista para a Baía de Todos os Santos\" with wine list, drinks and light dishes; live booking form for December 2026 stays."
+      },
+      "Genaro by Vini Figueira (Wish Hotel da Bahia)": {
+        "url": "https://grupowish.com/en/wish-hotel-da-bahia/gastronomia",
+        "sourceType": "operator's own site (Grupo Wish)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current menu link and published hours; hotel page carries Christmas and New Year's Eve 2027 packages for 24–28 Dec 2026 and 31 Dec 2026–4 Jan 2027."
+      },
+      "Lobby Bar (Wish Hotel da Bahia)": {
+        "url": "https://grupowish.com/en/wish-hotel-da-bahia/gastronomia",
+        "sourceType": "operator's own site (Grupo Wish)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"Happy hour with live music on Fridays and Saturdays, 7:00–10:00 pm, open to guests and the public\"; hotel page carries December 2026 packages."
+      },
+      "Passeio da Vitória (Wish Hotel da Bahia)": {
+        "url": "https://grupowish.com/en/wish-hotel-da-bahia/gastronomia",
+        "sourceType": "operator's own site (Grupo Wish)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"Restaurant serving buffet breakfast, lunch, and dinner\" with current menu link; hotel page carries December 2026 packages."
+      },
+      "Maendú (Mercure Salvador Rio Vermelho)": {
+        "url": "https://all.accor.com/hotel/5182/index.pt-br.shtml",
+        "sourceType": "operator's own site (Accor)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Hotel page promotes a 31 December party welcoming 2027 (\"O Amanhã Começa Aqui\") and a live availability search."
+      },
+      "Cuco Bistrô": {
+        "url": "https://www.cucobistro.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Full priced menu and \"Última alteração: 15/12/2026 - 17:57\"; reservations by WhatsApp (71) 99680-1564."
+      },
+      "Casa de Tereza": {
+        "url": "https://www.casadetereza.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"Fazer reserva\" online booking link, menu file uploaded November 2026, footer \"© 2026\"."
+      },
+      "Mistura (Contorno)": {
+        "url": "https://restaurantemistura.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "WhatsApp reservations at (71) 2132-8277, a set-price \"Executivo\" menu and a \"Melhores da Taça 2026\" award label."
+      },
+      "Mistura (Farol de Itapuã)": {
+        "url": "https://restaurantemistura.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Reservations at (71) 3012-0312 and the same current menu and \"Melhores da Taça 2026\" label as the Contorno branch."
+      },
+      "Purgatório Bar": {
+        "url": "https://purgatoriobar.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Live paid booking \"Reserva Purgatório\" at R$50,00 (\"Escolha sua mesa ou assento e viva o melhor da alta coquetelaria\"); footer \"Purgatório Bar 2026\"."
+      },
+      "Seven Café & Bistrô (Hospital Santa Izabel)": {
+        "url": "https://sevencafe.com.br/unidades/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Homepage news dated 01 Apr 2026: \"Seven Café inaugura unidade no Hospital Santa Izabel\"; further unit news dated 13 Aug 2026."
+      },
+      "Seven Café & Bistrô (Spot Barra)": {
+        "url": "https://sevencafe.com.br/unidades/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Listed with hours on the chain's units page; the site carries 2026 news (April and August 2026)."
+      },
+      "Garimpo da Barista (Rio Vermelho)": {
+        "url": "https://www.garimpodabarista.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Footer \"© 2026 Garimpo da Barista\", course listing \"Confraria do Garimpo | Outubro, Novembro e Dezembro\"; cafeteria page lists brew methods (\"Hario V60… Aeropress\")."
+      },
+      "Confeitaria Priscilla Diniz (Pituba)": {
+        "url": "https://www.confeitariapriscilladiniz.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Online ordering (\"Delivery ou Retirada\", cart and delivery-fee calculator); footer \"2026 © Todos os direitos reservados\"."
+      },
+      "A Cubana Sorvetes (Pelourinho)": {
+        "url": "https://www.acubana.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Branch listed with daily hours and a \"Peça pelo Delivery\" ordering link; no 2026-dated content (newest material is a 2025 menu)."
+      },
+      "A Cubana Sorvetes (Elevador Lacerda)": {
+        "url": "https://www.acubana.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Branch listed with daily hours and delivery ordering; no 2026-dated content."
+      },
+      "A Cubana Sorvetes (Rio Vermelho)": {
+        "url": "https://www.acubana.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Branch listed with hours and delivery ordering; no 2026-dated content."
+      }
+    }
+  },
   "Mendoza, Argentina": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-21",

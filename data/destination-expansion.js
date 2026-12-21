@@ -26652,4 +26652,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 22 distinct recommendations in this guide were checked against their operators' own websites on December 21, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Salvador, Brazil: source review of 2026-12-21 (docs/content-research/salvador-2026-12-21.md).
+  {
+    const cityKey = "Salvador, Brazil";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Museu Náutico da Bahia","Museu de Arte Moderna da Bahia (MAM-BA)","Fundação Casa de Jorge Amado","Teatro Castro Alves"],
+      bestFirstTimers: ["Museu Náutico da Bahia","Fundação Casa de Jorge Amado","Museu de Arte da Bahia (MAB)","A Cubana Sorvetes (Elevador Lacerda)"],
+      bestRestaurants: ["Casa de Tereza","Cuco Bistrô","Mistura (Contorno)","Genaro by Vini Figueira (Wish Hotel da Bahia)"],
+      bestBudget: ["Museu Geológico da Bahia","Memorial das Matriarcas Odé Kayodê","A Cubana Sorvetes (Pelourinho)","Seven Café & Bistrô (Spot Barra)"],
+      bestLuxury: ["Gero Salvador (Fasano Salvador)","Bar da Piscina (Fasano Salvador)","Genaro by Vini Figueira (Wish Hotel da Bahia)","Purgatório Bar"],
+      bestCouples: ["Bar da Piscina (Fasano Salvador)","Mistura (Farol de Itapuã)","Casa de Tereza","Teatro Castro Alves"],
+      bestKids: ["Museu Náutico da Bahia","Museu Geológico da Bahia","A Cubana Sorvetes (Rio Vermelho)","Museu de Arte Contemporânea da Bahia (MAC_Bahia)"],
+      bestSolo: ["Museu de Arte Contemporânea da Bahia (MAC_Bahia)","Garimpo da Barista (Rio Vermelho)","Museu de Arte da Bahia (MAB)","Lobby Bar (Wish Hotel da Bahia)"],
+      bestUnique: ["Memorial das Matriarcas Odé Kayodê","Museu Geológico da Bahia","Museu de Arte Moderna da Bahia (MAM-BA)","Purgatório Bar"],
+      bestBreakfast: ["Passeio da Vitória (Wish Hotel da Bahia)","Maendú (Mercure Salvador Rio Vermelho)","Seven Café & Bistrô (Hospital Santa Izabel)","Seven Café & Bistrô (Spot Barra)"],
+      bestLunch: ["Cuco Bistrô","Mistura (Contorno)","Genaro by Vini Figueira (Wish Hotel da Bahia)","Maendú (Mercure Salvador Rio Vermelho)"],
+      bestDinner: ["Casa de Tereza","Gero Salvador (Fasano Salvador)","Mistura (Farol de Itapuã)","Cuco Bistrô"],
+      bestCocktails: ["Purgatório Bar","Bar da Piscina (Fasano Salvador)","Lobby Bar (Wish Hotel da Bahia)"],
+      bestBakeries: ["Confeitaria Priscilla Diniz (Pituba)"],
+      bestCoffee: ["Garimpo da Barista (Rio Vermelho)","Seven Café & Bistrô (Spot Barra)","Seven Café & Bistrô (Hospital Santa Izabel)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Museu Náutico da Bahia": "Museu Náutico da Bahia Largo do Farol da Barra Salvador",
+      "Museu de Arte Moderna da Bahia (MAM-BA)": "Museu de Arte Moderna da Bahia Solar do Unhão Avenida Lafayete Coutinho Salvador",
+      "Fundação Casa de Jorge Amado": "Fundação Casa de Jorge Amado Rua das Portas do Carmo 47 Salvador",
+      "Teatro Castro Alves": "Teatro Castro Alves Praça Dois de Julho Campo Grande Salvador",
+      "Museu de Arte da Bahia (MAB)": "Museu de Arte da Bahia Avenida Sete de Setembro 2340 Salvador",
+      "A Cubana Sorvetes (Elevador Lacerda)": "A Cubana Sorvetes Praça Tomé de Souza Salvador",
+      "Casa de Tereza": "Casa de Tereza Rua Odilon Santos 45 Salvador",
+      "Cuco Bistrô": "Cuco Bistrô Largo do Cruzeiro de São Francisco 6 Salvador",
+      "Mistura (Contorno)": "Mistura Ladeira do Gabriel 334 Salvador",
+      "Genaro by Vini Figueira (Wish Hotel da Bahia)": "Genaro Wish Hotel da Bahia Avenida Sete de Setembro 1537 Salvador",
+      "Museu Geológico da Bahia": "Museu Geológico da Bahia Avenida Sete de Setembro 2195 Salvador",
+      "Memorial das Matriarcas Odé Kayodê": "Memorial das Matriarcas Odé Kayodê Ladeira do Ferrão Salvador",
+      "A Cubana Sorvetes (Pelourinho)": "A Cubana Sorvetes Rua das Portas do Carmo 12 Salvador",
+      "Seven Café & Bistrô (Spot Barra)": "Seven Café Avenida Oceânica 859 Barra Salvador",
+      "Gero Salvador (Fasano Salvador)": "Gero Fasano Salvador Praça Castro Alves 5 Salvador",
+      "Bar da Piscina (Fasano Salvador)": "Fasano Salvador Praça Castro Alves 5 Salvador",
+      "Purgatório Bar": "Purgatório Bar Rua Alexandre Herculano 45 Pituba Salvador",
+      "Mistura (Farol de Itapuã)": "Mistura Rua Professor Souza Brito 41 Itapuã Salvador",
+      "A Cubana Sorvetes (Rio Vermelho)": "A Cubana Sorvetes Largo da Mariquita 7 Salvador",
+      "Museu de Arte Contemporânea da Bahia (MAC_Bahia)": "Museu de Arte Contemporânea da Bahia Rua da Graça 284 Salvador",
+      "Garimpo da Barista (Rio Vermelho)": "Garimpo da Barista Rua Professora Almerinda Dutra 40 Salvador",
+      "Lobby Bar (Wish Hotel da Bahia)": "Wish Hotel da Bahia Avenida Sete de Setembro 1537 Salvador",
+      "Passeio da Vitória (Wish Hotel da Bahia)": "Passeio da Vitória Wish Hotel da Bahia Avenida Sete de Setembro 1537 Salvador",
+      "Maendú (Mercure Salvador Rio Vermelho)": "Maendú Mercure Salvador Rio Vermelho Rua Fonte do Boi 215 Salvador",
+      "Seven Café & Bistrô (Hospital Santa Izabel)": "Seven Café Praça Conselheiro Almeida Couto 500 Nazaré Salvador",
+      "Confeitaria Priscilla Diniz (Pituba)": "Confeitaria Priscilla Diniz Rua das Rosas 78 Pituba Salvador"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Salvador" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, a lighthouse, a theatre and Bahian restaurants, with breakfast cafés, cocktail bars and ice-cream shops checked against their own websites or the state bodies that run them.";
+    cityGuide.highlights = ["Museu Náutico da Bahia","Museu de Arte Moderna da Bahia (MAM-BA)","Fundação Casa de Jorge Amado","Teatro Castro Alves"];
+    cityGuide.tip = "MAM-BA, MAB, MAC_Bahia and the Museu Geológico da Bahia list Tuesday-to-Sunday hours, so keep Mondays for other plans, and note that Cuco Bistrô closes on Sundays.";
+    data.destinationFacts[cityKey] = "MAM-BA, MAB, MAC_Bahia and the Museu Geológico da Bahia list Tuesday-to-Sunday hours, so keep Mondays for other plans, and note that Cuco Bistrô closes on Sundays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, a lighthouse, a theatre and Bahian restaurants, with breakfast cafés, cocktail bars and ice-cream shops checked against their own websites or the state bodies that run them.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Sundays",
+        "copy": "MAM-BA, MAB, MAC_Bahia and the Museu Geológico da Bahia list Tuesday-to-Sunday hours, and the Memorial das Matriarcas Odé Kayodê lists Tuesday to Saturday. Cuco Bistrô is closed on Sundays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Lighthouse museum online",
+        "copy": "The Museu Náutico da Bahia sells guided-visit tickets at R$25, or R$12,50 for students, teachers, over-60s and residents, and same-day online sales stop at 17h with entry until 17h30. IPAC says the new Felina show at MAB and Foto Síntese at MAC_Bahia are free."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinner and bar seats",
+        "copy": "Casa de Tereza takes reservations through a link on its site, Cuco Bistrô and Mistura take bookings by WhatsApp or phone, and Purgatório Bar sells a R$50 seat reservation."
+      },
+      {
+        "label": "Walk-in",
+        "value": "Live music at the Wish",
+        "copy": "Wish Hotel da Bahia's gastronomy page says the Lobby Bar's happy hour with live music on Friday and Saturday evenings is open to guests and the public."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book Casa de Tereza and Purgatório Bar ahead, and plan museum days for Tuesday to Sunday.",
+      intro: [
+        "This guide covers Salvador's historic centre, the Barra and Rio Vermelho waterfronts and a few addresses further out, all checked against the venues' own websites or the Bahia state bodies that run them. In the Pelourinho, the Fundação Casa de Jorge Amado is at Rua das Portas do Carmo 47/49/51. A notice on its site dated 15 December 2026 says it now receives visitors until 19h, although its footer still lists 10:00 to 18:00 on weekdays and 10:00 to 16:00 on Saturdays. Cuco Bistrô, on the Largo do Cruzeiro de São Francisco, opens Monday to Saturday from 12:00 to 23:00 and closes on Sundays.",
+        "The state cultural institute IPAC runs three art museums that open Tuesday to Sunday from 10h to 18h, according to its notice of 15 December 2026. The Museu de Arte Moderna da Bahia (MAM-BA), at the Solar do Unhão on Avenida Contorno, has a new display in the Espaço Lina for Lina Bo Bardi's popular-art collection of more than a thousand pieces. The Museu de Arte da Bahia (MAB) on the Corredor da Vitória opened Felina on 17 December, and the Museu de Arte Contemporânea da Bahia (MAC_Bahia) in Graça opened Foto Síntese on 15 December. IPAC says both exhibitions are free.",
+        "At the Barra lighthouse, the Museu Náutico da Bahia sells guided-visit tickets at R$25, or R$12,50 for students, teachers, over-60s and residents, and same-day online sales stop at 17h, with entry until 17h30. On the Corredor da Vitória, the Museu Geológico da Bahia lists hours of 13h to 18h from Tuesday to Friday and 13h to 17h at weekends. The Memorial das Matriarcas Odé Kayodê, in the Solar Ferrão complex, opens Tuesday to Saturday from 9h to 17h. For a show, the Teatro Castro Alves on Campo Grande lists João Bosco 80 Anos on 15 January 2027 and Yamandu Costa on 28 February 2027.",
+        "For meals, Casa de Tereza in Rio Vermelho takes reservations through a link on its site, and Mistura takes WhatsApp or phone bookings at its Contorno and Farol de Itapuã restaurants. Purgatório Bar in Pituba sells a R$50 seat reservation for its cocktail bar. Wish Hotel da Bahia's gastronomy page lists a buffet breakfast at Passeio da Vitória and a Lobby Bar happy hour with live music on Friday and Saturday evenings, open to the public. For something sweet, A Cubana Sorvetes has ice-cream shops beside the Elevador Lacerda and in the Pelourinho, and Confeitaria Priscilla Diniz in Pituba takes orders for delivery or pickup."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start in the Pelourinho at the Fundação Casa de Jorge Amado and Cuco Bistrô, then head to the Museu Náutico da Bahia at the Barra lighthouse."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Seven Café & Bistrô (Spot Barra) or Passeio da Vitória, then visit MAB or MAC_Bahia, which IPAC lists as opening at 10h from Tuesday to Sunday."
+        ],
+        [
+          "Before booking",
+          "MAM-BA, MAB, MAC_Bahia and the Museu Geológico da Bahia list Tuesday-to-Sunday hours, so keep Mondays for other plans, and Cuco Bistrô closes on Sundays."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 21, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

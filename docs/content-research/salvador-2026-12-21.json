@@ -1,0 +1,1007 @@
+{
+  "city": "Salvador, Brazil",
+  "checkedOn": "2026-12-21",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Fundação Casa de Jorge Amado",
+      "kind": "museum",
+      "url": "https://www.jorgeamado.org.br/",
+      "sourceType": "operator's own site",
+      "address": "Rua das Portas do Carmo, Nº 47/49/51, Largo do Pelourinho, Salvador, BA",
+      "operatingEvidence": "News dated 15 Dec 2026: \"Fundação Casa de Jorge Amado amplia horário de funcionamento e passa a receber visitantes até as 19h\"; further 2026 items (26 Nov, 19 Nov) and the Prêmio Myriam Fraga 2026-27 call.",
+      "hours": "Footer: \"Segunda a Sexta das 10:00 – 18:00\", \"Sábado das 10:00 – 16:00\"; 15 Dec 2026 headline says visitors are now received until 19h (days not stated in the excerpt read).",
+      "confidence": "high"
+    },
+    {
+      "name": "Museu Náutico da Bahia",
+      "kind": "museum",
+      "url": "https://museunauticodabahia.org.br/",
+      "sourceType": "operator's own site",
+      "address": "Largo do Farol da Barra, s/n, Forte de Santo Antônio da Barra, Barra, Salvador, BA, CEP 40140-650",
+      "operatingEvidence": "Online guided-visit ticket sales (\"Inteira: R$25,00\"; R$12,50 for students, teachers, over-60s and residents) and news from December 2026 (\"Astronomia no Farol 19-12\") and November 2026 (\"Exposição Fotográfica Rota dos Portos\").",
+      "hours": "Not published as weekly hours; \"Compras pelo site para o mesmo dia só são permitidas até as 17h, com entrada até as 17h30.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Teatro Castro Alves",
+      "kind": "landmark",
+      "url": "https://www.ba.gov.br/tca/",
+      "sourceType": "official public operator (Governo da Bahia)",
+      "address": "Praça Dois de Julho (Largo do Campo Grande), nº s/n, Campo Grande, Salvador, BA, CEP: 40020-680",
+      "operatingEvidence": "Programme lists \"João Bosco 80 Anos\" (Sex., 15/01, Sala Principal), \"Yamandu Costa\" (Dom., 28/02) and \"Vice Versa – Arnaldo Antunes e Adriana Calcanhotto\" (Dom., 11/04, Concha Acústica); December 2026 notice on the Sala do Coro TCA 2027.1 call.",
+      "hours": "Box-office hours not published.",
+      "confidence": "high"
+    },
+    {
+      "name": "Museu de Arte Moderna da Bahia (MAM-BA)",
+      "kind": "museum",
+      "url": "https://www.ba.gov.br/ipac/noticias/2026-12/10150/museus-do-estado-recebem-duas-novas-exposicoes-nesta-semana-em-salvador",
+      "sourceType": "official public operator (IPAC, Governo da Bahia)",
+      "address": "Avenida Lafayete Coutinho (Contorno), s/n, Comércio (IPAC museums page: \"Av. Contorno, s/n, Solar do Unhão\")",
+      "operatingEvidence": "IPAC notice published 15/12/2026 lists current shows \"As Naturezas de Frans Krajcberg – II ato\", \"Smetak – Encontro de Mestres\" and \"Genaro 100 anos\"; IPAC news of 17/12/2026: \"Espaço Lina ganha nova expografia e valoriza coleção de arte popular no MAM\".",
+      "hours": "Tuesday to Sunday, 10h to 18h (IPAC 15/12/2026 notice; museums page: \"terça a domingo, 10h às 18h\"; cinema, café and courtyards \"segunda a domingo - 13h às 20h\").",
+      "confidence": "high"
+    },
+    {
+      "name": "Museu de Arte da Bahia (MAB)",
+      "kind": "museum",
+      "url": "https://www.ba.gov.br/ipac/noticias/2026-12/10150/museus-do-estado-recebem-duas-novas-exposicoes-nesta-semana-em-salvador",
+      "sourceType": "official public operator (IPAC, Governo da Bahia)",
+      "address": "Avenida Sete de Setembro, 2.340, Corredor da Vitória",
+      "operatingEvidence": "IPAC notice published 15/12/2026: new exhibition \"Felina\" opens 17/12, alongside \"Carybé e o Povo da Bahia\" and \"Atlântico Sertão\"; \"As duas exposições têm entrada gratuita.\"",
+      "hours": "Tuesday to Sunday, 10h to 18h (IPAC 15/12/2026 notice; museums page: \"terça a domingo, 10h às 18h\").",
+      "confidence": "high"
+    },
+    {
+      "name": "Museu de Arte Contemporânea da Bahia (MAC_Bahia)",
+      "kind": "museum",
+      "url": "https://www.ba.gov.br/ipac/noticias/2026-12/10150/museus-do-estado-recebem-duas-novas-exposicoes-nesta-semana-em-salvador",
+      "sourceType": "official public operator (IPAC, Governo da Bahia)",
+      "address": "Rua da Graça, 284, Graça",
+      "operatingEvidence": "IPAC notice published 15/12/2026: \"Foto Síntese Acervo MAC_Bahia\" opens 15/12, plus \"Adupé – Coleção MAC_Bahia. Novas aquisições 2023-2026\" and \"Frank Walter – Filosofia da Cor\"; free entry to the new exhibition.",
+      "hours": "Tuesday to Sunday, 10h to 18h per the 15/12/2026 notice (the undated IPAC museums page says \"terça a domingo, das 10h às 20h\").",
+      "confidence": "high"
+    },
+    {
+      "name": "Museu Geológico da Bahia",
+      "kind": "museum",
+      "url": "https://www.ba.gov.br/comunicacao/noticias/2026-10/384990/camerata-bahia-cordas-se-apresenta-no-projeto-tercas-musicais-do-mgb",
+      "sourceType": "official public operator (SDE, Governo da Bahia)",
+      "address": "Avenida Sete de Setembro, nº 2195, Corredor da Vitória",
+      "operatingEvidence": "State notice published 27/10/2026 on the museum's free Terças Musicais concert; SDE holiday notice of 28/10/2026: \"Não funciona às segundas-feiras\".",
+      "hours": "\"Terça a sexta: 13h às 18h\"; \"Sábado e domingo: 13h às 17h\" (27/10/2026 notice).",
+      "confidence": "high"
+    },
+    {
+      "name": "Memorial das Matriarcas Odé Kayodê",
+      "kind": "museum",
+      "url": "https://www.ba.gov.br/ipac/noticias/2026-12/10150/museus-do-estado-recebem-duas-novas-exposicoes-nesta-semana-em-salvador",
+      "sourceType": "official public operator (IPAC, Governo da Bahia)",
+      "address": "Ladeira do Ferrão, s/n, Centro Histórico (IPAC museums page), within the Centro Cultural Solar Ferrão complex",
+      "operatingEvidence": "Listed in IPAC's 15/12/2026 notice of what state museums are showing, with its photography room, timeline, video room and digital Xirê room.",
+      "hours": "\"de terça a sábado, das 9h às 17h\" (IPAC museums page; same in the 15/12/2026 notice).",
+      "confidence": "medium"
+    },
+    {
+      "name": "Gero Salvador (Fasano Salvador)",
+      "kind": "meal",
+      "url": "https://www.fasano.com.br/hoteis/fasano-salvador/",
+      "sourceType": "operator's own site (Fasano)",
+      "address": "Praça Castro Alves, 05 - Centro Histórico, Salvador - Bahia, Brasil",
+      "operatingEvidence": "Hotel page describes \"Gero Salvador\" with \"clássicos da marca e pratos locais\" under chef Bahia Brito; live booking form for December 2026 stays.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bar da Piscina (Fasano Salvador)",
+      "kind": "bar",
+      "url": "https://www.fasano.com.br/hoteis/fasano-salvador/",
+      "sourceType": "operator's own site (Fasano)",
+      "address": "Praça Castro Alves, 05 - Centro Histórico, Salvador - Bahia, Brasil",
+      "operatingEvidence": "Rooftop bar \"com vista para a Baía de Todos os Santos\" with wine list, drinks and light dishes; live booking form for December 2026 stays.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Genaro by Vini Figueira (Wish Hotel da Bahia)",
+      "kind": "meal",
+      "url": "https://grupowish.com/en/wish-hotel-da-bahia/gastronomia",
+      "sourceType": "operator's own site (Grupo Wish)",
+      "address": "Av. Sete de Setembro, 1537 - Dois de Julho, Salvador - BA, 40060-002 (hotel page https://grupowish.com/en/wish-hotel-da-bahia)",
+      "operatingEvidence": "Current menu link and published hours; hotel page carries Christmas and New Year's Eve 2027 packages for 24–28 Dec 2026 and 31 Dec 2026–4 Jan 2027.",
+      "hours": "Lunch \"Monday–Saturday, 12:00–3:30 pm; Sunday, 12:00–4:00 pm\"; dinner \"Monday–Thursday and Sunday, 7:00–11:00 pm; Friday–Saturday, 7:00 pm–midnight\" (undated page).",
+      "confidence": "high"
+    },
+    {
+      "name": "Lobby Bar (Wish Hotel da Bahia)",
+      "kind": "bar",
+      "url": "https://grupowish.com/en/wish-hotel-da-bahia/gastronomia",
+      "sourceType": "operator's own site (Grupo Wish)",
+      "address": "Av. Sete de Setembro, 1537 - Dois de Julho, Salvador - BA, 40060-002",
+      "operatingEvidence": "\"Happy hour with live music on Fridays and Saturdays, 7:00–10:00 pm, open to guests and the public\"; hotel page carries December 2026 packages.",
+      "hours": "\"Daily, 10:00 am–11:00 pm\" (undated page).",
+      "confidence": "high"
+    },
+    {
+      "name": "Passeio da Vitória (Wish Hotel da Bahia)",
+      "kind": "meal",
+      "url": "https://grupowish.com/en/wish-hotel-da-bahia/gastronomia",
+      "sourceType": "operator's own site (Grupo Wish)",
+      "address": "Av. Sete de Setembro, 1537 - Dois de Julho, Salvador - BA, 40060-002",
+      "operatingEvidence": "\"Restaurant serving buffet breakfast, lunch, and dinner\" with current menu link; hotel page carries December 2026 packages.",
+      "hours": "Breakfast \"Monday–Friday, 6:00–10:00 am; Saturdays, Sundays & Holidays, 6:30–10:30 am\" (undated page).",
+      "confidence": "high"
+    },
+    {
+      "name": "Maendú (Mercure Salvador Rio Vermelho)",
+      "kind": "meal",
+      "url": "https://all.accor.com/hotel/5182/index.pt-br.shtml",
+      "sourceType": "operator's own site (Accor)",
+      "address": "Rua Fonte do Boi 215, Rio Vermelho, 41940360 SALVADOR, Brasil",
+      "operatingEvidence": "Hotel page promotes a 31 December party welcoming 2027 (\"O Amanhã Começa Aqui\") and a live availability search.",
+      "hours": "\"Café da manhã 06:00 às 10:00 Almoço 12:00 às 15:30 Jantar 19:00 às 22:30\"; weekend and holiday breakfast 6:00 to 11:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Cuco Bistrô",
+      "kind": "meal",
+      "url": "https://www.cucobistro.com.br/",
+      "sourceType": "operator's own site",
+      "address": "Largo do Cruzeiro de São Francisco 6 / Centro Histórico / Salvador - BA",
+      "operatingEvidence": "Full priced menu and \"Última alteração: 15/12/2026 - 17:57\"; reservations by WhatsApp (71) 99680-1564.",
+      "hours": "\"Segunda à Sabado 12:00h às 23:00h / Domingos Fechado\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Casa de Tereza",
+      "kind": "meal",
+      "url": "https://www.casadetereza.com.br/",
+      "sourceType": "operator's own site",
+      "address": "Rua Odilon Santos, 45, Rio Vermelho, Salvador - Bahia",
+      "operatingEvidence": "\"Fazer reserva\" online booking link, menu file uploaded November 2026, footer \"© 2026\".",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Mistura (Contorno)",
+      "kind": "meal",
+      "url": "https://restaurantemistura.com.br/",
+      "sourceType": "operator's own site",
+      "address": "Ladeira do Gabriel, 334 – Dois de Julho … Salvador – Bahia. CEP: 40060-110",
+      "operatingEvidence": "WhatsApp reservations at (71) 2132-8277, a set-price \"Executivo\" menu and a \"Melhores da Taça 2026\" award label.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mistura (Farol de Itapuã)",
+      "kind": "meal",
+      "url": "https://restaurantemistura.com.br/",
+      "sourceType": "operator's own site",
+      "address": "Rua Professor Souza Brito, 41 – Itapuã … CEP: 41640-485",
+      "operatingEvidence": "Reservations at (71) 3012-0312 and the same current menu and \"Melhores da Taça 2026\" label as the Contorno branch.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Purgatório Bar",
+      "kind": "bar",
+      "url": "https://purgatoriobar.com.br/",
+      "sourceType": "operator's own site",
+      "address": "Rua Alexandre Herculano, 45, Pituba",
+      "operatingEvidence": "Live paid booking \"Reserva Purgatório\" at R$50,00 (\"Escolha sua mesa ou assento e viva o melhor da alta coquetelaria\"); footer \"Purgatório Bar 2026\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Seven Café & Bistrô (Hospital Santa Izabel)",
+      "kind": "cafe",
+      "url": "https://sevencafe.com.br/unidades/",
+      "sourceType": "operator's own site",
+      "address": "Praça Cons. Almeida Couto, 500, Nazaré",
+      "operatingEvidence": "Homepage news dated 01 Apr 2026: \"Seven Café inaugura unidade no Hospital Santa Izabel\"; further unit news dated 13 Aug 2026.",
+      "hours": "\"SEG a SEX - 7h às 21h\"; \"SÁB, DOM e FERIADOS – 7h às 19h\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Seven Café & Bistrô (Spot Barra)",
+      "kind": "cafe",
+      "url": "https://sevencafe.com.br/unidades/",
+      "sourceType": "operator's own site",
+      "address": "Avenida Oceânica, 859, Barra, 40170-010",
+      "operatingEvidence": "Listed with hours on the chain's units page; the site carries 2026 news (April and August 2026).",
+      "hours": "\"SEG a QUI - 7h às 20h\"; \"SEX e SÁB - 7h às 21h\"; \"DOM e FERIADOS - 7h às 20h\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Garimpo da Barista (Rio Vermelho)",
+      "kind": "cafe",
+      "url": "https://www.garimpodabarista.com.br/",
+      "sourceType": "operator's own site",
+      "address": "Rua Professora Almerinda Dutra, 40 – Térreo do Restaurante Manga, Rio Vermelho – Salvador – BA",
+      "operatingEvidence": "Footer \"© 2026 Garimpo da Barista\", course listing \"Confraria do Garimpo | Outubro, Novembro e Dezembro\"; cafeteria page lists brew methods (\"Hario V60… Aeropress\").",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Confeitaria Priscilla Diniz (Pituba)",
+      "kind": "bakery",
+      "url": "https://www.confeitariapriscilladiniz.com.br/",
+      "sourceType": "operator's own site",
+      "address": "Rua das Rosas, 78, Pituba … CEP 41810-070. Salvador - BA",
+      "operatingEvidence": "Online ordering (\"Delivery ou Retirada\", cart and delivery-fee calculator); footer \"2026 © Todos os direitos reservados\".",
+      "hours": "\"Domingo a Sábado das 09h às 21h\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "A Cubana Sorvetes (Pelourinho)",
+      "kind": "cafe",
+      "url": "https://www.acubana.com.br/",
+      "sourceType": "operator's own site",
+      "address": "R. das Portas do Carmo, 12 - Pelourinho, Salvador - BA, 40026-290",
+      "operatingEvidence": "Branch listed with daily hours and a \"Peça pelo Delivery\" ordering link; no 2026-dated content (newest material is a 2025 menu).",
+      "hours": "\"Todos os dias das 9:30 às 20:00\" (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "A Cubana Sorvetes (Elevador Lacerda)",
+      "kind": "cafe",
+      "url": "https://www.acubana.com.br/",
+      "sourceType": "operator's own site",
+      "address": "Praça Tomé de Souza, s/n - Centro, Salvador - BA, 40015-170",
+      "operatingEvidence": "Branch listed with daily hours and delivery ordering; no 2026-dated content.",
+      "hours": "\"Todos os dias das 8:00 às 20:00\" (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "A Cubana Sorvetes (Rio Vermelho)",
+      "kind": "cafe",
+      "url": "https://www.acubana.com.br/",
+      "sourceType": "operator's own site",
+      "address": "Largo da Mariquita, 7 - Rio Vermelho, Salvador - BA, 41940-380",
+      "operatingEvidence": "Branch listed with hours and delivery ordering; no 2026-dated content.",
+      "hours": "\"Dom a Qui 12:00 às 22:00 / Sex e Sáb 12:00 às 01:30\" (undated page)",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Museu de Arte Sacra da UFBA",
+      "reason": "Official site says it is \"fechado para visitação geral às exposições devido a previsão de realização de obras de restauração\" (no reopening date).",
+      "url": "https://mas.ufba.br/"
+    },
+    {
+      "name": "Centro Cultural Solar Ferrão",
+      "reason": "IPAC museums page says \"fechado para obras de requalificação\"; a 15/12/2026 IPAC notice lists it with hours. Conflicting, so not used.",
+      "url": "https://www.ba.gov.br/ipac/museus-0"
+    },
+    {
+      "name": "Museu Afro-Brasileiro (MAFRO, UFBA)",
+      "reason": "Fetch failed: certificate error (\"unable to verify the first certificate\").",
+      "url": "https://mafro.ceao.ufba.br/"
+    },
+    {
+      "name": "Museu Carlos Costa Pinto",
+      "reason": "Official domain shows only a default hosting welcome page; no address, hours or content.",
+      "url": "https://www.museucostapinto.com.br/"
+    },
+    {
+      "name": "Casa do Rio Vermelho",
+      "reason": "Fetch failed: DNS not found (ENOTFOUND).",
+      "url": "https://casadoriovermelho.com.br/"
+    },
+    {
+      "name": "Basílica do Senhor do Bonfim",
+      "reason": "Fetch failed: DNS not found (ENOTFOUND); no other official site found.",
+      "url": "https://www.senhordobonfim.org.br/"
+    },
+    {
+      "name": "Cidade da Música da Bahia",
+      "reason": "Official site fails DNS (ENOTFOUND); only an undated city tourism-portal listing found.",
+      "url": "https://cidadedamusicadabahia.com.br/"
+    },
+    {
+      "name": "Mercado Modelo",
+      "reason": "Fetch failed: DNS error (EAI_AGAIN); no official current page found.",
+      "url": "https://www.mercadomodelobahia.com.br/"
+    },
+    {
+      "name": "Mercado do Rio Vermelho",
+      "reason": "State notice (28/10/2026) gives holiday hours only and no address.",
+      "url": "https://www.ba.gov.br/comunicacao/noticias/2026-10/385031/feriado-de-finados-confira-os-horarios-de-funcionamento-dos-equipamentos"
+    },
+    {
+      "name": "Museu do Recôncavo Wanderley Pinho",
+      "reason": "In Candeias (\"Via Matoim, s/n, Caboto, Candeias\"), outside Salvador.",
+      "url": "https://www.ba.gov.br/ipac/museus-0"
+    },
+    {
+      "name": "Elevador Lacerda",
+      "reason": "No official operator page with current hours or fares found; only news coverage.",
+      "url": ""
+    },
+    {
+      "name": "Zoológico de Salvador (Parque Zoobotânico Getúlio Vargas)",
+      "reason": "No current official page found; the only official notice found is from 2015.",
+      "url": "https://www.ba.gov.br/inema/2015/10/zoo-de-salvador-funcionara-normalmente-no-dia-das-criancas"
+    },
+    {
+      "name": "Mosteiro de São Bento da Bahia",
+      "reason": "Official site not found (guessed domain ENOTFOUND).",
+      "url": "https://www.mosteirodesaobento.org.br/"
+    },
+    {
+      "name": "Fera Palace Hotel (Fera Rooftop, Fera Lounge, OMI)",
+      "reason": "Official site returns \"Error. Page cannot be displayed\".",
+      "url": "https://www.ferapalacehotel.com.br/"
+    },
+    {
+      "name": "Pelô Bistrô (Casa do Amarelindo)",
+      "reason": "Hotel page names the restaurant and gives the hotel address but no hours or current restaurant content; /pelo-bistro returns 404.",
+      "url": "https://www.casadoamarelindo.com/"
+    },
+    {
+      "name": "Restaurante do Convento (Pestana Convento do Carmo)",
+      "reason": "Restaurant domain ENOTFOUND; Pestana hotel URLs tried returned 404.",
+      "url": "https://www.restaurantedoconvento.com.br/"
+    },
+    {
+      "name": "Hotel Villa Bahia",
+      "reason": "lavillabahia.com gives the address and a booking link but only a hotel bar, with no restaurant, hours or dated content. villabahia.com is an unrelated rental in Mexico.",
+      "url": "https://lavillabahia.com/"
+    },
+    {
+      "name": "Origem / Ori / Gem / Ori Rooftop (Grupo Origem)",
+      "reason": "Group site lists the venues with no addresses or hours; restauranteorigem.com.br failed with DNS error EAI_AGAIN.",
+      "url": "https://www.grupoorigem.com.br/"
+    },
+    {
+      "name": "Amado",
+      "reason": "Fetch failed: read ECONNRESET.",
+      "url": "https://www.amadobahia.com.br/"
+    },
+    {
+      "name": "Yemanjá",
+      "reason": "Fetch failed: certificate hostname mismatch.",
+      "url": "https://www.restauranteyemanja.com.br/"
+    },
+    {
+      "name": "Barravento",
+      "reason": "Fetch failed: DNS not found (ENOTFOUND).",
+      "url": "https://www.barravento.com.br/"
+    },
+    {
+      "name": "Dona Mariquita",
+      "reason": "Fetch failed: HTTP 503.",
+      "url": "https://donamariquita.com.br/"
+    },
+    {
+      "name": "Soho",
+      "reason": "Fetch failed: read ECONNRESET.",
+      "url": "https://sohorestaurante.com.br/"
+    },
+    {
+      "name": "Pereira",
+      "reason": "Fetch failed: DNS not found (ENOTFOUND).",
+      "url": "https://www.pereirarestaurante.com.br/"
+    },
+    {
+      "name": "Lafayette",
+      "reason": "Fetch failed: DNS not found (ENOTFOUND).",
+      "url": "https://www.restaurantelafayette.com.br/"
+    },
+    {
+      "name": "Paraíso Tropical",
+      "reason": "Domain redirects to a domain-parking page; no official site.",
+      "url": "https://restauranteparaisotropical.com.br/"
+    },
+    {
+      "name": "Restaurante-Escola Senac Pelourinho",
+      "reason": "Senac page body empty; menu page returned 404.",
+      "url": "https://www.ba.senac.br/"
+    },
+    {
+      "name": "Coco Bambu (Bahia / Paralela)",
+      "reason": "Unit pages give no street address.",
+      "url": "https://www.cocobambu.com/unidades/cb-bahia"
+    },
+    {
+      "name": "Fogo de Chão Salvador",
+      "reason": "Official restaurant finder lists no Salvador unit (\"Nenhum restaurante foi localizado\").",
+      "url": "https://fogodechao.com.br/restaurantes"
+    },
+    {
+      "name": "Bahia Marina",
+      "reason": "Official page returned no readable content.",
+      "url": "https://www.bahiamarina.com.br/"
+    },
+    {
+      "name": "Vista Mar (Novotel Salvador Rio Vermelho)",
+      "reason": "Only a booking engine and no dated or venue-specific current content; too weak to confirm.",
+      "url": "https://all.accor.com/hotel/B275/index.pt-br.shtml"
+    },
+    {
+      "name": "Zank Restô (Zank Hotel)",
+      "reason": "Only a reservations link with no dated content; too weak to confirm.",
+      "url": "https://www.zankhotel.com.br/"
+    },
+    {
+      "name": "Perini (Graça / Pituba / Costa Azul)",
+      "reason": "Site lists branch names without street addresses; /lojas returned HTTP 500.",
+      "url": "https://www.perini.com.br/contato"
+    },
+    {
+      "name": "Latitude 13 Cafés Especiais",
+      "reason": "Fetch failed: certificate hostname mismatch.",
+      "url": "https://www.latitude13.com.br/"
+    },
+    {
+      "name": "Sorveteria da Ribeira",
+      "reason": "Official page returned no readable content.",
+      "url": "https://www.sorveteriadaribeira.com.br/"
+    },
+    {
+      "name": "Feito a Grão (Shopping Barra / Salvador Shopping)",
+      "reason": "Menus labelled July 2022 and copyright 2020; no current evidence.",
+      "url": "https://www.feitoagrao.com.br/nossas-cafeterias/"
+    },
+    {
+      "name": "Casa Castanho",
+      "reason": "Official pages returned no readable content.",
+      "url": "https://www.casacastanho.com.br/"
+    },
+    {
+      "name": "Padó Padaria",
+      "reason": "Fetch failed: DNS not found (ENOTFOUND).",
+      "url": "https://www.padopadaria.com.br/"
+    },
+    {
+      "name": "Gauchinha Confeitaria",
+      "reason": "Fetch failed: DNS not found (ENOTFOUND).",
+      "url": "https://www.gauchinha.com.br/"
+    },
+    {
+      "name": "Almacen Pepe",
+      "reason": "Homepage empty apart from its title; store pages 404.",
+      "url": "https://www.almacenpepe.com.br/"
+    },
+    {
+      "name": "Kopenhagen (Salvador)",
+      "reason": "Fetch failed: HTTP 403.",
+      "url": "https://www.kopenhagen.com.br/lojas"
+    },
+    {
+      "name": "Salvador shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or coastal outing near Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset view by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market near Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic walk with room to linger",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby beach or island day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Brazil",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Salvador shoreline or waterfront walk and A boat or coastal outing near Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Salvador shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A boat or coastal outing near Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Brazil",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Salvador shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Salvador shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Salvador shoreline or waterfront walk and A boat or coastal outing near Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Brazil near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Salvador shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Salvador",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Museu Náutico da Bahia",
+        "Museu de Arte Moderna da Bahia (MAM-BA)",
+        "Fundação Casa de Jorge Amado",
+        "Teatro Castro Alves"
+      ],
+      "bestFirstTimers": [
+        "Museu Náutico da Bahia",
+        "Fundação Casa de Jorge Amado",
+        "Museu de Arte da Bahia (MAB)",
+        "A Cubana Sorvetes (Elevador Lacerda)"
+      ],
+      "bestRestaurants": [
+        "Casa de Tereza",
+        "Cuco Bistrô",
+        "Mistura (Contorno)",
+        "Genaro by Vini Figueira (Wish Hotel da Bahia)"
+      ],
+      "bestBudget": [
+        "Museu Geológico da Bahia",
+        "Memorial das Matriarcas Odé Kayodê",
+        "A Cubana Sorvetes (Pelourinho)",
+        "Seven Café & Bistrô (Spot Barra)"
+      ],
+      "bestLuxury": [
+        "Gero Salvador (Fasano Salvador)",
+        "Bar da Piscina (Fasano Salvador)",
+        "Genaro by Vini Figueira (Wish Hotel da Bahia)",
+        "Purgatório Bar"
+      ],
+      "bestCouples": [
+        "Bar da Piscina (Fasano Salvador)",
+        "Mistura (Farol de Itapuã)",
+        "Casa de Tereza",
+        "Teatro Castro Alves"
+      ],
+      "bestKids": [
+        "Museu Náutico da Bahia",
+        "Museu Geológico da Bahia",
+        "A Cubana Sorvetes (Rio Vermelho)",
+        "Museu de Arte Contemporânea da Bahia (MAC_Bahia)"
+      ],
+      "bestSolo": [
+        "Museu de Arte Contemporânea da Bahia (MAC_Bahia)",
+        "Garimpo da Barista (Rio Vermelho)",
+        "Museu de Arte da Bahia (MAB)",
+        "Lobby Bar (Wish Hotel da Bahia)"
+      ],
+      "bestUnique": [
+        "Memorial das Matriarcas Odé Kayodê",
+        "Museu Geológico da Bahia",
+        "Museu de Arte Moderna da Bahia (MAM-BA)",
+        "Purgatório Bar"
+      ],
+      "bestBreakfast": [
+        "Passeio da Vitória (Wish Hotel da Bahia)",
+        "Maendú (Mercure Salvador Rio Vermelho)",
+        "Seven Café & Bistrô (Hospital Santa Izabel)",
+        "Seven Café & Bistrô (Spot Barra)"
+      ],
+      "bestLunch": [
+        "Cuco Bistrô",
+        "Mistura (Contorno)",
+        "Genaro by Vini Figueira (Wish Hotel da Bahia)",
+        "Maendú (Mercure Salvador Rio Vermelho)"
+      ],
+      "bestDinner": [
+        "Casa de Tereza",
+        "Gero Salvador (Fasano Salvador)",
+        "Mistura (Farol de Itapuã)",
+        "Cuco Bistrô"
+      ],
+      "bestCocktails": [
+        "Purgatório Bar",
+        "Bar da Piscina (Fasano Salvador)",
+        "Lobby Bar (Wish Hotel da Bahia)"
+      ],
+      "bestBakeries": [
+        "Confeitaria Priscilla Diniz (Pituba)"
+      ],
+      "bestCoffee": [
+        "Garimpo da Barista (Rio Vermelho)",
+        "Seven Café & Bistrô (Spot Barra)",
+        "Seven Café & Bistrô (Hospital Santa Izabel)"
+      ]
+    },
+    "queries": {
+      "Fundação Casa de Jorge Amado": "Fundação Casa de Jorge Amado Rua das Portas do Carmo 47 Salvador",
+      "Museu Náutico da Bahia": "Museu Náutico da Bahia Largo do Farol da Barra Salvador",
+      "Teatro Castro Alves": "Teatro Castro Alves Praça Dois de Julho Campo Grande Salvador",
+      "Museu de Arte Moderna da Bahia (MAM-BA)": "Museu de Arte Moderna da Bahia Solar do Unhão Avenida Lafayete Coutinho Salvador",
+      "Museu de Arte da Bahia (MAB)": "Museu de Arte da Bahia Avenida Sete de Setembro 2340 Salvador",
+      "Museu de Arte Contemporânea da Bahia (MAC_Bahia)": "Museu de Arte Contemporânea da Bahia Rua da Graça 284 Salvador",
+      "Museu Geológico da Bahia": "Museu Geológico da Bahia Avenida Sete de Setembro 2195 Salvador",
+      "Memorial das Matriarcas Odé Kayodê": "Memorial das Matriarcas Odé Kayodê Ladeira do Ferrão Salvador",
+      "Gero Salvador (Fasano Salvador)": "Gero Fasano Salvador Praça Castro Alves 5 Salvador",
+      "Bar da Piscina (Fasano Salvador)": "Fasano Salvador Praça Castro Alves 5 Salvador",
+      "Genaro by Vini Figueira (Wish Hotel da Bahia)": "Genaro Wish Hotel da Bahia Avenida Sete de Setembro 1537 Salvador",
+      "Lobby Bar (Wish Hotel da Bahia)": "Wish Hotel da Bahia Avenida Sete de Setembro 1537 Salvador",
+      "Passeio da Vitória (Wish Hotel da Bahia)": "Passeio da Vitória Wish Hotel da Bahia Avenida Sete de Setembro 1537 Salvador",
+      "Maendú (Mercure Salvador Rio Vermelho)": "Maendú Mercure Salvador Rio Vermelho Rua Fonte do Boi 215 Salvador",
+      "Cuco Bistrô": "Cuco Bistrô Largo do Cruzeiro de São Francisco 6 Salvador",
+      "Casa de Tereza": "Casa de Tereza Rua Odilon Santos 45 Salvador",
+      "Mistura (Contorno)": "Mistura Ladeira do Gabriel 334 Salvador",
+      "Mistura (Farol de Itapuã)": "Mistura Rua Professor Souza Brito 41 Itapuã Salvador",
+      "Purgatório Bar": "Purgatório Bar Rua Alexandre Herculano 45 Pituba Salvador",
+      "Seven Café & Bistrô (Hospital Santa Izabel)": "Seven Café Praça Conselheiro Almeida Couto 500 Nazaré Salvador",
+      "Seven Café & Bistrô (Spot Barra)": "Seven Café Avenida Oceânica 859 Barra Salvador",
+      "Garimpo da Barista (Rio Vermelho)": "Garimpo da Barista Rua Professora Almerinda Dutra 40 Salvador",
+      "Confeitaria Priscilla Diniz (Pituba)": "Confeitaria Priscilla Diniz Rua das Rosas 78 Pituba Salvador",
+      "A Cubana Sorvetes (Pelourinho)": "A Cubana Sorvetes Rua das Portas do Carmo 12 Salvador",
+      "A Cubana Sorvetes (Elevador Lacerda)": "A Cubana Sorvetes Praça Tomé de Souza Salvador",
+      "A Cubana Sorvetes (Rio Vermelho)": "A Cubana Sorvetes Largo da Mariquita 7 Salvador"
+    },
+    "summary": "Museums, a lighthouse, a theatre and Bahian restaurants, with breakfast cafés, cocktail bars and ice-cream shops checked against their own websites or the state bodies that run them.",
+    "highlights": [
+      "Museu Náutico da Bahia",
+      "Museu de Arte Moderna da Bahia (MAM-BA)",
+      "Fundação Casa de Jorge Amado",
+      "Teatro Castro Alves"
+    ],
+    "tip": "MAM-BA, MAB, MAC_Bahia and the Museu Geológico da Bahia list Tuesday-to-Sunday hours, so keep Mondays for other plans, and note that Cuco Bistrô closes on Sundays.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and Sundays",
+        "copy": "MAM-BA, MAB, MAC_Bahia and the Museu Geológico da Bahia list Tuesday-to-Sunday hours, and the Memorial das Matriarcas Odé Kayodê lists Tuesday to Saturday. Cuco Bistrô is closed on Sundays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Lighthouse museum online",
+        "copy": "The Museu Náutico da Bahia sells guided-visit tickets at R$25, or R$12,50 for students, teachers, over-60s and residents, and same-day online sales stop at 17h with entry until 17h30. IPAC says the new Felina show at MAB and Foto Síntese at MAC_Bahia are free."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinner and bar seats",
+        "copy": "Casa de Tereza takes reservations through a link on its site, Cuco Bistrô and Mistura take bookings by WhatsApp or phone, and Purgatório Bar sells a R$50 seat reservation."
+      },
+      {
+        "label": "Walk-in",
+        "value": "Live music at the Wish",
+        "copy": "Wish Hotel da Bahia's gastronomy page says the Lobby Bar's happy hour with live music on Friday and Saturday evenings is open to guests and the public."
+      }
+    ],
+    "dek": "Book Casa de Tereza and Purgatório Bar ahead, and plan museum days for Tuesday to Sunday.",
+    "intro": [
+      "This guide covers Salvador's historic centre, the Barra and Rio Vermelho waterfronts and a few addresses further out, all checked against the venues' own websites or the Bahia state bodies that run them. In the Pelourinho, the Fundação Casa de Jorge Amado is at Rua das Portas do Carmo 47/49/51. A notice on its site dated 15 December 2026 says it now receives visitors until 19h, although its footer still lists 10:00 to 18:00 on weekdays and 10:00 to 16:00 on Saturdays. Cuco Bistrô, on the Largo do Cruzeiro de São Francisco, opens Monday to Saturday from 12:00 to 23:00 and closes on Sundays.",
+      "The state cultural institute IPAC runs three art museums that open Tuesday to Sunday from 10h to 18h, according to its notice of 15 December 2026. The Museu de Arte Moderna da Bahia (MAM-BA), at the Solar do Unhão on Avenida Contorno, has a new display in the Espaço Lina for Lina Bo Bardi's popular-art collection of more than a thousand pieces. The Museu de Arte da Bahia (MAB) on the Corredor da Vitória opened Felina on 17 December, and the Museu de Arte Contemporânea da Bahia (MAC_Bahia) in Graça opened Foto Síntese on 15 December. IPAC says both exhibitions are free.",
+      "At the Barra lighthouse, the Museu Náutico da Bahia sells guided-visit tickets at R$25, or R$12,50 for students, teachers, over-60s and residents, and same-day online sales stop at 17h, with entry until 17h30. On the Corredor da Vitória, the Museu Geológico da Bahia lists hours of 13h to 18h from Tuesday to Friday and 13h to 17h at weekends. The Memorial das Matriarcas Odé Kayodê, in the Solar Ferrão complex, opens Tuesday to Saturday from 9h to 17h. For a show, the Teatro Castro Alves on Campo Grande lists João Bosco 80 Anos on 15 January 2027 and Yamandu Costa on 28 February 2027.",
+      "For meals, Casa de Tereza in Rio Vermelho takes reservations through a link on its site, and Mistura takes WhatsApp or phone bookings at its Contorno and Farol de Itapuã restaurants. Purgatório Bar in Pituba sells a R$50 seat reservation for its cocktail bar. Wish Hotel da Bahia's gastronomy page lists a buffet breakfast at Passeio da Vitória and a Lobby Bar happy hour with live music on Friday and Saturday evenings, open to the public. For something sweet, A Cubana Sorvetes has ice-cream shops beside the Elevador Lacerda and in the Pelourinho, and Confeitaria Priscilla Diniz in Pituba takes orders for delivery or pickup."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start in the Pelourinho at the Fundação Casa de Jorge Amado and Cuco Bistrô, then head to the Museu Náutico da Bahia at the Barra lighthouse."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Seven Café & Bistrô (Spot Barra) or Passeio da Vitória, then visit MAB or MAC_Bahia, which IPAC lists as opening at 10h from Tuesday to Sunday."
+      ],
+      [
+        "Before booking",
+        "MAM-BA, MAB, MAC_Bahia and the Museu Geológico da Bahia list Tuesday-to-Sunday hours, so keep Mondays for other plans, and Cuco Bistrô closes on Sundays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The MAM-BA site (mam.ba.gov.br) timed out, so MAM-BA, MAB, MAC_Bahia and the Memorial das Matriarcas rest on IPAC pages; IPAC's undated museums page gives MAC_Bahia hours to 20h while its 15 December 2026 notice gives 18h, and it calls the Solar Ferrão closed for works while the notice lists it as open. The Fundação Casa de Jorge Amado's footer hours predate its 15 December 2026 notice of later opening. Hours for the Wish Hotel da Bahia venues and A Cubana Sorvetes come from undated pages, and A Cubana shows no 2026-dated content. Fasano Salvador, Casa de Tereza, Mistura, Purgatório Bar and Garimpo da Barista publish no opening hours, and the Museu Náutico da Bahia publishes no weekly hours. Sites that could not be read include MAFRO (certificate error), Basílica do Senhor do Bonfim, Casa do Rio Vermelho, Cidade da Música da Bahia, Mercado Modelo, Fera Palace Hotel, Amado, Yemanjá, Dona Mariquita, Soho and Latitude 13. Museu de Arte Sacra da UFBA is closed for general visits pending restoration.",
+  "injectionLikeText": [],
+  "injectionLikeTextIgnored": [
+    "villabahia.com (an unrelated rental in Mexico, not used): WebFetch reported a line of instructions apparently aimed at an AI but did not quote it; not verified in a browser. 2026-12-21: moved to ignored; villabahia.com is not used anywhere in this review or the guide, so no browser check was needed."
+  ]
+}
