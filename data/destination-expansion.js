@@ -26340,4 +26340,110 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 20, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Bariloche, Argentina: source review of 2026-12-20 (docs/content-research/bariloche-2026-12-20.md).
+  {
+    const cityKey = "Bariloche, Argentina";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Aerosilla Cerro Campanario","Teleférico Cerro Otto","Turisur","Llao Llao Resort, Golf & Spa"],
+      bestFirstTimers: ["Aerosilla Cerro Campanario","Turisur","Teleférico Cerro Otto","Familia Weiss"],
+      bestRestaurants: ["Familia Weiss","Alto El Fuego (Estación)","La Marmite","El Casco (El Casco Art Hotel)"],
+      bestBudget: ["Alto El Fuego (Centro)","El Boliche de Alberto Pastas (Elflein 143)","Rapanui (Mitre 202)","Café Delirante"],
+      bestLuxury: ["Llao Llao Resort, Golf & Spa","Restaurante Patagonia (Llao Llao Resort)","El Casco (El Casco Art Hotel)","Cocina Fontan (Cacique Inacayal Lake & Spa Hotel)"],
+      bestCouples: ["Confitería Giratoria (Teleférico Cerro Otto)","Restaurante Del Bosque & Lounge Bar (Hotel Tunquelen)","Winter Garden (Llao Llao Resort)","Cruce Andino"],
+      bestKids: ["Aerosilla Cerro Campanario","Teleférico Cerro Otto","Turisur","Rapanui (Mitre 202)"],
+      bestSolo: ["Club Andino Bariloche","Cerro Catedral (Catedral Alta Patagonia)","Aguas Blancas","Café Delirante"],
+      bestUnique: ["Cruce Andino","Aguas Blancas","Confitería Giratoria (Teleférico Cerro Otto)","La Marmite"],
+      bestBreakfast: ["Llao Llao Resort, Golf & Spa"],
+      bestLunch: ["Familia Weiss","Alto El Fuego (Centro)","Winter Garden (Llao Llao Resort)","El Boliche de Alberto (Villegas 347)"],
+      bestDinner: ["Restaurante Patagonia (Llao Llao Resort)","Alto El Fuego (Estación)","La Marmite","El Casco (El Casco Art Hotel)"],
+      bestCocktails: ["Lobby Bar (Llao Llao Resort)","Restaurante Del Bosque & Lounge Bar (Hotel Tunquelen)","Blest Bariloche Km4"],
+      bestBakeries: ["Rapanui (Mitre 202)"],
+      bestCoffee: ["Café Delirante","Confitería Cerro Campanario"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Aerosilla Cerro Campanario": "Aerosilla Cerro Campanario Av. Bustillo km 17.5 San Carlos de Bariloche",
+      "Teleférico Cerro Otto": "Teleférico Cerro Otto Av. de los Pioneros km 5 San Carlos de Bariloche",
+      "Turisur": "Turisur Mitre 219 San Carlos de Bariloche",
+      "Llao Llao Resort, Golf & Spa": "Llao Llao Resort Av. Ezequiel Bustillo km 25 San Carlos de Bariloche",
+      "Familia Weiss": "Familia Weiss Vicealmirante O'Connor 401 San Carlos de Bariloche",
+      "Alto El Fuego (Estación)": "Alto El Fuego Av. 12 de Octubre 1923 San Carlos de Bariloche",
+      "La Marmite": "La Marmite Mitre 329 San Carlos de Bariloche",
+      "El Casco (El Casco Art Hotel)": "El Casco Art Hotel Av. Bustillo km 11.5 San Carlos de Bariloche",
+      "Alto El Fuego (Centro)": "Alto El Fuego 20 de Febrero 451 San Carlos de Bariloche",
+      "El Boliche de Alberto Pastas (Elflein 143)": "El Boliche de Alberto Pastas Elflein 143 San Carlos de Bariloche",
+      "Rapanui (Mitre 202)": "Rapanui Mitre 202 San Carlos de Bariloche",
+      "Café Delirante": "Café Delirante Av. Pioneros 4962 San Carlos de Bariloche",
+      "Restaurante Patagonia (Llao Llao Resort)": "Restaurante Patagonia Llao Llao Av. Ezequiel Bustillo km 25 San Carlos de Bariloche",
+      "Cocina Fontan (Cacique Inacayal Lake & Spa Hotel)": "Cacique Inacayal Hotel Juan Manuel de Rosas 625 San Carlos de Bariloche",
+      "Confitería Giratoria (Teleférico Cerro Otto)": "Confitería Giratoria Cerro Otto Av. de los Pioneros km 5 San Carlos de Bariloche",
+      "Restaurante Del Bosque & Lounge Bar (Hotel Tunquelen)": "Hotel Tunquelen Av. Bustillo km 24.5 San Carlos de Bariloche",
+      "Winter Garden (Llao Llao Resort)": "Winter Garden Llao Llao Av. Ezequiel Bustillo km 25 San Carlos de Bariloche",
+      "Cruce Andino": "Cruce Andino Mitre 219 San Carlos de Bariloche",
+      "Club Andino Bariloche": "Club Andino Bariloche 20 de Febrero 30 San Carlos de Bariloche",
+      "Cerro Catedral (Catedral Alta Patagonia)": "Catedral Alta Patagonia Base Cerro Catedral San Carlos de Bariloche",
+      "Aguas Blancas": "Aguas Blancas Morales 564 San Carlos de Bariloche",
+      "El Boliche de Alberto (Villegas 347)": "El Boliche de Alberto Villegas 347 San Carlos de Bariloche",
+      "Lobby Bar (Llao Llao Resort)": "Lobby Bar Llao Llao Av. Ezequiel Bustillo km 25 San Carlos de Bariloche",
+      "Blest Bariloche Km4": "Blest Av. Bustillo 3850 San Carlos de Bariloche",
+      "Confitería Cerro Campanario": "Confitería Cerro Campanario Av. Bustillo km 17.5 San Carlos de Bariloche"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Bariloche" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Chairlifts, cable cars, lake crossings and outdoor outfitters, with lunch spots, dinners, bars and coffee checked against their own websites.";
+    cityGuide.highlights = ["Aerosilla Cerro Campanario","Teleférico Cerro Otto","Turisur","Llao Llao Resort, Golf & Spa"];
+    cityGuide.tip = "Alto El Fuego's Estación branch lists no Sunday hours and serves only dinner on Mondays, while Familia Weiss, El Boliche de Alberto and Alto El Fuego's Centro branch list service every day.";
+    data.destinationFacts[cityKey] = "Alto El Fuego's Estación branch lists no Sunday hours and serves only dinner on Mondays, while Familia Weiss, El Boliche de Alberto and Alto El Fuego's Centro branch list service every day.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Chairlifts, cable cars, lake crossings and outdoor outfitters, with lunch spots, dinners, bars and coffee checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check Sundays and Mondays at Alto El Fuego (Estación)",
+        "copy": "Alto El Fuego (Estación) lists no Sunday hours and opens only from 19:00 on Mondays. Familia Weiss, El Boliche de Alberto and Alto El Fuego (Centro) list service every day."
+      },
+      {
+        "label": "Tickets",
+        "value": "Buy Cerro Otto tickets on the day",
+        "copy": "Teleférico Cerro Otto says tickets cannot be booked in advance and are sold at the Base and at cabins at Mitre and Villegas and at Av. San Martín and Independencia. At Cerro Campanario the last ascent is at 17:00, and children aged 5 to 12 with their parents pay half fare."
+      },
+      {
+        "label": "Walk-in or book",
+        "value": "Two walk-in-only dining rooms",
+        "copy": "Familia Weiss takes no reservations and seats you in order of arrival, as does Alto El Fuego (Centro). Alto El Fuego takes bookings only at its Estación branch."
+      },
+      {
+        "label": "Rules",
+        "value": "No pets or drones on the lifts",
+        "copy": "Cerro Campanario bans pets and drones, and Teleférico Cerro Otto does not allow animals."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan your lift rides for the morning, since Cerro Campanario's last ascent is at 17:00, and keep lake excursions flexible around the weather.",
+      intro: [
+        "Bariloche spreads along the shore of Lake Nahuel Huapi, and most of what you will want to see sits along Avenida Bustillo or up on the hills behind it. Cerro Campanario's chairlift, at km 17.5, runs from 09:00 with a last ascent at 17:00, and a confitería waits at the summit at 1,050 metres. Closer to town, Teleférico Cerro Otto climbs from km 5 of Avenida de los Pioneros to 1,405 metres, where a revolving confitería, a food court and an art gallery share the summit.",
+        "The lake itself is the other headline. Turisur sells two classic boat trips from Puerto Pañuelo, opposite the Llao Llao hotel: Isla Victoria with the Arrayanes forest, and Puerto Blest with the Cántaros waterfall. From the same Mitre offices, Cruce Andino runs a year-round bus-and-boat crossing to Puerto Varas in Chile that takes about 12 hours. If you want rivers instead, Aguas Blancas runs Río Manso rafting from half-day family trips to a full day reaching the border.",
+        "For food in town, Familia Weiss on O'Connor serves lunch and dinner every day and seats you in order of arrival, with no reservations. Alto El Fuego has two grills: the Centro branch on 20 de Febrero is walk-in only, while the Estación branch on 12 de Octubre takes bookings but lists no Sunday hours. La Marmite on Mitre has served fondue since 1983, and El Boliche de Alberto runs parrillas on Villegas and Elflein plus a pasta house, all open daily for lunch and dinner.",
+        "Out along Bustillo, the Llao Llao resort at km 25 lists a breakfast room, the Winter Garden for lunch and its afternoon Té Llao Llao, a Lobby Bar for cocktails and the Restaurante Patagonia for gourmet dinners; the resort asks you to check availability first. Hotel Tunquelen's Del Bosque restaurant and lounge bar, El Casco Art Hotel's seasonal restaurant and Blest's brewery at Bustillo 3850 are other evening options, and Café Delirante on Avenida Pioneros roasts and sells its own coffee."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Ride the Cerro Campanario chairlift before its 17:00 last ascent, then take a Turisur boat from Puerto Pañuelo to Isla Victoria or Puerto Blest."
+        ],
+        [
+          "A slower morning",
+          "Pick up beans at Café Delirante on Avenida Pioneros, then head up Cerro Otto, where the revolving confitería opens at 10:00 on the operator's published schedule."
+        ],
+        [
+          "Before booking",
+          "Book Alto El Fuego only at its Estación branch, which lists no Sunday hours and opens only for dinner on Mondays; Familia Weiss and Alto El Fuego (Centro) are walk-in only and list service every day."
+        ]
+      ],
+      trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 20, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

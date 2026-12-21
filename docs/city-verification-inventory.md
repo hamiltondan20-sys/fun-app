@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 249.
+- Source-verified (complete dated evidence format): 250.
 - Classifier-passed (published, not fully documented in that format): 60.
-- Held back: 200.
-- Published destinations: 309; country hubs: 21; sitemap URLs: 339.
+- Held back: 199.
+- Published destinations: 310; country hubs: 22; sitemap URLs: 341.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -75,7 +75,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Banff, Canada | banff | classifier-passed | not-reviewed | 0 | 7 | 15 | 3 | None |
 | Bangkok, Thailand | bangkok | source-verified | source-checked | 26 | 36 | 15 | 14 | None |
 | Barcelona, Spain | barcelona | source-verified | source-checked | 24 | 46 | 15 | 15 | None |
-| Bariloche, Argentina | bariloche | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Bariloche, Argentina | bariloche | source-verified | source-checked | 25 | 37 | 15 | 13 | None |
 | Bath, United Kingdom | bath | source-verified | source-checked | 26 | 54 | 15 | 15 | None |
 | Beijing, China | beijing | source-verified | source-checked | 26 | 43 | 15 | 15 | None |
 | Belfast, United Kingdom | belfast | source-verified | source-checked | 31 | 56 | 15 | 15 | None |

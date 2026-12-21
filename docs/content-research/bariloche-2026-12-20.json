@@ -1,0 +1,574 @@
+{
+  "city": "Bariloche, Argentina",
+  "checkedOn": "2026-12-20",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Aerosilla Cerro Campanario",
+      "kind": "scenic",
+      "url": "https://www.cerrocampanario.com.ar/informacion-y-tarifas/",
+      "sourceType": "operator's own site",
+      "address": "Av. Bustillo km 17,500 - San Carlos de Bariloche",
+      "operatingEvidence": "Info page dated \"Hoy es Dom 20.12.2026\" lists current fares (general $30.000; children 5-12 with parents $15.000; under 4 free) and states \"No está permitido el ingreso con mascotas ni el uso de drones.\"",
+      "hours": "\"Funcionamiento: 09:00hs a 17:00hs, último ascenso / 18:00hs cerrado\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Confitería Cerro Campanario",
+      "kind": "meal",
+      "url": "https://www.cerrocampanario.com.ar/confiteria/",
+      "sourceType": "operator's own site",
+      "address": "Aerosilla del Cerro Campanario, Av. Bustillo km 17,500, San Carlos de Bariloche (\"La Confitería en la cumbre, a 1.050 metros sobre el nivel del mar\")",
+      "operatingEvidence": "Confitería page on the operator's current site (footer \"© 2026 - Cerro Campanario\"); reached by the chairlift, whose hours are published for December 2026.",
+      "hours": "not published separately (chairlift runs 09:00-18:00, last ascent 17:00)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Teleférico Cerro Otto",
+      "kind": "scenic",
+      "url": "https://telefericobariloche.com.ar/en/",
+      "sourceType": "operator's own site",
+      "address": "Av. De los Pioneros KM 5.000, San Carlos de Bariloche, Río Negro, Argentina",
+      "operatingEvidence": "Site sells same-day tickets (\"cannot be booked in advance\") at the Base and cabins at Mitre and Villegas and at Av. San Martín and Independencia; pricing page lists ARS 60,000 adult fare and a free downtown bus timetable.",
+      "hours": "Undated schedule page: Base and main ticket office 10:00-16:30; Mountain Complex 10:00-18:15 (all zones were shown as \"Closed\" at the time of reading)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Confitería Giratoria (Teleférico Cerro Otto)",
+      "kind": "meal",
+      "url": "https://telefericobariloche.com.ar/en/pricing-schedules",
+      "sourceType": "operator's own site",
+      "address": "Summit of Cerro Otto, reached from Av. De los Pioneros KM 5.000, San Carlos de Bariloche",
+      "operatingEvidence": "Listed as the summit's revolving restaurant with its own hours line on the operator's schedule page; included in the operator's spring promotion.",
+      "hours": "Undated schedule page: \"Revolving restaurant: 10:00 to 17:45\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cerro Catedral (Catedral Alta Patagonia)",
+      "kind": "scenic",
+      "url": "https://www.catedralaltapatagonia.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Edificio Telesilla Séxtuple, 1er. piso, Base Cerro Catedral CP. 8400, San Carlos de Bariloche – Río Negro – Argentina\"",
+      "operatingEvidence": "Homepage promotes the \"Pase Residente 2027\" with financing \"hasta el 31 de diciembre\" and shows lift status; lifts may close for \"condiciones operativas, climáticas o técnicas\".",
+      "hours": "\"Montaña abierta de Lun a Vie de 9:15 a 16:00 h.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Llao Llao Resort, Golf & Spa",
+      "kind": "landmark",
+      "url": "https://www.llaollao.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Av. Ezequiel Bustillo Km. 25 (R8401ALN) . Bariloche, Río Negro, Argentina\"",
+      "operatingEvidence": "Live room booking engine and a World Travel Awards item labelled \"Año 2026\"; restaurants page lists a breakfast room (\"Salón desayunador\") and the afternoon \"Té Llao Llao\".",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurante Patagonia (Llao Llao Resort)",
+      "kind": "meal",
+      "url": "https://llaollao.com/restaurantes-bares-bariloche/",
+      "sourceType": "operator's own site",
+      "address": "Llao Llao Resort, Av. Ezequiel Bustillo Km. 25, Bariloche",
+      "operatingEvidence": "Listed as \"Cena gourmet\" on the resort's restaurants page; the resort's festive page says its Christmas Eve and New Year's Eve seatings are \"Only for guests\" and need reservation and prepayment.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Winter Garden (Llao Llao Resort)",
+      "kind": "cafe",
+      "url": "https://llaollao.com/restaurantes-bares-bariloche/",
+      "sourceType": "operator's own site",
+      "address": "Llao Llao Resort, Av. Ezequiel Bustillo Km. 25, Bariloche",
+      "operatingEvidence": "Listed for \"Almuerzo y té llao llao\"; the page adds \"Nuestros servicios pueden sufrir modificaciones. Por favor consulte disponibilidad previamente.\"",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lobby Bar (Llao Llao Resort)",
+      "kind": "bar",
+      "url": "https://llaollao.com/restaurantes-bares-bariloche/",
+      "sourceType": "operator's own site",
+      "address": "Llao Llao Resort, Av. Ezequiel Bustillo Km. 25, Bariloche",
+      "operatingEvidence": "Listed as \"Cocktails y platillos\" on the resort's restaurants page; the page asks you to check availability first.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Turisur",
+      "kind": "scenic",
+      "url": "https://www.turisur.com.ar/",
+      "sourceType": "operator's own site",
+      "address": "Commercial offices \"Mitre 219 / Mitre 150\"; boats from Puerto Pañuelo, \"Frente al Hotel Llao Llao\"",
+      "operatingEvidence": "Sells lake excursions: \"Isla Victoria y bosque de Arrayanes\" (10:30 a 17:50 y 14:30 a 19:20) and \"Puerto Blest y cascada de los Cántaros\" (10:00 a 17:00 y 13:00 a 19:30).",
+      "hours": "Excursion time ranges as quoted; office hours not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cruce Andino",
+      "kind": "scenic",
+      "url": "https://www.cruceandino.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Mitre 219 - Mitre 150, Bariloche - Río Negro\"",
+      "operatingEvidence": "Bus-and-boat crossing to Puerto Varas, Chile, sold as running year-round, \"in 12 hours\"; reference fare stated valid until March 2028. Turisur's site notes it starts at 8:00 and does not return the same day.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Club Andino Bariloche",
+      "kind": "scenic",
+      "url": "https://www.clubandino.org/",
+      "sourceType": "operator's own site",
+      "address": "\"20 de Febrero Nº 30\", San Carlos de Bariloche",
+      "operatingEvidence": "Current news on its homepage, including an agreement with the concessionaire of \"refugio Frey\" (images dated November-December 2026); runs a \"Registro de Trekking / Travesía\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Aguas Blancas",
+      "kind": "scenic",
+      "url": "https://www.aguasblancas.com.ar/",
+      "sourceType": "operator's own site",
+      "address": "Morales 564, San Carlos de Bariloche",
+      "operatingEvidence": "Booking form for Río Manso rafting: a half-day family trip \"Río Manso desde Villegas\", a full-day \"Río Manso a la Frontera\" and a private \"Río Manso Clásico\" (minimum 4 passengers).",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Rapanui (Mitre 202)",
+      "kind": "bakery",
+      "url": "https://www.rapanui.com.ar/",
+      "sourceType": "operator's own site",
+      "address": "\"Sucursal Rapanui Bariloche - Mitre 202\"",
+      "operatingEvidence": "Branch listed on the chocolatier's current site, which takes orders \"De 11:00 a 23:00 hs\" for delivery or take-away.",
+      "hours": "branch hours not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café Delirante",
+      "kind": "cafe",
+      "url": "https://cafedelirante.com.ar/",
+      "sourceType": "operator's own site",
+      "address": "\"Av. Pioneros 4962, Bariloche\"",
+      "operatingEvidence": "Coffee roaster's shop selling beans, drip coffee and brewing kit; current \"Blend de Navidad\" release and \"© 2026 Café Delirante\".",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "La Marmite",
+      "kind": "meal",
+      "url": "https://lamarmite.com.ar/",
+      "sourceType": "operator's own site",
+      "address": "Mitre 329, Bariloche",
+      "operatingEvidence": "\"Fondue en Bariloche desde 1983\"; site publishes a menu (Carta), a Salón de Té, a Biergarten and gift cards.",
+      "hours": "not readable (most of the page was not readable text)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Familia Weiss",
+      "kind": "meal",
+      "url": "https://www.familiaweiss.com.ar/",
+      "sourceType": "operator's own site",
+      "address": "\"Vicealmirante O'Connor 401\", San Carlos de Bariloche",
+      "operatingEvidence": "\"Fin de Año 2026 · 2027\" notice (\"Estamos preparando el menú de las fiestas\"); no reservations: \"Lo recibimos sin reserva previa, por orden de llegada.\"",
+      "hours": "Every day: lunch 12:00-15:30, dinner 20:00-23:30",
+      "confidence": "high"
+    },
+    {
+      "name": "El Boliche de Alberto (Villegas 347)",
+      "kind": "meal",
+      "url": "https://www.elbolichedealberto.com.ar/",
+      "sourceType": "operator's own site",
+      "address": "Parrilla, Villegas 347 (294-4431433); a second parrilla is at Elflein 158",
+      "operatingEvidence": "Site lists the branches with phone numbers and daily service; no dated content.",
+      "hours": "Monday to Sunday \"de 12 a 15:00 hs y de 20 a 00 hs\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "El Boliche de Alberto Pastas (Elflein 143)",
+      "kind": "meal",
+      "url": "https://www.elbolichedealberto.com.ar/",
+      "sourceType": "operator's own site",
+      "address": "Pastas, Elflein 143 (294-4401040)",
+      "operatingEvidence": "Pasta branch listed alongside the parrillas, with daily service; no dated content.",
+      "hours": "Monday to Sunday \"de 12 a 15:00 hs y de 20 a 00 hs\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Alto El Fuego (Centro)",
+      "kind": "meal",
+      "url": "https://www.altoelfuego.com.ar/",
+      "sourceType": "operator's own site",
+      "address": "20 de Febrero 451, Bariloche",
+      "operatingEvidence": "Current site (\"Copyright 2026 - Alto El Fuego\"); \"En el Restaurante del Centro se atiende sólo por orden de llegada\".",
+      "hours": "Every day 12:00-16:00 and 19:00-23:30",
+      "confidence": "high"
+    },
+    {
+      "name": "Alto El Fuego (Estación)",
+      "kind": "meal",
+      "url": "https://www.altoelfuego.com.ar/",
+      "sourceType": "operator's own site",
+      "address": "Av. 12 de Octubre 1923, Bariloche",
+      "operatingEvidence": "Current site (\"Copyright 2026\"); \"Reservas sólo en el Restaurante de La Estación\".",
+      "hours": "Monday 19:00-23:30; Tuesday to Saturday 12:00-15:30 and 19:00-23:30; no Sunday hours listed",
+      "confidence": "high"
+    },
+    {
+      "name": "Blest Bariloche Km4",
+      "kind": "bar",
+      "url": "https://www.cervezablest.com.ar/locales/",
+      "sourceType": "operator's own site",
+      "address": "\"Av. Bustillo 3850, Bariloche, Río Negro\"",
+      "operatingEvidence": "Listed on the brewery's locations page; homepage (\"Cerveza artesanal de Bariloche desde 1989\") was updated in October 2026 with new beers.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Restaurante Del Bosque & Lounge Bar (Hotel Tunquelen)",
+      "kind": "bar",
+      "url": "https://www.tunquelen.com/",
+      "sourceType": "operator's own site",
+      "address": "\"Avenida Bustillo Km 24,5, Villa Llao Llao San Carlos de Bariloche\"",
+      "operatingEvidence": "Hotel site lists \"Restaurante Del Bosque y Lounge Bar\"; the page shows an October 2026 timestamp.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "El Casco (El Casco Art Hotel)",
+      "kind": "meal",
+      "url": "https://hotelelcasco.com.ar/web/",
+      "sourceType": "operator's own site",
+      "address": "\"Av. Bustillo Km 11,5 R8400GHH\", San Carlos de Bariloche",
+      "operatingEvidence": "Hotel site describes restaurant \"El Casco\" with a menu that changes by season, plus room booking contacts; no dated content.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cocina Fontan (Cacique Inacayal Lake & Spa Hotel)",
+      "kind": "meal",
+      "url": "https://www.hotelinacayal.com.ar/",
+      "sourceType": "operator's own site",
+      "address": "Juan Manuel de Rosas 625, Bariloche",
+      "operatingEvidence": "Lakeside hotel restaurant; the hotel publishes direct-booking rates valid from June 2026 to June 2027 and a \"Viaja Fest Chile\" offer from 9 December 2026.",
+      "hours": "not published",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "All 82 input entries (e.g. \"A scenic viewpoint near Bariloche\", \"Morning cafe near Your main base in Bariloche\", \"A local bar around A nearby area\")",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Museo de la Patagonia Francisco P. Moreno",
+      "reason": "No current operating evidence on an official page; the only official hours (Mon-Fri 10:00-12:30, 14:00-17:00) come from a July 2021 national-government news item and the park page lists no museum details.",
+      "url": "https://www.argentina.gob.ar/noticias/reabrio-el-museo-de-la-patagonia-del-parque-nacional-nahuel-huapi"
+    },
+    {
+      "name": "Parque Nacional Nahuel Huapi (visitor fees)",
+      "reason": "Official park page gives only the intendencia address (Av. San Martín 24) and road-gate hours; fee page returned 404, so no fee facts could be confirmed.",
+      "url": "https://argentina.gob.ar/interior/ambiente/parquesnacionales/nahuelhuapi/como-llegar"
+    },
+    {
+      "name": "Cervecería Patagonia (Circuito Chico km 24.7)",
+      "reason": "Official site gives no address or hours, only \"Bariloche, Río Negro\".",
+      "url": "https://www.cervezapatagonia.com.ar/"
+    },
+    {
+      "name": "Cerveza Berlina",
+      "reason": "Official homepage lists no Bariloche address; bars page returned 404.",
+      "url": "https://www.cervezaberlina.com/"
+    },
+    {
+      "name": "Mamuschka",
+      "reason": "Fetch failed: .com redirect loop; .com.ar certificate has expired.",
+      "url": "https://www.mamuschka.com.ar/"
+    },
+    {
+      "name": "Abuela Goye",
+      "reason": "Official site returned no readable content.",
+      "url": "https://www.abuelagoye.com/"
+    },
+    {
+      "name": "Fenoglio",
+      "reason": "Official site shows only \"PAGINA EN MANTENIMIENTO\"; no address readable.",
+      "url": "https://www.fenoglio.com.ar/"
+    },
+    {
+      "name": "Tante Frida",
+      "reason": "Fetch failed (HTTP 429 Too Many Requests).",
+      "url": "https://www.tantefrida.com/"
+    },
+    {
+      "name": "Kandahar",
+      "reason": "Fetch failed (certificate name mismatch).",
+      "url": "https://www.kandahar.com.ar/"
+    },
+    {
+      "name": "Cassis",
+      "reason": "Fetch failed (HTTP 522).",
+      "url": "https://www.cassis.com.ar/"
+    },
+    {
+      "name": "Il Gabbiano",
+      "reason": "Domain did not resolve (ENOTFOUND).",
+      "url": "https://www.gabbiano.com.ar/"
+    },
+    {
+      "name": "Manush",
+      "reason": "Domain did not resolve (ENOTFOUND); no other official site found.",
+      "url": "https://www.manush.com.ar/"
+    },
+    {
+      "name": "Del Turista",
+      "reason": ".com.ar did not resolve; .com redirects to a domain-sale page.",
+      "url": "https://www.delturista.com.ar/"
+    },
+    {
+      "name": "Benroth",
+      "reason": "Domain did not resolve (ENOTFOUND).",
+      "url": "https://www.benroth.com.ar/"
+    },
+    {
+      "name": "Helados Jauja (Bariloche)",
+      "reason": "Domain did not resolve (ENOTFOUND).",
+      "url": "https://www.heladojauja.com/"
+    },
+    {
+      "name": "Havanna (Bariloche)",
+      "reason": "Store locator shows no Bariloche branch address.",
+      "url": "https://www.havanna.com.ar/nuestros-locales"
+    },
+    {
+      "name": "Piedras Blancas",
+      "reason": "Fetch failed (connection timed out).",
+      "url": "https://www.piedrasblancasbariloche.com/"
+    },
+    {
+      "name": "Planetario de Bariloche",
+      "reason": "Domain did not resolve (ENOTFOUND).",
+      "url": "https://www.planetariobariloche.com.ar/"
+    },
+    {
+      "name": "Gran Hotel Panamericano",
+      "reason": "Redirects to Marriott, which returned HTTP 403.",
+      "url": "https://marriott.com/BRCSI"
+    },
+    {
+      "name": "Design Suites Bariloche",
+      "reason": "Address and 2026 page confirmed (Av Bustillo Km 2,5) but restaurant is unnamed; a hotel stay does not fit the guide categories.",
+      "url": "https://www.designsuites.com/bariloche"
+    },
+    {
+      "name": "Huinid Bustillo Hotel & Spa",
+      "reason": "Group homepage gives no street address; property page returned 404.",
+      "url": "https://www.huinid.com/"
+    },
+    {
+      "name": "Arelauquen",
+      "reason": "Address published (Ruta 82 S/N, frente al lago Gutiérrez) but no current operating evidence or named restaurant.",
+      "url": "https://www.arelauquen.com/"
+    },
+    {
+      "name": "Alma del Lago",
+      "reason": "Official site gives no address.",
+      "url": "https://www.almadellago.com/"
+    },
+    {
+      "name": "Catamarán Cau Cau",
+      "reason": "Domain did not resolve (ENOTFOUND).",
+      "url": "https://www.cau-cau.com.ar/"
+    },
+    {
+      "name": "Hostería Pampa Linda",
+      "reason": "Fetch failed (DNS lookup error EAI_AGAIN).",
+      "url": "https://www.hosteriapampalinda.com.ar/"
+    },
+    {
+      "name": "Refugio Lynch",
+      "reason": "Domain did not resolve (ENOTFOUND).",
+      "url": "https://www.refugiolynch.com.ar/"
+    },
+    {
+      "name": "Edelweiss hotel",
+      "reason": "Domain did not resolve (ENOTFOUND).",
+      "url": "https://www.edelweiss.com.ar/"
+    },
+    {
+      "name": "Charming hotel",
+      "reason": "Domain did not resolve (ENOTFOUND).",
+      "url": "https://www.charminghotel.com.ar/"
+    },
+    {
+      "name": "Cabalgatas Tom Wesley",
+      "reason": "Domain did not resolve (ENOTFOUND).",
+      "url": "https://www.cabalgatatomwesley.com/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Aerosilla Cerro Campanario",
+        "Teleférico Cerro Otto",
+        "Turisur",
+        "Llao Llao Resort, Golf & Spa"
+      ],
+      "bestFirstTimers": [
+        "Aerosilla Cerro Campanario",
+        "Turisur",
+        "Teleférico Cerro Otto",
+        "Familia Weiss"
+      ],
+      "bestRestaurants": [
+        "Familia Weiss",
+        "Alto El Fuego (Estación)",
+        "La Marmite",
+        "El Casco (El Casco Art Hotel)"
+      ],
+      "bestBudget": [
+        "Alto El Fuego (Centro)",
+        "El Boliche de Alberto Pastas (Elflein 143)",
+        "Rapanui (Mitre 202)",
+        "Café Delirante"
+      ],
+      "bestLuxury": [
+        "Llao Llao Resort, Golf & Spa",
+        "Restaurante Patagonia (Llao Llao Resort)",
+        "El Casco (El Casco Art Hotel)",
+        "Cocina Fontan (Cacique Inacayal Lake & Spa Hotel)"
+      ],
+      "bestCouples": [
+        "Confitería Giratoria (Teleférico Cerro Otto)",
+        "Restaurante Del Bosque & Lounge Bar (Hotel Tunquelen)",
+        "Winter Garden (Llao Llao Resort)",
+        "Cruce Andino"
+      ],
+      "bestKids": [
+        "Aerosilla Cerro Campanario",
+        "Teleférico Cerro Otto",
+        "Turisur",
+        "Rapanui (Mitre 202)"
+      ],
+      "bestSolo": [
+        "Club Andino Bariloche",
+        "Cerro Catedral (Catedral Alta Patagonia)",
+        "Aguas Blancas",
+        "Café Delirante"
+      ],
+      "bestUnique": [
+        "Cruce Andino",
+        "Aguas Blancas",
+        "Confitería Giratoria (Teleférico Cerro Otto)",
+        "La Marmite"
+      ],
+      "bestBreakfast": [
+        "Llao Llao Resort, Golf & Spa"
+      ],
+      "bestLunch": [
+        "Familia Weiss",
+        "Alto El Fuego (Centro)",
+        "Winter Garden (Llao Llao Resort)",
+        "El Boliche de Alberto (Villegas 347)"
+      ],
+      "bestDinner": [
+        "Restaurante Patagonia (Llao Llao Resort)",
+        "Alto El Fuego (Estación)",
+        "La Marmite",
+        "El Casco (El Casco Art Hotel)"
+      ],
+      "bestCocktails": [
+        "Lobby Bar (Llao Llao Resort)",
+        "Restaurante Del Bosque & Lounge Bar (Hotel Tunquelen)",
+        "Blest Bariloche Km4"
+      ],
+      "bestBakeries": [
+        "Rapanui (Mitre 202)"
+      ],
+      "bestCoffee": [
+        "Café Delirante",
+        "Confitería Cerro Campanario"
+      ]
+    },
+    "queries": {
+      "Aerosilla Cerro Campanario": "Aerosilla Cerro Campanario Av. Bustillo km 17.5 San Carlos de Bariloche",
+      "Confitería Cerro Campanario": "Confitería Cerro Campanario Av. Bustillo km 17.5 San Carlos de Bariloche",
+      "Teleférico Cerro Otto": "Teleférico Cerro Otto Av. de los Pioneros km 5 San Carlos de Bariloche",
+      "Confitería Giratoria (Teleférico Cerro Otto)": "Confitería Giratoria Cerro Otto Av. de los Pioneros km 5 San Carlos de Bariloche",
+      "Cerro Catedral (Catedral Alta Patagonia)": "Catedral Alta Patagonia Base Cerro Catedral San Carlos de Bariloche",
+      "Llao Llao Resort, Golf & Spa": "Llao Llao Resort Av. Ezequiel Bustillo km 25 San Carlos de Bariloche",
+      "Restaurante Patagonia (Llao Llao Resort)": "Restaurante Patagonia Llao Llao Av. Ezequiel Bustillo km 25 San Carlos de Bariloche",
+      "Winter Garden (Llao Llao Resort)": "Winter Garden Llao Llao Av. Ezequiel Bustillo km 25 San Carlos de Bariloche",
+      "Lobby Bar (Llao Llao Resort)": "Lobby Bar Llao Llao Av. Ezequiel Bustillo km 25 San Carlos de Bariloche",
+      "Turisur": "Turisur Mitre 219 San Carlos de Bariloche",
+      "Cruce Andino": "Cruce Andino Mitre 219 San Carlos de Bariloche",
+      "Club Andino Bariloche": "Club Andino Bariloche 20 de Febrero 30 San Carlos de Bariloche",
+      "Aguas Blancas": "Aguas Blancas Morales 564 San Carlos de Bariloche",
+      "Rapanui (Mitre 202)": "Rapanui Mitre 202 San Carlos de Bariloche",
+      "Café Delirante": "Café Delirante Av. Pioneros 4962 San Carlos de Bariloche",
+      "La Marmite": "La Marmite Mitre 329 San Carlos de Bariloche",
+      "Familia Weiss": "Familia Weiss Vicealmirante O'Connor 401 San Carlos de Bariloche",
+      "El Boliche de Alberto (Villegas 347)": "El Boliche de Alberto Villegas 347 San Carlos de Bariloche",
+      "El Boliche de Alberto Pastas (Elflein 143)": "El Boliche de Alberto Pastas Elflein 143 San Carlos de Bariloche",
+      "Alto El Fuego (Centro)": "Alto El Fuego 20 de Febrero 451 San Carlos de Bariloche",
+      "Alto El Fuego (Estación)": "Alto El Fuego Av. 12 de Octubre 1923 San Carlos de Bariloche",
+      "Blest Bariloche Km4": "Blest Av. Bustillo 3850 San Carlos de Bariloche",
+      "Restaurante Del Bosque & Lounge Bar (Hotel Tunquelen)": "Hotel Tunquelen Av. Bustillo km 24.5 San Carlos de Bariloche",
+      "El Casco (El Casco Art Hotel)": "El Casco Art Hotel Av. Bustillo km 11.5 San Carlos de Bariloche",
+      "Cocina Fontan (Cacique Inacayal Lake & Spa Hotel)": "Cacique Inacayal Hotel Juan Manuel de Rosas 625 San Carlos de Bariloche"
+    },
+    "summary": "Chairlifts, cable cars, lake crossings and outdoor outfitters, with lunch spots, dinners, bars and coffee checked against their own websites.",
+    "highlights": [
+      "Aerosilla Cerro Campanario",
+      "Teleférico Cerro Otto",
+      "Turisur",
+      "Llao Llao Resort, Golf & Spa"
+    ],
+    "tip": "Alto El Fuego's Estación branch lists no Sunday hours and serves only dinner on Mondays, while Familia Weiss, El Boliche de Alberto and Alto El Fuego's Centro branch list service every day.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Check Sundays and Mondays at Alto El Fuego (Estación)",
+        "copy": "Alto El Fuego (Estación) lists no Sunday hours and opens only from 19:00 on Mondays. Familia Weiss, El Boliche de Alberto and Alto El Fuego (Centro) list service every day."
+      },
+      {
+        "label": "Tickets",
+        "value": "Buy Cerro Otto tickets on the day",
+        "copy": "Teleférico Cerro Otto says tickets cannot be booked in advance and are sold at the Base and at cabins at Mitre and Villegas and at Av. San Martín and Independencia. At Cerro Campanario the last ascent is at 17:00, and children aged 5 to 12 with their parents pay half fare."
+      },
+      {
+        "label": "Walk-in or book",
+        "value": "Two walk-in-only dining rooms",
+        "copy": "Familia Weiss takes no reservations and seats you in order of arrival, as does Alto El Fuego (Centro). Alto El Fuego takes bookings only at its Estación branch."
+      },
+      {
+        "label": "Rules",
+        "value": "No pets or drones on the lifts",
+        "copy": "Cerro Campanario bans pets and drones, and Teleférico Cerro Otto does not allow animals."
+      }
+    ],
+    "dek": "Plan your lift rides for the morning, since Cerro Campanario's last ascent is at 17:00, and keep lake excursions flexible around the weather.",
+    "intro": [
+      "Bariloche spreads along the shore of Lake Nahuel Huapi, and most of what you will want to see sits along Avenida Bustillo or up on the hills behind it. Cerro Campanario's chairlift, at km 17.5, runs from 09:00 with a last ascent at 17:00, and a confitería waits at the summit at 1,050 metres. Closer to town, Teleférico Cerro Otto climbs from km 5 of Avenida de los Pioneros to 1,405 metres, where a revolving confitería, a food court and an art gallery share the summit.",
+      "The lake itself is the other headline. Turisur sells two classic boat trips from Puerto Pañuelo, opposite the Llao Llao hotel: Isla Victoria with the Arrayanes forest, and Puerto Blest with the Cántaros waterfall. From the same Mitre offices, Cruce Andino runs a year-round bus-and-boat crossing to Puerto Varas in Chile that takes about 12 hours. If you want rivers instead, Aguas Blancas runs Río Manso rafting from half-day family trips to a full day reaching the border.",
+      "For food in town, Familia Weiss on O'Connor serves lunch and dinner every day and seats you in order of arrival, with no reservations. Alto El Fuego has two grills: the Centro branch on 20 de Febrero is walk-in only, while the Estación branch on 12 de Octubre takes bookings but lists no Sunday hours. La Marmite on Mitre has served fondue since 1983, and El Boliche de Alberto runs parrillas on Villegas and Elflein plus a pasta house, all open daily for lunch and dinner.",
+      "Out along Bustillo, the Llao Llao resort at km 25 lists a breakfast room, the Winter Garden for lunch and its afternoon Té Llao Llao, a Lobby Bar for cocktails and the Restaurante Patagonia for gourmet dinners; the resort asks you to check availability first. Hotel Tunquelen's Del Bosque restaurant and lounge bar, El Casco Art Hotel's seasonal restaurant and Blest's brewery at Bustillo 3850 are other evening options, and Café Delirante on Avenida Pioneros roasts and sells its own coffee."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Ride the Cerro Campanario chairlift before its 17:00 last ascent, then take a Turisur boat from Puerto Pañuelo to Isla Victoria or Puerto Blest."
+      ],
+      [
+        "A slower morning",
+        "Pick up beans at Café Delirante on Avenida Pioneros, then head up Cerro Otto, where the revolving confitería opens at 10:00 on the operator's published schedule."
+      ],
+      [
+        "Before booking",
+        "Book Alto El Fuego only at its Estación branch, which lists no Sunday hours and opens only for dinner on Mondays; Familia Weiss and Alto El Fuego (Centro) are walk-in only and list service every day."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and excursion details do not guarantee availability, and lifts and boats on the lake can stop for weather. Teleférico Cerro Otto's hours come from an undated schedule page that showed every zone as closed when read; El Boliche de Alberto, El Casco Art Hotel, Turisur and the Llao Llao restaurant pages carry no 2026 date (the Llao Llao restaurant pages show a 2018 footer), and hours were not published for Rapanui, Café Delirante, Blest, Hotel Tunquelen, El Casco, Cocina Fontan or the Llao Llao venues. La Marmite's hours were not readable. The Museo de la Patagonia was left out because its only official hours date from 2021. Sites that could not be read include Mamuschka (expired certificate), Tante Frida (HTTP 429), Cassis (HTTP 522), Kandahar (certificate mismatch), Gran Hotel Panamericano (HTTP 403), Piedras Blancas (timeout) and several domains that did not resolve. Many local cafés, bakeries and bars publish only on social media, so the breakfast, bakery and coffee lists are short. Only 25 places could be confirmed, at the bottom of the target range.",
+  "injectionLikeText": []
+}

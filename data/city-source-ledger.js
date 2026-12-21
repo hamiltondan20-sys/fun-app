@@ -5,6 +5,351 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Bariloche, Argentina": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-20",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and excursion details do not guarantee availability, and lifts and boats on the lake can stop for weather. Teleférico Cerro Otto's hours come from an undated schedule page that showed every zone as closed when read; El Boliche de Alberto, El Casco Art Hotel, Turisur and the Llao Llao restaurant pages carry no 2026 date (the Llao Llao restaurant pages show a 2018 footer), and hours were not published for Rapanui, Café Delirante, Blest, Hotel Tunquelen, El Casco, Cocina Fontan or the Llao Llao venues. La Marmite's hours were not readable. The Museo de la Patagonia was left out because its only official hours date from 2021. Sites that could not be read include Mamuschka (expired certificate), Tante Frida (HTTP 429), Cassis (HTTP 522), Kandahar (certificate mismatch), Gran Hotel Panamericano (HTTP 403), Piedras Blancas (timeout) and several domains that did not resolve. Many local cafés, bakeries and bars publish only on social media, so the breakfast, bakery and coffee lists are short. Only 25 places could be confirmed, at the bottom of the target range.",
+    "sourceUrls": [
+      "docs/content-research/bariloche-2026-12-20.md",
+      "docs/content-research/bariloche-2026-12-20.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "All 82 input entries (e.g. \"A scenic viewpoint near Bariloche\", \"Morning cafe near Your main base in Bariloche\", \"A local bar around A nearby area\")",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Museo de la Patagonia Francisco P. Moreno",
+        "url": "https://www.argentina.gob.ar/noticias/reabrio-el-museo-de-la-patagonia-del-parque-nacional-nahuel-huapi",
+        "checkedOn": "2026-12-20",
+        "reason": "No current operating evidence on an official page; the only official hours (Mon-Fri 10:00-12:30, 14:00-17:00) come from a July 2021 national-government news item and the park page lists no museum details."
+      },
+      {
+        "name": "Parque Nacional Nahuel Huapi (visitor fees)",
+        "url": "https://argentina.gob.ar/interior/ambiente/parquesnacionales/nahuelhuapi/como-llegar",
+        "checkedOn": "2026-12-20",
+        "reason": "Official park page gives only the intendencia address (Av. San Martín 24) and road-gate hours; fee page returned 404, so no fee facts could be confirmed."
+      },
+      {
+        "name": "Cervecería Patagonia (Circuito Chico km 24.7)",
+        "url": "https://www.cervezapatagonia.com.ar/",
+        "checkedOn": "2026-12-20",
+        "reason": "Official site gives no address or hours, only \"Bariloche, Río Negro\"."
+      },
+      {
+        "name": "Cerveza Berlina",
+        "url": "https://www.cervezaberlina.com/",
+        "checkedOn": "2026-12-20",
+        "reason": "Official homepage lists no Bariloche address; bars page returned 404."
+      },
+      {
+        "name": "Mamuschka",
+        "url": "https://www.mamuschka.com.ar/",
+        "checkedOn": "2026-12-20",
+        "reason": "Fetch failed: .com redirect loop; .com.ar certificate has expired."
+      },
+      {
+        "name": "Abuela Goye",
+        "url": "https://www.abuelagoye.com/",
+        "checkedOn": "2026-12-20",
+        "reason": "Official site returned no readable content."
+      },
+      {
+        "name": "Fenoglio",
+        "url": "https://www.fenoglio.com.ar/",
+        "checkedOn": "2026-12-20",
+        "reason": "Official site shows only \"PAGINA EN MANTENIMIENTO\"; no address readable."
+      },
+      {
+        "name": "Tante Frida",
+        "url": "https://www.tantefrida.com/",
+        "checkedOn": "2026-12-20",
+        "reason": "Fetch failed (HTTP 429 Too Many Requests)."
+      },
+      {
+        "name": "Kandahar",
+        "url": "https://www.kandahar.com.ar/",
+        "checkedOn": "2026-12-20",
+        "reason": "Fetch failed (certificate name mismatch)."
+      },
+      {
+        "name": "Cassis",
+        "url": "https://www.cassis.com.ar/",
+        "checkedOn": "2026-12-20",
+        "reason": "Fetch failed (HTTP 522)."
+      },
+      {
+        "name": "Il Gabbiano",
+        "url": "https://www.gabbiano.com.ar/",
+        "checkedOn": "2026-12-20",
+        "reason": "Domain did not resolve (ENOTFOUND)."
+      },
+      {
+        "name": "Manush",
+        "url": "https://www.manush.com.ar/",
+        "checkedOn": "2026-12-20",
+        "reason": "Domain did not resolve (ENOTFOUND); no other official site found."
+      },
+      {
+        "name": "Del Turista",
+        "url": "https://www.delturista.com.ar/",
+        "checkedOn": "2026-12-20",
+        "reason": ".com.ar did not resolve; .com redirects to a domain-sale page."
+      },
+      {
+        "name": "Benroth",
+        "url": "https://www.benroth.com.ar/",
+        "checkedOn": "2026-12-20",
+        "reason": "Domain did not resolve (ENOTFOUND)."
+      },
+      {
+        "name": "Helados Jauja (Bariloche)",
+        "url": "https://www.heladojauja.com/",
+        "checkedOn": "2026-12-20",
+        "reason": "Domain did not resolve (ENOTFOUND)."
+      },
+      {
+        "name": "Havanna (Bariloche)",
+        "url": "https://www.havanna.com.ar/nuestros-locales",
+        "checkedOn": "2026-12-20",
+        "reason": "Store locator shows no Bariloche branch address."
+      },
+      {
+        "name": "Piedras Blancas",
+        "url": "https://www.piedrasblancasbariloche.com/",
+        "checkedOn": "2026-12-20",
+        "reason": "Fetch failed (connection timed out)."
+      },
+      {
+        "name": "Planetario de Bariloche",
+        "url": "https://www.planetariobariloche.com.ar/",
+        "checkedOn": "2026-12-20",
+        "reason": "Domain did not resolve (ENOTFOUND)."
+      },
+      {
+        "name": "Gran Hotel Panamericano",
+        "url": "https://marriott.com/BRCSI",
+        "checkedOn": "2026-12-20",
+        "reason": "Redirects to Marriott, which returned HTTP 403."
+      },
+      {
+        "name": "Design Suites Bariloche",
+        "url": "https://www.designsuites.com/bariloche",
+        "checkedOn": "2026-12-20",
+        "reason": "Address and 2026 page confirmed (Av Bustillo Km 2,5) but restaurant is unnamed; a hotel stay does not fit the guide categories."
+      },
+      {
+        "name": "Huinid Bustillo Hotel & Spa",
+        "url": "https://www.huinid.com/",
+        "checkedOn": "2026-12-20",
+        "reason": "Group homepage gives no street address; property page returned 404."
+      },
+      {
+        "name": "Arelauquen",
+        "url": "https://www.arelauquen.com/",
+        "checkedOn": "2026-12-20",
+        "reason": "Address published (Ruta 82 S/N, frente al lago Gutiérrez) but no current operating evidence or named restaurant."
+      },
+      {
+        "name": "Alma del Lago",
+        "url": "https://www.almadellago.com/",
+        "checkedOn": "2026-12-20",
+        "reason": "Official site gives no address."
+      },
+      {
+        "name": "Catamarán Cau Cau",
+        "url": "https://www.cau-cau.com.ar/",
+        "checkedOn": "2026-12-20",
+        "reason": "Domain did not resolve (ENOTFOUND)."
+      },
+      {
+        "name": "Hostería Pampa Linda",
+        "url": "https://www.hosteriapampalinda.com.ar/",
+        "checkedOn": "2026-12-20",
+        "reason": "Fetch failed (DNS lookup error EAI_AGAIN)."
+      },
+      {
+        "name": "Refugio Lynch",
+        "url": "https://www.refugiolynch.com.ar/",
+        "checkedOn": "2026-12-20",
+        "reason": "Domain did not resolve (ENOTFOUND)."
+      },
+      {
+        "name": "Edelweiss hotel",
+        "url": "https://www.edelweiss.com.ar/",
+        "checkedOn": "2026-12-20",
+        "reason": "Domain did not resolve (ENOTFOUND)."
+      },
+      {
+        "name": "Charming hotel",
+        "url": "https://www.charminghotel.com.ar/",
+        "checkedOn": "2026-12-20",
+        "reason": "Domain did not resolve (ENOTFOUND)."
+      },
+      {
+        "name": "Cabalgatas Tom Wesley",
+        "url": "https://www.cabalgatatomwesley.com/",
+        "checkedOn": "2026-12-20",
+        "reason": "Domain did not resolve (ENOTFOUND)."
+      }
+    ],
+    "placeSources": {
+      "Aerosilla Cerro Campanario": {
+        "url": "https://www.cerrocampanario.com.ar/informacion-y-tarifas/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Info page dated \"Hoy es Dom 20.12.2026\" lists current fares (general $30.000; children 5-12 with parents $15.000; under 4 free) and states \"No está permitido el ingreso con mascotas ni el uso de drones.\""
+      },
+      "Confitería Cerro Campanario": {
+        "url": "https://www.cerrocampanario.com.ar/confiteria/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Confitería page on the operator's current site (footer \"© 2026 - Cerro Campanario\"); reached by the chairlift, whose hours are published for December 2026."
+      },
+      "Teleférico Cerro Otto": {
+        "url": "https://telefericobariloche.com.ar/en/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Site sells same-day tickets (\"cannot be booked in advance\") at the Base and cabins at Mitre and Villegas and at Av. San Martín and Independencia; pricing page lists ARS 60,000 adult fare and a free downtown bus timetable."
+      },
+      "Confitería Giratoria (Teleférico Cerro Otto)": {
+        "url": "https://telefericobariloche.com.ar/en/pricing-schedules",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Listed as the summit's revolving restaurant with its own hours line on the operator's schedule page; included in the operator's spring promotion."
+      },
+      "Cerro Catedral (Catedral Alta Patagonia)": {
+        "url": "https://www.catedralaltapatagonia.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Homepage promotes the \"Pase Residente 2027\" with financing \"hasta el 31 de diciembre\" and shows lift status; lifts may close for \"condiciones operativas, climáticas o técnicas\"."
+      },
+      "Llao Llao Resort, Golf & Spa": {
+        "url": "https://www.llaollao.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Live room booking engine and a World Travel Awards item labelled \"Año 2026\"; restaurants page lists a breakfast room (\"Salón desayunador\") and the afternoon \"Té Llao Llao\"."
+      },
+      "Restaurante Patagonia (Llao Llao Resort)": {
+        "url": "https://llaollao.com/restaurantes-bares-bariloche/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Listed as \"Cena gourmet\" on the resort's restaurants page; the resort's festive page says its Christmas Eve and New Year's Eve seatings are \"Only for guests\" and need reservation and prepayment."
+      },
+      "Winter Garden (Llao Llao Resort)": {
+        "url": "https://llaollao.com/restaurantes-bares-bariloche/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Listed for \"Almuerzo y té llao llao\"; the page adds \"Nuestros servicios pueden sufrir modificaciones. Por favor consulte disponibilidad previamente.\""
+      },
+      "Lobby Bar (Llao Llao Resort)": {
+        "url": "https://llaollao.com/restaurantes-bares-bariloche/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Listed as \"Cocktails y platillos\" on the resort's restaurants page; the page asks you to check availability first."
+      },
+      "Turisur": {
+        "url": "https://www.turisur.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Sells lake excursions: \"Isla Victoria y bosque de Arrayanes\" (10:30 a 17:50 y 14:30 a 19:20) and \"Puerto Blest y cascada de los Cántaros\" (10:00 a 17:00 y 13:00 a 19:30)."
+      },
+      "Cruce Andino": {
+        "url": "https://www.cruceandino.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Bus-and-boat crossing to Puerto Varas, Chile, sold as running year-round, \"in 12 hours\"; reference fare stated valid until March 2028. Turisur's site notes it starts at 8:00 and does not return the same day."
+      },
+      "Club Andino Bariloche": {
+        "url": "https://www.clubandino.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Current news on its homepage, including an agreement with the concessionaire of \"refugio Frey\" (images dated November-December 2026); runs a \"Registro de Trekking / Travesía\"."
+      },
+      "Aguas Blancas": {
+        "url": "https://www.aguasblancas.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Booking form for Río Manso rafting: a half-day family trip \"Río Manso desde Villegas\", a full-day \"Río Manso a la Frontera\" and a private \"Río Manso Clásico\" (minimum 4 passengers)."
+      },
+      "Rapanui (Mitre 202)": {
+        "url": "https://www.rapanui.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Branch listed on the chocolatier's current site, which takes orders \"De 11:00 a 23:00 hs\" for delivery or take-away."
+      },
+      "Café Delirante": {
+        "url": "https://cafedelirante.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Coffee roaster's shop selling beans, drip coffee and brewing kit; current \"Blend de Navidad\" release and \"© 2026 Café Delirante\"."
+      },
+      "La Marmite": {
+        "url": "https://lamarmite.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "\"Fondue en Bariloche desde 1983\"; site publishes a menu (Carta), a Salón de Té, a Biergarten and gift cards."
+      },
+      "Familia Weiss": {
+        "url": "https://www.familiaweiss.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "\"Fin de Año 2026 · 2027\" notice (\"Estamos preparando el menú de las fiestas\"); no reservations: \"Lo recibimos sin reserva previa, por orden de llegada.\""
+      },
+      "El Boliche de Alberto (Villegas 347)": {
+        "url": "https://www.elbolichedealberto.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Site lists the branches with phone numbers and daily service; no dated content."
+      },
+      "El Boliche de Alberto Pastas (Elflein 143)": {
+        "url": "https://www.elbolichedealberto.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Pasta branch listed alongside the parrillas, with daily service; no dated content."
+      },
+      "Alto El Fuego (Centro)": {
+        "url": "https://www.altoelfuego.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Current site (\"Copyright 2026 - Alto El Fuego\"); \"En el Restaurante del Centro se atiende sólo por orden de llegada\"."
+      },
+      "Alto El Fuego (Estación)": {
+        "url": "https://www.altoelfuego.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Current site (\"Copyright 2026\"); \"Reservas sólo en el Restaurante de La Estación\"."
+      },
+      "Blest Bariloche Km4": {
+        "url": "https://www.cervezablest.com.ar/locales/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Listed on the brewery's locations page; homepage (\"Cerveza artesanal de Bariloche desde 1989\") was updated in October 2026 with new beers."
+      },
+      "Restaurante Del Bosque & Lounge Bar (Hotel Tunquelen)": {
+        "url": "https://www.tunquelen.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Hotel site lists \"Restaurante Del Bosque y Lounge Bar\"; the page shows an October 2026 timestamp."
+      },
+      "El Casco (El Casco Art Hotel)": {
+        "url": "https://hotelelcasco.com.ar/web/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Hotel site describes restaurant \"El Casco\" with a menu that changes by season, plus room booking contacts; no dated content."
+      },
+      "Cocina Fontan (Cacique Inacayal Lake & Spa Hotel)": {
+        "url": "https://www.hotelinacayal.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Lakeside hotel restaurant; the hotel publishes direct-booking rates valid from June 2026 to June 2027 and a \"Viaja Fest Chile\" offer from 9 December 2026."
+      }
+    }
+  },
   "Sao Paulo, Brazil": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-20",
