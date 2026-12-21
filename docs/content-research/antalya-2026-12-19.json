@@ -1,0 +1,876 @@
+{
+  "city": "Antalya, Turkey",
+  "checkedOn": "2026-12-19",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Perge Archaeological Site",
+      "kind": "landmark",
+      "url": "https://turkishmuseums.com/museum/detail/1969-antalya-perge-archaeological-site/1969/4",
+      "sourceType": "official public operator (Ministry of Culture and Tourism, Turkish Museums)",
+      "address": "Barbaros Mahallesi, Perge Caddesi, Aksu-ANTALYA",
+      "operatingEvidence": "Ministry listing with ticket prices (\"Non-Turkish Citizens - Adults (All visitors age 8 and above) 11.00€\") and seasonal hours; no closure notice. Page is undated (footer \"Copyright © 2020\").",
+      "hours": "Winter \"Kış (01 Kasım - 30 Nisan)\" 08:00-17:00 daily, ticket office closes 16:30; summer block 08:00-19:00, ticket office 18:30 (season label on the page reads \"01 Ekim - 31 Ekim\").",
+      "confidence": "medium"
+    },
+    {
+      "name": "Aspendos Archaeological Site",
+      "kind": "landmark",
+      "url": "https://muze.gov.tr/muze-detay?SectionId=ASP01&DistId=ASP",
+      "sourceType": "official public operator (Ministry of Culture and Tourism, muze.gov.tr)",
+      "address": "Belkıs Mahallesi Serik / Antalya",
+      "operatingEvidence": "Ministry page shows \"€15 - Open\" and \"Open every day\" with box office times; no closure notice. No dated 2026 content.",
+      "hours": "\"Opening time: 08:00\", \"Closing time: 17:00\", \"Box Office Closing Time: 16:30\"; \"Open every day\".",
+      "confidence": "medium"
+    },
+    {
+      "name": "Phaselis Archaeological Site",
+      "kind": "landmark",
+      "url": "https://www.turkishmuseums.com/museum/detail/1970-antalya-phaselis-archaeological-site/1970/4",
+      "sourceType": "official public operator (Ministry of Culture and Tourism, Turkish Museums)",
+      "address": "Çamyuva Mahallesi, Kemer/ANTALYA",
+      "operatingEvidence": "Ministry listing with ticket prices (\"Non-Turkish adults (age 8 and up): 10.00€\") and hours; no closure notice. Undated page.",
+      "hours": "Winter \"Kış (01 Kasım - 30 Nisan)\" 08:00-17:00 daily, ticket office 16:30; summer 08:00-19:00, ticket office 18:30 (the page's season dates overlap).",
+      "confidence": "medium"
+    },
+    {
+      "name": "Antalya Ethnography Museum",
+      "kind": "museum",
+      "url": "https://turkishmuseums.com/museum/detail/1951-antalya-etnografya-muzesi/1951/4",
+      "sourceType": "official public operator (Ministry of Culture and Tourism, Turkish Museums)",
+      "address": "Kılınçarslan Mahallesi, Civelek Sk. No:20, 07100 Muratpaşa/ANTALYA",
+      "operatingEvidence": "Ministry listing with hours for every day and all ticket categories marked \"Ücretsiz\" (free), with a \"Bilet Al\" link; no closure notice. Undated page.",
+      "hours": "Winter \"Kış (01 Kasım - 30 Nisan)\" 08:30-17:30 daily, ticket office 17:00; summer 08:30-19:00, ticket office 18:30.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Antalya Atatürk House Museum",
+      "kind": "museum",
+      "url": "https://www.turkishmuseums.com/museum/detail/1954-antalya-ataturk-house-museum/1954/4",
+      "sourceType": "official public operator (Ministry of Culture and Tourism, Turkish Museums)",
+      "address": "Haşim İşcan Mahallesi, Işıklar Caddesi Muratpaşa/ANTALYA",
+      "operatingEvidence": "Ministry listing with seasonal hours and every visitor category listed as \"Ücretsiz\" (free); no closure notice. Undated page.",
+      "hours": "Winter \"Kış (01 Kasım - 30 Nisan)\" 08:30-17:30, ticket office 17:00; summer 08:30-19:00, ticket office 18:30 (days not specified).",
+      "confidence": "medium"
+    },
+    {
+      "name": "Antalya Mevlevi Lodge Museum",
+      "kind": "museum",
+      "url": "https://www.turkishmuseums.com/museum/detail/1952-antalya-mevlevi-lodge-museum/1952/4",
+      "sourceType": "official public operator (Ministry of Culture and Tourism, Turkish Museums)",
+      "address": "Yivli Minare Külliyesi, Cumhuriyet Caddesi, Selçuklu Mahallesi, No 55, 07050 ANTALYA",
+      "operatingEvidence": "Ministry listing with daily hours and adult entry \"Ücretsiz\" (free), \"Bilet Al\" link; no closure notice. Undated page.",
+      "hours": "Winter \"01 Kasım - 30 Nisan\" 08:30-17:30 daily, ticket office 17:00; summer 08:30-19:00 daily, ticket office 18:30.",
+      "confidence": "medium"
+    },
+    {
+      "name": "7 Mehmet",
+      "kind": "meal",
+      "url": "https://www.7mehmet.com/",
+      "sourceType": "operator's own site",
+      "address": "Meltem Mah. Dumlupınar Bulv. Atatürk Kültür Parkı No:201, 07030 Muratpaşa Antalya Türkiye",
+      "operatingEvidence": "Current site with \"© 2026 7 Mehmet\", a \"Rezervasyon\" booking page and published working hours.",
+      "hours": "\"Çalışma Saatleri: 11:00 – 00:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Seraser Fine Dining",
+      "kind": "meal",
+      "url": "https://www.seraserrestaurant.com/menu",
+      "sourceType": "operator's own site (address from the Tuvana Hotel's own site, https://www.tuvanahotel.com/)",
+      "address": "Tuzcular Mah. Karanlık Sok. No:18 Kaleiçi / Antalya - TURKEY (Tuvana Hotel, which lists \"Seraser Fine Dining\" among its restaurants)",
+      "operatingEvidence": "Menu and reservations pages published \"Nov 18, 2026\" with priced dishes (e.g. \"Mercan\" 2750 TL); reservations \"Zorunlu değil\" but \"önemle tavsiye ederiz\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Vanilla",
+      "kind": "meal",
+      "url": "https://www.vanillaantalya.com/",
+      "sourceType": "operator's own site",
+      "address": "Barbaros, Hesapçı Sk. No:33, 07100 Muratpaşa / Antalya",
+      "operatingEvidence": "Live booking form (standard table or special occasion), confirmed by WhatsApp; same-evening bookings by phone. No dated 2026 content.",
+      "hours": "\"Every day · 12:00 – 23:30\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Asmani Restoran (Akra Antalya)",
+      "kind": "meal",
+      "url": "https://www.akrahotels.com/tr/oteller/akra-antalya/",
+      "sourceType": "operator's own site (Akra Hotels; address from https://www.akrahotels.com/iletisim)",
+      "address": "Şirinyalı Mah. Lara Cad. No:24 Muratpaşa/Antalya",
+      "operatingEvidence": "Hotel page describes Asmani's \"tarladan sofraya\" (farm-to-table) menu with panoramic views; footer \"©2026 Akra Hotels\" and a \"Yılbaşı 2026 Kampanyası\" card.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Marmara Antalya Beach Bar",
+      "kind": "bar",
+      "url": "https://www.themarmarahotels.com/antalya/restaurants/beach-bar",
+      "sourceType": "operator's own site (The Marmara Hotels)",
+      "address": "Sirinyalı, Lara Cd. No:136, 07160 Muratpasa/Antalya",
+      "operatingEvidence": "Clifftop bar serving \"signature cocktails\" and small bites; hotel site carries 2026 blog posts (e.g. \"03 June 2026\") and \"© 2026 The Marmara Hotels\".",
+      "hours": "Service hours 09:00-19:00 (season not stated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Antalya Doğal Yaşam Parkı",
+      "kind": "park",
+      "url": "https://zoo.antalya.bel.tr/",
+      "sourceType": "official public operator (Antalya Büyükşehir Belediyesi)",
+      "address": "Kepezaltı Piknik Sahası İçerisi, 07192 Kepez/Antalya",
+      "operatingEvidence": "Municipal page with ticket prices (adults 60 TL, students 30 TL, children 1-7 free) and the notice \"Pazartesi günleri kapalıyız\".",
+      "hours": "Closed Mondays; opening hours not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Konyaaltı Plajı",
+      "kind": "scenic",
+      "url": "https://www.antalya.bel.tr/tr/plajlar-ve-koylar",
+      "sourceType": "official public body (Antalya Büyükşehir Belediyesi)",
+      "address": "Konyaaltı coast, Antalya (about 7 km of shoreline, per the municipality)",
+      "operatingEvidence": "Municipal beaches page describes a public beach plus more than 30 privately operated beaches, mostly fine pebble. Page footer dated 2025; no 2026 notice.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mermerli Plajı",
+      "kind": "scenic",
+      "url": "https://www.antalya.bel.tr/tr/plajlar-ve-koylar",
+      "sourceType": "official public body (Antalya Büyükşehir Belediyesi)",
+      "address": "Kaleiçi Yacht Harbour (Kaleiçi Yat Limanı), Antalya",
+      "operatingEvidence": "Listed on the municipal beaches page at the Kaleiçi yacht harbour with Beydağları views. Footer dated 2025; no 2026 notice.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Büyük Çaltıcak Plajı",
+      "kind": "scenic",
+      "url": "https://www.antalya.bel.tr/tr/plajlar-ve-koylar",
+      "sourceType": "official public body (Antalya Büyükşehir Belediyesi)",
+      "address": "Liman Mahallesi, Konyaaltı, Antalya",
+      "operatingEvidence": "Municipal page lists about 500 m of shoreline used for swimming, picnics and camping. Footer dated 2025.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Muratpaşa Açık Semt Pazarı",
+      "kind": "market",
+      "url": "https://muratpasa-bld.gov.tr/pazar-yerleri",
+      "sourceType": "official public operator (Muratpaşa Belediyesi)",
+      "address": "Kızılsaray Mahallesi 62, 63, 65, 76, 81 ve 87 Sokaklarında, Muratpaşa, Antalya",
+      "operatingEvidence": "Listed on the municipality's current market schedule under \"Cuma\" (Friday); the municipal site carries news dated \"18 Aralık 2026\".",
+      "hours": "Fridays; hours not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Varlık (Bahçelievler) Kapalı Üretici Pazarı",
+      "kind": "market",
+      "url": "https://muratpasa-bld.gov.tr/pazar-yerleri",
+      "sourceType": "official public operator (Muratpaşa Belediyesi)",
+      "address": "Bahçelievler Mahallesi Hızır Reis Caddesi ile 179 Sokak kesişimi, Muratpaşa, Antalya",
+      "operatingEvidence": "Covered producers' market listed under \"Pazar\" (Sunday) on the municipality's current market schedule.",
+      "hours": "Sundays; hours not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sigorta Kapalı Pazarı",
+      "kind": "market",
+      "url": "https://muratpasa-bld.gov.tr/pazar-yerleri",
+      "sourceType": "official public operator (Muratpaşa Belediyesi)",
+      "address": "Cumhuriyet Mahallesi Sokullu Caddesi ile 620 Sokak kesişimi, Muratpaşa, Antalya",
+      "operatingEvidence": "Covered market listed under both \"Çarşamba\" (Wednesday) and \"Pazar\" (Sunday) on the municipality's market schedule.",
+      "hours": "Wednesdays and Sundays; hours not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Fener Kapalı Çarşamba Pazarı",
+      "kind": "market",
+      "url": "https://muratpasa-bld.gov.tr/pazar-yerleri",
+      "sourceType": "official public operator (Muratpaşa Belediyesi)",
+      "address": "Fener Mahallesi 1979 ile 1975 Sokakları kesişimi, Muratpaşa, Antalya",
+      "operatingEvidence": "Covered market listed under \"Çarşamba\" (Wednesday) on the municipality's market schedule.",
+      "hours": "Wednesdays; hours not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Starbucks (Atatürk Caddesi)",
+      "kind": "cafe",
+      "url": "https://www.starbucks.com.tr/magazalar",
+      "sourceType": "operator's own site (store locator)",
+      "address": "Atatürk Cad. No:52 Antalya",
+      "operatingEvidence": "Listed with current hours on Starbucks Türkiye's store locator.",
+      "hours": "8:00 AM-12:30 AM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Starbucks (Lara Tekelioğlu Caddesi)",
+      "kind": "cafe",
+      "url": "https://www.starbucks.com.tr/magazalar",
+      "sourceType": "operator's own site (store locator)",
+      "address": "Fener Mah. Tekelioğlu cad. 1950 Sokak B/2 Muratpaşa/ Antalya",
+      "operatingEvidence": "Listed with current hours on Starbucks Türkiye's store locator.",
+      "hours": "7:30 AM-12:00 AM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Starbucks (Fenix Center)",
+      "kind": "cafe",
+      "url": "https://www.starbucks.com.tr/magazalar",
+      "sourceType": "operator's own site (store locator)",
+      "address": "Liman Mh. Akdeniz Blv. No: 257, 07130 Konyaaltı/Antalya",
+      "operatingEvidence": "Listed with current hours on Starbucks Türkiye's store locator.",
+      "hours": "9:30 AM-10:30 PM",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Antalya beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A water-based outing near Antalya",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Antalya historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Antalya",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Turkey",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Antalya beach or shoreline day and A water-based outing near Antalya",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Antalya",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Antalya",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Antalya beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A water-based outing near Antalya",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Antalya",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Antalya",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Antalya",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Antalya",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Antalya",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Turkey",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Antalya",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Antalya beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Antalya",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Antalya beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Antalya",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Antalya beach or shoreline day and A water-based outing near Antalya",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Antalya",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Turkey near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Antalya",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Antalya",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Antalya beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Antalya",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Antalya Museum (Antalya Archaeological Museum)",
+      "reason": "Ministry page shows \"€15 - Closed\", hours as 00:00 and no closing days; cannot confirm it is open (press reports, not used as evidence, describe a rebuild).",
+      "url": "https://muze.gov.tr/muze-detay?SectionId=ANT01&DistId=ANT"
+    },
+    {
+      "name": "Antalya Necropolis Museum",
+      "reason": "Ministry page gives no opening date and its winter hours read \"08:28-08:28\" (apparent data error); operating status not confirmed.",
+      "url": "https://turkishmuseums.com/museum/detail/22365-antalya-necropolis-museum/22365/4"
+    },
+    {
+      "name": "Suna & İnan Kıraç Kaleiçi Museum",
+      "reason": "Official site (Koç University AKMED) returned HTTP 403; not bypassed.",
+      "url": "https://akmed.ku.edu.tr/"
+    },
+    {
+      "name": "Antalya Aquarium",
+      "reason": "Official site returned no readable content.",
+      "url": "https://www.antalyaaquarium.com/"
+    },
+    {
+      "name": "Olympos Teleferik (Tahtalı)",
+      "reason": "Official site returned no readable content.",
+      "url": "https://www.olymposteleferik.com/"
+    },
+    {
+      "name": "Antalya Toy Museum",
+      "reason": "Official municipal site timed out (connection ETIMEDOUT).",
+      "url": "https://oyuncakmuzesi.antalya.bel.tr/"
+    },
+    {
+      "name": "Antalya State Opera and Ballet",
+      "reason": "Directorate site could not be resolved (DNS failure); parent site listed no Antalya events.",
+      "url": "https://www.operabale.gov.tr/"
+    },
+    {
+      "name": "Arma Restaurant",
+      "reason": "Official site gives an address (Kaleiçi Yat Limanı) but no current evidence: copyright \"2019 – 2020\", newest posts 2019, and an unreadable popup notice.",
+      "url": "https://www.armarestaurant.com.tr/"
+    },
+    {
+      "name": "Mermerli Restaurant",
+      "reason": "Domain now shows unrelated casino-review content; no restaurant information.",
+      "url": "https://www.mermerlirestaurant.com/"
+    },
+    {
+      "name": "Pio Gastro Bar & Bistro",
+      "reason": "Listed on the Tuvana Hotel site but with no hours or dated content; its own domain did not resolve.",
+      "url": "https://www.tuvanahotel.com/"
+    },
+    {
+      "name": "Rixos Downtown Antalya",
+      "reason": "Official site returned HTTP 403; not bypassed.",
+      "url": "https://www.rixos.com/en/hotel-resort/rixos-downtown-antalya"
+    },
+    {
+      "name": "Espressolab (Antalya Kaleiçi)",
+      "reason": "Official site returned HTTP 403; not bypassed.",
+      "url": "https://www.espressolab.com/"
+    },
+    {
+      "name": "BAYOU Lara (incl. Hanimeli Patisserie)",
+      "reason": "Official site lists location only as \"Lara, Antalya\"; no street address published.",
+      "url": "https://bayoulara.com/en/contact"
+    },
+    {
+      "name": "Hillside Su",
+      "reason": "Domain redirects to a domain-sale page.",
+      "url": "https://www.hillsidesu.com/"
+    },
+    {
+      "name": "MarkAntalya",
+      "reason": "Official site did not respond (timeout).",
+      "url": "https://www.markantalya.com/"
+    },
+    {
+      "name": "TerraCity",
+      "reason": "Official page shows banners \"Tekrar açılış\" and \"DAHA SONRA AÇIĞIZ\" with no date and no dated content; status unclear.",
+      "url": "https://www.terracity.com.tr/"
+    },
+    {
+      "name": "Antalya Kadın Müzesi",
+      "reason": "Address published but no opening hours or visiting information; site focuses on virtual exhibitions.",
+      "url": "https://www.antalyakadinmuzesi.org/iletisim"
+    },
+    {
+      "name": "Düden Waterfalls",
+      "reason": "Only official source found is a municipal PDF that was not readable as text; no exact location or operating information read.",
+      "url": "https://antalya.bel.tr/Content/UserFiles/Files/WATERFALLS%20OF%20ANTALYA.pdf"
+    },
+    {
+      "name": "Hadrian's Gate",
+      "reason": "Described on the municipal Kaleiçi page, but no exact address or visiting information published.",
+      "url": "https://www.antalya.bel.tr/tr/kaleici"
+    },
+    {
+      "name": "Tuvana Hotel",
+      "reason": "Address published but no current (2026) evidence on the hotel site; its restaurant Seraser is confirmed separately.",
+      "url": "https://www.tuvanahotel.com/"
+    },
+    {
+      "name": "Nur Pastaneleri (Antalya branches)",
+      "reason": "Branch list did not load (\"0 Şube Bulundu\"); only a head-office address published.",
+      "url": "https://www.nurpastaneleri.com/tr/magazalar"
+    },
+    {
+      "name": "Milklac (Antalya branches)",
+      "reason": "Branch pages show only the Döşemealtı head-office address, not branch addresses.",
+      "url": "https://www.milklac.com/subeler"
+    },
+    {
+      "name": "Simit Sarayı (Antalya branches)",
+      "reason": "Store list loads separately and was not readable.",
+      "url": "https://www.simitsarayi.com/magazalar"
+    },
+    {
+      "name": "MADO (Antalya branches)",
+      "reason": "Branch page did not include Antalya addresses.",
+      "url": "https://mado.com.tr/yurt-ici-subelerimiz/"
+    },
+    {
+      "name": "Big Chefs (Antalya branches)",
+      "reason": "Branch list did not load (\"Şubeler: 0\").",
+      "url": "https://www.bigchefs.com.tr/subeler"
+    },
+    {
+      "name": "Kahve Dünyası (Antalya branches)",
+      "reason": "Store page returned \"Mağaza Bulunamadı\".",
+      "url": "https://www.kahvedunyasi.com/magazalar"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Perge Archaeological Site",
+        "Aspendos Archaeological Site",
+        "Antalya Mevlevi Lodge Museum",
+        "Antalya Ethnography Museum"
+      ],
+      "bestFirstTimers": [
+        "Antalya Ethnography Museum",
+        "Antalya Mevlevi Lodge Museum",
+        "Perge Archaeological Site",
+        "Konyaaltı Plajı"
+      ],
+      "bestRestaurants": [
+        "Seraser Fine Dining",
+        "7 Mehmet",
+        "Vanilla",
+        "Asmani Restoran (Akra Antalya)"
+      ],
+      "bestBudget": [
+        "Antalya Ethnography Museum",
+        "Antalya Atatürk House Museum",
+        "Konyaaltı Plajı",
+        "Muratpaşa Açık Semt Pazarı"
+      ],
+      "bestLuxury": [
+        "Seraser Fine Dining",
+        "Asmani Restoran (Akra Antalya)",
+        "The Marmara Antalya Beach Bar"
+      ],
+      "bestCouples": [
+        "Seraser Fine Dining",
+        "The Marmara Antalya Beach Bar",
+        "Phaselis Archaeological Site",
+        "Mermerli Plajı"
+      ],
+      "bestKids": [
+        "Antalya Doğal Yaşam Parkı",
+        "Konyaaltı Plajı",
+        "Büyük Çaltıcak Plajı"
+      ],
+      "bestSolo": [
+        "Antalya Atatürk House Museum",
+        "Antalya Mevlevi Lodge Museum",
+        "Starbucks (Atatürk Caddesi)",
+        "Varlık (Bahçelievler) Kapalı Üretici Pazarı"
+      ],
+      "bestUnique": [
+        "Antalya Mevlevi Lodge Museum",
+        "Phaselis Archaeological Site",
+        "Varlık (Bahçelievler) Kapalı Üretici Pazarı"
+      ],
+      "bestBreakfast": [
+        "Starbucks (Lara Tekelioğlu Caddesi)",
+        "Starbucks (Atatürk Caddesi)",
+        "Sigorta Kapalı Pazarı"
+      ],
+      "bestLunch": [
+        "7 Mehmet",
+        "Vanilla",
+        "Muratpaşa Açık Semt Pazarı"
+      ],
+      "bestDinner": [
+        "Seraser Fine Dining",
+        "Vanilla",
+        "7 Mehmet",
+        "Asmani Restoran (Akra Antalya)"
+      ],
+      "bestCocktails": [
+        "The Marmara Antalya Beach Bar"
+      ],
+      "bestBakeries": [],
+      "bestCoffee": [
+        "Starbucks (Atatürk Caddesi)",
+        "Starbucks (Lara Tekelioğlu Caddesi)",
+        "Starbucks (Fenix Center)"
+      ]
+    },
+    "queries": {
+      "Perge Archaeological Site": "Perge Archaeological Site Perge Caddesi Aksu Antalya",
+      "Aspendos Archaeological Site": "Aspendos Archaeological Site Belkıs Mahallesi Serik Antalya",
+      "Phaselis Archaeological Site": "Phaselis Archaeological Site Çamyuva Mahallesi Kemer Antalya",
+      "Antalya Ethnography Museum": "Antalya Etnografya Müzesi Civelek Sokak 20 Muratpaşa Antalya",
+      "Antalya Atatürk House Museum": "Antalya Atatürk Evi Müzesi Işıklar Caddesi Muratpaşa Antalya",
+      "Antalya Mevlevi Lodge Museum": "Antalya Mevlevihane Müzesi Yivli Minare Külliyesi Cumhuriyet Caddesi 55 Antalya",
+      "7 Mehmet": "7 Mehmet Dumlupınar Bulvarı 201 Atatürk Kültür Parkı Muratpaşa Antalya",
+      "Seraser Fine Dining": "Seraser Fine Dining Karanlık Sokak 18 Kaleiçi Antalya",
+      "Vanilla": "Vanilla Restaurant Hesapçı Sokak 33 Muratpaşa Antalya",
+      "Asmani Restoran (Akra Antalya)": "Akra Antalya Lara Caddesi 24 Şirinyalı Muratpaşa Antalya",
+      "The Marmara Antalya Beach Bar": "The Marmara Antalya Lara Caddesi 136 Şirinyalı Muratpaşa Antalya",
+      "Antalya Doğal Yaşam Parkı": "Antalya Doğal Yaşam Parkı Kepezaltı Piknik Sahası Kepez Antalya",
+      "Konyaaltı Plajı": "Konyaaltı Plajı Konyaaltı Antalya",
+      "Mermerli Plajı": "Mermerli Plajı Kaleiçi Yat Limanı Antalya",
+      "Büyük Çaltıcak Plajı": "Büyük Çaltıcak Plajı Liman Mahallesi Konyaaltı Antalya",
+      "Muratpaşa Açık Semt Pazarı": "Muratpaşa Açık Semt Pazarı Kızılsaray Mahallesi Muratpaşa Antalya",
+      "Varlık (Bahçelievler) Kapalı Üretici Pazarı": "Varlık Kapalı Üretici Pazarı Hızır Reis Caddesi Bahçelievler Muratpaşa Antalya",
+      "Sigorta Kapalı Pazarı": "Sigorta Kapalı Pazarı Sokullu Caddesi Cumhuriyet Mahallesi Muratpaşa Antalya",
+      "Fener Kapalı Çarşamba Pazarı": "Fener Kapalı Çarşamba Pazarı 1979 Sokak Fener Mahallesi Muratpaşa Antalya",
+      "Starbucks (Atatürk Caddesi)": "Starbucks Atatürk Caddesi 52 Antalya",
+      "Starbucks (Lara Tekelioğlu Caddesi)": "Starbucks Tekelioğlu Caddesi 1950 Sokak Fener Muratpaşa Antalya",
+      "Starbucks (Fenix Center)": "Starbucks Fenix Center Akdeniz Bulvarı 257 Konyaaltı Antalya"
+    },
+    "summary": "Kaleiçi museums, nearby ancient sites, beaches and neighbourhood markets, with restaurants, a beach bar and coffee stops checked against their own or official websites.",
+    "highlights": [
+      "Perge Archaeological Site",
+      "Aspendos Archaeological Site",
+      "Antalya Mevlevi Lodge Museum",
+      "Antalya Ethnography Museum"
+    ],
+    "tip": "Antalya Doğal Yaşam Parkı is closed on Mondays, and for Perge and Aspendos the ministry lists the ticket office closing at 16:30, half an hour before the 17:00 close.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Zoo shut Mondays",
+        "copy": "Antalya Doğal Yaşam Parkı states that it is closed on Mondays. The ministry pages for the Ethnography, Mevlevi Lodge and Atatürk House museums list no closing day, and Aspendos is listed as open every day."
+      },
+      {
+        "label": "Tickets",
+        "value": "€10–€15 at ancient sites",
+        "copy": "The ministry lists non-Turkish adult tickets at €11 for Perge and €10 for Phaselis, and shows €15 for Aspendos. The Ethnography, Mevlevi Lodge and Atatürk House museums list adult entry as free."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinner ahead",
+        "copy": "Seraser Fine Dining says reservations are not mandatory but strongly recommends one. Vanilla takes requests through its website and confirms by WhatsApp, and suggests calling for same-evening tables."
+      },
+      {
+        "label": "Rules",
+        "value": "Smart casual at Seraser",
+        "copy": "Seraser recommends smart casual or formal dress. At Antalya Doğal Yaşam Parkı a student card is required for the 30 TL student ticket, and children aged 1–7 enter free."
+      }
+    ],
+    "dek": "Pair a Kaleiçi museum morning with one ancient-site day trip, and book your dinner table ahead.",
+    "intro": [
+      "This guide uses Antalya's centre as its base, with Kaleiçi, the walled old town, at its heart. In Kaleiçi you can visit the Antalya Ethnography Museum on Civelek Sokak and the Antalya Mevlevi Lodge Museum in the Yivli Minare complex on Cumhuriyet Caddesi; the ministry lists adult entry to both as free. The Antalya Atatürk House Museum on Işıklar Caddesi is listed as free too. The city's main archaeology museum is not included: its ministry page showed a closed status with no usable hours.",
+      "For ancient sites, Perge is in Aksu on Perge Caddesi. The ministry lists entry for non-Turkish adults at €11 and, for 1 November to 30 April, hours of 08:00 to 17:00 with the ticket office closing at 16:30. Aspendos, in Belkıs Mahallesi in Serik, is listed as open every day from 08:00 to 17:00, again with a 16:30 ticket office close. Phaselis, at Çamyuva in Kemer, lists €10 for non-Turkish adults. These are day trips from the centre, so plan your transport and arrive well before the ticket office shuts.",
+      "For dinner, Seraser Fine Dining is the restaurant of the Tuvana Hotel on Karanlık Sokak in Kaleiçi. Its site says a reservation is not mandatory but strongly recommends one, and suggests smart casual or formal dress. Vanilla, on Hesapçı Sokak, lists daily hours of 12:00 to 23:30 and confirms website bookings by WhatsApp. 7 Mehmet, in the Atatürk Kültür Parkı on Dumlupınar Bulvarı, lists hours of 11:00 to midnight. At the Akra Antalya hotel on Lara Caddesi, Asmani Restoran describes a farm-to-table menu with panoramic views.",
+      "For slower days, the municipality describes Konyaaltı Plajı as about 7 km of shoreline with a public beach and private operators, and places Mermerli Plajı at the Kaleiçi yacht harbour. The Marmara Antalya's clifftop Beach Bar serves cocktails and small bites from 09:00 to 19:00. With children, note that Antalya Doğal Yaşam Parkı in Kepez is closed on Mondays. Muratpaşa's neighbourhood markets run on fixed days, including the Friday market in Kızılsaray and the Sunday producers' market in Bahçelievler."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start in Kaleiçi with the free Ethnography and Mevlevi Lodge museums, then give a separate day to Perge or Aspendos."
+      ],
+      [
+        "A slower morning",
+        "Have a coffee at Starbucks (Atatürk Caddesi), which lists an 08:00 opening, then head to Mermerli Plajı at the Kaleiçi yacht harbour."
+      ],
+      [
+        "Before booking",
+        "Reserve Seraser Fine Dining ahead, as its site strongly recommends, and don't plan Antalya Doğal Yaşam Parkı for a Monday, when it is closed."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and ticket details do not guarantee availability. The Ministry of Culture and Tourism pages for Perge, Aspendos, Phaselis and the Ethnography, Atatürk House and Mevlevi Lodge museums are undated, and their season labels are inconsistent (for example, a summer block marked \"01 Ekim - 31 Ekim\" and overlapping Phaselis dates), so hours outside 1 November to 30 April are uncertain. Hours were not published for Seraser Fine Dining, Asmani Restoran, the beaches or the markets, and the zoo publishes only its Monday closure. The beaches page is dated 2025. Seraser's address comes from the Tuvana Hotel's site. No bakery could be confirmed because the Nur Pastaneleri, Milklac, Simit Sarayı, MADO and Big Chefs branch lists did not load with branch addresses. Sites that could not be read: AKMED/Kaleiçi Museum, Rixos and Espressolab (HTTP 403), Antalya Aquarium and Olympos Teleferik (no readable content), the Antalya Toy Museum and MarkAntalya (timeouts), the State Opera and Ballet directorate (DNS failure), and the Düden Waterfalls municipal PDF (not readable as text). Mermerli Restaurant's domain now shows unrelated content.",
+  "injectionLikeText": []
+}

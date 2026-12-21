@@ -25711,4 +25711,118 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 19, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Antalya, Turkey: source review of 2026-12-19 (docs/content-research/antalya-2026-12-19.md).
+  {
+    const cityKey = "Antalya, Turkey";
+    for (const twin of ["Antalya, Türkiye"]) {
+      delete data.cityGuideDetailData[twin];
+      delete data.cityPlaceQueries[twin];
+      for (const map of [data.destinationHeroData, data.cityPlanningToolkitData, data.cityEditorialPageData, data.destinationFacts]) {
+        if (map && twin in map) {
+          if (!(cityKey in map)) map[cityKey] = map[twin];
+          delete map[twin];
+        }
+      }
+      const twinGuide = data.cityGuideData.find((item) => item.city === twin);
+      if (twinGuide && !data.cityGuideData.some((item) => item.city === cityKey)) twinGuide.city = cityKey;
+    }
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Perge Archaeological Site","Aspendos Archaeological Site","Antalya Mevlevi Lodge Museum","Antalya Ethnography Museum"],
+      bestFirstTimers: ["Antalya Ethnography Museum","Antalya Mevlevi Lodge Museum","Perge Archaeological Site","Konyaaltı Plajı"],
+      bestRestaurants: ["Seraser Fine Dining","7 Mehmet","Vanilla","Asmani Restoran (Akra Antalya)"],
+      bestBudget: ["Antalya Ethnography Museum","Antalya Atatürk House Museum","Konyaaltı Plajı","Muratpaşa Açık Semt Pazarı"],
+      bestLuxury: ["Seraser Fine Dining","Asmani Restoran (Akra Antalya)","The Marmara Antalya Beach Bar"],
+      bestCouples: ["Seraser Fine Dining","The Marmara Antalya Beach Bar","Phaselis Archaeological Site","Mermerli Plajı"],
+      bestKids: ["Antalya Doğal Yaşam Parkı","Konyaaltı Plajı","Büyük Çaltıcak Plajı"],
+      bestSolo: ["Antalya Atatürk House Museum","Antalya Mevlevi Lodge Museum","Starbucks (Atatürk Caddesi)","Varlık (Bahçelievler) Kapalı Üretici Pazarı"],
+      bestUnique: ["Antalya Mevlevi Lodge Museum","Phaselis Archaeological Site","Varlık (Bahçelievler) Kapalı Üretici Pazarı"],
+      bestBreakfast: ["Starbucks (Lara Tekelioğlu Caddesi)","Starbucks (Atatürk Caddesi)","Sigorta Kapalı Pazarı"],
+      bestLunch: ["7 Mehmet","Vanilla","Muratpaşa Açık Semt Pazarı"],
+      bestDinner: ["Seraser Fine Dining","Vanilla","7 Mehmet","Asmani Restoran (Akra Antalya)"],
+      bestCocktails: ["The Marmara Antalya Beach Bar"],
+      bestBakeries: [],
+      bestCoffee: ["Starbucks (Atatürk Caddesi)","Starbucks (Lara Tekelioğlu Caddesi)","Starbucks (Fenix Center)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Perge Archaeological Site": "Perge Archaeological Site Perge Caddesi Aksu Antalya",
+      "Aspendos Archaeological Site": "Aspendos Archaeological Site Belkıs Mahallesi Serik Antalya",
+      "Antalya Mevlevi Lodge Museum": "Antalya Mevlevihane Müzesi Yivli Minare Külliyesi Cumhuriyet Caddesi 55 Antalya",
+      "Antalya Ethnography Museum": "Antalya Etnografya Müzesi Civelek Sokak 20 Muratpaşa Antalya",
+      "Konyaaltı Plajı": "Konyaaltı Plajı Konyaaltı Antalya",
+      "Seraser Fine Dining": "Seraser Fine Dining Karanlık Sokak 18 Kaleiçi Antalya",
+      "7 Mehmet": "7 Mehmet Dumlupınar Bulvarı 201 Atatürk Kültür Parkı Muratpaşa Antalya",
+      "Vanilla": "Vanilla Restaurant Hesapçı Sokak 33 Muratpaşa Antalya",
+      "Asmani Restoran (Akra Antalya)": "Akra Antalya Lara Caddesi 24 Şirinyalı Muratpaşa Antalya",
+      "Antalya Atatürk House Museum": "Antalya Atatürk Evi Müzesi Işıklar Caddesi Muratpaşa Antalya",
+      "Muratpaşa Açık Semt Pazarı": "Muratpaşa Açık Semt Pazarı Kızılsaray Mahallesi Muratpaşa Antalya",
+      "The Marmara Antalya Beach Bar": "The Marmara Antalya Lara Caddesi 136 Şirinyalı Muratpaşa Antalya",
+      "Phaselis Archaeological Site": "Phaselis Archaeological Site Çamyuva Mahallesi Kemer Antalya",
+      "Mermerli Plajı": "Mermerli Plajı Kaleiçi Yat Limanı Antalya",
+      "Antalya Doğal Yaşam Parkı": "Antalya Doğal Yaşam Parkı Kepezaltı Piknik Sahası Kepez Antalya",
+      "Büyük Çaltıcak Plajı": "Büyük Çaltıcak Plajı Liman Mahallesi Konyaaltı Antalya",
+      "Starbucks (Atatürk Caddesi)": "Starbucks Atatürk Caddesi 52 Antalya",
+      "Varlık (Bahçelievler) Kapalı Üretici Pazarı": "Varlık Kapalı Üretici Pazarı Hızır Reis Caddesi Bahçelievler Muratpaşa Antalya",
+      "Starbucks (Lara Tekelioğlu Caddesi)": "Starbucks Tekelioğlu Caddesi 1950 Sokak Fener Muratpaşa Antalya",
+      "Sigorta Kapalı Pazarı": "Sigorta Kapalı Pazarı Sokullu Caddesi Cumhuriyet Mahallesi Muratpaşa Antalya",
+      "Starbucks (Fenix Center)": "Starbucks Fenix Center Akdeniz Bulvarı 257 Konyaaltı Antalya"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Antalya" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Kaleiçi museums, nearby ancient sites, beaches and neighbourhood markets, with restaurants, a beach bar and coffee stops checked against their own or official websites.";
+    cityGuide.highlights = ["Perge Archaeological Site","Aspendos Archaeological Site","Antalya Mevlevi Lodge Museum","Antalya Ethnography Museum"];
+    cityGuide.tip = "Antalya Doğal Yaşam Parkı is closed on Mondays, and for Perge and Aspendos the ministry lists the ticket office closing at 16:30, half an hour before the 17:00 close.";
+    data.destinationFacts[cityKey] = "Antalya Doğal Yaşam Parkı is closed on Mondays, and for Perge and Aspendos the ministry lists the ticket office closing at 16:30, half an hour before the 17:00 close.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Kaleiçi museums, nearby ancient sites, beaches and neighbourhood markets, with restaurants, a beach bar and coffee stops checked against their own or official websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Zoo shut Mondays",
+        "copy": "Antalya Doğal Yaşam Parkı states that it is closed on Mondays. The ministry pages for the Ethnography, Mevlevi Lodge and Atatürk House museums list no closing day, and Aspendos is listed as open every day."
+      },
+      {
+        "label": "Tickets",
+        "value": "€10–€15 at ancient sites",
+        "copy": "The ministry lists non-Turkish adult tickets at €11 for Perge and €10 for Phaselis, and shows €15 for Aspendos. The Ethnography, Mevlevi Lodge and Atatürk House museums list adult entry as free."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve dinner ahead",
+        "copy": "Seraser Fine Dining says reservations are not mandatory but strongly recommends one. Vanilla takes requests through its website and confirms by WhatsApp, and suggests calling for same-evening tables."
+      },
+      {
+        "label": "Rules",
+        "value": "Smart casual at Seraser",
+        "copy": "Seraser recommends smart casual or formal dress. At Antalya Doğal Yaşam Parkı a student card is required for the 30 TL student ticket, and children aged 1–7 enter free."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Pair a Kaleiçi museum morning with one ancient-site day trip, and book your dinner table ahead.",
+      intro: [
+        "This guide uses Antalya's centre as its base, with Kaleiçi, the walled old town, at its heart. In Kaleiçi you can visit the Antalya Ethnography Museum on Civelek Sokak and the Antalya Mevlevi Lodge Museum in the Yivli Minare complex on Cumhuriyet Caddesi; the ministry lists adult entry to both as free. The Antalya Atatürk House Museum on Işıklar Caddesi is listed as free too. The city's main archaeology museum is not included: its ministry page showed a closed status with no usable hours.",
+        "For ancient sites, Perge is in Aksu on Perge Caddesi. The ministry lists entry for non-Turkish adults at €11 and, for 1 November to 30 April, hours of 08:00 to 17:00 with the ticket office closing at 16:30. Aspendos, in Belkıs Mahallesi in Serik, is listed as open every day from 08:00 to 17:00, again with a 16:30 ticket office close. Phaselis, at Çamyuva in Kemer, lists €10 for non-Turkish adults. These are day trips from the centre, so plan your transport and arrive well before the ticket office shuts.",
+        "For dinner, Seraser Fine Dining is the restaurant of the Tuvana Hotel on Karanlık Sokak in Kaleiçi. Its site says a reservation is not mandatory but strongly recommends one, and suggests smart casual or formal dress. Vanilla, on Hesapçı Sokak, lists daily hours of 12:00 to 23:30 and confirms website bookings by WhatsApp. 7 Mehmet, in the Atatürk Kültür Parkı on Dumlupınar Bulvarı, lists hours of 11:00 to midnight. At the Akra Antalya hotel on Lara Caddesi, Asmani Restoran describes a farm-to-table menu with panoramic views.",
+        "For slower days, the municipality describes Konyaaltı Plajı as about 7 km of shoreline with a public beach and private operators, and places Mermerli Plajı at the Kaleiçi yacht harbour. The Marmara Antalya's clifftop Beach Bar serves cocktails and small bites from 09:00 to 19:00. With children, note that Antalya Doğal Yaşam Parkı in Kepez is closed on Mondays. Muratpaşa's neighbourhood markets run on fixed days, including the Friday market in Kızılsaray and the Sunday producers' market in Bahçelievler."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start in Kaleiçi with the free Ethnography and Mevlevi Lodge museums, then give a separate day to Perge or Aspendos."
+        ],
+        [
+          "A slower morning",
+          "Have a coffee at Starbucks (Atatürk Caddesi), which lists an 08:00 opening, then head to Mermerli Plajı at the Kaleiçi yacht harbour."
+        ],
+        [
+          "Before booking",
+          "Reserve Seraser Fine Dining ahead, as its site strongly recommends, and don't plan Antalya Doğal Yaşam Parkı for a Monday, when it is closed."
+        ]
+      ],
+      trust: "All 21 distinct recommendations in this guide were checked against their operators' own websites on December 19, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

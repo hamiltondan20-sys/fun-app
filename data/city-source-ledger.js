@@ -5,6 +5,664 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Antalya, Turkey": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-19",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and ticket details do not guarantee availability. The Ministry of Culture and Tourism pages for Perge, Aspendos, Phaselis and the Ethnography, Atatürk House and Mevlevi Lodge museums are undated, and their season labels are inconsistent (for example, a summer block marked \"01 Ekim - 31 Ekim\" and overlapping Phaselis dates), so hours outside 1 November to 30 April are uncertain. Hours were not published for Seraser Fine Dining, Asmani Restoran, the beaches or the markets, and the zoo publishes only its Monday closure. The beaches page is dated 2025. Seraser's address comes from the Tuvana Hotel's site. No bakery could be confirmed because the Nur Pastaneleri, Milklac, Simit Sarayı, MADO and Big Chefs branch lists did not load with branch addresses. Sites that could not be read: AKMED/Kaleiçi Museum, Rixos and Espressolab (HTTP 403), Antalya Aquarium and Olympos Teleferik (no readable content), the Antalya Toy Museum and MarkAntalya (timeouts), the State Opera and Ballet directorate (DNS failure), and the Düden Waterfalls municipal PDF (not readable as text). Mermerli Restaurant's domain now shows unrelated content.",
+    "sourceUrls": [
+      "docs/content-research/antalya-2026-12-19.md",
+      "docs/content-research/antalya-2026-12-19.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Antalya beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Antalya historic center or old town",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Turkey",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Antalya beach or shoreline day and A water-based outing near Antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Antalya beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Turkey",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Antalya beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Antalya beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Antalya beach or shoreline day and A water-based outing near Antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Turkey near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Antalya beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Antalya Museum (Antalya Archaeological Museum)",
+        "url": "https://muze.gov.tr/muze-detay?SectionId=ANT01&DistId=ANT",
+        "checkedOn": "2026-12-19",
+        "reason": "Ministry page shows \"€15 - Closed\", hours as 00:00 and no closing days; cannot confirm it is open (press reports, not used as evidence, describe a rebuild)."
+      },
+      {
+        "name": "Antalya Necropolis Museum",
+        "url": "https://turkishmuseums.com/museum/detail/22365-antalya-necropolis-museum/22365/4",
+        "checkedOn": "2026-12-19",
+        "reason": "Ministry page gives no opening date and its winter hours read \"08:28-08:28\" (apparent data error); operating status not confirmed."
+      },
+      {
+        "name": "Suna & İnan Kıraç Kaleiçi Museum",
+        "url": "https://akmed.ku.edu.tr/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official site (Koç University AKMED) returned HTTP 403; not bypassed."
+      },
+      {
+        "name": "Antalya Aquarium",
+        "url": "https://www.antalyaaquarium.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official site returned no readable content."
+      },
+      {
+        "name": "Olympos Teleferik (Tahtalı)",
+        "url": "https://www.olymposteleferik.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official site returned no readable content."
+      },
+      {
+        "name": "Antalya Toy Museum",
+        "url": "https://oyuncakmuzesi.antalya.bel.tr/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official municipal site timed out (connection ETIMEDOUT)."
+      },
+      {
+        "name": "Antalya State Opera and Ballet",
+        "url": "https://www.operabale.gov.tr/",
+        "checkedOn": "2026-12-19",
+        "reason": "Directorate site could not be resolved (DNS failure); parent site listed no Antalya events."
+      },
+      {
+        "name": "Arma Restaurant",
+        "url": "https://www.armarestaurant.com.tr/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official site gives an address (Kaleiçi Yat Limanı) but no current evidence: copyright \"2019 – 2020\", newest posts 2019, and an unreadable popup notice."
+      },
+      {
+        "name": "Mermerli Restaurant",
+        "url": "https://www.mermerlirestaurant.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Domain now shows unrelated casino-review content; no restaurant information."
+      },
+      {
+        "name": "Pio Gastro Bar & Bistro",
+        "url": "https://www.tuvanahotel.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Listed on the Tuvana Hotel site but with no hours or dated content; its own domain did not resolve."
+      },
+      {
+        "name": "Rixos Downtown Antalya",
+        "url": "https://www.rixos.com/en/hotel-resort/rixos-downtown-antalya",
+        "checkedOn": "2026-12-19",
+        "reason": "Official site returned HTTP 403; not bypassed."
+      },
+      {
+        "name": "Espressolab (Antalya Kaleiçi)",
+        "url": "https://www.espressolab.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official site returned HTTP 403; not bypassed."
+      },
+      {
+        "name": "BAYOU Lara (incl. Hanimeli Patisserie)",
+        "url": "https://bayoulara.com/en/contact",
+        "checkedOn": "2026-12-19",
+        "reason": "Official site lists location only as \"Lara, Antalya\"; no street address published."
+      },
+      {
+        "name": "Hillside Su",
+        "url": "https://www.hillsidesu.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Domain redirects to a domain-sale page."
+      },
+      {
+        "name": "MarkAntalya",
+        "url": "https://www.markantalya.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official site did not respond (timeout)."
+      },
+      {
+        "name": "TerraCity",
+        "url": "https://www.terracity.com.tr/",
+        "checkedOn": "2026-12-19",
+        "reason": "Official page shows banners \"Tekrar açılış\" and \"DAHA SONRA AÇIĞIZ\" with no date and no dated content; status unclear."
+      },
+      {
+        "name": "Antalya Kadın Müzesi",
+        "url": "https://www.antalyakadinmuzesi.org/iletisim",
+        "checkedOn": "2026-12-19",
+        "reason": "Address published but no opening hours or visiting information; site focuses on virtual exhibitions."
+      },
+      {
+        "name": "Düden Waterfalls",
+        "url": "https://antalya.bel.tr/Content/UserFiles/Files/WATERFALLS%20OF%20ANTALYA.pdf",
+        "checkedOn": "2026-12-19",
+        "reason": "Only official source found is a municipal PDF that was not readable as text; no exact location or operating information read."
+      },
+      {
+        "name": "Hadrian's Gate",
+        "url": "https://www.antalya.bel.tr/tr/kaleici",
+        "checkedOn": "2026-12-19",
+        "reason": "Described on the municipal Kaleiçi page, but no exact address or visiting information published."
+      },
+      {
+        "name": "Tuvana Hotel",
+        "url": "https://www.tuvanahotel.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "Address published but no current (2026) evidence on the hotel site; its restaurant Seraser is confirmed separately."
+      },
+      {
+        "name": "Nur Pastaneleri (Antalya branches)",
+        "url": "https://www.nurpastaneleri.com/tr/magazalar",
+        "checkedOn": "2026-12-19",
+        "reason": "Branch list did not load (\"0 Şube Bulundu\"); only a head-office address published."
+      },
+      {
+        "name": "Milklac (Antalya branches)",
+        "url": "https://www.milklac.com/subeler",
+        "checkedOn": "2026-12-19",
+        "reason": "Branch pages show only the Döşemealtı head-office address, not branch addresses."
+      },
+      {
+        "name": "Simit Sarayı (Antalya branches)",
+        "url": "https://www.simitsarayi.com/magazalar",
+        "checkedOn": "2026-12-19",
+        "reason": "Store list loads separately and was not readable."
+      },
+      {
+        "name": "MADO (Antalya branches)",
+        "url": "https://mado.com.tr/yurt-ici-subelerimiz/",
+        "checkedOn": "2026-12-19",
+        "reason": "Branch page did not include Antalya addresses."
+      },
+      {
+        "name": "Big Chefs (Antalya branches)",
+        "url": "https://www.bigchefs.com.tr/subeler",
+        "checkedOn": "2026-12-19",
+        "reason": "Branch list did not load (\"Şubeler: 0\")."
+      },
+      {
+        "name": "Kahve Dünyası (Antalya branches)",
+        "url": "https://www.kahvedunyasi.com/magazalar",
+        "checkedOn": "2026-12-19",
+        "reason": "Store page returned \"Mağaza Bulunamadı\"."
+      }
+    ],
+    "placeSources": {
+      "Perge Archaeological Site": {
+        "url": "https://turkishmuseums.com/museum/detail/1969-antalya-perge-archaeological-site/1969/4",
+        "sourceType": "official public operator (Ministry of Culture and Tourism, Turkish Museums)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Ministry listing with ticket prices (\"Non-Turkish Citizens - Adults (All visitors age 8 and above) 11.00€\") and seasonal hours; no closure notice. Page is undated (footer \"Copyright © 2020\")."
+      },
+      "Aspendos Archaeological Site": {
+        "url": "https://muze.gov.tr/muze-detay?SectionId=ASP01&DistId=ASP",
+        "sourceType": "official public operator (Ministry of Culture and Tourism, muze.gov.tr)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Ministry page shows \"€15 - Open\" and \"Open every day\" with box office times; no closure notice. No dated 2026 content."
+      },
+      "Phaselis Archaeological Site": {
+        "url": "https://www.turkishmuseums.com/museum/detail/1970-antalya-phaselis-archaeological-site/1970/4",
+        "sourceType": "official public operator (Ministry of Culture and Tourism, Turkish Museums)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Ministry listing with ticket prices (\"Non-Turkish adults (age 8 and up): 10.00€\") and hours; no closure notice. Undated page."
+      },
+      "Antalya Ethnography Museum": {
+        "url": "https://turkishmuseums.com/museum/detail/1951-antalya-etnografya-muzesi/1951/4",
+        "sourceType": "official public operator (Ministry of Culture and Tourism, Turkish Museums)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Ministry listing with hours for every day and all ticket categories marked \"Ücretsiz\" (free), with a \"Bilet Al\" link; no closure notice. Undated page."
+      },
+      "Antalya Atatürk House Museum": {
+        "url": "https://www.turkishmuseums.com/museum/detail/1954-antalya-ataturk-house-museum/1954/4",
+        "sourceType": "official public operator (Ministry of Culture and Tourism, Turkish Museums)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Ministry listing with seasonal hours and every visitor category listed as \"Ücretsiz\" (free); no closure notice. Undated page."
+      },
+      "Antalya Mevlevi Lodge Museum": {
+        "url": "https://www.turkishmuseums.com/museum/detail/1952-antalya-mevlevi-lodge-museum/1952/4",
+        "sourceType": "official public operator (Ministry of Culture and Tourism, Turkish Museums)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Ministry listing with daily hours and adult entry \"Ücretsiz\" (free), \"Bilet Al\" link; no closure notice. Undated page."
+      },
+      "7 Mehmet": {
+        "url": "https://www.7mehmet.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Current site with \"© 2026 7 Mehmet\", a \"Rezervasyon\" booking page and published working hours."
+      },
+      "Seraser Fine Dining": {
+        "url": "https://www.seraserrestaurant.com/menu",
+        "sourceType": "operator's own site (address from the Tuvana Hotel's own site, https://www.tuvanahotel.com/)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Menu and reservations pages published \"Nov 18, 2026\" with priced dishes (e.g. \"Mercan\" 2750 TL); reservations \"Zorunlu değil\" but \"önemle tavsiye ederiz\"."
+      },
+      "Vanilla": {
+        "url": "https://www.vanillaantalya.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Live booking form (standard table or special occasion), confirmed by WhatsApp; same-evening bookings by phone. No dated 2026 content."
+      },
+      "Asmani Restoran (Akra Antalya)": {
+        "url": "https://www.akrahotels.com/tr/oteller/akra-antalya/",
+        "sourceType": "operator's own site (Akra Hotels; address from https://www.akrahotels.com/iletisim)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Hotel page describes Asmani's \"tarladan sofraya\" (farm-to-table) menu with panoramic views; footer \"©2026 Akra Hotels\" and a \"Yılbaşı 2026 Kampanyası\" card."
+      },
+      "The Marmara Antalya Beach Bar": {
+        "url": "https://www.themarmarahotels.com/antalya/restaurants/beach-bar",
+        "sourceType": "operator's own site (The Marmara Hotels)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Clifftop bar serving \"signature cocktails\" and small bites; hotel site carries 2026 blog posts (e.g. \"03 June 2026\") and \"© 2026 The Marmara Hotels\"."
+      },
+      "Antalya Doğal Yaşam Parkı": {
+        "url": "https://zoo.antalya.bel.tr/",
+        "sourceType": "official public operator (Antalya Büyükşehir Belediyesi)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Municipal page with ticket prices (adults 60 TL, students 30 TL, children 1-7 free) and the notice \"Pazartesi günleri kapalıyız\"."
+      },
+      "Konyaaltı Plajı": {
+        "url": "https://www.antalya.bel.tr/tr/plajlar-ve-koylar",
+        "sourceType": "official public body (Antalya Büyükşehir Belediyesi)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Municipal beaches page describes a public beach plus more than 30 privately operated beaches, mostly fine pebble. Page footer dated 2025; no 2026 notice."
+      },
+      "Mermerli Plajı": {
+        "url": "https://www.antalya.bel.tr/tr/plajlar-ve-koylar",
+        "sourceType": "official public body (Antalya Büyükşehir Belediyesi)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Listed on the municipal beaches page at the Kaleiçi yacht harbour with Beydağları views. Footer dated 2025; no 2026 notice."
+      },
+      "Büyük Çaltıcak Plajı": {
+        "url": "https://www.antalya.bel.tr/tr/plajlar-ve-koylar",
+        "sourceType": "official public body (Antalya Büyükşehir Belediyesi)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Municipal page lists about 500 m of shoreline used for swimming, picnics and camping. Footer dated 2025."
+      },
+      "Muratpaşa Açık Semt Pazarı": {
+        "url": "https://muratpasa-bld.gov.tr/pazar-yerleri",
+        "sourceType": "official public operator (Muratpaşa Belediyesi)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Listed on the municipality's current market schedule under \"Cuma\" (Friday); the municipal site carries news dated \"18 Aralık 2026\"."
+      },
+      "Varlık (Bahçelievler) Kapalı Üretici Pazarı": {
+        "url": "https://muratpasa-bld.gov.tr/pazar-yerleri",
+        "sourceType": "official public operator (Muratpaşa Belediyesi)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Covered producers' market listed under \"Pazar\" (Sunday) on the municipality's current market schedule."
+      },
+      "Sigorta Kapalı Pazarı": {
+        "url": "https://muratpasa-bld.gov.tr/pazar-yerleri",
+        "sourceType": "official public operator (Muratpaşa Belediyesi)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Covered market listed under both \"Çarşamba\" (Wednesday) and \"Pazar\" (Sunday) on the municipality's market schedule."
+      },
+      "Starbucks (Atatürk Caddesi)": {
+        "url": "https://www.starbucks.com.tr/magazalar",
+        "sourceType": "operator's own site (store locator)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Listed with current hours on Starbucks Türkiye's store locator."
+      },
+      "Starbucks (Lara Tekelioğlu Caddesi)": {
+        "url": "https://www.starbucks.com.tr/magazalar",
+        "sourceType": "operator's own site (store locator)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Listed with current hours on Starbucks Türkiye's store locator."
+      },
+      "Starbucks (Fenix Center)": {
+        "url": "https://www.starbucks.com.tr/magazalar",
+        "sourceType": "operator's own site (store locator)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Listed with current hours on Starbucks Türkiye's store locator."
+      }
+    }
+  },
   "Chamonix, France": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-19",
