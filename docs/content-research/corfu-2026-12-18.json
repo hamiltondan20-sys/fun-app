@@ -1,0 +1,836 @@
+{
+  "city": "Corfu, Greece",
+  "checkedOn": "2026-12-18",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Old Fortress of Corfu",
+      "kind": "landmark",
+      "url": "https://www.hh.gr/en/destinations/corfu-old-fortress/",
+      "sourceType": "official public operator (Hellenic Heritage / ODAP, Ministry of Culture)",
+      "address": "Old Fortress of Corfu 49131, Old Town of Corfu",
+      "operatingEvidence": "Current Hellenic Heritage page (© 2026) lists seasonal hours and tickets (\"Full: €10.00\", \"Reduced: €5.00\"); a dated announcement (https://www.hh.gr/en/?p=9397) covered closures on 21–22 April 2026.",
+      "hours": "\"November 1 – March 31 Daily: 08:30 – 15:30\"; April 1 – August 31 daily 08:00–20:00, shortening through September and October to 08:00–18:00; last admission 20 minutes before closing; closed January 1, March 25, May 1, Easter Sunday, December 25 and 26",
+      "confidence": "high"
+    },
+    {
+      "name": "Archaeological Museum of Corfu",
+      "kind": "museum",
+      "url": "https://www.hh.gr/en/destinations/corfu-museum/",
+      "sourceType": "official public operator (Hellenic Heritage / ODAP, Ministry of Culture)",
+      "address": "1 Armeni Vraila St, 49131, Corfu",
+      "operatingEvidence": "Current Hellenic Heritage page (© 2026) lists seasonal hours, tickets (€10 full, €5 reduced) and free-admission days, including the first and third Sunday of each month from November 1 to March 31.",
+      "hours": "Winter (November 1 – March 31): Mon, Wed, Fri, Sat, Sun 08:30–15:30; Tue and Thu closed. Summer (April 1 – October 31): 08:00–20:00, Tue closed. Last admission 20 minutes before closing.",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum of Asian Art",
+      "kind": "museum",
+      "url": "https://matk.gr/en/",
+      "sourceType": "museum's own site (state museum); hours and tickets also on https://www.hh.gr/en/destinations/corfu-asian-art-museum/",
+      "address": "Palace of St Michael and St George (Palaia Anaktora), 49100 Corfu",
+      "operatingEvidence": "Museum site publishes current seasonal hours; the Hellenic Heritage page (© 2026) lists matching hours and tickets (\"Full: €10.00\", \"Reduced: €5.00\").",
+      "hours": "1 November to 31 March: Wednesday to Monday 08:30–15:30, Tuesday closed; 1 April to 31 October: daily 08:00–20:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum of Palaiopolis – Mon Repos",
+      "kind": "museum",
+      "url": "https://www.hh.gr/en/?p=8678",
+      "sourceType": "official public operator (Hellenic Heritage / ODAP, Ministry of Culture)",
+      "address": "Mon Repos Estate, 49131, Corfu",
+      "operatingEvidence": "Current Hellenic Heritage page lists seasonal hours, tickets (€10 full, €5 reduced) and free Sundays from 1 November to 31 March.",
+      "hours": "Winter (1 November – 31 March): Monday and Wednesday to Sunday 08:30–15:30; Summer: 10:00–18:00; Tuesday closed year-round",
+      "confidence": "high"
+    },
+    {
+      "name": "Antivouniotissa Museum",
+      "kind": "museum",
+      "url": "https://www.hh.gr/en/?p=8702",
+      "sourceType": "official public operator (Hellenic Heritage / ODAP, Ministry of Culture)",
+      "address": "25 Arseniou Street, Mouragia area, 49131, Corfu",
+      "operatingEvidence": "Current Hellenic Heritage page lists year-round hours and tickets (\"Full: €5.00\", \"Reduced: €3.00\").",
+      "hours": "Mon and Wed–Sun 08:30–15:30 in both summer and winter; Tuesday closed",
+      "confidence": "high"
+    },
+    {
+      "name": "Achilleion",
+      "kind": "landmark",
+      "url": "https://achillion-corfu.gr/orario-leitourgias/",
+      "sourceType": "official public operator (Public Real Estate Company, ETAD)",
+      "address": "\"Γαστούρι, Κέρκυρα\" (Gastouri, Corfu), per https://achillion-corfu.gr/epikoinonia/",
+      "operatingEvidence": "Site (© 2026) sells e-tickets and states that during restoration work only the outdoor areas and Imperial Gardens are open (\"διατίθενται προς επίσκεψη μόνο οι εξωτερικοί-ανοιχτοί χώροι\").",
+      "hours": "1 November to 31 March: Monday to Sunday 08:00–16:00; 1 April to 31 October: Monday to Sunday 08:00–20:00. General admission €7, reduced €5 (box office only).",
+      "confidence": "medium"
+    },
+    {
+      "name": "National Gallery – Corfu Annex",
+      "kind": "museum",
+      "url": "https://www.nationalgallery.gr/en/buildings/national-gallery-corfu-annex/",
+      "sourceType": "official public operator (National Gallery – Alexandros Soutsos Museum)",
+      "address": "Kato Korakiana, 49100 Corfu, Greece",
+      "operatingEvidence": "Current exhibition \"Alekos Fassianos. Under the Summer Sun\" runs until 11 January 2027; the page says the permanent collection will reopen after the second half of 2027.",
+      "hours": "Mon, Thu, Sat, Sun 08:30–15:30; Wed and Fri 10:00–14:00 and 18:00–21:00; Tuesday closed. €5 general, €3 reduced; free on the first Sunday of each month from 1 November to 31 March.",
+      "confidence": "high"
+    },
+    {
+      "name": "Corfu Reading Society",
+      "kind": "landmark",
+      "url": "https://anagnostiki-etairia-kerkyras.eu/en/home/",
+      "sourceType": "operator's own site",
+      "address": "Kapodistiou 120, 49100, Corfu, Greece",
+      "operatingEvidence": "Lists an event on Friday 18 December 2026 presenting its Corfu Rare Books database, part of celebrating \"190 years of continuous operation (1836–2026)\".",
+      "hours": "\"Monday to Friday 10:00 – 14:00\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The Venetian Well",
+      "kind": "meal",
+      "url": "https://www.venetianwell.gr/contact/",
+      "sourceType": "operator's own site",
+      "address": "L. Dessyla 1, Kremasti Square, Corfu Old Town (1 Lilli Desylla Square, 49100, Corfu)",
+      "operatingEvidence": "Site footer \"2026\", a 2026 Easter Saturday menu, à la carte and vegetarian menus, and \"RESERVE A TABLE\" booking links.",
+      "hours": "Mon–Sat 18:30–23:30; Sunday closed (no seasonal schedule stated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Papagiorgis",
+      "kind": "bakery",
+      "url": "https://www.papagiorgis.gr/",
+      "sourceType": "operator's own site",
+      "address": "Νικηφόρου Θεοτόκη 32, 49100 Κέρκυρα (Nikiforou Theotoki 32, Corfu)",
+      "operatingEvidence": "Priced online shop for traditional Corfiot sweets (e.g. kumquat spoon sweet €3.90, mandola €3.60), cakes and melomakarona, with online ordering; no dated 2026 content.",
+      "hours": "Daily 9:00–24:00 (undated page)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Spianada",
+      "kind": "meal",
+      "url": "https://www.spianada.gr/",
+      "sourceType": "operator's own site",
+      "address": "Καποδιστρίου 32, 49100, Κέρκυρα (Kapodistriou 32, Corfu)",
+      "operatingEvidence": "Footer \"© All rights reserved 2026\", a current menu (https://www.spianada.gr/menu/) with Black Angus cuts and pastitsada, and a reservations link.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cavalieri Hotel",
+      "kind": "bar",
+      "url": "https://www.cavalierihotel.gr/",
+      "sourceType": "operator's own site",
+      "address": "Kapodistriou 4, Corfu, Greece, 49100 (Liston square)",
+      "operatingEvidence": "Site states the hotel is open \"All year round\" and takes bookings; no dated 2026 content.",
+      "hours": "Undated page: breakfast 7:00–11:30; Lobby Bar 18:00–02:30. The Roof Top Bar & Restaurant is seasonal (end of May to the first week of October).",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bella Venezia Hotel",
+      "kind": "meal",
+      "url": "https://www.bellaveneziahotel.com/",
+      "sourceType": "operator's own site",
+      "address": "N. Zampeli 4, Corfu, 49131",
+      "operatingEvidence": "Footer \"Copyright 2026\" and a blog post dated 18/02/2026; breakfast buffet served in a garden sunroom; \"Our reception is on duty 24 hours\".",
+      "hours": "not published (breakfast hours not stated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Arcadion Bistrot",
+      "kind": "cafe",
+      "url": "https://arcadionhotel.com/arcadion-bistrot/",
+      "sourceType": "operator's own site (Arcadion Hotel)",
+      "address": "2 Vlassopoulou, Corfu, 49131, Greece (https://www.arcadionhotel.com/contact/)",
+      "operatingEvidence": "Bistrot page with Brunch, Coffee, Lunch and Dinner menus (\"From brunch to dinner\") and reservation links; 2026 image uploads.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Coffee Island (Ethniki Paleokastritsas 100)",
+      "kind": "cafe",
+      "url": "https://www.coffeeisland.gr/stores/index/37-corfu",
+      "sourceType": "operator's own site (chain store page)",
+      "address": "Εθνικής Παλαιοκαστρίτσης 100, Κέρκυρα, 49100",
+      "operatingEvidence": "Current store page lists the branch with phone 26610 24446 and takeaway and delivery hours.",
+      "hours": "Takeaway 07:00–21:00; delivery 07:00–21:00",
+      "confidence": "medium"
+    },
+    {
+      "name": "Corfu Holiday Palace",
+      "kind": "bar",
+      "url": "https://www.corfuholidaypalace.gr/",
+      "sourceType": "operator's own site",
+      "address": "Nausikas str. 2, Kanoni 49100, Corfu, Greece",
+      "operatingEvidence": "Footer \"© 2026 Corfu Holiday Palace\" with 2026 images; describes restaurants serving Greek, Mediterranean and international cuisine plus wines, cocktails and spirits. Winter opening not stated.",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "New Fortress of Corfu",
+      "reason": "Official page lists the site as closed from November 1 to March 31.",
+      "url": "https://www.hh.gr/en/destinations/corfu-new-fortress/"
+    },
+    {
+      "name": "Angelokastro",
+      "reason": "Official page lists winter (November 1 – March 31) as closed.",
+      "url": "https://www.hh.gr/en/destinations/angelokastro/"
+    },
+    {
+      "name": "Casa Parlante",
+      "reason": "Own site says the museum stays closed during the winter months (school visits by appointment only).",
+      "url": "https://www.casaparlante.gr/contact/"
+    },
+    {
+      "name": "Corfu Palace Hotel",
+      "reason": "Own site says \"Corfu Palace Hotel is under maintenance\".",
+      "url": "https://www.corfupalace.com/"
+    },
+    {
+      "name": "Cavalieri Roof Garden",
+      "reason": "Own page gives a season from end of May to the first week of October; the hotel itself is confirmed separately.",
+      "url": "https://www.cavalierihotel.gr/corfu-roof-top-restaurant-bar/"
+    },
+    {
+      "name": "Capodistrias Museum",
+      "reason": "November to March visits by appointment only; address given only as a village (Evropouli).",
+      "url": "https://www.capodistriasmuseum.gr/episkepsi/"
+    },
+    {
+      "name": "Etrusco",
+      "reason": "Address given only as a village (Kato Korakiana, Dassia) and no season stated; winter service unconfirmed.",
+      "url": "https://etrusco.gr/book-a-table/"
+    },
+    {
+      "name": "Rex Restaurant",
+      "reason": "Site gives only \"Kapodistriou Street\" with no number, no hours, and footer dated 2025.",
+      "url": "https://www.rexrestaurant.gr/"
+    },
+    {
+      "name": "Corfu Golf Club",
+      "reason": "Hours listed \"from 6th of April\" and the club operates on request; winter operation unconfirmed.",
+      "url": "https://www.corfugolfclub.com/"
+    },
+    {
+      "name": "Ambelonas Corfu",
+      "reason": "Footer dated 2017-2025, no winter hours; hours could not be tied to a current page.",
+      "url": "https://www.ambelonas-corfu.gr/"
+    },
+    {
+      "name": "Philharmonic Society of Corfu Music Museum",
+      "reason": "Address published (Nikiforou Theotoki 10) but no hours, admission or current activity on the pages read.",
+      "url": "https://www.fek.gr/home-museum/home?lang=el"
+    },
+    {
+      "name": "Arcadion Alto rooftop",
+      "reason": "No hours or season published; winter opening unconfirmed.",
+      "url": "https://arcadionhotel.com/alto/"
+    },
+    {
+      "name": "Banknote Museum of the Ionian Bank",
+      "reason": "Official Alpha Bank pages could not be read (alphabank.gr timed out; alpha.gr returned 403).",
+      "url": "https://www.alphabank.gr/en/banknotemuseum"
+    },
+    {
+      "name": "Siorra Vittoria",
+      "reason": "Fetch refused (HTTP 403).",
+      "url": "https://www.siorravittoria.com/"
+    },
+    {
+      "name": "Starenio Bakery",
+      "reason": "Fetch failed (connection timed out).",
+      "url": "https://www.starenio.gr/"
+    },
+    {
+      "name": "Mavromatis kumquat distillery",
+      "reason": "Fetch failed (domain did not resolve).",
+      "url": "https://www.mavromatis.gr/"
+    },
+    {
+      "name": "Lazaris Distillery",
+      "reason": "Fetch failed (domain did not resolve).",
+      "url": "https://www.lazarisproducts.com/"
+    },
+    {
+      "name": "Taverna Tripa",
+      "reason": "Fetch failed (domain did not resolve).",
+      "url": "https://www.tripa.gr/"
+    },
+    {
+      "name": "Corfu Mare Hotel",
+      "reason": "Fetch failed (DNS error).",
+      "url": "https://www.corfumare.com/"
+    },
+    {
+      "name": "Konstantinoupolis Hotel",
+      "reason": "Fetch failed (domain did not resolve).",
+      "url": "https://www.konstantinoupolis.com.gr/"
+    },
+    {
+      "name": "Corfu Donkey Rescue",
+      "reason": "Fetch failed (domain did not resolve).",
+      "url": "https://www.corfudonkeyrescue.org/"
+    },
+    {
+      "name": "Mikel Coffee",
+      "reason": "Certificate error on store page; not bypassed.",
+      "url": "https://www.mikelcoffee.com/en/stores"
+    },
+    {
+      "name": "Cafetierra",
+      "reason": "Own site shows only an email address; no address or hours.",
+      "url": "https://www.cafetierra.gr/"
+    },
+    {
+      "name": "Corfu Beer (Corfu Microbrewery)",
+      "reason": "Home page (behind an age gate) shows no address, visiting hours or dated content.",
+      "url": "https://www.corfubeer.com/"
+    },
+    {
+      "name": "Theotoky Estate",
+      "reason": "Home page shows no address, visiting hours or 2026 content.",
+      "url": "https://www.theotoky.com/"
+    },
+    {
+      "name": "Coffee Island (E.O. Corfu–Lefkimmi)",
+      "reason": "Store address published in a garbled form; the Paleokastritsa Road branch is used instead.",
+      "url": "https://www.coffeeisland.gr/stores/index/37-corfu"
+    },
+    {
+      "name": "Municipal Gallery of Corfu",
+      "reason": "Only known official domain redirects to plain http; not read.",
+      "url": "https://www.artcorfu.com/"
+    },
+    {
+      "name": "Pane e Souvlaki",
+      "reason": "No official website found (guessed domain did not resolve); only listing sites.",
+      "url": "https://www.panesouvlaki.gr/"
+    },
+    {
+      "name": "Salto Wine Bar-Bistro",
+      "reason": "No official website found; only review and listing sites.",
+      "url": ""
+    },
+    {
+      "name": "Bristol Cafe",
+      "reason": "No official website found; only listings and a social media page.",
+      "url": ""
+    },
+    {
+      "name": "Liston Gastrotheque",
+      "reason": "No official website found.",
+      "url": ""
+    },
+    {
+      "name": "La Cucina",
+      "reason": "No official website found.",
+      "url": ""
+    },
+    {
+      "name": "Corfu beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A water-based outing near Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-first neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local lunch",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Greece",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Corfu beach or shoreline day and A water-based outing near Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Corfu beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A water-based outing near Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Greece",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Corfu beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Corfu beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Corfu beach or shoreline day and A water-based outing near Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Greece near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Corfu beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Corfu",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Old Fortress of Corfu",
+        "Museum of Asian Art",
+        "Achilleion",
+        "Archaeological Museum of Corfu"
+      ],
+      "bestFirstTimers": [
+        "Old Fortress of Corfu",
+        "Museum of Asian Art",
+        "Archaeological Museum of Corfu",
+        "The Venetian Well"
+      ],
+      "bestRestaurants": [
+        "The Venetian Well",
+        "Spianada",
+        "Arcadion Bistrot"
+      ],
+      "bestBudget": [
+        "Antivouniotissa Museum",
+        "Papagiorgis",
+        "Coffee Island (Ethniki Paleokastritsas 100)"
+      ],
+      "bestLuxury": [
+        "Cavalieri Hotel",
+        "Corfu Holiday Palace",
+        "The Venetian Well"
+      ],
+      "bestCouples": [
+        "Achilleion",
+        "The Venetian Well",
+        "Cavalieri Hotel"
+      ],
+      "bestKids": [
+        "Old Fortress of Corfu",
+        "Museum of Palaiopolis – Mon Repos",
+        "Papagiorgis"
+      ],
+      "bestSolo": [
+        "Corfu Reading Society",
+        "Antivouniotissa Museum",
+        "National Gallery – Corfu Annex"
+      ],
+      "bestUnique": [
+        "Corfu Reading Society",
+        "National Gallery – Corfu Annex",
+        "Museum of Palaiopolis – Mon Repos"
+      ],
+      "bestBreakfast": [
+        "Bella Venezia Hotel",
+        "Cavalieri Hotel",
+        "Arcadion Bistrot"
+      ],
+      "bestLunch": [
+        "Arcadion Bistrot",
+        "Spianada"
+      ],
+      "bestDinner": [
+        "The Venetian Well",
+        "Spianada",
+        "Corfu Holiday Palace"
+      ],
+      "bestCocktails": [
+        "Cavalieri Hotel",
+        "Corfu Holiday Palace"
+      ],
+      "bestBakeries": [
+        "Papagiorgis"
+      ],
+      "bestCoffee": [
+        "Arcadion Bistrot",
+        "Coffee Island (Ethniki Paleokastritsas 100)"
+      ]
+    },
+    "queries": {
+      "Old Fortress of Corfu": "Old Fortress of Corfu Old Town Corfu",
+      "Archaeological Museum of Corfu": "Archaeological Museum of Corfu 1 Armeni Vraila Street Corfu",
+      "Museum of Asian Art": "Museum of Asian Art Palace of St Michael and St George Corfu",
+      "Museum of Palaiopolis – Mon Repos": "Museum of Palaiopolis Mon Repos Estate Corfu",
+      "Antivouniotissa Museum": "Antivouniotissa Museum 25 Arseniou Street Corfu",
+      "Achilleion": "Achilleion Gastouri Corfu",
+      "National Gallery – Corfu Annex": "National Gallery Corfu Annex Kato Korakiana Corfu",
+      "Corfu Reading Society": "Corfu Reading Society 120 Kapodistriou Corfu",
+      "The Venetian Well": "The Venetian Well Kremasti Square Corfu",
+      "Papagiorgis": "Papagiorgis 32 Nikiforou Theotoki Corfu",
+      "Spianada": "Spianada 32 Kapodistriou Corfu",
+      "Cavalieri Hotel": "Cavalieri Hotel 4 Kapodistriou Corfu",
+      "Bella Venezia Hotel": "Bella Venezia Hotel 4 N. Zampeli Corfu",
+      "Arcadion Bistrot": "Arcadion Hotel 2 Vlassopoulou Corfu",
+      "Coffee Island (Ethniki Paleokastritsas 100)": "Coffee Island Ethniki Paleokastritsas 100 Corfu",
+      "Corfu Holiday Palace": "Corfu Holiday Palace 2 Nausikas Street Kanoni Corfu"
+    },
+    "summary": "Fortresses, state museums and the Achilleion gardens, with dinners, sweets, hotel bars and coffee checked against their own websites.",
+    "highlights": [
+      "Old Fortress of Corfu",
+      "Museum of Asian Art",
+      "Achilleion",
+      "Archaeological Museum of Corfu"
+    ],
+    "tip": "From 1 November to 31 March most state museums in Corfu Town close on Tuesdays, and the Archaeological Museum of Corfu also closes on Thursdays, while the Old Fortress of Corfu and the Achilleion open daily.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Tuesdays in winter",
+        "copy": "From 1 November to 31 March the Museum of Asian Art, Museum of Palaiopolis – Mon Repos, Antivouniotissa Museum and National Gallery – Corfu Annex close on Tuesdays, and the Archaeological Museum of Corfu closes on Tuesdays and Thursdays. The Old Fortress of Corfu and the Achilleion open daily."
+      },
+      {
+        "label": "Tickets",
+        "value": "€5–€10",
+        "copy": "The Old Fortress of Corfu, Archaeological Museum of Corfu and Museum of Asian Art charge €10 full and €5 reduced, and the Antivouniotissa Museum charges €5. The Achilleion charges €7 and issues reduced tickets only at its box office."
+      },
+      {
+        "label": "Free days",
+        "value": "First and third Sundays",
+        "copy": "The Archaeological Museum of Corfu, Museum of Asian Art, Museum of Palaiopolis – Mon Repos and Antivouniotissa Museum are free on the first and third Sunday of each month from 1 November to 31 March. The National Gallery – Corfu Annex is free on the first Sunday of each month in the same period."
+      },
+      {
+        "label": "Entry rules",
+        "value": "Last entry 20 minutes before closing",
+        "copy": "The state-run sites stop admitting visitors 20 minutes before closing. At the Achilleion only the outdoor areas and Imperial Gardens are open during restoration work."
+      }
+    ],
+    "dek": "Plan museum days around the winter Tuesday closures, and book dinner at The Venetian Well for any night except Sunday.",
+    "intro": [
+      "Corfu Town is the base for this guide, and the Old Fortress of Corfu is the natural first stop. From 1 November to 31 March it opens daily from 08:30 to 15:30, with last admission 20 minutes before closing, and a full ticket costs €10. The Museum of Asian Art in the Palace of St Michael and St George keeps the same winter hours but closes on Tuesdays. The Archaeological Museum of Corfu on Armeni Vraila Street closes on both Tuesdays and Thursdays in winter, so plan it for another day.",
+      "The Museum of Palaiopolis stands on the Mon Repos Estate and opens from 08:30 to 15:30 in winter, closed on Tuesdays. The Antivouniotissa Museum on Arseniou Street in Mouragia keeps the same hours all year and charges €5. These two, the Archaeological Museum of Corfu and the Museum of Asian Art are all free on the first and third Sunday of each month from 1 November to 31 March. South of town at Gastouri, the Achilleion says only its outdoor areas and Imperial Gardens are open during restoration work, with winter hours of 08:00 to 16:00 every day.",
+      "For a quieter hour, the Corfu Reading Society at Kapodistriou 120 opens Monday to Friday from 10:00 to 14:00. Inland at Kato Korakiana, the National Gallery – Corfu Annex closes on Tuesdays and stays open until 21:00 on Wednesday and Friday evenings. The gallery says its permanent collection will reopen after the second half of 2027, so check what is on show before you make the trip.",
+      "In the evening, The Venetian Well on Kremasti Square serves dinner from Monday to Saturday, 18:30 to 23:30, closes on Sundays and takes reservations through its website. Spianada at Kapodistriou 32 grills Black Angus cuts and takes bookings online, though it does not publish hours. Papagiorgis on Nikiforou Theotoki sells Corfiot sweets such as kumquat preserve, and its website lists daily hours of 09:00 to 24:00. The Cavalieri Hotel says it is open all year round, and its website lists the Lobby Bar from 18:00 to 02:30."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the Old Fortress of Corfu, open daily from 08:30 to 15:30 between 1 November and 31 March, then visit the Museum of Asian Art on any day except Tuesday."
+      ],
+      [
+        "A slower morning",
+        "Spend a weekday morning at the Corfu Reading Society, open Monday to Friday from 10:00 to 14:00, then walk to Papagiorgis for Corfiot sweets."
+      ],
+      [
+        "Before booking",
+        "Book The Venetian Well for Monday to Saturday, since it is closed on Sundays, and avoid Tuesdays and Thursdays for the Archaeological Museum of Corfu."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Only 16 places could be confirmed, below the 25–35 target: many Corfu Town restaurants, cafés, bars and bakeries have no official website that could be found, several sites could not be read (Banknote Museum pages on alphabank.gr and alpha.gr, Siorra Vittoria, Starenio, Mavromatis, Lazaris, Taverna Tripa, Corfu Mare, Konstantinoupolis, Corfu Donkey Rescue, Mikel Coffee), and the web search budget ran out before further candidates could be checked. Several venues are seasonal and closed now (New Fortress, Angelokastro, Casa Parlante, the Cavalieri roof garden). The Ministry of Culture's odysseus.culture.gr pages timed out, so state sites were checked on the Hellenic Heritage (ODAP) site; antivouniotissamuseum.gr no longer belongs to the museum and shows betting content. Hours for Papagiorgis and the Cavalieri Hotel come from undated pages; Spianada, Arcadion Bistrot, Bella Venezia Hotel and Corfu Holiday Palace publish no hours, and the last two do not say whether they are open in winter. The Achilleion's interior is closed for restoration.",
+  "injectionLikeText": []
+}

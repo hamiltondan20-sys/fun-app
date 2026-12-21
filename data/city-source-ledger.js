@@ -5,6 +5,666 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Corfu, Greece": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-18",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Only 16 places could be confirmed, below the 25–35 target: many Corfu Town restaurants, cafés, bars and bakeries have no official website that could be found, several sites could not be read (Banknote Museum pages on alphabank.gr and alpha.gr, Siorra Vittoria, Starenio, Mavromatis, Lazaris, Taverna Tripa, Corfu Mare, Konstantinoupolis, Corfu Donkey Rescue, Mikel Coffee), and the web search budget ran out before further candidates could be checked. Several venues are seasonal and closed now (New Fortress, Angelokastro, Casa Parlante, the Cavalieri roof garden). The Ministry of Culture's odysseus.culture.gr pages timed out, so state sites were checked on the Hellenic Heritage (ODAP) site; antivouniotissamuseum.gr no longer belongs to the museum and shows betting content. Hours for Papagiorgis and the Cavalieri Hotel come from undated pages; Spianada, Arcadion Bistrot, Bella Venezia Hotel and Corfu Holiday Palace publish no hours, and the last two do not say whether they are open in winter. The Achilleion's interior is closed for restoration.",
+    "sourceUrls": [
+      "docs/content-research/corfu-2026-12-18.md",
+      "docs/content-research/corfu-2026-12-18.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "New Fortress of Corfu",
+        "url": "https://www.hh.gr/en/destinations/corfu-new-fortress/",
+        "checkedOn": "2026-12-18",
+        "reason": "Official page lists the site as closed from November 1 to March 31."
+      },
+      {
+        "name": "Angelokastro",
+        "url": "https://www.hh.gr/en/destinations/angelokastro/",
+        "checkedOn": "2026-12-18",
+        "reason": "Official page lists winter (November 1 – March 31) as closed."
+      },
+      {
+        "name": "Casa Parlante",
+        "url": "https://www.casaparlante.gr/contact/",
+        "checkedOn": "2026-12-18",
+        "reason": "Own site says the museum stays closed during the winter months (school visits by appointment only)."
+      },
+      {
+        "name": "Corfu Palace Hotel",
+        "url": "https://www.corfupalace.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Own site says \"Corfu Palace Hotel is under maintenance\"."
+      },
+      {
+        "name": "Cavalieri Roof Garden",
+        "url": "https://www.cavalierihotel.gr/corfu-roof-top-restaurant-bar/",
+        "checkedOn": "2026-12-18",
+        "reason": "Own page gives a season from end of May to the first week of October; the hotel itself is confirmed separately."
+      },
+      {
+        "name": "Capodistrias Museum",
+        "url": "https://www.capodistriasmuseum.gr/episkepsi/",
+        "checkedOn": "2026-12-18",
+        "reason": "November to March visits by appointment only; address given only as a village (Evropouli)."
+      },
+      {
+        "name": "Etrusco",
+        "url": "https://etrusco.gr/book-a-table/",
+        "checkedOn": "2026-12-18",
+        "reason": "Address given only as a village (Kato Korakiana, Dassia) and no season stated; winter service unconfirmed."
+      },
+      {
+        "name": "Rex Restaurant",
+        "url": "https://www.rexrestaurant.gr/",
+        "checkedOn": "2026-12-18",
+        "reason": "Site gives only \"Kapodistriou Street\" with no number, no hours, and footer dated 2025."
+      },
+      {
+        "name": "Corfu Golf Club",
+        "url": "https://www.corfugolfclub.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Hours listed \"from 6th of April\" and the club operates on request; winter operation unconfirmed."
+      },
+      {
+        "name": "Ambelonas Corfu",
+        "url": "https://www.ambelonas-corfu.gr/",
+        "checkedOn": "2026-12-18",
+        "reason": "Footer dated 2017-2025, no winter hours; hours could not be tied to a current page."
+      },
+      {
+        "name": "Philharmonic Society of Corfu Music Museum",
+        "url": "https://www.fek.gr/home-museum/home?lang=el",
+        "checkedOn": "2026-12-18",
+        "reason": "Address published (Nikiforou Theotoki 10) but no hours, admission or current activity on the pages read."
+      },
+      {
+        "name": "Arcadion Alto rooftop",
+        "url": "https://arcadionhotel.com/alto/",
+        "checkedOn": "2026-12-18",
+        "reason": "No hours or season published; winter opening unconfirmed."
+      },
+      {
+        "name": "Banknote Museum of the Ionian Bank",
+        "url": "https://www.alphabank.gr/en/banknotemuseum",
+        "checkedOn": "2026-12-18",
+        "reason": "Official Alpha Bank pages could not be read (alphabank.gr timed out; alpha.gr returned 403)."
+      },
+      {
+        "name": "Siorra Vittoria",
+        "url": "https://www.siorravittoria.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Fetch refused (HTTP 403)."
+      },
+      {
+        "name": "Starenio Bakery",
+        "url": "https://www.starenio.gr/",
+        "checkedOn": "2026-12-18",
+        "reason": "Fetch failed (connection timed out)."
+      },
+      {
+        "name": "Mavromatis kumquat distillery",
+        "url": "https://www.mavromatis.gr/",
+        "checkedOn": "2026-12-18",
+        "reason": "Fetch failed (domain did not resolve)."
+      },
+      {
+        "name": "Lazaris Distillery",
+        "url": "https://www.lazarisproducts.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Fetch failed (domain did not resolve)."
+      },
+      {
+        "name": "Taverna Tripa",
+        "url": "https://www.tripa.gr/",
+        "checkedOn": "2026-12-18",
+        "reason": "Fetch failed (domain did not resolve)."
+      },
+      {
+        "name": "Corfu Mare Hotel",
+        "url": "https://www.corfumare.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Fetch failed (DNS error)."
+      },
+      {
+        "name": "Konstantinoupolis Hotel",
+        "url": "https://www.konstantinoupolis.com.gr/",
+        "checkedOn": "2026-12-18",
+        "reason": "Fetch failed (domain did not resolve)."
+      },
+      {
+        "name": "Corfu Donkey Rescue",
+        "url": "https://www.corfudonkeyrescue.org/",
+        "checkedOn": "2026-12-18",
+        "reason": "Fetch failed (domain did not resolve)."
+      },
+      {
+        "name": "Mikel Coffee",
+        "url": "https://www.mikelcoffee.com/en/stores",
+        "checkedOn": "2026-12-18",
+        "reason": "Certificate error on store page; not bypassed."
+      },
+      {
+        "name": "Cafetierra",
+        "url": "https://www.cafetierra.gr/",
+        "checkedOn": "2026-12-18",
+        "reason": "Own site shows only an email address; no address or hours."
+      },
+      {
+        "name": "Corfu Beer (Corfu Microbrewery)",
+        "url": "https://www.corfubeer.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Home page (behind an age gate) shows no address, visiting hours or dated content."
+      },
+      {
+        "name": "Theotoky Estate",
+        "url": "https://www.theotoky.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Home page shows no address, visiting hours or 2026 content."
+      },
+      {
+        "name": "Coffee Island (E.O. Corfu–Lefkimmi)",
+        "url": "https://www.coffeeisland.gr/stores/index/37-corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "Store address published in a garbled form; the Paleokastritsa Road branch is used instead."
+      },
+      {
+        "name": "Municipal Gallery of Corfu",
+        "url": "https://www.artcorfu.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Only known official domain redirects to plain http; not read."
+      },
+      {
+        "name": "Pane e Souvlaki",
+        "url": "https://www.panesouvlaki.gr/",
+        "checkedOn": "2026-12-18",
+        "reason": "No official website found (guessed domain did not resolve); only listing sites."
+      },
+      {
+        "name": "Salto Wine Bar-Bistro",
+        "checkedOn": "2026-12-18",
+        "reason": "No official website found; only review and listing sites."
+      },
+      {
+        "name": "Bristol Cafe",
+        "checkedOn": "2026-12-18",
+        "reason": "No official website found; only listings and a social media page."
+      },
+      {
+        "name": "Liston Gastrotheque",
+        "checkedOn": "2026-12-18",
+        "reason": "No official website found."
+      },
+      {
+        "name": "La Cucina",
+        "checkedOn": "2026-12-18",
+        "reason": "No official website found."
+      },
+      {
+        "name": "Corfu beach or shoreline day",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-first neighborhood walk",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local lunch",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Greece",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Corfu beach or shoreline day and A water-based outing near Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Corfu beach or shoreline day",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Greece",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Corfu beach or shoreline day",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Corfu beach or shoreline day",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Corfu beach or shoreline day and A water-based outing near Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Greece near A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Corfu beach or shoreline day",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Corfu",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Old Fortress of Corfu": {
+        "url": "https://www.hh.gr/en/destinations/corfu-old-fortress/",
+        "sourceType": "official public operator (Hellenic Heritage / ODAP, Ministry of Culture)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Current Hellenic Heritage page (© 2026) lists seasonal hours and tickets (\"Full: €10.00\", \"Reduced: €5.00\"); a dated announcement (https://www.hh.gr/en/?p=9397) covered closures on 21–22 April 2026."
+      },
+      "Archaeological Museum of Corfu": {
+        "url": "https://www.hh.gr/en/destinations/corfu-museum/",
+        "sourceType": "official public operator (Hellenic Heritage / ODAP, Ministry of Culture)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Current Hellenic Heritage page (© 2026) lists seasonal hours, tickets (€10 full, €5 reduced) and free-admission days, including the first and third Sunday of each month from November 1 to March 31."
+      },
+      "Museum of Asian Art": {
+        "url": "https://matk.gr/en/",
+        "sourceType": "museum's own site (state museum); hours and tickets also on https://www.hh.gr/en/destinations/corfu-asian-art-museum/",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Museum site publishes current seasonal hours; the Hellenic Heritage page (© 2026) lists matching hours and tickets (\"Full: €10.00\", \"Reduced: €5.00\")."
+      },
+      "Museum of Palaiopolis – Mon Repos": {
+        "url": "https://www.hh.gr/en/?p=8678",
+        "sourceType": "official public operator (Hellenic Heritage / ODAP, Ministry of Culture)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Current Hellenic Heritage page lists seasonal hours, tickets (€10 full, €5 reduced) and free Sundays from 1 November to 31 March."
+      },
+      "Antivouniotissa Museum": {
+        "url": "https://www.hh.gr/en/?p=8702",
+        "sourceType": "official public operator (Hellenic Heritage / ODAP, Ministry of Culture)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Current Hellenic Heritage page lists year-round hours and tickets (\"Full: €5.00\", \"Reduced: €3.00\")."
+      },
+      "Achilleion": {
+        "url": "https://achillion-corfu.gr/orario-leitourgias/",
+        "sourceType": "official public operator (Public Real Estate Company, ETAD)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Site (© 2026) sells e-tickets and states that during restoration work only the outdoor areas and Imperial Gardens are open (\"διατίθενται προς επίσκεψη μόνο οι εξωτερικοί-ανοιχτοί χώροι\")."
+      },
+      "National Gallery – Corfu Annex": {
+        "url": "https://www.nationalgallery.gr/en/buildings/national-gallery-corfu-annex/",
+        "sourceType": "official public operator (National Gallery – Alexandros Soutsos Museum)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Current exhibition \"Alekos Fassianos. Under the Summer Sun\" runs until 11 January 2027; the page says the permanent collection will reopen after the second half of 2027."
+      },
+      "Corfu Reading Society": {
+        "url": "https://anagnostiki-etairia-kerkyras.eu/en/home/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Lists an event on Friday 18 December 2026 presenting its Corfu Rare Books database, part of celebrating \"190 years of continuous operation (1836–2026)\"."
+      },
+      "The Venetian Well": {
+        "url": "https://www.venetianwell.gr/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Site footer \"2026\", a 2026 Easter Saturday menu, à la carte and vegetarian menus, and \"RESERVE A TABLE\" booking links."
+      },
+      "Papagiorgis": {
+        "url": "https://www.papagiorgis.gr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Priced online shop for traditional Corfiot sweets (e.g. kumquat spoon sweet €3.90, mandola €3.60), cakes and melomakarona, with online ordering; no dated 2026 content."
+      },
+      "Spianada": {
+        "url": "https://www.spianada.gr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Footer \"© All rights reserved 2026\", a current menu (https://www.spianada.gr/menu/) with Black Angus cuts and pastitsada, and a reservations link."
+      },
+      "Cavalieri Hotel": {
+        "url": "https://www.cavalierihotel.gr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Site states the hotel is open \"All year round\" and takes bookings; no dated 2026 content."
+      },
+      "Bella Venezia Hotel": {
+        "url": "https://www.bellaveneziahotel.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Footer \"Copyright 2026\" and a blog post dated 18/02/2026; breakfast buffet served in a garden sunroom; \"Our reception is on duty 24 hours\"."
+      },
+      "Arcadion Bistrot": {
+        "url": "https://arcadionhotel.com/arcadion-bistrot/",
+        "sourceType": "operator's own site (Arcadion Hotel)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Bistrot page with Brunch, Coffee, Lunch and Dinner menus (\"From brunch to dinner\") and reservation links; 2026 image uploads."
+      },
+      "Coffee Island (Ethniki Paleokastritsas 100)": {
+        "url": "https://www.coffeeisland.gr/stores/index/37-corfu",
+        "sourceType": "operator's own site (chain store page)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Current store page lists the branch with phone 26610 24446 and takeaway and delivery hours."
+      },
+      "Corfu Holiday Palace": {
+        "url": "https://www.corfuholidaypalace.gr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Footer \"© 2026 Corfu Holiday Palace\" with 2026 images; describes restaurants serving Greek, Mediterranean and international cuisine plus wines, cocktails and spirits. Winter opening not stated."
+      }
+    }
+  },
   "Bodrum, Turkey": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-19",

@@ -25932,4 +25932,101 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 14 distinct recommendations in this guide were checked against their operators' own websites on December 19, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Corfu, Greece: source review of 2026-12-18 (docs/content-research/corfu-2026-12-18.md).
+  {
+    const cityKey = "Corfu, Greece";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Old Fortress of Corfu","Museum of Asian Art","Achilleion","Archaeological Museum of Corfu"],
+      bestFirstTimers: ["Old Fortress of Corfu","Museum of Asian Art","Archaeological Museum of Corfu","The Venetian Well"],
+      bestRestaurants: ["The Venetian Well","Spianada","Arcadion Bistrot"],
+      bestBudget: ["Antivouniotissa Museum","Papagiorgis","Coffee Island (Ethniki Paleokastritsas 100)"],
+      bestLuxury: ["Cavalieri Hotel","Corfu Holiday Palace","The Venetian Well"],
+      bestCouples: ["Achilleion","The Venetian Well","Cavalieri Hotel"],
+      bestKids: ["Old Fortress of Corfu","Museum of Palaiopolis – Mon Repos","Papagiorgis"],
+      bestSolo: ["Corfu Reading Society","Antivouniotissa Museum","National Gallery – Corfu Annex"],
+      bestUnique: ["Corfu Reading Society","National Gallery – Corfu Annex","Museum of Palaiopolis – Mon Repos"],
+      bestBreakfast: ["Bella Venezia Hotel","Cavalieri Hotel","Arcadion Bistrot"],
+      bestLunch: ["Arcadion Bistrot","Spianada"],
+      bestDinner: ["The Venetian Well","Spianada","Corfu Holiday Palace"],
+      bestCocktails: ["Cavalieri Hotel","Corfu Holiday Palace"],
+      bestBakeries: ["Papagiorgis"],
+      bestCoffee: ["Arcadion Bistrot","Coffee Island (Ethniki Paleokastritsas 100)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Old Fortress of Corfu": "Old Fortress of Corfu Old Town Corfu",
+      "Museum of Asian Art": "Museum of Asian Art Palace of St Michael and St George Corfu",
+      "Achilleion": "Achilleion Gastouri Corfu",
+      "Archaeological Museum of Corfu": "Archaeological Museum of Corfu 1 Armeni Vraila Street Corfu",
+      "The Venetian Well": "The Venetian Well Kremasti Square Corfu",
+      "Spianada": "Spianada 32 Kapodistriou Corfu",
+      "Arcadion Bistrot": "Arcadion Hotel 2 Vlassopoulou Corfu",
+      "Antivouniotissa Museum": "Antivouniotissa Museum 25 Arseniou Street Corfu",
+      "Papagiorgis": "Papagiorgis 32 Nikiforou Theotoki Corfu",
+      "Coffee Island (Ethniki Paleokastritsas 100)": "Coffee Island Ethniki Paleokastritsas 100 Corfu",
+      "Cavalieri Hotel": "Cavalieri Hotel 4 Kapodistriou Corfu",
+      "Corfu Holiday Palace": "Corfu Holiday Palace 2 Nausikas Street Kanoni Corfu",
+      "Museum of Palaiopolis – Mon Repos": "Museum of Palaiopolis Mon Repos Estate Corfu",
+      "Corfu Reading Society": "Corfu Reading Society 120 Kapodistriou Corfu",
+      "National Gallery – Corfu Annex": "National Gallery Corfu Annex Kato Korakiana Corfu",
+      "Bella Venezia Hotel": "Bella Venezia Hotel 4 N. Zampeli Corfu"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Corfu" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Fortresses, state museums and the Achilleion gardens, with dinners, sweets, hotel bars and coffee checked against their own websites.";
+    cityGuide.highlights = ["Old Fortress of Corfu","Museum of Asian Art","Achilleion","Archaeological Museum of Corfu"];
+    cityGuide.tip = "From 1 November to 31 March most state museums in Corfu Town close on Tuesdays, and the Archaeological Museum of Corfu also closes on Thursdays, while the Old Fortress of Corfu and the Achilleion open daily.";
+    data.destinationFacts[cityKey] = "From 1 November to 31 March most state museums in Corfu Town close on Tuesdays, and the Archaeological Museum of Corfu also closes on Thursdays, while the Old Fortress of Corfu and the Achilleion open daily.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Fortresses, state museums and the Achilleion gardens, with dinners, sweets, hotel bars and coffee checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Tuesdays in winter",
+        "copy": "From 1 November to 31 March the Museum of Asian Art, Museum of Palaiopolis – Mon Repos, Antivouniotissa Museum and National Gallery – Corfu Annex close on Tuesdays, and the Archaeological Museum of Corfu closes on Tuesdays and Thursdays. The Old Fortress of Corfu and the Achilleion open daily."
+      },
+      {
+        "label": "Tickets",
+        "value": "€5–€10",
+        "copy": "The Old Fortress of Corfu, Archaeological Museum of Corfu and Museum of Asian Art charge €10 full and €5 reduced, and the Antivouniotissa Museum charges €5. The Achilleion charges €7 and issues reduced tickets only at its box office."
+      },
+      {
+        "label": "Free days",
+        "value": "First and third Sundays",
+        "copy": "The Archaeological Museum of Corfu, Museum of Asian Art, Museum of Palaiopolis – Mon Repos and Antivouniotissa Museum are free on the first and third Sunday of each month from 1 November to 31 March. The National Gallery – Corfu Annex is free on the first Sunday of each month in the same period."
+      },
+      {
+        "label": "Entry rules",
+        "value": "Last entry 20 minutes before closing",
+        "copy": "The state-run sites stop admitting visitors 20 minutes before closing. At the Achilleion only the outdoor areas and Imperial Gardens are open during restoration work."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan museum days around the winter Tuesday closures, and book dinner at The Venetian Well for any night except Sunday.",
+      intro: [
+        "Corfu Town is the base for this guide, and the Old Fortress of Corfu is the natural first stop. From 1 November to 31 March it opens daily from 08:30 to 15:30, with last admission 20 minutes before closing, and a full ticket costs €10. The Museum of Asian Art in the Palace of St Michael and St George keeps the same winter hours but closes on Tuesdays. The Archaeological Museum of Corfu on Armeni Vraila Street closes on both Tuesdays and Thursdays in winter, so plan it for another day.",
+        "The Museum of Palaiopolis stands on the Mon Repos Estate and opens from 08:30 to 15:30 in winter, closed on Tuesdays. The Antivouniotissa Museum on Arseniou Street in Mouragia keeps the same hours all year and charges €5. These two, the Archaeological Museum of Corfu and the Museum of Asian Art are all free on the first and third Sunday of each month from 1 November to 31 March. South of town at Gastouri, the Achilleion says only its outdoor areas and Imperial Gardens are open during restoration work, with winter hours of 08:00 to 16:00 every day.",
+        "For a quieter hour, the Corfu Reading Society at Kapodistriou 120 opens Monday to Friday from 10:00 to 14:00. Inland at Kato Korakiana, the National Gallery – Corfu Annex closes on Tuesdays and stays open until 21:00 on Wednesday and Friday evenings. The gallery says its permanent collection will reopen after the second half of 2027, so check what is on show before you make the trip.",
+        "In the evening, The Venetian Well on Kremasti Square serves dinner from Monday to Saturday, 18:30 to 23:30, closes on Sundays and takes reservations through its website. Spianada at Kapodistriou 32 grills Black Angus cuts and takes bookings online, though it does not publish hours. Papagiorgis on Nikiforou Theotoki sells Corfiot sweets such as kumquat preserve, and its website lists daily hours of 09:00 to 24:00. The Cavalieri Hotel says it is open all year round, and its website lists the Lobby Bar from 18:00 to 02:30."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Old Fortress of Corfu, open daily from 08:30 to 15:30 between 1 November and 31 March, then visit the Museum of Asian Art on any day except Tuesday."
+        ],
+        [
+          "A slower morning",
+          "Spend a weekday morning at the Corfu Reading Society, open Monday to Friday from 10:00 to 14:00, then walk to Papagiorgis for Corfiot sweets."
+        ],
+        [
+          "Before booking",
+          "Book The Venetian Well for Monday to Saturday, since it is closed on Sundays, and avoid Tuesdays and Thursdays for the Archaeological Museum of Corfu."
+        ]
+      ],
+      trust: "All 16 distinct recommendations in this guide were checked against their operators' own websites on December 18, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
