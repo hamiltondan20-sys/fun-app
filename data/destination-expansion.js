@@ -26549,4 +26549,107 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 22 distinct recommendations in this guide were checked against their operators' own websites on December 21, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Mendoza, Argentina: source review of 2026-12-21 (docs/content-research/mendoza-2026-12-21.md).
+  {
+    const cityKey = "Mendoza, Argentina";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Bodega Trapiche","Terrazas de los Andes","Termas de Cacheuta","Museo Nacional del Vino y la Vendimia"],
+      bestFirstTimers: ["Plaza Independencia","Museo Municipal de Arte Moderno de Mendoza (MMAMM)","Bodega Trapiche","Bodega Santa Julia"],
+      bestRestaurants: ["1884 Restaurante (Escorihuela Gascón)","Fogón (Bodega Lagarde)","Espacio Trapiche","Ramos Generales (Bodega Kaiken)"],
+      bestBudget: ["Museo Municipal de Arte Moderno de Mendoza (MMAMM)","Plaza Independencia","Museo Nacional del Vino y la Vendimia"],
+      bestLuxury: ["1884 Restaurante (Escorihuela Gascón)","Fogón (Bodega Lagarde)","Bistró Chandon","Bodega Renacer"],
+      bestCouples: ["Terrazas de los Andes","Bistró Chandon","Jacarandá Garden Bar (Sheraton Mendoza)","Fogón (Bodega Lagarde)"],
+      bestKids: ["Termas de Cacheuta","Plaza Independencia","Museo Municipal de Arte Moderno de Mendoza (MMAMM)"],
+      bestSolo: ["Museo Municipal de Arte Moderno de Mendoza (MMAMM)","Bodega La Rural","Estación 83 (Trapiche)"],
+      bestUnique: ["Termas de Cacheuta","Bodega La Rural","Bodega Kaiken","Bodega Santa Julia"],
+      bestBreakfast: [],
+      bestLunch: ["Espacio Trapiche","Casa del Visitante (Bodega Santa Julia)","Bodegas López","Ramos Generales (Bodega Kaiken)"],
+      bestDinner: ["1884 Restaurante (Escorihuela Gascón)","Fogón (Bodega Lagarde)","La Cabrera Mendoza (Sheraton Mendoza)","Diplomatic Restaurant (Diplomatic Hotel)"],
+      bestCocktails: ["Devas Bar (Sheraton Mendoza)","Jacarandá Garden Bar (Sheraton Mendoza)","Estación 83 (Trapiche)"],
+      bestBakeries: [],
+      bestCoffee: []
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Bodega Trapiche": "Bodega Trapiche Nueva Mayorga Maipu Mendoza",
+      "Terrazas de los Andes": "Terrazas de los Andes Thames y Cochabamba Perdriel Lujan de Cuyo Mendoza",
+      "Termas de Cacheuta": "Termas de Cacheuta Ruta Provincial 82 km 39 Cacheuta Mendoza",
+      "Museo Nacional del Vino y la Vendimia": "Museo Nacional del Vino y la Vendimia Ozamis 914 Maipu Mendoza",
+      "Plaza Independencia": "Plaza Independencia Mendoza Argentina",
+      "Museo Municipal de Arte Moderno de Mendoza (MMAMM)": "Museo Municipal de Arte Moderno Plaza Independencia Mendoza",
+      "Bodega Santa Julia": "Bodega Santa Julia Ruta Provincial 33 km 7.5 Maipu Mendoza",
+      "1884 Restaurante (Escorihuela Gascón)": "1884 Restaurante Belgrano 1188 Godoy Cruz Mendoza",
+      "Fogón (Bodega Lagarde)": "Fogon Lagarde San Martin 1745 Mayor Drummond Lujan de Cuyo Mendoza",
+      "Espacio Trapiche": "Espacio Trapiche Nueva Mayorga Maipu Mendoza",
+      "Ramos Generales (Bodega Kaiken)": "Ramos Generales Kaiken Roque Saenz Pena 5516 Mendoza",
+      "Bistró Chandon": "Bistro Chandon Ruta 15 Km 29 Agrelo Lujan de Cuyo Mendoza",
+      "Bodega Renacer": "Bodega Renacer Brandsen 1863 Lujan de Cuyo Mendoza",
+      "Jacarandá Garden Bar (Sheraton Mendoza)": "Jacaranda Garden Bar Sheraton Primitivo de la Reta 989 Mendoza",
+      "Bodega La Rural": "Bodega La Rural Montecaseros 2625 Coquimbito Maipu Mendoza",
+      "Estación 83 (Trapiche)": "Estacion 83 Trapiche Nueva Mayorga Maipu Mendoza",
+      "Bodega Kaiken": "Bodega Kaiken Roque Saenz Pena 5516 Mendoza",
+      "Casa del Visitante (Bodega Santa Julia)": "Casa del Visitante Santa Julia Ruta Provincial 33 km 7.5 Maipu Mendoza",
+      "Bodegas López": "Bodegas Lopez Ozamis Norte 375 General Gutierrez Maipu Mendoza",
+      "La Cabrera Mendoza (Sheraton Mendoza)": "La Cabrera Sheraton Primitivo de la Reta 989 Mendoza",
+      "Diplomatic Restaurant (Diplomatic Hotel)": "Diplomatic Hotel Avenida Belgrano 1041 Mendoza",
+      "Devas Bar (Sheraton Mendoza)": "Devas Bar Sheraton Primitivo de la Reta 989 Mendoza"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Mendoza" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Mendoza city sights plus Maipú and Luján de Cuyo wineries, with winery lunches, dinners and hotel bars checked against their own websites.";
+    cityGuide.highlights = ["Bodega Trapiche","Terrazas de los Andes","Museo Municipal de Arte Moderno de Mendoza (MMAMM)","Termas de Cacheuta"];
+    cityGuide.tip = "Book winery visits ahead: Trapiche requires advance reservation with a last tour at 16:00, Santa Julia asks for 24 hours' notice, and Espacio Trapiche serves lunch Monday to Saturday only.";
+    data.destinationFacts[cityKey] = "Book winery visits ahead: Trapiche requires advance reservation with a last tour at 16:00, Santa Julia asks for 24 hours' notice, and Espacio Trapiche serves lunch Monday to Saturday only.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Mendoza city sights plus Maipú and Luján de Cuyo wineries, with winery lunches, dinners and hotel bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check Sundays and early weekdays",
+        "copy": "Espacio Trapiche serves lunch Monday to Saturday, Bodegas López's restaurant opens Wednesday to Sunday at midday, and Estación 83 opens Thursday to Saturday only. Terrazas de los Andes says it closes only for Christmas and New Year."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Reserve wineries in advance",
+        "copy": "Trapiche states that advance reservation is required for visits, with the last tour at 16:00. Santa Julia asks for 24 hours' advance booking for guided visits and for lunch at its Casa del Visitante."
+      },
+      {
+        "label": "Walk-in options",
+        "value": "Free and self-guided",
+        "copy": "The MMAMM's public guided visit on Wednesdays at 17:00 is free with no prior registration. Bodega La Rural's heritage gallery is a self-guided visit ending in a tasting."
+      },
+      {
+        "label": "Rules",
+        "value": "Age limits and ID",
+        "copy": "Termas de Cacheuta's TermaSpa is for over-14s only, and online card buyers must show the card and the holder's ID at entry. Santa Julia states its wine is not sold to under-18s."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Base yourself in Mendoza city, then book one Maipú or Luján de Cuyo winery per half-day, checking which days each restaurant serves.",
+      intro: [
+        "This guide covers Mendoza city and the nearby wine districts of Maipú and Luján de Cuyo, with Godoy Cruz just south of the centre. In the city, Plaza Independencia holds the City of Mendoza's tourist attention centre, which publishes hours of Monday to Saturday and holidays from 9:00 to 19:00 and Sundays from 13:00 to 19:00. The Museo Municipal de Arte Moderno (MMAMM) sits in the same plaza and runs free public guided visits on Wednesdays at 17:00 with no prior registration, plus a quieter friendly hour on Thursdays from 15:00 to 16:00.",
+        "In Maipú, Trapiche's visitor centre on Nueva Mayorga runs visits Monday to Sunday from 9:30 to 17:00, with the last tour at 16:00, and says advance reservation is required. Its restaurant, Espacio Trapiche, serves lunch Monday to Saturday, while the Estación 83 wine bar opens Thursday to Saturday. Santa Julia, on Ruta Provincial 33, asks for 24 hours' notice for guided visits and for lunch at its Casa del Visitante. Bodega La Rural on Montecaseros lists a self-guided heritage gallery, and Bodegas López serves lunch Wednesday to Sunday.",
+        "Luján de Cuyo holds the Perdriel and Agrelo wineries. Terrazas de los Andes in Perdriel publishes hours of 9:00 to 17:30 and says it closes only for Christmas and New Year. Norton's wine shop on Ruta Nacional 15 lists daily hours of 9:00 to 17:00, and Chandon in Agrelo takes online bookings for its Bistró Chandon menu and garden picnics. Lagarde in Mayor Drummond runs daily guided tours, and its Fogón restaurant serves lunch daily with dinner on Fridays and Saturdays. Kaiken is selling tickets for its Uvas y Fuegos harvest event with Francis Mallmann on 3 April 2027.",
+        "Back in the city, the Sheraton Mendoza on Primitivo de la Reta lists Devas Bar from 11:00, the Jacarandá Garden Bar in the evenings and La Cabrera Mendoza for grilled meats, all open daily with an informal dress code. In Godoy Cruz, 1884 Restaurante sits in the Escorihuela Gascón winery on Belgrano and takes bookings by email or phone. For a day out, the Termas de Cacheuta thermal park on Ruta Provincial 82 says it is open every day of the year from 10:00 to 18:00, and its TermaSpa is for over-14s only."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at Plaza Independencia and the MMAMM, then book a Maipú visit at Trapiche, which requires advance reservation and runs its last tour at 16:00."
+        ],
+        [
+          "A slower morning",
+          "Walk Bodega La Rural's self-guided heritage gallery, open Monday to Saturday, before a Casa del Visitante lunch at Santa Julia booked 24 hours ahead."
+        ],
+        [
+          "Before booking",
+          "Check the day: Espacio Trapiche serves lunch Monday to Saturday, Bodegas López's restaurant opens Wednesday to Sunday, and Fogón serves dinner only on Fridays and Saturdays."
+        ]
+      ],
+      trust: "All 22 distinct recommendations in this guide were checked against their operators' own websites on December 21, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

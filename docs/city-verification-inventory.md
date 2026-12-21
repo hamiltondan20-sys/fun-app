@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 251.
+- Source-verified (complete dated evidence format): 252.
 - Classifier-passed (published, not fully documented in that format): 60.
-- Held back: 198.
-- Published destinations: 311; country hubs: 22; sitemap URLs: 342.
+- Held back: 197.
+- Published destinations: 312; country hubs: 22; sitemap URLs: 343.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -315,7 +315,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Medellin, Colombia | medellin | source-verified | source-checked | 25 | 49 | 15 | 15 | None |
 | Medora, United States | medora | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Melbourne, Australia | melbourne | source-verified | source-checked | 26 | 53 | 15 | 15 | None |
-| Mendoza, Argentina | mendoza | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
+| Mendoza, Argentina | mendoza | source-verified | source-checked | 22 | 30 | 12 | 12 | None |
 | Merida, Mexico | merida | source-verified | source-checked | 29 | 55 | 15 | 15 | None |
 | Mexico City, Mexico | mexico-city | source-verified | source-checked | 26 | 49 | 15 | 15 | None |
 | Miami, United States | miami | source-verified | source-checked | 29 | 52 | 15 | 15 | None |

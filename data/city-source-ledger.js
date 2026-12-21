@@ -5,6 +5,385 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Mendoza, Argentina": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-21",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Hours for Bodega La Rural, Bodegas López, Bodega Norton, Bodega Lagarde and Fogón come from undated pages on their own sites and may have changed; Trapiche, Terrazas de los Andes, Termas de Cacheuta and the Sheraton Mendoza venues publish hours on pages carrying 2026 dates. Opening hours were not published for the Museo Nacional del Vino y la Vendimia, Chandon, Kaiken, Ramos Generales, Bodega Renacer, 1884 Restaurante or the Diplomatic Restaurant, and the MMAMM page gives only its guided-visit times. Sites that could not be read included Azafrán (DNS failure), Catena Zapata (timeout), Casa El Enemigo, Luigi Bosca, Alta Vista and Bröd Bakery (certificate or TLS errors), Park Hyatt Mendoza and the provincial press site (403), and several winery domains that did not resolve. No bakery, coffee or breakfast venue in Mendoza could be confirmed on an official page, so those lists are empty; city museums such as the Área Fundacional, Casa de San Martín and Casa de Fader lacked current official pages with an address and hours.",
+    "sourceUrls": [
+      "docs/content-research/mendoza-2026-12-21.md",
+      "docs/content-research/mendoza-2026-12-21.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Azafrán",
+        "url": "https://www.azafran.com.ar/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site could not be reached: DNS lookup failed (getaddrinfo EAI_AGAIN) on two attempts"
+      },
+      {
+        "name": "Catena Zapata",
+        "url": "https://www.catenawines.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site did not respond within 30 seconds on two attempts"
+      },
+      {
+        "name": "Casa El Enemigo",
+        "url": "https://www.casaelenemigo.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Certificate error (hostname not in certificate); not bypassed"
+      },
+      {
+        "name": "Carinae",
+        "url": "https://www.carinaevinos.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official domain redirects to an unrelated recipe site; no official winery page readable"
+      },
+      {
+        "name": "Alta Vista",
+        "url": "https://www.altavistawines.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "SSL error (WRONG_VERSION_NUMBER) on two attempts; not bypassed"
+      },
+      {
+        "name": "Luigi Bosca",
+        "url": "https://www.luigibosca.com.ar/",
+        "checkedOn": "2026-12-21",
+        "reason": "Certificate error (unable to verify the first certificate); not bypassed"
+      },
+      {
+        "name": "Bröd Bakery",
+        "url": "https://brodbakery.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "TLS error (TLSV1_ALERT_INTERNAL_ERROR); not bypassed"
+      },
+      {
+        "name": "Park Hyatt Mendoza",
+        "url": "https://www.hyatt.com/park-hyatt/en-US/mdzph-park-hyatt-mendoza-hotel-casino-and-spa/dining",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site returned 403 Forbidden"
+      },
+      {
+        "name": "Huentala Hotel",
+        "url": "https://www.huentala.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Address published but no current operating evidence; only dated text is prices valid to 31 December 2021"
+      },
+      {
+        "name": "Zuccardi Valle de Uco",
+        "url": "https://www.zuccardiwines.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Outside guide scope: official address is Paraje Altamira, San Carlos (Valle de Uco)"
+      },
+      {
+        "name": "Cavas Wine Lodge",
+        "url": "https://www.cavaswinelodge.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Domain redirects to Awasi Mendoza; not confirmed and outside the city and Maipú/Luján scope"
+      },
+      {
+        "name": "Museo del Área Fundacional",
+        "url": "https://turismo.ciudaddemendoza.gob.ar/",
+        "checkedOn": "2026-12-21",
+        "reason": "City tourism page gives the location only inside a map link; no hours or current operating evidence on an official page (hours found only in news/listing sites)"
+      },
+      {
+        "name": "Museo Casa de San Martín",
+        "url": "https://ciudaddemendoza.gob.ar/",
+        "checkedOn": "2026-12-21",
+        "reason": "City news of 18 Dec 2026 mentions a meeting held there, but no address in page text or visiting hours on an official page"
+      },
+      {
+        "name": "Museo Emiliano Guiñazú – Casa de Fader",
+        "url": "https://www.mendoza.gov.ar/prensa/el-arte-y-la-naturaleza-esperan-por-vos-en-el-museo-fader/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official provincial pages read are dated 2024 and 2025; current provincial press site returned 403, so no 2026 operating evidence"
+      },
+      {
+        "name": "Museo Cornelio Moyano",
+        "url": "https://www.mendoza.gov.ar/prensa/mas-de-12-000-personas-visitaron-el-museo-moyano-a-un-mes-de-su-reapertura/",
+        "checkedOn": "2026-12-21",
+        "reason": "Only official page found is from April 2015"
+      },
+      {
+        "name": "Ecoparque Mendoza",
+        "url": "https://www.mendoza.gov.ar/ecoparque/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official provincial page redirected to a site that returned 403; opening details found only in news"
+      },
+      {
+        "name": "Parque General San Martín / Cerro de la Gloria",
+        "url": "https://www.mendoza.gov.ar/parque/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official provincial park page returned 404; no other official page found"
+      },
+      {
+        "name": "Mercado Central de Mendoza",
+        "checkedOn": "2026-12-21",
+        "reason": "No official website found; details only on travel guides"
+      },
+      {
+        "name": "Ruca Malén",
+        "url": "https://www.rucamalen.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official domain did not resolve (ENOTFOUND)"
+      },
+      {
+        "name": "Familia Cecchin",
+        "url": "https://www.familiacecchin.com.ar/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official domain did not resolve (ENOTFOUND)"
+      },
+      {
+        "name": "Tempus Alba",
+        "url": "https://www.bodegatempusalba.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official domain did not resolve (ENOTFOUND)"
+      },
+      {
+        "name": "Dominio del Plata",
+        "url": "https://www.bodegadominiodelplata.com.ar/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official domain did not resolve (ENOTFOUND)"
+      },
+      {
+        "name": "Belasco de Baquedano",
+        "url": "https://www.belascodebaquedano.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site returned no readable content"
+      },
+      {
+        "name": "Bodega Vistalba",
+        "url": "https://www.bodegavistalba.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site returned no readable content beyond an age gate"
+      },
+      {
+        "name": "Achaval Ferrer",
+        "url": "https://www.achaval-ferrer.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site returned no readable content"
+      },
+      {
+        "name": "Bodega Salentein",
+        "url": "https://www.bodegasalentein.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site returned no readable content"
+      },
+      {
+        "name": "Jebbs",
+        "url": "https://www.jebbs.com.ar/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site returned no readable content (no branches or addresses)"
+      },
+      {
+        "name": "La Parra (panadería)",
+        "url": "https://www.laparra.com.ar/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official online store shows 'La tienda fue momentáneamente suspendida'; no branch addresses"
+      },
+      {
+        "name": "Havanna (Mendoza)",
+        "url": "https://havanna.com.ar/nuestros-locales/",
+        "checkedOn": "2026-12-21",
+        "reason": "Store locator lists Mendoza as a filter but returned no readable Mendoza branch address; filtered page reset the connection"
+      },
+      {
+        "name": "Café Martínez (Mendoza)",
+        "url": "https://www.cafemartinez.com/sucursales",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site shows no Mendoza branch addresses"
+      },
+      {
+        "name": "Starbucks (Mendoza)",
+        "url": "https://www.starbucks.com.ar/stores",
+        "checkedOn": "2026-12-21",
+        "reason": "Store locator loads by script only ('Loading...'); no branch address readable"
+      },
+      {
+        "name": "Bonafide (Mendoza)",
+        "url": "https://www.bonafide.com.ar/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site returned only a page title"
+      },
+      {
+        "name": "Cocina Gardenia",
+        "checkedOn": "2026-12-21",
+        "reason": "No official website found; location conflicting in press"
+      },
+      {
+        "name": "Maipu wineries",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lujan de Cuyo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place (department name)"
+      },
+      {
+        "name": "Andes foothills",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Bike or driver wine route",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Andes day",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Plaza evening",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "All remaining input entries (e.g. 'an outdoor winery lunch', 'Mendoza market or cafe', 'A local dinner in Mendoza city', 'Free or low-cost Mendoza city walk', 'Private guide for Maipu wineries', 'Sunset near Lujan de Cuyo', 'Family-friendly Maipu wineries', 'Self-guided Andes day', 'Morning cafe near Mendoza city', 'Sunset drinks near Mendoza city', 'Local bakery near Mendoza city', 'Coffee near Mendoza city' and the other descriptive phrases in all 15 lists)",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Plaza Independencia": {
+        "url": "https://turismo.ciudaddemendoza.gob.ar/",
+        "sourceType": "official public operator (Municipalidad de la Ciudad de Mendoza)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "City tourism page lists the Plaza Independencia tourist attention centre with current hours and a free walking tour, 'Orígenes de la Ciudad', meeting at the 'Escudo Plaza Independencia'."
+      },
+      "Museo Municipal de Arte Moderno de Mendoza (MMAMM)": {
+        "url": "https://turismo.ciudaddemendoza.gob.ar/",
+        "sourceType": "official public operator (Municipalidad de la Ciudad de Mendoza)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "City page lists weekly programming: public guided visits Wednesdays at 17:00, 'Entrada sin costo. Sin inscripción previa.', plus a reduced-stimulus 'friendly hour' on Thursdays 15:00-16:00."
+      },
+      "Museo Nacional del Vino y la Vendimia": {
+        "url": "https://maipu.gob.ar/noticia.php?id=32",
+        "sourceType": "official public operator (Municipalidad de Maipú)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Maipú municipal news item dated 11/12/2026 announces the 'Pinceles al ritmo' visual-arts show at the museum (one-off event, already past)."
+      },
+      "Bodega Trapiche": {
+        "url": "https://trapiche.com.ar/comex/en/tourism-in-mendoza/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Visit page states 'Advance reservation is required' with an online booking system; footer '© 2026 Trapiche Argentina' and a 2026 activities PDF."
+      },
+      "Espacio Trapiche": {
+        "url": "https://trapiche.com.ar/comex/en/espacio-trapiche-restaurant/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Restaurant page takes reservations via link, WhatsApp and reservas@trapiche.com.ar; menu PDF stored in a 2026/11 upload path; footer '© 2026'."
+      },
+      "Estación 83 (Trapiche)": {
+        "url": "https://trapiche.com.ar/comex/en/estacion83/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Draft wine bar page with online reservations (estacion83.meitre.com), WhatsApp and email; footer '© 2026 Trapiche Argentina'."
+      },
+      "Bodega Santa Julia": {
+        "url": "https://santajulia.com.ar/turismo/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Tourism page lists guided-visit times and activities with 'Reserva anticipada de 24 hs. sujeta a disponibilidad.'; images in 2026 upload folders."
+      },
+      "Casa del Visitante (Bodega Santa Julia)": {
+        "url": "https://santajulia.com.ar/turismo/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Picnic and 'Menú Regional' lunches listed 'Días: Lunes a Domingo' with 'Reserva anticipada de 24 hs.'"
+      },
+      "Bodega La Rural": {
+        "url": "https://www.bodegalarural.com.ar/turismo",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Tourism page describes a 'recorrido autoguiado por su galería patrimonial' ending with a tasting, price 'Consultar valor'; site images in 2026 upload folders (no dated text)."
+      },
+      "Bodegas López": {
+        "url": "https://bodegaslopez.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Site lists its regional restaurant ('menú gourmet a la carta o fijo') with opening days and contacts for 'consultas, reservas'. No dated 2026 text."
+      },
+      "Terrazas de los Andes": {
+        "url": "https://www.terrazasdelosandes.com/en-ww/visit-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Visit page with 'BOOK NOW' (WhatsApp) for tours, tastings and its restaurant; footer '© 2026 Terrazas de los Andes'."
+      },
+      "Bistró Chandon": {
+        "url": "https://www.chandon.com/es-ar/bodega",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "The 'Menú Casa Chandon' (about 2 hours, small plates paired with sparkling wines) is bookable online; footer '©2026 CHANDON'."
+      },
+      "Fogón (Bodega Lagarde)": {
+        "url": "https://www.lagarde.com.ar/fogon/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Restaurant page lists lunch and dinner service with 7-step, 4-step and à la carte menus and a 'RESERVAR' booking link. No dated 2026 text."
+      },
+      "Bodega Kaiken": {
+        "url": "https://kaikenwines.com/es/enoturismo",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Tours bookable via 'RESERVAR'; homepage sells tickets ('Comprar entradas') for 'Uvas y Fuegos. Cosecha 2027 con Francis Mallmann' on '03 de abril de 2027'."
+      },
+      "Ramos Generales (Bodega Kaiken)": {
+        "url": "https://kaikenwines.com/es/enoturismo",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Open-air restaurant under chef Francis Mallmann, 'cocina basada en fuegos', with a 'RESERVAR' booking button."
+      },
+      "Bodega Renacer": {
+        "url": "https://www.bodegarenacer.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Site has a 'Restaurante' section with 'RESERVAR' linking to meitre.com/es/renacer and displays a 'Logo Michelin 2026' image."
+      },
+      "1884 Restaurante (Escorihuela Gascón)": {
+        "url": "https://www.escorihuelagascon.com.ar/es/1884-restaurante",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Escorihuela Gascón restaurant page, footer 'Escorihuela Gascón © 2026'; Francis Mallmann's site lists bookings by 1884restaurante@francismallmann.com.ar and phone."
+      },
+      "Devas Bar (Sheraton Mendoza)": {
+        "url": "https://www.marriott.com/es/hotels/mdzsi-sheraton-mendoza-hotel/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current hotel dining page lists the bar open daily with dress code 'Informal'; footer '© 1996 – 2026 Marriott International'."
+      },
+      "Jacarandá Garden Bar (Sheraton Mendoza)": {
+        "url": "https://www.marriott.com/es/hotels/mdzsi-sheraton-mendoza-hotel/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current hotel dining page lists the garden bar open daily, dress code 'Informal'; footer '© 1996 – 2026'."
+      },
+      "La Cabrera Mendoza (Sheraton Mendoza)": {
+        "url": "https://www.marriott.com/es/hotels/mdzsi-sheraton-mendoza-hotel/dining/",
+        "sourceType": "operator's own site (Marriott International)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current hotel dining page lists this grill restaurant open daily, dress code 'Informal'; footer '© 1996 – 2026'."
+      },
+      "Diplomatic Restaurant (Diplomatic Hotel)": {
+        "url": "https://www.diplomatichotel.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Hotel site names the 'Diplomatic Restaurant'; footer '© 2026 Diplomatic Hotel' and guest reviews dated December 2026."
+      },
+      "Termas de Cacheuta": {
+        "url": "https://www.termascacheuta.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Site sells online tickets with stated refund rules and publishes year-round hours; images in 2026 upload folders up to /2026/12/."
+      }
+    }
+  },
   "Ushuaia, Argentina": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-21",
