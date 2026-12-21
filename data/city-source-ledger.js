@@ -5,6 +5,631 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Ushuaia, Argentina": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-21",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Kalma Resto's site refused automated reading (HTTP 429), and Catamaranes Canoero's domain did not resolve, so neither was checked. Opening hours were not published for Parque Nacional Tierra del Fuego, Chez Manu, Acawaia, the Tante Sara branches, Canal Ushuaia, Rumbo Sur or Piratour. Estancia Harberton's season and hours come from its undated homepage, as its tariff page still shows the 2025/2026 season. Ramos Generales' hours give no days, and Prana's hours appear only on the Albatros homepage, which doesn't say whether non-guests are served. Tante Sara Café & Bar's October 2026 menu PDF could not be read as text. Piratour and Ramos Generales show no dated content. The tour operators publish prices but no departure times.",
+    "sourceUrls": [
+      "docs/content-research/ushuaia-2026-12-21.md",
+      "docs/content-research/ushuaia-2026-12-21.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Kalma Resto",
+        "url": "https://www.kalmaresto.com.ar/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch refused: HTTP 429 Too Many Requests (Retry-After 3600); not bypassed. Not evidence of closure."
+      },
+      {
+        "name": "Museo Acatushún (own website)",
+        "url": "https://www.acatushun.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "acatushun.com now serves unrelated promotional content, not the museum; the museum is covered only as a tour within Estancia Harberton."
+      },
+      {
+        "name": "Cerro Castor",
+        "url": "https://www.cerrocastor.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Ski resort; official site shows no December or summer operation, only a 2027 season-pass presale."
+      },
+      {
+        "name": "Casa de Té Manacatush (Estancia Harberton)",
+        "url": "https://www.estanciaharberton.com/es/tarifas",
+        "checkedOn": "2026-12-21",
+        "reason": "Only described on the 2025/2026 season tariff page; no current evidence."
+      },
+      {
+        "name": "Museo Yámana",
+        "checkedOn": "2026-12-21",
+        "reason": "No official website found; could not verify address or operation."
+      },
+      {
+        "name": "La Cravia and Lobby Bar (Arakur)",
+        "url": "https://www.arakur.com/c/gastronomia",
+        "checkedOn": "2026-12-21",
+        "reason": "Address published but no hours, dated content or current booking evidence on the official site."
+      },
+      {
+        "name": "Del Bosque Restó (Del Bosque Apart Hotel)",
+        "url": "https://delbosqueaparthotel.com.ar/",
+        "checkedOn": "2026-12-21",
+        "reason": "Address published but no hours or current operating evidence."
+      },
+      {
+        "name": "Cumbres del Martial (casa de té / Beer Point)",
+        "url": "https://www.cumbresdelmartial.com.ar/",
+        "checkedOn": "2026-12-21",
+        "reason": "Venues mentioned only in guest reviews, not described on the official site."
+      },
+      {
+        "name": "Las Hayas (Le Martial, Jauke Bar)",
+        "url": "https://www.lashayas.com.ar/",
+        "checkedOn": "2026-12-21",
+        "reason": "No street address on the official site; www.lashayas.com returned no readable content."
+      },
+      {
+        "name": "Los Acebos (Corteza Restó, Kren Bar)",
+        "url": "https://losacebos.com.ar/gastronomia/",
+        "checkedOn": "2026-12-21",
+        "reason": "No street address, hours or dated content on the official site."
+      },
+      {
+        "name": "Refugio Patagonia Ushuaia",
+        "url": "https://www.cervezapatagonia.com.ar/refugios",
+        "checkedOn": "2026-12-21",
+        "reason": "Brewer's locator gives 'Av. Maipú 337' but no hours, menu or other current operating evidence."
+      },
+      {
+        "name": "Tierra Mayor",
+        "url": "https://www.tierramayor.com.ar/",
+        "checkedOn": "2026-12-21",
+        "reason": "No address on the official site and no summer opening dates; only 'Invierno 2026'."
+      },
+      {
+        "name": "Catamaranes Canoero",
+        "url": "https://www.catamaranescanoero.com.ar/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch failed: DNS error (EAI_AGAIN). Not evidence of closure."
+      },
+      {
+        "name": "Tolkeyen",
+        "url": "https://www.tolkeyenushuaia.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch failed: domain not found (guessed URL); no official site confirmed."
+      },
+      {
+        "name": "Cervecería Beagle",
+        "url": "https://www.cerveceriabeagle.com.ar/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch failed: domain not found (guessed URL); no official site confirmed."
+      },
+      {
+        "name": "Laguna Negra",
+        "url": "https://www.lagunanegra.com.ar/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site shows no Ushuaia store address, hours or content."
+      },
+      {
+        "name": "Bodegón Fueguino",
+        "checkedOn": "2026-12-21",
+        "reason": "No official website found."
+      },
+      {
+        "name": "Bar Ideal",
+        "checkedOn": "2026-12-21",
+        "reason": "No official website found."
+      },
+      {
+        "name": "El Viejo Marino",
+        "url": "https://www.elviejomarino.com.ar/",
+        "checkedOn": "2026-12-21",
+        "reason": "No official website found (guessed domain does not resolve)."
+      },
+      {
+        "name": "Casa Beban",
+        "checkedOn": "2026-12-21",
+        "reason": "No official municipal page found; only tourism-board listings."
+      },
+      {
+        "name": "Cilene del Faro",
+        "url": "https://www.cilenedelfaro.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Hotel only; its site says it has no restaurant, so it fits no category."
+      },
+      {
+        "name": "A scenic viewpoint near Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A guided nature or wildlife outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A landscape experience shaped by the weather",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy outdoor walk near Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local village or cultural stop",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible day outdoors",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional meal near Your main base in Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge, village, or trailhead dinner",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Argentina",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A simple lunch between outdoor stops",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A warm drink after a day outside",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A meal with a view of the landscape",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short trail or viewpoint near Your main base in Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Low-cost time outdoors near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A picnic or simple local meal",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public lookout or scenic drive",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure nature day",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private guide for A scenic viewpoint near Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A comfortable stay near Your main base in Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special landscape outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between outdoor highlights",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge or scenic stay near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A guided nature or wildlife outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first outdoor stop near Your main base in Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly nature outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A wildlife or landscape experience",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early outdoor start near Your main base in Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet scenic break in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal after the day's main outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon outdoors",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Argentina",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A scenic viewpoint near Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A scenic viewpoint near Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A scenic viewpoint near Ushuaia and A guided nature or wildlife outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Argentina near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A scenic viewpoint near Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Ushuaia",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Museo Marítimo y del Presidio de Ushuaia": {
+        "url": "https://www.museomaritimo.com/readme",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Tickets page lists 'Tarifas vigentes a partir del 1 de octubre de 2026' (adult $50.000, family $127.000; under-12s with an adult free). Tickets are 'válida por dos días', sold only at the museum, no reservations."
+      },
+      "Tren del Fin del Mundo": {
+        "url": "https://www.trendelfindelmundo.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Publishes tariffs for 'OCTUBRE 2026 - MARZO 2027' (Turista adult $80.000). 'Es obligatorio presentarse en la Estación con 45 minutos de anticipación'; national park entry is not included and 'se adquiere por separado'."
+      },
+      "Parque Nacional Tierra del Fuego": {
+        "url": "https://www.argentina.gob.ar/parquesnacionales/tierradelfuego/tarifas",
+        "sourceType": "official public operator (Administración de Parques Nacionales)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Fee page: general fee '$ 40.000', 'Valores vigentes a partir del 1º de junio de 2026'; residents and students pay less; tickets sold online via ventaweb.apn.gob.ar."
+      },
+      "Museo del Fin del Mundo": {
+        "url": "https://mfm.tierradelfuego.gob.ar/",
+        "sourceType": "official public operator (Government of Tierra del Fuego)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Prices 'from October 2026' (foreign visitors $11.000); Noche de los Museos held on 14 November 2026; one ticket covers both buildings for 3 days; payment 'solamente con medios digitales'. Current exhibition 'AZUL MULTICOLOR, una ventana a las profundidades del mar' (no dates given)."
+      },
+      "Antigua Casa de Gobierno (Museo del Fin del Mundo)": {
+        "url": "https://mfm.tierradelfuego.gob.ar/",
+        "sourceType": "official public operator (Government of Tierra del Fuego)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Listed as the museum's second building; the same October 2026 ticket covers both buildings for 3 days."
+      },
+      "Estancia Harberton": {
+        "url": "https://www.estanciaharberton.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Homepage (© 2026): 'Estamos abiertos al público del 11 de Octubre a Marzo de 12 a 19 hs'; guided tours of the historic core and Museo Acatushún. The tariff page is still the 2025/2026 season one, so prices were not taken."
+      },
+      "Acawaia (Estancia Harberton)": {
+        "url": "https://www.estanciaharberton.com/es/actividades",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Restaurant serving traditional dishes with produce from the estancia's organic garden, plus homemade cookies and scones; lunches by reservation only via info@estanciaharberton.com."
+      },
+      "Canal Ushuaia": {
+        "url": "https://canal.tur.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Dated offers for 22/12/2026 (Parque Nacional con almuerzo AR$148.500; Lagos Off-Road AR$198.000); summer canoe trips to Isla Gable and the Isla Martillo penguin colony. Footer '© 2026 Canal Ushuaia'."
+      },
+      "Rumbo Sur": {
+        "url": "https://www.rumbosur.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current price list ('Tarifa por adulto desde'): Navegación Isla de Lobos (year-round, 3 hours) $130.000; penguin-colony navigations listed for 1 November to 31 March. Banner images uploaded 2026/11."
+      },
+      "Piratour": {
+        "url": "https://www.piratour.net/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Lists summer and winter tours, including an hour-long penguin walk with a specialist guide ('Únicos autorizados a caminar con pingüinos'). Estancia Harberton's site also names Piratour as the operator of its penguin-island trips. No dated content."
+      },
+      "Kaupé": {
+        "url": "https://www.kaupe.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Priced menu online (natural king crab $60.000, scallop ceviche $30.000, pisco sour $12.500) and bookings via kaupe.meitre.com."
+      },
+      "Chez Manu": {
+        "url": "https://www.chezmanu.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "French-inspired cooking with Patagonian products; 'Reservar ahora' booking and reservas@chezmanu.com; 'Chez Manu informa' holiday-closure notice; footer 2026."
+      },
+      "Küar Resto & Bar": {
+        "url": "https://www.kuar.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Blog posts dated 13 November 2026; priced menu (king crab croquettes $60.000, merluza negra $70.000); bar with 'coctelería clásica y de autor' and Ushuaia craft beers."
+      },
+      "Ramos Generales": {
+        "url": "https://www.ramosgeneralesush.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "'Poseemos nuestra propia panadería'; menu items such as Cordero al Oporto and takeaway draft beer; notice 'RESERVAS SUSPENDIDAS POR EL MOMENTO'. No dated content."
+      },
+      "Tante Sara Pastelería & Café": {
+        "url": "https://tantesara.com/nuestros-locales/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Listed branch with its own menu ('Ver la carta'); the site names medialunas, Rogel and Stollen; images uploaded 2026/05, footer © 2026."
+      },
+      "Tante Sara Café & Bar": {
+        "url": "https://tantesara.com/nuestros-locales/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Branch menu PDF titled 'TS_Menu_BAR_Oct26', created 8 October 2026 (menu text not machine-readable)."
+      },
+      "Tante Sara del Canal": {
+        "url": "https://tantesara.com/nuestros-locales/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Listed as a current branch, linked to the Pastelería & Café menu; footer © 2026."
+      },
+      "Restaurant Reinamora (Los Cauquenes)": {
+        "url": "https://www.loscauquenes.com/es/restaurant-reinamora/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current menu PDF labelled 'verano 2027', featuring centolla and merluza negra; reservations on (02901) 441300 ext. 515 or alimentosybebidas@loscauquenes.com."
+      },
+      "Wine Bar Los Cauquenes": {
+        "url": "https://www.loscauquenes.com/es/wine-bar-los-cauquenes/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Menu file 'carta_wine_bar_-_verano_2027'; regional wines with a view of the Beagle Channel; WhatsApp bookings."
+      },
+      "Restaurant Temaukel (Hotel del Glaciar)": {
+        "url": "https://www.hoteldelglaciar.com/gastronomia.php",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "'abierto al público' by prior reservation only; dishes include centolla, cordero patagónico and merluza negra. The hotel homepage runs a 2026 offer valid 18/09 to 15/11/2026."
+      },
+      "Bar Kayen (Hotel del Glaciar)": {
+        "url": "https://www.hoteldelglaciar.com/gastronomia.php",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Bar with tapas room, a warm-drinks and pastry corner, and a bayside lounge serving wines, boutique beers and classic cocktails. Hotel homepage shows a 2026 offer."
+      },
+      "Prana (Hotel Albatros)": {
+        "url": "https://www.albatroshotel.com.ar/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Restaurant page describes 'espacios amplios y luminosos frente al Canal Beagle' for breakfast, lunch, afternoon snacks and dinner; homepage lists service times. No dated content; public access not stated."
+      }
+    }
+  },
   "Bariloche, Argentina": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-20",

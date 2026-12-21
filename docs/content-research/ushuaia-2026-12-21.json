@@ -1,0 +1,858 @@
+{
+  "city": "Ushuaia, Argentina",
+  "checkedOn": "2026-12-21",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Museo Marítimo y del Presidio de Ushuaia",
+      "kind": "museum",
+      "url": "https://www.museomaritimo.com/readme",
+      "sourceType": "operator's own site",
+      "address": "'Yaganes & Gobernador Paz', Ushuaia (homepage: '199-299 Yaganes, Ushuaia, Tierra del Fuego, V9410')",
+      "operatingEvidence": "Tickets page lists 'Tarifas vigentes a partir del 1 de octubre de 2026' (adult $50.000, family $127.000; under-12s with an adult free). Tickets are 'válida por dos días', sold only at the museum, no reservations.",
+      "hours": "'Abierto todos los días de 10 a 20 hs', 'Admisión hasta 19:30 hs'",
+      "confidence": "high"
+    },
+    {
+      "name": "Tren del Fin del Mundo",
+      "kind": "landmark",
+      "url": "https://www.trendelfindelmundo.com.ar/",
+      "sourceType": "operator's own site",
+      "address": "'Presidente Raul Ricardo Alfonsin 4800, Tierra del Fuego, CP 9410, Ushuaia'",
+      "operatingEvidence": "Publishes tariffs for 'OCTUBRE 2026 - MARZO 2027' (Turista adult $80.000). 'Es obligatorio presentarse en la Estación con 45 minutos de anticipación'; national park entry is not included and 'se adquiere por separado'.",
+      "hours": "1 September to 30 April: 'SALIDAS: 9:30, 12:00 Y 15:00 HS', station 8:30-17:15 (booking widget also shows 13:15)",
+      "confidence": "high"
+    },
+    {
+      "name": "Parque Nacional Tierra del Fuego",
+      "kind": "park",
+      "url": "https://www.argentina.gob.ar/parquesnacionales/tierradelfuego/tarifas",
+      "sourceType": "official public operator (Administración de Parques Nacionales)",
+      "address": "Park administration: 'San Martin Nº 1395, Ushuaia (9410), Tierra del Fuego' (https://www.argentina.gob.ar/parquesnacionales/tierradelfuego)",
+      "operatingEvidence": "Fee page: general fee '$ 40.000', 'Valores vigentes a partir del 1º de junio de 2026'; residents and students pay less; tickets sold online via ventaweb.apn.gob.ar.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Museo del Fin del Mundo",
+      "kind": "museum",
+      "url": "https://mfm.tierradelfuego.gob.ar/",
+      "sourceType": "official public operator (Government of Tierra del Fuego)",
+      "address": "Sede Fundacional, 'Maipú 173', Ushuaia",
+      "operatingEvidence": "Prices 'from October 2026' (foreign visitors $11.000); Noche de los Museos held on 14 November 2026; one ticket covers both buildings for 3 days; payment 'solamente con medios digitales'. Current exhibition 'AZUL MULTICOLOR, una ventana a las profundidades del mar' (no dates given).",
+      "hours": "Monday-Friday 10:00-19:00, Saturday 13:00-19:00, 'Domingos y feriados CERRADO'",
+      "confidence": "high"
+    },
+    {
+      "name": "Antigua Casa de Gobierno (Museo del Fin del Mundo)",
+      "kind": "museum",
+      "url": "https://mfm.tierradelfuego.gob.ar/",
+      "sourceType": "official public operator (Government of Tierra del Fuego)",
+      "address": "Annex at 'Maipú 465', Ushuaia",
+      "operatingEvidence": "Listed as the museum's second building; the same October 2026 ticket covers both buildings for 3 days.",
+      "hours": "Monday-Friday 10:00-19:00, Saturday 13:00-19:00, 'Domingos y feriados CERRADO' (museum-wide hours)",
+      "confidence": "high"
+    },
+    {
+      "name": "Estancia Harberton",
+      "kind": "landmark",
+      "url": "https://www.estanciaharberton.com/",
+      "sourceType": "operator's own site",
+      "address": "'Ruta J, Km 43', Tierra del Fuego, about 90 km from Ushuaia",
+      "operatingEvidence": "Homepage (© 2026): 'Estamos abiertos al público del 11 de Octubre a Marzo de 12 a 19 hs'; guided tours of the historic core and Museo Acatushún. The tariff page is still the 2025/2026 season one, so prices were not taken.",
+      "hours": "Homepage: 11 October to March, 12:00-19:00, closed Tuesdays (no year stated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Acawaia (Estancia Harberton)",
+      "kind": "meal",
+      "url": "https://www.estanciaharberton.com/es/actividades",
+      "sourceType": "operator's own site",
+      "address": "Estancia Harberton, 'Ruta J, Km 43', on the hill above the estancia",
+      "operatingEvidence": "Restaurant serving traditional dishes with produce from the estancia's organic garden, plus homemade cookies and scones; lunches by reservation only via info@estanciaharberton.com.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Canal Ushuaia",
+      "kind": "scenic",
+      "url": "https://canal.tur.ar/",
+      "sourceType": "operator's own site",
+      "address": "'Pje. Tomás Beban 1010, Ushuaia, Tierra del Fuego, Argentina (V9410)'",
+      "operatingEvidence": "Dated offers for 22/12/2026 (Parque Nacional con almuerzo AR$148.500; Lagos Off-Road AR$198.000); summer canoe trips to Isla Gable and the Isla Martillo penguin colony. Footer '© 2026 Canal Ushuaia'.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Rumbo Sur",
+      "kind": "scenic",
+      "url": "https://www.rumbosur.com.ar/",
+      "sourceType": "operator's own site",
+      "address": "'San Martín 350, Ushuaia, Tierra del Fuego'",
+      "operatingEvidence": "Current price list ('Tarifa por adulto desde'): Navegación Isla de Lobos (year-round, 3 hours) $130.000; penguin-colony navigations listed for 1 November to 31 March. Banner images uploaded 2026/11.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Piratour",
+      "kind": "scenic",
+      "url": "https://www.piratour.net/",
+      "sourceType": "operator's own site",
+      "address": "'Av Prefectura Naval 410, Ushuaia, Tierra del Fuego'",
+      "operatingEvidence": "Lists summer and winter tours, including an hour-long penguin walk with a specialist guide ('Únicos autorizados a caminar con pingüinos'). Estancia Harberton's site also names Piratour as the operator of its penguin-island trips. No dated content.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kaupé",
+      "kind": "meal",
+      "url": "https://www.kaupe.com.ar/",
+      "sourceType": "operator's own site",
+      "address": "'Roca 470, Ushuaia, Tierra del Fuego'",
+      "operatingEvidence": "Priced menu online (natural king crab $60.000, scallop ceviche $30.000, pisco sour $12.500) and bookings via kaupe.meitre.com.",
+      "hours": "Monday to Saturday, 18:30-23:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Chez Manu",
+      "kind": "meal",
+      "url": "https://www.chezmanu.com/",
+      "sourceType": "operator's own site",
+      "address": "'Av. Fernando Luis Martial 2135, Ushuaia, Tierra del Fuego'",
+      "operatingEvidence": "French-inspired cooking with Patagonian products; 'Reservar ahora' booking and reservas@chezmanu.com; 'Chez Manu informa' holiday-closure notice; footer 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Küar Resto & Bar",
+      "kind": "meal",
+      "url": "https://www.kuar.com.ar/",
+      "sourceType": "operator's own site",
+      "address": "'Perito Moreno 2232, Ushuaia', on the Beagle Channel",
+      "operatingEvidence": "Blog posts dated 13 November 2026; priced menu (king crab croquettes $60.000, merluza negra $70.000); bar with 'coctelería clásica y de autor' and Ushuaia craft beers.",
+      "hours": "'Abrimos de lunes a domingo'; chef's lunches Monday-Friday 12:00-15:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Ramos Generales",
+      "kind": "bakery",
+      "url": "https://www.ramosgeneralesush.com.ar/",
+      "sourceType": "operator's own site",
+      "address": "'MAIPÚ 749 | USHUAIA'",
+      "operatingEvidence": "'Poseemos nuestra propia panadería'; menu items such as Cordero al Oporto and takeaway draft beer; notice 'RESERVAS SUSPENDIDAS POR EL MOMENTO'. No dated content.",
+      "hours": "'de 09 a 24hs' (days not stated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tante Sara Pastelería & Café",
+      "kind": "bakery",
+      "url": "https://tantesara.com/nuestros-locales/",
+      "sourceType": "operator's own site",
+      "address": "'San Martín 175, Ushuaia'",
+      "operatingEvidence": "Listed branch with its own menu ('Ver la carta'); the site names medialunas, Rogel and Stollen; images uploaded 2026/05, footer © 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tante Sara Café & Bar",
+      "kind": "cafe",
+      "url": "https://tantesara.com/nuestros-locales/",
+      "sourceType": "operator's own site",
+      "address": "'San Martín 701, Ushuaia'",
+      "operatingEvidence": "Branch menu PDF titled 'TS_Menu_BAR_Oct26', created 8 October 2026 (menu text not machine-readable).",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Tante Sara del Canal",
+      "kind": "cafe",
+      "url": "https://tantesara.com/nuestros-locales/",
+      "sourceType": "operator's own site",
+      "address": "'De Los Ñires 2583, Ushuaia'",
+      "operatingEvidence": "Listed as a current branch, linked to the Pastelería & Café menu; footer © 2026.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Restaurant Reinamora (Los Cauquenes)",
+      "kind": "meal",
+      "url": "https://www.loscauquenes.com/es/restaurant-reinamora/",
+      "sourceType": "operator's own site",
+      "address": "Los Cauquenes Resort, 'De la Ermita 3462, Barrio Bahía Cauquén, 9410 Ushuaia'",
+      "operatingEvidence": "Current menu PDF labelled 'verano 2027', featuring centolla and merluza negra; reservations on (02901) 441300 ext. 515 or alimentosybebidas@loscauquenes.com.",
+      "hours": "Breakfast 7:00-10:30, lunch 13:00-15:00, dinner 19:00-23:00",
+      "confidence": "high"
+    },
+    {
+      "name": "Wine Bar Los Cauquenes",
+      "kind": "bar",
+      "url": "https://www.loscauquenes.com/es/wine-bar-los-cauquenes/",
+      "sourceType": "operator's own site",
+      "address": "Los Cauquenes Resort, 'De la Ermita 3462, Barrio Bahía Cauquén, 9410 Ushuaia'",
+      "operatingEvidence": "Menu file 'carta_wine_bar_-_verano_2027'; regional wines with a view of the Beagle Channel; WhatsApp bookings.",
+      "hours": "'Todos los días de 11 a 00 horas'",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurant Temaukel (Hotel del Glaciar)",
+      "kind": "meal",
+      "url": "https://www.hoteldelglaciar.com/gastronomia.php",
+      "sourceType": "operator's own site",
+      "address": "Hotel del Glaciar, 'Luis Fernando Del Martial 2355, Ushuaia, Tierra del Fuego, V9410'",
+      "operatingEvidence": "'abierto al público' by prior reservation only; dishes include centolla, cordero patagónico and merluza negra. The hotel homepage runs a 2026 offer valid 18/09 to 15/11/2026.",
+      "hours": "12:00-15:00 and 19:00-23:00, by prior reservation",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bar Kayen (Hotel del Glaciar)",
+      "kind": "bar",
+      "url": "https://www.hoteldelglaciar.com/gastronomia.php",
+      "sourceType": "operator's own site",
+      "address": "Hotel del Glaciar, 'Luis Fernando Del Martial 2355, Ushuaia, Tierra del Fuego, V9410'",
+      "operatingEvidence": "Bar with tapas room, a warm-drinks and pastry corner, and a bayside lounge serving wines, boutique beers and classic cocktails. Hotel homepage shows a 2026 offer.",
+      "hours": "'Abierto de 10AM a 11.30PM'",
+      "confidence": "medium"
+    },
+    {
+      "name": "Prana (Hotel Albatros)",
+      "kind": "meal",
+      "url": "https://www.albatroshotel.com.ar/",
+      "sourceType": "operator's own site",
+      "address": "'Av. Maipú 505 – Ushuaia- Argentina', facing the tourist port (https://www.albatroshotel.com.ar/contacto)",
+      "operatingEvidence": "Restaurant page describes 'espacios amplios y luminosos frente al Canal Beagle' for breakfast, lunch, afternoon snacks and dinner; homepage lists service times. No dated content; public access not stated.",
+      "hours": "Homepage: Desayuno 6:30-10:00, Almuerzo 12:00-15:00, Cena 20:00-23:00",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Kalma Resto",
+      "reason": "Fetch refused: HTTP 429 Too Many Requests (Retry-After 3600); not bypassed. Not evidence of closure.",
+      "url": "https://www.kalmaresto.com.ar/"
+    },
+    {
+      "name": "Museo Acatushún (own website)",
+      "reason": "acatushun.com now serves unrelated promotional content, not the museum; the museum is covered only as a tour within Estancia Harberton.",
+      "url": "https://www.acatushun.com/"
+    },
+    {
+      "name": "Cerro Castor",
+      "reason": "Ski resort; official site shows no December or summer operation, only a 2027 season-pass presale.",
+      "url": "https://www.cerrocastor.com/"
+    },
+    {
+      "name": "Casa de Té Manacatush (Estancia Harberton)",
+      "reason": "Only described on the 2025/2026 season tariff page; no current evidence.",
+      "url": "https://www.estanciaharberton.com/es/tarifas"
+    },
+    {
+      "name": "Museo Yámana",
+      "reason": "No official website found; could not verify address or operation.",
+      "url": ""
+    },
+    {
+      "name": "La Cravia and Lobby Bar (Arakur)",
+      "reason": "Address published but no hours, dated content or current booking evidence on the official site.",
+      "url": "https://www.arakur.com/c/gastronomia"
+    },
+    {
+      "name": "Del Bosque Restó (Del Bosque Apart Hotel)",
+      "reason": "Address published but no hours or current operating evidence.",
+      "url": "https://delbosqueaparthotel.com.ar/"
+    },
+    {
+      "name": "Cumbres del Martial (casa de té / Beer Point)",
+      "reason": "Venues mentioned only in guest reviews, not described on the official site.",
+      "url": "https://www.cumbresdelmartial.com.ar/"
+    },
+    {
+      "name": "Las Hayas (Le Martial, Jauke Bar)",
+      "reason": "No street address on the official site; www.lashayas.com returned no readable content.",
+      "url": "https://www.lashayas.com.ar/"
+    },
+    {
+      "name": "Los Acebos (Corteza Restó, Kren Bar)",
+      "reason": "No street address, hours or dated content on the official site.",
+      "url": "https://losacebos.com.ar/gastronomia/"
+    },
+    {
+      "name": "Refugio Patagonia Ushuaia",
+      "reason": "Brewer's locator gives 'Av. Maipú 337' but no hours, menu or other current operating evidence.",
+      "url": "https://www.cervezapatagonia.com.ar/refugios"
+    },
+    {
+      "name": "Tierra Mayor",
+      "reason": "No address on the official site and no summer opening dates; only 'Invierno 2026'.",
+      "url": "https://www.tierramayor.com.ar/"
+    },
+    {
+      "name": "Catamaranes Canoero",
+      "reason": "Fetch failed: DNS error (EAI_AGAIN). Not evidence of closure.",
+      "url": "https://www.catamaranescanoero.com.ar/"
+    },
+    {
+      "name": "Tolkeyen",
+      "reason": "Fetch failed: domain not found (guessed URL); no official site confirmed.",
+      "url": "https://www.tolkeyenushuaia.com/"
+    },
+    {
+      "name": "Cervecería Beagle",
+      "reason": "Fetch failed: domain not found (guessed URL); no official site confirmed.",
+      "url": "https://www.cerveceriabeagle.com.ar/"
+    },
+    {
+      "name": "Laguna Negra",
+      "reason": "Official site shows no Ushuaia store address, hours or content.",
+      "url": "https://www.lagunanegra.com.ar/"
+    },
+    {
+      "name": "Bodegón Fueguino",
+      "reason": "No official website found.",
+      "url": ""
+    },
+    {
+      "name": "Bar Ideal",
+      "reason": "No official website found.",
+      "url": ""
+    },
+    {
+      "name": "El Viejo Marino",
+      "reason": "No official website found (guessed domain does not resolve).",
+      "url": "https://www.elviejomarino.com.ar/"
+    },
+    {
+      "name": "Casa Beban",
+      "reason": "No official municipal page found; only tourism-board listings.",
+      "url": ""
+    },
+    {
+      "name": "Cilene del Faro",
+      "reason": "Hotel only; its site says it has no restaurant, so it fits no category.",
+      "url": "https://www.cilenedelfaro.com/"
+    },
+    {
+      "name": "A scenic viewpoint near Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A landscape experience shaped by the weather",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy outdoor walk near Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local village or cultural stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible day outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional meal near Your main base in Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge, village, or trailhead dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Argentina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A simple lunch between outdoor stops",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A warm drink after a day outside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A meal with a view of the landscape",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short trail or viewpoint near Your main base in Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Low-cost time outdoors near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A picnic or simple local meal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public lookout or scenic drive",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure nature day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private guide for A scenic viewpoint near Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A comfortable stay near Your main base in Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between outdoor highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge or scenic stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first outdoor stop near Your main base in Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly nature outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A wildlife or landscape experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early outdoor start near Your main base in Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet scenic break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal after the day's main outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Argentina",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A scenic viewpoint near Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A scenic viewpoint near Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A scenic viewpoint near Ushuaia and A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Argentina near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A scenic viewpoint near Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Ushuaia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Museo Marítimo y del Presidio de Ushuaia",
+        "Parque Nacional Tierra del Fuego",
+        "Tren del Fin del Mundo",
+        "Estancia Harberton"
+      ],
+      "bestFirstTimers": [
+        "Museo Marítimo y del Presidio de Ushuaia",
+        "Tren del Fin del Mundo",
+        "Museo del Fin del Mundo",
+        "Canal Ushuaia"
+      ],
+      "bestRestaurants": [
+        "Kaupé",
+        "Chez Manu",
+        "Küar Resto & Bar",
+        "Restaurant Reinamora (Los Cauquenes)"
+      ],
+      "bestBudget": [
+        "Museo del Fin del Mundo",
+        "Antigua Casa de Gobierno (Museo del Fin del Mundo)",
+        "Parque Nacional Tierra del Fuego",
+        "Tante Sara Pastelería & Café"
+      ],
+      "bestLuxury": [
+        "Restaurant Reinamora (Los Cauquenes)",
+        "Wine Bar Los Cauquenes",
+        "Restaurant Temaukel (Hotel del Glaciar)",
+        "Kaupé"
+      ],
+      "bestCouples": [
+        "Wine Bar Los Cauquenes",
+        "Chez Manu",
+        "Bar Kayen (Hotel del Glaciar)",
+        "Kaupé"
+      ],
+      "bestKids": [
+        "Museo Marítimo y del Presidio de Ushuaia",
+        "Tren del Fin del Mundo",
+        "Museo del Fin del Mundo",
+        "Piratour"
+      ],
+      "bestSolo": [
+        "Museo del Fin del Mundo",
+        "Parque Nacional Tierra del Fuego",
+        "Rumbo Sur",
+        "Tante Sara Café & Bar"
+      ],
+      "bestUnique": [
+        "Piratour",
+        "Estancia Harberton",
+        "Canal Ushuaia",
+        "Antigua Casa de Gobierno (Museo del Fin del Mundo)"
+      ],
+      "bestBreakfast": [
+        "Restaurant Reinamora (Los Cauquenes)",
+        "Prana (Hotel Albatros)",
+        "Tante Sara Pastelería & Café",
+        "Ramos Generales"
+      ],
+      "bestLunch": [
+        "Acawaia (Estancia Harberton)",
+        "Küar Resto & Bar",
+        "Ramos Generales",
+        "Restaurant Temaukel (Hotel del Glaciar)"
+      ],
+      "bestDinner": [
+        "Kaupé",
+        "Chez Manu",
+        "Restaurant Temaukel (Hotel del Glaciar)",
+        "Restaurant Reinamora (Los Cauquenes)"
+      ],
+      "bestCocktails": [
+        "Küar Resto & Bar",
+        "Bar Kayen (Hotel del Glaciar)",
+        "Wine Bar Los Cauquenes"
+      ],
+      "bestBakeries": [
+        "Tante Sara Pastelería & Café",
+        "Ramos Generales",
+        "Tante Sara del Canal"
+      ],
+      "bestCoffee": [
+        "Tante Sara Café & Bar",
+        "Tante Sara Pastelería & Café",
+        "Tante Sara del Canal",
+        "Bar Kayen (Hotel del Glaciar)"
+      ]
+    },
+    "queries": {
+      "Museo Marítimo y del Presidio de Ushuaia": "Museo Marítimo y del Presidio de Ushuaia Yaganes y Gobernador Paz Ushuaia",
+      "Tren del Fin del Mundo": "Tren del Fin del Mundo Presidente Raúl Ricardo Alfonsín 4800 Ushuaia",
+      "Parque Nacional Tierra del Fuego": "Parque Nacional Tierra del Fuego San Martín 1395 Ushuaia",
+      "Museo del Fin del Mundo": "Museo del Fin del Mundo Maipú 173 Ushuaia",
+      "Antigua Casa de Gobierno (Museo del Fin del Mundo)": "Antigua Casa de Gobierno Maipú 465 Ushuaia",
+      "Estancia Harberton": "Estancia Harberton Ruta J Km 43 Tierra del Fuego",
+      "Acawaia (Estancia Harberton)": "Acawaia Estancia Harberton Ruta J Km 43 Tierra del Fuego",
+      "Canal Ushuaia": "Canal Ushuaia Pasaje Tomás Beban 1010 Ushuaia",
+      "Rumbo Sur": "Rumbo Sur San Martín 350 Ushuaia",
+      "Piratour": "Piratour Av. Prefectura Naval 410 Ushuaia",
+      "Kaupé": "Kaupé Roca 470 Ushuaia",
+      "Chez Manu": "Chez Manu Av. Fernando Luis Martial 2135 Ushuaia",
+      "Küar Resto & Bar": "Küar Resto & Bar Perito Moreno 2232 Ushuaia",
+      "Ramos Generales": "Ramos Generales Maipú 749 Ushuaia",
+      "Tante Sara Pastelería & Café": "Tante Sara Pastelería & Café San Martín 175 Ushuaia",
+      "Tante Sara Café & Bar": "Tante Sara Café & Bar San Martín 701 Ushuaia",
+      "Tante Sara del Canal": "Tante Sara del Canal De Los Ñires 2583 Ushuaia",
+      "Restaurant Reinamora (Los Cauquenes)": "Restaurant Reinamora Los Cauquenes De la Ermita 3462 Ushuaia",
+      "Wine Bar Los Cauquenes": "Wine Bar Los Cauquenes De la Ermita 3462 Ushuaia",
+      "Restaurant Temaukel (Hotel del Glaciar)": "Restaurant Temaukel Hotel del Glaciar Luis Fernando Martial 2355 Ushuaia",
+      "Bar Kayen (Hotel del Glaciar)": "Bar Kayen Hotel del Glaciar Luis Fernando Martial 2355 Ushuaia",
+      "Prana (Hotel Albatros)": "Prana Hotel Albatros Av. Maipú 505 Ushuaia"
+    },
+    "summary": "Prison and maritime museums, the national park railway, Beagle Channel boat and penguin operators, and seafood dinners, bakeries and bay-view bars, checked against their own websites.",
+    "highlights": [
+      "Museo Marítimo y del Presidio de Ushuaia",
+      "Tren del Fin del Mundo",
+      "Parque Nacional Tierra del Fuego",
+      "Estancia Harberton"
+    ],
+    "tip": "Museo del Fin del Mundo is closed on Sundays and holidays and Estancia Harberton on Tuesdays, so give those days to the Museo Marítimo y del Presidio de Ushuaia, which opens daily from 10:00 to 20:00.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Sundays and Tuesdays",
+        "copy": "Museo del Fin del Mundo is closed on Sundays and holidays, and Estancia Harberton is closed on Tuesdays. Kaupé serves dinner Monday to Saturday only, while the Museo Marítimo y del Presidio de Ushuaia opens daily."
+      },
+      {
+        "label": "Tickets",
+        "value": "Park entry is separate",
+        "copy": "The Tren del Fin del Mundo asks you to check in 45 minutes before departure, and its fare does not include park entry, which is required to board. Parque Nacional Tierra del Fuego's general fee is $40,000, sold online."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve the hotel tables",
+        "copy": "Temaukel at Hotel del Glaciar is open to the public by prior reservation only, and Acawaia at Estancia Harberton takes lunch bookings by email only. Ramos Generales has suspended reservations, so arrive without one."
+      },
+      {
+        "label": "Museum rules",
+        "value": "Multi-day tickets",
+        "copy": "The Museo Marítimo y del Presidio de Ushuaia sells tickets only at the museum, valid for two consecutive days, with free entry for under-12s with an adult. The Museo del Fin del Mundo takes digital payment only, and one ticket covers both its buildings for three days."
+      }
+    ],
+    "dek": "Book the train and park entry separately, reserve hotel dinners ahead, and keep the museum closing days in mind.",
+    "intro": [
+      "Ushuaia rewards you for planning around a few fixed points. The Museo Marítimo y del Presidio de Ushuaia, in the old prison at Yaganes and Gobernador Paz, opens daily from 10:00 to 20:00 with last admission at 19:30, and its ticket is valid for two consecutive days and sold only at the museum. In the centre, the Museo del Fin del Mundo spreads across Maipú 173 and the Antigua Casa de Gobierno at Maipú 465; one ticket covers both buildings for three days, payment is digital only, and both are closed on Sundays and holidays.",
+      "West of town, the Tren del Fin del Mundo leaves from its station at Presidente Raúl Ricardo Alfonsín 4800 and runs into Parque Nacional Tierra del Fuego. The railway recommends buying tickets in advance and asks you to check in 45 minutes before departure. Park entry is not included in the fare, yet you need it to board. The national parks administration lists a general park fee of $40,000, sold online, with lower rates for Argentine residents, provincial residents and students.",
+      "On the Beagle Channel, Canal Ushuaia, at Pasaje Tomás Beban 1010, offers canoe trips to Isla Gable and the Isla Martillo penguin colony, plus a Lagos Off-Road 4x4 day to Lakes Escondido and Fagnano. Piratour, at Av. Prefectura Naval 410, describes itself as the only operator authorised to walk with penguins, on an hour-long walk with a specialist guide. Rumbo Sur, at San Martín 350, runs Isla de Lobos trips all year. Estancia Harberton, about 90 km away on Ruta J, offers guided tours of its historic core and Museo Acatushún and is closed on Tuesdays.",
+      "For dinner, Kaupé at Roca 470 serves seafood such as king crab from 18:30 to 23:00, Monday to Saturday, and takes bookings online. Küar, on the channel at Perito Moreno 2232, opens every day, serves chef's lunches on weekdays from 12:00 to 15:00 and pours classic and signature cocktails. Temaukel at Hotel del Glaciar is open to the public by reservation, and the wine bar at Los Cauquenes looks out over the Beagle Channel. For a slower morning, try Tante Sara's pastry shop at San Martín 175 or Ramos Generales at Maipú 749, which bakes its own bread."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start at the Museo Marítimo y del Presidio de Ushuaia, open daily from 10:00 to 20:00, then ride the Tren del Fin del Mundo into Parque Nacional Tierra del Fuego."
+      ],
+      [
+        "A slower morning",
+        "Take pastries at Tante Sara Pastelería & Café on San Martín, then walk to the Museo del Fin del Mundo, which opens at 10:00 on weekdays and is closed on Sundays and holidays."
+      ],
+      [
+        "Before booking",
+        "Buy park entry separately from your train ticket, reserve Temaukel ahead, and remember that Estancia Harberton is closed on Tuesdays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Kalma Resto's site refused automated reading (HTTP 429), and Catamaranes Canoero's domain did not resolve, so neither was checked. Opening hours were not published for Parque Nacional Tierra del Fuego, Chez Manu, Acawaia, the Tante Sara branches, Canal Ushuaia, Rumbo Sur or Piratour. Estancia Harberton's season and hours come from its undated homepage, as its tariff page still shows the 2025/2026 season. Ramos Generales' hours give no days, and Prana's hours appear only on the Albatros homepage, which doesn't say whether non-guests are served. Tante Sara Café & Bar's October 2026 menu PDF could not be read as text. Piratour and Ramos Generales show no dated content. The tour operators publish prices but no departure times.",
+  "injectionLikeText": []
+}

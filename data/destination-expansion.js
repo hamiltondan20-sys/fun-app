@@ -26446,4 +26446,107 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 25 distinct recommendations in this guide were checked against their operators' own websites on December 20, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Ushuaia, Argentina: source review of 2026-12-21 (docs/content-research/ushuaia-2026-12-21.md).
+  {
+    const cityKey = "Ushuaia, Argentina";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Museo Marítimo y del Presidio de Ushuaia","Parque Nacional Tierra del Fuego","Tren del Fin del Mundo","Estancia Harberton"],
+      bestFirstTimers: ["Museo Marítimo y del Presidio de Ushuaia","Tren del Fin del Mundo","Museo del Fin del Mundo","Canal Ushuaia"],
+      bestRestaurants: ["Kaupé","Chez Manu","Küar Resto & Bar","Restaurant Reinamora (Los Cauquenes)"],
+      bestBudget: ["Museo del Fin del Mundo","Antigua Casa de Gobierno (Museo del Fin del Mundo)","Parque Nacional Tierra del Fuego","Tante Sara Pastelería & Café"],
+      bestLuxury: ["Restaurant Reinamora (Los Cauquenes)","Wine Bar Los Cauquenes","Restaurant Temaukel (Hotel del Glaciar)","Kaupé"],
+      bestCouples: ["Wine Bar Los Cauquenes","Chez Manu","Bar Kayen (Hotel del Glaciar)","Kaupé"],
+      bestKids: ["Museo Marítimo y del Presidio de Ushuaia","Tren del Fin del Mundo","Museo del Fin del Mundo","Piratour"],
+      bestSolo: ["Museo del Fin del Mundo","Parque Nacional Tierra del Fuego","Rumbo Sur","Tante Sara Café & Bar"],
+      bestUnique: ["Piratour","Estancia Harberton","Canal Ushuaia","Antigua Casa de Gobierno (Museo del Fin del Mundo)"],
+      bestBreakfast: ["Restaurant Reinamora (Los Cauquenes)","Prana (Hotel Albatros)","Tante Sara Pastelería & Café","Ramos Generales"],
+      bestLunch: ["Acawaia (Estancia Harberton)","Küar Resto & Bar","Ramos Generales","Restaurant Temaukel (Hotel del Glaciar)"],
+      bestDinner: ["Kaupé","Chez Manu","Restaurant Temaukel (Hotel del Glaciar)","Restaurant Reinamora (Los Cauquenes)"],
+      bestCocktails: ["Küar Resto & Bar","Bar Kayen (Hotel del Glaciar)","Wine Bar Los Cauquenes"],
+      bestBakeries: ["Tante Sara Pastelería & Café","Ramos Generales","Tante Sara del Canal"],
+      bestCoffee: ["Tante Sara Café & Bar","Tante Sara Pastelería & Café","Tante Sara del Canal","Bar Kayen (Hotel del Glaciar)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Museo Marítimo y del Presidio de Ushuaia": "Museo Marítimo y del Presidio de Ushuaia Yaganes y Gobernador Paz Ushuaia",
+      "Parque Nacional Tierra del Fuego": "Parque Nacional Tierra del Fuego San Martín 1395 Ushuaia",
+      "Tren del Fin del Mundo": "Tren del Fin del Mundo Presidente Raúl Ricardo Alfonsín 4800 Ushuaia",
+      "Estancia Harberton": "Estancia Harberton Ruta J Km 43 Tierra del Fuego",
+      "Museo del Fin del Mundo": "Museo del Fin del Mundo Maipú 173 Ushuaia",
+      "Canal Ushuaia": "Canal Ushuaia Pasaje Tomás Beban 1010 Ushuaia",
+      "Kaupé": "Kaupé Roca 470 Ushuaia",
+      "Chez Manu": "Chez Manu Av. Fernando Luis Martial 2135 Ushuaia",
+      "Küar Resto & Bar": "Küar Resto & Bar Perito Moreno 2232 Ushuaia",
+      "Restaurant Reinamora (Los Cauquenes)": "Restaurant Reinamora Los Cauquenes De la Ermita 3462 Ushuaia",
+      "Antigua Casa de Gobierno (Museo del Fin del Mundo)": "Antigua Casa de Gobierno Maipú 465 Ushuaia",
+      "Tante Sara Pastelería & Café": "Tante Sara Pastelería & Café San Martín 175 Ushuaia",
+      "Wine Bar Los Cauquenes": "Wine Bar Los Cauquenes De la Ermita 3462 Ushuaia",
+      "Restaurant Temaukel (Hotel del Glaciar)": "Restaurant Temaukel Hotel del Glaciar Luis Fernando Martial 2355 Ushuaia",
+      "Bar Kayen (Hotel del Glaciar)": "Bar Kayen Hotel del Glaciar Luis Fernando Martial 2355 Ushuaia",
+      "Piratour": "Piratour Av. Prefectura Naval 410 Ushuaia",
+      "Rumbo Sur": "Rumbo Sur San Martín 350 Ushuaia",
+      "Tante Sara Café & Bar": "Tante Sara Café & Bar San Martín 701 Ushuaia",
+      "Prana (Hotel Albatros)": "Prana Hotel Albatros Av. Maipú 505 Ushuaia",
+      "Ramos Generales": "Ramos Generales Maipú 749 Ushuaia",
+      "Acawaia (Estancia Harberton)": "Acawaia Estancia Harberton Ruta J Km 43 Tierra del Fuego",
+      "Tante Sara del Canal": "Tante Sara del Canal De Los Ñires 2583 Ushuaia"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Ushuaia" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Prison and maritime museums, the national park railway, Beagle Channel boat and penguin operators, and seafood dinners, bakeries and bay-view bars, checked against their own websites.";
+    cityGuide.highlights = ["Museo Marítimo y del Presidio de Ushuaia","Tren del Fin del Mundo","Parque Nacional Tierra del Fuego","Estancia Harberton"];
+    cityGuide.tip = "Museo del Fin del Mundo is closed on Sundays and holidays and Estancia Harberton on Tuesdays, so give those days to the Museo Marítimo y del Presidio de Ushuaia, which opens daily from 10:00 to 20:00.";
+    data.destinationFacts[cityKey] = "Museo del Fin del Mundo is closed on Sundays and holidays and Estancia Harberton on Tuesdays, so give those days to the Museo Marítimo y del Presidio de Ushuaia, which opens daily from 10:00 to 20:00.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Prison and maritime museums, the national park railway, Beagle Channel boat and penguin operators, and seafood dinners, bakeries and bay-view bars, checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Sundays and Tuesdays",
+        "copy": "Museo del Fin del Mundo is closed on Sundays and holidays, and Estancia Harberton is closed on Tuesdays. Kaupé serves dinner Monday to Saturday only, while the Museo Marítimo y del Presidio de Ushuaia opens daily."
+      },
+      {
+        "label": "Tickets",
+        "value": "Park entry is separate",
+        "copy": "The Tren del Fin del Mundo asks you to check in 45 minutes before departure, and its fare does not include park entry, which is required to board. Parque Nacional Tierra del Fuego's general fee is $40,000, sold online."
+      },
+      {
+        "label": "Booking",
+        "value": "Reserve the hotel tables",
+        "copy": "Temaukel at Hotel del Glaciar is open to the public by prior reservation only, and Acawaia at Estancia Harberton takes lunch bookings by email only. Ramos Generales has suspended reservations, so arrive without one."
+      },
+      {
+        "label": "Museum rules",
+        "value": "Multi-day tickets",
+        "copy": "The Museo Marítimo y del Presidio de Ushuaia sells tickets only at the museum, valid for two consecutive days, with free entry for under-12s with an adult. The Museo del Fin del Mundo takes digital payment only, and one ticket covers both its buildings for three days."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book the train and park entry separately, reserve hotel dinners ahead, and keep the museum closing days in mind.",
+      intro: [
+        "Ushuaia rewards you for planning around a few fixed points. The Museo Marítimo y del Presidio de Ushuaia, in the old prison at Yaganes and Gobernador Paz, opens daily from 10:00 to 20:00 with last admission at 19:30, and its ticket is valid for two consecutive days and sold only at the museum. In the centre, the Museo del Fin del Mundo spreads across Maipú 173 and the Antigua Casa de Gobierno at Maipú 465; one ticket covers both buildings for three days, payment is digital only, and both are closed on Sundays and holidays.",
+        "West of town, the Tren del Fin del Mundo leaves from its station at Presidente Raúl Ricardo Alfonsín 4800 and runs into Parque Nacional Tierra del Fuego. The railway recommends buying tickets in advance and asks you to check in 45 minutes before departure. Park entry is not included in the fare, yet you need it to board. The national parks administration lists a general park fee of $40,000, sold online, with lower rates for Argentine residents, provincial residents and students.",
+        "On the Beagle Channel, Canal Ushuaia, at Pasaje Tomás Beban 1010, offers canoe trips to Isla Gable and the Isla Martillo penguin colony, plus a Lagos Off-Road 4x4 day to Lakes Escondido and Fagnano. Piratour, at Av. Prefectura Naval 410, describes itself as the only operator authorised to walk with penguins, on an hour-long walk with a specialist guide. Rumbo Sur, at San Martín 350, runs Isla de Lobos trips all year. Estancia Harberton, about 90 km away on Ruta J, offers guided tours of its historic core and Museo Acatushún and is closed on Tuesdays.",
+        "For dinner, Kaupé at Roca 470 serves seafood such as king crab from 18:30 to 23:00, Monday to Saturday, and takes bookings online. Küar, on the channel at Perito Moreno 2232, opens every day, serves chef's lunches on weekdays from 12:00 to 15:00 and pours classic and signature cocktails. Temaukel at Hotel del Glaciar is open to the public by reservation, and the wine bar at Los Cauquenes looks out over the Beagle Channel. For a slower morning, try Tante Sara's pastry shop at San Martín 175 or Ramos Generales at Maipú 749, which bakes its own bread."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Museo Marítimo y del Presidio de Ushuaia, open daily from 10:00 to 20:00, then ride the Tren del Fin del Mundo into Parque Nacional Tierra del Fuego."
+        ],
+        [
+          "A slower morning",
+          "Take pastries at Tante Sara Pastelería & Café on San Martín, then walk to the Museo del Fin del Mundo, which opens at 10:00 on weekdays and is closed on Sundays and holidays."
+        ],
+        [
+          "Before booking",
+          "Buy park entry separately from your train ticket, reserve Temaukel ahead, and remember that Estancia Harberton is closed on Tuesdays."
+        ]
+      ],
+      trust: "All 22 distinct recommendations in this guide were checked against their operators' own websites on December 21, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
