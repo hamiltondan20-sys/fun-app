@@ -26029,4 +26029,104 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 16 distinct recommendations in this guide were checked against their operators' own websites on December 18, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Rhodes, Greece: source review of 2026-12-19 (docs/content-research/rhodes-2026-12-19.md).
+  {
+    const cityKey = "Rhodes, Greece";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Palace of the Grand Master","Archaeological Museum of Rhodes","Acropolis of Rhodes","Ancient Ialysos (Filerimos)"],
+      bestFirstTimers: ["Palace of the Grand Master","Archaeological Museum of Rhodes","Rhodes Aquarium","Dodekanisos Seaways (Kolona port)"],
+      bestRestaurants: ["Restaurant Wonder","Rodon Place (Grande Albergo delle Rose)","La Rosa (Grande Albergo delle Rose)","La Brasserie (Rodos Park)"],
+      bestBudget: ["Acropolis of Rhodes","Decorative Arts Collection","Coffee Island (Ethnikis Antistaseos)","Savoidakis (Konstantinou Palaiologou)"],
+      bestLuxury: ["Rodon Place (Grande Albergo delle Rose)","Grand View (Casino Rodos)","Galaxy Roof Lounge Bar (Rodos Park)"],
+      bestCouples: ["Galaxy Roof Lounge Bar (Rodos Park)","Restaurant Wonder","Ancient Ialysos (Filerimos)","La Rosa (Grande Albergo delle Rose)"],
+      bestKids: ["Rhodes Aquarium","Acropolis of Rhodes","Jewish Museum of Rhodes","Dodekanisos Seaways (Kolona port)"],
+      bestSolo: ["Museum of Modern Greek Art","Jewish Museum of Rhodes","Coffee Island (Ethnarchou Makariou)","Decorative Arts Collection"],
+      bestUnique: ["Jewish Museum of Rhodes","Museum of Modern Greek Art","Decorative Arts Collection","Ancient Ialysos (Filerimos)"],
+      bestBreakfast: ["Aqua Seaside Café (Grande Albergo delle Rose)","Savoidakis (Konstantinou Palaiologou)","Coffee Island (Ethnikis Antistaseos)"],
+      bestLunch: ["Aqua Seaside Café (Grande Albergo delle Rose)","Savoidakis (Konstantinou Palaiologou)"],
+      bestDinner: ["Restaurant Wonder","Rodon Place (Grande Albergo delle Rose)","La Rosa (Grande Albergo delle Rose)","La Brasserie (Rodos Park)"],
+      bestCocktails: ["Grand View (Casino Rodos)","Galaxy Roof Lounge Bar (Rodos Park)"],
+      bestBakeries: ["Savoidakis (Konstantinou Palaiologou)"],
+      bestCoffee: ["Coffee Island (Ethnikis Antistaseos)","Coffee Island (Ethnarchou Makariou)","Aqua Seaside Café (Grande Albergo delle Rose)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Palace of the Grand Master": "Palace of the Grand Master Ippoton Street Rhodes",
+      "Archaeological Museum of Rhodes": "Archaeological Museum of Rhodes Great Alexander Square Rhodes",
+      "Acropolis of Rhodes": "Acropolis of Rhodes 68 Diagoridon Street Rhodes",
+      "Ancient Ialysos (Filerimos)": "Ancient Ialysos Filerimos Hill Ialysos Rhodes",
+      "Rhodes Aquarium": "Rhodes Aquarium Aquarium Square Rhodes",
+      "Dodekanisos Seaways (Kolona port)": "Dodekanisos Seaways Thalassini Pili Kolona port Rhodes",
+      "Restaurant Wonder": "Restaurant Wonder 16-18 Eleftheriou Venizelou Rhodes",
+      "Rodon Place (Grande Albergo delle Rose)": "Grande Albergo delle Rose 4 Georgiou Papanikolaou Rhodes",
+      "La Rosa (Grande Albergo delle Rose)": "Grande Albergo delle Rose 4 Georgiou Papanikolaou Rhodes",
+      "La Brasserie (Rodos Park)": "Rodos Park Suites 12 Riga Fereou Rhodes",
+      "Decorative Arts Collection": "Decorative Arts Collection Argyrokastrou Square Rhodes",
+      "Coffee Island (Ethnikis Antistaseos)": "Coffee Island 39 Ethnikis Antistaseos Rhodes",
+      "Savoidakis (Konstantinou Palaiologou)": "Savoidakis 91-93 Konstantinou Palaiologou Rhodes",
+      "Grand View (Casino Rodos)": "Casino Rodos 4 Georgiou Papanikolaou Rhodes",
+      "Galaxy Roof Lounge Bar (Rodos Park)": "Rodos Park Suites 12 Riga Fereou Rhodes",
+      "Jewish Museum of Rhodes": "Jewish Museum of Rhodes Dossiadou and Simiou Streets Rhodes",
+      "Museum of Modern Greek Art": "Museum of Modern Greek Art 12 Gavriil Charitou Square Rhodes",
+      "Coffee Island (Ethnarchou Makariou)": "Coffee Island 28 Ethnarchou Makariou Rhodes",
+      "Aqua Seaside Café (Grande Albergo delle Rose)": "Grande Albergo delle Rose 4 Georgiou Papanikolaou Rhodes"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Rhodes" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Knights-era palace, museums and ancient acropolis sites in Rhodes town, with coffee, bakery, dinner and cocktail stops checked against their own websites.";
+    cityGuide.highlights = ["Palace of the Grand Master","Archaeological Museum of Rhodes","Acropolis of Rhodes","Rhodes Aquarium"];
+    cityGuide.tip = "From 1 November to 31 March, keep Tuesday for the Rhodes Aquarium or the Museum of Modern Greek Art, because the Palace of the Grand Master, the Archaeological Museum of Rhodes, Ancient Ialysos and the Decorative Arts Collection are all closed that day.";
+    data.destinationFacts[cityKey] = "From 1 November to 31 March, keep Tuesday for the Rhodes Aquarium or the Museum of Modern Greek Art, because the Palace of the Grand Master, the Archaeological Museum of Rhodes, Ancient Ialysos and the Decorative Arts Collection are all closed that day.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Knights-era palace, museums and ancient acropolis sites in Rhodes town, with coffee, bakery, dinner and cocktail stops checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Tuesdays, 1 November to 31 March",
+        "copy": "From 1 November to 31 March the Palace of the Grand Master, the Archaeological Museum of Rhodes and Ancient Ialysos close on Tuesdays, and the Decorative Arts Collection closes every Tuesday all year. The Museum of Modern Greek Art closes on Sundays and Mondays, while the Rhodes Aquarium opens daily except 1 January, Orthodox Easter Sunday and 25 December."
+      },
+      {
+        "label": "Tickets",
+        "value": "€20 palace, €10 museum",
+        "copy": "The Palace of the Grand Master costs €20 and the Archaeological Museum of Rhodes €10, with free entry on the first and third Sunday of each month from 1 November to 31 March. The Acropolis of Rhodes is free, and the Jewish Museum of Rhodes charges €6 with under-12s free."
+      },
+      {
+        "label": "Booking",
+        "value": "Book or phone ahead",
+        "copy": "Restaurant Wonder has an online table-booking link, and the Grande Albergo delle Rose asks you to phone +30 22410 57700 for La Rosa and Rodon Place hours. The Jewish Museum of Rhodes asks groups to contact its office at least 24 hours ahead."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags, age, last entry",
+        "copy": "The Jewish Museum of Rhodes does not allow suitcases or large bags, and Casino Rodos, home of the Grand View cocktail bar, shows a 21+ notice. Ministry of Culture sites such as the Palace of the Grand Master stop admitting visitors 20 minutes before closing."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "See the Ministry of Culture sites early in the day, and avoid Tuesdays between 1 November and 31 March, when most of them are shut.",
+      intro: [
+        "Much of Rhodes town's medieval core is run by the Ministry of Culture, and its winter timetable shapes the day. From 1 November to 31 March, the Palace of the Grand Master on Ippoton Street and the Archaeological Museum of Rhodes on Great Alexander Square open 08:30–15:30 and close on Tuesdays, with last admission 20 minutes before closing. Ministry sites also offer free entry on the first and third Sunday of each month in that period. The Decorative Arts Collection on Argyrokastrou Square keeps 08:30–15:30 all year and closes every Tuesday.",
+        "Beyond the walls, the Acropolis of Rhodes on Diagoridon Street is free to enter, though its official page gives no winter hours, so check before you walk up. Ancient Ialysos on Filerimos Hill, about 20 minutes by car from the city, follows the palace's winter pattern: 08:30–15:30, closed on Tuesdays. At the northern tip of town, the Rhodes Aquarium on Aquarium Square opens daily, 09:00–16:00 from 1 November to 31 March and 09:00–20:00 from 1 April to 31 October, closing only on 1 January, Orthodox Easter Sunday and 25 December.",
+        "For quieter culture, the Jewish Museum of Rhodes at Dossiadou and Simiou Streets is run by the Jewish Community of Rhodes alongside the Kahal Shalom synagogue. From November to March its page lists Monday to Friday, 10:00–15:00; admission is €6, children under 12 go free, and suitcases and large bags are not allowed. The municipal Museum of Modern Greek Art at 12 Gavriil Charitou Square opens Tuesday to Saturday, 10:00–21:00.",
+        "For food and drink, Restaurant Wonder at 16-18 Eleftheriou Venizelou lists Friday and Saturday dinner, 19:00–23:00, and takes online bookings. At the Grande Albergo delle Rose on Georgiou Papanikolaou, Rodon Place serves Italian and Mediterranean food only in the winter months, and the hotel asks you to phone for its hours and La Rosa's; Casino Rodos, at the same address, shows a 21+ notice. Coffee Island on Ethnikis Antistaseos opens 06:00–21:00, and Dodekanisos Seaways sells island ferry tickets at Kolona port, 08:00–21:00."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with the Palace of the Grand Master and the Archaeological Museum of Rhodes, which open 08:30–15:30 and close on Tuesdays from 1 November to 31 March."
+        ],
+        [
+          "A slower morning",
+          "Have a coffee at Coffee Island on Ethnikis Antistaseos, open from 06:00, then walk to the Rhodes Aquarium, which opens daily at 09:00."
+        ],
+        [
+          "Before booking",
+          "Restaurant Wonder lists dinner on Friday and Saturday only, and the Grande Albergo delle Rose asks you to phone for La Rosa and Rodon Place hours."
+        ]
+      ],
+      trust: "All 19 distinct recommendations in this guide were checked against their operators' own websites on December 19, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

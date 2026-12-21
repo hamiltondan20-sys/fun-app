@@ -5,6 +5,649 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Rhodes, Greece": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-19",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Only 19 places could be confirmed, below the 25–35 target, because many Rhodes restaurants, cafés, bakeries and bars publish no official website, or their sites carry no dated or current content. Kallithea Springs (certificate error), Odyssey Taverna (timeout), Tamam (no readable content) and Gregory's store page (empty) could not be read. Hours are not published for Rodon Place, La Rosa, Aqua Seaside Café, Grand View, Galaxy Roof Lounge Bar or La Brasserie, and Rodos Park's own site does not say whether its venues open in winter. Savoidakis gives only chain-wide hours, the Acropolis of Rhodes page gives no winter hours, and the Rhodes Aquarium's ticket prices are published only as images or a PDF that could not be read. Ancient Ialysos is about 20 minutes by car from the city.",
+    "sourceUrls": [
+      "docs/content-research/rhodes-2026-12-19.md",
+      "docs/content-research/rhodes-2026-12-19.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Rhodes Fortification Walls",
+        "url": "https://www.hh.gr/en/?p=7312",
+        "checkedOn": "2026-12-19",
+        "reason": "hh.gr lists the walls as closed from 1 November to 31 March; not confirmed as visitable in the current season"
+      },
+      {
+        "name": "Church of Panagia tou Kastrou",
+        "url": "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c142",
+        "checkedOn": "2026-12-19",
+        "reason": "Ministry page (updated 09/11/2026) lists winter (1 Nov–31 Mar) as \"Closed\""
+      },
+      {
+        "name": "Exhibition \"Rodos...Stories from the seabed\"",
+        "url": "https://archaeologicalmuseums.culture.gov.gr/en/museum/5fd1ee27e807577836705eb3",
+        "checkedOn": "2026-12-19",
+        "reason": "Ministry page: \"The exhibition will remain closed from 06.05.2026\""
+      },
+      {
+        "name": "Kallithea Springs",
+        "url": "https://www.kallitheasprings.gr/",
+        "checkedOn": "2026-12-19",
+        "reason": "certificate error: www.kallitheasprings.gr not in the certificate's names; not bypassed"
+      },
+      {
+        "name": "Tamam",
+        "url": "https://www.tamamrhodes.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "official site (tamamrhodes.com) returned only a page title, no readable address or hours"
+      },
+      {
+        "name": "Odyssey Taverna",
+        "url": "https://www.odysseytaverna.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "fetch failed: connection timed out"
+      },
+      {
+        "name": "Marco Polo Mansion",
+        "url": "https://marcopolomansion.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "address published (Agiou Fanouriou 40-42) but no dated or current operating evidence on the homepage"
+      },
+      {
+        "name": "Koukos",
+        "url": "https://www.koukosrodos.com/",
+        "checkedOn": "2026-12-19",
+        "reason": "address published (Mandilara 20-22) but news posts carry no year; no dated 2026 content"
+      },
+      {
+        "name": "Kókkini Porta Rossa",
+        "url": "https://www.kokkiniporta.com/rates-policies-current-year",
+        "checkedOn": "2026-12-19",
+        "reason": "rates page does not state which year it covers; footer © 2025; no dated current evidence"
+      },
+      {
+        "name": "Rodos Palace",
+        "url": "https://www.rodos-palace.gr/hotel-dining-and-bars",
+        "checkedOn": "2026-12-19",
+        "reason": "dining page lists venues but no hours, season or dated content beyond a © 2026 footer"
+      },
+      {
+        "name": "Mediterranean Hotel (Thalassa, Mediterranean Café)",
+        "url": "https://www.mediterranean.gr/",
+        "checkedOn": "2026-12-19",
+        "reason": "no hours, season or dated content beyond a © 2026 footer; dining subpage returned 404"
+      },
+      {
+        "name": "Mitsis Grand Hotel",
+        "url": "https://www.mitsis.com/mitsis-grand-hotel/",
+        "checkedOn": "2026-12-19",
+        "reason": "official page returned 404 after redirect"
+      },
+      {
+        "name": "Grand Asia (Grande Albergo delle Rose)",
+        "url": "https://gadr.gr/dining",
+        "checkedOn": "2026-12-19",
+        "reason": "own site: \"Closed until June 2027\""
+      },
+      {
+        "name": "Grand Beach Restaurant (Grande Albergo delle Rose)",
+        "url": "https://gadr.gr/dining",
+        "checkedOn": "2026-12-19",
+        "reason": "own site: \"Closed until May 2027\""
+      },
+      {
+        "name": "Gregory's (Rhodes branches)",
+        "url": "https://corporate.gregorys.gr/katastimata/",
+        "checkedOn": "2026-12-19",
+        "reason": "official store page returned no readable content"
+      },
+      {
+        "name": "Coffee Berry (Rhodes branches)",
+        "url": "https://coffeeberry.coffee/katastimata/",
+        "checkedOn": "2026-12-19",
+        "reason": "store page lists Rhodes branches without addresses"
+      },
+      {
+        "name": "Fournos Veneti",
+        "url": "https://fournosveneti.gr/en/stores/",
+        "checkedOn": "2026-12-19",
+        "reason": "store locator showed \"No Records Found\"; no Rhodes branch confirmed"
+      },
+      {
+        "name": "Coffee Island (Kremasti)",
+        "url": "https://www.coffeeisland.gr/stores",
+        "checkedOn": "2026-12-19",
+        "reason": "branch is in Kremasti near the airport, outside Rhodes town"
+      },
+      {
+        "name": "Kerasma",
+        "checkedOn": "2026-12-19",
+        "reason": "no official website found; only review and directory listings"
+      },
+      {
+        "name": "Hatzikelis",
+        "checkedOn": "2026-12-19",
+        "reason": "no official website found; only review and directory listings"
+      },
+      {
+        "name": "Mama Sofia",
+        "checkedOn": "2026-12-19",
+        "reason": "no official website found; only review listings"
+      },
+      {
+        "name": "Ta Kioupia",
+        "checkedOn": "2026-12-19",
+        "reason": "no official website found; listings disagree on location"
+      },
+      {
+        "name": "10GR Boutique Hotel & Wine Bar",
+        "checkedOn": "2026-12-19",
+        "reason": "no official website found; only booking aggregators"
+      },
+      {
+        "name": "Monk Coffee / The Pure Roasters",
+        "checkedOn": "2026-12-19",
+        "reason": "no official website found; only directory listings"
+      },
+      {
+        "name": "Ronda (Elli Beach)",
+        "checkedOn": "2026-12-19",
+        "reason": "no official website found"
+      },
+      {
+        "name": "Nea Agora (New Market)",
+        "checkedOn": "2026-12-19",
+        "reason": "no official municipal page found on rhodes.gr"
+      },
+      {
+        "name": "Rodini Park",
+        "checkedOn": "2026-12-19",
+        "reason": "no official municipal page found on rhodes.gr"
+      },
+      {
+        "name": "Rhodes beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Rhodes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Rhodes historic center or old town",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Rhodes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Greece",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Rhodes beach or shoreline day and A water-based outing near Rhodes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Rhodes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Rhodes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Rhodes beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Rhodes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Rhodes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Rhodes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Rhodes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Rhodes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Rhodes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Greece",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Rhodes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Rhodes beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Rhodes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Rhodes beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Rhodes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Rhodes beach or shoreline day and A water-based outing near Rhodes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Rhodes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Greece near A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Rhodes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Rhodes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Rhodes beach or shoreline day",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Rhodes",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-19",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Palace of the Grand Master": {
+        "url": "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c140",
+        "sourceType": "official public operator (Hellenic Ministry of Culture; also hh.gr, Hellenic Heritage/ODAP)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Ministry page shows \"Last update 12/10/2026\" with current seasonal hours and a €20 ticket; hh.gr lists the same winter schedule and free-admission Sundays."
+      },
+      "Archaeological Museum of Rhodes": {
+        "url": "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c136",
+        "sourceType": "official public operator (Hellenic Ministry of Culture; also hh.gr)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Ministry page \"Last update: 28/07/2026\"; €10 ticket \"purchased through tickets.hh.gr\"; winter and summer schedules published."
+      },
+      "Decorative Arts Collection": {
+        "url": "https://www.hh.gr/en/?p=7401",
+        "sourceType": "official public operator (Hellenic Heritage / ODAP, Ministry of Culture)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Current hh.gr listing (© 2026, March 2026 images) with year-round hours and €5 full / €3 reduced tickets."
+      },
+      "Acropolis of Rhodes": {
+        "url": "https://www.hh.gr/en/?p=7297",
+        "sourceType": "official public operator (Hellenic Heritage / ODAP, Ministry of Culture)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "hh.gr lists \"Free admission\" and a summer schedule with last admission 20 minutes before closing; page © 2026."
+      },
+      "Ancient Ialysos (Filerimos)": {
+        "url": "https://www.hh.gr/en/?p=7453",
+        "sourceType": "official public operator (Hellenic Heritage / ODAP, Ministry of Culture)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "hh.gr lists seasonal hours, €10 full / €5 reduced tickets and free-admission dates; page © 2026 with March 2026 images."
+      },
+      "Rhodes Aquarium": {
+        "url": "https://rhodes-aquarium.hcmr.gr/%cf%89%cf%81%ce%ac%cf%81%ce%b9%ce%bf/",
+        "sourceType": "official public operator (Hellenic Centre for Marine Research, Hydrobiological Station of Rhodes)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Opening-hours page posted 2026-05-06; ticket page posted 29 October 2026 with a fee sheet \"from-nov2026\"."
+      },
+      "Jewish Museum of Rhodes": {
+        "url": "https://jewishrhodes.org/?p=254",
+        "sourceType": "operator's own site (Jewish Community of Rhodes, Kahal Shalom synagogue)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Plan-your-visit page links \"museum closures 2026\"; homepage has 2026 notices (7 October 2026). Admission \"6 euros\", under-12s free."
+      },
+      "Museum of Modern Greek Art": {
+        "url": "https://mgamuseum.gr/en/the-museum/",
+        "sourceType": "official public operator (Municipality of Rhodes); exhibition confirmed on rhodes.gr",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Municipality event page lists the group exhibition \"Δεύτερη Ζωή / Η Επιθυμία της Ύλης\" (Second Life / The Desire of Matter), 13 November 2026 to 9 January 2027, at the museum."
+      },
+      "Dodekanisos Seaways (Kolona port)": {
+        "url": "https://www.12ne.gr/en/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "News page carries 2026 posts, including \"Schedule Changes for Dodekanisos Pride and Dodekanisos Express\" (5 Oct 2026) and \"One day in Symi\" (21 Oct 2026)."
+      },
+      "Coffee Island (Ethnikis Antistaseos)": {
+        "url": "https://www.coffeeisland.gr/stores",
+        "sourceType": "operator's own site (store locator)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Listed on the chain's live store locator with takeaway and delivery hours."
+      },
+      "Coffee Island (Ethnarchou Makariou)": {
+        "url": "https://www.coffeeisland.gr/stores",
+        "sourceType": "operator's own site (store locator)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Listed on the chain's live store locator with takeaway hours."
+      },
+      "Restaurant Wonder": {
+        "url": "https://www.restaurantwonder.gr/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Group menu uploaded under /uploads/2026/05/; \"Book a table\" reservation link."
+      },
+      "Savoidakis (Konstantinou Palaiologou)": {
+        "url": "https://savoidakis.gr/stores-network/",
+        "sourceType": "operator's own site (store network)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Listed in the chain's store network with phone 2241073170 and a general hours notice; no dated 2026 content on the homepage (footer \"Copyright 2016\")."
+      },
+      "Rodon Place (Grande Albergo delle Rose)": {
+        "url": "https://gadr.gr/dining",
+        "sourceType": "operator's own site (Grande Albergo delle Rose – Casino Rodos)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Dining page: Italian and Mediterranean fine dining, \"Operating only during the winter months\"; the hotel's Christmas 2026 page lists dinners on 24 and 31 December 2026."
+      },
+      "La Rosa (Grande Albergo delle Rose)": {
+        "url": "https://gadr.gr/dining",
+        "sourceType": "operator's own site (Grande Albergo delle Rose – Casino Rodos)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Dining page lists La Rosa with garden and sea views and a fresco by Afro Basaldella, and asks guests to call for opening hours; site carries a Christmas 2026 page."
+      },
+      "Aqua Seaside Café (Grande Albergo delle Rose)": {
+        "url": "https://gadr.gr/dining",
+        "sourceType": "operator's own site (Grande Albergo delle Rose – Casino Rodos)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Dining page lists it among venues serving breakfast, lunch and dinner; site carries a Christmas 2026 page and a live booking link."
+      },
+      "Grand View (Casino Rodos)": {
+        "url": "https://www.casinorodos.gr/",
+        "sourceType": "operator's own site (Casino Rodos)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Casino site describes the Grand View cocktail bar and carries a 2026/05 upload; footer shows \"21+\". The operator's hotel site lists Christmas 2026 events."
+      },
+      "Galaxy Roof Lounge Bar (Rodos Park)": {
+        "url": "https://www.rodospark.gr/",
+        "sourceType": "operator's own site (Rodos Park Suites & Spa)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Homepage names the Galaxy Roof Lounge Bar, carries the news item \"Summer Nights to Remember in 2026\" and a 2027 offer."
+      },
+      "La Brasserie (Rodos Park)": {
+        "url": "https://www.rodospark.gr/",
+        "sourceType": "operator's own site (Rodos Park Suites & Spa)",
+        "checkedOn": "2026-12-19",
+        "operatingEvidence": "Homepage names La Brasserie Restaurant alongside 2026 news and a 2027 booking offer."
+      }
+    }
+  },
   "Corfu, Greece": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-18",

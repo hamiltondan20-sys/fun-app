@@ -1,0 +1,852 @@
+{
+  "city": "Rhodes, Greece",
+  "checkedOn": "2026-12-19",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Palace of the Grand Master",
+      "kind": "landmark",
+      "url": "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c140",
+      "sourceType": "official public operator (Hellenic Ministry of Culture; also hh.gr, Hellenic Heritage/ODAP)",
+      "address": "Ippoton Str., Medieval Town, Rhodes 85100",
+      "operatingEvidence": "Ministry page shows \"Last update 12/10/2026\" with current seasonal hours and a €20 ticket; hh.gr lists the same winter schedule and free-admission Sundays.",
+      "hours": "Winter (1 Nov–31 Mar): 08:30–15:30, Tuesday closed. Summer (1 Apr–31 Oct): 08:00–20:00. Last admission 20 minutes before closing. Closed 1 Jan, 25 Mar, 1 May, Orthodox Easter Sunday, 25–26 Dec.",
+      "confidence": "high"
+    },
+    {
+      "name": "Archaeological Museum of Rhodes",
+      "kind": "museum",
+      "url": "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c136",
+      "sourceType": "official public operator (Hellenic Ministry of Culture; also hh.gr)",
+      "address": "Great Alexander Square, Rhodes 85100",
+      "operatingEvidence": "Ministry page \"Last update: 28/07/2026\"; €10 ticket \"purchased through tickets.hh.gr\"; winter and summer schedules published.",
+      "hours": "Winter (1 Nov–31 Mar): 08:30–15:30, Tuesday closed. Summer (1 Apr–31 Oct): 08:00–20:00. Last admission 20 minutes before closing.",
+      "confidence": "high"
+    },
+    {
+      "name": "Decorative Arts Collection",
+      "kind": "museum",
+      "url": "https://www.hh.gr/en/?p=7401",
+      "sourceType": "official public operator (Hellenic Heritage / ODAP, Ministry of Culture)",
+      "address": "Argyrokastrou Square, Medieval City of Rhodes, 85100",
+      "operatingEvidence": "Current hh.gr listing (© 2026, March 2026 images) with year-round hours and €5 full / €3 reduced tickets.",
+      "hours": "Monday and Wednesday–Sunday 08:30–15:30 all year; closed Tuesdays.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Acropolis of Rhodes",
+      "kind": "landmark",
+      "url": "https://www.hh.gr/en/?p=7297",
+      "sourceType": "official public operator (Hellenic Heritage / ODAP, Ministry of Culture)",
+      "address": "68 Diagoridon Str, 85100, Rhodes",
+      "operatingEvidence": "hh.gr lists \"Free admission\" and a summer schedule with last admission 20 minutes before closing; page © 2026.",
+      "hours": "1 Apr–31 Aug daily 08:00–20:00, then shorter in September and October; winter hours not published on the page.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ancient Ialysos (Filerimos)",
+      "kind": "landmark",
+      "url": "https://www.hh.gr/en/?p=7453",
+      "sourceType": "official public operator (Hellenic Heritage / ODAP, Ministry of Culture)",
+      "address": "Filerimos Hill, Ialysos, 85101, Rhodes (about 20 minutes by car from the city)",
+      "operatingEvidence": "hh.gr lists seasonal hours, €10 full / €5 reduced tickets and free-admission dates; page © 2026 with March 2026 images.",
+      "hours": "Winter (1 Nov–31 Mar): Monday and Wednesday–Sunday 08:30–15:30, Tuesday closed. 1 Apr–31 Aug daily 08:00–20:00.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Rhodes Aquarium",
+      "kind": "museum",
+      "url": "https://rhodes-aquarium.hcmr.gr/%cf%89%cf%81%ce%ac%cf%81%ce%b9%ce%bf/",
+      "sourceType": "official public operator (Hellenic Centre for Marine Research, Hydrobiological Station of Rhodes)",
+      "address": "Πλατεία Ενυδρείου, 851 31 Ρόδος (Aquarium Square)",
+      "operatingEvidence": "Opening-hours page posted 2026-05-06; ticket page posted 29 October 2026 with a fee sheet \"from-nov2026\".",
+      "hours": "1 Nov–31 Mar: 9:00–16:00 (last entry 15:20); 1 Apr–31 Oct: 9:00–20:00 (last entry 19:20); daily, closed 1 Jan, Orthodox Easter Sunday, 25 Dec.",
+      "confidence": "high"
+    },
+    {
+      "name": "Jewish Museum of Rhodes",
+      "kind": "museum",
+      "url": "https://jewishrhodes.org/?p=254",
+      "sourceType": "operator's own site (Jewish Community of Rhodes, Kahal Shalom synagogue)",
+      "address": "Dossiadou and Simiou Streets (Old City), Rhodes, Greece 851 00",
+      "operatingEvidence": "Plan-your-visit page links \"museum closures 2026\"; homepage has 2026 notices (7 October 2026). Admission \"6 euros\", under-12s free.",
+      "hours": "April–October: Sunday–Friday 10:00–15:00, Saturday closed. November–March: Monday–Friday 10:00–15:00. Closed on Jewish festivals and local/national holidays.",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum of Modern Greek Art",
+      "kind": "museum",
+      "url": "https://mgamuseum.gr/en/the-museum/",
+      "sourceType": "official public operator (Municipality of Rhodes); exhibition confirmed on rhodes.gr",
+      "address": "Plateia Gavriil Haritou 12, 85131, Rhodes",
+      "operatingEvidence": "Municipality event page lists the group exhibition \"Δεύτερη Ζωή / Η Επιθυμία της Ύλης\" (Second Life / The Desire of Matter), 13 November 2026 to 9 January 2027, at the museum.",
+      "hours": "Tuesday–Saturday 10:00–21:00 (last entry 20:30); Sunday and Monday closed.",
+      "confidence": "high"
+    },
+    {
+      "name": "Dodekanisos Seaways (Kolona port)",
+      "kind": "scenic",
+      "url": "https://www.12ne.gr/en/contact",
+      "sourceType": "operator's own site",
+      "address": "Ticket Office: Thalassini Pili, Kolona port, GR-85132 Rhodes",
+      "operatingEvidence": "News page carries 2026 posts, including \"Schedule Changes for Dodekanisos Pride and Dodekanisos Express\" (5 Oct 2026) and \"One day in Symi\" (21 Oct 2026).",
+      "hours": "Ticket office 08:00–21:00.",
+      "confidence": "high"
+    },
+    {
+      "name": "Coffee Island (Ethnikis Antistaseos)",
+      "kind": "cafe",
+      "url": "https://www.coffeeisland.gr/stores",
+      "sourceType": "operator's own site (store locator)",
+      "address": "Εθνικής Αντιστάσεως 39, Ρόδος, 85100",
+      "operatingEvidence": "Listed on the chain's live store locator with takeaway and delivery hours.",
+      "hours": "Takeaway 06:00–21:00; delivery 06:00–21:00.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Coffee Island (Ethnarchou Makariou)",
+      "kind": "cafe",
+      "url": "https://www.coffeeisland.gr/stores",
+      "sourceType": "operator's own site (store locator)",
+      "address": "Εθνάρχου Μακαρίου 28, Ρόδος, 85100",
+      "operatingEvidence": "Listed on the chain's live store locator with takeaway hours.",
+      "hours": "Takeaway 08:00–21:00; no delivery.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Restaurant Wonder",
+      "kind": "meal",
+      "url": "https://www.restaurantwonder.gr/",
+      "sourceType": "operator's own site",
+      "address": "16-18 Eleftheriou Venizelou, Rhodes, Greece",
+      "operatingEvidence": "Group menu uploaded under /uploads/2026/05/; \"Book a table\" reservation link.",
+      "hours": "Homepage lists \"FRI – SAT\" 19:00 – 23:00.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Savoidakis (Konstantinou Palaiologou)",
+      "kind": "bakery",
+      "url": "https://savoidakis.gr/stores-network/",
+      "sourceType": "operator's own site (store network)",
+      "address": "Κων. Παλαιολόγου 91-93, Ρόδος",
+      "operatingEvidence": "Listed in the chain's store network with phone 2241073170 and a general hours notice; no dated 2026 content on the homepage (footer \"Copyright 2016\").",
+      "hours": "Chain-wide notice: open every day 6:00–23:00; no branch-specific hours.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Rodon Place (Grande Albergo delle Rose)",
+      "kind": "meal",
+      "url": "https://gadr.gr/dining",
+      "sourceType": "operator's own site (Grande Albergo delle Rose – Casino Rodos)",
+      "address": "Georgiou Papanikolaou 4, Rhodes 85131 Greece",
+      "operatingEvidence": "Dining page: Italian and Mediterranean fine dining, \"Operating only during the winter months\"; the hotel's Christmas 2026 page lists dinners on 24 and 31 December 2026.",
+      "hours": "Not published; call +30 22410 57700.",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Rosa (Grande Albergo delle Rose)",
+      "kind": "meal",
+      "url": "https://gadr.gr/dining",
+      "sourceType": "operator's own site (Grande Albergo delle Rose – Casino Rodos)",
+      "address": "Georgiou Papanikolaou 4, Rhodes 85131 Greece",
+      "operatingEvidence": "Dining page lists La Rosa with garden and sea views and a fresco by Afro Basaldella, and asks guests to call for opening hours; site carries a Christmas 2026 page.",
+      "hours": "Not published; call +30 22410 57700.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Aqua Seaside Café (Grande Albergo delle Rose)",
+      "kind": "cafe",
+      "url": "https://gadr.gr/dining",
+      "sourceType": "operator's own site (Grande Albergo delle Rose – Casino Rodos)",
+      "address": "Georgiou Papanikolaou 4, Rhodes 85131 Greece",
+      "operatingEvidence": "Dining page lists it among venues serving breakfast, lunch and dinner; site carries a Christmas 2026 page and a live booking link.",
+      "hours": "Not published.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Grand View (Casino Rodos)",
+      "kind": "bar",
+      "url": "https://www.casinorodos.gr/",
+      "sourceType": "operator's own site (Casino Rodos)",
+      "address": "Geor. Papanikolaou 4, Rodos 85100, Greece",
+      "operatingEvidence": "Casino site describes the Grand View cocktail bar and carries a 2026/05 upload; footer shows \"21+\". The operator's hotel site lists Christmas 2026 events.",
+      "hours": "Not published.",
+      "confidence": "medium"
+    },
+    {
+      "name": "Galaxy Roof Lounge Bar (Rodos Park)",
+      "kind": "bar",
+      "url": "https://www.rodospark.gr/",
+      "sourceType": "operator's own site (Rodos Park Suites & Spa)",
+      "address": "12 Riga Fereou Str, Rhodes 85100, Greece",
+      "operatingEvidence": "Homepage names the Galaxy Roof Lounge Bar, carries the news item \"Summer Nights to Remember in 2026\" and a 2027 offer.",
+      "hours": "Not published; winter opening not stated on the hotel's own site.",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Brasserie (Rodos Park)",
+      "kind": "meal",
+      "url": "https://www.rodospark.gr/",
+      "sourceType": "operator's own site (Rodos Park Suites & Spa)",
+      "address": "12 Riga Fereou Str, Rhodes 85100, Greece",
+      "operatingEvidence": "Homepage names La Brasserie Restaurant alongside 2026 news and a 2027 booking offer.",
+      "hours": "Not published; winter opening not stated on the hotel's own site.",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Rhodes Fortification Walls",
+      "reason": "hh.gr lists the walls as closed from 1 November to 31 March; not confirmed as visitable in the current season",
+      "url": "https://www.hh.gr/en/?p=7312"
+    },
+    {
+      "name": "Church of Panagia tou Kastrou",
+      "reason": "Ministry page (updated 09/11/2026) lists winter (1 Nov–31 Mar) as \"Closed\"",
+      "url": "https://archaeologicalmuseums.culture.gov.gr/en/museum/5df34af3deca5e2d79e8c142"
+    },
+    {
+      "name": "Exhibition \"Rodos...Stories from the seabed\"",
+      "reason": "Ministry page: \"The exhibition will remain closed from 06.05.2026\"",
+      "url": "https://archaeologicalmuseums.culture.gov.gr/en/museum/5fd1ee27e807577836705eb3"
+    },
+    {
+      "name": "Kallithea Springs",
+      "reason": "certificate error: www.kallitheasprings.gr not in the certificate's names; not bypassed",
+      "url": "https://www.kallitheasprings.gr/"
+    },
+    {
+      "name": "Tamam",
+      "reason": "official site (tamamrhodes.com) returned only a page title, no readable address or hours",
+      "url": "https://www.tamamrhodes.com/"
+    },
+    {
+      "name": "Odyssey Taverna",
+      "reason": "fetch failed: connection timed out",
+      "url": "https://www.odysseytaverna.com/"
+    },
+    {
+      "name": "Marco Polo Mansion",
+      "reason": "address published (Agiou Fanouriou 40-42) but no dated or current operating evidence on the homepage",
+      "url": "https://marcopolomansion.com/"
+    },
+    {
+      "name": "Koukos",
+      "reason": "address published (Mandilara 20-22) but news posts carry no year; no dated 2026 content",
+      "url": "https://www.koukosrodos.com/"
+    },
+    {
+      "name": "Kókkini Porta Rossa",
+      "reason": "rates page does not state which year it covers; footer © 2025; no dated current evidence",
+      "url": "https://www.kokkiniporta.com/rates-policies-current-year"
+    },
+    {
+      "name": "Rodos Palace",
+      "reason": "dining page lists venues but no hours, season or dated content beyond a © 2026 footer",
+      "url": "https://www.rodos-palace.gr/hotel-dining-and-bars"
+    },
+    {
+      "name": "Mediterranean Hotel (Thalassa, Mediterranean Café)",
+      "reason": "no hours, season or dated content beyond a © 2026 footer; dining subpage returned 404",
+      "url": "https://www.mediterranean.gr/"
+    },
+    {
+      "name": "Mitsis Grand Hotel",
+      "reason": "official page returned 404 after redirect",
+      "url": "https://www.mitsis.com/mitsis-grand-hotel/"
+    },
+    {
+      "name": "Grand Asia (Grande Albergo delle Rose)",
+      "reason": "own site: \"Closed until June 2027\"",
+      "url": "https://gadr.gr/dining"
+    },
+    {
+      "name": "Grand Beach Restaurant (Grande Albergo delle Rose)",
+      "reason": "own site: \"Closed until May 2027\"",
+      "url": "https://gadr.gr/dining"
+    },
+    {
+      "name": "Gregory's (Rhodes branches)",
+      "reason": "official store page returned no readable content",
+      "url": "https://corporate.gregorys.gr/katastimata/"
+    },
+    {
+      "name": "Coffee Berry (Rhodes branches)",
+      "reason": "store page lists Rhodes branches without addresses",
+      "url": "https://coffeeberry.coffee/katastimata/"
+    },
+    {
+      "name": "Fournos Veneti",
+      "reason": "store locator showed \"No Records Found\"; no Rhodes branch confirmed",
+      "url": "https://fournosveneti.gr/en/stores/"
+    },
+    {
+      "name": "Coffee Island (Kremasti)",
+      "reason": "branch is in Kremasti near the airport, outside Rhodes town",
+      "url": "https://www.coffeeisland.gr/stores"
+    },
+    {
+      "name": "Kerasma",
+      "reason": "no official website found; only review and directory listings",
+      "url": ""
+    },
+    {
+      "name": "Hatzikelis",
+      "reason": "no official website found; only review and directory listings",
+      "url": ""
+    },
+    {
+      "name": "Mama Sofia",
+      "reason": "no official website found; only review listings",
+      "url": ""
+    },
+    {
+      "name": "Ta Kioupia",
+      "reason": "no official website found; listings disagree on location",
+      "url": ""
+    },
+    {
+      "name": "10GR Boutique Hotel & Wine Bar",
+      "reason": "no official website found; only booking aggregators",
+      "url": ""
+    },
+    {
+      "name": "Monk Coffee / The Pure Roasters",
+      "reason": "no official website found; only directory listings",
+      "url": ""
+    },
+    {
+      "name": "Ronda (Elli Beach)",
+      "reason": "no official website found",
+      "url": ""
+    },
+    {
+      "name": "Nea Agora (New Market)",
+      "reason": "no official municipal page found on rhodes.gr",
+      "url": ""
+    },
+    {
+      "name": "Rodini Park",
+      "reason": "no official municipal page found on rhodes.gr",
+      "url": ""
+    },
+    {
+      "name": "Rhodes beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A water-based outing near Rhodes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Rhodes historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Rhodes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Greece",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Rhodes beach or shoreline day and A water-based outing near Rhodes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Rhodes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Rhodes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Rhodes beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A water-based outing near Rhodes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Rhodes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Rhodes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Rhodes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Rhodes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Rhodes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Greece",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Rhodes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Rhodes beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Rhodes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Rhodes beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Rhodes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Rhodes beach or shoreline day and A water-based outing near Rhodes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Rhodes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Greece near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Rhodes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Rhodes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Rhodes beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Rhodes",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Palace of the Grand Master",
+        "Archaeological Museum of Rhodes",
+        "Acropolis of Rhodes",
+        "Ancient Ialysos (Filerimos)"
+      ],
+      "bestFirstTimers": [
+        "Palace of the Grand Master",
+        "Archaeological Museum of Rhodes",
+        "Rhodes Aquarium",
+        "Dodekanisos Seaways (Kolona port)"
+      ],
+      "bestRestaurants": [
+        "Restaurant Wonder",
+        "Rodon Place (Grande Albergo delle Rose)",
+        "La Rosa (Grande Albergo delle Rose)",
+        "La Brasserie (Rodos Park)"
+      ],
+      "bestBudget": [
+        "Acropolis of Rhodes",
+        "Decorative Arts Collection",
+        "Coffee Island (Ethnikis Antistaseos)",
+        "Savoidakis (Konstantinou Palaiologou)"
+      ],
+      "bestLuxury": [
+        "Rodon Place (Grande Albergo delle Rose)",
+        "Grand View (Casino Rodos)",
+        "Galaxy Roof Lounge Bar (Rodos Park)"
+      ],
+      "bestCouples": [
+        "Galaxy Roof Lounge Bar (Rodos Park)",
+        "Restaurant Wonder",
+        "Ancient Ialysos (Filerimos)",
+        "La Rosa (Grande Albergo delle Rose)"
+      ],
+      "bestKids": [
+        "Rhodes Aquarium",
+        "Acropolis of Rhodes",
+        "Jewish Museum of Rhodes",
+        "Dodekanisos Seaways (Kolona port)"
+      ],
+      "bestSolo": [
+        "Museum of Modern Greek Art",
+        "Jewish Museum of Rhodes",
+        "Coffee Island (Ethnarchou Makariou)",
+        "Decorative Arts Collection"
+      ],
+      "bestUnique": [
+        "Jewish Museum of Rhodes",
+        "Museum of Modern Greek Art",
+        "Decorative Arts Collection",
+        "Ancient Ialysos (Filerimos)"
+      ],
+      "bestBreakfast": [
+        "Aqua Seaside Café (Grande Albergo delle Rose)",
+        "Savoidakis (Konstantinou Palaiologou)",
+        "Coffee Island (Ethnikis Antistaseos)"
+      ],
+      "bestLunch": [
+        "Aqua Seaside Café (Grande Albergo delle Rose)",
+        "Savoidakis (Konstantinou Palaiologou)"
+      ],
+      "bestDinner": [
+        "Restaurant Wonder",
+        "Rodon Place (Grande Albergo delle Rose)",
+        "La Rosa (Grande Albergo delle Rose)",
+        "La Brasserie (Rodos Park)"
+      ],
+      "bestCocktails": [
+        "Grand View (Casino Rodos)",
+        "Galaxy Roof Lounge Bar (Rodos Park)"
+      ],
+      "bestBakeries": [
+        "Savoidakis (Konstantinou Palaiologou)"
+      ],
+      "bestCoffee": [
+        "Coffee Island (Ethnikis Antistaseos)",
+        "Coffee Island (Ethnarchou Makariou)",
+        "Aqua Seaside Café (Grande Albergo delle Rose)"
+      ]
+    },
+    "queries": {
+      "Palace of the Grand Master": "Palace of the Grand Master Ippoton Street Rhodes",
+      "Archaeological Museum of Rhodes": "Archaeological Museum of Rhodes Great Alexander Square Rhodes",
+      "Decorative Arts Collection": "Decorative Arts Collection Argyrokastrou Square Rhodes",
+      "Acropolis of Rhodes": "Acropolis of Rhodes 68 Diagoridon Street Rhodes",
+      "Ancient Ialysos (Filerimos)": "Ancient Ialysos Filerimos Hill Ialysos Rhodes",
+      "Rhodes Aquarium": "Rhodes Aquarium Aquarium Square Rhodes",
+      "Jewish Museum of Rhodes": "Jewish Museum of Rhodes Dossiadou and Simiou Streets Rhodes",
+      "Museum of Modern Greek Art": "Museum of Modern Greek Art 12 Gavriil Charitou Square Rhodes",
+      "Dodekanisos Seaways (Kolona port)": "Dodekanisos Seaways Thalassini Pili Kolona port Rhodes",
+      "Coffee Island (Ethnikis Antistaseos)": "Coffee Island 39 Ethnikis Antistaseos Rhodes",
+      "Coffee Island (Ethnarchou Makariou)": "Coffee Island 28 Ethnarchou Makariou Rhodes",
+      "Restaurant Wonder": "Restaurant Wonder 16-18 Eleftheriou Venizelou Rhodes",
+      "Savoidakis (Konstantinou Palaiologou)": "Savoidakis 91-93 Konstantinou Palaiologou Rhodes",
+      "Rodon Place (Grande Albergo delle Rose)": "Grande Albergo delle Rose 4 Georgiou Papanikolaou Rhodes",
+      "La Rosa (Grande Albergo delle Rose)": "Grande Albergo delle Rose 4 Georgiou Papanikolaou Rhodes",
+      "Aqua Seaside Café (Grande Albergo delle Rose)": "Grande Albergo delle Rose 4 Georgiou Papanikolaou Rhodes",
+      "Grand View (Casino Rodos)": "Casino Rodos 4 Georgiou Papanikolaou Rhodes",
+      "Galaxy Roof Lounge Bar (Rodos Park)": "Rodos Park Suites 12 Riga Fereou Rhodes",
+      "La Brasserie (Rodos Park)": "Rodos Park Suites 12 Riga Fereou Rhodes"
+    },
+    "summary": "Knights-era palace, museums and ancient acropolis sites in Rhodes town, with coffee, bakery, dinner and cocktail stops checked against their own websites.",
+    "highlights": [
+      "Palace of the Grand Master",
+      "Archaeological Museum of Rhodes",
+      "Acropolis of Rhodes",
+      "Rhodes Aquarium"
+    ],
+    "tip": "From 1 November to 31 March, keep Tuesday for the Rhodes Aquarium or the Museum of Modern Greek Art, because the Palace of the Grand Master, the Archaeological Museum of Rhodes, Ancient Ialysos and the Decorative Arts Collection are all closed that day.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Tuesdays, 1 November to 31 March",
+        "copy": "From 1 November to 31 March the Palace of the Grand Master, the Archaeological Museum of Rhodes and Ancient Ialysos close on Tuesdays, and the Decorative Arts Collection closes every Tuesday all year. The Museum of Modern Greek Art closes on Sundays and Mondays, while the Rhodes Aquarium opens daily except 1 January, Orthodox Easter Sunday and 25 December."
+      },
+      {
+        "label": "Tickets",
+        "value": "€20 palace, €10 museum",
+        "copy": "The Palace of the Grand Master costs €20 and the Archaeological Museum of Rhodes €10, with free entry on the first and third Sunday of each month from 1 November to 31 March. The Acropolis of Rhodes is free, and the Jewish Museum of Rhodes charges €6 with under-12s free."
+      },
+      {
+        "label": "Booking",
+        "value": "Book or phone ahead",
+        "copy": "Restaurant Wonder has an online table-booking link, and the Grande Albergo delle Rose asks you to phone +30 22410 57700 for La Rosa and Rodon Place hours. The Jewish Museum of Rhodes asks groups to contact its office at least 24 hours ahead."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags, age, last entry",
+        "copy": "The Jewish Museum of Rhodes does not allow suitcases or large bags, and Casino Rodos, home of the Grand View cocktail bar, shows a 21+ notice. Ministry of Culture sites such as the Palace of the Grand Master stop admitting visitors 20 minutes before closing."
+      }
+    ],
+    "dek": "See the Ministry of Culture sites early in the day, and avoid Tuesdays between 1 November and 31 March, when most of them are shut.",
+    "intro": [
+      "Much of Rhodes town's medieval core is run by the Ministry of Culture, and its winter timetable shapes the day. From 1 November to 31 March, the Palace of the Grand Master on Ippoton Street and the Archaeological Museum of Rhodes on Great Alexander Square open 08:30–15:30 and close on Tuesdays, with last admission 20 minutes before closing. Ministry sites also offer free entry on the first and third Sunday of each month in that period. The Decorative Arts Collection on Argyrokastrou Square keeps 08:30–15:30 all year and closes every Tuesday.",
+      "Beyond the walls, the Acropolis of Rhodes on Diagoridon Street is free to enter, though its official page gives no winter hours, so check before you walk up. Ancient Ialysos on Filerimos Hill, about 20 minutes by car from the city, follows the palace's winter pattern: 08:30–15:30, closed on Tuesdays. At the northern tip of town, the Rhodes Aquarium on Aquarium Square opens daily, 09:00–16:00 from 1 November to 31 March and 09:00–20:00 from 1 April to 31 October, closing only on 1 January, Orthodox Easter Sunday and 25 December.",
+      "For quieter culture, the Jewish Museum of Rhodes at Dossiadou and Simiou Streets is run by the Jewish Community of Rhodes alongside the Kahal Shalom synagogue. From November to March its page lists Monday to Friday, 10:00–15:00; admission is €6, children under 12 go free, and suitcases and large bags are not allowed. The municipal Museum of Modern Greek Art at 12 Gavriil Charitou Square opens Tuesday to Saturday, 10:00–21:00.",
+      "For food and drink, Restaurant Wonder at 16-18 Eleftheriou Venizelou lists Friday and Saturday dinner, 19:00–23:00, and takes online bookings. At the Grande Albergo delle Rose on Georgiou Papanikolaou, Rodon Place serves Italian and Mediterranean food only in the winter months, and the hotel asks you to phone for its hours and La Rosa's; Casino Rodos, at the same address, shows a 21+ notice. Coffee Island on Ethnikis Antistaseos opens 06:00–21:00, and Dodekanisos Seaways sells island ferry tickets at Kolona port, 08:00–21:00."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with the Palace of the Grand Master and the Archaeological Museum of Rhodes, which open 08:30–15:30 and close on Tuesdays from 1 November to 31 March."
+      ],
+      [
+        "A slower morning",
+        "Have a coffee at Coffee Island on Ethnikis Antistaseos, open from 06:00, then walk to the Rhodes Aquarium, which opens daily at 09:00."
+      ],
+      [
+        "Before booking",
+        "Restaurant Wonder lists dinner on Friday and Saturday only, and the Grande Albergo delle Rose asks you to phone for La Rosa and Rodon Place hours."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Only 19 places could be confirmed, below the 25–35 target, because many Rhodes restaurants, cafés, bakeries and bars publish no official website, or their sites carry no dated or current content. Kallithea Springs (certificate error), Odyssey Taverna (timeout), Tamam (no readable content) and Gregory's store page (empty) could not be read. Hours are not published for Rodon Place, La Rosa, Aqua Seaside Café, Grand View, Galaxy Roof Lounge Bar or La Brasserie, and Rodos Park's own site does not say whether its venues open in winter. Savoidakis gives only chain-wide hours, the Acropolis of Rhodes page gives no winter hours, and the Rhodes Aquarium's ticket prices are published only as images or a PDF that could not be read. Ancient Ialysos is about 20 minutes by car from the city.",
+  "injectionLikeText": []
+}
