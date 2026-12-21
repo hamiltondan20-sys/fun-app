@@ -26231,4 +26231,113 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 21 distinct recommendations in this guide were checked against their operators' own websites on December 18, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Sao Paulo, Brazil: source review of 2026-12-20 (docs/content-research/sao-paulo-2026-12-20.md).
+  {
+    const cityKey = "Sao Paulo, Brazil";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["MASP","Pinacoteca de São Paulo (Pina Luz)","Museu do Ipiranga","Theatro Municipal de São Paulo"],
+      bestFirstTimers: ["MASP","Pinacoteca de São Paulo (Pina Luz)","Museu da Língua Portuguesa","Terraço Itália"],
+      bestRestaurants: ["Mocotó (Vila Medeiros)","A Casa do Porco","Jiquitaia","Evvai"],
+      bestBudget: ["MAM São Paulo","Museu Catavento","Bar da Dona Onça","Galeria dos Pães"],
+      bestLuxury: ["D.O.M.","Evvai","Terraço Itália"],
+      bestCouples: ["Terraço Itália","Evvai","Le Jazz Brasserie (Pinheiros)","Instituto Tomie Ohtake"],
+      bestKids: ["Museu Catavento","Aquário de São Paulo","Museu do Futebol","MAM São Paulo"],
+      bestSolo: ["IMS Paulista","Museu Afro Brasil","Sofá Café +","Le Jazz Café (Avenida Paulista)"],
+      bestUnique: ["Museu do Futebol","Theatro Municipal de São Paulo","Instituto Tomie Ohtake","Museu Afro Brasil"],
+      bestBreakfast: ["Galeria dos Pães","Dona Deôla (Pompéia)","Le Jazz Boulangerie","Locale Caffè (Manuel Guedes)"],
+      bestLunch: ["Mocotó (Vila Medeiros)","A Casa do Porco","Bar da Dona Onça","Jiquitaia"],
+      bestDinner: ["D.O.M.","Evvai","Bráz Pizzaria (Pinheiros)","Le Jazz Brasserie (Pinheiros)"],
+      bestCocktails: ["Terraço Itália","Bar Original (Moema)","Bar da Dona Onça"],
+      bestBakeries: ["Galeria dos Pães","Dona Deôla (Pompéia)","Le Jazz Boulangerie"],
+      bestCoffee: ["Sofá Café +","Locale Caffè (Manuel Guedes)","Le Jazz Café (Avenida Paulista)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "MASP": "MASP Avenida Paulista 1578 Sao Paulo",
+      "Pinacoteca de São Paulo (Pina Luz)": "Pinacoteca de São Paulo Praça da Luz 2 Sao Paulo",
+      "Museu do Ipiranga": "Museu do Ipiranga Rua dos Patriotas 100 Sao Paulo",
+      "Theatro Municipal de São Paulo": "Theatro Municipal Praça Ramos de Azevedo Sao Paulo",
+      "Museu da Língua Portuguesa": "Museu da Língua Portuguesa Praça da Luz Estação da Luz Sao Paulo",
+      "Terraço Itália": "Terraço Itália Av. Ipiranga 344 Sao Paulo",
+      "Mocotó (Vila Medeiros)": "Mocotó Av. Nossa Senhora do Loreto 1100 Sao Paulo",
+      "A Casa do Porco": "A Casa do Porco Rua Araújo 124 Sao Paulo",
+      "Jiquitaia": "Jiquitaia Rua Coronel Oscar Porto 808 Sao Paulo",
+      "Evvai": "Evvai Rua Joaquim Antunes 108 Sao Paulo",
+      "MAM São Paulo": "MAM São Paulo Av. Pedro Álvares Cabral Parque Ibirapuera Sao Paulo",
+      "Museu Catavento": "Museu Catavento Av. Mercúrio Parque Dom Pedro II Sao Paulo",
+      "Bar da Dona Onça": "Bar da Dona Onça Av. Ipiranga 200 Edifício Copan Sao Paulo",
+      "Galeria dos Pães": "Galeria dos Pães Rua Estados Unidos 1645 Sao Paulo",
+      "D.O.M.": "D.O.M. Rua Barão de Capanema 549 Sao Paulo",
+      "Le Jazz Brasserie (Pinheiros)": "Le Jazz Brasserie Rua dos Pinheiros 254 Sao Paulo",
+      "Instituto Tomie Ohtake": "Instituto Tomie Ohtake Rua Coropés 88 Sao Paulo",
+      "Aquário de São Paulo": "Aquário de São Paulo Rua Huet Bacelar 407 Sao Paulo",
+      "Museu do Futebol": "Museu do Futebol Praça Charles Miller Pacaembu Sao Paulo",
+      "IMS Paulista": "IMS Paulista Avenida Paulista 2424 Sao Paulo",
+      "Museu Afro Brasil": "Museu Afro Brasil Av. Pedro Álvares Cabral Portão 10 Parque Ibirapuera Sao Paulo",
+      "Sofá Café +": "Sofá Café Rua Jaguaribe 258 Sao Paulo",
+      "Le Jazz Café (Avenida Paulista)": "Le Jazz Café Avenida Paulista 1063 Sao Paulo",
+      "Dona Deôla (Pompéia)": "Dona Deôla Av. Pompéia 1937 Sao Paulo",
+      "Le Jazz Boulangerie": "Le Jazz Boulangerie Rua Joaquim Antunes 501 Sao Paulo",
+      "Locale Caffè (Manuel Guedes)": "Locale Caffè Rua Manuel Guedes 349 Sao Paulo",
+      "Bráz Pizzaria (Pinheiros)": "Bráz Pizzaria Rua Vupabussu 271 Sao Paulo",
+      "Bar Original (Moema)": "Bar Original Rua Graúna 137 Sao Paulo"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Sao Paulo" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums along Avenida Paulista and around Luz, Ibirapuera's museums, family sights, Brazilian restaurants, bakeries, cafés and bars, each checked against its own website.";
+    cityGuide.highlights = ["MASP","Pinacoteca de São Paulo (Pina Luz)","Museu da Língua Portuguesa","Museu do Ipiranga"];
+    cityGuide.tip = "Most museums here, including MASP, IMS Paulista, MAM, Museu do Ipiranga and Museu da Língua Portuguesa, close on Mondays, while the Pinacoteca opens Wednesday to Monday, so Monday is a good day for Pina Luz.";
+    data.destinationFacts[cityKey] = "Most museums here, including MASP, IMS Paulista, MAM, Museu do Ipiranga and Museu da Língua Portuguesa, close on Mondays, while the Pinacoteca opens Wednesday to Monday, so Monday is a good day for Pina Luz.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums along Avenida Paulista and around Luz, Ibirapuera's museums, family sights, Brazilian restaurants, bakeries, cafés and bars, each checked against its own website.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays, Tuesday at the Pinacoteca",
+        "copy": "MASP, IMS Paulista, MAM São Paulo, Museu do Ipiranga, Museu da Língua Portuguesa and Museu Catavento close on Mondays. The Pinacoteca opens Wednesday to Monday, so it is shut on Tuesdays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Book MASP online",
+        "copy": "MASP requires online booking even on its free Tuesdays, and the Pinacoteca reserves tickets through INTI. Museu Catavento issues timed passes on weekends, holidays and school-holiday periods."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Queue or book",
+        "copy": "A Casa do Porco seats walk-ins every day in order of arrival, with names taken by the hostess from 11h. Terraço Itália books restaurant tables online up to two weeks ahead but takes no reservations for Bar do Terraço, and Bráz Pizzaria runs an online same-day queue."
+      },
+      {
+        "label": "House rules",
+        "value": "Dress code and age",
+        "copy": "Terraço Itália's dress code is esporte fino, with no tank tops, shorts or flip-flops. At MASP, visitors under 14 must be accompanied, and Museu do Ipiranga does not admit groups without a booking."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan museum days around Monday closures, book MASP online, and save Terraço Itália for an evening.",
+      intro: [
+        "São Paulo's big museums cluster in a few places, and a short run of them can fill a first visit. On Avenida Paulista, MASP at number 1578 opens 10h to 18h from Wednesday to Sunday, stays open to 20h on Tuesdays, when entry is free, and to 21h on Fridays, with free entry from 18h. You must book online, even for free days. A short walk along the avenue, IMS Paulista at 2424 opens Tuesday to Sunday and on holidays, 10h to 20h.",
+        "Around Luz, the Pinacoteca's Pina Luz building at Praça da Luz 2 opens Wednesday to Monday, 10h to 18h, with last entry at 17h. Its current shows include Luana Vitra's \"Bandeira Branca\", until 7 March 2027. Across the square, the Museu da Língua Portuguesa opens Tuesday to Sunday and has a new exhibition, \"Tomar a Palavra/Reescrever o Mapa\", running until June 2027. Further south, the Museu do Ipiranga at Rua dos Patriotas 100 opens Tuesday to Sunday, 10h to 17h, and sells tickets online.",
+        "Parque Ibirapuera holds MAM São Paulo, open Tuesday to Sunday with free entry on Sundays, and the Museu Afro Brasil at Gate 10. With children, Museu Catavento opens Tuesday to Sunday, 9h to 17h, and issues timed passes at weekends and in school holidays. The Aquário de São Paulo in Ipiranga sells online tickets that need a booked date. Football fans can head to the Museu do Futebol inside Pacaembu stadium, where \"Reinvenções do Jogo\" is on show.",
+        "For food, Mocotó in Vila Medeiros takes reservations, while A Casa do Porco seats walk-ins every day and suggests Monday to Thursday afternoons as its quieter times. D.O.M. in Jardins serves lunch and dinner on weekdays, dinner only on Saturdays, and closes on Sundays. Jiquitaia closes on Mondays. For an evening with a view, Terraço Itália sits on the 41st floor of Av. Ipiranga 344. Its bar takes no reservations, and the restaurant applies a dress code."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair MASP on Avenida Paulista with Pina Luz and the Museu da Língua Portuguesa at Luz, remembering that the Pinacoteca closes on Tuesdays and most other museums on Mondays."
+        ],
+        [
+          "A slower morning",
+          "Start with the weekend breakfast buffet at Galeria dos Pães, which is open 24 hours, or with coffee at Sofá Café + before a museum."
+        ],
+        [
+          "Before booking",
+          "Book MASP online even for free Tuesdays, plan museum visits around Monday closures and the Pinacoteca's Tuesday closure, and reserve Terraço Itália's restaurant up to two weeks ahead."
+        ]
+      ],
+      trust: "All 28 distinct recommendations in this guide were checked against their operators' own websites on December 20, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

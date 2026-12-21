@@ -1,0 +1,1007 @@
+{
+  "city": "Sao Paulo, Brazil",
+  "checkedOn": "2026-12-20",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "MASP",
+      "kind": "museum",
+      "url": "https://masp.org.br/visite",
+      "sourceType": "operator's own site",
+      "address": "Avenida Paulista 1578, CEP 01310-200, São Paulo",
+      "operatingEvidence": "Visit page lists a December 2026 free guided-tour schedule covering \"Acervo em transformação\", \"Histórias latino-americanas\" and \"Jesús Soto\"; online booking required, including on free days.",
+      "hours": "\"SEGUNDA: fechado\"; Tuesday (free) 10h–20h, entry until 19h; Wednesday–Sunday 10h–18h; Friday 10h–21h with free entry 18h–21h",
+      "confidence": "high"
+    },
+    {
+      "name": "Pinacoteca de São Paulo (Pina Luz)",
+      "kind": "museum",
+      "url": "https://pinacoteca.org.br/",
+      "sourceType": "operator's own site",
+      "address": "\"Praça da Luz, 2\"",
+      "operatingEvidence": "Current exhibitions at Pina Luz include \"Luana Vitra: Bandeira Branca\" (5 Sep 2026 to 7 Mar 2027) and \"Pinacoteca: Acervo\" (until 31 Dec 2028); tickets reserved online via INTI.",
+      "hours": "\"De quarta a segunda, das 10h às 18h. Entrada até 17h.\" (Tuesday not listed)",
+      "confidence": "high"
+    },
+    {
+      "name": "IMS Paulista",
+      "kind": "museum",
+      "url": "https://ims.com.br/unidade/ims-paulista/",
+      "sourceType": "operator's own site (Instituto Moreira Salles)",
+      "address": "\"Avenida Paulista, 2424\", CEP 01310-300",
+      "operatingEvidence": "Unit page publishes current opening hours and 'Em cartaz' exhibition listings; titles and dates were not in the readable text.",
+      "hours": "\"Terça a domingo e feriados das 10h às 20h\"; closed Mondays",
+      "confidence": "medium"
+    },
+    {
+      "name": "Museu da Língua Portuguesa",
+      "kind": "museum",
+      "url": "https://www.museudalinguaportuguesa.org.br/",
+      "sourceType": "operator's own site",
+      "address": "Praça da Luz, s/nº, Centro, São Paulo (Estação da Luz)",
+      "operatingEvidence": "New exhibition \"Tomar a Palavra/Reescrever o Mapa\", \"De 11 de dezembro de 2026 a junho de 2027\".",
+      "hours": "\"Terça a domingo, das 9:00 às 16:30, com permanência até as 18:00\"; closed Mondays",
+      "confidence": "high"
+    },
+    {
+      "name": "Museu do Ipiranga",
+      "kind": "museum",
+      "url": "https://museudoipiranga.org.br/",
+      "sourceType": "official public operator (Universidade de São Paulo)",
+      "address": "\"Rua dos Patriotas, 100 – Ipiranga – São Paulo/SP\", CEP 04207-030",
+      "operatingEvidence": "Holiday notice for 24, 25 and 31 December 2026 and 1 January 2027; tickets sold online; \"Não é permitida a entrada de grupos sem agendamento.\"",
+      "hours": "\"De terça a domingo, das 10 às 17h\", last entry 16h",
+      "confidence": "high"
+    },
+    {
+      "name": "Museu do Futebol",
+      "kind": "museum",
+      "url": "https://museudofutebol.org.br/",
+      "sourceType": "operator's own site",
+      "address": "\"Praça Charles Miller, s/n\", Estádio Paulo Machado de Carvalho, Pacaembu",
+      "operatingEvidence": "2026 Concurso de Crônicas e Contos results published; \"Reinvenções do Jogo\" listed as on show; combined ticket with Museu da Língua Portuguesa offered.",
+      "hours": "visiting hours not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Theatro Municipal de São Paulo",
+      "kind": "landmark",
+      "url": "https://theatromunicipal.org.br/",
+      "sourceType": "official public operator (city theatre)",
+      "address": "\"Praça Ramos de Azevedo, s/nº – Sé – São Paulo, SP\"",
+      "operatingEvidence": "Current end-of-December notice on guided tours and the \"Theatro de Portas Abertas\" programme (no year stated on the notice).",
+      "hours": "regular tour schedule not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "MAM São Paulo",
+      "kind": "museum",
+      "url": "https://mam.org.br/visite/",
+      "sourceType": "operator's own site",
+      "address": "\"Parque Ibirapuera – Av. Pedro Álvares Cabral, s/nº – Vila Mariana, São Paulo – SP, CEP 04094-000\"",
+      "operatingEvidence": "Visit page with current ticket prices (R$ 40 full) and an end-of-year opening notice; free entry on Sundays.",
+      "hours": "Tuesday–Sunday 10h–18h, entry until 17h30; closed Mondays",
+      "confidence": "high"
+    },
+    {
+      "name": "Museu Afro Brasil",
+      "kind": "museum",
+      "url": "https://museuafrobrasil.org.br/",
+      "sourceType": "operator's own site",
+      "address": "\"Av. Pedro Álvares Cabral, Parque Ibirapuera, Portão 10, 04094 050, São Paulo\"",
+      "operatingEvidence": "Lists current temporary exhibitions including \"Emanoel Araujo – Ventos do Benim\" and \"Afropindorama\", without dates; ticket link on the page.",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Instituto Tomie Ohtake",
+      "kind": "museum",
+      "url": "https://www.institutotomieohtake.org.br/",
+      "sourceType": "operator's own site",
+      "address": "\"Rua Coropés, 88\", Pinheiros, 800 m from Faria Lima metro",
+      "operatingEvidence": "Year-end notice: closed \"entre 24—28.dez 2026 e em 31.dez 2026 e 1.jan 2027\"; \"Matéria impressa\" marked as current.",
+      "hours": "not published on the page read",
+      "confidence": "high"
+    },
+    {
+      "name": "Aquário de São Paulo",
+      "kind": "landmark",
+      "url": "https://www.aquariodesp.com.br/",
+      "sourceType": "operator's own site",
+      "address": "\"Rua Huet Bacelar, 407 - Ipiranga - São Paulo - SP\"",
+      "operatingEvidence": "Online ticket promotion valid \"até sexta-feira, 01/01/2027\", usable until 31 January 2027 with advance scheduling; 2026 year-end hours banner.",
+      "hours": "weekly hours not published in readable text",
+      "confidence": "high"
+    },
+    {
+      "name": "Museu Catavento",
+      "kind": "museum",
+      "url": "https://museucatavento.org.br/",
+      "sourceType": "operator's own site",
+      "address": "\"Av Mercúrio, s/n - Pq Dom Pedro II\", Centro",
+      "operatingEvidence": "December 2026 banner on half-price and free admission; tickets via Megapass; timed passes \"somente aos finais de semana, feriados e período de férias escolares\".",
+      "hours": "\"terça a domingo das 09h às 17h. Bilheteria fecha às 16h.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Mocotó (Vila Medeiros)",
+      "kind": "meal",
+      "url": "https://www.mocoto.com.br/",
+      "sourceType": "operator's own site",
+      "address": "\"Av. Nossa Sra do Loreto, 1100, Vila Medeiros, São Paulo - SP, CEP 02219-001\"",
+      "operatingEvidence": "\"ACEITAMOS RESERVAS!\" with an online booking link for Vila Medeiros; footer \"© 2019 - 2026 Mocotó\".",
+      "hours": "Monday–Thursday 12h–22h; Friday 12h–23h; Saturday 11h30–23h; Sunday and holidays 11h30–17h",
+      "confidence": "medium"
+    },
+    {
+      "name": "D.O.M.",
+      "kind": "meal",
+      "url": "https://www.domrestaurante.com.br/",
+      "sourceType": "operator's own site",
+      "address": "\"Barão de Capanema, 549 - Jardins\"",
+      "operatingEvidence": "Reservations page linked (\"Faça sua reserva\"); footer \"Copyright 2026\"; menu changes annually.",
+      "hours": "Monday–Friday 12h–15h and 19h–23h; Saturday 19h–23h; Sunday closed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Evvai",
+      "kind": "meal",
+      "url": "https://www.evvai.com.br/",
+      "sourceType": "operator's own site",
+      "address": "\"Rua Joaquim Antunes 108 . São Paulo . Brasil\"",
+      "operatingEvidence": "Online reservations via evvai.meitre.com; page shows a 2026 Guia MICHELIN entry.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Jiquitaia",
+      "kind": "meal",
+      "url": "https://www.jiquitaia.com.br/",
+      "sourceType": "operator's own site",
+      "address": "\"R. CEL. OSCAR PORTO, 808\", Paraíso – São Paulo",
+      "operatingEvidence": "Current hours and WhatsApp booking contact; footer \"© 2026 Jiquitaia Restaurante & Bar\".",
+      "hours": "\"SEG: fechado\"; Tuesday–Thursday 12h–15h, 19h–22h30; Friday–Saturday 12h–16h, 19h–22h30; Sunday 12h–16h",
+      "confidence": "medium"
+    },
+    {
+      "name": "A Casa do Porco",
+      "kind": "meal",
+      "url": "https://acasadoporco.com.br/",
+      "sourceType": "operator's own site",
+      "address": "\"R. Araújo, 124 - República, São Paulo - SP\"",
+      "operatingEvidence": "Reservation widget plus walk-in policy: \"Temos mesas todos os dias por ordem de chegada\"; leave your name with the hostess from 11h.",
+      "hours": "not published; quieter times \"2af à 5af das 15h às 18h30\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bráz Pizzaria (Pinheiros)",
+      "kind": "meal",
+      "url": "https://familiabraz.com.br/braz-pizzaria",
+      "sourceType": "operator's own site (Família Bráz)",
+      "address": "\"Rua Vupabussu, 271\", Pinheiros",
+      "operatingEvidence": "Online booking and same-day online queue (\"Entrar na fila\"); promotes its 2026 ranking in \"50 Top World Artisan Pizza Chains 2026\".",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bar da Dona Onça",
+      "kind": "meal",
+      "url": "https://www.bardadonaonca.com.br/",
+      "sourceType": "operator's own site",
+      "address": "\"Edifício Copan, Av. Ipiranga, 200 – CJ 27 e 29, Centro, São Paulo – SP, 01046-925\"",
+      "operatingEvidence": "Current hours and a \"Faça Sua Reserva\" booking link.",
+      "hours": "Monday–Saturday 12h–23h; Sunday 12h–17h",
+      "confidence": "medium"
+    },
+    {
+      "name": "Terraço Itália",
+      "kind": "bar",
+      "url": "https://www.terracoitalia.com.br/",
+      "sourceType": "operator's own site",
+      "address": "\"Av. Ipiranga, 344, 41º andar, Centro São Paulo, SP, Brasil, 01046-010\"",
+      "operatingEvidence": "\"Ceia de Natal 2026\" and \"Reveillon 2027\" dinners on sale; online restaurant booking up to two weeks ahead; \"Não realizamos reservas para o Bar do Terraço.\"",
+      "hours": "Restaurant Monday–Thursday 12h–00h, Friday–Saturday 12h–01h, Sunday 12h–23h; Bar do Terraço Monday–Friday 15h–00h, Saturday 15h–01h, Sunday and holidays 15h–23h",
+      "confidence": "high"
+    },
+    {
+      "name": "Bar Original (Moema)",
+      "kind": "bar",
+      "url": "https://www.baroriginal.com.br/",
+      "sourceType": "operator's own site",
+      "address": "\"Rua Graúna, 137 Moema / São Paulo\"",
+      "operatingEvidence": "Live reservation widget: \"Disponibilizamos um número limitado de mesas para reservas\"; otherwise seating is first come, first served.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Le Jazz Brasserie (Pinheiros)",
+      "kind": "meal",
+      "url": "https://www.lejazz.com.br/",
+      "sourceType": "operator's own site",
+      "address": "\"Rua dos Pinheiros, 254\"",
+      "operatingEvidence": "Current unit hours and WhatsApp reservations button.",
+      "hours": "Sunday–Thursday and holidays 11h30–23h; Friday–Saturday 11h30–01h",
+      "confidence": "medium"
+    },
+    {
+      "name": "Le Jazz Boulangerie",
+      "kind": "bakery",
+      "url": "https://www.lejazz.com.br/",
+      "sourceType": "operator's own site",
+      "address": "\"Rua Joaquim Antunes, 501, Pinheiros\"",
+      "operatingEvidence": "Current unit hours including a weekday lunch buffet 12h–15h.",
+      "hours": "Monday–Friday 7h30–20h; Saturday, Sunday and holidays 7h30–18h30",
+      "confidence": "medium"
+    },
+    {
+      "name": "Le Jazz Café (Avenida Paulista)",
+      "kind": "cafe",
+      "url": "https://www.lejazz.com.br/",
+      "sourceType": "operator's own site",
+      "address": "\"Av. Paulista, 1063, Bela Vista\"",
+      "operatingEvidence": "Current unit hours listed with the group's other branches.",
+      "hours": "Monday–Friday 8h–22h; Saturday 9h–22h; Sunday and holidays 9h–20h",
+      "confidence": "medium"
+    },
+    {
+      "name": "Galeria dos Pães",
+      "kind": "bakery",
+      "url": "https://www.galeriadospaes.com.br/",
+      "sourceType": "operator's own site",
+      "address": "\"R. Estados Unidos, 1645\", Jardins, CEP 01427-002",
+      "operatingEvidence": "\"Aberto 24 horas\"; weekend breakfast buffet; notes lunch and afternoon-tea buffets temporarily unavailable; footer \"© 2026 Galeria dos Pães\".",
+      "hours": "\"Aberto 24 horas\"; breakfast buffet Saturday, Sunday and holidays 7h–15h30",
+      "confidence": "medium"
+    },
+    {
+      "name": "Dona Deôla (Pompéia)",
+      "kind": "bakery",
+      "url": "https://www.donadeola.com.br/",
+      "sourceType": "operator's own site",
+      "address": "\"Av. Pompéia, 1937\"",
+      "operatingEvidence": "Current service schedule per unit: breakfast, per-kilo lunch, night buffet and bakery counter.",
+      "hours": "Monday–Friday 24 hours; Sunday until 22h; breakfast Sunday and holidays 7h–15h",
+      "confidence": "medium"
+    },
+    {
+      "name": "Locale Caffè (Manuel Guedes)",
+      "kind": "cafe",
+      "url": "https://www.localecaffe.com.br/",
+      "sourceType": "operator's own site",
+      "address": "\"R. Manuel Guedes, 349, Itaim Bibi, São Paulo - SP\"",
+      "operatingEvidence": "Current hours listed for its São Paulo units.",
+      "hours": "Monday 8h–18h; Tuesday 8h–23h; Wednesday–Saturday 8h–00h; Sunday 8h–22h (unit attribution inferred from page layout)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sofá Café +",
+      "kind": "cafe",
+      "url": "https://www.sofacafe.com.br/",
+      "sourceType": "operator's own site",
+      "address": "\"Rua Jaguaribe, 258 - Centro\"",
+      "operatingEvidence": "Current hours; 2026 entry in its Fazedores de Café timeline; holiday hours posted separately.",
+      "hours": "Monday–Friday 8h–18h30; Saturday, Sunday and holidays 10h–18h",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Japan House São Paulo",
+      "reason": "HTTP 403 Forbidden on automated fetch; not bypassed",
+      "url": "https://www.japanhousesp.com.br/"
+    },
+    {
+      "name": "Farol Santander",
+      "reason": "HTTP 403 Forbidden on automated fetch; not bypassed",
+      "url": "https://www.farolsantander.com.br/"
+    },
+    {
+      "name": "Sesc 24 de Maio",
+      "reason": "HTTP 403 Forbidden on automated fetch; not bypassed",
+      "url": "https://www.sescsp.org.br/unidades/24-de-maio/"
+    },
+    {
+      "name": "Instituto Butantan",
+      "reason": "HTTP 403 Forbidden on automated fetch; not bypassed",
+      "url": "https://butantan.gov.br/"
+    },
+    {
+      "name": "Mercado Municipal de São Paulo",
+      "reason": "HTTP 403 Forbidden on automated fetch; not bypassed",
+      "url": "https://www.oportaldomercadao.com.br/"
+    },
+    {
+      "name": "Bar dos Arcos",
+      "reason": "browser verification page only (\"Verifying your browser\"); not bypassed",
+      "url": "https://www.bardosarcos.com.br/"
+    },
+    {
+      "name": "Parque Ibirapuera",
+      "reason": "parqueibirapuera.org redirects to a community archive, not the park operator; no official address or hours read",
+      "url": "https://ibirapuera.org/"
+    },
+    {
+      "name": "Maní",
+      "reason": "official site gives no street address, only 'Jardim Paulistano'",
+      "url": "https://www.restaurantemani.com.br/"
+    },
+    {
+      "name": "Coffee Lab",
+      "reason": "official site gives no café street address or hours",
+      "url": "https://www.coffeelab.com.br/"
+    },
+    {
+      "name": "SubAstor",
+      "reason": "no street address or hours on readable pages",
+      "url": "https://www.subastor.com.br/nossas-casas"
+    },
+    {
+      "name": "Tan Tan",
+      "reason": "no street address or hours on the official page read",
+      "url": "https://www.tantan.com.br/"
+    },
+    {
+      "name": "Bar Astor",
+      "reason": "no street addresses or hours on the page read",
+      "url": "https://www.barastor.com.br/"
+    },
+    {
+      "name": "Tordesilhas",
+      "reason": "address published but no hours, booking or other current operating evidence readable; hours page returned 404",
+      "url": "https://www.tordesilhas.com/"
+    },
+    {
+      "name": "Famiglia Mancini",
+      "reason": "addresses published but only delivery hours and 2024-era menu files; no current dining-room evidence",
+      "url": "https://www.famigliamancini.com.br/"
+    },
+    {
+      "name": "Casa Santa Luzia",
+      "reason": "store address not in readable page text",
+      "url": "https://www.santaluzia.com.br/"
+    },
+    {
+      "name": "Ofner",
+      "reason": "no shop addresses on the page read",
+      "url": "https://www.ofner.com.br/"
+    },
+    {
+      "name": "Padaria Bella Paulista",
+      "reason": "certificate error (hostname mismatch); not bypassed",
+      "url": "https://www.bellapaulista.com/"
+    },
+    {
+      "name": "Figueira Rubaiyat",
+      "reason": "certificate error (hostname mismatch); not bypassed",
+      "url": "https://www.rubaiyat.com.br/"
+    },
+    {
+      "name": "Hotel Unique (Skye)",
+      "reason": "SSL error (WRONG_VERSION_NUMBER); not bypassed",
+      "url": "https://www.hotelunique.com/"
+    },
+    {
+      "name": "Santana Bar",
+      "reason": "certificate error (hostname mismatch); not bypassed",
+      "url": "https://www.santanabar.com.br/"
+    },
+    {
+      "name": "Palácio Tangará",
+      "reason": "HTTP 429 Too Many Requests; not retried",
+      "url": "https://www.oetkercollection.com/hotels/palacio-tangara/"
+    },
+    {
+      "name": "Baretto (Fasano)",
+      "reason": "venue page returned 404; group homepage gives no address or hours",
+      "url": "https://www.fasano.com.br/restaurantes/baretto-sao-paulo"
+    },
+    {
+      "name": "Padaria Santa Tereza",
+      "reason": "domain does not resolve (DNS failure)",
+      "url": "https://padariasantatereza.com.br/"
+    },
+    {
+      "name": "Isso é Café",
+      "reason": "domain does not resolve (DNS failure)",
+      "url": "https://www.issoecafe.com.br/"
+    },
+    {
+      "name": "Jardim Botânico de São Paulo",
+      "reason": "domain tried does not resolve (DNS failure)",
+      "url": "https://www.jardimbotanico.sp.gov.br/"
+    },
+    {
+      "name": "Mercado de Pinheiros",
+      "reason": "domain tried does not resolve (DNS failure)",
+      "url": "https://www.mercadodepinheiros.com.br/"
+    },
+    {
+      "name": "Banqueta Coquetelaria",
+      "reason": "domain tried does not resolve (DNS failure)",
+      "url": "https://www.banquetacoquetelaria.com.br/"
+    },
+    {
+      "name": "Cupping Café",
+      "reason": "site shows a maintenance notice only; no address or hours",
+      "url": "https://www.cuppingcafe.com.br/"
+    },
+    {
+      "name": "Café Girondino",
+      "reason": "page returned no readable content",
+      "url": "https://www.cafegirondino.com.br/"
+    },
+    {
+      "name": "Santo Grão",
+      "reason": "page returned only a title; no address or hours",
+      "url": "https://www.santograo.com.br/"
+    },
+    {
+      "name": "Takkø Café",
+      "reason": "domain shows 'Site em desenvolvimento' with unrelated content; no official café page found",
+      "url": "https://www.takko.com.br/"
+    },
+    {
+      "name": "Octavio Café",
+      "reason": "domain redirects to a coffee producer site with no café address",
+      "url": "https://www.octaviocafe.com.br/"
+    },
+    {
+      "name": "Bar Brahma",
+      "reason": "domain tried is parked/for sale; no official page found",
+      "url": "https://www.barbrahmasp.com/"
+    },
+    {
+      "name": "Riviera Bar",
+      "reason": "domain tried redirects to an unrelated site",
+      "url": "https://www.riviera.com.br/"
+    },
+    {
+      "name": "Le Blé",
+      "reason": "domain tried belongs to an unrelated clothing brand",
+      "url": "https://www.leble.com.br/"
+    },
+    {
+      "name": "Guilhotina",
+      "reason": "domain tried is an unrelated news blog; no official bar page found",
+      "url": "https://www.guilhotina.info/"
+    },
+    {
+      "name": "Museu Catavento (cataventocultural.org.br)",
+      "reason": "old domain shows a maintenance notice; place confirmed instead on museucatavento.org.br",
+      "url": "https://www.cataventocultural.org.br/"
+    },
+    {
+      "name": "A market breakfast in Sao Paulo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-first neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local lunch",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market in Sao Paulo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood food walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature meal from Brazil",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market in Jardins",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-focused walk through Vila Madalena",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A signature dinner from Brazil",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A cafe or bakery near Paulista",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tasting or cooking experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood table away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided market walk in Jardins",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-cost local meal in Vila Madalena",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Free neighborhood wandering",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public square or viewpoint near Paulista",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A casual cafe stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A destination-led dinner in Jardins",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private food walk or cooking class",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near Vila Madalena",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening around A food-first neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for a day trip",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near Vila Madalena",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A food-first neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in Paulista",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Jardins",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Sao Paulo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Jardins",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly market walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near Vila Madalena",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure afternoon",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early visit to A market breakfast in Sao Paulo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Jardins market or cafe",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided food walk through Vila Madalena",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local class or tasting",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A people-watching break in Paulista",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon with one clear anchor",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of Paulista",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Sao Paulo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Brazil",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Jardins",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A market breakfast in Sao Paulo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Jardins",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Vila Madalena bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A market breakfast in Sao Paulo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through Paulista",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Jardins",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around Vila Madalena",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A market breakfast in Sao Paulo and A food-first neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in Paulista",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Jardins",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Brazil near Vila Madalena",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to Paulista",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Jardins",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around Vila Madalena",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Paulista",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Jardins",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Vila Madalena morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A market breakfast in Sao Paulo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Jardins",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in Vila Madalena",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in Paulista",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "MASP",
+        "Pinacoteca de São Paulo (Pina Luz)",
+        "Museu do Ipiranga",
+        "Theatro Municipal de São Paulo"
+      ],
+      "bestFirstTimers": [
+        "MASP",
+        "Pinacoteca de São Paulo (Pina Luz)",
+        "Museu da Língua Portuguesa",
+        "Terraço Itália"
+      ],
+      "bestRestaurants": [
+        "Mocotó (Vila Medeiros)",
+        "A Casa do Porco",
+        "Jiquitaia",
+        "Evvai"
+      ],
+      "bestBudget": [
+        "MAM São Paulo",
+        "Museu Catavento",
+        "Bar da Dona Onça",
+        "Galeria dos Pães"
+      ],
+      "bestLuxury": [
+        "D.O.M.",
+        "Evvai",
+        "Terraço Itália"
+      ],
+      "bestCouples": [
+        "Terraço Itália",
+        "Evvai",
+        "Le Jazz Brasserie (Pinheiros)",
+        "Instituto Tomie Ohtake"
+      ],
+      "bestKids": [
+        "Museu Catavento",
+        "Aquário de São Paulo",
+        "Museu do Futebol",
+        "MAM São Paulo"
+      ],
+      "bestSolo": [
+        "IMS Paulista",
+        "Museu Afro Brasil",
+        "Sofá Café +",
+        "Le Jazz Café (Avenida Paulista)"
+      ],
+      "bestUnique": [
+        "Museu do Futebol",
+        "Theatro Municipal de São Paulo",
+        "Instituto Tomie Ohtake",
+        "Museu Afro Brasil"
+      ],
+      "bestBreakfast": [
+        "Galeria dos Pães",
+        "Dona Deôla (Pompéia)",
+        "Le Jazz Boulangerie",
+        "Locale Caffè (Manuel Guedes)"
+      ],
+      "bestLunch": [
+        "Mocotó (Vila Medeiros)",
+        "A Casa do Porco",
+        "Bar da Dona Onça",
+        "Jiquitaia"
+      ],
+      "bestDinner": [
+        "D.O.M.",
+        "Evvai",
+        "Bráz Pizzaria (Pinheiros)",
+        "Le Jazz Brasserie (Pinheiros)"
+      ],
+      "bestCocktails": [
+        "Terraço Itália",
+        "Bar Original (Moema)",
+        "Bar da Dona Onça"
+      ],
+      "bestBakeries": [
+        "Galeria dos Pães",
+        "Dona Deôla (Pompéia)",
+        "Le Jazz Boulangerie"
+      ],
+      "bestCoffee": [
+        "Sofá Café +",
+        "Locale Caffè (Manuel Guedes)",
+        "Le Jazz Café (Avenida Paulista)"
+      ]
+    },
+    "queries": {
+      "MASP": "MASP Avenida Paulista 1578 Sao Paulo",
+      "Pinacoteca de São Paulo (Pina Luz)": "Pinacoteca de São Paulo Praça da Luz 2 Sao Paulo",
+      "IMS Paulista": "IMS Paulista Avenida Paulista 2424 Sao Paulo",
+      "Museu da Língua Portuguesa": "Museu da Língua Portuguesa Praça da Luz Estação da Luz Sao Paulo",
+      "Museu do Ipiranga": "Museu do Ipiranga Rua dos Patriotas 100 Sao Paulo",
+      "Museu do Futebol": "Museu do Futebol Praça Charles Miller Pacaembu Sao Paulo",
+      "Theatro Municipal de São Paulo": "Theatro Municipal Praça Ramos de Azevedo Sao Paulo",
+      "MAM São Paulo": "MAM São Paulo Av. Pedro Álvares Cabral Parque Ibirapuera Sao Paulo",
+      "Museu Afro Brasil": "Museu Afro Brasil Av. Pedro Álvares Cabral Portão 10 Parque Ibirapuera Sao Paulo",
+      "Instituto Tomie Ohtake": "Instituto Tomie Ohtake Rua Coropés 88 Sao Paulo",
+      "Aquário de São Paulo": "Aquário de São Paulo Rua Huet Bacelar 407 Sao Paulo",
+      "Museu Catavento": "Museu Catavento Av. Mercúrio Parque Dom Pedro II Sao Paulo",
+      "Mocotó (Vila Medeiros)": "Mocotó Av. Nossa Senhora do Loreto 1100 Sao Paulo",
+      "D.O.M.": "D.O.M. Rua Barão de Capanema 549 Sao Paulo",
+      "Evvai": "Evvai Rua Joaquim Antunes 108 Sao Paulo",
+      "Jiquitaia": "Jiquitaia Rua Coronel Oscar Porto 808 Sao Paulo",
+      "A Casa do Porco": "A Casa do Porco Rua Araújo 124 Sao Paulo",
+      "Bráz Pizzaria (Pinheiros)": "Bráz Pizzaria Rua Vupabussu 271 Sao Paulo",
+      "Bar da Dona Onça": "Bar da Dona Onça Av. Ipiranga 200 Edifício Copan Sao Paulo",
+      "Terraço Itália": "Terraço Itália Av. Ipiranga 344 Sao Paulo",
+      "Bar Original (Moema)": "Bar Original Rua Graúna 137 Sao Paulo",
+      "Le Jazz Brasserie (Pinheiros)": "Le Jazz Brasserie Rua dos Pinheiros 254 Sao Paulo",
+      "Le Jazz Boulangerie": "Le Jazz Boulangerie Rua Joaquim Antunes 501 Sao Paulo",
+      "Le Jazz Café (Avenida Paulista)": "Le Jazz Café Avenida Paulista 1063 Sao Paulo",
+      "Galeria dos Pães": "Galeria dos Pães Rua Estados Unidos 1645 Sao Paulo",
+      "Dona Deôla (Pompéia)": "Dona Deôla Av. Pompéia 1937 Sao Paulo",
+      "Locale Caffè (Manuel Guedes)": "Locale Caffè Rua Manuel Guedes 349 Sao Paulo",
+      "Sofá Café +": "Sofá Café Rua Jaguaribe 258 Sao Paulo"
+    },
+    "summary": "Museums along Avenida Paulista and around Luz, Ibirapuera's museums, family sights, Brazilian restaurants, bakeries, cafés and bars, each checked against its own website.",
+    "highlights": [
+      "MASP",
+      "Pinacoteca de São Paulo (Pina Luz)",
+      "Museu da Língua Portuguesa",
+      "Museu do Ipiranga"
+    ],
+    "tip": "Most museums here, including MASP, IMS Paulista, MAM, Museu do Ipiranga and Museu da Língua Portuguesa, close on Mondays, while the Pinacoteca opens Wednesday to Monday, so Monday is a good day for Pina Luz.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays, Tuesday at the Pinacoteca",
+        "copy": "MASP, IMS Paulista, MAM São Paulo, Museu do Ipiranga, Museu da Língua Portuguesa and Museu Catavento close on Mondays. The Pinacoteca opens Wednesday to Monday, so it is shut on Tuesdays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Book MASP online",
+        "copy": "MASP requires online booking even on its free Tuesdays, and the Pinacoteca reserves tickets through INTI. Museu Catavento issues timed passes on weekends, holidays and school-holiday periods."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Queue or book",
+        "copy": "A Casa do Porco seats walk-ins every day in order of arrival, with names taken by the hostess from 11h. Terraço Itália books restaurant tables online up to two weeks ahead but takes no reservations for Bar do Terraço, and Bráz Pizzaria runs an online same-day queue."
+      },
+      {
+        "label": "House rules",
+        "value": "Dress code and age",
+        "copy": "Terraço Itália's dress code is esporte fino, with no tank tops, shorts or flip-flops. At MASP, visitors under 14 must be accompanied, and Museu do Ipiranga does not admit groups without a booking."
+      }
+    ],
+    "dek": "Plan museum days around Monday closures, book MASP online, and save Terraço Itália for an evening.",
+    "intro": [
+      "São Paulo's big museums cluster in a few places, and a short run of them can fill a first visit. On Avenida Paulista, MASP at number 1578 opens 10h to 18h from Wednesday to Sunday, stays open to 20h on Tuesdays, when entry is free, and to 21h on Fridays, with free entry from 18h. You must book online, even for free days. A short walk along the avenue, IMS Paulista at 2424 opens Tuesday to Sunday and on holidays, 10h to 20h.",
+      "Around Luz, the Pinacoteca's Pina Luz building at Praça da Luz 2 opens Wednesday to Monday, 10h to 18h, with last entry at 17h. Its current shows include Luana Vitra's \"Bandeira Branca\", until 7 March 2027. Across the square, the Museu da Língua Portuguesa opens Tuesday to Sunday and has a new exhibition, \"Tomar a Palavra/Reescrever o Mapa\", running until June 2027. Further south, the Museu do Ipiranga at Rua dos Patriotas 100 opens Tuesday to Sunday, 10h to 17h, and sells tickets online.",
+      "Parque Ibirapuera holds MAM São Paulo, open Tuesday to Sunday with free entry on Sundays, and the Museu Afro Brasil at Gate 10. With children, Museu Catavento opens Tuesday to Sunday, 9h to 17h, and issues timed passes at weekends and in school holidays. The Aquário de São Paulo in Ipiranga sells online tickets that need a booked date. Football fans can head to the Museu do Futebol inside Pacaembu stadium, where \"Reinvenções do Jogo\" is on show.",
+      "For food, Mocotó in Vila Medeiros takes reservations, while A Casa do Porco seats walk-ins every day and suggests Monday to Thursday afternoons as its quieter times. D.O.M. in Jardins serves lunch and dinner on weekdays, dinner only on Saturdays, and closes on Sundays. Jiquitaia closes on Mondays. For an evening with a view, Terraço Itália sits on the 41st floor of Av. Ipiranga 344. Its bar takes no reservations, and the restaurant applies a dress code."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair MASP on Avenida Paulista with Pina Luz and the Museu da Língua Portuguesa at Luz, remembering that the Pinacoteca closes on Tuesdays and most other museums on Mondays."
+      ],
+      [
+        "A slower morning",
+        "Start with the weekend breakfast buffet at Galeria dos Pães, which is open 24 hours, or with coffee at Sofá Café + before a museum."
+      ],
+      [
+        "Before booking",
+        "Book MASP online even for free Tuesdays, plan museum visits around Monday closures and the Pinacoteca's Tuesday closure, and reserve Terraço Itália's restaurant up to two weeks ahead."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Japan House São Paulo, Farol Santander, Sesc 24 de Maio, Instituto Butantan and the Mercado Municipal returned 403 errors; Bar dos Arcos showed a browser check; Padaria Bella Paulista, Figueira Rubaiyat, Hotel Unique and Santana Bar had certificate or SSL errors; Palácio Tangará returned 429. None of these were bypassed, so they are left out without implying closure. Several confirmed places publish only partial details: hours were not readable for Museu do Futebol, Museu Afro Brasil, Instituto Tomie Ohtake, the Aquário, A Casa do Porco, Bráz Pizzaria, Evvai and Bar Original. The Pinacoteca's Tuesday closure is inferred from its stated Wednesday-to-Monday hours, and Locale Caffè's hours are attributed to the Manuel Guedes unit from the page layout. Theatro Municipal's tour notice carries no year.",
+  "injectionLikeText": []
+}

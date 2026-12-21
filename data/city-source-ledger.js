@@ -5,6 +5,772 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Sao Paulo, Brazil": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-20",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Japan House São Paulo, Farol Santander, Sesc 24 de Maio, Instituto Butantan and the Mercado Municipal returned 403 errors; Bar dos Arcos showed a browser check; Padaria Bella Paulista, Figueira Rubaiyat, Hotel Unique and Santana Bar had certificate or SSL errors; Palácio Tangará returned 429. None of these were bypassed, so they are left out without implying closure. Several confirmed places publish only partial details: hours were not readable for Museu do Futebol, Museu Afro Brasil, Instituto Tomie Ohtake, the Aquário, A Casa do Porco, Bráz Pizzaria, Evvai and Bar Original. The Pinacoteca's Tuesday closure is inferred from its stated Wednesday-to-Monday hours, and Locale Caffè's hours are attributed to the Manuel Guedes unit from the page layout. Theatro Municipal's tour notice carries no year.",
+    "sourceUrls": [
+      "docs/content-research/sao-paulo-2026-12-20.md",
+      "docs/content-research/sao-paulo-2026-12-20.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Japan House São Paulo",
+        "url": "https://www.japanhousesp.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "HTTP 403 Forbidden on automated fetch; not bypassed"
+      },
+      {
+        "name": "Farol Santander",
+        "url": "https://www.farolsantander.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "HTTP 403 Forbidden on automated fetch; not bypassed"
+      },
+      {
+        "name": "Sesc 24 de Maio",
+        "url": "https://www.sescsp.org.br/unidades/24-de-maio/",
+        "checkedOn": "2026-12-20",
+        "reason": "HTTP 403 Forbidden on automated fetch; not bypassed"
+      },
+      {
+        "name": "Instituto Butantan",
+        "url": "https://butantan.gov.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "HTTP 403 Forbidden on automated fetch; not bypassed"
+      },
+      {
+        "name": "Mercado Municipal de São Paulo",
+        "url": "https://www.oportaldomercadao.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "HTTP 403 Forbidden on automated fetch; not bypassed"
+      },
+      {
+        "name": "Bar dos Arcos",
+        "url": "https://www.bardosarcos.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "browser verification page only (\"Verifying your browser\"); not bypassed"
+      },
+      {
+        "name": "Parque Ibirapuera",
+        "url": "https://ibirapuera.org/",
+        "checkedOn": "2026-12-20",
+        "reason": "parqueibirapuera.org redirects to a community archive, not the park operator; no official address or hours read"
+      },
+      {
+        "name": "Maní",
+        "url": "https://www.restaurantemani.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "official site gives no street address, only 'Jardim Paulistano'"
+      },
+      {
+        "name": "Coffee Lab",
+        "url": "https://www.coffeelab.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "official site gives no café street address or hours"
+      },
+      {
+        "name": "SubAstor",
+        "url": "https://www.subastor.com.br/nossas-casas",
+        "checkedOn": "2026-12-20",
+        "reason": "no street address or hours on readable pages"
+      },
+      {
+        "name": "Tan Tan",
+        "url": "https://www.tantan.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "no street address or hours on the official page read"
+      },
+      {
+        "name": "Bar Astor",
+        "url": "https://www.barastor.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "no street addresses or hours on the page read"
+      },
+      {
+        "name": "Tordesilhas",
+        "url": "https://www.tordesilhas.com/",
+        "checkedOn": "2026-12-20",
+        "reason": "address published but no hours, booking or other current operating evidence readable; hours page returned 404"
+      },
+      {
+        "name": "Famiglia Mancini",
+        "url": "https://www.famigliamancini.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "addresses published but only delivery hours and 2024-era menu files; no current dining-room evidence"
+      },
+      {
+        "name": "Casa Santa Luzia",
+        "url": "https://www.santaluzia.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "store address not in readable page text"
+      },
+      {
+        "name": "Ofner",
+        "url": "https://www.ofner.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "no shop addresses on the page read"
+      },
+      {
+        "name": "Padaria Bella Paulista",
+        "url": "https://www.bellapaulista.com/",
+        "checkedOn": "2026-12-20",
+        "reason": "certificate error (hostname mismatch); not bypassed"
+      },
+      {
+        "name": "Figueira Rubaiyat",
+        "url": "https://www.rubaiyat.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "certificate error (hostname mismatch); not bypassed"
+      },
+      {
+        "name": "Hotel Unique (Skye)",
+        "url": "https://www.hotelunique.com/",
+        "checkedOn": "2026-12-20",
+        "reason": "SSL error (WRONG_VERSION_NUMBER); not bypassed"
+      },
+      {
+        "name": "Santana Bar",
+        "url": "https://www.santanabar.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "certificate error (hostname mismatch); not bypassed"
+      },
+      {
+        "name": "Palácio Tangará",
+        "url": "https://www.oetkercollection.com/hotels/palacio-tangara/",
+        "checkedOn": "2026-12-20",
+        "reason": "HTTP 429 Too Many Requests; not retried"
+      },
+      {
+        "name": "Baretto (Fasano)",
+        "url": "https://www.fasano.com.br/restaurantes/baretto-sao-paulo",
+        "checkedOn": "2026-12-20",
+        "reason": "venue page returned 404; group homepage gives no address or hours"
+      },
+      {
+        "name": "Padaria Santa Tereza",
+        "url": "https://padariasantatereza.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "domain does not resolve (DNS failure)"
+      },
+      {
+        "name": "Isso é Café",
+        "url": "https://www.issoecafe.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "domain does not resolve (DNS failure)"
+      },
+      {
+        "name": "Jardim Botânico de São Paulo",
+        "url": "https://www.jardimbotanico.sp.gov.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "domain tried does not resolve (DNS failure)"
+      },
+      {
+        "name": "Mercado de Pinheiros",
+        "url": "https://www.mercadodepinheiros.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "domain tried does not resolve (DNS failure)"
+      },
+      {
+        "name": "Banqueta Coquetelaria",
+        "url": "https://www.banquetacoquetelaria.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "domain tried does not resolve (DNS failure)"
+      },
+      {
+        "name": "Cupping Café",
+        "url": "https://www.cuppingcafe.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "site shows a maintenance notice only; no address or hours"
+      },
+      {
+        "name": "Café Girondino",
+        "url": "https://www.cafegirondino.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "page returned no readable content"
+      },
+      {
+        "name": "Santo Grão",
+        "url": "https://www.santograo.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "page returned only a title; no address or hours"
+      },
+      {
+        "name": "Takkø Café",
+        "url": "https://www.takko.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "domain shows 'Site em desenvolvimento' with unrelated content; no official café page found"
+      },
+      {
+        "name": "Octavio Café",
+        "url": "https://www.octaviocafe.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "domain redirects to a coffee producer site with no café address"
+      },
+      {
+        "name": "Bar Brahma",
+        "url": "https://www.barbrahmasp.com/",
+        "checkedOn": "2026-12-20",
+        "reason": "domain tried is parked/for sale; no official page found"
+      },
+      {
+        "name": "Riviera Bar",
+        "url": "https://www.riviera.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "domain tried redirects to an unrelated site"
+      },
+      {
+        "name": "Le Blé",
+        "url": "https://www.leble.com.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "domain tried belongs to an unrelated clothing brand"
+      },
+      {
+        "name": "Guilhotina",
+        "url": "https://www.guilhotina.info/",
+        "checkedOn": "2026-12-20",
+        "reason": "domain tried is an unrelated news blog; no official bar page found"
+      },
+      {
+        "name": "Museu Catavento (cataventocultural.org.br)",
+        "url": "https://www.cataventocultural.org.br/",
+        "checkedOn": "2026-12-20",
+        "reason": "old domain shows a maintenance notice; place confirmed instead on museucatavento.org.br"
+      },
+      {
+        "name": "A market breakfast in Sao Paulo",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-first neighborhood walk",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local lunch",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market in Sao Paulo",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood food walk",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal from Brazil",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market in Jardins",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-focused walk through Vila Madalena",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature dinner from Brazil",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe or bakery near Paulista",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tasting or cooking experience",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood table away from the busiest sights",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided market walk in Jardins",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-cost local meal in Vila Madalena",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free neighborhood wandering",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public square or viewpoint near Paulista",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A casual cafe stop",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A destination-led dinner in Jardins",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private food walk or cooking class",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near Vila Madalena",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening around A food-first neighborhood walk",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for a day trip",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Vila Madalena",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A food-first neighborhood walk",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in Paulista",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Jardins",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Sao Paulo",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Jardins",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly market walk",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food hall everyone can browse",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Vila Madalena",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short neighborhood walk",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure afternoon",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early visit to A market breakfast in Sao Paulo",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Jardins market or cafe",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided food walk through Vila Madalena",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local class or tasting",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in Paulista",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of Paulista",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Sao Paulo",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Brazil",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Jardins",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A market breakfast in Sao Paulo",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Jardins",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Vila Madalena bakery or market",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A market breakfast in Sao Paulo",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through Paulista",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Jardins",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around Vila Madalena",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A market breakfast in Sao Paulo and A food-first neighborhood walk",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in Paulista",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Jardins",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Brazil near Vila Madalena",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to Paulista",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Jardins",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Vila Madalena",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Paulista",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Jardins",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Vila Madalena morning market",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A market breakfast in Sao Paulo",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Jardins",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Vila Madalena",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in Paulista",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-20",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "MASP": {
+        "url": "https://masp.org.br/visite",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Visit page lists a December 2026 free guided-tour schedule covering \"Acervo em transformação\", \"Histórias latino-americanas\" and \"Jesús Soto\"; online booking required, including on free days."
+      },
+      "Pinacoteca de São Paulo (Pina Luz)": {
+        "url": "https://pinacoteca.org.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Current exhibitions at Pina Luz include \"Luana Vitra: Bandeira Branca\" (5 Sep 2026 to 7 Mar 2027) and \"Pinacoteca: Acervo\" (until 31 Dec 2028); tickets reserved online via INTI."
+      },
+      "IMS Paulista": {
+        "url": "https://ims.com.br/unidade/ims-paulista/",
+        "sourceType": "operator's own site (Instituto Moreira Salles)",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Unit page publishes current opening hours and 'Em cartaz' exhibition listings; titles and dates were not in the readable text."
+      },
+      "Museu da Língua Portuguesa": {
+        "url": "https://www.museudalinguaportuguesa.org.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "New exhibition \"Tomar a Palavra/Reescrever o Mapa\", \"De 11 de dezembro de 2026 a junho de 2027\"."
+      },
+      "Museu do Ipiranga": {
+        "url": "https://museudoipiranga.org.br/",
+        "sourceType": "official public operator (Universidade de São Paulo)",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Holiday notice for 24, 25 and 31 December 2026 and 1 January 2027; tickets sold online; \"Não é permitida a entrada de grupos sem agendamento.\""
+      },
+      "Museu do Futebol": {
+        "url": "https://museudofutebol.org.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "2026 Concurso de Crônicas e Contos results published; \"Reinvenções do Jogo\" listed as on show; combined ticket with Museu da Língua Portuguesa offered."
+      },
+      "Theatro Municipal de São Paulo": {
+        "url": "https://theatromunicipal.org.br/",
+        "sourceType": "official public operator (city theatre)",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Current end-of-December notice on guided tours and the \"Theatro de Portas Abertas\" programme (no year stated on the notice)."
+      },
+      "MAM São Paulo": {
+        "url": "https://mam.org.br/visite/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Visit page with current ticket prices (R$ 40 full) and an end-of-year opening notice; free entry on Sundays."
+      },
+      "Museu Afro Brasil": {
+        "url": "https://museuafrobrasil.org.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Lists current temporary exhibitions including \"Emanoel Araujo – Ventos do Benim\" and \"Afropindorama\", without dates; ticket link on the page."
+      },
+      "Instituto Tomie Ohtake": {
+        "url": "https://www.institutotomieohtake.org.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Year-end notice: closed \"entre 24—28.dez 2026 e em 31.dez 2026 e 1.jan 2027\"; \"Matéria impressa\" marked as current."
+      },
+      "Aquário de São Paulo": {
+        "url": "https://www.aquariodesp.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Online ticket promotion valid \"até sexta-feira, 01/01/2027\", usable until 31 January 2027 with advance scheduling; 2026 year-end hours banner."
+      },
+      "Museu Catavento": {
+        "url": "https://museucatavento.org.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "December 2026 banner on half-price and free admission; tickets via Megapass; timed passes \"somente aos finais de semana, feriados e período de férias escolares\"."
+      },
+      "Mocotó (Vila Medeiros)": {
+        "url": "https://www.mocoto.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "\"ACEITAMOS RESERVAS!\" with an online booking link for Vila Medeiros; footer \"© 2019 - 2026 Mocotó\"."
+      },
+      "D.O.M.": {
+        "url": "https://www.domrestaurante.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Reservations page linked (\"Faça sua reserva\"); footer \"Copyright 2026\"; menu changes annually."
+      },
+      "Evvai": {
+        "url": "https://www.evvai.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Online reservations via evvai.meitre.com; page shows a 2026 Guia MICHELIN entry."
+      },
+      "Jiquitaia": {
+        "url": "https://www.jiquitaia.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Current hours and WhatsApp booking contact; footer \"© 2026 Jiquitaia Restaurante & Bar\"."
+      },
+      "A Casa do Porco": {
+        "url": "https://acasadoporco.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Reservation widget plus walk-in policy: \"Temos mesas todos os dias por ordem de chegada\"; leave your name with the hostess from 11h."
+      },
+      "Bráz Pizzaria (Pinheiros)": {
+        "url": "https://familiabraz.com.br/braz-pizzaria",
+        "sourceType": "operator's own site (Família Bráz)",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Online booking and same-day online queue (\"Entrar na fila\"); promotes its 2026 ranking in \"50 Top World Artisan Pizza Chains 2026\"."
+      },
+      "Bar da Dona Onça": {
+        "url": "https://www.bardadonaonca.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Current hours and a \"Faça Sua Reserva\" booking link."
+      },
+      "Terraço Itália": {
+        "url": "https://www.terracoitalia.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "\"Ceia de Natal 2026\" and \"Reveillon 2027\" dinners on sale; online restaurant booking up to two weeks ahead; \"Não realizamos reservas para o Bar do Terraço.\""
+      },
+      "Bar Original (Moema)": {
+        "url": "https://www.baroriginal.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Live reservation widget: \"Disponibilizamos um número limitado de mesas para reservas\"; otherwise seating is first come, first served."
+      },
+      "Le Jazz Brasserie (Pinheiros)": {
+        "url": "https://www.lejazz.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Current unit hours and WhatsApp reservations button."
+      },
+      "Le Jazz Boulangerie": {
+        "url": "https://www.lejazz.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Current unit hours including a weekday lunch buffet 12h–15h."
+      },
+      "Le Jazz Café (Avenida Paulista)": {
+        "url": "https://www.lejazz.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Current unit hours listed with the group's other branches."
+      },
+      "Galeria dos Pães": {
+        "url": "https://www.galeriadospaes.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "\"Aberto 24 horas\"; weekend breakfast buffet; notes lunch and afternoon-tea buffets temporarily unavailable; footer \"© 2026 Galeria dos Pães\"."
+      },
+      "Dona Deôla (Pompéia)": {
+        "url": "https://www.donadeola.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Current service schedule per unit: breakfast, per-kilo lunch, night buffet and bakery counter."
+      },
+      "Locale Caffè (Manuel Guedes)": {
+        "url": "https://www.localecaffe.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Current hours listed for its São Paulo units."
+      },
+      "Sofá Café +": {
+        "url": "https://www.sofacafe.com.br/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-20",
+        "operatingEvidence": "Current hours; 2026 entry in its Fazedores de Café timeline; holiday hours posted separately."
+      }
+    }
+  },
   "Annecy, France": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-18",

@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 248.
+- Source-verified (complete dated evidence format): 249.
 - Classifier-passed (published, not fully documented in that format): 60.
-- Held back: 201.
-- Published destinations: 308; country hubs: 21; sitemap URLs: 338.
+- Held back: 200.
+- Published destinations: 309; country hubs: 21; sitemap URLs: 339.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -434,7 +434,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Santa Marta, Colombia | santa-marta | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Santiago, Chile | santiago | source-verified | source-checked | 25 | 55 | 15 | 15 | None |
 | Santorini, Greece | santorini | source-verified | source-checked | 25 | 48 | 15 | 15 | None |
-| Sao Paulo, Brazil | sao-paulo | held-back | not-reviewed | 0 | 2 | 15 | 2 | has 2 named places across 2 categories; needs at least 5 named places across 3 categories |
+| Sao Paulo, Brazil | sao-paulo | source-verified | source-checked | 28 | 49 | 15 | 15 | None |
 | Sapa, Vietnam | sapa | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Sapporo, Japan | sapporo | source-verified | source-checked | 29 | 42 | 15 | 14 | None |
 | Sarajevo, Bosnia and Herzegovina | sarajevo | source-verified | source-checked | 25 | 38 | 15 | 14 | None |
