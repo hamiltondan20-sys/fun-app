@@ -14958,14 +14958,14 @@ window.HB_DATA = window.HB_DATA || {};
     }
     cityGuide.summary = "Fortress, museums, a viewpoint and the Plains of Abraham, with breakfast spots, dinners, cafés, a bakery and cocktail bars checked against their own websites.";
     cityGuide.highlights = ["Citadelle de Québec","Fairmont Le Château Frontenac","Musée national des beaux-arts du Québec","Musée de la civilisation"];
-    cityGuide.tip = "Plan museum days around Mondays: the Musée national des beaux-arts du Québec and the Musée de la civilisation are closed on Mondays (the Musée de la civilisation opens on the holiday Mondays of December 21 and 28 and January 4), and the Citadelle de Québec, the Musée de la civilisation and the Plains of Abraham Museum close on December 25 and January 1.";
-    data.destinationFacts[cityKey] = "Plan museum days around Mondays: the Musée national des beaux-arts du Québec and the Musée de la civilisation are closed on Mondays (the Musée de la civilisation opens on the holiday Mondays of December 21 and 28 and January 4), and the Citadelle de Québec, the Musée de la civilisation and the Plains of Abraham Museum close on December 25 and January 1.";
+    cityGuide.tip = "Plan museum days around Mondays: the Musée national des beaux-arts du Québec and the Musée de la civilisation are closed on Mondays (the Musée de la civilisation opens on the holiday Mondays of December 28 and January 4), and the Citadelle de Québec, the Musée de la civilisation and the Plains of Abraham Museum close on December 25 and January 1.";
+    data.destinationFacts[cityKey] = "Plan museum days around Mondays: the Musée national des beaux-arts du Québec and the Musée de la civilisation are closed on Mondays (the Musée de la civilisation opens on the holiday Mondays of December 28 and January 4), and the Citadelle de Québec, the Musée de la civilisation and the Plains of Abraham Museum close on December 25 and January 1.";
     if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Fortress, museums, a viewpoint and the Plains of Abraham, with breakfast spots, dinners, cafés, a bakery and cocktail bars checked against their own websites.";
     data.cityPlanningToolkitData[cityKey] = [
       {
         "label": "Closing days",
         "value": "Mondays at two museums",
-        "copy": "The Musée national des beaux-arts du Québec is closed on Mondays, and the Musée de la civilisation is closed on Mondays until June 23, 2027 except the holiday Mondays of December 21 and 28 and January 4. The Citadelle de Québec, the Musée de la civilisation and the Plains of Abraham Museum close on December 25 and January 1."
+        "copy": "The Musée national des beaux-arts du Québec is closed on Mondays, and the Musée de la civilisation is closed on Mondays until June 23, 2027 except the holiday Mondays of December 28 and January 4. The Citadelle de Québec, the Musée de la civilisation and the Plains of Abraham Museum close on December 25 and January 1."
       },
       {
         "label": "Tickets",
@@ -14988,14 +14988,14 @@ window.HB_DATA = window.HB_DATA || {};
       dek: "Stay in Old Quebec, book dinners ahead, and keep Mondays for sights that stay open, such as the Citadelle de Québec and the Plains of Abraham Museum.",
       intro: [
         "Old Quebec's upper town puts several main stops within a short walk. The Citadelle de Québec, at 1 Côte de la Citadelle, is visited only on a guided tour; its autumn-winter schedule runs from 10:00 to 17:30 between September 1, 2026 and May 21, 2027, and it closes on December 25 and January 1. The Fortifications of Québec National Historic Site, run by Parks Canada at 2 D'Auteuil Street, opens to visitors in summer only. At Fairmont Le Château Frontenac you need a hotel, restaurant or spa reservation to enter the common areas.",
-        "For museums, plan around Mondays. The Musée national des beaux-arts du Québec, entered at 179 Grande Allée West, opens Tuesday to Sunday from 10 a.m. to 5 p.m., stays open until 9 p.m. on the first Wednesday of the month and is closed on Mondays; its exhibition Hyperrealism: This Is Not a Body runs until March 7, 2027. In the lower town, the Musée de la civilisation at 85 rue Dalhousie is closed on Mondays until June 23, 2027, apart from December 21 and 28 and January 4, and closes on December 25 and January 1; Pleasures runs until April 18, 2027.",
+        "For museums, plan around Mondays. The Musée national des beaux-arts du Québec, entered at 179 Grande Allée West, opens Tuesday to Sunday from 10 a.m. to 5 p.m., stays open until 9 p.m. on the first Wednesday of the month and is closed on Mondays; its exhibition Hyperrealism: This Is Not a Body runs until March 7, 2027. In the lower town, the Musée de la civilisation at 85 rue Dalhousie is closed on Mondays until June 23, 2027, apart from December 28 and January 4, and closes on December 25 and January 1; Pleasures runs until April 18, 2027.",
         "The Plains of Abraham Museum at 835 Wilfrid-Laurier Avenue is the park's reception centre, open daily from 9 a.m. to 5 p.m. and closed on December 25 and January 1; since December 4, 2026 entry is free for anyone under 25. The park's page places La Maison Smith café at the central pavilion beside the Edwin-Bélanger Bandstand, opening at 7 a.m. on a schedule that may change with the seasons. For a view, the Observatoire de la Capitale is on the 31st floor of Édifice Marie-Guyart, open daily from 10 a.m. to 5 p.m.",
         "Several dinner rooms keep short weeks, so book ahead. Laurie Raphaël at 117 rue Dalhousie lists dinner from 5:30 to 9 p.m., Thursday to Sunday, and Le Saint-Amour at 48 rue Sainte-Ursule opens Wednesday to Saturday from 5:30 to 11:30 p.m.; both cite the Michelin Guide in 2026. Chez Boulay on rue Saint-Jean serves weekend brunch from 10 a.m. to 2 p.m., Aux Anciens Canadiens at 34 rue Saint-Louis opens daily from noon to 9 p.m., and Bar Artefact at Auberge Saint-Antoine pours signature cocktails daily from noon to 10 p.m."
       ],
       summaryCards: [
         [
           "First visit",
-          "Start with the guided-only tour of the Citadelle de Québec, walk to Fairmont Le Château Frontenac, then head down to the Musée de la civilisation on any day but Monday, apart from its holiday Mondays of December 21 and 28 and January 4."
+          "Start with the guided-only tour of the Citadelle de Québec, walk to Fairmont Le Château Frontenac, then head down to the Musée de la civilisation on any day but Monday, apart from its holiday Mondays of December 28 and January 4."
         ],
         [
           "A slower morning",
@@ -15003,7 +15003,7 @@ window.HB_DATA = window.HB_DATA || {};
         ],
         [
           "Before booking",
-          "The Musée national des beaux-arts du Québec and the Musée de la civilisation are closed on Mondays (the latter opens December 21 and 28 and January 4), the Citadelle de Québec, the Musée de la civilisation and the Plains of Abraham Museum close on December 25 and January 1, and Laurie Raphaël serves dinner Thursday to Sunday only."
+          "The Musée national des beaux-arts du Québec and the Musée de la civilisation are closed on Mondays (the latter opens December 28 and January 4), the Citadelle de Québec, the Musée de la civilisation and the Plains of Abraham Museum close on December 25 and January 1, and Laurie Raphaël serves dinner Thursday to Sunday only."
         ]
       ],
       trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 5, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
