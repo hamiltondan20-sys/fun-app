@@ -5,6 +5,703 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Annecy, France": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-18",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Musées d'Annecy site (Musée-Château and Palais de l'Isle) and the city site annecy.fr returned no readable content to automated fetch, and the museums' 2026 programme PDF could not be decoded, so neither museum nor the old-town market is included. Le Fréti returned no content, Le Libellule timed out, and several guessed domains did not resolve. The Semnoz station site gives no station address. Weekly hours were not published, or not readable, for the boat company, Roul'ma Poule, the Cité, the Impérial Palace and Trésoms venues, the Père Bise and Talloires restaurants, Yoann Conte and Château de Montrottier. Stall-level hours at the Halles du Haras are not published separately. Café Bunna's operating evidence is limited to a 2015-2026 footer and published hours, and the Hip Bar was confirmed only from a homepage link. One automated read of the Gorges du Fier page reported text addressed to an AI in its cookie section, but a second read found none and no wording could be quoted, so nothing is recorded below. On 2026-12-19 the Gorges du Fier, Château de Montrottier, Restaurant Jean Sulpice, Le 1903 and L'Abbaye de Talloires were left out because their own sites show them closed for the season.",
+    "sourceUrls": [
+      "docs/content-research/annecy-2026-12-18.md",
+      "docs/content-research/annecy-2026-12-18.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Musée-Château d'Annecy",
+        "url": "https://musees.annecy.fr/",
+        "checkedOn": "2026-12-18",
+        "reason": "Official site musees.annecy.fr returned no readable content (page body empty to automated fetch); its 2026 programme PDF could not be decoded."
+      },
+      {
+        "name": "Palais de l'Isle",
+        "url": "https://musees.annecy.fr/les-3-lieux/palais-de-lile/le-ciap",
+        "checkedOn": "2026-12-18",
+        "reason": "Official site musees.annecy.fr returned no readable content to automated fetch."
+      },
+      {
+        "name": "Morning market",
+        "url": "https://www.annecy.fr/",
+        "checkedOn": "2026-12-18",
+        "reason": "City site annecy.fr returned no readable content; no official market page could be read."
+      },
+      {
+        "name": "Semnoz viewpoint",
+        "url": "https://www.semnoz.fr/contact",
+        "checkedOn": "2026-12-18",
+        "reason": "Official station site (Grand Annecy) read, but it publishes only the operator's postal address (46 Avenue des Iles, Annecy Cedex), not an address or exact location for the station or viewpoint."
+      },
+      {
+        "name": "Lake Annecy",
+        "checkedOn": "2026-12-18",
+        "reason": "Natural feature with no operator site; covered through the boat company and bike rental."
+      },
+      {
+        "name": "Old Town canals",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lake cycle route",
+        "checkedOn": "2026-12-18",
+        "reason": "No operator page read for the route itself; covered through Roul'ma Poule."
+      },
+      {
+        "name": "Talloires boat outing",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place; covered through Compagnie des Bateaux du Lac d'Annecy."
+      },
+      {
+        "name": "Château de Menthon",
+        "url": "https://www.chateau-de-menthon.com/preparer-ma-visite/",
+        "checkedOn": "2026-12-18",
+        "reason": "Official site shows no dated 2026 or 2027 content (footer \"Copyright © Château de Menthon 2023\"; season dates given without a year)."
+      },
+      {
+        "name": "Musée Paccard",
+        "url": "https://musee-paccard.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Official site shows no street address and no 2026 content (newest notice from April 2025, footer 2021)."
+      },
+      {
+        "name": "Chocolaterie Meyer (Vieille Ville)",
+        "url": "https://www.chocolatier-annecy.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Official site marks the old-town shop \"Fermée temporairement\" with no reopening date."
+      },
+      {
+        "name": "Drip Social Coffee Club",
+        "url": "https://drip-annecy.fr/",
+        "checkedOn": "2026-12-18",
+        "reason": "Official site gives no hours and no dated operating evidence (footer ©2024)."
+      },
+      {
+        "name": "Pan & Gatô",
+        "url": "https://panetgato.fr/",
+        "checkedOn": "2026-12-18",
+        "reason": "Official site gives no address or hours; latest date 2025."
+      },
+      {
+        "name": "La Ciboulette",
+        "url": "https://www.laciboulette-annecy.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Former official domain now redirects to an unrelated site."
+      },
+      {
+        "name": "Hôtel du Palais de l'Isle",
+        "url": "https://www.hoteldupalaisdelisle.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Domain now hosts an unrelated travel magazine."
+      },
+      {
+        "name": "Le Fréti",
+        "url": "https://www.lefreti.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Official site returned no readable content."
+      },
+      {
+        "name": "Le Belvédère",
+        "url": "https://www.belvedere-annecy.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Official domain returned a 404 page."
+      },
+      {
+        "name": "Le Libellule (restaurant boat)",
+        "url": "https://www.libellule.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Fetch timed out (connection error); not evidence of closure."
+      },
+      {
+        "name": "Black Bass Hotel",
+        "url": "https://www.blackbass-hotel.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Guessed official domain did not resolve; no official site confirmed."
+      },
+      {
+        "name": "Écomusée du lac d'Annecy",
+        "url": "https://www.ecomusee-lac-annecy.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Guessed official domain did not resolve; no official site confirmed."
+      },
+      {
+        "name": "Café Brand",
+        "url": "https://www.cafebrand.fr/",
+        "checkedOn": "2026-12-18",
+        "reason": "Guessed official domain did not resolve; no official site confirmed."
+      },
+      {
+        "name": "Slake Coffee",
+        "url": "https://www.slakecoffee.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "slakecoffee.com belongs to an unrelated California company; no official Annecy site found."
+      },
+      {
+        "name": "Le Marius Bar (Auberge du Père Bise)",
+        "url": "https://www.perebise.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Appears only as a menu item; no description or hours read."
+      },
+      {
+        "name": "Le Bilboquet",
+        "checkedOn": "2026-12-18",
+        "reason": "No official site found; only third-party listings, which suggest the premises now house another restaurant."
+      },
+      {
+        "name": "Mazette",
+        "checkedOn": "2026-12-18",
+        "reason": "No official website found; only guide listings."
+      },
+      {
+        "name": "L'Esquisse",
+        "checkedOn": "2026-12-18",
+        "reason": "No official website found; only guide listings."
+      },
+      {
+        "name": "L'Appart",
+        "checkedOn": "2026-12-18",
+        "reason": "No official website found; directory listings conflict on whether it is open."
+      },
+      {
+        "name": "Les Baigneurs Café",
+        "checkedOn": "2026-12-18",
+        "reason": "No official website found; only third-party listings."
+      },
+      {
+        "name": "Glacier des Alpes",
+        "checkedOn": "2026-12-18",
+        "reason": "No official website found."
+      },
+      {
+        "name": "Le Cornet d'Or",
+        "checkedOn": "2026-12-18",
+        "reason": "No official website found."
+      },
+      {
+        "name": "a lakeside lunch",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Annecy market or cafe",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Old Town",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A cafe near Lakeside",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in Talloires",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A dessert stop in Old Town",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free or low-cost Old Town walk",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public viewpoint near Lakeside",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around Talloires",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through Talloires",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Free museum or public garden time",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood market stop",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Private guide for Lake Annecy",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A signature meal in Old Town",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored day around Lake cycle route",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between highlights",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening in Lakeside",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near Old Town canals",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Old Town evening",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long dinner in Lakeside",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic morning near Talloires",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Old Town",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Family-friendly Lake Annecy",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Easy outing around Lakeside",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near Talloires",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A hands-on stop near Old Town",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic outing with room to move",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A treat everyone can agree on",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Early visit to Lake Annecy",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Old Town cafe or market",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided Morning market",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A museum or gallery at your own pace",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A people-watching break in Talloires",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon with one clear anchor",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of Talloires",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Old Town",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Old Town",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lakeside bakery or market",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Lake Annecy",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local pastry to take on the road",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through Talloires",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed brunch near Old Town",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual lunch near Old Town canals",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local stop around Talloires",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market lunch in Old Town",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quick meal between sights",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday table in Lakeside",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower dinner in Talloires",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty near Old Town",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Old Town",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around Lakeside",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Semnoz viewpoint",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A late drink after dinner",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A rooftop or waterfront evening",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Old Town",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lakeside morning market",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Lake Annecy",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A fresh bake near Talloires",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A pastry stop between neighborhoods",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Old Town",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in Lakeside",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup near Talloires",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A coffee stop before the first sight",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood cafe break",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view with your morning coffee",
+        "checkedOn": "2026-12-18",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Gorges du Fier",
+        "url": "https://www.gorgesdufier.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Closed for the season on its own site (Fermé hors saison) until 15 March 2027"
+      },
+      {
+        "name": "Château de Montrottier",
+        "url": "https://www.chateaudemontrottier.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Own site announces the next season from 27 March 2027; closed now"
+      },
+      {
+        "name": "Restaurant Jean Sulpice",
+        "url": "https://www.perebise.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Annual closure from 9 November 2026 to 4 February 2027 on its own site"
+      },
+      {
+        "name": "Le 1903",
+        "url": "https://www.perebise.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Site-wide annual closure from 9 November 2026 to 4 February 2027"
+      },
+      {
+        "name": "L'Abbaye de Talloires",
+        "url": "https://www.abbaye-talloires.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "Own site shows annual closure, reopening 5 February 2027"
+      },
+      {
+        "name": "Chocolaterie Meyer (Boutique Atelier, Poisy)",
+        "url": "https://www.chocolatier-annecy.com/",
+        "checkedOn": "2026-12-18",
+        "reason": "2026-12-20: its site publishes only a holiday schedule ending 24 December, with no regular weekly hours, and the old-town shop is marked temporarily closed."
+      }
+    ],
+    "placeSources": {
+      "Cité internationale du cinéma d'animation": {
+        "url": "https://www.citeanimationannecy.com/",
+        "sourceType": "official public operator (CITIA)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Lists the Musée du cinéma d'animation and \"Ankama, de l'esquisse à l'épopée\" from 28 June 2026 to 31 January 2027, and \"Carmen, à la rencontre de l'oiseau rebelle\" from 25 November 2026 to 28 February 2027. Tickets are needed for the museum, gallery, cinema and workshops; workshops \"à partir de 3 ans\"."
+      },
+      "Halles du Haras": {
+        "url": "https://www.biltoki.com/halles/halles-du-haras",
+        "sourceType": "operator's own site (Biltoki)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Lists 17 traders including a bakery, fromagerie and wine bar, with events dated 19 and 20 December 2026; footer \"© 2026 Biltoki\"."
+      },
+      "Boulangerie des Halles (Halles du Haras)": {
+        "url": "https://www.biltoki.com/halles/halles-du-haras",
+        "sourceType": "market operator's site (Biltoki)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Listed among the current traders of the Halles du Haras on a page carrying December 2026 events."
+      },
+      "L'Écrin du Lac by Gaël Jacob (Halles du Haras)": {
+        "url": "https://www.biltoki.com/halles/halles-du-haras",
+        "sourceType": "market operator's site (Biltoki)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Listed as \"chocolatier and pâtissier\" among the current traders of the Halles du Haras on a page carrying December 2026 events."
+      },
+      "Compagnie des Bateaux du Lac d'Annecy": {
+        "url": "https://www.bateaux-annecy.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Live \"Je réserve\" booking links to resa-bateaux-annecy.com for cruises including Cœur de Lac (1h15) \"jusqu'à la baie de Talloires\" and Évasion (1h30) \"Tour complet du Lac\". No dated sailings shown."
+      },
+      "Roul'ma Poule (Centre-ville, rue des Marquisats)": {
+        "url": "https://www.annecy-location-velo.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Town-centre shop \"Ouvert toute l'année\" and \"Pas de réservation\"; posts thank customers for \"cette année 2026\" and announce \"RESERVATIONS 2027\"."
+      },
+      "Basilique de la Visitation": {
+        "url": "https://visitationannecy.org/",
+        "sourceType": "official site of the Visitation Sainte-Marie d'Annecy community",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "News items dated 12/10/2026, 06/10/2026 and 02/08/2026; published basilica and shop hours."
+      },
+      "Le Clos des Sens": {
+        "url": "https://www.closdessens.com/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Table booking via Zenchef and a \"Noel-2026\" gift offer; the site describes itself as \"3 étoiles Michelin à Annecy\"."
+      },
+      "Le Cortil (Le Clos des Sens)": {
+        "url": "https://www.closdessens.com/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Hours stated as applying \"à partir de mai 2026\"; separate Zenchef booking link."
+      },
+      "Les Terrasses (Hôtel Cottage)": {
+        "url": "https://www.cottagebise.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "\"Noël 2026\" gift-voucher pop-up; gastronomic restaurant \"Les Terrasses\" plus Lounge Bar and Boat Bar listed."
+      },
+      "Yoann Conte": {
+        "url": "https://www.yoann-conte.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Live \"Réserver une table\" booking widget; media uploaded in 2026/09-2026/12."
+      },
+      "La Table de l'Impérial": {
+        "url": "https://www.hotel-imperial-palace.com/",
+        "sourceType": "operator's own site (Impérial Palace)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Booking link for La Table; hotel \"Ouvert toute l'année\" with \"Noël 2026 & Nouvel An\" menus."
+      },
+      "Le Salon de l'Impérial": {
+        "url": "https://www.hotel-imperial-palace.com/",
+        "sourceType": "operator's own site (Impérial Palace)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Described as including a bar lounge, with a \"Chaque semaine\" jazz evening and a booking link."
+      },
+      "Le Riva (Impérial Palace)": {
+        "url": "https://www.hotel-imperial-palace.com/",
+        "sourceType": "operator's own site (Impérial Palace)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Booking link for Le Riva on a page with \"Saison 2026-2027\" content."
+      },
+      "Hip Bar (Impérial Palace)": {
+        "url": "https://www.hotel-imperial-palace.com/",
+        "sourceType": "operator's own site (Impérial Palace)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Linked under \"Bars\" on the hotel homepage, which says the hotel is \"Ouvert toute l'année\"; no separate description read (bars subpage returned 404)."
+      },
+      "La Rotonde des Trésoms": {
+        "url": "https://www.lestresoms.com/",
+        "sourceType": "operator's own site (Hôtel Les Trésoms)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Michelin-starred restaurant \"depuis 2021\" with online restaurant booking; footer \"2026. Les Trésoms\"."
+      },
+      "Le Bar des Trésoms": {
+        "url": "https://www.lestresoms.com/",
+        "sourceType": "operator's own site (Hôtel Les Trésoms)",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Described as \"Ouvert tous les jours\" on a 2026-dated site."
+      },
+      "Auberge du Lyonnais": {
+        "url": "https://www.auberge-du-lyonnais.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Footer \"Dernière mise à jour: Déc 2026\" and a \"Menu des fêtes\"; online booking."
+      },
+      "Haven": {
+        "url": "https://haven-annecy.fr/fr",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Footer \"©Haven 2026\", 2026-04 images and a seasonal autumn menu; brunch \"Tout les jours\"."
+      },
+      "Café Bunna": {
+        "url": "https://cafebunna.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Published weekly hours and footer \"© Copyright 2015-2026 Cafe Bunna\"; takeaway \"possible selon l'affluence\"."
+      },
+      "Pâtisserie Philippe Rigollot (Annecy)": {
+        "url": "https://www.philipperigollot.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-18",
+        "operatingEvidence": "Year-end opening schedule whose weekdays match December 2026, a current Christmas collection and online ordering."
+      }
+    }
+  },
   "Rhodes, Greece": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-19",

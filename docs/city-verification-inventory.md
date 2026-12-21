@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 247.
+- Source-verified (complete dated evidence format): 248.
 - Classifier-passed (published, not fully documented in that format): 60.
-- Held back: 202.
-- Published destinations: 307; country hubs: 21; sitemap URLs: 337.
+- Held back: 201.
+- Published destinations: 308; country hubs: 21; sitemap URLs: 338.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -49,7 +49,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Angel Falls, Venezuela | angel-falls | classifier-passed | not-reviewed | 0 | 5 | 15 | 3 | None |
 | Angkor Wat, Cambodia | angkor-wat | classifier-passed | not-reviewed | 0 | 11 | 15 | 7 | None |
 | Ankara, Turkey | ankara | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
-| Annecy, France | annecy | held-back | not-reviewed | 0 | 3 | 15 | 3 | has 3 named places across 3 categories; needs at least 5 named places across 3 categories |
+| Annecy, France | annecy | source-verified | source-checked | 21 | 32 | 15 | 13 | None |
 | Antalya, Turkey | antalya | source-verified | source-checked | 21 | 41 | 14 | 14 | None |
 | Antwerp, Belgium | antwerp | source-verified | source-checked | 25 | 50 | 15 | 15 | None |
 | Ao Nang, Thailand | ao-nang | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |

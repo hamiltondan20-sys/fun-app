@@ -26129,4 +26129,106 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 19 distinct recommendations in this guide were checked against their operators' own websites on December 19, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Annecy, France: source review of 2026-12-18 (docs/content-research/annecy-2026-12-18.md).
+  {
+    const cityKey = "Annecy, France";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Cité internationale du cinéma d'animation","Compagnie des Bateaux du Lac d'Annecy","Basilique de la Visitation"],
+      bestFirstTimers: ["Cité internationale du cinéma d'animation","Compagnie des Bateaux du Lac d'Annecy","Halles du Haras","Roul'ma Poule (Centre-ville, rue des Marquisats)"],
+      bestRestaurants: ["Le Clos des Sens","La Rotonde des Trésoms","Yoann Conte"],
+      bestBudget: ["Halles du Haras","Basilique de la Visitation","Café Bunna"],
+      bestLuxury: ["Le Clos des Sens","La Table de l'Impérial","Yoann Conte"],
+      bestCouples: ["Les Terrasses (Hôtel Cottage)","Compagnie des Bateaux du Lac d'Annecy","Le Salon de l'Impérial"],
+      bestKids: ["Cité internationale du cinéma d'animation","Roul'ma Poule (Centre-ville, rue des Marquisats)"],
+      bestSolo: ["Cité internationale du cinéma d'animation","Halles du Haras","Haven","Basilique de la Visitation"],
+      bestUnique: ["Cité internationale du cinéma d'animation","Le Cortil (Le Clos des Sens)"],
+      bestBreakfast: ["Haven","Café Bunna","Pâtisserie Philippe Rigollot (Annecy)","Auberge du Lyonnais"],
+      bestLunch: ["Halles du Haras","Haven","Le Riva (Impérial Palace)"],
+      bestDinner: ["Le Clos des Sens","Le Cortil (Le Clos des Sens)","Auberge du Lyonnais","La Rotonde des Trésoms"],
+      bestCocktails: ["Hip Bar (Impérial Palace)","Le Bar des Trésoms","Le Salon de l'Impérial"],
+      bestBakeries: ["Pâtisserie Philippe Rigollot (Annecy)","Boulangerie des Halles (Halles du Haras)","L'Écrin du Lac by Gaël Jacob (Halles du Haras)"],
+      bestCoffee: ["Café Bunna","Haven"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Cité internationale du cinéma d'animation": "Cité internationale du cinéma d'animation 19 rue Guillaume Fichet Annecy",
+      "Compagnie des Bateaux du Lac d'Annecy": "Compagnie des Bateaux du Lac d'Annecy 2 place aux Bois Annecy",
+      "Basilique de la Visitation": "Basilique de la Visitation 11 avenue de la Visitation Annecy",
+      "Halles du Haras": "Halles du Haras 13 rue de la Paix Annecy",
+      "Roul'ma Poule (Centre-ville, rue des Marquisats)": "Roul'ma Poule 4 rue des Marquisats Annecy",
+      "Le Clos des Sens": "Le Clos des Sens 13 rue Jean Mermoz Annecy-le-Vieux",
+      "La Rotonde des Trésoms": "La Rotonde des Trésoms 15 boulevard de la Corniche Annecy",
+      "Yoann Conte": "Yoann Conte 13 vieille route des Pensières Veyrier-du-Lac",
+      "Café Bunna": "Café Bunna 17 rue Jean-Jacques Rousseau Annecy",
+      "La Table de l'Impérial": "La Table de l'Impérial Allée de l'Impérial Annecy",
+      "Les Terrasses (Hôtel Cottage)": "Les Terrasses Hôtel Cottage 390 route du Port Talloires",
+      "Le Salon de l'Impérial": "Le Salon de l'Impérial Allée de l'Impérial Annecy",
+      "Haven": "Haven 5 rue Filaterie Annecy",
+      "Le Cortil (Le Clos des Sens)": "Le Cortil Le Clos des Sens 13 rue Jean Mermoz Annecy-le-Vieux",
+      "Pâtisserie Philippe Rigollot (Annecy)": "Pâtisserie Philippe Rigollot 1 place Georges Volland Annecy",
+      "Auberge du Lyonnais": "Auberge du Lyonnais 9 rue de la République Annecy",
+      "Le Riva (Impérial Palace)": "Le Riva Impérial Palace Allée de l'Impérial Annecy",
+      "Hip Bar (Impérial Palace)": "Hip Bar Impérial Palace Allée de l'Impérial Annecy",
+      "Le Bar des Trésoms": "Bar des Trésoms 15 boulevard de la Corniche Annecy",
+      "Boulangerie des Halles (Halles du Haras)": "Boulangerie des Halles 13 rue de la Paix Annecy",
+      "L'Écrin du Lac by Gaël Jacob (Halles du Haras)": "L'Écrin du Lac Gaël Jacob 13 rue de la Paix Annecy"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Annecy" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Animation museum, lake cruises, a food hall and a basilica, with lakeside dining, hotel bars, cafés and pâtisseries checked against their own websites.";
+    cityGuide.highlights = ["Cité internationale du cinéma d'animation","Compagnie des Bateaux du Lac d'Annecy","Basilique de la Visitation","Halles du Haras"];
+    cityGuide.tip = "Plan around closing days: the Halles du Haras close on Monday, Café Bunna on Monday and Tuesday, and Pâtisserie Philippe Rigollot on Wednesday.";
+    data.destinationFacts[cityKey] = "Plan around closing days: the Halles du Haras close on Monday, Café Bunna on Monday and Tuesday, and Pâtisserie Philippe Rigollot on Wednesday.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Animation museum, lake cruises, a food hall and a basilica, with lakeside dining, hotel bars, cafés and pâtisseries checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Monday to Wednesday",
+        "copy": "The Halles du Haras close on Monday, Café Bunna on Monday and Tuesday, and Pâtisserie Philippe Rigollot on Wednesday. Le Cortil at Le Clos des Sens is also closed on Wednesday."
+      },
+      {
+        "label": "Open all year",
+        "value": "Lakeside hotels",
+        "copy": "The Impérial Palace on Allée de l’Impérial says it is open all year, with La Table, Le Salon, Le Riva and the Hip Bar, and Les Trésoms on Boulevard de la Corniche says its bar is open every day."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book online",
+        "copy": "Compagnie des Bateaux du Lac d'Annecy cruises are booked through its online reservation site, and the Cité internationale du cinéma d'animation requires tickets for its museum, gallery, cinema and workshops."
+      },
+      {
+        "label": "Walk-in and rules",
+        "value": "No booking needed",
+        "copy": "Roul'ma Poule's town-centre shop at 4 rue des Marquisats takes no bookings and requires helmets for under-12s."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book lakeside dinners ahead, and match café and market visits to their published closing days.",
+      intro: [
+        "Annecy rewards you for planning around closing days. In the centre, the Cité internationale du cinéma d'animation at the Haras, 19 rue Guillaume Fichet, lists its Musée du cinéma d'animation and the Ankama exhibition until 31 January 2027, and Carmen, à la rencontre de l'oiseau rebelle until 28 February 2027. You need tickets for the museum, gallery, cinema and workshops, which start from age 3. Next door, the Halles du Haras at 13 rue de la Paix close on Monday and open from 8:00 Tuesday to Sunday, with a bakery, a chocolatier-pâtissier and a market bar under one roof.",
+        "On the water, the Compagnie des Bateaux du Lac d'Annecy, based at 2 place aux Bois, sells cruises online, including the 1h15 Cœur de Lac loop to the bay of Talloires and the 1h30 Évasion tour of the whole lake; commentary is in French, with other languages by QR code. For cycling, Roul'ma Poule's town-centre shop at 4 rue des Marquisats says it is open all year and takes no bookings. Up the hill, the Basilique de la Visitation at 11 avenue de la Visitation publishes weekday hours of 7:15 to 18:30 and Sunday hours of 8:30 to 18:00.",
+        "For dinner, book ahead and check the days. Le Clos des Sens at 13 rue Jean Mermoz in Annecy-le-Vieux, which describes itself as three-Michelin-starred, serves lunch only on Wednesday, Friday and Saturday, and its Le Cortil is closed on Wednesday. On the lakeshore, the Impérial Palace says it is open all year, with La Table, Le Salon and Le Riva, and Les Trésoms says its bar is open every day.",
+        "Mornings are easy in the old town. Haven at 5 rue Filaterie serves brunch every day from 9:00 to 14:00, Café Bunna at 17 rue Jean-Jacques Rousseau is closed on Monday and Tuesday, and Pâtisserie Philippe Rigollot at 1 place Georges Volland is closed on Wednesday, with its tea room closing 30 minutes before the shop."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start at the Cité internationale du cinéma d'animation and the Halles du Haras, remembering that the Halles close on Monday."
+        ],
+        [
+          "A slower morning",
+          "Have brunch at Haven, served every day from 9:00 to 14:00, or coffee at Café Bunna on any day except Monday and Tuesday."
+        ],
+        [
+          "Before booking",
+          "Book Le Clos des Sens ahead, and note that Le Cortil and Pâtisserie Philippe Rigollot both close on Wednesday."
+        ]
+      ],
+      trust: "All 21 distinct recommendations in this guide were checked against their operators' own websites on December 18, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
