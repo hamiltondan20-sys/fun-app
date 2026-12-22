@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://hamiltondan20-sys.github.io/fun-app/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://hamiltondan20-sys.github.io/fun-app/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/paris/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/rome/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/tokyo/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -23,7 +23,7 @@
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/san-francisco/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/las-vegas/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/orlando/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/toronto/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/toronto/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/sydney/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/madrid/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/porto/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -38,7 +38,7 @@
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/grand-canyon/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/sequoia-national-park/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/alaska/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/niagara-falls/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/niagara-falls/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/yellowstone/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/arizona/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/bonneville-salt-flats/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -180,9 +180,9 @@
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/mombasa/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/chicago/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/boston/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/vancouver/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/montreal/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/banff/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/vancouver/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/montreal/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/banff/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/tulum/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/oaxaca/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/mendoza/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -221,7 +221,7 @@
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/savannah/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/doha/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/macau/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/quebec-city/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/quebec-city/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/medellin/</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/perth/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/brisbane/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -274,7 +274,7 @@
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/helsinki/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/geneva/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/warsaw/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/ottawa/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/ottawa/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/yokohama/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/kobe/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/gdansk/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -317,7 +317,7 @@
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/maui/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/cozumel/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/los-cabos/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/victoria/</loc><lastmod>2026-09-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/victoria/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/cordoba-argentina/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/patagonia-chile/</loc><lastmod>2026-11-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/countries/france/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -339,10 +339,10 @@
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/countries/greece/</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/countries/china/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/countries/south-korea/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hamiltondan20-sys.github.io/fun-app/countries/canada/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://hamiltondan20-sys.github.io/fun-app/countries/canada/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/countries/australia/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/countries/morocco/</loc><lastmod>2026-11-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://hamiltondan20-sys.github.io/fun-app/destinations/</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/countries/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/faq/</loc><lastmod>2026-10-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://hamiltondan20-sys.github.io/fun-app/contact/</loc><lastmod>2026-10-16</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
