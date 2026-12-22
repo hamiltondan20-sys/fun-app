@@ -5,6 +5,316 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Victoria, Canada": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-22",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several smaller businesses publish current hours without a dated 2026 notice, and these are marked medium confidence. Hours were not published on the pages read for Beacon Hill Park and Discovery Coffee, and Prince of Whales lists seasons rather than departure times. Tea at the Empress times were read only for December and early January. The Parliament Buildings publish a postal address without a street number. Jam Cafe's page gives conflicting statements about statutory holidays. Many venues change their hours around Christmas and New Year. Victoria Public Market, Patisserie Daniel and Munro's Books could not be read, and 10 Acres, Nourish Kitchen & Cafe, Q at the Empress, Point Ellice House and the Galloping Goose Regional Trail were not checked because of a limit on the fetching tool; none of this is evidence of closure.",
+    "sourceUrls": [
+      "docs/content-research/victoria-2026-12-22.md",
+      "docs/content-research/victoria-2026-12-22.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "All entries in the 15 input lists (for example \"Victoria beach or shoreline day\", \"Sunset by the water\", \"Local bakery near Your main base in Victoria\")",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Little Jumbo",
+        "url": "https://littlejumbo.ca/",
+        "checkedOn": "2026-12-22",
+        "reason": "Official site states: \"Little Jumbo has permanently closed.\""
+      },
+      {
+        "name": "Red Fish Blue Fish",
+        "url": "https://redfish-bluefish.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "Closed for the season; official site says re-opening early March 2027"
+      },
+      {
+        "name": "Horticulture Centre of the Pacific",
+        "url": "https://hcp.ca/visit",
+        "checkedOn": "2026-12-22",
+        "reason": "Site says it closes for the holidays after December 18-20 and gives no reopening date"
+      },
+      {
+        "name": "Beacon Hill Children's Farm",
+        "url": "https://www.beaconhillchildrensfarm.ca/",
+        "checkedOn": "2026-12-22",
+        "reason": "Official site says closed for winter break; no reopening date read"
+      },
+      {
+        "name": "Victoria Harbour Ferry",
+        "url": "https://www.victoriaharbourferry.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "Only a mailing address was published on the page read; departure dock is given in the booking confirmation"
+      },
+      {
+        "name": "Victoria Public Market",
+        "url": "https://victoriapublicmarket.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "Site returned HTTP 525; not evidence of closure"
+      },
+      {
+        "name": "Munro's Books",
+        "url": "https://www.munrobooks.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "Homepage returned only the title, and the contact address tried returned 404"
+      },
+      {
+        "name": "Patisserie Daniel",
+        "url": "https://www.patisseriedaniel.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "Connection timed out; not evidence of closure"
+      },
+      {
+        "name": "Fernwood Coffee",
+        "url": "https://www.fernwoodcoffee.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "No cafe street address readable on the official pages"
+      },
+      {
+        "name": "Blue Fox Cafe",
+        "checkedOn": "2026-12-22",
+        "reason": "No official website found; the address tried did not resolve"
+      },
+      {
+        "name": "Fry's Bakery",
+        "checkedOn": "2026-12-22",
+        "reason": "No official website found; the address tried did not resolve"
+      },
+      {
+        "name": "Shine Cafe",
+        "checkedOn": "2026-12-22",
+        "reason": "No official website found; the address tried did not resolve"
+      },
+      {
+        "name": "Nautical Nellies",
+        "checkedOn": "2026-12-22",
+        "reason": "No official website found; the address tried did not resolve"
+      },
+      {
+        "name": "Robert Bateman Centre",
+        "checkedOn": "2026-12-22",
+        "reason": "No official website found; the address tried did not resolve"
+      },
+      {
+        "name": "10 Acres",
+        "url": "https://10acres.ca/",
+        "checkedOn": "2026-12-22",
+        "reason": "Not read: the fetch tool's domain check was rate-limited"
+      },
+      {
+        "name": "Nourish Kitchen & Cafe",
+        "url": "https://www.nourishkitchen.ca/",
+        "checkedOn": "2026-12-22",
+        "reason": "Not read: the fetch tool's domain check was rate-limited"
+      },
+      {
+        "name": "Q at the Empress",
+        "url": "https://www.fairmont.com/empress-victoria/dining/q-at-the-empress/",
+        "checkedOn": "2026-12-22",
+        "reason": "Not read: the fetch tool's domain check was rate-limited"
+      },
+      {
+        "name": "Point Ellice House",
+        "url": "https://thepointellicehouse.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "Not read: the fetch tool's domain check was rate-limited"
+      },
+      {
+        "name": "Galloping Goose Regional Trail",
+        "url": "https://www.crd.ca/parks-recreation-culture/parks-trails/find-park-trail/galloping-goose",
+        "checkedOn": "2026-12-22",
+        "reason": "Not read: the fetch tool's domain check was rate-limited"
+      }
+    ],
+    "placeSources": {
+      "Royal BC Museum": {
+        "url": "https://rbcm.ca/visit",
+        "sourceType": "official public operator (Royal BC Museum)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Lists the exhibition \"Ancient Egypt: Obsessed with Life\", Jun 5, 2026-Jan 3, 2027, and a news item dated November 19, 2026. Tickets are sold at the door and online."
+      },
+      "The Butchart Gardens": {
+        "url": "https://butchartgardens.com/hours-rates/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Publishes dated gate hours and rates for December 2026 and throughout 2027, including a closure from January 18-31, 2027."
+      },
+      "Craigdarroch Castle": {
+        "url": "https://thecastle.ca/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current hours notice: \"Open Wednesday through Sunday\". Tickets are sold online or on arrival. The only 2026 date on the page is the copyright line."
+      },
+      "Art Gallery of Greater Victoria": {
+        "url": "https://aggv.ca/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "The exhibitions page (https://aggv.ca/exhibitions/) lists \"On the Road: Journeys through Japanese Woodblock Prints\", October 3, 2026 to April 4, 2027, and \"the x is where our paths cross\", October 10, 2026 to May 2, 2027."
+      },
+      "Maritime Museum of British Columbia": {
+        "url": "https://mmbc.bc.ca/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Lists \"Getting Tiddley: Navy Uniforms from Cap to Boot\", May 1, 2026 to January 16, 2027, plus dated calendar entries for January 2027."
+      },
+      "Fort Rodd Hill and Fisgard Lighthouse": {
+        "url": "https://parks.canada.ca/lhn-nhs/bc/fortroddhill",
+        "sourceType": "official public operator (Parks Canada)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Page modified 2026-12-03, with current seasonal hours and a notice on free admission for Canadian citizens and permanent residents \"From June 18 to September 6, 2027\"."
+      },
+      "Victoria Butterfly Gardens": {
+        "url": "https://www.butterflygardens.com/pages/hours-of-operation",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Publishes a current seasonal and holiday timetable, \"Open 7 Days a Week\", with online admission prices. The timetable does not state a year; the footer reads 2026."
+      },
+      "Miniature World": {
+        "url": "https://miniatureworld.com/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current hours notice \"OPEN 7 DAYS A WEEK\" with live online booking. The only 2026 date is the copyright line."
+      },
+      "British Columbia Parliament Buildings": {
+        "url": "https://www.leg.bc.ca/visit",
+        "sourceType": "official public operator (Legislative Assembly of British Columbia)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Holiday closure notice in place, and the Parliamentary Dining Room is listed as closed until Tuesday, January 5, 2027. Free guided tours are offered."
+      },
+      "Shaw Centre for the Salish Sea": {
+        "url": "https://www.salishseacentre.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current hours notice with last admission time; the site menu links to the centre's \"2026 AGM\"."
+      },
+      "Beacon Hill Park": {
+        "url": "https://www.victoria.ca/parks-recreation/parks-trails/our-parks/beacon-hill-park",
+        "sourceType": "official public operator (City of Victoria)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Live City park page listing trails, beach access, play equipment and dog rules, with no closure notice. The only 2026 date is the copyright line."
+      },
+      "The Teahouse at Abkhazi Garden": {
+        "url": "https://abkhaziteahouse.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Festive high tea advertised for \"NOVEMBER 20 - JANUARY 3\", with a take-home baking order link dated 2026-11-23. Online booking is offered for parties of 1 to 8."
+      },
+      "Prince of Whales Whale Watching": {
+        "url": "https://princeofwhales.com/victoria-tours/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Zodiac tour listed as year-round; the half-day and sunset tours are marked \"Book now for 2027!\""
+      },
+      "Tea at the Empress": {
+        "url": "https://www.fairmont.com/empress-victoria/dining/tea-at-the-empress/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Lists December and early January tea service times, online reservations, and hotel offers dated into 2027."
+      },
+      "Jam Cafe (Victoria)": {
+        "url": "https://www.jamcafes.com/jam-cafe-victoria/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current hours notice, \"open for indoor dining and take out service\". No 2026 dates on the page, and its statutory holiday statements conflict."
+      },
+      "John's Place": {
+        "url": "https://www.johnsplace.ca/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Publishes a holiday timetable covering December 21 to January 3, with regular hours resuming January 4."
+      },
+      "Il Terrazzo": {
+        "url": "https://www.ilterrazzo.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Dated notice: \"Closed December 24 and 25, 2026, and January 1, 2027.\" Online reservations open up to 30 days ahead."
+      },
+      "Brasserie L'Ecole": {
+        "url": "https://www.lecole.ca/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current hours with an online booking applet, \"Reservations recommended for dinner.\" No 2026 dates on the page."
+      },
+      "Pagliacci's": {
+        "url": "https://www.pagliaccis.ca/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Dated menus: \"Jazz Brunch Sunday, December 20th 2026\" and lunch features for \"Monday, December 21st 2026\"."
+      },
+      "Wind Cries Mary": {
+        "url": "https://windcriesmary.ca/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Links food and cocktail menu files labelled August 2026 and offers online reservations."
+      },
+      "Citrus & Cane": {
+        "url": "https://citrusandcane.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current hours, table booking link and walk-in rules (\"we cannot seat incomplete groups\"). No 2026 dates on the page."
+      },
+      "Clive's Classic Lounge": {
+        "url": "https://www.clivesclassiclounge.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Notice that the lounge now opens Sundays, six nights a week, with reservations taken until 4pm on the day. The only 2026 date is the copyright line."
+      },
+      "Spinnakers": {
+        "url": "https://www.spinnakers.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "\"we are now accepting reservations which can be booked online or by calling our front desk!\" The only 2026 date is the copyright line."
+      },
+      "Swans Pub": {
+        "url": "https://swanspub.com/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current pub, kitchen and happy hour times; the hotel site links to pub reservations. The only 2026 date is the copyright line."
+      },
+      "Finest at Sea": {
+        "url": "https://www.finestatsea.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current daily hours for the seafood market and fish and chip truck, with Christmas and New Year hours posted (no year stated)."
+      },
+      "Murchie's (Government Street)": {
+        "url": "https://murchies.com/locations/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current retail and cafe hours for this branch, with a holiday closure on December 25 (no year stated)."
+      },
+      "Habit Coffee (Chinatown)": {
+        "url": "https://habitcoffee.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Hours for this branch are posted on the live homepage. No 2026 dates on the page."
+      },
+      "Discovery Coffee (James Bay)": {
+        "url": "https://www.discoverycoffee.com/pages/locations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Branch is on the live locations page of the roaster's online shop. The only 2026 date is the copyright line."
+      },
+      "Crust Bakery (Fort Street)": {
+        "url": "https://www.crustbakery.ca/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current daily hours for this branch, \"or until we sell out.\" No 2026 dates on the page."
+      },
+      "Fol Epi (Dockside)": {
+        "url": "https://www.folepi.ca/locations-hours",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current hours posted, \"8-5 Every day of the week\", with orders taken by phone. No 2026 dates on the page."
+      }
+    }
+  },
   "Los Cabos, Mexico": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-21",

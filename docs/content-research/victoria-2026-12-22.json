@@ -1,0 +1,582 @@
+{
+  "city": "Victoria, Canada",
+  "checkedOn": "2026-12-22",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Royal BC Museum",
+      "kind": "museum",
+      "url": "https://rbcm.ca/visit",
+      "sourceType": "official public operator (Royal BC Museum)",
+      "address": "675 Belleville Street, Victoria, BC V8W 9W2",
+      "operatingEvidence": "Lists the exhibition \"Ancient Egypt: Obsessed with Life\", Jun 5, 2026-Jan 3, 2027, and a news item dated November 19, 2026. Tickets are sold at the door and online.",
+      "hours": "10-5 p.m. Monday to Sunday; closed December 25 and January 1",
+      "confidence": "high"
+    },
+    {
+      "name": "The Butchart Gardens",
+      "kind": "landmark",
+      "url": "https://butchartgardens.com/hours-rates/",
+      "sourceType": "operator's own site",
+      "address": "800 Benvenuto Avenue Brentwood Bay, BC V8M 1J8 (https://butchartgardens.com/contact/)",
+      "operatingEvidence": "Publishes dated gate hours and rates for December 2026 and throughout 2027, including a closure from January 18-31, 2027.",
+      "hours": "Vary by date: 3:00pm-9:00pm to January 6, 2027; 10:00am-4:30pm January 7-17 and in February 2027; closed December 25, 2026 and January 18-31, 2027; later 2027 hours are on the page",
+      "confidence": "high"
+    },
+    {
+      "name": "Craigdarroch Castle",
+      "kind": "landmark",
+      "url": "https://thecastle.ca/",
+      "sourceType": "operator's own site",
+      "address": "1050 Joan Crescent, Victoria, BC V8S 3L5",
+      "operatingEvidence": "Current hours notice: \"Open Wednesday through Sunday\". Tickets are sold online or on arrival. The only 2026 date on the page is the copyright line.",
+      "hours": "Wednesday through Sunday, 10:00am-4:30pm; closed December 25th, 26th and January 1st",
+      "confidence": "medium"
+    },
+    {
+      "name": "Art Gallery of Greater Victoria",
+      "kind": "museum",
+      "url": "https://aggv.ca/visit/",
+      "sourceType": "operator's own site",
+      "address": "1040 Moss Street, Victoria, British Columbia",
+      "operatingEvidence": "The exhibitions page (https://aggv.ca/exhibitions/) lists \"On the Road: Journeys through Japanese Woodblock Prints\", October 3, 2026 to April 4, 2027, and \"the x is where our paths cross\", October 10, 2026 to May 2, 2027.",
+      "hours": "Tuesday, Wednesday, Friday and Saturday 10AM-5PM; Thursday 10AM-9PM; Sunday 12PM-5PM; closed Mondays",
+      "confidence": "high"
+    },
+    {
+      "name": "Maritime Museum of British Columbia",
+      "kind": "museum",
+      "url": "https://mmbc.bc.ca/visit/",
+      "sourceType": "operator's own site",
+      "address": "744 Douglas Street, Victoria, BC V8W 3M6",
+      "operatingEvidence": "Lists \"Getting Tiddley: Navy Uniforms from Cap to Boot\", May 1, 2026 to January 16, 2027, plus dated calendar entries for January 2027.",
+      "hours": "Tuesday to Saturday, 9:30 AM to 4:30 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Fort Rodd Hill and Fisgard Lighthouse",
+      "kind": "landmark",
+      "url": "https://parks.canada.ca/lhn-nhs/bc/fortroddhill",
+      "sourceType": "official public operator (Parks Canada)",
+      "address": "603 Fort Rodd Hill Road, Victoria, BC V9C 2W8",
+      "operatingEvidence": "Page modified 2026-12-03, with current seasonal hours and a notice on free admission for Canadian citizens and permanent residents \"From June 18 to September 6, 2027\".",
+      "hours": "October 16 to April 30: 10 am to 4 pm, with Fisgard Lighthouse and historic buildings \"Open Saturday and Sunday only\"; May 1 to October 15: 10 am to 5 pm daily",
+      "confidence": "high"
+    },
+    {
+      "name": "Victoria Butterfly Gardens",
+      "kind": "landmark",
+      "url": "https://www.butterflygardens.com/pages/hours-of-operation",
+      "sourceType": "operator's own site",
+      "address": "1461 Benvenuto Avenue (https://www.butterflygardens.com/pages/plan-your-visit)",
+      "operatingEvidence": "Publishes a current seasonal and holiday timetable, \"Open 7 Days a Week\", with online admission prices. The timetable does not state a year; the footer reads 2026.",
+      "hours": "January 1 to June 13: 10AM-5PM daily; June 14 to September 4: 9:00AM-5PM Monday to Wednesday, 9:00AM-7PM Thursday to Sunday; September 5 to December 13: 10AM-5PM daily; closed December 25. Last admission 1 hour before closing",
+      "confidence": "medium"
+    },
+    {
+      "name": "Miniature World",
+      "kind": "museum",
+      "url": "https://miniatureworld.com/contact/",
+      "sourceType": "operator's own site",
+      "address": "649 Humboldt St., Victoria, BC, Canada V8W 1A7",
+      "operatingEvidence": "Current hours notice \"OPEN 7 DAYS A WEEK\" with live online booking. The only 2026 date is the copyright line.",
+      "hours": "10:00 AM to 9:00 PM Monday to Sunday; last admission 8:15 PM; hours may vary on long weekends and statutory holidays",
+      "confidence": "medium"
+    },
+    {
+      "name": "British Columbia Parliament Buildings",
+      "kind": "landmark",
+      "url": "https://www.leg.bc.ca/visit",
+      "sourceType": "official public operator (Legislative Assembly of British Columbia)",
+      "address": "Parliament Buildings, Victoria BC V8V 1X4 Canada (no street number published)",
+      "operatingEvidence": "Holiday closure notice in place, and the Parliamentary Dining Room is listed as closed until Tuesday, January 5, 2027. Free guided tours are offered.",
+      "hours": "Monday to Friday, 8:30 am to 4:30 pm; closed weekends and holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Shaw Centre for the Salish Sea",
+      "kind": "museum",
+      "url": "https://www.salishseacentre.org/",
+      "sourceType": "operator's own site",
+      "address": "9811 Seaport Place Sidney, BC, V8L 4X3",
+      "operatingEvidence": "Current hours notice with last admission time; the site menu links to the centre's \"2026 AGM\".",
+      "hours": "Thursday through Tuesday, 10am to 4:30pm, last admission 4:00 PM; closed every Wednesday",
+      "confidence": "medium"
+    },
+    {
+      "name": "Beacon Hill Park",
+      "kind": "park",
+      "url": "https://www.victoria.ca/parks-recreation/parks-trails/our-parks/beacon-hill-park",
+      "sourceType": "official public operator (City of Victoria)",
+      "address": "100 Cook Street, Victoria",
+      "operatingEvidence": "Live City park page listing trails, beach access, play equipment and dog rules, with no closure notice. The only 2026 date is the copyright line.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Teahouse at Abkhazi Garden",
+      "kind": "cafe",
+      "url": "https://abkhaziteahouse.com/",
+      "sourceType": "operator's own site",
+      "address": "1964 Fairfield Rd., Victoria, BC, Canada, V8S 1H4",
+      "operatingEvidence": "Festive high tea advertised for \"NOVEMBER 20 - JANUARY 3\", with a take-home baking order link dated 2026-11-23. Online booking is offered for parties of 1 to 8.",
+      "hours": "11:00am to 5:00pm, last reservation and seating 3:30 pm; October 1 to March 31 open Wednesday to Sunday; April 1 to September 30 open every day",
+      "confidence": "high"
+    },
+    {
+      "name": "Prince of Whales Whale Watching",
+      "kind": "scenic",
+      "url": "https://princeofwhales.com/victoria-tours/",
+      "sourceType": "operator's own site",
+      "address": "812 Wharf Street, Victoria, BC V8W 1T3 (Lower Causeway Level)",
+      "operatingEvidence": "Zodiac tour listed as year-round; the half-day and sunset tours are marked \"Book now for 2027!\"",
+      "hours": "not published; Zodiac tour year-round, half-day tour March to November, sunset Zodiac June to August",
+      "confidence": "high"
+    },
+    {
+      "name": "Tea at the Empress",
+      "kind": "cafe",
+      "url": "https://www.fairmont.com/empress-victoria/dining/tea-at-the-empress/",
+      "sourceType": "operator's own site",
+      "address": "721 Government Street V8W 1W5 VICTORIA Canada",
+      "operatingEvidence": "Lists December and early January tea service times, online reservations, and hotel offers dated into 2027.",
+      "hours": "Tea service December 1-23: 11:00am to 4:00pm; December 24-January 2: 11:00am to 6:00pm; later dates not read",
+      "confidence": "high"
+    },
+    {
+      "name": "Jam Cafe (Victoria)",
+      "kind": "cafe",
+      "url": "https://www.jamcafes.com/jam-cafe-victoria/",
+      "sourceType": "operator's own site",
+      "address": "542 Herald St, Victoria, BC V8W 1S5",
+      "operatingEvidence": "Current hours notice, \"open for indoor dining and take out service\". No 2026 dates on the page, and its statutory holiday statements conflict.",
+      "hours": "Weekdays 8:00am to 2:00pm; weekends 8:00am to 3:00pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "John's Place",
+      "kind": "meal",
+      "url": "https://www.johnsplace.ca/",
+      "sourceType": "operator's own site",
+      "address": "723 Pandora Ave, Victoria, BC V8W 1N8",
+      "operatingEvidence": "Publishes a holiday timetable covering December 21 to January 3, with regular hours resuming January 4.",
+      "hours": "Monday to Friday 7am to 3pm; Saturday and Sunday 8am to 3pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Il Terrazzo",
+      "kind": "meal",
+      "url": "https://www.ilterrazzo.com/",
+      "sourceType": "operator's own site",
+      "address": "555 Johnson St, Victoria, BC V8W 1M2",
+      "operatingEvidence": "Dated notice: \"Closed December 24 and 25, 2026, and January 1, 2027.\" Online reservations open up to 30 days ahead.",
+      "hours": "Dinner nightly from 4 pm, last seating 9:15 pm; brunch Saturdays and Sundays 10 am to 2 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Brasserie L'Ecole",
+      "kind": "meal",
+      "url": "https://www.lecole.ca/contact",
+      "sourceType": "operator's own site",
+      "address": "1715 Government St, Victoria BC Canada V8W 1Z4",
+      "operatingEvidence": "Current hours with an online booking applet, \"Reservations recommended for dinner.\" No 2026 dates on the page.",
+      "hours": "Tuesday to Saturday, 4:30 to 9:30 pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Pagliacci's",
+      "kind": "meal",
+      "url": "https://www.pagliaccis.ca/",
+      "sourceType": "operator's own site",
+      "address": "1011 Broad St, Victoria, BC V8W 2A1",
+      "operatingEvidence": "Dated menus: \"Jazz Brunch Sunday, December 20th 2026\" and lunch features for \"Monday, December 21st 2026\".",
+      "hours": "Monday to Saturday lunch from 11:30 am, dinner 5:00 to 10:00 pm (to 11:00 pm Friday and Saturday); Sunday brunch 10:00 am to 3:00 pm, dinner 5:00 to 10:00 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Wind Cries Mary",
+      "kind": "bar",
+      "url": "https://windcriesmary.ca/",
+      "sourceType": "operator's own site",
+      "address": "45 Bastion Square, Victoria, BC",
+      "operatingEvidence": "Links food and cocktail menu files labelled August 2026 and offers online reservations.",
+      "hours": "Monday to Friday 4pm to 1am; Saturday and Sunday 3pm to 1am",
+      "confidence": "high"
+    },
+    {
+      "name": "Citrus & Cane",
+      "kind": "bar",
+      "url": "https://citrusandcane.com/",
+      "sourceType": "operator's own site",
+      "address": "606 Trounce Alley, Victoria, B.C.",
+      "operatingEvidence": "Current hours, table booking link and walk-in rules (\"we cannot seat incomplete groups\"). No 2026 dates on the page.",
+      "hours": "Wednesday to Sunday, 5pm to 11pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Clive's Classic Lounge",
+      "kind": "bar",
+      "url": "https://www.clivesclassiclounge.com/",
+      "sourceType": "operator's own site",
+      "address": "740 Burdett Ave, Victoria BC, Canada (Lobby Level of Chateau Victoria Hotel)",
+      "operatingEvidence": "Notice that the lounge now opens Sundays, six nights a week, with reservations taken until 4pm on the day. The only 2026 date is the copyright line.",
+      "hours": "Sunday and Tuesday to Thursday 5 pm to 11 pm; Friday and Saturday 5 pm to midnight; closed Monday",
+      "confidence": "medium"
+    },
+    {
+      "name": "Spinnakers",
+      "kind": "meal",
+      "url": "https://www.spinnakers.com/",
+      "sourceType": "operator's own site",
+      "address": "308 Catherine St, Victoria, BC V9A 3S8",
+      "operatingEvidence": "\"we are now accepting reservations which can be booked online or by calling our front desk!\" The only 2026 date is the copyright line.",
+      "hours": "Front desk 9am-11pm; brunch every day 10am-2pm; lunch every day 10am-5pm; dinner 5pm-11pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Swans Pub",
+      "kind": "bar",
+      "url": "https://swanspub.com/contact/",
+      "sourceType": "operator's own site",
+      "address": "1601 Store Street, Victoria, BC V8W 1N6",
+      "operatingEvidence": "Current pub, kitchen and happy hour times; the hotel site links to pub reservations. The only 2026 date is the copyright line.",
+      "hours": "Sunday to Thursday 11:30 am to 11 pm; Friday and Saturday 11:30 am to midnight; full menu until 10 pm daily",
+      "confidence": "medium"
+    },
+    {
+      "name": "Finest at Sea",
+      "kind": "market",
+      "url": "https://www.finestatsea.com/",
+      "sourceType": "operator's own site",
+      "address": "27 Erie Street, Victoria, BC V8V 1P8",
+      "operatingEvidence": "Current daily hours for the seafood market and fish and chip truck, with Christmas and New Year hours posted (no year stated).",
+      "hours": "Seafood market daily 9am to 7pm; fish and chip truck daily 11am to 7pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Murchie's (Government Street)",
+      "kind": "cafe",
+      "url": "https://murchies.com/locations/",
+      "sourceType": "operator's own site",
+      "address": "1110 Government Street, Victoria, BC V8W 1Y2",
+      "operatingEvidence": "Current retail and cafe hours for this branch, with a holiday closure on December 25 (no year stated).",
+      "hours": "Cafe Monday to Saturday 7:30 am-6 pm, Sunday 8 am-6 pm; retail daily 9 am-6 pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Habit Coffee (Chinatown)",
+      "kind": "cafe",
+      "url": "https://habitcoffee.com/",
+      "sourceType": "operator's own site",
+      "address": "552 Pandora Avenue",
+      "operatingEvidence": "Hours for this branch are posted on the live homepage. No 2026 dates on the page.",
+      "hours": "Weekdays 7am/5pm; weekends 8am/5pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Discovery Coffee (James Bay)",
+      "kind": "cafe",
+      "url": "https://www.discoverycoffee.com/pages/locations",
+      "sourceType": "operator's own site",
+      "address": "281 Menzies Street",
+      "operatingEvidence": "Branch is on the live locations page of the roaster's online shop. The only 2026 date is the copyright line.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Crust Bakery (Fort Street)",
+      "kind": "bakery",
+      "url": "https://www.crustbakery.ca/contact",
+      "sourceType": "operator's own site",
+      "address": "730 Fort St, Victoria, BC V8W 1H2",
+      "operatingEvidence": "Current daily hours for this branch, \"or until we sell out.\" No 2026 dates on the page.",
+      "hours": "Monday-Sunday: 8am-4pm, or until sold out",
+      "confidence": "medium"
+    },
+    {
+      "name": "Fol Epi (Dockside)",
+      "kind": "bakery",
+      "url": "https://www.folepi.ca/locations-hours",
+      "sourceType": "operator's own site",
+      "address": "398 Harbour Rd #101, Victoria, BC V9A 0B7",
+      "operatingEvidence": "Current hours posted, \"8-5 Every day of the week\", with orders taken by phone. No 2026 dates on the page.",
+      "hours": "8-5 every day of the week",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "All entries in the 15 input lists (for example \"Victoria beach or shoreline day\", \"Sunset by the water\", \"Local bakery near Your main base in Victoria\")",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Little Jumbo",
+      "reason": "Official site states: \"Little Jumbo has permanently closed.\"",
+      "url": "https://littlejumbo.ca/"
+    },
+    {
+      "name": "Red Fish Blue Fish",
+      "reason": "Closed for the season; official site says re-opening early March 2027",
+      "url": "https://redfish-bluefish.com/"
+    },
+    {
+      "name": "Horticulture Centre of the Pacific",
+      "reason": "Site says it closes for the holidays after December 18-20 and gives no reopening date",
+      "url": "https://hcp.ca/visit"
+    },
+    {
+      "name": "Beacon Hill Children's Farm",
+      "reason": "Official site says closed for winter break; no reopening date read",
+      "url": "https://www.beaconhillchildrensfarm.ca/"
+    },
+    {
+      "name": "Victoria Harbour Ferry",
+      "reason": "Only a mailing address was published on the page read; departure dock is given in the booking confirmation",
+      "url": "https://www.victoriaharbourferry.com/"
+    },
+    {
+      "name": "Victoria Public Market",
+      "reason": "Site returned HTTP 525; not evidence of closure",
+      "url": "https://victoriapublicmarket.com/"
+    },
+    {
+      "name": "Munro's Books",
+      "reason": "Homepage returned only the title, and the contact address tried returned 404",
+      "url": "https://www.munrobooks.com/"
+    },
+    {
+      "name": "Patisserie Daniel",
+      "reason": "Connection timed out; not evidence of closure",
+      "url": "https://www.patisseriedaniel.com/"
+    },
+    {
+      "name": "Fernwood Coffee",
+      "reason": "No cafe street address readable on the official pages",
+      "url": "https://www.fernwoodcoffee.com/"
+    },
+    {
+      "name": "Blue Fox Cafe",
+      "reason": "No official website found; the address tried did not resolve",
+      "url": ""
+    },
+    {
+      "name": "Fry's Bakery",
+      "reason": "No official website found; the address tried did not resolve",
+      "url": ""
+    },
+    {
+      "name": "Shine Cafe",
+      "reason": "No official website found; the address tried did not resolve",
+      "url": ""
+    },
+    {
+      "name": "Nautical Nellies",
+      "reason": "No official website found; the address tried did not resolve",
+      "url": ""
+    },
+    {
+      "name": "Robert Bateman Centre",
+      "reason": "No official website found; the address tried did not resolve",
+      "url": ""
+    },
+    {
+      "name": "10 Acres",
+      "reason": "Not read: the fetch tool's domain check was rate-limited",
+      "url": "https://10acres.ca/"
+    },
+    {
+      "name": "Nourish Kitchen & Cafe",
+      "reason": "Not read: the fetch tool's domain check was rate-limited",
+      "url": "https://www.nourishkitchen.ca/"
+    },
+    {
+      "name": "Q at the Empress",
+      "reason": "Not read: the fetch tool's domain check was rate-limited",
+      "url": "https://www.fairmont.com/empress-victoria/dining/q-at-the-empress/"
+    },
+    {
+      "name": "Point Ellice House",
+      "reason": "Not read: the fetch tool's domain check was rate-limited",
+      "url": "https://thepointellicehouse.com/"
+    },
+    {
+      "name": "Galloping Goose Regional Trail",
+      "reason": "Not read: the fetch tool's domain check was rate-limited",
+      "url": "https://www.crd.ca/parks-recreation-culture/parks-trails/find-park-trail/galloping-goose"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "The Butchart Gardens",
+        "Royal BC Museum",
+        "Craigdarroch Castle",
+        "Fort Rodd Hill and Fisgard Lighthouse"
+      ],
+      "bestFirstTimers": [
+        "Royal BC Museum",
+        "British Columbia Parliament Buildings",
+        "The Butchart Gardens",
+        "Beacon Hill Park"
+      ],
+      "bestRestaurants": [
+        "Il Terrazzo",
+        "Brasserie L'Ecole",
+        "Pagliacci's",
+        "Spinnakers"
+      ],
+      "bestBudget": [
+        "British Columbia Parliament Buildings",
+        "Beacon Hill Park",
+        "Art Gallery of Greater Victoria",
+        "Finest at Sea"
+      ],
+      "bestLuxury": [
+        "Tea at the Empress",
+        "Prince of Whales Whale Watching",
+        "Brasserie L'Ecole"
+      ],
+      "bestCouples": [
+        "The Teahouse at Abkhazi Garden",
+        "The Butchart Gardens",
+        "Il Terrazzo",
+        "Clive's Classic Lounge"
+      ],
+      "bestKids": [
+        "Miniature World",
+        "Victoria Butterfly Gardens",
+        "Shaw Centre for the Salish Sea",
+        "Beacon Hill Park"
+      ],
+      "bestSolo": [
+        "Maritime Museum of British Columbia",
+        "Art Gallery of Greater Victoria",
+        "Habit Coffee (Chinatown)",
+        "Pagliacci's"
+      ],
+      "bestUnique": [
+        "Fort Rodd Hill and Fisgard Lighthouse",
+        "Miniature World",
+        "Prince of Whales Whale Watching",
+        "Shaw Centre for the Salish Sea"
+      ],
+      "bestBreakfast": [
+        "John's Place",
+        "Jam Cafe (Victoria)",
+        "Murchie's (Government Street)"
+      ],
+      "bestLunch": [
+        "Finest at Sea",
+        "Pagliacci's",
+        "Spinnakers",
+        "Swans Pub"
+      ],
+      "bestDinner": [
+        "Brasserie L'Ecole",
+        "Il Terrazzo",
+        "Pagliacci's",
+        "Spinnakers"
+      ],
+      "bestCocktails": [
+        "Clive's Classic Lounge",
+        "Citrus & Cane",
+        "Wind Cries Mary"
+      ],
+      "bestBakeries": [
+        "Crust Bakery (Fort Street)",
+        "Fol Epi (Dockside)"
+      ],
+      "bestCoffee": [
+        "Habit Coffee (Chinatown)",
+        "Discovery Coffee (James Bay)",
+        "Murchie's (Government Street)"
+      ]
+    },
+    "queries": {
+      "Royal BC Museum": "Royal BC Museum 675 Belleville Street Victoria BC",
+      "The Butchart Gardens": "The Butchart Gardens 800 Benvenuto Avenue Brentwood Bay BC",
+      "Craigdarroch Castle": "Craigdarroch Castle 1050 Joan Crescent Victoria BC",
+      "Art Gallery of Greater Victoria": "Art Gallery of Greater Victoria 1040 Moss Street Victoria BC",
+      "Maritime Museum of British Columbia": "Maritime Museum of British Columbia 744 Douglas Street Victoria BC",
+      "Fort Rodd Hill and Fisgard Lighthouse": "Fort Rodd Hill and Fisgard Lighthouse 603 Fort Rodd Hill Road Victoria BC",
+      "Victoria Butterfly Gardens": "Victoria Butterfly Gardens 1461 Benvenuto Avenue Victoria BC",
+      "Miniature World": "Miniature World 649 Humboldt Street Victoria BC",
+      "British Columbia Parliament Buildings": "British Columbia Parliament Buildings Victoria BC V8V 1X4",
+      "Shaw Centre for the Salish Sea": "Shaw Centre for the Salish Sea 9811 Seaport Place Sidney BC",
+      "Beacon Hill Park": "Beacon Hill Park 100 Cook Street Victoria BC",
+      "The Teahouse at Abkhazi Garden": "The Teahouse at Abkhazi Garden 1964 Fairfield Road Victoria BC",
+      "Prince of Whales Whale Watching": "Prince of Whales Whale Watching 812 Wharf Street Victoria BC",
+      "Tea at the Empress": "Tea at the Empress 721 Government Street Victoria BC",
+      "Jam Cafe (Victoria)": "Jam Cafe 542 Herald Street Victoria BC",
+      "John's Place": "John's Place 723 Pandora Avenue Victoria BC",
+      "Il Terrazzo": "Il Terrazzo 555 Johnson Street Victoria BC",
+      "Brasserie L'Ecole": "Brasserie L'Ecole 1715 Government Street Victoria BC",
+      "Pagliacci's": "Pagliacci's 1011 Broad Street Victoria BC",
+      "Wind Cries Mary": "Wind Cries Mary 45 Bastion Square Victoria BC",
+      "Citrus & Cane": "Citrus & Cane 606 Trounce Alley Victoria BC",
+      "Clive's Classic Lounge": "Clive's Classic Lounge 740 Burdett Avenue Victoria BC",
+      "Spinnakers": "Spinnakers 308 Catherine Street Victoria BC",
+      "Swans Pub": "Swans Pub 1601 Store Street Victoria BC",
+      "Finest at Sea": "Finest at Sea 27 Erie Street Victoria BC",
+      "Murchie's (Government Street)": "Murchie's 1110 Government Street Victoria BC",
+      "Habit Coffee (Chinatown)": "Habit Coffee 552 Pandora Avenue Victoria BC",
+      "Discovery Coffee (James Bay)": "Discovery Coffee 281 Menzies Street Victoria BC",
+      "Crust Bakery (Fort Street)": "Crust Bakery 730 Fort Street Victoria BC",
+      "Fol Epi (Dockside)": "Fol Epi 398 Harbour Road Victoria BC"
+    },
+    "summary": "Gardens, museums, a castle and a lighthouse, with breakfast spots, dinners, bakeries and cocktail bars checked against their own websites.",
+    "highlights": [
+      "The Butchart Gardens",
+      "Royal BC Museum",
+      "Craigdarroch Castle",
+      "British Columbia Parliament Buildings"
+    ],
+    "tip": "Avoid leaving the museums for a Monday: Craigdarroch Castle, the Art Gallery of Greater Victoria and the Maritime Museum of British Columbia are all closed that day, while the Royal BC Museum lists hours seven days a week.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Monday is the thin day",
+        "copy": "Craigdarroch Castle closes Monday and Tuesday, the Maritime Museum of British Columbia closes Sunday and Monday, and the Art Gallery of Greater Victoria closes Monday. The Parliament Buildings close on weekends and holidays, and the Shaw Centre for the Salish Sea closes on Wednesday."
+      },
+      {
+        "label": "Garden tickets",
+        "value": "Timed entry at Butchart",
+        "copy": "The Butchart Gardens strongly recommends timed tickets, which guarantee admission at a set time, though visitors without one are admitted if there is capacity. It is closed from January 18 to 31, 2027."
+      },
+      {
+        "label": "Tables and walk-ins",
+        "value": "Policies differ",
+        "copy": "Pagliacci's does not take reservations, and John's Place takes them on weekdays only. Il Terrazzo opens online booking up to 30 days ahead for parties of up to six."
+      },
+      {
+        "label": "Dress, bags and age",
+        "value": "Check before you go",
+        "copy": "Tea at the Empress does not permit tank tops, beach wear, athleisure or flip-flops, and the Art Gallery of Greater Victoria bars bags over 12 x 12 x 9 inches from its exhibition spaces. Clive's Classic Lounge is a 19+ venue."
+      }
+    ],
+    "dek": "Plan museum days around Monday closures, check the date-by-date hours at The Butchart Gardens, and book tea and dinner ahead.",
+    "intro": [
+      "Start with the sights near the harbour. The Royal BC Museum on Belleville Street lists hours of 10 a.m. to 5 p.m. every day, closing on December 25 and January 1, and sells tickets online and at the door. The British Columbia Parliament Buildings open Monday to Friday for self-guided visits and free guided tours of about 40 minutes. You don't need to register for a public tour, but arrive 10 to 15 minutes early for security screening. Miniature World, on Humboldt Street, is open seven days a week.",
+      "Other museums need more care with days. Craigdarroch Castle opens Wednesday to Sunday, and the Maritime Museum of British Columbia opens Tuesday to Saturday. The Art Gallery of Greater Victoria closes on Mondays and stays open until 9 p.m. on Thursdays, with free admission from 5 p.m. that evening and on the first Saturday of each month. Its exhibition of Japanese woodblock prints, On the Road, runs until April 4, 2027, and the x is where our paths cross continues until May 2, 2027.",
+      "Several sights sit outside downtown. The Butchart Gardens is in Brentwood Bay, about 50 minutes to an hour from downtown on the number 75 bus, and closes from January 18 to 31, 2027. Victoria Butterfly Gardens, also on Benvenuto Avenue, stops admitting visitors an hour before closing. At Fort Rodd Hill, the grounds open daily, but from October 16 to April 30 Fisgard Lighthouse and the historic buildings open only on Saturday and Sunday. The Shaw Centre for the Salish Sea, in Sidney, closes every Wednesday.",
+      "For breakfast, John's Place opens at 7 a.m. on weekdays and 8 a.m. on weekends, while Crust Bakery on Fort Street opens at 8 a.m. daily and trades until 4 p.m. or until it sells out. At dinner, Brasserie L'Ecole opens Tuesday to Saturday and recommends reservations, while Il Terrazzo serves nightly from 4 p.m. Pagliacci's takes no reservations and says its lineups move quickly. For cocktails, Clive's Classic Lounge closes on Monday, Citrus & Cane opens Wednesday to Sunday, and Wind Cries Mary lists hours every night."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair the Royal BC Museum with a free tour of the British Columbia Parliament Buildings on a weekday, since the Parliament Buildings close on weekends and holidays."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at John's Place, walk in Beacon Hill Park, then book The Teahouse at Abkhazi Garden, which closes on Monday and Tuesday from October 1 to March 31."
+      ],
+      [
+        "Before booking",
+        "Check your dates against The Butchart Gardens' closure from January 18 to 31, 2027, and keep Craigdarroch Castle for Wednesday to Sunday."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several smaller businesses publish current hours without a dated 2026 notice, and these are marked medium confidence. Hours were not published on the pages read for Beacon Hill Park and Discovery Coffee, and Prince of Whales lists seasons rather than departure times. Tea at the Empress times were read only for December and early January. The Parliament Buildings publish a postal address without a street number. Jam Cafe's page gives conflicting statements about statutory holidays. Many venues change their hours around Christmas and New Year. Victoria Public Market, Patisserie Daniel and Munro's Books could not be read, and 10 Acres, Nourish Kitchen & Cafe, Q at the Empress, Point Ellice House and the Galloping Goose Regional Trail were not checked because of a limit on the fetching tool; none of this is evidence of closure.",
+  "injectionLikeText": []
+}

@@ -27299,4 +27299,115 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 24 distinct recommendations in this guide were checked against their operators' own websites on December 21, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Victoria, Canada: source review of 2026-12-22 (docs/content-research/victoria-2026-12-22.md).
+  {
+    const cityKey = "Victoria, Canada";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["The Butchart Gardens","Royal BC Museum","Craigdarroch Castle","Fort Rodd Hill and Fisgard Lighthouse"],
+      bestFirstTimers: ["Royal BC Museum","British Columbia Parliament Buildings","The Butchart Gardens","Beacon Hill Park"],
+      bestRestaurants: ["Il Terrazzo","Brasserie L'Ecole","Pagliacci's","Spinnakers"],
+      bestBudget: ["British Columbia Parliament Buildings","Beacon Hill Park","Art Gallery of Greater Victoria","Finest at Sea"],
+      bestLuxury: ["Tea at the Empress","Prince of Whales Whale Watching","Brasserie L'Ecole"],
+      bestCouples: ["The Teahouse at Abkhazi Garden","The Butchart Gardens","Il Terrazzo","Clive's Classic Lounge"],
+      bestKids: ["Miniature World","Victoria Butterfly Gardens","Shaw Centre for the Salish Sea","Beacon Hill Park"],
+      bestSolo: ["Maritime Museum of British Columbia","Art Gallery of Greater Victoria","Habit Coffee (Chinatown)","Pagliacci's"],
+      bestUnique: ["Fort Rodd Hill and Fisgard Lighthouse","Miniature World","Prince of Whales Whale Watching","Shaw Centre for the Salish Sea"],
+      bestBreakfast: ["John's Place","Jam Cafe (Victoria)","Murchie's (Government Street)"],
+      bestLunch: ["Finest at Sea","Pagliacci's","Spinnakers","Swans Pub"],
+      bestDinner: ["Brasserie L'Ecole","Il Terrazzo","Pagliacci's","Spinnakers"],
+      bestCocktails: ["Clive's Classic Lounge","Citrus & Cane","Wind Cries Mary"],
+      bestBakeries: ["Crust Bakery (Fort Street)","Fol Epi (Dockside)"],
+      bestCoffee: ["Habit Coffee (Chinatown)","Discovery Coffee (James Bay)","Murchie's (Government Street)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "The Butchart Gardens": "The Butchart Gardens 800 Benvenuto Avenue Brentwood Bay BC",
+      "Royal BC Museum": "Royal BC Museum 675 Belleville Street Victoria BC",
+      "Craigdarroch Castle": "Craigdarroch Castle 1050 Joan Crescent Victoria BC",
+      "Fort Rodd Hill and Fisgard Lighthouse": "Fort Rodd Hill and Fisgard Lighthouse 603 Fort Rodd Hill Road Victoria BC",
+      "British Columbia Parliament Buildings": "British Columbia Parliament Buildings Victoria BC V8V 1X4",
+      "Beacon Hill Park": "Beacon Hill Park 100 Cook Street Victoria BC",
+      "Il Terrazzo": "Il Terrazzo 555 Johnson Street Victoria BC",
+      "Brasserie L'Ecole": "Brasserie L'Ecole 1715 Government Street Victoria BC",
+      "Pagliacci's": "Pagliacci's 1011 Broad Street Victoria BC",
+      "Spinnakers": "Spinnakers 308 Catherine Street Victoria BC",
+      "Art Gallery of Greater Victoria": "Art Gallery of Greater Victoria 1040 Moss Street Victoria BC",
+      "Finest at Sea": "Finest at Sea 27 Erie Street Victoria BC",
+      "Tea at the Empress": "Tea at the Empress 721 Government Street Victoria BC",
+      "Prince of Whales Whale Watching": "Prince of Whales Whale Watching 812 Wharf Street Victoria BC",
+      "The Teahouse at Abkhazi Garden": "The Teahouse at Abkhazi Garden 1964 Fairfield Road Victoria BC",
+      "Clive's Classic Lounge": "Clive's Classic Lounge 740 Burdett Avenue Victoria BC",
+      "Miniature World": "Miniature World 649 Humboldt Street Victoria BC",
+      "Victoria Butterfly Gardens": "Victoria Butterfly Gardens 1461 Benvenuto Avenue Victoria BC",
+      "Shaw Centre for the Salish Sea": "Shaw Centre for the Salish Sea 9811 Seaport Place Sidney BC",
+      "Maritime Museum of British Columbia": "Maritime Museum of British Columbia 744 Douglas Street Victoria BC",
+      "Habit Coffee (Chinatown)": "Habit Coffee 552 Pandora Avenue Victoria BC",
+      "John's Place": "John's Place 723 Pandora Avenue Victoria BC",
+      "Jam Cafe (Victoria)": "Jam Cafe 542 Herald Street Victoria BC",
+      "Murchie's (Government Street)": "Murchie's 1110 Government Street Victoria BC",
+      "Swans Pub": "Swans Pub 1601 Store Street Victoria BC",
+      "Citrus & Cane": "Citrus & Cane 606 Trounce Alley Victoria BC",
+      "Wind Cries Mary": "Wind Cries Mary 45 Bastion Square Victoria BC",
+      "Crust Bakery (Fort Street)": "Crust Bakery 730 Fort Street Victoria BC",
+      "Fol Epi (Dockside)": "Fol Epi 398 Harbour Road Victoria BC",
+      "Discovery Coffee (James Bay)": "Discovery Coffee 281 Menzies Street Victoria BC"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Victoria" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Gardens, museums, a castle and a lighthouse, with breakfast spots, dinners, bakeries and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["The Butchart Gardens","Royal BC Museum","Craigdarroch Castle","British Columbia Parliament Buildings"];
+    cityGuide.tip = "Avoid leaving the museums for a Monday: Craigdarroch Castle, the Art Gallery of Greater Victoria and the Maritime Museum of British Columbia are all closed that day, while the Royal BC Museum lists hours seven days a week.";
+    data.destinationFacts[cityKey] = "Avoid leaving the museums for a Monday: Craigdarroch Castle, the Art Gallery of Greater Victoria and the Maritime Museum of British Columbia are all closed that day, while the Royal BC Museum lists hours seven days a week.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Gardens, museums, a castle and a lighthouse, with breakfast spots, dinners, bakeries and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Monday is the thin day",
+        "copy": "Craigdarroch Castle closes Monday and Tuesday, the Maritime Museum of British Columbia closes Sunday and Monday, and the Art Gallery of Greater Victoria closes Monday. The Parliament Buildings close on weekends and holidays, and the Shaw Centre for the Salish Sea closes on Wednesday."
+      },
+      {
+        "label": "Garden tickets",
+        "value": "Timed entry at Butchart",
+        "copy": "The Butchart Gardens strongly recommends timed tickets, which guarantee admission at a set time, though visitors without one are admitted if there is capacity. It is closed from January 18 to 31, 2027."
+      },
+      {
+        "label": "Tables and walk-ins",
+        "value": "Policies differ",
+        "copy": "Pagliacci's does not take reservations, and John's Place takes them on weekdays only. Il Terrazzo opens online booking up to 30 days ahead for parties of up to six."
+      },
+      {
+        "label": "Dress, bags and age",
+        "value": "Check before you go",
+        "copy": "Tea at the Empress does not permit tank tops, beach wear, athleisure or flip-flops, and the Art Gallery of Greater Victoria bars bags over 12 x 12 x 9 inches from its exhibition spaces. Clive's Classic Lounge is a 19+ venue."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan museum days around Monday closures, check the date-by-date hours at The Butchart Gardens, and book tea and dinner ahead.",
+      intro: [
+        "Start with the sights near the harbour. The Royal BC Museum on Belleville Street lists hours of 10 a.m. to 5 p.m. every day, closing on December 25 and January 1, and sells tickets online and at the door. The British Columbia Parliament Buildings open Monday to Friday for self-guided visits and free guided tours of about 40 minutes. You don't need to register for a public tour, but arrive 10 to 15 minutes early for security screening. Miniature World, on Humboldt Street, is open seven days a week.",
+        "Other museums need more care with days. Craigdarroch Castle opens Wednesday to Sunday, and the Maritime Museum of British Columbia opens Tuesday to Saturday. The Art Gallery of Greater Victoria closes on Mondays and stays open until 9 p.m. on Thursdays, with free admission from 5 p.m. that evening and on the first Saturday of each month. Its exhibition of Japanese woodblock prints, On the Road, runs until April 4, 2027, and the x is where our paths cross continues until May 2, 2027.",
+        "Several sights sit outside downtown. The Butchart Gardens is in Brentwood Bay, about 50 minutes to an hour from downtown on the number 75 bus, and closes from January 18 to 31, 2027. Victoria Butterfly Gardens, also on Benvenuto Avenue, stops admitting visitors an hour before closing. At Fort Rodd Hill, the grounds open daily, but from October 16 to April 30 Fisgard Lighthouse and the historic buildings open only on Saturday and Sunday. The Shaw Centre for the Salish Sea, in Sidney, closes every Wednesday.",
+        "For breakfast, John's Place opens at 7 a.m. on weekdays and 8 a.m. on weekends, while Crust Bakery on Fort Street opens at 8 a.m. daily and trades until 4 p.m. or until it sells out. At dinner, Brasserie L'Ecole opens Tuesday to Saturday and recommends reservations, while Il Terrazzo serves nightly from 4 p.m. Pagliacci's takes no reservations and says its lineups move quickly. For cocktails, Clive's Classic Lounge closes on Monday, Citrus & Cane opens Wednesday to Sunday, and Wind Cries Mary lists hours every night."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair the Royal BC Museum with a free tour of the British Columbia Parliament Buildings on a weekday, since the Parliament Buildings close on weekends and holidays."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at John's Place, walk in Beacon Hill Park, then book The Teahouse at Abkhazi Garden, which closes on Monday and Tuesday from October 1 to March 31."
+        ],
+        [
+          "Before booking",
+          "Check your dates against The Butchart Gardens' closure from January 18 to 31, 2027, and keep Craigdarroch Castle for Wednesday to Sunday."
+        ]
+      ],
+      trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 22, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
