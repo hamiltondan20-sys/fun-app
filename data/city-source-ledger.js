@@ -5,6 +5,339 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Whistler, Canada": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-22",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and holiday hours often differ. Whistler Blackcomb's page led to a waiting-room queue and was not read, so the PEAK 2 PEAK Gondola and lift operations are not covered. Four Seasons refused automated reading, The Raven Room and The Green Moustache had connection or certificate errors, and Fairmont, Dubh Linn Gate, Whistler Brewing Company and Stonesedge Kitchen could not be checked because the fetch tool was rate-limited. Several restaurants, cafes and bakeries publish current hours or holiday notices without a year and are marked medium confidence. The Squamish Lil'wat Cultural Centre gives differing Tuesday hours on one page, linked to renovations with a notice running to December 31. Portobello gives two breakfast start times (6:30am and 7am). Whistler Olympic Park gives two different start dates for its Monday and Wednesday night skiing, so neither is used in the guide. Rainbow Park does not publish general opening hours on the page read, and Vallea Lumina does not list dated show schedules there.",
+    "sourceUrls": [
+      "docs/content-research/whistler-2026-12-22.md",
+      "docs/content-research/whistler-2026-12-22.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "All entries in the input lists",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place (for example 'A scenic viewpoint near Whistler', 'Morning cafe near Your main base in Whistler')"
+      },
+      {
+        "name": "Whistler Blackcomb / PEAK 2 PEAK Gondola",
+        "url": "https://www.whistlerblackcomb.com/explore-the-resort/activities-and-events/peak-2-peak-360-experience/peak-2-peak-gondola.aspx",
+        "checkedOn": "2026-12-22",
+        "reason": "page redirected to a waiting-room queue on another host; not bypassed, so not read. Not evidence of closure"
+      },
+      {
+        "name": "Whistler Sliding Centre",
+        "url": "https://www.whistlerslidingcentre.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "address published, but no hours, dates or other evidence of current visitor operation on the page read"
+      },
+      {
+        "name": "Ziptrek Ecotours",
+        "url": "https://whistler.ziptrek.com/location/",
+        "checkedOn": "2026-12-22",
+        "reason": "operating in 2026, but the location page names only the Carleton Lodge, with no street address"
+      },
+      {
+        "name": "Superfly Ziplines",
+        "url": "https://superflyziplines.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "site redirects to a different domain (tagwhistler.com), which was not read"
+      },
+      {
+        "name": "Brandywine Falls Park",
+        "url": "https://bcparks.ca/brandywine-falls-park/",
+        "checkedOn": "2026-12-22",
+        "reason": "no dated evidence of current operation; advisories did not load, and the page says the gate is closed in the off-season with access on foot only"
+      },
+      {
+        "name": "Alta Bistro",
+        "url": "https://www.altabistro.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "address and booking link only; no hours or dated content readable"
+      },
+      {
+        "name": "The Cellar by Araxi",
+        "url": "https://www.thecellarbyaraxi.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "address published, but no hours or dated content"
+      },
+      {
+        "name": "The Raven Room",
+        "url": "https://www.theravenroom.ca/",
+        "checkedOn": "2026-12-22",
+        "reason": "secure connection failed (TLS handshake error); not read"
+      },
+      {
+        "name": "Elements",
+        "url": "https://elementswhistler.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "page returned nothing readable"
+      },
+      {
+        "name": "Basalt",
+        "url": "https://www.basaltwhistler.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "the address tried shows unrelated online slot-game content instead of a restaurant; do not link"
+      },
+      {
+        "name": "Sidecut (Four Seasons)",
+        "url": "https://www.fourseasons.com/whistler/dining/restaurants/sidecut/",
+        "checkedOn": "2026-12-22",
+        "reason": "site refused automated reading (403)"
+      },
+      {
+        "name": "Fairmont Chateau Whistler restaurants",
+        "url": "https://www.fairmont.com/en/hotels/whistler/fairmont-chateau-whistler/dining.html",
+        "checkedOn": "2026-12-22",
+        "reason": "fetch tool's domain check was rate-limited twice; not read"
+      },
+      {
+        "name": "Dubh Linn Gate",
+        "url": "https://www.dubhlinngate.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "fetch tool's domain check was rate-limited twice; not read"
+      },
+      {
+        "name": "Whistler Brewing Company",
+        "url": "https://www.whistlerbeer.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "fetch tool's domain check was rate-limited twice; not read"
+      },
+      {
+        "name": "Stonesedge Kitchen",
+        "url": "https://www.stonesedgekitchen.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "fetch tool's domain check was rate-limited twice; not read"
+      },
+      {
+        "name": "The Green Moustache",
+        "url": "https://www.greenmoustachejuice.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "certificate error on the address tried; not read"
+      },
+      {
+        "name": "Crepe Montagne",
+        "url": "https://www.crepemontagne.com/contact",
+        "checkedOn": "2026-12-22",
+        "reason": "no dated content, and the site gives two conflicting closing times (3pm and 9pm)"
+      },
+      {
+        "name": "Southside Diner",
+        "url": "https://southsidediner.ca/",
+        "checkedOn": "2026-12-22",
+        "reason": "conflicting hours on its own site (3pm, 5pm and 9pm closing) and no notice that can be firmly dated to 2026"
+      },
+      {
+        "name": "Wild Wood Cafe (Function Junction)",
+        "url": "https://www.wildwoodcafe.ca/",
+        "checkedOn": "2026-12-22",
+        "reason": "no current dated content; the only year on the page is 2017"
+      },
+      {
+        "name": "Mount Currie Coffee (Main Street)",
+        "url": "https://mountcurriecoffee.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "address published, but no hours or dated content"
+      },
+      {
+        "name": "Rockit Coffee",
+        "url": "https://www.rockitcoffee.ca/",
+        "checkedOn": "2026-12-22",
+        "reason": "address published, but no hours or dated content"
+      },
+      {
+        "name": "Lift Coffee",
+        "url": "https://www.liftcoffeecompany.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "the address tried redirects to a domain-for-sale page; no official site found. Not evidence of closure"
+      }
+    ],
+    "placeSources": {
+      "Audain Art Museum": {
+        "url": "https://audainartmuseum.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current exhibitions listed: 'Solstice: Through Storm & Stillness' (October 2, 2026 to April 12, 2027) and 'Eleven Painters Start A War' (November 20, 2026 to May 3, 2027). Admission and bag rules read on /visit/."
+      },
+      "Squamish Lil'wat Cultural Centre": {
+        "url": "https://slcc.ca/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Dated holiday schedule for December 22 to January 2, and an exhibit listed from June 2026 to January 2027. The page says the two upper floors stay open during renovations."
+      },
+      "Whistler Museum": {
+        "url": "https://whistlermuseum.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Holiday hours posted December 18, 2026. 'The Museum is open by donation (suggested $5 per person).'"
+      },
+      "Vallea Lumina": {
+        "url": "https://vallealumina.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "'Vallea Lumina runs year round and starts after sunset.' The page takes bookings and describes a winter course open November to April; no 2026 date is shown."
+      },
+      "Scandinave Spa Whistler": {
+        "url": "https://www.scandinave.com/en/whistler/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "The rates page lists dated price seasons from July 2026 to June 30, 2027. The Thermal Journey page says walk-ins are 'subject to a waitlist when the spa is at capacity'."
+      },
+      "Whistler Olympic Park": {
+        "url": "https://www.whistlerolympicpark.com/hours-directions",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "'open for daily winter operations from Saturday, December 5, 2026, through April 4, 2027'. Address read on the site's home page."
+      },
+      "Whistler Olympic Plaza": {
+        "url": "https://www.whistler.ca/culture-recreation/parks/whistler-olympic-plaza/",
+        "sourceType": "official public operator (Resort Municipality of Whistler)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "The municipality's outdoor skating page, updated November 26, 2026, says 'Skating at Whistler Olympic Plaza is now open.' Rates and rental prices are listed there."
+      },
+      "Lost Lake Park": {
+        "url": "https://www.whistler.ca/culture-recreation/parks/lost-lake-park/",
+        "sourceType": "official public operator (Resort Municipality of Whistler)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Page last updated December 14, 2026, with winter use from December 15 to March 31 for ticketed cross-country skiers and snowshoers."
+      },
+      "Rainbow Park": {
+        "url": "https://www.whistler.ca/parks-recreation-culture/parks/rainbow-park/",
+        "sourceType": "official public operator (Resort Municipality of Whistler)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Page last updated November 10, 2026; describes a winter sauna pilot planned from November/December 2026 to April 2027."
+      },
+      "Meadow Park Sports Centre": {
+        "url": "https://www.whistler.ca/culture-recreation/facilities/meadow-park-sports-centre/",
+        "sourceType": "official public operator (Resort Municipality of Whistler)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Page last updated December 21, 2026, with dated holiday hours and an 'Arena Closure – Monday, May 3 to Thursday, June 17, 2027'."
+      },
+      "Whistler Public Library": {
+        "url": "https://www.whistlerlibrary.ca/",
+        "sourceType": "official public operator (Whistler Public Library)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Event listings dated December 2026 and a notice of closure on 'Tuesday, January 12 due to a planned BC Hydro power outage'."
+      },
+      "Araxi": {
+        "url": "https://www.araxi.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Linked menu files are dated December 17, 2026 (a la carte) and December 18, 2026 (winter apres)."
+      },
+      "Bar Oso": {
+        "url": "https://www.baroso.ca/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Advertises an event on 'Thursday, December 31' to 'ring in 2027'. Says 'walk-ins are always welcome'."
+      },
+      "Il Caminetto": {
+        "url": "https://www.ilcaminetto.ca/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Lists 2026 restaurant awards and a seasonal prix fixe dated 'Thursday, December 10', which matches 2026."
+      },
+      "Bearfoot Bistro": {
+        "url": "https://bearfootbistro.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "New Year's Eve page dated 'Thursday, December 31, 2026'. Separate reservation links for dinner and the ice room."
+      },
+      "Wild Blue": {
+        "url": "https://www.wildbluerestaurant.com/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "The home page links a dinner menu file dated December 12, 2026 and cites a 2026 North America's 50 Best Restaurants listing."
+      },
+      "Rimrock Cafe": {
+        "url": "https://www.rimrockcafe.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Takes reservations and carries a notice on Christmas Eve, Christmas Day and New Year's Eve dining; the notice gives no year."
+      },
+      "Sushi Village": {
+        "url": "https://sushivillage.com/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Holiday notice 'Lunch Dec 26-Jan 3 12-2pm' (no year). Takes reservations for groups of 6 to 14 and holds over half the restaurant for smaller walk-in groups."
+      },
+      "Hy's Steakhouse (Whistler)": {
+        "url": "https://www.hyssteakhouse.com/location/whistler/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Holiday hours posted for 'Dec 19 – Jan 3' (no year) with a 2026 site footer naming 'Hy's Steakhouse & Cocktail Bar'."
+      },
+      "Red Door Bistro": {
+        "url": "https://www.reddoorbistro.ca/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "The home page posts autumn and December closure dates (no year) after re-opening 'on Nov. 6th', and recommends 'booking well in advance'."
+      },
+      "Hunter Gather": {
+        "url": "https://www.huntergatherwhistler.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current hours notice 'Open Everyday 9am-9pm' and 'Walk ins of all group sizes are warmly welcome.' No dated content."
+      },
+      "The Mexican Corner": {
+        "url": "https://www.themexicancorner.ca/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Special hours posted for December 25 (no year) alongside regular weekly hours."
+      },
+      "Caramba Restaurant": {
+        "url": "https://www.carambarestaurant.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Seasonal notice 'OPEN DAILY DECEMBER 18 - JANUARY 3' (no year) with Christmas Day hours."
+      },
+      "Portobello": {
+        "url": "https://www.portobellowhistler.com/location/portobello/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Page states 'OPEN DAILY' with current meal times; the menus page lists breakfast, lunch, smokehouse dinner and pastries. No dated content."
+      },
+      "Purebread (Whistler Village)": {
+        "url": "https://www.purebread.ca/find-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current hours listed for the branch. The home page FAQ says all locations are 'open 7 days a week, with the exception of 25th, 26th December and 1st January'."
+      },
+      "Purebread (Function Junction)": {
+        "url": "https://www.purebread.ca/find-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current hours listed for this take-away only branch; same seven-day FAQ statement as the Village shop."
+      },
+      "BReD": {
+        "url": "https://edsbred.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Seasonal banner 'OPEN EVERYDAY TILL CHRISTMAS' and 'Closed December 25/26/27' (no year), with a 2026 site footer."
+      },
+      "Provisions (Whistler)": {
+        "url": "https://provisionscafe.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Holiday hours posted for December 24 and 25 (no year), with a 2026 site footer."
+      },
+      "Forecast Coffee (Whistler)": {
+        "url": "https://www.forecastcoffee.ca/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Sells 'Holiday Espresso 26'' and 'Holiday Filter 26'' coffees, with a 2026 site footer."
+      },
+      "Coast Mountain Brewing": {
+        "url": "https://www.coastmountainbrewing.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current taproom hours listed, with a 2026 site footer; no other dated content."
+      }
+    }
+  },
   "Victoria, Canada": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-22",

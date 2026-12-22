@@ -27410,4 +27410,115 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 22, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Whistler, Canada: source review of 2026-12-22 (docs/content-research/whistler-2026-12-22.md).
+  {
+    const cityKey = "Whistler, Canada";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Audain Art Museum","Squamish Lil'wat Cultural Centre","Whistler Olympic Park","Vallea Lumina"],
+      bestFirstTimers: ["Whistler Olympic Plaza","Squamish Lil'wat Cultural Centre","Audain Art Museum","Whistler Museum"],
+      bestRestaurants: ["Araxi","Wild Blue","Il Caminetto","Rimrock Cafe"],
+      bestBudget: ["Whistler Museum","Whistler Public Library","Whistler Olympic Plaza","Rainbow Park"],
+      bestLuxury: ["Scandinave Spa Whistler","Bearfoot Bistro","Araxi","Hy's Steakhouse (Whistler)"],
+      bestCouples: ["Scandinave Spa Whistler","Vallea Lumina","Il Caminetto","Red Door Bistro"],
+      bestKids: ["Whistler Olympic Plaza","Meadow Park Sports Centre","Whistler Public Library","Squamish Lil'wat Cultural Centre"],
+      bestSolo: ["Whistler Museum","Bar Oso","Lost Lake Park","Coast Mountain Brewing"],
+      bestUnique: ["Vallea Lumina","Squamish Lil'wat Cultural Centre","Bearfoot Bistro","Whistler Olympic Park"],
+      bestBreakfast: ["Portobello","Provisions (Whistler)","Purebread (Whistler Village)"],
+      bestLunch: ["Hunter Gather","The Mexican Corner","Caramba Restaurant","Portobello"],
+      bestDinner: ["Wild Blue","Rimrock Cafe","Sushi Village","Red Door Bistro"],
+      bestCocktails: ["Bearfoot Bistro","Hy's Steakhouse (Whistler)","Wild Blue","Bar Oso"],
+      bestBakeries: ["Purebread (Whistler Village)","BReD","Purebread (Function Junction)","Portobello"],
+      bestCoffee: ["Forecast Coffee (Whistler)","Provisions (Whistler)","Portobello"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Audain Art Museum": "Audain Art Museum 4350 Blackcomb Way Whistler",
+      "Squamish Lil'wat Cultural Centre": "Squamish Lil'wat Cultural Centre 4584 Blackcomb Way Whistler",
+      "Whistler Olympic Park": "Whistler Olympic Park 1500 Callaghan Valley Road Whistler",
+      "Vallea Lumina": "Vallea Lumina Sixteen Mile Creek Forest Service Road Whistler",
+      "Whistler Olympic Plaza": "Whistler Olympic Plaza 4144 Village Stroll Whistler",
+      "Whistler Museum": "Whistler Museum 4333 Main Street Whistler",
+      "Araxi": "Araxi 4222 Village Square Whistler",
+      "Wild Blue": "Wild Blue Restaurant 4005 Whistler Way Whistler",
+      "Il Caminetto": "Il Caminetto 4242 Village Stroll Whistler",
+      "Rimrock Cafe": "Rimrock Cafe 2117 Whistler Road Whistler",
+      "Whistler Public Library": "Whistler Public Library 4329 Main Street Whistler",
+      "Rainbow Park": "Rainbow Park 5778 Alta Lake Road Whistler",
+      "Scandinave Spa Whistler": "Scandinave Spa 8010 Mons Road Whistler",
+      "Bearfoot Bistro": "Bearfoot Bistro 4121 Village Green Whistler",
+      "Hy's Steakhouse (Whistler)": "Hy's Steakhouse 4308 Main Street Whistler",
+      "Red Door Bistro": "Red Door Bistro 2129 Lake Placid Road Whistler",
+      "Meadow Park Sports Centre": "Meadow Park Sports Centre 8625 BC-99 Whistler",
+      "Bar Oso": "Bar Oso 4222 Village Square Whistler",
+      "Lost Lake Park": "Lost Lake Park 4700 Lost Lake Road Whistler",
+      "Coast Mountain Brewing": "Coast Mountain Brewing 1212 Alpha Lake Road Whistler",
+      "Portobello": "Portobello 4599 Chateau Blvd Whistler",
+      "Provisions (Whistler)": "Provisions 4222 Village Square Whistler",
+      "Purebread (Whistler Village)": "Purebread 4338 Main Street Whistler",
+      "Hunter Gather": "Hunter Gather 4368 Main Street Whistler",
+      "The Mexican Corner": "The Mexican Corner 4340 Sundial Crescent Whistler",
+      "Caramba Restaurant": "Caramba Restaurant 4314 Main Street Whistler",
+      "Sushi Village": "Sushi Village 4340 Sundial Crescent Whistler",
+      "BReD": "BReD 2067 Lake Placid Road Whistler",
+      "Purebread (Function Junction)": "Purebread 1040 Millar Creek Road Whistler",
+      "Forecast Coffee (Whistler)": "Forecast Coffee 1200 Alpha Lake Road Whistler"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Whistler" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, parks, a Nordic ski area and a night walk, with bakeries, dinners and bars checked against their own websites.";
+    cityGuide.highlights = ["Audain Art Museum","Squamish Lil'wat Cultural Centre","Whistler Olympic Park","Whistler Olympic Plaza"];
+    cityGuide.tip = "Plan museum days with care: the Audain Art Museum closes on Tuesdays and Wednesdays, the Whistler Museum on Wednesdays and the Squamish Lil'wat Cultural Centre on Mondays, and check its visit page before planning a Tuesday there.";
+    data.destinationFacts[cityKey] = "Plan museum days with care: the Audain Art Museum closes on Tuesdays and Wednesdays, the Whistler Museum on Wednesdays and the Squamish Lil'wat Cultural Centre on Mondays, and check its visit page before planning a Tuesday there.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, parks, a Nordic ski area and a night walk, with bakeries, dinners and bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check Monday to Wednesday",
+        "copy": "The Audain Art Museum closes on Tuesdays and Wednesdays, and the Whistler Museum on Wednesdays. The Squamish Lil'wat Cultural Centre closes on Mondays; check its visit page before planning a Tuesday there."
+      },
+      {
+        "label": "Tickets",
+        "value": "Free and paid entry",
+        "copy": "The Audain Art Museum lists adult admission at $22 before tax and free entry for ages 18 and under. The Whistler Museum is open by donation, with $5 per person suggested."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Where you can turn up",
+        "copy": "Hunter Gather welcomes walk-ins of all group sizes, and Sushi Village sets aside over half the restaurant each evening for smaller walk-in groups. Scandinave Spa Whistler takes walk-ins too, but uses a waitlist when it is full."
+      },
+      {
+        "label": "Rules",
+        "value": "Bags, trails and strollers",
+        "copy": "Backpacks of any size are not allowed in the Audain Art Museum galleries, and Vallea Lumina does not permit strollers, umbrellas or pets other than service animals. From December 15 to March 31, Lost Lake Park is for ticketed skiers and snowshoers, not walkers."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Match your museum visits to their closing days, reserve the dinners you care about, and check trail rules before heading to the parks in winter.",
+      intro: [
+        "Start with the museums, but check the day first. The Audain Art Museum opens Thursday to Monday from 11am to 6pm and closes on Tuesdays and Wednesdays. It is showing Solstice: Through Storm & Stillness until April 12, 2027 and Eleven Painters Start A War until May 3, 2027. The Whistler Museum closes on Wednesdays, stays open until 9pm on Thursdays and asks for a donation. The Squamish Lil'wat Cultural Centre closes on Mondays, and its visit page is worth checking before a Tuesday trip. Its admission includes a guided tour.",
+        "Winter changes how you use the parks. Whistler Olympic Park, in the Callaghan Valley, lists daily winter operations from December 5, 2026 through April 4, 2027, with cross-country and snowshoe day tickets. At Lost Lake Park, the trails are kept for ticketed skiers and snowshoers from December 15 to March 31, so walkers and dogs are not permitted then. Whistler Olympic Plaza becomes an outdoor skating rink each winter, weather permitting, with skate rentals listed at $7.25. Rainbow Park, on the west side of Alta Lake, has a beach, swimming docks and picnic tables for warmer days.",
+        "For a slower day, Scandinave Spa Whistler opens daily from 9am to 10pm. A reservation secures your check-in time, while walk-ins may face a waitlist. Vallea Lumina is a night walk about 15 minutes north of Whistler Village that runs all year and starts after sunset. The operator recommends booking ahead and asks for closed-toe shoes. Meadow Park Sports Centre has a pool and an indoor rink, and opens daily from 6am to 9pm apart from holidays. Its arena is due to close from May 3 to June 17, 2027.",
+        "Food runs from early coffee to late bars. Forecast Coffee opens at 7am every day and Provisions at 7:30am, while Purebread in the Village opens at 8am. BReD, on Lake Placid Road, normally closes on Mondays and Tuesdays. For dinner, Araxi and Wild Blue both open daily from 5pm, and Red Door Bistro advises booking well in advance. Bar Oso opens from 3pm and welcomes walk-ins. Bearfoot Bistro lists its bar, dinner and Vodka Ice Room from 3:30pm, with separate reservations for dinner and the ice room."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair the Audain Art Museum with the Squamish Lil'wat Cultural Centre from Thursday to Sunday, when both list regular opening hours."
+        ],
+        [
+          "A slower morning",
+          "Pick up breakfast at Purebread in the Village from 8am, then head to Scandinave Spa Whistler, which opens daily at 9am."
+        ],
+        [
+          "Before booking",
+          "Remember that the Audain Art Museum closes on Tuesdays and Wednesdays, the Whistler Museum on Wednesdays and the Squamish Lil'wat Cultural Centre on Mondays, and check its visit page before planning a Tuesday there."
+        ]
+      ],
+      trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 22, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
