@@ -124647,12 +124647,6 @@ window.HB_DATA.citySourceLedger = {
         "checkedOn": "2026-10-27",
         "operatingEvidence": "Page lists 2026 closure dates (e.g. 2 Nov, and 24 Dec 2026 to 3 Jan 2027) and plenary-week hours; valid physical ID required, airport-style security, no large luggage, under-14s with an adult."
       },
-      "Strasbourg Christmas Market (Christkindelsmärik, Place Broglie)": {
-        "url": "https://noel.strasbourg.eu/",
-        "sourceType": "official public operator (Ville et Eurométropole de Strasbourg)",
-        "checkedOn": "2026-10-27",
-        "operatingEvidence": "The city site states the 2026 market runs from 27 November to 24 December 2026."
-      },
       "Marché Broglie": {
         "url": "https://www.strasbourg.eu/lieu/-/entity/id/10650076",
         "sourceType": "official public operator (Ville et Eurométropole de Strasbourg)",
