@@ -1,0 +1,950 @@
+{
+  "city": "Phoenix, United States",
+  "checkedOn": "2026-12-22",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Desert Botanical Garden",
+      "kind": "park",
+      "url": "https://dbg.org/visit/",
+      "sourceType": "operator's own site",
+      "address": "1201 N. Galvin Parkway, Phoenix, AZ 85008",
+      "operatingEvidence": "\"© 2026 Desert Botanical Garden.\" Current calendar lists \"Super Bloom Art Exhibit\" (Now - May 31, included with admission) and Winter Garden After Dark (Jan. 4 - Feb. 21); notices include \"Feb. 27-28: Closed\".",
+      "hours": "\"Open Daily: 7 a.m. - 10 p.m.\"; early closures on listed event dates",
+      "confidence": "high"
+    },
+    {
+      "name": "Phoenix Art Museum",
+      "kind": "museum",
+      "url": "https://phxart.org/visit/",
+      "sourceType": "operator's own site",
+      "address": "1625 North Central Ave., Phoenix, AZ 85004",
+      "operatingEvidence": "\"©2026 Phoenix Art Museum.\" Exhibitions page (https://phxart.org/exhibitions/) lists \"Sarkar-i-Khalsa: Maharaja Ranjit Singh and the Sikh Empire\", Nov 2026 - Nov 2027.",
+      "hours": "Wednesday 10 am-8 pm; Thursday 10 am-5 pm; Friday 10 am-8 pm; Saturday 10 am-5 pm; Sunday noon-5 pm; \"Monday + Tuesday | Closed\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Musical Instrument Museum",
+      "kind": "museum",
+      "url": "https://mim.org/plan-your-visit/",
+      "sourceType": "operator's own site",
+      "address": "4725 E. Mayo Blvd. Phoenix, AZ 85050",
+      "operatingEvidence": "\"© Musical Instrument Museum 2026\"; \"Currently: Unearthed Musical Masterpieces from the Southern Kingdoms of Ancient China\"; January concerts listed.",
+      "hours": "\"Open Daily 9 a.m.–5 p.m.\"; Christmas Day 10 a.m.-5 p.m.; Thanksgiving closed",
+      "confidence": "high"
+    },
+    {
+      "name": "Phoenix Zoo",
+      "kind": "park",
+      "url": "https://www.phoenixzoo.org/visit/",
+      "sourceType": "operator's own site",
+      "address": "455 North Galvin Parkway, Phoenix, Arizona 85008",
+      "operatingEvidence": "Dated notice \"Open until 4 p.m. on Labor Day (9.7.26)\" and a current seasonal hours table.",
+      "hours": "\"OPEN daily: 9 a.m. - 4 p.m.\" (October through January 17); 9 a.m.-5 p.m. January 18 through April; other seasons differ; daytime closure on Christmas",
+      "confidence": "high"
+    },
+    {
+      "name": "Arizona Science Center",
+      "kind": "museum",
+      "url": "https://www.azscience.org/visit/",
+      "sourceType": "operator's own site",
+      "address": "600 E. Washington St., Phoenix, AZ 85004",
+      "operatingEvidence": "\"© 2026\"; lists select Monday openings, including December 28 and MLK Day, January 18, 2027.",
+      "hours": "\"Open Tuesday through Sunday\", \"10:30 a.m. - 4:00 p.m.\"; closed Mondays except listed dates",
+      "confidence": "high"
+    },
+    {
+      "name": "Rosson House Museum",
+      "kind": "museum",
+      "url": "https://thesquarephx.org/visit/rosson-house-tours/",
+      "sourceType": "operator's own site (The Square PHX)",
+      "address": "113 N 6th St, Phoenix, AZ 85004",
+      "operatingEvidence": "Current notice of closure on \"Friday, January 1st\"; home page lists an event on \"Sunday, February 7th at our historic park\"; tours on sale online and in person.",
+      "hours": "Tours Thursday-Saturday 10 AM, 11 AM, 1 PM, 2 PM; Sunday 12 PM, 2 PM, 3 PM; closed Monday-Wednesday",
+      "confidence": "high"
+    },
+    {
+      "name": "S'edav Va'aki Museum",
+      "kind": "museum",
+      "url": "https://www.phoenix.gov/administration/departments/sedav-vaaki/plan-your-visit.html",
+      "sourceType": "official public operator (City of Phoenix)",
+      "address": "4619 E. Washington St., Phoenix, Arizona 85034",
+      "operatingEvidence": "City museum page, \"© 2026\", with holiday hours notice (\"Closed on December 25th\", \"Closed on January 1st\").",
+      "hours": "September-June: Monday, Friday, Saturday 9 am-4 pm; Thursday 9 am-8 pm; Sunday 12 pm-4 pm. July-August: Monday, Thursday, Friday, Saturday 9 am-2 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Hall of Flame Museum of Firefighting",
+      "kind": "museum",
+      "url": "https://hallofflame.org/",
+      "sourceType": "operator's own site",
+      "address": "6101 E Van Buren St, Phoenix, AZ 85008",
+      "operatingEvidence": "\"Copyright 2026. Hall of Flame Museum of Firefighting\"; lists an event on October 31, 2026 and current admission prices.",
+      "hours": "Tuesday-Saturday 10 a.m.-6 p.m., last admission 5 p.m.; closed Sundays and Mondays",
+      "confidence": "high"
+    },
+    {
+      "name": "Tovrea Castle at Carraro Heights",
+      "kind": "landmark",
+      "url": "https://tovreacastletours.com/",
+      "sourceType": "operator's own site (tour operator linked from the City of Phoenix)",
+      "address": "5025 East Van Buren Street, Phoenix, AZ 85008",
+      "operatingEvidence": "\"Ticket Lottery for Tickets Sep – Dec 2027 (Fall 2027) opens June 1 -15, 2027\"; the January-May 2027 lottery closed on October 15, 2026.",
+      "hours": "\"Regular Tours are held on Fridays, Saturdays and Sundays\"; start times not read",
+      "confidence": "high"
+    },
+    {
+      "name": "Echo Canyon Trailhead, Camelback Mountain",
+      "kind": "scenic",
+      "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/trails/camelback-mountain/echo-canyon-trailhead.html",
+      "sourceType": "official public operator (City of Phoenix)",
+      "address": "4925 E. McDonald Dr, Phoenix, AZ 85018",
+      "operatingEvidence": "Current city trail page with parking and access rules; the parent Camelback page carries a notice dated December 1, 2026 about a different park.",
+      "hours": "\"Sunrise to Sunset\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Hole-in-the-Rock, Papago Park",
+      "kind": "scenic",
+      "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/trails/papago-park.html",
+      "sourceType": "official public operator (City of Phoenix)",
+      "address": "625 N Galvin Pkwy, Phoenix, AZ 85008",
+      "operatingEvidence": "Current city page, \"© 2026\", with trail and parking hours; \"a very short natural dirt and step path that wraps around Hole-in-the-Rock Butte.\"",
+      "hours": "Trailhead 5 a.m.-7 p.m.; trails 5 a.m.-11 p.m.; west of Galvin Pkwy sunrise to sunset",
+      "confidence": "high"
+    },
+    {
+      "name": "South Mountain Park and Preserve",
+      "kind": "scenic",
+      "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/trails/south-mountain-parkpreserve.html",
+      "sourceType": "official public operator (City of Phoenix)",
+      "address": "Main Entrance: 10919 S. Central Ave. (city trail map page)",
+      "operatingEvidence": "Current city page with the road-closure timetable and a notice dated December 1, 2026 about North Mountain Park. Address read at https://www.phoenix.gov/administration/departments/parks/activities-facilities/trails/south-mountain-parkpreserve/south-mountain-trails.html.",
+      "hours": "Parking and entrance 5 a.m.-7 p.m.; trails 5 a.m.-11 p.m.; Visitor Center Thursday-Sunday 9 a.m.-3 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "Downtown Phoenix Farmers Market",
+      "kind": "market",
+      "url": "https://www.downtownphoenixfarmersmarket.org/",
+      "sourceType": "operator's own site",
+      "address": "455 N 3rd Street, Phoenix, AZ 85004",
+      "operatingEvidence": "\"© 2026 Downtown PHX Farmers Market\"; current season hours published.",
+      "hours": "Main season Saturdays (October-May) 8 am-1 pm; summer season Saturdays (third Saturday in May to second Saturday in October) 7:30 am-11:30 am",
+      "confidence": "high"
+    },
+    {
+      "name": "Matt's Big Breakfast (Downtown)",
+      "kind": "meal",
+      "url": "https://mattsbigbreakfast.com/",
+      "sourceType": "operator's own site",
+      "address": "817 N 1ST ST PHOENIX, AZ 85004",
+      "operatingEvidence": "Current priced menu, online ordering and holiday hours (\"Dec 25: Closed\", \"Jan 1: Open at 8am\"); the airport menu file is in a 2026/03 folder.",
+      "hours": "\"OPEN DAILY 7AM TO 2PM\"; lunch \"SERVED FROM 11AM!\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Durant's",
+      "kind": "meal",
+      "url": "https://www.durantsaz.com/",
+      "sourceType": "operator's own site",
+      "address": "2611 North Central Avenue, Phoenix, Arizona 85004",
+      "operatingEvidence": "Current hours, menu and reservations; its news page links December 2025 reports of its reopening. No 2026 date on the pages read (copyright 2025).",
+      "hours": "Dinner Monday-Thursday 4-9:15 PM, Friday 3:30-10 PM, Saturday-Sunday 4-10 PM; lunch Friday 11 AM-3:30 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Grande Orange Grocery",
+      "kind": "cafe",
+      "url": "https://www.lagrandeorangegrocery.com/",
+      "sourceType": "operator's own site",
+      "address": "4410 N 40th St, Phoenix, AZ 85018",
+      "operatingEvidence": "Menu files labelled \"Breakfast summer 2026\" and a cakeshop menu file dated 1.31.26; holiday hours posted. An order link shows a different street number (4530 North 40th Street).",
+      "hours": "\"Monday - Saturday 7:00 a.m. - 10:00 p.m. | Sunday 7:00 a.m. - 9:00 p.m.\"; another line gives grocery opening as 6:30 am; pizza from 4pm Monday-Thursday, 11am Friday-Sunday",
+      "confidence": "high"
+    },
+    {
+      "name": "Songbird Coffee & Tea House",
+      "kind": "cafe",
+      "url": "https://www.songbirdcoffeehouse.com/",
+      "sourceType": "operator's own site",
+      "address": "812 N. 3rd Street, Phoenix, AZ 85004",
+      "operatingEvidence": "Site live with a standing hours notice; no dated 2026 content found.",
+      "hours": "\"7-days/week 6a - 6P\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cartel Roasting Co. (Downtown Phoenix)",
+      "kind": "cafe",
+      "url": "https://cartelroasting.co/locations/",
+      "sourceType": "operator's own site",
+      "address": "1 N 1st St, Phoenix AZ 85004",
+      "operatingEvidence": "\"© 2026, Cartel Roasting Co.\"; branch listed with current hours.",
+      "hours": "\"DAILY 6AM - 4PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Pane Bianco (Central)",
+      "kind": "bakery",
+      "url": "https://www.pizzeriabianco.com/pane-bianco",
+      "sourceType": "operator's own site",
+      "address": "4404 N Central Ave. Phoenix, AZ 85012",
+      "operatingEvidence": "\"@2026 BiancoGroup\"; current holiday closure notice; offers \"split focaccia sandwiches\" and \"fresh baked loaves of bread\".",
+      "hours": "Lunch \"Monday - Saturday: 11am-2:30pm\"; takeout dinner \"Wednesday - Saturday: 4pm-8pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Pizzeria Bianco (Town & Country)",
+      "kind": "meal",
+      "url": "https://www.pizzeriabianco.com/pizzeria-bianco-town-country",
+      "sourceType": "operator's own site",
+      "address": "4743 N 20th St., Phoenix, AZ 85016",
+      "operatingEvidence": "\"@2026 BiancoGroup\" on the company site; current holiday hours; \"We primarily accept walk in tables.\"",
+      "hours": "Monday-Sunday 11am-9pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Bar Bianco (Heritage Square)",
+      "kind": "bar",
+      "url": "https://www.pizzeriabianco.com/bar-bianco-heritage-square",
+      "sourceType": "operator's own site",
+      "address": "609 E. Adams St. Phoenix, AZ 85004",
+      "operatingEvidence": "\"@2026 BiancoGroup\"; current holiday hours; \"we do not accept reservations. Walk ins only!\"",
+      "hours": "\"Monday - Saturday: 11am - 9pm\", \"Sunday: CLOSED\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Noble Eatery",
+      "kind": "meal",
+      "url": "https://noblebread.com/eatery/",
+      "sourceType": "operator's own site",
+      "address": "4525 N. 24th St. Phoenix, Arizona 85016",
+      "operatingEvidence": "Current hours and online ordering; \"Bread pickup starts at 9am\". No dated 2026 content found.",
+      "hours": "\"Mon - Fri\", \"10:30 AM - 3:00 PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Latha",
+      "kind": "meal",
+      "url": "https://www.lathaphx.com/",
+      "sourceType": "operator's own site, with hours also on The Square PHX site",
+      "address": "628 E Adams St, Phoenix, AZ 85004",
+      "operatingEvidence": "Reservations link and hours live; also listed as a restaurant by The Square PHX (https://thesquarephx.org/visit/the-restaurants/). Own site copyright is 2023. The two sites disagree on Saturday brunch.",
+      "hours": "Dinner Tuesday-Thursday 5-9 PM, Friday-Saturday 5-11 PM; Sunday brunch 11 AM-3 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Geordie's at Wrigley Mansion",
+      "kind": "meal",
+      "url": "https://www.wrigleymansion.com/contact",
+      "sourceType": "operator's own site",
+      "address": "2501 E Telawa Trail, Phoenix, AZ 85016",
+      "operatingEvidence": "Current booking links; the mansion advertises Festivin \"from Jan. 14-17, 2027!\"",
+      "hours": "\"Tuesday-Saturday 5 - 10 PM*\" (last seating); lounge from 4:30 PM; closed Sunday and Monday",
+      "confidence": "high"
+    },
+    {
+      "name": "Christopher's at Wrigley Mansion",
+      "kind": "meal",
+      "url": "https://www.wrigleymansion.com/contact",
+      "sourceType": "operator's own site",
+      "address": "2501 E Telawa Trail, Phoenix, AZ 85016",
+      "operatingEvidence": "Current booking links; \"Classics Menu\" Tuesday-Thursday, \"Chef Tasting Menu\" Friday-Saturday; site advertises a January 2027 festival.",
+      "hours": "Tuesday-Saturday 5-10 PM; Sunday and Monday closed",
+      "confidence": "high"
+    },
+    {
+      "name": "Bitter & Twisted",
+      "kind": "bar",
+      "url": "https://www.bitterandtwistedaz.com/hours-parking-contact",
+      "sourceType": "operator's own site",
+      "address": "1 West Jefferson, Phoenix, AZ 85003",
+      "operatingEvidence": "Holiday notices including a closure on January 2, 2026, and New Year's Eve RSVPs; home page: \"Walk-ins welcome, but reservations guarantee your spot.\"",
+      "hours": "Tuesday-Thursday 4pm-12am; Friday-Saturday 4pm-1am; closed Monday and Sunday",
+      "confidence": "high"
+    },
+    {
+      "name": "UnderTow (Arcadia)",
+      "kind": "bar",
+      "url": "https://bartershake.com/undertow/",
+      "sourceType": "operator's own site (Barter & Shake)",
+      "address": "3626 E Indian School Rd, Suite 100, Phoenix, AZ 85018",
+      "operatingEvidence": "\"Copyright © 2026 - Barter & Shake\"; live reservations and menu links.",
+      "hours": "not published on the pages read",
+      "confidence": "high"
+    },
+    {
+      "name": "Platform 18",
+      "kind": "bar",
+      "url": "https://bartershake.com/platform-18/",
+      "sourceType": "operator's own site (Barter & Shake)",
+      "address": "3626 E Indian School Rd, Phoenix, AZ 85018",
+      "operatingEvidence": "Copyright 2026; \"reservation suggested, but also accommodates walkins where availability allows\" (https://bartershake.com/faq/).",
+      "hours": "\"Tue–Thu 4:00 PM–12:00 AM, Fri–Sun 2:30 PM–12:00 AM, closed Mondays\"",
+      "confidence": "high"
+    },
+    {
+      "name": "JL Patisserie (Central Avenue)",
+      "kind": "bakery",
+      "url": "https://jlpatisserie.com/jl-locations/",
+      "sourceType": "operator's own site",
+      "address": "4700 N Central Ave #121 Phoenix, AZ 85012",
+      "operatingEvidence": "\"© 2026 JENNA LEURQUIN PATISSERIE\"; current holiday collection with pickup dates and holiday hours.",
+      "hours": "Tuesday-Sunday 7 am-2 pm; closed Mondays",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Heard Museum",
+      "reason": "site refuses automated reading (HTTP 403)",
+      "url": "https://heard.org/visit/"
+    },
+    {
+      "name": "Little Miss BBQ",
+      "reason": "site refuses automated reading (HTTP 403)",
+      "url": "https://www.littlemissbbq.com/"
+    },
+    {
+      "name": "Children's Museum of Phoenix",
+      "reason": "home page returned only a title; the visit pages tried returned 404",
+      "url": "https://childrensmuseumofphoenix.org/"
+    },
+    {
+      "name": "Japanese Friendship Garden",
+      "reason": "page returned only a title to the automated fetch",
+      "url": "https://www.japanesefriendshipgarden.org/"
+    },
+    {
+      "name": "Lux Central",
+      "reason": "connection timed out",
+      "url": "https://www.luxcoffee.com/"
+    },
+    {
+      "name": "Valentine",
+      "reason": "page returned only a title to the automated fetch",
+      "url": "https://www.valentinephx.com/"
+    },
+    {
+      "name": "Proof Bread (Downtown Phoenix)",
+      "reason": "page returned only a title to the automated fetch",
+      "url": "https://www.proofbread.com/bakery-locations"
+    },
+    {
+      "name": "Pizzeria Bianco (Heritage Square)",
+      "reason": "branch page readable only in part, without its hours; Town & Country branch used instead",
+      "url": "https://www.pizzeriabianco.com/pizzeria-bianco-heritage-square"
+    },
+    {
+      "name": "Barrio Cafe",
+      "reason": "domain tried showed no restaurant content; not evidence of closure",
+      "url": "https://www.barriocafe.com/"
+    },
+    {
+      "name": "Lom Wong",
+      "reason": "domain tried showed no hours, menu or booking, only an address",
+      "url": "https://www.lomwong.com/"
+    },
+    {
+      "name": "Tammie Coe Cakes",
+      "reason": "no hours or recent dated content (copyright 2014)",
+      "url": "https://www.tammiecoecakes.com/"
+    },
+    {
+      "name": "Welcome Diner",
+      "reason": "no address or hours on the page read",
+      "url": "https://welcomediner.net/"
+    },
+    {
+      "name": "Los Dos Molinos",
+      "reason": "server error (HTTP 500)",
+      "url": "https://www.losdosmolinosphoenix.com/"
+    },
+    {
+      "name": "Fry Bread House",
+      "reason": "no official site found at the address tried (domain did not resolve)",
+      "url": ""
+    },
+    {
+      "name": "Barcoa Agaveria",
+      "reason": "no official site found at the addresses tried",
+      "url": ""
+    },
+    {
+      "name": "Little Rituals",
+      "reason": "domain tried showed no bar details",
+      "url": ""
+    },
+    {
+      "name": "Futuro",
+      "reason": "not read: the fetch tool was rate-limited",
+      "url": "https://www.palabraphx.com/futuro"
+    },
+    {
+      "name": "Carolina's Mexican Food",
+      "reason": "not read: the fetch tool was rate-limited",
+      "url": "https://carolinasmex.com/"
+    },
+    {
+      "name": "Arizona Biltmore",
+      "reason": "not read: the fetch tool was rate-limited",
+      "url": "https://www.arizonabiltmore.com/"
+    },
+    {
+      "name": "Piestewa Peak",
+      "reason": "no trailhead address on the city page read",
+      "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/trails/piestewa-peak-dreamy-draw.html"
+    },
+    {
+      "name": "North Mountain Park",
+      "reason": "official notice: closed from December 1, 2026 through early 2028 for renovations",
+      "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/trails/south-mountain-parkpreserve.html"
+    },
+    {
+      "name": "The Mission",
+      "reason": "locations are in Scottsdale and Gilbert, not Phoenix",
+      "url": "https://www.themissionaz.com/"
+    },
+    {
+      "name": "FnB",
+      "reason": "located in Scottsdale, not Phoenix",
+      "url": "https://www.fnbrestaurant.com/"
+    },
+    {
+      "name": "Phoenix historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic viewpoint or nature day from Phoenix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A park, trail, or landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower morning outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional meal near Your main base in Phoenix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge, village, or trailhead dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from United States",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A simple lunch between outdoor stops",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A warm drink after a day outside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A meal with a view of the landscape",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short trail or viewpoint near Your main base in Phoenix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Low-cost time outdoors near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A picnic or simple local meal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public lookout or scenic drive",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure nature day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private guide for Phoenix historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A comfortable stay near Your main base in Phoenix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between outdoor highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge or scenic stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Phoenix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Phoenix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first outdoor stop near Your main base in Phoenix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly nature outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A wildlife or landscape experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early outdoor start near Your main base in Phoenix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet scenic break in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal after the day's main outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Phoenix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in United States",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Phoenix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Phoenix historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Phoenix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Phoenix historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Phoenix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Phoenix historic center or old town and A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Phoenix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from United States near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Phoenix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Phoenix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Phoenix historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Phoenix",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Desert Botanical Garden",
+        "Musical Instrument Museum",
+        "Phoenix Art Museum",
+        "Tovrea Castle at Carraro Heights"
+      ],
+      "bestFirstTimers": [
+        "Desert Botanical Garden",
+        "Musical Instrument Museum",
+        "S'edav Va'aki Museum",
+        "Hole-in-the-Rock, Papago Park"
+      ],
+      "bestRestaurants": [
+        "Pizzeria Bianco (Town & Country)",
+        "Latha",
+        "Durant's",
+        "Christopher's at Wrigley Mansion"
+      ],
+      "bestBudget": [
+        "Hole-in-the-Rock, Papago Park",
+        "South Mountain Park and Preserve",
+        "Downtown Phoenix Farmers Market",
+        "S'edav Va'aki Museum"
+      ],
+      "bestLuxury": [
+        "Christopher's at Wrigley Mansion",
+        "Geordie's at Wrigley Mansion",
+        "Durant's",
+        "Platform 18"
+      ],
+      "bestCouples": [
+        "Desert Botanical Garden",
+        "Geordie's at Wrigley Mansion",
+        "South Mountain Park and Preserve",
+        "Platform 18"
+      ],
+      "bestKids": [
+        "Phoenix Zoo",
+        "Arizona Science Center",
+        "Hall of Flame Museum of Firefighting",
+        "Hole-in-the-Rock, Papago Park"
+      ],
+      "bestSolo": [
+        "Phoenix Art Museum",
+        "Bar Bianco (Heritage Square)",
+        "Cartel Roasting Co. (Downtown Phoenix)",
+        "Echo Canyon Trailhead, Camelback Mountain"
+      ],
+      "bestUnique": [
+        "Tovrea Castle at Carraro Heights",
+        "Hall of Flame Museum of Firefighting",
+        "Rosson House Museum",
+        "UnderTow (Arcadia)"
+      ],
+      "bestBreakfast": [
+        "Matt's Big Breakfast (Downtown)",
+        "La Grande Orange Grocery",
+        "JL Patisserie (Central Avenue)",
+        "Songbird Coffee & Tea House"
+      ],
+      "bestLunch": [
+        "Noble Eatery",
+        "Pane Bianco (Central)",
+        "Pizzeria Bianco (Town & Country)",
+        "La Grande Orange Grocery"
+      ],
+      "bestDinner": [
+        "Latha",
+        "Durant's",
+        "Geordie's at Wrigley Mansion",
+        "Christopher's at Wrigley Mansion"
+      ],
+      "bestCocktails": [
+        "Bitter & Twisted",
+        "UnderTow (Arcadia)",
+        "Platform 18",
+        "Bar Bianco (Heritage Square)"
+      ],
+      "bestBakeries": [
+        "JL Patisserie (Central Avenue)",
+        "Pane Bianco (Central)",
+        "La Grande Orange Grocery"
+      ],
+      "bestCoffee": [
+        "Cartel Roasting Co. (Downtown Phoenix)",
+        "Songbird Coffee & Tea House",
+        "La Grande Orange Grocery"
+      ]
+    },
+    "queries": {
+      "Desert Botanical Garden": "Desert Botanical Garden 1201 N Galvin Parkway Phoenix",
+      "Phoenix Art Museum": "Phoenix Art Museum 1625 N Central Ave Phoenix",
+      "Musical Instrument Museum": "Musical Instrument Museum 4725 E Mayo Blvd Phoenix",
+      "Phoenix Zoo": "Phoenix Zoo 455 N Galvin Parkway Phoenix",
+      "Arizona Science Center": "Arizona Science Center 600 E Washington St Phoenix",
+      "Rosson House Museum": "Rosson House Museum 113 N 6th St Phoenix",
+      "S'edav Va'aki Museum": "S'edav Va'aki Museum 4619 E Washington St Phoenix",
+      "Hall of Flame Museum of Firefighting": "Hall of Flame Museum of Firefighting 6101 E Van Buren St Phoenix",
+      "Tovrea Castle at Carraro Heights": "Tovrea Castle at Carraro Heights 5025 E Van Buren St Phoenix",
+      "Echo Canyon Trailhead, Camelback Mountain": "Echo Canyon Trailhead, Camelback Mountain 4925 E McDonald Dr Phoenix",
+      "Hole-in-the-Rock, Papago Park": "Hole-in-the-Rock, Papago Park 625 N Galvin Pkwy Phoenix",
+      "South Mountain Park and Preserve": "South Mountain Park and Preserve 10919 S Central Ave Phoenix",
+      "Downtown Phoenix Farmers Market": "Downtown Phoenix Farmers Market 455 N 3rd St Phoenix",
+      "Matt's Big Breakfast (Downtown)": "Matt's Big Breakfast (Downtown) 817 N 1st St Phoenix",
+      "Durant's": "Durant's 2611 N Central Ave Phoenix",
+      "La Grande Orange Grocery": "La Grande Orange Grocery 4410 N 40th St Phoenix",
+      "Songbird Coffee & Tea House": "Songbird Coffee & Tea House 812 N 3rd St Phoenix",
+      "Cartel Roasting Co. (Downtown Phoenix)": "Cartel Roasting Co. (Downtown Phoenix) 1 N 1st St Phoenix",
+      "Pane Bianco (Central)": "Pane Bianco (Central) 4404 N Central Ave Phoenix",
+      "Pizzeria Bianco (Town & Country)": "Pizzeria Bianco (Town & Country) 4743 N 20th St Phoenix",
+      "Bar Bianco (Heritage Square)": "Bar Bianco (Heritage Square) 609 E Adams St Phoenix",
+      "Noble Eatery": "Noble Eatery 4525 N 24th St Phoenix",
+      "Latha": "Latha 628 E Adams St Phoenix",
+      "Geordie's at Wrigley Mansion": "Geordie's at Wrigley Mansion 2501 E Telawa Trail Phoenix",
+      "Christopher's at Wrigley Mansion": "Christopher's at Wrigley Mansion 2501 E Telawa Trail Phoenix",
+      "Bitter & Twisted": "Bitter & Twisted 1 W Jefferson St Phoenix",
+      "UnderTow (Arcadia)": "UnderTow (Arcadia) 3626 E Indian School Rd Suite 100 Phoenix",
+      "Platform 18": "Platform 18 3626 E Indian School Rd Phoenix",
+      "JL Patisserie (Central Avenue)": "JL Patisserie (Central Avenue) 4700 N Central Ave Phoenix"
+    },
+    "summary": "Desert gardens, museums and city trails, with breakfast spots, dinners, bakeries and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Desert Botanical Garden",
+      "Musical Instrument Museum",
+      "Phoenix Art Museum",
+      "Echo Canyon Trailhead, Camelback Mountain"
+    ],
+    "tip": "Check closing days before you plan museum visits: Phoenix Art Museum closes Monday and Tuesday, S'edav Va'aki Museum closes Tuesday and Wednesday, and Rosson House Museum closes Monday to Wednesday.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Early week is patchy",
+        "copy": "Phoenix Art Museum closes Monday and Tuesday, S'edav Va'aki Museum closes Tuesday and Wednesday, and Rosson House Museum closes Monday to Wednesday. Hall of Flame closes Sunday and Monday, and Arizona Science Center closes Mondays except on listed dates."
+      },
+      {
+        "label": "Tickets",
+        "value": "Tovrea Castle needs planning",
+        "copy": "Tovrea Castle can only be seen on a guided tour reserved in advance, and its site calls walk-up tickets \"very rare\". The lottery for January to May 2027 has closed, and the one for September to December 2027 runs June 1 to 15, 2027."
+      },
+      {
+        "label": "Tables and walk-ins",
+        "value": "Policies vary",
+        "copy": "Matt's Big Breakfast and Bar Bianco take no reservations, and Pizzeria Bianco at Town & Country seats mainly walk-ins. Platform 18 suggests booking but takes walk-ins when it has space."
+      },
+      {
+        "label": "Trail rules",
+        "value": "Heat hours and dogs",
+        "copy": "On Extreme Heat Warning days, the city restricts Camelback Mountain and some South Mountain trails from 8 a.m. to 5 p.m. Dogs are prohibited on all Camelback Mountain trails year-round."
+      }
+    ],
+    "dek": "Check each museum's closing days before you fix your dates, and look up trail and road restrictions before you head for the mountains.",
+    "intro": [
+      "Start in the desert landscape along Galvin Parkway. Desert Botanical Garden lists daily hours of 7 a.m. to 10 p.m., with early closures on some event dates, and its Super Bloom art exhibit is included with admission until May 31. Phoenix Zoo is on the same parkway and opens every day except Christmas, with hours that change by season. In Papago Park, the Hole-in-the-Rock trail is an easy 0.2-mile path with steps that leads to a viewing hole over the metro area.",
+      "For museums, plan around closing days. Phoenix Art Museum closes Monday and Tuesday, and stays open until 8 p.m. on Wednesday and Friday; its exhibition on Maharaja Ranjit Singh and the Sikh Empire is listed from November 2026 to November 2027. The Musical Instrument Museum lists daily hours of 9 a.m. to 5 p.m., closes on Thanksgiving and suggests buying tickets online. S'edav Va'aki Museum closes Tuesday and Wednesday. Rosson House Museum runs tours of about 60 minutes from Thursday to Sunday, and the house has two interior stairways.",
+      "Hikers have a choice of effort. The city rates Echo Canyon Trail on Camelback Mountain \"Extremely Difficult\", and the entry gate closes when the parking lot is full. At South Mountain Park and Preserve, Dobbins Lookout sits at 2,330 feet and can be reached on foot or by Summit Road. That road closes to motor vehicles from 5 a.m. to 7 p.m. on the fourth Sunday of the month, with shorter morning closures on other Sundays. North Mountain Park is closed for renovations from December 1, 2026 through early 2028.",
+      "Meals run from early to late. Matt's Big Breakfast downtown lists daily hours of 7 a.m. to 2 p.m. and seats guests first come, first served. JL Patisserie on Central Avenue closes Mondays, while Noble Eatery serves Monday to Friday only. For dinner, Latha serves contemporary Pan-African food downtown, and Durant's asks guests to dress up and bars most athletic wear. Christopher's at Wrigley Mansion serves a chef's tasting menu on Friday and Saturday. Bitter & Twisted, a cocktail bar in the historic Luhrs Building, admits only guests aged 21 and over."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair Desert Botanical Garden with the short Hole-in-the-Rock trail, then set aside time for the Musical Instrument Museum, which lists daily hours of 9 a.m. to 5 p.m."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Matt's Big Breakfast downtown, then visit Phoenix Art Museum, which closes Monday and Tuesday."
+      ],
+      [
+        "Before booking",
+        "Check tour days first: Rosson House Museum closes Monday to Wednesday, and Tovrea Castle holds regular tours on Friday, Saturday and Sunday by advance reservation."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Heard Museum and Little Miss BBQ sites refused automated reading, and the Children's Museum of Phoenix, Japanese Friendship Garden, Proof Bread and Valentine pages returned only titles, so those places were left out; that says nothing about whether they are open. UnderTow's hours were not published on the pages read, and Tovrea Castle's tour start times were not read. Songbird, Noble Eatery, Durant's and Latha publish hours, but no dated 2026 content was found on their sites. Latha's own site and The Square PHX disagree on Saturday brunch, and La Grande Orange shows a second street number on an order link. Desert Botanical Garden's page showed differing price lists, so prices are not quoted. Holiday hours differ from regular hours at many places.",
+  "injectionLikeText": []
+}

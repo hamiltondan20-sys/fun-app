@@ -27746,4 +27746,114 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 33 distinct recommendations in this guide were checked against their operators' own websites on December 22, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Phoenix, United States: source review of 2026-12-22 (docs/content-research/phoenix-2026-12-22.md).
+  {
+    const cityKey = "Phoenix, United States";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Desert Botanical Garden","Musical Instrument Museum","Phoenix Art Museum","Tovrea Castle at Carraro Heights"],
+      bestFirstTimers: ["Desert Botanical Garden","Musical Instrument Museum","S'edav Va'aki Museum","Hole-in-the-Rock, Papago Park"],
+      bestRestaurants: ["Pizzeria Bianco (Town & Country)","Latha","Durant's","Christopher's at Wrigley Mansion"],
+      bestBudget: ["Hole-in-the-Rock, Papago Park","South Mountain Park and Preserve","Downtown Phoenix Farmers Market","S'edav Va'aki Museum"],
+      bestLuxury: ["Christopher's at Wrigley Mansion","Geordie's at Wrigley Mansion","Durant's","Platform 18"],
+      bestCouples: ["Desert Botanical Garden","Geordie's at Wrigley Mansion","South Mountain Park and Preserve","Platform 18"],
+      bestKids: ["Phoenix Zoo","Arizona Science Center","Hall of Flame Museum of Firefighting","Hole-in-the-Rock, Papago Park"],
+      bestSolo: ["Phoenix Art Museum","Bar Bianco (Heritage Square)","Cartel Roasting Co. (Downtown Phoenix)","Echo Canyon Trailhead, Camelback Mountain"],
+      bestUnique: ["Tovrea Castle at Carraro Heights","Hall of Flame Museum of Firefighting","Rosson House Museum","UnderTow (Arcadia)"],
+      bestBreakfast: ["Matt's Big Breakfast (Downtown)","La Grande Orange Grocery","JL Patisserie (Central Avenue)","Songbird Coffee & Tea House"],
+      bestLunch: ["Noble Eatery","Pane Bianco (Central)","Pizzeria Bianco (Town & Country)","La Grande Orange Grocery"],
+      bestDinner: ["Latha","Durant's","Geordie's at Wrigley Mansion","Christopher's at Wrigley Mansion"],
+      bestCocktails: ["Bitter & Twisted","UnderTow (Arcadia)","Platform 18","Bar Bianco (Heritage Square)"],
+      bestBakeries: ["JL Patisserie (Central Avenue)","Pane Bianco (Central)","La Grande Orange Grocery"],
+      bestCoffee: ["Cartel Roasting Co. (Downtown Phoenix)","Songbird Coffee & Tea House","La Grande Orange Grocery"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Desert Botanical Garden": "Desert Botanical Garden 1201 N Galvin Parkway Phoenix",
+      "Musical Instrument Museum": "Musical Instrument Museum 4725 E Mayo Blvd Phoenix",
+      "Phoenix Art Museum": "Phoenix Art Museum 1625 N Central Ave Phoenix",
+      "Tovrea Castle at Carraro Heights": "Tovrea Castle at Carraro Heights 5025 E Van Buren St Phoenix",
+      "S'edav Va'aki Museum": "S'edav Va'aki Museum 4619 E Washington St Phoenix",
+      "Hole-in-the-Rock, Papago Park": "Hole-in-the-Rock, Papago Park 625 N Galvin Pkwy Phoenix",
+      "Pizzeria Bianco (Town & Country)": "Pizzeria Bianco (Town & Country) 4743 N 20th St Phoenix",
+      "Latha": "Latha 628 E Adams St Phoenix",
+      "Durant's": "Durant's 2611 N Central Ave Phoenix",
+      "Christopher's at Wrigley Mansion": "Christopher's at Wrigley Mansion 2501 E Telawa Trail Phoenix",
+      "South Mountain Park and Preserve": "South Mountain Park and Preserve 10919 S Central Ave Phoenix",
+      "Downtown Phoenix Farmers Market": "Downtown Phoenix Farmers Market 455 N 3rd St Phoenix",
+      "Geordie's at Wrigley Mansion": "Geordie's at Wrigley Mansion 2501 E Telawa Trail Phoenix",
+      "Platform 18": "Platform 18 3626 E Indian School Rd Phoenix",
+      "Phoenix Zoo": "Phoenix Zoo 455 N Galvin Parkway Phoenix",
+      "Arizona Science Center": "Arizona Science Center 600 E Washington St Phoenix",
+      "Hall of Flame Museum of Firefighting": "Hall of Flame Museum of Firefighting 6101 E Van Buren St Phoenix",
+      "Bar Bianco (Heritage Square)": "Bar Bianco (Heritage Square) 609 E Adams St Phoenix",
+      "Cartel Roasting Co. (Downtown Phoenix)": "Cartel Roasting Co. (Downtown Phoenix) 1 N 1st St Phoenix",
+      "Echo Canyon Trailhead, Camelback Mountain": "Echo Canyon Trailhead, Camelback Mountain 4925 E McDonald Dr Phoenix",
+      "Rosson House Museum": "Rosson House Museum 113 N 6th St Phoenix",
+      "UnderTow (Arcadia)": "UnderTow (Arcadia) 3626 E Indian School Rd Suite 100 Phoenix",
+      "Matt's Big Breakfast (Downtown)": "Matt's Big Breakfast (Downtown) 817 N 1st St Phoenix",
+      "La Grande Orange Grocery": "La Grande Orange Grocery 4410 N 40th St Phoenix",
+      "JL Patisserie (Central Avenue)": "JL Patisserie (Central Avenue) 4700 N Central Ave Phoenix",
+      "Songbird Coffee & Tea House": "Songbird Coffee & Tea House 812 N 3rd St Phoenix",
+      "Noble Eatery": "Noble Eatery 4525 N 24th St Phoenix",
+      "Pane Bianco (Central)": "Pane Bianco (Central) 4404 N Central Ave Phoenix",
+      "Bitter & Twisted": "Bitter & Twisted 1 W Jefferson St Phoenix"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Phoenix" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Desert gardens, museums and city trails, with breakfast spots, dinners, bakeries and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Desert Botanical Garden","Musical Instrument Museum","Phoenix Art Museum","Echo Canyon Trailhead, Camelback Mountain"];
+    cityGuide.tip = "Check closing days before you plan museum visits: Phoenix Art Museum closes Monday and Tuesday, S'edav Va'aki Museum closes Tuesday and Wednesday, and Rosson House Museum closes Monday to Wednesday.";
+    data.destinationFacts[cityKey] = "Check closing days before you plan museum visits: Phoenix Art Museum closes Monday and Tuesday, S'edav Va'aki Museum closes Tuesday and Wednesday, and Rosson House Museum closes Monday to Wednesday.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Desert gardens, museums and city trails, with breakfast spots, dinners, bakeries and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Early week is patchy",
+        "copy": "Phoenix Art Museum closes Monday and Tuesday, S'edav Va'aki Museum closes Tuesday and Wednesday, and Rosson House Museum closes Monday to Wednesday. Hall of Flame closes Sunday and Monday, and Arizona Science Center closes Mondays except on listed dates."
+      },
+      {
+        "label": "Tickets",
+        "value": "Tovrea Castle needs planning",
+        "copy": "Tovrea Castle can only be seen on a guided tour reserved in advance, and its site calls walk-up tickets \"very rare\". The lottery for January to May 2027 has closed, and the one for September to December 2027 runs June 1 to 15, 2027."
+      },
+      {
+        "label": "Tables and walk-ins",
+        "value": "Policies vary",
+        "copy": "Matt's Big Breakfast and Bar Bianco take no reservations, and Pizzeria Bianco at Town & Country seats mainly walk-ins. Platform 18 suggests booking but takes walk-ins when it has space."
+      },
+      {
+        "label": "Trail rules",
+        "value": "Heat hours and dogs",
+        "copy": "On Extreme Heat Warning days, the city restricts Camelback Mountain and some South Mountain trails from 8 a.m. to 5 p.m. Dogs are prohibited on all Camelback Mountain trails year-round."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Check each museum's closing days before you fix your dates, and look up trail and road restrictions before you head for the mountains.",
+      intro: [
+        "Start in the desert landscape along Galvin Parkway. Desert Botanical Garden lists daily hours of 7 a.m. to 10 p.m., with early closures on some event dates, and its Super Bloom art exhibit is included with admission until May 31. Phoenix Zoo is on the same parkway and opens every day except Christmas, with hours that change by season. In Papago Park, the Hole-in-the-Rock trail is an easy 0.2-mile path with steps that leads to a viewing hole over the metro area.",
+        "For museums, plan around closing days. Phoenix Art Museum closes Monday and Tuesday, and stays open until 8 p.m. on Wednesday and Friday; its exhibition on Maharaja Ranjit Singh and the Sikh Empire is listed from November 2026 to November 2027. The Musical Instrument Museum lists daily hours of 9 a.m. to 5 p.m., closes on Thanksgiving and suggests buying tickets online. S'edav Va'aki Museum closes Tuesday and Wednesday. Rosson House Museum runs tours of about 60 minutes from Thursday to Sunday, and the house has two interior stairways.",
+        "Hikers have a choice of effort. The city rates Echo Canyon Trail on Camelback Mountain \"Extremely Difficult\", and the entry gate closes when the parking lot is full. At South Mountain Park and Preserve, Dobbins Lookout sits at 2,330 feet and can be reached on foot or by Summit Road. That road closes to motor vehicles from 5 a.m. to 7 p.m. on the fourth Sunday of the month, with shorter morning closures on other Sundays. North Mountain Park is closed for renovations from December 1, 2026 through early 2028.",
+        "Meals run from early to late. Matt's Big Breakfast downtown lists daily hours of 7 a.m. to 2 p.m. and seats guests first come, first served. JL Patisserie on Central Avenue closes Mondays, while Noble Eatery serves Monday to Friday only. For dinner, Latha serves contemporary Pan-African food downtown, and Durant's asks guests to dress up and bars most athletic wear. Christopher's at Wrigley Mansion serves a chef's tasting menu on Friday and Saturday. Bitter & Twisted, a cocktail bar in the historic Luhrs Building, admits only guests aged 21 and over."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair Desert Botanical Garden with the short Hole-in-the-Rock trail, then set aside time for the Musical Instrument Museum, which lists daily hours of 9 a.m. to 5 p.m."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Matt's Big Breakfast downtown, then visit Phoenix Art Museum, which closes Monday and Tuesday."
+        ],
+        [
+          "Before booking",
+          "Check tour days first: Rosson House Museum closes Monday to Wednesday, and Tovrea Castle holds regular tours on Friday, Saturday and Sunday by advance reservation."
+        ]
+      ],
+      trust: "All 29 distinct recommendations in this guide were checked against their operators' own websites on December 22, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

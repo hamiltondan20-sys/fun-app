@@ -5,6 +5,691 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Phoenix, United States": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-22",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The Heard Museum and Little Miss BBQ sites refused automated reading, and the Children's Museum of Phoenix, Japanese Friendship Garden, Proof Bread and Valentine pages returned only titles, so those places were left out; that says nothing about whether they are open. UnderTow's hours were not published on the pages read, and Tovrea Castle's tour start times were not read. Songbird, Noble Eatery, Durant's and Latha publish hours, but no dated 2026 content was found on their sites. Latha's own site and The Square PHX disagree on Saturday brunch, and La Grande Orange shows a second street number on an order link. Desert Botanical Garden's page showed differing price lists, so prices are not quoted. Holiday hours differ from regular hours at many places.",
+    "sourceUrls": [
+      "docs/content-research/phoenix-2026-12-22.md",
+      "docs/content-research/phoenix-2026-12-22.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Heard Museum",
+        "url": "https://heard.org/visit/",
+        "checkedOn": "2026-12-22",
+        "reason": "site refuses automated reading (HTTP 403)"
+      },
+      {
+        "name": "Little Miss BBQ",
+        "url": "https://www.littlemissbbq.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "site refuses automated reading (HTTP 403)"
+      },
+      {
+        "name": "Children's Museum of Phoenix",
+        "url": "https://childrensmuseumofphoenix.org/",
+        "checkedOn": "2026-12-22",
+        "reason": "home page returned only a title; the visit pages tried returned 404"
+      },
+      {
+        "name": "Japanese Friendship Garden",
+        "url": "https://www.japanesefriendshipgarden.org/",
+        "checkedOn": "2026-12-22",
+        "reason": "page returned only a title to the automated fetch"
+      },
+      {
+        "name": "Lux Central",
+        "url": "https://www.luxcoffee.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "connection timed out"
+      },
+      {
+        "name": "Valentine",
+        "url": "https://www.valentinephx.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "page returned only a title to the automated fetch"
+      },
+      {
+        "name": "Proof Bread (Downtown Phoenix)",
+        "url": "https://www.proofbread.com/bakery-locations",
+        "checkedOn": "2026-12-22",
+        "reason": "page returned only a title to the automated fetch"
+      },
+      {
+        "name": "Pizzeria Bianco (Heritage Square)",
+        "url": "https://www.pizzeriabianco.com/pizzeria-bianco-heritage-square",
+        "checkedOn": "2026-12-22",
+        "reason": "branch page readable only in part, without its hours; Town & Country branch used instead"
+      },
+      {
+        "name": "Barrio Cafe",
+        "url": "https://www.barriocafe.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "domain tried showed no restaurant content; not evidence of closure"
+      },
+      {
+        "name": "Lom Wong",
+        "url": "https://www.lomwong.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "domain tried showed no hours, menu or booking, only an address"
+      },
+      {
+        "name": "Tammie Coe Cakes",
+        "url": "https://www.tammiecoecakes.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "no hours or recent dated content (copyright 2014)"
+      },
+      {
+        "name": "Welcome Diner",
+        "url": "https://welcomediner.net/",
+        "checkedOn": "2026-12-22",
+        "reason": "no address or hours on the page read"
+      },
+      {
+        "name": "Los Dos Molinos",
+        "url": "https://www.losdosmolinosphoenix.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "server error (HTTP 500)"
+      },
+      {
+        "name": "Fry Bread House",
+        "checkedOn": "2026-12-22",
+        "reason": "no official site found at the address tried (domain did not resolve)"
+      },
+      {
+        "name": "Barcoa Agaveria",
+        "checkedOn": "2026-12-22",
+        "reason": "no official site found at the addresses tried"
+      },
+      {
+        "name": "Little Rituals",
+        "checkedOn": "2026-12-22",
+        "reason": "domain tried showed no bar details"
+      },
+      {
+        "name": "Futuro",
+        "url": "https://www.palabraphx.com/futuro",
+        "checkedOn": "2026-12-22",
+        "reason": "not read: the fetch tool was rate-limited"
+      },
+      {
+        "name": "Carolina's Mexican Food",
+        "url": "https://carolinasmex.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "not read: the fetch tool was rate-limited"
+      },
+      {
+        "name": "Arizona Biltmore",
+        "url": "https://www.arizonabiltmore.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "not read: the fetch tool was rate-limited"
+      },
+      {
+        "name": "Piestewa Peak",
+        "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/trails/piestewa-peak-dreamy-draw.html",
+        "checkedOn": "2026-12-22",
+        "reason": "no trailhead address on the city page read"
+      },
+      {
+        "name": "North Mountain Park",
+        "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/trails/south-mountain-parkpreserve.html",
+        "checkedOn": "2026-12-22",
+        "reason": "official notice: closed from December 1, 2026 through early 2028 for renovations"
+      },
+      {
+        "name": "The Mission",
+        "url": "https://www.themissionaz.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "locations are in Scottsdale and Gilbert, not Phoenix"
+      },
+      {
+        "name": "FnB",
+        "url": "https://www.fnbrestaurant.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "located in Scottsdale, not Phoenix"
+      },
+      {
+        "name": "Phoenix historic center or old town",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic viewpoint or nature day from Phoenix",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A park, trail, or landscape outing",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower morning outdoors",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional meal near Your main base in Phoenix",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge, village, or trailhead dinner",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United States",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A simple lunch between outdoor stops",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A warm drink after a day outside",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A meal with a view of the landscape",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short trail or viewpoint near Your main base in Phoenix",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Low-cost time outdoors near A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A picnic or simple local meal",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public lookout or scenic drive",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure nature day",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private guide for Phoenix historic center or old town",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A comfortable stay near Your main base in Phoenix",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special landscape outing",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between outdoor highlights",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge or scenic stay near A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Phoenix",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Phoenix",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first outdoor stop near Your main base in Phoenix",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly nature outing",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A wildlife or landscape experience",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early outdoor start near Your main base in Phoenix",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A guided nature or wildlife outing",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk near A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet scenic break in A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal after the day's main outing",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon outdoors",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Phoenix",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in United States",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Phoenix",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Phoenix historic center or old town",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Phoenix",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Phoenix historic center or old town",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Phoenix",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Phoenix historic center or old town and A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Phoenix",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United States near A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Phoenix",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Phoenix",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Phoenix historic center or old town",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Phoenix",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Desert Botanical Garden": {
+        "url": "https://dbg.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "\"© 2026 Desert Botanical Garden.\" Current calendar lists \"Super Bloom Art Exhibit\" (Now - May 31, included with admission) and Winter Garden After Dark (Jan. 4 - Feb. 21); notices include \"Feb. 27-28: Closed\"."
+      },
+      "Phoenix Art Museum": {
+        "url": "https://phxart.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "\"©2026 Phoenix Art Museum.\" Exhibitions page (https://phxart.org/exhibitions/) lists \"Sarkar-i-Khalsa: Maharaja Ranjit Singh and the Sikh Empire\", Nov 2026 - Nov 2027."
+      },
+      "Musical Instrument Museum": {
+        "url": "https://mim.org/plan-your-visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "\"© Musical Instrument Museum 2026\"; \"Currently: Unearthed Musical Masterpieces from the Southern Kingdoms of Ancient China\"; January concerts listed."
+      },
+      "Phoenix Zoo": {
+        "url": "https://www.phoenixzoo.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Dated notice \"Open until 4 p.m. on Labor Day (9.7.26)\" and a current seasonal hours table."
+      },
+      "Arizona Science Center": {
+        "url": "https://www.azscience.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "\"© 2026\"; lists select Monday openings, including December 28 and MLK Day, January 18, 2027."
+      },
+      "Rosson House Museum": {
+        "url": "https://thesquarephx.org/visit/rosson-house-tours/",
+        "sourceType": "operator's own site (The Square PHX)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current notice of closure on \"Friday, January 1st\"; home page lists an event on \"Sunday, February 7th at our historic park\"; tours on sale online and in person."
+      },
+      "S'edav Va'aki Museum": {
+        "url": "https://www.phoenix.gov/administration/departments/sedav-vaaki/plan-your-visit.html",
+        "sourceType": "official public operator (City of Phoenix)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "City museum page, \"© 2026\", with holiday hours notice (\"Closed on December 25th\", \"Closed on January 1st\")."
+      },
+      "Hall of Flame Museum of Firefighting": {
+        "url": "https://hallofflame.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "\"Copyright 2026. Hall of Flame Museum of Firefighting\"; lists an event on October 31, 2026 and current admission prices."
+      },
+      "Tovrea Castle at Carraro Heights": {
+        "url": "https://tovreacastletours.com/",
+        "sourceType": "operator's own site (tour operator linked from the City of Phoenix)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "\"Ticket Lottery for Tickets Sep – Dec 2027 (Fall 2027) opens June 1 -15, 2027\"; the January-May 2027 lottery closed on October 15, 2026."
+      },
+      "Echo Canyon Trailhead, Camelback Mountain": {
+        "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/trails/camelback-mountain/echo-canyon-trailhead.html",
+        "sourceType": "official public operator (City of Phoenix)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current city trail page with parking and access rules; the parent Camelback page carries a notice dated December 1, 2026 about a different park."
+      },
+      "Hole-in-the-Rock, Papago Park": {
+        "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/trails/papago-park.html",
+        "sourceType": "official public operator (City of Phoenix)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current city page, \"© 2026\", with trail and parking hours; \"a very short natural dirt and step path that wraps around Hole-in-the-Rock Butte.\""
+      },
+      "South Mountain Park and Preserve": {
+        "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/trails/south-mountain-parkpreserve.html",
+        "sourceType": "official public operator (City of Phoenix)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current city page with the road-closure timetable and a notice dated December 1, 2026 about North Mountain Park. Address read at https://www.phoenix.gov/administration/departments/parks/activities-facilities/trails/south-mountain-parkpreserve/south-mountain-trails.html."
+      },
+      "Downtown Phoenix Farmers Market": {
+        "url": "https://www.downtownphoenixfarmersmarket.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "\"© 2026 Downtown PHX Farmers Market\"; current season hours published."
+      },
+      "Matt's Big Breakfast (Downtown)": {
+        "url": "https://mattsbigbreakfast.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current priced menu, online ordering and holiday hours (\"Dec 25: Closed\", \"Jan 1: Open at 8am\"); the airport menu file is in a 2026/03 folder."
+      },
+      "Durant's": {
+        "url": "https://www.durantsaz.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current hours, menu and reservations; its news page links December 2025 reports of its reopening. No 2026 date on the pages read (copyright 2025)."
+      },
+      "La Grande Orange Grocery": {
+        "url": "https://www.lagrandeorangegrocery.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Menu files labelled \"Breakfast summer 2026\" and a cakeshop menu file dated 1.31.26; holiday hours posted. An order link shows a different street number (4530 North 40th Street)."
+      },
+      "Songbird Coffee & Tea House": {
+        "url": "https://www.songbirdcoffeehouse.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Site live with a standing hours notice; no dated 2026 content found."
+      },
+      "Cartel Roasting Co. (Downtown Phoenix)": {
+        "url": "https://cartelroasting.co/locations/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "\"© 2026, Cartel Roasting Co.\"; branch listed with current hours."
+      },
+      "Pane Bianco (Central)": {
+        "url": "https://www.pizzeriabianco.com/pane-bianco",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "\"@2026 BiancoGroup\"; current holiday closure notice; offers \"split focaccia sandwiches\" and \"fresh baked loaves of bread\"."
+      },
+      "Pizzeria Bianco (Town & Country)": {
+        "url": "https://www.pizzeriabianco.com/pizzeria-bianco-town-country",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "\"@2026 BiancoGroup\" on the company site; current holiday hours; \"We primarily accept walk in tables.\""
+      },
+      "Bar Bianco (Heritage Square)": {
+        "url": "https://www.pizzeriabianco.com/bar-bianco-heritage-square",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "\"@2026 BiancoGroup\"; current holiday hours; \"we do not accept reservations. Walk ins only!\""
+      },
+      "Noble Eatery": {
+        "url": "https://noblebread.com/eatery/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current hours and online ordering; \"Bread pickup starts at 9am\". No dated 2026 content found."
+      },
+      "Latha": {
+        "url": "https://www.lathaphx.com/",
+        "sourceType": "operator's own site, with hours also on The Square PHX site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Reservations link and hours live; also listed as a restaurant by The Square PHX (https://thesquarephx.org/visit/the-restaurants/). Own site copyright is 2023. The two sites disagree on Saturday brunch."
+      },
+      "Geordie's at Wrigley Mansion": {
+        "url": "https://www.wrigleymansion.com/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current booking links; the mansion advertises Festivin \"from Jan. 14-17, 2027!\""
+      },
+      "Christopher's at Wrigley Mansion": {
+        "url": "https://www.wrigleymansion.com/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current booking links; \"Classics Menu\" Tuesday-Thursday, \"Chef Tasting Menu\" Friday-Saturday; site advertises a January 2027 festival."
+      },
+      "Bitter & Twisted": {
+        "url": "https://www.bitterandtwistedaz.com/hours-parking-contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Holiday notices including a closure on January 2, 2026, and New Year's Eve RSVPs; home page: \"Walk-ins welcome, but reservations guarantee your spot.\""
+      },
+      "UnderTow (Arcadia)": {
+        "url": "https://bartershake.com/undertow/",
+        "sourceType": "operator's own site (Barter & Shake)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "\"Copyright © 2026 - Barter & Shake\"; live reservations and menu links."
+      },
+      "Platform 18": {
+        "url": "https://bartershake.com/platform-18/",
+        "sourceType": "operator's own site (Barter & Shake)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Copyright 2026; \"reservation suggested, but also accommodates walkins where availability allows\" (https://bartershake.com/faq/)."
+      },
+      "JL Patisserie (Central Avenue)": {
+        "url": "https://jlpatisserie.com/jl-locations/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "\"© 2026 JENNA LEURQUIN PATISSERIE\"; current holiday collection with pickup dates and holiday hours."
+      }
+    }
+  },
   "Halifax, Canada": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-22",
