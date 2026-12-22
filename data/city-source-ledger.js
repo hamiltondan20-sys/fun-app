@@ -5,6 +5,587 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Denver, United States": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-21",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. History Colorado Center and Snooze (Union Station) refused automated reading (HTTP 403); the Colorado State Capitol, Washington Park and Huckleberry Roasters pages could not be read; Avanti, Denver Biscuit Co. and Little Owl Coffee published no branch address on the pages read. Hours were not published on the pages read for Meow Wolf Denver (\"Days and Times vary\"), Denver Union Station, The Cooper Lounge, The Brown Palace Hotel and Spa, Buckhorn Exchange and The Cruise Room; the Denver Botanic Gardens page showed only that day's hours. Rosenberg's Bagels and Rioja hours come from site pages whose dated content is no later than 2025 and 2024 respectively, so they are as published there, not confirmed as current. Molly Brown House Museum, FOUR and Hop Alley showed hours and booking but no 2026-dated content.",
+    "sourceUrls": [
+      "docs/content-research/denver-2026-12-21.md",
+      "docs/content-research/denver-2026-12-21.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "A scenic viewpoint or nature day from Denver",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A park, trail, or landscape outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower morning outdoors",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic viewpoint near Denver",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A guided nature or wildlife outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A landscape experience shaped by the weather",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional meal near LoDo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge, village, or trailhead dinner",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United States",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A simple lunch between outdoor stops",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A warm drink after a day outside",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A meal with a view of the landscape",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short trail or viewpoint near LoDo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Low-cost time outdoors near RiNo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A picnic or simple local meal",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A public lookout or scenic drive",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure nature day",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private guide for A scenic viewpoint or nature day from Denver",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A comfortable stay near LoDo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special landscape outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer between outdoor highlights",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A lodge or scenic stay near RiNo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower day with a local guide",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near RiNo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A park, trail, or landscape outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in Cherry Creek",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through LoDo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Denver",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first outdoor stop near LoDo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly nature outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short scenic stop with room to move",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near RiNo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A wildlife or landscape experience",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early outdoor start near LoDo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk near RiNo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet scenic break in Cherry Creek",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal after the day's main outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon outdoors",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of Cherry Creek",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Denver",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in United States",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond LoDo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of A scenic viewpoint or nature day from Denver",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near LoDo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "RiNo bakery or market",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before A scenic viewpoint or nature day from Denver",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through Cherry Creek",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near LoDo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around RiNo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between A scenic viewpoint or nature day from Denver and A park, trail, or landscape outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in Cherry Creek",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in LoDo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United States near RiNo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to Cherry Creek",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near LoDo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around RiNo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near Cherry Creek",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near LoDo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "RiNo morning market",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before A scenic viewpoint or nature day from Denver",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near LoDo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in RiNo",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in Cherry Creek",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "History Colorado Center",
+        "url": "https://www.historycolorado.org/history-colorado-center",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site returned HTTP 403 Forbidden to automated fetch; not bypassed. Not evidence of closure."
+      },
+      {
+        "name": "Snooze, an A.M. Eatery (Union Station)",
+        "url": "https://www.snoozeeatery.com/locations/union-station/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site returned HTTP 403 Forbidden to automated fetch; not bypassed."
+      },
+      {
+        "name": "Colorado State Capitol",
+        "url": "https://content.leg.colorado.gov/content/visit-capitol",
+        "checkedOn": "2026-12-21",
+        "reason": "Official visit page could not be read (DNS failure on coloradocapitol.gov; legislature visit page returned HTTP 404 after redirect)."
+      },
+      {
+        "name": "Washington Park",
+        "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Parks/Washington-Park",
+        "checkedOn": "2026-12-21",
+        "reason": "City park page returned HTTP 404; only the recreation center and project pages were found, so no park address/notice read."
+      },
+      {
+        "name": "Avanti Food & Beverage (Denver)",
+        "url": "https://avantifandb.com/denver/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official Denver page lists venues and events but no address or hours; hours/locations page returned HTTP 404."
+      },
+      {
+        "name": "Denver Biscuit Co.",
+        "url": "https://theatomiccowboy.com/denbisco",
+        "checkedOn": "2026-12-21",
+        "reason": "Official page (redirected to Atomic Cowboy site) shows general hours but no branch address."
+      },
+      {
+        "name": "Little Owl Coffee",
+        "url": "https://www.littleowlcoffee.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official homepage names cafés but publishes no street addresses or hours (only map links)."
+      },
+      {
+        "name": "Huckleberry Roasters",
+        "url": "https://www.huckleberryroasters.com/pages/cafes",
+        "checkedOn": "2026-12-21",
+        "reason": "Official cafés page returned HTTP 404."
+      }
+    ],
+    "placeSources": {
+      "Denver Art Museum": {
+        "url": "https://www.denverartmuseum.org/en/plan-your-visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Homepage lists current exhibitions: DIVA \"through January 31, 2027\" and I Follow Rivers: Indigenous Worlds in Latin America \"through July 11, 2027\"; \"All visitors 18 and under enjoy free general admission to the museum every day.\""
+      },
+      "Denver Museum of Nature & Science": {
+        "url": "https://www.dmns.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Visit page lists closure \"Dec. 25, 2026\", adjusted hours \"through Jan. 2027\" for Magical Winter Nights, and the current exhibition Changing Landscapes: Inside Venice, Mesa Verde and Rapa Nui."
+      },
+      "Denver Botanic Gardens (York Street)": {
+        "url": "https://www.botanicgardens.org/york-street",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Homepage advertises Blossoms of Light at York Street \"Nov. 20 – Jan. 10, 4:30–9 p.m.\" with tickets \"on sale now\"; admission prices published (adults $16.25)."
+      },
+      "Denver Zoo": {
+        "url": "https://denverzoo.org/hours-admission/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Homepage has Zootales articles dated October 2026; hours page states \"Online timed ticket reservations are required for entry\" and General Admission tickets go on sale 10 days in advance."
+      },
+      "Clyfford Still Museum": {
+        "url": "https://clyffordstillmuseum.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current exhibition Still in Sound \"May 16, 2026 – Feb 14, 2027\"; Free for Kids program promoted."
+      },
+      "Red Rocks Park & Amphitheatre": {
+        "url": "https://www.redrocksonline.com/plan-your-visit/getting-here/",
+        "sourceType": "official public operator (City and County of Denver venue site)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Homepage lists Christmas in Color dates in December 2026 and 2027 concerts with tickets on sale."
+      },
+      "Meow Wolf Denver: Convergence Station": {
+        "url": "https://meowwolf.com/visit/denver",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Blog post on new Heirloomarium dated September 1, 2026; timed tickets sold with \"no early entry or re-entry to the exhibition.\""
+      },
+      "Molly Brown House Museum": {
+        "url": "https://www.mollybrown.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Hours notice and live \"Book Now\" ticketing (FareHarbor); no 2026-dated content found."
+      },
+      "Denver Union Station": {
+        "url": "https://denverunionstation.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Lists \"Miracle at Denver Union Station 2026\" pop-up and \"©2026 Denver Union Station.\""
+      },
+      "The Cooper Lounge (Denver Union Station)": {
+        "url": "https://denverunionstation.com/",
+        "sourceType": "operator's own site (Denver Union Station)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Champagne Thursdays (21+) listed for Dec 24 and Dec 31 and a New Year's Eve Masquerade with \"Reservations are required.\""
+      },
+      "The Brown Palace Hotel and Spa": {
+        "url": "https://www.brownpalace.com/dining/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Dining page (dateModified June 22, 2026) describes Afternoon Tea served by day in the Grand Atrium, Ship Tavern \"weekend piano performances\", Palace Arms and Churchill Bar."
+      },
+      "Buckhorn Exchange": {
+        "url": "https://www.buckhorn.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Live reservation form; \"Reservations are recommended!\"; describes itself as \"Denver's original steakhouse\" serving \"since 1893.\""
+      },
+      "Tavernetta": {
+        "url": "https://www.tavernettadenver.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Published service hours and OpenTable booking; \"Walk-in availability for Patio, Lounge, and Bar.\""
+      },
+      "Rioja": {
+        "url": "https://www.riojadenver.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Published hours and reservation guidance: \"Parties of five or more should call us directly for reservations.\" Dated content on the page runs 2020-2024 only."
+      },
+      "Guard and Grace (Denver)": {
+        "url": "https://www.guardandgrace.com/denver",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Published hours, reservation policy (\"Incomplete parties will not be seated\") and \"© 2026, GUARD AND GRACE.\""
+      },
+      "Sam's No. 3 (Downtown)": {
+        "url": "https://www.samsno3.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Live opening status (\"Opens tomorrow at 7:00am\") with weekly hours and \"© 2026 Sam's No. 3.\""
+      },
+      "Rosenberg's Bagels (Five Points)": {
+        "url": "https://www.rosenbergsbagels.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Hours notice \"Open Every Day!\"; site copyright reads 2021, with files dated up to 2025, so hours are as published on that site."
+      },
+      "FOUR (Bakery Four)": {
+        "url": "https://www.bakeryfour.com/location",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Location page publishes current opening days; no 2026-dated content found."
+      },
+      "La Fillette Bakery": {
+        "url": "https://www.lafillettebakery.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Holiday preorder pickup notice \"Christmas Eve 9am- 2pm\" and weekly hours."
+      },
+      "Corvus Coffee (Broadway)": {
+        "url": "https://www.corvuscoffee.com/pages/locations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Locations page lists branch hours, \"Open Every Day Except Select Holidays\", and \"© 2026 Corvus Coffee.\""
+      },
+      "Corvus Coffee (RiNo)": {
+        "url": "https://www.corvuscoffee.com/pages/locations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Locations page lists branch hours, \"Open Every Day Except Select Holidays\", and \"© 2026 Corvus Coffee.\""
+      },
+      "Death & Co Denver": {
+        "url": "https://www.deathandcompany.com/location/death-and-company-denver/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Lobby Bar dinner service \"Starting September 1, 2026\"; \"D&C always welcomes walk-ins on a first come, first served basis for parties up to 8 guests.\""
+      },
+      "Williams & Graham": {
+        "url": "https://www.williamsandgraham.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"reservations recommended\" with a request to \"have a 2-hour window set aside\"; \"© 2026 Williams & Graham.\""
+      },
+      "The Cruise Room (The Oxford Hotel)": {
+        "url": "https://www.theoxfordhotel.com/",
+        "sourceType": "operator's own site (The Oxford Hotel)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Hotel packages bookable for October 30-31, 2026 and December 31, 2026 include Cruise Room credit; invites guests to try \"one of our famous martinis.\""
+      },
+      "Denver Central Market": {
+        "url": "https://www.denvercentralmarket.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Published food vendor and bar hours; 11 vendors; footer copyright reads 2027."
+      },
+      "Children's Museum of Denver at Marsico Campus": {
+        "url": "https://www.mychildsmuseum.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Calendar lists Sparkly Nights on Dec 22, 23 and 29, 2026 and closures on Dec 24 and 25, 2026."
+      },
+      "Hop Alley": {
+        "url": "https://www.hopalleydenver.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Published hours with OpenTable booking; Chef's Counter reservations open 21 days in advance."
+      }
+    }
+  },
   "Salvador, Brazil": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-21",

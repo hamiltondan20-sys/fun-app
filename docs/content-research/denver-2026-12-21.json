@@ -1,0 +1,844 @@
+{
+  "city": "Denver, United States",
+  "checkedOn": "2026-12-21",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Denver Art Museum",
+      "kind": "museum",
+      "url": "https://www.denverartmuseum.org/en/plan-your-visit",
+      "sourceType": "operator's own site",
+      "address": "100 W 14th Ave. Pkwy., Denver, Colorado",
+      "operatingEvidence": "Homepage lists current exhibitions: DIVA \"through January 31, 2027\" and I Follow Rivers: Indigenous Worlds in Latin America \"through July 11, 2027\"; \"All visitors 18 and under enjoy free general admission to the museum every day.\"",
+      "hours": "\"open six days a week and is closed on Wednesdays and Thanksgiving and Christmas Day\"; Sun, Mon, Thu-Sat 10 am-5 pm; Tue 10 am-8 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Denver Museum of Nature & Science",
+      "kind": "museum",
+      "url": "https://www.dmns.org/visit/",
+      "sourceType": "operator's own site",
+      "address": "2001 Colorado Blvd. Denver, CO 80205",
+      "operatingEvidence": "Visit page lists closure \"Dec. 25, 2026\", adjusted hours \"through Jan. 2027\" for Magical Winter Nights, and the current exhibition Changing Landscapes: Inside Venice, Mesa Verde and Rapa Nui.",
+      "hours": "\"9 a.m. - 5 p.m. Every Day\"; \"9 a.m. - 9 p.m. Most Fridays\"; closed Dec. 25 and Aug. 26; some halls close early during Magical Winter Nights",
+      "confidence": "high"
+    },
+    {
+      "name": "Denver Botanic Gardens (York Street)",
+      "kind": "park",
+      "url": "https://www.botanicgardens.org/york-street",
+      "sourceType": "operator's own site",
+      "address": "1007 York Street, Denver, CO 80206",
+      "operatingEvidence": "Homepage advertises Blossoms of Light at York Street \"Nov. 20 – Jan. 10, 4:30–9 p.m.\" with tickets \"on sale now\"; admission prices published (adults $16.25).",
+      "hours": "\"Today's Hours\" York Street 9:00 a.m.-2:30 p.m. (no weekly schedule published on the page read)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Denver Zoo",
+      "kind": "park",
+      "url": "https://denverzoo.org/hours-admission/",
+      "sourceType": "operator's own site",
+      "address": "2300 Steele St. Denver, CO 80205",
+      "operatingEvidence": "Homepage has Zootales articles dated October 2026; hours page states \"Online timed ticket reservations are required for entry\" and General Admission tickets go on sale 10 days in advance.",
+      "hours": "Daily 9:00 a.m.-4:00 p.m.; \"closed on Thanksgiving Day and Christmas Day\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Clyfford Still Museum",
+      "kind": "museum",
+      "url": "https://clyffordstillmuseum.org/",
+      "sourceType": "operator's own site",
+      "address": "1250 Bannock Street, Denver, CO 80204",
+      "operatingEvidence": "Current exhibition Still in Sound \"May 16, 2026 – Feb 14, 2027\"; Free for Kids program promoted.",
+      "hours": "Tuesday-Sunday 10 a.m.-5 p.m.; closed Mondays, December 25 and January 1",
+      "confidence": "high"
+    },
+    {
+      "name": "Red Rocks Park & Amphitheatre",
+      "kind": "scenic",
+      "url": "https://www.redrocksonline.com/plan-your-visit/getting-here/",
+      "sourceType": "official public operator (City and County of Denver venue site)",
+      "address": "18300 W. Alameda Parkway Morrison, CO 80465",
+      "operatingEvidence": "Homepage lists Christmas in Color dates in December 2026 and 2027 concerts with tickets on sale.",
+      "hours": "\"Red Rocks Park and trails open one hour before sunrise and close one hour after sunset.\" Visitor Center March through October 7 AM-7 PM, November through February 8 AM-4 PM; on event days the Amphitheatre closes at approximately 2 p.m.",
+      "confidence": "high"
+    },
+    {
+      "name": "Meow Wolf Denver: Convergence Station",
+      "kind": "landmark",
+      "url": "https://meowwolf.com/visit/denver",
+      "sourceType": "operator's own site",
+      "address": "1338 1st St, Denver, CO 80204",
+      "operatingEvidence": "Blog post on new Heirloomarium dated September 1, 2026; timed tickets sold with \"no early entry or re-entry to the exhibition.\"",
+      "hours": "not published (\"Days and Times vary.\")",
+      "confidence": "high"
+    },
+    {
+      "name": "Molly Brown House Museum",
+      "kind": "museum",
+      "url": "https://www.mollybrown.org/",
+      "sourceType": "operator's own site",
+      "address": "1340 Pennsylvania Street Denver, CO 80203",
+      "operatingEvidence": "Hours notice and live \"Book Now\" ticketing (FareHarbor); no 2026-dated content found.",
+      "hours": "\"Wednesday – Sunday, 10:00 am – 5:00pm\"; \"Thursdays, the museum is open until 7pm\"; last entry 1 hour before closing",
+      "confidence": "medium"
+    },
+    {
+      "name": "Denver Union Station",
+      "kind": "landmark",
+      "url": "https://denverunionstation.com/",
+      "sourceType": "operator's own site",
+      "address": "1701 Wynkoop, Denver Colorado 80202",
+      "operatingEvidence": "Lists \"Miracle at Denver Union Station 2026\" pop-up and \"©2026 Denver Union Station.\"",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "The Cooper Lounge (Denver Union Station)",
+      "kind": "bar",
+      "url": "https://denverunionstation.com/",
+      "sourceType": "operator's own site (Denver Union Station)",
+      "address": "1701 Wynkoop, Denver Colorado 80202",
+      "operatingEvidence": "Champagne Thursdays (21+) listed for Dec 24 and Dec 31 and a New Year's Eve Masquerade with \"Reservations are required.\"",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Brown Palace Hotel and Spa",
+      "kind": "landmark",
+      "url": "https://www.brownpalace.com/dining/",
+      "sourceType": "operator's own site",
+      "address": "321 17th Street, Denver, CO 80202",
+      "operatingEvidence": "Dining page (dateModified June 22, 2026) describes Afternoon Tea served by day in the Grand Atrium, Ship Tavern \"weekend piano performances\", Palace Arms and Churchill Bar.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Buckhorn Exchange",
+      "kind": "meal",
+      "url": "https://www.buckhorn.com/",
+      "sourceType": "operator's own site",
+      "address": "1000 Osage St, Denver, CO 80204",
+      "operatingEvidence": "Live reservation form; \"Reservations are recommended!\"; describes itself as \"Denver's original steakhouse\" serving \"since 1893.\"",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Tavernetta",
+      "kind": "meal",
+      "url": "https://www.tavernettadenver.com/",
+      "sourceType": "operator's own site",
+      "address": "1889 Sixteenth St, Denver, CO 80202",
+      "operatingEvidence": "Published service hours and OpenTable booking; \"Walk-in availability for Patio, Lounge, and Bar.\"",
+      "hours": "Lunch Mon-Fri 11:30 AM-2 PM; Happy Hour daily 3-6 PM; Dinner daily 5-10 PM",
+      "confidence": "medium"
+    },
+    {
+      "name": "Rioja",
+      "kind": "meal",
+      "url": "https://www.riojadenver.com/",
+      "sourceType": "operator's own site",
+      "address": "1431 larimer street | denver colorado",
+      "operatingEvidence": "Published hours and reservation guidance: \"Parties of five or more should call us directly for reservations.\" Dated content on the page runs 2020-2024 only.",
+      "hours": "Dinner Sun-Thu 4-10 pm, Fri-Sat 4-11 pm; brunch Sat-Sun 10 am-2:30 pm; happy hour daily 2:30-5 pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Guard and Grace (Denver)",
+      "kind": "meal",
+      "url": "https://www.guardandgrace.com/denver",
+      "sourceType": "operator's own site",
+      "address": "1801 California St, Denver, CO 80202",
+      "operatingEvidence": "Published hours, reservation policy (\"Incomplete parties will not be seated\") and \"© 2026, GUARD AND GRACE.\"",
+      "hours": "Lunch Tue-Thu 11:00am-2:00pm; Dinner daily 4:00pm-10:30pm; Happy Hour Mon-Fri 3:00pm-6:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Sam's No. 3 (Downtown)",
+      "kind": "meal",
+      "url": "https://www.samsno3.com/",
+      "sourceType": "operator's own site",
+      "address": "1500 Curtis St, Denver, CO 80202",
+      "operatingEvidence": "Live opening status (\"Opens tomorrow at 7:00am\") with weekly hours and \"© 2026 Sam's No. 3.\"",
+      "hours": "Mon-Tue 7:00am-2:00pm; Wed 7:00am-8:00pm; Thu 6:00am-8:00pm; Fri 6:00am-10:00pm; Sat 7:00am-10:00pm; Sun 7:00am-8:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Rosenberg's Bagels (Five Points)",
+      "kind": "bakery",
+      "url": "https://www.rosenbergsbagels.com/",
+      "sourceType": "operator's own site",
+      "address": "725 E 26th Ave, Denver",
+      "operatingEvidence": "Hours notice \"Open Every Day!\"; site copyright reads 2021, with files dated up to 2025, so hours are as published on that site.",
+      "hours": "\"Open Every Day!\" \"7am - 3pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "FOUR (Bakery Four)",
+      "kind": "bakery",
+      "url": "https://www.bakeryfour.com/location",
+      "sourceType": "operator's own site",
+      "address": "4150 Tennyson Street, Denver, CO 80212",
+      "operatingEvidence": "Location page publishes current opening days; no 2026-dated content found.",
+      "hours": "Wednesday-Sunday 8am-1pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "La Fillette Bakery",
+      "kind": "bakery",
+      "url": "https://www.lafillettebakery.com/",
+      "sourceType": "operator's own site",
+      "address": "6217 E 14th Ave, Denver, CO 80220",
+      "operatingEvidence": "Holiday preorder pickup notice \"Christmas Eve 9am- 2pm\" and weekly hours.",
+      "hours": "Monday and Tuesday closed; Wednesday-Friday 7am-2pm; Saturday-Sunday 8am-2pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Corvus Coffee (Broadway)",
+      "kind": "cafe",
+      "url": "https://www.corvuscoffee.com/pages/locations",
+      "sourceType": "operator's own site",
+      "address": "1740 S Broadway, Denver, CO 80210",
+      "operatingEvidence": "Locations page lists branch hours, \"Open Every Day Except Select Holidays\", and \"© 2026 Corvus Coffee.\"",
+      "hours": "6:30a-6:30p, \"Open Every Day Except Select Holidays\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Corvus Coffee (RiNo)",
+      "kind": "cafe",
+      "url": "https://www.corvuscoffee.com/pages/locations",
+      "sourceType": "operator's own site",
+      "address": "1580 E 39th Ave, Denver, CO 80205",
+      "operatingEvidence": "Locations page lists branch hours, \"Open Every Day Except Select Holidays\", and \"© 2026 Corvus Coffee.\"",
+      "hours": "7:00a-4:00p, \"Open Every Day Except Select Holidays\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Death & Co Denver",
+      "kind": "bar",
+      "url": "https://www.deathandcompany.com/location/death-and-company-denver/",
+      "sourceType": "operator's own site",
+      "address": "1280 25th Street, Denver, CO 80205 (inside The Ramble Hotel)",
+      "operatingEvidence": "Lobby Bar dinner service \"Starting September 1, 2026\"; \"D&C always welcomes walk-ins on a first come, first served basis for parties up to 8 guests.\"",
+      "hours": "Lobby Bar cocktails Sun-Thu 3pm-11pm, Fri-Sat 3pm-12:30am; DC/AM Coffee Bar daily 7am-3pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Williams & Graham",
+      "kind": "bar",
+      "url": "https://www.williamsandgraham.com/",
+      "sourceType": "operator's own site",
+      "address": "3160 Tejon St, Denver",
+      "operatingEvidence": "\"reservations recommended\" with a request to \"have a 2-hour window set aside\"; \"© 2026 Williams & Graham.\"",
+      "hours": "5 p.m.-1 a.m. daily",
+      "confidence": "high"
+    },
+    {
+      "name": "The Cruise Room (The Oxford Hotel)",
+      "kind": "bar",
+      "url": "https://www.theoxfordhotel.com/",
+      "sourceType": "operator's own site (The Oxford Hotel)",
+      "address": "1600 17th St, Denver, CO 80202",
+      "operatingEvidence": "Hotel packages bookable for October 30-31, 2026 and December 31, 2026 include Cruise Room credit; invites guests to try \"one of our famous martinis.\"",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Denver Central Market",
+      "kind": "market",
+      "url": "https://www.denvercentralmarket.com/",
+      "sourceType": "operator's own site",
+      "address": "2669 Larimer Street, Denver, Colorado",
+      "operatingEvidence": "Published food vendor and bar hours; 11 vendors; footer copyright reads 2027.",
+      "hours": "Food vendors Sun-Thu 8:00 am-9:00 pm, Fri-Sat 8:00 am-11:00 pm (\"Hours vary by vendor\")",
+      "confidence": "medium"
+    },
+    {
+      "name": "Children's Museum of Denver at Marsico Campus",
+      "kind": "museum",
+      "url": "https://www.mychildsmuseum.org/",
+      "sourceType": "operator's own site",
+      "address": "2121 Children's Museum Drive, Denver, CO 80211",
+      "operatingEvidence": "Calendar lists Sparkly Nights on Dec 22, 23 and 29, 2026 and closures on Dec 24 and 25, 2026.",
+      "hours": "\"Open 7 days a week from 9 am - 4 pm\"; \"Closed certain holidays\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Hop Alley",
+      "kind": "meal",
+      "url": "https://www.hopalleydenver.com/",
+      "sourceType": "operator's own site",
+      "address": "3500 Larimer St, Denver, CO 80205",
+      "operatingEvidence": "Published hours with OpenTable booking; Chef's Counter reservations open 21 days in advance.",
+      "hours": "Monday-Saturday 5-10 p.m.; closed Sundays",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "A scenic viewpoint or nature day from Denver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A park, trail, or landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower morning outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic viewpoint near Denver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A guided nature or wildlife outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A landscape experience shaped by the weather",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional meal near LoDo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge, village, or trailhead dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from United States",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A simple lunch between outdoor stops",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A warm drink after a day outside",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A meal with a view of the landscape",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short trail or viewpoint near LoDo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Low-cost time outdoors near RiNo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A picnic or simple local meal",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A public lookout or scenic drive",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure nature day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private guide for A scenic viewpoint or nature day from Denver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A comfortable stay near LoDo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer between outdoor highlights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A lodge or scenic stay near RiNo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower day with a local guide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near RiNo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A park, trail, or landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in Cherry Creek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through LoDo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Denver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first outdoor stop near LoDo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly nature outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short scenic stop with room to move",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near RiNo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A wildlife or landscape experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early outdoor start near LoDo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk near RiNo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet scenic break in Cherry Creek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal after the day's main outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of Cherry Creek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Denver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in United States",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond LoDo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of A scenic viewpoint or nature day from Denver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near LoDo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "RiNo bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before A scenic viewpoint or nature day from Denver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through Cherry Creek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near LoDo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around RiNo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between A scenic viewpoint or nature day from Denver and A park, trail, or landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in Cherry Creek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in LoDo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from United States near RiNo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to Cherry Creek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near LoDo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around RiNo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near Cherry Creek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near LoDo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "RiNo morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before A scenic viewpoint or nature day from Denver",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near LoDo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in RiNo",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in Cherry Creek",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "History Colorado Center",
+      "reason": "Official site returned HTTP 403 Forbidden to automated fetch; not bypassed. Not evidence of closure.",
+      "url": "https://www.historycolorado.org/history-colorado-center"
+    },
+    {
+      "name": "Snooze, an A.M. Eatery (Union Station)",
+      "reason": "Official site returned HTTP 403 Forbidden to automated fetch; not bypassed.",
+      "url": "https://www.snoozeeatery.com/locations/union-station/"
+    },
+    {
+      "name": "Colorado State Capitol",
+      "reason": "Official visit page could not be read (DNS failure on coloradocapitol.gov; legislature visit page returned HTTP 404 after redirect).",
+      "url": "https://content.leg.colorado.gov/content/visit-capitol"
+    },
+    {
+      "name": "Washington Park",
+      "reason": "City park page returned HTTP 404; only the recreation center and project pages were found, so no park address/notice read.",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Parks-Recreation/Parks/Washington-Park"
+    },
+    {
+      "name": "Avanti Food & Beverage (Denver)",
+      "reason": "Official Denver page lists venues and events but no address or hours; hours/locations page returned HTTP 404.",
+      "url": "https://avantifandb.com/denver/"
+    },
+    {
+      "name": "Denver Biscuit Co.",
+      "reason": "Official page (redirected to Atomic Cowboy site) shows general hours but no branch address.",
+      "url": "https://theatomiccowboy.com/denbisco"
+    },
+    {
+      "name": "Little Owl Coffee",
+      "reason": "Official homepage names cafés but publishes no street addresses or hours (only map links).",
+      "url": "https://www.littleowlcoffee.com/"
+    },
+    {
+      "name": "Huckleberry Roasters",
+      "reason": "Official cafés page returned HTTP 404.",
+      "url": "https://www.huckleberryroasters.com/pages/cafes"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Denver Art Museum",
+        "Denver Museum of Nature & Science",
+        "Red Rocks Park & Amphitheatre",
+        "Denver Botanic Gardens (York Street)"
+      ],
+      "bestFirstTimers": [
+        "Denver Union Station",
+        "Denver Art Museum",
+        "Clyfford Still Museum",
+        "Denver Zoo"
+      ],
+      "bestRestaurants": [
+        "Tavernetta",
+        "Rioja",
+        "Hop Alley",
+        "Guard and Grace (Denver)"
+      ],
+      "bestBudget": [
+        "Denver Central Market",
+        "Rosenberg's Bagels (Five Points)",
+        "Red Rocks Park & Amphitheatre",
+        "Corvus Coffee (Broadway)"
+      ],
+      "bestLuxury": [
+        "The Brown Palace Hotel and Spa",
+        "Guard and Grace (Denver)",
+        "The Cruise Room (The Oxford Hotel)"
+      ],
+      "bestCouples": [
+        "The Cruise Room (The Oxford Hotel)",
+        "Williams & Graham",
+        "Denver Botanic Gardens (York Street)",
+        "Rioja"
+      ],
+      "bestKids": [
+        "Children's Museum of Denver at Marsico Campus",
+        "Denver Zoo",
+        "Denver Museum of Nature & Science",
+        "Meow Wolf Denver: Convergence Station"
+      ],
+      "bestSolo": [
+        "Clyfford Still Museum",
+        "Molly Brown House Museum",
+        "Denver Central Market",
+        "Death & Co Denver"
+      ],
+      "bestUnique": [
+        "Meow Wolf Denver: Convergence Station",
+        "Buckhorn Exchange",
+        "Molly Brown House Museum",
+        "Red Rocks Park & Amphitheatre"
+      ],
+      "bestBreakfast": [
+        "Sam's No. 3 (Downtown)",
+        "Rosenberg's Bagels (Five Points)",
+        "La Fillette Bakery"
+      ],
+      "bestLunch": [
+        "Denver Central Market",
+        "Tavernetta",
+        "Guard and Grace (Denver)"
+      ],
+      "bestDinner": [
+        "Hop Alley",
+        "Buckhorn Exchange",
+        "Rioja",
+        "Tavernetta"
+      ],
+      "bestCocktails": [
+        "Death & Co Denver",
+        "Williams & Graham",
+        "The Cruise Room (The Oxford Hotel)",
+        "The Cooper Lounge (Denver Union Station)"
+      ],
+      "bestBakeries": [
+        "FOUR (Bakery Four)",
+        "La Fillette Bakery",
+        "Rosenberg's Bagels (Five Points)"
+      ],
+      "bestCoffee": [
+        "Corvus Coffee (Broadway)",
+        "Corvus Coffee (RiNo)"
+      ]
+    },
+    "queries": {
+      "Denver Art Museum": "Denver Art Museum 100 W 14th Ave Pkwy Denver",
+      "Denver Museum of Nature & Science": "Denver Museum of Nature & Science 2001 Colorado Blvd Denver",
+      "Denver Botanic Gardens (York Street)": "Denver Botanic Gardens 1007 York Street Denver",
+      "Denver Zoo": "Denver Zoo 2300 Steele St Denver",
+      "Clyfford Still Museum": "Clyfford Still Museum 1250 Bannock Street Denver",
+      "Red Rocks Park & Amphitheatre": "Red Rocks Park & Amphitheatre 18300 W Alameda Parkway Morrison",
+      "Meow Wolf Denver: Convergence Station": "Meow Wolf Denver Convergence Station 1338 1st St Denver",
+      "Molly Brown House Museum": "Molly Brown House Museum 1340 Pennsylvania Street Denver",
+      "Denver Union Station": "Denver Union Station 1701 Wynkoop Denver",
+      "The Cooper Lounge (Denver Union Station)": "The Cooper Lounge 1701 Wynkoop Denver",
+      "The Brown Palace Hotel and Spa": "The Brown Palace Hotel and Spa 321 17th Street Denver",
+      "Buckhorn Exchange": "Buckhorn Exchange 1000 Osage St Denver",
+      "Tavernetta": "Tavernetta 1889 16th St Denver",
+      "Rioja": "Rioja 1431 Larimer Street Denver",
+      "Guard and Grace (Denver)": "Guard and Grace 1801 California St Denver",
+      "Sam's No. 3 (Downtown)": "Sam's No. 3 1500 Curtis St Denver",
+      "Rosenberg's Bagels (Five Points)": "Rosenberg's Bagels 725 E 26th Ave Denver",
+      "FOUR (Bakery Four)": "Bakery Four 4150 Tennyson Street Denver",
+      "La Fillette Bakery": "La Fillette Bakery 6217 E 14th Ave Denver",
+      "Corvus Coffee (Broadway)": "Corvus Coffee 1740 S Broadway Denver",
+      "Corvus Coffee (RiNo)": "Corvus Coffee 1580 E 39th Ave Denver",
+      "Death & Co Denver": "Death & Co 1280 25th Street Denver",
+      "Williams & Graham": "Williams & Graham 3160 Tejon St Denver",
+      "The Cruise Room (The Oxford Hotel)": "The Cruise Room 1600 17th St Denver",
+      "Denver Central Market": "Denver Central Market 2669 Larimer Street Denver",
+      "Children's Museum of Denver at Marsico Campus": "Children's Museum of Denver 2121 Children's Museum Drive Denver",
+      "Hop Alley": "Hop Alley 3500 Larimer St Denver"
+    },
+    "summary": "Art and science museums, a zoo, gardens and Red Rocks, with breakfast spots, bakeries, coffee, dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Denver Art Museum",
+      "Denver Museum of Nature & Science",
+      "Red Rocks Park & Amphitheatre",
+      "Denver Botanic Gardens (York Street)"
+    ],
+    "tip": "The Denver Art Museum is closed on Wednesdays and the Clyfford Still Museum on Mondays, so plan museum days around those, and reserve an online timed ticket before you go to the Denver Zoo.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Wednesday and Monday museums",
+        "copy": "The Denver Art Museum is closed on Wednesdays, Thanksgiving and Christmas Day, and the Clyfford Still Museum is closed on Mondays, December 25 and January 1. Hop Alley is closed on Sundays, and La Fillette Bakery on Mondays and Tuesdays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Timed entry",
+        "copy": "The Denver Zoo requires online timed tickets for non-members; they go on sale 10 days ahead and are non-refundable. Meow Wolf Denver sells timed slots with no early entry or re-entry to the exhibition."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Bars and dining rooms",
+        "copy": "Death & Co Denver welcomes walk-ins for parties up to 8, and Tavernetta keeps walk-in space on its patio, lounge and bar. Williams & Graham recommends reservations and asks you to allow a 2-hour window."
+      },
+      {
+        "label": "Rules",
+        "value": "Age and dress",
+        "copy": "The Children's Museum of Denver at Marsico Campus admits no adults without a child, and its tickets are not sold online. Guard and Grace asks for casual elegance and does not permit athletic wear, beachwear, or hats."
+      }
+    ],
+    "dek": "Reserve timed zoo tickets ahead and plan museum days around the Wednesday and Monday closures.",
+    "intro": [
+      "Denver's big art collections sit close together downtown. The Denver Art Museum at 100 W 14th Ave. Pkwy. opens 10 am to 5 pm and stays open until 8 pm on Tuesdays, but it is closed on Wednesdays, Thanksgiving and Christmas Day; visitors 18 and under get free general admission. DIVA runs there through January 31, 2027, and I Follow Rivers: Indigenous Worlds in Latin America through July 11, 2027. A short walk away, the Clyfford Still Museum opens Tuesday to Sunday, 10 am to 5 pm, with Still in Sound on view until February 14, 2027.",
+      "For families, the Denver Museum of Nature & Science at 2001 Colorado Blvd. lists 9 am to 5 pm every day, with most Fridays running to 9 pm, and it closes on Christmas Day. The Denver Zoo at 2300 Steele St. opens 9 am to 4 pm, and you need an online timed ticket unless you are a member. At the Children's Museum of Denver at Marsico Campus, tickets are not sold online and no adults are admitted without a child. Meow Wolf Denver: Convergence Station runs on timed slots with no re-entry.",
+      "Breakfast starts early at Sam's No. 3 on Curtis St, which opens at 7 am most days and at 6 am on Thursdays and Fridays, while the website of Rosenberg's Bagels in Five Points lists 7 am to 3 pm every day. Bakeries keep short hours: FOUR on Tennyson Street opens Wednesday to Sunday, 8 am to 1 pm, and La Fillette Bakery is closed on Mondays and Tuesdays. In the evening, Hop Alley in RiNo serves dinner Monday to Saturday from 5 pm, and Death & Co Denver at The Ramble Hotel welcomes walk-ins for parties up to 8.",
+      "West of the city, Red Rocks Park & Amphitheatre in Morrison opens its park and trails one hour before sunrise and closes them one hour after sunset; on event days the amphitheatre closes at approximately 2 p.m., with closure times set only in the week of the show. Back downtown, Denver Union Station at 1701 Wynkoop houses The Cooper Lounge, and the Buckhorn Exchange, serving since 1893 at 1000 Osage St, recommends reservations. Guard and Grace on California St asks for casual elegance and does not permit athletic wear or hats."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with the Denver Art Museum and the Clyfford Still Museum, avoiding Wednesdays and Mondays, when one of them is closed."
+      ],
+      [
+        "A slower morning",
+        "Pick up a bagel at Rosenberg's Bagels in Five Points, whose website lists 7 am to 3 pm every day, then walk the Denver Botanic Gardens on York Street."
+      ],
+      [
+        "Before booking",
+        "Reserve an online timed ticket for the Denver Zoo, and call Rioja directly if your party is five or more."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. History Colorado Center and Snooze (Union Station) refused automated reading (HTTP 403); the Colorado State Capitol, Washington Park and Huckleberry Roasters pages could not be read; Avanti, Denver Biscuit Co. and Little Owl Coffee published no branch address on the pages read. Hours were not published on the pages read for Meow Wolf Denver (\"Days and Times vary\"), Denver Union Station, The Cooper Lounge, The Brown Palace Hotel and Spa, Buckhorn Exchange and The Cruise Room; the Denver Botanic Gardens page showed only that day's hours. Rosenberg's Bagels and Rioja hours come from site pages whose dated content is no later than 2025 and 2024 respectively, so they are as published there, not confirmed as current. Molly Brown House Museum, FOUR and Hop Alley showed hours and booking but no 2026-dated content.",
+  "injectionLikeText": []
+}

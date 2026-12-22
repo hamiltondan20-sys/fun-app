@@ -26759,4 +26759,112 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 21, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Denver, United States: source review of 2026-12-21 (docs/content-research/denver-2026-12-21.md).
+  {
+    const cityKey = "Denver, United States";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Denver Art Museum","Denver Museum of Nature & Science","Red Rocks Park & Amphitheatre","Denver Botanic Gardens (York Street)"],
+      bestFirstTimers: ["Denver Union Station","Denver Art Museum","Clyfford Still Museum","Denver Zoo"],
+      bestRestaurants: ["Tavernetta","Rioja","Hop Alley","Guard and Grace (Denver)"],
+      bestBudget: ["Denver Central Market","Rosenberg's Bagels (Five Points)","Red Rocks Park & Amphitheatre","Corvus Coffee (Broadway)"],
+      bestLuxury: ["The Brown Palace Hotel and Spa","Guard and Grace (Denver)","The Cruise Room (The Oxford Hotel)"],
+      bestCouples: ["The Cruise Room (The Oxford Hotel)","Williams & Graham","Denver Botanic Gardens (York Street)","Rioja"],
+      bestKids: ["Children's Museum of Denver at Marsico Campus","Denver Zoo","Denver Museum of Nature & Science","Meow Wolf Denver: Convergence Station"],
+      bestSolo: ["Clyfford Still Museum","Molly Brown House Museum","Denver Central Market","Death & Co Denver"],
+      bestUnique: ["Meow Wolf Denver: Convergence Station","Buckhorn Exchange","Molly Brown House Museum","Red Rocks Park & Amphitheatre"],
+      bestBreakfast: ["Sam's No. 3 (Downtown)","Rosenberg's Bagels (Five Points)","La Fillette Bakery"],
+      bestLunch: ["Denver Central Market","Tavernetta","Guard and Grace (Denver)"],
+      bestDinner: ["Hop Alley","Buckhorn Exchange","Rioja","Tavernetta"],
+      bestCocktails: ["Death & Co Denver","Williams & Graham","The Cruise Room (The Oxford Hotel)","The Cooper Lounge (Denver Union Station)"],
+      bestBakeries: ["FOUR (Bakery Four)","La Fillette Bakery","Rosenberg's Bagels (Five Points)"],
+      bestCoffee: ["Corvus Coffee (Broadway)","Corvus Coffee (RiNo)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Denver Art Museum": "Denver Art Museum 100 W 14th Ave Pkwy Denver",
+      "Denver Museum of Nature & Science": "Denver Museum of Nature & Science 2001 Colorado Blvd Denver",
+      "Red Rocks Park & Amphitheatre": "Red Rocks Park & Amphitheatre 18300 W Alameda Parkway Morrison",
+      "Denver Botanic Gardens (York Street)": "Denver Botanic Gardens 1007 York Street Denver",
+      "Denver Union Station": "Denver Union Station 1701 Wynkoop Denver",
+      "Clyfford Still Museum": "Clyfford Still Museum 1250 Bannock Street Denver",
+      "Denver Zoo": "Denver Zoo 2300 Steele St Denver",
+      "Tavernetta": "Tavernetta 1889 16th St Denver",
+      "Rioja": "Rioja 1431 Larimer Street Denver",
+      "Hop Alley": "Hop Alley 3500 Larimer St Denver",
+      "Guard and Grace (Denver)": "Guard and Grace 1801 California St Denver",
+      "Denver Central Market": "Denver Central Market 2669 Larimer Street Denver",
+      "Rosenberg's Bagels (Five Points)": "Rosenberg's Bagels 725 E 26th Ave Denver",
+      "Corvus Coffee (Broadway)": "Corvus Coffee 1740 S Broadway Denver",
+      "The Brown Palace Hotel and Spa": "The Brown Palace Hotel and Spa 321 17th Street Denver",
+      "The Cruise Room (The Oxford Hotel)": "The Cruise Room 1600 17th St Denver",
+      "Williams & Graham": "Williams & Graham 3160 Tejon St Denver",
+      "Children's Museum of Denver at Marsico Campus": "Children's Museum of Denver 2121 Children's Museum Drive Denver",
+      "Meow Wolf Denver: Convergence Station": "Meow Wolf Denver Convergence Station 1338 1st St Denver",
+      "Molly Brown House Museum": "Molly Brown House Museum 1340 Pennsylvania Street Denver",
+      "Death & Co Denver": "Death & Co 1280 25th Street Denver",
+      "Buckhorn Exchange": "Buckhorn Exchange 1000 Osage St Denver",
+      "Sam's No. 3 (Downtown)": "Sam's No. 3 1500 Curtis St Denver",
+      "La Fillette Bakery": "La Fillette Bakery 6217 E 14th Ave Denver",
+      "The Cooper Lounge (Denver Union Station)": "The Cooper Lounge 1701 Wynkoop Denver",
+      "FOUR (Bakery Four)": "Bakery Four 4150 Tennyson Street Denver",
+      "Corvus Coffee (RiNo)": "Corvus Coffee 1580 E 39th Ave Denver"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Denver" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Art and science museums, a zoo, gardens and Red Rocks, with breakfast spots, bakeries, coffee, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Denver Art Museum","Denver Museum of Nature & Science","Red Rocks Park & Amphitheatre","Denver Botanic Gardens (York Street)"];
+    cityGuide.tip = "The Denver Art Museum is closed on Wednesdays and the Clyfford Still Museum on Mondays, so plan museum days around those, and reserve an online timed ticket before you go to the Denver Zoo.";
+    data.destinationFacts[cityKey] = "The Denver Art Museum is closed on Wednesdays and the Clyfford Still Museum on Mondays, so plan museum days around those, and reserve an online timed ticket before you go to the Denver Zoo.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Art and science museums, a zoo, gardens and Red Rocks, with breakfast spots, bakeries, coffee, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Wednesday and Monday museums",
+        "copy": "The Denver Art Museum is closed on Wednesdays, Thanksgiving and Christmas Day, and the Clyfford Still Museum is closed on Mondays, December 25 and January 1. Hop Alley is closed on Sundays, and La Fillette Bakery on Mondays and Tuesdays."
+      },
+      {
+        "label": "Tickets",
+        "value": "Timed entry",
+        "copy": "The Denver Zoo requires online timed tickets for non-members; they go on sale 10 days ahead and are non-refundable. Meow Wolf Denver sells timed slots with no early entry or re-entry to the exhibition."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Bars and dining rooms",
+        "copy": "Death & Co Denver welcomes walk-ins for parties up to 8, and Tavernetta keeps walk-in space on its patio, lounge and bar. Williams & Graham recommends reservations and asks you to allow a 2-hour window."
+      },
+      {
+        "label": "Rules",
+        "value": "Age and dress",
+        "copy": "The Children's Museum of Denver at Marsico Campus admits no adults without a child, and its tickets are not sold online. Guard and Grace asks for casual elegance and does not permit athletic wear, beachwear, or hats."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Reserve timed zoo tickets ahead and plan museum days around the Wednesday and Monday closures.",
+      intro: [
+        "Denver's big art collections sit close together downtown. The Denver Art Museum at 100 W 14th Ave. Pkwy. opens 10 am to 5 pm and stays open until 8 pm on Tuesdays, but it is closed on Wednesdays, Thanksgiving and Christmas Day; visitors 18 and under get free general admission. DIVA runs there through January 31, 2027, and I Follow Rivers: Indigenous Worlds in Latin America through July 11, 2027. A short walk away, the Clyfford Still Museum opens Tuesday to Sunday, 10 am to 5 pm, with Still in Sound on view until February 14, 2027.",
+        "For families, the Denver Museum of Nature & Science at 2001 Colorado Blvd. lists 9 am to 5 pm every day, with most Fridays running to 9 pm, and it closes on Christmas Day. The Denver Zoo at 2300 Steele St. opens 9 am to 4 pm, and you need an online timed ticket unless you are a member. At the Children's Museum of Denver at Marsico Campus, tickets are not sold online and no adults are admitted without a child. Meow Wolf Denver: Convergence Station runs on timed slots with no re-entry.",
+        "Breakfast starts early at Sam's No. 3 on Curtis St, which opens at 7 am most days and at 6 am on Thursdays and Fridays, while the website of Rosenberg's Bagels in Five Points lists 7 am to 3 pm every day. Bakeries keep short hours: FOUR on Tennyson Street opens Wednesday to Sunday, 8 am to 1 pm, and La Fillette Bakery is closed on Mondays and Tuesdays. In the evening, Hop Alley in RiNo serves dinner Monday to Saturday from 5 pm, and Death & Co Denver at The Ramble Hotel welcomes walk-ins for parties up to 8.",
+        "West of the city, Red Rocks Park & Amphitheatre in Morrison opens its park and trails one hour before sunrise and closes them one hour after sunset; on event days the amphitheatre closes at approximately 2 p.m., with closure times set only in the week of the show. Back downtown, Denver Union Station at 1701 Wynkoop houses The Cooper Lounge, and the Buckhorn Exchange, serving since 1893 at 1000 Osage St, recommends reservations. Guard and Grace on California St asks for casual elegance and does not permit athletic wear or hats."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with the Denver Art Museum and the Clyfford Still Museum, avoiding Wednesdays and Mondays, when one of them is closed."
+        ],
+        [
+          "A slower morning",
+          "Pick up a bagel at Rosenberg's Bagels in Five Points, whose website lists 7 am to 3 pm every day, then walk the Denver Botanic Gardens on York Street."
+        ],
+        [
+          "Before booking",
+          "Reserve an online timed ticket for the Denver Zoo, and call Rioja directly if your party is five or more."
+        ]
+      ],
+      trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 21, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
