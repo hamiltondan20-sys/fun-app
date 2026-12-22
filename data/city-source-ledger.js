@@ -5,6 +5,658 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Maui, United States": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-21",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several sites carry no dated 2026 content, so their details are from undated or older pages: Old Lāhainā Lūʻau (footer dated 2024, show times not published), Lineage (footer dated 2020), Kahanu Garden (footer dated 2025, hours not published), Maui Tropical Plantation and Café O'Lei at the Plantation (hours on the plantation's undated Eat|Shop page; cafeolei.com showed only a placeholder), and The Plantation House. Haleakalā's sunrise booking rules come from a park page last updated in June 2024. Hui Noʻeau publishes conflicting gallery hours, Wailuku Coffee Co.'s hours come from an Instagram bio embedded on its site, Trilogy Excursions publishes only a corporate address, not departure points, and Maui Coffee Roasters and Kahanu Garden publish no hours. The Alexander & Baldwin Sugar Museum's holiday notice says it closes from Thursday, December 24 and reopens Monday, January 4. ʻĪao Valley and Waiʻānapanapa state parks were left out because their official pages give no exact location. Home Maid Bakery (SSL error), Kihei Caffe, Four Seasons Maui and Andaz Maui (HTTP 403) and Ululani's Hawaiian Shave Ice (certificate error) could not be read; Paia Fish Market's domain did not resolve, and Nalu's and Gannon's domains redirect to unrelated sites.",
+    "sourceUrls": [
+      "docs/content-research/maui-2026-12-21.md",
+      "docs/content-research/maui-2026-12-21.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "ʻĪao Valley State Monument",
+        "url": "https://dlnr.hawaii.gov/dsp/parks/maui/iao-valley-state-monument/",
+        "checkedOn": "2026-12-21",
+        "reason": "official DLNR page gives no address or exact location (only 'West Maui Mountains'); non-resident reservations required per page"
+      },
+      {
+        "name": "Waiʻānapanapa State Park",
+        "url": "https://dlnr.hawaii.gov/dsp/parks/maui/waianapanapa-state-park/",
+        "checkedOn": "2026-12-21",
+        "reason": "official DLNR page gives no exact location (only 'near the end of the famous Hana Highway'); reservations required per page"
+      },
+      {
+        "name": "Home Maid Bakery",
+        "url": "https://www.homemaidbakery.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "fetch failed: SSL handshake failure"
+      },
+      {
+        "name": "Kihei Caffe",
+        "url": "https://www.kiheicaffe.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "fetch refused: HTTP 403"
+      },
+      {
+        "name": "Ululani's Hawaiian Shave Ice",
+        "url": "https://www.ululanisshaveice.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "certificate error (hostname not in certificate)"
+      },
+      {
+        "name": "Paia Fish Market",
+        "url": "https://www.paiafishmarket.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "domain did not resolve (DNS not found)"
+      },
+      {
+        "name": "Nalu's South Shore Grill",
+        "url": "https://www.nalusmaui.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "domain redirects to an unrelated gambling site; not followed"
+      },
+      {
+        "name": "Gannon's",
+        "url": "https://www.gannonsrestaurant.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "domain redirects to an unrelated site; not followed"
+      },
+      {
+        "name": "Four Seasons Resort Maui (dining)",
+        "url": "https://www.fourseasons.com/maui/dining/",
+        "checkedOn": "2026-12-21",
+        "reason": "fetch refused: HTTP 403"
+      },
+      {
+        "name": "Andaz Maui at Wailea (dining)",
+        "url": "https://www.hyatt.com/andaz/en-US/oggaw-andaz-maui-at-wailea-resort/dining",
+        "checkedOn": "2026-12-21",
+        "reason": "fetch refused: HTTP 403"
+      },
+      {
+        "name": "Kula Lodge (restaurant)",
+        "url": "https://www.kulalodge.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "official site: \"The restaurant is closed indefinitely due to the recent fire.\""
+      },
+      {
+        "name": "Monkeypod Kitchen (Wailea)",
+        "url": "https://www.monkeypodkitchen.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "official home page shows no address or hours; locations and Wailea pages return 404"
+      },
+      {
+        "name": "Akamai Coffee",
+        "url": "https://www.akamaicoffee.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "no hours or dated/current content on official site"
+      },
+      {
+        "name": "Tin Roof",
+        "url": "https://www.tinroofmaui.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "no hours or dated/current content on official site"
+      },
+      {
+        "name": "Upcountry Farmers Market",
+        "url": "https://www.upcountryfarmersmarket.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "no dated or current content on official site (only 'Saturdays 7-11 am')"
+      },
+      {
+        "name": "Maui beach or shoreline day",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic viewpoint or nature day from Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A park, trail, or landscape outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower morning outdoors",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United States",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Maui beach or shoreline day and A water-based outing near Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Maui beach or shoreline day",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in United States",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Maui beach or shoreline day",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Maui beach or shoreline day",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Maui beach or shoreline day and A water-based outing near Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United States near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Maui beach or shoreline day",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Maui",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Haleakalā National Park": {
+        "url": "https://www.nps.gov/hale/planyourvisit/directions.htm",
+        "sourceType": "official public operator (US National Park Service)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Hours page (https://www.nps.gov/hale/planyourvisit/hours.htm, \"Last updated: May 7, 2026\") says the Summit and Kīpahulu Districts are \"open 24 hours a day\" and \"A sunrise reservation is required for entry between 3am and 7am daily.\" Sunrise page (last updated June 26, 2024): reservations on recreation.gov \"up to 60 days in advance\", part released 2 days ahead at \"7:00 am HST\", not refunded for weather."
+      },
+      "Maui Ocean Center": {
+        "url": "https://mauioceancenter.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Holiday notice for \"December 24 & 25, 2026\" (early 4pm close); admission \"includes all exhibits and the 3D Sphere Experience\", 3D recommended \"for ages 4+\"."
+      },
+      "Pacific Whale Foundation (Māʻalaea)": {
+        "url": "https://www.pacwhale.com/",
+        "sourceType": "operator's own site (Pacific Whale Foundation Eco-Adventures)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"Prices for our 2026 season reflect increases in genuine operating costs\"; lists \"Whale Watch Sunset Cruises (November - March)\". Foundation site (pacificwhale.org) carries articles dated October 21, 2026."
+      },
+      "Trilogy Excursions": {
+        "url": "https://sailtrilogy.com/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Home page lists current tours incl. \"Discover Molokini Snorkel\", \"Ma'alaea Sunset Sail\" and \"Whale Watches\", footer \"© 2026 Trilogy Excursions\"."
+      },
+      "Bailey House Museum": {
+        "url": "https://www.mauimuseum.org/",
+        "sourceType": "operator's own site (Maui Historical Society)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"We are open Tuesday through Friday from 10am to 2pm\"; footer \"© 2026 Maui Historical Society\". Displays a collection of pre-western contact Hawaiian artifacts."
+      },
+      "Alexander & Baldwin Sugar Museum": {
+        "url": "https://www.sugarmuseum.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current holiday notice: \"The Sugar Museum will be closed on Thursday, December 24th and will reopen on Monday, January 4th.\" (weekdays match 2026-27)."
+      },
+      "Maui Arts & Cultural Center": {
+        "url": "https://www.mauiarts.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Upcoming events incl. \"MAUI POPS ORCHESTRA - Modern Broadway\" January 10, 2027 and \"BIG BAD VOODOO DADDY\" January 22, 2027; exhibition \"HAWAII CRAFTSMEN 2026\"."
+      },
+      "Maui Nui Botanical Gardens": {
+        "url": "https://www.mnbg.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Event dated \"Saturday, December 12, 2026\"; year-end maintenance closure with reopening \"Saturday, 12/19 at 8AM\"; \"Copyright © 2026\". Admission $10 general, free under 12 and for kamaʻāina."
+      },
+      "Maui Tropical Plantation": {
+        "url": "https://www.mauitropicalplantation.com/eat-shop",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Eat|Shop page publishes current shop hours, e.g. The Country Market \"Cafe Open Tue - Sun, 9 AM - 4 PM Mon, 9 AM - 2 PM\". No dated 2026 content."
+      },
+      "Café O'Lei at the Plantation": {
+        "url": "https://www.mauitropicalplantation.com/eat-shop",
+        "sourceType": "host venue's site (Maui Tropical Plantation); cafeolei.com showed only a placeholder",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"Open Tue - Fri, 11 AM - 8 PM\" and \"Sat & Sun, 9 AM - 8 PM\" listed on the plantation's Eat|Shop page; no dated content."
+      },
+      "Hui Noʻeau Visual Arts Center": {
+        "url": "https://www.huinoeau.com/exhibitions",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Exhibitions page lists \"2027 Annual Juried Exhibition\" Jan 15, 2027 to Feb 19, 2027, after 2026 shows such as \"Mālama Wao Akua 2026\"."
+      },
+      "Aliʻi Kula Lavender": {
+        "url": "https://aliikulalavender.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Holiday shipping notice \"Place orders before 12/14/26\"; \"We are closed Tuesday, Wednesday, & Thursday.\""
+      },
+      "Surfing Goat Dairy": {
+        "url": "https://www.surfinggoatdairy.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Baby Goat Interaction Experience \"NOW BOOKING FOR DEC 2026\"; \"BOOK YOUR TOUR ONLINE & SAVE 10%\"; Golden Girl Experience \"Adults 18+ only\"."
+      },
+      "Kahanu Garden": {
+        "url": "https://ntbg.org/gardens/kahanu/",
+        "sourceType": "official operator (National Tropical Botanical Garden)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Self-guided and guided tours bookable online: \"Online reservations are encouraged. Guided tours may sell out in advance.\" Page footer dated 2025; no 2026 content."
+      },
+      "Old Lāhainā Lūʻau": {
+        "url": "https://www.oldlahainaluau.com/location",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"Old Lāhainā Lūʻau welcomes guests seven nights a week at our oceanfront grounds near Mala Wharf\"; \"Reserve Now\" booking links; drinks for \"guests 21+, with valid photo ID\". Page footer \"© 2024\"; no 2026 content."
+      },
+      "Mama's Fish House": {
+        "url": "https://mamasfishhouse.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Bookings by phone or site link up to 18 months ahead; \"Reservations sold or on third party websites will not be honored.\"; \"©2026 Mama's Fish House\"."
+      },
+      "Haliʻimaile General Store": {
+        "url": "https://www.hgsmaui.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "2026 Christmas dinner banner; \"we highly recommend making a reservation ahead of time (especially for parties of 5 or more)\"; \"We do not take reservations by email.\""
+      },
+      "Merriman's Kapalua": {
+        "url": "https://www.merrimanshawaii.com/kapalua/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Wine list file dated \"12.07.26\"; dinner \"Reservations recommended\"; The Point \"Reservations not required or taken\"."
+      },
+      "Lineage": {
+        "url": "https://www.lineagemaui.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Live booking policy via OpenTable or phone: \"Reservations are held for 15 minutes from reservation time\"; walk-ins welcome when tables are available. Footer \"© LINEAGE 2020\"; no 2026 content."
+      },
+      "Star Noodle": {
+        "url": "https://www.starnoodle.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Menu file labelled \"03012026 STAR MENU\"; reservation link and images dated 2026."
+      },
+      "Coconut's Fish Cafe (Kamaole)": {
+        "url": "https://www.coconutsfishcafe.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Menu file \"2026-coconuts-fish-cafe-menu.pdf\" (uploaded 2026/11); \"© 2026 Coconut's Fish Cafe\"."
+      },
+      "Hula Grill Kaanapali": {
+        "url": "https://www.hulagrillkaanapali.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Published Thanksgiving and Christmas hours; \"© Copyright T S Restaurants 2026\"."
+      },
+      "Duke's Beach House Maui": {
+        "url": "https://www.dukesmaui.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Holiday hours \"Christmas Day: 7:30am - 8:00pm\"; \"© Copyright T S Restaurants 2026\"."
+      },
+      "The Plantation House": {
+        "url": "https://www.theplantationhouse.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Holiday menu \"from December 22 – January 1\" with reservations via OpenTable link; \"open for brunch, lunch and dinner daily\". No year stated."
+      },
+      "The Restaurant at Hotel Wailea": {
+        "url": "https://www.hotelwailea.com/dining/",
+        "sourceType": "operator's own site (Hotel Wailea)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Wine list file \"Hotel-Wailea-Wine-List-12.15.26.pdf\"; breakfast \"Reservations are not required\"; \"Dress code is resort casual. No swim attire.\""
+      },
+      "The Birdcage at Hotel Wailea": {
+        "url": "https://www.hotelwailea.com/dining/",
+        "sourceType": "operator's own site (Hotel Wailea)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Lounge with sunset views and cocktails; reservation link; wine list dated 12.15.26. Hotel is adults-only for stays and pool: \"Guests must be 18 and older.\""
+      },
+      "Maui Brewing Co. (Kihei)": {
+        "url": "https://www.mauibrewingco.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"Keiki NYE Neon Dance Party\" Dec 31, 2026 at Kihei; news dated Sep 25, 2026."
+      },
+      "Leoda's Kitchen and Pie Shop": {
+        "url": "https://www.leodas.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Christmas pie pickup \"Thursday 12/24\" 10am-6pm (weekday matches 2026); \"famous sweet and savory pies\"."
+      },
+      "Baked on Maui": {
+        "url": "https://www.bakedonmaui.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Site shows the bakery open with a 6:30am-1:00pm window; \"Copyright © 2026 Baked On Maui\"."
+      },
+      "Wailuku Coffee Co. (Wailuku)": {
+        "url": "https://www.wailukucoffeeco.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Recognised in the \"2026 ʻAipono Restaurant Awards\" (post shown on site); \"Copyright 2026\"."
+      },
+      "Maui Coffee Roasters": {
+        "url": "https://www.mauicoffeeroasters.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Feature block dated \"December 21, 2026\"; café order page linked; \"© 2026 Maui Coffee Roasters\"."
+      }
+    }
+  },
   "Portland, United States": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-21",

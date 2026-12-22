@@ -1,0 +1,930 @@
+{
+  "city": "Maui, United States",
+  "checkedOn": "2026-12-21",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Haleakalā National Park",
+      "kind": "park",
+      "url": "https://www.nps.gov/hale/planyourvisit/directions.htm",
+      "sourceType": "official public operator (US National Park Service)",
+      "address": "\"30,000 Haleakalā Hwy, Kula, HI 96790\" (Summit District GPS address); Kīpahulu District \"Mile Marker 41 Hana Hwy, Hana, HI 96713\"",
+      "operatingEvidence": "Hours page (https://www.nps.gov/hale/planyourvisit/hours.htm, \"Last updated: May 7, 2026\") says the Summit and Kīpahulu Districts are \"open 24 hours a day\" and \"A sunrise reservation is required for entry between 3am and 7am daily.\" Sunrise page (last updated June 26, 2024): reservations on recreation.gov \"up to 60 days in advance\", part released 2 days ahead at \"7:00 am HST\", not refunded for weather.",
+      "hours": "\"open 24 hours a day\"; sunrise reservation required 3am-7am (hours page updated May 7, 2026)",
+      "confidence": "high"
+    },
+    {
+      "name": "Maui Ocean Center",
+      "kind": "museum",
+      "url": "https://mauioceancenter.com/",
+      "sourceType": "operator's own site",
+      "address": "\"192 Māʻalaea Road, Wailuku, Hawaiʻi 96793\"",
+      "operatingEvidence": "Holiday notice for \"December 24 & 25, 2026\" (early 4pm close); admission \"includes all exhibits and the 3D Sphere Experience\", 3D recommended \"for ages 4+\".",
+      "hours": "9am-5pm (header)",
+      "confidence": "high"
+    },
+    {
+      "name": "Pacific Whale Foundation (Māʻalaea)",
+      "kind": "scenic",
+      "url": "https://www.pacwhale.com/",
+      "sourceType": "operator's own site (Pacific Whale Foundation Eco-Adventures)",
+      "address": "\"300 Ma'alaea Rd, Wailuku, HI 96793\" (office)",
+      "operatingEvidence": "\"Prices for our 2026 season reflect increases in genuine operating costs\"; lists \"Whale Watch Sunset Cruises (November - March)\". Foundation site (pacificwhale.org) carries articles dated October 21, 2026.",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Trilogy Excursions",
+      "kind": "scenic",
+      "url": "https://sailtrilogy.com/contact/",
+      "sourceType": "operator's own site",
+      "address": "\"207 Kupuohi St. Lahaina, HI 96761\" (corporate address; departure points not given)",
+      "operatingEvidence": "Home page lists current tours incl. \"Discover Molokini Snorkel\", \"Ma'alaea Sunset Sail\" and \"Whale Watches\", footer \"© 2026 Trilogy Excursions\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Bailey House Museum",
+      "kind": "museum",
+      "url": "https://www.mauimuseum.org/",
+      "sourceType": "operator's own site (Maui Historical Society)",
+      "address": "\"2375A Main Street, Wailuku, HI 96793\" (Hale Hōʻikeʻike at the Bailey House)",
+      "operatingEvidence": "\"We are open Tuesday through Friday from 10am to 2pm\"; footer \"© 2026 Maui Historical Society\". Displays a collection of pre-western contact Hawaiian artifacts.",
+      "hours": "\"Tuesday through Friday from 10am to 2pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Alexander & Baldwin Sugar Museum",
+      "kind": "museum",
+      "url": "https://www.sugarmuseum.com/",
+      "sourceType": "operator's own site",
+      "address": "\"3957 Hansen Rd, Puunene, HI 96784\"",
+      "operatingEvidence": "Current holiday notice: \"The Sugar Museum will be closed on Thursday, December 24th and will reopen on Monday, January 4th.\" (weekdays match 2026-27).",
+      "hours": "Monday-Thursday 10-2, \"Last Admission at 1 pm\"; closed Independence Day, Thanksgiving, Christmas, New Year's Day",
+      "confidence": "medium"
+    },
+    {
+      "name": "Maui Arts & Cultural Center",
+      "kind": "landmark",
+      "url": "https://www.mauiarts.org/",
+      "sourceType": "operator's own site",
+      "address": "\"One Cameron Way, Kahului, HI 96732\"",
+      "operatingEvidence": "Upcoming events incl. \"MAUI POPS ORCHESTRA - Modern Broadway\" January 10, 2027 and \"BIG BAD VOODOO DADDY\" January 22, 2027; exhibition \"HAWAII CRAFTSMEN 2026\".",
+      "hours": "Schaefer International Gallery \"Tue – Sat, 10:00 am – 4:00 pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Maui Nui Botanical Gardens",
+      "kind": "park",
+      "url": "https://www.mnbg.org/",
+      "sourceType": "operator's own site",
+      "address": "\"150 Kanaloa Avenue in Kahului, Maui\"",
+      "operatingEvidence": "Event dated \"Saturday, December 12, 2026\"; year-end maintenance closure with reopening \"Saturday, 12/19 at 8AM\"; \"Copyright © 2026\". Admission $10 general, free under 12 and for kamaʻāina.",
+      "hours": "\"Tuesday through Saturday, 8:00 a.m. – 4:00 p.m.\"; closed Sunday, Monday and state holidays",
+      "confidence": "high"
+    },
+    {
+      "name": "Maui Tropical Plantation",
+      "kind": "landmark",
+      "url": "https://www.mauitropicalplantation.com/eat-shop",
+      "sourceType": "operator's own site",
+      "address": "\"1670 Honoapiʻilani Hwy, Waikapū, HI 96793\"",
+      "operatingEvidence": "Eat|Shop page publishes current shop hours, e.g. The Country Market \"Cafe Open Tue - Sun, 9 AM - 4 PM Mon, 9 AM - 2 PM\". No dated 2026 content.",
+      "hours": "grounds hours not published; Country Market Tue-Sun 9am-4pm, Mon 9am-2pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Café O'Lei at the Plantation",
+      "kind": "meal",
+      "url": "https://www.mauitropicalplantation.com/eat-shop",
+      "sourceType": "host venue's site (Maui Tropical Plantation); cafeolei.com showed only a placeholder",
+      "address": "\"1670 Honoapiʻilani Hwy, Waikapū, HI 96793\" (at Maui Tropical Plantation)",
+      "operatingEvidence": "\"Open Tue - Fri, 11 AM - 8 PM\" and \"Sat & Sun, 9 AM - 8 PM\" listed on the plantation's Eat|Shop page; no dated content.",
+      "hours": "Tue-Fri 11am-8pm, Sat-Sun 9am-8pm (closed Monday by implication)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hui Noʻeau Visual Arts Center",
+      "kind": "museum",
+      "url": "https://www.huinoeau.com/exhibitions",
+      "sourceType": "operator's own site",
+      "address": "\"2841 Baldwin Avenue Makawao, HI 96768\"",
+      "operatingEvidence": "Exhibitions page lists \"2027 Annual Juried Exhibition\" Jan 15, 2027 to Feb 19, 2027, after 2026 shows such as \"Mālama Wao Akua 2026\".",
+      "hours": "inconsistent: \"Tuesday - Saturday\" \"9:00 am - 4:00 pm\" in Regular Hours, but footer lists Monday-Sunday 9am-4pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Aliʻi Kula Lavender",
+      "kind": "park",
+      "url": "https://aliikulalavender.com/",
+      "sourceType": "operator's own site",
+      "address": "\"1100 Waipoli Road Kula, Hawaii\"",
+      "operatingEvidence": "Holiday shipping notice \"Place orders before 12/14/26\"; \"We are closed Tuesday, Wednesday, & Thursday.\"",
+      "hours": "Friday-Monday \"10am - 4pm. Last Entry @ 3:45pm\"; closed Tuesday, Wednesday, Thursday",
+      "confidence": "high"
+    },
+    {
+      "name": "Surfing Goat Dairy",
+      "kind": "landmark",
+      "url": "https://www.surfinggoatdairy.com/",
+      "sourceType": "operator's own site",
+      "address": "\"3651 Omaopio Rd, Kula, HI 96790\"",
+      "operatingEvidence": "Baby Goat Interaction Experience \"NOW BOOKING FOR DEC 2026\"; \"BOOK YOUR TOUR ONLINE & SAVE 10%\"; Golden Girl Experience \"Adults 18+ only\".",
+      "hours": "\"Tuesday - Saturday 9:30 AM - 5:00 PM\"; \"Closed every Sunday & Monday\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Kahanu Garden",
+      "kind": "park",
+      "url": "https://ntbg.org/gardens/kahanu/",
+      "sourceType": "official operator (National Tropical Botanical Garden)",
+      "address": "\"650 Ulaino Rd, Hāna, HI\" (96713 per the page's map link)",
+      "operatingEvidence": "Self-guided and guided tours bookable online: \"Online reservations are encouraged. Guided tours may sell out in advance.\" Page footer dated 2025; no 2026 content.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Old Lāhainā Lūʻau",
+      "kind": "landmark",
+      "url": "https://www.oldlahainaluau.com/location",
+      "sourceType": "operator's own site",
+      "address": "\"1251 Front Street, Lāhainā, HI 96761\"",
+      "operatingEvidence": "\"Old Lāhainā Lūʻau welcomes guests seven nights a week at our oceanfront grounds near Mala Wharf\"; \"Reserve Now\" booking links; drinks for \"guests 21+, with valid photo ID\". Page footer \"© 2024\"; no 2026 content.",
+      "hours": "\"seven nights a week\" (page footer dated 2024); show times not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Mama's Fish House",
+      "kind": "meal",
+      "url": "https://mamasfishhouse.com/",
+      "sourceType": "operator's own site",
+      "address": "\"799 Poho Place\" \"Paia, HI 96779\"",
+      "operatingEvidence": "Bookings by phone or site link up to 18 months ahead; \"Reservations sold or on third party websites will not be honored.\"; \"©2026 Mama's Fish House\".",
+      "hours": "\"Open Daily from 11:00am–8:45pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Haliʻimaile General Store",
+      "kind": "meal",
+      "url": "https://www.hgsmaui.com/",
+      "sourceType": "operator's own site",
+      "address": "\"900 Hali'imaile Road\", Makawao, Hawaii 96768",
+      "operatingEvidence": "2026 Christmas dinner banner; \"we highly recommend making a reservation ahead of time (especially for parties of 5 or more)\"; \"We do not take reservations by email.\"",
+      "hours": "\"Open Daily: 11 am – 8 pm\" (lunch 11-2:30, drinks only 2:30-4:30, dinner 4:30-8)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Merriman's Kapalua",
+      "kind": "meal",
+      "url": "https://www.merrimanshawaii.com/kapalua/",
+      "sourceType": "operator's own site",
+      "address": "\"One Bay Club Place, Lahaina, HI 96761\" (Kapalua)",
+      "operatingEvidence": "Wine list file dated \"12.07.26\"; dinner \"Reservations recommended\"; The Point \"Reservations not required or taken\".",
+      "hours": "Dinner daily 4:00-8:30pm; The Point \"Opens daily at 3:00 pm\"; happy hour The Point 3-5pm, Main Bar 4-5pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Lineage",
+      "kind": "meal",
+      "url": "https://www.lineagemaui.com/",
+      "sourceType": "operator's own site",
+      "address": "\"3750 Wailea Alanui Drive, Wailea, HI 96753\" (The Shops at Wailea, #OP-2)",
+      "operatingEvidence": "Live booking policy via OpenTable or phone: \"Reservations are held for 15 minutes from reservation time\"; walk-ins welcome when tables are available. Footer \"© LINEAGE 2020\"; no 2026 content.",
+      "hours": "5:00-9:00pm, \"Closed Sundays and Mondays\" (page not dated)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Star Noodle",
+      "kind": "meal",
+      "url": "https://www.starnoodle.com/",
+      "sourceType": "operator's own site",
+      "address": "\"1287 Front Street, Lahaina, HI 96761\"",
+      "operatingEvidence": "Menu file labelled \"03012026 STAR MENU\"; reservation link and images dated 2026.",
+      "hours": "Dinner daily \"4:30pm – 9:00pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Coconut's Fish Cafe (Kamaole)",
+      "kind": "meal",
+      "url": "https://www.coconutsfishcafe.com/",
+      "sourceType": "operator's own site",
+      "address": "\"2463 S Kihei Road\" (Maui - Kamaole)",
+      "operatingEvidence": "Menu file \"2026-coconuts-fish-cafe-menu.pdf\" (uploaded 2026/11); \"© 2026 Coconut's Fish Cafe\".",
+      "hours": "Daily 11am-9pm; happy hour 2:30-4:30pm and 7:30-8:30pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Hula Grill Kaanapali",
+      "kind": "meal",
+      "url": "https://www.hulagrillkaanapali.com/",
+      "sourceType": "operator's own site",
+      "address": "\"2435 Ka'anapali Parkway, Bldg. P1\" Lahaina, HI 96761 (contact page)",
+      "operatingEvidence": "Published Thanksgiving and Christmas hours; \"© Copyright T S Restaurants 2026\".",
+      "hours": "Barefoot Bar daily 4:00-9:30pm; dinner daily 4:30-9:00pm; brunch Sat-Sun 10am-2pm; lunch Mon-Fri 10am-4pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Duke's Beach House Maui",
+      "kind": "meal",
+      "url": "https://www.dukesmaui.com/",
+      "sourceType": "operator's own site",
+      "address": "\"130 Kai Malina Parkway\" Lahaina, HI 96761 (contact page)",
+      "operatingEvidence": "Holiday hours \"Christmas Day: 7:30am - 8:00pm\"; \"© Copyright T S Restaurants 2026\".",
+      "hours": "\"Monday - Sunday: 7:30am - 9:00pm\" (breakfast, lunch and dinner)",
+      "confidence": "high"
+    },
+    {
+      "name": "The Plantation House",
+      "kind": "meal",
+      "url": "https://www.theplantationhouse.com/",
+      "sourceType": "operator's own site",
+      "address": "\"2000 Plantation Club Dr. Lahaina, Maui, HI 96761\"",
+      "operatingEvidence": "Holiday menu \"from December 22 – January 1\" with reservations via OpenTable link; \"open for brunch, lunch and dinner daily\". No year stated.",
+      "hours": "\"Daily 8am-8pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Restaurant at Hotel Wailea",
+      "kind": "meal",
+      "url": "https://www.hotelwailea.com/dining/",
+      "sourceType": "operator's own site (Hotel Wailea)",
+      "address": "\"555 Kaukahi Street, Wailea, Maui, HI 96753\"",
+      "operatingEvidence": "Wine list file \"Hotel-Wailea-Wine-List-12.15.26.pdf\"; breakfast \"Reservations are not required\"; \"Dress code is resort casual. No swim attire.\"",
+      "hours": "Breakfast \"daily from 7:30am – 10:30am\"; dinner \"daily from 5:00pm – 8:30pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The Birdcage at Hotel Wailea",
+      "kind": "bar",
+      "url": "https://www.hotelwailea.com/dining/",
+      "sourceType": "operator's own site (Hotel Wailea)",
+      "address": "\"555 Kaukahi Street, Wailea, Maui, HI 96753\"",
+      "operatingEvidence": "Lounge with sunset views and cocktails; reservation link; wine list dated 12.15.26. Hotel is adults-only for stays and pool: \"Guests must be 18 and older.\"",
+      "hours": "\"Open daily from 5:00pm – 9:30pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Maui Brewing Co. (Kihei)",
+      "kind": "bar",
+      "url": "https://www.mauibrewingco.com/",
+      "sourceType": "operator's own site",
+      "address": "\"605 Lipoa Parkway, Kihei, HI 96753\"",
+      "operatingEvidence": "\"Keiki NYE Neon Dance Party\" Dec 31, 2026 at Kihei; news dated Sep 25, 2026.",
+      "hours": "Daily 11:00am-10:00pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Leoda's Kitchen and Pie Shop",
+      "kind": "bakery",
+      "url": "https://www.leodas.com/",
+      "sourceType": "operator's own site",
+      "address": "\"820 Olowalu Village Rd, Lahaina, HI 96761\"",
+      "operatingEvidence": "Christmas pie pickup \"Thursday 12/24\" 10am-6pm (weekday matches 2026); \"famous sweet and savory pies\".",
+      "hours": "Daily 10am-6pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Baked on Maui",
+      "kind": "bakery",
+      "url": "https://www.bakedonmaui.com/",
+      "sourceType": "operator's own site",
+      "address": "\"375 W Kuiaha Road, Haiku, Hawaii 96708\"",
+      "operatingEvidence": "Site shows the bakery open with a 6:30am-1:00pm window; \"Copyright © 2026 Baked On Maui\".",
+      "hours": "6:30am-1:00pm (closing days not published)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Wailuku Coffee Co. (Wailuku)",
+      "kind": "cafe",
+      "url": "https://www.wailukucoffeeco.com/",
+      "sourceType": "operator's own site",
+      "address": "\"26 N Market St, Wailuku, HI 96793\"",
+      "operatingEvidence": "Recognised in the \"2026 ʻAipono Restaurant Awards\" (post shown on site); \"Copyright 2026\".",
+      "hours": "7am-5pm, Sunday 7am-2pm (from the Instagram bio embedded on the site)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Maui Coffee Roasters",
+      "kind": "cafe",
+      "url": "https://www.mauicoffeeroasters.com/",
+      "sourceType": "operator's own site",
+      "address": "\"444 Hana Hwy, Kahului, HI 96732\"",
+      "operatingEvidence": "Feature block dated \"December 21, 2026\"; café order page linked; \"© 2026 Maui Coffee Roasters\".",
+      "hours": "not published",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "ʻĪao Valley State Monument",
+      "reason": "official DLNR page gives no address or exact location (only 'West Maui Mountains'); non-resident reservations required per page",
+      "url": "https://dlnr.hawaii.gov/dsp/parks/maui/iao-valley-state-monument/"
+    },
+    {
+      "name": "Waiʻānapanapa State Park",
+      "reason": "official DLNR page gives no exact location (only 'near the end of the famous Hana Highway'); reservations required per page",
+      "url": "https://dlnr.hawaii.gov/dsp/parks/maui/waianapanapa-state-park/"
+    },
+    {
+      "name": "Home Maid Bakery",
+      "reason": "fetch failed: SSL handshake failure",
+      "url": "https://www.homemaidbakery.com/"
+    },
+    {
+      "name": "Kihei Caffe",
+      "reason": "fetch refused: HTTP 403",
+      "url": "https://www.kiheicaffe.com/"
+    },
+    {
+      "name": "Ululani's Hawaiian Shave Ice",
+      "reason": "certificate error (hostname not in certificate)",
+      "url": "https://www.ululanisshaveice.com/"
+    },
+    {
+      "name": "Paia Fish Market",
+      "reason": "domain did not resolve (DNS not found)",
+      "url": "https://www.paiafishmarket.com/"
+    },
+    {
+      "name": "Nalu's South Shore Grill",
+      "reason": "domain redirects to an unrelated gambling site; not followed",
+      "url": "https://www.nalusmaui.com/"
+    },
+    {
+      "name": "Gannon's",
+      "reason": "domain redirects to an unrelated site; not followed",
+      "url": "https://www.gannonsrestaurant.com/"
+    },
+    {
+      "name": "Four Seasons Resort Maui (dining)",
+      "reason": "fetch refused: HTTP 403",
+      "url": "https://www.fourseasons.com/maui/dining/"
+    },
+    {
+      "name": "Andaz Maui at Wailea (dining)",
+      "reason": "fetch refused: HTTP 403",
+      "url": "https://www.hyatt.com/andaz/en-US/oggaw-andaz-maui-at-wailea-resort/dining"
+    },
+    {
+      "name": "Kula Lodge (restaurant)",
+      "reason": "official site: \"The restaurant is closed indefinitely due to the recent fire.\"",
+      "url": "https://www.kulalodge.com/"
+    },
+    {
+      "name": "Monkeypod Kitchen (Wailea)",
+      "reason": "official home page shows no address or hours; locations and Wailea pages return 404",
+      "url": "https://www.monkeypodkitchen.com/"
+    },
+    {
+      "name": "Akamai Coffee",
+      "reason": "no hours or dated/current content on official site",
+      "url": "https://www.akamaicoffee.com/"
+    },
+    {
+      "name": "Tin Roof",
+      "reason": "no hours or dated/current content on official site",
+      "url": "https://www.tinroofmaui.com/"
+    },
+    {
+      "name": "Upcountry Farmers Market",
+      "reason": "no dated or current content on official site (only 'Saturdays 7-11 am')",
+      "url": "https://www.upcountryfarmersmarket.com/"
+    },
+    {
+      "name": "Maui beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A water-based outing near Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic viewpoint or nature day from Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A park, trail, or landscape outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower morning outdoors",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from United States",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Maui beach or shoreline day and A water-based outing near Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Maui beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A water-based outing near Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in United States",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Maui beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Maui beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Maui beach or shoreline day and A water-based outing near Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from United States near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Maui beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Maui",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Haleakalā National Park",
+        "Maui Ocean Center",
+        "Bailey House Museum",
+        "Maui Tropical Plantation"
+      ],
+      "bestFirstTimers": [
+        "Haleakalā National Park",
+        "Maui Ocean Center",
+        "Pacific Whale Foundation (Māʻalaea)",
+        "Old Lāhainā Lūʻau"
+      ],
+      "bestRestaurants": [
+        "Mama's Fish House",
+        "Merriman's Kapalua",
+        "Lineage",
+        "Haliʻimaile General Store"
+      ],
+      "bestBudget": [
+        "Maui Nui Botanical Gardens",
+        "Coconut's Fish Cafe (Kamaole)",
+        "Leoda's Kitchen and Pie Shop",
+        "Alexander & Baldwin Sugar Museum"
+      ],
+      "bestLuxury": [
+        "The Restaurant at Hotel Wailea",
+        "Mama's Fish House",
+        "Merriman's Kapalua",
+        "Trilogy Excursions"
+      ],
+      "bestCouples": [
+        "The Birdcage at Hotel Wailea",
+        "Aliʻi Kula Lavender",
+        "Merriman's Kapalua",
+        "Pacific Whale Foundation (Māʻalaea)"
+      ],
+      "bestKids": [
+        "Maui Ocean Center",
+        "Surfing Goat Dairy",
+        "Maui Nui Botanical Gardens",
+        "Duke's Beach House Maui"
+      ],
+      "bestSolo": [
+        "Bailey House Museum",
+        "Hui Noʻeau Visual Arts Center",
+        "Wailuku Coffee Co. (Wailuku)",
+        "Maui Arts & Cultural Center"
+      ],
+      "bestUnique": [
+        "Aliʻi Kula Lavender",
+        "Surfing Goat Dairy",
+        "Kahanu Garden",
+        "Alexander & Baldwin Sugar Museum"
+      ],
+      "bestBreakfast": [
+        "The Restaurant at Hotel Wailea",
+        "Duke's Beach House Maui",
+        "The Plantation House",
+        "Baked on Maui"
+      ],
+      "bestLunch": [
+        "Leoda's Kitchen and Pie Shop",
+        "Haliʻimaile General Store",
+        "Coconut's Fish Cafe (Kamaole)",
+        "Café O'Lei at the Plantation"
+      ],
+      "bestDinner": [
+        "Mama's Fish House",
+        "Lineage",
+        "Star Noodle",
+        "Hula Grill Kaanapali"
+      ],
+      "bestCocktails": [
+        "The Birdcage at Hotel Wailea",
+        "Merriman's Kapalua",
+        "Hula Grill Kaanapali",
+        "Maui Brewing Co. (Kihei)"
+      ],
+      "bestBakeries": [
+        "Baked on Maui",
+        "Leoda's Kitchen and Pie Shop"
+      ],
+      "bestCoffee": [
+        "Wailuku Coffee Co. (Wailuku)",
+        "Maui Coffee Roasters"
+      ]
+    },
+    "queries": {
+      "Haleakalā National Park": "Haleakalā National Park 30000 Haleakalā Hwy Kula Maui",
+      "Maui Ocean Center": "Maui Ocean Center 192 Māʻalaea Road Wailuku Maui",
+      "Pacific Whale Foundation (Māʻalaea)": "Pacific Whale Foundation 300 Maalaea Rd Wailuku Maui",
+      "Trilogy Excursions": "Trilogy Excursions 207 Kupuohi St Lahaina Maui",
+      "Bailey House Museum": "Bailey House Museum 2375A Main Street Wailuku Maui",
+      "Alexander & Baldwin Sugar Museum": "Alexander & Baldwin Sugar Museum 3957 Hansen Rd Puunene Maui",
+      "Maui Arts & Cultural Center": "Maui Arts & Cultural Center One Cameron Way Kahului Maui",
+      "Maui Nui Botanical Gardens": "Maui Nui Botanical Gardens 150 Kanaloa Avenue Kahului Maui",
+      "Maui Tropical Plantation": "Maui Tropical Plantation 1670 Honoapiilani Hwy Waikapu Maui",
+      "Café O'Lei at the Plantation": "Cafe O'Lei at the Plantation 1670 Honoapiilani Hwy Waikapu Maui",
+      "Hui Noʻeau Visual Arts Center": "Hui Noeau Visual Arts Center 2841 Baldwin Avenue Makawao Maui",
+      "Aliʻi Kula Lavender": "Alii Kula Lavender 1100 Waipoli Road Kula Maui",
+      "Surfing Goat Dairy": "Surfing Goat Dairy 3651 Omaopio Rd Kula Maui",
+      "Kahanu Garden": "Kahanu Garden 650 Ulaino Rd Hana Maui",
+      "Old Lāhainā Lūʻau": "Old Lahaina Luau 1251 Front Street Lahaina Maui",
+      "Mama's Fish House": "Mama's Fish House 799 Poho Place Paia Maui",
+      "Haliʻimaile General Store": "Haliimaile General Store 900 Haliimaile Road Makawao Maui",
+      "Merriman's Kapalua": "Merriman's Kapalua One Bay Club Place Lahaina Maui",
+      "Lineage": "Lineage 3750 Wailea Alanui Drive Wailea Maui",
+      "Star Noodle": "Star Noodle 1287 Front Street Lahaina Maui",
+      "Coconut's Fish Cafe (Kamaole)": "Coconut's Fish Cafe 2463 S Kihei Road Kihei Maui",
+      "Hula Grill Kaanapali": "Hula Grill Kaanapali 2435 Kaanapali Parkway Lahaina Maui",
+      "Duke's Beach House Maui": "Duke's Beach House 130 Kai Malina Parkway Lahaina Maui",
+      "The Plantation House": "The Plantation House 2000 Plantation Club Dr Lahaina Maui",
+      "The Restaurant at Hotel Wailea": "The Restaurant at Hotel Wailea 555 Kaukahi Street Wailea Maui",
+      "The Birdcage at Hotel Wailea": "The Birdcage Hotel Wailea 555 Kaukahi Street Wailea Maui",
+      "Maui Brewing Co. (Kihei)": "Maui Brewing Co 605 Lipoa Parkway Kihei Maui",
+      "Leoda's Kitchen and Pie Shop": "Leoda's Kitchen and Pie Shop 820 Olowalu Village Rd Lahaina Maui",
+      "Baked on Maui": "Baked on Maui 375 W Kuiaha Road Haiku Maui",
+      "Wailuku Coffee Co. (Wailuku)": "Wailuku Coffee Co 26 N Market St Wailuku Maui",
+      "Maui Coffee Roasters": "Maui Coffee Roasters 444 Hana Hwy Kahului Maui"
+    },
+    "summary": "Haleakalā, the aquarium, museums, Upcountry farms and gardens, with breakfast spots, dinners, cocktail bars, bakeries and coffee checked against their own websites.",
+    "highlights": [
+      "Haleakalā National Park",
+      "Maui Ocean Center",
+      "Aliʻi Kula Lavender",
+      "Bailey House Museum"
+    ],
+    "tip": "Plan your Upcountry farm day for a Friday or Saturday, because Aliʻi Kula Lavender is closed Tuesday to Thursday and Surfing Goat Dairy is closed Sunday and Monday.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Check before driving Upcountry",
+        "copy": "Aliʻi Kula Lavender is closed Tuesday to Thursday, while Surfing Goat Dairy and Maui Nui Botanical Gardens are closed Sunday and Monday. The Bailey House Museum in Wailuku opens only Tuesday to Friday, 10am to 2pm."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Haleakalā sunrise needs a reservation",
+        "copy": "Haleakalā National Park requires a sunrise reservation for entry between 3am and 7am. The park's sunrise page (last updated June 2024) says these are booked only on recreation.gov, up to 60 days ahead, and are not refunded for weather."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Some tables can't be booked",
+        "copy": "The Point at Merriman's Kapalua takes no reservations, and breakfast at The Restaurant at Hotel Wailea needs none. Haliʻimaile General Store recommends booking, especially for five or more, but does not take reservations by email."
+      },
+      {
+        "label": "Rules",
+        "value": "Age limits and dress",
+        "copy": "Hotel Wailea's rooms and pool are for guests 18 and older, and its restaurants ask for resort casual dress with no swim attire. Maui Ocean Center recommends its 3D Sphere Experience for ages 4 and up."
+      }
+    ],
+    "dek": "Book Haleakalā sunrise and your big dinners early, then put Upcountry farm visits on a Friday or Saturday, when their opening days overlap.",
+    "intro": [
+      "Maui's sights are spread across the whole island, so this guide starts from Kahului and Wailuku and works outward. Haleakalā National Park's Summit District, at 30,000 Haleakalā Hwy in Kula, is open 24 hours a day, but you need a sunrise reservation to enter between 3am and 7am. The park's sunrise page, last updated in June 2024, says these are booked only on recreation.gov, up to 60 days ahead, with some released two days before at 7am HST, and are not refunded for bad weather.",
+      "Maui Ocean Center at 192 Māʻalaea Road is open 9am to 5pm, and admission includes the 3D Sphere Experience, which it recommends for ages 4 and up. Pacific Whale Foundation's office is nearby at 300 Maʻalaea Rd, and it lists whale-watch sunset cruises for November to March. In Wailuku, the Bailey House Museum of the Maui Historical Society opens Tuesday to Friday, 10am to 2pm, and shows Hawaiian artifacts from before western contact. Maui Arts & Cultural Center in Kahului lists the Maui Pops Orchestra on January 10, 2027 and Big Bad Voodoo Daddy on January 22, 2027.",
+      "Upcountry, the farms keep different weeks. Aliʻi Kula Lavender on Waipoli Road opens Friday to Monday, 10am to 4pm, with last entry at 3:45pm, and closes Tuesday to Thursday. Surfing Goat Dairy on Omaopio Road opens Tuesday to Saturday, 9:30am to 5pm, and takes tour bookings online; its Golden Girl Experience is for adults 18 and over. In Makawao, Hui Noʻeau Visual Arts Center lists its 2027 Annual Juried Exhibition from January 15 to February 19, 2027. Nearby, Haliʻimaile General Store serves lunch and dinner daily from 11am to 8pm.",
+      "Mama's Fish House at 799 Poho Place in Pāʻia opens daily from 11am to 8:45pm and takes bookings up to 18 months ahead, but it won't honor reservations sold by third parties. In Wailea, The Restaurant at Hotel Wailea serves breakfast daily from 7:30am without reservations, and The Birdcage opens at 5pm for cocktails; the hotel itself is for guests 18 and older. On the west side, Merriman's Kapalua opens The Point at 3pm with no reservations taken, and Leoda's Kitchen and Pie Shop in Olowalu sells its pies daily from 10am to 6pm."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Reserve a Haleakalā sunrise slot on recreation.gov, up to 60 days ahead per the park's 2024 sunrise page, and give Maui Ocean Center an afternoon between 9am and 5pm."
+      ],
+      [
+        "A slower morning",
+        "Start with coffee at Wailuku Coffee Co. on North Market Street, then walk to the Bailey House Museum, open Tuesday to Friday from 10am to 2pm."
+      ],
+      [
+        "Before booking",
+        "Mama's Fish House takes reservations up to 18 months ahead and won't honor resold third-party bookings, while The Point at Merriman's Kapalua takes no reservations at all."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several sites carry no dated 2026 content, so their details are from undated or older pages: Old Lāhainā Lūʻau (footer dated 2024, show times not published), Lineage (footer dated 2020), Kahanu Garden (footer dated 2025, hours not published), Maui Tropical Plantation and Café O'Lei at the Plantation (hours on the plantation's undated Eat|Shop page; cafeolei.com showed only a placeholder), and The Plantation House. Haleakalā's sunrise booking rules come from a park page last updated in June 2024. Hui Noʻeau publishes conflicting gallery hours, Wailuku Coffee Co.'s hours come from an Instagram bio embedded on its site, Trilogy Excursions publishes only a corporate address, not departure points, and Maui Coffee Roasters and Kahanu Garden publish no hours. The Alexander & Baldwin Sugar Museum's holiday notice says it closes from Thursday, December 24 and reopens Monday, January 4. ʻĪao Valley and Waiʻānapanapa state parks were left out because their official pages give no exact location. Home Maid Bakery (SSL error), Kihei Caffe, Four Seasons Maui and Andaz Maui (HTTP 403) and Ululani's Hawaiian Shave Ice (certificate error) could not be read; Paia Fish Market's domain did not resolve, and Nalu's and Gannon's domains redirect to unrelated sites.",
+  "injectionLikeText": []
+}

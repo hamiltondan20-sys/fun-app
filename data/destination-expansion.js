@@ -26975,4 +26975,116 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 21, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Maui, United States: source review of 2026-12-21 (docs/content-research/maui-2026-12-21.md).
+  {
+    const cityKey = "Maui, United States";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Haleakalā National Park","Maui Ocean Center","Bailey House Museum","Maui Tropical Plantation"],
+      bestFirstTimers: ["Haleakalā National Park","Maui Ocean Center","Pacific Whale Foundation (Māʻalaea)","Old Lāhainā Lūʻau"],
+      bestRestaurants: ["Mama's Fish House","Merriman's Kapalua","Lineage","Haliʻimaile General Store"],
+      bestBudget: ["Maui Nui Botanical Gardens","Coconut's Fish Cafe (Kamaole)","Leoda's Kitchen and Pie Shop","Alexander & Baldwin Sugar Museum"],
+      bestLuxury: ["The Restaurant at Hotel Wailea","Mama's Fish House","Merriman's Kapalua","Trilogy Excursions"],
+      bestCouples: ["The Birdcage at Hotel Wailea","Aliʻi Kula Lavender","Merriman's Kapalua","Pacific Whale Foundation (Māʻalaea)"],
+      bestKids: ["Maui Ocean Center","Surfing Goat Dairy","Maui Nui Botanical Gardens","Duke's Beach House Maui"],
+      bestSolo: ["Bailey House Museum","Hui Noʻeau Visual Arts Center","Wailuku Coffee Co. (Wailuku)","Maui Arts & Cultural Center"],
+      bestUnique: ["Aliʻi Kula Lavender","Surfing Goat Dairy","Kahanu Garden","Alexander & Baldwin Sugar Museum"],
+      bestBreakfast: ["The Restaurant at Hotel Wailea","Duke's Beach House Maui","The Plantation House","Baked on Maui"],
+      bestLunch: ["Leoda's Kitchen and Pie Shop","Haliʻimaile General Store","Coconut's Fish Cafe (Kamaole)","Café O'Lei at the Plantation"],
+      bestDinner: ["Mama's Fish House","Lineage","Star Noodle","Hula Grill Kaanapali"],
+      bestCocktails: ["The Birdcage at Hotel Wailea","Merriman's Kapalua","Hula Grill Kaanapali","Maui Brewing Co. (Kihei)"],
+      bestBakeries: ["Baked on Maui","Leoda's Kitchen and Pie Shop"],
+      bestCoffee: ["Wailuku Coffee Co. (Wailuku)","Maui Coffee Roasters"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Haleakalā National Park": "Haleakalā National Park 30000 Haleakalā Hwy Kula Maui",
+      "Maui Ocean Center": "Maui Ocean Center 192 Māʻalaea Road Wailuku Maui",
+      "Bailey House Museum": "Bailey House Museum 2375A Main Street Wailuku Maui",
+      "Maui Tropical Plantation": "Maui Tropical Plantation 1670 Honoapiilani Hwy Waikapu Maui",
+      "Pacific Whale Foundation (Māʻalaea)": "Pacific Whale Foundation 300 Maalaea Rd Wailuku Maui",
+      "Old Lāhainā Lūʻau": "Old Lahaina Luau 1251 Front Street Lahaina Maui",
+      "Mama's Fish House": "Mama's Fish House 799 Poho Place Paia Maui",
+      "Merriman's Kapalua": "Merriman's Kapalua One Bay Club Place Lahaina Maui",
+      "Lineage": "Lineage 3750 Wailea Alanui Drive Wailea Maui",
+      "Haliʻimaile General Store": "Haliimaile General Store 900 Haliimaile Road Makawao Maui",
+      "Maui Nui Botanical Gardens": "Maui Nui Botanical Gardens 150 Kanaloa Avenue Kahului Maui",
+      "Coconut's Fish Cafe (Kamaole)": "Coconut's Fish Cafe 2463 S Kihei Road Kihei Maui",
+      "Leoda's Kitchen and Pie Shop": "Leoda's Kitchen and Pie Shop 820 Olowalu Village Rd Lahaina Maui",
+      "Alexander & Baldwin Sugar Museum": "Alexander & Baldwin Sugar Museum 3957 Hansen Rd Puunene Maui",
+      "The Restaurant at Hotel Wailea": "The Restaurant at Hotel Wailea 555 Kaukahi Street Wailea Maui",
+      "Trilogy Excursions": "Trilogy Excursions 207 Kupuohi St Lahaina Maui",
+      "The Birdcage at Hotel Wailea": "The Birdcage Hotel Wailea 555 Kaukahi Street Wailea Maui",
+      "Aliʻi Kula Lavender": "Alii Kula Lavender 1100 Waipoli Road Kula Maui",
+      "Surfing Goat Dairy": "Surfing Goat Dairy 3651 Omaopio Rd Kula Maui",
+      "Duke's Beach House Maui": "Duke's Beach House 130 Kai Malina Parkway Lahaina Maui",
+      "Hui Noʻeau Visual Arts Center": "Hui Noeau Visual Arts Center 2841 Baldwin Avenue Makawao Maui",
+      "Wailuku Coffee Co. (Wailuku)": "Wailuku Coffee Co 26 N Market St Wailuku Maui",
+      "Maui Arts & Cultural Center": "Maui Arts & Cultural Center One Cameron Way Kahului Maui",
+      "Kahanu Garden": "Kahanu Garden 650 Ulaino Rd Hana Maui",
+      "The Plantation House": "The Plantation House 2000 Plantation Club Dr Lahaina Maui",
+      "Baked on Maui": "Baked on Maui 375 W Kuiaha Road Haiku Maui",
+      "Café O'Lei at the Plantation": "Cafe O'Lei at the Plantation 1670 Honoapiilani Hwy Waikapu Maui",
+      "Star Noodle": "Star Noodle 1287 Front Street Lahaina Maui",
+      "Hula Grill Kaanapali": "Hula Grill Kaanapali 2435 Kaanapali Parkway Lahaina Maui",
+      "Maui Brewing Co. (Kihei)": "Maui Brewing Co 605 Lipoa Parkway Kihei Maui",
+      "Maui Coffee Roasters": "Maui Coffee Roasters 444 Hana Hwy Kahului Maui"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Maui" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Haleakalā, the aquarium, museums, Upcountry farms and gardens, with breakfast spots, dinners, cocktail bars, bakeries and coffee checked against their own websites.";
+    cityGuide.highlights = ["Haleakalā National Park","Maui Ocean Center","Aliʻi Kula Lavender","Bailey House Museum"];
+    cityGuide.tip = "Plan your Upcountry farm day for a Friday or Saturday, because Aliʻi Kula Lavender is closed Tuesday to Thursday and Surfing Goat Dairy is closed Sunday and Monday.";
+    data.destinationFacts[cityKey] = "Plan your Upcountry farm day for a Friday or Saturday, because Aliʻi Kula Lavender is closed Tuesday to Thursday and Surfing Goat Dairy is closed Sunday and Monday.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Haleakalā, the aquarium, museums, Upcountry farms and gardens, with breakfast spots, dinners, cocktail bars, bakeries and coffee checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Check before driving Upcountry",
+        "copy": "Aliʻi Kula Lavender is closed Tuesday to Thursday, while Surfing Goat Dairy and Maui Nui Botanical Gardens are closed Sunday and Monday. The Bailey House Museum in Wailuku opens only Tuesday to Friday, 10am to 2pm."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Haleakalā sunrise needs a reservation",
+        "copy": "Haleakalā National Park requires a sunrise reservation for entry between 3am and 7am. The park's sunrise page (last updated June 2024) says these are booked only on recreation.gov, up to 60 days ahead, and are not refunded for weather."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Some tables can't be booked",
+        "copy": "The Point at Merriman's Kapalua takes no reservations, and breakfast at The Restaurant at Hotel Wailea needs none. Haliʻimaile General Store recommends booking, especially for five or more, but does not take reservations by email."
+      },
+      {
+        "label": "Rules",
+        "value": "Age limits and dress",
+        "copy": "Hotel Wailea's rooms and pool are for guests 18 and older, and its restaurants ask for resort casual dress with no swim attire. Maui Ocean Center recommends its 3D Sphere Experience for ages 4 and up."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book Haleakalā sunrise and your big dinners early, then put Upcountry farm visits on a Friday or Saturday, when their opening days overlap.",
+      intro: [
+        "Maui's sights are spread across the whole island, so this guide starts from Kahului and Wailuku and works outward. Haleakalā National Park's Summit District, at 30,000 Haleakalā Hwy in Kula, is open 24 hours a day, but you need a sunrise reservation to enter between 3am and 7am. The park's sunrise page, last updated in June 2024, says these are booked only on recreation.gov, up to 60 days ahead, with some released two days before at 7am HST, and are not refunded for bad weather.",
+        "Maui Ocean Center at 192 Māʻalaea Road is open 9am to 5pm, and admission includes the 3D Sphere Experience, which it recommends for ages 4 and up. Pacific Whale Foundation's office is nearby at 300 Maʻalaea Rd, and it lists whale-watch sunset cruises for November to March. In Wailuku, the Bailey House Museum of the Maui Historical Society opens Tuesday to Friday, 10am to 2pm, and shows Hawaiian artifacts from before western contact. Maui Arts & Cultural Center in Kahului lists the Maui Pops Orchestra on January 10, 2027 and Big Bad Voodoo Daddy on January 22, 2027.",
+        "Upcountry, the farms keep different weeks. Aliʻi Kula Lavender on Waipoli Road opens Friday to Monday, 10am to 4pm, with last entry at 3:45pm, and closes Tuesday to Thursday. Surfing Goat Dairy on Omaopio Road opens Tuesday to Saturday, 9:30am to 5pm, and takes tour bookings online; its Golden Girl Experience is for adults 18 and over. In Makawao, Hui Noʻeau Visual Arts Center lists its 2027 Annual Juried Exhibition from January 15 to February 19, 2027. Nearby, Haliʻimaile General Store serves lunch and dinner daily from 11am to 8pm.",
+        "Mama's Fish House at 799 Poho Place in Pāʻia opens daily from 11am to 8:45pm and takes bookings up to 18 months ahead, but it won't honor reservations sold by third parties. In Wailea, The Restaurant at Hotel Wailea serves breakfast daily from 7:30am without reservations, and The Birdcage opens at 5pm for cocktails; the hotel itself is for guests 18 and older. On the west side, Merriman's Kapalua opens The Point at 3pm with no reservations taken, and Leoda's Kitchen and Pie Shop in Olowalu sells its pies daily from 10am to 6pm."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Reserve a Haleakalā sunrise slot on recreation.gov, up to 60 days ahead per the park's 2024 sunrise page, and give Maui Ocean Center an afternoon between 9am and 5pm."
+        ],
+        [
+          "A slower morning",
+          "Start with coffee at Wailuku Coffee Co. on North Market Street, then walk to the Bailey House Museum, open Tuesday to Friday from 10am to 2pm."
+        ],
+        [
+          "Before booking",
+          "Mama's Fish House takes reservations up to 18 months ahead and won't honor resold third-party bookings, while The Point at Merriman's Kapalua takes no reservations at all."
+        ]
+      ],
+      trust: "All 31 distinct recommendations in this guide were checked against their operators' own websites on December 21, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
