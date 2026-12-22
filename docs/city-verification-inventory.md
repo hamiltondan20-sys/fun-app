@@ -6,10 +6,10 @@ This reports evidence already recorded by a person. It does not visit source URL
 Publication eligibility comes from the generator's read-only audit with its unchanged operating gates.
 
 - Canonical destination records: 509. Raw detail records: 510.
-- Source-verified (complete dated evidence format): 254.
+- Source-verified (complete dated evidence format): 255.
 - Classifier-passed (published, not fully documented in that format): 60.
-- Held back: 195.
-- Published destinations: 314; country hubs: 22; sitemap URLs: 345.
+- Held back: 194.
+- Published destinations: 315; country hubs: 22; sitemap URLs: 346.
 
 Austin's prior source review is retained in the Review column. Its classifier-passed label here means the newer evidence format is incomplete, not that its earlier research was disproved.
 The Evidence column counts distinct current recommendations with an HTTPS source, date, source type, and operating/context evidence. Zero means no qualifying records, not zero real places in the city.
@@ -391,7 +391,7 @@ Guilin and Li River, China is merged into Guilin, China by the existing generato
 | Phuket, Thailand | phuket | source-verified | source-checked | 25 | 52 | 14 | 14 | None |
 | Pittsburgh, United States | pittsburgh | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Playa del Carmen, Mexico | playa-del-carmen | source-verified | source-checked | 25 | 43 | 15 | 14 | None |
-| Portland, United States | portland | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
+| Portland, United States | portland | source-verified | source-checked | 27 | 55 | 15 | 15 | None |
 | Porto, Portugal | porto | source-verified | source-checked | 25 | 42 | 15 | 15 | None |
 | Portsmouth, Dominica | portsmouth | held-back | not-reviewed | 0 | 0 | 15 | 0 | has 0 named places across 0 categories; needs at least 5 named places across 3 categories |
 | Positano, Italy | positano | source-verified | source-checked | 25 | 50 | 15 | 15 | None |

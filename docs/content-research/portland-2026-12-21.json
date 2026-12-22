@@ -1,0 +1,874 @@
+{
+  "city": "Portland, United States",
+  "checkedOn": "2026-12-21",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Portland Japanese Garden",
+      "kind": "park",
+      "url": "https://japanesegarden.org/hours-admission/",
+      "sourceType": "operator's own site",
+      "address": "611 SW Kingston Avenue, Portland, OR 97205",
+      "operatingEvidence": "The hours page publishes a dated schedule for the week of 21 December (\"12/21 Monday: 10:00 am - 3:30 pm\"). The visit page lists \"Weaving Time: NUNO – Textiles of Tradition and Transformation\" from October 3, 2026 to February 14, 2027. Booking rules: \"Book tickets up to 10 days in advance\"; \"Tickets are non-refundable.\"",
+      "hours": "Week of 21 December 2026: \"12/21 Monday: 10:00 am - 3:30 pm\", \"12/22 Tuesday: Closed\", \"12/23 Wednesday: 10:00 am - 3:30 pm\", \"12/24 Thursday: 10:00 am - 12:00 pm\", \"12/25 Friday: Closed\", \"12/26 Saturday: 10:00 am - 3:30 pm\", \"12/27 Sunday: 10:00 am - 3:30 pm\"; no full weekly pattern published",
+      "confidence": "high"
+    },
+    {
+      "name": "Lan Su Chinese Garden",
+      "kind": "park",
+      "url": "https://lansugarden.org/visit/",
+      "sourceType": "operator's own site",
+      "address": "239 NW Everett Street, Portland, OR 97209",
+      "operatingEvidence": "Current calendar shows \"Events for December 21, 2026\" and the \"Anything But Christmas Trees Showcase\" running December 4 to December 30. Admission listed at \"Adults $18\".",
+      "hours": "\"Open daily 10:00 AM – 4:30 PM\", \"Last entry at 4:00 PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Portland Art Museum",
+      "kind": "museum",
+      "url": "https://portlandartmuseum.org/",
+      "sourceType": "operator's own site",
+      "address": "1219 SW Park Ave. Portland, OR 97205",
+      "operatingEvidence": "Current exhibitions include \"Nine Women Artists\" (Jun 20, 2026 – Feb 21, 2027) and \"A Brief History of Photography: The Portrait\" (Jul 18, 2026 – Mar 14, 2027). \"The Museum will be closed December 25 and January 1.\"",
+      "hours": "Sunday and Tuesday–Saturday \"10am - 5pm\"; closed Mondays; \"Free admission from 10am – 7pm on the first Thursday of each month\"",
+      "confidence": "high"
+    },
+    {
+      "name": "OMSI",
+      "kind": "museum",
+      "url": "https://omsi.edu/",
+      "sourceType": "operator's own site",
+      "address": "1945 SE Water Ave, Portland, OR 97214",
+      "operatingEvidence": "Page states \"Today's Date: December 21 2026\" and \"The museum is open Monday, December 21\"; \"Universal Theme Parks: The Exhibition\" is \"Now Open!\"; \"The museum will be closed on Friday, Dec 25.\"",
+      "hours": "not published as a weekly schedule; planetarium, USS Blueback and Empirical Theater listed \"Tue - Sun\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Oregon Zoo",
+      "kind": "park",
+      "url": "https://www.oregonzoo.org/visit",
+      "sourceType": "official public operator (Oregon Metro)",
+      "address": "4001 SW Canyon Road, Portland, OR 97221",
+      "operatingEvidence": "Visit page shows \"Today's hours: 9:30 a.m. to 3:30 p.m.\" with seasonal schedules; \"Tickets are available up to 30 days in advance\" and \"All guests, including children under 2 years old, must be included in the reservation.\"",
+      "hours": "\"Dec. 18 to Jan. 3: Open daily: 9:30 a.m. to 3:30 p.m. (last entry 2:30 p.m.)\", \"Closed Dec. 25\"; \"Jan. 4 to Feb. 26: Open Friday to Monday: 9:30 a.m. to 4 p.m. (last entry 3 p.m.)\" (year not printed beside these ranges)",
+      "confidence": "high"
+    },
+    {
+      "name": "Pittock Mansion",
+      "kind": "museum",
+      "url": "https://pittockmansion.org/visit/",
+      "sourceType": "operator's own site (Pittock Mansion Society)",
+      "address": "3229 NW Pittock Drive Portland, OR 97210",
+      "operatingEvidence": "\"Through Sunday, January 10, 2027, Pittock Mansion staff will be managing the paid parking lot\"; adult admission \"$18.00\" including \"our current special exhibit\".",
+      "hours": "\"FALL & WINTER HOURS\" \"9:00am – 4:00pm\", \"Opens at noon on Tuesdays\"; \"Closed Thanksgiving, Christmas, New Year's Day, Martin Luther King Jr. Day, Juneteenth, and January maintenance days\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Oregon Historical Society Museum",
+      "kind": "museum",
+      "url": "https://www.ohs.org/visit/",
+      "sourceType": "operator's own site",
+      "address": "1200 SW Park Ave, Portland, OR 97205",
+      "operatingEvidence": "\"Thanks to the Multnomah County voters who passed the Oregon Historical Society levy (Measure 26-261) in May 2026, admission is free for all Multnomah County residents with proof of residency.\" Both museum and library \"Closed December 24 – 25\".",
+      "hours": "\"Monday – Saturday: 10am – 5pm\", \"Sunday: 12pm – 5pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Portland Farmers Market (PSU)",
+      "kind": "market",
+      "url": "https://www.portlandfarmersmarket.org/",
+      "sourceType": "operator's own site",
+      "address": "\"SW Park & Montgomery\", Portland State University, Portland, OR 97201",
+      "operatingEvidence": "\"Saturdays, 9 am – 2 pm, now through March 27, 2027\"; \"Closed December 26, 2026\"; market days listed for January 2, 9 and 16, 2027.",
+      "hours": "\"Saturdays, 9 am – 2 pm, now through March 27, 2027\"; \"Saturdays, 8:30 am – 2 pm, starting April 2027\"",
+      "confidence": "high"
+    },
+    {
+      "name": "International Rose Test Garden",
+      "kind": "park",
+      "url": "https://www.portland.gov/parks/washington-park-international-rose-test-garden",
+      "sourceType": "official public operator (Portland Parks & Recreation)",
+      "address": "400 SW Kingston Avenue Portland, OR 97210",
+      "operatingEvidence": "City parks page lists daily hours and notes \"Pay to Park\" in effect in Washington Park; no dated 2026 notice on the page.",
+      "hours": "\"5am to 10pm\"; \"Closed from 5am to 10am every other Wednesday May through August\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hoyt Arboretum",
+      "kind": "park",
+      "url": "https://www.hoytarboretum.org/visit/plan-your-visit/",
+      "sourceType": "operator's own site",
+      "address": "4000 SW Fairview Blvd, Portland, OR 97221",
+      "operatingEvidence": "Visit pages say it is \"open year-round, free of charge, to everyone\"; footer \"© 2026 Hoyt Arboretum\" alongside an older \"© 2024\" line, so currency is only partly evidenced.",
+      "hours": "As published on the plan-your-visit page (mixed 2024/2026 copyright): \"grounds are open from 5am to 10pm daily\"; \"Visitor Center is open daily from 10am to 4pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "World Forestry Center Discovery Museum",
+      "kind": "museum",
+      "url": "https://www.worldforestry.org/",
+      "sourceType": "operator's own site",
+      "address": "4033 SW Canyon Rd., Portland, OR 97221",
+      "operatingEvidence": "Membership promotion \"before prices go up in 2027!\" and a 2026 free-day series; holiday notice \"The Discovery Museum will be closed December 22-25, Decemebr 31, and January 1\" (no year stated).",
+      "hours": "\"Open Tuesday - Sunday\" \"10 am - 4 pm\"; Monday \"CLOSED\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Portland Chinatown Museum",
+      "kind": "museum",
+      "url": "https://www.portlandchinatownmuseum.org/",
+      "sourceType": "operator's own site",
+      "address": "127 NW Third Avenue, Portland, OR 97209",
+      "operatingEvidence": "Current exhibition \"Dale Hom: Chinese Pioneers of the Western Frontier Fall 2026\"; adult admission $8, children 12 and under free.",
+      "hours": "Thursday–Sunday \"11:00 AM – 3:00 PM\"; \"PCM will be closed 12/24, 12/25, 12/31, 01/01\" (no year stated)",
+      "confidence": "high"
+    },
+    {
+      "name": "Screen Door (Pearl District)",
+      "kind": "meal",
+      "url": "https://www.screendoorrestaurant.com/",
+      "sourceType": "operator's own site",
+      "address": "1131 NW Couch St Portland, OR 97209",
+      "operatingEvidence": "Current hours and waitlist policy published: \"We're primarily a walk-in restaurant, but we do accept a limited number of reservations\"; \"Come visit us on our less busy days, Tuesday, Wednesday, or Thursday.\" Footer \"© Copyright 2026\".",
+      "hours": "Every day \"Brunch: 8:30am - 2pm | Dinner: 4:30pm - 9:00pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Le Pigeon",
+      "kind": "meal",
+      "url": "https://www.lepigeon.com/",
+      "sourceType": "operator's own site",
+      "address": "738 E BURNSIDE ST PORTLAND, OR 97214",
+      "operatingEvidence": "\"LE PIGEON IS OPEN NIGHTLY\"; \"We offer two tasting menus; an omnivore and vegetarian\", \"No a la carte menu offered\"; \"Reservations are recommended for dining room tables and the chef's counter.\"",
+      "hours": "\"OPEN FOR DINNER NIGHTLY\" (times not published)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ox",
+      "kind": "meal",
+      "url": "https://www.oxpdx.com/",
+      "sourceType": "operator's own site",
+      "address": "2225 NE Martin Luther King Jr. Blvd. Portland, OR 97212",
+      "operatingEvidence": "Site publishes current hours and a reservations link; no dated notice.",
+      "hours": "\"Open Monday - Sunday: 4:30pm-10:00pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Kachka",
+      "kind": "meal",
+      "url": "https://www.kachkapdx.com/",
+      "sourceType": "operator's own site",
+      "address": "960 SE 11th Ave., Portland, OR 97214",
+      "operatingEvidence": "\"OUR LOCATIONS WILL BE CLOSED ON DEC. 24 & 25, 2026, AND FROM JANUARY 4-7, 2027 FOR A WINTER BREAK.\" Reservations via SevenRooms.",
+      "hours": "\"Sunday–Thursday: 11 AM–2 PM and 4 PM–9 PM\"; \"Friday & Saturday: 11 AM–2 PM and 4 PM–10 PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Pine State Biscuits (SE Division)",
+      "kind": "meal",
+      "url": "https://www.pinestatebiscuits.com/",
+      "sourceType": "operator's own site",
+      "address": "1100 SE Division #100, Portland, OR 97202",
+      "operatingEvidence": "Current hours for each branch and \"Holiday pre-orders are live on our website!\"; footer \"Copyright © 2026\".",
+      "hours": "\"Mon-Sun: 8a-2p\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Ken's Artisan Bakery",
+      "kind": "bakery",
+      "url": "https://www.kensartisanbakery.com/",
+      "sourceType": "operator's own site",
+      "address": "338 NW 21st Avenue, Portland, OR",
+      "operatingEvidence": "Site links a \"Holiday Pre order Menu\" (Christmas-2026) and an Annex pizza menu dated 11-21-2026.",
+      "hours": "\"Open everyday from 8 am to 4 pm\"; lunch menu from 10 am",
+      "confidence": "high"
+    },
+    {
+      "name": "Saint Honoré Bakery (SW Broadway)",
+      "kind": "bakery",
+      "url": "https://www.sainthonorebakery.com/",
+      "sourceType": "operator's own site",
+      "address": "501 SW Broadway St, Portland, OR 97205",
+      "operatingEvidence": "Current branch list with hours and 2026 holiday \"Buche de Noel\" promotion; footer \"Copyright © 2026\".",
+      "hours": "\"Open 7:00am - 4:00pm Daily\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Voodoo Doughnut (Old Town)",
+      "kind": "bakery",
+      "url": "https://www.voodoodoughnut.com/locations/",
+      "sourceType": "operator's own site",
+      "address": "22 SW 3rd Avenue Portland, OR 97204",
+      "operatingEvidence": "Locations page lists current hours for the Old Town shop; footer \"© 2026 Voodoo Doughnut, LLC\".",
+      "hours": "\"mon-sun: 6 am - 3 am\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Blue Star Donuts (SW Jefferson)",
+      "kind": "bakery",
+      "url": "https://www.bluestardonuts.com/pages/locations",
+      "sourceType": "operator's own site",
+      "address": "1701 SW Jefferson St., Portland, OR 97201",
+      "operatingEvidence": "Listed as \"Blue Star Flagship\" with online ordering links; footer \"© 2026 Blue Star Donuts\". No hours in page text.",
+      "hours": "not published (behind a \"Directions & Hours\" link)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Stumptown Coffee (SW Washington)",
+      "kind": "cafe",
+      "url": "https://www.stumptowncoffee.com/pages/locations",
+      "sourceType": "operator's own site",
+      "address": "1140 SW Washington St, Ste 103, Portland, OR 97205",
+      "operatingEvidence": "Locations page lists the cafe with current hours, alongside a future branch \"OPENING APRIL 27th, 2027\".",
+      "hours": "Weekdays \"6:30AM-5PM\", weekends \"7AM-5PM\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Coava Coffee (SE Grand)",
+      "kind": "cafe",
+      "url": "https://coavacoffee.com/locations",
+      "sourceType": "operator's own site",
+      "address": "1300 SE Grand Ave, Portland, OR 97214",
+      "operatingEvidence": "Locations page lists the \"Coava Flagship\" with current hours; homepage runs a current holiday gifting promotion and \"© 2026\" footer.",
+      "hours": "Weekdays \"6:00am - 6:00pm\"; Weekends \"7:00am - 6:00pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Heart Coffee (E Burnside)",
+      "kind": "cafe",
+      "url": "https://www.heartroasters.com/",
+      "sourceType": "operator's own site",
+      "address": "2211 E Burnside St (map link points to Portland, OR)",
+      "operatingEvidence": "Homepage lists the Burnside and Woodstock cafes with current opening hours and a holiday shipping-deadline banner.",
+      "hours": "\"Cafés OPEN 7AM - 3PM M-F & 8AM-3PM SAT-SUN\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Multnomah Whiskey Library",
+      "kind": "bar",
+      "url": "https://mwlpdx.com/",
+      "sourceType": "operator's own site",
+      "address": "1124 SW ALDER ST., PORTLAND, OREGON 97205",
+      "operatingEvidence": "Event listings include a Macallan Tasting on December 29 and a Negroni Cocktail Class on January 11, 2027; \"A Hall Pass is a one-time reservation\"; \"All Spaces 21+\".",
+      "hours": "Library: Tuesday–Thursday 4:00pm–10:00pm; Friday–Saturday 4:00pm–11:00pm; Sunday 4:00pm–9:00pm (Monday not listed)",
+      "confidence": "high"
+    },
+    {
+      "name": "Teardrop Lounge",
+      "kind": "bar",
+      "url": "https://www.teardroplounge.com/",
+      "sourceType": "operator's own site",
+      "address": "1015 NW Everett Street, Portland, Oregon",
+      "operatingEvidence": "Current menus (\"December-26\" file) and policy: \"Reservations only available on Fridays and Saturdays, and will be seated in Crybaby\"; \"Our license does not permit minors at any time.\"",
+      "hours": "\"Every Night\" \"4pm-Close\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Departure (SW Morrison)",
+      "kind": "bar",
+      "url": "https://www.departureportland.com/",
+      "sourceType": "operator's own site",
+      "address": "525 SW Morrison Street, 15th Fl, Portland, OR 97204",
+      "operatingEvidence": "Live reservation form with time slots from 7:00 AM to 11:00 PM; no dated notice.",
+      "hours": "not published on the page read",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Powell's City of Books",
+      "reason": "Official site returned HTTP 403 to automated reading; not bypassed.",
+      "url": "https://www.powells.com/locations/powells-city-of-books"
+    },
+    {
+      "name": "Canard",
+      "reason": "Official site gives hours for Burnside but publishes no street address for any location.",
+      "url": "https://canardrestaurant.com/"
+    },
+    {
+      "name": "Jake's Famous Crawfish",
+      "reason": "Certificate error (certificate has expired); not bypassed.",
+      "url": "https://www.jakesfamouscrawfish.com/"
+    },
+    {
+      "name": "Pépé le Moko",
+      "reason": "Fetch timed out (connect ETIMEDOUT); not readable.",
+      "url": "https://www.pepelemokopdx.com/"
+    },
+    {
+      "name": "Clyde Common",
+      "reason": "Certificate error (hostname does not match certificate); not bypassed.",
+      "url": "https://www.clydecommon.com/"
+    },
+    {
+      "name": "Tasty n Alder",
+      "reason": "Official site returned HTTP 403 to automated reading; not bypassed.",
+      "url": "https://www.tastynalder.com/"
+    },
+    {
+      "name": "Deschutes Brewery Portland Public House",
+      "reason": "Location page returned HTTP 404; no official page read.",
+      "url": "https://www.deschutesbrewery.com/locations/portland-public-house/"
+    },
+    {
+      "name": "Portland Saturday Market",
+      "reason": "Seasonal: official site says \"the last day of our 52nd season is Saturday, December 19th 2026\"; closed on the check date.",
+      "url": "https://www.portlandsaturdaymarket.com/"
+    },
+    {
+      "name": "Lauretta Jean's",
+      "reason": "Holiday notices carry no year and image timestamps point to 2020; current operation in 2026 not evidenced.",
+      "url": "https://www.laurettajeans.com/"
+    },
+    {
+      "name": "Nong's Khao Man Gai",
+      "reason": "Official site is a \"Launching Soon\" placeholder with no address or hours.",
+      "url": "https://www.khaomankai.com/"
+    },
+    {
+      "name": "Portland Aerial Tram",
+      "reason": "Site gives only a contact address, not the terminal location, and no dated content.",
+      "url": "https://www.gobytram.com/"
+    },
+    {
+      "name": "Stumptown Music Hall",
+      "reason": "Not yet open: \"OPENING APRIL 27th, 2027\".",
+      "url": "https://www.stumptowncoffee.com/pages/locations"
+    },
+    {
+      "name": "Portland harbor or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterside meal in Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset view by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-first neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local lunch",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from United States",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Portland harbor or waterfront walk and A waterside meal in Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Portland harbor or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A waterside meal in Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in United States",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Portland harbor or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Portland harbor or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Portland harbor or waterfront walk and A waterside meal in Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from United States near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Portland harbor or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Portland",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Portland Japanese Garden",
+        "Lan Su Chinese Garden",
+        "Portland Art Museum",
+        "Pittock Mansion"
+      ],
+      "bestFirstTimers": [
+        "Portland Japanese Garden",
+        "International Rose Test Garden",
+        "Portland Art Museum",
+        "Voodoo Doughnut (Old Town)"
+      ],
+      "bestRestaurants": [
+        "Le Pigeon",
+        "Ox",
+        "Kachka",
+        "Screen Door (Pearl District)"
+      ],
+      "bestBudget": [
+        "International Rose Test Garden",
+        "Hoyt Arboretum",
+        "Portland Farmers Market (PSU)",
+        "Oregon Historical Society Museum"
+      ],
+      "bestLuxury": [
+        "Le Pigeon",
+        "Multnomah Whiskey Library",
+        "Departure (SW Morrison)"
+      ],
+      "bestCouples": [
+        "Pittock Mansion",
+        "Lan Su Chinese Garden",
+        "Teardrop Lounge",
+        "Le Pigeon"
+      ],
+      "bestKids": [
+        "OMSI",
+        "Oregon Zoo",
+        "World Forestry Center Discovery Museum",
+        "Voodoo Doughnut (Old Town)"
+      ],
+      "bestSolo": [
+        "Portland Chinatown Museum",
+        "Oregon Historical Society Museum",
+        "Hoyt Arboretum",
+        "Coava Coffee (SE Grand)"
+      ],
+      "bestUnique": [
+        "Portland Chinatown Museum",
+        "Multnomah Whiskey Library",
+        "World Forestry Center Discovery Museum",
+        "Kachka"
+      ],
+      "bestBreakfast": [
+        "Screen Door (Pearl District)",
+        "Pine State Biscuits (SE Division)",
+        "Saint Honoré Bakery (SW Broadway)"
+      ],
+      "bestLunch": [
+        "Kachka",
+        "Ken's Artisan Bakery",
+        "Pine State Biscuits (SE Division)"
+      ],
+      "bestDinner": [
+        "Le Pigeon",
+        "Ox",
+        "Kachka",
+        "Screen Door (Pearl District)"
+      ],
+      "bestCocktails": [
+        "Teardrop Lounge",
+        "Multnomah Whiskey Library",
+        "Departure (SW Morrison)"
+      ],
+      "bestBakeries": [
+        "Ken's Artisan Bakery",
+        "Saint Honoré Bakery (SW Broadway)",
+        "Blue Star Donuts (SW Jefferson)",
+        "Voodoo Doughnut (Old Town)"
+      ],
+      "bestCoffee": [
+        "Stumptown Coffee (SW Washington)",
+        "Coava Coffee (SE Grand)",
+        "Heart Coffee (E Burnside)"
+      ]
+    },
+    "queries": {
+      "Portland Japanese Garden": "Portland Japanese Garden 611 SW Kingston Avenue Portland Oregon",
+      "Lan Su Chinese Garden": "Lan Su Chinese Garden 239 NW Everett Street Portland Oregon",
+      "Portland Art Museum": "Portland Art Museum 1219 SW Park Avenue Portland Oregon",
+      "OMSI": "OMSI 1945 SE Water Avenue Portland Oregon",
+      "Oregon Zoo": "Oregon Zoo 4001 SW Canyon Road Portland Oregon",
+      "Pittock Mansion": "Pittock Mansion 3229 NW Pittock Drive Portland Oregon",
+      "Oregon Historical Society Museum": "Oregon Historical Society 1200 SW Park Avenue Portland Oregon",
+      "Portland Farmers Market (PSU)": "Portland Farmers Market SW Park and Montgomery Portland State University Portland Oregon",
+      "International Rose Test Garden": "International Rose Test Garden 400 SW Kingston Avenue Portland Oregon",
+      "Hoyt Arboretum": "Hoyt Arboretum 4000 SW Fairview Blvd Portland Oregon",
+      "World Forestry Center Discovery Museum": "World Forestry Center 4033 SW Canyon Road Portland Oregon",
+      "Portland Chinatown Museum": "Portland Chinatown Museum 127 NW Third Avenue Portland Oregon",
+      "Screen Door (Pearl District)": "Screen Door 1131 NW Couch Street Portland Oregon",
+      "Le Pigeon": "Le Pigeon 738 E Burnside Street Portland Oregon",
+      "Ox": "Ox 2225 NE Martin Luther King Jr Blvd Portland Oregon",
+      "Kachka": "Kachka 960 SE 11th Avenue Portland Oregon",
+      "Pine State Biscuits (SE Division)": "Pine State Biscuits 1100 SE Division Street Portland Oregon",
+      "Ken's Artisan Bakery": "Ken's Artisan Bakery 338 NW 21st Avenue Portland Oregon",
+      "Saint Honoré Bakery (SW Broadway)": "Saint Honore Bakery 501 SW Broadway Portland Oregon",
+      "Voodoo Doughnut (Old Town)": "Voodoo Doughnut 22 SW 3rd Avenue Portland Oregon",
+      "Blue Star Donuts (SW Jefferson)": "Blue Star Donuts 1701 SW Jefferson Street Portland Oregon",
+      "Stumptown Coffee (SW Washington)": "Stumptown Coffee 1140 SW Washington Street Portland Oregon",
+      "Coava Coffee (SE Grand)": "Coava Coffee 1300 SE Grand Avenue Portland Oregon",
+      "Heart Coffee (E Burnside)": "Heart Coffee 2211 E Burnside Street Portland Oregon",
+      "Multnomah Whiskey Library": "Multnomah Whiskey Library 1124 SW Alder Street Portland Oregon",
+      "Teardrop Lounge": "Teardrop Lounge 1015 NW Everett Street Portland Oregon",
+      "Departure (SW Morrison)": "Departure 525 SW Morrison Street Portland Oregon"
+    },
+    "summary": "Gardens, museums and the zoo in Portland, Oregon, with brunch spots, bakeries, coffee roasters, dinners and cocktail bars checked against their own websites.",
+    "highlights": [
+      "Portland Japanese Garden",
+      "Lan Su Chinese Garden",
+      "Portland Art Museum",
+      "Pittock Mansion"
+    ],
+    "tip": "Portland Art Museum and the World Forestry Center Discovery Museum are closed on Mondays, and the Oregon Zoo's visit page lists Friday-to-Monday opening only from 4 January to 26 February.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays and short weeks",
+        "copy": "Portland Art Museum and the World Forestry Center Discovery Museum are closed on Mondays, and Portland Chinatown Museum opens Thursday to Sunday only. The Oregon Zoo's visit page lists Friday-to-Monday opening from 4 January to 26 February."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book ahead",
+        "copy": "Portland Japanese Garden sells tickets up to 10 days in advance, and they are non-refundable. Oregon Zoo tickets go on sale up to 30 days ahead, and every guest, including children under 2, must be on the reservation."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Waitlists and set nights",
+        "copy": "Screen Door (Pearl District) says it is primarily a walk-in restaurant with a waitlist and suggests Tuesday to Thursday as its quieter days. Teardrop Lounge takes reservations only on Fridays and Saturdays, seated in its Crybaby room."
+      },
+      {
+        "label": "Age rules",
+        "value": "21+ bars",
+        "copy": "Multnomah Whiskey Library lists all spaces as 21+, and Teardrop Lounge says its license does not permit minors at any time. At Portland Art Museum, children 17 and under get in free."
+      }
+    ],
+    "dek": "Book the Japanese Garden and the zoo before you go, and plan museum days around Monday closures.",
+    "intro": [
+      "This guide covers Portland, Oregon, from the West Hills to downtown and the inner east side. In Washington Park, Portland Japanese Garden sells tickets up to 10 days ahead, and they are non-refundable. Its exhibition \"Weaving Time: NUNO – Textiles of Tradition and Transformation\" runs from 3 October 2026 to 14 February 2027. Nearby, the International Rose Test Garden is open from 5am to 10pm, and the Oregon Zoo sells timed tickets up to 30 days ahead. From 4 January to 26 February, the zoo's page lists opening from Friday to Monday only.",
+      "Downtown, Portland Art Museum opens Sunday and Tuesday to Saturday from 10am to 5pm, is closed on Mondays, and is free from 10am to 7pm on the first Thursday of each month. \"Nine Women Artists\" runs until 21 February 2027, and \"A Brief History of Photography: The Portrait\" until 14 March 2027. Across SW Park Avenue, the Oregon Historical Society Museum is free for Multnomah County residents with proof of residency. Portland Chinatown Museum opens Thursday to Sunday, 11am to 3pm, and Lan Su Chinese Garden opens daily from 10am to 4:30pm.",
+      "For food, Screen Door (Pearl District) serves brunch daily from 8:30am and calls itself primarily a walk-in restaurant, so you add your name to the waitlist if it's full. Le Pigeon serves only two tasting menus, omnivore and vegetarian, and recommends reservations. Kachka on SE 11th Avenue serves lunch and dinner but closes for a winter break from 4 to 7 January 2027. On Saturdays, Portland Farmers Market at Portland State University runs from 9am to 2pm through 27 March 2027.",
+      "For coffee, Coava's SE Grand flagship opens at 6am on weekdays, and Stumptown's SW Washington cafe at 6:30am. Ken's Artisan Bakery on NW 21st Avenue opens daily from 8am to 4pm. In the evening, Multnomah Whiskey Library is 21+ throughout and offers a Hall Pass, a one-time reservation for non-members. Teardrop Lounge opens nightly from 4pm, takes reservations only on Fridays and Saturdays, and does not admit minors. Pittock Mansion's fall and winter hours are 9am to 4pm, opening at noon on Tuesdays."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair Portland Japanese Garden and the International Rose Test Garden in Washington Park, then see Portland Art Museum downtown on any day but Monday."
+      ],
+      [
+        "A slower morning",
+        "Start with brunch at Screen Door (Pearl District) from 8:30am or a pastry at Saint Honoré Bakery (SW Broadway), which opens at 7am daily."
+      ],
+      [
+        "Before booking",
+        "Book Portland Japanese Garden up to 10 days ahead and the Oregon Zoo up to 30 days ahead, noting the zoo opens Friday to Monday only from 4 January to 26 February."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The input key \"Portland, United States\" was taken to mean Portland, Oregon, matching the guide's coffee-and-neighborhoods framing; Portland, Maine was not reviewed. Sites that couldn't be read: Powell's City of Books and Tasty n Alder (HTTP 403), Jake's Famous Crawfish and Clyde Common (certificate errors), Pépé le Moko (timeout) and the Deschutes Portland Public House page (404). Partly published: Le Pigeon gives no hours by day; Blue Star Donuts and Departure publish no hours on the pages read; OMSI gives no weekly schedule; Portland Japanese Garden publishes only the current week's dated schedule; the Oregon Zoo's seasonal ranges and the World Forestry Center and Portland Chinatown Museum holiday closures carry no year; Hoyt Arboretum's hours come from a page with mixed 2024 and 2026 copyright lines; the International Rose Test Garden page has no dated notice; Heart Coffee's page omits the city name in its address text. Portland Saturday Market's season ended on 19 December 2026.",
+  "injectionLikeText": [],
+  "injectionLikeTextIgnored": [
+    "bluestardonuts.com homepage: a first WebFetch read reported 'an instruction aimed at AI assistants', but it described the fetch prompt itself; a second read of the locations page found no AI-directed text. Not a real case.",
+    "2026-12-21: browser check of bluestardonuts.com/pages/locations full HTML (470 KB) found no AI- or assistant-directed text; only minified script matches."
+  ]
+}

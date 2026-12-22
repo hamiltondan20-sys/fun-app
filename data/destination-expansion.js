@@ -26867,4 +26867,112 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 21, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Portland, United States: source review of 2026-12-21 (docs/content-research/portland-2026-12-21.md).
+  {
+    const cityKey = "Portland, United States";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Portland Japanese Garden","Lan Su Chinese Garden","Portland Art Museum","Pittock Mansion"],
+      bestFirstTimers: ["Portland Japanese Garden","International Rose Test Garden","Portland Art Museum","Voodoo Doughnut (Old Town)"],
+      bestRestaurants: ["Le Pigeon","Ox","Kachka","Screen Door (Pearl District)"],
+      bestBudget: ["International Rose Test Garden","Hoyt Arboretum","Portland Farmers Market (PSU)","Oregon Historical Society Museum"],
+      bestLuxury: ["Le Pigeon","Multnomah Whiskey Library","Departure (SW Morrison)"],
+      bestCouples: ["Pittock Mansion","Lan Su Chinese Garden","Teardrop Lounge","Le Pigeon"],
+      bestKids: ["OMSI","Oregon Zoo","World Forestry Center Discovery Museum","Voodoo Doughnut (Old Town)"],
+      bestSolo: ["Portland Chinatown Museum","Oregon Historical Society Museum","Hoyt Arboretum","Coava Coffee (SE Grand)"],
+      bestUnique: ["Portland Chinatown Museum","Multnomah Whiskey Library","World Forestry Center Discovery Museum","Kachka"],
+      bestBreakfast: ["Screen Door (Pearl District)","Pine State Biscuits (SE Division)","Saint Honoré Bakery (SW Broadway)"],
+      bestLunch: ["Kachka","Ken's Artisan Bakery","Pine State Biscuits (SE Division)"],
+      bestDinner: ["Le Pigeon","Ox","Kachka","Screen Door (Pearl District)"],
+      bestCocktails: ["Teardrop Lounge","Multnomah Whiskey Library","Departure (SW Morrison)"],
+      bestBakeries: ["Ken's Artisan Bakery","Saint Honoré Bakery (SW Broadway)","Blue Star Donuts (SW Jefferson)","Voodoo Doughnut (Old Town)"],
+      bestCoffee: ["Stumptown Coffee (SW Washington)","Coava Coffee (SE Grand)","Heart Coffee (E Burnside)"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Portland Japanese Garden": "Portland Japanese Garden 611 SW Kingston Avenue Portland Oregon",
+      "Lan Su Chinese Garden": "Lan Su Chinese Garden 239 NW Everett Street Portland Oregon",
+      "Portland Art Museum": "Portland Art Museum 1219 SW Park Avenue Portland Oregon",
+      "Pittock Mansion": "Pittock Mansion 3229 NW Pittock Drive Portland Oregon",
+      "International Rose Test Garden": "International Rose Test Garden 400 SW Kingston Avenue Portland Oregon",
+      "Voodoo Doughnut (Old Town)": "Voodoo Doughnut 22 SW 3rd Avenue Portland Oregon",
+      "Le Pigeon": "Le Pigeon 738 E Burnside Street Portland Oregon",
+      "Ox": "Ox 2225 NE Martin Luther King Jr Blvd Portland Oregon",
+      "Kachka": "Kachka 960 SE 11th Avenue Portland Oregon",
+      "Screen Door (Pearl District)": "Screen Door 1131 NW Couch Street Portland Oregon",
+      "Hoyt Arboretum": "Hoyt Arboretum 4000 SW Fairview Blvd Portland Oregon",
+      "Portland Farmers Market (PSU)": "Portland Farmers Market SW Park and Montgomery Portland State University Portland Oregon",
+      "Oregon Historical Society Museum": "Oregon Historical Society 1200 SW Park Avenue Portland Oregon",
+      "Multnomah Whiskey Library": "Multnomah Whiskey Library 1124 SW Alder Street Portland Oregon",
+      "Departure (SW Morrison)": "Departure 525 SW Morrison Street Portland Oregon",
+      "Teardrop Lounge": "Teardrop Lounge 1015 NW Everett Street Portland Oregon",
+      "OMSI": "OMSI 1945 SE Water Avenue Portland Oregon",
+      "Oregon Zoo": "Oregon Zoo 4001 SW Canyon Road Portland Oregon",
+      "World Forestry Center Discovery Museum": "World Forestry Center 4033 SW Canyon Road Portland Oregon",
+      "Portland Chinatown Museum": "Portland Chinatown Museum 127 NW Third Avenue Portland Oregon",
+      "Coava Coffee (SE Grand)": "Coava Coffee 1300 SE Grand Avenue Portland Oregon",
+      "Pine State Biscuits (SE Division)": "Pine State Biscuits 1100 SE Division Street Portland Oregon",
+      "Saint Honoré Bakery (SW Broadway)": "Saint Honore Bakery 501 SW Broadway Portland Oregon",
+      "Ken's Artisan Bakery": "Ken's Artisan Bakery 338 NW 21st Avenue Portland Oregon",
+      "Blue Star Donuts (SW Jefferson)": "Blue Star Donuts 1701 SW Jefferson Street Portland Oregon",
+      "Stumptown Coffee (SW Washington)": "Stumptown Coffee 1140 SW Washington Street Portland Oregon",
+      "Heart Coffee (E Burnside)": "Heart Coffee 2211 E Burnside Street Portland Oregon"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Portland" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Gardens, museums and the zoo in Portland, Oregon, with brunch spots, bakeries, coffee roasters, dinners and cocktail bars checked against their own websites.";
+    cityGuide.highlights = ["Portland Japanese Garden","Lan Su Chinese Garden","Portland Art Museum","Pittock Mansion"];
+    cityGuide.tip = "Portland Art Museum and the World Forestry Center Discovery Museum are closed on Mondays, and the Oregon Zoo's visit page lists Friday-to-Monday opening only from 4 January to 26 February.";
+    data.destinationFacts[cityKey] = "Portland Art Museum and the World Forestry Center Discovery Museum are closed on Mondays, and the Oregon Zoo's visit page lists Friday-to-Monday opening only from 4 January to 26 February.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Gardens, museums and the zoo in Portland, Oregon, with brunch spots, bakeries, coffee roasters, dinners and cocktail bars checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays and short weeks",
+        "copy": "Portland Art Museum and the World Forestry Center Discovery Museum are closed on Mondays, and Portland Chinatown Museum opens Thursday to Sunday only. The Oregon Zoo's visit page lists Friday-to-Monday opening from 4 January to 26 February."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Book ahead",
+        "copy": "Portland Japanese Garden sells tickets up to 10 days in advance, and they are non-refundable. Oregon Zoo tickets go on sale up to 30 days ahead, and every guest, including children under 2, must be on the reservation."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Waitlists and set nights",
+        "copy": "Screen Door (Pearl District) says it is primarily a walk-in restaurant with a waitlist and suggests Tuesday to Thursday as its quieter days. Teardrop Lounge takes reservations only on Fridays and Saturdays, seated in its Crybaby room."
+      },
+      {
+        "label": "Age rules",
+        "value": "21+ bars",
+        "copy": "Multnomah Whiskey Library lists all spaces as 21+, and Teardrop Lounge says its license does not permit minors at any time. At Portland Art Museum, children 17 and under get in free."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Book the Japanese Garden and the zoo before you go, and plan museum days around Monday closures.",
+      intro: [
+        "This guide covers Portland, Oregon, from the West Hills to downtown and the inner east side. In Washington Park, Portland Japanese Garden sells tickets up to 10 days ahead, and they are non-refundable. Its exhibition \"Weaving Time: NUNO – Textiles of Tradition and Transformation\" runs from 3 October 2026 to 14 February 2027. Nearby, the International Rose Test Garden is open from 5am to 10pm, and the Oregon Zoo sells timed tickets up to 30 days ahead. From 4 January to 26 February, the zoo's page lists opening from Friday to Monday only.",
+        "Downtown, Portland Art Museum opens Sunday and Tuesday to Saturday from 10am to 5pm, is closed on Mondays, and is free from 10am to 7pm on the first Thursday of each month. \"Nine Women Artists\" runs until 21 February 2027, and \"A Brief History of Photography: The Portrait\" until 14 March 2027. Across SW Park Avenue, the Oregon Historical Society Museum is free for Multnomah County residents with proof of residency. Portland Chinatown Museum opens Thursday to Sunday, 11am to 3pm, and Lan Su Chinese Garden opens daily from 10am to 4:30pm.",
+        "For food, Screen Door (Pearl District) serves brunch daily from 8:30am and calls itself primarily a walk-in restaurant, so you add your name to the waitlist if it's full. Le Pigeon serves only two tasting menus, omnivore and vegetarian, and recommends reservations. Kachka on SE 11th Avenue serves lunch and dinner but closes for a winter break from 4 to 7 January 2027. On Saturdays, Portland Farmers Market at Portland State University runs from 9am to 2pm through 27 March 2027.",
+        "For coffee, Coava's SE Grand flagship opens at 6am on weekdays, and Stumptown's SW Washington cafe at 6:30am. Ken's Artisan Bakery on NW 21st Avenue opens daily from 8am to 4pm. In the evening, Multnomah Whiskey Library is 21+ throughout and offers a Hall Pass, a one-time reservation for non-members. Teardrop Lounge opens nightly from 4pm, takes reservations only on Fridays and Saturdays, and does not admit minors. Pittock Mansion's fall and winter hours are 9am to 4pm, opening at noon on Tuesdays."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair Portland Japanese Garden and the International Rose Test Garden in Washington Park, then see Portland Art Museum downtown on any day but Monday."
+        ],
+        [
+          "A slower morning",
+          "Start with brunch at Screen Door (Pearl District) from 8:30am or a pastry at Saint Honoré Bakery (SW Broadway), which opens at 7am daily."
+        ],
+        [
+          "Before booking",
+          "Book Portland Japanese Garden up to 10 days ahead and the Oregon Zoo up to 30 days ahead, noting the zoo opens Friday to Monday only from 4 January to 26 February."
+        ]
+      ],
+      trust: "All 27 distinct recommendations in this guide were checked against their operators' own websites on December 21, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

@@ -5,6 +5,616 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Portland, United States": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-21",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. The input key \"Portland, United States\" was taken to mean Portland, Oregon, matching the guide's coffee-and-neighborhoods framing; Portland, Maine was not reviewed. Sites that couldn't be read: Powell's City of Books and Tasty n Alder (HTTP 403), Jake's Famous Crawfish and Clyde Common (certificate errors), Pépé le Moko (timeout) and the Deschutes Portland Public House page (404). Partly published: Le Pigeon gives no hours by day; Blue Star Donuts and Departure publish no hours on the pages read; OMSI gives no weekly schedule; Portland Japanese Garden publishes only the current week's dated schedule; the Oregon Zoo's seasonal ranges and the World Forestry Center and Portland Chinatown Museum holiday closures carry no year; Hoyt Arboretum's hours come from a page with mixed 2024 and 2026 copyright lines; the International Rose Test Garden page has no dated notice; Heart Coffee's page omits the city name in its address text. Portland Saturday Market's season ended on 19 December 2026.",
+    "sourceUrls": [
+      "docs/content-research/portland-2026-12-21.md",
+      "docs/content-research/portland-2026-12-21.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Powell's City of Books",
+        "url": "https://www.powells.com/locations/powells-city-of-books",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site returned HTTP 403 to automated reading; not bypassed."
+      },
+      {
+        "name": "Canard",
+        "url": "https://canardrestaurant.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site gives hours for Burnside but publishes no street address for any location."
+      },
+      {
+        "name": "Jake's Famous Crawfish",
+        "url": "https://www.jakesfamouscrawfish.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Certificate error (certificate has expired); not bypassed."
+      },
+      {
+        "name": "Pépé le Moko",
+        "url": "https://www.pepelemokopdx.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch timed out (connect ETIMEDOUT); not readable."
+      },
+      {
+        "name": "Clyde Common",
+        "url": "https://www.clydecommon.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Certificate error (hostname does not match certificate); not bypassed."
+      },
+      {
+        "name": "Tasty n Alder",
+        "url": "https://www.tastynalder.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site returned HTTP 403 to automated reading; not bypassed."
+      },
+      {
+        "name": "Deschutes Brewery Portland Public House",
+        "url": "https://www.deschutesbrewery.com/locations/portland-public-house/",
+        "checkedOn": "2026-12-21",
+        "reason": "Location page returned HTTP 404; no official page read."
+      },
+      {
+        "name": "Portland Saturday Market",
+        "url": "https://www.portlandsaturdaymarket.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Seasonal: official site says \"the last day of our 52nd season is Saturday, December 19th 2026\"; closed on the check date."
+      },
+      {
+        "name": "Lauretta Jean's",
+        "url": "https://www.laurettajeans.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Holiday notices carry no year and image timestamps point to 2020; current operation in 2026 not evidenced."
+      },
+      {
+        "name": "Nong's Khao Man Gai",
+        "url": "https://www.khaomankai.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site is a \"Launching Soon\" placeholder with no address or hours."
+      },
+      {
+        "name": "Portland Aerial Tram",
+        "url": "https://www.gobytram.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Site gives only a contact address, not the terminal location, and no dated content."
+      },
+      {
+        "name": "Stumptown Music Hall",
+        "url": "https://www.stumptowncoffee.com/pages/locations",
+        "checkedOn": "2026-12-21",
+        "reason": "Not yet open: \"OPENING APRIL 27th, 2027\"."
+      },
+      {
+        "name": "Portland harbor or waterfront walk",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterside meal in Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-first neighborhood walk",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local lunch",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United States",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Portland harbor or waterfront walk and A waterside meal in Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Portland harbor or waterfront walk",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A waterside meal in Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in United States",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Portland harbor or waterfront walk",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Portland harbor or waterfront walk",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Portland harbor or waterfront walk and A waterside meal in Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from United States near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Portland harbor or waterfront walk",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Portland",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Portland Japanese Garden": {
+        "url": "https://japanesegarden.org/hours-admission/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "The hours page publishes a dated schedule for the week of 21 December (\"12/21 Monday: 10:00 am - 3:30 pm\"). The visit page lists \"Weaving Time: NUNO – Textiles of Tradition and Transformation\" from October 3, 2026 to February 14, 2027. Booking rules: \"Book tickets up to 10 days in advance\"; \"Tickets are non-refundable.\""
+      },
+      "Lan Su Chinese Garden": {
+        "url": "https://lansugarden.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current calendar shows \"Events for December 21, 2026\" and the \"Anything But Christmas Trees Showcase\" running December 4 to December 30. Admission listed at \"Adults $18\"."
+      },
+      "Portland Art Museum": {
+        "url": "https://portlandartmuseum.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current exhibitions include \"Nine Women Artists\" (Jun 20, 2026 – Feb 21, 2027) and \"A Brief History of Photography: The Portrait\" (Jul 18, 2026 – Mar 14, 2027). \"The Museum will be closed December 25 and January 1.\""
+      },
+      "OMSI": {
+        "url": "https://omsi.edu/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Page states \"Today's Date: December 21 2026\" and \"The museum is open Monday, December 21\"; \"Universal Theme Parks: The Exhibition\" is \"Now Open!\"; \"The museum will be closed on Friday, Dec 25.\""
+      },
+      "Oregon Zoo": {
+        "url": "https://www.oregonzoo.org/visit",
+        "sourceType": "official public operator (Oregon Metro)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Visit page shows \"Today's hours: 9:30 a.m. to 3:30 p.m.\" with seasonal schedules; \"Tickets are available up to 30 days in advance\" and \"All guests, including children under 2 years old, must be included in the reservation.\""
+      },
+      "Pittock Mansion": {
+        "url": "https://pittockmansion.org/visit/",
+        "sourceType": "operator's own site (Pittock Mansion Society)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"Through Sunday, January 10, 2027, Pittock Mansion staff will be managing the paid parking lot\"; adult admission \"$18.00\" including \"our current special exhibit\"."
+      },
+      "Oregon Historical Society Museum": {
+        "url": "https://www.ohs.org/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"Thanks to the Multnomah County voters who passed the Oregon Historical Society levy (Measure 26-261) in May 2026, admission is free for all Multnomah County residents with proof of residency.\" Both museum and library \"Closed December 24 – 25\"."
+      },
+      "Portland Farmers Market (PSU)": {
+        "url": "https://www.portlandfarmersmarket.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"Saturdays, 9 am – 2 pm, now through March 27, 2027\"; \"Closed December 26, 2026\"; market days listed for January 2, 9 and 16, 2027."
+      },
+      "International Rose Test Garden": {
+        "url": "https://www.portland.gov/parks/washington-park-international-rose-test-garden",
+        "sourceType": "official public operator (Portland Parks & Recreation)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "City parks page lists daily hours and notes \"Pay to Park\" in effect in Washington Park; no dated 2026 notice on the page."
+      },
+      "Hoyt Arboretum": {
+        "url": "https://www.hoytarboretum.org/visit/plan-your-visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Visit pages say it is \"open year-round, free of charge, to everyone\"; footer \"© 2026 Hoyt Arboretum\" alongside an older \"© 2024\" line, so currency is only partly evidenced."
+      },
+      "World Forestry Center Discovery Museum": {
+        "url": "https://www.worldforestry.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Membership promotion \"before prices go up in 2027!\" and a 2026 free-day series; holiday notice \"The Discovery Museum will be closed December 22-25, Decemebr 31, and January 1\" (no year stated)."
+      },
+      "Portland Chinatown Museum": {
+        "url": "https://www.portlandchinatownmuseum.org/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current exhibition \"Dale Hom: Chinese Pioneers of the Western Frontier Fall 2026\"; adult admission $8, children 12 and under free."
+      },
+      "Screen Door (Pearl District)": {
+        "url": "https://www.screendoorrestaurant.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current hours and waitlist policy published: \"We're primarily a walk-in restaurant, but we do accept a limited number of reservations\"; \"Come visit us on our less busy days, Tuesday, Wednesday, or Thursday.\" Footer \"© Copyright 2026\"."
+      },
+      "Le Pigeon": {
+        "url": "https://www.lepigeon.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"LE PIGEON IS OPEN NIGHTLY\"; \"We offer two tasting menus; an omnivore and vegetarian\", \"No a la carte menu offered\"; \"Reservations are recommended for dining room tables and the chef's counter.\""
+      },
+      "Ox": {
+        "url": "https://www.oxpdx.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Site publishes current hours and a reservations link; no dated notice."
+      },
+      "Kachka": {
+        "url": "https://www.kachkapdx.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"OUR LOCATIONS WILL BE CLOSED ON DEC. 24 & 25, 2026, AND FROM JANUARY 4-7, 2027 FOR A WINTER BREAK.\" Reservations via SevenRooms."
+      },
+      "Pine State Biscuits (SE Division)": {
+        "url": "https://www.pinestatebiscuits.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current hours for each branch and \"Holiday pre-orders are live on our website!\"; footer \"Copyright © 2026\"."
+      },
+      "Ken's Artisan Bakery": {
+        "url": "https://www.kensartisanbakery.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Site links a \"Holiday Pre order Menu\" (Christmas-2026) and an Annex pizza menu dated 11-21-2026."
+      },
+      "Saint Honoré Bakery (SW Broadway)": {
+        "url": "https://www.sainthonorebakery.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current branch list with hours and 2026 holiday \"Buche de Noel\" promotion; footer \"Copyright © 2026\"."
+      },
+      "Voodoo Doughnut (Old Town)": {
+        "url": "https://www.voodoodoughnut.com/locations/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Locations page lists current hours for the Old Town shop; footer \"© 2026 Voodoo Doughnut, LLC\"."
+      },
+      "Blue Star Donuts (SW Jefferson)": {
+        "url": "https://www.bluestardonuts.com/pages/locations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Listed as \"Blue Star Flagship\" with online ordering links; footer \"© 2026 Blue Star Donuts\". No hours in page text."
+      },
+      "Stumptown Coffee (SW Washington)": {
+        "url": "https://www.stumptowncoffee.com/pages/locations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Locations page lists the cafe with current hours, alongside a future branch \"OPENING APRIL 27th, 2027\"."
+      },
+      "Coava Coffee (SE Grand)": {
+        "url": "https://coavacoffee.com/locations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Locations page lists the \"Coava Flagship\" with current hours; homepage runs a current holiday gifting promotion and \"© 2026\" footer."
+      },
+      "Heart Coffee (E Burnside)": {
+        "url": "https://www.heartroasters.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Homepage lists the Burnside and Woodstock cafes with current opening hours and a holiday shipping-deadline banner."
+      },
+      "Multnomah Whiskey Library": {
+        "url": "https://mwlpdx.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Event listings include a Macallan Tasting on December 29 and a Negroni Cocktail Class on January 11, 2027; \"A Hall Pass is a one-time reservation\"; \"All Spaces 21+\"."
+      },
+      "Teardrop Lounge": {
+        "url": "https://www.teardroplounge.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current menus (\"December-26\" file) and policy: \"Reservations only available on Fridays and Saturdays, and will be seated in Crybaby\"; \"Our license does not permit minors at any time.\""
+      },
+      "Departure (SW Morrison)": {
+        "url": "https://www.departureportland.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Live reservation form with time slots from 7:00 AM to 11:00 PM; no dated notice."
+      }
+    }
+  },
   "Denver, United States": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-21",
