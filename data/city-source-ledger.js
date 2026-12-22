@@ -5,6 +5,759 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Los Cabos, Mexico": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-21",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and seasonal details do not guarantee availability, and Cocina de Autor notes that its hours and days may vary. Hours for Edith's and Lorenzillo's come from pages last dated 2025 and 2024, so they may be out of date. Several places publish no hours: Cabo Trek, Wild Canyon, Puerto Los Cabos, Baja Brewing Co., Hotel El Ganzo, Las Ventanas al Paraíso, Nicksan and Rooftop 360. Los Tamarindos' hours page mixes in template text, so its hours are not given. Wild Canyon publishes only a highway kilometre marker, and Baja Brewing Co. publishes its headquarters address rather than separate brewpub addresses. Sites that could not be read include One&Only Palmilla and Marina Cabo San Lucas (timeouts); The Cape, Montage Los Cabos and Habanero's (403); The Resort at Pedregal (certificate error); Acre and the Discovery Center (no readable content); and Cabo Wabo Cantina, Cabo Pulmo National Park's CONANP site, Puerto Paraíso and several others (domain errors). The Mercado Orgánico and the Museo de Historia Natural have no official website that could be found.",
+    "sourceUrls": [
+      "docs/content-research/los-cabos-2026-12-21.md",
+      "docs/content-research/los-cabos-2026-12-21.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Acre",
+        "url": "https://www.acrebaja.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site returned no readable content (empty page) on two URLs"
+      },
+      {
+        "name": "Cabo Wabo Cantina",
+        "url": "https://www.cabowabocantina.com.mx/",
+        "checkedOn": "2026-12-21",
+        "reason": "Cantina domain did not resolve (DNS failure); cabowabo.com is a tequila brand site that does not list the cantina"
+      },
+      {
+        "name": "One&Only Palmilla",
+        "url": "https://www.oneandonlyresorts.com/palmilla",
+        "checkedOn": "2026-12-21",
+        "reason": "Site did not respond (timeout) on two pages"
+      },
+      {
+        "name": "The Cape, a Thompson Hotel (Manta)",
+        "url": "https://www.hyatt.com/thompson-hotels/sjdtc-the-cape/dining",
+        "checkedOn": "2026-12-21",
+        "reason": "Site refused automated reading (HTTP 403)"
+      },
+      {
+        "name": "Montage Los Cabos",
+        "url": "https://www.montage.com/loscabos/dining/",
+        "checkedOn": "2026-12-21",
+        "reason": "Site refused automated reading (HTTP 403)"
+      },
+      {
+        "name": "The Resort at Pedregal",
+        "url": "https://www.theresortatpedregal.com/dining",
+        "checkedOn": "2026-12-21",
+        "reason": "Certificate/TLS handshake failure; not bypassed"
+      },
+      {
+        "name": "Chileno Bay Resort",
+        "url": "https://auberge.com/chileno/",
+        "checkedOn": "2026-12-21",
+        "reason": "Domain did not resolve and Auberge Chileno pages returned 404"
+      },
+      {
+        "name": "Viceroy Los Cabos",
+        "url": "https://www.viceroyhotelsandresorts.com/los-cabos/dining",
+        "checkedOn": "2026-12-21",
+        "reason": "Dining page returned 404"
+      },
+      {
+        "name": "Habanero's",
+        "url": "https://habanerosbistro.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Site refused automated reading (HTTP 403)"
+      },
+      {
+        "name": "Mi Casa",
+        "url": "https://www.micasarestaurant.com.mx/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official domain redirects to an unrelated domain (pesmexico.com.mx); no restaurant evidence"
+      },
+      {
+        "name": "La Lupita Taco & Mezcal",
+        "url": "https://www.lalupitatacoandmezcal.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "French Riviera Bakery",
+        "url": "https://www.frenchrivieraloscabos.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Site appears hijacked: shows a London address and unrelated blog posts; no reliable Los Cabos evidence"
+      },
+      {
+        "name": "Café de Lolita",
+        "url": "https://www.cafedelolita.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Listed domain redirects to an unrelated shop; no official site readable"
+      },
+      {
+        "name": "The Cabo Bakery",
+        "url": "https://www.thecabobakery.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Domain did not resolve; no other official site found"
+      },
+      {
+        "name": "Mercado Orgánico San José del Cabo",
+        "checkedOn": "2026-12-21",
+        "reason": "No official website found (only social media and third-party listings)"
+      },
+      {
+        "name": "Discovery Center Museo Inmersivo Los Cabos",
+        "url": "https://discoverycenter.museum/es",
+        "checkedOn": "2026-12-21",
+        "reason": "Official page returned only a title, no address, hours or tickets; The Place at Cabo site gives no address"
+      },
+      {
+        "name": "Museo de Historia Natural de Cabo San Lucas",
+        "url": "https://www.loscabos.gob.mx/",
+        "checkedOn": "2026-12-21",
+        "reason": "No official page found on the municipal site"
+      },
+      {
+        "name": "Misión San José del Cabo",
+        "url": "https://www.misionsanjose.mx/",
+        "checkedOn": "2026-12-21",
+        "reason": "Candidate domain redirects to a gambling site; no official page found"
+      },
+      {
+        "name": "Cabo Pulmo National Park",
+        "url": "https://cabopulmo.conanp.gob.mx/",
+        "checkedOn": "2026-12-21",
+        "reason": "CONANP park site did not resolve (DNS failure); CONANP homepage has no park page"
+      },
+      {
+        "name": "Cabo Pulmo Divers",
+        "url": "https://www.cabopulmodivers.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Server error (HTTP 500)"
+      },
+      {
+        "name": "Cactimundo",
+        "url": "https://www.cactimundo.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Site did not respond (timeout)"
+      },
+      {
+        "name": "Marina Cabo San Lucas",
+        "url": "https://www.marinacabosanlucas.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Site did not respond (timeout)"
+      },
+      {
+        "name": "Puerto Paraíso",
+        "url": "https://www.puertoparaiso.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Domain lookup failed twice (DNS error)"
+      },
+      {
+        "name": "Cabo Dolphins",
+        "url": "https://www.cabodolphins.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "Wirikuta Desert Botanical Garden",
+        "url": "https://www.wirikutagarden.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "Mango Deck",
+        "url": "https://www.mangodeck.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Domain lookup failed (DNS error)"
+      },
+      {
+        "name": "SUR Beach House",
+        "url": "https://www.surbeachhouse.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Site returned no readable content"
+      },
+      {
+        "name": "El Merkado",
+        "url": "https://www.elmerkado.mx/",
+        "checkedOn": "2026-12-21",
+        "reason": "Site returned no readable content"
+      },
+      {
+        "name": "Taboo Beach Club Los Cabos",
+        "url": "https://www.taboobeachclub.com/cabo",
+        "checkedOn": "2026-12-21",
+        "reason": "Domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "Jazz on the Rocks",
+        "url": "https://www.jazzontherockscabo.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "Animalón",
+        "url": "https://www.animalon.mx/",
+        "checkedOn": "2026-12-21",
+        "reason": "Domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "Glass Factory (Fábrica de Vidrio Soplado)",
+        "url": "https://www.glassfactorycabo.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "Mama's Royal Café",
+        "url": "https://www.mamasroyalcafe.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Domain did not resolve (DNS failure)"
+      },
+      {
+        "name": "Cabo Sailing",
+        "url": "https://www.cabosailing.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "No address or departure point published on the official site"
+      },
+      {
+        "name": "Cabo Expeditions",
+        "url": "https://www.caboexpeditions.com.mx/",
+        "checkedOn": "2026-12-21",
+        "reason": "No street address published; only \"Cabo San Lucas, Baja California Sur\""
+      },
+      {
+        "name": "Pisces Sportfishing",
+        "url": "https://www.piscessportfishing.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "No address published and no 2026 operating evidence on the homepage"
+      },
+      {
+        "name": "Solmar Resort",
+        "url": "https://www.solmar.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Only the chain's corporate address published, no resort-specific address"
+      },
+      {
+        "name": "Luxury Avenue",
+        "url": "https://www.luxuryavenue.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site lists only a Cancún location"
+      },
+      {
+        "name": "Los Cabos beach or shoreline day",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Los Cabos",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Los Cabos historic center or old town",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A major museum, palace, temple, or heritage site",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market or craft district",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Los Cabos",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Mexico",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Los Cabos beach or shoreline day and A water-based outing near Los Cabos",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Los Cabos",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Los Cabos",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Los Cabos beach or shoreline day",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Los Cabos",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Los Cabos",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Los Cabos",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Los Cabos",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Los Cabos",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Los Cabos",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Mexico",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Los Cabos",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Los Cabos beach or shoreline day",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Los Cabos",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Los Cabos beach or shoreline day",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Los Cabos",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Los Cabos beach or shoreline day and A water-based outing near Los Cabos",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Los Cabos",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Mexico near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Los Cabos",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Los Cabos",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Los Cabos beach or shoreline day",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Los Cabos",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Flora Farms",
+        "url": "https://www.flora-farms.com/floras-field-kitchen",
+        "checkedOn": "2026-12-21",
+        "reason": "Official page gives only the area (Animas Bajas, San Jose del Cabo), no street address or exact location; dropped under the evidence rule on 2026-12-21."
+      }
+    ],
+    "placeSources": {
+      "Cabo Trek": {
+        "url": "https://www.cabotrek.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Whale-watching section headed \"Season Starts December 2026\"; lists whale watching December through April, El Arco tour April through November and year-round snorkelling; footer \"© 2026 Cabo Trek\"."
+      },
+      "Cabo Adventures (Cabo San Lucas)": {
+        "url": "https://www.cabo-adventures.com/en/contact-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Bookable whale-watching, dolphin, sailing and camel tours with listed minimum ages (1 year Cabo Dolphin Encounter to 10 years Cabo Pulmo Snorkeling Expedition); homepage cites a \"Best of the Best 2026 award\"."
+      },
+      "Wild Canyon": {
+        "url": "https://www.wildcanyon.com.mx/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Bookable hanging-bridge UTV, zipline (\"8 Lines & 4.5km of Cable\") and camel tours; \"Open all year\"; footer \"© 2026 Wild Canyon Adventures\"."
+      },
+      "Puerto Los Cabos": {
+        "url": "https://www.puertoloscabos.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Marina development site describing the marina as \"The gateway to the Sea of Cortez\", with arts, dining, golf and beach clubs; footer \"© 2026\". No dated events listed."
+      },
+      "Los Tamarindos": {
+        "url": "https://www.lostamarindos.mx/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "OpenTable reservations linked throughout; hands-on farm cooking class where you pick vegetables and cook a four-course meal; footer \"© Copyright 2026\"."
+      },
+      "Jazmin's Restaurant": {
+        "url": "https://www.jazminsrestaurant.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current hours and a Sunday buffet \"de 8am a 1pm\"; footer \"Copyright© 2026\"."
+      },
+      "Baja Brewing Co. (San José del Cabo)": {
+        "url": "https://www.bajabrewingcompany.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Lists San Jose and Corazon Cabo brewpubs; footer \"©2026 Baja Brewing Company\". Brewpub street addresses not given separately."
+      },
+      "Hotel El Ganzo": {
+        "url": "https://www.elganzo.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Lists El Restaurante, The Beach Club and The Rooftop; press items dated January-February 2026; footer \"© 2026 Hotel El Ganzo\"."
+      },
+      "Las Ventanas al Paraíso": {
+        "url": "https://www.rosewoodhotels.com/en/las-ventanas-los-cabos/dining",
+        "sourceType": "operator's own site (Rosewood Hotels)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "SevenRooms booking for Arbol, Alebrije and Sea Grill; Sunset Bar \"a seasonal beachfront retreat open November to April\"; 30th-anniversary experiences announced for 2027."
+      },
+      "Cocina de Autor": {
+        "url": "https://loscabos.grandvelas.com/dining/cocina-de-autor",
+        "sourceType": "operator's own site (Grand Velas Los Cabos)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Live booking widget and detailed reservation, deposit and cancellation policy; resort homepage cites Travelers' Choice Awards 2026; described as having one Michelin Star."
+      },
+      "El Farallon": {
+        "url": "https://www.waldorfastorialoscabospedregal.com/culinary/el-farallon/",
+        "sourceType": "operator's own site (Waldorf Astoria Los Cabos Pedregal)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current dinner hours and reservations line (+52 624 163 4300); site uploads dated 2026 and footer \"Copyright © 2026\"."
+      },
+      "Don Manuel's": {
+        "url": "https://www.waldorfastorialoscabospedregal.com/culinary/don-manuels/",
+        "sourceType": "operator's own site (Waldorf Astoria Los Cabos Pedregal)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"In 2026, Don Manuel's Bar has been recognized by Forbes Travel Guide as one of the world's best hotel bars\"; current meal hours listed."
+      },
+      "AlCielo": {
+        "url": "https://www.waldorfastorialoscabospedregal.com/culinary/alcielo/",
+        "sourceType": "operator's own site (Waldorf Astoria Los Cabos Pedregal)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Booking links for a December 31, 2026 event; described as \"Baja California Sur's Highest Cocktail Bar\"."
+      },
+      "Neutral Coffee Lab": {
+        "url": "https://www.waldorfastorialoscabospedregal.com/culinary/neutral-cafe/",
+        "sourceType": "operator's own site (Waldorf Astoria Los Cabos Pedregal)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current hours with salads and sandwiches from 10 am; footer \"Copyright © 2026\"."
+      },
+      "Alma at Esperanza": {
+        "url": "https://auberge.com/esperanza/dine/alma/",
+        "sourceType": "operator's own site (Auberge Resorts)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Page metadata dateModified 2026-08-31 (dine page 2026-11-26); coffee from Exploradores de Café, \"rotating selection of fresh-baked\" morning sweets, evening mezcal and sotol cocktails, live music Fridays and Saturdays."
+      },
+      "Doce Cuarenta (Los Cabos)": {
+        "url": "https://www.docecuarenta.com/suc-loscabos",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Branch page with current hours and \"Martes cerrado\"; sells \"Café Tostado\" to cafés and restaurants; footer \"DoceCuarenta 2026\"."
+      },
+      "The Office on the Beach": {
+        "url": "https://www.theofficeonthebeach.com/reservations/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Reservation form, phone +52 (624) 143 3464 and breakfast, lunch and dinner menus; images uploaded 2026/05."
+      },
+      "Hacienda Cocina y Cantina": {
+        "url": "https://www.haciendacocina.mx/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "OpenTable \"BOOK NOW\" buttons; site images uploaded April-May 2026 and a recruiting graphic from October 2026."
+      },
+      "Lorenzillo's (Cabo San Lucas)": {
+        "url": "https://www.lorenzillos.com.mx/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Branch listed with phone (624) 1 050 212 and a menu PDF uploaded December 2025; no 2026-dated content."
+      },
+      "Nicksan (Cabo San Lucas)": {
+        "url": "https://www.nicksan.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "OpenTable \"Reservar\" booking for both branches; a holiday to-go schedule running to January 10, 2026. Second branch at The Shoppes at Palmilla Local 116, San José del Cabo."
+      },
+      "Edith's": {
+        "url": "https://www.edithscabo.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"Make a Reservation\" booking link; no 2026-dated content (footer \"© Ediths Restaurante 2025\")."
+      },
+      "Sunset Monalisa": {
+        "url": "https://www.sunsetmonalisa.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Live booking link dated 2026-12-31; group celebrations \"available for up to 20 guests\"."
+      },
+      "Rooftop 360 at Corazón Cabo": {
+        "url": "https://www.corazoncabo.com/dining",
+        "sourceType": "operator's own site (Corazón Cabo)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "OpenTable and email reservations; FAQ: pool \"minimum consumption of $50 USD per person\", no entrance fee for rooftop parties or lounge; footer \"© 2026 Noble House Hotels & Resorts\"."
+      },
+      "El Squid Roe": {
+        "url": "https://www.elsquidroe.com/getting-here",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Selling New Year's Eve 2026 deposits; footer \"© 2026 Cabo Hospitality LLC\"; \"Must be 18+ with official ID to enter after 10:00 pm\"."
+      }
+    }
+  },
   "Cozumel, Mexico": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-21",

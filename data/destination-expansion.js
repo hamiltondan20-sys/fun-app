@@ -27194,4 +27194,109 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 21, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Los Cabos, Mexico: source review of 2026-12-21 (docs/content-research/los-cabos-2026-12-21.md).
+  {
+    const cityKey = "Los Cabos, Mexico";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Cabo Trek","Cabo Adventures (Cabo San Lucas)","Wild Canyon","Puerto Los Cabos"],
+      bestFirstTimers: ["Cabo Adventures (Cabo San Lucas)","Cabo Trek","The Office on the Beach","Sunset Monalisa"],
+      bestRestaurants: ["Cocina de Autor","El Farallon","Nicksan (Cabo San Lucas)"],
+      bestBudget: ["Doce Cuarenta (Los Cabos)","Baja Brewing Co. (San José del Cabo)","Hacienda Cocina y Cantina","Puerto Los Cabos"],
+      bestLuxury: ["Cocina de Autor","Las Ventanas al Paraíso","El Farallon","AlCielo"],
+      bestCouples: ["Sunset Monalisa","El Farallon","AlCielo","Edith's"],
+      bestKids: ["Cabo Adventures (Cabo San Lucas)","Wild Canyon","Cabo Trek"],
+      bestSolo: ["Doce Cuarenta (Los Cabos)","Alma at Esperanza","Hotel El Ganzo","El Squid Roe"],
+      bestUnique: ["Los Tamarindos","AlCielo","Wild Canyon"],
+      bestBreakfast: ["The Office on the Beach","Don Manuel's","Jazmin's Restaurant"],
+      bestLunch: ["Hacienda Cocina y Cantina","Lorenzillo's (Cabo San Lucas)","Los Tamarindos","The Office on the Beach"],
+      bestDinner: ["Edith's","Nicksan (Cabo San Lucas)","Cocina de Autor"],
+      bestCocktails: ["AlCielo","Don Manuel's","Rooftop 360 at Corazón Cabo","Alma at Esperanza"],
+      bestBakeries: ["Alma at Esperanza"],
+      bestCoffee: ["Doce Cuarenta (Los Cabos)","Neutral Coffee Lab","Alma at Esperanza"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Cabo Trek": "Cabo Trek Hotel Tesoro Boulevard Marina Cabo San Lucas",
+      "Cabo Adventures (Cabo San Lucas)": "Cabo Adventures Blvd. Paseo de la Marina Lote 7-A Cabo San Lucas",
+      "Wild Canyon": "Wild Canyon Carretera Transpeninsular KM 19.5 Los Cabos",
+      "Puerto Los Cabos": "Puerto Los Cabos Boulevard Mar de Cortez La Playa San José del Cabo",
+      "The Office on the Beach": "The Office on the Beach Playa El Médano Cabo San Lucas",
+      "Sunset Monalisa": "Sunset Monalisa Carretera Transpeninsular KM 6 Cabo San Lucas",
+      "Cocina de Autor": "Cocina de Autor Grand Velas Carretera Transpeninsular Km 17 Los Cabos",
+      "El Farallon": "El Farallon Waldorf Astoria Camino del Mar 1 Cabo San Lucas",
+      "Nicksan (Cabo San Lucas)": "Nicksan Blvd. Marina Lote 10 Plaza de la Danza Cabo San Lucas",
+      "Doce Cuarenta (Los Cabos)": "Doce Cuarenta Av. del Pescador Cabo San Lucas",
+      "Baja Brewing Co. (San José del Cabo)": "Baja Brewing Co. José María Morelos 1227 San José del Cabo",
+      "Hacienda Cocina y Cantina": "Hacienda Cocina y Cantina Paseo de la Marina 4732 El Medano Cabo San Lucas",
+      "Las Ventanas al Paraíso": "Las Ventanas al Paraíso Carretera Transpeninsular KM 19.5 San José del Cabo",
+      "AlCielo": "AlCielo Waldorf Astoria Camino del Mar 1 Cabo San Lucas",
+      "Edith's": "Edith's Av. del Pescador El Médano Cabo San Lucas",
+      "Alma at Esperanza": "Alma Esperanza Carretera Transpeninsular KM 7 Punta Ballena Cabo San Lucas",
+      "Hotel El Ganzo": "Hotel El Ganzo Tiburón La Playita San José del Cabo",
+      "El Squid Roe": "El Squid Roe Blvd. Lázaro Cárdenas 1112 Cabo San Lucas",
+      "Los Tamarindos": "Los Tamarindos Calle de Las Animas Animas Bajas San José del Cabo",
+      "Don Manuel's": "Don Manuel's Waldorf Astoria Camino del Mar 1 Cabo San Lucas",
+      "Jazmin's Restaurant": "Jazmin's Restaurant Calle José María Morelos 133 San José del Cabo",
+      "Lorenzillo's (Cabo San Lucas)": "Lorenzillo's Blvd. Lázaro Cárdenas esq. Malecón Cabo San Lucas",
+      "Rooftop 360 at Corazón Cabo": "Rooftop 360 Corazón Cabo Pelícanos 225 El Medano Ejidal Cabo San Lucas",
+      "Neutral Coffee Lab": "Neutral Coffee Lab Waldorf Astoria Camino del Mar 1 Cabo San Lucas"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Los Cabos" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Boat and adventure operators, farm and resort restaurants, beach cafés and cocktail bars across Cabo San Lucas and San José del Cabo, checked against their own websites.";
+    cityGuide.highlights = ["Cabo Trek","Cabo Adventures (Cabo San Lucas)","Wild Canyon"];
+    cityGuide.tip = "Doce Cuarenta (Los Cabos) closes on Tuesdays and AlCielo opens only Wednesday to Sunday, so plan coffee and late cocktails around those days.";
+    data.destinationFacts[cityKey] = "Doce Cuarenta (Los Cabos) closes on Tuesdays and AlCielo opens only Wednesday to Sunday, so plan coffee and late cocktails around those days.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Boat and adventure operators, farm and resort restaurants, beach cafés and cocktail bars across Cabo San Lucas and San José del Cabo, checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Tuesdays, plus Mondays at AlCielo",
+        "copy": "Doce Cuarenta (Los Cabos) closes on Tuesdays, and AlCielo opens only Wednesday to Sunday."
+      },
+      {
+        "label": "Tables and booking",
+        "value": "Reserve ahead",
+        "copy": "Cocina de Autor requires a reservation, and non-resort guests pay a $125 USD per-person deposit with free cancellation up to 72 hours ahead."
+      },
+      {
+        "label": "Seasons on the water",
+        "value": "Whales December to April",
+        "copy": "Cabo Trek lists whale watching from December through April and its El Arco tour from April through November. The Sunset Bar at Las Ventanas al Paraíso opens from November to April."
+      },
+      {
+        "label": "Ages and dress",
+        "value": "18+ rules apply",
+        "copy": "El Squid Roe admits only over-18s with official ID after 10 pm, and Cocina de Autor asks for elegant dress with no beach sandals, tank tops or shorts. Cabo Adventures lists minimum ages from 1 year for its dolphin encounter to 10 for its Cabo Pulmo snorkelling trip."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Base yourself in Cabo San Lucas for boat trips and nightlife or San José del Cabo for farm dining, and book resort tables well ahead.",
+      intro: [
+        "Los Cabos spans two towns: Cabo San Lucas, around its marina and Playa El Médano, and San José del Cabo, with the Puerto Los Cabos marina at La Playa and the hotel corridor between them. On the water, Cabo Trek, based at Hotel Tesoro on Boulevard Marina, lists whale watching from December through April and its El Arco tour from April through November. Cabo Adventures has centres on Paseo de la Marina in Cabo San Lucas and on the Malecón in San José, with minimum ages from 1 year for its dolphin encounter to 10 for Cabo Pulmo snorkelling.",
+        "For breakfast, The Office on the Beach on Playa El Médano opens daily from 7 am, and Don Manuel's at Waldorf Astoria Los Cabos Pedregal serves breakfast from 7 to 11 am. In San José, Jazmin's Restaurant on Morelos lists 8 am to 10:30 pm every day, with a Sunday buffet until 1 pm. Inland on Calle de las Animas, Los Tamarindos runs a farm cooking class where you pick vegetables and cook a four-course meal, and it takes bookings online.",
+        "For a splurge, Cocina de Autor at Grand Velas Los Cabos requires a reservation, asks for elegant dress and welcomes guests 18 and over; non-resort guests pay a $125 USD per-person deposit. El Farallon at Waldorf Astoria Pedregal serves dinner from 3 to 10 pm, and AlCielo, which the hotel calls Baja California Sur's highest cocktail bar, opens Wednesday to Sunday from 4:30 pm. Sunset Monalisa, at km 6 on the Transpeninsular highway, opens daily from 4 pm, and Alma at Esperanza pours coffee until 2 pm and cocktails from 5 pm to midnight.",
+        "For coffee in Cabo San Lucas, Doce Cuarenta on Avenida del Pescador opens from 7 am to 10 pm and closes on Tuesdays. Neutral Coffee Lab at Waldorf Astoria Pedregal opens from 6 am to 6 pm. After dark, El Squid Roe on Lázaro Cárdenas opens daily until 2 am and admits only over-18s with official ID after 10 pm. Rooftop 360, on the ninth floor at Corazón Cabo, sets a $50 USD per-person minimum at the pool and charges no entrance fee for its rooftop parties or lounge."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Start with a Cabo Trek or Cabo Adventures boat trip, both with offices on the Cabo San Lucas marina boulevard, then watch sunset from Sunset Monalisa, open daily from 4 pm."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at The Office on the Beach from 7 am or at Jazmin's Restaurant in San José from 8 am, and get coffee at Doce Cuarenta on any day except Tuesday."
+        ],
+        [
+          "Before booking",
+          "Reserve Cocina de Autor well ahead, and remember that AlCielo opens only Wednesday to Sunday and Doce Cuarenta closes on Tuesdays."
+        ]
+      ],
+      trust: "All 24 distinct recommendations in this guide were checked against their operators' own websites on December 21, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

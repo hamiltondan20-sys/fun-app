@@ -1,0 +1,967 @@
+{
+  "city": "Los Cabos, Mexico",
+  "checkedOn": "2026-12-21",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Cabo Trek",
+      "kind": "scenic",
+      "url": "https://www.cabotrek.com/",
+      "sourceType": "operator's own site",
+      "address": "Hotel Tesoro Local A-20, Boulevard Marina, Colonia Centro, C.P. 23450 Cabo San Lucas, B.C.S., Mexico",
+      "operatingEvidence": "Whale-watching section headed \"Season Starts December 2026\"; lists whale watching December through April, El Arco tour April through November and year-round snorkelling; footer \"© 2026 Cabo Trek\".",
+      "hours": "not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Cabo Adventures (Cabo San Lucas)",
+      "kind": "scenic",
+      "url": "https://www.cabo-adventures.com/en/contact-us",
+      "sourceType": "operator's own site",
+      "address": "Blvd. Paseo de la Marina (corner with Malecon), Lote 7-A, Cabo San Lucas, México CP 23450; second centre at Paseo Malecón San José #512, Hotel Zone, San José del Cabo, CP 23400",
+      "operatingEvidence": "Bookable whale-watching, dolphin, sailing and camel tours with listed minimum ages (1 year Cabo Dolphin Encounter to 10 years Cabo Pulmo Snorkeling Expedition); homepage cites a \"Best of the Best 2026 award\".",
+      "hours": "\"Monday through Sunday from 6:30 AM to 7:30 PM MST\" (contact page; may refer to the call centre)",
+      "confidence": "high"
+    },
+    {
+      "name": "Wild Canyon",
+      "kind": "landmark",
+      "url": "https://www.wildcanyon.com.mx/",
+      "sourceType": "operator's own site",
+      "address": "\"Tourist Corridor KM 19.5\", Los Cabos (no street address published)",
+      "operatingEvidence": "Bookable hanging-bridge UTV, zipline (\"8 Lines & 4.5km of Cable\") and camel tours; \"Open all year\"; footer \"© 2026 Wild Canyon Adventures\".",
+      "hours": "not published (\"Open all year\")",
+      "confidence": "medium"
+    },
+    {
+      "name": "Puerto Los Cabos",
+      "kind": "landmark",
+      "url": "https://www.puertoloscabos.com/",
+      "sourceType": "operator's own site",
+      "address": "Boulevard Mar De Cortez SN, La Playa, 23403, San José del Cabo, Baja California Sur",
+      "operatingEvidence": "Marina development site describing the marina as \"The gateway to the Sea of Cortez\", with arts, dining, golf and beach clubs; footer \"© 2026\". No dated events listed.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Los Tamarindos",
+      "kind": "meal",
+      "url": "https://www.lostamarindos.mx/",
+      "sourceType": "operator's own site",
+      "address": "C. de Las Animas s/n, Animas Bajas, 23407 San José del Cabo, B.C.S.",
+      "operatingEvidence": "OpenTable reservations linked throughout; hands-on farm cooking class where you pick vegetables and cook a four-course meal; footer \"© Copyright 2026\".",
+      "hours": "not reliably published (the Hours & Location page mixes in template text with a New York address)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Jazmin's Restaurant",
+      "kind": "meal",
+      "url": "https://www.jazminsrestaurant.com/",
+      "sourceType": "operator's own site",
+      "address": "Calle Jose Maria Morelos 133, San José del Cabo, Mexico",
+      "operatingEvidence": "Current hours and a Sunday buffet \"de 8am a 1pm\"; footer \"Copyright© 2026\".",
+      "hours": "\"Lunes a Domingo: 8:00 a. m. - 10:30 p. m.\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Baja Brewing Co. (San José del Cabo)",
+      "kind": "bar",
+      "url": "https://www.bajabrewingcompany.com/",
+      "sourceType": "operator's own site",
+      "address": "Los Cabos Headquarters: José María Morelos #1227, Col. Centro, San José del Cabo, B.C.S.",
+      "operatingEvidence": "Lists San Jose and Corazon Cabo brewpubs; footer \"©2026 Baja Brewing Company\". Brewpub street addresses not given separately.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hotel El Ganzo",
+      "kind": "bar",
+      "url": "https://www.elganzo.com/",
+      "sourceType": "operator's own site",
+      "address": "Tiburon Sin Numero, La Playita San Jose Del Cabo Baja California Sur 23403",
+      "operatingEvidence": "Lists El Restaurante, The Beach Club and The Rooftop; press items dated January-February 2026; footer \"© 2026 Hotel El Ganzo\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Las Ventanas al Paraíso",
+      "kind": "meal",
+      "url": "https://www.rosewoodhotels.com/en/las-ventanas-los-cabos/dining",
+      "sourceType": "operator's own site (Rosewood Hotels)",
+      "address": "KM 19.5 Ctra. Transpeninsular San Jose del Cabo, Baja California Sur 23405, MX",
+      "operatingEvidence": "SevenRooms booking for Arbol, Alebrije and Sea Grill; Sunset Bar \"a seasonal beachfront retreat open November to April\"; 30th-anniversary experiences announced for 2027.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Cocina de Autor",
+      "kind": "meal",
+      "url": "https://loscabos.grandvelas.com/dining/cocina-de-autor",
+      "sourceType": "operator's own site (Grand Velas Los Cabos)",
+      "address": "Grand Velas Los Cabos, Carretera Transpeninsular Km. 17, Corredor Turístico, Municipio de Los Cabos, Baja California Sur, 23405",
+      "operatingEvidence": "Live booking widget and detailed reservation, deposit and cancellation policy; resort homepage cites Travelers' Choice Awards 2026; described as having one Michelin Star.",
+      "hours": "\"6:00 p.m. to 11:00 p.m. Reservation required.\" (page notes hours and days may vary)",
+      "confidence": "high"
+    },
+    {
+      "name": "El Farallon",
+      "kind": "meal",
+      "url": "https://www.waldorfastorialoscabospedregal.com/culinary/el-farallon/",
+      "sourceType": "operator's own site (Waldorf Astoria Los Cabos Pedregal)",
+      "address": "Camino del Mar 1, Cabo San Lucas, BCS, 23455, Mexico",
+      "operatingEvidence": "Current dinner hours and reservations line (+52 624 163 4300); site uploads dated 2026 and footer \"Copyright © 2026\".",
+      "hours": "Dinner \"3:00 pm-10:00pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Don Manuel's",
+      "kind": "meal",
+      "url": "https://www.waldorfastorialoscabospedregal.com/culinary/don-manuels/",
+      "sourceType": "operator's own site (Waldorf Astoria Los Cabos Pedregal)",
+      "address": "Camino del Mar 1, Cabo San Lucas, BCS, 23455, Mexico",
+      "operatingEvidence": "\"In 2026, Don Manuel's Bar has been recognized by Forbes Travel Guide as one of the world's best hotel bars\"; current meal hours listed.",
+      "hours": "Breakfast 7:00-11:00 am; lunch 11:00 am-5:00 pm; dinner 5:00-10:00 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "AlCielo",
+      "kind": "bar",
+      "url": "https://www.waldorfastorialoscabospedregal.com/culinary/alcielo/",
+      "sourceType": "operator's own site (Waldorf Astoria Los Cabos Pedregal)",
+      "address": "Camino del Mar 1, Cabo San Lucas, BCS, 23455, Mexico (on the mountain above the hotel)",
+      "operatingEvidence": "Booking links for a December 31, 2026 event; described as \"Baja California Sur's Highest Cocktail Bar\".",
+      "hours": "\"Wednesday – Sunday\" \"4:30 PM – 12:30 AM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Neutral Coffee Lab",
+      "kind": "cafe",
+      "url": "https://www.waldorfastorialoscabospedregal.com/culinary/neutral-cafe/",
+      "sourceType": "operator's own site (Waldorf Astoria Los Cabos Pedregal)",
+      "address": "Cam. del Mar 1, Pedregal, 23455, Cabo San Lucas, B.C.S., Mexico",
+      "operatingEvidence": "Current hours with salads and sandwiches from 10 am; footer \"Copyright © 2026\".",
+      "hours": "6:00 am – 6:00 pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Alma at Esperanza",
+      "kind": "cafe",
+      "url": "https://auberge.com/esperanza/dine/alma/",
+      "sourceType": "operator's own site (Auberge Resorts)",
+      "address": "Esperanza, Carretera Transpeninsular KM 7 Manzana 10, Punta Ballena Cabo San Lucas, Mexico 23410",
+      "operatingEvidence": "Page metadata dateModified 2026-08-31 (dine page 2026-11-26); coffee from Exploradores de Café, \"rotating selection of fresh-baked\" morning sweets, evening mezcal and sotol cocktails, live music Fridays and Saturdays.",
+      "hours": "Coffee \"Daily 6:00 am to 2:00 pm\"; cocktails \"Daily 5:00 pm to 12:00 am\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Doce Cuarenta (Los Cabos)",
+      "kind": "cafe",
+      "url": "https://www.docecuarenta.com/suc-loscabos",
+      "sourceType": "operator's own site",
+      "address": "Av. del Pescador, Cabo San Lucas, B.C.S., next to Casa La Golondrina",
+      "operatingEvidence": "Branch page with current hours and \"Martes cerrado\"; sells \"Café Tostado\" to cafés and restaurants; footer \"DoceCuarenta 2026\".",
+      "hours": "Wednesday-Monday 7:00 am-10:00 pm; closed Tuesday",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Office on the Beach",
+      "kind": "meal",
+      "url": "https://www.theofficeonthebeach.com/reservations/",
+      "sourceType": "operator's own site",
+      "address": "Playa El Médano, Cabo San Lucas, BCS México",
+      "operatingEvidence": "Reservation form, phone +52 (624) 143 3464 and breakfast, lunch and dinner menus; images uploaded 2026/05.",
+      "hours": "\"Open Monday to Sunday\" \"From 7:00am to 11:00pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Hacienda Cocina y Cantina",
+      "kind": "meal",
+      "url": "https://www.haciendacocina.mx/",
+      "sourceType": "operator's own site",
+      "address": "P.º de la Marina 4732, Colonia El Medano 23453, Cabo San Lucas, Mexico",
+      "operatingEvidence": "OpenTable \"BOOK NOW\" buttons; site images uploaded April-May 2026 and a recruiting graphic from October 2026.",
+      "hours": "\"MONDAY TO SUNDAY 8:00 – 22:30\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Lorenzillo's (Cabo San Lucas)",
+      "kind": "meal",
+      "url": "https://www.lorenzillos.com.mx/",
+      "sourceType": "operator's own site",
+      "address": "Blvd. Lazaro Cardenas esq. Malecon, Centro, 23450, Cabo San Lucas, B.C.S.",
+      "operatingEvidence": "Branch listed with phone (624) 1 050 212 and a menu PDF uploaded December 2025; no 2026-dated content.",
+      "hours": "\"12:00pm a 10:30pm\" (from a page with a 2024 copyright notice)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Nicksan (Cabo San Lucas)",
+      "kind": "meal",
+      "url": "https://www.nicksan.com/",
+      "sourceType": "operator's own site",
+      "address": "Blvd. Marina Lote 10 Local 2, Plaza de la Danza, Cabo San Lucas, B.C.S.",
+      "operatingEvidence": "OpenTable \"Reservar\" booking for both branches; a holiday to-go schedule running to January 10, 2026. Second branch at The Shoppes at Palmilla Local 116, San José del Cabo.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Edith's",
+      "kind": "meal",
+      "url": "https://www.edithscabo.com/",
+      "sourceType": "operator's own site",
+      "address": "Av. Del Pescador, El Médano, Cabo San Lucas 23410, BCS",
+      "operatingEvidence": "\"Make a Reservation\" booking link; no 2026-dated content (footer \"© Ediths Restaurante 2025\").",
+      "hours": "\"Monday to Sunday: 5PM to 10PM\" (from a page with a 2025 footer)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Sunset Monalisa",
+      "kind": "meal",
+      "url": "https://www.sunsetmonalisa.com/",
+      "sourceType": "operator's own site",
+      "address": "Carretera Transpeninsular KM 6, Cabo San Lucas",
+      "operatingEvidence": "Live booking link dated 2026-12-31; group celebrations \"available for up to 20 guests\".",
+      "hours": "\"Monday–Sunday · 4:00 PM–10:30 PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Rooftop 360 at Corazón Cabo",
+      "kind": "bar",
+      "url": "https://www.corazoncabo.com/dining",
+      "sourceType": "operator's own site (Corazón Cabo)",
+      "address": "Corazón Cabo, Pelicanos 225, El Medano Ejidal, Cabo San Lucas, Mexico, 23453 (ninth floor, Corazón Tower)",
+      "operatingEvidence": "OpenTable and email reservations; FAQ: pool \"minimum consumption of $50 USD per person\", no entrance fee for rooftop parties or lounge; footer \"© 2026 Noble House Hotels & Resorts\".",
+      "hours": "not published (pool opens 11 AM)",
+      "confidence": "medium"
+    },
+    {
+      "name": "El Squid Roe",
+      "kind": "bar",
+      "url": "https://www.elsquidroe.com/getting-here",
+      "sourceType": "operator's own site",
+      "address": "Blvd. Lázaro Cárdenas 1112, Centro, Cabo San Lucas, B.C.S., Mexico",
+      "operatingEvidence": "Selling New Year's Eve 2026 deposits; footer \"© 2026 Cabo Hospitality LLC\"; \"Must be 18+ with official ID to enter after 10:00 pm\".",
+      "hours": "\"Open daily, 10:00 AM – 2:00 AM\"",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Acre",
+      "reason": "Official site returned no readable content (empty page) on two URLs",
+      "url": "https://www.acrebaja.com/"
+    },
+    {
+      "name": "Cabo Wabo Cantina",
+      "reason": "Cantina domain did not resolve (DNS failure); cabowabo.com is a tequila brand site that does not list the cantina",
+      "url": "https://www.cabowabocantina.com.mx/"
+    },
+    {
+      "name": "One&Only Palmilla",
+      "reason": "Site did not respond (timeout) on two pages",
+      "url": "https://www.oneandonlyresorts.com/palmilla"
+    },
+    {
+      "name": "The Cape, a Thompson Hotel (Manta)",
+      "reason": "Site refused automated reading (HTTP 403)",
+      "url": "https://www.hyatt.com/thompson-hotels/sjdtc-the-cape/dining"
+    },
+    {
+      "name": "Montage Los Cabos",
+      "reason": "Site refused automated reading (HTTP 403)",
+      "url": "https://www.montage.com/loscabos/dining/"
+    },
+    {
+      "name": "The Resort at Pedregal",
+      "reason": "Certificate/TLS handshake failure; not bypassed",
+      "url": "https://www.theresortatpedregal.com/dining"
+    },
+    {
+      "name": "Chileno Bay Resort",
+      "reason": "Domain did not resolve and Auberge Chileno pages returned 404",
+      "url": "https://auberge.com/chileno/"
+    },
+    {
+      "name": "Viceroy Los Cabos",
+      "reason": "Dining page returned 404",
+      "url": "https://www.viceroyhotelsandresorts.com/los-cabos/dining"
+    },
+    {
+      "name": "Habanero's",
+      "reason": "Site refused automated reading (HTTP 403)",
+      "url": "https://habanerosbistro.com/"
+    },
+    {
+      "name": "Mi Casa",
+      "reason": "Official domain redirects to an unrelated domain (pesmexico.com.mx); no restaurant evidence",
+      "url": "https://www.micasarestaurant.com.mx/"
+    },
+    {
+      "name": "La Lupita Taco & Mezcal",
+      "reason": "Domain did not resolve (DNS failure)",
+      "url": "https://www.lalupitatacoandmezcal.com/"
+    },
+    {
+      "name": "French Riviera Bakery",
+      "reason": "Site appears hijacked: shows a London address and unrelated blog posts; no reliable Los Cabos evidence",
+      "url": "https://www.frenchrivieraloscabos.com/"
+    },
+    {
+      "name": "Café de Lolita",
+      "reason": "Listed domain redirects to an unrelated shop; no official site readable",
+      "url": "https://www.cafedelolita.com/"
+    },
+    {
+      "name": "The Cabo Bakery",
+      "reason": "Domain did not resolve; no other official site found",
+      "url": "https://www.thecabobakery.com/"
+    },
+    {
+      "name": "Mercado Orgánico San José del Cabo",
+      "reason": "No official website found (only social media and third-party listings)",
+      "url": ""
+    },
+    {
+      "name": "Discovery Center Museo Inmersivo Los Cabos",
+      "reason": "Official page returned only a title, no address, hours or tickets; The Place at Cabo site gives no address",
+      "url": "https://discoverycenter.museum/es"
+    },
+    {
+      "name": "Museo de Historia Natural de Cabo San Lucas",
+      "reason": "No official page found on the municipal site",
+      "url": "https://www.loscabos.gob.mx/"
+    },
+    {
+      "name": "Misión San José del Cabo",
+      "reason": "Candidate domain redirects to a gambling site; no official page found",
+      "url": "https://www.misionsanjose.mx/"
+    },
+    {
+      "name": "Cabo Pulmo National Park",
+      "reason": "CONANP park site did not resolve (DNS failure); CONANP homepage has no park page",
+      "url": "https://cabopulmo.conanp.gob.mx/"
+    },
+    {
+      "name": "Cabo Pulmo Divers",
+      "reason": "Server error (HTTP 500)",
+      "url": "https://www.cabopulmodivers.com/"
+    },
+    {
+      "name": "Cactimundo",
+      "reason": "Site did not respond (timeout)",
+      "url": "https://www.cactimundo.com/"
+    },
+    {
+      "name": "Marina Cabo San Lucas",
+      "reason": "Site did not respond (timeout)",
+      "url": "https://www.marinacabosanlucas.com/"
+    },
+    {
+      "name": "Puerto Paraíso",
+      "reason": "Domain lookup failed twice (DNS error)",
+      "url": "https://www.puertoparaiso.com/"
+    },
+    {
+      "name": "Cabo Dolphins",
+      "reason": "Domain did not resolve (DNS failure)",
+      "url": "https://www.cabodolphins.com/"
+    },
+    {
+      "name": "Wirikuta Desert Botanical Garden",
+      "reason": "Domain did not resolve (DNS failure)",
+      "url": "https://www.wirikutagarden.com/"
+    },
+    {
+      "name": "Mango Deck",
+      "reason": "Domain lookup failed (DNS error)",
+      "url": "https://www.mangodeck.com/"
+    },
+    {
+      "name": "SUR Beach House",
+      "reason": "Site returned no readable content",
+      "url": "https://www.surbeachhouse.com/"
+    },
+    {
+      "name": "El Merkado",
+      "reason": "Site returned no readable content",
+      "url": "https://www.elmerkado.mx/"
+    },
+    {
+      "name": "Taboo Beach Club Los Cabos",
+      "reason": "Domain did not resolve (DNS failure)",
+      "url": "https://www.taboobeachclub.com/cabo"
+    },
+    {
+      "name": "Jazz on the Rocks",
+      "reason": "Domain did not resolve (DNS failure)",
+      "url": "https://www.jazzontherockscabo.com/"
+    },
+    {
+      "name": "Animalón",
+      "reason": "Domain did not resolve (DNS failure)",
+      "url": "https://www.animalon.mx/"
+    },
+    {
+      "name": "Glass Factory (Fábrica de Vidrio Soplado)",
+      "reason": "Domain did not resolve (DNS failure)",
+      "url": "https://www.glassfactorycabo.com/"
+    },
+    {
+      "name": "Mama's Royal Café",
+      "reason": "Domain did not resolve (DNS failure)",
+      "url": "https://www.mamasroyalcafe.com/"
+    },
+    {
+      "name": "Cabo Sailing",
+      "reason": "No address or departure point published on the official site",
+      "url": "https://www.cabosailing.com/"
+    },
+    {
+      "name": "Cabo Expeditions",
+      "reason": "No street address published; only \"Cabo San Lucas, Baja California Sur\"",
+      "url": "https://www.caboexpeditions.com.mx/"
+    },
+    {
+      "name": "Pisces Sportfishing",
+      "reason": "No address published and no 2026 operating evidence on the homepage",
+      "url": "https://www.piscessportfishing.com/"
+    },
+    {
+      "name": "Solmar Resort",
+      "reason": "Only the chain's corporate address published, no resort-specific address",
+      "url": "https://www.solmar.com/"
+    },
+    {
+      "name": "Luxury Avenue",
+      "reason": "Official site lists only a Cancún location",
+      "url": "https://www.luxuryavenue.com/"
+    },
+    {
+      "name": "Los Cabos beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A water-based outing near Los Cabos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Los Cabos historic center or old town",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A major museum, palace, temple, or heritage site",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market or craft district",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Los Cabos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Mexico",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Los Cabos beach or shoreline day and A water-based outing near Los Cabos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Los Cabos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Los Cabos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Los Cabos beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A water-based outing near Los Cabos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Los Cabos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Los Cabos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Los Cabos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Los Cabos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Los Cabos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Mexico",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Los Cabos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Los Cabos beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Los Cabos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Los Cabos beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Los Cabos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Los Cabos beach or shoreline day and A water-based outing near Los Cabos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Los Cabos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Mexico near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Los Cabos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Los Cabos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Los Cabos beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Los Cabos",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Flora Farms",
+      "reason": "Official page gives only the area (Animas Bajas, San Jose del Cabo), no street address or exact location; dropped under the evidence rule on 2026-12-21.",
+      "url": "https://www.flora-farms.com/floras-field-kitchen"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Cabo Trek",
+        "Cabo Adventures (Cabo San Lucas)",
+        "Wild Canyon",
+        "Puerto Los Cabos"
+      ],
+      "bestFirstTimers": [
+        "Cabo Adventures (Cabo San Lucas)",
+        "Cabo Trek",
+        "The Office on the Beach",
+        "Sunset Monalisa"
+      ],
+      "bestRestaurants": [
+        "Cocina de Autor",
+        "El Farallon",
+        "Nicksan (Cabo San Lucas)"
+      ],
+      "bestBudget": [
+        "Doce Cuarenta (Los Cabos)",
+        "Baja Brewing Co. (San José del Cabo)",
+        "Hacienda Cocina y Cantina",
+        "Puerto Los Cabos"
+      ],
+      "bestLuxury": [
+        "Cocina de Autor",
+        "Las Ventanas al Paraíso",
+        "El Farallon",
+        "AlCielo"
+      ],
+      "bestCouples": [
+        "Sunset Monalisa",
+        "El Farallon",
+        "AlCielo",
+        "Edith's"
+      ],
+      "bestKids": [
+        "Cabo Adventures (Cabo San Lucas)",
+        "Wild Canyon",
+        "Cabo Trek"
+      ],
+      "bestSolo": [
+        "Doce Cuarenta (Los Cabos)",
+        "Alma at Esperanza",
+        "Hotel El Ganzo",
+        "El Squid Roe"
+      ],
+      "bestUnique": [
+        "Los Tamarindos",
+        "AlCielo",
+        "Wild Canyon"
+      ],
+      "bestBreakfast": [
+        "The Office on the Beach",
+        "Don Manuel's",
+        "Jazmin's Restaurant"
+      ],
+      "bestLunch": [
+        "Hacienda Cocina y Cantina",
+        "Lorenzillo's (Cabo San Lucas)",
+        "Los Tamarindos",
+        "The Office on the Beach"
+      ],
+      "bestDinner": [
+        "Edith's",
+        "Nicksan (Cabo San Lucas)",
+        "Cocina de Autor"
+      ],
+      "bestCocktails": [
+        "AlCielo",
+        "Don Manuel's",
+        "Rooftop 360 at Corazón Cabo",
+        "Alma at Esperanza"
+      ],
+      "bestBakeries": [
+        "Alma at Esperanza"
+      ],
+      "bestCoffee": [
+        "Doce Cuarenta (Los Cabos)",
+        "Neutral Coffee Lab",
+        "Alma at Esperanza"
+      ]
+    },
+    "queries": {
+      "Cabo Trek": "Cabo Trek Hotel Tesoro Boulevard Marina Cabo San Lucas",
+      "Cabo Adventures (Cabo San Lucas)": "Cabo Adventures Blvd. Paseo de la Marina Lote 7-A Cabo San Lucas",
+      "Wild Canyon": "Wild Canyon Carretera Transpeninsular KM 19.5 Los Cabos",
+      "Puerto Los Cabos": "Puerto Los Cabos Boulevard Mar de Cortez La Playa San José del Cabo",
+      "Los Tamarindos": "Los Tamarindos Calle de Las Animas Animas Bajas San José del Cabo",
+      "Jazmin's Restaurant": "Jazmin's Restaurant Calle José María Morelos 133 San José del Cabo",
+      "Baja Brewing Co. (San José del Cabo)": "Baja Brewing Co. José María Morelos 1227 San José del Cabo",
+      "Hotel El Ganzo": "Hotel El Ganzo Tiburón La Playita San José del Cabo",
+      "Las Ventanas al Paraíso": "Las Ventanas al Paraíso Carretera Transpeninsular KM 19.5 San José del Cabo",
+      "Cocina de Autor": "Cocina de Autor Grand Velas Carretera Transpeninsular Km 17 Los Cabos",
+      "El Farallon": "El Farallon Waldorf Astoria Camino del Mar 1 Cabo San Lucas",
+      "Don Manuel's": "Don Manuel's Waldorf Astoria Camino del Mar 1 Cabo San Lucas",
+      "AlCielo": "AlCielo Waldorf Astoria Camino del Mar 1 Cabo San Lucas",
+      "Neutral Coffee Lab": "Neutral Coffee Lab Waldorf Astoria Camino del Mar 1 Cabo San Lucas",
+      "Alma at Esperanza": "Alma Esperanza Carretera Transpeninsular KM 7 Punta Ballena Cabo San Lucas",
+      "Doce Cuarenta (Los Cabos)": "Doce Cuarenta Av. del Pescador Cabo San Lucas",
+      "The Office on the Beach": "The Office on the Beach Playa El Médano Cabo San Lucas",
+      "Hacienda Cocina y Cantina": "Hacienda Cocina y Cantina Paseo de la Marina 4732 El Medano Cabo San Lucas",
+      "Lorenzillo's (Cabo San Lucas)": "Lorenzillo's Blvd. Lázaro Cárdenas esq. Malecón Cabo San Lucas",
+      "Nicksan (Cabo San Lucas)": "Nicksan Blvd. Marina Lote 10 Plaza de la Danza Cabo San Lucas",
+      "Edith's": "Edith's Av. del Pescador El Médano Cabo San Lucas",
+      "Sunset Monalisa": "Sunset Monalisa Carretera Transpeninsular KM 6 Cabo San Lucas",
+      "Rooftop 360 at Corazón Cabo": "Rooftop 360 Corazón Cabo Pelícanos 225 El Medano Ejidal Cabo San Lucas",
+      "El Squid Roe": "El Squid Roe Blvd. Lázaro Cárdenas 1112 Cabo San Lucas"
+    },
+    "summary": "Boat and adventure operators, farm and resort restaurants, beach cafés and cocktail bars across Cabo San Lucas and San José del Cabo, checked against their own websites.",
+    "highlights": [
+      "Cabo Trek",
+      "Cabo Adventures (Cabo San Lucas)",
+      "Wild Canyon"
+    ],
+    "tip": "Doce Cuarenta (Los Cabos) closes on Tuesdays and AlCielo opens only Wednesday to Sunday, so plan coffee and late cocktails around those days.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Tuesdays, plus Mondays at AlCielo",
+        "copy": "Doce Cuarenta (Los Cabos) closes on Tuesdays, and AlCielo opens only Wednesday to Sunday."
+      },
+      {
+        "label": "Tables and booking",
+        "value": "Reserve ahead",
+        "copy": "Cocina de Autor requires a reservation, and non-resort guests pay a $125 USD per-person deposit with free cancellation up to 72 hours ahead."
+      },
+      {
+        "label": "Seasons on the water",
+        "value": "Whales December to April",
+        "copy": "Cabo Trek lists whale watching from December through April and its El Arco tour from April through November. The Sunset Bar at Las Ventanas al Paraíso opens from November to April."
+      },
+      {
+        "label": "Ages and dress",
+        "value": "18+ rules apply",
+        "copy": "El Squid Roe admits only over-18s with official ID after 10 pm, and Cocina de Autor asks for elegant dress with no beach sandals, tank tops or shorts. Cabo Adventures lists minimum ages from 1 year for its dolphin encounter to 10 for its Cabo Pulmo snorkelling trip."
+      }
+    ],
+    "dek": "Base yourself in Cabo San Lucas for boat trips and nightlife or San José del Cabo for farm dining, and book resort tables well ahead.",
+    "intro": [
+      "Los Cabos spans two towns: Cabo San Lucas, around its marina and Playa El Médano, and San José del Cabo, with the Puerto Los Cabos marina at La Playa and the hotel corridor between them. On the water, Cabo Trek, based at Hotel Tesoro on Boulevard Marina, lists whale watching from December through April and its El Arco tour from April through November. Cabo Adventures has centres on Paseo de la Marina in Cabo San Lucas and on the Malecón in San José, with minimum ages from 1 year for its dolphin encounter to 10 for Cabo Pulmo snorkelling.",
+      "For breakfast, The Office on the Beach on Playa El Médano opens daily from 7 am, and Don Manuel's at Waldorf Astoria Los Cabos Pedregal serves breakfast from 7 to 11 am. In San José, Jazmin's Restaurant on Morelos lists 8 am to 10:30 pm every day, with a Sunday buffet until 1 pm. Inland on Calle de las Animas, Los Tamarindos runs a farm cooking class where you pick vegetables and cook a four-course meal, and it takes bookings online.",
+      "For a splurge, Cocina de Autor at Grand Velas Los Cabos requires a reservation, asks for elegant dress and welcomes guests 18 and over; non-resort guests pay a $125 USD per-person deposit. El Farallon at Waldorf Astoria Pedregal serves dinner from 3 to 10 pm, and AlCielo, which the hotel calls Baja California Sur's highest cocktail bar, opens Wednesday to Sunday from 4:30 pm. Sunset Monalisa, at km 6 on the Transpeninsular highway, opens daily from 4 pm, and Alma at Esperanza pours coffee until 2 pm and cocktails from 5 pm to midnight.",
+      "For coffee in Cabo San Lucas, Doce Cuarenta on Avenida del Pescador opens from 7 am to 10 pm and closes on Tuesdays. Neutral Coffee Lab at Waldorf Astoria Pedregal opens from 6 am to 6 pm. After dark, El Squid Roe on Lázaro Cárdenas opens daily until 2 am and admits only over-18s with official ID after 10 pm. Rooftop 360, on the ninth floor at Corazón Cabo, sets a $50 USD per-person minimum at the pool and charges no entrance fee for its rooftop parties or lounge."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Start with a Cabo Trek or Cabo Adventures boat trip, both with offices on the Cabo San Lucas marina boulevard, then watch sunset from Sunset Monalisa, open daily from 4 pm."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at The Office on the Beach from 7 am or at Jazmin's Restaurant in San José from 8 am, and get coffee at Doce Cuarenta on any day except Tuesday."
+      ],
+      [
+        "Before booking",
+        "Reserve Cocina de Autor well ahead, and remember that AlCielo opens only Wednesday to Sunday and Doce Cuarenta closes on Tuesdays."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and seasonal details do not guarantee availability, and Cocina de Autor notes that its hours and days may vary. Hours for Edith's and Lorenzillo's come from pages last dated 2025 and 2024, so they may be out of date. Several places publish no hours: Cabo Trek, Wild Canyon, Puerto Los Cabos, Baja Brewing Co., Hotel El Ganzo, Las Ventanas al Paraíso, Nicksan and Rooftop 360. Los Tamarindos' hours page mixes in template text, so its hours are not given. Wild Canyon publishes only a highway kilometre marker, and Baja Brewing Co. publishes its headquarters address rather than separate brewpub addresses. Sites that could not be read include One&Only Palmilla and Marina Cabo San Lucas (timeouts); The Cape, Montage Los Cabos and Habanero's (403); The Resort at Pedregal (certificate error); Acre and the Discovery Center (no readable content); and Cabo Wabo Cantina, Cabo Pulmo National Park's CONANP site, Puerto Paraíso and several others (domain errors). The Mercado Orgánico and the Museo de Historia Natural have no official website that could be found.",
+  "injectionLikeText": []
+}
