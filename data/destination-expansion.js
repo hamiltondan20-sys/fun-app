@@ -27087,4 +27087,111 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 31 distinct recommendations in this guide were checked against their operators' own websites on December 21, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Cozumel, Mexico: source review of 2026-12-21 (docs/content-research/cozumel-2026-12-21.md).
+  {
+    const cityKey = "Cozumel, Mexico";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Parque Chankanaab","Punta Sur Eco Park","Museo de la Isla de Cozumel","The Mayan Cacao Company"],
+      bestFirstTimers: ["Parque Chankanaab","Museo de la Isla de Cozumel","Mr. Sancho's Beach Club","Paradise Beach"],
+      bestRestaurants: ["Guido's","La Cocay","Buccanos at Night","Hemingway Restaurant"],
+      bestBudget: ["Tzalam Taquería (30 Avenida)","Jolly Coffee + Late Breakfast","Museo de la Isla de Cozumel","Chocolates Kaokao"],
+      bestLuxury: ["Looch (Hotel B Cozumel)","Alfredo Di Roma Trattoria Cozumel (Presidente InterContinental)","Cuzamil (The Westin Cozumel)","Buccanos at Night"],
+      bestCouples: ["Buccanos at Night","Sky Lounge El Cielo (The Westin Cozumel)","Tres Gotas Wine Bar","Looch (Hotel B Cozumel)"],
+      bestKids: ["Parque Chankanaab","Dolphin Discovery Cozumel","Buccanos Beach Club","Mr. Sancho's Beach Club"],
+      bestSolo: ["Museo de la Isla de Cozumel","Jolly Coffee + Late Breakfast","Chocolates Kaokao","Tres Gotas Wine Bar"],
+      bestUnique: ["Chocolates Kaokao","The Mayan Cacao Company","Xul-Ha (Hotel B Cozumel)","Punta Sur Eco Park"],
+      bestBreakfast: ["Jolly Coffee + Late Breakfast","Jeanie's","Gaviotas Restaurant (The Westin Cozumel)","Casa del Mar Cozumel restaurant"],
+      bestLunch: ["Buccanos Beach Club","Tzalam Taquería (30 Avenida)","Hemingway Restaurant","El Caribeño (Presidente InterContinental)"],
+      bestDinner: ["Guido's","La Cocay","Buccanos at Night","Cuzamil (The Westin Cozumel)"],
+      bestCocktails: ["Sky Lounge El Cielo (The Westin Cozumel)","Tres Gotas Wine Bar","Jeanie's","Paradise Beach"],
+      bestBakeries: ["Sucré Salé"],
+      bestCoffee: ["Jolly Coffee + Late Breakfast","Sucré Salé"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Parque Chankanaab": "Parque Chankanaab Carretera Costera Sur Km 9 Cozumel",
+      "Punta Sur Eco Park": "Punta Sur Eco Park Carretera Costera Sur Cozumel",
+      "Museo de la Isla de Cozumel": "Museo de la Isla de Cozumel Avenida Rafael E. Melgar Calle 6 Norte Cozumel",
+      "The Mayan Cacao Company": "The Mayan Cacao Company Carretera Costera Sur Km 15.5 Cozumel",
+      "Mr. Sancho's Beach Club": "Mr. Sancho's Beach Club Carretera Costera Sur Km 15 Cozumel",
+      "Paradise Beach": "Paradise Beach Carretera Costera Sur Km 14.5 Cozumel",
+      "Guido's": "Guido's Avenida Rafael E. Melgar 23 Cozumel",
+      "La Cocay": "La Cocay Calle 8 Norte 208 Cozumel",
+      "Buccanos at Night": "Buccanos Km 4.5 Zona Hotelera Norte Cozumel",
+      "Hemingway Restaurant": "Hemingway Restaurant Avenida Rafael E. Melgar Zona Hotelera Norte Cozumel",
+      "Tzalam Taquería (30 Avenida)": "Tzalam Taquería 30 Avenida Sur Adolfo Rosado Salas Cozumel",
+      "Jolly Coffee + Late Breakfast": "Jolly Coffee Calle 6 Norte 33 Cozumel",
+      "Chocolates Kaokao": "Chocolates Kaokao 1a Bis Sur Flores Magón Cozumel",
+      "Looch (Hotel B Cozumel)": "Looch Hotel B Cozumel Carretera Playa San Juan Km 2.5 Cozumel",
+      "Alfredo Di Roma Trattoria Cozumel (Presidente InterContinental)": "Alfredo Di Roma Presidente InterContinental Carretera a Chankanaab Km 6.5 Cozumel",
+      "Cuzamil (The Westin Cozumel)": "Cuzamil The Westin Cozumel Carretera Costera Norte Km 4.8 Cozumel",
+      "Sky Lounge El Cielo (The Westin Cozumel)": "Sky Lounge El Cielo The Westin Cozumel Carretera Costera Norte Km 4.8 Cozumel",
+      "Tres Gotas Wine Bar": "Tres Gotas Wine Bar Buccanos Km 4.5 Zona Hotelera Norte Cozumel",
+      "Dolphin Discovery Cozumel": "Dolphin Discovery Cozumel Parque Chankanaab Carretera Costera Sur Cozumel",
+      "Buccanos Beach Club": "Buccanos Beach Club Km 4.5 Zona Hotelera Norte Cozumel",
+      "Xul-Ha (Hotel B Cozumel)": "Xul-Ha Hotel B Cozumel Carretera Playa San Juan Km 2.5 Cozumel",
+      "Jeanie's": "Jeanie's Avenida Rafael E. Melgar 790 Cozumel",
+      "Gaviotas Restaurant (The Westin Cozumel)": "Gaviotas Restaurant The Westin Cozumel Carretera Costera Norte Km 4.8 Cozumel",
+      "Casa del Mar Cozumel restaurant": "Casa del Mar Cozumel Carretera a Chankanaab Km 4 Cozumel",
+      "El Caribeño (Presidente InterContinental)": "El Caribeño Presidente InterContinental Carretera a Chankanaab Km 6.5 Cozumel",
+      "Sucré Salé": "Sucré Salé Calle 2 Norte 101b Cozumel"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Cozumel" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Marine parks, a waterfront museum, beach clubs and chocolate makers, with breakfast spots, dinners, cocktail bars, a French bakery and coffee checked against their own websites.";
+    cityGuide.highlights = ["Parque Chankanaab","Punta Sur Eco Park","Museo de la Isla de Cozumel","Mr. Sancho's Beach Club"];
+    cityGuide.tip = "Plan around closing days: Parque Chankanaab, Punta Sur Eco Park and Mr. Sancho's Beach Club close on Sundays, the Museo de la Isla de Cozumel closes on Mondays, and Buccanos at Night closes on Sundays and Mondays.";
+    data.destinationFacts[cityKey] = "Plan around closing days: Parque Chankanaab, Punta Sur Eco Park and Mr. Sancho's Beach Club close on Sundays, the Museo de la Isla de Cozumel closes on Mondays, and Buccanos at Night closes on Sundays and Mondays.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Marine parks, a waterfront museum, beach clubs and chocolate makers, with breakfast spots, dinners, cocktail bars, a French bakery and coffee checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Sundays and Mondays",
+        "copy": "Parque Chankanaab, Punta Sur Eco Park and Mr. Sancho's Beach Club close on Sundays, and the two parks open on a Sunday only if the foundation announces it on its site. The Museo de la Isla de Cozumel and Buccanos Beach Club close on Mondays, and Buccanos at Night closes on Sundays and Mondays."
+      },
+      {
+        "label": "Park tickets",
+        "value": "Buy before 15:00",
+        "copy": "Chankanaab's ticket office sells until 15:00 and Punta Sur admits no one after 16:00. Tickets for both parks are final sale and valid for six months from purchase."
+      },
+      {
+        "label": "Walk-ins and bookings",
+        "value": "Guido's is walk-in only",
+        "copy": "Guido's seats walk-ins, with a waiting list of up to 20 minutes at peak hours, while Buccanos at Night highly recommends reservations and takes walk-ins as space allows. Buccanos Beach Club needs no reservation but charges 400 pesos per person, credited to food and drink."
+      },
+      {
+        "label": "Rules",
+        "value": "Height limits and towels",
+        "copy": "At Dolphin Discovery Cozumel, children over 4.6 ft can join any dolphin programme alone, and adults aged 80 and over can join only the Dolphin Encounter. Paradise Beach does not provide towels, and its day beds require an Exclusive All Inclusive reservation."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Fix your park and museum days first, because Chankanaab and Punta Sur close on Sundays and the island museum closes on Mondays.",
+      intro: [
+        "Most of Cozumel's headline sights sit along the coast road south of San Miguel, and each closes one day a week. Parque Chankanaab, at Carretera Costera Sur Km 9, admits you from 8:00 to 16:00 Monday to Saturday, with ticket sales ending at 15:00; its sea lion show runs at 10:00 and 14:30, and its crocodile area is out of service. Punta Sur Eco Park, about 40 minutes from the pier with no public transport, admits you from 9:00 to 16:00 Monday to Saturday, and its Crocodile Tower is under repair. Both parks close on Sundays unless an opening is announced.",
+        "Back in town, the Museo de la Isla de Cozumel fills a yellow waterfront building at Avenida Rafael E. Melgar and Calle 6 Norte, open from 9:00 to 17:00 and closed on Mondays. For a beach day, Mr. Sancho's Beach Club at Km 15 opens 8:00 AM to 5:00 PM Monday to Saturday and closes on Sundays, while Paradise Beach at Km 14.5 asks you to call ahead to check availability and does not provide towels. Dolphin Discovery Cozumel operates inside Chankanaab, and height rules decide which programmes your children can join alone.",
+        "For dinner, Guido's on the waterfront at Rafael E. Melgar #23 is a walk-in restaurant, with a waiting list of up to 20 minutes at peak hours. La Cocay on Calle 8 Norte takes online bookings for evening service. Buccanos at Night, at Km 4.5 in the northern hotel zone, serves Tuesday to Saturday from 6:00 PM and highly recommends reservations; its Beach Club charges 400 pesos per person, credited to food and drink, and closes on Mondays. At the Presidente InterContinental, Alfredo Di Roma and El Caribeño take reservations through the hotel's booking buttons.",
+        "Mornings are easy downtown. Jolly Coffee + Late Breakfast on Calle 6 Norte serves breakfast, waffles and specialty coffee every day from 8:00 to 16:00, and Sucré Salé on Calle 2 Norte lists croissants, baguettes and French tarts on its menu. For an evening drink, the Westin Cozumel's Sky Lounge El Cielo opens daily from noon to 8:00 PM, and Tres Gotas Wine Bar at Buccanos opens at 5:00 PM with a daily sangría happy hour from 7 to 8 PM. Chocolates Kaokao's site lists factory tours Monday to Saturday."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Visit Parque Chankanaab or Punta Sur Eco Park from Monday to Saturday, since both close on Sundays, and save the Museo de la Isla de Cozumel for any day but Monday."
+        ],
+        [
+          "A slower morning",
+          "Take breakfast and specialty coffee at Jolly Coffee + Late Breakfast on Calle 6 Norte, open daily from 8:00, or croissants at Sucré Salé on Calle 2 Norte."
+        ],
+        [
+          "Before booking",
+          "Buccanos at Night serves dinner Tuesday to Saturday and closes on Sundays and Mondays, while Guido's takes walk-ins only."
+        ]
+      ],
+      trust: "All 26 distinct recommendations in this guide were checked against their operators' own websites on December 21, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

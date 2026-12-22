@@ -5,6 +5,697 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Cozumel, Mexico": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-21",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Several sites could not be read: Kinta Kocina Mexicana and the Palace and Iberostar hotel pages refused automated access (403), Coconuts and Sunset Beach had TLS errors, Nachi Cocom had a certificate error, Pancho's Backyard looped on redirects, Rock'n Java returned an empty page, and Discover Mexico, Money Bar and Atlantis Submarines had no readable official site. San Gervasio was left out because INAH's page marks it temporarily closed while cozumelparks.com lists it open daily. Hours for La Cocay (©2023 footer), Jeanie's (undated), The Mayan Cacao Company (©2015 footer) and Chocolates Kaokao (©2025) come from older or undated pages, and Dolphin Discovery's page shows conflicting hours. Looch, Xul-Ha, Tzalam, Sucré Salé, Alfredo Di Roma and El Caribeño publish no hours. Punta Sur is located only by an official map pin, and Sucré Salé's site is hosted on a vercel.app domain. Most coffee shops and bakeries in town publish only on social media or directories, so the bakery list is thin.",
+    "sourceUrls": [
+      "docs/content-research/cozumel-2026-12-21.md",
+      "docs/content-research/cozumel-2026-12-21.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "San Gervasio archaeological site",
+        "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-san-gervasio",
+        "checkedOn": "2026-12-21",
+        "reason": "Official sources conflict: the INAH page (updated 07 Enero 2026) shows \"CERRADA TEMPORALMENTE\" with no reopening date, while cozumelparks.com lists it open daily. Treated as temporarily closed per the brief."
+      },
+      {
+        "name": "Kinta Kocina Mexicana",
+        "url": "https://www.kintarestaurante.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Site refused automated reading (HTTP 403); not bypassed."
+      },
+      {
+        "name": "Pancho's Backyard",
+        "url": "https://www.panchosbackyard.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Fetch failed: too many redirects; nothing readable."
+      },
+      {
+        "name": "Casa Mission",
+        "url": "https://www.casamission.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Domain redirects to a GoDaddy for-sale page; no official site found."
+      },
+      {
+        "name": "Rock'n Java Cafe",
+        "url": "https://www.rocknjava.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site returned an empty page; nothing readable."
+      },
+      {
+        "name": "Discover Mexico Park Cozumel",
+        "url": "https://www.discovermexico.com.mx/",
+        "checkedOn": "2026-12-21",
+        "reason": "Domain did not resolve (DNS failure); no official page read."
+      },
+      {
+        "name": "Coconuts Bar & Grill",
+        "url": "https://www.coconutscozumel.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "TLS/SSL error on fetch (WRONG_VERSION_NUMBER); not bypassed."
+      },
+      {
+        "name": "Nachi Cocom Beach Club",
+        "url": "https://www.nachicocom.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Certificate error (self-signed certificate); not bypassed."
+      },
+      {
+        "name": "Cozumel Palace",
+        "url": "https://www.palaceresorts.com/cozumel-palace",
+        "checkedOn": "2026-12-21",
+        "reason": "Site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Iberostar Cozumel",
+        "url": "https://www.iberostar.com/en/hotels/cozumel/iberostar-cozumel/",
+        "checkedOn": "2026-12-21",
+        "reason": "Site refused automated reading (HTTP 403)."
+      },
+      {
+        "name": "Atlantis Submarines Cozumel",
+        "url": "https://www.atlantissubmarines.com/cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "No readable official operator page found (atlantissubmarines.com/cozumel returned 404; submarinoatlantis.com did not resolve); only resellers and cruise lines found."
+      },
+      {
+        "name": "Wet Wendy's",
+        "url": "https://www.wetwendys.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site publishes no address and only weekend hours."
+      },
+      {
+        "name": "Cozumel Pearl Farm",
+        "url": "https://www.cozumelpearlfarm.mx/tours",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site gives no address or exact location (only a 45-minute boat ride north) and its footer is dated 2017."
+      },
+      {
+        "name": "Kondesa",
+        "url": "https://www.kondesacozumel.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official domain redirects to a Linktree page (social link hub), not usable as evidence."
+      },
+      {
+        "name": "Le Chef",
+        "url": "https://www.lechefcozumel.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Domain now serves unrelated blog and gambling content; no restaurant information."
+      },
+      {
+        "name": "Hotel Cozumel & Resort",
+        "url": "https://www.hotelcozumel.com.mx/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site redirects to a non-https address; not used."
+      },
+      {
+        "name": "Sunset Beach Restaurant & Bar",
+        "url": "https://sunsetcozumel.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "TLS/SSL error on fetch; not bypassed."
+      },
+      {
+        "name": "The Money Bar Beach Club",
+        "url": "https://www.moneybarbeachclub.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Guessed official domain did not resolve; no official site found."
+      },
+      {
+        "name": "Playa Mia",
+        "url": "https://www.playamia.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Domain redirects to islamiaroots.com, which did not resolve."
+      },
+      {
+        "name": "Pepe's Grill",
+        "url": "https://www.pepescozumel.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official site returned HTTP 404."
+      },
+      {
+        "name": "Maple Bakehouse",
+        "checkedOn": "2026-12-21",
+        "reason": "No official website found; only Instagram and directories, which are not evidence."
+      },
+      {
+        "name": "Panadería La Cozumeleña",
+        "url": "https://restaurantwebexperts.com/panaderialacozumelena/",
+        "checkedOn": "2026-12-21",
+        "reason": "Only a third-party listing built from Google Business data; no official site."
+      },
+      {
+        "name": "Leva Panadería",
+        "checkedOn": "2026-12-21",
+        "reason": "Only a Facebook page found; social media is not evidence."
+      },
+      {
+        "name": "COZ Coffee Roasting Company",
+        "checkedOn": "2026-12-21",
+        "reason": "No official website found; only maps and directories."
+      },
+      {
+        "name": "Starbucks (Punta Langosta, Av. Rafael E. Melgar)",
+        "url": "https://www.starbucks.com.mx/stores",
+        "checkedOn": "2026-12-21",
+        "reason": "Official store locator returned no readable Cozumel store data."
+      },
+      {
+        "name": "Allegro Cozumel",
+        "url": "https://www.barcelo.com/en-us/allegro-cozumel/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official page names no restaurants or bars and gives no dining hours; not useful for the guide."
+      },
+      {
+        "name": "Coral Princess Hotel (Amaryllis restaurant)",
+        "url": "https://www.coralprincess.com/",
+        "checkedOn": "2026-12-21",
+        "reason": "Official page names the restaurant but gives no hours or other operating detail; dropped for weak evidence."
+      },
+      {
+        "name": "Cozumel beach or shoreline day",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Cozumel shoreline or waterfront walk",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or coastal outing near Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Mexico",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Cozumel beach or shoreline day and A water-based outing near Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Cozumel beach or shoreline day",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Mexico",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Cozumel beach or shoreline day",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Cozumel beach or shoreline day",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Cozumel beach or shoreline day and A water-based outing near Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Mexico near A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Cozumel beach or shoreline day",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Cozumel",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-21",
+        "reason": "generic, not a place"
+      }
+    ],
+    "placeSources": {
+      "Parque Chankanaab": {
+        "url": "https://cozumelparks.com/chankanaab-park",
+        "sourceType": "official public operator (Fundación de Parques y Museos de Cozumel; site footer shows Gobierno del Estado de Quintana Roo)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Live status line dated \"Monday, December 21\" with \"© 2026\" footer; online ticket sales. Notices: \"The crocodile area is out of service\"; sea lion show at 10:00 and 14:30."
+      },
+      "Punta Sur Eco Park": {
+        "url": "https://cozumelparks.com/punta-sur-eco-park",
+        "sourceType": "official public operator (Fundación de Parques y Museos de Cozumel)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current ticket prices (Adult MX$475, Child MX$323) and live status on a © 2026 page. Notice: \"The Crocodile Tower is under repair: you can visit it, but its observation circuit is not complete.\""
+      },
+      "Museo de la Isla de Cozumel": {
+        "url": "https://cozumelparks.com/en/cozumel-museum",
+        "sourceType": "official public operator (Fundación de Parques y Museos de Cozumel)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Online general admission \"MX$209 per person\" and live status \"Closed today · opens tomorrow at 9:00 AM\" on a © 2026 page."
+      },
+      "Mr. Sancho's Beach Club": {
+        "url": "https://www.mrsanchos.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Online booking with deposits (All Inclusive Day Pass \"from $79\"); \"© 2026 Mr. Sancho's Beach Club Cozumel\"; \"Kids under 4 are free.\""
+      },
+      "Paradise Beach": {
+        "url": "https://paradisebeachcozumel.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Booking system \"© 2026\"; Exclusive All Inclusive from \"$76 USD\"; rules include \"Towels are not provided\" and \"Please call prior to arrival to check availability.\""
+      },
+      "Dolphin Discovery Cozumel": {
+        "url": "https://www.dolphindiscovery.com/cozumel/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current programme prices (e.g. Dolphin Encounter $109, online special $54.50) and detailed height and age rules; no dated 2026 item."
+      },
+      "Guido's": {
+        "url": "https://www.guidoscozumel.com/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current menu with prices and 2024 wine vintages (\"Lasagna House Specialty\" $345) at /menu/; \"Guido's is a walk in restaurant\" with a waiting list of up to 20 minutes at peak hours (/dine-with-us/)."
+      },
+      "La Cocay": {
+        "url": "https://www.lacocay.com/reservations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Online reservation form with \"Schedule: From 4:30 PM, until 10:00 PM\"; site footer dated ©2023, no 2026 content."
+      },
+      "Jeanie's": {
+        "url": "https://jeaniescozumel.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"Jeanie's is open for breakfast, lunch and dinner\"; \"Don't miss Jeannie's famous waffles!\"; \"Daily Happy Hour: 4 PM to 7 PM\". No dated 2026 content."
+      },
+      "Buccanos at Night": {
+        "url": "https://buccanos.com/at-night/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"reservations are highly recommended for Buccanos at Night. Walk-ins are welcome based on availability\"; \"We don't charge an entrance fee at night\"; © 2026 footer."
+      },
+      "Buccanos Beach Club": {
+        "url": "https://buccanos.com/beach-club/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Entry \"400 pesos per person, fully credited toward your food and beverage consumption\"; \"the Beach Club welcomes guests of all ages\"; \"Walk-ins are welcome.\" © 2026 footer."
+      },
+      "Tres Gotas Wine Bar": {
+        "url": "https://buccanos.com/wine-bar/",
+        "sourceType": "operator's own site (Buccanos)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"Daily Sangría Happy Hour — 7 PM to 8 PM\"; \"Cata a Ciegas — Blind Tasting Thursdays\"; \"Seating is first-come, first-served.\" © 2026 footer."
+      },
+      "Cuzamil (The Westin Cozumel)": {
+        "url": "https://www.marriott.com/en-us/hotels/czmwi-the-westin-cozumel/dining/",
+        "sourceType": "operator's own site (Marriott)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current dining page (\"© 1996 – 2026 Marriott International\") lists Cuzamil open \"Everyday\" with \"Dress Code: Casual\"."
+      },
+      "Gaviotas Restaurant (The Westin Cozumel)": {
+        "url": "https://www.marriott.com/en-us/hotels/czmwi-the-westin-cozumel/dining/",
+        "sourceType": "operator's own site (Marriott)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current dining page (© 2026) lists Gaviotas Restaurant open \"Everyday\", \"Dress Code: Casual\"."
+      },
+      "Sky Lounge El Cielo (The Westin Cozumel)": {
+        "url": "https://www.marriott.com/en-us/hotels/czmwi-the-westin-cozumel/dining/",
+        "sourceType": "operator's own site (Marriott)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Current dining page (© 2026) lists Sky Lounge \"El Cielo\" open \"Everyday\"; Marriott event page lists a \"Sunset Happy Hour\" there \"Every day from 6:00 PM to 8:00 PM\" for 2027."
+      },
+      "Looch (Hotel B Cozumel)": {
+        "url": "https://en.hotelbcozumel.com/",
+        "sourceType": "operator's own site (Hotel B Cozumel / Hoteles BF)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Hotel promotion \"Book December 5–31, 2026\" for stays to March 2027; FAQ describes \"Looch Collaborative Fine Cuisine\" in \"an oceanfront setting\"."
+      },
+      "Xul-Ha (Hotel B Cozumel)": {
+        "url": "https://en.hotelbcozumel.com/",
+        "sourceType": "operator's own site (Hotel B Cozumel / Hoteles BF)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Hotel promotion dated December 2026; \"Savor the Asian-Mayan fusion at Xul-Ha\"."
+      },
+      "Casa del Mar Cozumel restaurant": {
+        "url": "https://www.casadelmarcozumel.com/",
+        "sourceType": "operator's own site (Casa del Mar Cozumel hotel)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"© 2026 casa del mar cozumel\"; Winter Sale for 2027 travel; poolside restaurant service hours published."
+      },
+      "Chocolates Kaokao": {
+        "url": "https://chocolateskaokao.com/tours/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Tour booking details: \"Kaokao Chocolate Factory Tour\" \"51 USD per person\" and \"Kaokao Chocolate Experience\" \"14 USD per person\"; site copyright \"2007 - 2025\"."
+      },
+      "The Mayan Cacao Company": {
+        "url": "https://www.themayancacaocompany.com/contact.php",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"Book Now\" form and live WhatsApp contact; describes a Mayan hut, gallery, tasting auditorium and shop. Footer \"© 2015\", no 2026 content."
+      },
+      "Jolly Coffee + Late Breakfast": {
+        "url": "https://jolly.coffee/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"© 2026 Jolly Coffee and Late Breakfast\"; \"Breakfast, waffles, pancakes and specialty coffee — every day from 8:00 to 16:00.\""
+      },
+      "Hemingway Restaurant": {
+        "url": "https://hemingwaycozumel.com/hemingway-restaurant/",
+        "sourceType": "operator's own site (Grupo Hemingway)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "\"© Copyright 2026 | Grupo Hemingway\"; menu sections Desayunos, Lunch and Cenas; \"Desde mariscos exquisitos hasta platos tradicionales.\""
+      },
+      "Tzalam Taquería (30 Avenida)": {
+        "url": "https://tzalamcozumel.com/",
+        "sourceType": "operator's own site (Grupo Hemingway brand)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Branch pages with menus linked; \"Desde los sabores clásicos de los tacos mexicanos hasta una sorprendente selección de pizzas\"; linked from the © 2026 Grupo Hemingway site. No dated item on its own page."
+      },
+      "Sucré Salé": {
+        "url": "https://sucre-sale.vercel.app/menu",
+        "sourceType": "café's own site (hosted on vercel.app; links to its WhatsApp and social pages)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Menu with prices under \"Artesanal Bread\": \"Croissant\" $32, \"Almond Croissant\" $43, \"Home made Baguette\" $25; tarts and coffee sections. No dated content."
+      },
+      "Alfredo Di Roma Trattoria Cozumel (Presidente InterContinental)": {
+        "url": "https://presidenteiccozumel.com/restaurantes/",
+        "sourceType": "operator's own site (Presidente InterContinental Cozumel / Grupo Presidente)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Restaurant page with \"Reservar Ahora\" booking button; upscale Italian with a wine cellar and Caribbean views. Hotel homepage promotes \"IRONMAN Cozumel 2026\"."
+      },
+      "El Caribeño (Presidente InterContinental)": {
+        "url": "https://presidenteiccozumel.com/restaurantes/",
+        "sourceType": "operator's own site (Presidente InterContinental Cozumel / Grupo Presidente)",
+        "checkedOn": "2026-12-21",
+        "operatingEvidence": "Restaurant page with \"Reservar Ahora\" booking button; beach restaurant under a large palapa serving Mexican, regional and international dishes."
+      }
+    }
+  },
   "Maui, United States": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-21",
