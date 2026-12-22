@@ -5,6 +5,711 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Halifax, Canada": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-22",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and holiday hours may differ. The Halifax Seaport Farmers' Market and the city's own site (Point Pleasant Park) refused automated reading, and The Press Gang and Trident had certificate errors, so none of them is included. Full weekly hours for Halifax Central Library, tour times for Alexander Keith's Brewery, and show dates for Neptune Theatre could not be read. Ristorante a Mano and The Middle Spoon list no Sunday hours. HMCS Sackville and Georges Island are seasonal and were closed on the date checked, so they are not included. EDNA, Dear Friend, Luke's Small Goods and East Coast Bakery show live booking, ordering or menus but no 2026 date, so their confidence is medium. Several restaurant menus were dated from their file names rather than read in full.",
+    "sourceUrls": [
+      "docs/content-research/halifax-2026-12-22.md",
+      "docs/content-research/halifax-2026-12-22.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Halifax beach or shoreline day",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A water-based outing near Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset by the water",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market breakfast in Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A food-first neighborhood walk",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local lunch",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Canada",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Halifax beach or shoreline day and A water-based outing near Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Halifax beach or shoreline day",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A water-based outing near Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Canada",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Halifax beach or shoreline day",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Halifax beach or shoreline day",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Halifax beach or shoreline day and A water-based outing near Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Canada near A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Halifax beach or shoreline day",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Halifax",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "CSS Acadia",
+        "url": "https://maritimemuseum.novascotia.ca/visit",
+        "checkedOn": "2026-12-22",
+        "reason": "Museum visit page says the ship is \"closed for the 2026 season\"; no reopening date read"
+      },
+      {
+        "name": "Africville Museum",
+        "url": "https://africvillemuseum.org/",
+        "checkedOn": "2026-12-22",
+        "reason": "No street address on the home, hours or contact pages read; site also says closed until January 4, 2027"
+      },
+      {
+        "name": "Black Cultural Centre for Nova Scotia",
+        "url": "https://bccns.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "Not used: listed events are off-site and nothing dated shows current operation of the centre itself"
+      },
+      {
+        "name": "Halifax Seaport Farmers' Market",
+        "url": "https://www.halifaxfarmersmarket.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "Site refuses automated reading (HTTP 403)"
+      },
+      {
+        "name": "Point Pleasant Park",
+        "url": "https://www.halifax.ca/parks-recreation/parks-trails-gardens/parks-outdoor-spaces/point-pleasant-park",
+        "checkedOn": "2026-12-22",
+        "reason": "City site refuses automated reading (HTTP 403)"
+      },
+      {
+        "name": "The Press Gang",
+        "url": "https://www.thepressgang.net/",
+        "checkedOn": "2026-12-22",
+        "reason": "Certificate error: \"certificate has expired\""
+      },
+      {
+        "name": "Trident Booksellers & Cafe",
+        "url": "https://www.tridenthalifax.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "Certificate error: host name does not match certificate"
+      },
+      {
+        "name": "Weird Harbour Espresso Bar",
+        "url": "https://www.weirdharbour.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "Address and hours published, but nothing dated 2026 and no menu or booking to show current operation"
+      },
+      {
+        "name": "Compass Distillers",
+        "url": "https://www.compassdistillers.ca/bar-menu",
+        "checkedOn": "2026-12-22",
+        "reason": "Newest dated content is a \"Summer Menu 2025\"; no 2026 evidence read"
+      },
+      {
+        "name": "Highwayman",
+        "url": "https://www.highwaymanhfx.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "Address and hours published, but no 2026-dated content; left out in favour of better-evidenced bars"
+      },
+      {
+        "name": "Garrison Brewing (Seaport Taproom)",
+        "url": "https://www.garrisonbrewing.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "Address and hours read; left out only to keep to the target of 35 places"
+      },
+      {
+        "name": "Java Blend Downtown",
+        "url": "https://www.javablendcoffee.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "Second branch, 5146 Sackville Street; left out only to keep to the target of 35 places"
+      },
+      {
+        "name": "Café Lunette",
+        "url": "https://www.cafelunette.ca/",
+        "checkedOn": "2026-12-22",
+        "reason": "Connection timed out at the address tried; official URL not verified"
+      },
+      {
+        "name": "Black Sheep",
+        "checkedOn": "2026-12-22",
+        "reason": "Address tried does not resolve; official URL not found"
+      },
+      {
+        "name": "Julien's (Hydrostone)",
+        "checkedOn": "2026-12-22",
+        "reason": "Address tried does not resolve; no official site found"
+      },
+      {
+        "name": "Two If By Sea Cafe",
+        "checkedOn": "2026-12-22",
+        "reason": "Domain tried now carries unrelated posts and no cafe address; not treated as an official source"
+      },
+      {
+        "name": "The Old Apothecary Bakery",
+        "checkedOn": "2026-12-22",
+        "reason": "Domain tried redirects to a domain-sales page; no official site found"
+      },
+      {
+        "name": "LF Bakery",
+        "checkedOn": "2026-12-22",
+        "reason": "Address tried belongs to an unrelated bakery in California; official URL not found"
+      },
+      {
+        "name": "Vandal Doughnuts",
+        "url": "https://www.vandaldoughnuts.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "Address tried returned HTTP 404"
+      },
+      {
+        "name": "Dilly Dally Coffee Cafe",
+        "checkedOn": "2026-12-22",
+        "reason": "Address tried does not resolve; official URL not found"
+      },
+      {
+        "name": "Cabin Coffee",
+        "checkedOn": "2026-12-22",
+        "reason": "Domain tried is a parked page offered for sale; no official site found"
+      },
+      {
+        "name": "Georges Island National Historic Site",
+        "url": "https://parks.canada.ca/lhn-nhs/ns/georges/visit/heures-hours",
+        "checkedOn": "2026-12-22",
+        "reason": "Seasonal; its own hours page lists the next season as June 5 to October 10, 2027"
+      },
+      {
+        "name": "HMCS Sackville",
+        "url": "https://cnmt.ca/visit-the-ship/",
+        "checkedOn": "2026-12-22",
+        "reason": "Seasonal; its own page says the last public day was November 10, 2026 and gives no reopening date"
+      }
+    ],
+    "placeSources": {
+      "Halifax Citadel National Historic Site": {
+        "url": "https://parks.canada.ca/lhn-nhs/ns/halifax/visit/heures-hours",
+        "sourceType": "official public operator (Parks Canada)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Hours page lists a winter season of November 6, 2026 to May 6, 2027, when \"The Visitor Centre and all period rooms and exhibits are closed\"; Parade Square stays open, weather permitting. Visit page last modified 2026-12-07."
+      },
+      "Maritime Museum of the Atlantic": {
+        "url": "https://maritimemuseum.novascotia.ca/visit",
+        "sourceType": "official public operator (Nova Scotia Museum)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Exhibition \"The Hope and Survival Memorial Quilt\" is listed for 12 Aug 2026 to 31 Jan 2027. The visit page also says CSS Acadia is \"closed for the 2026 season.\""
+      },
+      "Canadian Museum of Immigration at Pier 21": {
+        "url": "https://pier21.ca/visit",
+        "sourceType": "official public operator (national museum)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Exhibitions page lists \"Welcome to Turtle Island\" from December 2025 to December 2027 and \"The Landscape of Memory\" from January 14 to February 21, 2027. Page carries \"© 2026\"."
+      },
+      "Art Gallery of Nova Scotia": {
+        "url": "https://agns.ca/visit/",
+        "sourceType": "official public operator (provincial gallery)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Exhibition page lists \"Mi'kma'ki Artists' Spotlight: Gordon Sparks\" to Apr 03, 2027 as \"Currently On View\", with the Maud Lewis gallery ongoing."
+      },
+      "Museum of Natural History": {
+        "url": "https://naturalhistory.novascotia.ca/visit",
+        "sourceType": "official public operator (Nova Scotia Museum)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Home page lists drop-in \"Museum of Natural History Daily Programs\" from 10 Dec 2026 to 8 Jan 2027, and a holiday-hours page is published."
+      },
+      "Halifax Public Gardens": {
+        "url": "https://www.halifaxpublicgardens.ca/",
+        "sourceType": "official site of the Friends of the Public Gardens (gardens' own site)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Home page says the Info Desk, Gift Shop and Guided Tours \"Resume Spring 2027\", the cafe is closed for the season, and links to the \"Annual General Meeting 2026\"."
+      },
+      "Halifax Central Library": {
+        "url": "https://halifax.bibliocommons.com/locations/list",
+        "sourceType": "official public operator (Halifax Public Libraries)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Locations list shows \"Central Library\" as \"Open today until 9:00 pm\" when read on 2026-12-22."
+      },
+      "Discovery Centre": {
+        "url": "https://thediscoverycentre.ca/visit/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Featured exhibit page says \"PHENOMENA: The Exhibition\" opens on December 18, 2026; no closing date is given."
+      },
+      "York Redoubt National Historic Site": {
+        "url": "https://parks.canada.ca/lhn-nhs/ns/york/visit",
+        "sourceType": "official public operator (Parks Canada)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Visit page last modified 2026-12-08 says grounds are open year-round, \"Admission is free\", and washrooms are closed for the season."
+      },
+      "Neptune Theatre": {
+        "url": "https://www.neptunetheatre.com/visit/find-us",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Home page sells a current season that includes Little Women, Vanya and Les Miserables. Show dates were not in the readable text; image file names carry \"26 27\"."
+      },
+      "Alexander Keith's Brewery": {
+        "url": "https://www.keiths.ca/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Tours page lists current ticket types, including Adult $36.00, and carries \"© 2026\". Tour days and times were not readable."
+      },
+      "The Bicycle Thief": {
+        "url": "https://bicyclethief.ca/contact/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Home page runs a gift card offer \"redeemable between January 2nd - March 31, 2027\" and takes reservations."
+      },
+      "Ristorante a Mano": {
+        "url": "https://ristoranteamano.ca/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Home page post is timestamped 2026-11-28, with a gift offer redeemable \"between January 2nd - March 31, 2027\"."
+      },
+      "Bar Kismet": {
+        "url": "https://www.barkismet.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Home page links to a current menu file dated November 20, 2026 and says \"Reservations online, Walk ins welcome.\""
+      },
+      "Lot Six Bar & Restaurant": {
+        "url": "https://lotsix.ca/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Home page publishes brunch and dinner hours, live OpenTable booking and a 2026 footer."
+      },
+      "The Wooden Monkey (Grafton Street)": {
+        "url": "https://www.thewoodenmonkey.ca/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Home page links to a live music file named \"Oct 2026 music\". Online booking is offered and \"We will always have tables set aside for walk-in guests\"."
+      },
+      "Java Blend Coffee (North Street)": {
+        "url": "https://www.javablendcoffee.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current site publishes hours for the cafe and carries \"© Java Blend Coffee 2026.\""
+      },
+      "Agricola Street Brasserie": {
+        "url": "https://www.rcr.ca/restaurants/agricola-street-brasserie/",
+        "sourceType": "operator's own site (RCR Hospitality Group)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Menu files are dated 2026, including fall 2026 dinner and August 2026 brunch."
+      },
+      "CUT Steakhouse": {
+        "url": "https://www.rcr.ca/restaurants/cut-steakhouse/",
+        "sourceType": "operator's own site (RCR Hospitality Group)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Dinner menu file is dated fall 2026 and a Feast Boxes file is dated November 2026."
+      },
+      "Shuck Seafood + Raw Bar": {
+        "url": "https://www.rcr.ca/restaurants/shuck-seafood-raw-bar/",
+        "sourceType": "operator's own site (RCR Hospitality Group)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Page links a fall 2026 dinner menu and a 2026 New Year's Eve menu."
+      },
+      "Waterfront Warehouse": {
+        "url": "https://www.rcr.ca/restaurants/waterfront-warehouse/",
+        "sourceType": "operator's own site (RCR Hospitality Group)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Lunch, dinner, oyster, dessert and drinks menu files are all dated 2026."
+      },
+      "The Arms": {
+        "url": "https://www.rcr.ca/restaurants/the-arms/",
+        "sourceType": "operator's own site (RCR Hospitality Group)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Breakfast menu file is dated summer 2026 and dessert menu fall 2026. The restaurant is in the Lord Nelson Hotel."
+      },
+      "Public Café, Bakery & Bar": {
+        "url": "https://www.rcr.ca/restaurants/public-cafe-bakery-bar/",
+        "sourceType": "operator's own site (RCR Hospitality Group)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Breakfast, lunch, brunch, dinner and dessert menu files are dated November 2026. Page says \"bread is baked daily\"."
+      },
+      "Pazzo Ristorante": {
+        "url": "https://www.rcr.ca/restaurants/pazzo-italian-ristorante/",
+        "sourceType": "operator's own site (RCR Hospitality Group)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Dinner menu file is dated September 2026 and bar menu November 2026."
+      },
+      "The Cable Wharf": {
+        "url": "https://www.rcr.ca/restaurants/cable-wharf-kitchen-patio/",
+        "sourceType": "operator's own site (RCR Hospitality Group)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Page publishes fall and winter service days; dinner, drinks, dessert and kids menu files are dated 2026."
+      },
+      "The Five Fishermen": {
+        "url": "https://www.fivefishermen.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Holiday menu page is offered for \"December 26-30\", with images stored in a 2026/12 folder. OpenTable booking is live."
+      },
+      "The Middle Spoon": {
+        "url": "https://themiddlespoon.com/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Home page lists events dated December 2026, including New Year's Eve at Noble on December 31, 2026."
+      },
+      "Bar Sofia": {
+        "url": "https://www.barsofia.ca/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Page links a New Year's Eve event at Sleigh Bar with a booking date of December 31, 2026."
+      },
+      "The Canteen": {
+        "url": "https://www.thecanteen.ca/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Navigation carries \"NYE 2026\" and the footer reads 2026. OpenTable booking is offered."
+      },
+      "EDNA": {
+        "url": "https://www.ednarestaurant.com/reservations",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Booking and policy page is live: \"Reservations are encouraged, however, a portion of the restaurant will be kept for walk-ins.\" No 2026 date appears on the site."
+      },
+      "Dear Friend": {
+        "url": "https://www.dearfriendbar.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Live OpenTable booking and published hours; the page offers \"craft cocktails, small plates\". No 2026 date appears on the site."
+      },
+      "Luke's Small Goods": {
+        "url": "https://www.lukessmallgoods.com/menu",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Site publishes a priced menu of croissants, sourdough and sandwiches with serving times. No 2026 date appears on the site."
+      },
+      "East Coast Bakery": {
+        "url": "https://www.eastcoastbakery.ca/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Online shop is taking orders: \"All orders require 24 hours to complete\". No 2026 date appears on the site."
+      }
+    }
+  },
   "Adelaide, Australia": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-22",

@@ -27632,4 +27632,118 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 22, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Halifax, Canada: source review of 2026-12-22 (docs/content-research/halifax-2026-12-22.md).
+  {
+    const cityKey = "Halifax, Canada";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Halifax Citadel National Historic Site","Maritime Museum of the Atlantic","Canadian Museum of Immigration at Pier 21","Art Gallery of Nova Scotia"],
+      bestFirstTimers: ["Halifax Citadel National Historic Site","Maritime Museum of the Atlantic","Canadian Museum of Immigration at Pier 21","Halifax Public Gardens"],
+      bestRestaurants: ["Bar Kismet","EDNA","The Bicycle Thief","The Canteen"],
+      bestBudget: ["Halifax Public Gardens","York Redoubt National Historic Site","Halifax Central Library","Luke's Small Goods"],
+      bestLuxury: ["CUT Steakhouse","The Five Fishermen","Shuck Seafood + Raw Bar"],
+      bestCouples: ["Halifax Public Gardens","Bar Kismet","Neptune Theatre","The Cable Wharf"],
+      bestKids: ["Discovery Centre","Museum of Natural History","Maritime Museum of the Atlantic"],
+      bestSolo: ["Art Gallery of Nova Scotia","Halifax Central Library","EDNA","Dear Friend"],
+      bestUnique: ["York Redoubt National Historic Site","Alexander Keith's Brewery"],
+      bestBreakfast: ["Public Café, Bakery & Bar","The Arms","Luke's Small Goods","Agricola Street Brasserie"],
+      bestLunch: ["Waterfront Warehouse","The Canteen","The Wooden Monkey (Grafton Street)","Bar Sofia"],
+      bestDinner: ["EDNA","Bar Kismet","Pazzo Ristorante","Ristorante a Mano"],
+      bestCocktails: ["Dear Friend","The Middle Spoon","Lot Six Bar & Restaurant","Bar Kismet"],
+      bestBakeries: ["Public Café, Bakery & Bar","Luke's Small Goods","East Coast Bakery"],
+      bestCoffee: ["Java Blend Coffee (North Street)","Public Café, Bakery & Bar","Luke's Small Goods"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Halifax Citadel National Historic Site": "Halifax Citadel National Historic Site 5425 Sackville Street Halifax",
+      "Maritime Museum of the Atlantic": "Maritime Museum of the Atlantic 1675 Lower Water Street Halifax",
+      "Canadian Museum of Immigration at Pier 21": "Canadian Museum of Immigration at Pier 21 1055 Marginal Road Halifax",
+      "Art Gallery of Nova Scotia": "Art Gallery of Nova Scotia 1723 Hollis Street Halifax",
+      "Halifax Public Gardens": "Halifax Public Gardens 5665 Spring Garden Road Halifax",
+      "Bar Kismet": "Bar Kismet 2733 Agricola Street Halifax",
+      "EDNA": "EDNA restaurant 2053 Gottingen Street Halifax",
+      "The Bicycle Thief": "The Bicycle Thief 1475 Lower Water Street Halifax",
+      "The Canteen": "The Canteen 22 Portland Street Dartmouth",
+      "York Redoubt National Historic Site": "York Redoubt National Historic Site 300 Fergusons Cove Road Halifax",
+      "Halifax Central Library": "Halifax Central Library 5440 Spring Garden Road Halifax",
+      "Luke's Small Goods": "Luke's Small Goods 2393 Agricola Street Halifax",
+      "CUT Steakhouse": "CUT Steakhouse 5120 Salter Street Halifax",
+      "The Five Fishermen": "The Five Fishermen 1740 Argyle Street Halifax",
+      "Shuck Seafood + Raw Bar": "Shuck Seafood + Raw Bar 5120 Salter Street Halifax",
+      "Neptune Theatre": "Neptune Theatre 1593 Argyle Street Halifax",
+      "The Cable Wharf": "The Cable Wharf 1751 Lower Water Street Halifax",
+      "Discovery Centre": "Discovery Centre 1215 Lower Water Street Halifax",
+      "Museum of Natural History": "Museum of Natural History 1747 Summer Street Halifax",
+      "Dear Friend": "Dear Friend Bar 67 Portland Street Dartmouth",
+      "Alexander Keith's Brewery": "Alexander Keith's Brewery 1496 Lower Water Street Halifax",
+      "Public Café, Bakery & Bar": "Public Cafe Bakery & Bar 1589 South Park Street Halifax",
+      "The Arms": "The Arms Lord Nelson Hotel 1515 South Park Street Halifax",
+      "Agricola Street Brasserie": "Agricola Street Brasserie 2540 Agricola Street Halifax",
+      "Waterfront Warehouse": "Waterfront Warehouse 1549 Lower Water Street Halifax",
+      "The Wooden Monkey (Grafton Street)": "The Wooden Monkey 1707 Grafton Street Halifax",
+      "Bar Sofia": "Bar Sofia 1709 Lower Water Street Halifax",
+      "Pazzo Ristorante": "Pazzo Ristorante 1566 Barrington Street Halifax",
+      "Ristorante a Mano": "Ristorante a Mano 1477 Lower Water Street Halifax",
+      "The Middle Spoon": "The Middle Spoon 1563 Barrington Street Halifax",
+      "Lot Six Bar & Restaurant": "Lot Six Bar & Restaurant 1685 Argyle Street Halifax",
+      "East Coast Bakery": "East Coast Bakery 6257 Quinpool Road Halifax",
+      "Java Blend Coffee (North Street)": "Java Blend Coffee 6027 North Street Halifax"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Halifax" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Harbour museums, forts and public gardens, with breakfast spots, bakeries, seafood dinners and cocktail bars in Halifax and Dartmouth checked against their own websites.";
+    cityGuide.highlights = ["Halifax Citadel National Historic Site","Maritime Museum of the Atlantic","Canadian Museum of Immigration at Pier 21","Halifax Public Gardens"];
+    cityGuide.tip = "Avoid Monday for museums in winter: the Art Gallery of Nova Scotia, the Discovery Centre and, from November 1 to April 26, the Maritime Museum of the Atlantic all close that day, and Pier 21 lists Wednesday to Sunday hours only.";
+    data.destinationFacts[cityKey] = "Avoid Monday for museums in winter: the Art Gallery of Nova Scotia, the Discovery Centre and, from November 1 to April 26, the Maritime Museum of the Atlantic all close that day, and Pier 21 lists Wednesday to Sunday hours only.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Harbour museums, forts and public gardens, with breakfast spots, bakeries, seafood dinners and cocktail bars in Halifax and Dartmouth checked against their own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Mondays are thin",
+        "copy": "The Art Gallery of Nova Scotia closes on Monday, the Discovery Centre on Monday and Tuesday, and the Maritime Museum of the Atlantic on Monday from November 1 to April 26. Pier 21 lists Wednesday to Sunday hours, while the Museum of Natural History lists daily opening outside holidays."
+      },
+      {
+        "label": "Free entry",
+        "value": "Tuesday and Thursday evenings",
+        "copy": "The Maritime Museum of the Atlantic is free on Tuesdays from 4 pm to 8 pm, and the Art Gallery of Nova Scotia is free on Thursdays from 5 pm to 9 pm. York Redoubt lists free admission."
+      },
+      {
+        "label": "Tables",
+        "value": "Book, or try a walk-in",
+        "copy": "EDNA encourages reservations but keeps part of the room for walk-ins, and charges $25 per person for no-shows and same-day cancellations. Bar Kismet and The Wooden Monkey also say they take walk-ins."
+      },
+      {
+        "label": "Seasonal sites",
+        "value": "Check the calendar",
+        "copy": "The Halifax Citadel closes its Visitor Centre, period rooms and exhibits from November 6, 2026 to May 6, 2027. York Redoubt's grounds are open year-round, but its washrooms are closed for the season."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Plan museums for Wednesday to Sunday, use the free Tuesday and Thursday evenings, and check seasonal dates before counting on the forts.",
+      intro: [
+        "Start at the Halifax Citadel, but match your expectations to the season. Parks Canada closes the Visitor Centre, period rooms, exhibits and ramparts from November 6, 2026 to May 6, 2027, though the Parade Square stays open, weather permitting, and the Noon Gun is fired daily except on Christmas Day. Full summer hours run from May 7 to October 31, 2027. The Halifax Public Gardens open daily at 8 am and close half an hour before sunset. Pets, bicycles and jogging are not allowed inside.",
+        "The museums need a little planning. From November 1 to April 26, the Maritime Museum of the Atlantic closes on Mondays, but it stays open until 8 pm on Tuesdays, with free entry from 4 pm. Its memorial quilt exhibition about the Halifax Explosion runs to January 31, 2027. Pier 21 lists hours from Wednesday to Sunday, 10 am to 5 pm, and shows Welcome to Turtle Island until December 2027. The Art Gallery of Nova Scotia closes on Mondays and is free on Thursdays from 5 pm to 9 pm.",
+        "For breakfast, Public opens at 8 am every day and bakes its bread daily, while The Arms serves breakfast from 7 am to 11 am in the Lord Nelson Hotel. Java Blend on North Street opens at 6:30 am on weekdays and 7:30 am at weekends. On Agricola Street, Luke's Small Goods sells croissants, sourdough and sandwiches from Monday to Saturday, and its baked goods are available only while supplies last. East Coast Bakery on Quinpool Road lists daily hours of 7 am to 3:30 pm and asks for 24 hours on online orders.",
+        "Dinner is easier to arrange if you check the day first. EDNA on Gottingen Street serves supper every night from 5 pm, and Bar Kismet opens from Tuesday to Sunday at 5 pm. Lot Six closes on Monday and Tuesday, and The Cable Wharf serves dinner from Wednesday to Sunday in fall and winter. In Dartmouth, The Canteen closes on Mondays but serves lunch and dinner on its other days. Dear Friend, also on Portland Street, pours cocktails every day from 4 pm and takes groups of up to eight."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair the Halifax Citadel with the Maritime Museum of the Atlantic, avoiding Mondays from November 1 to April 26, when the museum is closed."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at Public, which opens at 8 am every day, then walk the Halifax Public Gardens, where pets, bicycles and jogging are not allowed."
+        ],
+        [
+          "Before booking",
+          "Check closing days: Bar Kismet, Pazzo and The Canteen list no Monday service, and Lot Six closes on Monday and Tuesday."
+        ]
+      ],
+      trust: "All 33 distinct recommendations in this guide were checked against their operators' own websites on December 22, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();

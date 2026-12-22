@@ -1,0 +1,990 @@
+{
+  "city": "Halifax, Canada",
+  "checkedOn": "2026-12-22",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Halifax Citadel National Historic Site",
+      "kind": "landmark",
+      "url": "https://parks.canada.ca/lhn-nhs/ns/halifax/visit/heures-hours",
+      "sourceType": "official public operator (Parks Canada)",
+      "address": "5425 Sackville Street, Halifax, Nova Scotia B3J 3Y3 (on https://parks.canada.ca/lhn-nhs/ns/halifax/visit)",
+      "operatingEvidence": "Hours page lists a winter season of November 6, 2026 to May 6, 2027, when \"The Visitor Centre and all period rooms and exhibits are closed\"; Parade Square stays open, weather permitting. Visit page last modified 2026-12-07.",
+      "hours": "November 10 to December 31, 2026: \"Open daily, 9 am to 5 pm\"; January 1 to March 31, 2027: Monday to Friday 9 am to 5 pm, weekends 9 am to 4 pm; May 7 to October 31, 2027: \"Open daily, 9 am to 5 pm\"; closed December 25. No hours listed for April 1 to May 6, 2027.",
+      "confidence": "high"
+    },
+    {
+      "name": "Maritime Museum of the Atlantic",
+      "kind": "museum",
+      "url": "https://maritimemuseum.novascotia.ca/visit",
+      "sourceType": "official public operator (Nova Scotia Museum)",
+      "address": "1675 Lower Water Street, Halifax, Nova Scotia",
+      "operatingEvidence": "Exhibition \"The Hope and Survival Memorial Quilt\" is listed for 12 Aug 2026 to 31 Jan 2027. The visit page also says CSS Acadia is \"closed for the 2026 season.\"",
+      "hours": "November 1 to April 26: Tuesday to Sunday 9:30 am to 4:30 pm, Tuesdays until 8:00 pm, \"Monday: Closed\"; April 27 to October 31: daily 9:30 am to 4:30 pm, Tuesdays until 8:00 pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Canadian Museum of Immigration at Pier 21",
+      "kind": "museum",
+      "url": "https://pier21.ca/visit",
+      "sourceType": "official public operator (national museum)",
+      "address": "1055 Marginal Road, Halifax NS B3H 4P7",
+      "operatingEvidence": "Exhibitions page lists \"Welcome to Turtle Island\" from December 2025 to December 2027 and \"The Landscape of Memory\" from January 14 to February 21, 2027. Page carries \"© 2026\".",
+      "hours": "\"Wednesday to Sunday, 10:00 am to 5:00 pm\"; closed December 25, December 26 and January 1",
+      "confidence": "high"
+    },
+    {
+      "name": "Art Gallery of Nova Scotia",
+      "kind": "museum",
+      "url": "https://agns.ca/visit/",
+      "sourceType": "official public operator (provincial gallery)",
+      "address": "1723 Hollis Street, Halifax, Nova Scotia B3J 1V9",
+      "operatingEvidence": "Exhibition page lists \"Mi'kma'ki Artists' Spotlight: Gordon Sparks\" to Apr 03, 2027 as \"Currently On View\", with the Maud Lewis gallery ongoing.",
+      "hours": "Monday closed; Tuesday, Wednesday, Friday, Saturday and Sunday 10am to 5pm; Thursday 10am to 9pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Museum of Natural History",
+      "kind": "museum",
+      "url": "https://naturalhistory.novascotia.ca/visit",
+      "sourceType": "official public operator (Nova Scotia Museum)",
+      "address": "1747 Summer Street, Halifax, Nova Scotia",
+      "operatingEvidence": "Home page lists drop-in \"Museum of Natural History Daily Programs\" from 10 Dec 2026 to 8 Jan 2027, and a holiday-hours page is published.",
+      "hours": "\"Open daily 9:30 am to 4:30 pm.\"; holiday page lists December 24 to 26 and January 1 as closed",
+      "confidence": "high"
+    },
+    {
+      "name": "Halifax Public Gardens",
+      "kind": "park",
+      "url": "https://www.halifaxpublicgardens.ca/",
+      "sourceType": "official site of the Friends of the Public Gardens (gardens' own site)",
+      "address": "5665 Spring Garden Road, Halifax NS (published with PO Box 36013, B3J 3S9)",
+      "operatingEvidence": "Home page says the Info Desk, Gift Shop and Guided Tours \"Resume Spring 2027\", the cafe is closed for the season, and links to the \"Annual General Meeting 2026\".",
+      "hours": "Open daily at 8 AM, closing half an hour before sunset",
+      "confidence": "high"
+    },
+    {
+      "name": "Halifax Central Library",
+      "kind": "landmark",
+      "url": "https://halifax.bibliocommons.com/locations/list",
+      "sourceType": "official public operator (Halifax Public Libraries)",
+      "address": "5440 Spring Garden Road, Halifax, NS B3J 1E9",
+      "operatingEvidence": "Locations list shows \"Central Library\" as \"Open today until 9:00 pm\" when read on 2026-12-22.",
+      "hours": "Full weekly hours not readable; \"Open today until 9:00 pm\" on the day checked",
+      "confidence": "high"
+    },
+    {
+      "name": "Discovery Centre",
+      "kind": "museum",
+      "url": "https://thediscoverycentre.ca/visit/",
+      "sourceType": "operator's own site",
+      "address": "1215 Lower Water Street, Halifax, Nova Scotia, B3J 3S8",
+      "operatingEvidence": "Featured exhibit page says \"PHENOMENA: The Exhibition\" opens on December 18, 2026; no closing date is given.",
+      "hours": "Wednesday to Sunday, 9am to 4pm; closed Monday and Tuesday",
+      "confidence": "high"
+    },
+    {
+      "name": "York Redoubt National Historic Site",
+      "kind": "landmark",
+      "url": "https://parks.canada.ca/lhn-nhs/ns/york/visit",
+      "sourceType": "official public operator (Parks Canada)",
+      "address": "300 Fergusons Cove Road, Fergusons Cove, Nova Scotia, B3V 1G3",
+      "operatingEvidence": "Visit page last modified 2026-12-08 says grounds are open year-round, \"Admission is free\", and washrooms are closed for the season.",
+      "hours": "Grounds open year-round; daily opening times for the grounds not published",
+      "confidence": "high"
+    },
+    {
+      "name": "Neptune Theatre",
+      "kind": "landmark",
+      "url": "https://www.neptunetheatre.com/visit/find-us",
+      "sourceType": "operator's own site",
+      "address": "1593 Argyle Street, Halifax, \"on the corner of Argyle and Sackville\"",
+      "operatingEvidence": "Home page sells a current season that includes Little Women, Vanya and Les Miserables. Show dates were not in the readable text; image file names carry \"26 27\".",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Alexander Keith's Brewery",
+      "kind": "landmark",
+      "url": "https://www.keiths.ca/",
+      "sourceType": "operator's own site",
+      "address": "1496 Lower Water St #312, Halifax, NS B3J 1R9",
+      "operatingEvidence": "Tours page lists current ticket types, including Adult $36.00, and carries \"© 2026\". Tour days and times were not readable.",
+      "hours": "Retail store: Monday to Thursday 11:30am to 7pm; Friday 11:30am to 8pm; Saturday 10:00am to 8:00pm; Sunday closed. Tour hours not published on the page read.",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Bicycle Thief",
+      "kind": "meal",
+      "url": "https://bicyclethief.ca/contact/",
+      "sourceType": "operator's own site",
+      "address": "1475 Lower Water Street, at Bishop's Landing, Halifax, Nova Scotia B3J 3Z2",
+      "operatingEvidence": "Home page runs a gift card offer \"redeemable between January 2nd - March 31, 2027\" and takes reservations.",
+      "hours": "\"Monday – Sunday 11:30am – 11:00pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Ristorante a Mano",
+      "kind": "meal",
+      "url": "https://ristoranteamano.ca/",
+      "sourceType": "operator's own site",
+      "address": "1477 Lower Water St., Bishop's Landing, Halifax, Nova Scotia",
+      "operatingEvidence": "Home page post is timestamped 2026-11-28, with a gift offer redeemable \"between January 2nd - March 31, 2027\".",
+      "hours": "Monday to Saturday 11:30am to 10pm; no Sunday hours listed",
+      "confidence": "high"
+    },
+    {
+      "name": "Bar Kismet",
+      "kind": "meal",
+      "url": "https://www.barkismet.com/",
+      "sourceType": "operator's own site",
+      "address": "2733 Agricola Street, Halifax, Nova Scotia",
+      "operatingEvidence": "Home page links to a current menu file dated November 20, 2026 and says \"Reservations online, Walk ins welcome.\"",
+      "hours": "\"Open Tues-Sun at 5:00pm.\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Lot Six Bar & Restaurant",
+      "kind": "bar",
+      "url": "https://lotsix.ca/",
+      "sourceType": "operator's own site",
+      "address": "1685 Argyle Street, Halifax, NS",
+      "operatingEvidence": "Home page publishes brunch and dinner hours, live OpenTable booking and a 2026 footer.",
+      "hours": "Brunch Saturday and Sunday 11 a.m. to 3 p.m.; dinner Wednesday 4 to 10 p.m., Thursday 4 to 11 p.m., Friday and Saturday 4 p.m. to 2 a.m., Sunday 4 to 9 p.m.; closed Monday and Tuesday",
+      "confidence": "medium"
+    },
+    {
+      "name": "The Wooden Monkey (Grafton Street)",
+      "kind": "meal",
+      "url": "https://www.thewoodenmonkey.ca/",
+      "sourceType": "operator's own site",
+      "address": "1707 Grafton St., Halifax, NS B3J 2C6",
+      "operatingEvidence": "Home page links to a live music file named \"Oct 2026 music\". Online booking is offered and \"We will always have tables set aside for walk-in guests\".",
+      "hours": "Sunday to Thursday 11:30 am to 9:00 pm; Friday and Saturday 11:30 am to 9:30 pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Java Blend Coffee (North Street)",
+      "kind": "cafe",
+      "url": "https://www.javablendcoffee.com/",
+      "sourceType": "operator's own site",
+      "address": "6027 North Street, Halifax, Canada B3K1N9",
+      "operatingEvidence": "Current site publishes hours for the cafe and carries \"© Java Blend Coffee 2026.\"",
+      "hours": "\"Mon - Fri 6:30am-6:00pm\"; \"Sat & Sun 7:30am-5:30pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Agricola Street Brasserie",
+      "kind": "meal",
+      "url": "https://www.rcr.ca/restaurants/agricola-street-brasserie/",
+      "sourceType": "operator's own site (RCR Hospitality Group)",
+      "address": "2540 Agricola Street, Halifax, Nova Scotia B3K 4C5",
+      "operatingEvidence": "Menu files are dated 2026, including fall 2026 dinner and August 2026 brunch.",
+      "hours": "Dinner Sunday to Thursday 4PM to 10PM, Friday and Saturday 4PM to 11PM; Saturday and Sunday brunch 9:30 AM to 1:30 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "CUT Steakhouse",
+      "kind": "meal",
+      "url": "https://www.rcr.ca/restaurants/cut-steakhouse/",
+      "sourceType": "operator's own site (RCR Hospitality Group)",
+      "address": "5120 Salter Street, Halifax, Nova Scotia B3J 0A1",
+      "operatingEvidence": "Dinner menu file is dated fall 2026 and a Feast Boxes file is dated November 2026.",
+      "hours": "\"Daily - 5:00 PM - 10:00 PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Shuck Seafood + Raw Bar",
+      "kind": "meal",
+      "url": "https://www.rcr.ca/restaurants/shuck-seafood-raw-bar/",
+      "sourceType": "operator's own site (RCR Hospitality Group)",
+      "address": "5120 Salter Street, Halifax, Nova Scotia B3J 0A1",
+      "operatingEvidence": "Page links a fall 2026 dinner menu and a 2026 New Year's Eve menu.",
+      "hours": "Dinner nightly 4 PM to 10 PM (11 PM Friday and Saturday); happy hour 4 PM to 6 PM",
+      "confidence": "high"
+    },
+    {
+      "name": "Waterfront Warehouse",
+      "kind": "meal",
+      "url": "https://www.rcr.ca/restaurants/waterfront-warehouse/",
+      "sourceType": "operator's own site (RCR Hospitality Group)",
+      "address": "1549 Lower Water Street, Halifax, Nova Scotia B3J 1S2",
+      "operatingEvidence": "Lunch, dinner, oyster, dessert and drinks menu files are all dated 2026.",
+      "hours": "\"Seven days a week for lunch and dinner - 11:00 AM - 10:00 PM\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The Arms",
+      "kind": "meal",
+      "url": "https://www.rcr.ca/restaurants/the-arms/",
+      "sourceType": "operator's own site (RCR Hospitality Group)",
+      "address": "1515 South Park Street, Halifax, Nova Scotia B3J 2L2",
+      "operatingEvidence": "Breakfast menu file is dated summer 2026 and dessert menu fall 2026. The restaurant is in the Lord Nelson Hotel.",
+      "hours": "Breakfast daily 7:00am to 11:00am; lunch and dinner seven days a week, times not stated",
+      "confidence": "high"
+    },
+    {
+      "name": "Public Café, Bakery & Bar",
+      "kind": "bakery",
+      "url": "https://www.rcr.ca/restaurants/public-cafe-bakery-bar/",
+      "sourceType": "operator's own site (RCR Hospitality Group)",
+      "address": "1589 South Park Street, Halifax, NS B3H 2W7",
+      "operatingEvidence": "Breakfast, lunch, brunch, dinner and dessert menu files are dated November 2026. Page says \"bread is baked daily\".",
+      "hours": "\"Open at 8 AM seven days a week - Kitchen closes 9 PM, 10 PM Friday and Saturday nights\"",
+      "confidence": "high"
+    },
+    {
+      "name": "Pazzo Ristorante",
+      "kind": "meal",
+      "url": "https://www.rcr.ca/restaurants/pazzo-italian-ristorante/",
+      "sourceType": "operator's own site (RCR Hospitality Group)",
+      "address": "1566 Barrington Street, Halifax, NS B3J 1Z6",
+      "operatingEvidence": "Dinner menu file is dated September 2026 and bar menu November 2026.",
+      "hours": "\"Dinner Tuesday to Sunday - 4pm daily.\"; kitchen open until 10pm, 11pm on Friday and Saturday",
+      "confidence": "high"
+    },
+    {
+      "name": "The Cable Wharf",
+      "kind": "meal",
+      "url": "https://www.rcr.ca/restaurants/cable-wharf-kitchen-patio/",
+      "sourceType": "operator's own site (RCR Hospitality Group)",
+      "address": "1751 Lower Water Street, Halifax, NS B3J 1S5",
+      "operatingEvidence": "Page publishes fall and winter service days; dinner, drinks, dessert and kids menu files are dated 2026.",
+      "hours": "Fall and winter: \"Dinner service Wednesday through Sunday, beginning at 5:00 PM.\"; summer: lunch and dinner seven days a week",
+      "confidence": "high"
+    },
+    {
+      "name": "The Five Fishermen",
+      "kind": "meal",
+      "url": "https://www.fivefishermen.com/",
+      "sourceType": "operator's own site",
+      "address": "1740 Argyle Street, Halifax NS B3J 2B6",
+      "operatingEvidence": "Holiday menu page is offered for \"December 26-30\", with images stored in a 2026/12 folder. OpenTable booking is live.",
+      "hours": "\"7 Days a week 5-10pm\"",
+      "confidence": "high"
+    },
+    {
+      "name": "The Middle Spoon",
+      "kind": "bar",
+      "url": "https://themiddlespoon.com/contact",
+      "sourceType": "operator's own site",
+      "address": "1563 Barrington Street, Halifax, Nova Scotia",
+      "operatingEvidence": "Home page lists events dated December 2026, including New Year's Eve at Noble on December 31, 2026.",
+      "hours": "Monday to Wednesday 4 PM to 11 PM; Thursday 4 PM to 12 AM; Friday and Saturday 4 PM to 2 AM; no Sunday hours listed",
+      "confidence": "high"
+    },
+    {
+      "name": "Bar Sofia",
+      "kind": "meal",
+      "url": "https://www.barsofia.ca/",
+      "sourceType": "operator's own site",
+      "address": "104-1709 Lower Water Street, Halifax, NS",
+      "operatingEvidence": "Page links a New Year's Eve event at Sleigh Bar with a booking date of December 31, 2026.",
+      "hours": "Monday closed; Tuesday and Wednesday 11:30 AM to 11 PM; Thursday 11:30 AM to 12 AM; Friday and Saturday 11:30 AM to 2 AM; Sunday 11:30 AM to 12 AM",
+      "confidence": "high"
+    },
+    {
+      "name": "The Canteen",
+      "kind": "meal",
+      "url": "https://www.thecanteen.ca/",
+      "sourceType": "operator's own site",
+      "address": "22 Portland St, Dartmouth, NS B2Y 1G9",
+      "operatingEvidence": "Navigation carries \"NYE 2026\" and the footer reads 2026. OpenTable booking is offered.",
+      "hours": "Monday closed; Tuesday to Thursday 11am to 2:30pm and 5pm to 9pm; Friday 11am to 2:30pm and 5pm to 10pm; Saturday 10am to 2pm and 5pm to 10pm; Sunday 10am to 2pm and 5pm to 9pm",
+      "confidence": "high"
+    },
+    {
+      "name": "EDNA",
+      "kind": "meal",
+      "url": "https://www.ednarestaurant.com/reservations",
+      "sourceType": "operator's own site",
+      "address": "2053 Gottingen Street, Halifax, Nova Scotia (on https://www.ednarestaurant.com/)",
+      "operatingEvidence": "Booking and policy page is live: \"Reservations are encouraged, however, a portion of the restaurant will be kept for walk-ins.\" No 2026 date appears on the site.",
+      "hours": "Supper Monday to Sunday, 5pm to 10pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Dear Friend",
+      "kind": "bar",
+      "url": "https://www.dearfriendbar.com/",
+      "sourceType": "operator's own site",
+      "address": "67 Portland St., Dartmouth, NS",
+      "operatingEvidence": "Live OpenTable booking and published hours; the page offers \"craft cocktails, small plates\". No 2026 date appears on the site.",
+      "hours": "\"Mon-Wed: 4pm - 11pm\"; \"Thur-Sat: 4pm - 12am\"; \"Sun: 4pm - 10pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "Luke's Small Goods",
+      "kind": "bakery",
+      "url": "https://www.lukessmallgoods.com/menu",
+      "sourceType": "operator's own site",
+      "address": "2393 Agricola Street, Halifax, Nova Scotia (on https://www.lukessmallgoods.com/contact-us)",
+      "operatingEvidence": "Site publishes a priced menu of croissants, sourdough and sandwiches with serving times. No 2026 date appears on the site.",
+      "hours": "\"Monday- Saturday, 8am-6pm\"",
+      "confidence": "medium"
+    },
+    {
+      "name": "East Coast Bakery",
+      "kind": "bakery",
+      "url": "https://www.eastcoastbakery.ca/",
+      "sourceType": "operator's own site",
+      "address": "6257 Quinpool Road, Halifax, NS B3L 1A4",
+      "operatingEvidence": "Online shop is taking orders: \"All orders require 24 hours to complete\". No 2026 date appears on the site.",
+      "hours": "\"7:00 AM – 3:30 PM Open 7 days a week\"",
+      "confidence": "medium"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Halifax beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A water-based outing near Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market breakfast in Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A food-first neighborhood walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local lunch",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Canada",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Halifax beach or shoreline day and A water-based outing near Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Halifax beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A water-based outing near Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Canada",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Halifax beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Halifax beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Halifax beach or shoreline day and A water-based outing near Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Canada near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Halifax beach or shoreline day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Halifax",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "CSS Acadia",
+      "reason": "Museum visit page says the ship is \"closed for the 2026 season\"; no reopening date read",
+      "url": "https://maritimemuseum.novascotia.ca/visit"
+    },
+    {
+      "name": "Africville Museum",
+      "reason": "No street address on the home, hours or contact pages read; site also says closed until January 4, 2027",
+      "url": "https://africvillemuseum.org/"
+    },
+    {
+      "name": "Black Cultural Centre for Nova Scotia",
+      "reason": "Not used: listed events are off-site and nothing dated shows current operation of the centre itself",
+      "url": "https://bccns.com/"
+    },
+    {
+      "name": "Halifax Seaport Farmers' Market",
+      "reason": "Site refuses automated reading (HTTP 403)",
+      "url": "https://www.halifaxfarmersmarket.com/"
+    },
+    {
+      "name": "Point Pleasant Park",
+      "reason": "City site refuses automated reading (HTTP 403)",
+      "url": "https://www.halifax.ca/parks-recreation/parks-trails-gardens/parks-outdoor-spaces/point-pleasant-park"
+    },
+    {
+      "name": "The Press Gang",
+      "reason": "Certificate error: \"certificate has expired\"",
+      "url": "https://www.thepressgang.net/"
+    },
+    {
+      "name": "Trident Booksellers & Cafe",
+      "reason": "Certificate error: host name does not match certificate",
+      "url": "https://www.tridenthalifax.com/"
+    },
+    {
+      "name": "Weird Harbour Espresso Bar",
+      "reason": "Address and hours published, but nothing dated 2026 and no menu or booking to show current operation",
+      "url": "https://www.weirdharbour.com/"
+    },
+    {
+      "name": "Compass Distillers",
+      "reason": "Newest dated content is a \"Summer Menu 2025\"; no 2026 evidence read",
+      "url": "https://www.compassdistillers.ca/bar-menu"
+    },
+    {
+      "name": "Highwayman",
+      "reason": "Address and hours published, but no 2026-dated content; left out in favour of better-evidenced bars",
+      "url": "https://www.highwaymanhfx.com/"
+    },
+    {
+      "name": "Garrison Brewing (Seaport Taproom)",
+      "reason": "Address and hours read; left out only to keep to the target of 35 places",
+      "url": "https://www.garrisonbrewing.com/"
+    },
+    {
+      "name": "Java Blend Downtown",
+      "reason": "Second branch, 5146 Sackville Street; left out only to keep to the target of 35 places",
+      "url": "https://www.javablendcoffee.com/"
+    },
+    {
+      "name": "Café Lunette",
+      "reason": "Connection timed out at the address tried; official URL not verified",
+      "url": "https://www.cafelunette.ca/"
+    },
+    {
+      "name": "Black Sheep",
+      "reason": "Address tried does not resolve; official URL not found",
+      "url": ""
+    },
+    {
+      "name": "Julien's (Hydrostone)",
+      "reason": "Address tried does not resolve; no official site found",
+      "url": ""
+    },
+    {
+      "name": "Two If By Sea Cafe",
+      "reason": "Domain tried now carries unrelated posts and no cafe address; not treated as an official source",
+      "url": ""
+    },
+    {
+      "name": "The Old Apothecary Bakery",
+      "reason": "Domain tried redirects to a domain-sales page; no official site found",
+      "url": ""
+    },
+    {
+      "name": "LF Bakery",
+      "reason": "Address tried belongs to an unrelated bakery in California; official URL not found",
+      "url": ""
+    },
+    {
+      "name": "Vandal Doughnuts",
+      "reason": "Address tried returned HTTP 404",
+      "url": "https://www.vandaldoughnuts.com/"
+    },
+    {
+      "name": "Dilly Dally Coffee Cafe",
+      "reason": "Address tried does not resolve; official URL not found",
+      "url": ""
+    },
+    {
+      "name": "Cabin Coffee",
+      "reason": "Domain tried is a parked page offered for sale; no official site found",
+      "url": ""
+    },
+    {
+      "name": "Georges Island National Historic Site",
+      "reason": "Seasonal; its own hours page lists the next season as June 5 to October 10, 2027",
+      "url": "https://parks.canada.ca/lhn-nhs/ns/georges/visit/heures-hours"
+    },
+    {
+      "name": "HMCS Sackville",
+      "reason": "Seasonal; its own page says the last public day was November 10, 2026 and gives no reopening date",
+      "url": "https://cnmt.ca/visit-the-ship/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Halifax Citadel National Historic Site",
+        "Maritime Museum of the Atlantic",
+        "Canadian Museum of Immigration at Pier 21",
+        "Art Gallery of Nova Scotia"
+      ],
+      "bestFirstTimers": [
+        "Halifax Citadel National Historic Site",
+        "Maritime Museum of the Atlantic",
+        "Canadian Museum of Immigration at Pier 21",
+        "Halifax Public Gardens"
+      ],
+      "bestRestaurants": [
+        "Bar Kismet",
+        "EDNA",
+        "The Bicycle Thief",
+        "The Canteen"
+      ],
+      "bestBudget": [
+        "Halifax Public Gardens",
+        "York Redoubt National Historic Site",
+        "Halifax Central Library",
+        "Luke's Small Goods"
+      ],
+      "bestLuxury": [
+        "CUT Steakhouse",
+        "The Five Fishermen",
+        "Shuck Seafood + Raw Bar"
+      ],
+      "bestCouples": [
+        "Halifax Public Gardens",
+        "Bar Kismet",
+        "Neptune Theatre",
+        "The Cable Wharf"
+      ],
+      "bestKids": [
+        "Discovery Centre",
+        "Museum of Natural History",
+        "Maritime Museum of the Atlantic"
+      ],
+      "bestSolo": [
+        "Art Gallery of Nova Scotia",
+        "Halifax Central Library",
+        "EDNA",
+        "Dear Friend"
+      ],
+      "bestUnique": [
+        "York Redoubt National Historic Site",
+        "Alexander Keith's Brewery"
+      ],
+      "bestBreakfast": [
+        "Public Café, Bakery & Bar",
+        "The Arms",
+        "Luke's Small Goods",
+        "Agricola Street Brasserie"
+      ],
+      "bestLunch": [
+        "Waterfront Warehouse",
+        "The Canteen",
+        "The Wooden Monkey (Grafton Street)",
+        "Bar Sofia"
+      ],
+      "bestDinner": [
+        "EDNA",
+        "Bar Kismet",
+        "Pazzo Ristorante",
+        "Ristorante a Mano"
+      ],
+      "bestCocktails": [
+        "Dear Friend",
+        "The Middle Spoon",
+        "Lot Six Bar & Restaurant",
+        "Bar Kismet"
+      ],
+      "bestBakeries": [
+        "Public Café, Bakery & Bar",
+        "Luke's Small Goods",
+        "East Coast Bakery"
+      ],
+      "bestCoffee": [
+        "Java Blend Coffee (North Street)",
+        "Public Café, Bakery & Bar",
+        "Luke's Small Goods"
+      ]
+    },
+    "queries": {
+      "Halifax Citadel National Historic Site": "Halifax Citadel National Historic Site 5425 Sackville Street Halifax",
+      "Maritime Museum of the Atlantic": "Maritime Museum of the Atlantic 1675 Lower Water Street Halifax",
+      "Canadian Museum of Immigration at Pier 21": "Canadian Museum of Immigration at Pier 21 1055 Marginal Road Halifax",
+      "Art Gallery of Nova Scotia": "Art Gallery of Nova Scotia 1723 Hollis Street Halifax",
+      "Museum of Natural History": "Museum of Natural History 1747 Summer Street Halifax",
+      "Halifax Public Gardens": "Halifax Public Gardens 5665 Spring Garden Road Halifax",
+      "Halifax Central Library": "Halifax Central Library 5440 Spring Garden Road Halifax",
+      "Discovery Centre": "Discovery Centre 1215 Lower Water Street Halifax",
+      "York Redoubt National Historic Site": "York Redoubt National Historic Site 300 Fergusons Cove Road Halifax",
+      "Neptune Theatre": "Neptune Theatre 1593 Argyle Street Halifax",
+      "Alexander Keith's Brewery": "Alexander Keith's Brewery 1496 Lower Water Street Halifax",
+      "The Bicycle Thief": "The Bicycle Thief 1475 Lower Water Street Halifax",
+      "Ristorante a Mano": "Ristorante a Mano 1477 Lower Water Street Halifax",
+      "Bar Kismet": "Bar Kismet 2733 Agricola Street Halifax",
+      "Lot Six Bar & Restaurant": "Lot Six Bar & Restaurant 1685 Argyle Street Halifax",
+      "The Wooden Monkey (Grafton Street)": "The Wooden Monkey 1707 Grafton Street Halifax",
+      "Java Blend Coffee (North Street)": "Java Blend Coffee 6027 North Street Halifax",
+      "Agricola Street Brasserie": "Agricola Street Brasserie 2540 Agricola Street Halifax",
+      "CUT Steakhouse": "CUT Steakhouse 5120 Salter Street Halifax",
+      "Shuck Seafood + Raw Bar": "Shuck Seafood + Raw Bar 5120 Salter Street Halifax",
+      "Waterfront Warehouse": "Waterfront Warehouse 1549 Lower Water Street Halifax",
+      "The Arms": "The Arms Lord Nelson Hotel 1515 South Park Street Halifax",
+      "Public Café, Bakery & Bar": "Public Cafe Bakery & Bar 1589 South Park Street Halifax",
+      "Pazzo Ristorante": "Pazzo Ristorante 1566 Barrington Street Halifax",
+      "The Cable Wharf": "The Cable Wharf 1751 Lower Water Street Halifax",
+      "The Five Fishermen": "The Five Fishermen 1740 Argyle Street Halifax",
+      "The Middle Spoon": "The Middle Spoon 1563 Barrington Street Halifax",
+      "Bar Sofia": "Bar Sofia 1709 Lower Water Street Halifax",
+      "The Canteen": "The Canteen 22 Portland Street Dartmouth",
+      "EDNA": "EDNA restaurant 2053 Gottingen Street Halifax",
+      "Dear Friend": "Dear Friend Bar 67 Portland Street Dartmouth",
+      "Luke's Small Goods": "Luke's Small Goods 2393 Agricola Street Halifax",
+      "East Coast Bakery": "East Coast Bakery 6257 Quinpool Road Halifax"
+    },
+    "summary": "Harbour museums, forts and public gardens, with breakfast spots, bakeries, seafood dinners and cocktail bars in Halifax and Dartmouth checked against their own websites.",
+    "highlights": [
+      "Halifax Citadel National Historic Site",
+      "Maritime Museum of the Atlantic",
+      "Canadian Museum of Immigration at Pier 21",
+      "Halifax Public Gardens"
+    ],
+    "tip": "Avoid Monday for museums in winter: the Art Gallery of Nova Scotia, the Discovery Centre and, from November 1 to April 26, the Maritime Museum of the Atlantic all close that day, and Pier 21 lists Wednesday to Sunday hours only.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Mondays are thin",
+        "copy": "The Art Gallery of Nova Scotia closes on Monday, the Discovery Centre on Monday and Tuesday, and the Maritime Museum of the Atlantic on Monday from November 1 to April 26. Pier 21 lists Wednesday to Sunday hours, while the Museum of Natural History lists daily opening outside holidays."
+      },
+      {
+        "label": "Free entry",
+        "value": "Tuesday and Thursday evenings",
+        "copy": "The Maritime Museum of the Atlantic is free on Tuesdays from 4 pm to 8 pm, and the Art Gallery of Nova Scotia is free on Thursdays from 5 pm to 9 pm. York Redoubt lists free admission."
+      },
+      {
+        "label": "Tables",
+        "value": "Book, or try a walk-in",
+        "copy": "EDNA encourages reservations but keeps part of the room for walk-ins, and charges $25 per person for no-shows and same-day cancellations. Bar Kismet and The Wooden Monkey also say they take walk-ins."
+      },
+      {
+        "label": "Seasonal sites",
+        "value": "Check the calendar",
+        "copy": "The Halifax Citadel closes its Visitor Centre, period rooms and exhibits from November 6, 2026 to May 6, 2027. York Redoubt's grounds are open year-round, but its washrooms are closed for the season."
+      }
+    ],
+    "dek": "Plan museums for Wednesday to Sunday, use the free Tuesday and Thursday evenings, and check seasonal dates before counting on the forts.",
+    "intro": [
+      "Start at the Halifax Citadel, but match your expectations to the season. Parks Canada closes the Visitor Centre, period rooms, exhibits and ramparts from November 6, 2026 to May 6, 2027, though the Parade Square stays open, weather permitting, and the Noon Gun is fired daily except on Christmas Day. Full summer hours run from May 7 to October 31, 2027. The Halifax Public Gardens open daily at 8 am and close half an hour before sunset. Pets, bicycles and jogging are not allowed inside.",
+      "The museums need a little planning. From November 1 to April 26, the Maritime Museum of the Atlantic closes on Mondays, but it stays open until 8 pm on Tuesdays, with free entry from 4 pm. Its memorial quilt exhibition about the Halifax Explosion runs to January 31, 2027. Pier 21 lists hours from Wednesday to Sunday, 10 am to 5 pm, and shows Welcome to Turtle Island until December 2027. The Art Gallery of Nova Scotia closes on Mondays and is free on Thursdays from 5 pm to 9 pm.",
+      "For breakfast, Public opens at 8 am every day and bakes its bread daily, while The Arms serves breakfast from 7 am to 11 am in the Lord Nelson Hotel. Java Blend on North Street opens at 6:30 am on weekdays and 7:30 am at weekends. On Agricola Street, Luke's Small Goods sells croissants, sourdough and sandwiches from Monday to Saturday, and its baked goods are available only while supplies last. East Coast Bakery on Quinpool Road lists daily hours of 7 am to 3:30 pm and asks for 24 hours on online orders.",
+      "Dinner is easier to arrange if you check the day first. EDNA on Gottingen Street serves supper every night from 5 pm, and Bar Kismet opens from Tuesday to Sunday at 5 pm. Lot Six closes on Monday and Tuesday, and The Cable Wharf serves dinner from Wednesday to Sunday in fall and winter. In Dartmouth, The Canteen closes on Mondays but serves lunch and dinner on its other days. Dear Friend, also on Portland Street, pours cocktails every day from 4 pm and takes groups of up to eight."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair the Halifax Citadel with the Maritime Museum of the Atlantic, avoiding Mondays from November 1 to April 26, when the museum is closed."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at Public, which opens at 8 am every day, then walk the Halifax Public Gardens, where pets, bicycles and jogging are not allowed."
+      ],
+      [
+        "Before booking",
+        "Check closing days: Bar Kismet, Pazzo and The Canteen list no Monday service, and Lot Six closes on Monday and Tuesday."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability, and holiday hours may differ. The Halifax Seaport Farmers' Market and the city's own site (Point Pleasant Park) refused automated reading, and The Press Gang and Trident had certificate errors, so none of them is included. Full weekly hours for Halifax Central Library, tour times for Alexander Keith's Brewery, and show dates for Neptune Theatre could not be read. Ristorante a Mano and The Middle Spoon list no Sunday hours. HMCS Sackville and Georges Island are seasonal and were closed on the date checked, so they are not included. EDNA, Dear Friend, Luke's Small Goods and East Coast Bakery show live booking, ordering or menus but no 2026 date, so their confidence is medium. Several restaurant menus were dated from their file names rather than read in full.",
+  "injectionLikeText": []
+}
