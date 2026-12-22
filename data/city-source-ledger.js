@@ -5,6 +5,656 @@
 window.HB_DATA = window.HB_DATA || {};
 
 window.HB_DATA.citySourceLedger = {
+  "Adelaide, Australia": {
+    "renderVerifiedOnly": true,
+    "checkedOn": "2026-12-22",
+    "status": "source-checked",
+    "reviewScope": "cityGuideDetailData",
+    "verificationMethod": "official-web-review",
+    "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Many venues change their hours between Christmas and early January, so check each site for holiday trading. Adelaide Central Market's site showed only Christmas-week hours, so its regular week is not stated here; Big Table's hours come from its stall page. Shobosho's page gives two different Wednesday opening times. Popeye publishes a landing point but no readable timetable or prices. Magill Estate Kitchen, Restaurant Botanic, Press Food & Wine, My Kingdom for a Horse, Abbots & Kinney, One Block Up and Big Table show current hours or booking but no text dated 2026. The websites of Adelaide Zoo, 2KW and Golden Boy could not be read, which says nothing about whether they are open.",
+    "sourceUrls": [
+      "docs/content-research/adelaide-2026-12-22.md",
+      "docs/content-research/adelaide-2026-12-22.json"
+    ],
+    "excludedCandidates": [
+      {
+        "name": "Migration Museum",
+        "url": "https://www.history.sa.gov.au/visit/migration-museum",
+        "checkedOn": "2026-12-22",
+        "reason": "temporarily closed: official page says 'The museum is currently closed for 2 years while it undergoes structural and conservation works', with no reopening date"
+      },
+      {
+        "name": "Adelaide Zoo",
+        "url": "https://www.adelaidezoo.com.au/visit/",
+        "checkedOn": "2026-12-22",
+        "reason": "site refused automated reading (HTTP 403); not evidence of closure"
+      },
+      {
+        "name": "2KW Bar and Restaurant",
+        "url": "https://www.2kwbar.com.au/",
+        "checkedOn": "2026-12-22",
+        "reason": "site refused automated reading (HTTP 403); not evidence of closure"
+      },
+      {
+        "name": "Golden Boy",
+        "url": "https://www.goldenboy.com.au/",
+        "checkedOn": "2026-12-22",
+        "reason": "certificate error (unable to get local issuer certificate); not evidence of closure"
+      },
+      {
+        "name": "Africola",
+        "url": "https://www.africola.com.au/",
+        "checkedOn": "2026-12-22",
+        "reason": "no current dated evidence: the page's dated items run from 2016 to 2020 and it gives conflicting opening days"
+      },
+      {
+        "name": "Ember Specialty Coffee",
+        "url": "https://www.emberoaster.com/",
+        "checkedOn": "2026-12-22",
+        "reason": "address read, but no cafe hours, menu or dated content to show the shop is operating"
+      },
+      {
+        "name": "Uraidla Bakery",
+        "url": "https://uraidlabakery.com.au/",
+        "checkedOn": "2026-12-22",
+        "reason": "no exact street address published: page gives only 'Uraidla Republic, Uraidla, Adelaide Hills SA'"
+      },
+      {
+        "name": "Uraidla Hotel",
+        "url": "https://uraidlahotel.com.au/",
+        "checkedOn": "2026-12-22",
+        "reason": "no street address in the page text"
+      },
+      {
+        "name": "Perryman's Bakery",
+        "url": "https://www.perryman.com.au/",
+        "checkedOn": "2026-12-22",
+        "reason": "the address tried returned only an image and an email link; official site not established"
+      },
+      {
+        "name": "Exchange Specialty Coffee",
+        "url": "https://www.exchangecoffee.com.au/",
+        "checkedOn": "2026-12-22",
+        "reason": "the address tried returned template placeholder text ('123 Fake Street'); official site not established"
+      },
+      {
+        "name": "RoofClimb Adelaide Oval",
+        "url": "https://roofclimb.com.au/",
+        "checkedOn": "2026-12-22",
+        "reason": "home page gives no address, times or prices; Adelaide Oval itself is confirmed"
+      },
+      {
+        "name": "The Beachouse, Glenelg",
+        "url": "https://www.beachouse.com.au/",
+        "checkedOn": "2026-12-22",
+        "reason": "address tried redirected to a cafe ordering page that was not read; not checked further"
+      },
+      {
+        "name": "Fishbank",
+        "checkedOn": "2026-12-22",
+        "reason": "no official site found (address tried did not resolve)"
+      },
+      {
+        "name": "Mascavado",
+        "checkedOn": "2026-12-22",
+        "reason": "no official site found (address tried did not resolve)"
+      },
+      {
+        "name": "Balfours",
+        "url": "https://www.balfours.com.au/",
+        "checkedOn": "2026-12-22",
+        "reason": "page not read: the fetch tool's domain check was rate-limited"
+      },
+      {
+        "name": "Adelaide shoreline or waterfront walk",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or coastal outing near Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset view by the water",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market near Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic walk with room to linger",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby beach or island day",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Fresh seafood or local catch near Your main base in Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A waterfront market in A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near the shore",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Australia",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy lunch between Adelaide shoreline or waterfront walk and A boat or coastal outing near Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A sunset dinner with a view",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Public shoreline or waterfront walk near Your main base in Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local market meal in A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Self-guided beach or harbor time",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic stop that does not need a ticket",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible weather backup",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private boat or coastal outing",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A standout meal near Your main base in Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A polished stay near A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A private transfer for Adelaide shoreline or waterfront walk",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A special evening by the water",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A tailored local experience",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset near A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A scenic outing built around A boat or coastal outing near Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long local dinner",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow morning in A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A photo-friendly walk through Your main base in Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable day trip from Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An easy first stop near Your main base in Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A family-friendly beach or boat outing",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A market or food hall everyone can browse",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed meal near A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short waterfront walk",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A low-pressure weather backup",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An early walk near Your main base in Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A boat or shoreline outing",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A self-guided walk through A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quiet cafe or waterside break",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local meal near A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A flexible afternoon by the water",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A quieter side of A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local recommendation beyond the headline sights",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A less obvious side of Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A seasonal experience in Australia",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A short detour beyond Your main base in Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "An off-peak version of Adelaide shoreline or waterfront walk",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Morning cafe near Your main base in Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area bakery or market",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Slow breakfast before Adelaide shoreline or waterfront walk",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and a walk through A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Casual local lunch near Your main base in Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Market meal around A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Lunch between Adelaide shoreline or waterfront walk and A boat or coastal outing near Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A long midday meal in A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local dinner in Your main base in Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local specialty from Australia near A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A memorable table close to A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slower final-night meal away from the busiest sights",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Sunset drinks near Your main base in Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A local bar around A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A view-led evening near A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A relaxed night close to the stay",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Local bakery near Your main base in Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A nearby area morning market",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee and pastry before Adelaide shoreline or waterfront walk",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A regional sweet to take on the road",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Coffee near Your main base in Adelaide",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A slow cafe in A nearby area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A neighborhood coffee stop in A flexible day-trip area",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "A final cup before the next stop",
+        "checkedOn": "2026-12-22",
+        "reason": "generic, not a place"
+      },
+      {
+        "name": "Haigh's Chocolates Visitor Centre",
+        "url": "https://www.haighschocolates.com.au/experience/",
+        "checkedOn": "2026-12-22",
+        "reason": "Its own page says the Visitor Centre Experience is unavailable from 5 December 2026 to 7 January 2027"
+      }
+    ],
+    "placeSources": {
+      "Art Gallery of South Australia": {
+        "url": "https://www.agsa.sa.gov.au/visit/",
+        "sourceType": "official public operator (Art Gallery of South Australia)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Exhibitions page (https://www.agsa.sa.gov.au/whats-on/exhibitions/) lists 'Dressed Up: Fashion & Photography 1850s to 1920s', 5 Dec 2026 – 21 Mar 2027, free entry, and 'Floating Worlds: Prints from Osaka & Kyoto', 30 Jan – 18 Apr 2027, ticketed. Visit page: 'General entry is free.'"
+      },
+      "South Australian Museum": {
+        "url": "https://www.samuseum.sa.gov.au/visit/plan-your-visit/opening-times-location",
+        "sourceType": "official public operator (South Australian Museum)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Home page lists 'Building Breakthroughs in LEGO® Bricks', '19 December 2026 to 9 May 2027', 'Tickets on sale now!'. Address is a published location without a street number."
+      },
+      "State Library of South Australia": {
+        "url": "https://www.slsa.sa.gov.au/visit",
+        "sourceType": "official public operator (State Library of South Australia)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Visit page notes a Little Library 'Opening in August 2026'; the what's-on page (https://www.slsa.sa.gov.au/whats-on) lists the free 'Pull Pop Push' pop-up book exhibition through 24 January 2027."
+      },
+      "Adelaide Central Market": {
+        "url": "https://adelaidecentralmarket.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Home page shows 'Open Today: 7am – 5.30pm', events dated 23 December and 'NOW HOME TO OVER 70 TRADERS'. The expansion page says the extension is 'Due to open in 2027'."
+      },
+      "Adelaide Botanic Garden": {
+        "url": "https://www.botanicgardens.sa.gov.au/visit/adelaide-botanic-garden/plan-your-visit",
+        "sourceType": "official public operator (Department for Environment and Water)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current visitor page: 'Open daily, free entry'; it links a car parking fact sheet dated September 2026."
+      },
+      "Adelaide Oval": {
+        "url": "https://www.adelaideoval.com.au/tours/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Tours page: 'Standard tours operate daily at 11am and 2pm.' Home page lists an Adelaide Strikers match on 6 January 2027. Address read on https://www.adelaideoval.com.au/contact-us/."
+      },
+      "Popeye river cruises": {
+        "url": "https://thepopeye.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Site takes bookings for High Tea and Gin cruises through 'BOOK NOW' links; footer 'Copyright 2026'. No dated sailings were readable. Address is a landing, not a street number."
+      },
+      "Adelaide Gaol": {
+        "url": "https://adelaidegaol.sa.gov.au/",
+        "sourceType": "official public operator (Department for Environment and Water)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current hours notice '10am - 4pm | 7 days a week' with 'Last entry for self-guided tours: 3pm'; footer copyright 2026."
+      },
+      "JamFactory": {
+        "url": "https://www.jamfactory.com.au/visit",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Visit page: 'The Glass Studio will be closed from 17th December 2026 for maintenance', reopening '1st February 2027'; free tours 'will resume on 8th February 2027'. Shop and galleries stay open."
+      },
+      "South Australian Maritime Museum": {
+        "url": "https://www.history.sa.gov.au/visit/sa-maritime-museum",
+        "sourceType": "official public operator (History Trust of South Australia)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Dated activities include 'Lego Trail', '26.12.26 – 24.01.27', and 'Portside Lighthouse Museum Discovery', '09.01.27'. Adult entry $23.50."
+      },
+      "National Railway Museum": {
+        "url": "https://www.nrm.org.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Notice says the separate Semaphore and Fort Glanville tourist railway ends operation on 'Tuesday 26 January 2027' for a temporary closure. Adult entry $19."
+      },
+      "Cleland Wildlife Park": {
+        "url": "https://www.clelandwildlifepark.sa.gov.au/plan-your-visit/opening-hours",
+        "sourceType": "official public operator (Department for Environment and Water)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Notice dated Tuesday 22 December 2026 of a 24-hour closure for Extreme Fire Danger, showing the page is current. Fees page: adult $35.80, child (4-15) $20.00. Address read on the park home page."
+      },
+      "Hahndorf Academy": {
+        "url": "https://hahndorfacademy.org.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current exhibitions list 'Heysen Prize for Landscape 2026'."
+      },
+      "Penfolds Magill Estate Cellar Door": {
+        "url": "https://www.penfolds.com/en-au/visit-us/magill-estate-cellar-door.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Page carries 'Penfolds Collection 2026' and 'Holiday 2026' links and a 'BOOK AN EXPERIENCE' button."
+      },
+      "Magill Estate Kitchen": {
+        "url": "https://www.penfolds.com/en-au/visit-us/magill-estate-kitchen.html",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current service notice: grab-and-go deli daily from 8:30am and a la carte 'served from 11am until 5pm, Wednesday, Thursday and Sunday'. No 2026-dated text on this page."
+      },
+      "Magill Estate Restaurant": {
+        "url": "https://www.magillestaterestaurant.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Page lists its 2027 service days and says January 2027 reservations are open. Signature Menu $295 per person; 'We do not accept bookings more than two months in advance.'"
+      },
+      "Restaurant Botanic": {
+        "url": "https://www.restaurantbotanic.com.au/contact",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Reservations page (https://www.restaurantbotanic.com.au/reservations) sells a $330 per person menu with full payment at booking: 'all sales are final and non-refundable'. No 2026-dated text."
+      },
+      "Peel St": {
+        "url": "https://www.peelst.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Dated notice: 'HOLIDAY BREAK - 24TH DECEMBER 2026 TO 4TH JANUARY 2027 - BACK ON 5TH JAN!'"
+      },
+      "Osteria Oggi": {
+        "url": "https://www.osteriaoggi.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Festive notice lists 'OPEN | Tuesday 22 Dec' and 'Regular trading hours to resume Sat 2 Jan' (weekdays match 2026-27)."
+      },
+      "Shobosho": {
+        "url": "https://www.shobosho.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Festive notice lists 'OPEN | Tue 22 Dec to Wed 23 Dec' and 'Regular trading resumes from Saturday Jan 2nd' (weekdays match 2026-27)."
+      },
+      "Press Food & Wine": {
+        "url": "https://www.pressfoodandwine.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current weekly hours and a live 'RESERVE A TABLE' booking link; no 2026-dated text."
+      },
+      "Maybe Mae": {
+        "url": "https://www.maybemae.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Festive notice lists 'OPEN | Tuesday 22 Dec - Thursday 24 Dec' and 'Regular trading hours resume from Saturday 2 Jan' (weekdays match 2026-27). 'Walk ins only.'"
+      },
+      "Hains & Co": {
+        "url": "https://hainsco.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Lists a 'NYE Club Tropicana 2026' party and an 'In Her Glass' event on 27 January 2027 marked 'FULLY BOOKED'."
+      },
+      "Leigh Street Wine Room": {
+        "url": "https://www.leighstreetwineroom.com/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Dated notice: 'HOLIDAY BREAK - 24TH DECEMBER 2026 TO 4TH JANUARY 2027 - BACK ON 5TH JAN FROM 4PM'."
+      },
+      "Elementary Coffee (Young Street)": {
+        "url": "https://www.elementarycoffee.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Current hours for both cafes on the home page; footer '© 2026, Elementary Coffee'."
+      },
+      "My Kingdom for a Horse (Waymouth Street)": {
+        "url": "https://mykingdomforahorse.com.au/",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Site says 'You can enjoy our coffee at 11 Waymouth St, 185 Pirie St, 60 King William St' and lists current weekday hours; no 2026-dated text."
+      },
+      "Big Table (Adelaide Central Market)": {
+        "url": "https://adelaidecentralmarket.com.au/traders/big-table/",
+        "sourceType": "official market operator's trader page",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Listed in the market's current trader directory as 'The home of big brekkies with thick cut toast, superfood salads and freshly made rolls.'"
+      },
+      "Abbots & Kinney (Pirie Street)": {
+        "url": "https://www.abbotsandkinney.com/ourshops",
+        "sourceType": "operator's own site",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "'Our Locations' page lists current hours for each shop; no 2026-dated text."
+      },
+      "One Block Up": {
+        "url": "https://www.abbotsandkinney.com/ourshops",
+        "sourceType": "operator's own site (Abbots & Kinney)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Listed on the Abbots & Kinney locations page with daytime hours and a Friday and Saturday dinner service; no 2026-dated text."
+      },
+      "Shadow Baking (North Adelaide)": {
+        "url": "https://gelatomessina.com/blogs/news/north-adelaide-opening-soon",
+        "sourceType": "operator's own site (Gelato Messina)",
+        "checkedOn": "2026-12-22",
+        "operatingEvidence": "Operator's post announces the shared store opening on 'Friday, 17th April' 2026. Current hours read on https://gelatomessina.com/pages/shadow-baking."
+      }
+    }
+  },
   "Whistler, Canada": {
     "renderVerifiedOnly": true,
     "checkedOn": "2026-12-22",

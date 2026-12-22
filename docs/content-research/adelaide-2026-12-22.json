@@ -1,0 +1,931 @@
+{
+  "city": "Adelaide, Australia",
+  "checkedOn": "2026-12-22",
+  "method": "Each place checked on its operator's own website (or the public body that runs it) by automated fetch; no review sites, maps or blogs.",
+  "confirmed": [
+    {
+      "name": "Art Gallery of South Australia",
+      "kind": "museum",
+      "url": "https://www.agsa.sa.gov.au/visit/",
+      "sourceType": "official public operator (Art Gallery of South Australia)",
+      "address": "490 North Terrace, Adelaide, South Australia 5000, Australia",
+      "operatingEvidence": "Exhibitions page (https://www.agsa.sa.gov.au/whats-on/exhibitions/) lists 'Dressed Up: Fashion & Photography 1850s to 1920s', 5 Dec 2026 – 21 Mar 2027, free entry, and 'Floating Worlds: Prints from Osaka & Kyoto', 30 Jan – 18 Apr 2027, ticketed. Visit page: 'General entry is free.'",
+      "hours": "10am to 5pm, every day except Christmas Day",
+      "confidence": "high"
+    },
+    {
+      "name": "South Australian Museum",
+      "kind": "museum",
+      "url": "https://www.samuseum.sa.gov.au/visit/plan-your-visit/opening-times-location",
+      "sourceType": "official public operator (South Australian Museum)",
+      "address": "North Terrace, Adelaide, next to the Art Gallery and the State Library",
+      "operatingEvidence": "Home page lists 'Building Breakthroughs in LEGO® Bricks', '19 December 2026 to 9 May 2027', 'Tickets on sale now!'. Address is a published location without a street number.",
+      "hours": "Every day from 10am–5pm, except Christmas Day and Good Friday; opens at 12 noon on ANZAC Day (25 April)",
+      "confidence": "high"
+    },
+    {
+      "name": "State Library of South Australia",
+      "kind": "museum",
+      "url": "https://www.slsa.sa.gov.au/visit",
+      "sourceType": "official public operator (State Library of South Australia)",
+      "address": "corner of North Terrace and Kintore Avenue, Adelaide",
+      "operatingEvidence": "Visit page notes a Little Library 'Opening in August 2026'; the what's-on page (https://www.slsa.sa.gov.au/whats-on) lists the free 'Pull Pop Push' pop-up book exhibition through 24 January 2027.",
+      "hours": "Gallery: Monday and Tuesday 9am to 6pm; Wednesday 9am to 7pm; Thursday 9am to 6pm; Friday 9am to 8pm; Saturday 10am to 5pm; Sunday 12 to 5pm. 'We are closed on public holidays'",
+      "confidence": "high"
+    },
+    {
+      "name": "Adelaide Central Market",
+      "kind": "market",
+      "url": "https://adelaidecentralmarket.com.au/",
+      "sourceType": "operator's own site",
+      "address": "22-60 Gouger Street, Adelaide SA 5000",
+      "operatingEvidence": "Home page shows 'Open Today: 7am – 5.30pm', events dated 23 December and 'NOW HOME TO OVER 70 TRADERS'. The expansion page says the extension is 'Due to open in 2027'.",
+      "hours": "The page read showed Christmas-week trading only (including closures on Christmas Day and Proclamation Day); regular weekly hours not readable",
+      "confidence": "high"
+    },
+    {
+      "name": "Adelaide Botanic Garden",
+      "kind": "park",
+      "url": "https://www.botanicgardens.sa.gov.au/visit/adelaide-botanic-garden/plan-your-visit",
+      "sourceType": "official public operator (Department for Environment and Water)",
+      "address": "Entrances at North Terrace (Main Gate), Botanic Road, Plane Tree Drive, Hackney Road and Frome Road, Adelaide",
+      "operatingEvidence": "Current visitor page: 'Open daily, free entry'; it links a car parking fact sheet dated September 2026.",
+      "hours": "October to March: Mon-Fri 7.15am-6.30pm, weekends and public holidays 9.00am-6.30pm. April to September: Mon-Fri 7.15am-5.30pm, weekends and public holidays 9.00am-5.30pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Adelaide Oval",
+      "kind": "landmark",
+      "url": "https://www.adelaideoval.com.au/tours/",
+      "sourceType": "operator's own site",
+      "address": "War Memorial Drive, North Adelaide SA 5006",
+      "operatingEvidence": "Tours page: 'Standard tours operate daily at 11am and 2pm.' Home page lists an Adelaide Strikers match on 6 January 2027. Address read on https://www.adelaideoval.com.au/contact-us/.",
+      "hours": "Standard tours daily at 11am and 2pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Popeye river cruises",
+      "kind": "scenic",
+      "url": "https://thepopeye.com.au/",
+      "sourceType": "operator's own site",
+      "address": "Elder Park Landing",
+      "operatingEvidence": "Site takes bookings for High Tea and Gin cruises through 'BOOK NOW' links; footer 'Copyright 2026'. No dated sailings were readable. Address is a landing, not a street number.",
+      "hours": "not published",
+      "confidence": "medium"
+    },
+    {
+      "name": "Adelaide Gaol",
+      "kind": "landmark",
+      "url": "https://adelaidegaol.sa.gov.au/",
+      "sourceType": "official public operator (Department for Environment and Water)",
+      "address": "18 Gaol Road, Adelaide (Access via Bonython Park on Port Road.)",
+      "operatingEvidence": "Current hours notice '10am - 4pm | 7 days a week' with 'Last entry for self-guided tours: 3pm'; footer copyright 2026.",
+      "hours": "10am - 4pm, 7 days a week; last entry for self-guided tours 3pm; closed Christmas Day",
+      "confidence": "high"
+    },
+    {
+      "name": "National Wine Centre of Australia",
+      "kind": "landmark",
+      "url": "https://nationalwinecentre.com.au/contact/",
+      "sourceType": "operator's own site",
+      "address": "Corner of Botanic and Hackney Road, Adelaide, South Australia 5000",
+      "operatingEvidence": "Home page (https://nationalwinecentre.com.au/) lists the 'Nyland Prize 2026', '14 Nov 2026 – 31 Jan 2027', and its Wined Bar menu.",
+      "hours": "Monday to Thursday 8:30am-5pm; Friday 8:30am-8pm; Saturday 9am-6pm; Sunday 9am-5pm; Public Holidays 11am-5pm. Closed Good Friday, Christmas Day, Boxing Day and New Year's Day",
+      "confidence": "high"
+    },
+    {
+      "name": "JamFactory",
+      "kind": "museum",
+      "url": "https://www.jamfactory.com.au/visit",
+      "sourceType": "operator's own site",
+      "address": "19 Morphett Street, Adelaide, 5000, South Australia",
+      "operatingEvidence": "Visit page: 'The Glass Studio will be closed from 17th December 2026 for maintenance', reopening '1st February 2027'; free tours 'will resume on 8th February 2027'. Shop and galleries stay open.",
+      "hours": "Shop and galleries: Open Daily 10:00am – 5:00pm; closed 25 and 26 December 2026 and 1 January 2027",
+      "confidence": "high"
+    },
+    {
+      "name": "South Australian Maritime Museum",
+      "kind": "museum",
+      "url": "https://www.history.sa.gov.au/visit/sa-maritime-museum",
+      "sourceType": "official public operator (History Trust of South Australia)",
+      "address": "126 Lipson Street, Port Adelaide",
+      "operatingEvidence": "Dated activities include 'Lego Trail', '26.12.26 – 24.01.27', and 'Portside Lighthouse Museum Discovery', '09.01.27'. Adult entry $23.50.",
+      "hours": "Open Daily: 10am - 5pm; closed 25 December and on all-staff training days twice per year (June/December)",
+      "confidence": "high"
+    },
+    {
+      "name": "National Railway Museum",
+      "kind": "museum",
+      "url": "https://www.nrm.org.au/",
+      "sourceType": "operator's own site",
+      "address": "76 Lipson Street Port Adelaide South Australia 5015",
+      "operatingEvidence": "Notice says the separate Semaphore and Fort Glanville tourist railway ends operation on 'Tuesday 26 January 2027' for a temporary closure. Adult entry $19.",
+      "hours": "Open Daily 10am – 4.30pm; ANZAC Day from 12pm; Christmas Day closed",
+      "confidence": "high"
+    },
+    {
+      "name": "Cleland Wildlife Park",
+      "kind": "park",
+      "url": "https://www.clelandwildlifepark.sa.gov.au/plan-your-visit/opening-hours",
+      "sourceType": "official public operator (Department for Environment and Water)",
+      "address": "365 Mount Lofty Summit Road, Crafers",
+      "operatingEvidence": "Notice dated Tuesday 22 December 2026 of a 24-hour closure for Extreme Fire Danger, showing the page is current. Fees page: adult $35.80, child (4-15) $20.00. Address read on the park home page.",
+      "hours": "Daily 9:30am to 5:00pm; last entry 4.30pm; closed Christmas Day, on catastrophic fire danger days and on some extreme weather days",
+      "confidence": "high"
+    },
+    {
+      "name": "Hahndorf Academy",
+      "kind": "museum",
+      "url": "https://hahndorfacademy.org.au/",
+      "sourceType": "operator's own site",
+      "address": "68 Main Street, Hahndorf SA 5245",
+      "operatingEvidence": "Current exhibitions list 'Heysen Prize for Landscape 2026'.",
+      "hours": "Open daily 10am - 5pm; 'open 364 days of the year'",
+      "confidence": "high"
+    },
+    {
+      "name": "Penfolds Magill Estate Cellar Door",
+      "kind": "landmark",
+      "url": "https://www.penfolds.com/en-au/visit-us/magill-estate-cellar-door.html",
+      "sourceType": "operator's own site",
+      "address": "78 Penfold Road, Magill, South Australia, 5072",
+      "operatingEvidence": "Page carries 'Penfolds Collection 2026' and 'Holiday 2026' links and a 'BOOK AN EXPERIENCE' button.",
+      "hours": "7 days, 10am - 5pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Magill Estate Kitchen",
+      "kind": "cafe",
+      "url": "https://www.penfolds.com/en-au/visit-us/magill-estate-kitchen.html",
+      "sourceType": "operator's own site",
+      "address": "78 Penfold Road, Magill, South Australia, 5072",
+      "operatingEvidence": "Current service notice: grab-and-go deli daily from 8:30am and a la carte 'served from 11am until 5pm, Wednesday, Thursday and Sunday'. No 2026-dated text on this page.",
+      "hours": "Deli daily from 8:30am; a la carte from 11am until 5pm Wednesday, Thursday and Sunday, and into the early evening Friday and Saturday",
+      "confidence": "medium"
+    },
+    {
+      "name": "Magill Estate Restaurant",
+      "kind": "meal",
+      "url": "https://www.magillestaterestaurant.com/",
+      "sourceType": "operator's own site",
+      "address": "78 Penfold Road, Magill SA 5072",
+      "operatingEvidence": "Page lists its 2027 service days and says January 2027 reservations are open. Signature Menu $295 per person; 'We do not accept bookings more than two months in advance.'",
+      "hours": "Dinner Wednesday to Saturday from 6:30pm; 2027 lunch Friday to Saturday from 12pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Restaurant Botanic",
+      "kind": "meal",
+      "url": "https://www.restaurantbotanic.com.au/contact",
+      "sourceType": "operator's own site",
+      "address": "Friends Gate, Plane Tree Drive, Adelaide, SA 5000",
+      "operatingEvidence": "Reservations page (https://www.restaurantbotanic.com.au/reservations) sells a $330 per person menu with full payment at booking: 'all sales are final and non-refundable'. No 2026-dated text.",
+      "hours": "Lunch Saturday and Sunday from 12:00pm; dinner Thursday to Saturday from 6:00pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Peel St",
+      "kind": "meal",
+      "url": "https://www.peelst.com.au/",
+      "sourceType": "operator's own site",
+      "address": "9 Peel Street Adelaide, SA 5000",
+      "operatingEvidence": "Dated notice: 'HOLIDAY BREAK - 24TH DECEMBER 2026 TO 4TH JANUARY 2027 - BACK ON 5TH JAN!'",
+      "hours": "Monday to Thursday lunch 11:30am - 2:30pm, dinner 5:30pm - late; Friday 11:30am - late; Saturday 5:30pm - late; Sunday closed",
+      "confidence": "high"
+    },
+    {
+      "name": "Osteria Oggi",
+      "kind": "meal",
+      "url": "https://www.osteriaoggi.com.au/",
+      "sourceType": "operator's own site",
+      "address": "76 Pirie Street, Adelaide, SA 5000",
+      "operatingEvidence": "Festive notice lists 'OPEN | Tuesday 22 Dec' and 'Regular trading hours to resume Sat 2 Jan' (weekdays match 2026-27).",
+      "hours": "Open 7 days, from 11:30am - late",
+      "confidence": "high"
+    },
+    {
+      "name": "Shobosho",
+      "kind": "meal",
+      "url": "https://www.shobosho.com.au/",
+      "sourceType": "operator's own site",
+      "address": "17 Leigh Street, Adelaide, SA, 5000",
+      "operatingEvidence": "Festive notice lists 'OPEN | Tue 22 Dec to Wed 23 Dec' and 'Regular trading resumes from Saturday Jan 2nd' (weekdays match 2026-27).",
+      "hours": "The page conflicts on Wednesday: one section says Wednesday - Sunday from 12pm, the footer says Mon - Wed from 5pm and Thu - Sun from 12pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Press Food & Wine",
+      "kind": "meal",
+      "url": "https://www.pressfoodandwine.com.au/",
+      "sourceType": "operator's own site",
+      "address": "40 WAYMOUTH ST, ADELAIDE 5000",
+      "operatingEvidence": "Current weekly hours and a live 'RESERVE A TABLE' booking link; no 2026-dated text.",
+      "hours": "Monday to Friday lunch 12pm to 2:30pm, dinner 5:30pm until late; Saturday 5pm until late; Sunday closed",
+      "confidence": "medium"
+    },
+    {
+      "name": "Maybe Mae",
+      "kind": "bar",
+      "url": "https://www.maybemae.com/",
+      "sourceType": "operator's own site",
+      "address": "15 Peel Street, Adelaide, SA 5000",
+      "operatingEvidence": "Festive notice lists 'OPEN | Tuesday 22 Dec - Thursday 24 Dec' and 'Regular trading hours resume from Saturday 2 Jan' (weekdays match 2026-27). 'Walk ins only.'",
+      "hours": "Open 7 days, 5pm - late; 'Doors open 5pm - 1am Sun-Thu, 2am Fri/Sat Nights'",
+      "confidence": "high"
+    },
+    {
+      "name": "Hains & Co",
+      "kind": "bar",
+      "url": "https://hainsco.com.au/",
+      "sourceType": "operator's own site",
+      "address": "23 Gilbert Place, Adelaide SA 5000",
+      "operatingEvidence": "Lists a 'NYE Club Tropicana 2026' party and an 'In Her Glass' event on 27 January 2027 marked 'FULLY BOOKED'.",
+      "hours": "Open 7 days (including public holidays) 4pm - 2am, Friday from 3pm; closed Christmas Day. Admiral's Quarters upstairs Wednesday to Saturday from 5pm",
+      "confidence": "high"
+    },
+    {
+      "name": "Leigh Street Wine Room",
+      "kind": "bar",
+      "url": "https://www.leighstreetwineroom.com/",
+      "sourceType": "operator's own site",
+      "address": "9 LEIGH STREET, ADELAIDE, SA 5000",
+      "operatingEvidence": "Dated notice: 'HOLIDAY BREAK - 24TH DECEMBER 2026 TO 4TH JANUARY 2027 - BACK ON 5TH JAN FROM 4PM'.",
+      "hours": "TUE - THURS 4PM - LATE; FRI - SAT 12PM - LATE; SUN CLOSED (no Monday hours listed)",
+      "confidence": "high"
+    },
+    {
+      "name": "Elementary Coffee (Young Street)",
+      "kind": "cafe",
+      "url": "https://www.elementarycoffee.com.au/",
+      "sourceType": "operator's own site",
+      "address": "9-17 Young St, Adelaide",
+      "operatingEvidence": "Current hours for both cafes on the home page; footer '© 2026, Elementary Coffee'.",
+      "hours": "Mon - Fri: 7:30am - 2:30pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "My Kingdom for a Horse (Waymouth Street)",
+      "kind": "cafe",
+      "url": "https://mykingdomforahorse.com.au/",
+      "sourceType": "operator's own site",
+      "address": "11 Waymouth St, Adelaide",
+      "operatingEvidence": "Site says 'You can enjoy our coffee at 11 Waymouth St, 185 Pirie St, 60 King William St' and lists current weekday hours; no 2026-dated text.",
+      "hours": "Mon to Fri 7am to 4pm (page does not say whether this applies to every branch)",
+      "confidence": "medium"
+    },
+    {
+      "name": "Big Table (Adelaide Central Market)",
+      "kind": "cafe",
+      "url": "https://adelaidecentralmarket.com.au/traders/big-table/",
+      "sourceType": "official market operator's trader page",
+      "address": "Stall 39-40, Adelaide Central Market, 22-60 Gouger Street, Adelaide SA 5000",
+      "operatingEvidence": "Listed in the market's current trader directory as 'The home of big brekkies with thick cut toast, superfood salads and freshly made rolls.'",
+      "hours": "Stall hours: Tuesday 7:00am – 5:30pm; Thursday 9:00am – 5:30pm; Friday 7:00am – 9:00pm; Saturday 7:00am – 3:00pm; closed Sunday, Monday and Wednesday",
+      "confidence": "medium"
+    },
+    {
+      "name": "Abbots & Kinney (Pirie Street)",
+      "kind": "bakery",
+      "url": "https://www.abbotsandkinney.com/ourshops",
+      "sourceType": "operator's own site",
+      "address": "78 Pirie St, Adl",
+      "operatingEvidence": "'Our Locations' page lists current hours for each shop; no 2026-dated text.",
+      "hours": "Mon - Fri 7am-3pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "One Block Up",
+      "kind": "cafe",
+      "url": "https://www.abbotsandkinney.com/ourshops",
+      "sourceType": "operator's own site (Abbots & Kinney)",
+      "address": "Shop 9 259-269 Unley Road, Malvern",
+      "operatingEvidence": "Listed on the Abbots & Kinney locations page with daytime hours and a Friday and Saturday dinner service; no 2026-dated text.",
+      "hours": "Mon - Sat 7:30am-3pm; Sun 8:00am - 2:30pm; dinner Fridays and Saturdays 5:00pm to 9:00pm",
+      "confidence": "medium"
+    },
+    {
+      "name": "Shadow Baking (North Adelaide)",
+      "kind": "bakery",
+      "url": "https://gelatomessina.com/blogs/news/north-adelaide-opening-soon",
+      "sourceType": "operator's own site (Gelato Messina)",
+      "address": "AG03, 88 O'Connell Street, North Adelaide",
+      "operatingEvidence": "Operator's post announces the shared store opening on 'Friday, 17th April' 2026. Current hours read on https://gelatomessina.com/pages/shadow-baking.",
+      "hours": "Monday - Sunday 7am - 2pm",
+      "confidence": "high"
+    }
+  ],
+  "notUsed": [
+    {
+      "name": "Migration Museum",
+      "reason": "temporarily closed: official page says 'The museum is currently closed for 2 years while it undergoes structural and conservation works', with no reopening date",
+      "url": "https://www.history.sa.gov.au/visit/migration-museum"
+    },
+    {
+      "name": "Adelaide Zoo",
+      "reason": "site refused automated reading (HTTP 403); not evidence of closure",
+      "url": "https://www.adelaidezoo.com.au/visit/"
+    },
+    {
+      "name": "2KW Bar and Restaurant",
+      "reason": "site refused automated reading (HTTP 403); not evidence of closure",
+      "url": "https://www.2kwbar.com.au/"
+    },
+    {
+      "name": "Golden Boy",
+      "reason": "certificate error (unable to get local issuer certificate); not evidence of closure",
+      "url": "https://www.goldenboy.com.au/"
+    },
+    {
+      "name": "Africola",
+      "reason": "no current dated evidence: the page's dated items run from 2016 to 2020 and it gives conflicting opening days",
+      "url": "https://www.africola.com.au/"
+    },
+    {
+      "name": "Ember Specialty Coffee",
+      "reason": "address read, but no cafe hours, menu or dated content to show the shop is operating",
+      "url": "https://www.emberoaster.com/"
+    },
+    {
+      "name": "Uraidla Bakery",
+      "reason": "no exact street address published: page gives only 'Uraidla Republic, Uraidla, Adelaide Hills SA'",
+      "url": "https://uraidlabakery.com.au/"
+    },
+    {
+      "name": "Uraidla Hotel",
+      "reason": "no street address in the page text",
+      "url": "https://uraidlahotel.com.au/"
+    },
+    {
+      "name": "Perryman's Bakery",
+      "reason": "the address tried returned only an image and an email link; official site not established",
+      "url": "https://www.perryman.com.au/"
+    },
+    {
+      "name": "Exchange Specialty Coffee",
+      "reason": "the address tried returned template placeholder text ('123 Fake Street'); official site not established",
+      "url": "https://www.exchangecoffee.com.au/"
+    },
+    {
+      "name": "RoofClimb Adelaide Oval",
+      "reason": "home page gives no address, times or prices; Adelaide Oval itself is confirmed",
+      "url": "https://roofclimb.com.au/"
+    },
+    {
+      "name": "The Beachouse, Glenelg",
+      "reason": "address tried redirected to a cafe ordering page that was not read; not checked further",
+      "url": "https://www.beachouse.com.au/"
+    },
+    {
+      "name": "Fishbank",
+      "reason": "no official site found (address tried did not resolve)",
+      "url": ""
+    },
+    {
+      "name": "Mascavado",
+      "reason": "no official site found (address tried did not resolve)",
+      "url": ""
+    },
+    {
+      "name": "Balfours",
+      "reason": "page not read: the fetch tool's domain check was rate-limited",
+      "url": "https://www.balfours.com.au/"
+    },
+    {
+      "name": "Adelaide shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or coastal outing near Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset view by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market near Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic walk with room to linger",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby beach or island day",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Fresh seafood or local catch near Your main base in Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A waterfront market in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near the shore",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Australia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy lunch between Adelaide shoreline or waterfront walk and A boat or coastal outing near Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A sunset dinner with a view",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Public shoreline or waterfront walk near Your main base in Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local market meal in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Self-guided beach or harbor time",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic stop that does not need a ticket",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed neighborhood afternoon in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private boat or coastal outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A standout meal near Your main base in Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A polished stay near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A private transfer for Adelaide shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A special evening by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A tailored local experience",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A scenic outing built around A boat or coastal outing near Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long local dinner",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow morning in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A photo-friendly walk through Your main base in Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable day trip from Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An easy first stop near Your main base in Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A family-friendly beach or boat outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A market or food hall everyone can browse",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed meal near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A low-pressure weather backup",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An early walk near Your main base in Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A boat or shoreline outing",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A self-guided walk through A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quiet cafe or waterside break",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local meal near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A flexible afternoon by the water",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A quieter side of A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local recommendation beyond the headline sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A less obvious side of Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A seasonal experience in Australia",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A short detour beyond Your main base in Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "An off-peak version of Adelaide shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Morning cafe near Your main base in Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area bakery or market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Slow breakfast before Adelaide shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and a walk through A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Casual local lunch near Your main base in Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Market meal around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Lunch between Adelaide shoreline or waterfront walk and A boat or coastal outing near Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A long midday meal in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local dinner in Your main base in Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local specialty from Australia near A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A memorable table close to A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slower final-night meal away from the busiest sights",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Sunset drinks near Your main base in Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A local bar around A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A view-led evening near A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A relaxed night close to the stay",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Local bakery near Your main base in Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A nearby area morning market",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee and pastry before Adelaide shoreline or waterfront walk",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A regional sweet to take on the road",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Coffee near Your main base in Adelaide",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A slow cafe in A nearby area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A neighborhood coffee stop in A flexible day-trip area",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "A final cup before the next stop",
+      "reason": "generic, not a place",
+      "url": ""
+    },
+    {
+      "name": "Haigh's Chocolates Visitor Centre",
+      "reason": "Its own page says the Visitor Centre Experience is unavailable from 5 December 2026 to 7 January 2027",
+      "url": "https://www.haighschocolates.com.au/experience/"
+    }
+  ],
+  "guide": {
+    "detail": {
+      "bestAttractions": [
+        "Art Gallery of South Australia",
+        "South Australian Museum",
+        "Adelaide Botanic Garden",
+        "Adelaide Oval"
+      ],
+      "bestFirstTimers": [
+        "Adelaide Central Market",
+        "Art Gallery of South Australia",
+        "Adelaide Botanic Garden",
+        "Cleland Wildlife Park"
+      ],
+      "bestRestaurants": [
+        "Peel St",
+        "Osteria Oggi",
+        "Restaurant Botanic",
+        "Shobosho"
+      ],
+      "bestBudget": [
+        "Art Gallery of South Australia",
+        "Adelaide Botanic Garden",
+        "State Library of South Australia",
+        "JamFactory"
+      ],
+      "bestLuxury": [
+        "Restaurant Botanic",
+        "Magill Estate Restaurant",
+        "Penfolds Magill Estate Cellar Door"
+      ],
+      "bestCouples": [
+        "Popeye river cruises",
+        "Penfolds Magill Estate Cellar Door",
+        "Leigh Street Wine Room",
+        "Adelaide Botanic Garden"
+      ],
+      "bestKids": [
+        "Cleland Wildlife Park",
+        "National Railway Museum",
+        "South Australian Maritime Museum",
+        "South Australian Museum"
+      ],
+      "bestSolo": [
+        "State Library of South Australia",
+        "JamFactory",
+        "Art Gallery of South Australia",
+        "Elementary Coffee (Young Street)"
+      ],
+      "bestUnique": [
+        "Adelaide Gaol",
+        "JamFactory",
+        "Hahndorf Academy"
+      ],
+      "bestBreakfast": [
+        "Big Table (Adelaide Central Market)",
+        "One Block Up",
+        "Magill Estate Kitchen"
+      ],
+      "bestLunch": [
+        "Press Food & Wine",
+        "Osteria Oggi",
+        "Magill Estate Kitchen",
+        "Adelaide Central Market"
+      ],
+      "bestDinner": [
+        "Peel St",
+        "Shobosho",
+        "Press Food & Wine",
+        "Magill Estate Restaurant"
+      ],
+      "bestCocktails": [
+        "Maybe Mae",
+        "Hains & Co"
+      ],
+      "bestBakeries": [
+        "Abbots & Kinney (Pirie Street)",
+        "Shadow Baking (North Adelaide)"
+      ],
+      "bestCoffee": [
+        "Elementary Coffee (Young Street)",
+        "My Kingdom for a Horse (Waymouth Street)",
+        "One Block Up"
+      ]
+    },
+    "queries": {
+      "Art Gallery of South Australia": "Art Gallery of South Australia 490 North Terrace Adelaide",
+      "South Australian Museum": "South Australian Museum North Terrace Adelaide",
+      "State Library of South Australia": "State Library of South Australia North Terrace Kintore Avenue Adelaide",
+      "Adelaide Central Market": "Adelaide Central Market 22-60 Gouger Street Adelaide",
+      "Adelaide Botanic Garden": "Adelaide Botanic Garden North Terrace Adelaide",
+      "Adelaide Oval": "Adelaide Oval War Memorial Drive North Adelaide",
+      "Popeye river cruises": "Popeye Elder Park Landing Adelaide",
+      "Adelaide Gaol": "Adelaide Gaol 18 Gaol Road Adelaide",
+      "National Wine Centre of Australia": "National Wine Centre of Australia Botanic Road Hackney Road Adelaide",
+      "JamFactory": "JamFactory 19 Morphett Street Adelaide",
+      "South Australian Maritime Museum": "South Australian Maritime Museum 126 Lipson Street Port Adelaide",
+      "National Railway Museum": "National Railway Museum 76 Lipson Street Port Adelaide",
+      "Cleland Wildlife Park": "Cleland Wildlife Park 365 Mount Lofty Summit Road Crafers",
+      "Hahndorf Academy": "Hahndorf Academy 68 Main Street Hahndorf",
+      "Penfolds Magill Estate Cellar Door": "Penfolds Magill Estate Cellar Door 78 Penfold Road Magill",
+      "Magill Estate Kitchen": "Magill Estate Kitchen 78 Penfold Road Magill",
+      "Magill Estate Restaurant": "Magill Estate Restaurant 78 Penfold Road Magill",
+      "Restaurant Botanic": "Restaurant Botanic Plane Tree Drive Adelaide",
+      "Peel St": "Peel St restaurant 9 Peel Street Adelaide",
+      "Osteria Oggi": "Osteria Oggi 76 Pirie Street Adelaide",
+      "Shobosho": "Shobosho 17 Leigh Street Adelaide",
+      "Press Food & Wine": "Press Food and Wine 40 Waymouth Street Adelaide",
+      "Maybe Mae": "Maybe Mae 15 Peel Street Adelaide",
+      "Hains & Co": "Hains & Co 23 Gilbert Place Adelaide",
+      "Leigh Street Wine Room": "Leigh Street Wine Room 9 Leigh Street Adelaide",
+      "Elementary Coffee (Young Street)": "Elementary Coffee 9-17 Young Street Adelaide",
+      "My Kingdom for a Horse (Waymouth Street)": "My Kingdom for a Horse 11 Waymouth Street Adelaide",
+      "Big Table (Adelaide Central Market)": "Big Table Adelaide Central Market Gouger Street Adelaide",
+      "Abbots & Kinney (Pirie Street)": "Abbots & Kinney 78 Pirie Street Adelaide",
+      "One Block Up": "One Block Up 259 Unley Road Malvern",
+      "Shadow Baking (North Adelaide)": "Shadow Baking 88 O'Connell Street North Adelaide"
+    },
+    "summary": "Museums, gardens, wildlife and wine around Adelaide, with breakfast spots, bakeries, dinners and bars checked against their operators' own websites.",
+    "highlights": [
+      "Art Gallery of South Australia",
+      "Adelaide Central Market",
+      "Adelaide Botanic Garden",
+      "Cleland Wildlife Park"
+    ],
+    "tip": "Save Osteria Oggi for a Sunday, when Peel St and Press Food & Wine are closed, and use a weekday for Abbots & Kinney on Pirie Street and Elementary Coffee on Young Street, which list no weekend hours.",
+    "toolkit": [
+      {
+        "label": "Closing days",
+        "value": "Sundays need a plan",
+        "copy": "Peel St, Press Food & Wine and Leigh Street Wine Room close on Sundays, and Big Table closes on Sundays, Mondays and Wednesdays. The State Library of South Australia closes on public holidays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Pay upfront at Restaurant Botanic",
+        "copy": "Restaurant Botanic takes full payment at booking and sales are non-refundable, while Magill Estate Restaurant takes bookings no more than two months ahead. Adelaide Oval recommends booking its daily 11am and 2pm tours."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Maybe Mae is walk-in only",
+        "copy": "Maybe Mae takes walk-ins only and opens daily from 5pm. Hains & Co accepts walk-ins in its main bar, but highly recommends booking for Admiral's Quarters upstairs."
+      },
+      {
+        "label": "Rules and safety",
+        "value": "Fire days close Cleland",
+        "copy": "Cleland Wildlife Park closes on catastrophic fire danger days and may close in other extreme weather, so check its website before you go. Adelaide Botanic Garden allows assistance dogs only and no bike riding."
+      }
+    ],
+    "dek": "Group the North Terrace museums into one day, give Port Adelaide or the hills another, and check restaurant closing days before you book.",
+    "intro": [
+      "Start on North Terrace, where three institutions sit side by side. The Art Gallery of South Australia is open 10am to 5pm every day except Christmas Day, and general entry is free. Its free exhibition Dressed Up: Fashion & Photography 1850s to 1920s runs until 21 March 2027. The South Australian Museum next door keeps the same hours but also closes on Good Friday, and its ticketed LEGO exhibition runs until 9 May 2027. The State Library of South Australia closes on public holidays, and its Mortlock Chamber may close for private events.",
+      "Adelaide Botanic Garden is free and open daily, with a main gate on North Terrace. Dogs are not allowed, apart from assistance dogs, and you cannot ride a bike inside. At Adelaide Oval, standard tours run daily at 11am and 2pm, cover up to 2.5km on foot, and are best booked ahead. Adelaide Gaol opens daily except Christmas Day, with last entry for self-guided tours at 3pm. At JamFactory, the shop and galleries carry on while the Glass Studio is closed for maintenance until 1 February 2027.",
+      "Beyond the centre, the South Australian Maritime Museum and the National Railway Museum are both on Lipson Street in Port Adelaide, so you can pair them in one trip. Cleland Wildlife Park at Crafers has last entry at 4.30pm and closes on days of catastrophic fire danger, so check its website on hot days. In Hahndorf, the Hahndorf Academy opens daily from 10am to 5pm, 364 days a year. At Magill, the Penfolds Magill Estate Cellar Door opens seven days, 10am to 5pm, with a kitchen and a fine-dining restaurant at the same address.",
+      "For meals, Osteria Oggi on Pirie Street opens seven days from 11:30am, while Peel St and Press Food & Wine close on Sundays. Restaurant Botanic takes full payment when you book its $330 menu, and sales are final. Maybe Mae accepts walk-ins only and opens nightly from 5pm; Hains & Co also takes walk-ins. For breakfast, Big Table serves inside Adelaide Central Market, though the stall closes on Sundays, Mondays and Wednesdays. For pastries, Abbots & Kinney on Pirie Street opens on weekdays only, while Shadow Baking in North Adelaide opens daily from 7am to 2pm."
+    ],
+    "summaryCards": [
+      [
+        "First visit",
+        "Pair the Art Gallery of South Australia, where general entry is free, with Adelaide Botanic Garden, which is free and open every day."
+      ],
+      [
+        "A slower morning",
+        "Have breakfast at One Block Up, open daily, or at Big Table in Adelaide Central Market on a Tuesday, Thursday, Friday or Saturday."
+      ],
+      [
+        "Before booking",
+        "Peel St and Press Food & Wine close on Sundays, and Restaurant Botanic's prepaid bookings are non-refundable."
+      ]
+    ]
+  },
+  "limitations": "Website review, not a visit or telephone confirmation. Advertised opening, booking and exhibition details do not guarantee availability. Many venues change their hours between Christmas and early January, so check each site for holiday trading. Adelaide Central Market's site showed only Christmas-week hours, so its regular week is not stated here; Big Table's hours come from its stall page. Shobosho's page gives two different Wednesday opening times. Popeye publishes a landing point but no readable timetable or prices. Magill Estate Kitchen, Restaurant Botanic, Press Food & Wine, My Kingdom for a Horse, Abbots & Kinney, One Block Up and Big Table show current hours or booking but no text dated 2026. The websites of Adelaide Zoo, 2KW and Golden Boy could not be read, which says nothing about whether they are open.",
+  "injectionLikeText": []
+}

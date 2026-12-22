@@ -27521,4 +27521,115 @@ window.HB_DATA = window.HB_DATA || {};
       trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 22, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
     };
   }
+  // Adelaide, Australia: source review of 2026-12-22 (docs/content-research/adelaide-2026-12-22.md).
+  {
+    const cityKey = "Adelaide, Australia";
+    data.cityGuideDetailData[cityKey] = {
+      bestAttractions: ["Art Gallery of South Australia","South Australian Museum","Adelaide Botanic Garden","Adelaide Oval"],
+      bestFirstTimers: ["Adelaide Central Market","Art Gallery of South Australia","Adelaide Botanic Garden","Cleland Wildlife Park"],
+      bestRestaurants: ["Peel St","Osteria Oggi","Restaurant Botanic","Shobosho"],
+      bestBudget: ["Art Gallery of South Australia","Adelaide Botanic Garden","State Library of South Australia","JamFactory"],
+      bestLuxury: ["Restaurant Botanic","Magill Estate Restaurant","Penfolds Magill Estate Cellar Door"],
+      bestCouples: ["Popeye river cruises","Penfolds Magill Estate Cellar Door","Leigh Street Wine Room","Adelaide Botanic Garden"],
+      bestKids: ["Cleland Wildlife Park","National Railway Museum","South Australian Maritime Museum","South Australian Museum"],
+      bestSolo: ["State Library of South Australia","JamFactory","Art Gallery of South Australia","Elementary Coffee (Young Street)"],
+      bestUnique: ["Adelaide Gaol","JamFactory","Hahndorf Academy"],
+      bestBreakfast: ["Big Table (Adelaide Central Market)","One Block Up","Magill Estate Kitchen"],
+      bestLunch: ["Press Food & Wine","Osteria Oggi","Magill Estate Kitchen","Adelaide Central Market"],
+      bestDinner: ["Peel St","Shobosho","Press Food & Wine","Magill Estate Restaurant"],
+      bestCocktails: ["Maybe Mae","Hains & Co"],
+      bestBakeries: ["Abbots & Kinney (Pirie Street)","Shadow Baking (North Adelaide)"],
+      bestCoffee: ["Elementary Coffee (Young Street)","My Kingdom for a Horse (Waymouth Street)","One Block Up"]
+    };
+    data.cityPlaceQueries[cityKey] = {
+      "Art Gallery of South Australia": "Art Gallery of South Australia 490 North Terrace Adelaide",
+      "South Australian Museum": "South Australian Museum North Terrace Adelaide",
+      "Adelaide Botanic Garden": "Adelaide Botanic Garden North Terrace Adelaide",
+      "Adelaide Oval": "Adelaide Oval War Memorial Drive North Adelaide",
+      "Adelaide Central Market": "Adelaide Central Market 22-60 Gouger Street Adelaide",
+      "Cleland Wildlife Park": "Cleland Wildlife Park 365 Mount Lofty Summit Road Crafers",
+      "Peel St": "Peel St restaurant 9 Peel Street Adelaide",
+      "Osteria Oggi": "Osteria Oggi 76 Pirie Street Adelaide",
+      "Restaurant Botanic": "Restaurant Botanic Plane Tree Drive Adelaide",
+      "Shobosho": "Shobosho 17 Leigh Street Adelaide",
+      "State Library of South Australia": "State Library of South Australia North Terrace Kintore Avenue Adelaide",
+      "JamFactory": "JamFactory 19 Morphett Street Adelaide",
+      "Magill Estate Restaurant": "Magill Estate Restaurant 78 Penfold Road Magill",
+      "Penfolds Magill Estate Cellar Door": "Penfolds Magill Estate Cellar Door 78 Penfold Road Magill",
+      "Popeye river cruises": "Popeye Elder Park Landing Adelaide",
+      "Leigh Street Wine Room": "Leigh Street Wine Room 9 Leigh Street Adelaide",
+      "National Railway Museum": "National Railway Museum 76 Lipson Street Port Adelaide",
+      "South Australian Maritime Museum": "South Australian Maritime Museum 126 Lipson Street Port Adelaide",
+      "Elementary Coffee (Young Street)": "Elementary Coffee 9-17 Young Street Adelaide",
+      "Adelaide Gaol": "Adelaide Gaol 18 Gaol Road Adelaide",
+      "Hahndorf Academy": "Hahndorf Academy 68 Main Street Hahndorf",
+      "Big Table (Adelaide Central Market)": "Big Table Adelaide Central Market Gouger Street Adelaide",
+      "One Block Up": "One Block Up 259 Unley Road Malvern",
+      "Magill Estate Kitchen": "Magill Estate Kitchen 78 Penfold Road Magill",
+      "Press Food & Wine": "Press Food and Wine 40 Waymouth Street Adelaide",
+      "Maybe Mae": "Maybe Mae 15 Peel Street Adelaide",
+      "Hains & Co": "Hains & Co 23 Gilbert Place Adelaide",
+      "Abbots & Kinney (Pirie Street)": "Abbots & Kinney 78 Pirie Street Adelaide",
+      "Shadow Baking (North Adelaide)": "Shadow Baking 88 O'Connell Street North Adelaide",
+      "My Kingdom for a Horse (Waymouth Street)": "My Kingdom for a Horse 11 Waymouth Street Adelaide"
+    };
+    // Cities that only had generated starter content have no guide record yet; create it so the page is built.
+    let cityGuide = data.cityGuideData.find((item) => item.city === cityKey);
+    if (!cityGuide) {
+      cityGuide = { city: cityKey, title: "Adelaide" };
+      data.cityGuideData.push(cityGuide);
+    }
+    cityGuide.summary = "Museums, gardens, wildlife and wine around Adelaide, with breakfast spots, bakeries, dinners and bars checked against their operators' own websites.";
+    cityGuide.highlights = ["Art Gallery of South Australia","Adelaide Central Market","Adelaide Botanic Garden","Cleland Wildlife Park"];
+    cityGuide.tip = "Save Osteria Oggi for a Sunday, when Peel St and Press Food & Wine are closed, and use a weekday for Abbots & Kinney on Pirie Street and Elementary Coffee on Young Street, which list no weekend hours.";
+    data.destinationFacts[cityKey] = "Save Osteria Oggi for a Sunday, when Peel St and Press Food & Wine are closed, and use a weekday for Abbots & Kinney on Pirie Street and Elementary Coffee on Young Street, which list no weekend hours.";
+    if (data.destinationHeroData[cityKey]) data.destinationHeroData[cityKey].copy = "Museums, gardens, wildlife and wine around Adelaide, with breakfast spots, bakeries, dinners and bars checked against their operators' own websites.";
+    data.cityPlanningToolkitData[cityKey] = [
+      {
+        "label": "Closing days",
+        "value": "Sundays need a plan",
+        "copy": "Peel St, Press Food & Wine and Leigh Street Wine Room close on Sundays, and Big Table closes on Sundays, Mondays and Wednesdays. The State Library of South Australia closes on public holidays."
+      },
+      {
+        "label": "Tickets and booking",
+        "value": "Pay upfront at Restaurant Botanic",
+        "copy": "Restaurant Botanic takes full payment at booking and sales are non-refundable, while Magill Estate Restaurant takes bookings no more than two months ahead. Adelaide Oval recommends booking its daily 11am and 2pm tours."
+      },
+      {
+        "label": "Walk-ins",
+        "value": "Maybe Mae is walk-in only",
+        "copy": "Maybe Mae takes walk-ins only and opens daily from 5pm. Hains & Co accepts walk-ins in its main bar, but highly recommends booking for Admiral's Quarters upstairs."
+      },
+      {
+        "label": "Rules and safety",
+        "value": "Fire days close Cleland",
+        "copy": "Cleland Wildlife Park closes on catastrophic fire danger days and may close in other extreme weather, so check its website before you go. Adelaide Botanic Garden allows assistance dogs only and no bike riding."
+      }
+    ];
+    data.cityEditorialPageData[cityKey] = {
+      ...data.cityEditorialPageData[cityKey],
+      dek: "Group the North Terrace museums into one day, give Port Adelaide or the hills another, and check restaurant closing days before you book.",
+      intro: [
+        "Start on North Terrace, where three institutions sit side by side. The Art Gallery of South Australia is open 10am to 5pm every day except Christmas Day, and general entry is free. Its free exhibition Dressed Up: Fashion & Photography 1850s to 1920s runs until 21 March 2027. The South Australian Museum next door keeps the same hours but also closes on Good Friday, and its ticketed LEGO exhibition runs until 9 May 2027. The State Library of South Australia closes on public holidays, and its Mortlock Chamber may close for private events.",
+        "Adelaide Botanic Garden is free and open daily, with a main gate on North Terrace. Dogs are not allowed, apart from assistance dogs, and you cannot ride a bike inside. At Adelaide Oval, standard tours run daily at 11am and 2pm, cover up to 2.5km on foot, and are best booked ahead. Adelaide Gaol opens daily except Christmas Day, with last entry for self-guided tours at 3pm. At JamFactory, the shop and galleries carry on while the Glass Studio is closed for maintenance until 1 February 2027.",
+        "Beyond the centre, the South Australian Maritime Museum and the National Railway Museum are both on Lipson Street in Port Adelaide, so you can pair them in one trip. Cleland Wildlife Park at Crafers has last entry at 4.30pm and closes on days of catastrophic fire danger, so check its website on hot days. In Hahndorf, the Hahndorf Academy opens daily from 10am to 5pm, 364 days a year. At Magill, the Penfolds Magill Estate Cellar Door opens seven days, 10am to 5pm, with a kitchen and a fine-dining restaurant at the same address.",
+        "For meals, Osteria Oggi on Pirie Street opens seven days from 11:30am, while Peel St and Press Food & Wine close on Sundays. Restaurant Botanic takes full payment when you book its $330 menu, and sales are final. Maybe Mae accepts walk-ins only and opens nightly from 5pm; Hains & Co also takes walk-ins. For breakfast, Big Table serves inside Adelaide Central Market, though the stall closes on Sundays, Mondays and Wednesdays. For pastries, Abbots & Kinney on Pirie Street opens on weekdays only, while Shadow Baking in North Adelaide opens daily from 7am to 2pm."
+      ],
+      summaryCards: [
+        [
+          "First visit",
+          "Pair the Art Gallery of South Australia, where general entry is free, with Adelaide Botanic Garden, which is free and open every day."
+        ],
+        [
+          "A slower morning",
+          "Have breakfast at One Block Up, open daily, or at Big Table in Adelaide Central Market on a Tuesday, Thursday, Friday or Saturday."
+        ],
+        [
+          "Before booking",
+          "Peel St and Press Food & Wine close on Sundays, and Restaurant Botanic's prepaid bookings are non-refundable."
+        ]
+      ],
+      trust: "All 30 distinct recommendations in this guide were checked against their operators' own websites on December 22, 2026. This was a website review, not a visit or telephone confirmation. Advertised opening and booking details do not guarantee availability; confirm before traveling."
+    };
+  }
 })();
