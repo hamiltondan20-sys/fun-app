@@ -26,7 +26,7 @@
     rel="stylesheet"
   />
   <link href="./assets/app.css?v=20260830e" rel="stylesheet" />
-  <link href="./assets/app-inline.css?v=20261019mobile" rel="stylesheet" />
+  <link href="./assets/app-inline.css?v=20261227map" rel="stylesheet" />
 </head>
 <body class="text-ink">
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -1459,13 +1459,50 @@
               <div id="trip-guide-source" class="mt-3 hidden flex flex-wrap gap-2"></div>
               <div id="trip-view-source" class="mt-3 hidden"></div>
               <div id="trip-draft-status" class="mt-3"></div>
-              <div id="trip-change-summary" class="mt-3"></div>
             </div>
             <button class="trip-top-edit rounded-full bg-surface-soft p-3 text-secondary" data-action="open-manual-adjust" aria-label="Edit trip details" title="Edit trip details" type="button">
               <span class="material-symbols-outlined" aria-hidden="true">edit</span>
             </button>
           </div>
 
+          <div id="trip-workspace" class="trip-workspace mt-5">
+            <section id="trip-map-shell" class="route-map" aria-label="Trip map">
+              <div id="trip-map-days" class="route-map-days" role="group" aria-label="Choose what the map shows"></div>
+              <div class="route-map-stage">
+                <div id="trip-map-canvas" class="route-map-canvas"></div>
+                <iframe id="trip-map-frame" class="route-map-fallback" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Area map" hidden></iframe>
+              </div>
+              <p id="trip-map-note" class="route-map-note"></p>
+            </section>
+            <div class="trip-workspace-plan">
+            <div class="trip-itinerary-panel rounded-[24px] border border-line bg-surface-card px-4 py-4">
+              <div class="trip-itinerary-head">
+                <div class="trip-itinerary-head-copy">
+                  <p class="text-xs font-semibold uppercase tracking-[0.14em] text-primary">Day-by-day itinerary</p>
+                  <h4 class="mt-1 font-display text-xl font-bold">Your trip, day by day</h4>
+                  <p class="mt-2 text-sm leading-6 text-muted">A lighter first read, with details still there when you want them.</p>
+                </div>
+                <div class="trip-itinerary-head-actions">
+                  <span class="rounded-full bg-blue-soft px-3 py-1 text-xs font-semibold text-secondary">First draft</span>
+                  <button class="rounded-full bg-white px-4 py-2 text-sm font-semibold text-secondary ring-1 ring-line" data-action="open-manual-adjust" type="button">
+                    Manually adjust
+                  </button>
+                </div>
+              </div>
+              <div class="trip-itinerary-controls mt-4">
+                <button class="rounded-full bg-surface-soft px-4 py-2 text-sm font-semibold text-secondary ring-1 ring-line" data-action="expand-all-days" type="button">
+                  Expand all days
+                </button>
+                <button class="rounded-full bg-white px-4 py-2 text-sm font-semibold text-secondary ring-1 ring-line" data-action="collapse-all-days" type="button">
+                  Collapse all days
+                </button>
+              </div>
+            </div>
+              <div id="trip-days" class="mt-4 space-y-4"></div>
+            </div>
+          </div>
+
+          <div id="trip-change-summary" class="mt-5"></div>
           <div id="trip-quick-facts" class="mt-4 grid gap-3 sm:grid-cols-2 xl:grid-cols-3"></div>
           <div id="trip-quick-facts-more" class="mt-3 grid gap-3 sm:grid-cols-2 xl:grid-cols-3" hidden></div>
           <div class="mt-3 flex justify-start">
@@ -1474,9 +1511,6 @@
               <span class="material-symbols-outlined" aria-hidden="true">add</span>
             </button>
           </div>
-
-
-          <div id="trip-day-overview" class="trip-day-overview mt-4"></div>
 
           <div class="destination-hero is-compact mt-5">
             <img id="trip-hero-image" width="1200" height="800" loading="lazy" decoding="async" alt="" />
@@ -1498,40 +1532,6 @@
             </div>
           </div>
 
-          <div id="trip-map-shell" class="trip-map-shell map-shell mt-6">
-            <div class="border-b border-line px-4 py-4">
-              <div class="trip-map-head">
-                <div class="trip-map-head-copy">
-                  <p class="text-xs font-semibold uppercase tracking-[0.14em] text-muted">Trip map</p>
-                  <h4 class="mt-1 font-display text-lg font-bold">See where each day is centered</h4>
-                  <p class="mt-2 text-sm leading-6 text-muted">See each day at a glance.</p>
-                </div>
-                <div class="flex flex-wrap items-center justify-end gap-2">
-                  <span id="trip-map-status" class="trip-map-status"><span class="trip-map-status-dot" aria-hidden="true"></span><span id="trip-map-status-text">Day focus</span></span>
-                  <span class="rounded-full bg-teal-soft px-3 py-1 text-xs font-semibold text-tertiary">Interactive</span>
-                </div>
-              </div>
-              <div id="trip-map-focus-label" class="mt-3 rounded-[18px] bg-surface-soft px-3 py-3 text-sm leading-6 text-secondary">
-                The map follows the day or stop you select.
-              </div>
-              <div id="trip-map-days" class="mt-4 flex flex-wrap gap-2"></div>
-            </div>
-            <div id="trip-map-route-strip" class="trip-map-route-strip">
-              <div class="trip-map-route-icon" aria-hidden="true">
-                <span class="trip-map-route-pin"></span>
-                <span class="trip-map-route-line"></span>
-              </div>
-              <div class="trip-map-route-text">
-                <p class="trip-map-route-kicker">Selected area</p>
-                <p id="trip-map-route-title" class="trip-map-route-title">Selected day area</p>
-                <p id="trip-map-route-copy" class="trip-map-route-copy">The selected day and its main area will stay visually linked here.</p>
-                <div id="trip-map-route-meta" class="trip-map-route-meta"></div>
-              </div>
-              <div id="trip-map-route-actions" class="trip-map-route-actions"></div>
-            </div>
-            <iframe id="trip-map-frame" class="map-frame" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Trip map"></iframe>
-          </div>
-
           <div class="trip-guide-panel trip-collapsible-panel mt-6 rounded-[24px] border border-line bg-surface-soft px-4 py-4" data-trip-section="guide">
             <div class="trip-guide-head trip-collapsible-head">
               <div class="trip-guide-head-copy">
@@ -1550,30 +1550,6 @@
             <div data-trip-section-body>
               <div id="trip-guide-grid" class="mt-4 grid gap-3"></div>
               <div id="trip-guide-depth" class="destination-depth-panel mt-4"></div>
-            </div>
-          </div>
-
-          <div class="trip-itinerary-panel mt-6 rounded-[24px] border border-line bg-surface-card px-4 py-4">
-            <div class="trip-itinerary-head">
-              <div class="trip-itinerary-head-copy">
-                <p class="text-xs font-semibold uppercase tracking-[0.14em] text-primary">Day-by-day itinerary</p>
-                <h4 class="mt-1 font-display text-xl font-bold">Your trip, day by day</h4>
-                <p class="mt-2 text-sm leading-6 text-muted">A lighter first read, with details still there when you want them.</p>
-              </div>
-              <div class="trip-itinerary-head-actions">
-                <span class="rounded-full bg-blue-soft px-3 py-1 text-xs font-semibold text-secondary">First draft</span>
-                <button class="rounded-full bg-white px-4 py-2 text-sm font-semibold text-secondary ring-1 ring-line" data-action="open-manual-adjust" type="button">
-                  Manually adjust
-                </button>
-              </div>
-            </div>
-            <div class="trip-itinerary-controls mt-4">
-              <button class="rounded-full bg-surface-soft px-4 py-2 text-sm font-semibold text-secondary ring-1 ring-line" data-action="expand-all-days" type="button">
-                Expand all days
-              </button>
-              <button class="rounded-full bg-white px-4 py-2 text-sm font-semibold text-secondary ring-1 ring-line" data-action="collapse-all-days" type="button">
-                Collapse all days
-              </button>
             </div>
           </div>
 
@@ -1613,8 +1589,6 @@
             <div id="alternate-compare-slot" class="mt-4 hidden" data-trip-section-body hidden></div>
             <div id="alternate-versions-list" class="mt-4 space-y-3" data-trip-section-body hidden></div>
           </div>
-
-          <div id="trip-days" class="mt-4 space-y-4"></div>
 
           <div id="trip-handoff-panel" class="trip-handoff-panel mt-6"></div>
 
@@ -2068,8 +2042,9 @@
         "./scripts/trip-export.js?v=20261016ics",
         "./scripts/trip-share.js?v=20261016share",
         "./scripts/account-sync.js?v=20261016sync",
-        "./scripts/app-trip.js?v=20261019alt",
-        "./scripts/app-ui.js?v=20261016sync"
+        "./scripts/trip-map.js?v=20261227map",
+        "./scripts/app-trip.js?v=20261227map",
+        "./scripts/app-ui.js?v=20261227map"
       ].forEach(function (src) {
         var script = document.createElement("script");
         script.src = src;

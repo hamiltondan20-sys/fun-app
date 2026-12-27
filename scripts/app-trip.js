@@ -3966,35 +3966,6 @@ function getBlueprintTopPlaces() {
       `;
     }
 
-    function renderTripDayOverview() {
-      const overview = document.getElementById("trip-day-overview");
-      if (!overview) return;
-      const days = hbState.currentTrip?.days || [];
-      if (!days.length) {
-        overview.innerHTML = "";
-        return;
-      }
-
-      overview.innerHTML = `
-        <div class="trip-day-overview-head">
-          <div>
-            <p class="text-xs font-semibold uppercase tracking-[0.14em] text-primary">Trip flow</p>
-            <h4 class="mt-1 font-display text-lg font-bold">The plan at a glance</h4>
-          </div>
-          <span class="rounded-full bg-blue-soft px-3 py-1 text-xs font-semibold text-secondary">${days.length} days</span>
-        </div>
-        <div class="trip-day-overview-list">
-          ${days.map((day) => `
-            <button class="trip-day-overview-item text-left" data-action="focus-trip-map" data-day-id="${escapeHtml(day.id)}" type="button">
-              <p class="trip-day-overview-day">${escapeHtml(day.dayLabel)}</p>
-              <p class="trip-day-overview-title">${escapeHtml(day.area)}</p>
-              <p class="trip-day-overview-meta">${escapeHtml(day.highlight || day.title)}</p>
-            </button>
-          `).join("")}
-        </div>
-      `;
-    }
-
     function buildDayMovementDiff(currentDraft, compareDraft) {
       if (!currentDraft?.days?.length || !compareDraft?.days?.length) return [];
 
@@ -4711,133 +4682,109 @@ function getBlueprintTopPlaces() {
       frame.src = buildGoogleMapEmbedUrl(`${activeArea}, ${hbState.appState.destination}`);
     }
 
+    // The map shows the whole trip, one day, or one stop. Called with no arguments (after any redraw of the
+    // plan) it keeps the current focus. "all" returns to the whole trip.
     function renderTripMap(selectedDayId = "", selectedStepIndex = null) {
+      const canvas = document.getElementById("trip-map-canvas");
       const frame = document.getElementById("trip-map-frame");
       const dayTabs = document.getElementById("trip-map-days");
-      const focusLabel = document.getElementById("trip-map-focus-label");
-      const mapShell = document.getElementById("trip-map-shell");
-      const routeTitle = document.getElementById("trip-map-route-title");
-      const routeCopy = document.getElementById("trip-map-route-copy");
-      const routeMeta = document.getElementById("trip-map-route-meta");
-      const routeActions = document.getElementById("trip-map-route-actions");
-      const mapStatusText = document.getElementById("trip-map-status-text");
-      if (!frame || !dayTabs) return;
+      const note = document.getElementById("trip-map-note");
+      if (!canvas || !frame || !dayTabs) return;
 
-      const days = hbState.currentTrip?.days || [];
-      if (!days.length) {
-        frame.src = buildGoogleMapEmbedUrl(hbState.appState.destination);
-        dayTabs.innerHTML = "";
+      const trip = hbState.currentTrip;
+      const days = trip?.days || [];
+      // Day ids repeat between trips, so a different trip starts from its own overview.
+      const tripKey = [hbState.appState.destination, hbState.appState.startDate, days.length].join("|");
+      if (tripKey !== hbState.tripMapKey) {
+        hbState.tripMapKey = tripKey;
+        hbState.currentTripMapQuery = "";
+        hbState.currentTripMapStepIndex = null;
+      }
+      if (selectedDayId) {
+        hbState.currentTripMapQuery = selectedDayId === "all" ? "" : selectedDayId;
+        hbState.currentTripMapStepIndex = selectedStepIndex === null ? null : Number(selectedStepIndex);
+      }
+
+      const activeDay = days.find((day) => day.id === hbState.currentTripMapQuery) || null;
+      if (!activeDay) hbState.currentTripMapQuery = "";
+      if (!activeDay?.item?.timeline?.[hbState.currentTripMapStepIndex]) hbState.currentTripMapStepIndex = null;
+      const stepIndex = hbState.currentTripMapStepIndex;
+      const activeStep = stepIndex === null ? null : activeDay.item.timeline[stepIndex];
+
+      dayTabs.innerHTML = !days.length ? "" : [
+        `<button class="route-map-day" data-action="focus-trip-map" data-day-id="all" aria-pressed="${!activeDay}" type="button">Whole trip</button>`,
+        ...days.map((day, index) => `<button class="route-map-day" style="--pin-color: ${window.HB_TRIP_MAP?.dayColor(index) || "currentColor"}" data-action="focus-trip-map" data-day-id="${escapeHtml(day.id)}" aria-pressed="${day === activeDay}" type="button"><span class="route-map-dot" aria-hidden="true"></span>${escapeHtml(day.dayLabel)}</button>`)
+      ].join("");
+      syncTripMapFocus(activeDay?.id || "", stepIndex);
+
+      const showFallback = () => {
+        canvas.hidden = true;
+        frame.hidden = false;
+        const area = activeDay ? activeDay.areas?.[0] || activeDay.area : "";
+        const nextSrc = buildGoogleMapEmbedUrl([activeStep?.title, area, hbState.appState.destination].filter(Boolean).join(", "));
+        if (frame.src !== nextSrc) frame.src = nextSrc;
+        if (note) note.textContent = window.HB_TRIP_MAP?.collectStops(trip).length
+          ? "The interactive map couldn't load, so this shows the general area. Your stops and addresses are in the day plan."
+          : `Exact stop locations aren't available for ${getCityName()} yet, so this map shows the general area.`;
+      };
+
+      canvas.hidden = false;
+      const isInteractive = window.HB_TRIP_MAP?.show({
+        container: canvas,
+        trip,
+        dayId: activeDay?.id || "",
+        stepIndex,
+        onSelectStop: (dayId, index) => focusTripStop(dayId, index, window.matchMedia("(min-width: 1100px)").matches),
+        onOpenStop: (dayId, index) => focusTripStop(dayId, index, true),
+        onFail: showFallback
+      });
+      if (!isInteractive) {
+        showFallback();
         return;
       }
 
-      const activeDay = days.find((day) => day.id === selectedDayId)
-        || days.find((day) => day.id === hbState.currentTripMapQuery)
-        || days[0];
-
-      hbState.currentTripMapQuery = activeDay.id;
-      if (selectedStepIndex !== null) {
-        hbState.currentTripMapStepIndex = Number(selectedStepIndex);
-      } else if (selectedDayId) {
-        hbState.currentTripMapStepIndex = null;
-      } else {
-        hbState.currentTripMapStepIndex = null;
+      frame.hidden = true;
+      if (note) {
+        const unmapped = window.HB_TRIP_MAP.countUnmappedStops(trip, activeDay?.id || "");
+        note.textContent = "Lines join your stops in order; they aren't exact walking or transit routes."
+          + (unmapped ? ` ${unmapped} stop${unmapped === 1 ? "" : "s"} without a confirmed location ${unmapped === 1 ? "isn't" : "aren't"} shown.` : "");
       }
+    }
 
-      const activeStep = typeof hbState.currentTripMapStepIndex === "number" ? activeDay.item?.timeline?.[hbState.currentTripMapStepIndex] : null;
-      const activeStepVisual = activeStep ? getTimelineStepVisual(activeStep) : null;
+    // Selecting a pin opens its day and, when there's room beside the map (or when asked), scrolls to the stop.
+    function focusTripStop(dayId, stepIndex, scrollToStop) {
+      const day = findDay(dayId);
+      if (!day) return;
+      if (scrollToStop && !day.expanded) {
+        day.expanded = true;
+        hbState.currentTripMapQuery = dayId;
+        hbState.currentTripMapStepIndex = Number(stepIndex);
+        renderTrip();
+      } else {
+        renderTripMap(dayId, stepIndex);
+      }
+      if (!scrollToStop) return;
+      const stop = document.querySelector(`.timeline-step[data-day-id="${CSS.escape(dayId)}"][data-step-index="${Number(stepIndex)}"]`);
+      stop?.scrollIntoView({ block: "center", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    }
 
-      dayTabs.innerHTML = days.map((day) => {
-        const isActiveDay = day.id === activeDay.id;
-        const scopeText = isActiveDay ? (activeStep ? "Step focus" : "Day view") : "Tap to focus";
-        const scopeAccent = isActiveDay
-          ? (activeStep ? "is-step-focus" : "is-day-focus")
-          : "is-idle";
-
-        return `
-          <button class="trip-map-chip ${isActiveDay ? "is-active" : "is-idle"}" data-action="focus-trip-map" data-day-id="${day.id}" type="button">
-            <span class="trip-map-chip-day">${day.dayLabel}</span>
-            <span class="trip-map-chip-area">${day.area}</span>
-            <span class="trip-map-chip-scope ${scopeAccent}">${scopeText}</span>
-          </button>
-        `;
-      }).join("");
-
-      document.querySelectorAll(".trip-day-card").forEach((card) => {
-        const isActive = card.dataset.dayId === activeDay.id;
+    // Mark the focused day and stop in the plan without redrawing it.
+    function syncTripMapFocus(dayId, stepIndex) {
+      document.querySelectorAll("#trip-days .trip-day-card").forEach((card) => {
+        const isActive = card.dataset.dayId === dayId;
         card.classList.toggle("is-map-active", isActive);
-        card.setAttribute("aria-current", isActive ? "true" : "false");
+        card.setAttribute("aria-current", String(isActive));
+        const button = card.querySelector(".trip-day-map-button");
+        if (button) button.textContent = isActive && stepIndex === null ? "Showing on map" : "Show day on map";
       });
-
-      const query = activeStep
-        ? `${activeStep.title}, ${activeDay.areas?.[0] || activeDay.area}, ${hbState.appState.destination}`
-        : `${activeDay.areas?.[0] || activeDay.area}, ${hbState.appState.destination}`;
-
-      if (mapShell) {
-        mapShell.classList.add("is-trip-map-active");
-        mapShell.classList.toggle("is-step-focus", Boolean(activeStep));
-        mapShell.classList.toggle("is-day-focus", !activeStep);
-        mapShell.classList.add("is-updating");
-      }
-
-      if (mapStatusText) {
-        mapStatusText.textContent = activeStep ? "Step focus" : "Day focus";
-      }
-
-      if (routeTitle) {
-        routeTitle.textContent = activeStep
-          ? `${activeDay.dayLabel} • ${activeStep.title}`
-          : `${activeDay.dayLabel} • ${activeDay.area}`;
-      }
-
-      if (routeCopy) {
-        routeCopy.textContent = activeStep
-          ? `The map is narrowed to this exact stop in ${activeDay.area}, using the same focus state as the selected step and open day card.`
-          : `The map is centered on ${activeDay.area}, matching the same selected-day focus state as the chip and open card.`;
-      }
-
-      if (routeMeta) {
-        routeMeta.innerHTML = activeStep
-          ? `
-              <span class="trip-map-route-chip is-active">${activeStep.time}</span>
-              <span class="trip-map-route-chip is-active">${activeStepVisual?.label || "Trip stop"}</span>
-              <span class="trip-map-route-chip">${activeDay.area}</span>
-            `
-          : `
-              <span class="trip-map-route-chip is-active">${activeDay.dayLabel}</span>
-              <span class="trip-map-route-chip">${activeDay.area}</span>
-              <span class="trip-map-route-chip">${activeDay.timeShape}</span>
-            `;
-      }
-
-      if (routeActions) {
-        routeActions.innerHTML = activeStep
-          ? `<button class="trip-map-reset-button" data-action="reset-trip-map-step" data-day-id="${activeDay.id}" type="button">Back to day view</button>`
-          : "";
-      }
-
-      if (focusLabel) {
-        focusLabel.innerHTML = activeStep
-          ? `<span class="font-semibold text-ink">${activeDay.dayLabel}</span> is centered in <span class="font-semibold text-ink">${activeDay.area}</span>, with the map narrowed to <span class="font-semibold text-ink">${activeStep.title}</span> at <span class="font-semibold text-ink">${activeStep.time}</span>.`
-          : `<span class="font-semibold text-ink">${activeDay.dayLabel}</span> is centered in <span class="font-semibold text-ink">${activeDay.area}</span>. Open a timeline step below if you want the map to zoom into a more exact stop.`;
-      }
-
-      const nextSrc = buildGoogleMapEmbedUrl(query);
-      const finishMapUpdate = () => {
-        if (!mapShell) return;
-        mapShell.classList.remove("is-updating");
-      };
-
-      if (!frame.dataset.hbMapBound) {
-        frame.addEventListener("load", finishMapUpdate);
-        frame.dataset.hbMapBound = "true";
-      }
-
-      if (frame.src === nextSrc) {
-        window.setTimeout(finishMapUpdate, 220);
-      } else {
-        frame.src = nextSrc;
-        window.setTimeout(finishMapUpdate, 900);
-      }
+      document.querySelectorAll("#trip-days .timeline-step").forEach((step) => {
+        const isActive = step.dataset.dayId === dayId && Number(step.dataset.stepIndex) === stepIndex;
+        step.classList.toggle("is-map-focused", isActive);
+        const button = step.querySelector(".timeline-map-button");
+        if (!button) return;
+        button.classList.toggle("is-active", isActive);
+        button.textContent = isActive ? "On map" : "Show on map";
+      });
     }
 
     function applyTripQualityToDay(day, index, totalDays, city) {
@@ -6769,7 +6716,6 @@ function getBlueprintTopPlaces() {
       renderTripDraftStatus();
       renderTripChangeSummary();
       renderTripHandoffPanel();
-      renderTripDayOverview();
       hbUtils.renderDestinationHero("trip");
       if (tripHeroKicker) {
         tripHeroKicker.textContent = hbState.guidePlanContext?.sourceType ? "From the destination guide" : "Destination preview";
@@ -7238,8 +7184,13 @@ function getBlueprintTopPlaces() {
         }
       });
 
+      const pinByStep = new Map((window.HB_TRIP_MAP?.collectStops(hbState.currentTrip) || []).map((stop) => [`${stop.dayId}|${stop.stepIndex}`, stop]));
+      const renderPinNumber = (dayId, stepIndex) => {
+        const stop = pinByStep.get(`${dayId}|${stepIndex}`);
+        return stop ? `<span class="route-pin-number" style="--pin-color: ${stop.color}" title="Stop ${stop.number} on the map">${stop.number}</span>` : "";
+      };
       document.getElementById("trip-days").innerHTML = hbState.currentTrip.days.map((day, index) => `
-        <article class="trip-day-card trip-day-shell rounded-[26px] border p-4 shadow-card ${hbState.currentTripMapQuery === day.id ? "is-map-active border-secondary/50 bg-blue-soft/30" : "border-line"}" data-day-id="${day.id}" draggable="true" tabindex="0" role="button" aria-label="Focus ${day.dayLabel} on the trip map">
+        <article class="trip-day-card trip-day-shell rounded-[26px] border p-4 shadow-card border-line" data-day-id="${day.id}" draggable="true" tabindex="0" role="button" aria-label="Focus ${day.dayLabel} on the trip map">
           <div class="trip-day-header">
             <div class="trip-day-header-copy">
               <p class="trip-day-kicker">${day.dayLabel} • ${day.date}</p>
@@ -7262,7 +7213,6 @@ function getBlueprintTopPlaces() {
             <div class="trip-day-header-actions">
               <span class="trip-day-chip trip-day-chip--ghost">Move day</span>
               <span class="trip-day-chip trip-day-chip--pace ${index === 2 ? "is-warm" : "is-cool"}">${day.pace}</span>
-              ${hbState.currentTripMapQuery === day.id ? `<span class="trip-map-linked-note">Map is focused here</span>` : ""}
               <button class="trip-day-open-button rounded-full bg-white px-4 py-2 text-sm font-semibold text-secondary ring-1 ring-line" data-action="toggle-day" data-day-id="${day.id}" type="button">
                 ${day.expanded ? "Close day" : "Open day"}
               </button>
@@ -7335,7 +7285,7 @@ function getBlueprintTopPlaces() {
                   </div>
                   <div class="mt-4 space-y-4">
                     ${day.item.timeline.map((step, stepIndex) => `
-                      <div class="timeline-step grid grid-cols-1 gap-3 rounded-[18px] px-2 py-2 transition sm:grid-cols-[118px_1fr] lg:grid-cols-[128px_1fr] sm:gap-4 ${hbState.currentTripMapQuery === day.id && hbState.currentTripMapStepIndex === stepIndex ? "is-map-focused bg-white ring-1 ring-secondary/35" : "hover:bg-white/70"}" data-day-id="${day.id}" data-step-index="${stepIndex}" draggable="true" tabindex="0" role="button" aria-label="Focus ${escapeHtml(step.title)} on the trip map">
+                      <div class="timeline-step grid grid-cols-1 gap-3 rounded-[18px] px-2 py-2 transition sm:grid-cols-[118px_1fr] lg:grid-cols-[128px_1fr] sm:gap-4 hover:bg-white/70" data-day-id="${day.id}" data-step-index="${stepIndex}" draggable="true" tabindex="0" role="button" aria-label="Focus ${escapeHtml(step.title)} on the trip map">
                         <div class="timeline-step-rail">
                           <div class="timeline-time-chip">
                             <div class="timeline-time">${step.time}</div>
@@ -7348,15 +7298,14 @@ function getBlueprintTopPlaces() {
                         <div class="timeline-step-shell">
                           <div class="trip-day-step-head">
                             <div class="timeline-step-copy-block">
-                              <p class="timeline-title">${escapeTripText(step.title)}</p>
+                              <p class="timeline-title">${renderPinNumber(day.id, stepIndex)}${escapeTripText(step.title)}</p>
                               <p class="timeline-copy timeline-step-copy mt-2">${escapeTripText(step.copy)}</p>
                               ${renderStepPlaceFacts(step, getTripDayIsoDate(index))}
                               ${renderTimelineAnchorBadges(step, day, index, hbState.currentTrip.days.length, stepIndex)}
-                              ${hbState.currentTripMapQuery === day.id && hbState.currentTripMapStepIndex === stepIndex ? `<span class="timeline-focus-chip is-active">On the map</span>` : ""}
                             </div>
                             <div class="trip-day-step-actions">
-                              <button class="timeline-map-button rounded-full bg-white px-3 py-1 text-xs font-semibold text-secondary ring-1 ring-line ${hbState.currentTripMapQuery === day.id && hbState.currentTripMapStepIndex === stepIndex ? "is-active" : ""}" data-action="focus-trip-step" data-day-id="${day.id}" data-step-index="${stepIndex}" type="button">
-                                ${hbState.currentTripMapQuery === day.id && hbState.currentTripMapStepIndex === stepIndex ? "On map" : "Show on map"}
+                              <button class="timeline-map-button rounded-full bg-white px-3 py-1 text-xs font-semibold text-secondary ring-1 ring-line" data-action="focus-trip-step" data-day-id="${day.id}" data-step-index="${stepIndex}" type="button">
+                                Show on map
                               </button>
                               <div class="timeline-step-order-toggle" role="group" aria-label="Adjust timing order">
                                 <button class="timeline-step-order-button" data-action="move-timeline-step" data-day-id="${day.id}" data-step-index="${stepIndex}" data-direction="-1" ${stepIndex === 0 ? "disabled" : ""} type="button">
@@ -7413,8 +7362,8 @@ function getBlueprintTopPlaces() {
                     <p class="mt-2 text-sm leading-6 text-muted">${escapeTripText(describeDayEditOptions(day, index))}</p>
                   </div>
                   <div class="trip-day-actions-buttons">
-                    <button class="trip-day-map-button trip-day-map-button--footer rounded-full bg-white px-4 py-2 text-sm font-semibold text-secondary ring-1 ring-line ${hbState.currentTripMapQuery === day.id ? "is-active" : ""}" data-action="focus-trip-map" data-day-id="${day.id}" type="button">
-                      ${hbState.currentTripMapQuery === day.id ? "Focused on map" : "Show day on map"}
+                    <button class="trip-day-map-button trip-day-map-button--footer rounded-full bg-white px-4 py-2 text-sm font-semibold text-secondary ring-1 ring-line" data-action="focus-trip-map" data-day-id="${day.id}" type="button">
+                      Show day on map
                     </button>
                     ${renderSwapButton(day, index) || renderLighterButton(day, index) ? `
                     <div class="trip-day-edit-toggle" role="group" aria-label="Edit this day">
