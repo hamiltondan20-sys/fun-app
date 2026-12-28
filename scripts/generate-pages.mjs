@@ -394,6 +394,10 @@ const countries = Object.entries(DATA.countryGuideData || {})
   .filter((country) => country.slug);
 
 const pages = [];
+// Account sync is on once scripts/site-config.js names a Supabase project; the policy follows it.
+// When switching sync on, set SYNC_POLICY_DATE to the day it goes live (docs/account-sync.md).
+const SYNC_ENABLED = /url:\s*"https:\/\/[^"]+"/.test(fs.readFileSync(path.join(ROOT, "scripts/site-config.js"), "utf8"));
+const SYNC_POLICY_DATE = "October 16, 2026";
 let publishedCitySlugs = new Set();
 // Filled once country pages are reviewed; city pages link only to published country guides.
 let publishedCountrySlugs = new Set();
@@ -465,8 +469,7 @@ function shell({ headHtml, breadcrumbs, body }) {
       <a class="hb-cta" href="${url("/plan/")}">Plan a trip</a>
     </nav>
   </header>
-  <nav class="hb-crumbs" aria-label="Breadcrumb">${trail}</nav>
-  <main id="main">
+${breadcrumbs.length > 1 ? `  <nav class="hb-crumbs" aria-label="Breadcrumb">${trail}</nav>\n` : ""}  <main id="main">
 ${body}
   </main>
   <aside id="analytics-consent" class="hb-analytics-consent hidden" aria-label="Analytics choices">
@@ -793,8 +796,8 @@ ${groupMarkup}
 
 function homePage(featured) {
   const route = "/";
-  const title = "Plan a trip that feels like yours | The Fullest Life";
-  const description = `Build a day-by-day vacation around your dates, pace, priorities, and the places you want to see. Explore ${featured.length} destination guides.`;
+  const title = "Trip planner, travel journal and trip book | The Fullest Life";
+  const description = `Plan each day on a map, keep notes and photos as you travel, and turn it into a trip book. Free, with ${featured.length} destination guides.`;
   const schema = [
     {
       "@context": "https://schema.org",
@@ -808,10 +811,40 @@ function homePage(featured) {
       }
     }
   ];
-  const steps = [
-    ["Start with the basics", "Add your destination, dates, travelers, and the practical details that shape the trip."],
-    ["Tell us what sounds good", "Choose your pace, trip style, food interests, and the things you do not want to miss."],
-    ["Make it yours", "Review the first draft, swap anything that feels off, and save a version when it feels right."]
+  // Real captures of the planner (scripts/capture-home-screenshots.mjs retakes them).
+  const shot = ({ name, alt, desktop = true, phone = true, eager = false }) => {
+    const loading = eager ? 'fetchpriority="high"' : 'loading="lazy"';
+    const image = (file, width, height) => `<img src="${url(`/assets/home/${file}.webp`)}" alt="${esc(alt)}" width="${width}" height="${height}" ${loading} decoding="async" />`;
+    if (!desktop) return image(`${name}-phone`, 780, 1440);
+    return `<picture>${phone ? `<source media="(max-width: 40rem)" srcset="${url(`/assets/home/${name}-phone.webp`)}" width="780" height="1440" />` : ""}${image(`${name}-desktop`, 1920, 1200)}</picture>`;
+  };
+  const planForm = (id) => `<form class="hb-start" action="${url("/plan/")}" method="get">
+          <label for="${id}">Where are you going?</label>
+          <div><input id="${id}" name="destination" type="text" list="hb-destinations" placeholder="Paris, France" autocomplete="off" required /><button type="submit">Plan my trip</button></div>
+        </form>`;
+  const features = [
+    {
+      id: "plan", kicker: "Plan", heading: "See every day on the map",
+      copy: "Give us your dates, your pace and what you can't miss. You get a day-by-day plan you can reorder, swap and lighten until it feels right.",
+      points: [
+        "Numbered stops, colored by day, beside the plan",
+        "Opening hours and travel time next to each stop, where they're published",
+        `Mapped stops in ${PILOT_CITY_NAMES.slice(0, -1).join(", ")} and ${PILOT_CITY_NAMES.at(-1)}; an area map everywhere else`
+      ],
+      media: null
+    },
+    {
+      id: "journal", kicker: "Journal", heading: "Keep the moments, not just the itinerary",
+      copy: "Check in at a stop, write a line or two and add your photos. It all stays with the trip.",
+      points: ["Notes for a stop, a day or the whole trip", "Up to 12 photos for each entry", "Change the plan and your notes stay safe"],
+      media: { name: "journal", desktop: false, alt: "The journal on a phone: the Eiffel Tower marked as visited, with a short note and two photos." }
+    },
+    {
+      id: "look-back", kicker: "Look back", heading: "Come home to the whole story",
+      copy: "Your check-ins, notes and photos become a day-by-day story with a map of where you really went. Turn it into a trip book and save it as a PDF.",
+      points: ["Only the stops you recorded, never the ones you skipped", "Totals for stops, photos and distance", "A printable book with a cover, map and photos"],
+      media: { name: "recap", alt: "Look back at a Paris trip: a cover photo, trip totals and a map of the stops visited." }
+    }
   ];
   const cardImage = (city) => (typeof city.hero === "string" ? city.hero : city.hero?.image);
   const card = (city, badge = "", fallbackImage = "") => {
@@ -826,27 +859,48 @@ function homePage(featured) {
   const pilots = PILOT_CITY_NAMES.map((name) => featured.find((city) => city.name === name)).filter(Boolean);
   // Pilots without a photo use the site's own city illustration, so the row stays even.
   const pilotCards = pilots.map((city) => card(city, `<p class="hb-checked-badge">Checked against official sources</p>`, url("/assets/guide-city.png"))).join("\n");
-  const destinationCards = featured.filter((city) => cardImage(city) && !pilots.includes(city)).slice(0, 12).map((city) => card(city)).join("\n");
+  const destinationCards = featured.filter((city) => cardImage(city) && !pilots.includes(city)).slice(0, 8).map((city) => card(city)).join("\n");
   // Guides whose recommendation lists were source-reviewed (citySourceLedger), linked by name.
   const reviewedGuides = featured.filter((city) => city.reviewStatus.startsWith("Detail recommendations source-reviewed") && !pilots.includes(city))
     .sort((a, b) => a.name.localeCompare(b.name));
   const body = `    <article>
-      <header class="hb-lede hb-lede--home">
-        <p class="hb-eyebrow">Your next trip</p>
-        <h1>Build a trip you will actually want to take</h1>
-        <p class="hb-dek">Tell us where you are going, what you want to do, and how full you want the days to feel. We will turn it into a practical starting point you can change.</p>
-        <a class="hb-cta-lg" href="${url("/plan/")}">Start planning</a>
+      <header class="hb-home-hero">
+        <div>
+          <h1>Plan the trip. Remember every day of it.</h1>
+          <p class="hb-dek">Get a day-by-day plan on a map, keep notes and photos as you go, and turn it all into a trip book when you're home.</p>
+          ${planForm("hero-destination")}
+          <p class="hb-start-note">Free to use, with no account needed.</p>
+        </div>
+        <figure>
+          ${shot({ name: "plan", eager: true, alt: "A seven-day Paris plan beside a map, with each day's stops numbered and joined in order." })}
+          <figcaption>A sample trip in the planner.</figcaption>
+        </figure>
       </header>
+      <datalist id="hb-destinations">${featured.map((city) => `<option value="${esc(city.key)}"></option>`).join("")}</datalist>
 
-      <section class="hb-cluster hb-cluster--columns">
-        <h2>How it works</h2>
-        <div class="hb-cluster-body">
-          ${steps.map(([heading, copy]) => `<div class="hb-block"><h3>${esc(heading)}</h3><p>${esc(copy)}</p></div>`).join("\n          ")}
+${features.map((feature) => `      <section class="hb-home-feature${feature.media ? "" : " hb-home-feature--text"}${feature.media?.desktop === false ? " hb-home-feature--phone" : ""}" id="${feature.id}">
+        <div>
+          <p class="hb-eyebrow">${esc(feature.kicker)}</p>
+          <h2>${esc(feature.heading)}</h2>
+          <p>${esc(feature.copy)}</p>
+        ${feature.media ? `  <ul>${feature.points.map((point) => `<li>${esc(point)}</li>`).join("")}</ul>
+        </div>
+        ${shot(feature.media)}` : `</div>
+        <ul>${feature.points.map((point) => `<li>${esc(point)}</li>`).join("")}</ul>`}
+      </section>`).join("\n")}
+      <p class="hb-home-credit">Screens show a sample trip. Sample photos are from Unsplash.</p>
+
+      <section class="hb-home-trust">
+        <h2>What you can count on</h2>
+        <div>
+          <div><h3>Checked at the source</h3><p>Places in ${pilots.length + reviewedGuides.length} of our ${featured.length} guides were checked on their own website, or that of the public body that runs them.</p></div>
+          <div><h3>Yours stays yours</h3><p>${SYNC_ENABLED ? "Your trips and notes are saved in your browser, and in your account only if you sign in. Photos stay on your device." : "Your trips, notes and photos are saved in your browser. We don't receive them."}</p></div>
+          <div><h3>Easy to take along</h3><p>Print the plan, add it to your calendar, or send someone a copy with a link.</p></div>
         </div>
       </section>
 
 ${pilotCards ? `      <section class="hb-cluster hb-cluster--grid" id="checked">
-        <h2>Checked against official sources</h2>
+        <h2>Start with a fully mapped city</h2>
         <p class="hb-section-lead">Full day-by-day plans for these cities use places checked on their own websites, with published opening hours for your dates and timed travel between stops.</p>
         <div class="hb-feature-grid">
           ${pilotCards}
@@ -856,9 +910,10 @@ ${pilotCards ? `      <section class="hb-cluster hb-cluster--grid" id="checked">
 ` : ""}${reviewedGuides.length ? `      <section class="hb-cluster" id="reviewed">
         <h2>Guides with source-reviewed recommendations</h2>
         <p class="hb-section-lead">Every place recommended in these guides was checked on its own website, or that of the public body that runs it.</p>
+        <details class="hb-home-more"><summary>See all ${reviewedGuides.length} guides</summary>
         <ul class="hb-link-list">
           ${reviewedGuides.map((city) => `<li><a href="${url(`/destinations/${city.slug}/`)}">${esc(city.name)}</a></li>`).join("\n          ")}
-        </ul>
+        </ul></details>
       </section>
 
 ` : ""}      <section class="hb-cluster hb-cluster--grid" id="featured">
@@ -871,9 +926,9 @@ ${pilotCards ? `      <section class="hb-cluster hb-cluster--grid" id="checked">
       </section>
 
       <section class="hb-convert">
-        <h2>Ready to make a plan?</h2>
+        <h2>Where to next?</h2>
         <p>Start with the details you know. You can fill in the rest as you go.</p>
-        <a class="hb-cta-lg" href="${url("/plan/")}">Plan my trip</a>
+        ${planForm("closing-destination")}
       </section>
     </article>`;
   return {
@@ -1154,10 +1209,6 @@ pages.push(infoPage({
   ]
 }));
 
-// Account sync is on once scripts/site-config.js names a Supabase project; the policy follows it.
-// When switching sync on, set SYNC_POLICY_DATE to the day it goes live (docs/account-sync.md).
-const SYNC_ENABLED = /url:\s*"https:\/\/[^"]+"/.test(fs.readFileSync(path.join(ROOT, "scripts/site-config.js"), "utf8"));
-const SYNC_POLICY_DATE = "October 16, 2026";
 
 pages.push(infoPage({
   route: "/privacy/",

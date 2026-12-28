@@ -2610,6 +2610,8 @@ function getBlueprintTopPlaces() {
           </div>`;
         return;
       }
+      // The cover already shows this one large.
+      const tripEntry = recap.tripEntry && { ...recap.tripEntry, photos: recap.tripEntry.photos.filter((photo) => photo.id !== recap.coverPhoto?.id) };
       const editButton = (attributes, label) => `<button class="recap-edit" data-action="journal-open" ${attributes} type="button">${label}</button>`;
       panel.innerHTML = `
         <header class="recap-cover">
@@ -2620,7 +2622,7 @@ function getBlueprintTopPlaces() {
           </div>
         </header>
         <dl class="recap-stats">${getRecapStats(recap.stats).map(([value, label]) => `<div><dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}</dd></div>`).join("")}</dl>
-        ${renderRecapEntry(recap.tripEntry)}
+        ${renderRecapEntry(tripEntry)}
         <div class="recap-actions">
           <button class="recap-primary" data-action="print-trip-book" type="button">Make a trip book (PDF)</button>
           ${editButton('data-journal-key="trip"', recap.tripEntry ? "Edit the trip note" : "Write about the whole trip")}
@@ -2708,7 +2710,7 @@ function getBlueprintTopPlaces() {
         </header>
         ${mapImage || recap.tripEntry ? `
           <section class="book-overview">
-            ${recap.tripEntry ? renderEntry(recap.tripEntry) : ""}
+            ${recap.tripEntry ? renderEntry({ ...recap.tripEntry, photos: recap.tripEntry.photos.filter((photo) => photo.id !== recap.coverPhoto?.id) }) : ""}
             ${mapImage ? `<figure class="book-map"><img src="${escapeHtml(mapImage)}" alt="" /><figcaption>Stops in order; lines aren't exact routes. OpenFreeMap © OpenMapTiles. Data from OpenStreetMap.</figcaption></figure>` : ""}
           </section>` : ""}
         ${recap.days.map((day) => `

@@ -26,7 +26,7 @@
     rel="stylesheet"
   />
   <link href="./assets/app.css?v=20260830e" rel="stylesheet" />
-  <link href="./assets/app-inline.css?v=20261227recap" rel="stylesheet" />
+  <link href="./assets/app-inline.css?v=20261227home" rel="stylesheet" />
 </head>
 <body class="text-ink">
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -1480,29 +1480,14 @@
             </section>
             <div id="trip-recap" class="trip-recap" hidden></div>
             <div class="trip-workspace-plan">
-            <div class="trip-itinerary-panel rounded-[24px] border border-line bg-surface-card px-4 py-4">
-              <div class="trip-itinerary-head">
-                <div class="trip-itinerary-head-copy">
-                  <p class="text-xs font-semibold uppercase tracking-[0.14em] text-primary">Day-by-day itinerary</p>
-                  <h4 class="mt-1 font-display text-xl font-bold">Your trip, day by day</h4>
-                  <p class="mt-2 text-sm leading-6 text-muted">A lighter first read, with details still there when you want them.</p>
-                </div>
-                <div class="trip-itinerary-head-actions">
-                  <span class="rounded-full bg-blue-soft px-3 py-1 text-xs font-semibold text-secondary">First draft</span>
-                  <button class="rounded-full bg-white px-4 py-2 text-sm font-semibold text-secondary ring-1 ring-line" data-action="open-manual-adjust" type="button">
-                    Manually adjust
-                  </button>
+              <div class="plan-toolbar">
+                <h4 class="font-display">Day by day</h4>
+                <div>
+                  <button data-action="expand-all-days" type="button">Open all days</button>
+                  <button data-action="collapse-all-days" type="button">Close all days</button>
+                  <button data-action="open-manual-adjust" type="button">Edit trip details</button>
                 </div>
               </div>
-              <div class="trip-itinerary-controls mt-4">
-                <button class="rounded-full bg-surface-soft px-4 py-2 text-sm font-semibold text-secondary ring-1 ring-line" data-action="expand-all-days" type="button">
-                  Expand all days
-                </button>
-                <button class="rounded-full bg-white px-4 py-2 text-sm font-semibold text-secondary ring-1 ring-line" data-action="collapse-all-days" type="button">
-                  Collapse all days
-                </button>
-              </div>
-            </div>
               <div id="trip-days" class="mt-4 space-y-4"></div>
             </div>
           </div>
@@ -2000,11 +1985,11 @@
         "./scripts/trip-export.js?v=20261016ics",
         "./scripts/trip-share.js?v=20261016share",
         "./scripts/account-sync.js?v=20261016sync",
-        "./scripts/trip-map.js?v=20261227recap",
-        "./scripts/trip-journal.js?v=20261227recap",
-        "./scripts/trip-recap.js?v=20261227recap",
-        "./scripts/app-trip.js?v=20261227recap",
-        "./scripts/app-ui.js?v=20261227recap"
+        "./scripts/trip-map.js?v=20261227home",
+        "./scripts/trip-journal.js?v=20261227home",
+        "./scripts/trip-recap.js?v=20261227home",
+        "./scripts/app-trip.js?v=20261227home",
+        "./scripts/app-ui.js?v=20261227home"
       ].forEach(function (src) {
         var script = document.createElement("script");
         script.src = src;

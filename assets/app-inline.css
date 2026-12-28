@@ -9091,6 +9091,37 @@
       min-width: 0;
     }
 
+    .plan-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.25rem 1rem;
+      min-height: 3.15rem;
+    }
+
+    .plan-toolbar h4 {
+      margin: 0;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: #1d2930;
+    }
+
+    .plan-toolbar div {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0 1.1rem;
+    }
+
+    #trip-panel .plan-toolbar button {
+      min-height: 2.75rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #176765;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
     .route-map {
       display: flex;
       flex-direction: column;

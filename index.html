@@ -4,19 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#176765" />
-  <title>Plan a trip that feels like yours | The Fullest Life</title>
-  <meta name="description" content="Build a day-by-day vacation around your dates, pace, priorities, and the places you want to see. Explore 323 destination guides." />
+  <title>Trip planner, travel journal and trip book | The Fullest Life</title>
+  <meta name="description" content="Plan each day on a map, keep notes and photos as you travel, and turn it into a trip book. Free, with 323 destination guides." />
   <link rel="canonical" href="https://hamiltondan20-sys.github.io/fun-app/" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="The Fullest Life Travel" />
-  <meta property="og:title" content="Plan a trip that feels like yours | The Fullest Life" />
-  <meta property="og:description" content="Build a day-by-day vacation around your dates, pace, priorities, and the places you want to see. Explore 323 destination guides." />
+  <meta property="og:title" content="Trip planner, travel journal and trip book | The Fullest Life" />
+  <meta property="og:description" content="Plan each day on a map, keep notes and photos as you travel, and turn it into a trip book. Free, with 323 destination guides." />
   <meta property="og:url" content="https://hamiltondan20-sys.github.io/fun-app/" />
   <meta property="og:image" content="https://hamiltondan20-sys.github.io/fun-app/assets/guide-country.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Plan a trip that feels like yours | The Fullest Life" />
-  <meta name="twitter:description" content="Build a day-by-day vacation around your dates, pace, priorities, and the places you want to see. Explore 323 destination guides." />
+  <meta name="twitter:title" content="Trip planner, travel journal and trip book | The Fullest Life" />
+  <meta name="twitter:description" content="Plan each day on a map, keep notes and photos as you travel, and turn it into a trip book. Free, with 323 destination guides." />
   <meta name="twitter:image" content="https://hamiltondan20-sys.github.io/fun-app/assets/guide-country.png" />
   <link rel="icon" href="/fun-app/assets/favicon.svg" type="image/svg+xml" />
   <link rel="manifest" href="/fun-app/manifest.webmanifest" />
@@ -39,27 +39,64 @@
       <a class="hb-cta" href="/fun-app/plan/">Plan a trip</a>
     </nav>
   </header>
-  <nav class="hb-crumbs" aria-label="Breadcrumb"><span aria-current="page">Home</span></nav>
   <main id="main">
     <article>
-      <header class="hb-lede hb-lede--home">
-        <p class="hb-eyebrow">Your next trip</p>
-        <h1>Build a trip you will actually want to take</h1>
-        <p class="hb-dek">Tell us where you are going, what you want to do, and how full you want the days to feel. We will turn it into a practical starting point you can change.</p>
-        <a class="hb-cta-lg" href="/fun-app/plan/">Start planning</a>
+      <header class="hb-home-hero">
+        <div>
+          <h1>Plan the trip. Remember every day of it.</h1>
+          <p class="hb-dek">Get a day-by-day plan on a map, keep notes and photos as you go, and turn it all into a trip book when you're home.</p>
+          <form class="hb-start" action="/fun-app/plan/" method="get">
+          <label for="hero-destination">Where are you going?</label>
+          <div><input id="hero-destination" name="destination" type="text" list="hb-destinations" placeholder="Paris, France" autocomplete="off" required /><button type="submit">Plan my trip</button></div>
+        </form>
+          <p class="hb-start-note">Free to use, with no account needed.</p>
+        </div>
+        <figure>
+          <picture><source media="(max-width: 40rem)" srcset="/fun-app/assets/home/plan-phone.webp" width="780" height="1440" /><img src="/fun-app/assets/home/plan-desktop.webp" alt="A seven-day Paris plan beside a map, with each day's stops numbered and joined in order." width="1920" height="1200" fetchpriority="high" decoding="async" /></picture>
+          <figcaption>A sample trip in the planner.</figcaption>
+        </figure>
       </header>
+      <datalist id="hb-destinations"><option value="Abu Dhabi, United Arab Emirates"></option><option value="Adelaide, Australia"></option><option value="Agra, India"></option><option value="Amalfi, Italy"></option><option value="Amman, Jordan"></option><option value="Amsterdam, Netherlands"></option><option value="Annecy, France"></option><option value="Antalya, Turkey"></option><option value="Antwerp, Belgium"></option><option value="Arequipa, Peru"></option><option value="Aswan, Egypt"></option><option value="Athens, Greece"></option><option value="Auckland, New Zealand"></option><option value="Austin, United States"></option><option value="Avignon, France"></option><option value="Ayutthaya, Thailand"></option><option value="Baku, Azerbaijan"></option><option value="Bali, Indonesia"></option><option value="Bangkok, Thailand"></option><option value="Barcelona, Spain"></option><option value="Bariloche, Argentina"></option><option value="Bath, United Kingdom"></option><option value="Beijing, China"></option><option value="Belfast, United Kingdom"></option><option value="Belgrade, Serbia"></option><option value="Bergen, Norway"></option><option value="Berlin, Germany"></option><option value="Bermuda, Bermuda"></option><option value="Bilbao, Spain"></option><option value="Bled, Slovenia"></option><option value="Bodrum, Turkey"></option><option value="Bogota, Colombia"></option><option value="Bologna, Italy"></option><option value="Boracay, Philippines"></option><option value="Bordeaux, France"></option><option value="Boston, United States"></option><option value="Brisbane, Australia"></option><option value="Bruges, Belgium"></option><option value="Brussels, Belgium"></option><option value="Bucharest, Romania"></option><option value="Budapest, Hungary"></option><option value="Buenos Aires, Argentina"></option><option value="Busan, South Korea"></option><option value="Cairns, Australia"></option><option value="Cairo, Egypt"></option><option value="Cambridge, United Kingdom"></option><option value="Cancun, Mexico"></option><option value="Cannes, France"></option><option value="Cape Town, South Africa"></option><option value="Cartagena, Colombia"></option><option value="Casablanca, Morocco"></option><option value="Cebu, Philippines"></option><option value="Chamonix, France"></option><option value="Charleston, United States"></option><option value="Chengdu, China"></option><option value="Chiang Mai, Thailand"></option><option value="Chicago, United States"></option><option value="Cinque Terre, Italy"></option><option value="Coimbra, Portugal"></option><option value="Cologne, Germany"></option><option value="Colombo, Sri Lanka"></option><option value="Copenhagen, Denmark"></option><option value="Cordoba, Spain"></option><option value="Corfu, Greece"></option><option value="Cork, Ireland"></option><option value="Cozumel, Mexico"></option><option value="Cusco, Peru"></option><option value="Da Nang, Vietnam"></option><option value="Delhi, India"></option><option value="Denver, United States"></option><option value="Doha, Qatar"></option><option value="Dresden, Germany"></option><option value="Dubai, United Arab Emirates"></option><option value="Dublin, Ireland"></option><option value="Dubrovnik, Croatia"></option><option value="Edinburgh, United Kingdom"></option><option value="Fes, Morocco"></option><option value="Florence, Italy"></option><option value="Frankfurt, Germany"></option><option value="Fukuoka, Japan"></option><option value="Funchal, Portugal"></option><option value="Galway, Ireland"></option><option value="Gdansk, Poland"></option><option value="Geneva, Switzerland"></option><option value="Ghent, Belgium"></option><option value="Glasgow, United Kingdom"></option><option value="Goa, India"></option><option value="Gold Coast, Australia"></option><option value="Gothenburg, Sweden"></option><option value="Granada, Spain"></option><option value="Gyeongju, South Korea"></option><option value="Hakone, Japan"></option><option value="Halifax, Canada"></option><option value="Hallstatt, Austria"></option><option value="Hamburg, Germany"></option><option value="Hangzhou, China"></option><option value="Hanoi, Vietnam"></option><option value="Havana, Cuba"></option><option value="Heidelberg, Germany"></option><option value="Helsinki, Finland"></option><option value="Hiroshima, Japan"></option><option value="Ho Chi Minh City, Vietnam"></option><option value="Hoi An, Vietnam"></option><option value="Hong Kong, China"></option><option value="Honolulu, United States"></option><option value="Hue, Vietnam"></option><option value="Ibiza, Spain"></option><option value="Innsbruck, Austria"></option><option value="Interlaken, Switzerland"></option><option value="Isfahan, Iran"></option><option value="Istanbul, Turkey"></option><option value="Jaipur, India"></option><option value="Jakarta, Indonesia"></option><option value="Jeju, South Korea"></option><option value="Jerusalem, Israel"></option><option value="Johannesburg, South Africa"></option><option value="Kanazawa, Japan"></option><option value="Kathmandu, Nepal"></option><option value="Killarney, Ireland"></option><option value="Kobe, Japan"></option><option value="Koh Samui, Thailand"></option><option value="Kotor, Montenegro"></option><option value="Krabi, Thailand"></option><option value="Krakow, Poland"></option><option value="Kuala Lumpur, Malaysia"></option><option value="Kyoto, Japan"></option><option value="Lake Como, Italy"></option><option value="Las Vegas, United States"></option><option value="Lhasa, China"></option><option value="Lima, Peru"></option><option value="Lisbon, Portugal"></option><option value="Ljubljana, Slovenia"></option><option value="London, United Kingdom"></option><option value="Los Angeles, United States"></option><option value="Los Cabos, Mexico"></option><option value="Luang Prabang, Laos"></option><option value="Lucerne, Switzerland"></option><option value="Luxor, Egypt"></option><option value="Lyon, France"></option><option value="Macau, China"></option><option value="Madrid, Spain"></option><option value="Malaga, Spain"></option><option value="Manchester, United Kingdom"></option><option value="Manila, Philippines"></option><option value="Marrakech, Morocco"></option><option value="Marseille, France"></option><option value="Maui, United States"></option><option value="Medellin, Colombia"></option><option value="Melbourne, Australia"></option><option value="Mendoza, Argentina"></option><option value="Merida, Mexico"></option><option value="Mexico City, Mexico"></option><option value="Miami, United States"></option><option value="Milan, Italy"></option><option value="Mombasa, Kenya"></option><option value="Montego Bay, Jamaica"></option><option value="Montreal, Canada"></option><option value="Moscow, Russia"></option><option value="Mostar, Bosnia and Herzegovina"></option><option value="Mumbai, India"></option><option value="Munich, Germany"></option><option value="Muscat, Oman"></option><option value="Nairobi, Kenya"></option><option value="Naples, Italy"></option><option value="Nara, Japan"></option><option value="Nassau, Bahamas"></option><option value="New Orleans, United States"></option><option value="New York, United States"></option><option value="Nice, France"></option><option value="Oaxaca, Mexico"></option><option value="Orlando, United States"></option><option value="Osaka, Japan"></option><option value="Oslo, Norway"></option><option value="Ottawa, Canada"></option><option value="Oxford, United Kingdom"></option><option value="Palawan, Philippines"></option><option value="Palermo, Italy"></option><option value="Palma de Mallorca, Spain"></option><option value="Paris, France"></option><option value="Perth, Australia"></option><option value="Philadelphia, United States"></option><option value="Phoenix, United States"></option><option value="Phuket, Thailand"></option><option value="Playa del Carmen, Mexico"></option><option value="Portland, United States"></option><option value="Porto, Portugal"></option><option value="Positano, Italy"></option><option value="Prague, Czechia"></option><option value="Puerto Vallarta, Mexico"></option><option value="Punta Cana, Dominican Republic"></option><option value="Quebec City, Canada"></option><option value="Queenstown, New Zealand"></option><option value="Reykjavik, Iceland"></option><option value="Rhodes, Greece"></option><option value="Riga, Latvia"></option><option value="Rio de Janeiro, Brazil"></option><option value="Rome, Italy"></option><option value="Rotorua, New Zealand"></option><option value="Rotterdam, Netherlands"></option><option value="Saint Petersburg, Russia"></option><option value="Saint-Tropez, France"></option><option value="Salvador, Brazil"></option><option value="Salzburg, Austria"></option><option value="Samarkand, Uzbekistan"></option><option value="San Diego, United States"></option><option value="San Francisco, United States"></option><option value="San Juan, Puerto Rico"></option><option value="San Miguel de Allende, Mexico"></option><option value="San Sebastian, Spain"></option><option value="Santiago, Chile"></option><option value="Santorini, Greece"></option><option value="Sao Paulo, Brazil"></option><option value="Sapporo, Japan"></option><option value="Sarajevo, Bosnia and Herzegovina"></option><option value="Savannah, United States"></option><option value="Seattle, United States"></option><option value="Seoul, South Korea"></option><option value="Seville, Spain"></option><option value="Shanghai, China"></option><option value="Sharm El Sheikh, Egypt"></option><option value="Siem Reap, Cambodia"></option><option value="Singapore, Singapore"></option><option value="Sintra, Portugal"></option><option value="Sofia, Bulgaria"></option><option value="Sorrento, Italy"></option><option value="Split, Croatia"></option><option value="Stockholm, Sweden"></option><option value="Strasbourg, France"></option><option value="Surfers Paradise, Australia"></option><option value="Sydney, Australia"></option><option value="Taipei, Taiwan"></option><option value="Tallinn, Estonia"></option><option value="Taormina, Italy"></option><option value="Tbilisi, Georgia"></option><option value="Tel Aviv, Israel"></option><option value="Thessaloniki, Greece"></option><option value="Tokyo, Japan"></option><option value="Toledo, Spain"></option><option value="Toronto, Canada"></option><option value="Tulum, Mexico"></option><option value="Ubud, Indonesia"></option><option value="Udaipur, India"></option><option value="Ushuaia, Argentina"></option><option value="Valencia, Spain"></option><option value="Valletta, Malta"></option><option value="Valparaiso, Chile"></option><option value="Vancouver, Canada"></option><option value="Venice, Italy"></option><option value="Verona, Italy"></option><option value="Victoria, Canada"></option><option value="Vienna, Austria"></option><option value="Vilnius, Lithuania"></option><option value="Warsaw, Poland"></option><option value="Washington, D.C., United States"></option><option value="Wellington, New Zealand"></option><option value="Whistler, Canada"></option><option value="Windhoek, Namibia"></option><option value="Xi'an, China"></option><option value="Yogyakarta, Indonesia"></option><option value="Yokohama, Japan"></option><option value="York, United Kingdom"></option><option value="Zagreb, Croatia"></option><option value="Zanzibar, Tanzania"></option><option value="Zermatt, Switzerland"></option><option value="Zurich, Switzerland"></option><option value="Alaska, United States"></option><option value="Altai, Russia"></option><option value="Angel Falls, Venezuela"></option><option value="Angkor Wat, Cambodia"></option><option value="Arizona, United States"></option><option value="Bagan and Mandalay, Myanmar"></option><option value="Banff, Canada"></option><option value="Bonneville Salt Flats, United States"></option><option value="Borobudur, Indonesia"></option><option value="Chefchaouen, Morocco"></option><option value="Chichen Itza, Mexico"></option><option value="Cordoba, Argentina"></option><option value="Crete, Greece"></option><option value="Cuba, Cuba"></option><option value="Easter Island, Chile"></option><option value="Ecuadorian Andes, Ecuador"></option><option value="Egyptian Pyramids and Valley of the Kings, Egypt"></option><option value="Grand Canyon, United States"></option><option value="Great Ocean Road, Australia"></option><option value="Great Wall of China, China"></option><option value="Greenland, Greenland"></option><option value="Hawaii, United States"></option><option value="Iceland, Iceland"></option><option value="Iguazu Falls, Argentina"></option><option value="K'gari, Australia"></option><option value="Kamchatka, Russia"></option><option value="Kenya, Kenya"></option><option value="Lake Baikal, Russia"></option><option value="Lena Pillars, Russia"></option><option value="Lombok, Indonesia"></option><option value="Machu Picchu, Peru"></option><option value="Madagascar, Madagascar"></option><option value="Mount Fuji, Japan"></option><option value="Mount Kailash, China"></option><option value="Mykonos, Greece"></option><option value="Namib Desert, Namibia"></option><option value="New Zealand, New Zealand"></option><option value="Niagara Falls, Canada"></option><option value="Norwegian Fjords, Norway"></option><option value="Panama Canal, Panama"></option><option value="Papua New Guinea, Papua New Guinea"></option><option value="Patagonia, Argentina and Chile"></option><option value="Patagonia, Chile"></option><option value="Petra, Jordan"></option><option value="Phong Nha Caves, Vietnam"></option><option value="Phu Quoc, Vietnam"></option><option value="Riviera Maya Cenotes, Mexico"></option><option value="Sardinia, Italy"></option><option value="Scottish Highlands, United Kingdom"></option><option value="Sequoia National Park, United States"></option><option value="Sicily, Italy"></option><option value="Taj Mahal, India"></option><option value="Tasmania, Australia"></option><option value="Teotihuacan, Mexico"></option><option value="Uluru, Australia"></option><option value="Victoria Falls, Zimbabwe"></option><option value="Wulingyuan, China"></option><option value="Yellowstone National Park, United States"></option></datalist>
 
-      <section class="hb-cluster hb-cluster--columns">
-        <h2>How it works</h2>
-        <div class="hb-cluster-body">
-          <div class="hb-block"><h3>Start with the basics</h3><p>Add your destination, dates, travelers, and the practical details that shape the trip.</p></div>
-          <div class="hb-block"><h3>Tell us what sounds good</h3><p>Choose your pace, trip style, food interests, and the things you do not want to miss.</p></div>
-          <div class="hb-block"><h3>Make it yours</h3><p>Review the first draft, swap anything that feels off, and save a version when it feels right.</p></div>
+      <section class="hb-home-feature hb-home-feature--text" id="plan">
+        <div>
+          <p class="hb-eyebrow">Plan</p>
+          <h2>See every day on the map</h2>
+          <p>Give us your dates, your pace and what you can't miss. You get a day-by-day plan you can reorder, swap and lighten until it feels right.</p>
+        </div>
+        <ul><li>Numbered stops, colored by day, beside the plan</li><li>Opening hours and travel time next to each stop, where they're published</li><li>Mapped stops in Paris, London, Berlin, Hong Kong and Singapore; an area map everywhere else</li></ul>
+      </section>
+      <section class="hb-home-feature hb-home-feature--phone" id="journal">
+        <div>
+          <p class="hb-eyebrow">Journal</p>
+          <h2>Keep the moments, not just the itinerary</h2>
+          <p>Check in at a stop, write a line or two and add your photos. It all stays with the trip.</p>
+          <ul><li>Notes for a stop, a day or the whole trip</li><li>Up to 12 photos for each entry</li><li>Change the plan and your notes stay safe</li></ul>
+        </div>
+        <img src="/fun-app/assets/home/journal-phone.webp" alt="The journal on a phone: the Eiffel Tower marked as visited, with a short note and two photos." width="780" height="1440" loading="lazy" decoding="async" />
+      </section>
+      <section class="hb-home-feature" id="look-back">
+        <div>
+          <p class="hb-eyebrow">Look back</p>
+          <h2>Come home to the whole story</h2>
+          <p>Your check-ins, notes and photos become a day-by-day story with a map of where you really went. Turn it into a trip book and save it as a PDF.</p>
+          <ul><li>Only the stops you recorded, never the ones you skipped</li><li>Totals for stops, photos and distance</li><li>A printable book with a cover, map and photos</li></ul>
+        </div>
+        <picture><source media="(max-width: 40rem)" srcset="/fun-app/assets/home/recap-phone.webp" width="780" height="1440" /><img src="/fun-app/assets/home/recap-desktop.webp" alt="Look back at a Paris trip: a cover photo, trip totals and a map of the stops visited." width="1920" height="1200" loading="lazy" decoding="async" /></picture>
+      </section>
+      <p class="hb-home-credit">Screens show a sample trip. Sample photos are from Unsplash.</p>
+
+      <section class="hb-home-trust">
+        <h2>What you can count on</h2>
+        <div>
+          <div><h3>Checked at the source</h3><p>Places in 263 of our 323 guides were checked on their own website, or that of the public body that runs them.</p></div>
+          <div><h3>Yours stays yours</h3><p>Your trips, notes and photos are saved in your browser. We don't receive them.</p></div>
+          <div><h3>Easy to take along</h3><p>Print the plan, add it to your calendar, or send someone a copy with a link.</p></div>
         </div>
       </section>
 
       <section class="hb-cluster hb-cluster--grid" id="checked">
-        <h2>Checked against official sources</h2>
+        <h2>Start with a fully mapped city</h2>
         <p class="hb-section-lead">Full day-by-day plans for these cities use places checked on their own websites, with published opening hours for your dates and timed travel between stops.</p>
         <div class="hb-feature-grid">
           <article class="hb-feature-card">
@@ -88,6 +125,7 @@
       <section class="hb-cluster" id="reviewed">
         <h2>Guides with source-reviewed recommendations</h2>
         <p class="hb-section-lead">Every place recommended in these guides was checked on its own website, or that of the public body that runs it.</p>
+        <details class="hb-home-more"><summary>See all 258 guides</summary>
         <ul class="hb-link-list">
           <li><a href="/fun-app/destinations/abu-dhabi/">Abu Dhabi</a></li>
           <li><a href="/fun-app/destinations/adelaide/">Adelaide</a></li>
@@ -347,7 +385,7 @@
           <li><a href="/fun-app/destinations/zanzibar/">Zanzibar</a></li>
           <li><a href="/fun-app/destinations/zermatt/">Zermatt</a></li>
           <li><a href="/fun-app/destinations/zurich/">Zurich</a></li>
-        </ul>
+        </ul></details>
       </section>
 
       <section class="hb-cluster hb-cluster--grid" id="featured">
@@ -386,30 +424,17 @@
           <img src="https://images.unsplash.com/photo-1466442929976-97f336a657be?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Istanbul travel highlights" width="720" height="420" loading="lazy" decoding="async" />
           <div><h3><a href="/fun-app/destinations/istanbul/">Istanbul</a></h3><p>Palaces, state and private museums, the Grand Bazaar, restaurants from Karaköy to Etiler, a historic coffee house, a...</p></div>
         </article>
-<article class="hb-feature-card">
-          <img src="https://images.unsplash.com/photo-1581351721010-8cf859cb14a4?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Las Vegas travel highlights" width="720" height="420" loading="lazy" decoding="async" />
-          <div><h3><a href="/fun-app/destinations/las-vegas/">Las Vegas</a></h3><p>Desert parks, the dam, museums and downtown attractions, with Strip and Arts District breakfasts, dinners, cocktail...</p></div>
-        </article>
-<article class="hb-feature-card">
-          <img src="https://images.unsplash.com/photo-1650728070206-bac039934b6b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Lisbon travel highlights" width="720" height="420" loading="lazy" decoding="async" />
-          <div><h3><a href="/fun-app/destinations/lisbon/">Lisbon</a></h3><p>Belém monuments, the castle, museums and the aquarium, with bakeries, cafés, restaurants and a cocktail bar checked...</p></div>
-        </article>
-<article class="hb-feature-card">
-          <img src="https://images.unsplash.com/photo-1566864910649-29e7e72b4da9?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Los Angeles travel highlights" width="720" height="420" loading="lazy" decoding="async" />
-          <div><h3><a href="/fun-app/destinations/los-angeles/">Los Angeles</a></h3><p>Observatory, museums, the Hollywood Bowl and the Santa Monica Pier, with breakfast cafés, bakeries, dinners and...</p></div>
-        </article>
-<article class="hb-feature-card">
-          <img src="https://images.unsplash.com/photo-1533403611115-5b62680b6318?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Madrid travel highlights" width="720" height="420" loading="lazy" decoding="async" />
-          <div><h3><a href="/fun-app/destinations/madrid/">Madrid</a></h3><p>Royal palace, Paseo del Prado museums, smaller house museums, parks and markets, with breakfast cafés, classic Madrid...</p></div>
-        </article>
         </div>
         <a class="hb-inline-cta" href="/fun-app/destinations/">Browse all destinations</a>
       </section>
 
       <section class="hb-convert">
-        <h2>Ready to make a plan?</h2>
+        <h2>Where to next?</h2>
         <p>Start with the details you know. You can fill in the rest as you go.</p>
-        <a class="hb-cta-lg" href="/fun-app/plan/">Plan my trip</a>
+        <form class="hb-start" action="/fun-app/plan/" method="get">
+          <label for="closing-destination">Where are you going?</label>
+          <div><input id="closing-destination" name="destination" type="text" list="hb-destinations" placeholder="Paris, France" autocomplete="off" required /><button type="submit">Plan my trip</button></div>
+        </form>
       </section>
     </article>
   </main>
