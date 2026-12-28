@@ -5176,6 +5176,19 @@ function getBlueprintTopPlaces() {
           : `Exact stop locations aren't available for ${getCityName()} yet, so this map shows the general area.`;
       };
 
+      // Cities without a hand-built plan can still show the checked places from their guide.
+      const destination = hbState.appState.destination;
+      const guide = isRecap || !days.length || isResearchedTrip(trip) ? null : window.HB_GUIDE_PLACES?.lookup(destination, () => {
+        if (hbState.appState.destination === destination) renderTripMap();
+      });
+      const guidePlaces = guide ? window.HB_GUIDE_PLACES.remaining(trip, guide.places) : [];
+      if (guide?.state === "loading" && !window.HB_TRIP_MAP?.collectStops(trip).length) {
+        canvas.hidden = false;
+        frame.hidden = true;
+        if (note) note.textContent = "Loading the map…";
+        return;
+      }
+
       canvas.hidden = false;
       const isInteractive = window.HB_TRIP_MAP?.show({
         container: canvas,
@@ -5188,7 +5201,21 @@ function getBlueprintTopPlaces() {
         onOpenStop: (dayId, index) => focusTripStop(dayId, index, true),
         onJournal: (dayId, index) => openJournal({ dayId, stepIndex: index }),
         isVisited: (dayId, index) => Boolean(getJournalEntry(journalView?.keyFor(dayId, index))?.visitedAt),
-        onFail: showFallback
+        onFail: showFallback,
+        places: guidePlaces.map((place) => ({ ...place, label: window.HB_GUIDE_PLACES.kindOf(place).label, isFood: window.HB_GUIDE_PLACES.isFood(place) })),
+        placesKey: destination,
+        overview: guide ? window.HB_GUIDE_PLACES.overview(guide.places) : [],
+        placeDays: days.filter((day) => !day.item?.removed).map((day) => ({ id: day.id, label: day.dayLabel })),
+        suggestPlaceTime: (place, dayId) => {
+          const taken = (findDay(dayId)?.item?.timeline || []).map((step) => parseTimelineTimeToMinutes(step.time));
+          const minutes = window.HB_GUIDE_PLACES.suggestMinutes(place, taken);
+          return `${String(Math.floor(minutes / 60)).padStart(2, "0")}:${String(minutes % 60).padStart(2, "0")}`;
+        },
+        onSelectPlace: () => {
+          hbState.currentTripMapStepIndex = null;
+          syncTripMapFocus(hbState.currentTripMapQuery, null);
+        },
+        onAddPlace: addGuidePlace
       });
       if (!isInteractive) {
         showFallback();
@@ -5197,10 +5224,41 @@ function getBlueprintTopPlaces() {
 
       frame.hidden = true;
       if (note) {
-        const unmapped = include ? 0 : window.HB_TRIP_MAP.countUnmappedStops(trip, activeDay?.id || "");
-        note.textContent = "Lines join your stops in order; they aren't exact walking or transit routes."
+        const placesNote = `Small dots are places from our ${getCityName()} guide: green for sights, red for food and drink. Choose one to see it or add it to a day.`;
+        const unmapped = include || guidePlaces.length ? 0 : window.HB_TRIP_MAP.countUnmappedStops(trip, activeDay?.id || "");
+        const hasLines = window.HB_TRIP_MAP.collectStops(trip, include).length > 0;
+        note.textContent = (guidePlaces.length ? placesNote : "")
+          + (hasLines ? `${guidePlaces.length ? " " : ""}Lines join your stops in order; they aren't exact walking or transit routes.` : "")
           + (unmapped ? ` ${unmapped} stop${unmapped === 1 ? "" : "s"} without a confirmed location ${unmapped === 1 ? "isn't" : "aren't"} shown.` : "");
       }
+    }
+
+    const isResearchedTrip = (trip) => (trip?.days || []).some((day) => (day.item?.timeline || []).some((step) => step?.placeId));
+
+    // Put a guide place into a day at the time the visitor chose on the map.
+    function addGuidePlace(place, dayId, clock) {
+      const day = findDay(dayId);
+      const [hours, minutes] = String(clock).split(":").map(Number);
+      if (!day?.item?.timeline || !Number.isFinite(hours) || !Number.isFinite(minutes)) return;
+      const at = hours * 60 + minutes;
+      const index = window.HB_GUIDE_PLACES.insertIndex(day.item.timeline.map((step) => parseTimelineTimeToMinutes(step.time)), at);
+      day.item.timeline.splice(index, 0, window.HB_GUIDE_PLACES.buildStep(place, formatTimelineMinutes(at), getCityName()));
+      window.HB_TRIP_FORMAT.ensureIds(hbState.currentTrip);
+      day.expanded = true;
+      hbState.currentTripMapStepIndex = null;
+      markUnsavedArrangement(`You added ${place.name} to ${day.dayLabel}. Save this version to keep it handy.`);
+      renderTrip();
+      document.querySelector(`.timeline-step[data-day-id="${CSS.escape(dayId)}"][data-step-index="${index}"]`)?.focus({ preventScroll: true });
+    }
+
+    function removeGuideStop(dayId, stepIndex) {
+      const day = findDay(dayId);
+      const step = day?.item?.timeline?.[stepIndex];
+      if (!window.HB_GUIDE_PLACES?.isGuideStop(step)) return;
+      day.item.timeline.splice(stepIndex, 1);
+      hbState.currentTripMapStepIndex = null;
+      markUnsavedArrangement(`You removed ${step.title} from ${day.dayLabel}. It's still on the map if you want it back.`);
+      renderTrip();
     }
 
     // Selecting a pin opens its day and, when there's room beside the map (or when asked), scrolls to the stop.
@@ -7776,6 +7834,9 @@ function getBlueprintTopPlaces() {
                                   Later
                                 </button>
                               </div>
+                              ${window.HB_GUIDE_PLACES?.isGuideStop(step) ? `
+                                <button class="timeline-remove-stop" data-action="remove-guide-stop" data-day-id="${day.id}" data-step-index="${stepIndex}" aria-label="Remove ${escapeHtml(step.title)} from ${day.dayLabel}" type="button">Remove</button>
+                              ` : ""}
                             </div>
                           </div>
                         </div>
@@ -8390,6 +8451,7 @@ Object.assign(hbUtils, {
   updateBookingItemStatus,
   updateBookingItemNote,
   moveTimelineStep,
+  removeGuideStop,
   reorderTimelineStep,
   toggleDayExpanded,
   setAllDayExpansion,

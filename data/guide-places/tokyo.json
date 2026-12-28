@@ -1,0 +1,115 @@
+{
+ "city": "Tokyo, Japan",
+ "retrievedOn": "2026-12-28",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_tokyo_senso-ji",
+   "name": "Senso-ji",
+   "kind": "landmark",
+   "address": "〒111-0032 東京都台東区浅草2-3-1",
+   "url": "https://www.senso-ji.jp/",
+   "checkedOn": "2026-10-21",
+   "lat": 35.7134,
+   "lng": 139.79553,
+   "osm": "way/173154847",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_tokyo_meiji-jingu",
+   "name": "Meiji Jingu",
+   "kind": "landmark",
+   "address": "1-1, Yoyogi Kamizono-cho, Shibuya-ku, Tokyo 151-8557, Japan (〒151-8557 東京都渋谷区代々木神園町1-1)",
+   "url": "https://www.meijijingu.or.jp/",
+   "checkedOn": "2026-10-21",
+   "lat": 35.67484,
+   "lng": 139.69963,
+   "osm": "way/469908925",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_tokyo_ueno-zoo",
+   "name": "Ueno Zoo",
+   "kind": "park",
+   "address": "〒110-8711 台東区上野公園9-83 上野動物園",
+   "url": "https://www.tokyo-zoo.net/zoo/ueno/",
+   "checkedOn": "2026-10-21",
+   "lat": 35.71534,
+   "lng": 139.7689,
+   "osm": "way/1065775336",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_tokyo_tokyo-national-museum",
+   "name": "Tokyo National Museum",
+   "kind": "museum",
+   "address": "13-9 Ueno Park, Taito-ku, Tokyo, 110-8712, Japan",
+   "url": "https://www.tnm.jp/?lang=en",
+   "checkedOn": "2026-10-21",
+   "lat": 35.71904,
+   "lng": 139.77597,
+   "osm": "way/33439660",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_tokyo_tokyo-skytree",
+   "name": "Tokyo Skytree",
+   "kind": "scenic",
+   "address": "〒131-0045 1-1-2 Oshiage, Sumida-ku, Tokyo",
+   "url": "https://en.tokyo-skytree.jp/",
+   "checkedOn": "2026-10-21",
+   "lat": 35.71005,
+   "lng": 139.81071,
+   "osm": "way/288269147",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_tokyo_mori-art-museum",
+   "name": "Mori Art Museum",
+   "kind": "museum",
+   "address": "Roppongi Hills Mori Tower, 6-10-1 Roppongi, Minato-ku, Tokyo, Japan (53F)",
+   "url": "https://art-view.roppongihills.com/en/info/index.html",
+   "checkedOn": "2026-10-21",
+   "lat": 35.66043,
+   "lng": 139.72926,
+   "osm": "node/1420786660",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_tokyo_tokyo-city-view",
+   "name": "Tokyo City View",
+   "kind": "scenic",
+   "address": "Roppongi Hills Mori Tower, 6-10-1 Roppongi, Minato-ku, Tokyo, Japan (52F)",
+   "url": "https://art-view.roppongihills.com/en/info/index.html",
+   "checkedOn": "2026-10-21",
+   "lat": 35.66043,
+   "lng": 139.72906,
+   "osm": "node/919282252",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_tokyo_imperial-palace-east-gardens",
+   "name": "Imperial Palace East Gardens",
+   "kind": "park",
+   "address": "1 Chiyoda, Chiyoda-ku, Tokyo (gates: Ote-mon, Hirakawa-mon, Kitahanebashi-mon)",
+   "url": "https://www.kunaicho.go.jp/e-event/higashigyoen02.html",
+   "checkedOn": "2026-10-21",
+   "lat": 35.6867,
+   "lng": 139.7574,
+   "osm": "relation/5415394",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_tokyo_bar-high-five",
+   "name": "Bar High Five",
+   "kind": "bar",
+   "address": "Efflore Ginza5 Bldg. BF 5-4-15 Ginza Chuo-ward Tokyo 104-0061 JAPAN",
+   "url": "https://www.barhighfive.com/map",
+   "checkedOn": "2026-10-21",
+   "lat": 35.6716,
+   "lng": 139.76294,
+   "osm": "node/4551289990",
+   "basis": "name and official website"
+  }
+ ]
+}

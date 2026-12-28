@@ -1,0 +1,82 @@
+{
+ "Amsterdam, Netherlands": {
+  "slug": "amsterdam",
+  "places": 22
+ },
+ "Athens, Greece": {
+  "slug": "athens",
+  "places": 15
+ },
+ "Bangkok, Thailand": {
+  "slug": "bangkok",
+  "places": 16
+ },
+ "Barcelona, Spain": {
+  "slug": "barcelona",
+  "places": 18
+ },
+ "Budapest, Hungary": {
+  "slug": "budapest",
+  "places": 23
+ },
+ "Copenhagen, Denmark": {
+  "slug": "copenhagen",
+  "places": 25
+ },
+ "Florence, Italy": {
+  "slug": "florence",
+  "places": 23
+ },
+ "Istanbul, Turkey": {
+  "slug": "istanbul",
+  "places": 15
+ },
+ "Kyoto, Japan": {
+  "slug": "kyoto",
+  "places": 11
+ },
+ "Lisbon, Portugal": {
+  "slug": "lisbon",
+  "places": 14
+ },
+ "Madrid, Spain": {
+  "slug": "madrid",
+  "places": 20
+ },
+ "Milan, Italy": {
+  "slug": "milan",
+  "places": 24
+ },
+ "New York, United States": {
+  "slug": "new-york",
+  "places": 23
+ },
+ "Prague, Czechia": {
+  "slug": "prague",
+  "places": 26
+ },
+ "Rome, Italy": {
+  "slug": "rome",
+  "places": 16
+ },
+ "San Francisco, United States": {
+  "slug": "san-francisco",
+  "places": 22
+ },
+ "Seoul, South Korea": {
+  "slug": "seoul",
+  "places": 14
+ },
+ "Sydney, Australia": {
+  "slug": "sydney",
+  "places": 22
+ },
+ "Tokyo, Japan": {
+  "slug": "tokyo",
+  "places": 9
+ },
+ "Venice, Italy": {
+  "slug": "venice",
+  "places": 17
+ }
+}

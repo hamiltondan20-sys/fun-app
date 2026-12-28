@@ -1,0 +1,139 @@
+{
+ "city": "Kyoto, Japan",
+ "retrievedOn": "2026-12-28",
+ "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+ "places": [
+  {
+   "id": "plc_guide_kyoto_kiyomizu-dera",
+   "name": "Kiyomizu-dera",
+   "kind": "landmark",
+   "address": "1-294, Kiyomizu, Higashiyama-ku, Kyoto-shi, Kyoto, 605-0862, Japan",
+   "url": "https://www.kiyomizudera.or.jp/en/location/",
+   "checkedOn": "2026-10-25",
+   "lat": 34.9943,
+   "lng": 135.78444,
+   "osm": "way/336641107",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_kyoto_tenryu-ji",
+   "name": "Tenryu-ji",
+   "kind": "landmark",
+   "address": "68 Susukinobaba-cho, Saga-Tenryuji, Ukyo-ku, Kyoto-shi, 616-8385 Japan",
+   "url": "https://www.tenryuji.com/en/visit/",
+   "checkedOn": "2026-10-25",
+   "lat": 35.01622,
+   "lng": 135.67294,
+   "osm": "way/409723494",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_kyoto_nishiki-market",
+   "name": "Nishiki Market",
+   "kind": "market",
+   "address": "〒604-8054 京都府京都市中京区西大文字町609番地",
+   "url": "https://www.kyoto-nishiki.or.jp/",
+   "checkedOn": "2026-10-25",
+   "lat": 35.00502,
+   "lng": 135.76557,
+   "osm": "way/772134672",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_kyoto_nijo-castle",
+   "name": "Nijo Castle",
+   "kind": "landmark",
+   "address": "541 Nijo-jo-cho, Horikawa-nishi-iru, Nijo-jo-dori, Nakagyo-ku, Kyoto City, Kyoto 604-8301",
+   "url": "https://nijo-jocastle.city.kyoto.lg.jp/?lang=en",
+   "checkedOn": "2026-10-25",
+   "lat": 35.01401,
+   "lng": 135.74854,
+   "osm": "way/57111281",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_kyoto_kyoto-national-museum",
+   "name": "Kyoto National Museum",
+   "kind": "museum",
+   "address": "527 Chaya-cho, Higashiyama-ku, Kyoto, Japan 605-0931",
+   "url": "https://www.kyohaku.go.jp/eng/",
+   "checkedOn": "2026-10-25",
+   "lat": 34.9899,
+   "lng": 135.77286,
+   "osm": "way/31843043",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_kyoto_ginkaku-ji",
+   "name": "Ginkaku-ji",
+   "kind": "landmark",
+   "address": "〒606-8402 京都府京都市左京区銀閣寺町2",
+   "url": "https://www.shokoku-ji.jp/ginkakuji/",
+   "checkedOn": "2026-10-25",
+   "lat": 35.0269,
+   "lng": 135.79837,
+   "osm": "way/105817561",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_kyoto_kinkaku-ji",
+   "name": "Kinkaku-ji",
+   "kind": "landmark",
+   "address": "〒603-8361 京都市北区金閣寺町1",
+   "url": "https://www.shokoku-ji.jp/kinkakuji/news/",
+   "checkedOn": "2026-10-25",
+   "lat": 35.03953,
+   "lng": 135.72954,
+   "osm": "way/98115917",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_kyoto_yasaka-shrine",
+   "name": "Yasaka Shrine",
+   "kind": "landmark",
+   "address": "〒605-0073 京都府京都市東山区祇園町北側625",
+   "url": "https://www.yasaka-jinja.or.jp/",
+   "checkedOn": "2026-10-25",
+   "lat": 35.0036,
+   "lng": 135.77826,
+   "osm": "way/328903218",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_kyoto_national-museum-of-modern-art-kyoto",
+   "name": "National Museum of Modern Art, Kyoto",
+   "kind": "museum",
+   "address": "26-1, Okazaki Enshoji-cho, Sakyo-ku, Kyoto, 606-8344 JAPAN",
+   "url": "https://www.momak.go.jp/English/",
+   "checkedOn": "2026-10-25",
+   "lat": 35.01232,
+   "lng": 135.78196,
+   "osm": "way/100398402",
+   "basis": "name and official website"
+  },
+  {
+   "id": "plc_guide_kyoto_kyoto-tower",
+   "name": "Kyoto Tower",
+   "kind": "scenic",
+   "address": "〒600-8216 京都市下京区 烏丸通七条下る 東塩小路町 721-1",
+   "url": "https://www.kyoto-tower.jp/",
+   "checkedOn": "2026-10-25",
+   "lat": 34.98755,
+   "lng": 135.75933,
+   "osm": "node/1494857741",
+   "basis": "name of a one-of-a-kind sight"
+  },
+  {
+   "id": "plc_guide_kyoto_nanzenji-junsei",
+   "name": "Nanzenji Junsei",
+   "kind": "meal",
+   "address": "〒606-8437京都府京都市左京区南禅寺門前",
+   "url": "https://www.to-fu.co.jp/access/",
+   "checkedOn": "2026-10-25",
+   "lat": 35.01129,
+   "lng": 135.79024,
+   "osm": "node/4270575291",
+   "basis": "name and official website"
+  }
+ ]
+}

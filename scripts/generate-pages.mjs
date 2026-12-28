@@ -822,6 +822,7 @@ function homePage(featured) {
           <label for="${id}">Where are you going?</label>
           <div><input id="${id}" name="destination" type="text" list="hb-destinations" placeholder="Paris, France" autocomplete="off" required /><button type="submit">Plan my trip</button></div>
         </form>`;
+  const guideMapCities = Object.keys(JSON.parse(fs.readFileSync(path.join(ROOT, "data/guide-places/index.json"), "utf8"))).length;
   const features = [
     {
       id: "plan", kicker: "Plan", heading: "See every day on the map",
@@ -829,7 +830,7 @@ function homePage(featured) {
       points: [
         "Numbered stops, colored by day, beside the plan",
         "Opening hours and travel time next to each stop, where they're published",
-        `Mapped stops in ${PILOT_CITY_NAMES.slice(0, -1).join(", ")} and ${PILOT_CITY_NAMES.at(-1)}; an area map everywhere else`
+        `Mapped stops in ${PILOT_CITY_NAMES.slice(0, -1).join(", ")} and ${PILOT_CITY_NAMES.at(-1)}; checked places to add yourself in ${guideMapCities} more cities`
       ],
       media: null
     },

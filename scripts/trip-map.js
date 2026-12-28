@@ -106,6 +106,8 @@
   let failed = false;
   let markers = [];
   let drawn = [];
+  let placeMarkers = [];
+  let openPlaceId = ""; // A guide place whose details are open; it isn't a stop yet.
   let popup = null;
   let current = null;
   let lastView = "";
@@ -132,6 +134,8 @@
     failed = true;
     markers.forEach((marker) => marker.remove());
     markers = [];
+    placeMarkers.forEach((marker) => marker.remove());
+    placeMarkers = [];
     try { map?.remove(); } catch { /* already gone */ }
     map = null;
     current?.onFail?.();
@@ -176,16 +180,106 @@
     return wrap;
   }
 
+  // A guide place that isn't in the plan: what it is, and a form to add it to a day.
+  function buildPlacePopup(place) {
+    const wrap = document.createElement("div");
+    wrap.className = "route-popup";
+    const add = (parent, tag, className, text) => {
+      const element = document.createElement(tag);
+      if (className) element.className = className;
+      if (text) element.textContent = text;
+      parent.appendChild(element);
+      return element;
+    };
+    add(wrap, "p", "route-popup-kicker", place.label);
+    add(wrap, "p", "route-popup-title", place.name);
+    if (place.address) add(wrap, "p", "route-popup-area", place.address);
+
+    const form = add(wrap, "form", "route-popup-form");
+    const dayLabel = add(form, "label", "", "Day");
+    const day = add(dayLabel, "select");
+    current.placeDays.forEach((item) => { add(day, "option", "", item.label).value = item.id; });
+    if (current.dayId) day.value = current.dayId;
+    const timeLabel = add(form, "label", "", "Time");
+    const time = add(timeLabel, "input");
+    time.type = "time";
+    time.required = true;
+    const suggest = () => { time.value = current.suggestPlaceTime(place, day.value); };
+    let touched = false;
+    time.oninput = () => { touched = true; };
+    day.onchange = () => { if (!touched) suggest(); };
+    suggest();
+    add(form, "button", "", "Add to plan").type = "submit";
+    form.onsubmit = (event) => {
+      event.preventDefault();
+      const [dayId, clock] = [day.value, time.value];
+      openPlaceId = "";
+      leaveFullscreen().then(() => current?.onAddPlace?.(place, dayId, clock));
+    };
+
+    const actions = add(wrap, "div", "route-popup-actions");
+    [["Website", place.url], ["Directions", directionsUrl(place)]].forEach(([text, href]) => {
+      const link = add(actions, "a", "", text);
+      link.href = href;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+    });
+    return wrap;
+  }
+
+  function openPopup(point, content, anchor) {
+    // Centered on narrow maps, so leave room for the zoom buttons on the right.
+    const maxWidth = `${Math.min(260, Math.max(180, current.container.clientWidth - 110))}px`;
+    popup = new root.maplibregl.Popup({ offset: 22, closeButton: true, closeOnClick: true, focusAfterOpen: false, maxWidth, ...(anchor ? { anchor } : {}) })
+      .setLngLat([point.lng, point.lat])
+      .setDOMContent(content)
+      .addTo(map);
+  }
+
+  function drawPlaces(places) {
+    placeMarkers.forEach((marker) => marker.remove());
+    placeMarkers = places.map((place) => {
+      const pin = document.createElement("button");
+      pin.type = "button";
+      pin.className = `route-place${place.isFood ? " is-food" : ""}`;
+      pin.onclick = (event) => {
+        event.stopPropagation();
+        openPlaceId = place.id;
+        // Close any open stop without moving the camera back to the whole day.
+        current.stepIndex = null;
+        current.onSelectPlace?.();
+        lastView = viewKey();
+        draw();
+        fitCamera = null;
+        // The card sits above its dot; bring the dot low enough to show all of it on a small map.
+        const height = popup?.getElement()?.offsetHeight || 0;
+        map.easeTo({ center: [place.lng, place.lat], offset: [0, height + 36 - current.container.clientHeight / 2] });
+        popup?.getElement()?.querySelector("select")?.focus({ preventScroll: true });
+      };
+      const marker = new root.maplibregl.Marker({ element: pin }).setLngLat([place.lng, place.lat]).addTo(map);
+      pin.setAttribute("aria-label", `${place.name}, ${place.label}. See details or add it to a day`);
+      return marker;
+    });
+  }
+
+  // With guide places on the map the whole-trip view covers the city, so adding stops doesn't move it.
+  function viewKey() {
+    const { dayId, stepIndex, places = [] } = current;
+    if (places.length && !dayId) return `city ${current.placesKey}`;
+    return JSON.stringify([dayId, stepIndex, drawn.map((stop) => [stop.lat, stop.lng])]);
+  }
+
   function draw() {
     if (!map || !styleReady || !current) return;
     const library = root.maplibregl;
-    const { trip, dayId, stepIndex } = current;
+    const { trip, dayId, stepIndex, places = [], overview = [] } = current;
     const all = collectStops(trip, current.include);
     const visible = spreadOverlaps(dayId ? all.filter((stop) => stop.dayId === dayId) : all);
 
     drawn = visible;
     map.getSource("trip-route").setData(routeLines(visible));
     markers.forEach((marker) => marker.remove());
+    drawPlaces(places); // Before the stops, so numbered pins sit on top.
     const selected = visible.find((stop) => stop.dayId === dayId && stop.stepIndex === stepIndex) || null;
     markers = visible.map((stop) => {
       const pin = document.createElement("button");
@@ -206,20 +300,22 @@
       return marker;
     });
 
+    const keepOpen = openPlaceId;
     popup?.remove();
     popup = null;
-    if (selected) {
-      // Centered on narrow maps, so leave room for the zoom buttons on the right.
-      const popupWidth = `${Math.min(260, Math.max(180, current.container.clientWidth - 110))}px`;
-      popup = new library.Popup({ offset: 22, closeButton: true, closeOnClick: true, focusAfterOpen: false, maxWidth: popupWidth })
-        .setLngLat([selected.lng, selected.lat])
-        .setDOMContent(buildPopup(selected))
-        .addTo(map);
+    openPlaceId = keepOpen;
+    if (selected) openPlaceId = "";
+    const openPlace = places.find((place) => place.id === openPlaceId);
+    if (selected) openPopup(selected, buildPopup(selected));
+    else if (openPlace) {
+      openPopup(openPlace, buildPlacePopup(openPlace), "bottom");
+      popup.on("close", () => { openPlaceId = ""; });
     }
 
     // Move the camera only when the view changes, so redrawing the plan doesn't undo a visitor's panning.
-    const view = JSON.stringify([dayId, stepIndex, visible.map((stop) => [stop.lat, stop.lng])]);
-    if (view === lastView || !visible.length) return;
+    const view = viewKey();
+    const frame = dayId ? visible : [...visible, ...overview];
+    if (view === lastView || !frame.length) return;
     const first = !lastView;
     lastView = view;
     fitCamera = (animate) => {
@@ -228,7 +324,7 @@
       if (selected) {
         map.easeTo({ center: [selected.lng, selected.lat], zoom: Math.max(map.getZoom(), 14.5), offset: [0, 60], animate });
       } else {
-        map.fitBounds(boundsOf(visible), { padding: 56, maxZoom: 15, animate });
+        map.fitBounds(boundsOf(frame), { padding: 56, maxZoom: 15, animate });
       }
     };
     fitCamera(!first);
@@ -239,7 +335,7 @@
     try {
       const library = await loadLibrary();
       if (map || failed || !current) return;
-      const stops = collectStops(current.trip, current.include);
+      const stops = [...collectStops(current.trip, current.include), ...(current.overview || [])];
       map = new library.Map({
         container: current.container,
         style: STYLE_URL,
@@ -328,11 +424,13 @@
     });
   }
 
+  // Guide places are optional: places, placesKey (which city), overview (the ones that frame the city), placeDays,
+  // suggestPlaceTime, onSelectPlace, onAddPlace.
   // options: container, trip, include, dayId ("" for the whole trip), stepIndex (null for none), onSelectStop, onOpenStop, onFail.
   // Returns false when the interactive map can't be used, so the caller can show its fallback.
   function show(options) {
     current = options;
-    if (failed || !collectStops(options.trip, options.include).length) return false;
+    if (failed || (!collectStops(options.trip, options.include).length && !options.places?.length)) return false;
     if (map) {
       draw();
       return true;

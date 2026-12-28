@@ -1,0 +1,116 @@
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import test from "node:test";
+import vm from "node:vm";
+import { fileURLToPath } from "node:url";
+import { displayAddress, distanceKm, judge, namesAgree, numberAgrees, roadAgrees } from "./geocode-guide-places.mjs";
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
+const context = vm.createContext({ window: {}, URL });
+["scripts/guide-places.js", "scripts/trip-map.js", "scripts/trip-share.js", "data/city-source-ledger.js"].forEach((file) => vm.runInContext(read(file), context));
+const guide = context.window.HB_GUIDE_PLACES;
+const ledger = context.window.HB_DATA.citySourceLedger;
+const index = JSON.parse(read("data/guide-places/index.json"));
+const cities = Object.entries(index).map(([city, { slug, places }]) => ({ city, slug, count: places, data: JSON.parse(read(`data/guide-places/${slug}.json`)) }));
+
+const place = { id: "plc_guide_x_museum", name: "City Museum", kind: "museum", address: "Main Street 12", url: "https://museum.example/", checkedOn: "2026-10-21", lat: 52.36, lng: 4.88 };
+const center = { lat: 52.37, lng: 4.9 };
+const result = (extra = {}) => ({ lat: "52.36", lon: "4.88", category: "tourism", name: "City Museum", address: { road: "Main Street", house_number: "12" }, extratags: {}, ...extra });
+
+test("the index lists exactly the city files that exist, with their counts", () => {
+  const files = fs.readdirSync(path.join(root, "data/guide-places")).filter((file) => file !== "index.json").sort();
+  assert.deepEqual(files, cities.map(({ slug }) => `${slug}.json`).sort());
+  cities.forEach(({ city, count, data }) => {
+    assert.equal(data.city, city);
+    assert.equal(data.places.length, count);
+    assert.match(data.attribution, /OpenStreetMap/);
+  });
+});
+
+test("every mapped place is in its reviewed guide, near its city, with a usable id and link", () => {
+  const ids = new Set();
+  cities.forEach(({ city, data }) => {
+    const sorted = (key) => data.places.map((item) => item[key]).sort((a, b) => a - b)[Math.floor(data.places.length / 2)];
+    const middle = { lat: sorted("lat"), lng: sorted("lng") };
+    data.places.forEach((item) => {
+      assert.ok(ledger[city].placeSources[item.name], `${city}: ${item.name} isn't in the reviewed guide`);
+      assert.ok(distanceKm(item, middle) < 60, `${city}: ${item.name} is far from the city`);
+      assert.match(item.id, /^plc_[a-z0-9_-]{1,80}$/);
+      assert.ok(!ids.has(item.id), `${item.id} is used twice`);
+      ids.add(item.id);
+      assert.match(item.url, /^https?:\/\//);
+      assert.ok(item.basis && item.osm);
+      assert.doesNotMatch(item.address, /["“”]|not published|no street/i);
+      assert.ok(guide.kindOf(item).label);
+    });
+  });
+});
+
+test("a location is accepted only when it agrees with the reviewed record", () => {
+  assert.equal(judge(place, result(), center), "name and street address");
+  assert.equal(judge(place, result({ lat: "48.85", lon: "2.35" }), center), "", "another city");
+  assert.equal(judge(place, result({ name: "Tram Museum" }), center), "", "another name");
+  assert.equal(judge(place, result({ category: "highway" }), center), "", "a street, not a place");
+  assert.equal(judge(place, result({ category: "amenity", type: "ferry_terminal" }), center), "", "a ferry stop named after it");
+  const cafe = { ...place, name: "Corner Cafe", kind: "cafe" };
+  const branch = result({ name: "Corner Cafe", address: { road: "Other Road", house_number: "3" }, extratags: { website: "https://museum.example" } });
+  assert.equal(judge(cafe, result({ name: "Corner Cafe", address: {} }), center), "", "a cafe needs more than its name");
+  assert.equal(judge(cafe, branch, center, [branch]), "name and official website");
+  assert.equal(judge(cafe, branch, center, [branch, { ...branch, lat: "52.39" }]), "", "two branches share the website");
+});
+
+test("name, street and number comparisons handle accents, short forms and postcodes", () => {
+  assert.ok(namesAgree("St. Peter's Basilica", "Saint Peter's Basilica"));
+  assert.ok(namesAgree("Musée d'Orsay", "Musee dOrsay"));
+  assert.ok(!namesAgree("Bar Nou", "Bar Vell"));
+  assert.ok(roadAgrees("Via dei Chiavari", "Via dei Chiavari 34, Roma"));
+  assert.ok(!roadAgrees("Via Nazionale", "Via dei Chiavari 34, Roma"));
+  assert.equal(numberAgrees("34", "Via dei Chiavari 34, 00186 Roma"), "agrees");
+  assert.equal(numberAgrees("186", "Via dei Chiavari 34, 00186 Roma"), "conflicts");
+  assert.equal(numberAgrees("", "Via dei Chiavari 34"), "unknown");
+});
+
+test("reviewers' notes don't reach travelers as part of an address", () => {
+  assert.equal(displayAddress("\"Via dei Banchi Vecchi, 143 – 00186 – Roma\""), "Via dei Banchi Vecchi, 143 – 00186 – Roma");
+  assert.equal(displayAddress("Via Alberto Cadlolo, 101 (hotel address; no separate restaurant address)"), "");
+  assert.equal(displayAddress("No street address published; entrance on the square"), "");
+  assert.equal(displayAddress("Conservancy listed at 717 Fifth Avenue, New York"), "");
+  assert.equal(displayAddress("Main Street 1 (main entrance); second shop: Other Road 2"), "Main Street 1");
+});
+
+test("a place already in the trip isn't offered again until its stop is removed", () => {
+  const step = guide.buildStep(place, "11:00 AM", "Testville");
+  const trip = { days: [{ id: "day-1", item: { timeline: [step] } }] };
+  assert.equal(guide.remaining(trip, [place]).length, 0);
+  assert.ok(guide.isGuideStop(step));
+  assert.equal(guide.remaining({ days: [{ id: "day-1", item: { timeline: [] } }] }, [place]).length, 1);
+  assert.equal(guide.remaining({ days: [{ id: "day-1", item: { removed: true, timeline: [step] } }] }, [place]).length, 1);
+});
+
+test("an added stop is mapped, and keeps its place in a shared copy", () => {
+  const step = guide.buildStep(place, "11:00 AM", "Testville");
+  const [stop] = context.window.HB_TRIP_MAP.collectStops({ days: [{ id: "day-1", item: { timeline: [step] } }] });
+  assert.equal(stop.number, 1);
+  assert.equal(stop.lat, 52.36);
+  assert.equal(step.kind, "landmark");
+  assert.match(step.copy, /Check opening hours/);
+});
+
+test("suggested times suit the place and avoid other stops; stops go in time order", () => {
+  assert.equal(guide.suggestMinutes(place, []), 660);
+  assert.equal(guide.suggestMinutes(place, [660]), 720);
+  assert.equal(guide.suggestMinutes({ kind: "bar" }, [NaN, null]), 1230);
+  assert.equal(guide.insertIndex([540, 780, 1110], 660), 1);
+  assert.equal(guide.insertIndex([540, null, 1110], 1200), 3);
+  assert.equal(guide.insertIndex([], 660), 0);
+});
+
+test("one far-off sight doesn't zoom the city view out", () => {
+  const near = Array.from({ length: 9 }, (_, n) => ({ lat: 52.36 + n / 1000, lng: 4.88 }));
+  const far = { lat: 52.7, lng: 5.4 };
+  assert.ok(!guide.overview([...near, far]).includes(far));
+  assert.equal(guide.overview([far]).length, 1);
+  assert.equal(guide.overview([]).length, 0);
+});

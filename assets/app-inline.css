@@ -9213,6 +9213,98 @@
       cursor: pointer;
     }
 
+    /* A guide place that isn't a stop yet. The button is larger than its dot, for touch. */
+    #trip-panel .route-place {
+      display: grid;
+      place-items: center;
+      width: 1.75rem;
+      height: 1.75rem;
+      min-height: 0;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    #trip-panel .route-place::before {
+      width: 0.9rem;
+      height: 0.9rem;
+      border: 3px solid #176765;
+      border-radius: 50%;
+      background: #ffffff;
+      box-shadow: 0 0 0 1.5px #ffffff, 0 2px 5px rgba(16, 32, 51, 0.35);
+      content: "";
+    }
+
+    #trip-panel .route-place.is-food::before {
+      border-color: #b04a32;
+    }
+
+    #trip-panel .route-place:hover::before,
+    #trip-panel .route-place:focus-visible::before {
+      transform: scale(1.25);
+    }
+
+    #trip-panel .route-place:focus-visible {
+      outline: 3px solid #176765;
+    }
+
+    .route-popup-form {
+      display: grid;
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      gap: 0.4rem;
+      margin-top: 0.6rem;
+    }
+
+    .route-popup-form label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #5c686d;
+    }
+
+    #trip-panel .route-popup-form select,
+    #trip-panel .route-popup-form input {
+      display: block;
+      width: 100%;
+      min-width: 0;
+      min-height: 2.5rem;
+      margin-top: 0.15rem;
+      border: 1px solid #8fa5a1;
+      border-radius: 10px;
+      background: #ffffff;
+      padding: 0 0.3rem;
+      color: #1d2930;
+      font-size: 0.8rem;
+    }
+
+    /* Narrow cards need the room for AM or PM; tapping the field still opens the phone's time picker. */
+    @media (max-width: 40rem) {
+      .route-popup-form input::-webkit-calendar-picker-indicator {
+        display: none;
+      }
+    }
+
+    #trip-panel .route-popup-form button {
+      grid-column: 1 / -1;
+      min-height: 2.5rem;
+      border-radius: 999px;
+      background: #b04a32;
+      color: #ffffff;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    #trip-panel .timeline-remove-stop {
+      min-height: 2.25rem;
+      padding: 0 0.5rem;
+      color: #96402b;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
     #trip-panel .route-pin:hover,
     #trip-panel .route-pin:focus-visible,
     #trip-panel .route-pin.is-selected {

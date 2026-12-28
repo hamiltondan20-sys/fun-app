@@ -55,6 +55,7 @@ const {
   updateBookingItemStatus,
   updateBookingItemNote,
   moveTimelineStep,
+  removeGuideStop,
   reorderTimelineStep,
   toggleDayExpanded,
   setAllDayExpansion,
@@ -1931,6 +1932,7 @@ function updatePrimaryCta() {
       if (action === "focus-trip-step") renderTripMap(dayId, Number(stepIndex));
       if (action === "reset-trip-map-step") renderTripMap(dayId);
       if (action === "move-timeline-step") moveTimelineStep(dayId, Number(stepIndex), Number(direction));
+      if (action === "remove-guide-stop") removeGuideStop(dayId, Number(stepIndex));
       if (action === "open-manual-adjust") {
         hbState.appState.mode = "detailed";
         updateModeUI();
