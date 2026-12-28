@@ -26,7 +26,7 @@
     rel="stylesheet"
   />
   <link href="./assets/app.css?v=20260830e" rel="stylesheet" />
-  <link href="./assets/app-inline.css?v=20261227journal" rel="stylesheet" />
+  <link href="./assets/app-inline.css?v=20261227recap" rel="stylesheet" />
 </head>
 <body class="text-ink">
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -1465,7 +1465,11 @@
             </button>
           </div>
 
-          <div id="trip-workspace" class="trip-workspace mt-5">
+          <div class="trip-view-tabs mt-5" role="group" aria-label="Choose a view of this trip">
+            <button data-action="trip-view" data-view="plan" aria-pressed="true" type="button">Plan</button>
+            <button data-action="trip-view" data-view="recap" aria-pressed="false" type="button">Look back</button>
+          </div>
+          <div id="trip-workspace" class="trip-workspace mt-3">
             <section id="trip-map-shell" class="route-map" aria-label="Trip map">
               <div id="trip-map-days" class="route-map-days" role="group" aria-label="Choose what the map shows"></div>
               <div class="route-map-stage">
@@ -1474,6 +1478,7 @@
               </div>
               <p id="trip-map-note" class="route-map-note"></p>
             </section>
+            <div id="trip-recap" class="trip-recap" hidden></div>
             <div class="trip-workspace-plan">
             <div class="trip-itinerary-panel rounded-[24px] border border-line bg-surface-card px-4 py-4">
               <div class="trip-itinerary-head">
@@ -1995,10 +2000,11 @@
         "./scripts/trip-export.js?v=20261016ics",
         "./scripts/trip-share.js?v=20261016share",
         "./scripts/account-sync.js?v=20261016sync",
-        "./scripts/trip-map.js?v=20261227journal",
-        "./scripts/trip-journal.js?v=20261227journal",
-        "./scripts/app-trip.js?v=20261227journal",
-        "./scripts/app-ui.js?v=20261227journal"
+        "./scripts/trip-map.js?v=20261227recap",
+        "./scripts/trip-journal.js?v=20261227recap",
+        "./scripts/trip-recap.js?v=20261227recap",
+        "./scripts/app-trip.js?v=20261227recap",
+        "./scripts/app-ui.js?v=20261227recap"
       ].forEach(function (src) {
         var script = document.createElement("script");
         script.src = src;

@@ -24,6 +24,9 @@ const {
   updateStateFromTripLogistics,
   openJournal,
   toggleCheckIn,
+  setTripView,
+  viewPhoto,
+  printTripBook,
   cloneData,
   hydrateTripProfile,
   persistTripProfile,
@@ -1941,6 +1944,9 @@ function updatePrimaryCta() {
         }
         renderTrip();
       }
+      if (action === "trip-view") setTripView(trigger.dataset.view);
+      if (action === "view-photo") viewPhoto(trigger.dataset.photoId);
+      if (action === "print-trip-book") printTripBook();
       if (action === "journal-check-in") toggleCheckIn(dayId, Number(stepIndex));
       if (action === "journal-open") {
         openJournal(trigger.dataset.journalKey ? { key: trigger.dataset.journalKey } : { dayId, stepIndex: stepIndex === undefined ? null : Number(stepIndex) });

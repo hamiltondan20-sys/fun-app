@@ -204,6 +204,9 @@
     return urls.get(id);
   }
 
+  // For printing, which can't wait: only photos already shown on this page.
+  const loadedPhotoUrl = (id) => urls.get(id) || "";
+
   async function deletePhotos(ids) {
     if (!ids.length) return;
     await withStore("readwrite", (store) => {
@@ -217,6 +220,6 @@
 
   root.HB_TRIP_JOURNAL = {
     LIMITS, emptyJournal, dayKey, stopKey, normalize, updateEntry, resolve, summarize,
-    photoIds, unusedPhotoIds, fitWithin, addPhoto, photoUrl, deletePhotos
+    photoIds, unusedPhotoIds, fitWithin, addPhoto, photoUrl, loadedPhotoUrl, deletePhotos
   };
 })(typeof window !== "undefined" ? window : globalThis);

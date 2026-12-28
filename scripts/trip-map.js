@@ -22,14 +22,16 @@
       && Math.abs(lat) <= 90 && Math.abs(lng) <= 180;
   }
 
-  // Every stop with a known location, numbered in visiting order within its day.
-  function collectStops(trip) {
+  // Every stop with a known location, numbered in visiting order within its day. `include` narrows the
+  // list (the recap shows only recorded stops) before numbering, so the numbers have no gaps.
+  function collectStops(trip, include = null) {
     return (trip?.days || []).flatMap((day, dayIndex) => {
       if (day.item?.removed) return [];
       let number = 0;
       return (day.item?.timeline || []).flatMap((step, stepIndex) => {
         const point = step?.place?.snapshot;
         if (!point || !validPoint(point.lat, point.lng)) return [];
+        if (include && !include(day.id, stepIndex)) return [];
         number += 1;
         return [{
           dayId: day.id, dayIndex, dayLabel: day.dayLabel || `Day ${dayIndex + 1}`, stepIndex, number,
@@ -103,6 +105,7 @@
   let styleReady = false;
   let failed = false;
   let markers = [];
+  let drawn = [];
   let popup = null;
   let current = null;
   let lastView = "";
@@ -157,7 +160,7 @@
     actions.className = "route-popup-actions";
     const plan = document.createElement("button");
     plan.type = "button";
-    plan.textContent = "See in day plan";
+    plan.textContent = current?.openLabel || "See in day plan";
     plan.onclick = () => leaveFullscreen().then(() => current?.onOpenStop?.(stop.dayId, stop.stepIndex));
     const journal = document.createElement("button");
     journal.type = "button";
@@ -177,9 +180,10 @@
     if (!map || !styleReady || !current) return;
     const library = root.maplibregl;
     const { trip, dayId, stepIndex } = current;
-    const all = collectStops(trip);
+    const all = collectStops(trip, current.include);
     const visible = spreadOverlaps(dayId ? all.filter((stop) => stop.dayId === dayId) : all);
 
+    drawn = visible;
     map.getSource("trip-route").setData(routeLines(visible));
     markers.forEach((marker) => marker.remove());
     const selected = visible.find((stop) => stop.dayId === dayId && stop.stepIndex === stepIndex) || null;
@@ -235,7 +239,7 @@
     try {
       const library = await loadLibrary();
       if (map || failed || !current) return;
-      const stops = collectStops(current.trip);
+      const stops = collectStops(current.trip, current.include);
       map = new library.Map({
         container: current.container,
         style: STYLE_URL,
@@ -270,11 +274,65 @@
     }
   }
 
-  // options: container, trip, dayId ("" for the whole trip), stepIndex (null for none), onSelectStop, onOpenStop, onFail.
+  // A still picture of the whole map for the printed trip book, pins included (they are page elements,
+  // not part of the map's own canvas). Resolves to "" when there is no map or it can't finish in time.
+  function snapshot() {
+    if (!map || !styleReady || !drawn.length) return Promise.resolve("");
+    return new Promise((resolve) => {
+      let done = false;
+      const finish = (value) => {
+        if (done) return;
+        done = true;
+        root.clearTimeout(timer);
+        resolve(value);
+      };
+      const timer = root.setTimeout(() => finish(""), 6000);
+      const capture = () => {
+        // The map's canvas is only readable during the frame that drew it.
+        map.once("render", () => {
+          try {
+            const source = map.getCanvas();
+            const scale = source.width / source.clientWidth;
+            const canvas = document.createElement("canvas");
+            canvas.width = source.width;
+            canvas.height = source.height;
+            const context = canvas.getContext("2d");
+            context.drawImage(source, 0, 0);
+            context.textAlign = "center";
+            context.textBaseline = "middle";
+            context.font = `700 ${13 * scale}px Inter, Arial, sans-serif`;
+            drawn.forEach((stop) => {
+              const point = map.project([stop.lng, stop.lat]);
+              const x = (point.x + stop.offset[0]) * scale;
+              const y = (point.y + stop.offset[1]) * scale;
+              context.beginPath();
+              context.arc(x, y, 14 * scale, 0, Math.PI * 2);
+              context.fillStyle = stop.color;
+              context.fill();
+              context.lineWidth = 2 * scale;
+              context.strokeStyle = "#ffffff";
+              context.stroke();
+              context.fillStyle = "#ffffff";
+              context.fillText(String(stop.number), x, y);
+            });
+            finish(canvas.toDataURL("image/jpeg", 0.9));
+          } catch {
+            finish("");
+          }
+        });
+        map.triggerRepaint();
+      };
+      map.jumpTo(map.cameraForBounds(boundsOf(drawn), { padding: 48, maxZoom: 15 }));
+      if (map.loaded()) capture();
+      else map.once("idle", capture);
+    });
+  }
+
+  // options: container, trip, include, dayId ("" for the whole trip), stepIndex (null for none), onSelectStop, onOpenStop, onFail.
   // Returns false when the interactive map can't be used, so the caller can show its fallback.
   function show(options) {
     current = options;
-    if (failed || !collectStops(options.trip).length) return false;
+    if (failed || !collectStops(options.trip, options.include).length) return false;
     if (map) {
       draw();
       return true;
@@ -293,5 +351,5 @@
     return true;
   }
 
-  root.HB_TRIP_MAP = { collectStops, countUnmappedStops, spreadOverlaps, routeLines, boundsOf, directionsUrl, dayColor, show };
+  root.HB_TRIP_MAP = { collectStops, countUnmappedStops, spreadOverlaps, routeLines, boundsOf, directionsUrl, dayColor, distanceKm, show, snapshot };
 })(typeof window !== "undefined" ? window : globalThis);

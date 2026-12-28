@@ -2211,6 +2211,7 @@ function getBlueprintTopPlaces() {
     let journalView = null;
 
     function loadJournalFrom(appState) {
+      hbState.tripView = "plan";
       hbState.appState.journal = window.HB_TRIP_JOURNAL.normalize(appState?.journal, { note: appState?.journalEntry, mood: appState?.journalMood });
       delete hbState.appState.journalEntry;
       delete hbState.appState.journalMood;
@@ -2368,6 +2369,7 @@ function getBlueprintTopPlaces() {
         <p class="hb-dialog-status" role="status" aria-live="polite" data-journal-status></p>
         <div class="hb-dialog-actions"><button type="button" class="hb-dialog-primary" data-dialog-close>Done</button></div>
       `);
+      overlay.dataset.returnFocus = ""; // Focus goes back to this exact stop, in the handler below.
       const status = overlay.querySelector("[data-journal-status]");
       const note = overlay.querySelector("#journal-note-field");
       const files = overlay.querySelector("[data-journal-files]");
@@ -2440,7 +2442,9 @@ function getBlueprintTopPlaces() {
         saveNote();
         renderTrip();
         const at = options.key ? `[data-journal-key="${CSS.escape(options.key)}"]` : `[data-day-id="${CSS.escape(options.dayId)}"]${options.stepIndex === null || options.stepIndex === undefined ? ":not([data-step-index])" : `[data-step-index="${Number(options.stepIndex)}"]`}`;
-        document.querySelector(`[data-action="journal-open"]${at}`)?.focus({ preventScroll: true });
+        // The plan and the recap both have this button; return to the one on screen.
+        const view = hbState.tripView === "recap" ? "#trip-recap" : ":is(.trip-workspace-plan, #trip-journal-panel)";
+        document.querySelector(`${view} [data-action="journal-open"]${at}`)?.focus({ preventScroll: true });
       });
       drawPhotos();
     }
@@ -2547,6 +2551,199 @@ function getBlueprintTopPlaces() {
 
     function hydrateSavedDraftStatus() {
       hbState.savedDraft = getDraftMetaFromPayload(getStoredTripDraft());
+    }
+
+    // ---- Look back (scripts/trip-recap.js): the journal as a day-by-day story and a printable book ----
+    const longDate = (iso, options = { weekday: "long", day: "numeric", month: "long" }) => (iso ? new Date(`${iso}T12:00:00Z`).toLocaleDateString(undefined, { ...options, timeZone: "UTC" }) : "");
+
+    function isRecorded(dayId, stepIndex) {
+      return Boolean(getJournalEntry(journalView?.keyFor(dayId, stepIndex)));
+    }
+
+    function getTripRecap() {
+      const maps = window.HB_TRIP_MAP;
+      return window.HB_TRIP_RECAP.buildRecap({
+        trip: hbState.currentTrip,
+        journal: hbState.appState.journal,
+        resolved: journalView,
+        mapped: maps?.collectStops(hbState.currentTrip) || [],
+        distanceKm: maps?.distanceKm,
+        isoDate: getTripDayIsoDate
+      });
+    }
+
+    function getRecapDates() {
+      const start = getTripDayIsoDate(0);
+      const end = getTripDayIsoDate((hbState.currentTrip?.days?.length || 1) - 1);
+      const full = { day: "numeric", month: "long", year: "numeric" };
+      return start ? (start === end ? longDate(start, full) : `${longDate(start, full)} to ${longDate(end, full)}`) : "";
+    }
+
+    function getRecapStats(stats) {
+      const count = (value, one, many) => (value ? [[String(value), value === 1 ? one : many]] : []);
+      const distance = window.HB_TRIP_RECAP.formatDistance(stats.distanceKm);
+      return [
+        ...count(stats.days, "day", "days"),
+        ...count(stats.visited, "stop visited", "stops visited"),
+        ...(distance ? [[distance, "between stops, in straight lines"]] : []),
+        ...count(stats.photos, "photo", "photos"),
+        ...count(stats.notes, "note", "notes")
+      ];
+    }
+
+    function renderRecapEntry(entry) {
+      const photos = entry?.photos || [];
+      return `${entry?.note?.trim() ? `<p class="journal-note">${escapeHtml(entry.note.trim())}</p>` : ""}${photos.length ? `
+        <div class="recap-photos">${photos.map((photo, index) => `<button class="recap-photo" data-action="view-photo" data-photo-id="${escapeHtml(photo.id)}" type="button" aria-label="Open photo ${index + 1} of ${photos.length}"><img class="journal-photo" data-journal-photo="${escapeHtml(photo.id)}" alt="" /></button>`).join("")}</div>` : ""}`;
+    }
+
+    function renderTripRecap() {
+      const panel = document.getElementById("trip-recap");
+      if (!panel) return;
+      const recap = getTripRecap();
+      if (recap.isEmpty) {
+        panel.innerHTML = `
+          <div class="recap-empty">
+            <h4 class="font-display text-xl font-bold">Your story starts with the first check-in</h4>
+            <p>Check in at a stop, or add a note or photo, and it appears here day by day. When you're home, you can turn it into a trip book.</p>
+            <button class="recap-primary" data-action="trip-view" data-view="plan" type="button">Go to the plan</button>
+          </div>`;
+        return;
+      }
+      const editButton = (attributes, label) => `<button class="recap-edit" data-action="journal-open" ${attributes} type="button">${label}</button>`;
+      panel.innerHTML = `
+        <header class="recap-cover">
+          ${recap.coverPhoto ? `<img class="recap-cover-photo" data-journal-photo="${escapeHtml(recap.coverPhoto.id)}" alt="" />` : ""}
+          <div class="recap-cover-copy">
+            <p>${escapeHtml([hbState.appState.destination, getRecapDates()].filter(Boolean).join(" · "))}</p>
+            <h4 class="font-display">${escapeHtml(hbState.currentTrip.title)}</h4>
+          </div>
+        </header>
+        <dl class="recap-stats">${getRecapStats(recap.stats).map(([value, label]) => `<div><dt>${escapeHtml(label)}</dt><dd>${escapeHtml(value)}</dd></div>`).join("")}</dl>
+        ${renderRecapEntry(recap.tripEntry)}
+        <div class="recap-actions">
+          <button class="recap-primary" data-action="print-trip-book" type="button">Make a trip book (PDF)</button>
+          ${editButton('data-journal-key="trip"', recap.tripEntry ? "Edit the trip note" : "Write about the whole trip")}
+          <p class="recap-status" role="status" aria-live="polite"></p>
+        </div>
+        ${recap.days.map((day) => `
+          <section class="recap-day">
+            <h5>${escapeHtml(day.dayLabel)}${day.date ? ` · ${escapeHtml(longDate(day.date))}` : ""}</h5>
+            <p class="recap-day-title">${escapeHtml(day.title)}</p>
+            ${renderRecapEntry(day.entry)}
+            <ol class="recap-stops">${day.stops.map((stop) => `
+              <li class="recap-stop" data-day-id="${escapeHtml(stop.dayId)}" data-step-index="${stop.stepIndex}">
+                <p class="recap-stop-title">${stop.number ? `<span class="route-pin-number" style="--pin-color: ${stop.color}">${stop.number}</span>` : ""}${escapeHtml(stop.title)}</p>
+                ${renderRecapEntry(stop.entry)}
+                <div class="recap-stop-actions">
+                  ${stop.number ? `<button class="recap-edit" data-action="focus-trip-step" data-day-id="${escapeHtml(stop.dayId)}" data-step-index="${stop.stepIndex}" type="button">Show on map</button>` : ""}
+                  ${editButton(`data-day-id="${escapeHtml(stop.dayId)}" data-step-index="${stop.stepIndex}"`, "Edit")}
+                </div>
+              </li>`).join("")}</ol>
+            ${editButton(`data-day-id="${escapeHtml(day.dayId)}"`, day.entry ? "Edit this day's journal" : "Write about this day")}
+          </section>`).join("")}
+        ${recap.leftover.length ? `
+          <section class="recap-day">
+            <h5>Also from this trip</h5>
+            <ol class="recap-stops">${recap.leftover.map((item) => `
+              <li class="recap-stop"><p class="recap-stop-title">${escapeHtml(item.title)}</p>${renderRecapEntry(item.entry)}${editButton(`data-journal-key="${escapeHtml(item.key)}"`, "Edit")}</li>`).join("")}</ol>
+          </section>` : ""}
+      `;
+    }
+
+    function applyTripView() {
+      const isRecap = hbState.tripView === "recap";
+      document.getElementById("trip-card")?.classList.toggle("is-recap", isRecap);
+      document.querySelectorAll("[data-action='trip-view'][aria-pressed]").forEach((button) => {
+        button.setAttribute("aria-pressed", String((button.dataset.view === "recap") === isRecap));
+      });
+      const panel = document.getElementById("trip-recap");
+      if (!panel) return;
+      panel.hidden = !isRecap;
+      if (isRecap) renderTripRecap();
+      else panel.innerHTML = "";
+    }
+
+    function setTripView(view) {
+      hbState.tripView = view === "recap" ? "recap" : "plan";
+      hbState.currentTripMapQuery = "";
+      hbState.currentTripMapStepIndex = null;
+      renderTrip();
+      document.querySelector(`[data-action="trip-view"][data-view="${hbState.tripView}"][aria-pressed]`)?.focus({ preventScroll: true });
+    }
+
+    async function viewPhoto(photoId) {
+      const url = await window.HB_TRIP_JOURNAL.photoUrl(photoId);
+      if (!url) return;
+      const overlay = openDialog("photo-dialog", "photo-dialog-title", `
+        <h2 id="photo-dialog-title" class="sr-only">Photo</h2>
+        <img class="recap-photo-full" src="${escapeHtml(url)}" alt="Your photo" />
+        <div class="hb-dialog-actions"><button type="button" class="hb-dialog-primary" data-dialog-close>Close</button></div>
+      `);
+      overlay.dataset.returnFocus = ""; // Focus goes back to this exact photo.
+      overlay.classList.add("hb-dialog--wide");
+      overlay.querySelector("[data-dialog-close]").onclick = () => closeDialog("photo-dialog");
+      overlay.addEventListener("hb:close", () => document.querySelector(`#trip-recap [data-photo-id="${CSS.escape(photoId)}"]`)?.focus({ preventScroll: true }));
+    }
+
+    // The trip book: a cover, the map, then each day's notes and photos. Printed by the browser, which
+    // also offers "Save as PDF", so nothing is uploaded.
+    function renderTripBook(mapImage = "") {
+      const recap = getTripRecap();
+      const view = getPrintContainer();
+      const photoUrl = window.HB_TRIP_JOURNAL.loadedPhotoUrl;
+      const renderEntry = (entry) => {
+        const photos = (entry?.photos || []).map((photo) => photoUrl(photo.id)).filter(Boolean);
+        return `${entry?.note?.trim() ? `<p class="book-note">${escapeHtml(entry.note.trim())}</p>` : ""}${photos.length ? `<div class="book-photos${photos.length === 1 ? " is-single" : ""}">${photos.map((url) => `<img src="${escapeHtml(url)}" alt="" />`).join("")}</div>` : ""}`;
+      };
+      const cover = recap.coverPhoto ? photoUrl(recap.coverPhoto.id) : "";
+      view.className = "is-book";
+      view.innerHTML = `
+        <header class="book-cover">
+          <p class="print-brand">The Fullest Life Travel</p>
+          ${cover ? `<img class="book-cover-photo" src="${escapeHtml(cover)}" alt="" />` : ""}
+          <h1>${escapeHtml(hbState.currentTrip.title)}</h1>
+          <p class="book-dates">${escapeHtml([hbState.appState.destination, getRecapDates()].filter(Boolean).join(" · "))}</p>
+          <p class="book-stats">${getRecapStats(recap.stats).map(([value, label]) => `<span><strong>${escapeHtml(value)}</strong> ${escapeHtml(label)}</span>`).join("")}</p>
+        </header>
+        ${mapImage || recap.tripEntry ? `
+          <section class="book-overview">
+            ${recap.tripEntry ? renderEntry(recap.tripEntry) : ""}
+            ${mapImage ? `<figure class="book-map"><img src="${escapeHtml(mapImage)}" alt="" /><figcaption>Stops in order; lines aren't exact routes. OpenFreeMap © OpenMapTiles. Data from OpenStreetMap.</figcaption></figure>` : ""}
+          </section>` : ""}
+        ${recap.days.map((day) => `
+          <section class="book-day">
+            <h2>${escapeHtml(day.dayLabel)}${day.date ? ` · ${escapeHtml(longDate(day.date))}` : ""}</h2>
+            <p class="book-day-title">${escapeHtml(day.title)}</p>
+            ${renderEntry(day.entry)}
+            ${day.stops.map((stop) => `<article class="book-stop"><h3>${escapeHtml(stop.title)}</h3>${renderEntry(stop.entry)}</article>`).join("")}
+          </section>`).join("")}
+        ${recap.leftover.length ? `<section class="book-day"><h2>Also from this trip</h2>${recap.leftover.map((item) => `<article class="book-stop"><h3>${escapeHtml(item.title)}</h3>${renderEntry(item.entry)}</article>`).join("")}</section>` : ""}
+      `;
+      return view;
+    }
+
+    async function printTripBook() {
+      const status = document.querySelector("#trip-recap .recap-status");
+      if (hbState.isPrintingBook) return;
+      hbState.isPrintingBook = true;
+      if (status) status.textContent = "Preparing your trip book…";
+      try {
+        renderTripMap("all");
+        const ids = window.HB_TRIP_JOURNAL.photoIds(hbState.appState.journal);
+        const found = await Promise.all(ids.map((id) => window.HB_TRIP_JOURNAL.photoUrl(id)));
+        const missing = found.filter((url) => !url).length;
+        const mapImage = document.getElementById("trip-map-canvas")?.hidden ? "" : await window.HB_TRIP_MAP.snapshot();
+        const view = renderTripBook(mapImage);
+        // Printing doesn't wait for pictures, so load every one first.
+        await Promise.all([...view.querySelectorAll("img")].map((image) => image.decode().catch(() => {})));
+        if (status) status.textContent = `Choose "Save as PDF" in the print window to keep a copy.${missing ? ` ${missing} photo${missing === 1 ? " isn't" : "s aren't"} on this device and ${missing === 1 ? "was" : "were"} left out.` : ""}`;
+        window.print();
+      } catch {
+        if (status) status.textContent = "The trip book couldn't be prepared in this browser.";
+      } finally {
+        hbState.isPrintingBook = false;
+      }
     }
 
     // ---- Trip collection (several trips per browser) ----
@@ -2996,24 +3193,29 @@ function getBlueprintTopPlaces() {
       renderTripDraftStatus();
     }
 
-    // A print-only page for the open trip (browser print or "Save as PDF"), using the same place,
-    // hours and travel renderers as the planner so the printed plan matches the screen.
-    function renderTripPrintView() {
-      const trip = hbState.currentTrip;
+    function getPrintContainer() {
       let view = document.getElementById("trip-print-view");
-      if (!trip) {
-        view?.remove();
-        return;
-      }
       if (!view) {
         view = document.createElement("section");
         view.id = "trip-print-view";
         view.setAttribute("aria-hidden", "true");
         document.body.appendChild(view);
       }
+      return view;
+    }
+
+    // A print-only page for the open trip (browser print or "Save as PDF"), using the same place,
+    // hours and travel renderers as the planner so the printed plan matches the screen.
+    function renderTripPrintView() {
+      const trip = hbState.currentTrip;
+      if (!trip) {
+        document.getElementById("trip-print-view")?.remove();
+        return;
+      }
+      const view = getPrintContainer();
+      view.className = "";
       const startIso = getTripDayIsoDate(0);
       const endIso = getTripDayIsoDate(trip.days.length - 1);
-      const longDate = (iso) => (iso ? new Date(`${iso}T12:00:00Z`).toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" }) : "");
       const timeZone = window.HB_TRIP_FORMAT?.tripFromApp({ appState: hbState.appState, currentTrip: { days: [] } })?.timeZone;
       const scheduled = getTripHandoffAnchors().map((anchor) => formatAnchorLabel(anchor.label));
       const unscheduled = (trip.unscheduledMustHaves || []).map((anchor) => formatAnchorLabel(anchor.label));
@@ -3055,8 +3257,13 @@ function getBlueprintTopPlaces() {
       window.print();
     }
 
-    // Ctrl+P or the browser's own Print menu prints the same clean view.
-    window.addEventListener("beforeprint", renderTripPrintView);
+    // Ctrl+P or the browser's own Print menu prints the same clean view: the book while looking back
+    // (with the photos already on screen), otherwise the plan.
+    window.addEventListener("beforeprint", () => {
+      if (hbState.isPrintingBook) return;
+      if (hbState.currentTrip && hbState.tripView === "recap" && !getTripRecap().isEmpty) renderTripBook();
+      else renderTripPrintView();
+    });
 
     // ---- Share links (scripts/trip-share.js): a frozen, allow-listed copy carried in the link ----
     const SHARED_VIEW_KEY = "hb-shared-link";
@@ -3081,7 +3288,7 @@ function getBlueprintTopPlaces() {
       const returnTo = overlay.dataset.returnFocus;
       overlay.remove();
       overlay.dispatchEvent(new CustomEvent("hb:close"));
-      if (returnTo && !returnTo.startsWith("journal-")) document.querySelector(`[data-action="${returnTo}"]`)?.focus();
+      if (returnTo) document.querySelector(`[data-action="${returnTo}"]`)?.focus();
     }
 
     function openShareDialog() {
@@ -3173,7 +3380,6 @@ function getBlueprintTopPlaces() {
 
     function renderSharedTripView(shared, encoded) {
       const { trip, exportedAt } = shared;
-      const longDate = (iso) => (iso ? new Date(`${iso}T12:00:00Z`).toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" }) : "");
       const unscheduled = trip.mustHaves.filter((item) => !item.scheduled).map((item) => item.label);
       const days = trip.days.map((day, index) => `
         <section class="shared-day">
@@ -4948,9 +5154,12 @@ function getBlueprintTopPlaces() {
       const stepIndex = hbState.currentTripMapStepIndex;
       const activeStep = stepIndex === null ? null : activeDay.item.timeline[stepIndex];
 
+      const isRecap = hbState.tripView === "recap";
+      const include = isRecap && window.HB_TRIP_MAP?.collectStops(trip, isRecorded).length ? isRecorded : null;
+      const tabDays = days.map((day, index) => ({ day, index })).filter(({ day }) => !include || window.HB_TRIP_MAP.collectStops({ days: [day] }, include).length);
       dayTabs.innerHTML = !days.length ? "" : [
         `<button class="route-map-day" data-action="focus-trip-map" data-day-id="all" aria-pressed="${!activeDay}" type="button">Whole trip</button>`,
-        ...days.map((day, index) => `<button class="route-map-day" style="--pin-color: ${window.HB_TRIP_MAP?.dayColor(index) || "currentColor"}" data-action="focus-trip-map" data-day-id="${escapeHtml(day.id)}" aria-pressed="${day === activeDay}" type="button"><span class="route-map-dot" aria-hidden="true"></span>${escapeHtml(day.dayLabel)}</button>`)
+        ...tabDays.map(({ day, index }) => `<button class="route-map-day" style="--pin-color: ${window.HB_TRIP_MAP?.dayColor(index) || "currentColor"}" data-action="focus-trip-map" data-day-id="${escapeHtml(day.id)}" aria-pressed="${day === activeDay}" type="button"><span class="route-map-dot" aria-hidden="true"></span>${escapeHtml(day.dayLabel)}</button>`)
       ].join("");
       syncTripMapFocus(activeDay?.id || "", stepIndex);
 
@@ -4969,6 +5178,8 @@ function getBlueprintTopPlaces() {
       const isInteractive = window.HB_TRIP_MAP?.show({
         container: canvas,
         trip,
+        include,
+        openLabel: isRecap ? "See in your story" : "See in day plan",
         dayId: activeDay?.id || "",
         stepIndex,
         onSelectStop: (dayId, index) => focusTripStop(dayId, index, window.matchMedia("(min-width: 1100px)").matches),
@@ -4984,7 +5195,7 @@ function getBlueprintTopPlaces() {
 
       frame.hidden = true;
       if (note) {
-        const unmapped = window.HB_TRIP_MAP.countUnmappedStops(trip, activeDay?.id || "");
+        const unmapped = include ? 0 : window.HB_TRIP_MAP.countUnmappedStops(trip, activeDay?.id || "");
         note.textContent = "Lines join your stops in order; they aren't exact walking or transit routes."
           + (unmapped ? ` ${unmapped} stop${unmapped === 1 ? "" : "s"} without a confirmed location ${unmapped === 1 ? "isn't" : "aren't"} shown.` : "");
       }
@@ -4994,7 +5205,8 @@ function getBlueprintTopPlaces() {
     function focusTripStop(dayId, stepIndex, scrollToStop) {
       const day = findDay(dayId);
       if (!day) return;
-      if (scrollToStop && !day.expanded) {
+      const isRecap = hbState.tripView === "recap";
+      if (scrollToStop && !day.expanded && !isRecap) {
         day.expanded = true;
         hbState.currentTripMapQuery = dayId;
         hbState.currentTripMapStepIndex = Number(stepIndex);
@@ -5003,7 +5215,7 @@ function getBlueprintTopPlaces() {
         renderTripMap(dayId, stepIndex);
       }
       if (!scrollToStop) return;
-      const stop = document.querySelector(`.timeline-step[data-day-id="${CSS.escape(dayId)}"][data-step-index="${Number(stepIndex)}"]`);
+      const stop = document.querySelector(`${isRecap ? ".recap-stop" : ".timeline-step"}[data-day-id="${CSS.escape(dayId)}"][data-step-index="${Number(stepIndex)}"]`);
       stop?.scrollIntoView({ block: "center", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     }
 
@@ -5015,6 +5227,9 @@ function getBlueprintTopPlaces() {
         card.setAttribute("aria-current", String(isActive));
         const button = card.querySelector(".trip-day-map-button");
         if (button) button.textContent = isActive && stepIndex === null ? "Showing on map" : "Show day on map";
+      });
+      document.querySelectorAll("#trip-recap .recap-stop").forEach((stop) => {
+        stop.classList.toggle("is-map-focused", stop.dataset.dayId === dayId && Number(stop.dataset.stepIndex) === stepIndex);
       });
       document.querySelectorAll("#trip-days .timeline-step").forEach((step) => {
         const isActive = step.dataset.dayId === dayId && Number(step.dataset.stepIndex) === stepIndex;
@@ -6425,6 +6640,14 @@ function getBlueprintTopPlaces() {
       const tripCollection = readTripCollection();
       const activeListId = hbState.tripAutosaveEnabled ? hbState.currentTrip?.tripId : tripCollection.activeTripId;
       const listedTrips = [...tripCollection.trips].sort((a, b) => (b.updatedAtMs || 0) - (a.updatedAtMs || 0));
+      const travels = window.HB_TRIP_RECAP.lifetimeStats(tripCollection.trips.map((entry) => ({ destination: entry.destination, journal: entry.draft?.appState?.journal })));
+      const travelsBlock = travels.visited ? `
+        <section class="journal-panel mt-5" aria-label="Your travels so far">
+          <p class="text-xs font-semibold uppercase tracking-[0.14em] text-primary">Your travels so far</p>
+          <ul class="journal-totals">${[[travels.countries, "country", "countries"], [travels.places, "destination", "destinations"], [travels.visited, "stop visited", "stops visited"]].map(([value, one, many]) => `<li><strong>${value}</strong> ${value === 1 ? one : many}</li>`).join("")}</ul>
+          <p class="text-sm text-muted">Counted from check-ins on the trips saved in this browser.</p>
+        </section>
+      ` : "";
       const tripListBlock = `
         <section class="saved-trip-list mt-5" aria-labelledby="saved-trip-list-title">
           <div class="saved-trip-list-head">
@@ -6473,6 +6696,7 @@ function getBlueprintTopPlaces() {
             <span class="rounded-full bg-teal-soft px-3 py-1 text-xs font-semibold text-tertiary">For later</span>
           </div>
 
+          ${travelsBlock}
           ${tripListBlock}
 
           ${renderAccountSyncBlock()}
@@ -7622,6 +7846,7 @@ function getBlueprintTopPlaces() {
         });
       });
 
+      applyTripView();
       hydrateJournalPhotos();
       renderTripMap();
       renderSavedPanel();
@@ -8125,6 +8350,9 @@ Object.assign(hbUtils, {
   updateStateFromTripLogistics,
   openJournal,
   toggleCheckIn,
+  setTripView,
+  viewPhoto,
+  printTripBook,
   cloneData,
   hydrateTripProfile,
   persistTripProfile,

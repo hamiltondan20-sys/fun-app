@@ -6831,6 +6831,7 @@
         margin-top: 0 !important;
       }
 
+      #trip-panel #trip-card > .trip-view-tabs,
       #trip-panel #trip-card > #trip-workspace,
       #trip-panel #trip-card > #trip-change-summary,
       #trip-panel #trip-card > .trip-guide-panel {
@@ -9316,6 +9317,7 @@
         line-height: 1.2;
       }
 
+      .trip-workspace > .trip-recap,
       .trip-workspace > .trip-workspace-plan {
         grid-column: 1;
         grid-row: 1;
@@ -9531,4 +9533,355 @@
       color: #1d2930;
       font-size: 0.7rem;
       font-weight: 800;
+    }
+
+    /* Look back (scripts/trip-recap.js): same layout as the plan, with the story in the plan's place. */
+    .trip-view-tabs {
+      display: inline-flex;
+      justify-self: start;
+      gap: 0.25rem;
+      padding: 0.25rem;
+      border-radius: 999px;
+      background: #e8f2ef;
+    }
+
+    #trip-panel .trip-view-tabs button {
+      min-height: 2.75rem;
+      padding: 0 1.4rem;
+      border-radius: 999px;
+      font-weight: 700;
+      color: #176765;
+    }
+
+    #trip-panel .trip-view-tabs button[aria-pressed="true"] {
+      background: #193f43;
+      color: #ffffff;
+    }
+
+    /* The cover carries the title here; the planning header would only repeat it. */
+    #trip-card.is-recap > :not(.trip-view-tabs, .trip-workspace),
+    #trip-card.is-recap .trip-workspace-plan {
+      display: none !important;
+    }
+
+    .trip-recap:not([hidden]) {
+      display: grid;
+      align-content: start;
+      gap: 1.25rem;
+    }
+
+    .recap-cover {
+      position: relative;
+      display: grid;
+      align-items: end;
+      min-height: 11rem;
+      overflow: hidden;
+      border-radius: 24px;
+      background: #193f43;
+    }
+
+    .recap-cover:has(.recap-cover-photo[src]) {
+      min-height: 20rem;
+    }
+
+    .recap-cover-photo {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 0;
+      object-fit: cover;
+    }
+
+    .recap-cover > .is-missing,
+    .recap-cover-photo:not([src]) {
+      display: none;
+    }
+
+    .recap-cover-copy {
+      position: relative;
+      padding: 3.5rem 1.4rem 1.3rem;
+      background: linear-gradient(transparent, rgba(10, 28, 30, 0.86) 55%);
+      color: #ffffff;
+    }
+
+    .recap-cover-copy p {
+      margin: 0;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .recap-cover-copy h4 {
+      margin: 0.2rem 0 0;
+      font-size: clamp(1.6rem, 4vw, 2.3rem);
+      font-weight: 700;
+      line-height: 1.12;
+    }
+
+    .recap-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem 2rem;
+      margin: 0;
+    }
+
+    .recap-stats div {
+      display: flex;
+      flex-direction: column-reverse;
+    }
+
+    .recap-stats dt {
+      font-size: 0.82rem;
+      color: #5c686d;
+    }
+
+    .recap-stats dd {
+      margin: 0;
+      font-size: 1.5rem;
+      font-weight: 700;
+      line-height: 1.2;
+      color: #1d2930;
+    }
+
+    .trip-recap .journal-note {
+      margin: 0;
+      font-size: 1.02rem;
+    }
+
+    .recap-actions,
+    .recap-stop-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem 1.1rem;
+    }
+
+    .recap-status {
+      flex-basis: 100%;
+      margin: 0;
+      font-size: 0.88rem;
+      color: #5c686d;
+    }
+
+    #trip-panel .recap-primary {
+      min-height: 2.75rem;
+      padding: 0.6rem 1.3rem;
+      border-radius: 999px;
+      background: #b04a32;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    #trip-panel .recap-edit {
+      justify-self: start;
+      min-height: 2.75rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #176765;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .recap-day {
+      display: grid;
+      gap: 0.8rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid #dce3e1;
+    }
+
+    .recap-day h5 {
+      margin: 0;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #a23f28;
+    }
+
+    .recap-day-title {
+      margin: -0.5rem 0 0;
+      font-size: 1.35rem;
+      font-weight: 700;
+      line-height: 1.25;
+      color: #1d2930;
+    }
+
+    .recap-stops {
+      display: grid;
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .recap-stop {
+      display: grid;
+      gap: 0.6rem;
+      padding: 1rem;
+      border: 1px solid #dce3e1;
+      border-radius: 18px;
+      scroll-margin: 1rem;
+    }
+
+    .recap-stop.is-map-focused {
+      border-color: #176765;
+      box-shadow: 0 0 0 2px rgba(23, 103, 101, 0.45);
+    }
+
+    .recap-stop-title {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 700;
+    }
+
+    .recap-photos {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr));
+      gap: 0.5rem;
+    }
+
+    .recap-photo {
+      overflow: hidden;
+      border-radius: 14px;
+    }
+
+    .recap-photo .journal-photo {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      border-radius: 14px;
+    }
+
+    .recap-photo:focus-visible {
+      outline: 3px solid #176765;
+      outline-offset: 2px;
+    }
+
+    .recap-photo-full {
+      display: block;
+      max-width: 100%;
+      max-height: 72vh;
+      margin: 0 auto 0.75rem;
+      border-radius: 12px;
+    }
+
+    .recap-empty {
+      display: grid;
+      justify-items: start;
+      gap: 0.8rem;
+      padding: 1.5rem;
+      border-radius: 24px;
+      background: #fff4e7;
+    }
+
+    .recap-empty h4,
+    .recap-empty p {
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    @media print {
+      #trip-print-view.is-book .book-cover {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        min-height: 245mm;
+        break-after: page;
+      }
+
+      #trip-print-view .book-cover-photo {
+        width: 100%;
+        max-height: 150mm;
+        margin: 6mm 0;
+        object-fit: cover;
+      }
+
+      #trip-print-view.is-book h1 {
+        font-size: 30pt;
+      }
+
+      #trip-print-view .book-dates {
+        font-size: 13pt;
+        color: #444;
+      }
+
+      #trip-print-view .book-stats {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 2mm 8mm;
+        margin-top: 6mm;
+        font: 10pt/1.4 Arial, sans-serif;
+        color: #444;
+      }
+
+      #trip-print-view .book-stats strong {
+        color: #111;
+      }
+
+      #trip-print-view .book-overview {
+        break-after: page;
+      }
+
+      #trip-print-view .book-map {
+        margin: 6mm 0 0;
+        break-inside: avoid;
+      }
+
+      #trip-print-view .book-map img {
+        display: block;
+        max-width: 100%;
+        max-height: 185mm;
+        margin: 0 auto;
+      }
+
+      #trip-print-view .book-map figcaption {
+        margin-top: 2mm;
+        font: 8pt/1.3 Arial, sans-serif;
+        color: #555;
+      }
+
+      #trip-print-view .book-day {
+        margin-bottom: 9mm;
+      }
+
+      #trip-print-view.is-book h2 {
+        font-size: 17pt;
+      }
+
+      #trip-print-view.is-book h3 {
+        margin: 5mm 0 1mm;
+        font-size: 13pt;
+        break-after: avoid;
+      }
+
+      #trip-print-view .book-day-title {
+        margin-bottom: 3mm;
+        font-style: italic;
+        color: #444;
+        break-after: avoid;
+      }
+
+      #trip-print-view .book-note {
+        font-size: 11.5pt;
+        line-height: 1.55;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+      }
+
+      #trip-print-view .book-photos {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4mm;
+        align-items: start;
+        margin: 3mm 0;
+      }
+
+      #trip-print-view .book-photos.is-single {
+        grid-template-columns: 1fr;
+      }
+
+      #trip-print-view .book-photos img {
+        max-width: 100%;
+        max-height: 110mm;
+        margin: 0 auto;
+        break-inside: avoid;
+      }
     }
