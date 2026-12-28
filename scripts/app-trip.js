@@ -2123,8 +2123,6 @@ function getBlueprintTopPlaces() {
       if (hbRefs.formBindings.tripHotelCheckOut) hbRefs.formBindings.tripHotelCheckOut.value = hbState.appState.hotelCheckOut;
       if (hbRefs.formBindings.tripArrivalFlight) hbRefs.formBindings.tripArrivalFlight.value = hbState.appState.arrivalFlight;
       if (hbRefs.formBindings.tripDepartureFlight) hbRefs.formBindings.tripDepartureFlight.value = hbState.appState.departureFlight;
-      if (hbRefs.formBindings.journalMood) hbRefs.formBindings.journalMood.value = hbState.appState.journalMood;
-      if (hbRefs.formBindings.journalEntry) hbRefs.formBindings.journalEntry.value = hbState.appState.journalEntry;
 
       const tripFlightLogistics = document.getElementById("trip-flight-logistics");
       if (tripFlightLogistics) {
@@ -2170,9 +2168,6 @@ function getBlueprintTopPlaces() {
         hbRefs.formBindings.arrivalFlight.value = hbState.appState.arrivalFlight;
         hbRefs.formBindings.departureFlight.value = hbState.appState.departureFlight;
       }
-
-      hbState.appState.journalMood = hbRefs.formBindings.journalMood?.value || "Memorable";
-      hbState.appState.journalEntry = hbRefs.formBindings.journalEntry?.value.trim() || "";
     }
 
     // slot is the template's position in the day pool, so overrides follow the template, not the calendar day.
@@ -2212,16 +2207,242 @@ function getBlueprintTopPlaces() {
       return next;
     }
 
-    function updateJournalPreview() {
-      const preview = document.getElementById("journal-preview");
-      if (!preview) return;
+    // ---- Journal (scripts/trip-journal.js): notes, check-ins and photos beside the itinerary ----
+    let journalView = null;
 
-      if (!hbState.appState.journalEntry) {
-        preview.textContent = "Nothing saved yet. Add a quick note whenever you want to remember part of the trip.";
-        return;
+    function loadJournalFrom(appState) {
+      hbState.appState.journal = window.HB_TRIP_JOURNAL.normalize(appState?.journal, { note: appState?.journalEntry, mood: appState?.journalMood });
+      delete hbState.appState.journalEntry;
+      delete hbState.appState.journalMood;
+    }
+
+    function getJournalEntry(key) {
+      return hbState.appState.journal?.entries?.[key] || null;
+    }
+
+    // Match entries to the stops about to be drawn. Stops need their stable ids first.
+    function refreshJournalView() {
+      window.HB_TRIP_FORMAT.ensureIds(hbState.currentTrip);
+      journalView = window.HB_TRIP_JOURNAL.resolve(hbState.currentTrip, hbState.appState.journal);
+    }
+
+    // Writing in the journal makes this a trip worth keeping, so it starts saving if it wasn't already.
+    function saveJournalEntry(key, patch) {
+      hbState.appState.journal = window.HB_TRIP_JOURNAL.updateEntry(hbState.appState.journal, key, patch);
+      hbState.tripAutosaveEnabled = true;
+      return persistTripDraft({ silent: true });
+    }
+
+    function getJournalTarget({ dayId = "", stepIndex = null, key = "" } = {}) {
+      if (key) {
+        return { key, kicker: key === "trip" ? "Whole trip" : "No longer in your plan", title: key === "trip" ? hbState.currentTrip.title : getJournalEntry(key)?.title || "Earlier stop", canCheckIn: key.startsWith("stop:") };
       }
+      const day = findDay(dayId);
+      if (!day) return null;
+      if (stepIndex === null || stepIndex === undefined || stepIndex === "") {
+        return { key: window.HB_TRIP_JOURNAL.dayKey(dayId), kicker: `${day.dayLabel} · ${day.date}`, title: day.title, canCheckIn: false };
+      }
+      const step = day.item?.timeline?.[Number(stepIndex)];
+      if (!step) return null;
+      return { key: journalView.keyFor(dayId, Number(stepIndex)), kicker: [day.dayLabel, step.time].filter(Boolean).join(" · "), title: step.title, placeId: step.place?.id || "", canCheckIn: true };
+    }
 
-      preview.textContent = `${hbState.appState.journalMood}: ${hbState.appState.journalEntry}`;
+    const journalMeta = (target) => ({ title: target.title, ...(target.placeId ? { placeId: target.placeId } : {}) });
+
+    function toggleCheckIn(dayId, stepIndex) {
+      const target = getJournalTarget({ dayId, stepIndex });
+      if (!target) return;
+      const visitedAt = getJournalEntry(target.key)?.visitedAt ? "" : new Date().toISOString();
+      saveJournalEntry(target.key, { ...journalMeta(target), visitedAt });
+      renderTrip();
+      document.querySelector(`[data-action="journal-check-in"][data-day-id="${CSS.escape(dayId)}"][data-step-index="${Number(stepIndex)}"]`)?.focus({ preventScroll: true });
+    }
+
+    function renderJournalPhotos(photos, limit = Infinity) {
+      if (!photos?.length) return "";
+      const shown = photos.slice(0, limit);
+      return `<div class="journal-photos">${shown.map((photo, index) => `<img class="journal-photo" data-journal-photo="${escapeHtml(photo.id)}" alt="Your photo ${index + 1} of ${photos.length}" />`).join("")}${photos.length > shown.length ? `<span class="journal-photo-more">+${photos.length - shown.length}</span>` : ""}</div>`;
+    }
+
+    // Photos live on this device only; say so where one is missing instead of showing a broken image.
+    function hydrateJournalPhotos(container = document) {
+      container.querySelectorAll("img[data-journal-photo]:not([src])").forEach(async (image) => {
+        const url = await window.HB_TRIP_JOURNAL.photoUrl(image.dataset.journalPhoto);
+        if (url) {
+          image.src = url;
+          return;
+        }
+        const missing = document.createElement("span");
+        missing.className = "journal-photo is-missing";
+        missing.textContent = "Photo not on this device";
+        image.replaceWith(missing);
+      });
+    }
+
+    function renderJournalContent(entry) {
+      return `${entry?.note?.trim() ? `<p class="journal-note">${escapeHtml(entry.note.trim())}</p>` : ""}${renderJournalPhotos(entry?.photos, 4)}`;
+    }
+
+    function renderStopJournal(day, stepIndex) {
+      const entry = getJournalEntry(journalView.keyFor(day.id, stepIndex));
+      const at = `data-day-id="${escapeHtml(day.id)}" data-step-index="${stepIndex}"`;
+      const hasContent = Boolean(entry?.note?.trim() || entry?.photos?.length);
+      return `
+        <div class="journal-strip">
+          ${renderJournalContent(entry)}
+          <div class="journal-actions">
+            <button class="journal-check-in" data-action="journal-check-in" ${at} aria-pressed="${Boolean(entry?.visitedAt)}" type="button">
+              <span class="material-symbols-outlined" aria-hidden="true">${entry?.visitedAt ? "check_circle" : "location_on"}</span>${entry?.visitedAt ? "Visited" : "Check in"}
+            </button>
+            <button class="journal-open" data-action="journal-open" ${at} type="button">
+              <span class="material-symbols-outlined" aria-hidden="true">edit_note</span>${hasContent ? "Edit journal" : "Add note or photos"}
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderDayJournal(day) {
+      const entry = getJournalEntry(window.HB_TRIP_JOURNAL.dayKey(day.id));
+      return `
+        <div class="journal-day">
+          ${entry ? `<p class="trip-day-section-label">Your day</p>${renderJournalContent(entry)}` : ""}
+          <button class="journal-open" data-action="journal-open" data-day-id="${escapeHtml(day.id)}" type="button">
+            <span class="material-symbols-outlined" aria-hidden="true">edit_note</span>${entry ? "Edit this day's journal" : "Write about this day"}
+          </button>
+        </div>
+      `;
+    }
+
+    function renderTripJournalPanel() {
+      const panel = document.getElementById("trip-journal-panel");
+      if (!panel) return;
+      const totals = window.HB_TRIP_JOURNAL.summarize(hbState.appState.journal);
+      const tripEntry = getJournalEntry("trip");
+      const count = (value, one, many) => `<li><strong>${value}</strong> ${value === 1 ? one : many}</li>`;
+      panel.innerHTML = `
+        <p class="text-xs font-semibold uppercase tracking-[0.14em] text-primary">Travel journal</p>
+        <h4 class="mt-1 font-display text-xl font-bold">Remember how it felt</h4>
+        <p class="mt-2 text-sm leading-6 text-muted">Check in at stops, and add notes and photos as you go. Notes are saved with this trip in this browser. Photos stay on this device: they aren't in backups or shared links.</p>
+        <ul class="journal-totals" aria-label="Journal so far">
+          ${count(totals.visited, "stop visited", "stops visited")}
+          ${count(totals.notes, "note", "notes")}
+          ${count(totals.photos, "photo", "photos")}
+        </ul>
+        ${tripEntry ? renderJournalContent(tripEntry) : ""}
+        <button class="journal-open" data-action="journal-open" data-journal-key="trip" type="button">
+          <span class="material-symbols-outlined" aria-hidden="true">edit_note</span>${tripEntry ? "Edit the trip note" : "Write about the whole trip"}
+        </button>
+        ${journalView.leftover.length ? `
+          <div class="journal-leftover">
+            <p class="trip-day-section-label">From stops no longer in your plan</p>
+            ${journalView.leftover.map((key) => `
+              <div class="journal-leftover-item">
+                <p class="journal-leftover-title">${escapeHtml(getJournalEntry(key).title || "Earlier day")}${getJournalEntry(key).visitedAt ? " · visited" : ""}</p>
+                ${renderJournalContent(getJournalEntry(key))}
+                <button class="journal-open" data-action="journal-open" data-journal-key="${escapeHtml(key)}" type="button">Edit</button>
+              </div>
+            `).join("")}
+          </div>
+        ` : ""}
+      `;
+    }
+
+    // One editor for a stop, a day or the whole trip. Everything saves as it changes, so closing the
+    // dialog any way at all keeps the work.
+    function openJournal(options) {
+      const target = getJournalTarget(options);
+      if (!target) return;
+      const journals = window.HB_TRIP_JOURNAL;
+      const entry = () => getJournalEntry(target.key) || { note: "", visitedAt: "", photos: [] };
+      const overlay = openDialog("journal-dialog", "journal-dialog-title", `
+        <p class="hb-dialog-label">${escapeHtml(target.kicker)}</p>
+        <h2 id="journal-dialog-title" class="hb-dialog-title">${escapeHtml(target.title)}</h2>
+        ${target.canCheckIn ? `<label class="journal-visited"><input type="checkbox" data-journal-visited ${entry().visitedAt ? "checked" : ""}> I've been here</label>` : ""}
+        <label class="hb-dialog-label" for="journal-note-field">Your note</label>
+        <textarea id="journal-note-field" class="hb-dialog-field journal-note-field" maxlength="${journals.LIMITS.note}" placeholder="What do you want to remember?">${escapeHtml(entry().note)}</textarea>
+        <p class="hb-dialog-label">Photos</p>
+        <div class="journal-dialog-photos" data-journal-photos></div>
+        <label class="hb-dialog-secondary journal-add-photo">Add photos<input class="sr-only" type="file" accept="image/*" multiple data-journal-files></label>
+        <p class="hb-dialog-copy">Photos are resized copies stored on this device only. They aren't in backups or shared links, so keep your originals.</p>
+        <p class="hb-dialog-status" role="status" aria-live="polite" data-journal-status></p>
+        <div class="hb-dialog-actions"><button type="button" class="hb-dialog-primary" data-dialog-close>Done</button></div>
+      `);
+      const status = overlay.querySelector("[data-journal-status]");
+      const note = overlay.querySelector("#journal-note-field");
+      const files = overlay.querySelector("[data-journal-files]");
+      let timer = 0;
+      const save = (patch) => {
+        const saved = saveJournalEntry(target.key, { ...journalMeta(target), ...patch });
+        status.textContent = saved ? "Saved" : "Couldn't save: this browser's storage is full or blocked. Copy your note before you close this.";
+        return saved;
+      };
+      const saveNote = () => {
+        window.clearTimeout(timer);
+        timer = 0;
+        if (note.value !== entry().note) save({ note: note.value });
+      };
+      const drawPhotos = () => {
+        const wrap = overlay.querySelector("[data-journal-photos]");
+        const photos = entry().photos || [];
+        wrap.innerHTML = photos.map((photo, index) => `
+          <figure class="journal-dialog-photo">
+            <img class="journal-photo" data-journal-photo="${escapeHtml(photo.id)}" alt="Your photo ${index + 1} of ${photos.length}" />
+            <button type="button" data-remove-photo="${escapeHtml(photo.id)}" aria-label="Remove photo ${index + 1}">Remove</button>
+          </figure>`).join("");
+        hydrateJournalPhotos(wrap);
+        wrap.querySelectorAll("[data-remove-photo]").forEach((button) => {
+          button.onclick = async () => {
+            if (!window.confirm("Remove this photo from your journal? This deletes the copy stored here.")) return;
+            const id = button.dataset.removePhoto;
+            if (!save({ photos: entry().photos.filter((photo) => photo.id !== id) })) return;
+            const others = readTripCollection().trips.map((item) => item.draft?.appState?.journal);
+            await journals.deletePhotos(journals.unusedPhotoIds([id], others)).catch(() => {});
+            drawPhotos();
+            status.textContent = "Photo removed";
+          };
+        });
+      };
+
+      note.addEventListener("input", () => {
+        status.textContent = "";
+        window.clearTimeout(timer);
+        timer = window.setTimeout(saveNote, 600);
+      });
+      overlay.querySelector("[data-journal-visited]")?.addEventListener("change", (event) => save({ visitedAt: event.target.checked ? new Date().toISOString() : "" }));
+      files.addEventListener("change", async () => {
+        const chosen = [...files.files];
+        files.value = "";
+        const room = journals.LIMITS.photos - (entry().photos || []).length;
+        const problems = chosen.length > room ? [`Each journal entry holds up to ${journals.LIMITS.photos} photos.`] : [];
+        let added = 0;
+        files.disabled = true;
+        for (const file of chosen.slice(0, Math.max(0, room))) {
+          status.textContent = `Adding photo ${added + 1} of ${Math.min(chosen.length, room)}…`;
+          try {
+            const photo = await journals.addPhoto(file);
+            if (!save({ photos: [...(entry().photos || []), photo] })) {
+              await journals.deletePhotos([photo.id]).catch(() => {});
+              problems.push("The photo couldn't be saved.");
+              break;
+            }
+            added += 1;
+          } catch (error) {
+            problems.push(error.message);
+          }
+        }
+        files.disabled = false;
+        drawPhotos();
+        status.textContent = [added ? `${added} photo${added === 1 ? "" : "s"} added.` : "", ...problems].filter(Boolean).join(" ");
+      });
+      overlay.querySelector("[data-dialog-close]").onclick = () => closeDialog("journal-dialog");
+      overlay.addEventListener("hb:close", () => {
+        saveNote();
+        renderTrip();
+        const at = options.key ? `[data-journal-key="${CSS.escape(options.key)}"]` : `[data-day-id="${CSS.escape(options.dayId)}"]${options.stepIndex === null || options.stepIndex === undefined ? ":not([data-step-index])" : `[data-step-index="${Number(options.stepIndex)}"]`}`;
+        document.querySelector(`[data-action="journal-open"]${at}`)?.focus({ preventScroll: true });
+      });
+      drawPhotos();
     }
 
     function cloneData(data) {
@@ -2452,6 +2673,12 @@ function getBlueprintTopPlaces() {
         draft.liveDraftTrip.tripId = newTripId;
         draft.liveDraftTrip.title = draft.currentTrip.title;
       }
+      // A duplicate is a fresh plan; what happened on the original trip stays with the original.
+      if (draft.appState) {
+        draft.appState.journal = { entries: {} };
+        delete draft.appState.journalEntry;
+        delete draft.appState.journalMood;
+      }
       draft.savedAtMs = Date.now();
       collection.trips.push(describeTripEntry(draft));
       writeTripCollection(collection);
@@ -2464,10 +2691,16 @@ function getBlueprintTopPlaces() {
       const collection = readTripCollection();
       const remaining = collection.trips.filter((item) => item.id !== tripId);
       if (remaining.length === collection.trips.length) return false;
+      const removed = collection.trips.find((item) => item.id === tripId);
       const wasActive = collection.activeTripId === tripId || hbState.currentTrip?.tripId === tripId;
       collection.trips = remaining;
       if (wasActive) collection.activeTripId = null;
       writeTripCollection(collection);
+      const journals = window.HB_TRIP_JOURNAL;
+      if (journals) {
+        const photos = journals.photoIds(removed.draft?.appState?.journal);
+        journals.deletePhotos(journals.unusedPhotoIds(photos, remaining.map((item) => item.draft?.appState?.journal))).catch(() => {});
+      }
       if (!wasActive) return true;
       const next = [...remaining].sort((a, b) => (b.updatedAtMs || 0) - (a.updatedAtMs || 0))[0];
       if (next) {
@@ -2491,6 +2724,7 @@ function getBlueprintTopPlaces() {
       hbState.savedDraft = null;
       hbState.lastDraftSignature = null;
       hbState.openDayDetails = new Set();
+      hbState.appState.journal = { entries: {} };
     }
 
     // "Plan a new trip": keep the current one in the list, then start from an empty workspace.
@@ -2582,6 +2816,7 @@ function getBlueprintTopPlaces() {
         ...hbState.appState,
         ...(payload.appState || {})
       };
+      loadJournalFrom(payload.appState);
       hbState.currentTrip = payload.currentTrip ? cloneData(payload.currentTrip) : (payload.liveDraftTrip ? cloneData(payload.liveDraftTrip) : null);
       hbState.liveDraftTrip = payload.liveDraftTrip ? cloneData(payload.liveDraftTrip) : (hbState.currentTrip ? cloneData(hbState.currentTrip) : null);
       hbState.likedTrip = payload.likedTrip ? cloneData(payload.likedTrip) : null;
@@ -2845,7 +3080,8 @@ function getBlueprintTopPlaces() {
       if (!overlay) return;
       const returnTo = overlay.dataset.returnFocus;
       overlay.remove();
-      if (returnTo) document.querySelector(`[data-action="${returnTo}"]`)?.focus();
+      overlay.dispatchEvent(new CustomEvent("hb:close"));
+      if (returnTo && !returnTo.startsWith("journal-")) document.querySelector(`[data-action="${returnTo}"]`)?.focus();
     }
 
     function openShareDialog() {
@@ -3538,6 +3774,7 @@ function getBlueprintTopPlaces() {
         ...hbState.appState,
         ...(draftPayload?.appState || payload.appState || {})
       };
+      loadJournalFrom(draftPayload?.appState || payload.appState);
       hbState.currentTrip = draftPayload?.currentTrip ? cloneData(draftPayload.currentTrip) : (payload.currentTrip ? cloneData(payload.currentTrip) : null);
       hbState.liveDraftTrip = draftPayload?.liveDraftTrip ? cloneData(draftPayload.liveDraftTrip) : (hbState.currentTrip ? cloneData(hbState.currentTrip) : null);
       hbState.likedTrip = draftPayload?.likedTrip ? cloneData(draftPayload.likedTrip) : (payload.likedTrip ? cloneData(payload.likedTrip) : null);
@@ -4736,6 +4973,8 @@ function getBlueprintTopPlaces() {
         stepIndex,
         onSelectStop: (dayId, index) => focusTripStop(dayId, index, window.matchMedia("(min-width: 1100px)").matches),
         onOpenStop: (dayId, index) => focusTripStop(dayId, index, true),
+        onJournal: (dayId, index) => openJournal({ dayId, stepIndex: index }),
+        isVisited: (dayId, index) => Boolean(getJournalEntry(journalView?.keyFor(dayId, index))?.visitedAt),
         onFail: showFallback
       });
       if (!isInteractive) {
@@ -5459,6 +5698,7 @@ function getBlueprintTopPlaces() {
         hbState.bookingItems = {};
         window.localStorage.setItem(BOOKING_STORAGE_KEY, JSON.stringify({ savedAt: formatDraftSavedAt(), destination: hbState.appState.destination, items: {} }));
       }
+      if (!keepId) loadJournalFrom(null);
       hbState.startNewTrip = false;
       return window.HB_TRIP_FORMAT.ensureIds({
         tripId: keepId ? previousId : window.HB_TRIP_FORMAT.newId("trp"),
@@ -6054,21 +6294,14 @@ function getBlueprintTopPlaces() {
           copy: "Those notes can quietly influence future recommendations without turning into a long survey."
         }
       ];
-      const journalBlock = hbState.appState.journalEntry
+      const journalTotals = window.HB_TRIP_JOURNAL.summarize(hbState.appState.journal);
+      const tripNote = getJournalEntry("trip")?.note?.trim() || "";
+      const journalBlock = journalTotals.visited || journalTotals.notes || journalTotals.photos
         ? `
             <div class="saved-panel-card rounded-[24px] border border-line bg-white px-4 py-4">
-              <div class="flex items-start justify-between gap-3">
-                <div>
-                  <p class="text-sm font-semibold text-primary">Travel journal</p>
-                  <h4 class="mt-1 font-display text-lg font-bold">${hbState.appState.journalMood}</h4>
-                  <p class="mt-2 text-sm text-muted">${hbState.appState.journalEntry}</p>
-                </div>
-                <span class="rounded-full bg-blue-soft px-3 py-1 text-xs font-semibold text-secondary">Saved note</span>
-              </div>
-              <div class="saved-panel-note">
-                <p class="saved-panel-summary-label">Why keep this</p>
-                <p class="saved-panel-summary-copy">This note gives future trips a little more context, so we can remember what actually stood out instead of only what was practical.</p>
-              </div>
+              <p class="text-sm font-semibold text-primary">Travel journal</p>
+              <p class="mt-2 text-sm text-muted">${[[journalTotals.visited, "stop visited", "stops visited"], [journalTotals.notes, "note", "notes"], [journalTotals.photos, "photo", "photos"]].map(([value, one, many]) => `${value} ${value === 1 ? one : many}`).join(" · ")}</p>
+              ${tripNote ? `<p class="journal-note">${escapeHtml(tripNote)}</p>` : ""}
             </div>
           `
         : "";
@@ -6535,9 +6768,11 @@ function getBlueprintTopPlaces() {
           }
           if (action === "delete" && entry) {
             const synced = Boolean(syncUser() && readSyncBase().trips[tripId]);
-            const confirmed = window.confirm(synced
-              ? `Delete "${entry.title}" from this browser and your account?\n\nIt will also disappear from your other signed-in devices, with its named versions and booking notes. This cannot be undone unless you have an exported backup.`
-              : `Delete "${entry.title}" from this browser?\n\nIts named versions and booking notes are deleted too. This cannot be undone unless you have an exported backup.`);
+            const photoCount = window.HB_TRIP_JOURNAL.photoIds(entry.draft?.appState?.journal).length;
+            const photoWarning = photoCount ? `\n\nIts ${photoCount} journal photo${photoCount === 1 ? "" : "s"} will be deleted from this device. Backups don't include photos.` : "";
+            const confirmed = window.confirm((synced
+              ? `Delete "${entry.title}" from this browser and your account?\n\nIt will also disappear from your other signed-in devices, with its named versions, booking notes and journal. This cannot be undone unless you have an exported backup.`
+              : `Delete "${entry.title}" from this browser?\n\nIts named versions, booking notes and journal are deleted too. This cannot be undone unless you have an exported backup.`) + photoWarning);
             if (!confirmed) return;
             deleteTripFromCollection(tripId);
             hbState.localAccountFeedback = `Deleted "${entry.title}"`;
@@ -6610,6 +6845,7 @@ function getBlueprintTopPlaces() {
       if (!hbState.currentTrip) {
         hbState.currentTrip = buildGeneratedTrip();
       }
+      refreshJournalView();
       // Once a trip has been built or restored here, every edit re-renders, so this keeps the browser copy current.
       if (hbState.tripAutosaveEnabled) {
         persistTripDraft({ silent: true });
@@ -6621,8 +6857,7 @@ function getBlueprintTopPlaces() {
           logistics: false,
           flights: false,
           stay: false,
-          booking: false,
-          journal: false
+          booking: false
         };
       }
 
@@ -6794,14 +7029,13 @@ function getBlueprintTopPlaces() {
       }
       renderBookingHub();
       syncTripLogisticsInputs();
-      updateJournalPreview();
+      renderTripJournalPanel();
       syncTripSection("guide", { fallback: true });
       syncTripSection("versions");
       syncTripSection("logistics");
       syncTripSection("flights");
       syncTripSection("stay");
       syncTripSection("booking");
-      syncTripSection("journal");
 
       const likedBanner = hbState.likedTrip
         ? `
@@ -7302,6 +7536,7 @@ function getBlueprintTopPlaces() {
                               <p class="timeline-copy timeline-step-copy mt-2">${escapeTripText(step.copy)}</p>
                               ${renderStepPlaceFacts(step, getTripDayIsoDate(index))}
                               ${renderTimelineAnchorBadges(step, day, index, hbState.currentTrip.days.length, stepIndex)}
+                              ${renderStopJournal(day, stepIndex)}
                             </div>
                             <div class="trip-day-step-actions">
                               <button class="timeline-map-button rounded-full bg-white px-3 py-1 text-xs font-semibold text-secondary ring-1 ring-line" data-action="focus-trip-step" data-day-id="${day.id}" data-step-index="${stepIndex}" type="button">
@@ -7323,6 +7558,7 @@ function getBlueprintTopPlaces() {
                   </div>
                 </div>
               ` : ""}
+              ${renderDayJournal(day)}
               <details class="trip-day-more mt-4" data-day-id="${day.id}" ${hbState.openDayDetails?.has(day.id) ? "open" : ""}>
                 <summary class="trip-day-more-summary">More about this day</summary>
                 <div class="trip-day-more-body">
@@ -7386,6 +7622,7 @@ function getBlueprintTopPlaces() {
         });
       });
 
+      hydrateJournalPhotos();
       renderTripMap();
       renderSavedPanel();
       document.dispatchEvent(new CustomEvent("hb:trip-rendered", {
@@ -7886,7 +8123,8 @@ Object.assign(hbUtils, {
   renderDestinationStoryBands,
   updateStateFromInputs,
   updateStateFromTripLogistics,
-  updateJournalPreview,
+  openJournal,
+  toggleCheckIn,
   cloneData,
   hydrateTripProfile,
   persistTripProfile,

@@ -48,6 +48,10 @@ function loadRestoreContext() {
       collection.trips = collection.trips.filter((item) => item.id !== id).concat([{ id, title: draft.currentTrip.title, draft }]);
     }
   });
+  // The real journal loader, so restoring a backup is tested with the journal it brings back.
+  const loader = source.indexOf("    function loadJournalFrom(");
+  vm.runInContext(fs.readFileSync(path.join(root, "scripts/trip-journal.js"), "utf8"), context);
+  vm.runInContext(source.slice(loader, source.indexOf("    function getJournalEntry(", loader)), context);
   vm.runInContext(source.slice(start, end), context);
   return { context, storage, collection };
 }
@@ -166,4 +170,16 @@ test("restore accepts an old-brand backup with its legacy filename", () => {
   assert.equal(JSON.parse(storage.get("draft")).appState.destination, "Paris, France");
   assert.equal(context.hbState.alternateTrips[0].name, "Named newer version");
   assert.equal(JSON.parse(storage.get("draft")).alternateTrips[0].trip.days[0].title, "Edited day");
+});
+
+test("restoring a backup brings back its journal and never keeps the previous trip's", () => {
+  const { context } = loadRestoreContext();
+  context.hbState.appState = { journal: { entries: { trip: { note: "Belongs to the trip that was open" } } } };
+  context.payload = { type: "local-account-backup", storage: { draft: { appState: { destination: "Rome, Italy", journalEntry: "Best gelato", journalMood: "Memorable" } } } };
+  vm.runInContext("applyLocalAccountBackup(payload)", context);
+  assert.equal(context.hbState.appState.journal.entries.trip.note, "Best gelato", "an older backup's single note is kept");
+  assert.equal("journalEntry" in context.hbState.appState, false);
+  context.payload = { type: "local-account-backup", storage: { draft: { appState: { destination: "Oslo, Norway" } } } };
+  vm.runInContext("applyLocalAccountBackup(payload)", context);
+  assert.equal(JSON.stringify(context.hbState.appState.journal), '{"entries":{}}');
 });

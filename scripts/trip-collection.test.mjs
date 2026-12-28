@@ -170,3 +170,30 @@ test("a corrupt list is treated as empty without touching the working draft", ()
   assert.deepEqual(JSON.parse(JSON.stringify(context.readTripCollection())), { activeTripId: null, trips: [] });
   assert.equal(JSON.parse(store.get("draft")).currentTrip.title, "Paris");
 });
+
+test("a duplicate starts with an empty journal; the original keeps its own", () => {
+  const { context, read } = loadCollection();
+  const draft = draftFor("trp_a", "Paris");
+  draft.appState.journal = { entries: { trip: { note: "Loved it" } } };
+  context.upsertTripEntry(draft);
+  const copyId = context.duplicateTripInCollection("trp_a");
+  const trips = read("trips").trips;
+  assert.deepEqual(trips.find((item) => item.id === copyId).draft.appState.journal, { entries: {} });
+  assert.equal(trips.find((item) => item.id === "trp_a").draft.appState.journal.entries.trip.note, "Loved it");
+});
+
+test("deleting a trip deletes its photos, except any another trip still uses", () => {
+  const { context } = loadCollection();
+  const deleted = [];
+  vm.runInContext(fs.readFileSync(path.join(root, "scripts/trip-journal.js"), "utf8"), context);
+  context.window.HB_TRIP_JOURNAL.deletePhotos = async (ids) => { deleted.push(...ids); };
+  const withPhotos = (id, photos) => {
+    const draft = draftFor(id, id);
+    draft.appState.journal = { entries: { trip: { photos: photos.map((photo) => ({ id: photo })) } } };
+    return draft;
+  };
+  context.upsertTripEntry(withPhotos("trp_a", ["pho_1", "pho_2"]));
+  context.upsertTripEntry(withPhotos("trp_b", ["pho_2"]));
+  context.deleteTripFromCollection("trp_a");
+  assert.deepEqual(deleted, ["pho_1"]);
+});

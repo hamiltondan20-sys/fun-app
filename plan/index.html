@@ -26,7 +26,7 @@
     rel="stylesheet"
   />
   <link href="./assets/app.css?v=20260830e" rel="stylesheet" />
-  <link href="./assets/app-inline.css?v=20261227map" rel="stylesheet" />
+  <link href="./assets/app-inline.css?v=20261227journal" rel="stylesheet" />
 </head>
 <body class="text-ink">
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -1502,6 +1502,7 @@
             </div>
           </div>
 
+          <section id="trip-journal-panel" class="journal-panel mt-5" aria-label="Travel journal"></section>
           <div id="trip-change-summary" class="mt-5"></div>
           <div id="trip-quick-facts" class="mt-4 grid gap-3 sm:grid-cols-2 xl:grid-cols-3"></div>
           <div id="trip-quick-facts-more" class="mt-3 grid gap-3 sm:grid-cols-2 xl:grid-cols-3" hidden></div>
@@ -1710,54 +1711,6 @@
 
           <div id="trip-booking-hub" class="booking-hub trip-collapsible-panel mt-6 rounded-[24px] border border-line bg-white px-4 py-4 shadow-card" data-trip-section="booking"></div>
 
-          <div class="trip-collapsible-panel mt-6 rounded-[24px] border border-line bg-white px-4 py-4 shadow-card" data-trip-section="journal">
-            <div class="trip-support-head trip-collapsible-head">
-              <div class="trip-support-head-copy">
-                <p class="text-xs font-semibold uppercase tracking-[0.14em] text-primary">Travel journal</p>
-                <h4 class="mt-1 font-display text-lg font-bold">Log the moments that mattered</h4>
-                <p class="trip-collapsible-summary mt-2 text-sm leading-6 text-muted">This is completely optional. Use it to note what you loved or what you want to remember later.</p>
-              </div>
-              <div class="trip-collapsible-actions">
-                <span class="rounded-full bg-blue-soft px-3 py-1 text-xs font-semibold text-secondary">Optional</span>
-                <button class="trip-section-toggle" data-action="toggle-trip-section" data-section="journal" aria-expanded="false" type="button">
-                  <span>Show</span>
-                  <span class="material-symbols-outlined" aria-hidden="true">add</span>
-                </button>
-              </div>
-            </div>
-            <div data-trip-section-body hidden>
-            <div class="trip-logistics-grid mt-4">
-              <label class="trip-logistics-field is-wide">
-                <span class="text-xs font-semibold uppercase tracking-[0.14em] text-muted">How did today feel?</span>
-                <select id="journal-mood-input" class="mt-2 w-full border-0 bg-transparent p-0 text-base font-medium focus:ring-0">
-                  <option>Memorable</option>
-                  <option>Relaxing</option>
-                  <option>Fun</option>
-                  <option>Unexpected</option>
-                  <option>Worth repeating</option>
-                </select>
-              </label>
-              <label class="trip-logistics-field is-wide">
-                <span class="text-xs font-semibold uppercase tracking-[0.14em] text-muted">Your note</span>
-                <textarea id="journal-entry-input" class="mt-2 min-h-[110px] w-full border-0 bg-transparent p-0 text-sm leading-6 text-ink focus:ring-0" placeholder="Examples: Best meal of the trip so far. Loved this neighborhood at sunset. Would skip the line-heavy stop next time."></textarea>
-              </label>
-            </div>
-
-            <div class="trip-journal-footer">
-              <div class="trip-journal-preview-card">
-                <p class="text-xs font-semibold uppercase tracking-[0.14em] text-muted">Saved note</p>
-                <p id="journal-preview" class="mt-2 text-sm leading-6 text-muted">Nothing saved yet. Add a quick note whenever you want to remember part of the trip.</p>
-                <div class="trip-journal-helper">
-                  <p class="text-xs font-semibold uppercase tracking-[0.14em] text-primary">Best use</p>
-                  <p class="mt-2 text-sm leading-6 text-muted">Keep this light. One good memory, one surprise, or one thing you would repeat later is enough.</p>
-                </div>
-              </div>
-              <button class="rounded-full bg-surface-soft px-4 py-2 text-sm font-semibold text-secondary ring-1 ring-line" data-action="save-journal-entry" type="button">
-                Save note
-              </button>
-            </div>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -2034,7 +1987,7 @@
         "./data/top-100-destinations.js?v=20261014areas",
         "./data/destination-expansion.js?v=20260912a",
         "./data/destination-coverage.js?v=20260912b",
-        "./scripts/app-bootstrap.js?v=20261012musthaves2",
+        "./scripts/app-bootstrap.js?v=20261227journal",
         "./scripts/app-foundation.js?v=20260830c",
         "./scripts/app-guides.js?v=20260912d",
         "./data/places.js?v=20261019h2027",
@@ -2042,9 +1995,10 @@
         "./scripts/trip-export.js?v=20261016ics",
         "./scripts/trip-share.js?v=20261016share",
         "./scripts/account-sync.js?v=20261016sync",
-        "./scripts/trip-map.js?v=20261227map",
-        "./scripts/app-trip.js?v=20261227map",
-        "./scripts/app-ui.js?v=20261227map"
+        "./scripts/trip-map.js?v=20261227journal",
+        "./scripts/trip-journal.js?v=20261227journal",
+        "./scripts/app-trip.js?v=20261227journal",
+        "./scripts/app-ui.js?v=20261227journal"
       ].forEach(function (src) {
         var script = document.createElement("script");
         script.src = src;

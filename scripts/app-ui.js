@@ -22,7 +22,8 @@ const {
   buildFlightCard,
   buildStayCard,
   updateStateFromTripLogistics,
-  updateJournalPreview,
+  openJournal,
+  toggleCheckIn,
   cloneData,
   hydrateTripProfile,
   persistTripProfile,
@@ -1940,10 +1941,9 @@ function updatePrimaryCta() {
         }
         renderTrip();
       }
-      if (action === "save-journal-entry") {
-        updateStateFromTripLogistics();
-        updateJournalPreview();
-        renderSavedPanel();
+      if (action === "journal-check-in") toggleCheckIn(dayId, Number(stepIndex));
+      if (action === "journal-open") {
+        openJournal(trigger.dataset.journalKey ? { key: trigger.dataset.journalKey } : { dayId, stepIndex: stepIndex === undefined ? null : Number(stepIndex) });
       }
       if (action === "save-alternate-version") {
         saveAlternateVersion(hbRefs.formBindings.alternateVersionName?.value || "");

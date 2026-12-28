@@ -134,6 +134,11 @@
     current?.onFail?.();
   }
 
+  // The plan and the journal sit outside the map, so a full-screen map would hide them.
+  async function leaveFullscreen() {
+    if (document.fullscreenElement) await document.exitFullscreen().catch(() => {});
+  }
+
   function buildPopup(stop) {
     const wrap = document.createElement("div");
     wrap.className = "route-popup";
@@ -153,13 +158,17 @@
     const plan = document.createElement("button");
     plan.type = "button";
     plan.textContent = "See in day plan";
-    plan.onclick = () => current?.onOpenStop?.(stop.dayId, stop.stepIndex);
+    plan.onclick = () => leaveFullscreen().then(() => current?.onOpenStop?.(stop.dayId, stop.stepIndex));
+    const journal = document.createElement("button");
+    journal.type = "button";
+    journal.textContent = "Journal";
+    journal.onclick = () => leaveFullscreen().then(() => current?.onJournal?.(stop.dayId, stop.stepIndex));
     const directions = document.createElement("a");
     directions.href = directionsUrl(stop);
     directions.target = "_blank";
     directions.rel = "noopener noreferrer";
     directions.textContent = "Directions";
-    actions.append(plan, directions);
+    actions.append(plan, journal, directions);
     wrap.appendChild(actions);
     return wrap;
   }
@@ -177,8 +186,9 @@
     markers = visible.map((stop) => {
       const pin = document.createElement("button");
       const isSelected = stop === selected;
+      const isVisited = Boolean(current.isVisited?.(stop.dayId, stop.stepIndex));
       pin.type = "button";
-      pin.className = `route-pin${isSelected ? " is-selected" : ""}`;
+      pin.className = `route-pin${isSelected ? " is-selected" : ""}${isVisited ? " is-visited" : ""}`;
       pin.style.setProperty("--pin-color", stop.color);
       pin.textContent = String(stop.number);
       pin.onclick = (event) => {
@@ -187,7 +197,7 @@
       };
       const marker = new library.Marker({ element: pin, offset: stop.offset }).setLngLat([stop.lng, stop.lat]).addTo(map);
       // Set after creating the marker, which writes its own generic label.
-      pin.setAttribute("aria-label", `${stop.dayLabel}, stop ${stop.number}: ${stop.title}${stop.time ? `, ${stop.time}` : ""}`);
+      pin.setAttribute("aria-label", `${stop.dayLabel}, stop ${stop.number}: ${stop.title}${stop.time ? `, ${stop.time}` : ""}${isVisited ? ", visited" : ""}`);
       pin.setAttribute("aria-pressed", String(isSelected));
       return marker;
     });

@@ -40,8 +40,7 @@ window.HB_APP = window.HB_APP || {};
       foodImportance: "Good local spots",
       memory: "First-time highlights",
       spontaneity: "Some free time",
-      journalEntry: "",
-      journalMood: "Memorable"
+      journal: { entries: {} }
     },
     activePanelId: "build-panel",
     thinkingInterval: null,
@@ -332,8 +331,6 @@ window.HB_APP = window.HB_APP || {};
       tripArrivalFlight: document.getElementById("trip-arrival-flight-input"),
       tripDepartureFlight: document.getElementById("trip-departure-flight-input"),
       alternateVersionName: document.getElementById("alternate-version-name-input"),
-      journalMood: document.getElementById("journal-mood-input"),
-      journalEntry: document.getElementById("journal-entry-input"),
       budget: document.getElementById("budget-input"),
       budgetFlexibility: document.getElementById("budget-flexibility-toggle"),
       mustHaves: document.getElementById("must-haves-input"),
