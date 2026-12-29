@@ -80,7 +80,9 @@
       claimed.add(dayKey(day.id));
       if (day.item?.removed) return;
       (day.item?.timeline || []).forEach((step, stepIndex) => {
-        const key = stopKey(day.id, step);
+        // A stop can gain a map location after a note was written for it; the note stays under the older key.
+        const olderKey = step?.id ? stopKey(day.id, { id: step.id }) : "";
+        const key = !entries[stopKey(day.id, step)] && entries[olderKey] && !claimed.has(olderKey) ? olderKey : stopKey(day.id, step);
         const slot = `${day.id}|${stepIndex}`;
         if (entries[key] && !claimed.has(key)) {
           keys.set(slot, key);

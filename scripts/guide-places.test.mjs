@@ -114,3 +114,52 @@ test("one far-off sight doesn't zoom the city view out", () => {
   assert.equal(guide.overview([far]).length, 1);
   assert.equal(guide.overview([]).length, 0);
 });
+
+test("a planned stop is pinned only when it names the place itself", () => {
+  const places = [["Pantheon"], ["Armando al Pantheon"], ["Café Imperial"], ["Eska (Letná)"], ["Eska (Karlín)"], ["Field"], ["Casa Batlló"]].map(([name], n) => ({ ...place, id: `plc_guide_x_${n}`, name }));
+  const named = (title) => guide.placeNamedIn(title, places)?.name || "";
+  assert.equal(named("Breakfast at Café Imperial"), "Café Imperial");
+  assert.equal(named("Dinner at Armando al Pantheon"), "Armando al Pantheon");
+  assert.equal(named("Piazza Navona + Pantheon walk"), "Pantheon");
+  assert.equal(named("Casa Batllo or facade stroll"), "Casa Batlló");
+  assert.equal(named("Coffee near the Pantheon"), "");
+  assert.equal(named("Lunch at Eska"), "", "two branches");
+  assert.equal(named("Lunch at Eska (Karlín)"), "Eska (Karlín)");
+  assert.equal(named("Picnic in a field"), "");
+});
+
+test("connecting stops leaves free time, pinned stops and repeats alone, and is safe to run again", () => {
+  const trip = { days: [{ id: "day-1", item: { timeline: [
+    { id: "stp_a", title: "City Museum" }, { id: "stp_b", title: "Rest near City Museum" },
+    { id: "stp_c", title: "City Museum shop", kind: "flexible" }, { id: "stp_d", title: "Back to City Museum" }
+  ] } }] };
+  assert.equal(guide.connect(trip, [place]), 1);
+  assert.equal(guide.connect(trip, [place]), 0);
+  assert.deepEqual(trip.days[0].item.timeline.map((step) => Boolean(step.place)), [true, false, false, false]);
+  assert.equal(guide.remaining(trip, [place]).length, 0);
+});
+
+test("a note written before a stop had a location stays with that stop", () => {
+  vm.runInContext(read("scripts/trip-journal.js"), context);
+  const journals = context.window.HB_TRIP_JOURNAL;
+  const trip = { days: [{ id: "day-1", item: { timeline: [{ id: "stp_a", title: "City Museum" }] } }] };
+  const before = journals.resolve(trip, { entries: {} }).keyFor("day-1", 0);
+  const journal = journals.updateEntry({ entries: {} }, before, { note: "Loved it" });
+  guide.connect(trip, [place]);
+  const after = journals.resolve(trip, journal);
+  assert.equal(after.keyFor("day-1", 0), before);
+  assert.equal(after.leftover.length, 0);
+});
+
+test("no plan names a placeholder where a neighborhood should be", () => {
+  const planner = vm.createContext({ window: { HB_DATA: {} } });
+  ["data/destinations.js", "data/country-guides.js", "data/city-guides.js", "data/trip-content.js", "data/top-100-destinations.js", "data/destination-expansion.js"].forEach((file) => vm.runInContext(read(file), planner));
+  const helpers = planner.window.HB_TRIP_HELPERS;
+  const names = planner.window.HB_DATA.cityGuideData.map((entry) => String(entry.city).split(",")[0]);
+  assert.ok(names.length > 300);
+  names.forEach((name) => {
+    const areas = helpers.getAreaSet(name).map((area) => helpers.naturalAreaWording(area));
+    const titles = (helpers.getConcreteTripTemplates(name, areas) || []).map((day) => day.title);
+    [...areas, ...titles].forEach((text) => assert.doesNotMatch(text, /our main base|A nearby area|flexible day-trip area|undefined/, `${name}: ${text}`));
+  });
+});

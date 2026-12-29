@@ -422,6 +422,15 @@ window.HB_TRIP_HELPERS.getAreaSet = function(city) {
     }
 
 
+// Cities without recorded neighborhoods use the placeholders above, which the guide pages look for and
+// leave out. In a plan they need to read as ordinary words.
+window.HB_TRIP_HELPERS.naturalAreaWording = function(text) {
+      return String(text)
+        .replace(/\bYour main base in\b/g, "central")
+        .replace(/\bA nearby area\b/g, "a nearby neighborhood")
+        .replace(/\bA flexible day-trip area\b/g, "another part of the city");
+    };
+
 window.HB_TRIP_HELPERS.getDayHighlights = function(city, areas) {
       const map = {
         Paris: [
@@ -723,15 +732,24 @@ function getGuideDetailForTripCity(city) {
         return `${type} at ${cleaned}`;
       };
 
+      // Each day is named after what it visits. These places come from the guide, not from one neighborhood,
+      // so the titles don't claim one. Generic ideas ("A local market...") stand alone.
+      const shortName = (label) => String(label || "").replace(/\s*\(.*?\)/g, "").trim();
+      const isGeneric = (label) => /^(an?|the|some|one)\s/i.test(label) || label.length > 48;
+      const nameDay = (first, ending) => (isGeneric(shortName(first)) ? shortName(first) : `${shortName(first)} and ${ending}`);
+      const nameBoth = (first, second) => (shortName(first) === shortName(second) || isGeneric(shortName(second))
+        ? shortName(first)
+        : nameDay(first, shortName(second)));
+
       return [
         {
-          title: `${areas[0]} opening day`,
+          title: nameDay(openingAttraction, "a relaxed first evening"),
           rationale: `${city} starts better when the first day already has a few named anchors instead of a vague landing window.`,
           highlight: `${openingAttraction} + ${openingDinner}`,
-          timeShape: "Clear first day with one area doing the work",
-          weather: `Keep the opening rooted in ${areas[0]} so the trip feels underway without overcomplicating the first stretch.`,
-          itemTitle: `${openingAttraction} + neighborhood dinner`,
-          itemBody: `Start with ${openingBreakfast}, make ${openingAttraction} the daytime anchor, pause for ${openingLunch}, and finish with ${openingDinner}. The route stays grounded in ${areas[0]} so the first day feels complete without becoming a transfer day.`,
+          timeShape: "Clear first day with named stops",
+          weather: `Check travel time between stops before you book, so the first day stays comfortable.`,
+          itemTitle: `${openingAttraction} + dinner`,
+          itemBody: `Start with ${openingBreakfast}, make ${openingAttraction} the daytime anchor, pause for ${openingLunch}, and finish with ${openingDinner}. Check the travel time between stops as you settle the order.`,
           fit: `It gives day one exact places to move between, so the trip immediately feels like a real itinerary instead of an outline.`,
           timeline: [
             { time: "9:00 AM", title: formatMealTitle(openingBreakfast, "Breakfast"), copy: `Start somewhere concrete so the day begins with an actual destination, not just spare time.` },
@@ -742,7 +760,7 @@ function getGuideDetailForTripCity(city) {
           ]
         },
         {
-          title: `${areas[1] || areas[0]} essentials day`,
+          title: nameBoth(dayTwoAttraction, dayTwoFollowThrough),
           rationale: `This day should cover one of ${city}'s clearest priorities while still behaving like a realistic day on the ground.`,
           highlight: dayTwoAttraction,
           timeShape: "Headline stop + practical follow-through",
@@ -758,7 +776,7 @@ function getGuideDetailForTripCity(city) {
           ]
         },
         {
-          title: `${areas[2] || areas[1] || areas[0]} signature day`,
+          title: nameBoth(dayThreeAttraction, dayThreeFollowThrough),
           rationale: `This is where one of ${city}'s defining places gets enough room to actually register instead of being rushed through.`,
           highlight: dayThreeAttraction,
           timeShape: "Main sight day with a calmer finish",
@@ -774,7 +792,7 @@ function getGuideDetailForTripCity(city) {
           ]
         },
         {
-          title: `${areas[3] || areas[2] || areas[1] || areas[0]} standout evening day`,
+          title: nameDay(dayFourAnchor, "a special evening"),
           rationale: `This day should earn its evening payoff with a real daytime structure instead of leaving most of the agenda undefined.`,
           highlight: dayFourEvent,
           timeShape: "Measured daytime flow + stronger night",
@@ -791,7 +809,7 @@ function getGuideDetailForTripCity(city) {
           ]
         },
         {
-          title: `Lighter close in ${areas[4] || areas[1] || areas[0]}`,
+          title: nameDay(dayFiveStop, "an easy finish"),
           rationale: `The last day should still have named places worth showing up for, but without turning the close of the trip into another overbuilt push.`,
           highlight: dayFiveStop,
           timeShape: "Soft landing with real stops",

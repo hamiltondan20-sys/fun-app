@@ -1,7 +1,9 @@
 (() => {
 const { state: hbState, data: hbData, refs: hbRefs, utils: hbUtils } = window.HB_APP;
 const { getCityName, getTripLength, buildTravelerText, getCountryOnlySelection, getCountryGuide, resolveCanonicalDestination, titleCase } = hbUtils;
-const { getAreaSet, getDayHighlights, getDayNotes, getTimelineTemplates, getConcreteTripTemplates } = window.HB_TRIP_HELPERS;
+const { getDayHighlights, getDayNotes, getTimelineTemplates, getConcreteTripTemplates, naturalAreaWording } = window.HB_TRIP_HELPERS;
+    const getAreaSet = (city) => window.HB_TRIP_HELPERS.getAreaSet(city).map((area) => naturalAreaWording(area));
+    const startWithCapital = (text) => String(text || "").replace(/^\p{Ll}/u, (letter) => letter.toUpperCase());
 const DRAFT_STORAGE_KEY = "hb-trip-draft-v1";
 const PROFILE_STORAGE_KEY = "hb-trip-profile-v1";
 const BOOKING_STORAGE_KEY = "hb-trip-booking-v1";
@@ -1869,15 +1871,19 @@ function getBlueprintTopPlaces() {
       return normalized;
     }
 
+    // "First evening in the Canal Belt" already says where the first day belongs.
+    function firstDayPlace(day) {
+      return String(day?.title || "").match(/^First (?:evening|night|afternoon) (?:in|at) (.+)$/i)?.[1] || "";
+    }
+
     function normalizeFirstDayTemplate(day, area) {
       const normalizedDay = {
         ...day,
         timeline: normalizeFirstDayTimeline(day.timeline, area)
       };
 
-      if (/^First evening\b/i.test(normalizedDay.title || "")) {
-        normalizedDay.title = `First day in ${area}`;
-      }
+      // The day starts in the morning, so it isn't a first evening; where it happens stays the same.
+      normalizedDay.title = String(normalizedDay.title || "").replace(/^First (?:evening|night|afternoon)\b/i, "First day");
 
       if (/arrival|first evening|arrival day/i.test(normalizedDay.rationale || "")) {
         normalizedDay.rationale = "This day starts earlier on purpose, so you can get into the city rhythm quickly and still keep the plan easy to enjoy.";
@@ -2046,17 +2052,17 @@ function getBlueprintTopPlaces() {
       const recommendations = [
         {
           label: "More central",
-          area: stayAreas[0] || `${city} center`,
+          area: startWithCapital(stayAreas[0] || `${city} center`),
           copy: "Best when you want easier access to headline sights and do not mind a busier base."
         },
         {
           label: "More local",
-          area: stayAreas[1] || stayAreas[0] || `${city} neighborhood base`,
+          area: startWithCapital(stayAreas[1] || stayAreas[0] || `${city} neighborhood base`),
           copy: "Best when the trip should feel more neighborhood-led, with stronger food and street-level atmosphere."
         },
         {
           label: "Calmer option",
-          area: stayAreas[2] || stayAreas[1] || stayAreas[0] || `${city} quieter side`,
+          area: startWithCapital(stayAreas[2] || stayAreas[1] || stayAreas[0] || `${city} quieter side`),
           copy: "Best when better sleep, easier pacing, or a little extra breathing room matters more than being in the thick of it."
         }
       ];
@@ -5120,7 +5126,7 @@ function getBlueprintTopPlaces() {
 
       chips.innerHTML = areas.map((area) => `
         <button class="rounded-full px-4 py-2 text-sm font-semibold ring-1 ${area === activeArea ? "bg-secondary text-white ring-secondary" : "bg-white text-secondary ring-line"}" data-action="focus-explore-map" data-area="${area}" type="button">
-          ${area}
+          ${startWithCapital(area)}
         </button>
       `).join("");
 
@@ -5178,9 +5184,7 @@ function getBlueprintTopPlaces() {
 
       // Cities without a hand-built plan can still show the checked places from their guide.
       const destination = hbState.appState.destination;
-      const guide = isRecap || !days.length || isResearchedTrip(trip) ? null : window.HB_GUIDE_PLACES?.lookup(destination, () => {
-        if (hbState.appState.destination === destination) renderTripMap();
-      });
+      const guide = isRecap || !days.length || isResearchedTrip(trip) ? null : window.HB_GUIDE_PLACES?.lookup(destination); // renderTrip asked first and redraws when it arrives.
       const guidePlaces = guide ? window.HB_GUIDE_PLACES.remaining(trip, guide.places) : [];
       if (guide?.state === "loading" && !window.HB_TRIP_MAP?.collectStops(trip).length) {
         canvas.hidden = false;
@@ -5918,10 +5922,10 @@ function getBlueprintTopPlaces() {
           ? buildFlexibleDayTimeline(resolveDayArea(sourceDay, areas, city).label)
           : timelineTemplates[Math.min(slot, timelineTemplates.length - 1)]), window.HB_PLACES?.places, window.HB_PLACES?.routes);
         let areaInfo = resolveDayArea({ ...sourceDay, timeline: sourceTimeline }, areas, city);
-        const baseDay = index === 0 ? normalizeFirstDayTemplate(sourceDay, areaInfo.primary || areas[0]) : { ...sourceDay };
+        const baseDay = index === 0 ? normalizeFirstDayTemplate(sourceDay, firstDayPlace(sourceDay) || areaInfo.primary || areas[0]) : { ...sourceDay };
         const day = applyVibeContentToDay(baseDay, slot, isLastDay, vibeContent);
         const dayLead = slot === 0 ? "Morning" : slot === 3 ? "Evening" : "Midday";
-        const normalizedTimeline = index === 0 ? normalizeFirstDayTimeline(sourceTimeline, areaInfo.primary || areas[0]) : sourceTimeline;
+        const normalizedTimeline = index === 0 ? normalizeFirstDayTimeline(sourceTimeline, firstDayPlace(sourceDay) || areaInfo.primary || areas[0]) : sourceTimeline;
         if (index === 0) areaInfo = resolveDayArea({ ...sourceDay, timeline: normalizedTimeline }, areas, city);
         const area = areaInfo.label;
         const finalTimeline = expandTimelineSteps(normalizedTimeline, city, area, day.highlight);
@@ -7125,10 +7129,36 @@ function getBlueprintTopPlaces() {
       });
     }
 
+    // Guide text and trips saved before this wording was fixed can still hold a placeholder area.
+    function tidyTripWording(value) {
+      if (!value || typeof value !== "object") return;
+      Object.keys(value).forEach((key) => {
+        const item = value[key];
+        if (typeof item !== "string") return tidyTripWording(item);
+        const tidied = naturalAreaWording(item);
+        if (tidied !== item) value[key] = /^(Your main base in|A nearby area|A flexible day-trip area)\b/.test(item) ? startWithCapital(tidied) : tidied;
+      });
+    }
+
+    // Stops the plan names ("Breakfast at Café Imperial") get their location from the city's guide places.
+    function connectGuideStops() {
+      const destination = hbState.appState.destination;
+      if (!hbState.currentTrip || isResearchedTrip(hbState.currentTrip)) return 0;
+      const guide = window.HB_GUIDE_PLACES?.lookup(destination, () => {
+        if (hbState.appState.destination !== destination || !hbState.currentTrip) return;
+        // Redraw the plan only when a stop gained its pin number.
+        if (window.HB_GUIDE_PLACES.connect(hbState.currentTrip, window.HB_GUIDE_PLACES.lookup(destination).places)) renderTrip();
+        else renderTripMap();
+      });
+      return guide?.state === "ready" ? window.HB_GUIDE_PLACES.connect(hbState.currentTrip, guide.places) : 0;
+    }
+
     function renderTrip() {
       if (!hbState.currentTrip) {
         hbState.currentTrip = buildGeneratedTrip();
       }
+      tidyTripWording(hbState.currentTrip);
+      connectGuideStops();
       refreshJournalView();
       // Once a trip has been built or restored here, every edit re-renders, so this keeps the browser copy current.
       if (hbState.tripAutosaveEnabled) {
@@ -7740,7 +7770,7 @@ function getBlueprintTopPlaces() {
           <div class="trip-day-facts mt-4 grid grid-cols-2 gap-3 text-sm lg:grid-cols-2">
             <div class="trip-day-fact-card trip-day-fact-card--area rounded-2xl bg-surface-soft px-3 py-3">
               <p class="text-xs font-semibold uppercase tracking-[0.14em] text-muted">Area</p>
-              <p class="mt-2 font-medium">${escapeTripText(day.area)}</p>
+              <p class="mt-2 font-medium">${escapeTripText(startWithCapital(day.area))}</p>
             </div>
             <div class="trip-day-fact-card trip-day-fact-card--highlight rounded-2xl bg-surface-soft px-3 py-3">
               <p class="text-xs font-semibold uppercase tracking-[0.14em] text-muted">Main highlight</p>

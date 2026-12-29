@@ -43,17 +43,54 @@
     return index < 0 ? stepMinutes.length : index;
   }
 
+  const placeRecord = (place) => ({
+    id: place.id,
+    snapshot: { name: place.name, area: "", address: place.address || "", lat: place.lat, lng: place.lng },
+    verification: { status: "location-checked", checkedOn: place.checkedOn, sourceUrl: place.url }
+  });
+
+  const plain = (value) => String(value || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/['’]/g, "")
+    .replace(/&/g, "and").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+
+  // The guide place a planned stop names: "Breakfast at Café Imperial" is Café Imperial. "Coffee near the
+  // Pantheon" is not the Pantheon, and a branch ("Eska (Letná)") must be named in full. The first place
+  // named wins, then the longer name ("Armando al Pantheon", not the Pantheon).
+  function placeNamedIn(title, places) {
+    const text = ` ${plain(title)} `;
+    return (places || []).map((place) => {
+      const name = plain(place.name);
+      const oneWord = !name.includes(" ");
+      const at = name.length < 4 ? -1 : (oneWord ? text : text.toLowerCase()).indexOf(` ${oneWord ? name : name.toLowerCase()} `);
+      if (at < 0 || /\b(near|around|beside|behind|towards?|by|outside|past|over|before|after)( the)?$/i.test(text.slice(0, at + 1).trim())) return null;
+      return { place, at, length: name.length };
+    }).filter(Boolean).sort((a, b) => a.at - b.at || b.length - a.length)[0]?.place || null;
+  }
+
+  // Give stops the plan already names their map location. Returns how many stops gained one.
+  function connect(trip, places) {
+    let connected = 0;
+    if (!places?.length) return connected;
+    (trip?.days || []).forEach((day) => {
+      const here = new Set((day.item?.timeline || []).map((step) => step?.place?.id).filter(Boolean));
+      (day.item?.timeline || []).forEach((step) => {
+        if (!step || step.place || step.kind === "flexible") return;
+        const place = placeNamedIn(step.title, places);
+        if (!place || here.has(place.id)) return;
+        step.place = placeRecord(place);
+        here.add(place.id);
+        connected += 1;
+      });
+    });
+    return connected;
+  }
+
   function buildStep(place, time, city) {
     return {
       time,
       title: place.name,
       copy: `Added from our ${city} guide. Check opening hours before you go.`,
       kind: kindOf(place).step,
-      place: {
-        id: place.id,
-        snapshot: { name: place.name, area: "", address: place.address || "", lat: place.lat, lng: place.lng },
-        verification: { status: "location-checked", checkedOn: place.checkedOn, sourceUrl: place.url }
-      }
+      place: placeRecord(place)
     };
   }
 
@@ -96,5 +133,5 @@
     return entry;
   }
 
-  root.HB_GUIDE_PLACES = { kindOf, isFood, isGuideStop, remaining, suggestMinutes, insertIndex, buildStep, overview, lookup };
+  root.HB_GUIDE_PLACES = { kindOf, isFood, isGuideStop, remaining, suggestMinutes, insertIndex, placeNamedIn, connect, buildStep, overview, lookup };
 })(typeof window !== "undefined" ? window : globalThis);
